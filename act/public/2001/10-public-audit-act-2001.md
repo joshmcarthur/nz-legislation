@@ -9,9 +9,9 @@ assent: "2001-04-06"
 
 # Public Audit Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/10-public-audit-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/10-public-audit-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/10-public-audit-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/10/en/2010-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/10-public-audit-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/10-public-audit-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/10-public-audit-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/10/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2010
+**Version as at:** 1 July 2011
 
 **Assent:** 6 April 2001
 
@@ -54,9 +54,9 @@ The purpose of this Act is to—
 
 In this Act, unless the context otherwise requires,—
 
-**approved financial reporting standard** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993
-
 **appointed auditor** means an auditor appointed under either of [section 32](#DLM88919) or [section 33](#DLM88920)
+
+**auditing and assurance standard** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993
 
 **Auditor-General** means the Controller and Auditor-General appointed under [section 7](#DLM88584) and, in [sections 21](#DLM88905) and [24 to 30](#DLM88909), includes every employee of the Controller and Auditor-General or every appointed auditor who has been authorised under this Act to act under the section concerned
 
@@ -83,6 +83,10 @@ In this Act, unless the context otherwise requires,—
 
 **entity** means any person, whether corporate or unincorporate
 
+**financial reporting standard** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993
+
+**issuer** has the same meaning as in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993
+
 **local authority** has the same meaning as in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002
 
 **office of Parliament** has the same meaning as in [section 2(1)](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989
@@ -94,11 +98,16 @@ In this Act, unless the context otherwise requires,—
 **subsidiary**—
 
 - (a) means a subsidiary within the meaning of [sections 5 to 8](../1993/105-companies-act-1993.md#DLM319999) of the Companies Act 1993; and
-- (b) includes an entity that is classified as a subsidiary in any relevant approved financial reporting standard.
+- (b) includes an entity that is classified as a subsidiary in any relevant financial reporting standard.
 
 <details><summary>Amendment history</summary>
 
+- Section 4 **approved financial reporting standard**: repealed, on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
+- Section 4 **auditing and assurance standard**: inserted, on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
+- Section 4 **financial reporting standard**: inserted, on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
+- Section 4 **issuer**: inserted, on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
 - Section 4 **local authority**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 4 **subsidiary** paragraph (b): amended, on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
 
 </details>
 
@@ -118,7 +127,7 @@ In this Act, unless the context otherwise requires,—
 (2) For the purposes of subsection (1)(f), an entity is controlled by 1 or more other entities if—
 
 - (a) the entity is a subsidiary of any of those other entities; or
-- (b) the other entity or entities together control the entity within the meaning of any relevant approved financial reporting standard; or
+- (b) the other entity or entities together control the entity within the meaning of any relevant financial reporting standard; or
 - (c) the other entity or entities can together control directly or indirectly the composition of the board of the entity within the meaning of [sections 7](../1993/105-companies-act-1993.md#DLM320102) and [8](../1993/105-companies-act-1993.md#DLM320104) of the Companies Act 1993 (which, for the purposes of this paragraph, are to be read with all necessary modifications).
 
 (3) Despite subsections (1) and (2), an entity is not a public entity if,—
@@ -130,6 +139,7 @@ In this Act, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 5(1)(b): amended, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 5(2)(b): amended, on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
 
 </details>
 
@@ -227,9 +237,12 @@ The provisions set out in [Schedule 3](#DLM89103) apply to the Auditor-General, 
 
 (2) In the case of an audit of a department (within the meaning of [section 2(1)](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989) or an Office of Parliament, the Auditor-General must also audit the appropriations administered by the department or Office.
 
+(3) In the case of an audit of an issuer carried out under this Act, the Auditor-General must (at a minimum) comply with the auditing and assurance standards that apply to the audit.
+
 <details><summary>Amendment history</summary>
 
 - Section 15(2): added, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 15(3): added, on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
 
 </details>
 
@@ -328,6 +341,14 @@ If the Auditor-General has prepared a report under [section 20](#DLM88904) or [s
 (3) If requested to do so by any person, the Auditor-General must supply a copy of any report under subsection (1) to that person on payment by that person of a reasonable fee determined by the Auditor-General.
 
 (4) In each annual report prepared under [section 37](#DLM88928), the Auditor-General must include a description of any significant changes made to the auditing standards during the year covered by that annual report.
+
+(5) A report under subsection (1) and an annual report prepared under [section 37](#DLM88928) are not required to include information about auditing and assurance standards.
+
+<details><summary>Amendment history</summary>
+
+- Section 23(5): added, on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
+
+</details>
 
 <a id="DLM88908"></a>
 
@@ -1798,7 +1819,7 @@ The Auditor-General must not do any of the following without the written approva
 
 ### 1 General
 
-This is a reprint of the Public Audit Act 2001. The reprint incorporates all the amendments to the Act as at 1 November 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Public Audit Act 2001. The reprint incorporates all the amendments to the Act as at 1 July 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1838,6 +1859,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Financial Reporting Amendment Act 2011 (2011 No 22): [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759)
 
 Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880)
 
