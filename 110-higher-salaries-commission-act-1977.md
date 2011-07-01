@@ -9,23 +9,29 @@ assent: "1977-12-23"
 
 # Remuneration Authority Act 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/110-higher-salaries-commission-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/110/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/110-higher-salaries-commission-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/110/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2011
+**Version as at:** 1 July 2011
+
+**Former title:** Higher Salaries Commission Act 1977
 
 **Assent:** 23 December 1977
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+**Commencement:** see section 1(2)
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
-This Act is administered in the Department of Labour.
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Department of Labour.
 
 <details><summary>Amendment history</summary>
 
 - Act name: substituted, on 1 April 2003, by [section 3(1)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 
 </details>
+
+Title
 
 <details><summary>Amendment history</summary>
 
@@ -43,6 +49,7 @@ This Act is administered in the Department of Labour.
 
 <details><summary>Amendment history</summary>
 
+- Section 1(2): this Act brought into force, on 14 February 1978, by the [Higher Salaries Commission Act Commencement Order 1978](../../../secondary-legislation/pco-drafted/1978/18-higher-salaries-commission-act-commencement-order-1978.md#DLM60004) (SR 1978/18).
 - Section 1(1): amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 
 </details>
@@ -64,18 +71,18 @@ In this Act, unless the context otherwise requires,—
 **remuneration** includes—
 
 - (a) salary, wages, and other payments, whether in the form of bonuses or otherwise, in return for services; and
-- (b) benefits and other emoluments (whether in money or not) in return for services:
+- (b) benefits and other emoluments (whether in money or not) in return for services.
 
 <details><summary>Amendment history</summary>
 
-- Section 2: substituted, on 1 April 1985, by [section 2(1)](../1985/135-higher-salaries-commission-amendment-act-no-2-1985.md#DLM80598) of the Higher Salaries Commission Amendment Act (No 2) 1985 (1985 No 135).
+- Section 2: substituted (with effect on 1 April 1985), on 29 October 1985, by [section 2(1)](../1985/135-higher-salaries-commission-amendment-act-no-2-1985.md#DLM80598) of the Higher Salaries Commission Amendment Act (No 2) 1985 (1985 No 135).
 - Section 2 **allowance**: inserted, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 2 **Authority**: inserted, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 2 **Commission**: repealed, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
-- Section 2 **Health Service**: repealed, on 1 April 1988, by section 2(1) of the Higher Salaries Commission Amendment 1988 (1988 No 24).
-- Section 2 **Junior Dental Officer**: repealed, on 1 April 1988, by section 2(1) of the Higher Salaries Commission Amendment 1988 (1988 No 24).
-- Section 2 **remuneration**: substituted, on 1 April 1988, by section 2(1) of the Higher Salaries Commission Amendment 1988 (1988 No 24).
-- Section 2 **resident medical officer**: repealed, on 1 April 1988, by section 2(2) of the Higher Salaries Commission Amendment 1988 (1988 No 24).
+- Section 2 **health service**: repealed, on 1 April 1988, by section 2(1) of the Higher Salaries Commission Amendment 1988 (1988 No 24).
+- Section 2 **junior dental officer**: repealed, on 1 April 1988, by section 2(1) of the Higher Salaries Commission Amendment 1988 (1988 No 24).
+- Section 2 **remuneration**: substituted, on 1 April 1988, by section 2(2) of the Higher Salaries Commission Amendment 1988 (1988 No 24).
+- Section 2 **resident medical officer**: repealed, on 1 April 1988, by section 2(1) of the Higher Salaries Commission Amendment 1988 (1988 No 24).
 
 </details>
 
@@ -89,11 +96,11 @@ This Act shall bind the Crown.
 
 #### 4 Establishment of Remuneration Authority
 
-(1) There is hereby established a commission to be called the Remuneration Authority.
+(1) There is hereby established an authority to be called the Remuneration Authority.
 
 (2) The Authority established by subsection (1) is hereby declared to be the same Authority as the Higher Salaries Commission established by the Wage Adjustment Regulations 1974 and in existence immediately before the commencement of this Act.
 
-SR 1974/143, r 17(1)
+SR 1974/143 r 17(1)
 
 <details><summary>Amendment history</summary>
 
@@ -115,7 +122,7 @@ SR 1974/143, r 17(1)
 
 (4) No member of the Authority shall be deemed to be employed in the service of Her Majesty for the purposes of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) by reason of his being a member of the Authority.
 
-SR 1974/143, r 17(2), (3), (6)
+SR 1974/143 r 17(2), (3), (6)
 
 <details><summary>Amendment history</summary>
 
@@ -124,7 +131,7 @@ SR 1974/143, r 17(2), (3), (6)
 - Section 5(2): amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 5(3): amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 5(4): amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
-- Section 5(4): amended, on 1 April 1988, pursuant to [section 88(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
+- Section 5(4): amended, on 1 April 1988, pursuant to [section 90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
 
 </details>
 
@@ -137,6 +144,8 @@ SR 1974/143, r 17(2), (3), (6)
 (2) Unless he sooner vacates his office under [section 7](#DLM15685), every member of the Authority shall continue in office until his successor comes into office, notwithstanding that the term for which he was appointed may have expired.
 
 (3) *\[Repealed\]*
+
+SR 1974/143 r 17(4)–(5)
 
 <details><summary>Amendment history</summary>
 
@@ -163,7 +172,7 @@ SR 1974/143, r 17(2), (3), (6)
 
 (6) The powers of the Authority shall not be affected by one vacancy in its membership.
 
-SR 1974/143, rr 17(4), 18
+SR 1974/143 rr 17(4), 18
 
 <details><summary>Amendment history</summary>
 
@@ -193,7 +202,7 @@ SR 1974/143, rr 17(4), 18
 
 (7) No decision or determination of the Authority, and no proceeding before the Authority, shall be held bad for want of form, or be void or in any way vitiated by reason of any informality or error of form.
 
-SR 1974/143, r 19
+SR 1974/143 r 19
 
 <details><summary>Amendment history</summary>
 
@@ -214,7 +223,7 @@ SR 1974/143, r 19
 
 (2) Every person commits an offence and shall be liable on summary conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $1,000 or to both who wilfully acts in contravention of subsection (1).
 
-SR 1974/143, r 20
+SR 1976/143 r 20
 
 <details><summary>Amendment history</summary>
 
@@ -226,11 +235,11 @@ SR 1974/143, r 20
 
 #### 10 Remuneration and travelling allowances
 
-(1) The Authority is hereby declared to be a statutory Board within the meaning of the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952).
+(1) The Authority is hereby declared to be a statutory board within the meaning of the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952).
 
 (2) There shall be paid out of money appropriated by Parliament for the purpose to the members of the Authority remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952), and the provisions of that Act shall apply accordingly.
 
-SR 1974/143, r 21
+SR 1974/143 r 21
 
 <details><summary>Amendment history</summary>
 
@@ -243,7 +252,7 @@ SR 1974/143, r 21
 
 #### 11 Staff of Authority
 
-There shall from time to time be appointed by the chief executive of the Department of Labour such employees of the Department as may be necessary to enable the Authority to exercise its functions and powers.
+There shall from time to time be appointed by the chief executive of the Department of Labour such employees of the department as may be necessary to enable the Authority to exercise its functions and powers.
 
 <details><summary>Amendment history</summary>
 
@@ -277,7 +286,7 @@ There shall from time to time be appointed by the chief executive of the Departm
 (2A) The Authority shall, in making a determination under subsection (1)(ba), determine—
 
 - (a) the maximum amount that in any year may be paid by way of superannuation subsidy (which amount must be the same for all members but which may be expressed as a specified monetary amount or as a percentage of an ordinary member's salary as the Authority determines) in respect of those members of the House of Representatives who choose to contribute to any registered superannuation scheme; and
-- (b) the contribution that the member must make to that registered superannuation scheme in order to be entitled to any of the subsidy referred to in paragraph (a) of this subsection, expressed as a ratio of the subsidy to the member's contribution.
+- (b) the contribution that the member must make to that registered superannuation scheme in order to be entitled to any of the subsidy referred to in paragraph (a), expressed as a ratio of the subsidy to the member's contribution.
 
 (2B) For the avoidance of doubt, it is hereby declared that the Crown's liability to any registered superannuation scheme to which a member referred to in subsection (1)(ba) chooses to contribute shall be limited to payment of such subsidy as may be determined pursuant to subsection (2A).
 
@@ -288,10 +297,11 @@ There shall from time to time be appointed by the chief executive of the Departm
 <details><summary>Amendment history</summary>
 
 - Section 12: substituted, on 1 April 1988, by section 4 of the Higher Salaries Commission Amendment Act 1988 (1988 No 24).
+- Section 12 heading: amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 12(1): amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 12(1)(a)(i): amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 12(1)(a)(ii): repealed, on 8 December 2009, by [section 6](../2009/65-remuneration-authority-amendment-act-2009.md#DLM2337715) of the Remuneration Authority Amendment Act 2009 (2009 No 65).
-- Section 12(1)(a)(iii): repealed, on 19 December 1989, by [section 32(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act ((No 2) 1989 (1989 No 136).
+- Section 12(1)(a)(iii): repealed, on 19 December 1989, by [section 32(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
 - Section 12(1)(a)(iv): repealed, on 1 November 1989, by [section 2(1)](../1989/35-higher-salaries-commission-amendment-act-1989.md#DLM160805) of the Higher Salaries Commission Amendment Act 1989 (1989 No 35).
 - Section 12(1)(a)(va): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 12(1)(a)(vi): repealed, on 19 December 1989, by [section 32(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
@@ -325,7 +335,7 @@ There shall from time to time be appointed by the chief executive of the Departm
 
 - Section 12A: inserted, on 11 November 1982, by section 3 of the Higher Salaries Commission Amendment Act 1982 (1982 No 40).
 - Section 12A(1): amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
-- Section 12(3): repealed, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
+- Section 12A(3): repealed, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 
 </details>
 
@@ -356,7 +366,7 @@ There shall from time to time be appointed by the chief executive of the Departm
 
 <details><summary>Amendment history</summary>
 
-- Section 12AA: inserted, on 1 July 1992, by section 2 of the Higher Salaries Commission Amendment Act (No 2) 1992 (1992 No 130).
+- Section 12AA: inserted (with effect on 1 July 1992), on 18 December 1992, by section 2 of the Higher Salaries Commission Amendment Act (No 2) 1992 (1992 No 130).
 - Section 12AA(1): amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 
 </details>
@@ -379,7 +389,7 @@ There shall from time to time be appointed by the chief executive of the Departm
 (2) The Authority shall have the function of considering and making determinations with respect to—
 
 - (a) the superannuation rights and obligations of the judicial officers specified in subsection (1) who are contributors under [Part 4](../1956/47-superannuation-act-1956.md#DLM447249) or [Part 5](../1956/47-superannuation-act-1956.md#DLM447352) or [Part 5A](../1956/47-superannuation-act-1956.md#DLM447398) of the Government Superannuation Fund Act 1956, being rights fixed at the commencement of this Act by any of those Parts and other provisions of that Act; and
-- (b) the superannuation rights and obligations of those judicial officers specified in subsection (1) who are not contributors under [Part 4](../1956/47-superannuation-act-1956.md#DLM447249) or [Part 5](../1956/47-superannuation-act-1956.md#DLM447352) or [Part 5A](../1956/47-superannuation-act-1956.md#DLM447398) of the Government Superannuation Fund Act 1956:
+- (b) the superannuation rights and obligations of those judicial officers specified in subsection (1) who are not contributors under [Part 4](../1956/47-superannuation-act-1956.md#DLM447249) or [Part 5](../1956/47-superannuation-act-1956.md#DLM447352) or [Part 5A](../1956/47-superannuation-act-1956.md#DLM447398) of the Government Superannuation Fund Act 1956.
 
 (3) The Authority shall, in making a determination under subsection (2)(b), determine—
 
@@ -401,13 +411,14 @@ There shall from time to time be appointed by the chief executive of the Departm
 <details><summary>Amendment history</summary>
 
 - Section 12B: substituted, on 1 July 1992, by section 3(1) of the Higher Salaries Commission Amendment Act 1992 (1992 No 66).
+- Section 12B heading: amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 12B(1): amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 12B(1)(a): substituted, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 - Section 12B(1)(aa): inserted, on 1 July 2009, by [section 35](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001866) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
-- Section 12(1)(b): amended, on 2 September 1996, pursuant to [section 6(2)(b)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 12B(1)(b): amended, on 2 September 1996, pursuant to [section 6(2)(b)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 12B(1)(ba): inserted, on 1 July 2009, by [section 87](../2007/101-court-martial-act-2007.md#DLM1002056) of the Court Martial Act 2007 (2007 No 101).
 - Section 12B(1)(e): substituted, on 1 July 2007, by [section 146](../2006/38-coroners-act-2006.md#DLM378303) of the Coroners Act 2006 (2006 No 38).
-- Section 12B(1)(f): inserted, on 1 July 2007, by [section 146](../2006/38-coroners-act-2006.md#DLM378303) of the Coroners Act 2006 (2006 No 38).
+- Section 12B(1)(f): added, on 1 July 2007, by [section 146](../2006/38-coroners-act-2006.md#DLM378303) of the Coroners Act 2006 (2006 No 38).
 - Section 12B(2): amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 12B(2)(b): substituted, on 1 October 1995, by [section 32(2)](../1995/28-government-superannuation-fund-amendment-act-1995.md#DLM366272) of the Government Superannuation Fund Amendment Act 1995 (1995 No 28).
 - Section 12B(3): amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
@@ -443,11 +454,11 @@ There shall from time to time be appointed by the chief executive of the Departm
 - (b) add to or omit from [Schedule 2](#DLM16443) the name of any university position:
 - (c) *\[Repealed\]*
 - (d) add to or omit from [Schedule 4](#DLM16452) the name of any specified statutory officer:
-- (e) otherwise amend [Schedule 2](#DLM16443), or [Schedule 4](#DLM16452), or revoke any such Schedule or any Part of any such Schedule, and substitute a new Schedule or a new Part, as the case may require.
+- (e) otherwise amend [Schedule 2](#DLM16443), or [Schedule 4](#DLM16452), or revoke any such schedule or any Part of any such schedule, and substitute a new schedule or a new Part, as the case may require.
 
 (2) Every Order in Council made under subsection (1) shall have effect according to its tenor.
 
-SR 1974/143, r 23(5)
+SR 1974/143 r 23(5)
 
 <details><summary>Amendment history</summary>
 
@@ -477,7 +488,7 @@ SR 1974/143, r 23(5)
 
 #### 15 Release of determinations
 
-(1) The Authority shall ensure that every determination made by it in respect of the remuneration of any person is, subject to [section 16](#DLM16152), made known to that person and to the person responsible for the payment of the remuneration and to such other persons as have, in the opinion of the Authority, a direct interest in the subject-matter of the determination.
+(1) The Authority shall ensure that every determination made by it in respect of the remuneration of any person is, subject to [section 16](#DLM16152), made known to that person and to the person responsible for the payment of the remuneration and to such other persons as have, in the opinion of the Authority, a direct interest in the subject matter of the determination.
 
 (2) The Authority shall deliver to the Minister copies of all determinations made by it—
 
@@ -494,13 +505,15 @@ SR 1974/143, r 23(5)
 
 <details><summary>Amendment history</summary>
 
-- Section 15: amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
-- Section 15(2): substituted, on 1 April 1985, by [section 9(1)](../1985/135-higher-salaries-commission-amendment-act-no-2-1985.md#DLM81011) of the Higher Salaries Commission Amendment Act (No 2) 1985 (1985 No 135).
+- Section 15(1): amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
+- Section 15(2): substituted (with effect on 1 April 1985), on 29 October 1985, by [section 9(1)](../1985/135-higher-salaries-commission-amendment-act-no-2-1985.md#DLM81011) of the Higher Salaries Commission Amendment Act (No 2) 1985 (1985 No 135).
+- Section 15(2): amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 15(2)(a): amended, on 8 December 2009, by [section 8](../2009/65-remuneration-authority-amendment-act-2009.md#DLM2337717) of the Remuneration Authority Amendment Act 2009 (2009 No 65).
 - Section 15(2)(a): amended, on 1 November 1989, by [section 2(4)](../1989/35-higher-salaries-commission-amendment-act-1989.md#DLM160805) of the Higher Salaries Commission Amendment Act 1989 (1989 No 35).
-- Section 15(2)(a): amended, on 1 April 1988, by section 6(a) of the Higher Salaries Commission Amendment Act 1988 (1988 No 24).
 - Section 15(3): repealed, on 1 April 1988, by section 6(b) of the Higher Salaries Commission Amendment Act 1988 (1988 No 24).
 - Section 15(4): repealed, on 1 April 1988, by section 6(b) of the Higher Salaries Commission Amendment Act 1988 (1988 No 24).
+- Section 15(5): amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
+- Section 15(6): amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 
 </details>
 
@@ -549,8 +562,8 @@ SR 1974/143, r 23(5)
 <details><summary>Amendment history</summary>
 
 - Section 17: substituted, on 1 July 1992, by section 5 of the Higher Salaries Commission Amendment Act 1992 (1992 No 66).
-- Section 17(2): amended, on 2 October 2001, by [section 40](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM99003) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 17(2): amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
+- Section 17(2): amended, on 2 October 2001, by [section 40](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM99003) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 17(3): repealed, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
@@ -572,7 +585,7 @@ Before making a determination under [section 12(1)(a)(i)](#DLM15697), the Author
 
 <a id="DLM16163"></a>
 
-#### 18 Criteria for Authority
+#### 18 Criteria of Authority
 
 (1) In determining any remuneration under [section 12(1)(a)](#DLM15697) or [section 12B(1)](#DLM16119), or under any other enactment, the Authority shall have regard in particular to the following criteria:
 
@@ -590,7 +603,10 @@ Before making a determination under [section 12(1)(a)(i)](#DLM15697), the Author
 <details><summary>Amendment history</summary>
 
 - Section 18: substituted, on 1 April 1988, by section 7 of the Higher Salaries Commission Amendment Act 1988 (1988 No 24).
-- Section 18: amended, on 1 April 2003, pursuant to [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
+- Section 18 heading: amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
+- Section 18(1): amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
+- Section 18(2): amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
+- Section 18(2)(b): amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 
 </details>
 
@@ -619,9 +635,9 @@ Before making a determination under [section 12(1)(a)(i)](#DLM15697), the Author
 
 #### 19 Frequency of adjustments
 
-(1) Subject to subsection (4), every determination shall specify the date on which it expires and shall continue in force at least until the close of that date. The Authority may issue separate determinations, at different times, for the different positions under the jurisdiction of the Authority. The Authority may make a determination before or after the date upon which that determination is to come into force.
-
 (1A) This section applies to determinations other than those under [section 12(1)(b)](#DLM15697) or section 12(1)(ba) or [section 12B(2)](#DLM16119).
+
+(1) Subject to subsection (4), every determination shall specify the date on which it expires and shall continue in force at least until the close of that date. The Authority may issue separate determinations, at different times, for the different positions under the jurisdiction of the Authority. The Authority may make a determination before or after the date upon which that determination is to come into force.
 
 (2) No determination, or any part of it, shall come into force earlier than the date of the expiry of the currency of the existing determination being wholly or partially superseded by the first-mentioned determination.
 
@@ -638,8 +654,8 @@ Before making a determination under [section 12(1)(a)(i)](#DLM15697), the Author
 <details><summary>Amendment history</summary>
 
 - Section 19: substituted, on 1 April 1988, by section 8(1) of the Higher Salaries Commission Amendment Act 1988 (1988 No 24).
-- Section 19(1): amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 19(1A): inserted, on 1 July 1992, by section 6 of the Higher Salaries Commission Amendment Act 1992 (1992 No 66).
+- Section 19(1): amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 19(4): amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 19(4)(c): amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 19(5): amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
@@ -675,6 +691,7 @@ Before making a determination under [section 12(1)(a)(i)](#DLM15697), the Author
 <details><summary>Amendment history</summary>
 
 - Section 21: substituted, on 1 April 1988, by section 10 of the Higher Salaries Commission Amendment Act 1988 (1988 No 24).
+- Section 21 heading: amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 21(1): amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 21(2): amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 
@@ -712,12 +729,13 @@ Before making a determination under [section 12(1)(a)(i)](#DLM15697), the Author
 
 (2) This principle does not apply to any change in remuneration arising from the [Remuneration Authority (Members of Parliament) Amendment Act 2002](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167436).
 
-SR 1974/143, r 29
+SR 1974/143 r 29
 
 <details><summary>Amendment history</summary>
 
+- Section 24 heading: amended, on 11 November 1982, by section 4 of the Higher Salaries Commission Amendment Act 1982 (1982 No 40).
 - Section 24(1): amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
-- Section 24(1): amended, on 29 October 1985, by [section 9(1)](../1985/135-higher-salaries-commission-amendment-act-no-2-1985.md#DLM81011) of the Higher Salaries Commission Amendment Act (No 2) 1985 (1985 No 135).
+- Section 24(1): amended (with effect on 1 April 1985), on 29 October 1985, by [section 9(1)](../1985/135-higher-salaries-commission-amendment-act-no-2-1985.md#DLM81011) of the Higher Salaries Commission Amendment Act (No 2) 1985 (1985 No 135).
 - Section 24(1): amended, on 11 November 1982, by section 4 of the Higher Salaries Commission Amendment Act 1982 (1982 No 40).
 - Section 24(2): added, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 
@@ -727,16 +745,17 @@ SR 1974/143, r 29
 
 #### 25 Powers of Authority
 
-(1) For the purpose of carrying out its functions under this Act, the Authority shall be deemed to be a Commission of Inquiry under the [Commissions of Inquiry Act 1908](../1908/25-commissions-of-inquiry-act-1908.md#DLM139130), and the provisions of that Act, except [sections 2](../1908/25-commissions-of-inquiry-act-1908.md#DLM139140), [4A](../1908/25-commissions-of-inquiry-act-1908.md#DLM139150), [11](../1908/25-commissions-of-inquiry-act-1908.md#DLM139172), and [12](../1908/25-commissions-of-inquiry-act-1908.md#DLM139174), shall apply accordingly.
+(1) For the purpose of carrying out its functions under this Act, the Authority shall be deemed to be a commission of inquiry under the [Commissions of Inquiry Act 1908](../1908/25-commissions-of-inquiry-act-1908.md#DLM139130), and the provisions of that Act, except [sections 2](../1908/25-commissions-of-inquiry-act-1908.md#DLM139140), [4A](../1908/25-commissions-of-inquiry-act-1908.md#DLM139150), [11](../1908/25-commissions-of-inquiry-act-1908.md#DLM139172), and [12](../1908/25-commissions-of-inquiry-act-1908.md#DLM139174), shall apply accordingly.
 
 (2) To enable it to carry out its functions, the Authority may require any person to furnish information concerning salaries or other conditions of employment or both for any positions, whether or not those positions are subject to the jurisdiction of the Authority under this Act.
 
 (3) In addition to the powers expressly conferred on the Authority by this Act or any other enactment, the Authority shall have such other powers as may be reasonably necessary to enable it to carry out its functions.
 
-SR 1974/143, r 30
+SR 1974/143 r 30
 
 <details><summary>Amendment history</summary>
 
+- Section 25 heading: amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 25(1): amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 25(2): amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 25(3): amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
@@ -810,7 +829,8 @@ Notwithstanding any provision of any other Act authorising any person or body to
 
 <details><summary>Amendment history</summary>
 
-- Section 31: amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
+- Section 31 heading: amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
+- Section 31(1): amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 
 </details>
 
@@ -818,11 +838,12 @@ Notwithstanding any provision of any other Act authorising any person or body to
 
 #### 32 Consultation with Authority
 
-Where any University or the University Grants Committee considers that any remuneration which it proposes to agree to, or pay, will or may tend to lead to unreasonable disparities or inappropriate relativities with remuneration determined by the Authority under [section 12](#DLM15697) or [section 12A](#DLM16111), it shall, before agreeing to, or committing itself to the payment of, that remuneration, consult with the Authority and have due regard to any opinions expressed by the Authority and to any relevant remuneration determined by the Authority.
+Where any university or the University Grants Committee considers that any remuneration which it proposes to agree to, or pay, will or may tend to lead to unreasonable disparities or inappropriate relativities with remuneration determined by the Authority under [section 12](#DLM15697) or [section 12A](#DLM16111), it shall, before agreeing to, or committing itself to the payment of, that remuneration, consult with the Authority and have due regard to any opinions expressed by the Authority and to any relevant remuneration determined by the Authority.
 
 <details><summary>Amendment history</summary>
 
-- Section 32: substituted, on 14 November 1982, by section 5 of the Higher Salaries Commission Amendment Act 1982 (1982 No 40).
+- Section 32: substituted, on 11 November 1982, by section 5 of the Higher Salaries Commission Amendment Act 1982 (1982 No 40).
+- Section 32 heading: amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 32: amended, on 8 December 2009, by [section 10](../2009/65-remuneration-authority-amendment-act-2009.md#DLM2337719) of the Remuneration Authority Amendment Act 2009 (2009 No 65).
 - Section 32: amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 32: amended, on 1 November 1989, by [section 2(7)](../1989/35-higher-salaries-commission-amendment-act-1989.md#DLM160805) of the Higher Salaries Commission Amendment Act 1989 (1989 No 35).
@@ -833,16 +854,16 @@ Where any University or the University Grants Committee considers that any remun
 
 #### 33 Consequential amendments
 
-(1) The enactments specified in [Schedule 5](#DLM16606) are hereby amended in the manner indicated in that Schedule.
+(1) The enactments specified in [Schedule 5](#DLM16606) are hereby amended in the manner indicated in that schedule.
 
 (2) Unless in any case the context otherwise requires, in any other enactment or in any regulation, order, notice, award, agreement, instrument, or other document—
 
 - (a) every reference to Part 2 of the Wage Adjustment Regulations 1974 shall be read as a reference to this Act:
-- (b) every reference to the Higher Salaries Authority shall be read as a reference to the Higher Salaries Authority established under this Act.
+- (b) every reference to the Higher Salaries Commission shall be read as a reference to the Remuneration Authority established under this Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 33: amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
+- Section 33(2)(b): amended, on 1 April 2003, pursuant to [section 3(3)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 
 </details>
 
@@ -858,21 +879,13 @@ The Civil List Amendment Act (No 2) 1970 is hereby repealed.
 
 (1) The following regulations are hereby consequentially revoked, namely:
 
-- (a) Part 2 of the Wage Adjustment Regulations 1974, and the First and Second Schedules to those regulations:
+- (a) *Amendment(s) incorporated in the regulations*.
 - (b) the Wage Adjustment Regulations 1974, Amendment No 1:
-- (c) regulation 7 of the Wage Adjustment Regulations 1974, Amendment No 4:
+- (c) *Amendment(s) incorporated in the regulations*.
 - (d) the Wage Adjustment Regulations 1974, Amendment No 6:
-- (e) regulation 2(1)(b) and regulation 5(2) of the Wage Adjustment Regulations 1974, Amendment No 9:
-- (f) regulation 10(3) and regulation 17(3) of the Wage Adjustment Regulations 1974, Amendment No 10:
-- (g) so much of Part 1 of the Schedule to the Wage Adjustment Regulations 1974, Amendment No 13, as relates to regulation 27 and regulation 28 of the Wage Adjustment Regulations 1974.
+- (e)–(g) *Amendment(s) incorporated in the regulations*.
 
-(2) Regulation 2 of the Wage Adjustment Regulations 1974 is hereby consequentially amended by revoking the proviso to the definition of the term **instrument** (as amended by regulation 2(1)(b) of the Wage Adjustment Regulations 1974, Amendment No 9), and substituting the following proviso:
-
-> Provided that, subject to Part III of these regulations and to the Higher Salaries Commission Act 1977, nothing in Part I of these regulations shall apply with respect to any instrument to which the said Part III applies or to any determination made under the said Act:
-
-.
-
-(3) Regulation 2 of the Wage Adjustment Regulations 1974 is hereby further amended by omitting from subclause (3) (as added by regulation 2(2) of the Wage Adjustment Regulations 1974, Amendment No 4) the words “regulation 23(1) of these regulations”, and substituting the words “section 12(1)(a) of the Higher Salaries Commission Act 1977”.
+(2), (3) *Amendment(s) incorporated in the regulations*.
 
 <a id="DLM16428"></a>
 
@@ -880,11 +893,12 @@ The Civil List Amendment Act (No 2) 1970 is hereby repealed.
 
 (1) Nothing in this Act shall affect the validity of any determination made by the Higher Salaries Commission before the commencement of this Act pursuant to Part 2 of the Wage Adjustment Regulations 1974 and every such determination shall be and be deemed always to have been valid according to its tenor.
 
-(2) Notwithstanding anything in this Act, salaries and allowances in respect of which the Higher Salaries Commission may make determinations shall, until amended or superseded by determination of the Authority, continue to be payable at the rates applicable at the commencement of this Act.
+(2) Notwithstanding anything in this Act, salaries and allowances in respect of which the Remuneration Authority may make determinations shall, until amended or superseded by determination of the Authority, continue to be payable at the rates applicable at the commencement of this Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 36(2): amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
+- Section 36(2): amended, on 1 April 2003, pursuant to [section 3(3)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 
 </details>
 
@@ -902,7 +916,7 @@ The Civil List Amendment Act (No 2) 1970 is hereby repealed.
 
 <a id="DLM16443"></a>
 
-## Schedule 2 University positions the salaries for which are to be determined by Higher Salaries Commission
+## Schedule 2 University positions the remuneration for which is to be determined by Higher Salaries Commission
 
 [s 12(1)(a)(iii)](#DLM15697)
 
@@ -934,101 +948,126 @@ The Civil List Amendment Act (No 2) 1970 is hereby repealed.
 
 - Schedule 4: substituted, on 1 April 1988, by section 14 of the Higher Salaries Commission Amendment Act 1988 (1988 No 24).
 - Schedule 4 heading: amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
-- Schedule 4: amended, on 8 December 2009, by [section 12(a)](../2009/65-remuneration-authority-amendment-act-2009.md#DLM2337721) of the Remuneration Authority Amendment Act 2009 (2009 No 65).
 
 </details>
 
-- The members of the Accounting Standards Review Board.
-- The Controller and Auditor-General and the Deputy Controller and Auditor-General.
-- The Children's Commissioner.
-- The members and associate members of the Commerce Commission.
-- The Principal Disputes Referee.
-- The Chief Community Magistrate.
-- The members of Drug Free Sport New Zealand.
-- The members of the Electoral Commission.
-- The Chief of the Employment Relations Authority and other members of the Employment Relations Authority (being the members who hold office under [section 166](../2000/24-employment-relations-act-2000.md#DLM60949) of the Employment Relations Act 2000).
-- The members and associate members of the Financial Markets Authority
-- Director of the Government Communications Security Bureau.
-- The Clerk of the House of Representatives and the Deputy Clerk of the House of Representatives.
-- General Manager of the Parliamentary Service.
-- The members and alternate members of the Human Rights Commission and the Director of Human Rights Proceedings or his or her alternate.
-- The members of the Law Commission.
-- The Director of the New Zealand Security Intelligence Service.
-- The Ombudsmen (including the Chief Ombudsman).
-- The Parliamentary Commissioner for the Environment.
-- The Chief Parliamentary Counsel.
-- The Commissioner of Police and the Deputy Commissioner of Police.
-- The members of the Independent Police Conduct Authority.
-- The Privacy Commissioner and the Deputy Privacy Commissioner.
-- The Retirement Commissioner.
-- The members of the Sports Tribunal of New Zealand.
-- The Solicitor-General.
-- The State Services Commissioner.
-- The members of the Takeovers Panel.
-- The Principal Tenancy Adjudicator and the Deputy Principal Tenancy Adjudicator.
-- The members of the Transport Accident Investigation Commission.
-- The Health and Disability Commissioner.
-- The Chief Censor of Film and Literature and the Deputy Chief Censor of Film and Literature.
-- The members of the Waitangi Tribunal.
-- The chair of the tribunal under the [Weathertight Homes Resolution Services Act 2006](../2006/84-weathertight-homes-resolution-services-act-2006.md#DLM403529).
-- The Chief of Defence Force
-- The Chief of Navy.
-- The Chief of Army.
-- The Chief of Air Force.
-- The adjudicator of the Motor Vehicle Disputes Tribunal appointed under [section 83](../2003/12-motor-vehicle-sales-act-2003.md#DLM188858) of the Motor Vehicle Sales Act 2003.
-- Māori Trustee
-- The Registrar of the Summary Appeal Court of New Zealand.
-- The Registrar of the Court Martial
+The adjudicator of the Motor Vehicle Disputes Tribunal appointed under [section 83](../2003/12-motor-vehicle-sales-act-2003.md#DLM188858) of the Motor Vehicle Sales Act 2003
+
+The chair of the tribunal under the [Weathertight Homes Resolution Services Act 2006](../2006/84-weathertight-homes-resolution-services-act-2006.md#DLM403529)
+
+The Chief of Air Force
+
+The Chief of Army
+
+The Chief Censor of Film and Literature and the Deputy Chief Censor of Film and Literature
+
+The Chief Community Magistrate
+
+The Chief of Defence Force
+
+The Chief of the Employment Relations Authority and other members of the Employment Relations Authority (being the members who hold office under [section 166](../2000/24-employment-relations-act-2000.md#DLM60949) of the Employment Relations Act 2000)
+
+The Chief of Navy
+
+The Chief Parliamentary Counsel
+
+The Children's Commissioner
+
+The Clerk of the House of Representatives and the Deputy Clerk of the House of Representatives
+
+The Commissioner of Police and the Deputy Commissioner of Police
+
+The Controller and Auditor-General and the Deputy Controller and Auditor-General
+
+Director of the Government Communications Security Bureau
+
+The Director of the New Zealand Security Intelligence Service
+
+General Manager of the Parliamentary Service
+
+The Health and Disability Commissioner
+
+Māori Trustee
+
+The members and alternate members of the Human Rights Commission and the Director of Human Rights Proceedings or his or her alternate
+
+The members and associate members of the Commerce Commission
+
+The members and associate members of the Financial Markets Authority
+
+The members of Drug Free Sport New Zealand
+
+The members of the Electoral Commission
+
+The members of the External Reporting Board
+
+The members of the Independent Police Conduct Authority
+
+The members of the Law Commission
+
+The members of the Sports Tribunal of New Zealand
+
+The members of the Takeovers Panel
+
+The members of the Transport Accident Investigation Commission
+
+The members of the Waitangi Tribunal
+
+The Ombudsmen (including the Chief Ombudsman)
+
+The Parliamentary Commissioner for the Environment
+
+The Principal Disputes Referee
+
+The Principal Tenancy Adjudicator and the Deputy Principal Tenancy Adjudicator
+
+The Privacy Commissioner and the Deputy Privacy Commissioner
+
+The Registrar of the Court Martial
+
+The Registrar of the Summary Appeal Court of New Zealand
+
+The Retirement Commissioner
+
+The Solicitor-General
+
+The State Services Commissioner and other Commissioners of the State Services Commission
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4: amended, on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
 - Schedule 4: amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Schedule 4: amended, on 8 December 2009, by [section 12(a)](../2009/65-remuneration-authority-amendment-act-2009.md#DLM2337721) of the Remuneration Authority Amendment Act 2009 (2009 No 65).
 - Schedule 4: amended, on 8 December 2009, by [section 12(b)](../2009/65-remuneration-authority-amendment-act-2009.md#DLM2337721) of the Remuneration Authority Amendment Act 2009 (2009 No 65).
-- Schedule 4 Managing Director and the Deputy Managing Directors of the Accident Compensation Corporation: repealed, on 1 July 1999, by section 415(1) of the Accident Insurance Act 1998 (1998 No 114).
-- Schedule 4 adjudicator of the Motor Vehicle Disputes Tribunal: inserted, on 15 December 2003, by [section 145](../2003/12-motor-vehicle-sales-act-2003.md#DLM188945) of the Motor Vehicle Sales Act 2003 (2003 No 12).
-- Schedule 4 members of the Accounting Standards Review Board: inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Schedule 4 Chief Commissioner and other Commissioners of the Arbitration Commission: repealed, on 15 May 1991, by section 160(2)(a) of the Employment Contracts Act 1991 (1991 No 22).
-- Schedule 4 Children's Commissioner: inserted, on 26 November 2003, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/121-childrens-commissioner-act-2003.md) of the Children's Commissioner Act 2003 (2003 No 121).
-- Schedule 4 Chief of the Employment Tribunal and other members of the Employment Tribunal: repealed, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
-- Schedule 4 Chief of the Employment Relations Authority and other members of the Employment Relations Authority: inserted, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
-- Schedule 4 Director of the Government Communications Security Bureau: inserted, on 2 April 2003, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/9-government-communications-security-bureau-act-2003.md) of the Government Communications Security Bureau Act 2003 (2003 No 9).
-- Schedule 4 Chief Mediator and other Mediators: repealed, on 15 May 1991, by section 160(2)(b) of the Employment Contracts Act 1991 (1991 No 22).
-- Schedule 4 New Zealand Fire Service Commission: repealed, on 1 January 1991, by [section 64](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/136-fire-service-amendment-act-1990.md) of the Fire Service Amendment 1990 (1990 No 136).
-- Schedule 4 New Zealand Sports Drug Agency: repealed, on 1 July 2007, by [section 61](../2006/58-sports-anti-doping-act-2006.md#DLM390404) of the Sports Anti-Doping Act 2006 (2006 No 58).
-- Schedule 4 Principal Disputes Referee: inserted, on 3 July 1998, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/84-disputes-tribunals-amendment-act-1998.md) of the Disputes Tribunals Amendment Act 1998 (1998 No 84)
-- Schedule 4 Chief Community Magistrate: inserted, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
-- Schedule 4 Drug Free Sport New Zealand: inserted, on 1 July 2007, by [section 61](../2006/58-sports-anti-doping-act-2006.md#DLM390404) of the Sports Anti-Doping Act 2006 (2006 No 58).
-- Schedule 4 Chief Censor of Film and Literature: inserted, on 1 October 1994, by [section 150(1)](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314425) of the Films, Videos, and Publications Classification Act 1993 (1993 No 94).
-- Schedule 4 General Manager of the Parliamentary Service: inserted, on 1 July 2000, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/17-parliamentary-service-act-2000.md) of the Parliamentary Service Act 2000 (2000 No 17).
-- Schedule 4 Electoral Commission: inserted, on 1 July 1994, by [section 273](../1993/87-electoral-act-1993.md#DLM310806) of the Electoral Act 1993 (1993 No 87).
-- Schedule 4 Mema o te Komihana Mo Te Reo Maori: repealed, on 20 June 1991, by section 2(7) of the Maori Language Amendment 1991 (1991 No 40).
-- Schedule 4 Mema o Te Taura Whiri I Te Reo Maori: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Schedule 4 Health and Disability Commissioner: inserted, on 21 October 1994, by [section 77(1)(a)](../1994/88-health-and-disability-commissioner-act-1994.md#DLM334178) of the Health and Disability Commissioner Act 1994 (1994 No 88).
-- Schedule 4 Human Rights Commission and the Director of Human Rights Proceedings: repealed, on 1 January 2002, by [section 71](../2001/96-human-rights-amendment-act-2001.md#DLM122581) of the Human Rights Amendment Act 2001 (2001 No 96).
-- Schedule 4 Human Rights Commission: inserted, on 1 January 2002, by [section 71](../2001/96-human-rights-amendment-act-2001.md#DLM122581) of the Human Rights Amendment Act 2001 (2001 No 96).
-- Schedule 4 Police Complaints Authority and the Deputy Police Complaints Authority: inserted, on 1 April 1989, by [section 39(2)](../1988/2-police-complaints-authority-act-1988.md#DLM126524) of the Police Complaints Authority Act 1988 (1988 No 2).
-- Schedule 4 Privacy Commissioner established under the Privacy Commissioner Act 1991: repealed, on 1 July 1993, by [section 129(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 (1993 No 28).
-- Schedule 4 Privacy Commissioner: repealed, on 21 October 1994, by [section 77(1)(b)](../1994/88-health-and-disability-commissioner-act-1994.md#DLM334178) of the Health and Disability Commissioner Act 1994 (1994 No 88).
-- Schedule 4 Privacy Commissioner and the Deputy Privacy Commissioner: inserted, on 21 October 1994, by [section 77(1)(b)](../1994/88-health-and-disability-commissioner-act-1994.md#DLM334178) of the Health and Disability Commissioner Act 1994 (1994 No 88).
-- Schedule 4 Race Relations Conciliator: repealed, on 1 January 2002, by [section 71](../2001/96-human-rights-amendment-act-2001.md#DLM122581) of the Human Rights Amendment Act 2001 (2001 No 96).
-- Schedule 4 Governor of the Reserve Bank of New Zealand and the Deputy Governor of that Bank: omitted, on 2 May 1988, by [regulation 3](../../../secondary-legislation/pco-drafted/1988/78-higher-salaries-commission-jurisdiction-order-1988.md#DLM123887) of the Higher Salaries Commission (Jurisdiction) Order 1988 (SR 1988/78).
-- Schedule 4 Retirement Commissioner: inserted, on 1 April 1994, by section 19 of the Retirement Income Act 1993 (1993 No 148).
-- Schedule 4 Sports Tribunal of New Zealand: inserted, on 1 July 2007, by [section 61](../2006/58-sports-anti-doping-act-2006.md#DLM390404) of the Sports Anti-Doping Act 2006 (2006 No 58).
-- Schedule 4 Chief Commissioner of the State Services Commission: repealed, on 19 December 1989, pursuant to [section 33(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
-- Schedule 4 State Services Commissioner: inserted, on 19 December 1989, pursuant to [section 33(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
-- Schedule 4 Takeovers Panel: inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Schedule 4 Transport Accident Investigation Commission: inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Schedule 4 Waitangi Tribunal: inserted, on 1 January 1989, by section 9 of the Treaty of Waitangi Amendment Act 1988 (1988 No 233).
-- Schedule 4 Wanganui Computer Centre Privacy Commissioner: repealed, on 1 July 1993, by [section 129(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 (1993 No 28).
-- Schedule 4 Weathertight Homes Resolution Services Act 2006: inserted, on 1 April 2007, by [section 127(6)](../2006/84-weathertight-homes-resolution-services-act-2006.md#DLM404184) of the Weathertight Homes Resolution Services Act 2006 (2006 No 84).
-- Schedule 4 Chief of Naval Staff: substituted, on 17 May 2005, by [section 8](../2005/49-defence-amendment-act-2005.md#DLM347663) of the Defence Amendment Act 2005 (2005 No 49).
-- Schedule 4 Chief of General Staff: substituted, on 17 May 2005, by [section 8](../2005/49-defence-amendment-act-2005.md#DLM347663) of the Defence Amendment Act 2005 (2005 No 49).
-- Schedule 4 Chief of Air Staff: substituted, on 17 May 2005, by [section 8](../2005/49-defence-amendment-act-2005.md#DLM347663) of the Defence Amendment Act 2005 (2005 No 9).
-- Schedule 4 Māori Trustee: inserted, on 1 July 2009, by [section 30(1)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
-- Schedule 4 The members of the Independent Police Conduct Authority: inserted, on 29 November 2007, by [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
-- Schedule 4 The Police Complaints Authority and the Deputy Police Complaints Authority: repealed, on 29 November 2007, by [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
-- Schedule 4 The Registrar of the Summary Appeal Court of New Zealand: added, on 1 July 2009, by [section 81](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034362) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
-- Schedule 4 The Registrar of the Court Martial: added, on 1 July 2009, by [section 87](../2007/101-court-martial-act-2007.md#DLM1002056) of the Court Martial Act 2007 (2007 No 101).
+- Schedule 4: amended, on 1 July 2009, by [section 30(1)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Schedule 4: amended, on 1 July 2009, by [section 87](../2007/101-court-martial-act-2007.md#DLM1002056) of the Court Martial Act 2007 (2007 No 101).
+- Schedule 4: amended, on 1 July 2009, by [section 81](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034362) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Schedule 4: amended, on 29 November 2007, by [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+- Schedule 4: amended, on 1 July 2007, by [section 61](../2006/58-sports-anti-doping-act-2006.md#DLM390404) of the Sports Anti-Doping Act 2006 (2006 No 58).
+- Schedule 4: amended, on 1 April 2007, by [section 127(6)](../2006/84-weathertight-homes-resolution-services-act-2006.md#DLM404184) of the Weathertight Homes Resolution Services Act 2006 (2006 No 84).
+- Schedule 4: amended, on 17 May 2005, by [section 8](../2005/49-defence-amendment-act-2005.md#DLM347663) of the Defence Amendment Act 2005 (2005 No 49).
+- Schedule 4: amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Schedule 4: amended, on 15 December 2003, by [section 145](../2003/12-motor-vehicle-sales-act-2003.md#DLM188945) of the Motor Vehicle Sales Act 2003 (2003 No 12).
+- Schedule 4: amended, on 26 November 2003, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/121-childrens-commissioner-act-2003.md) of the Children's Commissioner Act 2003 (2003 No 121).
+- Schedule 4: amended, on 2 April 2003, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/9-government-communications-security-bureau-act-2003.md) of the Government Communications Security Bureau Act 2003 (2003 No 9).
+- Schedule 4: amended, on 1 January 2002, by [section 71(1)](../2001/96-human-rights-amendment-act-2001.md#DLM122581) of the Human Rights Amendment Act 2001 (2001 No 96).
+- Schedule 4: amended, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
+- Schedule 4: amended, on 1 July 2000, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/17-parliamentary-service-act-2000.md) of the Parliamentary Service Act 2000 (2000 No 17).
+- Schedule 4: amended, on 1 July 1999, by section 415(1) of the Accident Insurance Act 1998 (1998 No 114).
+- Schedule 4: amended, on 3 July 1998, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/84-disputes-tribunals-amendment-act-1998.md) of the Disputes Tribunals Amendment Act 1998 (1998 No 84).
+- Schedule 4: amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
+- Schedule 4: amended, on 21 October 1994, by [section 77(1)(a)](../1994/88-health-and-disability-commissioner-act-1994.md#DLM334178) of the Health and Disability Commissioner Act 1994 (1994 No 88).
+- Schedule 4: amended, on 21 October 1994, by [section 77(1)(b)](../1994/88-health-and-disability-commissioner-act-1994.md#DLM334178) of the Health and Disability Commissioner Act 1994 (1994 No 88).
+- Schedule 4: amended, on 1 October 1994, by [section 150(1)](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314425) of the Films, Videos, and Publications Classification Act 1993 (1993 No 94).
+- Schedule 4: amended, on 1 July 1994, by [section 273](../1993/87-electoral-act-1993.md#DLM310806) of the Electoral Act 1993 (1993 No 87).
+- Schedule 4: amended, on 1 April 1994, by section 19 of the Retirement Income Act 1993 (1993 No 148).
+- Schedule 4: amended, on 1 July 1993, by [section 129(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 (1993 No 28).
+- Schedule 4: amended, on 15 May 1991, by section 160(2)(a) of the Employment Contracts Act 1991 (1991 No 22).
+- Schedule 4: amended, on 15 May 1991, by section 160(2)(b) of the Employment Contracts Act 1991 (1991 No 22).
+- Schedule 4: amended, on 1 January 1991, by [section 64](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/136-fire-service-amendment-act-1990.md) of the Fire Service Amendment Act 1990 (1990 No 136).
+- Schedule 4: amended, on 19 December 1989, pursuant to [section 33(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
+- Schedule 4: amended, on 1 January 1989, by section 9 of the Treaty of Waitangi Amendment Act 1988 (1988 No 233).
+- Schedule 4: amended, on 2 May 1988, by [clause 3](../../../secondary-legislation/pco-drafted/1988/78-higher-salaries-commission-jurisdiction-order-1988.md#DLM123887) of the Higher Salaries Commission (Jurisdiction) Order 1988 (SR 1988/78).
 
 </details>
 
@@ -1036,46 +1075,162 @@ The Civil List Amendment Act (No 2) 1970 is hereby repealed.
 
 ## Schedule 5 Enactments amended
 
-s 33(1)
+[s 33(1)](#DLM16424)
+
+<a id="DLM4164063"></a>
+
+#### Civil List Act 1950 (1950 No 99) (1957 Reprint, Vol 2, p 119)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4164064"></a>
+
+#### Consumer Council Act 1966 (1966 No 21)
+
+*Amendment(s) incorporated in the Act(s)*.
 
 <a id="DLM3566702"></a>
 
-#### Fees and Travelling Allowances Act 1951 (1951 No 79) (RS 1957 Vol 4, p 853)
+#### Fees and Travelling Allowances Act 1951 (1951 No 79) (1957 Reprint, Vol 4, p 853)
 
 *Amendment(s) incorporated in the [Act(s)](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952)*.
 
-<details><summary>Amendment history</summary>
+<a id="DLM4164065"></a>
 
-- Parts of this Schedule have been repealed by the following enactments:
-- Civil List Act 1979, section 26(1).
-- Education Amendment Act 1990, section 50(5).
-- Health Service Personnel Act 1983, section 65(1).
-- Higher Salaries Commission Amendment Act 1980, section 7(a).
-- Higher Salaries Commission Amendment Act (No 2) 1985, section 9(3).
-- Human Rights Act 1993, section 146.
-- Labour Department Amendment Act 1979, section 2(3).
-- Ministry of Energy Act 1977, section 21(2) (impliedly).
-- New Zealand Import-Export Corporation Amendment Act Act 1987, section 3(3).
-- Public Finance Act 1977, section 163(1) (impliedly).
-- Reserve Bank of New Zealand Act 1989, section 3.
-- Vocational Training Council Amendment Act 1981, section 4(2).
-- Waterfront Industry Commission Amendment Act 1980, section 9(2).
+#### Hospitals Act 1957 (1957 No 40) (Reprinted 1970, Vol 3, p 1865)
 
-</details>
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4164066"></a>
+
+#### Human Rights Commission Act 1977 (1977 No 49)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4164067"></a>
+
+#### Labour Department Act 1954 (1954 No 71) (1957 Reprint, Vol 6, p 829)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4164068"></a>
+
+#### Natural Gas Corporation Act 1967 (1967 No 41)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4164069"></a>
+
+#### New Zealand Export-Import Corporation Act 1974 (1974 No 2)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4164070"></a>
+
+#### Ombudsmen Act 1975 (1975 No 9)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4164071"></a>
+
+#### Public Finance Act 1977 (1977 No 65)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4164072"></a>
+
+#### Public Revenues Act 1953 (1953 No 73) (Reprinted 1965, Vol 3, p 1547)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4164073"></a>
+
+#### Race Relations Act 1971 (1971 No 150)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4164074"></a>
+
+#### Reserve Bank of New Zealand Act 1964 (1964 No 134) (Reprinted 1974, Vol 3, p 2439)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4164075"></a>
+
+#### State Services Act 1962 (1962 No 132) (Reprinted 1971, Vol 4, p 2533)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4164076"></a>
+
+#### Trades Certification Act 1966 (1966 No 6)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4164077"></a>
+
+#### Universities Act 1961 (1961 No 54)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4164078"></a>
+
+#### Vocational Training Council Act 1968 (1968 No 12)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4164079"></a>
+
+#### Waterfront Industry Act 1976 (1976 No 72)
+
+*Amendment(s) incorporated in the Act(s)*.
 
 **Notes**
 
 ### 1 General
 
-This is an eprint of the Remuneration Authority Act 1977. The eprint incorporates all the amendments to the Act as at 1 May 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is a reprint of the Remuneration Authority Act 1977. The reprint incorporates all the amendments to the Act as at 1 July 2011, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
-### 2 About this eprint
+### 2 Status of reprints
 
-This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Financial Reporting Amendment Act 2011 (2011 No 22): [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759)
 
 Financial Markets Authority Act 2011 (2011 No 5): [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793)
 
@@ -1090,3 +1245,81 @@ Court Martial Appeals Amendment Act 2007 (2007 No 99): [section 35](../2007/99-c
 Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98): [section 81](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034362)
 
 Independent Police Conduct Authority Amendment Act 2007 (2007 No 38): [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974)
+
+Weathertight Homes Resolution Services Act 2006 (2006 No 84): [section 127(6)](../2006/84-weathertight-homes-resolution-services-act-2006.md#DLM404184)
+
+Sports Anti-Doping Act 2006 (2006 No 58): [section 61](../2006/58-sports-anti-doping-act-2006.md#DLM390404)
+
+Coroners Act 2006 (2006 No 38): [section 146](../2006/38-coroners-act-2006.md#DLM378303)
+
+Defence Amendment Act 2005 (2005 No 49): [section 8](../2005/49-defence-amendment-act-2005.md#DLM347663)
+
+Crown Entities Act 2004 (2004 No 115): [section 200](../2004/115-crown-entities-act-2004.md#DLM331111)
+
+Children's Commissioner Act 2003 (2003 No 121): [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/121-childrens-commissioner-act-2003.md)
+
+Supreme Court Act 2003 (2003 No 53): [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md)
+
+Motor Vehicle Sales Act 2003 (2003 No 12): [section 145](../2003/12-motor-vehicle-sales-act-2003.md#DLM188945)
+
+Government Communications Security Bureau Act 2003 (2003 No 9): [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/9-government-communications-security-bureau-act-2003.md)
+
+[Remuneration Authority (Members of Parliament) Amendment Act 2002](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167436) (2002 No 54)
+
+Human Rights Amendment Act 2001 (2001 No 96): [sections 70(1)](../2001/96-human-rights-amendment-act-2001.md#DLM122579), [71(1)](../2001/96-human-rights-amendment-act-2001.md#DLM122581)
+
+Government Superannuation Fund Amendment Act 2001 (2001 No 47): [section 40](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM99003)
+
+Employment Relations Act 2000 (2000 No 24): [section 240](../2000/24-employment-relations-act-2000.md#DLM61487)
+
+Parliamentary Service Act 2000 (2000 No 17): [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/17-parliamentary-service-act-2000.md)
+
+Accident Insurance Act 1998 (1998 No 114): section 415(1)
+
+Disputes Tribunals Amendment Act 1998 (1998 No 84): [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/84-disputes-tribunals-amendment-act-1998.md)
+
+District Courts Amendment Act 1998 (1998 No 76): [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md)
+
+Resource Management Amendment Act 1996 (1996 No 160): [section 6(2)(b)](../1996/160-resource-management-amendment-act-1996.md#DLM407465)
+
+Government Superannuation Fund Amendment Act 1995 (1995 No 28): [section 32](../1995/28-government-superannuation-fund-amendment-act-1995.md#DLM366272)
+
+Health and Disability Commissioner Act 1994 (1994 No 88): [section 77(1)](../1994/88-health-and-disability-commissioner-act-1994.md#DLM334178)
+
+Retirement Income Act 1993 (1993 No 148): section 19
+
+Films, Videos, and Publications Classification Act 1993 (1993 No 94): [section 150(1)](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314425)
+
+Electoral Act 1993 (1993 No 87): [section 273](../1993/87-electoral-act-1993.md#DLM310806)
+
+Privacy Act 1993 (1993 No 28): [section 129(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)
+
+Higher Salaries Commission Amendment Act (No 2) 1992 (1992 No 130)
+
+Higher Salaries Commission Amendment Act 1992 (1992 No 66)
+
+Employment Contracts Act 1991 (1991 No 22): section 160(2)
+
+Fire Service Amendment Act 1990 (1990 No 136): [section 64](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/136-fire-service-amendment-act-1990.md)
+
+State Sector Amendment Act (No 2) 1989 (1989 No 136): [sections 32(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md), [33(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md)
+
+[Higher Salaries Commission Amendment Act 1989](../1989/35-higher-salaries-commission-amendment-act-1989.md#DLM159299) (1989 No 35)
+
+Treaty of Waitangi Amendment Act 1988 (1988 No 233): section 9
+
+[Higher Salaries Commission (Jurisdiction) Order 1988](../../../secondary-legislation/pco-drafted/1988/78-higher-salaries-commission-jurisdiction-order-1988.md#DLM123881) (SR 1988/78)
+
+Higher Salaries Commission Amendment 1988 (1988 No 24)
+
+State Sector Act 1988 (1988 No 20): [section 90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
+
+Economic Stabilisation Act Repeal Act 1987 (1987 No 126): [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/126-economic-stabilisation-act-repeal-act-1987.md)
+
+[Higher Salaries Commission Amendment Act (No 2) 1985](../1985/135-higher-salaries-commission-amendment-act-no-2-1985.md#DLM80592) (1985 No 135)
+
+Higher Salaries Commission Amendment Act 1983 (1983 No 125)
+
+Higher Salaries Commission Amendment Act 1982 (1982 No 40)
+
+[Higher Salaries Commission Act Commencement Order 1978](../../../secondary-legislation/pco-drafted/1978/18-higher-salaries-commission-act-commencement-order-1978.md#DLM60004) (SR 1978/18)
