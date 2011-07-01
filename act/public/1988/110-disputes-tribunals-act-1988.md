@@ -9,9 +9,9 @@ assent: "1988-07-28"
 
 # Disputes Tribunals Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/110-disputes-tribunals-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/110-disputes-tribunals-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/110-disputes-tribunals-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/110/en/2011-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/110-disputes-tribunals-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/110-disputes-tribunals-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/110-disputes-tribunals-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/110/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2011
+**Version as at:** 1 July 2011
 
 **Assent:** 28 July 1988
 
@@ -351,7 +351,7 @@ There shall be paid to every Referee, out of money appropriated by Parliament fo
   - (i) satisfies the Registrar before the claim is lodged in a Tribunal; or
   - (ii) not having lodged or attempted to lodge the claim pursuant to subparagraph (i), satisfies the Tribunal at a hearing—
 
-    that the claim is in the nature of a counterclaim by a respondent against an applicant; or
+  that the claim is in the nature of a counterclaim by a respondent against an applicant; or
 
 - (c) the claim is transferred to a Tribunal pursuant to [section 37](#DLM133686).
 
@@ -598,6 +598,7 @@ the Tribunal shall proceed to determine the dispute.
 <details><summary>Amendment history</summary>
 
 - Section 20(4): amended, on 19 December 2002, by [section 6](../2002/80-disputes-tribunals-amendment-act-2002.md#DLM169830) of the Disputes Tribunals Amendment Act 2002 (2002 No 80).
+- Section 20(5): 5.0% per year prescribed as the rate for the purposes of section 20(5), on 1 July 2011, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/175-disputes-tribunals-prescribed-rate-of-interest-order-2011.md) of the Disputes Tribunals (Prescribed Rate of Interest) Order 2011 (SR 2011/175).
 
 </details>
 
@@ -1710,7 +1711,7 @@ Motor Vehicle Securities Act 1989
 
 ### 1 General
 
-This is a reprint of the Disputes Tribunals Act 1988. The reprint incorporates all the amendments to the Act as at 1 January 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Disputes Tribunals Act 1988. The reprint incorporates all the amendments to the Act as at 1 July 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1750,6 +1751,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Disputes Tribunals (Prescribed Rate of Interest) Order 2011 (SR 2011/175): [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/175-disputes-tribunals-prescribed-rate-of-interest-order-2011.md)
 
 Limitation Act 2010 (2010 No 110): [section 58](../2010/110-limitation-act-2010.md#DLM2033287)
 
