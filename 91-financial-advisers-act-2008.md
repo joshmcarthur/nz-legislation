@@ -9,9 +9,9 @@ assent: "2008-09-27"
 
 # Financial Advisers Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/91-financial-advisers-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/91-financial-advisers-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/91/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/91-financial-advisers-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/91-financial-advisers-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/91/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2011
+**Version as at:** 1 July 2011
 
 **Assent:** 27 September 2008
 
@@ -43,13 +43,14 @@ OIC
 
 [Financial Advisers Act 2008](#DLM1584200)
 
-Sections 116 & 161A still to be brought into force by OIC.
+Sections 116 & 161A still to be brought into force by OIC.. Repealed without coming into force.
 
 <details><summary>Amendment history</summary>
 
 - Section 2(2): Part 1 and sections 7–13, 78–95, 152–155, and 163(1)–(6) brought into force, on 5 December 2008, by the [Financial Advisers Act Commencement Order 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/412-financial-advisers-act-commencement-order-2008.md) (SR 2008/412).
 - Section 2(2): sections 16, 20D–20F, Part 3 (except sections 59–62 and 75D–77), sections 77A–77C, 103–113, 136, 137K, 137L, and Part 5 (except sections 152–155, 161, 163(1)–(6), 164–166, and 167) brought into force, on 16 August 2010, by [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/232-financial-advisers-act-commencement-order-2010.md) of the Financial Advisers Act Commencement Order 2010 (SR 2010/232).
 - Section 2(2): sections 20A, 20C, 32–35, 37, 45–49, 59–62, 75D–77, 77J–77M, 77P–77V, 96–102, and those sections of subpart 3 of Part 4 not already in force (except sections 114, 117, 120, 121, and 134B), and those sections of subpart 4 of Part 4 not already in force (except sections 137C–137E, and 137M–137S) brought into force, on 1 December 2010, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/232-financial-advisers-act-commencement-order-2010.md) of the Financial Advisers Act Commencement Order 2010 (SR 2010/232).
+- Section 2(2): the rest of this Act brought into force, on 1 July 2011, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/232-financial-advisers-act-commencement-order-2010.md) of the Financial Advisers Act Commencement Order 2010 (SR 2010/232).
 - Section 2(3): added, on 1 July 2010, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 
 </details>
@@ -3828,7 +3829,7 @@ A person who knowingly or recklessly contravenes [section 20A](#DLM3082766), [20
 
 <details><summary>Amendment history</summary>
 
-- Section 116: repealed, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 116: repealed (without coming into force), on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
 
@@ -5412,7 +5413,7 @@ The breach of a term or condition of an exemption provided by regulations made u
 
 <details><summary>Amendment history</summary>
 
-- Section 161A: repealed, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 161A: repealed (without coming into force), on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
 
@@ -5589,7 +5590,7 @@ On and from the date on which this Act comes into force, (except as specified in
 
 ### 1 General
 
-This is a reprint of the Financial Advisers Act 2008. The reprint incorporates all the amendments to the Act as at 1 May 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Financial Advisers Act 2008. The reprint incorporates all the amendments to the Act as at 1 July 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -5601,7 +5602,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
