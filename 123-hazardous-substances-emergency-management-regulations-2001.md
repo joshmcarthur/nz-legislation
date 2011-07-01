@@ -10,9 +10,9 @@ gazetted: "2001-05-31"
 
 # Hazardous Substances (Emergency Management) Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/123-hazardous-substances-emergency-management-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/123-hazardous-substances-emergency-management-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/123-hazardous-substances-emergency-management-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/123/en/2004-03-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/123-hazardous-substances-emergency-management-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/123-hazardous-substances-emergency-management-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/123-hazardous-substances-emergency-management-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/123/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 March 2004
+**Version as at:** 1 July 2011
 
 Silvia Cartwright, Governor-General
 
@@ -56,7 +56,7 @@ These regulations come into force on 2 July 2001.
 
 **aerosol** has the same meaning as in [clause 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/113-hazardous-substances-classification-regulations-2001.md) of Schedule 2 of the Hazardous Substances (Classification) Regulations 2001
 
-**Authority** means the Environmental Risk Management Authority established under [section 14](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM383113) of the Hazardous Substances and New Organisms Act 1996
+**Authority** means the Environmental Protection Authority established by [section 7](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366850) of the Environmental Protection Authority Act 2011
 
 **documentation** includes information recorded electronically
 
@@ -79,7 +79,7 @@ These regulations come into force on 2 July 2001.
 <details><summary>Amendment history</summary>
 
 - Regulation 3(1) **aerosol**: inserted, on 26 March 2004, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/44-hazardous-substances-emergency-management-amendment-regulations-2004.md) of the Hazardous Substances (Emergency Management) Amendment Regulations 2004 (SR 2004/44).
-- Regulation 3(1) **Authority**: inserted, on 26 March 2004, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/44-hazardous-substances-emergency-management-amendment-regulations-2004.md) of the Hazardous Substances (Emergency Management) Amendment Regulations 2004 (SR 2004/44).
+- Regulation 3(1) **Authority**: substituted, on 1 July 2011, by [section 53(3)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
 - Regulation 3(1) **documentation**: inserted, on 26 March 2004, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/44-hazardous-substances-emergency-management-amendment-regulations-2004.md) of the Hazardous Substances (Emergency Management) Amendment Regulations 2004 (SR 2004/44).
 - Regulation 3(1) **hazard classification**: inserted, on 26 March 2004, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/44-hazardous-substances-emergency-management-amendment-regulations-2004.md) of the Hazardous Substances (Emergency Management) Amendment Regulations 2004 (SR 2004/44).
 - Regulation 3(1) **incompatible**: amended, on 26 March 2004, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/44-hazardous-substances-emergency-management-amendment-regulations-2004.md) of the Hazardous Substances (Emergency Management) Amendment Regulations 2004 (SR 2004/44).
@@ -1091,9 +1091,9 @@ Date of notification in *Gazette*: 31 May 2001.
 
 ### 1 General
 
-This is a reprint of the Hazardous Substances (Emergency Management) Regulations 2001. The reprint incorporates all the amendments to the regulations as at 26 March 2004, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Hazardous Substances (Emergency Management) Regulations 2001. The reprint incorporates all the amendments to the regulations as at 1 July 2011, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -1103,7 +1103,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -1131,6 +1131,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Environmental Protection Authority Act 2011 (2011 No 14): [section 53(3)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997)
 
 [Hazardous Substances (Emergency Management) Amendment Regulations 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/44-hazardous-substances-emergency-management-amendment-regulations-2004.md) (SR 2004/44)
 
