@@ -10,9 +10,9 @@ gazetted: "1997-12-04"
 
 # Rating (Fees) Regulations 1997
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/325-rating-fees-regulations-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1997/325-rating-fees-regulations-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1997/325-rating-fees-regulations-1997.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1997/325/en/2004-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/325-rating-fees-regulations-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1997/325-rating-fees-regulations-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1997/325-rating-fees-regulations-1997.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1997/325/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2004
+**Version as at:** 1 July 2011
 
 Michael Hardie Boys, Governor-General
 
@@ -44,13 +44,15 @@ Pursuant to [section 100A](https://github.com/joshmcarthur/nz-legislation/blob/g
 
 #### 2 Fees in respect of sale or lease of rating unit through the High Court
 
-(1) The fee payable to a Registrar of the High Court in respect of an application to enforce a judgment for rates under [section 67](../../../act/public/2002/6-local-government-rating-act-2002.md#DLM132727) of the Local Government (Rating) Act 2002 is $145.
+(1) The fee payable to a Registrar of the High Court in respect of an application to enforce a judgment for rates under [section 67](../../../act/public/2002/6-local-government-rating-act-2002.md#DLM132727) of the Local Government (Rating) Act 2002 is $175.20.
 
-(2) The fee payable to a Registrar of the High Court for the sale or lease of a rating unit under [section 70](../../../act/public/2002/6-local-government-rating-act-2002.md#DLM132731) of the Local Government (Rating) Act 2002 is $535.
+(2) The fee payable to a Registrar of the High Court for the sale or lease of a rating unit under [section 70](../../../act/public/2002/6-local-government-rating-act-2002.md#DLM132731) of the Local Government (Rating) Act 2002 is $646.50.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 2: substituted, on 1 July 2004, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/167-rating-fees-amendment-regulations-2004.md) of the Rating (Fees) Amendment Regulations 2004 (SR 2004/167).
+- Regulation 2(1): amended, on 1 July 2011, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/168-rating-fees-amendment-regulations-2011.md) of the Rating (Fees) Amendment Regulations 2011 (SR 2011/168).
+- Regulation 2(2): amended, on 1 July 2011, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/168-rating-fees-amendment-regulations-2011.md) of the Rating (Fees) Amendment Regulations 2011 (SR 2011/168).
 
 </details>
 
@@ -76,7 +78,7 @@ Date of notification in *Gazette*: 4 December 1997.
 
 ### 1 General
 
-This is a reprint of the Rating (Fees) Regulations 1997. The reprint incorporates all the amendments to the regulations as at 1 July 2004, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Rating (Fees) Regulations 1997. The reprint incorporates all the amendments to the regulations as at 1 July 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -116,5 +118,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Rating (Fees) Amendment Regulations 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/168-rating-fees-amendment-regulations-2011.md) (SR 2011/168)
 
 [Rating (Fees) Amendment Regulations 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/167-rating-fees-amendment-regulations-2004.md) (SR 2004/167)
