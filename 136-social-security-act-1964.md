@@ -9,9 +9,9 @@ assent: "1964-12-04"
 
 # Social Security Act 1964
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/136-social-security-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/136-social-security-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/136/en/2011-05-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/136-social-security-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/136-social-security-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/136/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 May 2011
+**Version as at:** 1 July 2011
 
 **Assent:** 4 December 1964
 
@@ -12171,9 +12171,9 @@ but does not include the following
 
 **income-from-assets exemption** means the amount of income derived from assets each year not exceeding the following (or such other amount or amounts as may be prescribed by regulations made under [section 155](#DLM366354))
 
-- (a) $897, if the person is single; or
-- (b) $1,794, if the person's spouse or partner is a resident assessed as requiring care; or
-- (c) $2,690 if the person's spouse or partner is not a resident assessed as requiring care
+- (a) $933, if the person is single; or
+- (b) $1,866, if the person's spouse or partner is a resident assessed as requiring care; or
+- (c) $2,798 if the person's spouse or partner is not a resident assessed as requiring care
 
 <details><summary>Amendment history</summary>
 
@@ -12183,12 +12183,9 @@ but does not include the following
 - Schedule 27 Part 3 **income** paragraph (e): repealed, on 22 November 2006, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/67-social-security-long-term-residential-care-amendment-act-2006.md) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
 - Schedule 27 Part 3 **income** paragraph (i): amended, on 22 November 2006, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/67-social-security-long-term-residential-care-amendment-act-2006.md) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
 - Schedule 27 Part 3 **income-from-assets exemption**: substituted, on 22 November 2006, by [section 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/67-social-security-long-term-residential-care-amendment-act-2006.md) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
-- Schedule 27 Part 3 clause 5 **income-from-assets exemption** paragraph (a): amended, on 1 July 2010, by [regulation 3(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/125-social-security-long-term-residential-care-amendment-regulations-no-2-2010.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2010 (SR 2010/125).
-- Schedule 27 Part 3 clause 5 **income-from-assets exemption** paragraph (a): amended, on 1 July 2009, by [regulation 3(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/145-social-security-long-term-residential-care-amendment-regulations-no-2-2009.md) of the Social Security (Long-Term Residential Care) Amendment Regulations (No 2) 2009 (SR 2009/145).
-- Schedule 27 Part 3 clause 5 **income-from-assets exemption** paragraph (b): amended, on 1 July 2010, by [regulation 3(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/125-social-security-long-term-residential-care-amendment-regulations-no-2-2010.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2010 (SR 2010/125).
-- Schedule 27 Part 3 clause 5 **income-from-assets exemption** paragraph (b): amended, on 1 July 2009, by [regulation 3(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/145-social-security-long-term-residential-care-amendment-regulations-no-2-2009.md) of the Social Security (Long-Term Residential Care) Amendment Regulations (No 2) 2009 (SR 2009/145).
-- Schedule 27 Part 3 clause 5 **income-from-assets exemption** paragraph (c): amended, on 1 July 2010, by [regulation 3(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/125-social-security-long-term-residential-care-amendment-regulations-no-2-2010.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2010 (SR 2010/125).
-- Schedule 27 Part 3 clause 5 **income-from-assets exemption** paragraph (c): amended, on 1 July 2009, by [regulation 3(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/145-social-security-long-term-residential-care-amendment-regulations-no-2-2009.md) of the Social Security (Long-Term Residential Care) Amendment Regulations (No 2) 2009 (SR 2009/145).
+- Schedule 27 Part 3 clause 5 **income-from-assets exemption** paragraph (a): amended, on 1 July 2011, by [regulation 3(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/179-social-security-long-term-residential-care-amendment-regulations-no-2-2011.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2011 (SR 2011/179).
+- Schedule 27 Part 3 clause 5 **income-from-assets exemption** paragraph (b): amended, on 1 July 2011, by [regulation 3(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/179-social-security-long-term-residential-care-amendment-regulations-no-2-2011.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2011 (SR 2011/179).
+- Schedule 27 Part 3 clause 5 **income-from-assets exemption** paragraph (c): amended, on 1 July 2011, by [regulation 3(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/179-social-security-long-term-residential-care-amendment-regulations-no-2-2011.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2011 (SR 2011/179).
 - Schedule 27 Part 3 **personal allowance**: repealed, on 22 November 2006, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/67-social-security-long-term-residential-care-amendment-act-2006.md) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
 
 </details>
@@ -12555,7 +12552,7 @@ Date of notification in *Gazette*: 26 February 2009.
 
 ### 1 General
 
-This is an eprint of the Social Security Act 1964. The eprint incorporates all the amendments to the Act as at 2 May 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Social Security Act 1964. The eprint incorporates all the amendments to the Act as at 1 July 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -12564,6 +12561,8 @@ Relevant provisions of any amending enactments that contain transitional, saving
 This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/179-social-security-long-term-residential-care-amendment-regulations-no-2-2011.md) (SR 2011/179)
 
 Social Security (Rates of Benefits and Allowances) Order 2011 (SR 2011/16): [clauses 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/16-social-security-rates-of-benefits-and-allowances-order-2011.md), [5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/16-social-security-rates-of-benefits-and-allowances-order-2011.md)
 
@@ -12577,8 +12576,6 @@ Social Security (Rates of Benefits and Allowances) Order (No 2) 2010 (SR 2010/28
 
 [Social Security Amendment Act 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/30-social-security-amendment-act-2010.md) (2010 No 30)
 
-[Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/125-social-security-long-term-residential-care-amendment-regulations-no-2-2010.md) (SR 2010/125)
-
 Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21): [clauses 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) and [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md)
 
 Immigration Act 2009 (2009 No 51): [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347)
@@ -12588,8 +12585,6 @@ Sentencing (Offender Levy) Amendment Act 2009 (2009 No 42): [section 10](../2009
 War Pensions Amendment Act 2009 (2009 No 41): [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/41-war-pensions-amendment-act-2009.md)
 
 New Zealand Superannuation and Retirement Income Amendment Act 2009 (2009 No 40): [section 9](../2009/40-new-zealand-superannuation-and-retirement-income-amendment-act-2009.md#DLM1609418)
-
-[Social Security (Long-Term Residential Care) Amendment Regulations (No 2) 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/145-social-security-long-term-residential-care-amendment-regulations-no-2-2009.md) (SR 2009/145)
 
 Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27): [clauses 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) and [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md)
 
