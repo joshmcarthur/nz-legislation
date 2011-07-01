@@ -10,9 +10,9 @@ gazetted: "1991-08-01"
 
 # Civil Aviation Charges Regulations (No 2) 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/143-civil-aviation-charges-regulations-no-2-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1991/143-civil-aviation-charges-regulations-no-2-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1991/143-civil-aviation-charges-regulations-no-2-1991.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1991/143/en/2010-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/143-civil-aviation-charges-regulations-no-2-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1991/143-civil-aviation-charges-regulations-no-2-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1991/143-civil-aviation-charges-regulations-no-2-1991.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1991/143/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2010
+**Version as at:** 1 July 2011
 
 Catherine A Tizard, Governor-General
 
@@ -345,7 +345,7 @@ Every international operator shall pay any charges for which the operator is lia
 
 #### 20 International passenger security charges
 
-(1) For the purpose of providing funds for the maintenance and operation of the Aviation Security Service, an international operator must, upon an invoice, in respect of an air operation departing from New Zealand, pay to the Authority an international passenger security charge of $10 for each international civil air passenger departing from New Zealand on an aircraft operated by that operator.
+(1) For the purpose of providing funds for the maintenance and operation of the Aviation Security Service, an international operator must, upon an invoice, in respect of an air operation departing from New Zealand, pay to the Authority an international passenger security charge of $8 for each international civil air passenger departing from New Zealand on an aircraft operated by that operator.
 
 (2) The charge imposed by subclause (1) shall not be payable in respect of the following:
 
@@ -362,7 +362,7 @@ Every international operator shall pay any charges for which the operator is lia
 <details><summary>Amendment history</summary>
 
 - Regulation 20(1): substituted, on 1 October 2005, by [regulation 3](../2005/156-civil-aviation-charges-amendment-regulations-2005.md#DLM333456) of the Civil Aviation Charges Amendment Regulations 2005 (SR 2005/156).
-- Regulation 20(1): amended, on 1 April 2010, by [regulation 4](../2010/68-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2010.md#DLM2788715) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2010 (SR 2010/68).
+- Regulation 20(1): amended, on 1 July 2011, by [regulation 4](../2011/199-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2011.md#DLM3757214) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2011 (SR 2011/199).
 
 </details>
 
@@ -370,7 +370,7 @@ Every international operator shall pay any charges for which the operator is lia
 
 #### 20A Domestic passenger security charges
 
-(1) For the purpose of providing funds for the maintenance and operation of the Aviation Security Service, a person described in subclause (1A), in respect of an air operation conducted in New Zealand on an aircraft with a passenger seating capacity of 90 or more passengers, must pay to the Authority a domestic passenger security charge of $4.35 for each passenger carried on each domestic sector of the operation.
+(1) For the purpose of providing funds for the maintenance and operation of the Aviation Security Service, a person described in subclause (1A), in respect of an air operation conducted in New Zealand on an aircraft with a passenger seating capacity of 90 or more passengers, must pay to the Authority a domestic passenger security charge of $3.70 for each passenger carried on each domestic sector of the operation.
 
 (1A) The persons are—
 
@@ -389,7 +389,7 @@ Every international operator shall pay any charges for which the operator is lia
 <details><summary>Amendment history</summary>
 
 - Regulation 20A: inserted, on 1 April 2002, by [regulation 4](../2002/43-civil-aviation-charges-amendment-regulations-2002.md#DLM113135) of the Civil Aviation Charges Amendment Regulations 2002 (SR 2002/43).
-- Regulation 20A(1): amended, on 1 April 2010, by [regulation 5](../2010/68-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2010.md#DLM2788716) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2010 (SR 2010/68).
+- Regulation 20A(1): amended, on 1 July 2011, by [regulation 5](../2011/199-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2011.md#DLM3757215) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2011 (SR 2011/199).
 - Regulation 20A(1): amended, on 10 June 2009, by [regulation 4(1)](../2009/132-civil-aviation-charges-amendment-regulations-2009.md#DLM2003407) of the Civil Aviation Charges Amendment Regulations 2009 (SR 2009/132).
 - Regulation 20A(1A): inserted, on 10 June 2009, by [regulation 4(2)](../2009/132-civil-aviation-charges-amendment-regulations-2009.md#DLM2003407) of the Civil Aviation Charges Amendment Regulations 2009 (SR 2009/132).
 
@@ -1118,7 +1118,7 @@ Date of notification in *Gazette*: 1 August 1991.
 
 ### 1 General
 
-This is a reprint of the Civil Aviation Charges Regulations (No 2) 1991. The reprint incorporates all the amendments to the regulations as at 1 April 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Civil Aviation Charges Regulations (No 2) 1991. The reprint incorporates all the amendments to the regulations as at 1 July 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1159,7 +1159,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-[Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2010](../2010/68-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2010.md#DLM2788708) (SR 2010/68)
+[Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2011](../2011/199-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2011.md#DLM3757207) (SR 2011/199)
 
 [Civil Aviation Charges Amendment Regulations 2009](../2009/132-civil-aviation-charges-amendment-regulations-2009.md#DLM2003400) (SR 2009/132)
 
