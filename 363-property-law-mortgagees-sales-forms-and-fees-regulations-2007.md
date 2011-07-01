@@ -10,9 +10,9 @@ gazetted: "2007-12-06"
 
 # Property Law (Mortgagees' Sales Forms and Fees) Regulations 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/363-property-law-mortgagees-sales-forms-and-fees-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/363-property-law-mortgagees-sales-forms-and-fees-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/363-property-law-mortgagees-sales-forms-and-fees-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/363/en/2007-12-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/363-property-law-mortgagees-sales-forms-and-fees-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/363-property-law-mortgagees-sales-forms-and-fees-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/363-property-law-mortgagees-sales-forms-and-fees-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/363/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 December 2007
+**Version as at:** 1 July 2011
 
 Anand Satyanand, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-The Property Law (Mortgagees' Sales Forms and Fees) Regulations 2007 are administered by the Ministry of Justice.
+These regulations are administered by the Ministry of Justice.
 
 Pursuant to [section 363](../../../act/public/2007/91-property-law-act-2007.md#DLM969643) of the Property Law Act 2007, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -83,13 +83,26 @@ Every notice required by [section 128(2)](../../../act/public/2007/91-property-l
 
 #### 7 Application fee
 
-The fee payable by the vendor mortgagee to the Registrar under [section 194(1)(a)](../../../act/public/2007/91-property-law-act-2007.md#DLM969379) of the Act is $1,200.
+The fee payable by the vendor mortgagee to the Registrar under [section 194(1)(a)](../../../act/public/2007/91-property-law-act-2007.md#DLM969379) of the Act is $1,306.90.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7: amended, on 1 July 2011, by [regulation 4](../2011/166-property-law-mortgagees-sales-forms-and-fees-amendment-regulations-2011.md#DLM3744107) of the Property Law (Mortgagees' Sales Forms and Fees) Amendment Regulations 2011 (SR 2011/166).
+
+</details>
 
 <a id="DLM1061045"></a>
 
 #### 8 Commission fees
 
-The minimum fee payable by the vendor mortgagee to the Registrar under [section 194(1)(c)](../../../act/public/2007/91-property-law-act-2007.md#DLM969379) of the Act is $300, and the maximum fee so payable is $14,000.
+The minimum fee payable by the vendor mortgagee to the Registrar under [section 194(1)(c)](../../../act/public/2007/91-property-law-act-2007.md#DLM969379) of the Act is $326.70, and the maximum fee so payable is $15,247.10.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8: amended, on 1 July 2011, by [regulation 5(a)](../2011/166-property-law-mortgagees-sales-forms-and-fees-amendment-regulations-2011.md#DLM3744108) of the Property Law (Mortgagees' Sales Forms and Fees) Amendment Regulations 2011 (SR 2011/166).
+- Regulation 8: amended, on 1 July 2011, by [regulation 5(b)](../2011/166-property-law-mortgagees-sales-forms-and-fees-amendment-regulations-2011.md#DLM3744108) of the Property Law (Mortgagees' Sales Forms and Fees) Amendment Regulations 2011 (SR 2011/166).
+
+</details>
 
 <a id="DLM1061046"></a>
 
@@ -370,22 +383,6 @@ These notes are not part of the form.
 
 Martin Bell,<br>for Clerk of the Executive Council.
 
-<a id="DLM1278437"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 1 January 2008, are made under the [Property Law Act 2007](../../../act/public/2007/91-property-law-act-2007.md#DLM968961) (the **Act**). They prescribe forms and fees relating to mortgagees' sales.
-
-A default by the mortgagor of mortgaged land or goods may enable the mortgagee or receiver to exercise powers of sale of the land or goods, or powers of entry into possession, or powers of management, of the land. However, [sections 119](../../../act/public/2007/91-property-law-act-2007.md#DLM969290) and [128](../../../act/public/2007/91-property-law-act-2007.md#DLM969299) of the Act prevent exercise of powers of that kind until after service on the mortgagee of notices of default and exercise of powers, etc. The forms of those notices are prescribed by *[regulations 4](#DLM1061040) and [5](#DLM1061041)*.
-
-*[Regulation 6](#DLM1061042)* prescribes a similar notice to a mortgagor of mortgaged goods of the exercise of a power of sale by the mortgagee or receiver by reason of the goods being at risk.
-
-[Section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) (use of prescribed forms) of the Interpretation Act 1999 provides that “a form is not invalid just because it contains minor differences from a prescribed form as long as the form still has the same effect and is not misleading”.
-
-*[Regulations 7](#DLM1061044) and [8](#DLM1061045)* prescribe an application fee, and minimum and maximum commission fees, for sales by a vendor mortgagee through a Registrar. The fees include goods and services tax.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 6 December 2007.
@@ -394,9 +391,9 @@ Date of notification in *Gazette*: 6 December 2007.
 
 ### 1 General
 
-This is a reprint of the Property Law (Mortgagees' Sales Forms and Fees) Regulations 2007. The reprint incorporates all the amendments to the Property Law (Mortgagees' Sales Forms and Fees) Regulations 2007 as at 7 December 2007, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Property Law (Mortgagees' Sales Forms and Fees) Regulations 2007. The reprint incorporates all the amendments to the regulations as at 1 July 2011, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -406,7 +403,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -434,3 +431,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Property Law (Mortgagees' Sales Forms and Fees) Amendment Regulations 2011](../2011/166-property-law-mortgagees-sales-forms-and-fees-amendment-regulations-2011.md#DLM3744100) (SR 2011/166)
