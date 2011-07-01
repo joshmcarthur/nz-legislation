@@ -9,9 +9,9 @@ assent: "2009-04-21"
 
 # Criminal Proceeds (Recovery) Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/8-criminal-proceeds-recovery-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/8-criminal-proceeds-recovery-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/8-criminal-proceeds-recovery-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/8/en/2009-10-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/8-criminal-proceeds-recovery-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/8-criminal-proceeds-recovery-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/8-criminal-proceeds-recovery-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/8/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 October 2009
+**Version as at:** 1 July 2011
 
 **Assent:** 21 April 2009
 
@@ -1344,7 +1344,7 @@ If an appeal by any person against the making of an instrument forfeiture order 
 (1) If a court makes an assets forfeiture order, the Official Assignee must, as soon as practicable after the expiry of the specified period (as described in subsection (2)), dispose of the property specified in the order and apply the money resulting from the disposal as follows:
 
 - (a) first, by paying the costs recoverable by the Official Assignee under [section 87](#DLM1451238):
-- (b) secondly, by paying to the Legal Services Agency the amount (if any) payable by way of legal aid granted to the former interest holder (less any contributions paid by the former interest holder):
+- (b) secondly, by paying to the Secretary for Justice the amount (if any) payable by way of legal aid granted to the former interest holder (less any contributions paid by the former interest holder):
 - (c) thirdly, by paying any outstanding fines and sentences of reparation imposed on the former interest holder:
 - (d) fourthly, by paying any remaining money to the Crown.
 
@@ -1360,6 +1360,12 @@ If an appeal by any person against the making of an instrument forfeiture order 
 
 1991 No 120 [s 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 82(1)(b): amended, on 1 July 2011, by [section 144](../2011/4-legal-services-act-2011.md#DLM3143015) of the Legal Services Act 2011 (2011 No 4).
+
+</details>
+
 ### Discharge of profit forfeiture order by Official Assignee
 
 <a id="DLM1451231"></a>
@@ -1369,7 +1375,7 @@ If an appeal by any person against the making of an instrument forfeiture order 
 (1) If the High Court makes a profit forfeiture order, the Official Assignee must, as soon as practicable after the expiry of the specified period (as described in subsection (2)), dispose of the property specified in the order and apply the money resulting from the disposal as follows:
 
 - (a) first, by paying the costs recoverable by the Official Assignee under [section 87](#DLM1451238):
-- (b) secondly, by paying to the Legal Services Agency the amount (if any) payable by way of legal aid granted to the former interest holder (less any contributions paid by the former interest holder):
+- (b) secondly, by paying to the Secretary for Justice the amount (if any) payable by way of legal aid granted to the former interest holder (less any contributions paid by the former interest holder):
 - (c) thirdly, by paying any outstanding fines and sentences of reparation imposed on the former interest holder:
 - (d) fourthly, by paying to the Crown the following amount, less the sum of the payments made under paragraphs (a) to (c),—
   - (i) if the sum resulting from realising the property is equal to, or more than, the maximum recoverable amount specified by the Court under [section 55](#DLM1451191), the maximum recoverable amount:
@@ -1391,6 +1397,12 @@ If an appeal by any person against the making of an instrument forfeiture order 
 (5) This section is subject to [section 84](#DLM1451232) and any regulations made under [section 173(d)](#DLM1451404).
 
 1991 No 120 [s 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 83(1)(b): amended, on 1 July 2011, by [section 144](../2011/4-legal-services-act-2011.md#DLM3143015) of the Legal Services Act 2011 (2011 No 4).
+
+</details>
 
 <a id="DLM1451232"></a>
 
@@ -1418,9 +1430,15 @@ If an appeal by any person against the making of an instrument forfeiture order 
 If a court makes an instrument forfeiture order, the Official Assignee must, as soon as practicable after the expiry of the relevant appeal period (defined in [section 73(3)](#DLM1451214)), dispose of the property specified in the order and apply the money resulting from the disposal as follows:
 
 - (a) first, by paying the costs recoverable by the Official Assignee under section 87:
-- (b) secondly, by paying to the Legal Services Agency the amount (if any) payable by way of legal aid granted to the former interest holder (less any contributions paid by the former interest holder):
+- (b) secondly, by paying to the Secretary for Justice the amount (if any) payable by way of legal aid granted to the former interest holder (less any contributions paid by the former interest holder):
 - (c) thirdly, by paying any outstanding fines and sentences of reparation imposed on the former interest holder:
 - (d) fourthly, by paying any remaining money to the Crown.
+
+<details><summary>Amendment history</summary>
+
+- Section 85(b): amended, on 1 July 2011, by [section 144](../2011/4-legal-services-act-2011.md#DLM3143015) of the Legal Services Act 2011 (2011 No 4).
+
+</details>
 
 ### Discharge of foreign forfeiture order registered in New Zealand by Official Assignee
 
@@ -3403,9 +3421,9 @@ Rule 458D(1)(a)(xvii) of [Schedule 2](https://github.com/joshmcarthur/nz-legisla
 
 ### 1 General
 
-This is a reprint of the Criminal Proceeds (Recovery) Act 2009. The reprint incorporates all the amendments to the Act as at 17 October 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Criminal Proceeds (Recovery) Act 2009. The reprint incorporates all the amendments to the Act as at 1 July 2011, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -3415,7 +3433,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -3443,5 +3461,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Legal Services Act 2011 (2011 No 4): [section 144](../2011/4-legal-services-act-2011.md#DLM3143015)
 
 Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35): [section 161(2)](35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072)
