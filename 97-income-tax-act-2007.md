@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2011-05-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 May 2011
+**Version as at:** 1 July 2011
 
 **Assent:** 1 November 2007
 
@@ -12493,7 +12493,7 @@ amount , capital limitation , deduction , depreciable intangible property , depr
 
 **development** is defined in paragraph 8 of the reporting standard
 
-**new reporting standard** means the New Zealand Equivalent to International Accounting Standard 38, approved by the Accounting Standards Review Board, and as amended from time to time or an equivalent standard issued in its place
+**new reporting standard** means the New Zealand Equivalent to International Accounting Standard 38, approved or issued under the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md), and as amended from time to time or an equivalent standard issued in its place
 
 **old reporting standard** means Financial Reporting Standard No 13 1995 (Accounting for Research and Development Activities) being the standard approved under the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md), or an equivalent standard issued in its place, that applies in the tax year in which the expenditure is incurred
 
@@ -12515,6 +12515,7 @@ development , income year , new reporting standard , old reporting standard , re
 
 - Section DB 35(1): substituted, on 1 April 2008, by [section 339](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172413) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section DB 35(1) **new reporting standard**: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 12](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226519) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section DB 35(1) **new reporting standard**: amended, on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
 - Section DB 35(1) **old reporting standard**: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 12](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226519) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section DB 35(1) **reporting standard**: repealed (with effect on 1 April 2008), on 7 December 2009, by [section 12](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226519) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section DB 35(1) list of defined terms **new reporting standard**: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
@@ -19568,7 +19569,7 @@ business , closing stock , Commissioner , company , cost , income year , market 
 
 **Definition**
 
-(3) In this section, **NZIAS 41** means New Zealand Equivalent to International Accounting Standard 41, approved by the Accounting Standards Review Board as amended from time to time, or an equivalent standard issued in its place.
+(3) In this section, **NZIAS 41** means New Zealand Equivalent to International Accounting Standard 41, approved or issued under the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) as amended from time to time, or an equivalent standard issued in its place.
 
 closing stock , cost , generally accepted accounting practice , NZIAS 2 , NZIAS 41
 
@@ -19582,6 +19583,7 @@ closing stock , cost , generally accepted accounting practice , NZIAS 2 , NZIAS 
 - Section EB 6(2): amended, on 1 April 2008, by [section 349(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172440) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EB 6(3) heading: inserted, on 1 April 2008, by [section 349(4)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172440) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EB 6(3): inserted, on 1 April 2008, by [section 349(4)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172440) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EB 6(3): amended, on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
 - Section EB 6 list of defined terms **NZIAS 2**: inserted, on 1 April 2008, by [section 349(5)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172440) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EB 6 list of defined terms **NZIAS 41**: inserted, on 1 April 2008, by [section 349(5)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172440) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
@@ -32365,7 +32367,7 @@ accounting period , CFC , non-attributing active CFC
 
 **Generally accepted accounting practice without IFRS for CFC**
 
-(6) The interest holder may use generally accepted accounting practice in New Zealand for persons not required to use IFRS but required to comply with standards, other than IFRSs, approved by the Accounting Standards Review Board under the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) (the **generally accepted accounting practice without IFRS**) for the CFC, if the interest holder or another person is a company resident in New Zealand that—
+(6) The interest holder may use generally accepted accounting practice in New Zealand for persons not required to use IFRS but required to comply with standards, other than IFRSs, approved or issued under the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) (the **generally accepted accounting practice without IFRS**) for the CFC, if the interest holder or another person is a company resident in New Zealand that—
 
 - (a) has no revenue under Financial Reporting Standard 34 and Financial Reporting Standard 35; and
 - (b) is an issuer under [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 in neither of the current and preceding accounting periods; and
@@ -32422,6 +32424,7 @@ accounting period , annual gross income , associated , attributable CFC amount ,
 <details><summary>Amendment history</summary>
 
 - Section EX 21C: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 162(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400360) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 21C(6): amended, on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
 
 </details>
 
@@ -65058,14 +65061,14 @@ amount , Commissioner , complying superannuation fund , employer contribution , 
 
 **Amount of credit for year**
 
-(2) The amount of the tax credit is an amount equal to a person's total member credit contributions for the year for all of their complying superannuation funds and KiwiSaver schemes up to a maximum amount of $1042.86.
+(2) The amount of the tax credit is an amount equal to half of a person's total member credit contributions for the year for all of their complying superannuation funds and KiwiSaver schemes up to a maximum amount of $521.43.
 
 **Part-year equivalents: amount of tax credit**
 
 (3) Despite subsection (2), if the person meets the requirements of [section MK 2](#DLM1518602) for only part of the year, the amount of the tax credit is,—
 
-- (a) for a person whose member credit contributions for the year are equal to or less than the part-year maximum amount calculated under subsection (4), an amount equal to their total contributions for the year; or
-- (b) for a person whose member credit contributions for the year are greater than the part-year maximum amount calculated under subsection (4), the part-year maximum amount.
+- (a) equal to half of their total member credit contributions for the year, if that amount is equal to or less than the part-year maximum amount calculated under subsection (4); or
+- (b) equal to the part-year maximum amount calculated under subsection (4), if half of their total member credit contributions for the year is greater than the part-year maximum amount calculated under subsection (4).
 
 **Part-year equivalents: maximum amount**
 
@@ -65073,7 +65076,7 @@ amount , Commissioner , complying superannuation fund , employer contribution , 
 
 |  |  |
 | --- | --- |
-| $1042.86 × | days |
+| $521.43 × | days |
 | 365. |  |
 
 **Definition of item in formula**
@@ -65091,6 +65094,11 @@ amount , employee , employer contribution , first payment period , fund provider
 <details><summary>Amendment history</summary>
 
 - Section MK 4: substituted, on 1 April 2008, by [section 129](110-taxation-kiwisaver-act-2007.md#DLM1107398) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section MK 4(2): amended, on 1 July 2011 (applying for calculating a tax credit for the year starting on 1 July 2011 and later years), by [section 7(1)(a)](../2011/23-taxation-annual-rates-and-budget-measures-act-2011.md#DLM3741013) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
+- Section MK 4(2): amended, on 1 July 2011 (applying for calculating a tax credit for the year starting on 1 July 2011 and later years), by [section 7(1)(b)](../2011/23-taxation-annual-rates-and-budget-measures-act-2011.md#DLM3741013) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
+- Section MK 4(3)(a): substituted, on 1 July 2011 (applying for calculating a tax credit for the year starting on 1 July 2011 and later years), by [section 7(2)](../2011/23-taxation-annual-rates-and-budget-measures-act-2011.md#DLM3741013) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
+- Section MK 4(3)(b): substituted, on 1 July 2011 (applying for calculating a tax credit for the year starting on 1 July 2011 and later years), by [section 7(2)](../2011/23-taxation-annual-rates-and-budget-measures-act-2011.md#DLM3741013) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
+- Section MK 4(4) formula: amended, on 1 July 2011 (applying for calculating a tax credit for the year starting on 1 July 2011 and later years), by [section 7(3)](../2011/23-taxation-annual-rates-and-budget-measures-act-2011.md#DLM3741013) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
 
 </details>
 
@@ -87352,7 +87360,7 @@ In this Act, unless the context requires otherwise,—
 
 **identical share** means a share that confers the same rights and imposes the same obligations on a holder as an original share
 
-**IFRS** means a New Zealand Equivalent to International Financial Reporting Standard, approved by the Accounting Standards Review Board, and as amended from time to time or an equivalent standard issued in its place
+**IFRS** means a New Zealand Equivalent to International Financial Reporting Standard, approved or issued under the Financial Reporting Act 1993, and as amended from time to time or an equivalent standard issued in its place
 
 **IFRS 4** means the IFRS, numbered NZ IFRS 4, that relates to insurance contracts
 
@@ -88398,17 +88406,17 @@ In this Act, unless the context requires otherwise,—
 
 **NRWT rules** means the provisions listed in [section RF 1](#DLM1520309) (NRWT rules and their application)
 
-**NZIAS 2** means New Zealand Equivalent to International Accounting Standard 2, approved by the Accounting Standards Review Board and as amended from time to time, or an equivalent standard issued in its place
+**NZIAS 2** means New Zealand Equivalent to International Accounting Standard 2, approved or issued under the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) and as amended from time to time, or an equivalent standard issued in its place
 
-**NZIAS 8** means New Zealand Equivalent to International Accounting Standard 8, approved by the Accounting Standards Review Board and as amended from time to time, or an equivalent standard issued in its place
+**NZIAS 8** means New Zealand Equivalent to International Accounting Standard 8, approved or issued under the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) and as amended from time to time, or an equivalent standard issued in its place
 
-**NZIAS 17** means New Zealand Equivalent to International Accounting Standard 17, approved by the Accounting Standards Review Board and as amended from time to time, or an equivalent standard issued in its place
+**NZIAS 17** means New Zealand Equivalent to International Accounting Standard 17, approved or issued under the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) and as amended from time to time, or an equivalent standard issued in its place
 
-**NZIAS 23** means New Zealand Equivalent to International Accounting Standard 23, approved by the Accounting Standards Review Board and as amended from time to time, or an equivalent standard issued in its place
+**NZIAS 23** means New Zealand Equivalent to International Accounting Standard 23, approved or issued under the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) and as amended from time to time, or an equivalent standard issued in its place
 
-**NZIAS 32** means New Zealand Equivalent to International Accounting Standard 32, approved by the Accounting Standards Review Board and as amended from time to time, or an equivalent standard issued in its place
+**NZIAS 32** means New Zealand Equivalent to International Accounting Standard 32, approved or issued under the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) and as amended from time to time, or an equivalent standard issued in its place
 
-**NZIAS 39** means New Zealand Equivalent to International Accounting Standard 39, approved by the Accounting Standards Review Board and as amended from time to time, or an equivalent standard issued in its place
+**NZIAS 39** means New Zealand Equivalent to International Accounting Standard 39, approved or issued under the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) and as amended from time to time, or an equivalent standard issued in its place
 
 **NZIAS 41** is defined in [section EB 6(3)](#DLM1514298) (Cost) for the purposes of that section
 
@@ -90312,6 +90320,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **honorarium**: inserted (with effect on 1 April 2009), on 6 October 2009, by [section 557(92)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **honorarium**: amended (with effect on 1 April 2009), on 7 September 2010, by [section 117(12)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **IFRS**: inserted, on 1 April 2008, by [section 550(23)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 **IFRS**: amended, on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
 - Section YA 1 **IFRS 4**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(93)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **IFRSE**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 557(94)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **impaired credit adjustment**: inserted, on 1 April 2008, by [section 550(23)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -90425,11 +90434,17 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **notified investor rate**: amended, on 1 October 2010, by [section 30(4)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981054) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section YA 1 **novelty**: inserted, on 1 April 2008, by [section 550(34)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **NZIAS 2**: inserted, on 1 April 2008, by [section 550(35)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 **NZIAS 2**: amended, on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
 - Section YA 1 **NZIAS 8**: inserted, on 1 April 2008, by [section 550(35)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 **NZIAS 8**: amended, on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
 - Section YA 1 **NZIAS 17**: inserted, on 1 April 2008, by [section 550(35)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 **NZIAS 17**: amended, on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
 - Section YA 1 **NZIAS 23**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(137)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **NZIAS 23**: amended, on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
 - Section YA 1 **NZIAS 32**: inserted, on 1 April 2008, by [section 550(35)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 **NZIAS 32**: amended, on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
 - Section YA 1 **NZIAS 39**: inserted, on 1 April 2008, by [section 550(35)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 **NZIAS 39**: amended, on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
 - Section YA 1 **NZIAS 41**: inserted, on 1 April 2008, by [section 550(35)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **offshore development**: repealed (with effect on 1 April 2008), on 6 October 2009, by [section 557(138)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **old company tax rate**: inserted, on 1 April 2008, by [section 550(36)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -113822,7 +113837,7 @@ This Act is the [Taxation (GST and Remedial Matters) Act 2010](../2010/130-taxat
 
 ### 1 General
 
-This is an eprint of the Income Tax Act 2007. The eprint incorporates all the amendments to the Act as at 24 May 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Income Tax Act 2007. The eprint incorporates all the amendments to the Act as at 1 July 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -113834,7 +113849,9 @@ This eprint has not been officialised. For more information about eprints and of
 
 Taxation (Canterbury Earthquake Measures) Act 2011 (2011 No 24): [sections 4](../2011/24-taxation-canterbury-earthquake-measures-act-2011.md#DLM3691713), [5](../2011/24-taxation-canterbury-earthquake-measures-act-2011.md#DLM3691718), [7–9](../2011/24-taxation-canterbury-earthquake-measures-act-2011.md#DLM3691722), [11(2)](../2011/24-taxation-canterbury-earthquake-measures-act-2011.md#DLM3691726)
 
-Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23): [section 6](../2011/23-taxation-annual-rates-and-budget-measures-act-2011.md#DLM3741012)
+Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23): [sections 6](../2011/23-taxation-annual-rates-and-budget-measures-act-2011.md#DLM3741012), [7](../2011/23-taxation-annual-rates-and-budget-measures-act-2011.md#DLM3741013)
+
+Financial Reporting Amendment Act 2011 (2011 No 22): [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759)
 
 Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293)
 
