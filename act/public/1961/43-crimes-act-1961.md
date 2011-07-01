@@ -9,9 +9,9 @@ assent: "1961-11-01"
 
 # Crimes Act 1961
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2010-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 June 2010
+**Version as at:** 1 July 2011
 
 **Assent:** 1 November 1961
 
@@ -10762,7 +10762,7 @@ provided that in no case shall any sentence be increased by reason of or in cons
 
 - (a) the court or Judge deciding the mode of hearing; and
 - (b) the parties to the appeal; and
-- (c) the Legal Services Agency, on request by the Agency.
+- (c) the Legal Services Commissioner, on request by the Commissioner.
 
 (2) *\[Repealed\]*
 
@@ -10788,6 +10788,7 @@ provided that in no case shall any sentence be increased by reason of or in cons
 - Section 392(1): amended, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53)
 - Section 392(1A): inserted, on 10 December 2001, by [section 7(1)](../2001/92-crimes-criminal-appeals-amendment-act-2001.md#DLM119959) of the Crimes (Criminal Appeals) Amendment Act 2001 (2001 No 92).
 - Section 392(1B): inserted, on 10 December 2001, by [section 7(1)](../2001/92-crimes-criminal-appeals-amendment-act-2001.md#DLM119959) of the Crimes (Criminal Appeals) Amendment Act 2001 (2001 No 92).
+- Section 392(1B)(c): substituted, on 1 July 2011, by [section 144](../2011/4-legal-services-act-2011.md#DLM3143015) of the Legal Services Act 2011 (2011 No 4).
 - Section 392(2): repealed, on 10 December 2001, by [section 7(2)](../2001/92-crimes-criminal-appeals-amendment-act-2001.md#DLM119959) of the Crimes (Criminal Appeals) Amendment Act 2001 (2001 No 92).
 - Section 392(3): amended, on 1 May 1981, by section 17 of the Crimes Amendment Act (No 2) 1980 (1980 No 85).
 - Section 392(4): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
@@ -12673,7 +12674,7 @@ Despite section 384A of the Crimes Act 1961, every appeal filed before the comme
 
 ### 1 General
 
-This is a reprint of the Crimes Act 1961. The reprint incorporates all the amendments to the Act as at 1 June 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Crimes Act 1961. The reprint incorporates all the amendments to the Act as at 1 July 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -12713,6 +12714,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Legal Services Act 2011 (2011 No 4): [section 144](../2011/4-legal-services-act-2011.md#DLM3143015)
 
 Sentencing and Parole Reform Act 2010 (2010 No 33): [section 13](../2010/33-sentencing-and-parole-reform-act-2010.md#DLM2836314)
 
