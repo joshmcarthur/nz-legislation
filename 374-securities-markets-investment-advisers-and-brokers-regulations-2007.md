@@ -10,9 +10,9 @@ gazetted: "2007-12-06"
 
 # Securities Markets (Investment Advisers and Brokers) Regulations 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/374-securities-markets-investment-advisers-and-brokers-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/374-securities-markets-investment-advisers-and-brokers-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/374-securities-markets-investment-advisers-and-brokers-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/374/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/374-securities-markets-investment-advisers-and-brokers-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/374-securities-markets-investment-advisers-and-brokers-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/374-securities-markets-investment-advisers-and-brokers-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/374/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 July 2010
+**Version as at:** 1 July 2011
 
 Anand Satyanand, Governor-General
 
@@ -27,6 +27,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 These regulations are administered by the Ministry of Economic Development.
+
+<details><summary>Amendment history</summary>
+
+- Securities Markets (Investment Advisers and Brokers) Regulations 2007: revoked, on 1 July 2011, by [section 166](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008 (2008 No 91).
+
+</details>
 
 Pursuant to [section 49C(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister of Commerce made after consultation with the Securities Commission, makes the following regulations.
 
@@ -180,7 +186,7 @@ Date of notification in *Gazette*: 6 December 2007.
 
 ### 1 General
 
-This is a reprint of the Securities Markets (Investment Advisers and Brokers) Regulations 2007. The reprint incorporates all the amendments to the regulations as at 7 July 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Securities Markets (Investment Advisers and Brokers) Regulations 2007. The reprint incorporates all the amendments to the regulations as at 1 July 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -224,5 +230,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74): [section 11](../../../act/public/2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043114)
 
 [Securities Markets (Investment Advisers and Brokers) Amendment Regulations 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/229-securities-markets-investment-advisers-and-brokers-amendment-regulations-2009.md) (SR 2009/229)
+
+Financial Advisers Act 2008 (2008 No 91): [section 166](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)
 
 [Securities Markets (Investment Advisers and Brokers) Amendment Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/36-securities-markets-investment-advisers-and-brokers-amendment-regulations-2008.md) (SR 2008/36).
