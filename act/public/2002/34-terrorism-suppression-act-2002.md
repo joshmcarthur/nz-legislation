@@ -9,9 +9,9 @@ assent: "2002-10-17"
 
 # Terrorism Suppression Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/34-terrorism-suppression-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/34-terrorism-suppression-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/34-terrorism-suppression-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/34/en/2009-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/34-terrorism-suppression-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/34-terrorism-suppression-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/34-terrorism-suppression-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/34/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2009
+**Version as at:** 1 July 2011
 
 **Assent:** 17 October 2002
 
@@ -109,7 +109,7 @@ The purpose of this Act is—
 - (a) for the time being designated under [section 20](#DLM152750) or [22](#DLM152753) as a terrorist entity or associated entity; or
 - (b) that is a United Nations listed terrorist entity
 
-**duly authorised military device** means an explosive article, including, but not restricted to, a shell, bomb, projectile, mine, missile, rocket, shaped charge, grenade, and perforator, manufactured exclusively for lawful military or Police purposes and approved for those purposes by the Environmental Risk Management Authority
+**duly authorised military device** means an explosive article, including, but not restricted to, a shell, bomb, projectile, mine, missile, rocket, shaped charge, grenade, and perforator, manufactured exclusively for lawful military or Police purposes and approved for those purposes by the Environmental Protection Authority established by [section 7](../2011/14-environmental-protection-authority-act-2011.md#DLM3366850) of the Environmental Protection Authority Act 2011
 
 **entity** means a person, group, trust, partnership, or fund, or an unincorporated association or organisation
 
@@ -272,6 +272,7 @@ The purpose of this Act is—
 - Section 4(1) **deal with**: substituted, on 20 November 2007, by [section 5](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034400) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 4(1) **designated terrorist entity**: inserted, on 20 November 2007, by [section 5](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034400) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 4(1) **duly authorised military device**: inserted, on 18 January 2004, by [section 4(1)](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219440) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
+- Section 4(1) **duly authorised military device**: amended, on 1 July 2011, by [section 53(1)](../2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
 - Section 4(1) **financing of terrorism** paragraph (a): amended, on 22 June 2005, by [section 3](../2005/83-terrorism-suppression-amendment-act-2005.md#DLM358598) of the Terrorism Suppression Amendment Act 2005 (2005 No 83).
 - Section 4(1) **manufacture**: inserted, on 18 January 2004, by [section 4(1)](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219440) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
 - Section 4(1) **nuclear facility**: inserted, on 20 November 2007, by [section 5](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034400) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
@@ -586,7 +587,7 @@ SR 2001/26 [rr 15(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 
 (3) Nothing in this section applies to unmarked plastic explosives—
 
-- (a) that are manufactured or held in limited quantities for sole use in any of the following activities that are duly approved by the Environmental Risk Management Authority:
+- (a) that are manufactured or held in limited quantities for sole use in any of the following activities that are duly approved by the Environmental Protection Authority established by [section 7](../2011/14-environmental-protection-authority-act-2011.md#DLM3366850) of the Environmental Protection Authority Act 2011:
   - (i) research, development, or testing of new or modified explosives; or
   - (ii) training in explosives detection or testing of explosives detection equipment; or
   - (iii) forensic science activities; or
@@ -595,6 +596,7 @@ SR 2001/26 [rr 15(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 <details><summary>Amendment history</summary>
 
 - Section 13B: inserted, on 17 February 2004, by [section 5](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219459) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
+- Section 13B(3)(a): amended, on 1 July 2011, by [section 53(1)](../2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
 
 </details>
 
@@ -4155,9 +4157,9 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 ### 1 General
 
-This is a reprint of the Terrorism Suppression Act 2002. The reprint incorporates all the amendments to the Act as at 1 December 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Terrorism Suppression Act 2002. The reprint incorporates all the amendments to the Act as at 1 July 2011, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -4167,7 +4169,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -4195,6 +4197,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Environmental Protection Authority Act 2011 (2011 No 14): [section 53(1)](../2011/14-environmental-protection-authority-act-2011.md#DLM3366997)
 
 Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35): [section 161(2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072)
 
