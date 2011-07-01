@@ -10,9 +10,9 @@ gazetted: "2001-10-11"
 
 # Court of Appeal Fees Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/309-court-of-appeal-fees-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/309-court-of-appeal-fees-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/309-court-of-appeal-fees-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/309/en/2010-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/309-court-of-appeal-fees-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/309-court-of-appeal-fees-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/309-court-of-appeal-fees-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/309/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 February 2010
+**Version as at:** 1 July 2011
 
 Silvia Cartwright, Governor-General
 
@@ -179,29 +179,28 @@ These regulations do not apply to criminal proceedings.
 
 [r 4](#DLM87800)
 
-|  |  | **$** |
-| --- | --- | --- |
-| 1 | Filing any application or any notice of appeal | 900 |
-| 2 | Setting down proceedings for hearing (including filing case on appeal and judgment appealed from) | 2,200 |
-| 3 | Hearing any proceedings set down for hearing for each half-day or part of a half-day after the first day | 1,100 |
-| 4 | Sealing any order or judgment (including every duplicate or certified copy of any order or judgment) | 25 |
-| 5 | Settling and comparing record to Privy Council | 1,830 |
-| 6 | Copy of judgment (other than a copy supplied to a party to the proceedings)— |  |
-|  | - (a) not exceeding 5 pages | 15 |
-|  | - (b) exceeding 5 pages, but not exceeding 50 pages | 30 |
-|  | - (c) exceeding 50 pages, but not exceeding 75 pages | 40 |
-|  | - (d) exceeding 75 pages | 50 |
-| 7 | For faxing documents at the request of a party (except where documents have to be faxed for operational reasons), $2 plus $1 per page faxed |  |
-| 8 | Copy of any document, other than a judgment, per page | actual and reasonable costs |
-| 9 | For each search and inspection of the formal court record kept in the registry of the court under [rule 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/401-court-of-appeal-access-to-court-documents-rules-2009.md) of the Court of Appeal (Access to Court Documents) Rules 2009 | 25 |
-| 10 | Request for access to a document under [rule 7(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/401-court-of-appeal-access-to-court-documents-rules-2009.md) of the Court of Appeal (Access to Court Documents) Rules 2009 or application, under [rule 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/401-court-of-appeal-access-to-court-documents-rules-2009.md) of those rules, for permission to access documents, a court file, or the formal court record | 25 |
-
 <details><summary>Amendment history</summary>
 
-- Schedule: amended, on 1 February 2010, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/402-court-of-appeal-fees-amendment-regulations-2009.md) of the Court of Appeal Fees Amendment Regulations 2009 (SR 2009/402).
-- Schedule item 8: amended, on 1 July 2004, by [regulation 4](../2004/162-court-of-appeal-fees-amendment-regulations-2004.md#DLM264064) of the Court of Appeal Fees Amendment Regulations 2004 (SR 2004/162).
+- Schedule: substituted, on 1 July 2011, by [regulation 4](../2011/158-court-of-appeal-fees-amendment-regulations-2011.md#DLM3745173) of the Court of Appeal Fees Amendment Regulations 2011 (SR 2011/158).
 
 </details>
+
+|  |  | **Fee ($)** |
+| --- | --- | --- |
+| 1 | Filing any application or any notice of appeal | 1,087.50 |
+| 2 | Setting down proceedings for hearing (including filing case on appeal and judgment appealed from) | 2,658.40 |
+| 3 | Hearing any proceedings set down for hearing for each half-day or part of a half-day after the first day | 1,329.20 |
+| 4 | Sealing any order or judgment (including every duplicate or certified copy of any order or judgment) | 30.20 |
+| 5 | Settling and comparing record to Privy Council | 2,211.30 |
+| 6 | Supplying a copy of a judgment (other than a copy supplied to a party to the proceedings)— |  |
+|  | - (a) not exceeding 5 pages | 18.10 |
+|  | - (b) exceeding 5 pages, but not exceeding 50 pages | 36.30 |
+|  | - (c) exceeding 50 pages, but not exceeding 75 pages | 48.30 |
+|  | - (d) exceeding 75 pages | 60.40 |
+| 7 | Faxing documents at the request of a party (except where documents have to be faxed for operational reasons), $2.40 plus $1.20 per page faxed |  |
+| 8 | Supplying a copy of any document, other than a judgment, per page | actual and reasonable costs |
+| 9 | Searching or inspecting the formal court record kept in the registry of the court under [rule 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/401-court-of-appeal-access-to-court-documents-rules-2009.md) of the Court of Appeal (Access to Court Documents) Rules 2009 | 25.56 |
+| 10 | Requesting access to a document under [rule 7(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/401-court-of-appeal-access-to-court-documents-rules-2009.md) of the Court of Appeal (Access to Court Documents) Rules 2009 or applying, under [rule 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/401-court-of-appeal-access-to-court-documents-rules-2009.md) of those rules, for permission to access documents, a court file, or the formal court record | 25.56 |
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
@@ -213,7 +212,7 @@ Date of notification in *Gazette*: 11 October 2001.
 
 ### 1 General
 
-This is a reprint of the Court of Appeal Fees Regulations 2001. The reprint incorporates all the amendments to the regulations as at 1 February 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Court of Appeal Fees Regulations 2001. The reprint incorporates all the amendments to the regulations as at 1 July 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -254,7 +253,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-[Court of Appeal Fees Amendment Regulations 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/402-court-of-appeal-fees-amendment-regulations-2009.md) (SR 2009/402)
+[Court of Appeal Fees Amendment Regulations 2011](../2011/158-court-of-appeal-fees-amendment-regulations-2011.md#DLM3745177) (SR 2011/158)
 
 New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42): [section 9(2)](../../../act/public/2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494)
 
