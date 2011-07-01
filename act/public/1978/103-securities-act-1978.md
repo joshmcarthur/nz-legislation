@@ -9,9 +9,9 @@ assent: "1978-10-20"
 
 # Securities Act 1978
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/103-securities-act-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1978/103-securities-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/103/en/2011-06-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/103-securities-act-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1978/103-securities-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/103/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 June 2011
+**Version as at:** 1 July 2011
 
 **Assent:** 20 October 1978
 
@@ -5728,7 +5728,7 @@ A person that considers that a decision of the FMA under any of the following pr
 (1) Regulations may—
 
 - (a) require any person, class of persons, information, or class of information to comply with generally accepted accounting practice either generally or in specified circumstances; and
-- (b) incorporate by reference any approved financial reporting standard.
+- (b) incorporate by reference any financial reporting standard.
 
 (2) Regulations may require compliance with generally accepted accounting practice or incorporate material by reference—
 
@@ -5739,19 +5739,23 @@ A person that considers that a decision of the FMA under any of the following pr
 
 (4) In this section and in [sections 70AAB to 70AAF](#DLM30152),—
 
-**approved financial reporting standard** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993
-
 **chief executive** means the chief executive of the Ministry
+
+**financial reporting standard** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993
 
 **generally accepted accounting practice** has the same meaning as in [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993
 
-**material incorporated by reference** means any particular approved financial reporting standard that is incorporated by reference under subsection (1)(b)
+**material incorporated by reference** means any particular financial reporting standard that is incorporated by reference under subsection (1)(b)
 
 **Ministry** means the department of State that, with the authority of the Prime Minister, is responsible for the administration of this Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 70AA: inserted, on 25 October 2006, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
+- Section 70AA(1)(b): amended, on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
+- Section 70AA(4) **approved financial reporting standard**: repealed, on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
+- Section 70AA(4) **financial reporting standard**: inserted, on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
+- Section 70AA(4) **material incorporated by reference**: amended, on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
 
 </details>
 
@@ -5782,7 +5786,7 @@ An amendment to, or replacement of, material incorporated by reference in regula
   - (iii) copies of the material can be purchased at the head office of the Ministry and giving the location of that office; and
   - (iv) if copies of the material are made available under paragraph (c), the material is available in other ways and details of where or how it can be accessed or obtained.
 
-(2) The chief executive must comply with subsection (1) as soon as practicable after an approved financial reporting standard is incorporated by reference under [section 70AA(1)(b)](#DLM30140).
+(2) The chief executive must comply with subsection (1) as soon as practicable after a financial reporting standard is incorporated by reference under [section 70AA(1)(b)](#DLM30140).
 
 (3) The material is—
 
@@ -5796,6 +5800,7 @@ An amendment to, or replacement of, material incorporated by reference in regula
 <details><summary>Amendment history</summary>
 
 - Section 70AAC: inserted, on 25 October 2006, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
+- Section 70AAC(2): amended, on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
 
 </details>
 
@@ -6669,7 +6674,7 @@ If a trust deed or deed of participation was registered under the principal Act 
 
 ### 1 General
 
-This is an eprint of the Securities Act 1978. The eprint incorporates all the amendments to the Act as at 20 June 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Securities Act 1978. The eprint incorporates all the amendments to the Act as at 1 July 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -6678,6 +6683,8 @@ Relevant provisions of any amending enactments that contain transitional, saving
 This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Financial Reporting Amendment Act 2011 (2011 No 22): [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759)
 
 KiwiSaver Amendment Act 2011 (2011 No 8): [section 56](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638451)
 
@@ -6715,4 +6722,88 @@ Securities Markets Amendment Act 2006 (2006 No 47): [section 14](https://github.
 
 [Securities Amendment Act 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) (2006 No 46)
 
+Veterinarians Act 2005 (2005 No 126): [section 105](../2005/126-veterinarians-act-2005.md#DLM364675)
+
+Registered Architects Act 2005 (2005 No 38): [section 87](../2005/38-registered-architects-act-2005.md#DLM344303)
+
+Relationships (Statutory References) Act 2005 (2005 No 3): [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795)
+
+Crown Entities Act 2004 (2004 No 115): [section 200](../2004/115-crown-entities-act-2004.md#DLM331111)
+
+Income Tax Act 2004 (2004 No 35): [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+[Securities Amendment Act 2004 (2004 No 31)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md)
+
+Retirement Villages Act 2003 (2003 No 112): [section 110](../2003/112-retirement-villages-act-2003.md#DLM220981)
+
+Health Practitioners Competence Assurance Act 2003 (2003 No 48): [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009)
+
+Local Government Act 2002 (2002 No 84): [section 262](../2002/84-local-government-act-2002.md#DLM174088)
+
 [Securities Amendment Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/43-securities-amendment-act-2002.md) (2002 No 43)
+
+Chartered Professional Engineers of New Zealand Act 2002 (2002 No 17): [section 76](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM145126)
+
+Housing Corporation Amendment Act 2001 (2001 No 37): [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md)
+
+Takeovers Amendment Act 2001 (2001 No 30): [section 12(2)](../2001/30-takeovers-amendment-act-2001.md#DLM91747)
+
+[Securities Amendment Act (No 2) 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/29-securities-amendment-act-no-2-2001.md) (2001 No 29)
+
+[Securities Amendment Act 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) (2001 No 25)
+
+Public Audit Act 2001 (2001 No 10): [section 53](../2001/10-public-audit-act-2001.md#DLM88957)
+
+[Securities Amendment Act (No 2) 1997](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/54-securities-amendment-act-no-2-1997.md) (1997 No 54)
+
+[Securities Amendment Act 1997](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/16-securities-amendment-act-1997.md) (1997 No 16)
+
+[Securities Amendment Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) (1996 No 100)
+
+Local Government Amendment Act (No 3) 1996 (1996 No 83): [section 13(1)](../1996/83-local-government-amendment-act-no-3-1996.md#DLM394147)
+
+Institute of Chartered Accountants of New Zealand Act 1996 (1996 No 39): [section 23](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391427)
+
+Co-operative Companies Act 1996 (1996 No 24): [section 51](../1996/24-co-operative-companies-act-1996.md#DLM377310)
+
+Medical Practitioners Act 1995 (1995 No 95): section 143(1)
+
+Department of Justice (Restructuring) Act 1995 (1995 No 39): [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md)
+
+Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5): section 13(2)
+
+Income Tax Act 1994 (1994 No 164): section YB 1
+
+[Securities Amendment Act (No 2) 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/158-securities-amendment-act-no-2-1994.md) (1994 No 158)
+
+Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16): [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md)
+
+Securities Amendment Act 1994 (1994 No 15)
+
+Financial Reporting Act 1993 (1993 No 106): [section 47(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md)
+
+Privacy Act 1993 (1993 No 28): [section 129(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)
+
+Defamation Act 1992 (1992 No 105: [section 56](../1992/105-defamation-act-1992.md#DLM281277)
+
+National Provident Fund Restructuring Act 1990 (No 126): [section 80](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM226616)
+
+Reserve Bank of New Zealand Act 1989 (1989 No 157): [section 181(1)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202430)
+
+Rural Banking and Finance Corporation of New Zealand Act 1989 (1989 No 81): [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/81-rural-banking-and-finance-corporation-of-new-zealand-act-1989.md)
+
+Superannuation Schemes Act 1989 (1989 No 10): [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md)
+
+[Securities Amendment Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) (1988 No 234)
+
+Official Information Amendment Act 1987 (1987 No 8): [section 25(1)](../1987/8-official-information-amendment-act-1987.md#DLM101353)
+
+Constitution Act 1986 (1986 No 114): [section 29(2)](../1986/114-constitution-act-1986.md#DLM94263)
+
+[Securities Amendment Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/109-securities-amendment-act-1986.md) (1986 No 109)
+
+Official Information Act 1982 (1982 No 156): [section 50](../1982/156-official-information-act-1982.md#DLM65915)
+
+Securities Amendment Act 1982 (1982 No 147)
+
+Securities Amendment Act 1979 (No 109)
