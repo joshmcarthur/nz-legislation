@@ -9,9 +9,9 @@ assent: "2001-10-11"
 
 # New Zealand Superannuation and Retirement Income Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/84/en/2011-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/84/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2011
+**Version as at:** 1 July 2011
 
 **Former title:** New Zealand Superannuation Act 2001
 
@@ -117,7 +117,7 @@ The purpose of this Act is—
 **subsidiary**—
 
 - (a) means a subsidiary within the meaning of [sections 5 to 8](../1993/105-companies-act-1993.md#DLM319999) of the Companies Act 1993; and
-- (b) includes an entity that is classified as a subsidiary in any relevant approved financial reporting standard (within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993).
+- (b) includes an entity that is classified as a subsidiary in any relevant financial reporting standard (within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993).
 
 (2) In this Act, unless the context otherwise requires, the terms **Crown**, **Crown Bank Account**, **expenses**, **financial year**, **Government**, **public money**, and **Treasury** have the meanings given to them by [section 2(1)](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989.
 
@@ -125,6 +125,7 @@ The purpose of this Act is—
 
 - Section 5(1) **board**: amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 5(1) **net cost**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 5(1) **subsidiary** paragraph (b): amended, on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
 - Section 5(2): amended, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
 
 </details>
@@ -1235,13 +1236,14 @@ The expenses of the Guardians must be met out of money appropriated by Parliamen
 (3) For the purposes of this Act, an entity is controlled by the Fund if—
 
 - (a) the entity is a subsidiary of the Fund; or
-- (b) the Fund controls the entity within the meaning of any relevant approved financial reporting standard (within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993); or
+- (b) the Fund controls the entity within the meaning of any relevant financial reporting standard (within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993); or
 - (c) the Fund can control directly or indirectly the composition of the board of the entity within the meaning of [sections 7](../1993/105-companies-act-1993.md#DLM320102) and [8](../1993/105-companies-act-1993.md#DLM320104) of the Companies Act 1993 (which, for the purposes of this paragraph, are to be read with all necessary modifications).
 
 (4) This section does not prevent the board establishing a Crown entity subsidiary of the Guardians (within the meaning of [section 8](../2004/115-crown-entities-act-2004.md#DLM329647) of the Crown Entities Act 2004).
 
 <details><summary>Amendment history</summary>
 
+- Section 59(3)(b): amended, on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
 - Section 59(4): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
@@ -2821,7 +2823,7 @@ Despite [section 73](../2004/115-crown-entities-act-2004.md#DLM330308) of the Cr
 
 ### 1 General
 
-This is a reprint of the New Zealand Superannuation and Retirement Income Act 2001. The reprint incorporates all the amendments to the Act as at 1 April 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the New Zealand Superannuation and Retirement Income Act 2001. The reprint incorporates all the amendments to the Act as at 1 July 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2861,6 +2863,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Financial Reporting Amendment Act 2011 (2011 No 22): [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759)
 
 Social Security (Rates of Benefits and Allowances) Order 2011 (SR 2011/16): [clauses 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/16-social-security-rates-of-benefits-and-allowances-order-2011.md), [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/16-social-security-rates-of-benefits-and-allowances-order-2011.md)
 
