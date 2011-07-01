@@ -10,9 +10,9 @@ gazetted: "1989-02-23"
 
 # Disputes Tribunals Rules 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/34-disputes-tribunals-rules-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1989/34-disputes-tribunals-rules-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1989/34-disputes-tribunals-rules-1989.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1989/34/en/2011-05-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/34-disputes-tribunals-rules-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1989/34-disputes-tribunals-rules-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1989/34-disputes-tribunals-rules-1989.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1989/34/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 May 2011
+**Version as at:** 1 July 2011
 
 Paul Reeves, Governor-General
 
@@ -84,9 +84,9 @@ A memorandum of the parties' agreement, pursuant to [section 13(1)](../../../act
 
 (1) The following fee is payable to the Tribunal at the time of the lodging of a claim:
 
-- (a) $30, if the total amount in respect of which an order of a Tribunal is sought under the claim is less than $1,000:
-- (b) $50, if the total amount in respect of which an order of a Tribunal is sought under the claim is $1,000 or more but less than $5,000:
-- (c) $100, if the total amount in respect of which an order of a Tribunal is sought under the claim is $5,000 or more.
+- (a) $36.30, if the total amount in respect of which an order of a Tribunal is sought under the claim is less than $1,000:
+- (b) $60.40, if the total amount in respect of which an order of a Tribunal is sought under the claim is $1,000 or more but less than $5,000:
+- (c) $120.80, if the total amount in respect of which an order of a Tribunal is sought under the claim is $5,000 or more.
 
 (2) No fee shall be payable in respect of any claim lodged pursuant to [rule 26(3)(b)](#DLM128883).
 
@@ -95,6 +95,9 @@ A memorandum of the parties' agreement, pursuant to [section 13(1)](../../../act
 <details><summary>Amendment history</summary>
 
 - Rule 5(1): substituted, on 15 October 2001, by [rule 3](../2001/107-disputes-tribunals-amendment-rules-2001.md#DLM29952) of the  Disputes Tribunals Amendment Rules 2001 (SR 2001/107).
+- Rule 5(1)(a): amended, on 1 July 2011, by [rule 4(1)](../2011/159-disputes-tribunals-amendment-rules-no-2-2011.md#DLM3744207) of the Disputes Tribunals Amendment Rules (No 2) 2011 (SR 2011/159).
+- Rule 5(1)(b): amended, on 1 July 2011, by [rule 4(2)](../2011/159-disputes-tribunals-amendment-rules-no-2-2011.md#DLM3744207) of the Disputes Tribunals Amendment Rules (No 2) 2011 (SR 2011/159).
+- Rule 5(1)(c): amended, on 1 July 2011, by [rule 4(3)](../2011/159-disputes-tribunals-amendment-rules-no-2-2011.md#DLM3744207) of the Disputes Tribunals Amendment Rules (No 2) 2011 (SR 2011/159).
 - Rule 5(2): amended, on 13 September 1999, by [rule 4(2)](../1999/245-disputes-tribunals-amendment-rules-1999.md#DLM290646) of the Disputes Tribunals Amendment Rules 1999 (SR 1999/245).
 
 </details>
@@ -1957,7 +1960,7 @@ Date of notification in *Gazette*: 23 February 1989.
 
 ### 1 General
 
-This is a reprint of the Disputes Tribunals Rules 1989. The reprint incorporates all the amendments to the rules as at 19 May 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Disputes Tribunals Rules 1989. The reprint incorporates all the amendments to the rules as at 1 July 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1997,6 +2000,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Disputes Tribunals Amendment Rules (No 2) 2011](../2011/159-disputes-tribunals-amendment-rules-no-2-2011.md#DLM3744200) (SR 2011/159)
 
 [Disputes Tribunals Amendment Rules 2011](../2011/104-disputes-tribunals-amendment-rules-2011.md#DLM3651124) (SR 2011/104)
 
