@@ -9,9 +9,9 @@ assent: "2000-08-19"
 
 # Employment Relations Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2011-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2011
+**Version as at:** 1 July 2011
 
 **Assent:** 19 August 2000
 
@@ -1833,15 +1833,37 @@ The object of this Part is—
 
 <a id="DLM59155"></a>
 
-#### 64 Opportunity to seek advice for new employee where no collective agreement applies
+#### 64 Employer must retain copy of individual employment agreement or individual terms and conditions of employment
+
+(1) When [section 63A](#DLM59152) applies, the employer must retain a signed copy of the employee's individual employment agreement or the current terms and conditions of employment that make up the employee's individual terms and conditions of employment (as the case may be).
+
+(2) If an employer has provided an employee with an intended agreement under [section 63A(2)(a)](#DLM59152), the employer must retain a copy of that intended agreement even if the employee has not—
+
+- (a) signed the intended agreement; or
+- (b) agreed to any of the terms and conditions specified in the intended agreement.
+
+(3) If requested by the employee, the employer must, as soon as is reasonably practicable, provide the employee with a copy of the employee's—
+
+- (a) individual employment agreement or current terms and conditions of employment retained under subsection (1); or
+- (b) intended agreement retained under subsection (2).
+
+(4) An employer who fails to comply with subsection (1), (2), or (3) is liable, in an action brought by a Labour Inspector, to a penalty imposed by the Authority.
+
+(5) Before bringing an action under subsection (4), the Labour Inspector must—
+
+- (a) give the employer written notice of the breach of this section; and
+- (b) give the employer 7 working days to remedy the breach.
+
+(6) To avoid doubt, an intended agreement must not be treated as the employee's employment agreement if the employee has not—
+
+- (a) signed the intended agreement; or
+- (b) agreed to any of the terms and conditions specified in the intended agreement.
 
 <details><summary>Amendment history</summary>
 
-- Section 64: repealed, on 1 December 2004, by [section 24](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM315962) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
+- Section 64: substituted, on 1 July 2011, by [section 11](../2010/125-employment-relations-amendment-act-2010.md#DLM3172525) of the Employment Relations Amendment Act 2010 (2010 No 125).
 
 </details>
-
-*\[Repealed\]*
 
 <a id="DLM59157"></a>
 
@@ -3748,12 +3770,13 @@ In this Part, unless the context otherwise requires,—
 
 (1) An employer must pay to an eligible employee the employee's relevant daily pay as defined in [section 9](../2003/129-holidays-act-2003.md#DLM236856) of the Holidays Act 2003 or average daily pay calculated in accordance with [section 9A](../2003/129-holidays-act-2003.md#DLM3635918) of that Act (as the case may be) for every day or part of a day taken by the employee as employment relations education leave.
 
-(2) However, an employer is not required to comply with subsection (1) in respect of any day for which the eligible employee is paid weekly compensation under the [Injury Prevention, Rehabilitation, and Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493).
+(2) However, an employer is not required to comply with subsection (1) in respect of any day for which the eligible employee is paid weekly compensation under the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493).
 
 <details><summary>Amendment history</summary>
 
 - Section 79(1): substituted, on 1 April 2011, by [section 18](../2010/126-holidays-amendment-act-2010.md#DLM3172356) of the Holidays Amendment Act 2010 (2010 No 126).
-- Section 79(2): amended, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
+- Section 79(2): amended, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Accident Compensation Act 2001 (2001 No 49).
+- Section 79(2): amended on 3 March 2010, pursuant to [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 
 </details>
 
@@ -5068,7 +5091,7 @@ the whole or any part, as the case may require, of any such wages or other money
   - (vii) section 11(3)(c) of the Health and Disability Services Act 1993; or
   - (viii) [clauses 5](../1989/25-broadcasting-act-1989.md#DLM158958) and [6](../1989/25-broadcasting-act-1989.md#DLM158960) of Schedule 1 of the Broadcasting Act 1989; or
   - (ix) [sections 83](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md), [83A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md), and [83B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) of the Fire Service Act 1975; or
-  - (x) [clauses 18](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM106182), [19](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM106184), and [21](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM106188) of Schedule 5 of the Injury Prevention, Rehabilitation, and Compensation Act 2001; or
+  - (x) [clauses 18](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM106182), [19](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM106184), and [21](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM106188) of Schedule 5 of the Accident Compensation Act 2001; or
   - (xi) [Part 2A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) (other than [section 19G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md)) and [Schedule 1A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Health and Safety in Employment Act 1992; or
 - (b) any order, determination, direction, or requirement made or given under this Act by the Authority or a member or officer of the Authority.
 
@@ -5089,7 +5112,8 @@ the whole or any part, as the case may require, of any such wages or other money
 - Section 137(1)(a)(ii): amended, on 1 April 2009, by [section 9](../2008/58-employment-relations-breaks-infant-feeding-and-other-matters-amendment-act-2008.md#DLM1229737) of the Employment Relations (Breaks, Infant Feeding, and Other Matters) Amendment Act 2008 (2008 No 58).
 - Section 137(1)(a)(iiia): inserted, on 1 April 2011, by [section 19](../2010/125-employment-relations-amendment-act-2010.md#DLM3172537) of the Employment Relations Amendment Act 2010 (2010 No 125).
 - Section 137(1)(a)(iiib): inserted, on 1 April 2011, by [section 19](../2010/125-employment-relations-amendment-act-2010.md#DLM3172537) of the Employment Relations Amendment Act 2010 (2010 No 125).
-- Section 137(1)(a)(x): substituted, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
+- Section 137(1)(a)(x): substituted, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Accident Compensation Act 2001 (2001 No 49).
+- Section 137(1)(a)(x): amended on 3 March 2010, pursuant to [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 137(1)(a)(xi): added, on 5 May 2003, by [section 33(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
 - Section 137(1)(a)(xi): amended, on 1 December 2004, by [section 45](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM316442) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
 - Section 137(4): substituted, on 5 May 2003, by [section 33(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
@@ -7384,7 +7408,7 @@ that employer may choose any other person to represent that employer for the pur
 (4) The Acts to which this section applies are—
 
 - (a) this Act:
-- (b) the [Injury Prevention, Rehabilitation, and Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493):
+- (b) the Accident Compensation Act 2001:
 - (c) the [Equal Pay Act 1972](../1972/118-equal-pay-act-1972.md#DLM407769):
 - (d) the [Holidays Act 2003](../2003/129-holidays-act-2003.md#DLM236386):
 - (e) the [Human Rights Act 1993](../1993/82-human-rights-act-1993.md#DLM304211):
@@ -7396,7 +7420,8 @@ that employer may choose any other person to represent that employer for the pur
 
 <details><summary>Amendment history</summary>
 
-- Section 236(4)(b): substituted, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
+- Section 236(4)(b): substituted, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Accident Compensation Act 2001 (2001 No 49).
+- Section 236(4)(b): amended on 3 March 2010, pursuant to [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 236(4)(d): substituted, on 1 April 2004, by [section 91(2)](../2003/129-holidays-act-2003.md#DLM237502) of the Holidays Act 2003 (2003 No 129).
 - Section 236(4)(h): amended, on 1 October 2008, pursuant to [section 130(4)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 
@@ -9676,7 +9701,7 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 ### 1 General
 
-This is a reprint of the Employment Relations Act 2000. The reprint incorporates all the amendments to the Act as at 1 April 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Employment Relations Act 2000. The reprint incorporates all the amendments to the Act as at 1 July 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -9723,6 +9748,8 @@ Holidays Amendment Act 2010 (2010 No 126): [section 18](../2010/126-holidays-ame
 
 [Employment Relations (Film Production Work) Amendment Act 2010](../2010/120-employment-relations-film-production-work-amendment-act-2010.md#DLM3329600) (2010 No 120)
 
+Accident Compensation Amendment Act 2010 (2010 No 1): [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701)
+
 [Employment Relations Amendment Act 2008](../2008/106-employment-relations-amendment-act-2008.md#DLM1765600) (2008 No 106)
 
 Policing Act 2008 (2008 No 72): [sections 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349), [120–122](../2008/72-policing-act-2008.md#DLM1102354), [130(4)](../2008/72-policing-act-2008.md#DLM1102383)
@@ -9767,7 +9794,7 @@ Health and Disability Services (Safety) Act 2001 (2001 No 93): [section 58(1)](.
 
 [Employment Relations (Validation of Union Registration and Other Matters) Amendment Act 2001](../2001/91-employment-relations-validation-of-union-registration-and-other-matters.md#DLM119926) (2001 No 91)
 
-Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49): [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117)
+Accident Compensation Act 2001 (2001 No 49): [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117)
 
 New Zealand Public Health and Disability Act 2000 (2000 No 91): [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md)
 
