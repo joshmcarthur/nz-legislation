@@ -9,9 +9,9 @@ assent: "1969-10-02"
 
 # Administration Act 1969
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/52-administration-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/52-administration-act-1969.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1969/52-administration-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/52/en/2009-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/52-administration-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/52-administration-act-1969.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1969/52-administration-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/52/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2009
+**Version as at:** 1 July 2011
 
 **Assent:** 2 October 1969
 
@@ -470,6 +470,7 @@ Every administration of a will or with a will annexed shall be evidence of that 
 
 - Section 18(1): amended, on 1 January 1986, by [section 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) of the Judicature Amendment Act (No 2) 1985 (1985 No 112).
 - Section 18(2): repealed, on 24 May 1999 (applying on and after 24 May 1999), by [section 15(1)](../1999/64-estate-duty-repeal-act-1999.md#DLM30504) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 18(4): $18.10 is the fee payable to the Registrar for the purposes of section 18(4), on 1 July 2011, by [regulation 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/330-administration-fee-regulations-1997.md) of the Administration (Fee) Regulations 1997 (SR 1997/330).
 
 </details>
 
@@ -2041,7 +2042,7 @@ Upon reading the affidavits of \[*name*\], it is ordered that \[*name*\] shall b
 
 ### 1 General
 
-This is a reprint of the Administration Act 1969. The reprint incorporates all the amendments to the Act as at 1 July 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Administration Act 1969. The reprint incorporates all the amendments to the Act as at 1 July 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2121,6 +2122,8 @@ Employment Services and Income Support (Integrated Administration) Act 1998 (199
 [Administration Amendment (No 2) Act 1998](../1998/82-administration-amendment-act-no-2-1998.md#DLM428144) (1998 No 82)
 
 [Administration Amendment Act 1998](../1998/24-administration-amendment-act-1998.md#DLM426203) (1998 No 24)
+
+Administration (Fee) Regulations 1997 (SR 1997/330): [regulation 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/330-administration-fee-regulations-1997.md)
 
 Government Superannuation Fund Amendment Act 1995 (1995 No 28): [section 31](../1995/28-government-superannuation-fund-amendment-act-1995.md#DLM366271)
 
