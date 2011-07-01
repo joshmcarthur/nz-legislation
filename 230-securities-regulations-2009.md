@@ -10,9 +10,9 @@ gazetted: "2009-08-27"
 
 # Securities Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/230/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/230/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2011
+**Version as at:** 1 July 2011
 
 Anand Satyanand, Governor-General
 
@@ -88,8 +88,9 @@ These regulations come into force on 1 October 2009.
 
 **administration manager**,—
 
-- (a) in relation to a superannuation scheme, has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Superannuation Schemes Act 1989; and
-- (b) in relation to a unit trust, means the person (if any) to whom the unit trustee or manager has contracted some or all of the administration of the trust
+- (a) in relation to a KiwiSaver scheme, has the same meaning as in [section 4(1)](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM378380) of the KiwiSaver Act 2006; and
+- (b) in relation to any other superannuation scheme, has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Superannuation Schemes Act 1989; and
+- (c) in relation to a unit trust, means the person (if any) to whom the unit trustee or manager has contracted some or all of the administration of the trust
 
 **balance date** has the same meaning as in [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 (applied as if references to an entity were to an issuing group, a borrowing group, a group, a body corporate, a business, or a scheme, as the case may be)
 
@@ -104,6 +105,8 @@ These regulations come into force on 1 October 2009.
 **crime involving dishonesty** has the same meaning as in [section 2(1)](../../../act/public/1961/43-crimes-act-1961.md#DLM327394) of the Crimes Act 1961
 
 **custodian** does not include a bare trustee
+
+**date of the investment statement** means the date stated in an investment statement for the purposes of [section 38E(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act
 
 **disclosure statement**, in relation to debt securities the issuer of which is a registered bank, means a disclosure statement published by the registered bank under [section 81](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM200387) of the Reserve Bank of New Zealand Act 1989
 
@@ -132,8 +135,9 @@ These regulations come into force on 1 October 2009.
 
 **investment manager**,—
 
-- (a) in relation to a superannuation scheme, has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Superannuation Schemes Act 1989; and
-- (b) in relation to a unit trust, means the person (if any) to whom the unit trustee or manager has contracted the investment of some or all of the funds of the trust
+- (a) in relation to a KiwiSaver scheme, has the same meaning as in [section 4(1)](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM378380) of the KiwiSaver Act 2006; and
+- (b) in relation to any other superannuation scheme, has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Superannuation Schemes Act 1989; and
+- (c) in relation to a unit trust, means the person (if any) to whom the unit trustee or manager has contracted the investment of some or all of the funds of the trust
 
 **issuer**—
 
@@ -144,7 +148,7 @@ These regulations come into force on 1 October 2009.
 
 **issuing group**, in relation to an offer of equity securities, means the issuer of the securities and all subsidiaries of the issuer at the specified date
 
-**listed**, in relation to securities of a public issuer, means securities of the issuer that are approved for trading on the relevant registered exchange's securities market (and, for the avoidance of doubt, securities do not cease to be listed merely because trading in those securities is suspended)
+**listed** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988
 
 **market operator** means the person who operates, or controls the operation of, a securities market
 
@@ -154,11 +158,11 @@ These regulations come into force on 1 October 2009.
 
 **prospective financial information** means information about future financial performance, future financial position, future cash flows, or future movements in equity based on assumptions about future events and courses of action
 
-**public issuer** means a person that is a party to a listing agreement with a registered exchange
+**public issuer** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988
 
 **registered exchange** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988
 
-**registered exchange's securities market** means a securities market operated by a registered exchange
+**registered market** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988
 
 **remuneration** includes—
 
@@ -194,12 +198,25 @@ These regulations come into force on 1 October 2009.
 
 (5) Subclause (4)(b) does not limit subclause (4)(a).
 
-(6) If these regulations require summary, prospective, interim, or other financial statements to comply with a particular financial reporting standard approved under the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md), the standard must be complied with—
+(6) If these regulations require summary, prospective, interim, or other financial statements to comply with a particular financial reporting standard issued or approved under the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md), the standard must be complied with—
 
 - (a) regardless of whether or not it would otherwise apply to the financial statements:
 - (b) with all necessary modifications, if it would not otherwise apply to the financial statements.
 
 SR 1983/121 [r 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4(1) **administration manager**: substituted, on 1 July 2011, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/226-securities-amendment-regulations-2011.md) of the Securities Amendment Regulations 2011 (SR 2011/226).
+- Regulation 4(1) **date of the investment statement**: inserted, on 1 July 2011, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/226-securities-amendment-regulations-2011.md) of the Securities Amendment Regulations 2011 (SR 2011/226).
+- Regulation 4(1) **investment manager**: substituted, on 1 July 2011, by [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/226-securities-amendment-regulations-2011.md) of the Securities Amendment Regulations 2011 (SR 2011/226).
+- Regulation 4(1) **listed**: substituted, on 1 July 2011, by [regulation 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/226-securities-amendment-regulations-2011.md) of the Securities Amendment Regulations 2011 (SR 2011/226).
+- Regulation 4(1) **public issuer**: substituted, on 1 July 2011, by [regulation 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/226-securities-amendment-regulations-2011.md) of the Securities Amendment Regulations 2011 (SR 2011/226).
+- Regulation 4(1) **registered exchange's securities market**: revoked, on 1 July 2011, by [regulation 4(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/226-securities-amendment-regulations-2011.md) of the Securities Amendment Regulations 2011 (SR 2011/226).
+- Regulation 4(1) **registered market**: inserted, on 1 July 2011, by [regulation 4(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/226-securities-amendment-regulations-2011.md) of the Securities Amendment Regulations 2011 (SR 2011/226).
+- Regulation 4(6): amended, on 1 July 2011, by [section 12](../../../act/public/2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
+
+</details>
 
 <a id="DLM2284208"></a>
 
@@ -218,11 +235,19 @@ SR 1983/121 [r 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (c) participatory securities must contain all of the information, statements, and other matters specified in [Schedule 3](#DLM2284266) that are applicable:
 - (d) units in a unit trust must contain all of the information, statements, and other matters specified in [Schedule 4](#DLM2284268) that are applicable:
 - (e) life insurance policies must contain all of the information, statements, and other matters specified in [Schedule 5](#DLM2284270) that are applicable:
-- (f) interests in a superannuation scheme must contain all of the information, statements, and other matters specified in [Schedule 6](#DLM2284272) that are applicable.
+- (ea) interests in a KiwiSaver scheme other than a restricted scheme must contain all of the information, statements, and other matters specified in [Schedule 5A](#DLM3885360) that are applicable:
+- (f) interests in any other superannuation scheme must contain all of the information, statements, and other matters specified in [Schedule 6](#DLM2284272) that are applicable.
 
 (2) Subclause (1)(a), (b), and (d) are subject to [regulations 6 to 11](#DLM2284274).
 
 SR 1983/121 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5(1)(ea): inserted, on 1 July 2011, by [regulation 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/226-securities-amendment-regulations-2011.md) of the Securities Amendment Regulations 2011 (SR 2011/226).
+- Regulation 5(1)(f): amended, on 1 July 2011, by [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/226-securities-amendment-regulations-2011.md) of the Securities Amendment Regulations 2011 (SR 2011/226).
+
+</details>
 
 ### Short form prospectus for offers to existing security holders
 
@@ -430,14 +455,14 @@ SR 1983/121 [r 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (1) Every prospectus delivered to the Registrar for registration under the Act must have attached to it or be accompanied by—
 
-- (a) a copy of any material contract disclosed under [clause 17](#DLM2285026) of Schedule 1, [clause 10](#DLM2285029) of Schedule 2, [clause 14](#DLM1859615) of Schedule 3, [clause 14](#DLM1859650) of Schedule 4, [clause 9](#DLM1859668) of Schedule 5, or [clause 9](#DLM2285035) of Schedule 6, or, if the contract is not in writing, a document giving full particulars of the contract; and
+- (a) a copy of any material contract disclosed under [clause 17](#DLM2285026) of Schedule 1, [clause 10](#DLM2285029) of Schedule 2, [clause 14](#DLM1859615) of Schedule 3, [clause 14](#DLM1859650) of Schedule 4, [clause 9](#DLM1859668) of Schedule 5, [clause 11](#DLM3885375) of Schedule 5A, or [clause 9](#DLM2285035) of Schedule 6, or, if the contract is not in writing, a document giving full particulars of the contract; and
 - (b) if a contract referred to in paragraph (a) is wholly or partly in a foreign language, a correct translation of the contract in English; and
-- (c) if a copy of an auditor's report is required to be contained in the prospectus under [clause 28](#DLM2285600) of Schedule 1, [clause 22](#DLM2285602) of Schedule 2, [clause 25](#DLM1859638) of Schedule 3, [clause 18](#DLM1859654) of Schedule 4, [clause 12](#DLM1859671) of Schedule 5, or [clause 12](#DLM2285606) of Schedule 6,—
+- (c) if a copy of an auditor's report is required to be contained in the prospectus under [clause 28](#DLM2285600) of Schedule 1, [clause 22](#DLM2285602) of Schedule 2, [clause 25](#DLM1859638) of Schedule 3, [clause 18](#DLM1859654) of Schedule 4, [clause 12](#DLM1859671) of Schedule 5, [clause 14](#DLM3885378) of Schedule 5A, or [clause 12](#DLM2285606) of Schedule 6,—
   - (i) the signed report; and
   - (ii) a statement, dated not earlier than 7 days before the specified date and signed by the auditor (either in his or her own name or that of his or her firm), that he or she consents to the report appearing in the prospectus in the form in which it appears; and
 - (d) if [regulation 6](#DLM2285608) applies to the prospectus, copies of the latest financial statements referred to in that regulation together with a copy of the auditor's report on those statements; and
 - (e) if [Schedule 5](#DLM2284270) applies to the prospectus, specimen copies of life insurance policies to which the prospectus relates; and
-- (f) if [Schedule 6](#DLM2284272) applies to the prospectus, a copy of the trust deed for the superannuation scheme to which the prospectus relates (incorporating or together with all amendments to the trust deed) except that—
+- (f) if [Schedule 5A](#DLM3885360) or [6](#DLM2284272) applies to the prospectus, a copy of the trust deed for the superannuation scheme to which the prospectus relates (incorporating or together with all amendments to the trust deed) except that—
   - (i) the copy of the trust deed need not include any provision of the trust deed that is information about an identifiable security holder or prospective investor; and
   - (ii) this paragraph does not apply in respect of a prospectus if a copy of the trust deed (incorporating or together with all amendments to the trust deed) has already been registered by, or filed with, the Registrar; and
 - (g) if any of [Schedules 10 to 12](#DLM2285001) apply to the prospectus, copies of—
@@ -447,6 +472,14 @@ SR 1983/121 [r 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 (2) Subclause (1)(a) and (b) do not apply in respect of a contract if the copy or document, and translation, has already been registered by, or filed with, the Registrar.
 
 SR 1983/121 [r 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 18(1)(a): amended, on 1 July 2011, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/226-securities-amendment-regulations-2011.md) of the Securities Amendment Regulations 2011 (SR 2011/226).
+- Regulation 18(1)(c): amended, on 1 July 2011, by [regulation 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/226-securities-amendment-regulations-2011.md) of the Securities Amendment Regulations 2011 (SR 2011/226).
+- Regulation 18(1)(f): amended, on 1 July 2011, by [regulation 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/226-securities-amendment-regulations-2011.md) of the Securities Amendment Regulations 2011 (SR 2011/226).
+
+</details>
 
 <a id="DLM2284212"></a>
 
@@ -731,13 +764,21 @@ SR 1983/121 [r 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 - (a) the securities to which it relates are or will be tradeable on a securities market; or
 - (b) an application has been or will be made to enable the securities to be traded on a securities market; or
-- (c) a securities market is regulated under New Zealand law, unless that securities market is operated by a registered exchange.
+- (c) a securities market is regulated under New Zealand law, unless that securities market is a registered market.
 
-(2) If the securities have not been approved for trading on a securities market operated by a registered exchange, the registered prospectus must contain a statement to this effect (unless the securities are life insurance policies or interests in a superannuation scheme).
+(2) If the securities have not been approved for trading on a registered market, the registered prospectus must contain a statement to this effect (unless the securities are life insurance policies or interests in a superannuation scheme).
 
 (3) If the securities are or will be tradeable on a securities market or an application has been or will be made to enable the securities to be traded on a securities market, a registered prospectus or an advertisement may contain any statement about trading the securities on that market or the application that is approved by the market operator.
 
-(4) If a registered prospectus or an advertisement contains a statement under subclause (3), the prospectus or advertisement must also state whether or not the market operator is a registered exchange.
+(4) If a registered prospectus or an advertisement contains a statement under subclause (3), the prospectus or advertisement must also state whether or not the securities market is a registered market.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 39(1)(c): amended, on 1 July 2011, by [regulation 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/226-securities-amendment-regulations-2011.md) of the Securities Amendment Regulations 2011 (SR 2011/226).
+- Regulation 39(2): amended, on 1 July 2011, by [regulation 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/226-securities-amendment-regulations-2011.md) of the Securities Amendment Regulations 2011 (SR 2011/226).
+- Regulation 39(4): amended, on 1 July 2011, by [regulation 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/226-securities-amendment-regulations-2011.md) of the Securities Amendment Regulations 2011 (SR 2011/226).
+
+</details>
 
 <a id="DLM2284222"></a>
 
@@ -882,9 +923,15 @@ SR 1983/121 [r 2B](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 47 Prescribed rate of interest
 
-The rate of interest payable under [sections 37(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), [37A(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), [38F(13)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), and [44(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act is 10% per annum.
+The rate of interest payable under [sections 37(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), [37A(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), and [43H(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act is 10% per annum.
 
 SR 1983/121 [r 27A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 47: amended, on 1 July 2011, by [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/226-securities-amendment-regulations-2011.md) of the Securities Amendment Regulations 2011 (SR 2011/226).
+
+</details>
 
 ### Revocation
 
@@ -2177,13 +2224,19 @@ In our (*or* my) opinion, the prospective financial information, so far as the a
 
 <a id="DLM2291644"></a>
 
-#### 3 Registrar, custodian, auditors, advisors, and experts
+#### 3 Registrar, custodian, auditors, advisers, and experts
 
 (1) The names of any registrar, custodian, and auditors of the unit trust.
 
 (2) The names of any solicitors and other professional advisers (other than employees of the manager or of any associated person) that are involved in the preparation of the prospectus.
 
 (3) The names, addresses, and qualifications of any experts named in the prospectus.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 3 heading: amended, on 1 July 2011, by [regulation 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/226-securities-amendment-regulations-2011.md) of the Securities Amendment Regulations 2011 (SR 2011/226).
+
+</details>
 
 <a id="DLM2291645"></a>
 
@@ -2680,6 +2733,304 @@ A statement by the directors of the life insurance company as to whether, in the
 
 - (a) the value of the company's assets relative to its liabilities (including contingent liabilities):
 - (b) the ability of the company to pay its debts as they become due in the normal course of business.
+
+<a id="DLM3885360"></a>
+
+## Schedule 5A Full prospectus for KiwiSaver schemes
+
+[r 5(1)(ea)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/226-securities-amendment-regulations-2011.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5A: inserted, on 1 July 2011, by [regulation 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/226-securities-amendment-regulations-2011.md) of the Securities Amendment Regulations 2011 (SR 2011/226).
+
+</details>
+
+<a id="DLM3885361"></a>
+
+#### 1 Description of scheme
+
+(1) The name of the scheme.
+
+(2) A brief description of the scheme and the interests being offered.
+
+(3) The year and place of establishment of the scheme.
+
+<a id="DLM3885362"></a>
+
+#### 2 Managers and promoters
+
+(1) The name and address of the manager of the scheme, and the name and address of every director of the manager.
+
+(2) If the manager is a subsidiary, the name of its ultimate holding company.
+
+(3) The names of all other KiwiSaver schemes managed by the manager.
+
+(4) The name of every promoter (if any) of the scheme.
+
+(5) The name of any administration manager or investment manager of the scheme.
+
+(6) If any person specified in subclause (7) has, during the 5 years preceding the specified date, been adjudged bankrupt or insolvent, convicted of any crime involving dishonesty, prohibited from acting as a director of a company, or placed in statutory management, voluntary administration, liquidation, or receivership, a statement to that effect including the name and any alternative or former name or names of the manager, promoter, or director concerned.
+
+(7) The persons are—
+
+- (a) the manager, administration manager, investment manager, or promoter of the scheme:
+- (b) if any manager, administration manager, investment manager, or promoter of the scheme is a body corporate or unincorporate, any director of that manager or promoter.
+
+<a id="DLM3885363"></a>
+
+#### 3 Registrar, custodian, auditors, advisers, and experts
+
+(1) The names of any registrar, custodian, and auditors of the scheme.
+
+(2) The names of any solicitors and other professional advisers (other than employees of the manager or of any associated person) that are involved in the preparation of the prospectus.
+
+(3) The names, addresses, and qualifications of any experts named in the prospectus.
+
+<a id="DLM3885364"></a>
+
+#### 4 Independence of KiwiSaver trustee and any custodians
+
+A statement as to whether or not the KiwiSaver trustee and any custodians are independent of the manager of the scheme and of any promoter, administration manager, and investment manager and, if not, a description of the relationship between the KiwiSaver trustee or custodian and the manager, promoter, administration manager, or investment manager.
+
+<a id="DLM3885365"></a>
+
+#### 5 KiwiSaver trustee
+
+(1) The name and address of the KiwiSaver trustee of the scheme and of every director of the trustee.
+
+(2) The statute or other authority under which the KiwiSaver trustee was incorporated or registered, and the date and country of incorporation or registration.
+
+(3) If the KiwiSaver trustee is a subsidiary, the name and country of incorporation of its ultimate holding company.
+
+(4) A description of the extent, if any, to which the KiwiSaver trustee is indemnified by the scheme.
+
+(5) A statement as to whether or not the KiwiSaver trustee guarantees the payment of any money to members of the scheme.
+
+<a id="DLM3885366"></a>
+
+#### 6 Description of scheme and its development
+
+(1) The date of the trust deed for the scheme, and the dates of all amendments to the deed (or, if the deed and some or all of the amendments to it have been consolidated, the date of the consolidation and the dates of all amendments since the consolidation).
+
+(2) A summary of the principal terms of the trust deed for the scheme (including any amendments).
+
+(3) A description of the following, to the extent that they are not included in the summary under subclause (2):
+
+- (a) any conditions of entry of members to the scheme, and termination of membership of the scheme:
+- (b) any restrictions on investment of the assets of the scheme:
+- (c) the rights and obligations of employers (if any) in regard to the scheme.
+
+(4) A brief description of the investment and other material activities of, and any material developments relating to, the scheme during the 5 years preceding the specified date.
+
+(5) A statement as to whether or not the scheme has separate funds for the purposes of [section 9A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 and, if so, a description of the funds.
+
+(6) A statement as to whether any liabilities (including contingent liabilities) may be incurred by members in relation to the scheme (other than in respect of contributions payable under the scheme) and, if so, whether there are any limitations on those liabilities.
+
+(7) A description of the investment objectives and policy for the scheme (or, if the scheme has more than 1 fund, for each fund of the scheme), and of the means by which changes can be made to those objectives and that policy.
+
+(8) A description of the investment performance of the scheme (or, if the scheme has more than 1 fund, of each fund of the scheme) during each of the 5 years preceding the specified date, and the basis upon which the performance information has been calculated.
+
+<a id="DLM3885367"></a>
+
+#### 7 Summary financial statements
+
+(1) Summary financial statements (if practicable, in tabular form) in respect of the scheme.
+
+(2) The amounts in the summary financial statements required by subclause (1) must be taken from the financial statements for each relevant period that complied with and were registered under the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md). If financial statements have not been registered, the amounts must be those that would have appeared in financial statements if the financial statements had been registered.
+
+(3) The amounts that appear in the summary financial statements required by subclause (1) must include,—
+
+- (a) in respect of both the accounting period referred to in clause 14(1) and each of the 4 consecutive accounting periods preceding that period (if any), the following amounts:
+  - (i) contributions (distinguishing between those made by or on behalf of members, those made by employers, and those made by the Crown):
+  - (ii) transfers to the scheme:
+  - (iii) total investment revenues:
+  - (iv) net gains or losses on investments:
+  - (v) other revenues:
+  - (vi) permitted withdrawals (as defined in [section 4(1)](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM378380) of the KiwiSaver Act 2006):
+  - (vii) transfers to other schemes:
+  - (viii) investment expenses:
+  - (ix) management expenses, including those related to general administration and trustees' remuneration:
+  - (x) total interest expense:
+  - (xi) audit fees:
+  - (xii) other expenses:
+  - (xiii) operating result or change in net assets before taxation:
+  - (xiv) the total provided for, or credited by way of, taxation:
+  - (xv) if the equity method of accounting has been used, surpluses or deficits that have resulted from using that method:
+  - (xvi) operating result or change in net assets:
+  - (xvii) total members' accumulations at the beginning and at the end of the period:
+  - (xviii) other distributions (specify); and
+- (b) as at the end of each such period, the following amounts:
+  - (i) total assets:
+  - (ii) total tangible assets:
+  - (iii) total liabilities:
+  - (iv) net assets available to pay benefits.
+
+(4) In respect of the amounts stated in the summary financial statements required by subclause (1),—
+
+- (a) a description of the nature of any item that is of such incidence and size, or of such a nature, that its disclosure is necessary to explain the performance of the scheme:
+- (b) a description (and, if practicable, quantification) of the effect on the amounts of any material changes in the activities of the scheme that occurred, and of any material changes in the accounting policies used, during the periods to which the amounts relate.
+
+(5) A statement as to whether or not the amounts stated in the summary financial statements required by subclause (1) have been taken from audited financial statements.
+
+(6) If the amounts stated in the summary financial statements required by subclause (1) have been taken from audited financial statements but the auditor’s report referred to a fundamental uncertainty or was qualified, a statement to this effect explaining what the fundamental uncertainty or qualification was.
+
+<a id="DLM3885368"></a>
+
+#### 8 Guarantors
+
+(1) If the prospectus or an advertisement relating to the scheme states or implies that any person guarantees the payment of any money payable from the scheme, the following matters in respect of each of those persons:
+
+- (a) the name of the person:
+- (b) a description, and (if practicable) quantification, of the liability of the person in respect of that money:
+- (c) a statement as to whether the liability of the person is secured by a mortgage or other charge and, if so, the nature and amount of the charge:
+- (d) the amount of the net tangible assets of the person as shown in the most recent audited statement of financial position of the person, together with a statement of any fundamental uncertainty or qualification in the auditor's report in respect of the statement of financial position (subject to subclause (2)):
+- (e) whether there are any contingent liabilities that could materially affect those net tangible assets:
+- (f) whether the financial statements of the person are available for inspection and, if so, where:
+- (g) if the person and the manager are associated persons, a statement to that effect and particulars of the nature of the relationship.
+
+(2) If there is no audited statement of financial position of the person dated within 18 months of the specified date,—
+
+- (a) the figure given for the amount of that person's net tangible assets in the prospectus must be that as at a date stated in the prospectus (being a date not earlier than 6 months before the specified date); and
+- (b) the prospectus must include a statement to the effect that the figure for that person's net tangible assets has not been taken from an audited statement of financial position.
+
+<a id="DLM3885369"></a>
+
+#### 9 Acquisition of business or equity securities
+
+(1) This clause does not apply in respect of—
+
+- (a) any business or equity securities if the consideration paid or payable, or proposed to be paid, for the acquisition of the business or equity securities is not more than one-fifth of the amount of the total tangible assets shown in the financial statements referred to in [clause 14(1)](#DLM3885378); or
+- (b) any equity securities that are quoted on a securities market.
+
+(2) If a business or equity securities have been acquired for the purposes of the scheme at any time in the 2 years preceding the specified date, the following information and statements:
+
+- (a) a description of the activities of the business, or the business carried on by the issuer of those equity securities, in the course of the period that began 5 years before the specified date and ended on the date on which the business or equity securities were acquired:
+- (b) summary financial statements (if practicable, in tabular form) for the business or the issuer of those equity securities in respect of the 5 accounting periods preceding the specified date that comply with [clause 9(2) to (4)](#DLM2287824) of Schedule 1 (which apply with any necessary modifications).
+
+(3) If a business or equity securities were acquired for the purposes of the scheme at any time in the specified period, or if the prospectus contains a statement to the effect that it is intended that a business or equity securities will be acquired for the purposes of the scheme, the following information and statements:
+
+- (a) the amount of the consideration paid or payable, or proposed to be paid, for the business or equity securities:
+- (b) a description of the business, or of the business carried on by the issuer of those equity securities, in the course of the 5 years before the specified date:
+- (c) summary financial statements (if practicable, in tabular form) for the business or the issuer of those equity securities in respect of the 5 accounting periods preceding the specified date that comply with [clause 9(2) to (4)](#DLM2287824) of Schedule 1 (which apply with any necessary modifications):
+- (d) either—
+  - (i) a reference to the latest financial statements for the business or the issuer of those equity securities that comply with, and have been registered under, the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md), the accounting period covered by those statements, and the date of registration (and, if the issuer so wishes, those financial statements); or
+  - (ii) audited financial statements for the business or the issuer of those equity securities prepared in accordance with generally accepted accounting practice for the relevant accounting period.
+
+(4) In subclause (3),—
+
+**relevant accounting period** means—
+
+- (a) the most recently completed accounting period in respect of which the financial statements have been prepared; or
+- (b) if the business or the issuer of the equity securities has not completed its first accounting period, the period from the date of commencement of business and ending on a stated date that is not more than 4 months before the specified date
+
+**specified period** means the period between the date of the latest statement of financial position contained or referred to in the prospectus and the specified date.
+
+<a id="DLM3885374"></a>
+
+#### 10 Interested persons
+
+(1) If any specified person is entitled to remuneration for services, or to recover expenses, in respect of the scheme, particulars of—
+
+- (a) the nature of the services or expenses; and
+- (b) if remuneration or expense recovery is from the scheme, whether or not the amount of remuneration or expenses is limited and, if so, the limits.
+
+(2) Particulars of any direct or indirect material interest in the scheme, or in any contract or arrangement entered into on behalf of or in respect of the scheme, that—
+
+- (a) any specified person has, or has had at any time during the 5 years preceding the specified date; and
+- (b) is material to the person who has the interest, or to the scheme, or to both.
+
+(3) If more than 10% of the value of the assets of the scheme (calculated in accordance with generally accepted accounting practice) was, at any time during the 2 years preceding the specified date, represented directly or indirectly by any securities of which any specified person was the issuer, a description of those securities.
+
+(4) In this clause, **specified person** means the KiwiSaver trustee, the manager, or any administration manager, investment manager, custodian, or promoter of the scheme (or any associated person of any of them).
+
+<a id="DLM3885375"></a>
+
+#### 11 Material contracts
+
+In relation to every material contract entered into in respect of the scheme at any time in the 2 years preceding the specified date (not being a contract entered into in the ordinary course of business of the scheme),—
+
+- (a) its date; and
+- (b) the names of the parties to it; and
+- (c) its general nature.
+
+<a id="DLM3885376"></a>
+
+#### 12 Pending proceedings
+
+A brief description of any legal proceedings or arbitrations that—
+
+- (a) are pending at the specified date; and
+- (b) may have a material adverse effect on the scheme.
+
+<a id="DLM3885377"></a>
+
+#### 13 Other terms of offer and scheme
+
+All terms of the offer, and all terms of the scheme being offered, not elsewhere set out in the prospectus, other than—
+
+- (a) any term that relates to any amounts payable by or to an identifiable person; or
+- (b) any terms implied by law; or
+- (c) any terms set out in a document that—
+  - (i) is registered with a public official; and
+  - (ii) is available for public inspection; and
+  - (iii) is referred to in the prospectus.
+
+<a id="DLM3885378"></a>
+
+#### 14 Financial statements and auditor's report
+
+(1) A reference to the latest financial statements for the scheme that comply with, and have been registered under, the Financial Reporting Act 1993, the accounting period covered by those statements, and the date of registration.
+
+(2) The date of the auditor’s report on those financial statements, and a statement as to whether or not the report referred to a fundamental uncertainty or was qualified in any respect and, if so, explaining what the fundamental uncertainty or qualification was.
+
+(3) If the issuer so wishes,—
+
+- (a) the latest financial statements referred to in subclause (1) and the auditor's report on those statements; and
+- (b) interim financial statements for the scheme prepared as at a later date (not being more than 9 months after the balance date of the financial statements referred to in subclause (1)) in accordance with NZ IAS 34 (that need not be audited) and statements as to—
+  - (i) all material changes (if any) in matters contained in the interim financial statements from the matters contained in the financial statements contained or referred to in the prospectus under subclause (1) or paragraph (a); and
+  - (ii) all transactions (if any) that are material related party transactions under generally accepted accounting practice and were entered into or were being performed in the period of the interim financial statements.
+
+(4) A copy of a report by a qualified auditor, signed by him or her (either in his or her own name or that of his or her firm), stating whether the amounts stated under [clauses 7](#DLM3885367) and [9(2) and (3)](#DLM3885369) have been taken from audited financial statements and whether or not the amounts have been correctly taken.
+
+(5) If the prospectus contains prospective financial information, the auditor's report must contain a statement in the following form:
+
+“In our (*or* my) opinion, the prospective financial information, so far as the accounting policies and calculations are concerned, has been properly compiled on the footing of the assumptions made or adopted by the manager set out on \[*specify pages*\] of this prospectus and is presented on a basis consistent with the accounting policies normally adopted in respect of the scheme.”
+
+<a id="DLM3885379"></a>
+
+#### 15 Places of inspection of documents
+
+The times and places where copies of the following documents may, on payment of any fee, be inspected by a person who so requests:
+
+- (a) the trust deed for the scheme and any amendments to the deed:
+- (b) the financial statements for the scheme referred to in [clause 14(1)](#DLM3885378):
+- (c) any material contract disclosed under [clause 11](#DLM3885375):
+- (d) the latest annual report for the scheme.
+
+<a id="DLM3885380"></a>
+
+#### 16 Other material matters
+
+Particulars of any material matters relating to the scheme, other than—
+
+- (a) matters elsewhere set out in the prospectus or in the financial statements referred to in clause 14(1); and
+- (b) contracts entered into in the ordinary course of business of the scheme.
+
+<a id="DLM3885381"></a>
+
+#### 17 Manager's statement
+
+A statement by the directors of the manager as to whether, in their opinion, after due enquiry by them, any of the following has materially and adversely changed during the period between the date of the latest financial statements contained or referred to in the prospectus and the specified date:
+
+- (a) the value of the scheme's assets relative to its liabilities (including contingent liabilities):
+- (b) the ability of the scheme to pay its debts as they become due in the normal course of business.
+
+<a id="DLM3885382"></a>
+
+#### 18 KiwiSaver trustee's statement
+
+A statement by the KiwiSaver trustee stating, in respect of the accounting period referred to in [clause 14(1)](#DLM3885378), whether or not, in the KiwiSaver trustee's opinion, the manager has managed the scheme during that period in accordance with the provisions of the trust deed and of the offer of interests in the scheme.
 
 <a id="DLM2284272"></a>
 
@@ -3337,7 +3688,13 @@ A statement by the directors of the manager as to whether, in their opinion, aft
 
 (1) A statement on the front page that clearly identifies the prospectus as being a simplified disclosure prospectus for an offer of securities of the same class as certain listed securities of the issuer.
 
-(2) A statement to the effect that the issuer is subject to a disclosure obligation that requires it to notify certain material information to a registered exchange for the purpose of that information being made available to participants in the registered exchange's securities market.
+(2) A statement to the effect that the issuer is subject to a disclosure obligation that requires it to notify certain material information to a registered exchange for the purpose of that information being made available to participants in the registered market operated by that exchange.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 10 clause 1(2): amended, on 1 July 2011, by [regulation 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/226-securities-amendment-regulations-2011.md) of the Securities Amendment Regulations 2011 (SR 2011/226).
+
+</details>
 
 <a id="DLM2291693"></a>
 
@@ -3404,11 +3761,17 @@ A statement by the directors of the manager as to whether, in their opinion, aft
 
 (2) A brief description of those listed securities.
 
-(3) The name of the market on which the listed securities are listed.
+(3) The name of the registered market on which the listed securities are listed.
 
 (4) A statement that describes the relationship between the price or other consideration to be paid or provided for the securities and the market price of those listed securities.
 
 (5) A statement that warns that the market price of those listed securities may change between the date of the offer and the date when the securities are allotted, and describes the effect that this would have on the price or value of the securities that a subscriber would receive.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 10 clause 5(3): amended, on 1 July 2011, by [regulation 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/226-securities-amendment-regulations-2011.md) of the Securities Amendment Regulations 2011 (SR 2011/226).
+
+</details>
 
 <a id="DLM2285613"></a>
 
@@ -3418,13 +3781,20 @@ A statement by the directors of the manager as to whether, in their opinion, aft
 
 (2) A statement to correct or update the disclosed information if it is misleading in the context of the offer.
 
-(3) If the issuer has material information that is not generally available to the market but the issuer is not required to notify that information to the registered exchange in accordance with the listing rules of the exchange and that information, or part of it, is information that is likely to assist a prudent but non-expert person to decide whether or not to subscribe for the securities, a statement of that information or that part.
+(3) If the issuer has material information that is not generally available to the market but the issuer is not required to notify that information to the registered exchange in accordance with the listing rules for the registered market operated by that exchange and that information, or part of it, is information that is likely to assist a prudent but non-expert person to decide whether or not to subscribe for the securities, a statement of that information or that part.
 
 (4) In this clause,—
 
-**disclosed information** means information notified by the issuer to a registered exchange in accordance with the listing rules of the exchange that is material to the offer of securities and that is notified on or after the date on which the latest financial statements have been notified by the issuer to the exchange in accordance with those listing rules
+**disclosed information** means information notified by the issuer to a registered exchange in accordance with the listing rules for the registered market operated by that exchange that is material to the offer of securities and that is notified on or after the date on which the latest financial statements have been notified by the issuer to the exchange in accordance with those listing rules
 
 **latest financial statements** means the financial statements or interim financial statements for the group or the unit trust (as the case may be) that are the most recent at the specified date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 10 clause 6(3): amended, on 1 July 2011, by [regulation 11(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/226-securities-amendment-regulations-2011.md) of the Securities Amendment Regulations 2011 (SR 2011/226).
+- Schedule 10 clause 6(4) **disclosed information**: amended, on 1 July 2011, by [regulation 11(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/226-securities-amendment-regulations-2011.md) of the Securities Amendment Regulations 2011 (SR 2011/226).
+
+</details>
 
 <a id="DLM2285620"></a>
 
@@ -3432,7 +3802,7 @@ A statement by the directors of the manager as to whether, in their opinion, aft
 
 (1) A reference to the latest financial statements for the group or the unit trust (as the case may be) that comply with, and have been registered under, the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md), the accounting period covered by those statements, and the date of registration.
 
-(2) The date on which the latest financial statements referred to in subclause (1) have been notified by the issuer to a registered exchange in accordance with the listing rules of the exchange.
+(2) The date on which the latest financial statements referred to in subclause (1) have been notified by the issuer to a registered exchange in accordance with the listing rules for the registered market operated by that exchange.
 
 (3) If the issuer so wishes, the latest financial statements referred to in subclause (1).
 
@@ -3440,6 +3810,12 @@ A statement by the directors of the manager as to whether, in their opinion, aft
 
 - (a) the most recently completed accounting period in respect of which the financial statements have been prepared; or
 - (b) if the issuer has not completed its first accounting period, the period from the date of commencement of business and ending on a stated date that is not more than 4 months before the specified date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 10 clause 7(2): amended, on 1 July 2011, by [regulation 11(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/226-securities-amendment-regulations-2011.md) of the Securities Amendment Regulations 2011 (SR 2011/226).
+
+</details>
 
 <a id="DLM2289973"></a>
 
@@ -3488,7 +3864,13 @@ A statement by the directors of the issuer to the effect that, in their opinion,
 
 (1) A statement on the front page that clearly identifies the prospectus as being a simplified disclosure prospectus for an offer of equity securities that rank equally with, or in priority to, certain listed securities of the issuer (or of options to subscribe for equity securities of that kind).
 
-(2) A statement to the effect that the issuer is subject to a disclosure obligation that requires it to notify certain material information to a registered exchange for the purpose of that information being made available to participants in the registered exchange's securities market.
+(2) A statement to the effect that the issuer is subject to a disclosure obligation that requires it to notify certain material information to a registered exchange for the purpose of that information being made available to participants in the registered market operated by that exchange.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 11 clause 1(2): amended, on 1 July 2011, by [regulation 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/226-securities-amendment-regulations-2011.md) of the Securities Amendment Regulations 2011 (SR 2011/226).
+
+</details>
 
 <a id="DLM2291703"></a>
 
@@ -3636,7 +4018,13 @@ All terms of the offer, and all terms of the securities being offered, not elsew
 
 (2) A statement to correct or update the disclosed information if it is misleading in the context of the offer.
 
-(3) In this clause, **disclosed information** means information notified by the issuer to a registered exchange in accordance with the listing rules of the exchange that is material to the offer of securities.
+(3) In this clause, **disclosed information** means information notified by the issuer to a registered exchange in accordance with the listing rules for the registered market operated by that exchange that is material to the offer of securities.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 11 clause 14(3): amended, on 1 July 2011, by [regulation 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/226-securities-amendment-regulations-2011.md) of the Securities Amendment Regulations 2011 (SR 2011/226).
+
+</details>
 
 <a id="DLM2285622"></a>
 
@@ -3706,7 +4094,13 @@ A statement by the directors of the issuer to the effect that, in their opinion,
 
 (1) A statement on the front page that clearly identifies the prospectus as being a simplified disclosure prospectus for an offer of debt securities that rank equally with, or in priority to, certain listed securities of the issuer.
 
-(2) A statement to the effect that the issuer is subject to a disclosure obligation that requires it to notify certain material information to a registered exchange for the purpose of that information being made available to participants in the registered exchange's securities market.
+(2) A statement to the effect that the issuer is subject to a disclosure obligation that requires it to notify certain material information to a registered exchange for the purpose of that information being made available to participants in the registered market operated by that exchange.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 12 clause 1(2): amended, on 1 July 2011, by [regulation 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/226-securities-amendment-regulations-2011.md) of the Securities Amendment Regulations 2011 (SR 2011/226).
+
+</details>
 
 <a id="DLM2291717"></a>
 
@@ -3893,7 +4287,13 @@ Particulars of any issue expenses, including—
 
 (2) A statement to correct or update the disclosed information if it is misleading in the context of the offer.
 
-(3) In this clause, **disclosed information** means information notified by the issuer to a registered exchange in accordance with the listing rules of the exchange that is material to the offer of securities.
+(3) In this clause, **disclosed information** means information notified by the issuer to a registered exchange in accordance with the listing rules for the registered market operated by that exchange that is material to the offer of securities.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 12 clause 15(3): amended, on 1 July 2011, by [regulation 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/226-securities-amendment-regulations-2011.md) of the Securities Amendment Regulations 2011 (SR 2011/226).
+
+</details>
 
 <a id="DLM2285624"></a>
 
@@ -3993,26 +4393,31 @@ When deciding whether to invest, consider carefully the answers to the following
 
 In addition to the information in this document, important information can be found in the current registered prospectus for the investment. You are entitled to a copy of that prospectus on request.
 
-**Engaging an investment adviser**
+**The Financial Markets Authority regulates conduct in financial markets**
 
-An investment adviser must give you a written statement that contains information about the adviser and his or her ability to give advice. You are strongly encouraged to read that document and consider the information in it when deciding whether or not to engage an adviser.
+The Financial Markets Authority regulates conduct in New Zealand’s financial markets. The Financial Markets Authority’s main objective is to promote and facilitate the development of fair, efficient, and transparent financial markets.
 
-Tell the adviser what the purpose of your investment is. This is important because different investments are suitable for different purposes, and carry different levels of risk.
+For more information about investing, go to http://www.fma.govt.nz
 
-The written statement should contain important information about the adviser, including—
+**Financial advisers can help you make investment decisions**
 
-- relevant experience and qualifications, and whether dispute resolution facilities are available to you; and
-- what types of investments the adviser gives advice about; and
-- whether the advice is limited to investments offered by 1 or more particular financial institutions; and
-- information that may be relevant to the adviser's character, including certain criminal convictions, bankruptcy, any adverse findings by a court against the adviser in a professional capacity, and whether the adviser has been expelled from, or prohibited from joining, a professional body; and
-- any relationships likely to give rise to a conflict of interest.
+Using a financial adviser cannot prevent you from losing money, but it should be able to help you make better investment decisions.
 
-The adviser must also tell you about fees and remuneration before giving you advice about an investment. The information about fees and remuneration must include—
+Financial advisers are regulated by the Financial Markets Authority to varying levels, depending on the type of adviser and the nature of the services they provide. Some financial advisers are only allowed to provide advice on a limited range of products.
 
-- the nature and level of the fees you will be charged for receiving the advice; and
-- whether the adviser will or may receive a commission or other benefit from advising you.
+When seeking or receiving financial advice, you should check—
 
-An investment adviser commits an offence if he or she does not provide you with the information required.”
+- the type of adviser you are dealing with:
+- the services the adviser can provide you with:
+- the products the adviser can advise you on.
+
+A financial adviser who provides you with personalised financial adviser services may be required to give you a disclosure statement covering these and other matters. You should ask your adviser about how he or she is paid and any conflicts of interest he or she may have.
+
+Financial advisers must have a complaints process in place and they, or the financial services provider they work for, must belong to a dispute resolution scheme if they provide services to retail clients. So if there is a dispute over an investment, you can ask someone independent to resolve it.
+
+Most financial advisers, or the financial services provider they work for, must also be registered on the financial service providers register. You can search for information about registered financial service providers at http://www.fspr.govt.nz
+
+You can also complain to the Financial Markets Authority if you have concerns about the behaviour of a financial adviser.
 
 (2) Subclause (3) applies if the investment statement—
 
@@ -4027,7 +4432,9 @@ An investment adviser commits an offence if he or she does not provide you with 
 
 (5) If, as a result of subclauses (3) and (4), no information is required to be included in the investment statement under the heading **Choosing an investment**, that heading must be omitted.
 
-(6) If the investment statement relates to a fixed-term deposit product offered by a registered bank, the heading **Engaging an investment adviser** and the information under that heading must be omitted.
+(6) If the investment statement relates to a fixed-term deposit product offered by a registered bank, the heading **Financial advisers can help you make investment decisions** and the information under that heading must be omitted.
+
+(6A) If the investment statement relates to a category 2 product (as defined in [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008), the heading **Financial advisers can help you make investment decisions** and the information under that heading may be omitted.
 
 (7) If the investment statement relates to interests in an employer superannuation scheme (as defined in [section 5C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act) for which no prospectus has been prepared, a statement in the following form must be included at the end of the statement required by subclause (1):
 
@@ -4040,6 +4447,14 @@ The law requires that persons considering whether to join a superannuation schem
 However, employer superannuation schemes have been exempted from this requirement.
 
 You should be aware that in choosing to become a member of this superannuation scheme you may be doing so on the basis of more limited information than is generally available to investors making important decisions about investments. However, every prospective member of this scheme has a right, under the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md), to request to receive certain information about the scheme (including a copy of the trust deed).”
+
+<details><summary>Amendment history</summary>
+
+- Schedule 13 clause 1(1): amended, on 1 July 2011, by [regulation 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/226-securities-amendment-regulations-2011.md) of the Securities Amendment Regulations 2011 (SR 2011/226).
+- Schedule 13 clause 1(6): amended, on 1 July 2011, by [regulation 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/226-securities-amendment-regulations-2011.md) of the Securities Amendment Regulations 2011 (SR 2011/226).
+- Schedule 13 clause 1(6A): inserted, on 1 July 2011, by [regulation 14(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/226-securities-amendment-regulations-2011.md) of the Securities Amendment Regulations 2011 (SR 2011/226).
+
+</details>
 
 ### *What sort of investment is this?*
 
@@ -4057,39 +4472,54 @@ A brief description of the securities being offered.
 
 (1) If the securities being offered are equity securities or life insurance policies, the following information in respect of the securities:
 
-- (a) the name and address of the issuer:
-- (b) the names of the directors of the issuer:
-- (c) the names and addresses of any promoters.
+- (a) the name, and address as at the date of the investment statement, of the issuer:
+- (b) the names of the directors of the issuer as at the date of the investment statement.
 
 (2) If the securities being offered are debt securities, the following information in respect of the securities:
 
-- (a) the name and address of the issuer:
-- (b) the names of the directors of the issuer:
-- (c) the names and addresses of any promoters:
-- (d) the name and address of any trustee.
+- (a) the names, and addresses as at the date of the investment statement, of—
+  - (i) the issuer:
+  - (ii) any trustee:
+- (b) the names of the directors of the issuer as at the date of the investment statement.
 
 (3) If the securities being offered are participatory securities, the following information in respect of the securities:
 
 - (a) the name of the participatory scheme:
-- (b) the name and address of the manager:
-- (c) the names of the directors of the manager:
-- (d) the name and address of the statutory supervisor (if any):
-- (e) the names and addresses of any promoters.
+- (b) the names, and addresses as at the date of the investment statement, of—
+  - (i) the manager:
+  - (ii) the statutory supervisor (if any):
+- (c) the names of the directors of the manager as at the date of the investment statement.
 
-(4) If the securities being offered are units in a unit trust, the following information in respect of the securities:
+(4) If the securities being offered are units in a unit trust, or interests in a KiwiSaver scheme other than a restricted scheme, the following information in respect of the securities:
 
-- (a) the name of the unit trust:
-- (b) the name and address of the manager and the administration manager (if any):
-- (c) the names of the directors of the manager:
-- (d) the name and address of the unit trustee:
-- (e) the names and addresses of any promoters.
+- (a) the name of the unit trust or the scheme (as the case may be):
+- (b) the names, and addresses as at the date of the investment statement, of—
+  - (i) the manager and the administration manager (if any):
+  - (ii) the unit trustee or the KiwiSaver trustee (as the case may be):
+- (c) the names of the directors of the manager as at the date of the investment statement.
 
-(5) If the securities being offered are interests in a superannuation scheme, the following information in respect of the securities:
+(5) If the securities being offered are interests in a superannuation scheme other than a superannuation scheme to which subclause (4) applies, the following information in respect of the securities:
 
 - (a) the name of the scheme:
-- (b) the names and addresses of the superannuation trustees of the scheme:
-- (c) the name and address of the administration manager (if any):
-- (d) the names and addresses of any promoters.
+- (b) the names, and addresses as at the date of the investment statement, of—
+  - (i) the superannuation trustees of the scheme:
+  - (ii) the administration manager (if any).
+
+(6) In all cases, the following information in respect of the securities:
+
+- (a) the name of any promoter who is, as at the date of the investment statement, a promoter under paragraph (b) but not paragraph (a) of the definition of promoter in section 2(1) of the Act:
+- (b) the name, and address as at the date of the investment statement, of any other promoter.
+
+(7) If a name (in the case of a director) or an address is required to be stated as at the date of the investment statement, a statement sufficient to make security holders and prospective investors aware—
+
+- (a) that the name or address may change; and
+- (b) of where and how the current name or address may be obtained.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 13 clause 3: substituted, on 1 July 2011, by [regulation 14(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/226-securities-amendment-regulations-2011.md) of the Securities Amendment Regulations 2011 (SR 2011/226).
+
+</details>
 
 <a id="DLM1862006"></a>
 
@@ -4259,7 +4689,13 @@ The names or descriptions of officers, employees, or agents of the issuer to who
 
 (2) If complaints about the securities can be made to a trustee or statutory supervisor, or an industry body, a statement to this effect and the contact details of those people (which must include an address and a business telephone number).
 
-(3) A statement as to whether complaints about the securities can be made to an ombudsman and, if so, the contact details of the ombudsman (which must include an address and a business telephone number).
+(3) A statement as to whether complaints about the securities can be made to an approved dispute resolution scheme and, if so, the contact details of the scheme (which must include an address and a business telephone number).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 13 clause 17: substituted, on 1 July 2011, by [regulation 14(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/226-securities-amendment-regulations-2011.md) of the Securities Amendment Regulations 2011 (SR 2011/226).
+
+</details>
 
 ### *What other information can I obtain about this investment?*
 
@@ -4680,11 +5116,95 @@ Issued under the authority of the [Acts and Regulations Publication Act 1989](ht
 
 Date of notification in *Gazette*: 27 August 2009.
 
+**Securities Amendment Regulations 2011**
+
+Anand Satyanand, Governor-General
+
+**Order in Council**
+
+At Wellington this 27th day of June 2011
+
+Present:<br>His Excellency the Governor-General in Council
+
+Pursuant to sections 70 and 70AA of the Securities Act 1978, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and on the recommendation of the Minister of Commerce made after consulting with the Financial Markets Authority, makes the following regulations.
+
+**Regulations**
+
+<a id="DLM3885718"></a>
+
+#### 1 Title
+
+These regulations are the [Securities Amendment Regulations 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/226-securities-amendment-regulations-2011.md).
+
+<a id="DLM3885719"></a>
+
+#### 2 Commencement
+
+These regulations come into force on 1 July 2011.
+
+### Transitional provisions
+
+<a id="DLM3885721"></a>
+
+#### 15 Interpretation
+
+In regulations 16 to 18,—
+
+**amended principal regulations** means the principal regulations as amended by these regulations
+
+**effective date** and **existing KiwiSaver scheme** have the same meanings as in section 57 of the KiwiSaver Amendment Act 2011.
+
+<a id="DLM3885727"></a>
+
+#### 16 Investment statements dated before 1 August 2011
+
+(1) This regulation applies if the date of an investment statement is earlier than 1 August 2011.
+
+(2) The principal regulations as in force immediately before their amendment by these regulations apply to the investment statement.
+
+(3) However, if the investment statement contains a statement to the effect that the investment statement has been prepared in accordance with the amended principal regulations, then, subject to clause 17, the amended principal regulations apply to the investment statement.
+
+<a id="DLM3885728"></a>
+
+#### 17 Investment statements relating to interests in existing KiwiSaver schemes
+
+(1) This regulation applies to an investment statement if the investment statement relates to interests in an existing KiwiSaver scheme other than a restricted scheme (which makes it an investment statement to which clause 3(4) of Schedule 13 of the amended principal regulations applies).
+
+(2) Clause 3(5) of Schedule 13 of the amended principal regulations applies to the investment statement, as if the investment statement were not one to which clause 3(4) of that schedule applied, if—
+
+- (a) the investment statement relates to interests in the scheme to be allotted before the scheme's effective date (whether or not it also relates to interests to be allotted on or after the effective date); and
+- (b) the date of the investment statement is before the scheme's effective date.
+
+(3) Clause 3(4) of Schedule 13 of the amended principal regulations applies to the investment statement if—
+
+- (a) the investment statement relates only to interests in the scheme to be allotted on or after the scheme's effective date; or
+- (b) the date of the investment statement is on or after the scheme's effective date.
+
+<a id="DLM3885729"></a>
+
+#### 18 Prospectuses relating to interests in existing KiwiSaver schemes
+
+(1) This regulation applies to a prospectus that relates to interests in an existing KiwiSaver scheme other than a restricted scheme (which makes it a prospectus to which regulation 5(1)(ea) and Schedule 5A of the amended principal regulations apply).
+
+(2) Regulation 5(1)(f) and Schedule 6 of the amended principal regulations apply to the prospectus, as if the prospectus were not one to which regulation 5(1)(ea) and Schedule 5A of those regulations applied, if the prospectus—
+
+- (a) relates only to interests in the scheme to be allotted before the scheme's effective date; and
+- (b) is registered before the scheme's effective date.
+
+(3) Regulation 5(1)(ea) and Schedule 5A of the amended principal regulations apply to the prospectus if the prospectus—
+
+- (a) relates only to interests in the scheme to be allotted on or after the scheme's effective date; or
+- (b) is registered on or after the scheme's effective date.
+
+Rebecca Kitteridge,<br>Clerk of the Executive Council.
+
+Date of notification in *Gazette*: 30 June 2011.
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Securities Regulations 2009. The reprint incorporates all the amendments to the regulations as at 1 May 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Securities Regulations 2009. The reprint incorporates all the amendments to the regulations as at 1 July 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -4724,6 +5244,10 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Securities Amendment Regulations 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/226-securities-amendment-regulations-2011.md) (SR 2011/226)
+
+Financial Reporting Amendment Act 2011 (2011 No 22): [section 12](../../../act/public/2011/22-financial-reporting-amendment-act-2011.md#DLM3701759)
 
 Financial Markets Authority Act 2011 (2011 No 5): [sections 82](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231793), [84(4)](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231794), [85(2)](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231795)
 
