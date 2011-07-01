@@ -9,9 +9,9 @@ assent: "1947-10-24"
 
 # District Courts Act 1947
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1947/16-magistrates-courts-act-1947.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1947/16-magistrates-courts-act-1947.md) · [Official version](https://www.legislation.govt.nz/act/public/1947/16/en/2010-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1947/16-magistrates-courts-act-1947.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1947/16-magistrates-courts-act-1947.md) · [Official version](https://www.legislation.govt.nz/act/public/1947/16/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 June 2010
+**Version as at:** 1 July 2011
 
 **Assent:** 24 October 1947
 
@@ -2046,7 +2046,7 @@ County Courts Act 1934 s 90 (UK)
 
 - Section 62B: inserted, on 13 January 1983, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/130-district-courts-amendment-act-no-2-1982.md) of the District Courts Amendment Act (No 2) 1982 (1982 No 130).
 - Section 62B(1): amended, on 1 July 1992, by [section 21(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/61-district-courts-amendment-act-1991.md) of the District Courts Amendment Act 1991 (1991 No 61).
-- Section 62B(4): 8.4% per year prescribed as the rate for the purposes of section 62B, on 1 July 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/144-district-courts-prescribed-rate-of-interest-order-2008.md) of the District Courts (Prescribed Rate of Interest) Order 2008 (SR 2008/144).
+- Section 62B(4): 5.0% per year prescribed as the rate for the purposes of section 62B, on 1 July 2011, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/176-district-courts-prescribed-rate-of-interest-order-2011.md) of the District Courts (Prescribed Rate of Interest) Order 2011 (SR 2011/176).
 
 </details>
 
@@ -4430,7 +4430,7 @@ Date of notification in *Gazette*: 17 July 2008.
 
 ### 1 General
 
-This is a reprint of the District Courts Act 1947. The reprint incorporates all the amendments to the Act as at 1 June 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the District Courts Act 1947. The reprint incorporates all the amendments to the Act as at 1 July 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -4470,6 +4470,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+District Courts (Prescribed Rate of Interest) Order 2011 (SR 2011/176): [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/176-district-courts-prescribed-rate-of-interest-order-2011.md)
 
 Sentencing and Parole Reform Act 2010 (2010 No 33): [section 13](../2010/33-sentencing-and-parole-reform-act-2010.md#DLM2836314)
 
