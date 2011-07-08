@@ -10,9 +10,9 @@ gazetted: "2011-03-03"
 
 # Local Government Elected Members (2010/11) (Certain Local Authorities) Determination 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/31-local-government-elected-members-2010-11-certain-local-authorities.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/31-local-government-elected-members-2010-11-certain-local-authorities.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/31-local-government-elected-members-2010-11-certain-local-authorities.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/31/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/31-local-government-elected-members-2010-11-certain-local-authorities.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/31-local-government-elected-members-2010-11-certain-local-authorities.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/31-local-government-elected-members-2010-11-certain-local-authorities.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/31/en/2011-07-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2011
+**Version as at:** 8 July 2011
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
@@ -362,16 +362,18 @@ In this determination, unless the context requires another meaning,—
 
 | **Office** | **Annual salary ($)** | **Commencement date** |
 | --- | --- | --- |
-| Chair | 111,644 | 26 October 2010 |
-| Major Committee Chair (3) | 48,295 | 26 October 2010 |
-| Committee Chair, Audit, Risk and Investment | 40,505 | 26 October 2010 |
-| Committee Chair, Passenger Transport | 35,832 | 26 October 2010 |
-| Deputy Committee Chair (2) | 34,274 | 26 October 2010 |
-| Councillor | 31,158 | 21 October 2010 |
+| Chair/Committee Chair, Regional Land Transport | 117,500 | 8 February 2011 |
+| Chair/Committee Chair, Regional Land Transport | 112,095 | 14 March 2011 |
+| Council Deputy Chair/Committee Chair, Audit, Risk and Investment | 49,410 | 8 February 2011 |
+| Committee Chair, Environment | 49,410 | 8 February 2011 |
+| Committee Chair, Catchment Operations/Deputy Committee Chair, Audit, Risk and Investment | 49,410 | 8 February 2011 |
+| Committee Chair, Passenger Transport/Deputy Committee Chair, Regional Land Transport | 36,659 | 8 February 2011 |
+| Deputy Committee Chair, Environment | 35,065 | 8 February 2011 |
+| Deputy Committee Chair, Catchment Operations | 35,065 | 8 February 2011 |
+| Councillor | 31,877 | 8 February 2011 |
 
-|  |  |
-| --- | --- |
 | **Meeting fees** | **Conditions** |
+| --- | --- |
 | $150 per day | Total maximum amount payable for all councillors for period beginning 21 October 2010 and ending 30 June 2011 must not exceed $15,150. |
 
 |  |
@@ -511,6 +513,12 @@ In this determination, unless the context requires another meaning,—
 | --- |
 | **Chair car** |
 | N/A |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 **Manawatu–Wanganui Regional Council**: substituted (with effect on 8 February 2011), on 8 July 2011, by [clause 4](243-local-government-elected-members-2010-11-certain-local-authorities-amendment.md#DLM3858504) of the Local Government Elected Members (2010/11) (Certain Local Authorities) Amendment Determination 2011 (SR 2011/243).
+
+</details>
 
 <a id="DLM3569203"></a>
 
@@ -713,10 +721,9 @@ In this determination, unless the context requires another meaning,—
 | Councillor | 8,000 | 17 October 2010 |
 | Councillor (elected unopposed) (5) | 8,000 | 9 October 2010 |
 
-|  |
-| --- |
-| **Meeting fees** |
-| N/A |
+| **Meeting fees** | **Conditions** |
+| --- | --- |
+| $170 per meeting | Total maximum amount payable for all councillors for period beginning 17 October 2010 and ending 30 June 2011 must not exceed $71,400. |
 
 |  |
 | --- |
@@ -1130,6 +1137,7 @@ In this determination, unless the context requires another meaning,—
 | Committee Chair (2) | 29,808 | 11 November 2010 |
 | Deputy Committee Chair/appointed member to Paraparaumu/Raumati Community Board (2) | 26,635 | 11 November 2010 |
 | Deputy Committee Chair/appointed member, Waikanae Community Board | 26,019 | 11 November 2010 |
+| Deputy Committee Chair, Regulatory Management Committee | 24,635 | 11 November 2010 |
 | Councillor | 23,403 | 15 October 2010 |
 
 |  |
@@ -1423,7 +1431,7 @@ In this determination, unless the context requires another meaning,—
 
 | **Office** | **Annual salary ($)** | **Commencement date** |
 | --- | --- | --- |
-| Mayor | 57,200 | 22 October 2010 |
+| Mayor | 52,894 | 23 February 2011 |
 | Deputy Mayor/Chair, Coast Community Board | 28,697 | 26 October 2010 |
 | Councillor | 17,750 | 22 October 2010 |
 
@@ -1435,7 +1443,7 @@ In this determination, unless the context requires another meaning,—
 |  |
 | --- |
 | **Mayoral car** |
-| N/A |
+| Full private use |
 
 |  |
 | --- |
@@ -1456,7 +1464,7 @@ In this determination, unless the context requires another meaning,—
 
 | **Office** | **Annual salary ($)** | **Commencement date** |
 | --- | --- | --- |
-| Mayor | 103,699 | 17 October 2010 |
+| Mayor | 103,487 | 16 February 2011 |
 | Deputy Mayor | 39,118 | 3 November 2010 |
 | Committee Chair (3) | 37,418 | 3 November 2010 |
 | Committee Chair | 35,717 | 3 November 2010 |
@@ -1683,14 +1691,14 @@ In this determination, unless the context requires another meaning,—
 | **Office** | **Annual salary ($)** | **Commencement date** |
 | --- | --- | --- |
 | Mayor | 77,590 | 17 October 2010 |
-| Deputy Mayor | 27,100 | 21 October 2010 |
-| Committee Chair | 26,300 | 29 October 2010 |
-| Committee member/appointed member, Patea Community Board | 21,000 | 29 October 2010 |
-| Committee member (4) | 20,000 | 29 October 2010 |
-| Councillor/Chair, Eltham Community Board | 18,100 | 15 November 2010 |
-| Councillor/Chair, Hawera–Tangahoe Community Board | 18,100 | 22 November 2010 |
-| Councillor/appointed member, Egmont Plains Community Board | 16,000 | 29 October 2010 |
-| Councillor | 15,000 | 17 October 2010 |
+| Deputy Mayor | 27,188 | 21 October 2010 |
+| Committee Chair, Environment and Hearings Committee | 26,388 | 29 October 2010 |
+| Committee member, Environment and Hearings Committee/appointed member, Patea Community Board | 21,088 | 29 October 2010 |
+| Committee member, Environment and Hearings Committee (4) | 20,088 | 29 October 2010 |
+| Councillor/Chair, Eltham Community Board | 18,188 | 15 November 2010 |
+| Councillor/appointed member, Hawera–Tangahoe Community Board | 16,088 | 29 October 2010 |
+| Councillor/appointed member, Egmont Plains Community Board | 16,088 | 29 October 2010 |
+| Councillor | 15,088 | 17 October 2010 |
 
 |  |
 | --- |
@@ -1709,20 +1717,29 @@ In this determination, unless the context requires another meaning,—
 | **Office** | **Annual salary ($)** | **Commencement date** |
 | --- | --- | --- |
 | Chair | 6,690 | 17 November 2010 |
-| Member (except members that are councillors, in which case no remuneration payable) | 4,614 | 9 October 2010 |
+| Member (except members who are councillors, in which case no remuneration payable) | 4,614 | 9 October 2010 |
 
 |  |
 | --- |
-| *Eltham Community Board*<br>*Hawera–Tangahoe Community Board* |
+| *Eltham Community Board* |
 
 | **Office** | **Annual salary ($)** | **Commencement date** |
 | --- | --- | --- |
 | Chair | Nil\* |  |
-| Member | 4,614 | 9 October 2010 |
+| Member (except members who are councillors, in which case no remuneration payable) | 4,614 | 9 October 2010 |
 
 |  |
 | --- |
-| \*Positions filled by councillors, no additional remuneration is payable. |
+| \*Position filled by councillor, no additional remuneration is payable. |
+
+|  |
+| --- |
+| *Hawera–Tangahoe Community Board* |
+
+| **Office** | **Annual salary ($)** | **Commencement date** |
+| --- | --- | --- |
+| Chair | 6,690 | 28 March 2011 |
+| Member (except members who are councillors, in which case no remuneration payable) | 4,614 | 9 October 2010 |
 
 |  |
 | --- |
@@ -1730,7 +1747,7 @@ In this determination, unless the context requires another meaning,—
 
 | **Office** | **Annual salary ($)** | **Commencement date** |
 | --- | --- | --- |
-| Mayor | 68,983 | 14 October 2010 |
+| Mayor | 68,594 | 14 October 2010 |
 | Deputy Mayor | 26,436 | 21 October 2010 |
 | Committee Chair A | 25,080 | 28 October 2010 |
 | Committee Chair B | 21,349 | 28 October 2010 |
@@ -2395,7 +2412,7 @@ In this determination, unless the context requires another meaning,—
 
 | **Office** | **Annual salary ($)** | **Commencement date** |
 | --- | --- | --- |
-| Mayor | 87,617 | 16 October 2010 |
+| Mayor | 87,594 | 31 March 2011 |
 | Deputy Mayor | 34,700 | 17 November 2010 |
 | Committee Chair (3) | 28,300 | 2 December 2010 |
 | Councillor | 24,500 | 16 October 2010 |
@@ -2465,8 +2482,8 @@ In this determination, unless the context requires another meaning,—
 
 | **Office** | **Annual salary ($)** | **Commencement date** |
 | --- | --- | --- |
-| Mayor | 111,495 | 20 October 2010 |
-| Deputy Mayor | 51,434 | 27 October 2010 |
+| Mayor | 67,560 | 18 May 2011 |
+| Deputy Mayor | 96,474 | 18 May 2011 |
 | Committee Chair (3) | 51,434 | 27 October 2010 |
 | Councillor | 41,147 | 20 October 2010 |
 
@@ -2478,7 +2495,22 @@ In this determination, unless the context requires another meaning,—
 |  |
 | --- |
 | **Mayoral car** |
-| Private use |
+| N/A |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 **Clutha District Council**: amended (with effect for each member of the territorial authority on the date in the third column of Schedule 2 that corresponds to the office the member holds as described in the first column of that schedule), on 8 July 2011, by [clause 5](243-local-government-elected-members-2010-11-certain-local-authorities-amendment.md#DLM3858514) of the Local Government Elected Members (2010/11) (Certain Local Authorities) Amendment Determination 2011 (SR 2011/243).
+- Schedule 2 **Kapiti Coast District Council**: amended (with effect for each member of the territorial authority on the date in the third column of Schedule 2 that corresponds to the office the member holds as described in the first column of that schedule), on 8 July 2011, by [clause 6](243-local-government-elected-members-2010-11-certain-local-authorities-amendment.md#DLM3858517) of the Local Government Elected Members (2010/11) (Certain Local Authorities) Amendment Determination 2011 (SR 2011/243).
+- Schedule 2 **Opotiki District Council**: amended (with effect on 23 February 2011), on 8 July 2011, by [clause 7(1)](243-local-government-elected-members-2010-11-certain-local-authorities-amendment.md#DLM3858506) of the Local Government Elected Members (2010/11) (Certain Local Authorities) Amendment Determination 2011 (SR 2011/243).
+- Schedule 2 **Opotiki District Council**: amended (with effect on 23 February 2011), on 8 July 2011, by [clause 7(2)](243-local-government-elected-members-2010-11-certain-local-authorities-amendment.md#DLM3858506) of the Local Government Elected Members (2010/11) (Certain Local Authorities) Amendment Determination 2011 (SR 2011/243).
+- Schedule 2 **Palmerston North City Council**: amended (with effect on 16 February 2011), on 8 July 2011, by [clause 8](243-local-government-elected-members-2010-11-certain-local-authorities-amendment.md#DLM3858508) of the Local Government Elected Members (2010/11) (Certain Local Authorities) Amendment Determination 2011 (SR 2011/243).
+- Schedule 2 **South Taranaki District Council**: substituted (with effect for each member of the territorial authority on the date in the third column of Schedule 2 that corresponds to the office the member holds as described in the first column of that schedule), on 8 July 2011, by [clause 9](243-local-government-elected-members-2010-11-certain-local-authorities-amendment.md#DLM3858519) of the Local Government Elected Members (2010/11) (Certain Local Authorities) Amendment Determination 2011 (SR 2011/243).
+- Schedule 2 **South Waikato District Council**: amended (with effect for each member of the territorial authority on the date in the third column of Schedule 2 that corresponds to the office the member holds as described in the first column of that schedule), on 8 July 2011, by [clause 10](243-local-government-elected-members-2010-11-certain-local-authorities-amendment.md#DLM3858521) of the Local Government Elected Members (2010/11) (Certain Local Authorities) Amendment Determination 2011 (SR 2011/243).
+- Schedule 2 **Western Bay of Plenty District Council**: amended (with effect on 31 March 2011), on 8 July 2011, by [clause 11](243-local-government-elected-members-2010-11-certain-local-authorities-amendment.md#DLM3858510) of the Local Government Elected Members (2010/11) (Certain Local Authorities) Amendment Determination 2011 (SR 2011/243).
+- Schedule 2 **Whangarei District Council**: amended (with effect on 18 May 2011), on 8 July 2011, by [clause 12(1)](243-local-government-elected-members-2010-11-certain-local-authorities-amendment.md#DLM3858512) of the Local Government Elected Members (2010/11) (Certain Local Authorities) Amendment Determination 2011 (SR 2011/243).
+- Schedule 2 **Whangarei District Council**: amended (with effect on 18 May 2011), on 8 July 2011, by [clause 12(2)](243-local-government-elected-members-2010-11-certain-local-authorities-amendment.md#DLM3858512) of the Local Government Elected Members (2010/11) (Certain Local Authorities) Amendment Determination 2011 (SR 2011/243).
+
+</details>
 
 Dated at Wellington this 1st day of March 2011.
 
@@ -2524,7 +2556,7 @@ Date of notification in *Gazette*: 3 March 2011.
 
 ### 1 General
 
-This is a reprint of the Local Government Elected Members (2010/11) (Certain Local Authorities) Determination 2011. The reprint incorporates all the amendments to the determination as at 1 July 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Local Government Elected Members (2010/11) (Certain Local Authorities) Determination 2011. The reprint incorporates all the amendments to the determination as at 8 July 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2564,5 +2596,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Local Government Elected Members (2010/11) (Certain Local Authorities) Amendment Determination 2011](243-local-government-elected-members-2010-11-certain-local-authorities-amendment.md#DLM3858537) (SR 2011/243)
 
 Local Government Elected Members (2010/11) (Certain Local Authorities) Determination 2011 (SR 2011/31): [clause 3](#DLM3569633)
