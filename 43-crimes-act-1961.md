@@ -9,9 +9,9 @@ assent: "1961-11-01"
 
 # Crimes Act 1961
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2011-07-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2011
+**Version as at:** 13 July 2011
 
 **Assent:** 1 November 1961
 
@@ -6149,9 +6149,11 @@ Every person who is guilty of receiving is liable as follows:
 
 #### 248 Interpretation
 
-For the purposes of this section and [sections 249](#DLM330422) and [250](#DLM330425),—
+For the purposes of this section and [sections 249 to 252](#DLM330422),—
 
 **access**, in relation to any computer system, means instruct, communicate with, store data in, receive data from, or otherwise make use of any of the resources of the computer system
+
+**authorisation** includes an authorisation conferred on a person by or under an enactment or a rule of law, or by an order of a court or judicial process
 
 **computer system**—
 
@@ -6165,6 +6167,8 @@ For the purposes of this section and [sections 249](#DLM330422) and [250](#DLM33
 <details><summary>Amendment history</summary>
 
 - Section 248: substituted, on 1 October 2003, by [section 15](../2003/39-crimes-amendment-act-2003.md#DLM200200) of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 248: amended, on 13 July 2011, by [section 4(1)](../2011/29-crimes-amendment-act-2011.md#DLM3840009) of the Crimes Amendment Act 2011 (2011 No 29).
+- Section 248 **authorisation**: inserted, on 13 July 2011, by [section 4(2)](../2011/29-crimes-amendment-act-2011.md#DLM3840009) of the Crimes Amendment Act 2011 (2011 No 29).
 
 </details>
 
@@ -6240,14 +6244,12 @@ For the purposes of this section and [sections 249](#DLM330422) and [250](#DLM33
 
 (2) To avoid doubt, subsection (1) does not apply if a person who is authorised to access a computer system accesses that computer system for a purpose other than the one for which that person was given access.
 
-(3) To avoid doubt, subsection (1) does not apply if access to a computer system is gained by a law enforcement agency—
-
-- (a) under the execution of an interception warrant or search warrant; or
-- (b) under the authority of any Act or rule of the common law.
+(3) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 252: substituted, on 1 October 2003, by [section 15](../2003/39-crimes-amendment-act-2003.md#DLM200200) of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 252(3): repealed, on 13 July 2011, by [section 5](../2011/29-crimes-amendment-act-2011.md#DLM3840012) of the Crimes Amendment Act 2011 (2011 No 29).
 
 </details>
 
@@ -6255,33 +6257,25 @@ For the purposes of this section and [sections 249](#DLM330422) and [250](#DLM33
 
 #### 253 Qualified exemption to access without authorisation offence for New Zealand Security Intelligence Service
 
-[Section 252](#DLM330430) does not apply if—
-
-- (a) the person accessing a computer system is—
-  - (i) the person specified in an interception warrant issued under the [New Zealand Security Intelligence Service Act 1969](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md); or
-  - (ii) a person, or member of a class of persons, requested to give any assistance that is specified in that warrant; and
-- (b) the person accessing a computer system is doing so for the purpose of intercepting or seizing any communication, document, or thing of the kind specified in that warrant.
-
 <details><summary>Amendment history</summary>
 
-- Section 253: substituted, on 1 October 2003, by [section 15](../2003/39-crimes-amendment-act-2003.md#DLM200200) of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 253: repealed, on 13 July 2011, by [section 6](../2011/29-crimes-amendment-act-2011.md#DLM3840013) of the Crimes Amendment Act 2011 (2011 No 29).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM330434"></a>
 
 #### 254 Qualified exemption to access without authorisation offence for Government Communications Security Bureau
 
-[Section 252](#DLM330430) does not apply if the person that accesses a computer system—
-
-- (a) is authorised to access that computer system under the [Government Communications Security Bureau Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/9-government-communications-security-bureau-act-2003.md); and
-- (b) accesses that computer system in accordance with that authorisation.
-
 <details><summary>Amendment history</summary>
 
-- Section 254: substituted, on 1 October 2003, by [section 15](../2003/39-crimes-amendment-act-2003.md#DLM200200) of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 254: repealed, on 13 July 2011, by [section 6](../2011/29-crimes-amendment-act-2011.md#DLM3840013) of the Crimes Amendment Act 2011 (2011 No 29).
 
 </details>
+
+*\[Repealed\]*
 
 ### Forgery and counterfeiting
 
@@ -12264,7 +12258,7 @@ see section 1(2)
 
 #### 3 Transitional provision
 
-Section 2 shall not apply in respect of any hearing or trial that has commenced before the commencement of this Act; and in respect of any such trial, section 375Aof the principal Act (as originally enacted) shall continue to apply as if section 2 had not been enacted.
+Section 2 shall not apply in respect of any hearing or trial that has commenced before the commencement of this Act; and in respect of any such trial, section 375A of the principal Act (as originally enacted) shall continue to apply as if section 2 had not been enacted.
 
 **Crimes Amendment Act (No 2) 1995**
 
@@ -12674,7 +12668,7 @@ Despite section 384A of the Crimes Act 1961, every appeal filed before the comme
 
 ### 1 General
 
-This is a reprint of the Crimes Act 1961. The reprint incorporates all the amendments to the Act as at 1 July 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Crimes Act 1961. The reprint incorporates all the amendments to the Act as at 13 July 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -12714,6 +12708,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Crimes Amendment Act 2011](../2011/29-crimes-amendment-act-2011.md#DLM3840004) (2011 No 29)
 
 Legal Services Act 2011 (2011 No 4): [section 144](../2011/4-legal-services-act-2011.md#DLM3143015)
 
