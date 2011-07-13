@@ -9,9 +9,9 @@ assent: "1996-07-01"
 
 # Inspector-General of Intelligence and Security Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/47/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/47/en/2011-07-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 13 July 2011
 
 **Assent:** 1 July 1996
 
@@ -188,7 +188,7 @@ The Inspector-General shall give written notice to the Prime Minister of all int
 - (c) to inquire at the request of the Minister or of the Inspector-General's own motion, but subject to the concurrence of the Minister, into—
   - (i) any matter where it appears that a New Zealand person has or may have been adversely affected by any act, omission, practice, policy, or procedure of an intelligence and security agency:
   - (ii) the propriety of particular activities of an intelligence and security agency:
-- (d) without limiting the generality of paragraph (a), to review from time to time the effectiveness and appropriateness of the procedures adopted by the New Zealand Security Intelligence Service to ensure compliance with the provisions of [sections 4A to 4G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md) of the New Zealand Security Intelligence Service Act 1969 in relation to the issue and execution of interception warrants:
+- (d) without limiting the generality of paragraph (a), to review from time to time the effectiveness and appropriateness of the procedures adopted by the New Zealand Security Intelligence Service to ensure compliance with the provisions of [sections 4A to 4G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md) of the New Zealand Security Intelligence Service Act 1969 in relation to the issue and execution of intelligence warrants:
 - (da) without limiting the generality of paragraph (a), to review the effectiveness and appropriateness of the procedures adopted by the Government Communications Security Bureau to ensure compliance with the provisions of [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/9-government-communications-security-bureau-act-2003.md) of the Government Communications Security Bureau Act 2003 in relation to the issue and execution of interception warrants and computer access authorisations:
 - (e) to prepare and submit to the Minister from time to time for his or her approval programmes for the general oversight and review of each intelligence and security agency and for the discharge by the Inspector-General, in relation to each intelligence and security agency, of the particular functions specified in this section:
 - (f) to carry out any programme or amended programme or substituted programme approved by the Minister under paragraph (e).
@@ -211,6 +211,7 @@ The Inspector-General shall give written notice to the Prime Minister of all int
 
 <details><summary>Amendment history</summary>
 
+- Section 11(1)(d): amended, on 13 July 2011, by [section 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/28-new-zealand-security-intelligence-service-amendment-act-2011.md) of the New Zealand Security Intelligence Service Amendment Act 2011 (2011 No 28).
 - Section 11(1)(d): amended, on 1 September 1999, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/91-new-zealand-security-intelligence-service-amendment-act-no-2-1999.md) of the New Zealand Security Intelligence Service Amendment (No 2) Act 1999 (1999 No 91).
 - Section 11(1)(da): inserted, on 2 April 2003, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/9-government-communications-security-bureau-act-2003.md) of the Government Communications Security Bureau Act 2003 (2003 No 9).
 
@@ -560,7 +561,7 @@ the Prime Minister may exclude that matter from the copy of the report to be lai
 
 ### 1 General
 
-This is a reprint of the Inspector-General of Intelligence and Security Act 1996. The reprint incorporates all the amendments to the Act as at 1 October 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Inspector-General of Intelligence and Security Act 1996. The reprint incorporates all the amendments to the Act as at 13 July 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -600,6 +601,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+New Zealand Security Intelligence Service Amendment Act 2011 (2011 No 28): [section 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/28-new-zealand-security-intelligence-service-amendment-act-2011.md)
 
 Policing Act 2008 (2008 No 72): [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383)
 
