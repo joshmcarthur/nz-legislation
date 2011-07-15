@@ -10,15 +10,21 @@ gazetted: "2002-09-26"
 
 # Notice of Direction to Require Screening
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/310-notice-of-direction-to-require-screening.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/310-notice-of-direction-to-require-screening.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/310-notice-of-direction-to-require-screening.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/310/en/2002-09-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/310-notice-of-direction-to-require-screening.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/310-notice-of-direction-to-require-screening.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/310-notice-of-direction-to-require-screening.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/310/en/2011-07-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 September 2002
+**Version as at:** 15 July 2011
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 This notice is administered by the Ministry of Transport.
+
+<details><summary>Amendment history</summary>
+
+- Notice of Direction to Require Screening: rescinded, on 15 July 2011 (effective from 1 August 2011), by notification in the *Gazette* 2011, p 3075.
+
+</details>
 
 **Note:** This notice is published in the *Statutory Regulations 2002* in accordance with the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md). It is also published in the *Gazette* (*see* the *Gazette* 2002, p 2437).
 
@@ -51,7 +57,7 @@ Date of notification in *Gazette*: 26 September 2002.
 
 ### 1 General
 
-This is a reprint of the Notice of Direction to Require Screening. The reprint incorporates all the amendments to the notice as at 27 September 2002, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Notice of Direction to Require Screening. The reprint incorporates all the amendments to the notice as at 15 July 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -91,3 +97,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Notice of Direction to Require Screening (*Gazette* 2011, p 3075)
