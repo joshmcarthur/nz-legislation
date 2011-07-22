@@ -10,7 +10,9 @@ gazetted: "2011-03-03"
 
 # Accident Compensation (Experience Rating) Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/22-accident-compensation-experience-rating-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/22-accident-compensation-experience-rating-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/22-accident-compensation-experience-rating-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/22/en/2011-02-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/22-accident-compensation-experience-rating-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/22-accident-compensation-experience-rating-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/22-accident-compensation-experience-rating-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/22/en/2011-07-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 22 July 2011
 
 Anand Satyanand, Governor-General
 
@@ -19,6 +21,12 @@ Anand Satyanand, Governor-General
 At Wellington this 28th day of February 2011
 
 Present:<br>His Excellency the Governor-General in Council
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+These regulations are administered by the Department of Labour.
 
 Pursuant to [sections 169](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101885), [329(1)(ca)](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103497), (f), and (g) and (2), and [332](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104111) of the Accident Compensation Act 2001, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister for ACC, makes the following regulations.
 
@@ -58,20 +66,26 @@ These regulations come into force on 1 April 2011.
 
 (2) The Corporation must make the calculations for each levy payer (as described in [regulation 3(2)](#DLM3568907)) after the end of the claims activity period.
 
+(2A) The Corporation must, when making calculations involving an employer who is not an accredited employer in the applicable levy year but was an accredited employer for some or all of the experience period,—
+
+- (a) treat claims accepted by the employer when an accredited employer as claims accepted by the Corporation; and
+- (b) treat weekly compensation paid by the employer when an accredited employer as weekly compensation paid by the Corporation; and
+- (c) treat qualifying costs of treatment paid by the employer when an accredited employer as qualifying costs of treatment paid by the Corporation.
+
 (3) The Corporation must calculate the number of qualifying claims in the experience period for which it has paid weekly compensation for the employer's current or former employees or the private domestic worker or the self-employed person or the shareholder-employee.
 
-(4) For the qualifying claims described in subclause (3), the Corporation must calculate, in the following way, the total number of weekly compensation days in the claims activity period:
-
-- (a) for the first week of weekly compensation, the Corporation calculates the number by applying the following rules:
-  - (i) the number is the total of all the weekly compensation days in the week, if the total is less than 5:
-  - (ii) the number is the total of all the weekly compensation days in the week, if the total is 5 or more and the total of all the weekly compensation days in the week immediately after the first week is less than 5:
-  - (iii) the number is 7, if the total of all the weekly compensation days in the week is 5 or more and the total of all the weekly compensation days in the week immediately after the first week is 5 or more:
-- (b) for the week immediately after the first week of weekly compensation, the Corporation calculates the number in the same way as for the first week but using, for “the week immediately after the first week”, the week following the week for which the Corporation is counting the number of days:
-- (c) for subsequent weeks, the Corporation calculates the number by counting the weekly compensation days in the week.
+(4) For the qualifying claims described in subclause (3), the Corporation must calculate the total number of weekly compensation days in the claims activity period.
 
 (5) The Corporation must calculate the number of qualifying claims in the experience period involving the death of a current or former employee of the employer or the death of the private domestic worker or the self-employed person or the shareholder-employee.
 
 (6) For qualifying class 2 levy payers, the Corporation must calculate the number of qualifying claims in the experience period for which the Corporation has paid an amount greater than $500 in the claims activity period for qualifying costs of treatment.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4(2A): inserted, on 22 July 2011, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/213-accident-compensation-experience-rating-amendment-regulations-2011.md) of the Accident Compensation (Experience Rating) Amendment Regulations 2011 (SR 2011/213).
+- Regulation 4(4): substituted, on 22 July 2011, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/213-accident-compensation-experience-rating-amendment-regulations-2011.md) of the Accident Compensation (Experience Rating) Amendment Regulations 2011 (SR 2011/213).
+
+</details>
 
 <a id="DLM3568909"></a>
 
@@ -108,8 +122,6 @@ In these regulations, unless the context requires another meaning,—
 **experience period** means the 3 tax years immediately before the levy year before the applicable levy year (except as described in [regulation 24(1)](#DLM3569064))
 
 **experience rating modification** means the result of applying [regulations 15](#DLM3569007) and [16](#DLM3569054)
-
-**first week of weekly compensation** means the week starting on the day that a claimant first becomes eligible to receive weekly compensation as a result of a qualifying claim
 
 **industry peer group** has the meaning given to it by [regulation 7](#DLM3568964)
 
@@ -187,20 +199,42 @@ In these regulations, unless the context requires another meaning,—
 
 **section** means a section of the [Act](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493)
 
-**section 167(4)(a) levy** means the current portion of a Work Account levy, giving “current portion” and “Work Account levy” the meanings they have in the Accident Compensation (Work Account Levies) Regulations 2011
+**section 167(4)(a) levy**—
 
-**self-employed and shareholder-employee levy** means the levy payable by self-employed persons and shareholder-employees to purchase and maintain weekly compensation under [section 208](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102809)
+- (a) means the portion of a Work Account levy necessary to provide for the purposes referred to in [section 167(4)(a)](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101870):
+- (b) if a Work Account levy is adjusted under [section 175](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102418) or an accreditation agreement, means the amount of the portion described in paragraph (a) before the levy is adjusted
+
+**self-employed and shareholder-employee levy**—
+
+- (a) means the levy payable by self-employed persons and shareholder-employees to purchase and maintain weekly compensation under [section 208](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102809):
+- (b) if the levy described in paragraph (a) is adjusted under [section 175](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102418), means the amount of the levy before the levy is adjusted
 
 **tax year** means the period starting on 1 April and ending on 31 March
 
-**weekly compensation day** means a day for which a claimant receives weekly compensation
+**weekly compensation day** means a day within a period recorded by the Corporation as the period, or a period, of weekly compensation on a qualifying claim
 
 **whole group**—
 
 - (a) means the group consisting of—
   - (i) employers and private domestic workers and self-employed persons who paid, or were liable to pay, a [section 167(4)(a)](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101870) levy in any tax year in the experience period; and
   - (ii) self-employed persons and shareholder-employees who paid, or were liable to pay, a self-employed and shareholder-employee levy in any tax year in the experience period; and
-- (b) does not include an employer described in paragraph (a)(i) who is an accredited employer.
+- (b) does not include an employer described in paragraph (a)(i) who is an accredited employer
+
+**Work Account levy** means the levy payable by—
+
+- (a) an employer under section 168:
+- (b) a private domestic worker under [section 168A](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101878):
+- (c) a self-employed person under [section 168B](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101883).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6 **first week of weekly compensation**: revoked, on 22 July 2011, by [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/213-accident-compensation-experience-rating-amendment-regulations-2011.md) of the Accident Compensation (Experience Rating) Amendment Regulations 2011 (SR 2011/213).
+- Regulation 6 **section 167(4)(a) levy**: substituted, on 22 July 2011, by [regulation 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/213-accident-compensation-experience-rating-amendment-regulations-2011.md) of the Accident Compensation (Experience Rating) Amendment Regulations 2011 (SR 2011/213).
+- Regulation 6 **self-employed and shareholder-employee levy**: substituted, on 22 July 2011, by [regulation 5(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/213-accident-compensation-experience-rating-amendment-regulations-2011.md) of the Accident Compensation (Experience Rating) Amendment Regulations 2011 (SR 2011/213).
+- Regulation 6 **weekly compensation day**: substituted, on 22 July 2011, by [regulation 5(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/213-accident-compensation-experience-rating-amendment-regulations-2011.md) of the Accident Compensation (Experience Rating) Amendment Regulations 2011 (SR 2011/213).
+- Regulation 6 **Work Account levy**: added, on 22 July 2011, by [regulation 5(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/213-accident-compensation-experience-rating-amendment-regulations-2011.md) of the Accident Compensation (Experience Rating) Amendment Regulations 2011 (SR 2011/213).
+
+</details>
 
 <a id="DLM3568964"></a>
 
@@ -368,7 +402,7 @@ total levy x weighted adjustment.
 
 (4) In the formula in subclause (3),—
 
-- (a) **compensation days**  means the total number of weekly compensation days paid in the claims activity period for the qualifying claims of the levy payers in the applicable industry peer group in the experience period, but with any qualifying claim exceeding 365 days being counted as 365 days:
+- (a) **compensation days**  means the total number of weekly compensation days in the claims activity period for the qualifying claims of the levy payers in the applicable industry peer group in the experience period, but with any qualifying claim exceeding 365 days being counted as 365 days:
 - (b) **earnings** means the total of the liable earnings of the levy payers in the applicable industry peer group in the experience period.
 
 **Levy peers**
@@ -382,7 +416,7 @@ total levy x weighted adjustment.
 
 (6) In the formula in subclause (5),—
 
-- (a) **compensation days** means the total number of weekly compensation days paid in the claims activity period for the qualifying claims of the whole group in the applicable levy risk group in the experience period, but with any qualifying claim exceeding 365 days being counted as 365 days:
+- (a) **compensation days** means the total number of weekly compensation days in the claims activity period for the qualifying claims of the whole group in the applicable levy risk group in the experience period, but with any qualifying claim exceeding 365 days being counted as 365 days:
 - (b) **earnings** means the total of the liable earnings of the whole group in the applicable levy risk group in the experience period.
 
 **Weighting**
@@ -398,6 +432,13 @@ total levy x weighted adjustment.
 
 - (a) **industry peer group earnings** means the total of the liable earnings of the levy payers in the applicable industry peer group in the experience period:
 - (b) **risk group earnings** means the total of the liable earnings of the whole group in the applicable levy risk group in the experience period.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 13(4)(a): amended, on 22 July 2011, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/213-accident-compensation-experience-rating-amendment-regulations-2011.md) of the Accident Compensation (Experience Rating) Amendment Regulations 2011 (SR 2011/213).
+- Regulation 13(6)(a): amended, on 22 July 2011, by [regulation 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/213-accident-compensation-experience-rating-amendment-regulations-2011.md) of the Accident Compensation (Experience Rating) Amendment Regulations 2011 (SR 2011/213).
+
+</details>
 
 <a id="DLM3569006"></a>
 
@@ -517,7 +558,7 @@ total levy x weighted adjustment.
 
 (7) In the formula in subclause (6),—
 
-- (a) **compensation days**  means the total number of weekly compensation days paid in the claims activity period for the qualifying claims of the levy payer in the experience period, but with any qualifying claim exceeding 365 days being counted as 365 days:
+- (a) **compensation days**  means the total number of weekly compensation days in the claims activity period for the qualifying claims of the levy payer in the experience period, but with any qualifying claim exceeding 365 days being counted as 365 days:
 - (b) **earnings** means the total of the levy payer's liable earnings in the experience period.
 
 (8) The Corporation must calculate the experience rate of the levy payers in the applicable industry peer group using the following formula:
@@ -529,7 +570,7 @@ total levy x weighted adjustment.
 
 (9) In the formula in subclause (8),—
 
-- (a) **compensation days**  means the total number of weekly compensation days paid in the claims activity period for the qualifying claims of the levy payers in the applicable industry peer group in the experience period, but with any qualifying claim exceeding 365 days being counted as 365 days:
+- (a) **compensation days**  means the total number of weekly compensation days in the claims activity period for the qualifying claims of the levy payers in the applicable industry peer group in the experience period, but with any qualifying claim exceeding 365 days being counted as 365 days:
 - (b) **earnings** means the total of the liable earnings of the levy payers in the applicable industry peer group in the experience period.
 
 **Rehabilitation component: when result of calculation must be disregarded**
@@ -593,6 +634,13 @@ total levy x weighted adjustment.
 
 - (a) first, calculating the off-balance adjustment for the applicable non-industry peer group; and
 - (b) second, applying the off-balance adjustment to each levy payer in the applicable non-industry peer group in proportion to the unadjusted experience rating modification for the levy payer.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15(7)(a): amended, on 22 July 2011, by [regulation 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/213-accident-compensation-experience-rating-amendment-regulations-2011.md) of the Accident Compensation (Experience Rating) Amendment Regulations 2011 (SR 2011/213).
+- Regulation 15(9)(a): amended, on 22 July 2011, by [regulation 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/213-accident-compensation-experience-rating-amendment-regulations-2011.md) of the Accident Compensation (Experience Rating) Amendment Regulations 2011 (SR 2011/213).
+
+</details>
 
 <a id="DLM3569054"></a>
 
@@ -1276,18 +1324,53 @@ If the Corporation's exercise of its grouping power in regulation 18 makes a gro
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-<a id="DLM3569069"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations provide for the experience rating of persons who pay levies under the [Accident Compensation Act 2001](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) to fund the Work Account. Experience rating adjusts the amount of a person's levy in line with the claims attributable to the person that qualify for experience rating and are met from the fund.
-
-The regulations come into force on 1 April 2011.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 3 March 2011.
 
-These regulations are administered by the Department of Labour.
+**Notes**
+
+### 1 General
+
+This is a reprint of the Accident Compensation (Experience Rating) Regulations 2011. The reprint incorporates all the amendments to the regulations as at 22 July 2011, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Accident Compensation (Experience Rating) Amendment Regulations 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/213-accident-compensation-experience-rating-amendment-regulations-2011.md) (SR 2011/213)
