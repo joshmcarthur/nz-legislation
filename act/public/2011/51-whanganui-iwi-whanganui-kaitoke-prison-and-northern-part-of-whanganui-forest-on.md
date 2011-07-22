@@ -1,0 +1,195 @@
+---
+title: "Whanganui Iwi (Whanganui (Kaitoke) Prison and Northern Part of Whanganui Forest) On-account Settlement Act 2011"
+work: "act/public/2011/51"
+number: "2011 No 51"
+assent: "2011-07-22"
+---
+
+<a id="DLM2273500"></a>
+
+# Whanganui Iwi (Whanganui (Kaitoke) Prison and Northern Part of Whanganui Forest) On-account Settlement Act 2011
+
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/51-whanganui-iwi-whanganui-kaitoke-prison-and-northern-part-of-whanganui-forest-on.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/51-whanganui-iwi-whanganui-kaitoke-prison-and-northern-part-of-whanganui-forest-on.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/51-whanganui-iwi-whanganui-kaitoke-prison-and-northern-part-of-whanganui-forest-on.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/51/en/2011-07-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Assent:** 22 July 2011
+
+**Commencement:** see section 2
+
+<a id="DLM2273506"></a>
+
+## Preamble
+
+(1) The Treaty of Waitangi was signed in 1840. The terms of the Treaty of Waitangi in English and Māori are set out in [Schedule 1](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) of the Treaty of Waitangi Act 1975:
+
+(2) Recitals (3) and (4) of this Preamble present, in summary form, the background to the Deed of On-account Settlement of Historical Claims of Whanganui Iwi in relation to the Whanganui Kaitoke Prison and Part of the Whanganui Forest (the **deed of on-account settlement**) entered into by Whanganui Iwi and the Crown:
+
+(3) The agreement between the Crown and the Southern Whanganui Cluster/Tupoho working party (the **working party**) to enter into an on-account settlement was an outcome of discussions between Ngāti Apa (North Island) and the working party about aspects of the Ngāti Apa (North Island) settlement package as contained in the agreement in principle between Ngāti Apa (North Island) and the Crown (the **agreement in principle**):
+
+(4) After Ngāti Apa (North Island) had consulted with neighbouring iwi on the agreement in principle, the Crown and the working party signed the deed of on-account settlement on 31 July 2009. Whanganui Iwi and the Crown agree that the value of the transfer of the assets under the deed of on-account settlement will be taken into account when the Crown makes an offer of redress for the final settlement of the Whanganui Iwi historical claims:
+
+The Parliament of New Zealand therefore enacts as follows:
+
+<a id="DLM2273509"></a>
+
+#### 1 Title
+
+This Act is the Whanganui Iwi (Whanganui (Kaitoke) Prison and Northern Part of Whanganui Forest) On-account Settlement Act 2011.
+
+<a id="DLM2273510"></a>
+
+#### 2 Commencement
+
+This Act comes into force on the day after the date on which it receives the Royal assent.
+
+<a id="DLM2273511"></a>
+
+## Part 1 Preliminary provisions
+
+<a id="DLM2273512"></a>
+
+#### 3 Purpose
+
+The purpose of this Act is to give effect to certain provisions of the deed of on-account settlement of the Whanganui Iwi historical claims.
+
+<a id="DLM2273513"></a>
+
+#### 4 Interpretation
+
+In this Act, unless the context otherwise requires,—
+
+**business day** means the period from 9 am to 5 pm on any day of the week other than—
+
+- (a) Saturday, Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, and Labour Day; and
+- (b) a day in the period commencing with 25 December in any year and ending with the close of 15 January in the following year; and
+- (c) the day observed as the anniversary of the province of Wellington
+
+**Crown** has the meaning given to it in [section 2(1)](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989
+
+**Crown forestry assets** means the meaning given to it in [section 2(1)](../1989/99-crown-forest-assets-act-1989.md#DLM191774) of the Crown Forest Assets Act 1989
+
+**deed of on-account settlement** means the deed of on-account settlement of historical claims of Whanganui Iwi in relation to the Whanganui Kaitoke Prison and part of the Whanganui Forest between the working party on behalf of Whanganui Iwi, the trustees of the Pakaitore Trust, and the Crown dated 31 July 2009 and as amended from time to time
+
+**Ngāti Apa agreement in principle** means the agreement in principle between Ngāti Apa (North Island) and the Crown dated 12 July 2007
+
+**Ngāti Apa (North Island)** has the same meaning given to it by [section 11](../2010/129-ngati-apa-north-island-claims-settlement-act-2010.md#DLM2274863) of the Ngāti Apa (North Island) Claims Settlement Act 2010
+
+**Ngāti Apa (North Island) Deed of Settlement** means the deed of settlement of historical claims between Ngāti Apa (North Island) and the Crown dated 8 October 2008 and as amended from time to time
+
+**northern part of the Whanganui Forest** means the site described as the northern part of the Whanganui Forest (including trees) or the northern part of the Whanganui Forest (excluding trees) as applicable in Part 4 of the Schedule of the deed of on-account settlement
+
+**Pakaitore Trust** means the whenua tōpū trust established by an order of the Maori Land Court dated 28 February 2007 as amended by order of the Maori Land Court dated 21 July 2009
+
+**trustees** means the trustees of the Pakaitore Trust in their capacity as trustees of the Pakaitore Trust
+
+**trustees’ interest in the Whanganui (Kaitoke) Prison** means an undivided half share in the fee simple estate in the Whanganui (Kaitoke) Prison
+
+**unlicensed Crown forest land** has the same meaning given to it by [section 10](../2010/129-ngati-apa-north-island-claims-settlement-act-2010.md#DLM2274733) of the Ngāti Apa (North Island) Claims Settlement Act 2010
+
+**Whanganui Forest transfer date** means the later of—
+
+- (a) 30 business days after the date on which the working party gives notice in accordance with clause 3.3.2 of the deed of on-account settlement that it elects that the trustees acquire the northern part of the Whanganui Forest; or
+- (b) the actual deferred selection settlement date for the unlicensed Crown forest land under the Ngāti Apa (North Island) Deed of Settlement
+
+**Whanganui (Kaitoke) Prison** means the site described as—
+
+- (a) Whanganui Prison in Part 4 of the Schedule of the deed of on-account settlement; and
+- (b) Wanganui (Kaitoke) Prison in [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/164-corrections-wanganui-kaitoke-prison-notice-2008.md) of the Corrections (Wanganui (Kaitoke) Prison) Notice 2008
+
+**Whanganui Iwi**—
+
+- (a) means ngā uri o Te Awa Tupua o Whanganui; and
+- (b) includes all descendants of the Tupuna Rohe o Whanganui
+
+**working party** means the working party of representatives of the Southern Whanganui Cluster and Te Runanga o Tupoho formed to engage with Ngāti Apa (North Island) on the redress set out in the Ngāti Apa (North Island) agreement in principle.
+
+<a id="DLM2273544"></a>
+
+#### 5 Meaning of Whanganui Iwi historical claims
+
+In this Act, **Whanganui Iwi historical claims** means every claim (whether or not the claim has arisen or been considered, researched, registered, notified, or made by or on the date on which the deed of on-account settlement becomes unconditional under clause 6.1 of that deed) that Whanganui Iwi had at, or at any time before, that date, or may have at any time after that date, and that—
+
+- (a) is, or is founded on, a right arising—
+  - (i) from the Treaty of Waitangi or its principles; or
+  - (ii) under legislation; or
+  - (iii) at common law (including aboriginal title or customary law); or
+  - (iv) from fiduciary duty; or
+  - (v) otherwise; and
+- (b) arises from, or relates to, acts or omissions before 21 September 1992—
+  - (i) by, or on behalf of, the Crown; or
+  - (ii) by or under legislation; but
+- (c) does not include claims relating to the Whanganui River.
+
+<a id="DLM2273546"></a>
+
+#### 6 Act binds the Crown
+
+This Act binds the Crown.
+
+<a id="DLM2273547"></a>
+
+## Part 2 Transfer of Whanganui (Kaitoke) Prison and northern part of Whanganui Forest and related matters
+
+<a id="DLM2273548"></a>
+
+#### 7 Northern part of Whanganui Forest ceases to be Crown forest land
+
+On and from the Whanganui Forest transfer date, the northern part of the Whanganui Forest ceases to be Crown forest land and any Crown forestry assets associated with that land cease to be Crown forestry assets.
+
+<a id="DLM2273549"></a>
+
+#### 8 Application of Ngāti Apa (North Island) Claims Settlement Act 2010 to transfers
+
+(1) [Subpart 1](../2010/129-ngati-apa-north-island-claims-settlement-act-2010.md#DLM2274975) of Part 3 of the Ngāti Apa (North Island) Claims Settlement Act 2010 (which relates to the transfer of commercial redress properties) applies with any necessary modifications to the transfer of the trustees' interest in the Whanganui (Kaitoke) Prison and the transfer of the northern part of the Whanganui Forest to the trustees, in order to give effect to Parts 2 and 3 respectively of the deed of on-account settlement.
+
+(2) [Subpart 4](../2010/129-ngati-apa-north-island-claims-settlement-act-2010.md#DLM2274993) of Part 3 of the Ngāti Apa (North Island) Claims Settlement Act 2010 (which relates to access to protected sites) applies with any necessary modifications to the transfer of the northern part of the Whanganui Forest to the trustees, in order to give effect to Part 3 of the deed of on-account settlement.
+
+<a id="DLM2273550"></a>
+
+#### 9 Certain enactments do not apply to transfer of northern part of Whanganui Forest
+
+(1) On and from the Whanganui Forest transfer date, nothing in the enactments listed in subsection (2) applies—
+
+- (a) to the northern part of the Whanganui Forest; or
+- (b) for the benefit of Whanganui Iwi.
+
+(2) The enactments are—
+
+- (a) [sections 8A to 8HJ](../1975/114-treaty-of-waitangi-act-1975.md#DLM435544) of the Treaty of Waitangi Act 1975:
+- (b) [Part 3](../1989/99-crown-forest-assets-act-1989.md#DLM192356) of the Crown Forest Assets Act 1989.
+
+<a id="DLM2273551"></a>
+
+#### 10 Termination of obligations
+
+[Sections 7](#DLM2273548) and [8(2)](#DLM2273549) do not apply in respect of the northern part of the Whanganui Forest if the Crown's obligations terminate under clause 3.7 of the deed of on-account settlement.
+
+### Access to deed of on-account settlement
+
+<a id="DLM2273553"></a>
+
+#### 11 Access to deed of on-account settlement
+
+The chief executive of the Ministry of Justice must make copies of the deed of on-account settlement available—
+
+- (a) for inspection free of charge, and for purchase at a reasonable price, at the head office of the Ministry of Justice in Wellington on any business day; and
+- (b) free of charge on an Internet site maintained by, or on behalf of, the Ministry of Justice.
+
+**Legislative history**
+
+2009-08-25 Introduction (Bill 67–1)
+
+2009-11-19 First reading and referral to Māori Affairs Committee
+
+2010-03-18 Reported from Māori Affairs Committee (Bill 67–2)
+
+2010-09-07 Second reading
+
+2011-02-17 17 February, 6 April 2011 Committee of the whole House
+
+2011-05-03 Reported from committee of the whole House
+
+2011-07-12 Third reading
+
+2011-07-22 Royal assent
+
+This Act is administered by the Ministry of Justice.
