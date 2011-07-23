@@ -9,9 +9,9 @@ assent: "1989-07-26"
 
 # Public Finance Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2011-07-01B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2011-07-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2011
+**Version as at:** 23 July 2011
 
 **Assent:** 26 July 1989
 
@@ -3245,12 +3245,12 @@ Except as expressly authorised by any Act, the Crown must not issue securities (
   - (ii) must be paid from a Crown Bank Account; and
 - (b) all borrowing expenses incurred under a public security may be incurred without further appropriation, and must be paid without further authority, than this section.
 
-(2) In this section and [section 65E](#DLM162906), **public security** does not include a guarantee or indemnity given under [section 65ZD](#DLM162971) or the [Crown Retail Deposit Guarantee Scheme Act 2009](../2009/30-crown-retail-deposit-guarantee-scheme-act-2009.md#DLM2335717).
+(2) In this section and [section 65E](#DLM162906), **public security** does not include a guarantee or indemnity given under [section 65ZD](#DLM162971), the [Crown Retail Deposit Guarantee Scheme Act 2009](../2009/30-crown-retail-deposit-guarantee-scheme-act-2009.md#DLM2335717), or [section 125I](../2006/84-weathertight-homes-resolution-services-act-2006.md#DLM3913759) of the Weathertight Homes Resolution Services Act 2006.
 
 <details><summary>Amendment history</summary>
 
 - Section 65D: inserted, on 25 January 2005, by [section 16](../2004/113-public-finance-amendment-act-2004.md#DLM328421) of the Public Finance Amendment Act 2004 (2004 No 113).
-- Section 65D(2): amended, on 13 September 2009, by [section 10(3)](../2009/30-crown-retail-deposit-guarantee-scheme-act-2009.md#DLM2335747) of the Crown Retail Deposit Guarantee Scheme Act 2009 (2009 No 30).
+- Section 65D(2): amended, on 23 July 2011, by [section 8(2)](../2011/50-weathertight-homes-resolution-services-financial-assistance-package-amendment.md#DLM3389770) of the Weathertight Homes Resolution Services (Financial Assistance Package) Amendment Act 2011 (2011 No 50).
 
 </details>
 
@@ -4516,9 +4516,9 @@ Notwithstanding [section 14](../1957/87-summary-proceedings-act-1957.md#DLM31119
 Notwithstanding the repeal by [section 87](#DLM163176) of—
 
 - (a) *\[Repealed\]*
-- (b) Part 6A of the Reserve Bank of New Zealand Act 1964:
-- (c) section 4 of the Reserve Bank of New Zealand Amendment Act 1977 and so much of Schedule 3 as relates to section 109(2A) of the Local Authorities Loans Act 1951:
-- (d) section 4(5) of the Public Finance Amendment Act 1980,—
+- (b) *Amendment(s) incorporated in the Act(s)*:
+- (c) *Amendment(s) incorporated in the Act(s)*:
+- (d) *Amendment(s) incorporated in the Act(s)*,—
 
 those provisions shall continue to apply to—
 
@@ -5572,7 +5572,7 @@ Every reference to section 25 of the principal Act that is in a trust deed at th
 
 ### 1 General
 
-This is a reprint of the Public Finance Act 1989. The reprint incorporates all the amendments to the Act as at 1 July 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Public Finance Act 1989. The reprint incorporates all the amendments to the Act as at 23 July 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -5612,6 +5612,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Weathertight Homes Resolution Services (Financial Assistance Package) Amendment Act 2011 (2011 No 50): [section 8](../2011/50-weathertight-homes-resolution-services-financial-assistance-package-amendment.md#DLM3389770)
 
 [Public Finance (Dispute Resolution Services Limited) Order 2011](../../../secondary-legislation/pco-drafted/2011/230-public-finance-dispute-resolution-services-limited-order-2011.md#DLM3823411) (SR 2011/230)
 
