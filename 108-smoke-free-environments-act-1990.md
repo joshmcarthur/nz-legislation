@@ -9,9 +9,9 @@ assent: "1990-08-28"
 
 # Smoke-free Environments Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/108-smoke-free-environments-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/108-smoke-free-environments-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/108-smoke-free-environments-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/108/en/2010-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/108-smoke-free-environments-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/108-smoke-free-environments-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/108-smoke-free-environments-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/108/en/2011-07-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2010
+**Version as at:** 23 July 2011
 
 **Assent:** 28 August 1990
 
@@ -23,24 +23,32 @@ A general outline of these changes is set out in the notes at the end of this re
 
 This Act is administered by the Ministry of Health.
 
-An Act—
+Title
 
-- (a) to reduce the exposure of people who do not themselves smoke to any detrimental effect on their health caused by smoking by others; and
-- (b) to regulate the marketing, advertising, and promotion of tobacco products, whether directly or through the sponsoring of other products, services, or events; and
-- (c) to monitor and regulate the presence of harmful constituents in tobacco products and tobacco smoke; and
-- (d) to establish a Health Sponsorship Council
+<details><summary>Amendment history</summary>
+
+- Title: repealed, on 23 July 2011, by [section 5](../2011/53-smoke-free-environments-controls-and-enforcement-amendment-act-2011.md#DLM3640003) of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 (2011 No 53).
+
+</details>
 
 <a id="DLM223195"></a>
 
-#### 1 Short Title and commencement
+#### 1 Title and commencement
 
-(1) This Act may be cited as the Smoke-free Environments Act 1990.
+(1) This Act is the Smoke-free Environments Act 1990.
 
 (2) [Part 1](#DLM223919) shall come into force on the expiry of 3 months after the date on which this Act receives the Royal assent.
 
 (3) [Part 2](#DLM223982) shall come into force on 16 December 1990.
 
 (4) Except as provided in subsections (2) and (3), this Act shall come into force on the day after the date on which it receives the Royal assent.
+
+<details><summary>Amendment history</summary>
+
+- Section 1 heading: amended, on 23 July 2011, by [section 6(1)](../2011/53-smoke-free-environments-controls-and-enforcement-amendment-act-2011.md#DLM3640004) of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 (2011 No 53).
+- Section 1(1): amended, on 23 July 2011, by [section 6(2)](../2011/53-smoke-free-environments-controls-and-enforcement-amendment-act-2011.md#DLM3640004) of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 (2011 No 53).
+
+</details>
 
 <a id="DLM223196"></a>
 
@@ -390,6 +398,25 @@ and **advertise** has a corresponding meaning
 #### 3 Act binds the Crown
 
 This Act shall bind the Crown.
+
+<a id="DLM3913904"></a>
+
+#### 3A Purposes of this Act
+
+(1) The purposes of this Act are, in general, as follows:
+
+- (a) to reduce the exposure of people who do not themselves smoke to any detrimental effect on their health caused by smoking by others; and
+- (b) to regulate and control the marketing, advertising, and promotion of tobacco products, whether directly or through the sponsoring of other products, services, or events; and
+- (c) to monitor and regulate the presence of harmful constituents in tobacco products and tobacco smoke; and
+- (d) to establish a Health Sponsorship Council.
+
+(2) Subsection (1) does not limit or affect the particular purposes, stated in [sections 4](#DLM223921) and [21](#DLM223984), of Parts 1 and 2.
+
+<details><summary>Amendment history</summary>
+
+- Section 3A: inserted, on 23 July 2011, by [section 8](../2011/53-smoke-free-environments-controls-and-enforcement-amendment-act-2011.md#DLM3640007) of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 (2011 No 53).
+
+</details>
 
 <a id="DLM223919"></a>
 
@@ -1239,6 +1266,27 @@ purchases or attempts to purchase any tobacco product.
 
 </details>
 
+<a id="DLM3913908"></a>
+
+#### 28A Arrangements conflicting with Act have no effect
+
+(1) A term has no effect if—
+
+- (a) it is expressed or implied in an arrangement of any kind in any form; and
+- (b) compliance with it would limit or prevent compliance with [section 28(1) or (2)](#DLM224305).
+
+(2) The arrangement may be a contract, or a legally binding or other agreement, undertaking, or understanding.
+
+(3) Subsection (2) does not limit subsection (1).
+
+(4) A person who is, or is claiming through or under, a party to the arrangement may (regardless of whether it is a contract) seek relief under the [Illegal Contracts Act 1970](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/129-illegal-contracts-act-1970.md) (which applies with the necessary modifications) as if compliance with the term were performance, in a way that gives rise to illegality, of a provision of a contract.
+
+<details><summary>Amendment history</summary>
+
+- Section 28A: inserted, on 23 July 2011, by [section 11](../2011/53-smoke-free-environments-controls-and-enforcement-amendment-act-2011.md#DLM3418531) of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 (2011 No 53).
+
+</details>
+
 <a id="DLM224309"></a>
 
 #### 29 Tobacco product not to be advertised or labelled as suitable for chewing, etc
@@ -1294,9 +1342,9 @@ purchases or attempts to purchase any tobacco product.
 
 <a id="DLM224315"></a>
 
-#### 30 Sale of tobacco products and herbal smoking products to people under 18 prohibited
+#### 30 Sale, and sellers' arranging or effecting delivery, of tobacco products and herbal smoking products to people under 18 prohibited
 
-(1) No person may sell a tobacco product or herbal smoking product to a person younger than 18 years.
+(1) No person may sell a tobacco product or herbal smoking product, or having sold it to a person of any age deliver it or arrange for it to be delivered, to a person younger than 18 years.
 
 (2) It is a defence to a charge in respect of a contravention of subsection (1) if the person charged proves that the contravention occurred without his or her knowledge and that he or she took reasonable precautions and exercised due diligence to prevent the contravention of that subsection.
 
@@ -1314,6 +1362,8 @@ purchases or attempts to purchase any tobacco product.
 <details><summary>Amendment history</summary>
 
 - Section 30: substituted, on 11 December 2003, by [section 21](../2003/127-smoke-free-environments-amendment-act-2003.md#DLM235572) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
+- Section 30 heading: amended, on 23 July 2011, by [section 13(1)](../2011/53-smoke-free-environments-controls-and-enforcement-amendment-act-2011.md#DLM3418536) of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 (2011 No 53).
+- Section 30(1): amended, on 23 July 2011, by [section 13(2)](../2011/53-smoke-free-environments-controls-and-enforcement-amendment-act-2011.md#DLM3418536) of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 (2011 No 53).
 
 </details>
 
@@ -1559,7 +1609,7 @@ No manufacturer or importer may offer for sale or export any tobacco product or 
 
 <a id="DLM224380"></a>
 
-#### 36 Offences in respect of smoking products
+#### 36 Offences in respect of tobacco products and herbal smoking products
 
 (1) Every person who, without reasonable excuse, publishes any advertisement for a tobacco product in contravention of [section 22](#DLM223988) commits an offence and is liable,—
 
@@ -1597,12 +1647,18 @@ No manufacturer or importer may offer for sale or export any tobacco product or 
 - (a) permits an automatic vending machine that dispenses or is capable of dispensing tobacco products or herbal smoking products to be located in a place to which members of the public have access; or
 - (b) permits a tobacco product or herbal smoking product to be sold by way of an automatic vending machine in a place to which members of the public have access.
 
-(6) Every person commits an offence and is liable to a fine not exceeding $2,000 who—
+(6) Every person who sells a tobacco product, or who having sold it delivers it or arranges for it to be delivered, in contravention of [section 30(1)](#DLM224315) commits an offence and is liable,—
 
-- (a) sells a tobacco product or herbal smoking product in contravention of [section 30(1)](#DLM224315); or
-- (b) supplies a tobacco product or herbal smoking product in a public place in contravention of [section 30AA(1)](#DLM224318).
+- (a) in the case of a person who is a body corporate, to a fine not exceeding $10,000; and
+- (b) in the case of a person who is not a body corporate, to a fine not exceeding $5,000.
 
-(7) Every retailer of tobacco products who fails, without reasonable excuse, to display the notice required by [section 30(6)](#DLM224315) commits an offence and is liable to a fine not exceeding $2,000.
+(6A) Every person who sells a herbal smoking product, or who having sold it delivers it or arranges for it to be delivered, in contravention of [section 30(1)](#DLM224315) commits an offence and is liable to a fine not exceeding $2,000.
+
+(6B) Every person who supplies a tobacco product or herbal smoking product in a public place in contravention of [section 30AA(1)](#DLM224318) commits an offence and is liable to a fine not exceeding $2,000.
+
+(7) Every person who offers a tobacco product or herbal smoking product for sale by retail and who fails, without reasonable excuse, to display in accordance with [section 30(6)](#DLM224315) the point-of-sale purchase age information sign or signs required by section 30(6) commits an offence and is liable to a fine not exceeding $2,000.
+
+(7AAA) Every person who offers a tobacco product or herbal smoking product for Internet sale (by retail or wholesale) and who fails, without reasonable excuse, to make visible in accordance with [section 30(6A)](#DLM224315) the purchase age information or warnings required by section 30(6A) commits an offence and is liable to a fine not exceeding $2,000.
 
 (7AA) Every person commits an offence who fails to comply with an order under [section 30AB(2)](#DLM224320); and is liable,—
 
@@ -1642,13 +1698,16 @@ commits an offence and is liable to a fine not exceeding $10,000.
 
 <details><summary>Amendment history</summary>
 
-- Section 36 heading: amended, on 11 December 2003, by [section 26(1)](../2003/127-smoke-free-environments-amendment-act-2003.md#DLM235589) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
+- Section 36 heading: amended, on 23 July 2011, by [section 15(1)](../2011/53-smoke-free-environments-controls-and-enforcement-amendment-act-2011.md#DLM3418541) of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 (2011 No 53).
 - Section 36(1A): inserted, on 11 December 2003, by [section 26(2)](../2003/127-smoke-free-environments-amendment-act-2003.md#DLM235589) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 36(4A): inserted, on 11 December 2003, by [section 26(3)](../2003/127-smoke-free-environments-amendment-act-2003.md#DLM235589) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 36(5A): inserted, on 10 December 2004, by [section 26(4)](../2003/127-smoke-free-environments-amendment-act-2003.md#DLM235589) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 36(5B): inserted, on 10 December 2004, by [section 26(4)](../2003/127-smoke-free-environments-amendment-act-2003.md#DLM235589) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
-- Section 36(6): substituted, on 11 December 2003, by [section 26(5)](../2003/127-smoke-free-environments-amendment-act-2003.md#DLM235589) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
-- Section 36(7): substituted, on 29 July 1997, by [section 12](../1997/32-smoke-free-environments-amendment-act-1997.md#DLM409927) of the Smoke-free Environments Amendment Act 1997 (1997 No 32).
+- Section 36(6): substituted, on 23 July 2011, by [section 15(6)](../2011/53-smoke-free-environments-controls-and-enforcement-amendment-act-2011.md#DLM3418541) of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 (2011 No 53).
+- Section 36(6A): inserted, on 23 July 2011, by [section 15(6)](../2011/53-smoke-free-environments-controls-and-enforcement-amendment-act-2011.md#DLM3418541) of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 (2011 No 53).
+- Section 36(6B): inserted, on 23 July 2011, by [section 15(6)](../2011/53-smoke-free-environments-controls-and-enforcement-amendment-act-2011.md#DLM3418541) of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 (2011 No 53).
+- Section 36(7): substituted, on 23 July 2011, by [section 15(6)](../2011/53-smoke-free-environments-controls-and-enforcement-amendment-act-2011.md#DLM3418541) of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 (2011 No 53).
+- Section 36(7AAA): inserted, on 23 July 2011, by [section 15(6)](../2011/53-smoke-free-environments-controls-and-enforcement-amendment-act-2011.md#DLM3418541) of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 (2011 No 53).
 - Section 36(7AA): inserted, on 10 March 2004, by [section 26(6)](../2003/127-smoke-free-environments-amendment-act-2003.md#DLM235589) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 36(7A): inserted, on 29 July 1997, by [section 12](../1997/32-smoke-free-environments-amendment-act-1997.md#DLM409927) of the Smoke-free Environments Amendment Act 1997 (1997 No 32).
 - Section 36(8): substituted, on 29 July 1997, by [section 12](../1997/32-smoke-free-environments-amendment-act-1997.md#DLM409927) of the Smoke-free Environments Amendment Act 1997 (1997 No 32).
@@ -1708,6 +1767,97 @@ commits an offence and is liable to a fine not exceeding $10,000.
 
 </details>
 
+<a id="DLM3913926"></a>
+
+#### 38A Infringement offences
+
+In this section and [sections 38B to 39](#DLM3913931),—
+
+**infringement fee**, in relation to an infringement offence, means an amount—
+
+- (a) prescribed for the purposes of this section in regulations made under [section 39(1)(ik)](#DLM224397); and
+- (b) not exceeding the maximum infringement fee amount specified for that offence (in the relevant paragraph of the definition in this section of infringement offence)
+
+**infringement offence** means an offence that is an offence against a section, and that relates to contravening the section or sections, specified in any one of the following paragraphs (and that has the maximum infringement fee amount specified in that paragraph):
+
+- (a) [section 36(5)](#DLM224380), but only so far as it relates to contravening [section 29(1)](#DLM224309) (on publishing an advertisement for a tobacco product that directly or indirectly states or suggests that the product is suitable for chewing or for any other oral use (other than smoking)) or [section 29(2)](#DLM224309) (on importing for sale, selling, packing, or distributing a tobacco product labelled or otherwise described as suitable for chewing, or for any other oral use (other than smoking))—maximum infringement fee amount $1,000:
+- (b) [section 36(5A)](#DLM224380) (which relates to contravening [section 29A(2)](#DLM224311), which relates to distributing a tobacco product to which [section 29A(1)](#DLM3913908) applies, or supplying a tobacco product to which section 29A(1) applies to another person for later distribution, or, in the case of a retailer, supplying a tobacco product to which section 29A(1) applies to another person for the purpose of that retailer's business)—maximum infringement fee amount $1,000:
+- (c) [section 36(5B)](#DLM224380) (which relates to contravening [section 29B](#DLM224313), which relates to permitting an automatic vending machine that dispenses or is capable of dispensing tobacco products or herbal smoking products to be located in a place to which members of the public have access, and also to permitting a tobacco product or herbal smoking product to be sold by way of an automatic vending machine in a place to which members of the public have access)—maximum infringement fee amount $400:
+- (d) [section 36(6)](#DLM224380) (which relates to contravening [section 30(1)](#DLM224315) by selling, or after selling them delivering or arranging for the delivery of, tobacco products to people younger than 18 years)—maximum infringement fee amount $1,000:
+- (e) [section 36(6A)](#DLM224380) (which relates to contravening [section 30(1)](#DLM224315) by selling, or after selling them delivering or arranging for the delivery of, herbal smoking products to people younger than 18 years)—maximum infringement fee amount $400:
+- (f) [section 36(7A)](#DLM224380) (which relates to contravening [section 30A(2) or (3)](#DLM224324), both of which impose restrictions on the sale of certain tobacco products in small quantities)—maximum infringement fee amount $400:
+- (g) [section 36A(2)](#DLM224391) (which relates to contravening [section 36A(1)](#DLM224391), which prohibits sale of a toy tobacco product to a person younger than 18 years)—maximum infringement fee amount $400.
+
+1989 No 63 [s 162A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 38A: inserted, on 23 July 2011, by [section 16(1)](../2011/53-smoke-free-environments-controls-and-enforcement-amendment-act-2011.md#DLM3418543) of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 (2011 No 53).
+
+</details>
+
+<a id="DLM3913931"></a>
+
+#### 38B Commission of infringement offences
+
+A person who is alleged to have committed an infringement offence may either—
+
+- (a) be proceeded against for the alleged offence by the laying of an information under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742); or
+- (b) be served with an infringement notice as provided for in [section 38C](#DLM3913932).
+
+1989 No 63 [s 162B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 38B: inserted, on 23 July 2011, by [section 16(1)](../2011/53-smoke-free-environments-controls-and-enforcement-amendment-act-2011.md#DLM3418543) of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 (2011 No 53).
+
+</details>
+
+<a id="DLM3913932"></a>
+
+#### 38C Infringement notices
+
+(1) If an enforcement officer observes a person committing an infringement offence, or he or she has reasonable cause to believe that such an offence is being or has been committed by that person, an infringement notice in respect of that offence may be served on that person.
+
+(2) Any enforcement officer (not necessarily the person who issued the notice) may deliver the infringement notice (or a copy of it) to the person alleged to have committed an infringement offence personally or by post addressed to that person's last known place of residence or business.
+
+(3) For the purposes of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), an infringement notice (or a copy of it) sent to a person under subsection (2) is to be treated as having been served on that person when it was posted.
+
+(4) Every infringement notice must be in the prescribed form and must contain the following particulars:
+
+- (a) such details of the alleged infringement offence as are sufficient fairly to inform a person of the time, place, and nature of the alleged offence; and
+- (b) the amount of the infringement fee; and
+- (c) the address of the place at which the infringement fee may be paid; and
+- (d) the time within which the infringement fee must be paid; and
+- (e) a summary of the provisions of [section 21(10)](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957; and
+- (f) a statement that the person served with the notice has a right to request a hearing; and
+- (g) a statement of what will happen if the person served with the notice neither pays the infringement fee nor requests a hearing; and
+- (h) any other particulars that may be prescribed.
+
+(5) If an infringement notice has been issued under this section, the procedure under [section 21](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957 may be used in respect of the offence to which the infringement notice relates; and, in that case, the provisions of that section apply with all necessary modifications.
+
+1989 No 63 [s 162C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 38C: inserted, on 23 July 2011, by [section 16(1)](../2011/53-smoke-free-environments-controls-and-enforcement-amendment-act-2011.md#DLM3418543) of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 (2011 No 53).
+
+</details>
+
+<a id="DLM3913933"></a>
+
+#### 38D Payment of infringement fees
+
+All infringement fees paid in respect of infringement offences must be paid into a Crown Bank Account.
+
+1989 No 63 [s 162D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 38D: inserted, on 23 July 2011, by [section 16(1)](../2011/53-smoke-free-environments-controls-and-enforcement-amendment-act-2011.md#DLM3418543) of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 (2011 No 53).
+
+</details>
+
 ### Miscellaneous provisions
 
 <a id="DLM224397"></a>
@@ -1727,6 +1877,8 @@ commits an offence and is liable to a fine not exceeding $10,000.
 - (h) prescribing the method of determining the constituents of tobacco products or herbal smoking products, and the smoke produced from their combustion:
 - (i) prescribing the form and manner in which returns and reports are to be filed under [section 35](#DLM224377):
 - (ia) prescribing for the purposes of [section 23(1)(a)(ii)](#DLM223989) requirements with which the exposure of tobacco products for sale in a retailer's place of business must comply:
+- (ik) prescribing for the purposes of [section 38A](#DLM3913926) the infringement fee or infringement fees payable in respect of different kinds of infringement offences:
+- (il) prescribing for the purposes of (and for the purposes of the procedure in [section 21](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957 as modified and applied by) [section 38C](#DLM3913932) the form of infringement notices and reminder notices for infringement offences, and any other particulars to be contained in infringement notices and reminder notices:
 - (j) providing for such other matters as are contemplated by or necessary for giving full effect to the provisions of this Part or its due administration.
 
 (2) *\[Repealed\]*
@@ -1782,6 +1934,8 @@ commits an offence and is liable to a fine not exceeding $10,000.
 - Section 39(1)(ga): amended, on 10 December 2004, by [section 28(1)(d)](../2003/127-smoke-free-environments-amendment-act-2003.md#DLM235592) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 39(1)(h): amended, on 10 December 2004, by [section 28(1)(e)](../2003/127-smoke-free-environments-amendment-act-2003.md#DLM235592) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 39(1)(ia): inserted, on 10 December 2004, by [section 28(2)](../2003/127-smoke-free-environments-amendment-act-2003.md#DLM235592) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
+- Section 39(1)(ik): inserted, on 23 July 2011, by [section 17(4)](../2011/53-smoke-free-environments-controls-and-enforcement-amendment-act-2011.md#DLM3418553) of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 (2011 No 53).
+- Section 39(1)(il): inserted, on 23 July 2011, by [section 17(4)](../2011/53-smoke-free-environments-controls-and-enforcement-amendment-act-2011.md#DLM3418553) of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 (2011 No 53).
 - Section 39(2): repealed, on 29 July 1997, by [section 14(4)](../1997/32-smoke-free-environments-amendment-act-1997.md#DLM409929) of the Smoke-free Environments Amendment Act 1997 (1997 No 32).
 - Section 39(3): added, on 10 December 2004, by [section 28(3)](../2003/127-smoke-free-environments-amendment-act-2003.md#DLM235592) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 39(4): added, on 10 December 2004, by [section 28(3)](../2003/127-smoke-free-environments-amendment-act-2003.md#DLM235592) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
@@ -1842,6 +1996,32 @@ commits an offence and is liable to a fine not exceeding $10,000.
 
 </details>
 
+<a id="DLM3913972"></a>
+
+#### 41AA Purposes of Smoke-free Environments (Controls and Enforcement) Amendment Act 2011
+
+(1) The purpose of [Part 1](../2011/53-smoke-free-environments-controls-and-enforcement-amendment-act-2011.md#DLM3418514) of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 is to amend this Act so that it—
+
+- (a) generally prohibits the display of tobacco products in or at the outside of retail and other sales outlets, but also provides for temporary transitional exemptions from compliance during a 12-month transition period:
+- (b) prohibits the display, on the outside of retail premises, of retailers' names or trading names that are or include words, phrases, trade marks, or company names that have the effect of advertising the availability of tobacco products:
+- (c) treats sales-outlet notices or signs and Internet-sales messages that are or include tobacco product health or purchase age information or warnings as prohibited advertisements unless those sales-outlet notices or signs or Internet-sales messages are ones that it requires or permits:
+- (d) requires people who offer tobacco products or herbal smoking products for Internet sale to make visible on their Internet sites health and purchase age information or warnings:
+- (e) prohibits (more fully, or for the first time) manufacturers, importers, distributors, and retailers of tobacco products from sponsoring activities involving the use of tobacco product trade marks:
+- (f) prohibits manufacturers, importers, distributors, and retailers of tobacco products from sponsoring activities involving exclusive supply arrangements:
+- (g) facilitates the enforcement of prohibitions on distribution or supply of tobacco products free of charge or at a reduced charge, or with rewards, by providing that a term of an arrangement has no effect if compliance with the term would prevent or limit compliance with those prohibitions:
+- (h) is adjusted by related amendments and repeals.
+
+(2) The purpose of [Part 2](../2011/53-smoke-free-environments-controls-and-enforcement-amendment-act-2011.md#DLM3418537) of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 is to amend this Act so that—
+
+- (a) it makes an infringement notice scheme available to enforce specified prohibitions, including the prohibitions on the sale of tobacco products and herbal smoking products to people younger than 18 years:
+- (b) its provisions relating to offences, regulations, and amendments are adjusted in the light of the amendments made to it by that Amendment Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 41AA: inserted, on 23 July 2011, by [section 19](../2011/53-smoke-free-environments-controls-and-enforcement-amendment-act-2011.md#DLM3418556) of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 (2011 No 53).
+
+</details>
+
 <a id="DLM224716"></a>
 
 ## Part 2A Powers of enforcement officers
@@ -1894,10 +2074,10 @@ commits an offence and is liable to a fine not exceeding $10,000.
 
 #### 41B Requirement to give identifying information
 
-(1) An enforcement officer who at any time believes on reasonable grounds that within the previous 14 days tobacco products or herbal smoking products have been sold to a person younger than 18 years in a place where tobacco products or herbal smoking products are sold from time to time—
+(1) An enforcement officer who at any time believes on reasonable grounds that within the previous 14 days tobacco products or herbal smoking products have been sold, or have after they are sold been delivered, to a person younger than 18 years in or from a place where tobacco products or herbal smoking products are sold, or after they are sold (at that place or another place) are delivered, from time to time—
 
-- (a) may, while the person the officer believes on reasonable grounds to have sold the products is in the place, require the person to give the officer his or her name and address; and
-- (b) may require a person in the place who appears to be in charge of the place or any part of it to give the officer the name and address of (or, if the address is not within the person's knowledge, the name and any other identifying information within the person's knowledge relating to) any person the officer believes on reasonable grounds to have sold the products other than a person in charge of the place.
+- (a) may, while the person the officer believes on reasonable grounds to have sold, or to have after they are sold delivered or arranged the delivery of, the products is in the place, require the person to give the officer his or her name and address; and
+- (b) may require a person in the place who appears to be in charge of the place or any part of it to give the officer the name and address of (or, if the address is not within the person's knowledge, the name and any other identifying information within the person's knowledge relating to) any person the officer believes on reasonable grounds to have sold, or to have after they are sold delivered or arranged the delivery of, the products other than a person in charge of the place.
 
 (2) An enforcement officer who suspects that a person is younger than 17 years must not under subsection (1)(a) require the person to give the officer his or her name and address unless—
 
@@ -1909,6 +2089,10 @@ commits an offence and is liable to a fine not exceeding $10,000.
 <details><summary>Amendment history</summary>
 
 - Section 41B: inserted, on 10 March 2004, by [section 29](../2003/127-smoke-free-environments-amendment-act-2003.md#DLM235593) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
+- Section 41B(1): amended, on 23 July 2011, by [section 20(1)](#DLM223977) of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 (2011 No 53).
+- Section 41B(1): amended, on 23 July 2011, by [section 20(2)](#DLM223977) of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 (2011 No 53).
+- Section 41B(1)(a): amended, on 23 July 2011, by [section 20(3)](#DLM223977) of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 (2011 No 53).
+- Section 41B(1)(b): amended, on 23 July 2011, by [section 20(3)](#DLM223977) of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 (2011 No 53).
 
 </details>
 
@@ -1922,13 +2106,14 @@ commits an offence and is liable to a fine not exceeding $10,000.
 - (b) finding out the extent to which this Act is not being complied with in or in respect of the place entered:
 - (c) exercising the powers given by [section 41B](#DLM224720).
 
-(2) The powers given by [section 41B](#DLM224720) must be used only for, and only to the extent necessary for, finding out the name and address of (or, if the address is not within the knowledge of the person asked, the name and any other identifying information within the person's knowledge relating to) a person the enforcement officer concerned believes to have sold tobacco products or herbal smoking products to a person younger than 18 years in a place where tobacco products or herbal smoking products are sold from time to time.
+(2) The powers given by [section 41B](#DLM224720) must be used only for, and only to the extent necessary for, finding out the name and address of (or, if the address is not within the knowledge of the person asked, the name and any other identifying information within the person's knowledge relating to) a person the enforcement officer concerned believes to have sold, or to have after selling them delivered or arranged the delivery of, tobacco products or herbal smoking products to a person younger than 18 years in or from a place where tobacco products or herbal smoking products are sold, or having been sold (at that place or another place) are delivered, from time to time.
 
 (3) This section does not prevent an enforcement officer from using in proceedings for an offence against this Act evidence obtained during the lawful exercise of any of the powers given by [sections 41A](#DLM224718) and [41B](#DLM224720).
 
 <details><summary>Amendment history</summary>
 
 - Section 41C: inserted, on 10 March 2004, by [section 29](../2003/127-smoke-free-environments-amendment-act-2003.md#DLM235593) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
+- Section 41C(2): substituted, on 23 July 2011, by [section 21](#DLM223984) of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 (2011 No 53).
 
 </details>
 
@@ -2330,7 +2515,7 @@ Every person commits an offence, and is liable on summary conviction to a fine n
 
 ### 1 General
 
-This is a reprint of the Smoke-free Environments Act 1990. The reprint incorporates all the amendments to the Act as at 1 April 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Smoke-free Environments Act 1990. The reprint incorporates all the amendments to the Act as at 23 July 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2370,6 +2555,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Smoke-free Environments (Controls and Enforcement) Amendment Act 2011](../2011/53-smoke-free-environments-controls-and-enforcement-amendment-act-2011.md#DLM3418502) (2011 No 53)
 
 Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34): [section 861](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401902)
 
