@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2011-05-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2011-07-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 May 2011
+**Version as at:** 23 July 2011
 
 **Assent:** 20 December 1994
 
@@ -8443,24 +8443,25 @@ the Commissioner may take action under subsection (6).
 
 (1) The purpose of this section is to facilitate the exchange of information between the Inland Revenue Department and the Ministry of Justice for the purpose of establishing an information matching programme to enable the Ministry of Justice to locate any fines defaulter.
 
-(2) For the purpose of this section, any authorised officer of the Ministry of Justice may from time to time supply to the Commissioner any fines defaulter information held by that department.
+(2) For the purpose of this section, any authorised officer of the Ministry of Justice may from time to time supply to the Commissioner any fines defaulter information held by that Ministry.
 
 (3) If, in relation to any fines defaulter, information is supplied by any authorised officer of the Ministry of Justice to the Commissioner, the Commissioner may compare that information with any information held by the Commissioner which relates to the fines defaulter.
 
-(4) If the Commissioner has information relating to the fines defaulter, the Commissioner may supply to an authorised officer of the Ministry of Justice all or any of the following information that is held by the Commissioner in relation to that fines defaulter:
+(4) If the Commissioner has information relating to the fines defaulter, the Commissioner may supply to an authorised officer of the Ministry of Justice all or any of the following information that is held by the Commissioner in relation to the fines defaulter:
 
 - (a) the last known address of the fines defaulter; and
-- (b) if applicable, the date when that address was most recently changed; and
-- (c) the telephone number of the fines defaulter; and
-- (d) the name of the employer of the fines defaulter; and
-- (e) the address of the employer of the fines defaulter; and
-- (f) the telephone number of the employer of the fines defaulter.
+- (b) the last known telephone number of the fines defaulter; and
+- (c) the name of the last known employer of the fines defaulter; and
+- (d) the address of the last known employer of the fines defaulter; and
+- (e) the telephone number of the last known employer of the fines defaulter.
+
+(4A) For each item of information to be supplied under subsection (4), the Commissioner must include the date when the information was most recently updated.
 
 (5) The provisions of this section apply despite any other provision of this Act.
 
 (6) In this section, unless the context otherwise requires,—
 
-**authorised officer**, in relation to the Ministry of Justice, means any officer, employee, or agent of that department who is authorised by the chief executive to supply information to or receive information from the Commissioner under this section
+**authorised officer**, in relation to the Ministry of Justice, means any officer, employee, or agent of that Ministry who is authorised by the chief executive to supply information to or receive information from the Commissioner under this section
 
 **chief executive** means the chief executive of the Ministry of Justice
 
@@ -8482,16 +8483,15 @@ the Commissioner may take action under subsection (6).
 <details><summary>Amendment history</summary>
 
 - Section 85A: inserted, on 1 November 1998, by [section 30](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428872) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
-- Section 85A(1): amended, on 1 October 2003, pursuant to [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
-- Section 85A(2): amended, on 1 October 2003, pursuant to [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
-- Section 85A(3): amended, on 1 October 2003, pursuant to [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
-- Section 85A(4): amended, on 1 October 2003, pursuant to [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
-- Section 85A(4)(c): substituted, on 10 April 2006, by [section 4(1)](../2006/14-tax-administration-amendment-act-2006.md#DLM372716) of the Tax Administration Amendment Act 2006 (2006 No 14).
-- Section 85A(4)(d): added, on 10 April 2006, by [section 4(1)](../2006/14-tax-administration-amendment-act-2006.md#DLM372716) of the Tax Administration Amendment Act 2006 (2006 No 14).
-- Section 85A(4)(e): added, on 10 April 2006, by [section 4(1)](../2006/14-tax-administration-amendment-act-2006.md#DLM372716) of the Tax Administration Amendment Act 2006 (2006 No 14).
-- Section 85A(4)(f): added, on 10 April 2006, by [section 4(1)](../2006/14-tax-administration-amendment-act-2006.md#DLM372716) of the Tax Administration Amendment Act 2006 (2006 No 14).
-- Section 85A(6) **authorised officer**: amended, on 1 October 2003, pursuant to [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
-- Section 85A(6) **chief executive**: amended, on 1 October 2003, pursuant to [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
+- Section 85A(1): amended, on 23 July 2011, by [section 4(1)](../2011/49-tax-administration-amendment-act-2011.md#DLM3558802) of the Tax Administration Amendment Act 2011 (2011 No 49).
+- Section 85A(2): amended, on 23 July 2011, by [section 4(2)(a)](../2011/49-tax-administration-amendment-act-2011.md#DLM3558802) of the Tax Administration Amendment Act 2011 (2011 No 49).
+- Section 85A(2): amended, on 23 July 2011, by [section 4(2)(b)](../2011/49-tax-administration-amendment-act-2011.md#DLM3558802) of the Tax Administration Amendment Act 2011 (2011 No 49).
+- Section 85A(3): amended, on 23 July 2011, by [section 4(3)](../2011/49-tax-administration-amendment-act-2011.md#DLM3558802) of the Tax Administration Amendment Act 2011 (2011 No 49).
+- Section 85A(4): substituted, on 23 July 2011, by [section 4(4)](../2011/49-tax-administration-amendment-act-2011.md#DLM3558802) of the Tax Administration Amendment Act 2011 (2011 No 49).
+- Section 85A(4A): inserted, on 23 July 2011, by [section 4(4)](../2011/49-tax-administration-amendment-act-2011.md#DLM3558802) of the Tax Administration Amendment Act 2011 (2011 No 49).
+- Section 85A(6) **authorised officer**: amended, on 23 July 2011, by [section 4(5)(a)](../2011/49-tax-administration-amendment-act-2011.md#DLM3558802) of the Tax Administration Amendment Act 2011 (2011 No 49).
+- Section 85A(6) **authorised officer**: amended, on 23 July 2011, by [section 4(5)(b)](../2011/49-tax-administration-amendment-act-2011.md#DLM3558802) of the Tax Administration Amendment Act 2011 (2011 No 49).
+- Section 85A(6) **chief executive**: amended, on 23 July 2011, by [section 4(6)](../2011/49-tax-administration-amendment-act-2011.md#DLM3558802) of the Tax Administration Amendment Act 2011 (2011 No 49).
 - Section 85A(6) **fines defaulter**: substituted, on 10 April 2006, by [section 4(2)](../2006/14-tax-administration-amendment-act-2006.md#DLM372716) of the Tax Administration Amendment Act 2006 (2006 No 14).
 - Section 85A(6) **fines defaulter** paragraph (e): added, on 1 July 2010, by [section 10](../2009/42-sentencing-offender-levy-amendment-act-2009.md#DLM2251002) of the Sentencing (Offender Levy) Amendment Act 2009 (2009 No 42).
 - Section 85A(6) **fines defaulter information**: substituted, on 10 April 2006, by [section 4(2)](../2006/14-tax-administration-amendment-act-2006.md#DLM372716) of the Tax Administration Amendment Act 2006 (2006 No 14).
@@ -20741,7 +20741,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 ### 1 General
 
-This is an eprint of the Tax Administration Act 1994. The eprint incorporates all the amendments to the Act as at 24 May 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Tax Administration Act 1994. The eprint incorporates all the amendments to the Act as at 23 July 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -20750,6 +20750,8 @@ Relevant provisions of any amending enactments that contain transitional, saving
 This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Tax Administration Amendment Act 2011](../2011/49-tax-administration-amendment-act-2011.md#DLM3558805) (2011 No 49)
 
 Taxation (Canterbury Earthquake Measures) Act 2011 (2011 No 24): [section 12](../2011/24-taxation-canterbury-earthquake-measures-act-2011.md#DLM3691731)
 
