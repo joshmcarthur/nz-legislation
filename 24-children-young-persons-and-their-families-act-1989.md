@@ -9,9 +9,9 @@ assent: "1989-05-27"
 
 # Children, Young Persons, and Their Families Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/24/en/2011-05-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/24/en/2011-07-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 May 2011
+**Version as at:** 23 July 2011
 
 **Assent:** 27 May 1989
 
@@ -162,8 +162,8 @@ An Act to reform the law relating to children and young persons who are in need 
 
 **traffic offence** means—
 
-- (a) any offence against the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612), or against any regulation or bylaw made under either of those Acts:
-- (b) any offence against any regulation or bylaw made under any other Act if the offence relates to the use of vehicles or parking places or transport stations
+- (a) any offence against the [Road User Charges Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md), the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612), or the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229) or against any regulation, rule, or bylaw made under any of those Acts:
+- (b) any offence against any regulation, rule, or bylaw made under any other Act if the offence relates to the use of motor vehicles or parking places or transport stations
 
 **victim** means a person who, through or by means of an offence, suffers physical or emotional harm, or loss of or damage to property; and where an offence results in death, the term includes the members of the immediate family of the deceased
 
@@ -235,8 +235,7 @@ but nothing in this subsection shall—
 - Section 2(1) **Social Welfare District** or **District**: repealed, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 2(1) **social worker**: substituted, on 1 April 1990, by [section 35(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
 - Section 2(1) **social worker**: amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
-- Section 2(1) **traffic offence** paragraph (a): substituted, on 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) of the Land Transport Act 1998 (1998 No 110).
-- Section 2(1) **traffic offence** paragraph (a): amended, on 10 May 2011, by [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 2(1) **traffic offence**: substituted, on 23 July 2011, by [section 4](../2011/33-children-young-persons-and-their-families-amendment-act-2011.md#DLM3555808) of the Children, Young Persons, and Their Families Amendment Act 2011 (2011 No 33).
 - Section 2(1) **working day**: substituted, on 1 November 1999, by [section 6](../1999/116-children-young-persons-and-their-families-trans-tasman-transfer-of-protection.md#DLM43940) of the Children, Young Persons, and Their Families (Trans-Tasman Transfer of Protection Orders and Proceedings) Amendment Act 1999 (1999 No 116).
 - Section 2(1) **young person**: amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 2(1) **youth justice co-ordinator**: amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
@@ -11411,7 +11410,7 @@ The Criminal Disclosure Act 2008.
 
 ### 1 General
 
-This is a reprint of the Children, Young Persons, and Their Families Act 1989. The reprint incorporates all the amendments to the Act as at 10 May 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Children, Young Persons, and Their Families Act 1989. The reprint incorporates all the amendments to the Act as at 23 July 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -11423,7 +11422,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -11451,6 +11450,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Children, Young Persons, and Their Families Amendment Act 2011](../2011/33-children-young-persons-and-their-families-amendment-act-2011.md#DLM3555803) (2011 No 33)
 
 Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293)
 
