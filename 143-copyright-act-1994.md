@@ -9,9 +9,9 @@ assent: "1994-12-15"
 
 # Copyright Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/143-copyright-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/143-copyright-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/143-copyright-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/143/en/2011-04-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/143-copyright-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/143-copyright-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/143-copyright-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/143/en/2011-07-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 April 2011
+**Version as at:** 23 July 2011
 
 **Assent:** 15 December 1994
 
@@ -1777,6 +1777,20 @@ A copy of a work to which [section 53](#DLM345985) or [54](#DLM345986) applies m
 the payment required is no more than a reasonable contribution towards the maintenance of the archive in which the sound recording or film is held.
 
 (4) This section does not apply if or to the extent that licences authorising the playing of a sound recording, or the showing of a film and the playing of a sound recording associated with the film, by an archive to which this section applies are available and if the archive knew that fact.
+
+<a id="DLM3914913"></a>
+
+#### 57A Making archived works available for public viewing
+
+(1) The communication of an archived work in accordance with [section 29C](../2003/1-television-new-zealand-act-2003.md#DLM3915497) of the Television New Zealand Act 2003 does not infringe copyright (if any) in the archived work under this Act.
+
+(2) In this section, **archived work** has the same meaning as in [section 29A](../2003/1-television-new-zealand-act-2003.md#DLM3915468) of the Television New Zealand Act 2003.
+
+<details><summary>Amendment history</summary>
+
+- Section 57A: inserted, on 23 July 2011, by [section 14](../2011/52-television-new-zealand-amendment-act-2011.md#DLM2411909) of the Television New Zealand Amendment Act 2011 (2011 No 52).
+
+</details>
 
 ### Public administration
 
@@ -7388,7 +7402,7 @@ Date of notification in *Gazette*: 23 October 2008.
 
 ### 1 General
 
-This is a reprint of the Copyright Act 1994. The reprint incorporates all the amendments to the Act as at 19 April 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Copyright Act 1994. The reprint incorporates all the amendments to the Act as at 23 July 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -7428,6 +7442,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Television New Zealand Amendment Act 2011 (2011 No 52): [section 14](../2011/52-television-new-zealand-amendment-act-2011.md#DLM2411909)
 
 [Copyright Amendment Act 2010](../2010/55-copyright-amendment-act-2010.md#DLM3040900) (2010 No 55)
 
