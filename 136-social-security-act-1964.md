@@ -9,9 +9,9 @@ assent: "1964-12-04"
 
 # Social Security Act 1964
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/136-social-security-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/136-social-security-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/136/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/136-social-security-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/136-social-security-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/136/en/2011-07-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2011
+**Version as at:** 23 July 2011
 
 **Assent:** 4 December 1964
 
@@ -5471,12 +5471,6 @@ by increasing the amount of any benefit, allowance, lump sum payment, subsidy ra
 
 (7) In this section, **subsidy rate** means the first percentage figure set out in any particular clause of [Part 2](#DLM366981) of Schedule 18.
 
-2012-02-26
-
-[Social Security (Rates of Benefits and Allowances) Order 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/16-social-security-rates-of-benefits-and-allowances-order-2011.md)
-
-This Order deemed expired on close of 25 February 2012 unless validated and confirmed prior to that date.
-
 <details><summary>Amendment history</summary>
 
 - Section 61H: substituted, on 19 March 1990, by section 5 of the Social Security Amendment Act 1990 (1990 No 5).
@@ -9512,7 +9506,7 @@ There shall from time to time be paid out of the Crown Bank Account out of money
 
 <a id="DLM365829"></a>
 
-#### 126A Information on beneficiaries and former beneficiaries may be disclosed to Department for Courts for fines enforcement purposes
+#### 126A Information on beneficiaries and former beneficiaries may be disclosed to Ministry of Justice for fines enforcement purposes
 
 (1) In this section, unless the context otherwise requires,—
 
@@ -9534,27 +9528,34 @@ There shall from time to time be paid out of the Crown Bank Account out of money
 - (b) a fine or other sum of money to which any of [sections 19 to 19E](../1961/43-crimes-act-1961.md#DLM328088) of the Crimes Act 1961 applies.
 - (c) a levy payable under [section 105B](../2002/9-sentencing-act-2002.md#DLM3051112) of the Sentencing Act 2002.
 
-(2) The purpose of this section is to facilitate the disclosure of information by the department to the Department for Courts for the purpose of enabling the Department for Courts to locate any beneficiary who is in default in the payment of any fine.
+(2) The purpose of this section is to facilitate the disclosure of information by the department to the Ministry of Justice for the purpose of enabling the Ministry of Justice to locate any beneficiary who is in default in the payment of any fine.
 
-(3) For the purpose of this section, the chief executive of the Department for Courts may from time to time, in accordance with arrangements made with the chief executive of the department for the time being responsible for the administration of this Act, request the chief executive of the latter department to supply, from information kept by that department, the last known address and telephone number of any beneficiary.
+(3) For the purpose of this section, the chief executive of the Ministry of Justice may from time to time, in accordance with arrangements made with the chief executive of the department for the time being responsible for the administration of this Act, request the chief executive of the latter department to supply, from information kept by that department, the last known address and telephone number of any beneficiary.
 
-(4) On receipt of a request made under subsection (3), the chief executive of the department may supply the information requested to any officer or employee of the Department for Courts who is authorised by the chief executive of that department to receive that information.
+(3A) For each item of information to be supplied under subsection (3), the chief executive of the department must include the date when the information was most recently updated.
+
+(4) On receipt of a request made under subsection (3), the chief executive of the department may supply the information requested to any officer or employee of the Ministry of Justice who is authorised by the chief executive of that department to receive that information.
 
 (5) Information supplied under a request made under subsection (3) may be supplied in such form as is determined by agreement between the 2 chief executives.
 
 <details><summary>Amendment history</summary>
 
 - Section 126A: inserted, on 3 September 1996, by section 2 of the Social Security Amendment Act (No 4) 1996 (1996 No 145).
-- Section 126A(3): substituted, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 126A heading: amended, on 23 July 2011, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/48-social-security-amendment-act-2011.md) of the Social Security Amendment Act 2011 (2011 No 48).
 - Sections126A: amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 126A(1)**fine** paragraph (a): amended, on 9 October 2006, by [section 37(1)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372701) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Sections126A(1) **fine** paragraph (ab): inserted, on 9 October 2006, by [section 37(2)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372701) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 126A(1) **fine** paragraph (c): added, on 1 July 2010, by [section 10](../2009/42-sentencing-offender-levy-amendment-act-2009.md#DLM2251002) of the Sentencing (Offender Levy) Amendment Act 2009 (2009 No 42).
 - Section 126A(1) **chief executive**: repealed, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 -
+- Section 126A(2): amended, on 23 July 2011, by [section 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/48-social-security-amendment-act-2011.md) of the Social Security Amendment Act 2011 (2011 No 48).
 - Section 126A(3): substituted, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 126A(3): amended, on 23 July 2011, by [section 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/48-social-security-amendment-act-2011.md) of the Social Security Amendment Act 2011 (2011 No 48).
 - Section 126A(3): amended, on 1 November 1998, by [section 30](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428872) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 126A(3): substituted, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 126A(3A): inserted, on 23 July 2011, by [section 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/48-social-security-amendment-act-2011.md) of the Social Security Amendment Act 2011 (2011 No 48).
 - Section 126A(4): substituted, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 126A(4): amended, on 23 July 2011, by [section 4(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/48-social-security-amendment-act-2011.md) of the Social Security Amendment Act 2011 (2011 No 48).
 - Section 126A(5): substituted, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 
 </details>
@@ -12552,7 +12553,7 @@ Date of notification in *Gazette*: 26 February 2009.
 
 ### 1 General
 
-This is an eprint of the Social Security Act 1964. The eprint incorporates all the amendments to the Act as at 1 July 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Social Security Act 1964. The eprint incorporates all the amendments to the Act as at 23 July 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -12561,6 +12562,8 @@ Relevant provisions of any amending enactments that contain transitional, saving
 This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Social Security Amendment Act 2011 (2011 No 48): [sections 4(1), (3)–(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/48-social-security-amendment-act-2011.md)
 
 [Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/179-social-security-long-term-residential-care-amendment-regulations-no-2-2011.md) (SR 2011/179)
 
