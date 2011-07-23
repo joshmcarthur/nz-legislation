@@ -9,9 +9,9 @@ assent: "1947-10-24"
 
 # District Courts Act 1947
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1947/16-magistrates-courts-act-1947.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1947/16-magistrates-courts-act-1947.md) · [Official version](https://www.legislation.govt.nz/act/public/1947/16/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1947/16-magistrates-courts-act-1947.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1947/16-magistrates-courts-act-1947.md) · [Official version](https://www.legislation.govt.nz/act/public/1947/16/en/2011-07-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2011
+**Version as at:** 23 July 2011
 
 **Assent:** 24 October 1947
 
@@ -681,11 +681,19 @@ that, in the opinion of the Governor-General, will not impair the proper dischar
 
 (2) One person may be appointed Registrar for 2 or more courts.
 
+(2A) A person who is appointed as a Registrar may exercise the powers and perform the functions and duties of the Registrar of any District Court.
+
 (3) Each person who on the commencement of this Act holds office as the Clerk of any court shall without further appointment be deemed to have been appointed Registrar of that court.
 
 (4) All references to a Clerk of any court in any Act, rule, regulation, or other enactment, or in any judgment, order, contract, agreement, or other document whatsoever, shall, unless inconsistent with the context, be hereafter read as references to the Registrar of that court.
 
 1928 No 14 s 15
+
+<details><summary>Amendment history</summary>
+
+- Section 12(2A): inserted, on 23 July 2011, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
+
+</details>
 
 <a id="DLM243223"></a>
 
@@ -712,6 +720,8 @@ that, in the opinion of the Governor-General, will not impair the proper dischar
 
 (1) There may be from time to time appointed in respect of any court 1 or more Deputy Registrars of the court. Each person who on the commencement of this Act holds office as an Assistant Clerk of any court shall without further appointment be deemed to have been appointed Deputy Registrar of that court.
 
+(1A) A person who is appointed as a Deputy Registrar may exercise the powers and perform the functions and duties of a Deputy Registrar of any District Court.
+
 (2) In any case where the Registrar or Deputy Registrar has died or is prevented by illness or other cause from acting in his office, a Judge may appoint a Deputy Registrar to act for such period as the Judge thinks fit. A Judge may at his pleasure remove any such Deputy Registrar.
 
 (3) Except as may be provided by the rules, each Deputy Registrar shall, both under this Act and under any other Act, have the same powers and privileges, perform the same duties, and be subject to the same provisions and penalties as if he were the Registrar for the time being, whether those powers, privileges, duties, provisions, or penalties are conferred, imposed, or enacted under this Act or that other Act, or not.
@@ -720,6 +730,7 @@ that, in the opinion of the Governor-General, will not impair the proper dischar
 
 <details><summary>Amendment history</summary>
 
+- Section 14(1A): inserted, on 23 July 2011, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
 - Section 14(2): amended, on 1 April 1980, pursuant to [section 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 14(3): amended, on 1 July 1992, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/17-district-courts-amendment-act-1992.md) of the District Courts Amendment Act 1992 (1992 No 17).
 
@@ -733,6 +744,8 @@ that, in the opinion of the Governor-General, will not impair the proper dischar
 
 (1) There shall be a bailiff or such bailiffs for each court as may be necessary, who shall be appointed from time to time.
 
+(1A) A person who is appointed as a bailiff may exercise the powers and perform the functions and duties of a bailiff of any District Court.
+
 (2) A Judge may appoint a constable or other person to act for a particular occasion as bailiff at any court or place.
 
 (3) Whenever any summons, writ, warrant, or other process issued under the authority of this Act is received by any constable for service or execution, the constable in the service or execution of the process shall for all the purposes of this Act be deemed to be a bailiff duly appointed under the provisions of this section.
@@ -741,6 +754,7 @@ that, in the opinion of the Governor-General, will not impair the proper dischar
 
 <details><summary>Amendment history</summary>
 
+- Section 15(1A): inserted, on 23 July 2011, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
 - Section 15(2): amended, on 1 April 1980, pursuant to [section 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 
 </details>
@@ -751,6 +765,8 @@ that, in the opinion of the Governor-General, will not impair the proper dischar
 
 (1) A Judge may from time to time appoint a deputy to act for a bailiff, when he is prevented by illness or other cause from acting in his office, and in the case of the death of a bailiff may appoint a deputy to act in the place of the bailiff until another appointment is made, and may remove any such deputy at his pleasure.
 
+(1A) A person who is appointed as a deputy bailiff may exercise the powers and perform the functions and duties of a deputy bailiff of any District Court.
+
 (2) Any deputy appointed as aforesaid, while acting under such appointment, shall, both under this Act and under any other Act, have the same powers and privileges, perform the same duties, and be subject to the same provisions and penalties as if he were the bailiff for the time being, whether those powers, privileges, duties, provisions, or penalties are conferred, imposed, or enacted under this Act or that other Act, or not.
 
 1928 No 14 s 21
@@ -758,6 +774,7 @@ that, in the opinion of the Governor-General, will not impair the proper dischar
 <details><summary>Amendment history</summary>
 
 - Section 16(1): amended, on 1 April 1980, pursuant to [section 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 16(1A): inserted, on 23 July 2011, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
 
 </details>
 
@@ -4430,7 +4447,7 @@ Date of notification in *Gazette*: 17 July 2008.
 
 ### 1 General
 
-This is a reprint of the District Courts Act 1947. The reprint incorporates all the amendments to the Act as at 1 July 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the District Courts Act 1947. The reprint incorporates all the amendments to the Act as at 23 July 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -4442,7 +4459,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -4470,6 +4487,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[District Courts Amendment Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) (2011 No 30)
 
 District Courts (Prescribed Rate of Interest) Order 2011 (SR 2011/176): [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/176-district-courts-prescribed-rate-of-interest-order-2011.md)
 
