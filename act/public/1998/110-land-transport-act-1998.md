@@ -9,9 +9,9 @@ assent: "1998-12-08"
 
 # Land Transport Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2011-05-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2011-07-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 May 2011
+**Version as at:** 23 July 2011
 
 **Assent:** 8 December 1998
 
@@ -5397,10 +5397,15 @@ If the Agency revokes a transport service licence, the Agency may disqualify, fo
 
 (4) Demerit points recorded under subsection (1) have effect on and from the date of the commission of the offence for which the points are recorded.
 
-(5) For the purposes of subsections (1) and (4), if an infringement fee is paid to the enforcement authority at the address for payment specified in the infringement notice before or within 28 days after service of a reminder notice for that offence or within 5 days after the expiry of that 28-day period, the following provisions apply to an infringement offence:
+(5) For the purposes of subsections (1) and (4), the provisions of subsection (6) apply to an infringement offence in respect of which—
+
+- (a) an infringement fee is paid to the enforcement authority, at the address for payment specified in the infringement notice, before a reminder notice is served or within 43 days after service of such a reminder notice; or
+- (b) the enforcement authority enters into an arrangement to pay under [section 21(3A)](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957.
+
+(6) The provisions referred to in subsection (5) are as follows:
 
 - (a) the date on which the infringement notice was issued is to be treated as the date on which the offence was committed; and
-- (b) a summary conviction for the offence is to be treated as having been entered against the offender on the date of the payment of the infringement fee.
+- (b) a summary conviction for the offence is to be treated as having been entered against the offender on the date of the payment of the infringement fee or the date on which the arrangement to pay was entered into, as the case may be.
 
 1962 No 135 [ss 42A(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
@@ -5409,7 +5414,8 @@ If the Agency revokes a transport service licence, the Agency may disqualify, fo
 - Section 88 heading: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 88(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 88(2): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 88(5): substituted, on 16 January 2006, by [section 46](../2005/77-land-transport-amendment-act-2005.md#DLM352926) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 88(5): substituted, on 23 July 2011, by [section 6](../2011/31-land-transport-amendment-act-2011.md#DLM3556211) of the Land Transport Amendment Act 2011 (2011 No 31).
+- Section 88(6): added, on 23 July 2011, by [section 6](../2011/31-land-transport-amendment-act-2011.md#DLM3556211) of the Land Transport Amendment Act 2011 (2011 No 31).
 
 </details>
 
@@ -5780,7 +5786,10 @@ If the Agency revokes a transport service licence, the Agency may disqualify, fo
 (6) A vehicle to which a notice under this section relates must be released to the owner if—
 
 - (a) the Police have decided finally that proceedings will not be taken against the person who drove the vehicle in circumstances referred to in subsection (1) or operated the vehicle in circumstances referred to in subsection (1A) or (1AA) or failed to stop in the circumstances referred to in subsection (1AB), or such proceedings have been taken and the person is acquitted; and
-- (b) the vehicle has not already been released.
+- (b) the vehicle has not been—
+  - (i) released; or
+  - (ii) seized under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742); or
+  - (iii) confiscated under the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341).
 
 (6A) A vehicle to which a notice under this section relates must be released to the owner when the result of the blood test (if any) is notified to the person who drove the vehicle in circumstances referred to in subsection (1)(d) if—
 
@@ -5820,6 +5829,7 @@ If the Agency revokes a transport service licence, the Agency may disqualify, fo
 - Section 96(4A): inserted, on 1 December 2009, by [section 22(6)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095544) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 96(6)(a): amended, on 1 December 2009, by [section 22(7)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095544) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 96(6)(a): amended, on 2 May 2003, by [section 8(4)](../2003/11-land-transport-unauthorised-street-and-drag-racing-amendment-act-2003.md#DLM187886) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
+- Section 96(6)(b): substituted, on 23 July 2011, by [section 8](../2011/31-land-transport-amendment-act-2011.md#DLM3556234) of the Land Transport Amendment Act 2011 (2011 No 31).
 - Section 96(6A): inserted, on 16 January 2006, by [section 50(3)](../2005/77-land-transport-amendment-act-2005.md#DLM352931) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 96(8)(a): amended, on 16 January 2006, by [section 50(4)](../2005/77-land-transport-amendment-act-2005.md#DLM352931) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 96(8)(b): amended, on 16 January 2006, by [section 50(5)](../2005/77-land-transport-amendment-act-2005.md#DLM352931) of the Land Transport Amendment Act 2005 (2005 No 77).
@@ -5883,7 +5893,10 @@ If the Agency revokes a transport service licence, the Agency may disqualify, fo
 (6) A vehicle to which a notice under this section relates must be released to the owner if—
 
 - (a) the Agency or the Police have decided finally that proceedings will not be taken against the transport service operator or the person who drove the vehicle in circumstances referred to in subsection (1) or such proceedings have been taken and the person is acquitted; and
-- (b) the vehicle has not already been released.
+- (b) the vehicle has not been—
+  - (i) released; or
+  - (ii) seized under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742); or
+  - (iii) confiscated under the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341).
 
 (7) Nothing in subsection (1) authorises the seizure or impoundment of a trailer or any other vehicle without motive power that is being towed by or is attached to a motor vehicle.
 
@@ -5900,6 +5913,7 @@ If the Agency revokes a transport service licence, the Agency may disqualify, fo
 - Section 96A(4A): inserted, as section 96A(5), on 1 December 2009, by [section 23(4)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095545) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 96A(4A) subsection number: substituted, on 10 May 2011, by [section 60](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231234) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 96A(6)(a): amended, on 1 August 2008, pursuant to [clause 40(2) of Schedule 2](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313731) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 96A(6)(b): substituted, on 23 July 2011, by [section 9](../2011/31-land-transport-amendment-act-2011.md#DLM3556235) of the Land Transport Amendment Act 2011 (2011 No 31).
 
 </details>
 
@@ -6368,7 +6382,10 @@ the storage provider may apply to an enforcement officer authorised for the purp
 - (a) the court may accept a further application in respect of the same order if satisfied that the application is supported by relevant evidence that was not available when the previous application was heard; but
 - (b) otherwise, a further application in respect of the same order may not be considered until at least 3 months after the date of that refusal.
 
-(6) Subject to subsection (6A) and [section 30(5)](#DLM434583), if the court makes an order under this section, the Agency must, despite anything in this Act to the contrary but otherwise subject to the provisions of this Act, issue to the person entitled to it a limited licence in accordance with the terms of the order.
+(6) Subject to subsection (6A) and [section 30(5)](#DLM434583), if the court makes an order under this section, the Agency must, subject to the provisions of this Act, issue to the person entitled to it a limited licence in accordance with the order even though—
+
+- (a) the person's driver licence is suspended under [section 90](#DLM435012); or
+- (b) the person is disqualified from holding or obtaining a driver licence.
 
 (6A) If, after the court makes an order under this section, the Agency becomes aware that the applicant is not entitled to apply for or be granted a limited licence in accordance with [sections 103](#DLM435075) and [104](#DLM435078), the Agency may—
 
@@ -6377,7 +6394,7 @@ the storage provider may apply to an enforcement officer authorised for the purp
 
 (7) If the holder of a limited licence, or a person who is authorised to obtain a limited licence but has not become the holder of such a licence, is convicted of an offence for which an order of disqualification is imposed,—
 
-- (a) the limited licence must be revoked or may not be issued (as the case may be) and the original order of disqualification is revived and has effect for the balance of the term for which it was originally imposed; and
+- (a) the limited licence is revoked or may not be issued (as the case may be) and the original order of disqualification is revived and has effect for the balance of the term for which it was originally imposed; and
 - (b) unless the court orders otherwise, the period of disqualification under the revived order of disqualification runs concurrently with the order of disqualification in respect of the second offence.
 
 (8) The holder of a limited licence that is revoked under subsection (7) must immediately, and whether demand is made on the holder or not, surrender his or her licence to the court by which he or she is convicted or to an enforcement officer or at an office of the Agency.
@@ -6389,9 +6406,9 @@ the storage provider may apply to an enforcement officer authorised for the purp
 <details><summary>Amendment history</summary>
 
 - Section 105(2)(ab): inserted, on 10 May 2011, by [section 66(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231242) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 105(6): amended, on 10 May 2011, by [section 66(2)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231242) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 105(6): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 105(6): substituted, on 23 July 2011, by [section 11(1)](../2011/31-land-transport-amendment-act-2011.md#DLM3556237) of the Land Transport Amendment Act 2011 (2011 No 31).
 - Section 105(6A): inserted, on 10 May 2011, by [section 66(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231242) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 105(7)(a): amended, on 23 July 2011, by [section 11(2)](../2011/31-land-transport-amendment-act-2011.md#DLM3556237) of the Land Transport Amendment Act 2011 (2011 No 31).
 - Section 105(8): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 105(9): added, on 22 June 2005, by [section 59](../2005/77-land-transport-amendment-act-2005.md#DLM352944) of the Land Transport Amendment Act 2005 (2005 No 77).
 
@@ -11423,7 +11440,7 @@ In the period commencing on the commencement of this section and ending immediat
 
 ### 1 General
 
-This is a reprint of the Land Transport Act 1998. The reprint incorporates all the amendments to the Act as at 10 May 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Land Transport Act 1998. The reprint incorporates all the amendments to the Act as at 23 July 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -11463,6 +11480,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Land Transport Amendment Act 2011](../2011/31-land-transport-amendment-act-2011.md#DLM3556200) (2011 No 31)
 
 [Land Transport (Road Safety and Other Matters) Amendment Act 2011](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231100) (2011 No 13)
 
