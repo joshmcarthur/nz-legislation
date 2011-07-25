@@ -10,9 +10,9 @@ gazetted: "2010-08-12"
 
 # Immigration (Visa, Entry Permission, and Related Matters) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/241/en/2010-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/241/en/2011-07-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 November 2010
+**Version as at:** 25 July 2011
 
 Anand Satyanand, Governor-General
 
@@ -126,7 +126,7 @@ These regulations come into force at 2 am on 29 November 2010.
   - (vii) Papua New Guinea:
   - (viii) Pitcairn Islands:
   - (ix) Samoa:
-  - (x) Solomon Island:
+  - (x) Solomon Islands:
   - (xi) Tonga:
   - (xii) Tuvalu:
   - (xiii) Vanuatu:
@@ -153,6 +153,7 @@ These regulations come into force at 2 am on 29 November 2010.
 <details><summary>Amendment history</summary>
 
 - Regulation 4A: inserted, at 2 am on 29 November 2010, by [regulation 6](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317317) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+- Regulation 4A(1)(b)(x): substituted, on 25 July 2011, by [regulation 4](../2011/214-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2011.md#DLM3812818) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2011 (SR 2011/214).
 
 </details>
 
@@ -863,7 +864,7 @@ A prescribed fee is imposed for the following matters:
 
 (3) Despite anything to the contrary in these regulations, a prescribed fee is not payable for—
 
-- (a) an application for a visa under work to residence Skilled Migrant Category immigration instructions; or
+- (a) an application for a visa under Skilled Migrant Category Job Search immigration instructions; or
 - (b) an application for a visa that is associated with an application to which paragraph (a) applies.
 
 (4) The prescribed fee for the following applications for a residence class visa specified in [Schedule 4](#DLM3463818) is reduced by NZ$92:
@@ -885,6 +886,7 @@ A prescribed fee is imposed for the following matters:
 <details><summary>Amendment history</summary>
 
 - Regulation 26AAB: inserted, at 2 am on 29 November 2010, by [regulation 24](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317335) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+- Regulation 26AAB(3)(a): amended, on 25 July 2011, by [regulation 5](../2011/214-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2011.md#DLM3812819) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2011 (SR 2011/214).
 
 </details>
 
@@ -1193,7 +1195,14 @@ The following people are exempt from the requirement to present themselves to an
 | Chile working holiday scheme | Citizen of Chile |
 | China working holiday scheme | Citizen of China |
 | Taiwan working holiday scheme | Household registration under laws of Taiwan |
+| Uruguay working holiday scheme | Citizen of Uruguay |
 | Silver Fern Job Search immigration instructions |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1: amended, on 25 July 2011, by [regulation 6](../2011/214-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2011.md#DLM3812807) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2011 (SR 2011/214).
+
+</details>
 
 <a id="DLM3148162"></a>
 
@@ -1509,7 +1518,7 @@ Date of notification in *Gazette*: 12 August 2010.
 
 ### 1 General
 
-This is a reprint of the Immigration (Visa, Entry Permission, and Related Matters) Regulations 2010. The reprint incorporates all the amendments to the regulations as at 29 November 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Immigration (Visa, Entry Permission, and Related Matters) Regulations 2010. The reprint incorporates all the amendments to the regulations as at 25 July 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1521,7 +1530,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -1549,6 +1558,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2011](../2011/214-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2011.md#DLM3812811) (SR 2011/214)
 
 [Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 2) 2010](429-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM3369612) (SR 2010/429)
 
