@@ -10,9 +10,9 @@ gazetted: "2001-06-29"
 
 # Takeovers Code (Class Exemptions) Notice (No 2) 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/170-takeovers-code-class-exemptions-notice-no-2-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/170-takeovers-code-class-exemptions-notice-no-2-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/170-takeovers-code-class-exemptions-notice-no-2-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/170/en/2010-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/170-takeovers-code-class-exemptions-notice-no-2-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/170-takeovers-code-class-exemptions-notice-no-2-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/170-takeovers-code-class-exemptions-notice-no-2-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/170/en/2011-07-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 November 2010
+**Version as at:** 29 July 2011
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
@@ -57,7 +57,9 @@ This notice comes into force on 1 July 2001.
 
 - (a) in relation to a nominee company, means a person for whom the nominee company acts in the ordinary course of business as a nominee company; and
 - (b) in relation to a bare trustee of a trust, means a beneficiary of the trust; and
-- (c) in relation to a sharebroker, means a person for whom the sharebroker acts in the ordinary course of business as a sharebroker
+- (c) in relation to a broker, means a person for whom the broker acts in the ordinary course of business as a broker
+
+**broker** has the same meaning as in [section 77A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008
 
 **Code** means the [Takeovers Code](../2000/210-takeovers-code-approval-order-2000.md#DLM10100) approved by the Takeovers Code Approval Order 2000 (SR 2000/210)
 
@@ -77,8 +79,6 @@ This notice comes into force on 1 July 2001.
 
 **security interest** has the same meaning as in [section 17(1)(a)](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM46187) of the Personal Property Securities Act 1999
 
-**sharebroker** means a person permitted under the [Sharebrokers Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/176-sharebrokers-act-1908.md) to act as a sharebroker
-
 **treasury stock** means voting securities or securities that, but for the suspension of voting rights attached to them, would be voting securities issued by a code company and held by the code company
 
 **upstream party**, in relation to a person, means any other person who directly or indirectly has effective control over the person.
@@ -89,6 +89,9 @@ This notice comes into force on 1 July 2001.
 
 <details><summary>Amendment history</summary>
 
+- Clause 3(1) **beneficiary** paragraph (c): substituted, on 29 July 2011, by [clause 4(1)](../2011/262-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-2011.md#DLM3893624) of the Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2011 (SR 2011/262).
+- Clause 3(1) **broker**: inserted, on 29 July 2011, by [clause 4(2)](../2011/262-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-2011.md#DLM3893624) of the Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2011 (SR 2011/262).
+- Clause 3(1) **sharebroker**: revoked, on 29 July 2011, by [clause 4(3)](../2011/262-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-2011.md#DLM3893624) of the Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2011 (SR 2011/262).
 - Clause 3(1) **underwriter**: revoked, on 27 May 2004, by [clause 6(a)](../2004/138-takeovers-code-professional-underwriters-exemption-notice-2004.md#DLM259029) of the Takeovers Code (Professional Underwriters) Exemption Notice 2004 (SR 2004/138).
 
 </details>
@@ -167,7 +170,7 @@ This notice comes into force on 1 July 2001.
 - (a) the allotment is made pursuant to—
   - (i) an offer of voting securities that is made pro rata to all holders of a class of voting securities in the code company, and in respect of which each person, the allotment to whom of voting securities resulted in the increase, or part of the increase, in voting control (an **allottee**),—
     - (A) acquired no more than the allottee's pro rata share of the securities offered; or
-    - (B) if the allottee is a nominee company, bare trustee of a trust, or sharebroker, acting for a beneficiary whose increase in voting control resulted in the person's increase (or part of the person's increase) in voting control, acquired on behalf of the beneficiary no more than the beneficiary's pro rata share of the securities offered to the allottee; or
+    - (B) if the allottee is a nominee company, bare trustee of a trust, or broker, acting for a beneficiary whose increase in voting control resulted in the person's increase (or part of the person's increase) in voting control, acquired on behalf of the beneficiary no more than the beneficiary's pro rata share of the securities offered to the allottee; or
   - (ii) a scheme for the reinvestment of dividends in return for voting securities or the issue of voting securities instead of dividends that is available on the same terms to all holders of the relevant class of voting securities in the code company; and
 - (b) the control percentage of the person is decreased within 6 months after the increase in the person's voting control to, or below, either—
   - (i) the control percentage of the person immediately before the increase in the person's voting control; or
@@ -175,6 +178,12 @@ This notice comes into force on 1 July 2001.
     - (A) the control percentage of the person immediately before the increase in the person's voting control was more than 50%, the maximum control percentage to which the person would have been entitled under [rule 7(e)](../2000/210-takeovers-code-approval-order-2000.md#DLM10311) of the Code at the time of the decrease had the increase not occurred; or
     - (B) the aggregate of the control percentages of the person and the person's associates immediately before that increase was less than 20%, 20% less the aggregate of the control percentages of the person's associates at the time of the decrease; and
 - (c) the additional voting rights of the person are not exercised before that decrease.
+
+<details><summary>Amendment history</summary>
+
+- Clause 8(2)(a)(i)(B): amended, on 29 July 2011, by [clause 5](../2011/262-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-2011.md#DLM3893630) of the Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2011 (SR 2011/262).
+
+</details>
 
 <a id="DLM59519"></a>
 
@@ -303,19 +312,25 @@ This notice comes into force on 1 July 2001.
 
 <a id="DLM59528"></a>
 
-#### 17 Exemption for sharebrokers
+#### 17 Exemption for brokers
 
-(1) Every person who is, or is an upstream party of, a sharebroker is exempted from [rule 6(1)](../2000/210-takeovers-code-approval-order-2000.md#DLM10310) of the Code in respect of any increase in the person's voting control.
+(1) Every person who is, or is an upstream party of, a broker is exempted from [rule 6(1)](../2000/210-takeovers-code-approval-order-2000.md#DLM10310) of the Code in respect of any increase in the person's voting control.
 
 (2) The exemption is subject to the condition that—
 
-- (a) the increase in the person's voting control results only from the sharebroker acting for a beneficiary in the ordinary course of business as a sharebroker; and
+- (a) the increase in the person's voting control results only from the broker acting for a beneficiary in the ordinary course of business as a broker; and
 - (b) the person is not the beneficiary, or an upstream party of the beneficiary; and
-- (c) the sharebroker exercises the additional voting rights only at the direction of the beneficiary.
+- (c) the broker exercises the additional voting rights only at the direction of the beneficiary.
+
+<details><summary>Amendment history</summary>
+
+- Clause 17: substituted, on 29 July 2011, by [clause 6](../2011/262-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-2011.md#DLM3893631) of the Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2011 (SR 2011/262).
+
+</details>
 
 <a id="DLM59529"></a>
 
-#### 18 Exemption for persons whose associates include sharebrokers
+#### 18 Exemption for persons whose associates include brokers
 
 (1) Every person, an associate of whom is exempted by [clause 17](#DLM59528) from [rule 6(1)](../2000/210-takeovers-code-approval-order-2000.md#DLM10310) of the Code, is exempted from rule 6(1) of the Code in respect of any increase in the person's voting control.
 
@@ -323,6 +338,12 @@ This notice comes into force on 1 July 2001.
 
 - (a) the increase in voting control by the person would comply with [rule 6(1)(a)](../2000/210-takeovers-code-approval-order-2000.md#DLM10310) of the Code if the associate's additional voting rights were held and controlled by a non-associate of the person; and
 - (b) the person does not control the associate's additional voting rights.
+
+<details><summary>Amendment history</summary>
+
+- Clause 18 heading: amended, on 29 July 2011, by [clause 7](../2011/262-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-2011.md#DLM3893633) of the Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2011 (SR 2011/262).
+
+</details>
 
 <a id="DLM59530"></a>
 
@@ -773,6 +794,7 @@ J C King,<br>Chairperson.
 
 **Note: The following statement of reasons should be read in conjunction with the statement(s) of reasons appended to the:**
 
+- [**Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2011**](../2011/262-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-2011.md#DLM3893617)
 - **[Takeovers Code (Class Exemptions—Buybacks and Rule 16(b)) Amendment Notice 2010](../2010/451-takeovers-code-class-exemptionsbuybacks-and-rule-16-b-amendment-notice-2010.md#DLM3384900)**
 - **Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2007**
 
@@ -826,6 +848,7 @@ The exemption in *[clause 26](#DLM59538)* is appropriate and is consistent with 
 
 **Note: The preceding statement of reasons should be read in conjunction with the statement(s) of reasons appended to the:**
 
+- [**Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2011**](../2011/262-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-2011.md#DLM3893617)
 - **[Takeovers Code (Class Exemptions—Buybacks and Rule 16(b)) Amendment Notice 2010](../2010/451-takeovers-code-class-exemptionsbuybacks-and-rule-16-b-amendment-notice-2010.md#DLM3384900)**
 - **Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2007**
 
@@ -873,7 +896,7 @@ Date of notification in *Gazette*: 21 June 2007.
 
 ### 1 General
 
-This is a reprint of the Takeovers Code (Class Exemptions) Notice (No 2) 2001. The reprint incorporates all the amendments to the notice as at 29 November 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Takeovers Code (Class Exemptions) Notice (No 2) 2001. The reprint incorporates all the amendments to the notice as at 29 July 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -913,6 +936,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2011](../2011/262-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-2011.md#DLM3893617) (SR 2011/262)
 
 [Takeovers Code (Class Exemptions—Buybacks and Rule 16(b)) Amendment Notice 2010](../2010/451-takeovers-code-class-exemptionsbuybacks-and-rule-16-b-amendment-notice-2010.md#DLM3384900) (SR 2010/451)
 
