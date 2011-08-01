@@ -10,9 +10,9 @@ gazetted: "1998-12-17"
 
 # Land Transport (Infringement and Reminder Notices) Regulations 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/447-land-transport-infringement-and-reminder-notices-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/447-land-transport-infringement-and-reminder-notices-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/447-land-transport-infringement-and-reminder-notices-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/447/en/2011-05-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/447-land-transport-infringement-and-reminder-notices-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/447-land-transport-infringement-and-reminder-notices-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/447-land-transport-infringement-and-reminder-notices-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/447/en/2011-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 May 2011
+**Version as at:** 1 August 2011
 
 Michael Hardie Boys, Governor-General
 
@@ -123,6 +123,7 @@ The following regulations are revoked:
 |  |  |  |  |  |  |
 |  |  |  |  |  |  |
 | Occupation: |  | Date<br> of<br> birth: | Driver licence No: |  |  |
+| Sex: |  | Telephone No: |  |  |  |
 | Alleged infringement offence(s) details |  |  |  |  |  |
 | Date: |  | Time: | Day of week<br>S M T W T F S |  |  |
 | Vehicle<br>type: | Vehicle<br> make: |  |  | Reg.<br> No: |  |
@@ -185,6 +186,7 @@ The following regulations are revoked:
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 1 August 2011, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/232-land-transport-infringement-and-reminder-notices-amendment-regulations-2011.md) of the Land Transport (Infringement and Reminder Notices) Amendment Regulations 2011 (SR 2011/232).
 - Schedule 1: amended, on 1 October 2007, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/234-land-transport-infringement-and-reminder-notices-amendment-regulations-2007.md) of the Land Transport (Infringement and Reminder Notices) Amendment Regulations 2007 (SR 2007/234).
 - Schedule 1: amended, on 10 October 2006, by [regulation 5(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/244-land-transport-infringement-and-reminder-notices-amendment-regulations-2006.md) of the Land Transport (Infringement and Reminder Notices) Amendment Regulations 2006 (SR 2006/244).
 - Schedule 1: amended, on 10 October 2006, by [regulation 5(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/244-land-transport-infringement-and-reminder-notices-amendment-regulations-2006.md) of the Land Transport (Infringement and Reminder Notices) Amendment Regulations 2006 (SR 2006/244).
@@ -210,6 +212,7 @@ The following regulations are revoked:
 | **To:** |  |  |
 | Full name: |  | Date of birth: |
 | Full address: |  | Driver licence No: |
+| Sex: |  | Telephone No: |
 | Being: |  |  |
 | **Alleged infringement offence details** |  |  |
 | Date: | Time: | Day of week: |
@@ -271,6 +274,7 @@ The following regulations are revoked:
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2: amended, on 1 August 2011, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/232-land-transport-infringement-and-reminder-notices-amendment-regulations-2011.md) of the Land Transport (Infringement and Reminder Notices) Amendment Regulations 2011 (SR 2011/232).
 - Schedule 2: amended, on 1 May 2011, by [section 35(5)](../../../act/public/2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Schedule 2: amended, on 1 October 2007, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/234-land-transport-infringement-and-reminder-notices-amendment-regulations-2007.md) of the Land Transport (Infringement and Reminder Notices) Amendment Regulations 2007 (SR 2007/234).
 - Schedule 2: amended, on 10 October 2006, by [regulation 5(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/244-land-transport-infringement-and-reminder-notices-amendment-regulations-2006.md) of the Land Transport (Infringement and Reminder Notices) Amendment Regulations 2006 (SR 2006/244).
@@ -304,6 +308,11 @@ The following regulations are revoked:
 |  |  |  |  |  |
 |  |  |  |  |  |
 |  |  |  |  |  |
+
+|  |  |
+| --- | --- |
+| Sex: | Telephone No: |
+| Occupation: |  |
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -371,6 +380,7 @@ The following regulations are revoked:
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3: amended, on 1 August 2011, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/232-land-transport-infringement-and-reminder-notices-amendment-regulations-2011.md) of the Land Transport (Infringement and Reminder Notices) Amendment Regulations 2011 (SR 2011/232).
 - Schedule 3: amended, on 1 October 2007, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/234-land-transport-infringement-and-reminder-notices-amendment-regulations-2007.md) of the Land Transport (Infringement and Reminder Notices) Amendment Regulations 2007 (SR 2007/234).
 - Schedule 3: amended, on 10 October 2006, by [regulation 5(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/244-land-transport-infringement-and-reminder-notices-amendment-regulations-2006.md) of the Land Transport (Infringement and Reminder Notices) Amendment Regulations 2006 (SR 2006/244).
 - Schedule 3: amended, on 10 October 2006, by [regulation 5(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/244-land-transport-infringement-and-reminder-notices-amendment-regulations-2006.md) of the Land Transport (Infringement and Reminder Notices) Amendment Regulations 2006 (SR 2006/244).
@@ -475,6 +485,7 @@ The following regulations are revoked:
 | Full address: | Sex: |
 |  | Occupation: |
 |  | Driver licence No: |
+|  | Telephone No: |
 |  |  |
 
 |  |  |  |  |  |  |
@@ -548,12 +559,12 @@ Paragraph 7 relates only to *stationary* **and** *moving* vehicle offences.
 
 ###### Further action
 
-- (2) If you wish to raise any matter relating to the circumstances of the alleged offence, you should do so by writing to the informant at the address shown on the front page of this notice within 28 days after the service of this notice.
+- (2) If you wish to raise any matter relating to the circumstances of the alleged offence, you should do so by writing to the informant at the address shown on the front page of this notice. Your query must be received by the informant within 28 days after the service of this notice.
 - (3) If you wish to deny liability in respect of the alleged offence, you must write to the informant at the address shown on the front page of this notice requesting a hearing in respect of the offence. Your request must be received by the informant within 28 days after the service of this notice. The informant will then, if it decides to commence court proceedings in respect of the offence, serve you with a notice of hearing setting out the place and time at which the matter will be heard by the court.
 
   **Note:** If the court finds you guilty of the offence, costs will be imposed in addition to any penalty.
 
-- (4) If you admit liability in respect of the alleged offence but wish to have the court consider submissions as to penalty or otherwise, you must, within 28 days after the service of this notice, write to the informant at the address shown on the front page of this notice requesting a hearing in respect of the offence **and** in that same letter admit liability in respect of the offence **and** set out the submissions that you would wish to be considered by the court. The informant will then, if it decides to commence court proceedings in respect of the offence, file your letter with the court. You are not entitled to make oral submissions to the court if you follow this course of action.
+- (4) If you admit liability in respect of the alleged offence but wish to have the court consider submissions as to penalty or otherwise, you must write to the informant at the address shown on the front page of this notice requesting a hearing in respect of the offence **and** in that same letter admit liability in respect of the offence **and** set out the submissions that you would wish to be considered by the court. Your request must be received by the informant within 28 days after the service of this notice. The informant will then, if it decides to commence court proceedings in respect of the offence, file your letter with the court. You are not entitled to make oral submissions to the court if you follow this course of action.
 
   **Note:** Costs will be imposed in addition to any penalty.
 
@@ -561,11 +572,11 @@ Paragraph 7 relates only to *stationary* **and** *moving* vehicle offences.
 
 ###### Non-payment of fee
 
-- (5) If you do not pay the infringement fee or the amount of the infringement fee remaining unpaid (including any towage fees) and do not request a hearing in respect of the alleged infringement offence within 28 days after the service of this notice, you will become liable to pay **costs in addition to a fine** (unless the informant decides not to commence court proceedings against you). The fine will be equal to the amount of the infringement fee or the amount of the infringement fee remaining unpaid.
+- (5) If you do not pay the infringement fee or the amount of the infringement fee remaining unpaid (including any towage fees) and do not request a hearing in respect of the alleged infringement offence where the request is received within 28 days after the service of this notice, you will become liable to pay **costs in addition to a fine** (unless the informant decides not to commence court proceedings against you). The fine will be equal to the amount of the infringement fee or the amount of the infringement fee remaining unpaid.
 
 ###### Defence
 
-- (6) You will have a complete defence against proceedings relating to the alleged offence if the infringement fee or the amount of the infringement fee remaining unpaid (including any towage fees) is paid to the informant at the address shown on the front page of this notice before or within 28 days after the service of this notice on you. Late payment or payment made to any other address will not constitute a defence to proceedings in respect of the alleged offence.
+- (6) You will have a complete defence against proceedings relating to the alleged offence if the infringement fee or the amount of the infringement fee remaining unpaid (including any towage fees) is paid to the informant and received at the address shown on the front page of this notice before or within 28 days after the service of this notice on you. Late payment or payment made to any other address will not constitute a defence to proceedings in respect of the alleged offence.
 
 ###### Information about stationary and moving vehicle offences
 
@@ -613,6 +624,7 @@ Paragraph 7 relates only to *stationary* **and** *moving* vehicle offences.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 5: amended, on 1 August 2011, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/232-land-transport-infringement-and-reminder-notices-amendment-regulations-2011.md) of the Land Transport (Infringement and Reminder Notices) Amendment Regulations 2011 (SR 2011/232).
 - Schedule 5: amended, on 10 May 2011, by [section 100(3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Schedule 5: amended, on 1 May 2011, by [section 35(5)](../../../act/public/2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Schedule 5: amended, on 1 November 2009, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/289-land-transport-infringement-and-reminder-notices-amendment-regulations-2009.md) of the Land Transport (Infringement and Reminder Notices) Amendment Regulations 2009 (SR 2009/289).
@@ -640,7 +652,7 @@ Paragraph 7 relates only to *stationary* **and** *moving* vehicle offences.
 
 <a id="DLM1805353"></a>
 
-### Toll offence infringement notice
+### Form Toll offence infringement notice
 
 [Section 139](../../../act/public/1998/110-land-transport-act-1998.md#DLM435155), Land Transport Act 1998
 
@@ -669,6 +681,12 @@ Full address:
 Date of birth:
 
 Driver licence No:
+
+Sex:
+
+Occupation:
+
+Telephone No:
 
 ###### Alleged infringement offence details
 
@@ -726,16 +744,42 @@ Please read the following information section of this form.
 
 ###### Information
 
+<a id="DLM3831817"></a>
+
+###### Payment
+
 - (1) If you pay the infringement fee within 28 days after the service of this notice, no proceedings in respect of the infringement offence will be taken. Payment should be made to the enforcement authority at the address shown in this notice.
-- (2) You should write to the enforcement authority within 28 days after the service of this notice, if you wish to do any of the following things:
+
+<a id="DLM3831818"></a>
+
+###### Further action
+
+- (2) You should write to the enforcement authority if you wish to do any of the following things:
   - (a) raise a matter concerning the circumstances of the offence for consideration by the enforcement authority; or
   - (b) deny liability for the offence and request a court hearing; or
   - (c) admit liability for the offence, but make written submissions to the District Court.
-- (3) If you do not do anything when you receive this notice, a reminder notice explaining fully how to defend the charge and containing a statement of your rights will be issued to you.
+
+  Your query must be received by the enforcement authority within 28 days after the service of this notice.
+
+- (3) If you are the registered person in respect of a motor vehicle, you will not be liable for payment of the infringement fee if, within 28 days after being notified of non-payment of the toll, you supply to the toll operator, in a sworn statement in writing or a statutory declaration,—
+  - (a) the name and address of the driver of the vehicle or any other particulars within your knowledge that may lead to the identification of the person who was in charge or control of the vehicle at the relevant time; or
+  - (b) a statement that the vehicle was a stolen vehicle at the relevant time.
+
+<a id="DLM3831819"></a>
+
+###### Reminder notice
+
+- (4) If you do not do anything when you receive this notice, a reminder notice will be issued to you explaining fully how to defend the charge and containing a statement of your rights.
 
 ###### Note
 
 All queries and all correspondence regarding this infringement notice must be directed to the enforcement authority at the address shown for correspondence.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6: amended, on 1 August 2011, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/232-land-transport-infringement-and-reminder-notices-amendment-regulations-2011.md) of the Land Transport (Infringement and Reminder Notices) Amendment Regulations 2011 (SR 2011/232).
+
+</details>
 
 <a id="DLM1805354"></a>
 
@@ -751,7 +795,7 @@ All queries and all correspondence regarding this infringement notice must be di
 
 <a id="DLM1805355"></a>
 
-### Infringement reminder notice
+### Form Infringement reminder notice
 
 [Section 140](../../../act/public/1998/110-land-transport-act-1998.md#DLM435156), Land Transport Act 1998
 
@@ -777,6 +821,12 @@ Date of birth:
 
 Driver licence No:
 
+Sex:
+
+Occupation:
+
+Telephone No:
+
 Vehicle: \[*type and make*\]
 
 Vehicle registration No:
@@ -785,7 +835,7 @@ The informant shown above alleges that you committed an infringement offence on 
 
 - (a) the driver of the vehicle described in this notice failed to pay the prescribed toll; or
 - (b) the registered owner of the vehicle at the time that the driver failed to pay the toll, failed to pay the toll and did not, within 28 days after being notified of the non-payment of the toll, supply to the toll operator, in a sworn statement in writing or a statutory declaration,—
-  - (i) the name and address of the driver of the vehicle at the time of the offence, or any other particulars within your knowledge that may have lead to the identification of the person who was in charge or control of the vehicle at the relevant time; or
+  - (i) the name and address of the driver of the vehicle at the time of the offence, or any other particulars within your knowledge that may have led to the identification of the person who was in charge or control of the vehicle at the relevant time; or
   - (ii) a statement that the vehicle was a stolen vehicle at the relevant time.
 
 This is an offence against [section 54(1)](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM227560) of the Land Transport Management Act 2003, being a toll offence.
@@ -892,6 +942,12 @@ If, under [section 21(3A) or (3C)(a)](../../../act/public/1957/87-summary-procee
 
 All payments, all queries, and all correspondence regarding this reminder notice must be directed to the informant at the address shown for correspondence.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 7: amended, on 1 August 2011, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/232-land-transport-infringement-and-reminder-notices-amendment-regulations-2011.md) of the Land Transport (Infringement and Reminder Notices) Amendment Regulations 2011 (SR 2011/232).
+
+</details>
+
 Marie Shroff,<br>Clerk of the Executive Council.
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
@@ -902,7 +958,7 @@ Date of notification in *Gazette*: 17 December 1998.
 
 ### 1 General
 
-This is a reprint of the Land Transport (Infringement and Reminder Notices) Regulations 1998. The reprint incorporates all the amendments to the regulations as at 10 May 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Land Transport (Infringement and Reminder Notices) Regulations 1998. The reprint incorporates all the amendments to the regulations as at 1 August 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -942,6 +998,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Land Transport (Infringement and Reminder Notices) Amendment Regulations 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/232-land-transport-infringement-and-reminder-notices-amendment-regulations-2011.md) (SR 2011/232)
 
 Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): [section 100(3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293)
 
