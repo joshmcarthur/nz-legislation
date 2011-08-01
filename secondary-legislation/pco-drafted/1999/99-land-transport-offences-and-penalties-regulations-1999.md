@@ -10,9 +10,9 @@ gazetted: "1999-04-01"
 
 # Land Transport (Offences and Penalties) Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/99/en/2011-05-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/99/en/2011-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 May 2011
+**Version as at:** 1 August 2011
 
 Michael Hardie Boys, Governor-General
 
@@ -138,7 +138,7 @@ For the purposes of the definition of the term overloading offence in [section 2
 
 (7) If expenses are incurred by an enforcement authority in respect of the movement or proposed movement under [section 113(2)(c)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435099) of the Land Transport Act 1998 of the vehicle involved in the offence (whether or not the vehicle is in fact moved), the infringement fee is the total of—
 
-- (a) the amount specified [Schedule 1](#DLM280158) or [Schedule 1B](#DLM280197) in respect of the offence; and
+- (a) the amount specified in [Schedule 1](#DLM280158) or [Schedule 1B](#DLM280197) in respect of the offence; and
 - (b) the amount of the appropriate towage fee (including any goods and services tax payable in respect of the towage fee).
 
 <details><summary>Amendment history</summary>
@@ -153,6 +153,7 @@ For the purposes of the definition of the term overloading offence in [section 2
 - Regulation 4(6): amended, on 27 February 2005, by [regulation 6(5)(b)](../2004/448-land-transport-offences-and-penalties-amendment-regulations-2004.md#DLM306119) of the Land Transport (Offences and Penalties) Amendment Regulations 2004 (SR 2004/448).
 - Regulation 4(7): added, on 27 February 2005, by [regulation 6(6)](../2004/448-land-transport-offences-and-penalties-amendment-regulations-2004.md#DLM306119) of the Land Transport (Offences and Penalties) Amendment Regulations 2004 (SR 2004/448).
 - Regulation 4(7): amended, on 10 May 2011, by [section 100(3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Regulation 4(7)(a): amended, on 1 August 2011, by [regulation 4](../2011/233-land-transport-offences-and-penalties-amendment-regulations-2011.md#DLM3825824) of the Land Transport (Offences and Penalties) Amendment Regulations 2011 (SR 2011/233).
 
 </details>
 
@@ -207,7 +208,7 @@ Despite anything in these regulations, a person may not be subject to proceeding
 
 (2) Despite subclause (1), no demerit points may be recorded in respect of any offence for which the defendant is disqualified from holding or obtaining a driver licence for a period of 6 months or more.
 
-(3) To avoid doubt, demerit points may only be recorded in respect an offence that—
+(3) To avoid doubt, demerit points may only be recorded in respect of an offence that—
 
 - (a) is described in [Schedule 2](#DLM280512); and
 - (b) concerns the driving of a motor vehicle (other than an offence detected by approved vehicle surveillance equipment).
@@ -217,6 +218,7 @@ Despite anything in these regulations, a person may not be subject to proceeding
 - Regulation 6(1): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Regulation 6(1): amended, on 27 February 2005, by [regulation 8(1)](../2004/448-land-transport-offences-and-penalties-amendment-regulations-2004.md#DLM306122) of the Land Transport (Offences and Penalties) Amendment Regulations 2004 (SR 2004/448).
 - Regulation 6(3): added, on 27 February 2005, by [regulation 8(2)](../2004/448-land-transport-offences-and-penalties-amendment-regulations-2004.md#DLM306122) of the Land Transport (Offences and Penalties) Amendment Regulations 2004 (SR 2004/448).
+- Regulation 6(3): amended, on 1 August 2011, by [regulation 5](../2011/233-land-transport-offences-and-penalties-amendment-regulations-2011.md#DLM3825825) of the Land Transport (Offences and Penalties) Amendment Regulations 2011 (SR 2011/233).
 
 </details>
 
@@ -283,11 +285,12 @@ A notice prohibiting the sale or disposal of a motor vehicle that is to be given
 
 #### 10 Offences parking wardens may enforce
 
-For the purposes of sections 128E(1)(b)(iii) and [167(1)(i)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435407) of the Act, the offences set out in [Schedule 7](#DLM3787469) are offences that a parking warden may enforce.
+For the purpose of  [section 167(1)(i)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435407) of the Act, the offences set out in [Schedule 7](#DLM3787469) are offences that a parking warden may enforce.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 10: added, on 10 May 2011, by [section 100(3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Regulation 10: amended, on 1 August 2011, by [regulation 6](../2011/233-land-transport-offences-and-penalties-amendment-regulations-2011.md#DLM3825826) of the Land Transport (Offences and Penalties) Amendment Regulations 2011 (SR 2011/233).
 
 </details>
 
@@ -784,6 +787,9 @@ For the purposes of sections 128E(1)(b)(iii) and [167(1)(i)](../../../act/public
 | 4.13(9) | Taxi driver must not accept a hire in specified area unless driver holds area knowledge certificate for that area | 2,000 | 10,000 | 400 | 2,000 |
 | 4.13(15) | Taxi driver must take an English language test or complete a course if required to do so by the Agency | 2,000 | 10,000 | 400 | 2,000 |
 | 4.13(17) | Area knowledge certificate must not be issued unless applicant has passed approved test | 4,000 | 20,000 | 750 | 3,750 |
+| 4A.1(2) | Person must not cause or permit taxi driver to accept hire in specified area unless taxi is fitted with an in-vehicle security camera system that complies with prescribed requirements | 2,000 | 10,000 | 400 | 2,000 |
+| 4A.1(3) | Taxi driver must not accept hire in specified area unless taxi is fitted with an in-vehicle security camera system that complies with prescribed requirements | 2,000 | — | 400 | — |
+| 4A.3(2) | Person must not access material in an in-vehicle security camera system unless they are a person described in 4A.3(3), (4), or (5) | 10,000 | 10,000 | 2,000 | 2,000 |
 | 5.1(3) | A shuttle must not be fitted with a roof sign | 2,000 | 10,000 | 400 | 2,000 |
 | 5.1(4) | A shuttle must not use taxi meter to determine fares | 2,000 | 10,000 | 400 | 2,000 |
 | 5.1(5) | A shuttle must not cruise for hire | 2,000 | 10,000 | 400 | 2,000 |
@@ -839,6 +845,10 @@ For the purposes of sections 128E(1)(b)(iii) and [167(1)(i)](../../../act/public
 | 8.5(1)(q) | Approved taxi organisation must ensure members display only signage currently approved by the Agency, and display the fare schedule and telephone number for that signage | 10,000 | 10,000 | 2,000 | 2,000 |
 | 8.5(1)(r) | Approved taxi organisation must ensure members discontinue use of replaced signage | 10,000 | 10,000 | 2,000 | 2,000 |
 | 8.5(1)(s) | Approved taxi organisation must ensure changes to approved signage, or additional signage, are approved by the Agency | 10,000 | 10,000 | 2,000 | 2,000 |
+| 8.5(1)(t) | Approved taxi organisation must ensure that if taxi driver accepts hire in specified area, telecommunications system complies with prescribed requirements | 10,000 | 10,000 | 2,000 | 2,000 |
+| 8.5(1)(u)(i) | Approved taxi organisation must ensure taxi is fitted with two-way telecommunications that complies with prescribed requirements | 10,000 | 10,000 | 2,000 | 2,000 |
+| 8.5(1)(u)(ii) | Approved taxi organisation must ensure taxi is fitted with in-vehicle security camera system that is fit for purpose | 2,000 | 10,000 | 400 | 2,000 |
+| 8.5(1)(y) | Approved taxi organisation must ensure driver is provided with emergency alert and response facility that complies with prescribed requirements | 10,000 | 10,000 | 2,000 | 2,000 |
 | 8.6(1) | Approved taxi organisation must register fare, charge, and multiple hire discount schedules with the Agency | 10,000 | 10,000 | 2,000 | 2,000 |
 | 8.7(1) | Approved taxi organisation must notify the Agency of changes to its operating areas | 10,000 | 10,000 | 2,000 | 2,000 |
 | 9.1(1) | Holder of rental service licence must keep register of vehicles and hirers containing prescribed information | 2,000 | 10,000 | 400 | 2,000 |
@@ -983,6 +993,7 @@ For the purposes of sections 128E(1)(b)(iii) and [167(1)(i)](../../../act/public
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 1 August 2011, by [regulation 7](../2011/233-land-transport-offences-and-penalties-amendment-regulations-2011.md#DLM3825811) of the Land Transport (Offences and Penalties) Amendment Regulations 2011 (SR 2011/233).
 - Schedule 1: amended, on 10 May 2011, by [section 100(3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Schedule 1: amended, on 1 April 2010, by [regulation 5](../2010/40-land-transport-offences-and-penalties-amendment-regulations-2010.md#DLM2756905) of the Land Transport (Offences and Penalties) Amendment Regulations 2010 (SR 2010/40).
 - Schedule 1: amended, on 1 December 2009, by [section 40(1)](../../../act/public/2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095564) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
@@ -1299,7 +1310,7 @@ The axle weight recorded or calculated or, in the case of an offence referred to
 |  |  | [4.1(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303075) |  | Driver fails to give way at give-way sign | 20 |
 |  |  | [4.1(3)](../2004/427-land-transport-road-user-rule-2004.md#DLM303075) |  | Driver fails to give way at give-way sign controlling a one-way section of road | 25 |
 |  |  | [4.2(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303076) |  | Driver of vehicle changing lanes or turning fails to give way to vehicle not changing lanes or turning | 20 |
-|  |  | [2.2(2A)](../2004/427-land-transport-road-user-rule-2004.md#DLM303042) |  | Driver of left-turning vehicle fails to give way to an approaching right-turning vehicle | 20 |
+|  |  | [4.2(2A)](../2004/427-land-transport-road-user-rule-2004.md#DLM303076) |  | Driver of left-turning vehicle fails to give way to an approaching right-turning vehicle | 20 |
 |  |  | [4.2(3)](../2004/427-land-transport-road-user-rule-2004.md#DLM303076) |  | Driver at intersection fails to give way to vehicle approaching from right | 20 |
 |  |  | [4.4](../2004/427-land-transport-road-user-rule-2004.md#DLM303078) |  | Driver fails to give way to road user on footpath when entering/exiting driveway | 20 |
 |  |  | [4.6(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303080) |  | Driver entering roundabout fails to give way | 20 |
@@ -1325,6 +1336,8 @@ The axle weight recorded or calculated or, in the case of an offence referred to
 |  | 4.5(2) |  | Vehicle recovery service vehicles (requirement to complete and retain tow authorities) | 35 |  |
 |  |  | 6.6(6) |  | Requirement on driver or contractor working within an alternative fatigue management scheme to keep records | 35 |
 | 4. Land Transport Rule: Vehicle Equipment 2004 (32017/2) |  | 2.7(8) or 3.1(3) |  | Failure to operate a motor vehicle with an exhaust system that complies with relevant noise output standards | 25 |
+| 5. Land Transport Rule: Operator Licensing 2007 (81001) |  | 4A.1(3)(b) |  | Taxi driver must not accept hire in specified area unless taxi is fitted with an in-vehicle security camera system that is operating | 20 |
+|  |  | 4A.1(3)(c) |  | Taxi driver must not accept hire in specified area unless taxi is fitted with an in-vehicle security camera system that has unobscured view of interior | 20 |
 
 <details><summary>Amendment history</summary>
 
@@ -1334,6 +1347,7 @@ The axle weight recorded or calculated or, in the case of an offence referred to
 - Schedule 2 Part 1 item 1A: inserted, on 1 December 2009, by [section 40(1)](../../../act/public/2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095564) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Schedule 2 Part 1 item 1B: inserted, on 1 December 2009, by [section 40(1)](../../../act/public/2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095564) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Schedule 2 Part 1 item 2: substituted, on 27 February 2005, by [regulation 10](../2004/448-land-transport-offences-and-penalties-amendment-regulations-2004.md#DLM306124) of the Land Transport (Offences and Penalties) Amendment Regulations 2004 (SR 2004/448).
+- Schedule 2 Part 1 item 2: amended, on 1 August 2011, by [regulation 8](../2011/233-land-transport-offences-and-penalties-amendment-regulations-2011.md#DLM3825813) of the Land Transport (Offences and Penalties) Amendment Regulations 2011 (SR 2011/233).
 - Schedule 2 Part 1 item 2: amended, on 1 November 2009, by [regulation 5](../2009/290-land-transport-offences-and-penalties-amendment-regulations-2009.md#DLM2379442) of the Land Transport (Offences and Penalties) Amendment Regulations 2009 (SR 2009/290).
 - Schedule 2 Part 1 item 2: amended, on 26 June 2008, by [regulation 5(1)](../2008/132-land-transport-offences-and-penalties-amendment-regulations-2008.md#DLM1340813) of the Land Transport (Offences and Penalties) Amendment Regulations 2008 (SR 2008/132).
 - Schedule 2 Part 1 item 2: amended, on 26 June 2008, by [regulation 5(2)](../2008/132-land-transport-offences-and-penalties-amendment-regulations-2008.md#DLM1340813) of the Land Transport (Offences and Penalties) Amendment Regulations 2008 (SR 2008/132).
@@ -1344,6 +1358,7 @@ The axle weight recorded or calculated or, in the case of an offence referred to
 - Schedule 2 Part 1 item 2: amended, on 11 March 2005, by [regulation 3(c)](../2005/56-land-transport-offences-and-penalties-amendment-regulations-2005.md#DLM319003) of the Land Transport (Offences and Penalties) Amendment Regulations 2005 (SR 2005/56).
 - Schedule 2 Part 1 item 3: added, on 1 October 2007, by [regulation 8(4)](../2007/265-land-transport-offences-and-penalties-amendment-regulations-no-2-2007.md#DLM972674) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2007 (SR 2007/265).
 - Schedule 2 Part 1 item 4: added, on 1 December 2009, by [section 40(1)](../../../act/public/2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095564) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Schedule 2 Part 1 item 5: added, on 1 August 2011, by [regulation 8](../2011/233-land-transport-offences-and-penalties-amendment-regulations-2011.md#DLM3825813) of the Land Transport (Offences and Penalties) Amendment Regulations 2011 (SR 2011/233).
 
 </details>
 
@@ -2145,7 +2160,7 @@ Date of notification in *Gazette*: 1 April 1999.
 
 ### 1 General
 
-This is a reprint of the Land Transport (Offences and Penalties) Regulations 1999. The reprint incorporates all the amendments to the regulations as at 10 May 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Land Transport (Offences and Penalties) Regulations 1999. The reprint incorporates all the amendments to the regulations as at 1 August 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2185,6 +2200,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Land Transport (Offences and Penalties) Amendment Regulations 2011](../2011/233-land-transport-offences-and-penalties-amendment-regulations-2011.md#DLM3825817) (SR 2011/233)
 
 Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): [section 100(3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293)
 
