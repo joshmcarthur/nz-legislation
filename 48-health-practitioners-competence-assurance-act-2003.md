@@ -9,9 +9,9 @@ assent: "2003-09-18"
 
 # Health Practitioners Competence Assurance Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/48/en/2009-01-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/48/en/2011-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 January 2009
+**Version as at:** 1 August 2011
 
 **Assent:** 18 September 2003
 
@@ -3015,11 +3015,17 @@ Every reference in any enactment to a dietitian or registered dietitian must, un
 
 #### 163 Reference to medical laboratory technologists, etc, in other enactments
 
-(1) Every reference in any enactment to a medical laboratory technologist or registered medical laboratory technologist must, unless a different intention appears, be taken to be a reference to a person who is, or is deemed to be, registered under this Act with the Medical Laboratory Science Board and who is practising medical laboratory science in accordance with his or her scope of practice.
+(1) Every reference in any enactment to a medical laboratory technologist or registered medical laboratory technologist must, unless a different intention appears, be taken to be a reference to a person who is, or is deemed to be, registered under this Act with the Medical Sciences Council of New Zealand and who is practising medical laboratory science in accordance with his or her scope of practice.
 
 (2) Every reference in any enactment to a medical radiation technologist or registered medical radiation technologist must, unless a different intention appears, be taken to be a reference to a person who is, or is deemed to be, registered under this Act with the Medical Radiation Technologists Board and who is practising medical radiation technology in accordance with his or her scope of practice.
 
 (3) Every reference in any enactment to a podiatrist or registered podiatrist must, unless a different intention appears, be taken to be a reference to a person who is, or is deemed to be, registered under this Act with the Podiatrists Board and who is practising podiatry in accordance with his or her scope of practice.
+
+<details><summary>Amendment history</summary>
+
+- Section 163(1): amended, on 1 August 2011, by [clause 7(2)](../../../secondary-legislation/pco-drafted/2011/227-health-practitioners-competence-assurance-designation-of-anaesthetic-technology.md#DLM3825714) of the Health Practitioners Competence Assurance (Designation of Anaesthetic Technology Services as Health Profession) Order 2011 (SR 2011/227).
+
+</details>
 
 <a id="DLM204397"></a>
 
@@ -3241,11 +3247,17 @@ Every person who, immediately before the commencement of this section, was regis
 
 #### 182 Persons registered under Medical Auxiliaries Act 1966 deemed to be registered under this Act
 
-(1) Every person who, immediately before the commencement of this section, was registered as a medical laboratory technologist under the Medical Auxiliaries Act 1966 (including a person who, immediately before that commencement, was so registered by virtue of a provisional certificate of registration or a certificate of temporary registration under that Act) is, on the commencement of this section, deemed to be registered, under this Act, with the Medical Laboratory Science Board as a practitioner of the profession of medical laboratory science.
+(1) Every person who, immediately before the commencement of this section, was registered as a medical laboratory technologist under the Medical Auxiliaries Act 1966 (including a person who, immediately before that commencement, was so registered by virtue of a provisional certificate of registration or a certificate of temporary registration under that Act) is, on the commencement of this section, deemed to be registered, under this Act, with the Medical Sciences Council of New Zealand as a practitioner of the profession of medical laboratory science.
 
 (2) Every person who, immediately before the commencement of this section, was registered as a medical radiation technologist under the Medical Auxiliaries Act 1966 (including a person who, immediately before that commencement, was so registered by virtue of a provisional certificate of registration or a certificate of temporary registration under that Act) is, on the commencement of this section, deemed to be registered, under this Act, with the Medical Radiation Technologists Board as a practitioner of the profession of medical radiation technology.
 
 (3) Every person who, immediately before the commencement of this section, was registered as a podiatrist under the Medical Auxiliaries Act 1966 (including a person who, immediately before that commencement, was so registered by virtue of a provisional certificate of registration or a certificate of temporary registration under that Act) is, on the commencement of this section, deemed to be registered, under this Act, with the Podiatrists Board as a practitioner of the profession of podiatry.
+
+<details><summary>Amendment history</summary>
+
+- Section 182(1): amended, on 1 August 2011, by [clause 7(3)](../../../secondary-legislation/pco-drafted/2011/227-health-practitioners-competence-assurance-designation-of-anaesthetic-technology.md#DLM3825714) of the Health Practitioners Competence Assurance (Designation of Anaesthetic Technology Services as Health Profession) Order 2011 (SR 2011/227).
+
+</details>
 
 <a id="DLM205040"></a>
 
@@ -3393,11 +3405,18 @@ Every person who, immediately before the commencement of this section, was regis
 
 #### 198 Persons holding certificates of temporary registration as medical laboratory technologists under Medical Auxiliaries Act 1966
 
-(1) This section applies to a person who is, by this subpart, deemed to be registered with the Medical Laboratory Science Board because the person held a certificate of temporary registration under the Medical Auxiliaries Act 1966.
+(1) This section applies to a person who is, by this subpart, deemed to be registered with the Medical Sciences Council of New Zealand because the person held a certificate of temporary registration under the Medical Auxiliaries Act 1966.
 
 (2) Unless sooner extended or cancelled, the registration of such a person under this subpart expires on the expiry of the period for which the certificate of temporary registration had been granted.
 
-(3) Regulation 8(3) and (5) of the Medical Laboratory Technologists Regulations 1989 (SR 1989/282) continues to apply with all necessary modifications to the registration of such a person, and the Medical Laboratory Science Board may, in accordance with those provisions as so modified, extend or direct the cancellation of that registration.
+(3) Regulation 8(3) and (5) of the Medical Laboratory Technologists Regulations 1989 (SR 1989/282) continues to apply with all necessary modifications to the registration of such a person, and the Medical Sciences Council of New Zealand may, in accordance with those provisions as so modified, extend or direct the cancellation of that registration.
+
+<details><summary>Amendment history</summary>
+
+- Section 198(1): amended, on 1 August 2011, by [clause 7(4)](../../../secondary-legislation/pco-drafted/2011/227-health-practitioners-competence-assurance-designation-of-anaesthetic-technology.md#DLM3825714) of the Health Practitioners Competence Assurance (Designation of Anaesthetic Technology Services as Health Profession) Order 2011 (SR 2011/227).
+- Section 198(3): amended, on 1 August 2011, by [clause 7(5)](../../../secondary-legislation/pco-drafted/2011/227-health-practitioners-competence-assurance-designation-of-anaesthetic-technology.md#DLM3825714) of the Health Practitioners Competence Assurance (Designation of Anaesthetic Technology Services as Health Profession) Order 2011 (SR 2011/227).
+
+</details>
 
 <a id="DLM205061"></a>
 
@@ -4020,13 +4039,19 @@ any deputy chairperson of the Tribunal has and may exercise or perform all the f
 | Dietitians Board (being the Board continued by section 4(1) of the Dietitians Act 1950) | Practice of dietetics |
 | Medical Radiation Technologists Board (being the Board continued by section 4A(1) of the Medical Auxiliaries Act 1966) | Practice of medical radiation technology |
 | Medical Council of New Zealand (being the Council continued by section 122(1) of the Medical Practitioners Act 1995) | Practice of medicine |
-| Medical Laboratory Science Board (being the Board continued by section 4(1) of the Medical Auxiliaries Act 1966, which Board was formerly known as the Medical Laboratory Technologists Board) | Practice of medical laboratory science |
+| Medical Sciences Council of New Zealand (formerly known as the Medical Laboratory Science Board, being the Board continued by section 4(1) of the Medical Auxiliaries Act 1966, which Board was formerly known as the Medical Laboratory Technologists Board) | Practice of medical laboratory science |
 | Nursing Council of New Zealand (being the Council continued by section 3 of the Nurses Act 1977) | Practice of nursing |
 | Occupational Therapy Board (being the Board continued by section 4(1) of the Occupational Therapy Act 1949) | Practice of occupational therapy |
 | Optometrists and Dispensing Opticians Board (being the Board continued by section 3(1) of the Optometrists and Dispensing Opticians Act 1976, which Board was formerly known as the Opticians Board) | Practice of optometry Practice of optical dispensing |
 | Physiotherapy Board (being the Board continued by section 4(1) of the Physiotherapy Act 1949) | Practice of physiotherapy |
 | Podiatrists Board (being the Board continued by section 4B(1) of the Medical Auxiliaries Act 1966) | Practice of podiatry |
 | Psychologists Board (being the Board continued by section 3(1) of the Psychologists Act 1981) | Practice of psychology |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2: amended, on 1 August 2011, by [clause 7(6)](../../../secondary-legislation/pco-drafted/2011/227-health-practitioners-competence-assurance-designation-of-anaesthetic-technology.md#DLM3825714) of the Health Practitioners Competence Assurance (Designation of Anaesthetic Technology Services as Health Profession) Order 2011 (SR 2011/227).
+
+</details>
 
 <a id="DLM205230"></a>
 
@@ -5268,9 +5293,9 @@ An authority may, by an instrument in writing executed as a deed, appoint a pers
 
 ### 1 General
 
-This is a reprint of the Health Practitioners Competence Assurance Act 2003. The reprint incorporates all the amendments to the Act as at 24 January 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Health Practitioners Competence Assurance Act 2003. The reprint incorporates all the amendments to the Act as at 1 August 2011, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -5280,7 +5305,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -5308,6 +5333,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Health Practitioners Competence Assurance (Designation of Anaesthetic Technology Services as Health Profession) Order 2011 (SR 2011/227): [clause 7](../../../secondary-legislation/pco-drafted/2011/227-health-practitioners-competence-assurance-designation-of-anaesthetic-technology.md#DLM3825714)
 
 Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349)
 
