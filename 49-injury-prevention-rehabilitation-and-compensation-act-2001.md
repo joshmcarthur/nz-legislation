@@ -9,9 +9,9 @@ assent: "2001-09-19"
 
 # Accident Compensation Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2011-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2011
+**Version as at:** 1 August 2011
 
 **Former title:** Injury Prevention, Rehabilitation, and Compensation Act 2001
 
@@ -76,9 +76,9 @@ The purpose of this Act is to enhance the public good and reinforce the social c
 
 In general terms, this Act is arranged as follows:
 
-- (a) [Part 1](#DLM106300) deals with preliminary matters such as the purpose of the Act and definitions:
-- (b) [Part 2](#DLM106374) determines whether a person has cover:
-- (c) [Part 3](#DLM105409) provides—
+- (a) [Part 1](#DLM99498) deals with preliminary matters such as the purpose of the Act and definitions:
+- (b) [Part 2](#DLM100676) determines whether a person has cover:
+- (c) [Part 3](#DLM100959) provides—
   - (i) for the preparation and approval of a Code of ACC Claimants' Rights; and
   - (ii) how to make a claim under this Act for cover and entitlements, and the process the Corporation must follow in deciding claims:
 - (d) [Part 4](#DLM100999) sets out what the entitlements are and [Schedule 1](#DLM104541) sets out the detail of the entitlements:
@@ -291,7 +291,7 @@ This Act binds the Crown.
 
 **medical laboratory technologist** means a health practitioner who—
 
-- (a) is, or is deemed to be, registered with the Medical Laboratory Science Board continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medical laboratory science; and
+- (a) is, or is deemed to be, registered with the Medical Sciences Council of New Zealand continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medical laboratory science; and
 - (b) holds a current practising certificate
 
 **medical practitioner** means a health practitioner who—
@@ -557,6 +557,7 @@ irrespective of whether or not the particular person qualifies for New Zealand s
 - Section 6(1) **income year**: repealed, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 6(1) **medical error**: repealed, on 1 July 2005, by [section 3(3)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347056) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 - Section 6(1) **medical laboratory technologist**: substituted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 6(1) **medical laboratory technologist** paragraph (a): amended, on 1 August 2011, by [clause 6(2)](../../../secondary-legislation/pco-drafted/2011/227-health-practitioners-competence-assurance-designation-of-anaesthetic-technology.md#DLM3825713) of the Health Practitioners Competence Assurance (Designation of Anaesthetic Technology Services as Health Profession) Order 2011 (SR 2011/227).
 - Section 6(1) **Medical Misadventure Account**: repealed, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
 - Section 6(1) **medical mishap**: repealed, on 1 July 2005, by [section 3(3)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347056) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 - Section 6(1) **medical practitioner**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
@@ -12784,7 +12785,7 @@ To avoid doubt, clause 49 of Schedule 1 of the principal Act (as amended by this
 
 ### 1 General
 
-This is a reprint of the Accident Compensation Act 2001. The reprint incorporates all the amendments to the Act as at 1 May 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Accident Compensation Act 2001. The reprint incorporates all the amendments to the Act as at 1 August 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -12824,6 +12825,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Health Practitioners Competence Assurance (Designation of Anaesthetic Technology Services as Health Profession) Order 2011 (SR 2011/227): [clause 6(2)](../../../secondary-legislation/pco-drafted/2011/227-health-practitioners-competence-assurance-designation-of-anaesthetic-technology.md#DLM3825713)
 
 Insurance (Prudential Supervision) Act 2010 (2010 No 111): [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612)
 
