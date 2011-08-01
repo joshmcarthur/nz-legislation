@@ -10,9 +10,9 @@ gazetted: "1999-04-01"
 
 # Land Transport (Driver Licensing) Rule 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/100/en/2011-05-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/100/en/2011-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 May 2011
+**Version as at:** 1 August 2011
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
@@ -153,7 +153,7 @@ Pursuant to the [Land Transport Act 1998](../../../act/public/1998/110-land-tran
 
 **occupational therapist** means a health practitioner who is, or is deemed to be, registered with the Occupational Therapy Board continued by [section 114(1)(a)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of occupational therapy
 
-**on-road safety test** means the test specified in [Part F](#DLM282294) of Schedule 6
+**on-road safety test** means the test specified in [clause 49](#DLM281546)
 
 **optometrist** means a health practitioner who is, or is deemed to be, registered with the Optometrists and Dispensing Opticians Board continued by [section 114(1)(a)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of optometry
 
@@ -279,6 +279,7 @@ but does not include any service specified as an exempt service in the Act or in
 - Clause 2(1) **occupational therapist**: inserted, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Clause 2(1) **older driver test**: revoked, on 4 December 2006, by [clause 6](../2006/152-land-transport-driver-licensing-amendment-rule-no-2-2006.md#DLM386141) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2006 (SR 2006/152).
 - Clause 2(1) **on-road safety test**: inserted, on 4 December 2006, by [clause 6](../2006/152-land-transport-driver-licensing-amendment-rule-no-2-2006.md#DLM386141) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2006 (SR 2006/152).
+- Clause 2(1) **on-road safety test**: amended, on 1 August 2011, by [section 100(4)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Clause 2(1) **optometrist**: inserted, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Clause 2(1) **partner**: inserted, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Clause 2(1) **passenger service**: amended, on 1 October 2007, by [section 95(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
@@ -541,15 +542,16 @@ A person is entitled to be issued with a learner licence of the class specified 
 
 | **Class of licence** | **Requirements to be satisfied by applicant** |
 | --- | --- |
-| Class 1L | - (a) is 15 years of age or over at date of application<br>- (b) passes the appropriate theory test under [clause 45](#DLM281531)<br>- (c) if 75 years of age or over, produces a medical certificate in accordance with [clause 44](#DLM281522) |
+| Class 1L | - (a) is 16 years of age or over at date of application<br>- (b) passes the appropriate theory test under [clause 45](#DLM281531)<br>- (c) if 75 years of age or over, produces a medical certificate in accordance with [clause 44](#DLM281522) |
 | Class 2L | - (a) holds, and has held for at least 6 months, a full Class 1 licence<br>- (b) passes the appropriate theory test under [clause 45](#DLM281531)<br>- (c) produces a medical certificate in accordance with [clause 44](#DLM281522) |
 | Class 3L | - (a) if under 25 years of age, holds, and has held for at least 6 months, a full Class 2 licence<br>- (ab) if 25 years of age or over,—<br>- (i) holds, and has held for at least 3 months, a full Class 2 licence; or<br>- (ii) holds a full Class 2 licence and provides a certificate showing successful completion of an approved course<br>- (b) passes the appropriate theory test under [clause 45](#DLM281531)<br>- (c) produces a medical certificate in accordance with [clause 44](#DLM281522) |
 | Class 4L | - (a) if under 25 years of age, holds, and has held for at least 6 months, a full Class 2 licence<br>- (ab) if 25 years of age or over,—<br>- (i) holds, and has held for at least 3 months, a full Class 2 licence; or<br>- (ii) holds a full Class 2 licence and provides a certificate showing successful completion of an approved course<br>- (b) produces a medical certificate in accordance with [clause 44](#DLM281522) |
 | Class 5L | - (a) if under 25 years of age, holds, and has held for at least 6 months, a full Class 4 licence<br>- (ab) if 25 years of age or over,—<br>- (i) holds, and has held for at least 3 months, a full Class 4 licence; or<br>- (ii) holds a full Class 4 licence and provides a certificate showing successful completion of an approved course<br>- (b) passes the appropriate theory test under [clause 45](#DLM281531) (unless applicant has previously passed the theory test required to obtain a Class 3L licence)<br>- (c) produces a medical certificate in accordance with [clause 44](#DLM281522) |
-| Class 6L | - (a) is 15 years of age or over at date of application<br>- (b) passes the appropriate theory test under [clause 45](#DLM281531)<br>- (c) produces certificate of successful completion of basic handling skills test under [clause 48](#DLM281540)<br>- (d) if 75 years of age or over, produces a medical certificate in accordance with [clause 44](#DLM281522) |
+| Class 6L | - (a) is 16 years of age or over at date of application<br>- (b) passes the appropriate theory test under [clause 45](#DLM281531)<br>- (c) produces certificate of successful completion of basic handling skills test under [clause 48](#DLM281540)<br>- (d) if 75 years of age or over, produces a medical certificate in accordance with [clause 44](#DLM281522) |
 
 <details><summary>Amendment history</summary>
 
+- Clause 15 table: amended, on 1 August 2011, by [section 100(4)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Clause 15 table: amended, on 1 June 2006, by [clause 8(1)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM375693) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
 - Clause 15 table: amended, on 1 June 2006, by [clause 8(2)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM375693) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
 - Clause 15 table: amended, on 1 June 2006, by [clause 8(3)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM375693) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
@@ -575,7 +577,7 @@ A person is entitled to be issued with a learner licence of the class specified 
   - (i) must display on the vehicle an “L” plate as specified in [clause 66](#DLM281586); and
   - (ii) must not—
     - (A) drive between the hours of 10 pm and 5 am; or
-    - (B) drive at a speed exceeding 70 km/h, unless taking the restricted licence test for a Class 6R licence under [clause 48(5)](#DLM281540); or
+    - (B) drive at a speed exceeding 70 km/h, unless taking the restricted licence test for a Class 6R licence under [clause 48](#DLM281540); or
     - (C) drive a motorcycle that has a total piston displacement exceeding 250 cm<sup>3</sup>; or
     - (D) carry another person on the motorcycle or in a sidecar attached to the motorcycle.
 
@@ -588,6 +590,7 @@ A person is entitled to be issued with a learner licence of the class specified 
 - Clause 16(1)(c)(ii): amended, on 16 June 2008, by [clause 7(1)](../2008/119-land-transport-driver-licensing-amendment-rule-2008.md#DLM1317910) of the Land Transport (Driver Licensing) Amendment Rule 2008 (SR 2008/119).
 - Clause 16(1)(c)(iii): added, on 16 June 2008, by [clause 7(2)](../2008/119-land-transport-driver-licensing-amendment-rule-2008.md#DLM1317910) of the Land Transport (Driver Licensing) Amendment Rule 2008 (SR 2008/119).
 - Clause 16(1)(d): added, on 1 June 2006, by [clause 9](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM375694) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
+- Clause 16(1)(d)(ii)(B): amended, on 1 August 2011, by [section 100(4)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 
 </details>
 
@@ -606,8 +609,14 @@ A person is entitled to be issued with a restricted licence of the class specifi
 
 | **Class of licence** | **Requirements to be satisfied by applicant** |
 | --- | --- |
-| Class 1R | - (a) holds, and has held for at least 6 months, a Class 1L licence<br>- (b) passes the restricted licence test under [clause 48](#DLM281540)<br>- (c) if 75 years of age or over, produces a medical certificate in accordance with [clause 44](#DLM281522) |
-| Class 6R | - (a) holds, and has held for at least 6 months, a Class 6L licence<br>- (b) passes the restricted licence test under [clause 48](#DLM281540)<br>- (c) if 75 years of age or over, produces a medical certificate in accordance with [clause 44](#DLM281522) |
+| Class 1R | - (a) is 16 years and 6 months of age or over on the date of application and has held for at least 6 months, a Class 1L licence<br>- (b) passes the restricted licence test under [clause 48](#DLM281540)<br>- (c) if 75 years of age or over, produces a medical certificate in accordance with [clause 44](#DLM281522) |
+| Class 6R | - (a) is 16 years and 6 months of age or over on the date of application and has held for at least 6 months, a Class 6L licence<br>- (b) passes the restricted licence test under [clause 48](#DLM281540)<br>- (c) if 75 years of age or over, produces a medical certificate in accordance with [clause 44](#DLM281522) |
+
+<details><summary>Amendment history</summary>
+
+- Clause 17 table: amended, on 1 August 2011, by [section 100(4)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+
+</details>
 
 <a id="DLM281353"></a>
 
@@ -653,19 +662,20 @@ A person is entitled to be issued with a full licence of the class specified in 
 
 | **Class of licence** | **Requirements to be satisfied by applicant** |  |
 | --- | --- | --- |
-| Class 1 | - (a) if under 25 years of age, holds and has held a Class 1R licence for either—<br>- (i) at least 18 months; or<br>- (ii) at least 12 months if the applicant provides a certificate showing successful completion by the applicant of an approved course of a type specified in [clause 93(a)](#DLM281990) undertaken at least 6 months after the applicant's restricted licence was issued<br>- (b) if 25 years of age or over, holds and has held a Class 1R licence for either—<br>- (i) at least 6 months; or<br>- (ii) at least 3 months if the applicant provides a certificate showing successful completion by the applicant of an approved course of a type specified in [clause 93(a)](#DLM281990)<br>- (c) passes the full licence test under [clause 48](#DLM281540)<br>- (d) if 75 years of age or over, produces a medical certificate in accordance with [clause 44](#DLM281522) |  |
-| Class 2 | **either** | - (a) holds, and has held for at least 6 months, a Class 2L licence<br>- (b) passes the licence test under [clause 48(2)](#DLM281540)<br>- (c) produces a medical certificate in accordance with [clause 44](#DLM281522) |
+| Class 1 | - (a) if under 25 years of age,—<br>- (i) is 18 years of age or over and holds, and has held for at least 18 months, a Class 1R licence; or<br>- (ii) is 17 years and 6 months of age or over and holds, and has held for at least 12 months, a Class 1R licence, if the person provides a certificate showing successful completion by the person of an approved course of a type specified in [clause 93(a)](#DLM281990) that was undertaken at least 6 months after the person's restricted licence was issued<br>- (b) if 25 years of age or over, holds and has held a Class 1R licence for either—<br>- (i) at least 6 months; or<br>- (ii) at least 3 months if the applicant provides a certificate showing successful completion by the applicant of an approved course of a type specified in [clause 93(a)](#DLM281990)<br>- (c) passes the full licence test under [clause 48](#DLM281540)<br>- (d) if 75 years of age or over, produces a medical certificate in accordance with [clause 44](#DLM281522) |  |
+| Class 2 | **either** | - (a) holds, and has held for at least 6 months, a Class 2L licence<br>- (b) passes the licence test under [clause 48](#DLM281540)<br>- (c) produces a medical certificate in accordance with [clause 44](#DLM281522) |
 |  | **or** | - (a) holds a Class 2L licence<br>- (b) provides a certificate showing successful completion by applicant of an approved course of a type specified in [clause 93(c)](#DLM281990) in motor vehicle for which a Class 2 licence is required<br>- (c) produces a medical certificate in accordance with [clause 44](#DLM281522) |
-| Class 3 | **either** | - (a) holds, and has held for at least 6 months, a Class 3L licence<br>- (b) passes the licence test under [clause 48(2)](#DLM281540)<br>- (c) produces a medical certificate in accordance with [clause 44](#DLM281522) |
+| Class 3 | **either** | - (a) holds, and has held for at least 6 months, a Class 3L licence<br>- (b) passes the licence test under [clause 48](#DLM281540)<br>- (c) produces a medical certificate in accordance with [clause 44](#DLM281522) |
 |  | **or** | - (a) holds a Class 3L licence<br>- (b) provides a certificate showing successful completion by applicant of an approved course of a type specified in [clause 93(c)](#DLM281990) in motor vehicle for which a Class 3 licence is required<br>- (c) produces a medical certificate in accordance with [clause 44](#DLM281522) |
-| Class 4 | **either** | - (a) holds, and has held for at least 6 months, a Class 4L licence<br>- (b) passes the licence test under [clause 48(2)](#DLM281540)<br>- (c) produces a medical certificate in accordance with [clause 44](#DLM281522) |
+| Class 4 | **either** | - (a) holds, and has held for at least 6 months, a Class 4L licence<br>- (b) passes the licence test under [clause 48](#DLM281540)<br>- (c) produces a medical certificate in accordance with [clause 44](#DLM281522) |
 |  | **or** | - (a) holds a Class 4L licence<br>- (b) provides a certificate showing successful completion by applicant of an approved course of a type specified in [clause 93(c)](#DLM281990) in motor vehicle for which a Class 4 licence is required<br>- (c) produces a medical certificate in accordance with [clause 44](#DLM281522) |
-| Class 5 | **either** | - (a) holds, and has held for at least 6 months, a Class 5L licence<br>- (b) passes the licence test under [clause 48(2)](#DLM281540)<br>- (c) produces a medical certificate in accordance with [clause 44](#DLM281522) |
+| Class 5 | **either** | - (a) holds, and has held for at least 6 months, a Class 5L licence<br>- (b) passes the licence test under [clause 48](#DLM281540)<br>- (c) produces a medical certificate in accordance with [clause 44](#DLM281522) |
 |  | **or** | - (a) holds a Class 5L licence<br>- (b) provides a certificate showing successful completion by applicant of an approved course of a type specified in [clause 93(c)](#DLM281990) in motor vehicle for which a Class 5 licence is required<br>- (c) produces a medical certificate in accordance with [clause 44](#DLM281522) |
-| Class 6 | - (a) if under 25 years of age, holds and has held a Class 6R licence for either—<br>- (i) at least 18 months; or<br>- (ii) at least 12 months if the applicant provides a certificate showing successful completion by the applicant of an approved course of a type specified in [clause 93(a)](#DLM281990) undertaken at least 6 months after the applicant's restricted licence was issued<br>- (b) if 25 years of age or over, holds and has held a Class 6R licence for either—<br>- (i) at least 6 months; or<br>- (ii) at least 3 months if the applicant provides a certificate showing successful completion by the applicant of an approved course of a type specified in [clause 93(a)](#DLM281990)<br>- (c) passes the full licence test required under [clause 48](#DLM281540)<br>- (d) if 75 years of age or over, produces a medical certificate in accordance with [clause 44](#DLM281522) |  |
+| Class 6 | - (a) if under 25 years of age,—<br>- (i) is 18 years of age or over and holds, and has held for at least 18 months, a Class 6R licence; or<br>- (ii) is 17 years and 6 months of age or over and holds, and has held for at least 12 months, a Class 6R licence, if the person provides a certificate showing successful completion by the person of an approved course of a type specified in [clause 93(a)](#DLM281990) that was undertaken at least 6 months after the person's restricted licence was issued<br>- (b) if 25 years of age or over, holds and has held a Class 6R licence for either—<br>- (i) at least 6 months; or<br>- (ii) at least 3 months if the applicant provides a certificate showing successful completion by the applicant of an approved course of a type specified in [clause 93(a)](#DLM281990)<br>- (c) passes the full licence test required under [clause 48](#DLM281540)<br>- (d) if 75 years of age or over, produces a medical certificate in accordance with [clause 44](#DLM281522) |  |
 
 <details><summary>Amendment history</summary>
 
+- Clause 19 table: amended, on 1 August 2011, by [section 100(4)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Clause 19 table: amended, on 1 June 2006, by [clause 10](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM375695) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
 
 </details>
@@ -714,7 +724,7 @@ A person who, for financial or commercial gain, provides instruction on a road i
 - (a) the person has made an application in accordance with [clause 9](#DLM281324) and complied with the requirements of [clauses 10](#DLM281326), [11](#DLM281336), [13](#DLM281338), and [14](#DLM281339); and
 - (b) the person holds, and has held for at least 2 years, a full licence of a class that authorises the person to drive a vehicle of a type in which the applicant intends to provide instruction; and
 - (c) the person provides evidence of his or her successful completion of an approved course of a type specified in [clause 93(b)(iv)](#DLM281990); and
-- (d) the person passes a full licence test under [clause 48(1)](#DLM281540) unless, in the 5 years immediately preceding the date of application, the person has passed a full licence test required for a Class 1 licence; and
+- (d) the person passes a full licence test under [clause 48](#DLM281540) unless, in the 5 years immediately preceding the date of application, the person has passed a full licence test required for a Class 1 licence; and
 - (e) the person produces a medical certificate in accordance with [clause 44](#DLM281522); and
 - (f) the person consents to the carrying out of checks as to whether or not the person is a fit and proper person to be the holder of a driving instructor endorsement, and consents to the carrying out of those checks from time to time during the period of validity of the endorsement; and
 - (g) the Agency is satisfied in accordance with [clause 35(1)](#DLM281504) that the person is a fit and proper person to be the holder of a driving instructor endorsement.
@@ -729,6 +739,7 @@ A person who, for financial or commercial gain, provides instruction on a road i
 <details><summary>Amendment history</summary>
 
 - Clause 23(1)(d): substituted, on 1 June 2006, by [clause 11](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM375696) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
+- Clause 23(1)(d): amended, on 1 August 2011, by [section 100(4)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Clause 23(1)(f): amended, on 4 October 1999, by [clause 9(1)](302-land-transport-driver-licensing-amendment-rule-1999.md#DLM293677) of the Land Transport (Driver Licensing) Amendment Rule 1999 (SR 1999/302).
 - Clause 23(1)(g): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Clause 23(2): added, on 4 October 1999, by [clause 9(2)](302-land-transport-driver-licensing-amendment-rule-1999.md#DLM293677) of the Land Transport (Driver Licensing) Amendment Rule 1999 (SR 1999/302).
@@ -814,7 +825,7 @@ The holder of a driving instructor endorsement must—
 
 - (a) the person has made an application in accordance with [clause 9](#DLM281324) and complied with the requirements of [clauses 10](#DLM281326), [11](#DLM281336), [13](#DLM281338), and [14](#DLM281339); and
 - (b) the person holds, and has held for at least 2 years, a full driver licence of a class other than Class 6; and
-- (c) the person passes a full licence test under subclause (1) of clause 48 unless, in the 5 years immediately preceding the date of application, the person has passed a full licence test required for a Class 1 licence; and
+- (c) the person passes a full licence test under  [clause 48](#DLM281540) unless, in the 5 years immediately preceding the date of application, the person has passed a full licence test required for a Class 1 licence; and
 - (d) the person provides evidence of his or her successful completion of an approved course of a type specified in [clause 93(b)(i)](#DLM281990); and
 - (e) the person produces a medical certificate in accordance with [clause 44](#DLM281522); and
 - (f) the person consents to the carrying out of checks as to whether or not the person is a fit and proper person to be the holder of a passenger endorsement, and consents to the carrying out of those checks from time to time during the period of validity of the endorsement; and
@@ -827,7 +838,7 @@ The holder of a driving instructor endorsement must—
 
 <details><summary>Amendment history</summary>
 
-- Clause 27(1)(c): amended, on 1 June 2006, by [clause 13(1)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376102) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
+- Clause 27(1)(c): amended, on 1 August 2011, by [section 100(4)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Clause 27(1)(c): amended, on 1 June 2006, by [clause 13(2)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376102) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
 - Clause 27(1)(f): amended, on 4 October 1999, by [clause 10(1)](302-land-transport-driver-licensing-amendment-rule-1999.md#DLM293678) of the Land Transport (Driver Licensing) Amendment Rule 1999 (SR 1999/302).
 - Clause 27(1)(g): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
@@ -869,7 +880,7 @@ A person is entitled to obtain a testing officer endorsement on that person's dr
 
 - (a) the person has made an application in accordance with [clause 9](#DLM281324) and complied with the requirements of [clauses 10](#DLM281326), [11](#DLM281336), [13](#DLM281338), and [14](#DLM281339); and
 - (b) the person holds, and has held for at least 2 years, a full licence of a class other than Class 6; and
-- (ba) the person passes a full licence test under [clause 48(1)](#DLM281540) unless, in the 5 years immediately preceding the date of application, the person has passed a full licence test required for a Class 1 licence; and
+- (ba) the person passes a full licence test under [clause 48](#DLM281540) unless, in the 5 years immediately preceding the date of application, the person has passed a full licence test required for a Class 1 licence; and
 - (c) the person passes a certification test under [clause 54](#DLM281560); and
 - (d) the person produces a medical certificate in accordance with [clause 44](#DLM281522); and
 - (e) the person consents to the carrying out of checks as to whether or not the person is a fit and proper person to be the holder of a testing officer endorsement, and consents to the carrying out of those checks from time to time during the period of validity of the endorsement; and
@@ -878,6 +889,7 @@ A person is entitled to obtain a testing officer endorsement on that person's dr
 <details><summary>Amendment history</summary>
 
 - Clause 31(ba): inserted, on 1 June 2006, by [clause 14](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376103) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
+- Clause 31(ba): amended, on 1 August 2011, by [section 100(4)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Clause 31(e): amended, on 4 October 1999, by [clause 11](302-land-transport-driver-licensing-amendment-rule-1999.md#DLM293679) of the Land Transport (Driver Licensing) Amendment Rule 1999 (SR 1999/302).
 - Clause 31(f): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
@@ -914,7 +926,7 @@ A person who drives a vehicle recovery service vehicle while it is being used in
 
 - (a) the person has made an application in accordance with [clause 9](#DLM281324) and complied with the requirements of [clauses 10](#DLM281326), [11](#DLM281336), [13](#DLM281338), and [14](#DLM281339); and
 - (b) the person holds, and has held for at least 2 years, a full licence of a class other than Class 6; and
-- (c) the person passes a full licence test under subclause (1) of clause 48 unless, in the 5 years immediately preceding the date of application, the person has passed a full licence test required for a Class 1 licence; and
+- (c) the person passes a full licence test under  [clause 48](#DLM281540) unless, in the 5 years immediately preceding the date of application, the person has passed a full licence test required for a Class 1 licence; and
 - (d) the person provides evidence of successful completion by the person of an approved course of a type specified in [clause 93(b)(ii)](#DLM281990); and
 - (e) the person produces a medical certificate in accordance with [clause 44](#DLM281522); and
 - (f) the person consents to the carrying out of checks as to whether or not the person is a fit and proper person to be the holder of a vehicle recovery endorsement, and consents to the carrying out of those checks from time to time during the period of validity of the endorsement; and
@@ -927,7 +939,7 @@ A person who drives a vehicle recovery service vehicle while it is being used in
 
 <details><summary>Amendment history</summary>
 
-- Clause 34(1)(c): amended, on 1 June 2006, by [clause 15(1)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376104) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
+- Clause 34(1)(c): amended, on 1 August 2011, by [section 100(4)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Clause 34(1)(c): amended, on 1 June 2006, by [clause 15(2)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376104) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
 - Clause 34(1)(f): amended, on 4 October 1999, by [clause 12(1)](302-land-transport-driver-licensing-amendment-rule-1999.md#DLM293680) of the Land Transport (Driver Licensing) Amendment Rule 1999 (SR 1999/302).
 - Clause 34(1)(g): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
@@ -1289,32 +1301,21 @@ A theory test must be conducted by a licensing agent or a testing officer.
 
 <a id="DLM281540"></a>
 
-#### 48 Practical driving tests required
+#### 48 Practical skills tests required
 
-(1) An applicant for a full Class 1 licence must take the standard full licence test (Class 1) in [Part A](#DLM282255) of Schedule 6 or the alternative full licence test in [Part B](#DLM282264) of Schedule 6 as determined by the testing officer.
+(1) An applicant for a Class 6L licence must take a basic handling skills test approved by the Agency.
 
-(2) An applicant for a full licence of any of Classes 2 to 5 must take the full licence test (Classes 2 to 5) described in [subpart 2](#DLM282290) of Part E of Schedule 6.
+(2) An applicant for a Class 1R or 6R licence must take the appropriate restricted licence test approved by the Agency in relation to the class of licence sought.
 
-(3) An applicant for a full Class 6 licence must take the standard full licence test (Class 6) in [Part C](#DLM282273) of Schedule 6 or the alternative full licence test in [Part B](#DLM282264) of Schedule 6 as determined by the testing officer.
+(3) An applicant for a Class 1, 2, 3, 4, 5, or 6 licence must take the appropriate full licence test approved by the Agency in relation to the class of licence sought.
 
-(4) An applicant for a Class 6L licence must take the basic motorcycle handling skills test in [Part D](#DLM282281) of Schedule 6.
+(4) Except as provided in subclause (5) or [clause 53](#DLM281558), the applicant must, in accordance with [Schedule 3](#DLM282246), take the practical driving test in a vehicle to which the class of licence sought relates.
 
-(5) An applicant for a Class 1R or a Class 6R licence must, unless subclause (5A) applies, take the restricted licence test described in [subpart 1](#DLM282285) of Part E of Schedule 6.
-
-(5A) If, in the opinion of the testing officer, the restricted licence test cannot be completed because of adverse road or weather conditions, the applicant for a Class 1R or Class 6R licence must take the licence test specified in [subpart 2](#DLM282290) of Part E of Schedule 6, using a vehicle to which the restricted licence relates.
-
-(6) Except as provided in subclause (7) or [clause 53](#DLM281558), the applicant must take the practical driving test in a vehicle to which the class of licence sought relates in accordance with [Schedule 3](#DLM282246).
-
-(7) An applicant may take the practical driving test in an appropriately configured or loaded vehicle of a class other than that to which the class of licence sought relates if the Agency approves the use of that other vehicle for the test.
+(5) An applicant may take the practical driving test in an appropriately configured or loaded vehicle of a class other than that to which the class of licence sought relates if the Agency approves the use of that other vehicle for the test.
 
 <details><summary>Amendment history</summary>
 
-- Clause 48(2): substituted, on 1 June 2006, by [clause 17(1)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376106) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
-- Clause 48(5): substituted, on 1 July 2006, by [clause 17(2)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376106) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
-- Clause 48(5A): inserted, on 1 July 2006, by [clause 17(2)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376106) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
-- Clause 48(6): amended, on 4 October 1999, by [clause 15(1)](302-land-transport-driver-licensing-amendment-rule-1999.md#DLM293683) of the Land Transport (Driver Licensing) Amendment Rule 1999 (SR 1999/302).
-- Clause 48(7): added, on 4 October 1999, by [clause 15(2)](302-land-transport-driver-licensing-amendment-rule-1999.md#DLM293683) of the Land Transport (Driver Licensing) Amendment Rule 1999 (SR 1999/302).
-- Clause 48(7): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 48: substituted, on 1 August 2011, by [section 100(4)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 
 </details>
 
@@ -1367,9 +1368,15 @@ No practical driving test may be taken on a moped, all-terrain vehicle, tractor,
 
 <a id="DLM281552"></a>
 
-#### 51 Standard for passing practical driving test
+#### 51 Standard for passing practical test
 
-An applicant passes a practical driving test in [Schedule 6](#DLM282254) if the applicant meets the standard set out in relation to that test in Schedule 6.
+An applicant passes a practical test approved by the Agency if the applicant passes the test to the standard determined by the Agency.
+
+<details><summary>Amendment history</summary>
+
+- Clause 51: substituted, on 1 August 2011, by [section 100(4)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+
+</details>
 
 <a id="DLM281553"></a>
 
@@ -1383,7 +1390,7 @@ An applicant passes a practical driving test in [Schedule 6](#DLM282254) if the 
   - (ii) an agent of the Authority; or
   - (iii) the New Zealand Defence Force.
 
-(2) Despite subclause (1), the basic motorcycle handling skills test specified in Part D of [Schedule 6](#DLM282254) may only be carried out by—
+(2) Despite subclause (1), a basic motorcycle handling skills test approved by the Agency may only be carried out by—
 
 - (a) a person referred to in subclause (1); or
 - (b) an approved motorcycle instructor.
@@ -1393,6 +1400,7 @@ An applicant passes a practical driving test in [Schedule 6](#DLM282254) if the 
 <details><summary>Amendment history</summary>
 
 - Clause 52: substituted, on 1 June 2006, by [clause 19](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376108) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
+- Clause 52(2): amended, on 1 August 2011, by [section 100(4)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Clause 52(3): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
@@ -1442,7 +1450,13 @@ is only required to complete 1 practical driving test if the applicant completes
 
 #### 54 Certification test for testing officer
 
-An applicant for a testing officer endorsement must complete the certification test in [Schedule 7](#DLM282603) to the standard specified in that schedule.
+An applicant for a testing officer endorsement must complete the certification test approved by the Agency to the standard determined by the Agency.
+
+<details><summary>Amendment history</summary>
+
+- Clause 54: substituted, on 1 August 2011, by [section 100(4)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+
+</details>
 
 ### Person taking test must produce identification
 
@@ -1489,11 +1503,12 @@ A person undertaking a test required under this Part must present to the person 
 
 #### 57 Condition imposed on Class 1R licence in relation to driving motor vehicle with automatic transmission
 
-The Agency must impose a condition on a person's Class 1R licence permitting the person to drive only a motor vehicle with an automatic transmission if, when obtaining a Class 1R licence, the person passes the restricted licence test under [clause 48(5)](#DLM281540) in a motor vehicle with an automatic transmission.
+The Agency must impose a condition on a person's Class 1R licence permitting the person to drive only a motor vehicle with an automatic transmission if, when obtaining a Class 1R licence, the person passes the restricted licence test under [clause 48](#DLM281540) in a motor vehicle with an automatic transmission.
 
 <details><summary>Amendment history</summary>
 
 - Clause 57: substituted, on 1 June 2006, by [clause 20](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376111) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
+- Clause 57: amended, on 1 August 2011, by [section 100(4)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Clause 57: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
@@ -1522,11 +1537,12 @@ The Agency must impose a condition on a person's Class 1R licence permitting the
 A condition under [clause 57](#DLM281566) must be removed if the person to whom it applies,—
 
 - (a) being less than 80 years of age, holds a restricted licence, and passes a full licence test under [clause 48](#DLM281540); or
-- (b) being less than 80 years of age, passes a restricted licence test under [clause 48(5)](#DLM281540) in a motor vehicle with a manual transmission.
+- (b) being less than 80 years of age, passes a restricted licence test under [clause 48](#DLM281540) in a motor vehicle with a manual transmission.
 - (c) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
+- Clause 58(b): amended, on 1 August 2011, by [section 100(4)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Clause 58(b): amended, on 1 June 2006, by [clause 21](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376114) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
 - Clause 58(c): revoked, on 1 June 2006, by [clause 21](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376114) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
 
@@ -1778,7 +1794,7 @@ A driver licence (other than a temporary driver licence) must have the following
   - (ii) the appropriate practical driving test for the highest class of driver licence that the person is applying to renew in accordance with [clauses 48](#DLM281540) and [51](#DLM281552) or successfully completes a course approved under [clause 93](#DLM281990); and
 - (f) in the case of a Class 6 licence that has been expired for more than 5 years, passes—
   - (i) the theory test for Class 6 under [clause 45(1)](#DLM281531); and
-  - (ii) the practical driving test for Class 6 under [clause 48(3), (4), (5), or (5A)](#DLM281540).
+  - (ii) the practical driving test for Class 6 under [clause 48](#DLM281540).
 
 (2A) Subclause (2)(e) and (f) do not override [clause 68](#DLM281907).
 
@@ -1800,6 +1816,7 @@ A driver licence (other than a temporary driver licence) must have the following
 - Clause 67(2)(d): substituted, on 4 December 2006, by [clause 10(1)](../2006/152-land-transport-driver-licensing-amendment-rule-no-2-2006.md#DLM386151) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2006 (SR 2006/152).
 - Clause 67(2)(e): substituted, on 4 December 2006, by [clause 10(1)](../2006/152-land-transport-driver-licensing-amendment-rule-no-2-2006.md#DLM386151) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2006 (SR 2006/152).
 - Clause 67(2)(f): substituted, on 4 December 2006, by [clause 10(1)](../2006/152-land-transport-driver-licensing-amendment-rule-no-2-2006.md#DLM386151) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2006 (SR 2006/152).
+- Clause 67(2)(f)(ii): amended, on 1 August 2011, by [section 100(4)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Clause 67(2A): inserted, on 1 June 2006, by [clause 24(2)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376117) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
 - Clause 67(2A): amended, on 4 December 2006, by [clause 10(2)](../2006/152-land-transport-driver-licensing-amendment-rule-no-2-2006.md#DLM386151) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2006 (SR 2006/152).
 - Clause 67(4A): inserted, on 1 June 2006, by [clause 24(3)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376117) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
@@ -1827,7 +1844,7 @@ A driver licence (other than a temporary driver licence) must have the following
   - (ii) Classes 2, 3, 4, and 5, the person completes a course approved under [clause 93](#DLM281990) (if any); and
 - (g) in the case of an applicant for a Class 6 driver licence, the person passes—
   - (i) the theory test for a Class 6 licence under [clause 45(1)](#DLM281531); and
-  - (ii) the practical driving test for a Class 6 licence under [clause 51](#DLM281552) or [clause 48(3), (4), (5), or (5A)](#DLM281540), as appropriate.
+  - (ii) the practical driving test for a Class 6 licence under [clause 51](#DLM281552) or [clause 48](#DLM281540), as appropriate.
 
 (3) If a person to whom subclause (2)(f) applies complies with subclause (2)(f)(i)(A), the person's driver licence may be reinstated subject to the condition specified in [clause 16(1)(a)](#DLM281347).
 
@@ -1844,7 +1861,7 @@ A driver licence (other than a temporary driver licence) must have the following
 - Clause 67A(1): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Clause 67A(2)(d): substituted, on 4 December 2006, by [clause 11(1)](../2006/152-land-transport-driver-licensing-amendment-rule-no-2-2006.md#DLM386152) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2006 (SR 2006/152).
 - Clause 67A(2)(f)(i)(B): amended, on 4 December 2006, by [clause 11(2)](../2006/152-land-transport-driver-licensing-amendment-rule-no-2-2006.md#DLM386152) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2006 (SR 2006/152).
-- Clause 67A(2)(g)(ii): amended, on 4 December 2006, by [clause 11(3)](../2006/152-land-transport-driver-licensing-amendment-rule-no-2-2006.md#DLM386152) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2006 (SR 2006/152).
+- Clause 67A(2)(g)(ii): amended, on 1 August 2011, by [section 100(4)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Clause 67A(5): amended, on 16 June 2008, by [clause 11](../2008/119-land-transport-driver-licensing-amendment-rule-2008.md#DLM1317917) of the Land Transport (Driver Licensing) Amendment Rule 2008 (SR 2008/119).
 
 </details>
@@ -2475,6 +2492,8 @@ If a driver licence expires during the period while the licence is suspended, or
 
 (2) A person to whom this clause applies is not required to comply with the minimum time requirements prescribed in the tables to [clauses 15](#DLM281342), [17](#DLM281351), and [19](#DLM281356).
 
+(2A) However, a driver licence may not be issued to a person who applies for a driver licence under [clause 89](#DLM281980) for a class of vehicle if the effect of doing so would allow the person to obtain the driver licence at an age earlier than the minimum age for a person who complies with the requirements set out in [clauses 15](#DLM281342), [17](#DLM281351), and [19](#DLM281356) for that class of vehicle.
+
 (3) A person to whom this clause applies is not required to sit the appropriate theory test required by [clause 89(2)(b)](#DLM281980) if—
 
 - (a) the appropriate theory test is in respect of a Class 1 or Class 6 licence; and
@@ -2485,6 +2504,7 @@ If a driver licence expires during the period while the licence is suspended, or
 <details><summary>Amendment history</summary>
 
 - Clause 89A: substituted, on 1 September 2008, by [clause 14](../2008/119-land-transport-driver-licensing-amendment-rule-2008.md#DLM1317920) of the Land Transport (Driver Licensing) Amendment Rule 2008 (SR 2008/119).
+- Clause 89A(2A): inserted, on 1 August 2011, by [section 100(4)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 
 </details>
 
@@ -3181,377 +3201,9 @@ Overseas best practice and New Zealand's international obligations have been tak
 
 [cl 48](#DLM281540)
 
-<a id="DLM282255"></a>
-
-### Part A Standard full licence test (Class 1)
-
-- (1) The full licence test (Class 1) must be conducted in 3 parts. Part 1 must be undertaken in low speed zones (up to 60 km/h) and assesses the applicant's performance in competencies covered by the restricted licence test. [Parts 2](#DLM281320) and [3](#DLM281323) assess the applicant's competence in detecting, recalling, and describing major hazards and the applicant's safe driving responses at locations nominated by the testing officer. Part 2 must be undertaken in low speed zones. Part 3 must be undertaken in both low and high speed zones (70 to 100 km/h).
-- (2) To pass, the applicant must have a total score of at least 80% “Yes” marks in [Part 1](#DLM280565) of the test and at least 80% “Yes” marks across [Parts 2](#DLM281320) and [3](#DLM281323) of the test.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 6 Part A clause 2: substituted, on 1 June 2006, by [clause 41(1)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376140) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
-
-</details>
-
-- (2A) With the approval of the Agency, a maximum of 2 traffic situations may be conducted in lower speed areas, or in different locations, from those specified.
-
-<details><summary>Amendment history</summary>
-
-- Schedule 6 Part A clause 2A: inserted, on 1 June 2006, by [clause 41(1)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376140) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
-- Schedule 6 Part A clause 2A: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-
-</details>
-
-- (3) The applicant's performance in [Part 1](#DLM280565) of the test must be marked at the completion of that Part. If the applicant does not score 80% “Yes” marks in Part 1, the test must be terminated and the applicant is treated as having failed the test.
-- (4) The abbreviations used in the form set out in this Part are as follows:
-
-  |  |  |
-  | --- | --- |
-  | RUC | Road user charges |
-  | MU | Mirror use |
-  | SE | Search |
-  | SC | Speed control |
-  | PO | Position |
-  | SU | Signal use |
-  | BR | Braking |
-  | GS | Gap selection |
-  | HC | Head check |
-  | HD | Hazard detection |
-  | HDR | Hazard detection response |
-  | L | Left |
-  | R | Right |
-  | A | Ahead |
-  | B | Behind |
-  | O | Oncoming |
-
-<details><summary>Amendment history</summary>
-
-- Schedule 6 Part A clause 4: amended, on 1 June 2006, by [clause 41(2)(a)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376140) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
-
-</details>
-
-  ![Image](100-land-transport-driver-licensing-rule-1999/reg_nzl_pub.2006_084_end_sch.5_pt.a_gph.12_v1.jpg)
-
-  ![Image](100-land-transport-driver-licensing-rule-1999/reg_nzl_pub.2006_084_end_sch.5_pt.a_gph.13_v1.jpg)
-
-  ![Image](100-land-transport-driver-licensing-rule-1999/reg_nzl_pub.2006_084_end_sch.5_pt.a_gph.14_v1.jpg)
-
-  ![Image](100-land-transport-driver-licensing-rule-1999/reg_nzl_pub.2006_084_end_sch.5_pt.a_gph.15_v1.jpg)
-
-<details><summary>Amendment history</summary>
-
-- Schedule 6 Part A form: substituted, on 1 June 2006, by [clause 41(2)(b)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376140) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
-
-</details>
-
-<a id="DLM282264"></a>
-
-### Part B Alternative full licence test (Class 1, Class 6)
-
-- (1) The alternative full licence test (Class 1) must be conducted in 3 parts. Part 1 must be undertaken in low speed zones (up to 60 km/h) and assesses the applicant's performance in competencies covered by the restricted licence test. [Parts 2](#DLM281320) and [3](#DLM281323) assess the applicant's competence in detecting, recalling, and describing major hazards and the applicant's safe driving responses at locations nominated by the testing officer. Part 2 must be undertaken in low speed zones. Part 3 must be undertaken in both low and high speed zones (70 to 100 km/h).
-- (2) To pass, the applicant must have a total score of at least 80% “Yes” marks in [Part 1](#DLM280565) of the test and at least 80% “Yes” marks across [Parts 2](#DLM281320) and [3](#DLM281323) of the test.
-
-<details><summary>Amendment history</summary>
-
-- Schedule 6 Part B clause 2: substituted, on 1 June 2006, by [clause 41(1)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376140) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
-
-</details>
-
-- (2A) With the approval of the Agency, a maximum of 2 traffic situations may be conducted in lower speed areas, or in different locations, from those specified.
-
-<details><summary>Amendment history</summary>
-
-- Schedule 6 Part B clause 2A: inserted, on 1 June 2006, by [clause 41(1)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376140) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
-- Schedule 6 Part B clause 2A: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-
-</details>
-
-- (3) The applicant's performance in [Part 1](#DLM280565) of the test must be marked at the completion of that Part. If the applicant does not score 80% “Yes” marks in Part 1, the test must be terminated and the applicant is treated as having failed the test.
-- (4) The abbreviations used in the form set out in this Part are as follows:
-
-  |  |  |
-  | --- | --- |
-  | RUC | Road user charges |
-  | MU | Mirror use |
-  | SE | Search |
-  | SC | Speed control |
-  | PO | Position |
-  | SU | Signal use |
-  | BR | Braking |
-  | GS | Gap selection |
-  | HC | Head check |
-  | HD | Hazard detection |
-  | HDR | Hazard detection response |
-  | L | Left |
-  | R | Right |
-  | A | Ahead |
-  | B | Behind |
-  | O | Oncoming |
-
-<details><summary>Amendment history</summary>
-
-- Schedule 6 Part B clause 4: amended, on 1 June 2006, by [clause 41(2)(c)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376140) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
-
-</details>
-
-![Image](100-land-transport-driver-licensing-rule-1999/reg_nzl_pub.2006_084_end_sch.5_pt.b_gph.16_v1.jpg)
-
-![Image](100-land-transport-driver-licensing-rule-1999/reg_nzl_pub.2006_084_end_sch.5_pt.b_gph.17_v1.jpg)
-
-![Image](100-land-transport-driver-licensing-rule-1999/reg_nzl_pub.2006_084_end_sch.5_pt.b_gph.18_v1.jpg)
-
-![Image](100-land-transport-driver-licensing-rule-1999/reg_nzl_pub.2006_084_end_sch.5_pt.b_gph.19_v1.jpg)
-
-<details><summary>Amendment history</summary>
-
-- Schedule 6 Part B form: substituted, on 1 June 2006, by [clause 41(2)(d)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376140) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
-
-</details>
-
-<a id="DLM282273"></a>
-
-### Part C Standard full licence test (Class 6)
-
-- (1) The standard full licence test (Class 6) must be conducted in 3 parts. [Part 1](#DLM280565) must be undertaken in low speed zones (up to 60 km/h) and assesses the applicant's performance in competencies covered by the restricted licence test. [Parts 2](#DLM281320) and [3](#DLM281323) assess the applicant's competence in detecting, recalling, and describing major hazards and the applicant's safe driving responses at locations nominated by the testing officer. Part 2 must be undertaken in low speed zones. Part 3 must be undertaken in both low and high speed zones (70 to 100 km/h).
-- (2) To pass, the applicant must have a total score of at least 80% “Yes” marks in [Part 1](#DLM280565) of the test and at least 80% “Yes” marks across [Parts 2](#DLM281320) and [3](#DLM281323) of the test.
-
-<details><summary>Amendment history</summary>
-
-- Schedule 6 Part C clause 2: substituted, on 1 June 2006, by [clause 41(1)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376140) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
-
-</details>
-
-- (2A) With the approval of the Agency, a maximum of 2 traffic situations may be conducted in lower speed areas, or in different locations, from those specified.
-
-<details><summary>Amendment history</summary>
-
-- Schedule 6 Part C clause 2A: inserted, on 1 June 2006, by [clause 41(1)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376140) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
-- Schedule 6 Part C clause 2A: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-
-</details>
-
-- (3) The applicant's performance in [Part 1](#DLM280565) of the test must be marked at the completion of that Part. If the applicant does not score 80% “Yes” marks in Part 1, the test must be terminated and the applicant is treated as having failed the test.
-- (4) The abbreviations used in the form set out in this Part are as follows:
-
-  |  |  |
-  | --- | --- |
-  | MU | Mirror use |
-  | SE | Search |
-  | SC | Speed control |
-  | PO | Position |
-  | SU | Signal use |
-  | BR | Braking |
-  | GS | Gap selection |
-  | HC | Head check |
-  | HD | Hazard detection |
-  | HDR | Hazard detection response |
-  | L | Left |
-  | R | Right |
-  | A | Ahead |
-  | B | Behind |
-  | O | Oncoming |
-
-![Image](100-land-transport-driver-licensing-rule-1999/reg_nzl_pub.2006_084_end_sch.5_pt.c_gph.20_v1.jpg)
-
-![Image](100-land-transport-driver-licensing-rule-1999/reg_nzl_pub.2006_084_end_sch.5_pt.c_gph.21_v1.jpg)
-
-![Image](100-land-transport-driver-licensing-rule-1999/reg_nzl_pub.2006_084_end_sch.5_pt.c_gph.22_v1.jpg)
-
-![Image](100-land-transport-driver-licensing-rule-1999/reg_nzl_pub.2006_084_end_sch.5_pt.c_gph.23_v1.jpg)
-
-<details><summary>Amendment history</summary>
-
-- Schedule 6 Part C form: substituted, on 1 June 2006, by [clause 41(2)(e)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376140) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
-
-</details>
-
-<a id="DLM282281"></a>
-
-### Part D Basic motorcycle handling skills test
-
-- (1) The applicant will be tested on the test items specified in the form set out in this Part.
-- (2) If the applicant scores 5 or more in accordance with the marking specified in the form, the applicant has failed the test.
-
-|  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- |
-| **Motorcycle Basic Handling Skills Test** |  |  |  |  |  |  |
-| Name of Applicant: \[*surname*\] \[*first names*\] |  |  |  |  |  |  |
-| Date of Test: |  |  |  |  |  |  |
-| Date of Birth: |  |  |  |  |  |  |
-| M/F \[*delete one*\] |  |  |  |  |  |  |
-| \_\_\_\_ <br>\[*Candidate's signature*\] |  |  |  |  |  |  |
-| **Test Item 1: Slow Ride** |  |  | **Test Item 5: Riding the Curve** |  |  |  |
-| Ride slowly between the lines taking not less than 10 seconds. |  |  | Reach approximately 20 km/h – approach curve – signal – adjust speed – negotiate curve – cancel signal. One run from each direction. |  |  |  |
-|  | Less than 10 seconds | 5 |  |  |  |  |
-|  | Rides on or outside lines | 5 |  | Rides outside lines |  | 5 |
-|  | Puts foot down or drags feet | 3 |  | Doesn't look through curve |  | 3 |
-|  | Erratic course | 1 |  | Brakes/changes gear in curve |  | 3 |
-|  | Sub total |  |  | Fails to signal turns |  | 2 |
-|  |  |  |  | Fails to cancel signals |  | 2 |
-|  |  |  |  |  |  |  |
-| **Test Item 2: Routine Stop** |  |  |  | Sub total |  |  |
-| Best of two attempts if required. |  |  |  |  |  |  |
-|  | Fails to stop with front wheel in box | 5 | **Test Item 6: Stop in the Curve** |  |  |  |
-|  | Puts foot to ground before stopped | 3 | Reach approximately 20 km/h – approach curve – adjust speed – enter curve – stop within curve. Best of two attempts if required. |  |  |  |
-|  | Fails to use both brakes | 2 |  |  |  |  |
-|  | Sub total |  |  | Fails to stop within curve |  | 5 |
-|  |  |  |  | Rear wheel slides sideways |  | 3 |
-| **Test Item 3: Cone Weave** |  |  |  | Puts foot to ground before stopped |  | 3 |
-| Best of two attempts if required. |  |  |  | Sub total |  |  |
-|  | Misses out marker | 5 |  |  |  |  |
-|  | Contacts marker | 4 | **Test Item 7: General Control Skills** |  |  |  |
-|  | Puts foot down or drags feet | 3 | Faults that may occur at any time during the test. |  |  |  |
-|  | Jerky movements | 1 |  | Falls (at any time) |  | 5 |
-|  | Sub total |  |  | Unable to carry out instructions |  | 5 |
-|  |  |  |  | Head looking down |  | 3 |
-| **Test Item 4: Quick Stop** |  |  |  | Wrists high |  | 2 |
-| Reach a speed of approximately 20 km/h – on signal stop as quickly and safely as possible. Best of two attempts if required. |  |  |  | Stalls engine |  | 1 |
-|  |  |  |  | Races engine unnecessarily |  | 1 |
-|  | Fails to use front brake | 5 |  | Sub total |  |  |
-|  | Fails to use rear brake | 3 |  |  | Total |  |
-|  | Puts foot to ground before stopped | 3 | (A score of 5 or more = “Fail”) |  |  |  |
-|  | Rear wheel slides out excessively | 3 | I hereby certify that I have tested the above-named applicant and he \| she has: |  |  |  |
-|  | Excessive stopping distance | 2 |  |  |  |  |
-|  | Sub total |  |  |  |  |  |
-|  |  |  | **Passed / Failed** \[*Delete one*\] |  |  |  |
-|  |  |  |  |  |  |  |
-| Approved Motorcycle School/Testing Officer ID: |  |  | Examiner's Signature: \_\_\_\_ |  |  |  |
-|  |  |  |  |  |  |  |
-
-<a id="DLM282283"></a>
-
-### Part E Restricted licence and full licence tests
-
-<a id="DLM282285"></a>
-
-#### Subpart 1 Restricted licence test (Classes 1 and 6)
-
-- (1) The restricted licence test (Classes 1 and 6) must be conducted in 3 parts as follows:
-  - (a) Part 1 must be conducted in a low speed area (up to 60 km/h) and assesses the applicant's ability to safely and legally control a motor vehicle in simple driving situations:
-  - (b) Part 2 must be conducted in a low speed area (up to 60 km/h) and assesses the applicant's ability to safely and legally control a motor vehicle in more complex driving situations (eg, higher traffic density, multiple lane roadways, or intersections):
-  - (c) if practicable, Part 3 must be conducted in a higher speed area (70 to 100 km/h) and assesses the applicant's ability to safely and legally control a motor vehicle in more complex driving situations (eg, higher traffic density, multiple lane roadways, or intersections).
-- (2) With the approval of the Agency, a maximum of 2 traffic situations may be conducted in a lower speed area, or in a different location, from those specified.
-
-<details><summary>Amendment history</summary>
-
-- Schedule 6 Part E clause 2: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-
-</details>
-
-- (3) If the restricted licence test (Class 6) is conducted, the “Mirror Use” criteria must not be assessed or included in the calculation of the test score.
-- (4) The applicant's performance must be marked according to the forms set out in this Part. To pass, the applicant must have a total score of at least 80% “Yes” marks across Parts 1, 2, and 3 of the test.
-- (5) The abbreviations used in the forms set out in this Part are as follows:
-
-  |  |  |
-  | --- | --- |
-  | A | Ahead |
-  | B | Behind |
-  | L | Left |
-  | N | No |
-  | O | Oncoming |
-  | R | Right |
-  | Y | Yes |
-  | BR | Braking |
-  | GS | Gap selection |
-  | HC | Head check |
-  | MU | Mirror use |
-  | PO | Position |
-  | RUC | Road user charges |
-  | SC | Speed control |
-  | SE | Search |
-  | SU | Signal use |
-
-  ![Image](100-land-transport-driver-licensing-rule-1999/reg_nzl_pub.2006_084_end_sch.5_pt.e_spt.1_gph.24_v1.jpg)
-
-  ![Image](100-land-transport-driver-licensing-rule-1999/reg_nzl_pub.2006_084_end_sch.5_pt.e_spt.1_gph.25_v1.jpg)
-
-  ![Image](100-land-transport-driver-licensing-rule-1999/reg_nzl_pub.2006_084_end_sch.5_pt.e_spt.1_gph.26_v1.jpg)
-
-<details><summary>Amendment history</summary>
-
-- Schedule 6 Part E subpart 1: substituted, on 1 July 2006, by [clause 41(3)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376140) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
-
-</details>
-
-<a id="DLM282290"></a>
-
-#### Subpart 2 Full licence test (Classes 2 to 5)
-
-![Image](100-land-transport-driver-licensing-rule-1999/reg_nzl_pub.2006_084_end_sch.5_pt.e_spt.2_gph.27_v1.jpg)
-
-![Image](100-land-transport-driver-licensing-rule-1999/reg_nzl_pub.2006_084_end_sch.5_pt.e_spt.2_gph.28_v1.jpg)
-
-![Image](100-land-transport-driver-licensing-rule-1999/reg_nzl_pub.2006_084_end_sch.5_pt.e_spt.2_gph.29_v1.jpg)
-
-<details><summary>Amendment history</summary>
-
-- Schedule 6 Part E subpart 2: substituted, on 1 June 2006, by [clause 41(3)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376140) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
-
-</details>
-
-<a id="DLM282294"></a>
-
-### Part F On-road safety test
-
-<details><summary>Amendment history</summary>
-
-- Schedule 6 Part F: substituted, on 1 June 2006, by [clause 41(3)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376140) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
-- Schedule 6 Part F heading: substituted, on 4 December 2006, by [clause 16(1)](../2006/152-land-transport-driver-licensing-amendment-rule-no-2-2006.md#DLM386157) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2006 (SR 2006/152).
-
-</details>
-
-- (1) The on-road safety test must be conducted in 3 parts as follows:
-  - (a) Part 1 must be conducted in a low speed area (up to 60 km/h) and assesses the applicant's ability to safely and legally control a motor vehicle in simple driving situations:
-  - (b) Part 2 must be conducted in a low speed area (up to 60 km/h) and assesses all of the performance criteria in Part 1 and hazard detection. Applicants must be asked to detect significant traffic hazards in 1 of 6 different traffic situations:
-  - (c) Part 3 must be conducted mostly in medium speed areas (60 to 80 km/h) and assesses all of the performance criteria in Part 2. Applicants must be asked to detect significant traffic hazards in 1 of 4 different traffic situations.
-
-<details><summary>Amendment history</summary>
-
-- Schedule 6 Part F clause 1: amended, on 4 December 2006, by [clause 16(2)](../2006/152-land-transport-driver-licensing-amendment-rule-no-2-2006.md#DLM386157) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2006 (SR 2006/152).
-
-</details>
-
-- (2) With the approval of the Agency, a maximum of 2 traffic situations may be conducted in lower speed areas, or in different locations, from those specified.
-
-<details><summary>Amendment history</summary>
-
-- Schedule 6 Part F clause 2: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-
-</details>
-
-- (3) The applicant's performance must be marked according to the form set out in this Part. To pass, the applicant must have a total score of at least 80% “Yes” marks across Parts 1, 2, and 3 of the test.
-- (4) The applicant's performance in Part 1 of the test must be calculated at the completion of that Part. If the applicant does not score at least 80% “Yes” marks in Part 1, the test must be terminated and the applicant treated as having failed the test.
-- (5) The abbreviations used in the form set out in this Part are as follows:
-
-  |  |  |
-  | --- | --- |
-  | A | Ahead |
-  | B | Behind |
-  | L | Left |
-  | N | No |
-  | O | Oncoming |
-  | R | Right |
-  | Y | Yes |
-  | BR | Braking |
-  | GS | Gap selection |
-  | HC | Head check |
-  | HD | Hazard detection |
-  | MU | Mirror use |
-  | PO | Position |
-  | SC | Speed control |
-  | SE | Search |
-  | SU | Signal use |
-
-  ![Image](100-land-transport-driver-licensing-rule-1999/reg_nzl_pub.2006_084_end_sch.5_pt.f_gph.30_v2.jpg)
-
-  ![Image](100-land-transport-driver-licensing-rule-1999/reg_nzl_pub.2006_084_end_sch.5_pt.f_gph.31_v1.jpg)
-
-  ![Image](100-land-transport-driver-licensing-rule-1999/reg_nzl_pub.2006_084_end_sch.5_pt.f_gph.32_v1.jpg)
-
-<details><summary>Amendment history</summary>
-
-- Schedule 6 Part F form heading: substituted, on 4 December 2006, by [clause 16(3)](../2006/152-land-transport-driver-licensing-amendment-rule-no-2-2006.md#DLM386157) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2006 (SR 2006/152).
+- Schedule 6: revoked, on 1 August 2011, by [section 100(4)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 
 </details>
 
@@ -3561,79 +3213,9 @@ Overseas best practice and New Zealand's international obligations have been tak
 
 [cl 54](#DLM281560)
 
-The applicant must complete all the following tests and passes each test if the applicant meets the passing standard indicated.
-
-The tests will be conducted by an examiner approved by the Agency.
-
-<a id="DLM2896706"></a>
-
-#### 1 Written theory tests
-
-- (a) the applicant must complete without error 3 different multi-choice theory test papers chosen by the examiner.
-- (b) the applicant must complete a 50-question theory test on the contents of the Testing Officer's Manual that relate to conducting practical tests. The applicant must answer a minimum of 80% of the questions correctly.
-- (c) the applicant must complete theory test exercises chosen by the examiner on the marking of the restricted licence test (Classes 1 and 6) and full licence test (Classes 2 to 5) in [Part E](#DLM282283) of Schedule 6, the full licence tests in [Parts A](#DLM282255) and [B](#DLM282264) of Schedule 6, and the basic motorcycle handling skills test in [Part D](#DLM282281) of Schedule 6. The applicant must complete these tests to a standard considered satisfactory by the examiner.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 7 clause 1(c): amended, on 1 June 2006, by [clause 42(1)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376143) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
-
-</details>
-
-<a id="DLM282606"></a>
-
-#### 2 Practical driving test for conducting restricted licence and full licence test
-
-The applicant—
-
-- (a) must undertake research for and produce a test that meets the criteria set out in the Testing Officer's Manual for either the restricted licence test (Classes 1 and 6) specified in [subpart 1](#DLM282285) of Part E of Schedule 6 or the full licence test (Classes 2 to 5) specified in [subpart 2](#DLM282290) of Part E of Schedule 6; and
-- (b) must—
-  - (i) conduct either a restricted licence test (Classes 1 and 6) or a full licence test (Classes 2 to 5)—
-    - (A) using an appropriate motor vehicle; and
-    - (B) with an appropriately licensed driver and the examiner; and
-  - (ii) maintain a 90% consistency with the examiner in marking the scoresheet for the test.
-
-<details><summary>Amendment history</summary>
-
-- Schedule 7 clause 2: substituted, on 1 June 2006, by [clause 42(2)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376143) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
-
-</details>
-
-<a id="DLM282608"></a>
-
-#### 3 Practical test in relation to conducting Test B driving test
-
-<details><summary>Amendment history</summary>
-
-- Schedule 7 first clause 3: revoked, on 1 June 2006, by [clause 42(2)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376143) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
-
-</details>
-
-*\[Revoked\]*
-
-<a id="DLM282610"></a>
-
-#### 3 Practical test in relation to conducting basic motorcycle handling skills test
-
-Applicant must correctly lay out course for basic motorcycle handling skills test and accurately assess and record the riding performance observed to the standard required in accordance with the Testing Officer's Manual.
-
-<a id="DLM282611"></a>
-
-#### 4 Practical driving test for conducting full licence tests and on-road safety test
-
-The applicant—
-
-- (a) must undertake research for and produce a test that meets the criteria set out in the Testing Officer's Manual for a full licence test specified in [Part A](#DLM282255) and [Part B](#DLM282264) of Schedule 6; and
-- (b) must—
-  - (i) conduct a full licence test—
-    - (A) using an appropriate motor vehicle; and
-    - (B) with an appropriately licensed driver and the examiner; and
-  - (ii) maintain a 90% consistency with the examiner in marking the scoresheet for the test.
-
-<details><summary>Amendment history</summary>
-
-- Schedule 7: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Schedule 7 clause 4: substituted, on 1 June 2006, by [clause 42(3)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376143) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
-- Schedule 7 clause 4 heading: amended, on 4 December 2006, by [clause 17](../2006/152-land-transport-driver-licensing-amendment-rule-no-2-2006.md#DLM386158) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2006 (SR 2006/152).
+- Schedule 7: revoked, on 1 August 2011, by [section 100(4)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 
 </details>
 
@@ -3774,7 +3356,7 @@ Date of notification in *Gazette*: 1 April 1999.
 
 ### 1 General
 
-This is a reprint of the Land Transport (Driver Licensing) Rule 1999. The reprint incorporates all the amendments to the rule as at 10 May 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Land Transport (Driver Licensing) Rule 1999. The reprint incorporates all the amendments to the rule as at 1 August 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3815,7 +3397,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): [section 100(3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293)
+Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): [section 100(3), (4)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293)
 
 Private Security Personnel and Private Investigators Act 2010 (2010 No 115): [section 121(2)](../../../act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594656)
 
