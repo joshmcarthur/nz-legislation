@@ -9,9 +9,9 @@ assent: "1998-12-08"
 
 # Land Transport Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2011-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2011-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2011
+**Version as at:** 7 August 2011
 
 **Assent:** 8 December 1998
 
@@ -418,12 +418,11 @@ in which case **owner** means the person who, but for the bailment or letting on
 
 **permanent speed limit** means a maximum speed limit set by a regulation or rule made under this Act and that is in force except when a holiday, variable, minimum, or temporary speed limit is in force
 
-**positive evidential breath test** means an evidential breath test that indicates that the proportion of alcohol in the breath of the person who underwent the test,—
+**positive**, in relation to an evidential breath test, means an evidential breath test that indicates,—
 
-- (a) in any case, exceeds 400 micrograms of alcohol per litre of breath; or
-- (b) in the case of a person who is apparently younger than 20, exceeds 150 micrograms of alcohol per litre of breath;—
-
-and **positive**, in relation to an evidential breath test, has a corresponding meaning
+- (a) in the case of a person who holds an alcohol interlock licence or a zero alcohol licence, that the breath of the person who underwent the test contains alcohol; or
+- (b) in the case of a person who is apparently younger than 20, that the breath of the person who underwent the test contains alcohol; or
+- (c) in the case of any other person, that the proportion of alcohol in the breath of the person who underwent the test exceeds 400 micrograms of alcohol per litre of breath
 
 **premises**, in [sections 130](#DLM435134) and [131](#DLM435139), includes a vehicle, rail vehicle, carriage, box, or receptacle; but does not include a dwelling or Maori reservation constituted by or under the Maori Affairs Act 1953 or [Part 17](../1993/4-te-ture-whenua-maori-act-1993.md#DLM292880) of Te Ture Whenua Maori Act 1993
 
@@ -805,6 +804,8 @@ used on a road for the purpose of traffic control
 - Section 2(1) **passenger service vehicle**: substituted, on 1 October 2007, by [section 4(3)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) **performance agreement**: repealed, on 1 December 2004, by [section 3(1)](../2004/96-land-transport-amendment-act-2004.md#DLM321259) of the Land Transport Amendment Act 2004 (2004 No 96).
 - Section 2(1) **permanent speed limit**: inserted, on 10 May 2011, by [section 4(17)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 2(1) **positive**: inserted, on 7 August 2011, by [section 4(9)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 2(1) **positive evidential breath test**: repealed, on 7 August 2011, by [section 4(9)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) **premises**: amended, on 20 July 2005, by [section 103(3)](../2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
 - Section 2(1) **prescription medicine**: inserted, on 1 November 2009, by [section 5(3)](../2009/17-land-transport-amendment-act-2009.md#DLM2014910) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 2(1) **qualifying bylaw**: inserted, on 1 December 2009, by [section 4(1)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095518) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
@@ -1024,14 +1025,15 @@ A person may not drive or attempt to drive a motor vehicle while—
 - (a) the proportion of alcohol in the person's breath, as ascertained by an evidential breath test subsequently undergone by the person under [section 69](#DLM434828), exceeds 400 micrograms of alcohol per litre of breath; or
 - (b) the proportion of alcohol in the person's blood, as ascertained from an analysis of a blood specimen subsequently taken from the person under [section 72](#DLM434833) or [section 73](#DLM434836), exceeds 80 milligrams of alcohol per 100 millilitres of blood; or
 - (c) if the person is younger than 20,—
-  - (i) the proportion of alcohol in the person's breath, as ascertained by an evidential breath test subsequently undergone by the person under section 69, exceeds 150 micrograms of alcohol per litre of breath; or
-  - (ii) the proportion of alcohol in the person's blood, as ascertained from an analysis of a blood specimen subsequently taken from the person under section 72 or section 73, exceeds 30 milligrams of alcohol per 100 millilitres of blood.
+  - (i) the person’s breath, as ascertained by an evidential breath test subsequently undergone by the person under [section 69](#DLM434828), contains alcohol; or
+  - (ii) the person’s blood, as ascertained from an analysis of a blood specimen subsequently taken from the person under [section 72](#DLM434833) or [73](#DLM434836), contains alcohol; or
 
 1962 No 135 [ss 55(2)(b), (c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [58(1)(a), (c), (f), (g)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 11: amended, on 22 June 2005, by [section 9](../2005/77-land-transport-amendment-act-2005.md#DLM352368) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 11(c): substituted, on 7 August 2011, by [section 6(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231147) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 
 </details>
 
@@ -2777,7 +2779,7 @@ Nothing in this Part applies in respect of any rail service vehicle.
 
 - (a) with respect to [subpart 1](#DLM434623), grant written variations to work time requirements specified in subpart 1 or the rules:
 - (b) with respect to [subpart 2](#DLM434627), grant partial or total written exemptions from some or all of the requirements to maintain logbooks:
-- (c) approve, in accordance with the rules, an alternative fatigue management scheme that varies the work time restrictions or rest time requirements of any rule for all drivers covered by the relevant transport service licence.
+- (c) approve, in accordance with the rules, an alternative fatigue management scheme that varies the work time restrictions or rest time requirements of any rule for specified drivers covered by the relevant transport service licence.
 
 (2) A variation or exemption granted, or an approval given under subsection (1), in relation to work time or logbooks may be amended or revoked at any time by the Agency in writing.
 
@@ -2792,6 +2794,7 @@ Nothing in this Part applies in respect of any rail service vehicle.
 - Section 30ZA: inserted, on 1 October 2007, by [section 19](../2005/77-land-transport-amendment-act-2005.md#DLM352532) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 30ZA heading: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 30ZA(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 30ZA(1)(c): amended, on 7 August 2011, by [section 16](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231174) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 30ZA(2): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 30ZA(3): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 30ZA(4): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
@@ -2812,27 +2815,28 @@ Nothing in this Part applies in respect of any rail service vehicle.
 
 #### 30ZB Application of subpart
 
-(1) This subpart applies if, in a cumulative work period,—
+(1) This subpart applies if, in a cumulative work period, a driver drives a vehicle that—
 
-- (a) a driver drives a vehicle that requires a class 2, 3, 4, or 5 licence (as specified in the rules); or
-- (b) a driver drives a vehicle that is used in—
+- (a) requires a class 2, 3, 4, or 5 licence (as specified in the rules); or
+- (b) is used in—
   - (i) a transport service (other than a rental service); or
   - (ii) circumstances in which that vehicle must, or ought to, be operated under a transport service licence; or
-- (c) a driver drives a vehicle that is used to carry goods for hire or reward.
+- (c) is used to carry goods for hire or reward.
 
-(2) Despite subsection (1), this subpart—
+(2) Subsection (1) applies whether or not the vehicle is—
 
-- (a) applies whether or not the vehicle is—
-  - (i) engaged in any transport service; or
-  - (ii) carrying any load or passengers; but
-- (b) does not apply to a driver of a goods service vehicle that—
-  - (i) requires a class 1 or class 2 licence (as specified in the rules); and
-  - (ii) is used within a 50 km radius of the vehicle's normal base of operation; and
-  - (iii) is not used for hire or reward.
+- (a) engaged in any transport service; or
+- (b) carrying any load or passengers.
+
+(3) Subsection (1) does not apply to the driver of a goods service vehicle that—
+
+- (a) requires a class 2 licence (as specified in the rules); and
+- (b) is used within a 50 km radius of the vehicle's normal base of operation; and
+- (c) is not used for hire or reward.
 
 <details><summary>Amendment history</summary>
 
-- Section 30ZB: inserted, on 1 October 2007, by [section 19](../2005/77-land-transport-amendment-act-2005.md#DLM352532) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 30ZB: substituted, on 7 August 2011, by [section 17](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231175) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 
 </details>
 
@@ -2840,25 +2844,25 @@ Nothing in this Part applies in respect of any rail service vehicle.
 
 #### 30ZC Limits on work time
 
-(1) No driver may work for a period of time that—
+(1) A driver subject to this subpart—
 
-- (a) exceeds the work time restrictions specified in this section, the rules, or any variation granted under [section 30ZA](#DLM434622); or
-- (b) fails to comply with the rest time requirements specified in this section, the rules, or any variation granted under [section 30ZA](#DLM434622).
+- (a) may not exceed the work time restrictions specified in this section, the rules, or any variation granted under [section 30ZA](#DLM434622); and
+- (b) must comply with the rest time requirements specified in this section, the rules, or any variation granted under [section 30ZA](#DLM434622).
 
 (2) In any cumulative work day, a driver—
 
 - (a) may not exceed 13 hours of work time; and
 - (b) must have at least 10 hours of continuous rest time.
 
-(3) No driver may, in any cumulative work period, exceed 70 hours of work time.
+(3) In any cumulative work period, a driver may not exceed 70 hours of work time.
 
-(4) This section does not apply to a driver of an ambulance service, a fire brigade, or a rural fire party who is proceeding to or returning from an incident attended in response to a priority call specified in the rules.
+(4) To avoid doubt, the rules may extend the limits for a cumulative work day or period for a specified activity or service.
 
-1962 No 135 [s 70B(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
+(5) This section does not apply to a driver of an ambulance service, a fire brigade, or a rural fire party who is proceeding to or returning from an incident attended in response to a priority call specified in the rules.
 
 <details><summary>Amendment history</summary>
 
-- Section 30ZC: inserted, on 1 October 2007, by [section 19](../2005/77-land-transport-amendment-act-2005.md#DLM352532) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 30ZC: substituted, on 7 August 2011, by [section 17](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231175) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 
 </details>
 
@@ -3662,7 +3666,11 @@ A court may impose a fine for an infringement offence, other than an overloading
 
 (1) A person younger than 20 commits an offence if the person drives or attempts to drive a motor vehicle on a road while the proportion of alcohol in the person's breath, as ascertained by an evidential breath test subsequently undergone by the person under [section 69](#DLM434828), exceeds 150 micrograms of alcohol per litre of breath.
 
+(1A) A person younger than 20 commits an infringement offence if the person drives or attempts to drive a motor vehicle on a road while the person’s breath, as ascertained by an evidential breath test subsequently undergone by the person under [section 69](#DLM434828), contains alcohol but the proportion of alcohol does not exceed 150 micrograms of alcohol per litre of breath.
+
 (2) A person younger than 20 commits an offence if the person drives or attempts to drive a motor vehicle on a road while the proportion of alcohol in the person's blood, as ascertained from an analysis of a blood specimen subsequently taken from the person under [section 72](#DLM434833) or [section 73](#DLM434836), exceeds 30 milligrams of alcohol per 100 millilitres of blood.
+
+(2A) A person younger than 20 commits an infringement offence if the person drives or attempts to drive a motor vehicle on a road while the person’s blood, as ascertained from an analysis of a blood specimen subsequently taken from the person under [section 72](#DLM434833) or [73](#DLM434836), contains alcohol but the proportion of alcohol does not exceed 30 milligrams of alcohol per 100 millilitres of blood.
 
 (3) If a person commits an offence against subsection (1) or subsection (2),—
 
@@ -3672,6 +3680,13 @@ A court may impose a fine for an infringement offence, other than an overloading
 (4) The imposition of a mandatory disqualification under this section is subject to [section 81](#DLM434887).
 
 1962 No 135 [ss 30AB(2A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [58(1)(f), (g)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 57(1A): inserted, on 7 August 2011, by [section 25(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231187) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 57(2A): inserted, on 7 August 2011, by [section 25(2)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231187) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+
+</details>
 
 <a id="DLM2507342"></a>
 
@@ -3948,12 +3963,14 @@ A court may impose a fine for an infringement offence, other than an overloading
 
 (3) In any proceedings against any person for an offence against [section 52(1)(c)](#DLM434682) arising out of circumstances in which an enforcement officer exercised powers under [section 121(2)](#DLM435116) and in respect of which a breath screening test or an evidential breath test or a blood test was undergone by the person, it is no defence that—
 
-- (a) the breath screening test or evidential breath test indicated that the proportion of alcohol in the person's breath did not exceed—
-  - (i) 150 micrograms of alcohol per litre of breath, in the case of a person apparently younger than 20; or
-  - (ii) 400 micrograms of alcohol per litre of breath, in any other case; or
-- (b) any evidence given in respect of the results of a blood test indicates that the proportion of alcohol in the person's blood did not exceed—
-  - (i) 30 milligrams of alcohol per 100 millilitres of blood, in the case of a person apparently younger than 20; or
-  - (ii) 80 milligrams of alcohol per 100 millilitres of blood, in any other case.
+- (a) the breath screening test or evidential breath test indicated that,—
+  - (i) in the case of a person apparently younger than 20, the person’s breath did not contain alcohol; or
+  - (ii) in the case of a person who holds an alcohol interlock licence or a zero alcohol licence, the person's breath did not contain alcohol; or
+  - (iii) in any other case, the proportion of alcohol in the person’s breath did not exceed 400 micrograms of alcohol per litre of breath; or
+- (b) any evidence given in respect of the results of a blood test indicates that,—
+  - (i) in the case of a person apparently younger than 20, the person’s blood did not contain alcohol; or
+  - (ii) in the case of a person who holds an alcohol interlock licence or a zero alcohol licence, the person's blood did not contain alcohol; or
+  - (iii) in any other case, the proportion of alcohol in the person’s blood did not exceed 80 milligrams of alcohol per 100 millilitres of blood.
 
 (3A) It is no defence to proceedings for an offence against [section 60](#DLM434802) (which relates to failing or refusing to supply a blood specimen) that—
 
@@ -3980,6 +3997,7 @@ A court may impose a fine for an infringement offence, other than an overloading
 - Section 64(1A)(a)(ii): amended, on 1 November 2009, by [section 15(2)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2475706) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 64(1B): inserted, on 1 November 2009, by [section 13](../2009/17-land-transport-amendment-act-2009.md#DLM2014934) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 64(2): amended, on 29 December 2001, by [section 5(1)](../2001/104-land-transport-road-safety-enforcement-amendment-act-2001.md#DLM128657) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
+- Section 64(3): substituted, on 7 August 2011, by [section 28](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231191) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 64(3A): inserted, on 22 June 2005, by [section 35](../2005/77-land-transport-amendment-act-2005.md#DLM352569) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 64(4)(a): amended, on 29 December 2001, by [section 5(2)](../2001/104-land-transport-road-safety-enforcement-amendment-act-2001.md#DLM128657) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
 
@@ -4093,10 +4111,12 @@ Unless for special reasons the court thinks fit to order otherwise, the power of
 
 #### 69 Who must undergo evidential breath test
 
-(1) An enforcement officer may require a person to accompany an enforcement officer to a place where it is likely that the person can undergo an evidential breath test or a blood test (or both) when required to do so by the officer, if—
+(1) An enforcement officer may require a person to accompany an enforcement officer to a place where it is likely that the person can undergo an evidential breath test or a blood test (or both) when required to do so by the officer, if,—
 
-- (a) the person has undergone a breath screening test under [section 68](#DLM434827) and it appears to the officer that the test indicates that the proportion of alcohol in the person's breath exceeds 400 micrograms of alcohol per litre of breath; or
-- (b) it appears to the officer that the person is younger than 20 and that a breath screening test undergone by the person under [section 68](#DLM434827) indicates that there is some alcohol in the person's breath; or
+- (a) in the case of a person who holds an alcohol interlock licence or a zero alcohol licence, the person has undergone a breath screening test under [section 68](#DLM434827) and it appears to the officer that the breath of the person who underwent the test contains alcohol; or
+- (aa) in the case of a person who is apparently younger than 20, the person has undergone a breath screening test under [section 68](#DLM434827) and it appears to the officer that the breath of the person who underwent the test contains alcohol; or
+- (ab) in the case of any other person, the person has undergone a breath screening test under [section 68](#DLM434827) and it appears to the officer that the proportion of alcohol in the breath of the person who underwent the test exceeds 400 micrograms of alcohol per litre of breath; or
+- (b) *\[Repealed\]*
 - (c) the person fails or refuses to undergo a breath screening test without delay after having been required to do so by the officer under [section 68](#DLM434827); or
 - (d) the person could be required to undergo a breath screening test without delay under [section 68](#DLM434827) but cannot be tested because either a breath screening device is not readily available or for any reason a breath screening test cannot then be carried out, and there is good cause to suspect that the person has consumed drink.
 
@@ -4125,6 +4145,16 @@ an enforcement officer may require the person to undergo without delay at that p
 (7) An enforcement officer may not require a person who is in a hospital or doctor's surgery as a result of an accident involving a motor vehicle to undergo an evidential breath test.
 
 1962 No 135 [s 58B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 69(1): amended, on 7 August 2011, by [section 32(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231197) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 69(1)(a): substituted, on 7 August 2011, by [section 32(2)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231197) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 69(1)(aa): inserted, on 7 August 2011, by [section 32(2)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231197) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 69(1)(ab): inserted, on 7 August 2011, by [section 32(2)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231197) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 69(1)(b): repealed, on 7 August 2011, by [section 32(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231197) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+
+</details>
 
 <a id="DLM434829"></a>
 
@@ -4830,9 +4860,9 @@ The court may require a transport service licence holder to sit, or re-sit, the 
 
 Every person commits an offence who fails or refuses to comply with any of the requirements of [section 30ZD](#DLM434626) or the conditions of any exemption granted or approval given under [section 30ZA(1)(a) or (c)](#DLM434622), and is liable on conviction,—
 
-- (a) in the case of a driver, to a fine not exceeding $2,000, and the person may, for a period of 1 calendar month or such greater period as the court thinks fit, be disqualified from holding or obtaining a licence to drive a vehicle that—
-  - (i) requires a class 2, 3, 4, or 5 licence (as specified in the rules); and
-  - (ii) is used in the relevant transport service; and
+- (a) in the case of a driver, to a fine not exceeding $2,000, and the person may, for a period of 1 calendar month or such greater period as the court thinks fit, be disqualified from holding or obtaining a licence to drive any vehicle that—
+  - (i) requires a class 2, 3, 4, or 5 licence (as specified in the rules); or
+  - (ii) is used in the relevant transport service; or
   - (iii) is used to carry goods for hire or reward; or
 - (b) in any other case, to a fine not exceeding $100,000.
 
@@ -4841,6 +4871,9 @@ Every person commits an offence who fails or refuses to comply with any of the r
 <details><summary>Amendment history</summary>
 
 - Section 79N: inserted, on 1 October 2007, by [section 39](../2005/77-land-transport-amendment-act-2005.md#DLM352589) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 79N(a): amended, on 7 August 2011, by [section 40(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231205) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 79N(a)(i): amended, on 7 August 2011, by [section 40(2)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231205) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 79N(a)(ii): amended, on 7 August 2011, by [section 40(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231205) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 
 </details>
 
@@ -4851,25 +4884,34 @@ Every person commits an offence who fails or refuses to comply with any of the r
 Every person commits an offence who fails to comply with any work time restrictions or rest time requirements prescribed in this Act or the rules, and is liable on conviction to,—
 
 - (a) in the case of a person exceeding the work time restrictions or failing to comply with the rest time requirements by less than 60 minutes in a cumulative work day or less than 120 minutes in a cumulative work period, a fine not exceeding $2,000, and, as the court thinks fit,—
-  - (i) the person may, for a period of 1 calendar month or any greater period that the court thinks fit, be disqualified from holding or obtaining a licence to drive a vehicle that—
-    - (A) requires a class 2, 3, 4, or 5 licence (as specified in the rules); and
-    - (B) is used in the relevant transport service; and
+  - (i) the person may, for a period of 1 calendar month or any greater period that the court thinks fit, be disqualified from holding or obtaining a licence to drive any vehicle that—
+    - (A) requires a class 2, 3, 4, or 5 licence (as specified in the rules); or
+    - (B) is used in the relevant transport service; or
     - (C) is used to carry goods for hire or reward; or
   - (ii) the person must complete a work time and log-book course approved by the Agency:
-- (b) in the case of a person exceeding the work time restrictions or failing to comply with the rest time requirements by 60 minutes or more in a cumulative work day, a fine not exceeding $2,000, and the person must, for a period of 1 calendar month or any greater period that the court thinks fit, be disqualified from holding or obtaining a licence to drive a vehicle that—
-  - (i) requires a class 2, 3, 4, or 5 licence (as specified in the rules); and
-  - (ii) is used in the relevant transport service; and
+- (b) in the case of a person exceeding the work time restrictions or failing to comply with the rest time requirements by 60 minutes or more in a cumulative work day, a fine not exceeding $2,000, and the person must, for a period of 1 calendar month or any greater period that the court thinks fit, be disqualified from holding or obtaining a licence to drive any vehicle that—
+  - (i) requires a class 2, 3, 4, or 5 licence (as specified in the rules); or
+  - (ii) is used in the relevant transport service; or
   - (iii) is used to carry goods for hire or reward; or
-- (c) in the case of a person exceeding the work time restrictions or failing to comply with the rest time requirements by 120 minutes or more in a cumulative work period, a fine not exceeding $2,000, and the person must, for a period of 1 calendar month or any greater period that the court thinks fit, be disqualified from holding or obtaining a licence to drive a vehicle that—
-  - (i) requires a class 2, 3, 4, or 5 licence (as specified in the rules); and
-  - (ii) is used in the relevant transport service; and
+- (c) in the case of a person exceeding the work time restrictions or failing to comply with the rest time requirements by 120 minutes or more in a cumulative work period, a fine not exceeding $2,000, and the person must, for a period of 1 calendar month or any greater period that the court thinks fit, be disqualified from holding or obtaining a licence to drive any vehicle that—
+  - (i) requires a class 2, 3, 4, or 5 licence (as specified in the rules); or
+  - (ii) is used in the relevant transport service; or
   - (iii) is used to carry goods for hire or reward.
 
 <details><summary>Amendment history</summary>
 
 - Section 79O: inserted, on 1 October 2007, by [section 39](../2005/77-land-transport-amendment-act-2005.md#DLM352589) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 79O(a): amended, on 1 October 2007, by [section 7](../2007/66-land-transport-amendment-act-2007.md#DLM968378) of the Land Transport Amendment Act 2007 (2007 No 66).
+- Section 79O(a)(i): amended, on 7 August 2011, by [section 41(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231206) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 79O(a)(i)(A): amended, on 7 August 2011, by [section 41(2)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231206) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 79O(a)(i)(B): amended, on 7 August 2011, by [section 41(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231206) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 79O(a)(ii): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 79O(b): amended, on 7 August 2011, by [section 41(4)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231206) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 79O(b)(i): amended, on 7 August 2011, by [section 41(5)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231206) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 79O(b)(ii): amended, on 7 August 2011, by [section 41(6)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231206) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 79O(c): amended, on 7 August 2011, by [section 41(7)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231206) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 79O(c)(i): amended, on 7 August 2011, by [section 41(8)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231206) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 79O(c)(ii): amended, on 7 August 2011, by [section 41(9)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231206) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 
 </details>
 
@@ -4888,11 +4930,33 @@ Every person commits an offence who fails to comply with any work time restricti
 - (b) an incident attended by an emergency service; or
 - (c) an event requiring immediate action to save life or prevent serious injury.
 
+(3) It is not a defence in any proceedings for an offence against [section 79O](#DLM434874) that a continuous period of rest time of at least 10 hours was taken before the commencement of the work time to which the relevant cumulative work day relates.
+
+(4) It is not a defence in any proceedings for an offence against [section 79O](#DLM434874) that a continuous period of rest time of at least 24 hours was taken before the commencement of the first cumulative work day to which the relevant cumulative work period relates.
+
 1962 No 135 [s 70B(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 79P: inserted, on 1 October 2007, by [section 39](../2005/77-land-transport-amendment-act-2005.md#DLM352589) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 79P(3): added, on 7 August 2011, by [section 42](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231207) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 79P(4): added, on 7 August 2011, by [section 42](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231207) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+
+</details>
+
+<a id="DLM3929783"></a>
+
+#### 79PA Matters to be taken into account in imposing penalty for offence against section 79O
+
+In determining the penalty to be imposed for an offence against [section 79O](#DLM434874), the court must take into account each of the following:
+
+- (a) the cumulative effect of abbreviated, broken, or omitted periods of rest time:
+- (b) the accumulated hours of work time:
+- (c) the degree of risk to the public.
+
+<details><summary>Amendment history</summary>
+
+- Section 79PA: inserted, on 7 August 2011, by [section 43](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231208) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 
 </details>
 
@@ -4912,9 +4976,9 @@ Every person commits an offence who fails to comply with any work time restricti
 
 Every person who fails or refuses to comply with any requirement of or demand made under [section 30ZH](#DLM434631) commits an offence and is liable on conviction,—
 
-- (a) in the case of a driver, to a fine not exceeding $2,000, and the person may, for a period of 1 calendar month or any greater period that the court thinks fit, be disqualified from holding or obtaining a licence to drive a vehicle that—
-  - (i) requires a class 2, 3, 4, or 5 licence (as specified in the rules); and
-  - (ii) is used in the relevant transport service; and
+- (a) in the case of a driver, to a fine not exceeding $2,000, and the person may, for a period of 1 calendar month or any greater period that the court thinks fit, be disqualified from holding or obtaining a licence to drive any vehicle that—
+  - (i) requires a class 2, 3, 4, or 5 licence (as specified in the rules); or
+  - (ii) is used in the relevant transport service; or
   - (iii) is—
     - (A) a heavy motor vehicle; and
     - (B) used to carry goods for hire or reward:
@@ -4925,6 +4989,9 @@ Every person who fails or refuses to comply with any requirement of or demand ma
 <details><summary>Amendment history</summary>
 
 - Section 79Q: inserted, on 1 October 2007, by [section 39](../2005/77-land-transport-amendment-act-2005.md#DLM352589) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 79Q(a): amended, on 7 August 2011, by [section 44(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231210) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 79Q(a)(i): amended, on 7 August 2011, by [section 44(2)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231210) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 79Q(a)(ii): amended, on 7 August 2011, by [section 44(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231210) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 
 </details>
 
@@ -4953,9 +5020,9 @@ Every person who fails or refuses to comply with any requirement of or demand ma
 
 (4) Every person who commits an offence against this section is liable on conviction,—
 
-- (a) in the case of a driver to a fine not exceeding $2,000, and the person may, for a period of 1 calendar month or any greater period that the court thinks fit, be disqualified from holding or obtaining a licence to drive a vehicle that—
-  - (i) requires a class 2, 3, 4, or 5 licence (as specified in the rules); and
-  - (ii) is used in the relevant transport service; and
+- (a) in the case of a driver to a fine not exceeding $2,000, and the person may, for a period of 1 calendar month or any greater period that the court thinks fit, be disqualified from holding or obtaining a licence to drive any vehicle that—
+  - (i) requires a class 2, 3, 4, or 5 licence (as specified in the rules); or
+  - (ii) is used in the relevant transport service; or
   - (iii) is—
     - (A) a heavy motor vehicle; and
     - (B) used to carry goods for hire or reward:
@@ -4966,6 +5033,9 @@ Every person who fails or refuses to comply with any requirement of or demand ma
 <details><summary>Amendment history</summary>
 
 - Section 79R: inserted, on 1 October 2007, by [section 39](../2005/77-land-transport-amendment-act-2005.md#DLM352589) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 79R(4)(a): amended, on 7 August 2011, by [section 45(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231211) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 79R(4)(a)(i): amended, on 7 August 2011, by [section 45(2)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231211) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 79R(4)(a)(ii): amended, on 7 August 2011, by [section 45(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231211) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 
 </details>
 
@@ -6752,8 +6822,8 @@ that person may appeal to a District Court against the refusal of the Agency to 
 
 (1) An enforcement officer who believes on reasonable grounds that a vehicle does not comply with the regulations or the rules or a particular requirement of the regulations or the rules, may—
 
-- (a) affix or cause to be affixed to the vehicle a notice in the form approved by the Agency by notice in the *Gazette* directing that the vehicle must not be driven on a road; and
-- (b) give the driver or owner of the vehicle a notice in a form approved by the Agency by notice in the *Gazette* directing that the vehicle must not be driven on a road.
+- (a) affix or cause to be affixed to the vehicle a notice in the form approved by the Minister by notice in the *Gazette* directing that the vehicle must not be driven on a road; and
+- (b) give the driver or owner of the vehicle a notice in a form approved by the Minister by notice in the *Gazette* directing that the vehicle must not be driven on a road.
 
 (2) A notice given under subsection (1) continues in force until the vehicle—
 
@@ -6768,7 +6838,7 @@ that person may appeal to a District Court against the refusal of the Agency to 
 
 (3) An enforcement officer who believes on reasonable grounds that a vehicle on a road is not in a safe condition to be driven on the road, may—
 
-- (a) affix or cause to be affixed to the vehicle a notice to that effect in a form approved by the Agency by notice in the *Gazette*; and
+- (a) affix or cause to be affixed to the vehicle a notice to that effect in a form approved by the Minister by notice in the *Gazette*; and
 - (b) give the driver or owner of the vehicle a notice in a form approved by the Agency by notice in the *Gazette* stating that the vehicle must be removed from the road and may not be driven on a road until—
   - (i) it has been inspected by a person authorised by the Agency; and
   - (ii) the person is satisfied that the vehicle is in a safe condition for driving on the road; and
@@ -6782,26 +6852,26 @@ that person may appeal to a District Court against the refusal of the Agency to 
 
 (5) A notice under subsection (3) may include a condition to the effect that the vehicle may continue to be driven to reach a specified place for repair.
 
-(6) A notice given by the Agency in the *Gazette* for any purpose specified in this section, and a corresponding notice given under any former enactment and continued in force by this Act, may be amended from time to time, or revoked, by the Agency in the same manner.
+(6) A notice given by the Minister in the *Gazette* for any purpose specified in this section, and a corresponding notice given under any former enactment and continued in force by this Act, may be amended from time to time, or revoked, by the Minister in the same manner.
 
 1962 No 135 [s 68B(2A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 115(1): substituted, on 16 January 2006, by [section 65](../2005/77-land-transport-amendment-act-2005.md#DLM352954) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 115(1)(a): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 115(1)(b): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 115(1)(a): amended, on 7 August 2011, by [section 68(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231244) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 115(1)(b): amended, on 7 August 2011, by [section 68(2)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231244) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 115(2): substituted, on 16 January 2006, by [section 65](../2005/77-land-transport-amendment-act-2005.md#DLM352954) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 115(2)(a): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 115(2)(c): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 115(2A): inserted, on 16 January 2006, by [section 65](../2005/77-land-transport-amendment-act-2005.md#DLM352954) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 115(3)(a): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 115(3)(a): amended, on 7 August 2011, by [section 68(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231244) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 115(3)(b): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 115(3)(b)(i): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 115(3)(b)(iii): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 115(3A): inserted, on 1 December 2009, by [section 31](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095557) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 115(3B): inserted, on 1 December 2009, by [section 31](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095557) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
-- Section 115(6): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 115(6): amended, on 7 August 2011, by [section 68(4)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231244) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 
 </details>
 
@@ -9444,6 +9514,12 @@ The functions of the Minister under this Act are—
 
 (2) A blood, breath, saliva, urine, perspiration, or eye vapour specimen taken under this section must be labelled that it was taken for statistical or research purposes, and evidence as to the proportion of alcohol or of a drug found in that specimen is not admissible in any civil or criminal proceedings in any court or in proceedings before a person acting judicially.
 
+(2A) A constable or Police employee may, for research purposes, examine a breath specimen taken under [section 68](#DLM434827) or a blood specimen taken under [section 72](#DLM434833) or [73](#DLM434836) to determine the alcohol level of any driver involved in a serious injury or fatal accident who the constable or Police employee believes has been drinking.
+
+(2B) If the breath screening test of the breath specimen examined under subsection (2A) produces a result between 250 micrograms and 400 micrograms of alcohol per litre of breath (both measures inclusive), the constable or Police employee (as the case may be) must forward the result and the relevant crash report to the Secretary.
+
+(2C) If the blood test of the blood specimen examined under subsection (2A) produces a result between 50 milligrams of alcohol per 100 millilitres of blood and 80 milligrams of alcohol per 100 millilitres of blood (both measures inclusive), the enforcement officer must forward the result and the relevant crash report to the Secretary.
+
 (3) Subsections (5) and (6) of [section 73](#DLM434836) apply to every blood, breath, saliva, urine, perspiration, or eye vapour specimen taken under this section as if the specimen had been taken under that section.
 
 (4) For the purposes of this section, a **person acting judicially** means any person having in New Zealand by law authority to hear, receive, and examine evidence.
@@ -9454,7 +9530,26 @@ The functions of the Minister under this Act are—
 
 - Section 209(1): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 209(2): amended, on 1 August 2007, by [section 216](../2006/69-evidence-act-2006.md#DLM394552) of the Evidence Act 2006 (2006 No 69).
+- Section 209(2A): inserted, on 7 August 2011, by [section 91](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231280) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 209(2B): inserted, on 7 August 2011, by [section 91](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231280) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 209(2C): inserted, on 7 August 2011, by [section 91](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231280) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 209(4): added, on 1 August 2007, by [section 216](../2006/69-evidence-act-2006.md#DLM394552) of the Evidence Act 2006 (2006 No 69).
+
+</details>
+
+<a id="DLM3929798"></a>
+
+#### 209AA Expiry and repeal of section 209(2A) to (2C)
+
+Subsections (2A) to (2C) of [section 209](#DLM435639) expire and are repealed with the close of a date to be appointed by the Governor-General by Order in Council.
+
+OIC
+
+[Land Transport Act 1998](#DLM433612)
+
+<details><summary>Amendment history</summary>
+
+- Section 209AA: inserted, on 7 August 2011, by [section 92](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231281) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 
 </details>
 
@@ -11453,7 +11548,7 @@ In the period commencing on the commencement of this section and ending immediat
 
 ### 1 General
 
-This is a reprint of the Land Transport Act 1998. The reprint incorporates all the amendments to the Act as at 1 August 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Land Transport Act 1998. The reprint incorporates all the amendments to the Act as at 7 August 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
