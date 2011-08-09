@@ -9,9 +9,9 @@ assent: "1998-12-08"
 
 # Land Transport Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2011-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2011-08-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2011
+**Version as at:** 9 August 2011
 
 **Assent:** 8 December 1998
 
@@ -445,7 +445,7 @@ in which case **owner** means the person who, but for the bailment or letting on
 **qualifying drug**—
 
 - (a) means any substance, preparation, mixture, or article containing—
-  - (i) a controlled drug specified in [Schedule 1](../1975/116-misuse-of-drugs-act-1975.md#DLM436576) (except thalidomide), [Schedule 2](../1975/116-misuse-of-drugs-act-1975.md#DLM436586), or Part 1, 4, or 7 of [Schedule 3](../1975/116-misuse-of-drugs-act-1975.md#DLM436723) of the Misuse of Drugs Act 1975; and
+  - (i) a controlled drug specified in [Schedule 1](../1975/116-misuse-of-drugs-act-1975.md#DLM436576), [Schedule 2](../1975/116-misuse-of-drugs-act-1975.md#DLM436586), or Part 1, 4, or 7 of [Schedule 3](../1975/116-misuse-of-drugs-act-1975.md#DLM436723) of the Misuse of Drugs Act 1975; and
   - (ii) any of the following drugs:
     - (A) Alprazolam:
     - (B) Bromazepam:
@@ -812,6 +812,7 @@ used on a road for the purpose of traffic control
 - Section 2(1) **qualifying bylaw**: amended, on 10 May 2011, by [section 4(10)(a)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) **qualifying bylaw**: amended, on 10 May 2011, by [section 4(10)(b)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) **qualifying drug**: inserted, on 1 November 2009, by [section 4(3)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095518) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Section 2(1) **qualifying drug** paragraph (a)(i): amended, on 9 August 2011, by [section 12(2)](../2011/54-misuse-of-drugs-amendment-act-no-2-2011.md#DLM2827723) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
 - Section 2(1) **rail operator**: inserted, on 20 July 2005, by [section 103(3)](../2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
 - Section 2(1) **rail participant**: inserted, on 20 July 2005, by [section 103(3)](../2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
 - Section 2(1) **rail service operator**: repealed, on 20 July 2005, by [section 103(3)](../2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
@@ -3728,7 +3729,7 @@ A court may impose a fine for an infringement offence, other than an overloading
 (1) A person commits an offence if the person drives or attempts to drive a motor vehicle on a road—
 
 - (a) while under the influence of drink or a drug, or both, to such an extent as to be incapable of having proper control of the vehicle; or
-- (b) if the person’s blood, as ascertained from an analysis of a blood specimen subsequently taken under [section 73](#DLM434836), contains evidence of the use of a controlled drug specified in [Schedule 1](../1975/116-misuse-of-drugs-act-1975.md#DLM436576) (except thalidomide) of the Misuse of Drugs Act 1975.
+- (b) if the person’s blood, as ascertained from an analysis of a blood specimen subsequently taken under [section 73](#DLM434836), contains evidence of the use of a controlled drug specified in [Schedule 1](../1975/116-misuse-of-drugs-act-1975.md#DLM436576) of the Misuse of Drugs Act 1975.
 
 (1A) To avoid doubt, subsection (1)(b) does not limit subsection (1)(a).
 
@@ -3753,6 +3754,7 @@ A court may impose a fine for an infringement offence, other than an overloading
 <details><summary>Amendment history</summary>
 
 - Section 58(1): substituted, on 1 November 2009, by [section 8](../2009/17-land-transport-amendment-act-2009.md#DLM2165124) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 58(1)(b): amended, on 9 August 2011, by [section 12(3)](../2011/54-misuse-of-drugs-amendment-act-no-2-2011.md#DLM2827723) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
 - Section 58(1A): inserted, on 1 November 2009, by [section 8](../2009/17-land-transport-amendment-act-2009.md#DLM2165124) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 58(3): amended, on 1 May 2011, by [section 35(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 58(3): amended, on 16 January 2006, by [section 32(1)](../2005/77-land-transport-amendment-act-2005.md#DLM352566) of the Land Transport Amendment Act 2005 (2005 No 77).
@@ -3846,7 +3848,7 @@ A court may impose a fine for an infringement offence, other than an overloading
 (2) A person commits an indictable offence if the person is in charge of a motor vehicle and causes bodily injury to, or the death of, a person—
 
 - (a) while under the influence of drink or a drug, or both, to such an extent as to be incapable of having proper control of the vehicle; or
-- (b) if the blood of the person in charge, as ascertained from an analysis of a blood specimen subsequently taken under [section 73](#DLM434836), contains evidence of the use of a controlled drug specified in [Schedule 1](../1975/116-misuse-of-drugs-act-1975.md#DLM436576) (except thalidomide) of the Misuse of Drugs Act 1975; or
+- (b) if the blood of the person in charge, as ascertained from an analysis of a blood specimen subsequently taken under [section 73](#DLM434836), contains evidence of the use of a controlled drug specified in [Schedule 1](../1975/116-misuse-of-drugs-act-1975.md#DLM436576) of the Misuse of Drugs Act 1975; or
 - (c) if—
   - (i) the person does not complete a compulsory impairment test in a manner satisfactory to an enforcement officer, who is trained to give the test, when required to do so by an enforcement officer under [section 71A](#DLM2507824); and
   - (ii) the person’s blood, as ascertained from an analysis of a blood specimen subsequently taken under [section 72](#DLM434833) or [73](#DLM434836), contains evidence of the use of a qualifying drug.
@@ -3877,6 +3879,7 @@ A court may impose a fine for an infringement offence, other than an overloading
 
 - Section 61(1): amended, on 16 January 2006, by [section 34(1)](../2005/77-land-transport-amendment-act-2005.md#DLM352568) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 61(2): substituted, on 1 November 2009, by [section 11](../2009/17-land-transport-amendment-act-2009.md#DLM2165125) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 61(2)(b): amended, on 9 August 2011, by [section 12(4)](../2011/54-misuse-of-drugs-amendment-act-no-2-2011.md#DLM2827723) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
 - Section 61(2)(b): amended, on 10 May 2011, by [section 27(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231190) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 61(2)(c): added, on 10 May 2011, by [section 27(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231190) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 61(2A): inserted, on 1 November 2009, by [section 11](../2009/17-land-transport-amendment-act-2009.md#DLM2165125) of the Land Transport Amendment Act 2009 (2009 No 17).
@@ -3898,7 +3901,7 @@ A court may impose a fine for an infringement offence, other than an overloading
 (1) A person commits an indictable offence if the person causes bodily injury to or the death of a person by carelessly driving a motor vehicle (in a manner that is not an offence against [section 61](#DLM434807))—
 
 - (a) while under the influence of drink or a drug, or both; or
-- (b) if the blood of the person driving, as ascertained from an analysis of a blood specimen subsequently taken under [section 73](#DLM434836), contains evidence of the use of a controlled drug specified in [Schedule 1](../1975/116-misuse-of-drugs-act-1975.md#DLM436576) (except thalidomide) of the Misuse of Drugs Act 1975.
+- (b) if the blood of the person driving, as ascertained from an analysis of a blood specimen subsequently taken under [section 73](#DLM434836), contains evidence of the use of a controlled drug specified in [Schedule 1](../1975/116-misuse-of-drugs-act-1975.md#DLM436576) of the Misuse of Drugs Act 1975.
 
 (1A) To avoid doubt, subsection (1)(b) does not limit subsection (1)(a).
 
@@ -3920,6 +3923,7 @@ A court may impose a fine for an infringement offence, other than an overloading
 <details><summary>Amendment history</summary>
 
 - Section 62(1): substituted, on 1 November 2009, by [section 12(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2165126) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 62(1)(b): amended, on 9 August 2011, by [section 12(5)](../2011/54-misuse-of-drugs-amendment-act-no-2-2011.md#DLM2827723) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
 - Section 62(1A): inserted, on 1 November 2009, by [section 12(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2165126) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 62(1B): inserted, on 1 November 2009, by [section 12(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2165126) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 62(1B)(c): substituted, on 1 November 2009, by [section 14](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2475705) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
@@ -11548,7 +11552,7 @@ In the period commencing on the commencement of this section and ending immediat
 
 ### 1 General
 
-This is a reprint of the Land Transport Act 1998. The reprint incorporates all the amendments to the Act as at 7 August 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Land Transport Act 1998. The reprint incorporates all the amendments to the Act as at 9 August 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -11588,6 +11592,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54): [section 12](../2011/54-misuse-of-drugs-amendment-act-no-2-2011.md#DLM2827723)
 
 Health Practitioners Competence Assurance (Designation of Anaesthetic Technology Services as Health Profession) Order 2011 (SR 2011/227): [clause 8(2)](../../../secondary-legislation/pco-drafted/2011/227-health-practitioners-competence-assurance-designation-of-anaesthetic-technology.md#DLM3825715)
 
