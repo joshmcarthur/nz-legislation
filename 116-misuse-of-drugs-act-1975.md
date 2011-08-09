@@ -9,9 +9,9 @@ assent: "1975-10-10"
 
 # Misuse of Drugs Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/116-misuse-of-drugs-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/116/en/2010-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/116-misuse-of-drugs-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/116/en/2011-08-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2010
+**Version as at:** 9 August 2011
 
 **Assent:** 10 October 1975
 
@@ -99,6 +99,10 @@ An Act to consolidate and amend the Narcotics Act 1965 and to make further provi
 
 **supply** includes distribute, give, and sell
 
+**temporary class drug** means a substance, preparation, mixture, or article specified in a temporary class drug notice
+
+**temporary class drug notice** means a notice given under [section 4C](#DLM3935908)
+
 **veterinarian** means a veterinarian or a specialist within the meaning of [section 4](../2005/126-veterinarians-act-2005.md#DLM363866) of the Veterinarians Act 2005
 
 **Vienna Convention** means the United Nations Convention Against Illicit Traffic in Narcotic Drugs and Psychotropic Substances adopted in Vienna on 19 December 1988.
@@ -135,6 +139,8 @@ An Act to consolidate and amend the Narcotics Act 1965 and to make further provi
 - Section 2(1) **registered health professional**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) **registered midwife**: repealed, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) **standing order**: inserted, on 15 October 1999, by [section 16](../1999/117-medicines-amendment-act-1999.md#DLM43992) of the Medicines Amendment Act 1999 (1999 No 117).
+- Section 2(1) **temporary class drug**: inserted, on 9 August 2011, by [section 4](../2011/54-misuse-of-drugs-amendment-act-no-2-2011.md#DLM3921447) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
+- Section 2(1) **temporary class drug notice**: inserted, on 9 August 2011, by [section 4](../2011/54-misuse-of-drugs-amendment-act-no-2-2011.md#DLM3921447) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
 - Section 2(1) **veterinarian**: inserted, on 22 December 2005, by [section 105](../2005/126-veterinarians-act-2005.md#DLM364675) of the Veterinarians Act 2005 (2005 No 126).
 - Section 2(1) **veterinary surgeon**: repealed, on 22 December 2005, by [section 105](../2005/126-veterinarians-act-2005.md#DLM364675) of the Veterinarians Act 2005 (2005 No 126).
 - Section 2(1) **Vienna Convention**: added, on 12 May 1998, by [section 2](../1998/14-misuse-of-drugs-amendment-act-1998.md#DLM425317) of the Misuse of Drugs Amendment Act 1998 (1998 No 14).
@@ -290,6 +296,91 @@ The classification of a drug under this Act is based on the risk of harm the dru
 - Section 4B(2): amended, on 22 June 2005, by [section 6(2)](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356233) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 - Section 4B(3): added, on 22 June 2005, by [section 6(3)](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356233) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 - Section 4B(4): added, on 22 June 2005, by [section 6(3)](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356233) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
+
+</details>
+
+<a id="DLM3935908"></a>
+
+#### 4C Temporary class drug notice
+
+(1) The Minister may, by notice in the *Gazette*, specify any substance, preparation, mixture, or article as a temporary class drug.
+
+(2) The Minister must not give notice under subsection (1) if the substance, preparation, mixture, or article is a Class A controlled drug, a Class B controlled drug, a Class C controlled drug, a precursor substance, or a restricted substance (as defined in [section 31](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356285) of the Misuse of Drugs Amendment Act 2005).
+
+(3) The Minister must not give notice under subsection (1) unless he or she is satisfied that the substance, preparation, mixture, or article that is to be specified in the notice poses, or may pose, a risk of harm to individuals, or to society.
+
+(4) A notice under subsection (1) may describe the substance, preparation, mixture, or article by any 1 or more of the following:
+
+- (a) its chemical name, or 1 of its chemical names:
+- (b) its product name:
+- (c) a description of the substance, preparation, mixture, or article, in the form that the Minister considers appropriate for the purposes of the notice.
+
+(5) A notice under subsection (1) must state the date on which the notice comes into force.
+
+(6) The date specified under subsection (5) must not be earlier than 7 days after the date of the publication of the notice in the *Gazette*.
+
+<details><summary>Amendment history</summary>
+
+- Section 4C: inserted, on 9 August 2011, by [section 5](../2011/54-misuse-of-drugs-amendment-act-no-2-2011.md#DLM3924304) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
+
+</details>
+
+<a id="DLM3935909"></a>
+
+#### 4D Effect of temporary class drug notice
+
+(1) Except as provided in this section, a temporary class drug is to be treated, while the temporary class drug notice remains in force, in the same way as if the drug were a controlled drug that is specified or described in [Part 1](#DLM436724) of Schedule 3.
+
+(2) A temporary class drug specified or described in a temporary class drug notice is not to be added to any schedule of this Act while the notice is in force.
+
+(3) Despite [section 7(1)](#DLM436239), it is not an offence for a person, in relation to a temporary class drug, to do either or both of the following while the temporary class drug notice relating to that drug is in force:
+
+- (a) to possess for his or her own use less than 56 grams in total of any products (including cigarettes), or any drug forms (including flakes, tablets, or capsules), each containing some quantity of that temporary class drug:
+- (b) to use that temporary class drug.
+
+(4) Possession by a person of 56 grams or more in total of any products (including cigarettes), or any drug forms (including flakes, tablets, or capsules), each containing some quantity of that temporary class drug is to be treated, for the purposes of this Act, as possession by that person of an amount, level, or quantity at and over which a controlled drug that is specified or described in [Part 1](#DLM436724) of Schedule 3 is presumed to be for supply.
+
+(5) A substance that has a structure substantially similar to a temporary class drug is not to be treated as a controlled drug analogue by reason only of that similarity.
+
+(6) While a temporary class drug notice is in force, the Minister must seek advice, as he or she considers appropriate, under [section 5](#DLM436212) or [5AA](#DLM436213), or both, in relation to the temporary class drug and its appropriate classification, if any (including as a precursor substance, or as a restricted substance as defined in [section 31](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356285) of the Misuse of Drugs Amendment Act 2005), under this Act.
+
+(7) As soon as possible after the publication of a temporary class drug notice in the *Gazette*, and while a temporary class drug notice is in force, the Director-General of Health must ensure that the notice, and information about its effects, is available—
+
+- (a) on the Ministry of Health's Internet site, in an electronic form that is publicly accessible; and
+- (b) in any other way that the Director-General considers appropriate in the circumstances.
+
+(8) Despite the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md), a temporary class drug notice is not to be treated as a regulation for the purposes of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+
+<details><summary>Amendment history</summary>
+
+- Section 4D: inserted, on 9 August 2011, by [section 5](../2011/54-misuse-of-drugs-amendment-act-no-2-2011.md#DLM3924304) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
+
+</details>
+
+<a id="DLM3935910"></a>
+
+#### 4E Duration of temporary class drug notice
+
+(1) A temporary class drug notice expires at the earliest of—
+
+- (a) the close of the day that is 1 year after the date on which the notice came into force; or
+- (b) the date on which the substance, preparation, mixture, or article is—
+  - (i) classified as a Class A controlled drug; or
+  - (ii) classified as a Class B controlled drug; or
+  - (iii) classified as a Class C controlled drug; or
+  - (iv) added to [Schedule 4](#DLM436770) as a precursor substance; or
+  - (v) classified as a restricted substance (as defined in [section 31](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356285) of the Misuse of Drugs Amendment Act 2005); or
+- (c) its revocation by the Minister by notice in the *Gazette*.
+
+(2) A temporary class drug notice may be renewed by the Minister—
+
+- (a) prior to the date of its expiry as calculated under subsection (1); and
+- (b) on 1 occasion only; and
+- (c) only for the purpose of allowing sufficient time for the Minister to obtain the advice that is to be sought under [section 4D(6)](#DLM3935909).
+
+<details><summary>Amendment history</summary>
+
+- Section 4E: inserted, on 9 August 2011, by [section 5](../2011/54-misuse-of-drugs-amendment-act-no-2-2011.md#DLM3924304) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
 
 </details>
 
@@ -1100,7 +1191,7 @@ provided that no order made under this subsection shall apply to the publication
 
 provided that this power shall not be exercised more than once in respect of any controlled drug so specified.
 
-(1A) The Minister may from time to time, by notice in the *Gazette*, prohibit the import or supply of any class of pipe or other utensil, not being a needle or syringe, that may be used for administering any controlled drug or in the preparation of any controlled drug to be administered, either absolutely or subject to such conditions as the Minister thinks fit.
+(1A) The Minister may from time to time, by notice in the *Gazette*, prohibit the importation, supply, possession for the purpose of sale or supply, or offering for sale of any class of pipe, other utensil, or identifiable component of a pipe or other utensil, not being a needle or syringe, that may be used for administering any controlled drug or in the preparation of any controlled drug to be administered, either absolutely or subject to such conditions as the Minister thinks fit.
 
 (2) Every person commits an offence against this Act who,—
 
@@ -1111,9 +1202,9 @@ contravenes or fails to comply with that notice.
 
 (3) Every person commits an offence against this Act who—
 
-- (a) supplies a pipe or other utensil whose supply is absolutely prohibited by a notice issued under subsection (1A); or
-- (b) supplies a pipe or other utensil otherwise than in accordance with any condition under which that pipe or utensil may, under a notice issued under subsection (1A), be supplied; or
-- (c) imports a pipe or other utensil otherwise than in accordance with any condition under which that pipe or utensil may, under a notice issued under subsection (1A), be imported.
+- (a) supplies, possesses for the purpose of sale or supply, or offers for sale a pipe, other utensil, or identifiable component of a pipe or other utensil whose sale, possession for the purpose of sale or supply, or offering for sale (as the case may be) is absolutely prohibited by a notice issued under subsection (1A); or
+- (b) supplies, possesses for the purpose of sale or supply, or offers for sale a pipe, other utensil, or identifiable component of a pipe or other utensil otherwise than in accordance with any condition under which that pipe, other utensil, or identifiable component of a pipe or other utensil may, under a notice issued under subsection (1A), be supplied, possessed for the purpose of sale or supply, or offered for sale (as the case may be); or
+- (c) imports a pipe, other utensil, or identifiable component of a pipe or other utensil otherwise than in accordance with any condition under which that pipe, other utensil, or identifiable component of a pipe or other utensil may, under a notice issued under subsection (1A), be imported.
 
 (4) Subject to subsection (5), every person who commits an offence against subsection (3) is liable,—
 
@@ -1135,8 +1226,10 @@ that person is liable to imprisonment for a term not exceeding 3 months or to a 
 
 - Section 22 heading: amended, on 21 August 1997, by [section 2](../1997/57-misuse-of-drugs-amendment-act-1997.md#DLM410756) of the Misuse of Drugs Amendment Act 1997 (1997 No 57).
 - Section 22(1A): inserted, on 13 January 1988, by section 4(1) of the Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193).
+- Section 22(1A): amended, on 9 August 2011, by [section 6(1)(a)](../2011/54-misuse-of-drugs-amendment-act-no-2-2011.md#DLM2827712) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
+- Section 22(1A): amended, on 9 August 2011, by [section 6(1)(b)](../2011/54-misuse-of-drugs-amendment-act-no-2-2011.md#DLM2827712) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
 - Section 22(2): substituted, on 21 August 1997, by [section 2(1)](../1997/57-misuse-of-drugs-amendment-act-1997.md#DLM410756) of the Misuse of Drugs Amendment Act 1997 (1997 No 57).
-- Section 22(3): added, on 21 August 1997, by [section 2(1)](../1997/57-misuse-of-drugs-amendment-act-1997.md#DLM410756) of the Misuse of Drugs Amendment Act 1997 (1997 No 57).
+- Section 22(3): substituted, on 9 August 2011, by [section 6(2)](../2011/54-misuse-of-drugs-amendment-act-no-2-2011.md#DLM2827712) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
 - Section 22(4): added, on 21 August 1997, by [section 2(1)](../1997/57-misuse-of-drugs-amendment-act-1997.md#DLM410756) of the Misuse of Drugs Amendment Act 1997 (1997 No 57).
 - Section 22(5): added, on 21 August 1997, by [section 2(1)](../1997/57-misuse-of-drugs-amendment-act-1997.md#DLM410756) of the Misuse of Drugs Amendment Act 1997 (1997 No 57).
 - Section 22(6): added, on 21 August 1997, by [section 2(1)](../1997/57-misuse-of-drugs-amendment-act-1997.md#DLM410756) of the Misuse of Drugs Amendment Act 1997 (1997 No 57).
@@ -1827,8 +1920,6 @@ The following Orders in Council are hereby revoked, namely:
 
 **TCP** (1-\[1-(2-thienyl)cyclohexyl\]piperidine)
 
-**Thalidomide** (α-phthalimidoglutarimide)
-
 **TMA** (2-amino-1-(3,4,5-trimethoxyphenyl)propane).
 
 <details><summary>Amendment history</summary>
@@ -1851,6 +1942,7 @@ The following Orders in Council are hereby revoked, namely:
 - Schedule 1 clause 1 **PMA**: inserted, on 2 September 1996, by section 6(3) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
 - Schedule 1 clause 1 **TCP**: inserted, on 21 May 1981, by [clause 2](../../../secondary-legislation/pco-drafted/1981/114-misuse-of-drugs-order-1981.md#DLM75226) of the Misuse of Drugs Order 1981 (SR 1981/114).
 - Schedule 1 clause 1 **Tetrahydrocannabinols**: repealed, on 2 September 1996, by section 6(1)(d) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
+- Schedule 1 clause 1 **Thalidomide**: repealed, on 9 August 2011, by [section 7](../2011/54-misuse-of-drugs-amendment-act-no-2-2011.md#DLM2827713) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
 - Schedule 1 clause 1 **TMA**: inserted, on 2 September 1996, by section 6(3) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
 - Schedule 1 clause 1 **3,4,5-trimethoxyamphetamine**: repealed, on 2 September 1996, by section 6(1)(e) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
 
@@ -2840,7 +2932,7 @@ The following preparations and mixtures, namely:
 - (a) 1 or 2 alkyl radicals, each with up to 6 carbon atoms, attached to the nitrogen atom:
 - (b) 1 or 2 methyl radicals, or an ethyl radical, attached to the carbon atom adjacent to the nitrogen atom:
 - (c) a hydroxy radical, attached to the carbon atom adjacent to the benzene ring:
-- (d) any combination of up to 5 alkyl radicals and/or alkoxy radicals and/or alkylamino radicals (each with up to 6 carbon atoms, including cyclic radicals) and/or halogen radicals and/or nitro radicals and/or amino radicals, attached to the benzene ring.
+- (d) any combination of up to 5 alkyl radicals and/or alkoxy radicals and/or alkylamino radicals and/or alkylthio radicals (each with up to 6 carbon atoms, including cyclic radicals) and/or halogen radicals and/or nitro radicals and/or amino radicals, attached to the benzene ring.
 
 **Pethidine analogues**, in which a 4-phenylpiperidine nucleus carries any of the following radicals, either alone or in combination:
 
@@ -2875,6 +2967,7 @@ The following preparations and mixtures, namely:
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3 Part 7 **Amphetamine analogues** paragraph (d): amended, on 9 August 2011, by [section 9(3)](../2011/54-misuse-of-drugs-amendment-act-no-2-2011.md#DLM2827719) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
 - Schedule 3 Part 7 **Fentanyl analogues** paragraph (c): amended, on 2 September 1996, by section 8(4) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
 
 </details>
@@ -5508,7 +5601,7 @@ This Act comes into force on 1 April 2008.
 
 ### 1 General
 
-This is a reprint of the Misuse of Drugs Act 1975. The reprint incorporates all the amendments to the Act as at 1 December 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Misuse of Drugs Act 1975. The reprint incorporates all the amendments to the Act as at 9 August 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -5548,6 +5641,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Misuse of Drugs Amendment Act (No 2) 2011](../2011/54-misuse-of-drugs-amendment-act-no-2-2011.md#DLM2827700) (2011 No 54)
 
 [Misuse of Drugs (Presumption of Supply—Ketamine) Order 2009](../../../secondary-legislation/pco-drafted/2009/256-misuse-of-drugs-presumption-of-supplyketamine-order-2009.md#DLM2270010) (SR 2009/256)
 
