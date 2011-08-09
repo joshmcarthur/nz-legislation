@@ -9,9 +9,9 @@ assent: "2005-06-21"
 
 # Misuse of Drugs Amendment Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/81-misuse-of-drugs-amendment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/81-misuse-of-drugs-amendment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/81-misuse-of-drugs-amendment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/81/en/2010-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/81-misuse-of-drugs-amendment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/81-misuse-of-drugs-amendment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/81-misuse-of-drugs-amendment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/81/en/2011-08-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2010
+**Version as at:** 9 August 2011
 
 **Assent:** 21 June 2005
 
@@ -59,10 +59,10 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 (2) Section [4](../1975/116-misuse-of-drugs-act-1975.md#DLM436192) of the principal Act is amended by inserting, after subsection (1), the following subsections:
 
-> (1A) An Order in Council may not be made under subsection (1) in relation to a controlled drug if the effect of the Order in Council is
+> (1A) An Order in Council may not be made under subsection (1) in relation to a controlled drug if the effect of the Order in Council is—
 >
 > - (a) to remove the controlled drug from all of Schedules 1 to 3; or
-> - (b) to move the controlled drug
+> - (b) to move the controlled drug—
 >   - (i) from Schedule 1 to Schedule 2 or Schedule 3; or
 >   - (ii) from Schedule 2 to Schedule 3; or
 >   - (iii) from Part 1 of Schedule 2 or of Schedule 3 to another part of the same schedule.
@@ -100,12 +100,12 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 (3) Section [4B](../1975/116-misuse-of-drugs-act-1975.md#DLM436206) of the principal Act is amended by adding the following. subsections:
 
-> (3) Before recommending to the Governor-General that an Order in Council be made under section 4(1B), the Minister must, in relation to the amount, level, or quantity at and over which any controlled drug is to be presumed to be for supply in the proposed Order in Council,
+> (3) Before recommending to the Governor-General that an Order in Council be made under section 4(1B), the Minister must, in relation to the amount, level, or quantity at and over which any controlled drug is to be presumed to be for supply in the proposed Order in Council,—
 >
 > - (a) consult with, and consider any advice given by, the Expert Advisory Committee on Drugs established under section 5AA, about the amount, level, or quantity at and over which a controlled drug might be presumed to be for supply; and
 > - (b) have regard to the matters in subsection (4).
 >
-> (4) The matters that the Minister must have regard to under subsection (3)(b), and on which the Expert Advisory Committee on Drugs may give advice, are
+> (4) The matters that the Minister must have regard to under subsection (3)(b), and on which the Expert Advisory Committee on Drugs may give advice, are—
 >
 > - (a) the amount of the drug that could reasonably be possessed for personal use, including, without limitation, levels of consumption, the ability of the drug to create physical or psychological dependence, and the specific effects of the drug; and
 > - (b) the amount, level, or quantity at and over which the drug is presumed to be for supply in other jurisdictions; and
@@ -150,14 +150,14 @@ The principal Act is amended by inserting, after section [12A](../1975/116-misus
 
 > #### 12AB Offence to knowingly import or export precursor substances for unlawful use
 >
-> (1) Every person commits an offence who
+> (1) Every person commits an offence who—
 >
 > - (a) imports into New Zealand any precursor substance knowing that it will be used to commit an offence under section 6(1)(b) (which is the offence of producing or manufacturing any controlled drug); or
 > - (b) exports from New Zealand any precursor substance knowing that it will be used to commit an offence under a provision of the law of the country to which the precursor substance is being exported that corresponds to an offence under section 6(1)(b).
 >
 > (2) A person who commits an offence under subsection (1) is liable on conviction on indictment to imprisonment for a term not exceeding 7 years.
 >
-> (3) If a person is summarily convicted of an offence under subsection (1),
+> (3) If a person is summarily convicted of an offence under subsection (1),—
 >
 > - (a) a court may sentence the person to imprisonment for a term not exceeding 1 year or a fine not exceeding $1,000, or both; and
 > - (b) the sentencing limits contained in section 7 of the Summary Proceedings Act 1957 do not apply.
@@ -166,9 +166,9 @@ The principal Act is amended by inserting, after section [12A](../1975/116-misus
 >
 > (1) Every person commits an offence who, without reasonable excuse, imports into, or exports from, New Zealand any precursor substance.
 >
-> (2) Without limiting the circumstances under subsection (1) in which a person may have a reasonable excuse, a person has a reasonable excuse if
+> (2) Without limiting the circumstances under subsection (1) in which a person may have a reasonable excuse, a person has a reasonable excuse if—
 >
-> - (a) he or she imports a precursor substance into New Zealand in order that
+> - (a) he or she imports a precursor substance into New Zealand in order that—
 >   - (i) a medical practitioner, dentist, or veterinarian may, in the circumstances referred to in section 8(2)(a), produce or manufacture a controlled drug from the precursor substance; or
 >   - (ii) a pharmacist or any person with the authority and under the immediate supervision of a pharmacist may, in any of the circumstances referred to in section 8(2)(b), produce or manufacture a controlled drug from the precursor substance; or
 >   - (iii) the precursor substance be used for a lawful purpose (including, without limitation, an agricultural, commercial, or industrial purpose); or
@@ -203,7 +203,7 @@ Section [12C(1)](../1975/116-misuse-of-drugs-act-1975.md#DLM436404) of the princ
 
 (1) Section [13(1)](../1975/116-misuse-of-drugs-act-1975.md#DLM436407) of the principal Act is amended by repealing paragraph [(aa)](../1975/116-misuse-of-drugs-act-1975.md#DLM436407), and substituting the following paragraph:
 
-> - (aa) has in that person's possession for the purpose of committing an offence under this Act any needle or syringe
+> - (aa) has in that person's possession for the purpose of committing an offence under this Act any needle or syringe—
 >   - (i) that he or she obtained from a person (a **supplier**) who he or she could not have reasonably believed at the time of the acquisition was a pharmacist, pharmacy employee, approved medical practitioner, or an authorised representative; or
 >   - (ii) that another person (an **acquirer**) obtained on his or her behalf from a supplier who the acquirer could not have reasonably believed at the time the needle or syringe was obtained was a pharmacist, pharmacy employee, approved medical practitioner, or an authorised representative; or
 >   - (iii) other than a needle or syringe that he or she obtained in accordance with any regulations made under section 37 that regulate the sale, exchange, or supply of needles or syringes; or
@@ -217,7 +217,7 @@ Section [12C(1)](../1975/116-misuse-of-drugs-act-1975.md#DLM436404) of the princ
 
 (3) Section [13](../1975/116-misuse-of-drugs-act-1975.md#DLM436407) of the principal Act is amended by adding the following subsection:
 
-> (4) For the purposes of this section, unless the context otherwise requires,
+> (4) For the purposes of this section, unless the context otherwise requires,—
 >
 > **approved medical practitioner** means a medical practitioner who has been approved by the Director-General of Health under any regulations made under section 37 for the purposes of those regulations
 >
@@ -231,12 +231,12 @@ Section [12C(1)](../1975/116-misuse-of-drugs-act-1975.md#DLM436404) of the princ
 
 #### 14 Search and seizure
 
-(1) Section [18(2)](../1975/116-misuse-of-drugs-act-1975.md#DLM436426) of the principal Act is amended
+(1) Section [18(2)](../1975/116-misuse-of-drugs-act-1975.md#DLM436426) of the principal Act is amended—
 
 - (a) by inserting, after the words “Schedule 3 to this Act”, the words “or any precursor substance specified or described in Part 3 of Schedule 4” ; and
 - (b) by inserting, after the words “in respect of that drug”, the words “or precursor substance”.
 
-(2) Section [18(3)](../1975/116-misuse-of-drugs-act-1975.md#DLM436426) of the principal Act is amended
+(2) Section [18(3)](../1975/116-misuse-of-drugs-act-1975.md#DLM436426) of the principal Act is amended—
 
 - (a) by inserting, after the words “Schedule 3 to this Act”, the words “or any precursor substance specified or described in Part 3 of Schedule 4” ; and
 - (b) by inserting, after the words “in respect of that drug”, the words “or precursor substance” ; and
@@ -276,7 +276,7 @@ The principal Act is amended by repealing section [36](../1975/116-misuse-of-dru
 >
 > (1) Sections 137, 139, 140, 143 to 145, 148 to 149B, 149C(1) and (2), 149D, 151, 152, 161, 165 to 172, 225, and 226 of the Customs and Excise Act 1996 apply in relation to the controlled drugs and precursor substances referred to in subsection (2) as if they were prohibited imports or exports under that Act.
 >
-> (2) The controlled drugs and precursor substances are
+> (2) The controlled drugs and precursor substances are—
 >
 > - (a) any controlled drug, other than a controlled drug specified or described in Part 6 of Schedule 3; and
 > - (b) any precursor substance specified or described in Schedule 4.
@@ -291,7 +291,7 @@ Schedule [4](../1975/116-misuse-of-drugs-act-1975.md#DLM436770) of the principal
 
 #### 21 Schedule [4](../1975/116-misuse-of-drugs-act-1975.md#DLM436770) of principal Act amended
 
-Schedule [4](../1975/116-misuse-of-drugs-act-1975.md#DLM436770) of the principal Act is amended
+Schedule [4](../1975/116-misuse-of-drugs-act-1975.md#DLM436770) of the principal Act is amended—
 
 - (a) by inserting in clause [1](../1975/116-misuse-of-drugs-act-1975.md#DLM436773) of Part 1, in their appropriate alphabetical order, the items “ACETIC ANHYDRIDE” and “POTASSIUM PERMANGANATE” ; and
 - (b) by omitting from clause [1](../1975/116-misuse-of-drugs-act-1975.md#DLM436777) of Part 2 the items “ACETIC ANHYDRIDE” and “POTASSIUM PERMANGANATE”.
@@ -318,7 +318,7 @@ The enactments listed in Schedule [3](#DLM356866) are consequentially amended in
 
 (1) The heading to section [12](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM23443) of the amendment Act is amended by inserting, after the words “imported drugs”, the words “or precursor substances”.
 
-(2) Section [12(1)](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM23443) of the amendment Act is amended
+(2) Section [12(1)](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM23443) of the amendment Act is amended—
 
 - (a) by inserting, after the words “any controlled drug”, the words “or precursor substance” ; and
 - (b) by inserting, after the expression “section 6(1)(a)”, the expression “or section 12AB” ; and
@@ -334,7 +334,7 @@ The amendment Act is amended by inserting, after section [12](../1978/65-misuse-
 
 > #### 12A Searches relating to persons involved in delivery under section 12
 >
-> (1) If the circumstances in subsection (2) exist, a member of the police or a Customs officer may, during the course of a delivery in relation to which a Customs officer has exercised his or her powers under section 12,
+> (1) If the circumstances in subsection (2) exist, a member of the police or a Customs officer may, during the course of a delivery in relation to which a Customs officer has exercised his or her powers under section 12,—
 >
 > - (a) search any person involved in that delivery; and
 > - (b) detain that person for the purpose of carrying out that search.
@@ -353,7 +353,7 @@ The amendment Act is amended by inserting, after section [12](../1978/65-misuse-
 >
 > (4) A member of the police or a Customs officer may, without a search warrant issued under section 198 of the Summary Proceedings Act 1957, enter any building, craft, carriage, vehicle, premises, or place in order to carry out a search under subsection (1).
 >
-> (5) A member of the police or a Customs officer who undertakes a search under subsection (1) must, within 3 working days of the search, give a written report of the search, the circumstances in which the search was conducted, and the matters that gave rise to the reasonable grounds to believe required under subsection (2), to
+> (5) A member of the police or a Customs officer who undertakes a search under subsection (1) must, within 3 working days of the search, give a written report of the search, the circumstances in which the search was conducted, and the matters that gave rise to the reasonable grounds to believe required under subsection (2), to—
 >
 > - (a) in the case of a member of the police, the Commissioner of Police; and
 > - (b) in the case of a Customs officer, the chief executive of the New Zealand Customs Service.
@@ -366,28 +366,28 @@ The amendment Act is amended by inserting, after section [12](../1978/65-misuse-
 >
 > #### 12C Obligations on member of police or Customs officer conducting search under section 12A to identify self and power relied on
 >
-> (1) Every member of the police or Customs officer who exercises a power of search under section 12A(1) must
+> (1) Every member of the police or Customs officer who exercises a power of search under section 12A(1) must—
 >
 > - (a) identify himself or herself to any person he or she intends to search; and
 > - (b) advise that person that the search is being undertaken under the authority of section 12A(1).
 >
-> (2) Every member of the police or Customs officer who enters any building, craft, carriage, vehicle, premises, or place in order to carry out a search under section 12A(1) must
+> (2) Every member of the police or Customs officer who enters any building, craft, carriage, vehicle, premises, or place in order to carry out a search under section 12A(1) must—
 >
 > - (a) identify himself or herself to any person who questions his or her right to enter; and
 > - (b) advise that person that the entry is being undertaken under the authority of section 12A(1).
 >
 > #### 12D International controlled delivery and liability for offences
 >
-> (1) In this section, an **international controlled delivery** means allowing a controlled drug or precursor substance (or substance substituted in the place of a controlled drug or precursor substance) to pass through or into the territory of 1 or more countries
+> (1) In this section, an **international controlled delivery** means allowing a controlled drug or precursor substance (or substance substituted in the place of a controlled drug or precursor substance) to pass through or into the territory of 1 or more countries—
 >
 > - (a) with the agreement of the relevant law enforcement agencies of the countries which it is to pass through or into; and
-> - (b) with a view to identifying persons involved in the commission of an offence
+> - (b) with a view to identifying persons involved in the commission of an offence—
 >   - (i) under section 6(1)(a) or section 12AB of the principal Act; or
 >   - (ii) that would, if done or committed in New Zealand, be an offence under either of those sections.
 >
 > (2) Nothing in subsection (3) affects the liability of any person charged with an offence under section 6(1)(a) or section 12AB or section 12AC of the principal Act.
 >
-> (3) Any member of the police, Customs officer, or officer of a relevant law enforcement agency with which there is an agreement under subsection (1)(a) who is involved in an international controlled delivery
+> (3) Any member of the police, Customs officer, or officer of a relevant law enforcement agency with which there is an agreement under subsection (1)(a) who is involved in an international controlled delivery—
 >
 > - (a) does not commit an offence under section 6(1)(a), 12AB, or 12AC of the principal Act by reason of taking part in that international controlled delivery; and
 > - (b) unless he or she is acting in bad faith, is not subject to any criminal or civil liability as a result of taking part in that international controlled delivery.
@@ -406,7 +406,7 @@ The amendment Act is amended by inserting, after section [13E](../1978/65-misuse
 > - (b) a strip search (as defined in section 13EC):
 > - (c) both a rub-down search and a strip search.
 >
-> (2) The circumstances are that
+> (2) The circumstances are that—
 >
 > - (a) a detention warrant has been issued under section 13E in relation to person A; and
 > - (b) the member of the police or the Customs officer has reasonable cause to suspect that person A has hidden on or about his or her person any Class A controlled drug or Class B controlled drug.
@@ -431,14 +431,14 @@ The amendment Act is amended by inserting, after section [13E](../1978/65-misuse
 >   - (iii) display the soles of his or her feet:
 >   - (iv) lift or rub his or her hair.
 >
-> (2) For the purpose of facilitating any of the actions referred to in any of paragraphs (a) to (c) of subsection (1), the person conducting a rub-down search may require the person being searched
+> (2) For the purpose of facilitating any of the actions referred to in any of paragraphs (a) to (c) of subsection (1), the person conducting a rub-down search may require the person being searched—
 >
 > - (a) to remove, raise, lower, or open any outer clothing (including (without limitation) any coat, jacket, jumper, or cardigan) being worn by the person being searched, except where that person has no other clothing, or only underclothing, under that outer clothing; and
 > - (b) to remove any head covering, gloves, or footwear (including socks or stockings) being worn by that person.
 >
 > (3) Authority to conduct a rub-down search includes the authority to conduct a visual examination (whether or not facilitated by any instrument or device designed to illuminate or magnify) of the mouth, nose, and ears, but does not authorise the insertion of any instrument, device, or thing into any such orifice.
 >
-> (4) Authority to conduct a rub-down search of a person includes the authority to search
+> (4) Authority to conduct a rub-down search of a person includes the authority to search—
 >
 > - (a) any item carried by, or in the possession of, the person; and
 > - (b) any outer clothing removed, raised, lowered, or opened for the purposes of the search; and
@@ -459,7 +459,7 @@ The amendment Act is amended by inserting, after section [13E](../1978/65-misuse
 >
 > (3) Authority to conduct a strip search includes the authority to conduct a visual examination (whether or not facilitated by any instrument or device designed to illuminate or magnify) of the mouth, nose, and ears, but does not authorise the insertion of any instrument, device, or thing into any such orifice.
 >
-> (4) Authority to conduct a strip search of a person includes the authority to search
+> (4) Authority to conduct a strip search of a person includes the authority to search—
 >
 > - (a) any item of clothing removed, raised, lowered, or opened for the purposes of the search; and
 > - (b) any item carried by, or in the possession of, the person.
@@ -476,7 +476,7 @@ The amendment Act is amended by inserting, after section [13E](../1978/65-misuse
 >
 > #### 13EE Reporting search associated with detention warrant
 >
-> A member of the police or a Customs officer who undertakes a search under section 13EA must, within 3 working days of the search, give a written report of the search, the circumstances in which it was conducted, and the matters that gave rise to the reasonable cause to suspect required by section 13EA(2)(b) to,
+> A member of the police or a Customs officer who undertakes a search under section 13EA must, within 3 working days of the search, give a written report of the search, the circumstances in which it was conducted, and the matters that gave rise to the reasonable cause to suspect required by section 13EA(2)(b) to,—
 >
 > - (a) in the case of a member of the police, the Commissioner of Police; and
 > - (b) in the case of a Customs officer, the chief executive of the New Zealand Customs Service.
@@ -521,9 +521,9 @@ If a person is detained under section [13A](../1978/65-misuse-of-drugs-amendment
 
 #### 31 Interpretation
 
-In this Part, unless the context otherwise requires,
+In this Part, unless the context otherwise requires,—
 
-**advertising**
+**advertising**—
 
 - (a) means any words, whether written, printed, or spoken, and any pictorial representation or design, used or appearing to be used to promote the sale of a substance (including, without limitation, any sign, publication, or leaflet); and
 - (b) includes any matter referred to in paragraph (a) that is represented in an electronic or digital medium
@@ -540,32 +540,34 @@ In this Part, unless the context otherwise requires,
 
 **retailer** means a person engaged in any business that includes the sale of restricted substances, at retail
 
-**sale**, in relation to a restricted substance, includes every method of disposition for valuable consideration, including, without limitation,
+**sale**, in relation to a restricted substance, includes every method of disposition for valuable consideration, including, without limitation,—
 
 - (a) bartering; and
 - (b) offering or attempting to sell or having in possession for sale, or exposing, sending, or delivering for sale, or causing or allowing to be sold, offered, or exposed for sale; and
 - (c) retailing; and
 - (d) wholesaling
 
-**substance**
+**substance**—
 
 - (a) means any mixture, preparation, or article that is manufactured for the primary purpose of being administered, ingested, inhaled, or injected in order to induce a psychoactive response; but
-- (b) does not include any
+- (b) does not include any—
   - (i) agricultural compound or veterinary medicine (as defined in section [2(1)](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM414583) of the [Agricultural Compounds and Veterinary Medicines Act 1997](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM414576)):
   - (ii) controlled drug, controlled drug analogue, or precursor substance (as defined in section [2(1)](../1975/116-misuse-of-drugs-act-1975.md#DLM436106) of the principal Act):
   - (iii) dietary supplement (as defined in regulation [2(1)](../../../secondary-legislation/pco-drafted/1985/208-dietary-supplements-regulations-1985.md#DLM102114) of the [Dietary Supplements Regulations 1985](../../../secondary-legislation/pco-drafted/1985/208-dietary-supplements-regulations-1985.md#DLM102108) (SR 1985/208)):
   - (iv) food (as defined in section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md) of the [Food Act 1981](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md)):
-  - (v) hazardous substance (as defined in section [2(1)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381228) of the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221)):
+  - (v) *\[Repealed\]*
   - (vi) herbal remedy (as defined in section [2(1)](../1981/118-medicines-act-1981.md#DLM53795) of the [Medicines Act 1981](../1981/118-medicines-act-1981.md#DLM53789)), medicine (as defined in section [3](../1981/118-medicines-act-1981.md#DLM54687) of that Act), or related product (as defined in section [94](../1981/118-medicines-act-1981.md#DLM56098) of that Act):
   - (vii) liquor (as defined in section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the [Sale of Liquor Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md)):
-  - (viii) tobacco product or herbal smoking product (as defined in section [2(1)](../1990/108-smoke-free-environments-act-1990.md#DLM223196) of the [Smoke-free Environments Act 1990](../1990/108-smoke-free-environments-act-1990.md#DLM223190))
+  - (viii) *\[Repealed\]*
 
 **supply** means distribute or give, but does not include sell.
 
 <details><summary>Amendment history</summary>
 
-- Section 31 **manufacturer**: amended, on 1April 2010, by [section 861](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401902) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No34).
+- Section 31 **manufacturer**: amended, on 1 April 2010, by [section 861](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401902) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 31 **manufacturer**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 31 **substance** paragraph (b)(v): repealed, on 9 August 2011, by [section 15](../2011/54-misuse-of-drugs-amendment-act-no-2-2011.md#DLM3924308) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
+- Section 31 **substance** paragraph (b)(viii): repealed, on 9 August 2011, by [section 15](../2011/54-misuse-of-drugs-amendment-act-no-2-2011.md#DLM3924308) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
 
 </details>
 
@@ -575,10 +577,10 @@ In this Part, unless the context otherwise requires,
 
 #### 32 Functions of Expert Advisory Committee on Drugs under this Part
 
-The functions of the Expert Advisory Committee on Drugs (as established under section [5AA](../1975/116-misuse-of-drugs-act-1975.md#DLM436213) of the principal Act) in relation to this Part are
+The functions of the Expert Advisory Committee on Drugs (as established under section [5AA](../1975/116-misuse-of-drugs-act-1975.md#DLM436213) of the principal Act) in relation to this Part are—
 
 - (a) to carry out evaluations of substances to assess whether they should be restricted substances; and
-- (b) to make recommendations to the Minister, in accordance with section [35(2)](#DLM356809), about
+- (b) to make recommendations to the Minister, in accordance with section [35(2)](#DLM356809), about—
   - (i) whether a substance should or should not be restricted; and
   - (ii) if in its view a substance should be a restricted substance, the kind of prescribed restrictions or requirements (if any) that it may be appropriate to attach to the substance; and
 - (c) to increase public awareness of the Committee's work in relation to restricted substances, by (for instance) the timely release of papers, reports, and recommendations.
@@ -591,7 +593,7 @@ The functions of the Expert Advisory Committee on Drugs (as established under se
 
 #### 33 Amendment to Schedule [4](#DLM356877)
 
-(1) The Governor-General may, by Order in Council, in accordance with a recommendation of the Minister, amend Schedule [4](#DLM356877) by
+(1) The Governor-General may, by Order in Council, in accordance with a recommendation of the Minister, amend Schedule [4](#DLM356877) by—
 
 - (a) adding the name or description of any substance to Schedule [4](#DLM356877), in order that it become a restricted substance; or
 - (b) removing the name or description of any substance from Schedule [4](#DLM356877), in order that it no longer be a restricted substance.
@@ -600,7 +602,7 @@ The functions of the Expert Advisory Committee on Drugs (as established under se
 
 (3) Sections [5 to 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) of the Regulations (Disallowance) Act 1989 do not apply to an Order in Council made under subsection [(1)](#DLM356807).
 
-(4) The Governor-General may, by Order in Council,
+(4) The Governor-General may, by Order in Council,—
 
 - (a) amend the name or description of any restricted substance named or described in Schedule [4](#DLM356877), if the amendment is necessary for the purpose of making that name or description consistent with international scientific usage:
 - (b) update Schedule [4](#DLM356877), if the update is necessary for the purpose of clarifying content or correcting drafting errors.
@@ -615,12 +617,12 @@ The functions of the Expert Advisory Committee on Drugs (as established under se
 
 (2) The commencement order may be made only after the Order in Council made under section [33(1)](#DLM356807) has been approved by resolution of the House of Representatives.
 
-(3) A resolution of the House of Representatives approving an Order in Council made under section [33(1)](#DLM356807) may be made at any time after
+(3) A resolution of the House of Representatives approving an Order in Council made under section [33(1)](#DLM356807) may be made at any time after—
 
 - (a) the date that is 28 days after the date on which notice that the Order in Council has been made is given in the *Gazette* ; or
 - (b) if the *Gazette* notice is given during the period commencing on 24 December in one year and ending on 15 January in the following year, 15 February of that following year.
 
-(4) An Order in Council made under section [33(1)](#DLM356807) lapses if
+(4) An Order in Council made under section [33(1)](#DLM356807) lapses if—
 
 - (a) a motion to approve the Order in Council is defeated; or
 - (b) no motion to approve the Order in Council is agreed to within 1 year of its date of making.
@@ -631,12 +633,12 @@ The functions of the Expert Advisory Committee on Drugs (as established under se
 
 #### 35 Matters to which Minister must have regard before recommending Order in Council under section [33(1)](#DLM356807)
 
-(1) Before recommending to the Governor-General that an Order in Council be made under section [33(1)](#DLM356807), the Minister must, in respect of each substance referred to in the proposed Order in Council,
+(1) Before recommending to the Governor-General that an Order in Council be made under section [33(1)](#DLM356807), the Minister must, in respect of each substance referred to in the proposed Order in Council,—
 
 - (a) consult with, and consider any recommendations made by, the Expert Advisory Committee on Drugs, about the substance; and
 - (b) have regard to the matters set out in subsection [(2)](#DLM356809).
 
-(2) The matters that the Minister must have regard to, and on which the Expert Advisory Committee on Drugs must make recommendations, are
+(2) The matters that the Minister must have regard to, and on which the Expert Advisory Committee on Drugs must make recommendations, are—
 
 - (a) the matters set out in section [4B(2)](../1975/116-misuse-of-drugs-act-1975.md#DLM436206) of the principal Act; and
 - (b) the following matters:
@@ -667,15 +669,15 @@ The functions of the Expert Advisory Committee on Drugs (as established under se
 
 #### 37 Defence to charge of selling restricted substance to person under 18 years
 
-(1) It is a defence to a charge in respect of a contravention of section [36(1)](#DLM356811) if the person charged proves
+(1) It is a defence to a charge in respect of a contravention of section [36(1)](#DLM356811) if the person charged proves—
 
 - (a) that the contravention occurred without his or her knowledge; and
 - (b) that he or she took reasonable precautions and exercised due diligence in order to prevent the contravention of that section.
 
-(2) A person has the defence in subsection [(1)](#DLM356812) if he or she proves that he or she
+(2) A person has the defence in subsection [(1)](#DLM356812) if he or she proves that he or she—
 
 - (a) sighted an evidence of age document (within the meaning of section [2A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the [Sale of Liquor Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md)) for the person to whom the restricted substance was sold, indicating that the person was of or over the age of 18 years; and
-- (b) reasonably believed that the evidence of age document
+- (b) reasonably believed that the evidence of age document—
   - (i) was valid; and
   - (ii) related to the person to whom the restricted substance was sold.
 
@@ -700,7 +702,7 @@ The functions of the Expert Advisory Committee on Drugs (as established under se
 
 #### 39 Restriction on supplying restricted substances to persons under 18 years
 
-(1) No person may supply a restricted substance to a person
+(1) No person may supply a restricted substance to a person—
 
 - (a) who is under the age of 18 years; or
 - (b) with the intention that it be supplied (directly or indirectly) to a person who is under the age of 18 years.
@@ -719,16 +721,16 @@ The functions of the Expert Advisory Committee on Drugs (as established under se
 
 (1) It is a defence to a charge in respect of a contravention of section [39(1)](#DLM356814) if the person charged proves that he or she had no reasonable grounds to suspect that the person to whom he or she supplied the restricted substance was under. the age of 18 years.
 
-(2) A person has the defence in subsection [(1)](#DLM356815) if he or she proves that he or she
+(2) A person has the defence in subsection [(1)](#DLM356815) if he or she proves that he or she—
 
 - (a) sighted an evidence of age document (within the meaning of section [2A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the [Sale of Liquor Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md)) for the person to whom the restricted substance was supplied, indicating that the person was of or over the age of 18 years; and
-- (b) reasonably believed that the evidence of age document
+- (b) reasonably believed that the evidence of age document—
   - (i) was valid; and
   - (ii) related to the person to whom the restricted substance was supplied.
 
 (3) Subsection [(2)](#DLM356815) does not affect the generality of subsection [(1)](#DLM356815).
 
-(4) It is not a defence to a charge in respect of a contravention of section [39(1)](#DLM356814)
+(4) It is not a defence to a charge in respect of a contravention of section [39(1)](#DLM356814)—
 
 - (a) that the person being supplied was acquiring the restricted substance concerned for or on behalf of, or as agent for, a person of or over the age of 18 years; or
 - (b) that the person charged believed on reasonable grounds that the person being supplied was acquiring the restricted substance concerned for or on behalf of, or as agent for, a person of or over the age of 18 years.
@@ -747,26 +749,26 @@ The functions of the Expert Advisory Committee on Drugs (as established under se
 
 #### 42 Restriction on free of charge distribution and rewards of restricted substances
 
-(1) No manufacturer, distributor, importer, or retailer of any restricted substance may
+(1) No manufacturer, distributor, importer, or retailer of any restricted substance may—
 
 - (a) distribute a restricted substance free of charge; or
 - (b) supply a restricted substance to a person free of charge for subsequent distribution; or
 - (c) in the case of a retailer, supply a restricted substance to a person free of charge for the purpose of that retailer's business.
 
-(2) No manufacturer, distributer, importer, or retailer of any restricted substance may
+(2) No manufacturer, distributer, importer, or retailer of any restricted substance may—
 
 - (a) offer any gift or cash rebate, or the right to participate in any contest, lottery, or game, to the purchaser of a restricted substance in consideration for the purchase of that restricted substance, or to any person in consideration for the provision of evidence of a purchase of that kind; or
-- (b) offer, to any retailer, a gift or cash rebate, or the right to participate in any contest, lottery, or game, as an inducement or reward in relation to
+- (b) offer, to any retailer, a gift or cash rebate, or the right to participate in any contest, lottery, or game, as an inducement or reward in relation to—
   - (i) the purchase or sale of restricted substances by that retailer; or
   - (ii) the advertising of restricted substances inside that retailer's place of business; or
   - (iii) the display of restricted substances in a particular part of that retailer's place of business.
 
-(3) Nothing in subsection [(2)](#DLM356817) applies in respect of any payment or reward to any person who purchases or attempts to purchase a restricted substance
+(3) Nothing in subsection [(2)](#DLM356817) applies in respect of any payment or reward to any person who purchases or attempts to purchase a restricted substance—
 
 - (a) with the authority of the Director-General of Health, the Commissioner of Police, or some other person authorised for the purpose by the Director-General or the Commissioner; and
 - (b) for the purpose of monitoring compliance with the provisions of this Part.
 
-(4) Every person who contravenes subsection [(1)](#DLM356817) or [(2)](#DLM356817) commits an offence and is liable on summary conviction,
+(4) Every person who contravenes subsection [(1)](#DLM356817) or [(2)](#DLM356817) commits an offence and is liable on summary conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $5,000; and
 - (b) in the case of a body corporate, to a fine not exceeding $10,000.
@@ -779,7 +781,7 @@ The functions of the Expert Advisory Committee on Drugs (as established under se
 
 #### 43 Restrictions and requirements relating to advertising restricted substances
 
-(1) No person may advertise a restricted substance
+(1) No person may advertise a restricted substance—
 
 - (a) on television; or
 - (b) on radio; or
@@ -790,7 +792,7 @@ The functions of the Expert Advisory Committee on Drugs (as established under se
 
 (3) Every person who advertises a restricted substance to which a prescribed requirement relating to advertising applies must advertise the restricted substance in a way that complies with that requirement.
 
-(4) Every person who contravenes subsection [(1)](#DLM356819), [(2)](#DLM356819), or [(3)](#DLM356819) commits an offence and is liable on summary conviction,
+(4) Every person who contravenes subsection [(1)](#DLM356819), [(2)](#DLM356819), or [(3)](#DLM356819) commits an offence and is liable on summary conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $5,000; and
 - (b) in the case of a body corporate, to a fine not exceeding $10,000.
@@ -805,7 +807,7 @@ The functions of the Expert Advisory Committee on Drugs (as established under se
 
 (2) Every person who sells or supplies a restricted substance to which a prescribed requirement relating to labelling applies must sell or supply the restricted substance with a label that complies with that requirement.
 
-(3) Every person who contravenes subsection [(1)](#DLM356821) or [(2)](#DLM356821) commits an offence and is liable on summary conviction,
+(3) Every person who contravenes subsection [(1)](#DLM356821) or [(2)](#DLM356821) commits an offence and is liable on summary conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $5,000; and
 - (b) in the case of a body corporate, to a fine not exceeding $10,000.
@@ -822,7 +824,7 @@ The functions of the Expert Advisory Committee on Drugs (as established under se
 
 (2) Every person who sells or supplies a restricted substance to which a prescribed requirement relating to packaging applies must sell or supply the restricted substance in a package that complies with that requirement.
 
-(3) Every person who contravenes subsection [(1)](#DLM356823) or [(2)](#DLM356823) commits an offence and is liable on summary conviction,
+(3) Every person who contravenes subsection [(1)](#DLM356823) or [(2)](#DLM356823) commits an offence and is liable on summary conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $5,000; and
 - (b) in the case of a body corporate, to a fine not exceeding $10,000.
@@ -835,7 +837,7 @@ The functions of the Expert Advisory Committee on Drugs (as established under se
 
 (1) Every person who sells or supplies a restricted substance to which a prescribed requirement relating to a health warning applies must sell or supply the restricted substance with the necessary health warning required to comply with that requirement.
 
-(2) Every person who contravenes subsection [(1)](#DLM356825) commits an offence and is liable on summary conviction,
+(2) Every person who contravenes subsection [(1)](#DLM356825) commits an offence and is liable on summary conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $5,000; and
 - (b) in the case of a body corporate, to a fine not exceeding $10,000.
@@ -860,7 +862,7 @@ The functions of the Expert Advisory Committee on Drugs (as established under se
 
 (2) Every person who sells or supplies a restricted substance in relation to which a prescribed requirement relating to quantity, dosage, form, or serving applies must sell or supply the restricted substance in a quantity, dose, form, or serving that complies with that requirement.
 
-(3) Every person who contravenes subsection [(1)](#DLM356829) or [(2)](#DLM356829) commits an offence and is liable on summary conviction,
+(3) Every person who contravenes subsection [(1)](#DLM356829) or [(2)](#DLM356829) commits an offence and is liable on summary conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $5,000; and
 - (b) in the case of a body corporate, to a fine not exceeding $10,000.
@@ -875,7 +877,7 @@ The functions of the Expert Advisory Committee on Drugs (as established under se
 
 (2) Every person who sells or supplies a restricted substance to which a prescribed requirement relating to storage or display applies must store or display the restricted substance in a way that complies with that requirement.
 
-(3) Every person who contravenes subsection [(1)](#DLM356831) or [(2)](#DLM356831) commits an offence and is liable on summary conviction,
+(3) Every person who contravenes subsection [(1)](#DLM356831) or [(2)](#DLM356831) commits an offence and is liable on summary conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $5,000; and
 - (b) in the case of a body corporate, to a fine not exceeding $10,000.
@@ -888,7 +890,7 @@ The functions of the Expert Advisory Committee on Drugs (as established under se
 
 (1) Every person who manufactures a restricted substance to which a code of manufacturing practice applies must manufacture the restricted substance in accordance with that code.
 
-(2) Every person who contravenes subsection [(1)](#DLM356833) commits an offence and is liable on summary conviction,
+(2) Every person who contravenes subsection [(1)](#DLM356833) commits an offence and is liable on summary conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $5,000; and
 - (b) in the case of a body corporate, to a fine not exceeding $10,000.
@@ -899,7 +901,7 @@ The functions of the Expert Advisory Committee on Drugs (as established under se
 
 (1) No person may import into New Zealand a restricted substance to which a code of manufacturing practice applies unless the restricted substance meets or exceeds the minimum standards established by the code.
 
-(2) Every person who contravenes subsection [(1)](#DLM356834) commits an offence and is liable on summary conviction,
+(2) Every person who contravenes subsection [(1)](#DLM356834) commits an offence and is liable on summary conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $5,000; and
 - (b) in the case of a body corporate, to a fine not exceeding $10,000.
@@ -912,18 +914,18 @@ The functions of the Expert Advisory Committee on Drugs (as established under se
 
 (1) The Minister may, for the purpose of protecting the public, issue an order of the kind referred to in subsection [(2)](#DLM356836) (a **recall order**) to any manufacturer, importer, or seller of any restricted substance.
 
-(2) The recall order is an order directing the recall of any restricted substance or requiring the destruction of any restricted substance because the restricted substance is
+(2) The recall order is an order directing the recall of any restricted substance or requiring the destruction of any restricted substance because the restricted substance is—
 
 - (a) unsound or unfit for human consumption; or
 - (b) damaged, deteriorated, or perished; or
 - (c) contaminated with any poisonous, deleterious, or injurious substance.
 
-(3) A manufacturer, importer, or seller must,
+(3) A manufacturer, importer, or seller must,—
 
 - (a) on receipt of a recall order, advise the Minister of the details of the manner in which that person proposes to comply with the order; and
 - (b) when the recall order has been complied with, give written notice of that fact to the Minister.
 
-(4) Every person who fails to comply, in any respect, with any of the provisions of this section or any order issued under this section commits an offence and is liable on summary conviction,
+(4) Every person who fails to comply, in any respect, with any of the provisions of this section or any order issued under this section commits an offence and is liable on summary conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $5,000; or
 - (b) in the case of a body corporate, to a fine not exceeding $10,000.
@@ -936,12 +938,12 @@ The functions of the Expert Advisory Committee on Drugs (as established under se
 
 #### 53 Requirement to keep records relating to restricted substances
 
-(1) Every person who, in the course of any business, imports, prepares, processes, manufactures, packs, stores, carries, delivers, or sells any restricted substance, must
+(1) Every person who, in the course of any business, imports, prepares, processes, manufactures, packs, stores, carries, delivers, or sells any restricted substance, must—
 
 - (a) keep, in some place of security at that person's place of business, any records required to be kept by that person by any regulations made under this Part; and
 - (b) retain those records for the period of time prescribed in the regulations.
 
-(2) Every person who fails to comply with subsection [(1)](#DLM356839) commits an offence and is liable on summary conviction,
+(2) Every person who fails to comply with subsection [(1)](#DLM356839) commits an offence and is liable on summary conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $5,000; or
 - (b) in the case of a body corporate, to a fine not exceeding $10,000.
@@ -956,7 +958,7 @@ The functions of the Expert Advisory Committee on Drugs (as established under se
 
 (1) This section applies if a person has been convicted of any offence under this Part and, within 2 years of being sentenced for that offence, he or she is convicted of another offence or offences under this Part.
 
-(2) If this section applies, the court imposing the sentence for the second or subsequent offence may (in addition to any sentence it might impose and any other order in the nature of a penalty it might make) make an order
+(2) If this section applies, the court imposing the sentence for the second or subsequent offence may (in addition to any sentence it might impose and any other order in the nature of a penalty it might make) make an order—
 
 - (a) prohibiting any or all of the following:
   - (i) the sale of any restricted substances by or on behalf of the person:
@@ -974,7 +976,7 @@ The functions of the Expert Advisory Committee on Drugs (as established under se
   - (iii) the manufacture of restricted substances by or on behalf of the person:
   - (iv) the manufacture of restricted substances at the premises or place at which the second or subsequent offence occurred.
 
-(3) The order must state
+(3) The order must state—
 
 - (a) the date it takes effect (which may be the date on which it is made or a later date); and
 - (b) the date it expires (which must be a date at least 4 weeks and no more than 3 months after the date it takes effect).
@@ -995,7 +997,7 @@ The functions of the Expert Advisory Committee on Drugs (as established under se
 
 (2) A person appointed as an enforcement officer may be a person appointed by name or may be the holder for the time being of a particular position.
 
-(3) A person appointed under subsection [(1)](#DLM356843) is not by virtue of that appointment alone
+(3) A person appointed under subsection [(1)](#DLM356843) is not by virtue of that appointment alone—
 
 - (a) an officer or employee of the Public Service; or
 - (b) a person to whom the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) applies.
@@ -1010,13 +1012,13 @@ The functions of the Expert Advisory Committee on Drugs (as established under se
 
 (6) Every enforcement officer must have an instrument of appointment identifying the holder as an enforcement officer appointed under this section.
 
-(7) An enforcement officer's instrument of appointment must state
+(7) An enforcement officer's instrument of appointment must state—
 
-- (a) that he or she is appointed to enforce
+- (a) that he or she is appointed to enforce—
   - (i) all the provisions of this Part; or
   - (ii) only stated provisions of this Part; or
   - (iii) all the provisions of this Part other than certain stated provisions; and
-- (b) that he or she is appointed to exercise
+- (b) that he or she is appointed to exercise—
   - (i) all enforcement powers; or
   - (ii) only stated enforcement powers; or
   - (iii) all enforcement powers other than certain stated powers; and
@@ -1030,7 +1032,7 @@ The functions of the Expert Advisory Committee on Drugs (as established under se
 
 #### 56 Entry and inspection for purposes of ensuring compliance with this Part
 
-(1) An enforcement officer or a member of the police may enter a place, if he or she believes there is a restricted substance in that place, to
+(1) An enforcement officer or a member of the police may enter a place, if he or she believes there is a restricted substance in that place, to—
 
 - (a) find out whether this Part is being complied with in relation to that restricted substance:
 - (b) find out the extent to which this Part is not being complied with in relation to that restricted substance:
@@ -1046,12 +1048,12 @@ The functions of the Expert Advisory Committee on Drugs (as established under se
 - (d) exercise the powers given by section [58](#DLM356847):
 - (e) inspect any article or material (for example, advertising material and display signage) in relation to which a restriction or requirement is imposed by or under this Part.
 
-(4) Nothing in subsection [(2)](#DLM356845) prevents an enforcement officer or a member of the police from entering a dwellinghouse or other residential accommodation and exercising the powers referred to in subsection [(3)](#DLM356845)
+(4) Nothing in subsection [(2)](#DLM356845) prevents an enforcement officer or a member of the police from entering a dwellinghouse or other residential accommodation and exercising the powers referred to in subsection [(3)](#DLM356845)—
 
 - (a) under authority given by or under an enactment (including another section of this Part); or
 - (b) with the occupier's consent.
 
-(5) An enforcement officer or a member of the police who is exercising powers under this section in respect of or in a place, must,
+(5) An enforcement officer or a member of the police who is exercising powers under this section in respect of or in a place, must,—
 
 - (a) if a person in charge of the place is present on initial entry, identify himself or herself to the person in charge as an enforcement officer or a member of the police; and
 - (b) in the case of an enforcement officer who is asked by a person in charge to do so, produce to the person evidence of identity, his or her instrument of appointment as an enforcement officer, or both; and
@@ -1063,7 +1065,7 @@ The functions of the Expert Advisory Committee on Drugs (as established under se
 
 #### 57 Powers of entry and inspection if reasonable grounds to believe offence committed under this Part
 
-(1) An enforcement officer or a member of the police may enter a place if he or she has reasonable grounds to believe that
+(1) An enforcement officer or a member of the police may enter a place if he or she has reasonable grounds to believe that—
 
 - (a) there is a restricted substance in that place; and
 - (b) an offence has been, is being, or will be committed under this Part in relation to that restricted substance in that place.
@@ -1078,19 +1080,19 @@ The functions of the Expert Advisory Committee on Drugs (as established under se
 - (d) copy any documents or records (of any kind) relating to the restricted substance:
 - (e) exercise the powers given by section [58](#DLM356847).
 
-(4) Nothing in subsection [(2)](#DLM356846) prevents a member of the police from entering a dwellinghouse or other residential accommodation and exercising the powers referred to in subsection [(3)](#DLM356846)
+(4) Nothing in subsection [(2)](#DLM356846) prevents a member of the police from entering a dwellinghouse or other residential accommodation and exercising the powers referred to in subsection [(3)](#DLM356846)—
 
 - (a) with the consent of an occupier; or
 - (b) under authority given by or under an enactment (including another section of this Part, for example, pursuant to a warrant issued under subsection [(5)](#DLM356846)).
 
-(5) A District Court Judge may issue to a member of the police a warrant to enter any part of a dwellinghouse or other residential accommodation, if satisfied that there are reasonable grounds for believing that
+(5) A District Court Judge may issue to a member of the police a warrant to enter any part of a dwellinghouse or other residential accommodation, if satisfied that there are reasonable grounds for believing that—
 
 - (a) there is a restricted substance in the dwellinghouse or residential accommodation; and
 - (b) an offence has been, is being, or will be committed under this Part in relation to that restricted substance in that dwellinghouse or residential accommodation.
 
 (6) A warrant issued under subsection [(5)](#DLM356846) must state a period during which the warrant may be executed, which must not exceed 14 days from the date of its issue.
 
-(7) An enforcement officer or a member of the police exercising powers under this section in respect of or in a place must,
+(7) An enforcement officer or a member of the police exercising powers under this section in respect of or in a place must,—
 
 - (a) if a person in charge of the place is present on initial entry, identify himself or herself to the person in charge as an enforcement officer or a member of the police; and
 - (b) in the case of an enforcement officer who is asked by a person in charge to do so, produce to the person evidence of identity, his or her instrument of appointment as an enforcement officer, or both; and
@@ -1102,12 +1104,12 @@ The functions of the Expert Advisory Committee on Drugs (as established under se
 
 (1) Subsection [(2)](#DLM356847) applies to an enforcement officer or a member of the police who at any time believes on reasonable grounds that within the previous 14 days a restricted substance was sold to a person under the age of 18 years in a place.
 
-(2) An enforcement officer or a member of the police to whom this subsection applies may,
+(2) An enforcement officer or a member of the police to whom this subsection applies may,—
 
 - (a) if he or she believes on reasonable grounds that the person who sold the restricted substance is in the place, require that person to give the enforcement officer or a member of the police his or her name and address; and
 - (b) if the person who sold the restricted substance is not present, require any other person in the place who appears to be in charge of it or any part of it, to give the enforcement officer or a member of the police the name and address of (or, if the address is not within the person's knowledge, the name and any other identifying information within the person's knowledge relating to) the person the enforcement officer or a member of the police believes on reasonable grounds sold the restricted substance.
 
-(3) An enforcement officer or a member of the police who suspects that a person is under the age of 17 years must not under subsection [(2)(a)](#DLM356847) require the person to give the enforcement officer or member of the police his or her name and address unless
+(3) An enforcement officer or a member of the police who suspects that a person is under the age of 17 years must not under subsection [(2)(a)](#DLM356847) require the person to give the enforcement officer or member of the police his or her name and address unless—
 
 - (a) there is no other person in the place concerned who appears to be in charge of it; or
 - (b) there is another person in the place who appears to be in charge of it, but the enforcement officer suspects that that person is also under the age of 17 years.
@@ -1142,7 +1144,7 @@ The functions of the Expert Advisory Committee on Drugs (as established under se
 
 #### 61 Offence to make false statement to enforcement officer or member of police under this Part
 
-(1) A person commits an offence if
+(1) A person commits an offence if—
 
 - (a) he or she makes a declaration or statement to an enforcement officer or a member of the police executing any power or fulfilling any duty under this Part; and
 - (b) he or she knows that the declaration or statement is false.
@@ -1159,7 +1161,7 @@ The functions of the Expert Advisory Committee on Drugs (as established under se
 
 (1) The Governor-General may, by Order in Council, make regulations for all or any of the following purposes:
 
-**Exemptions**
+**Exemptions—**
 
 - (a) exempting any specified preparation, concentration, form, or use of a restricted substance from being a restricted substance:
 
@@ -1241,7 +1243,7 @@ The functions of the Expert Advisory Committee on Drugs (as established under se
 
 (4) Any code of practice issued or approved by the Director-General of Health under subsection [(1)](#DLM356855) may apply to all restricted substances, any class or description of restricted substances, or any particular restricted substance.
 
-(5) The Director-General of Health, when issuing, approving, amending, or revoking a code of practice, must
+(5) The Director-General of Health, when issuing, approving, amending, or revoking a code of practice, must—
 
 - (a) notify the issue, approval, amendment, or revocation of the code in the *Gazette* ; and
 - (b) show in the notice the date of the issue, approval, amendment, or revocation of the code; and
@@ -1263,7 +1265,7 @@ The functions of the Expert Advisory Committee on Drugs (as established under se
 
 (2) In the event of any inconsistency between the provisions of an Act specified in subsection [(3)](#DLM356857), or between the provisions of any regulations made under that Act and the provisions of any regulations made under this Part, the provisions of that Act and any regulations made under that Act prevail.
 
-(3) The Acts are the
+(3) The Acts are the—
 
 - (a) [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md):
 - (b) [Fair Trading Act 1986](../1986/121-fair-trading-act-1986.md#DLM96438):
@@ -1288,7 +1290,7 @@ The following enactments in the principal Act do not apply to restricted substan
 
 #### 66 Application of section [31](../1975/116-misuse-of-drugs-act-1975.md#DLM436508) of principal Act to this Part
 
-For the purposes of this Part, section [31(2)](../1975/116-misuse-of-drugs-act-1975.md#DLM436508) of the principal Act applies as if there were inserted,
+For the purposes of this Part, section [31(2)](../1975/116-misuse-of-drugs-act-1975.md#DLM436508) of the principal Act applies as if there were inserted,—
 
 - (a) after the words “officer of Customs”, the words “or enforcement officer” ; and
 - (b) after the words “precursor substance”, the words “or restricted substance”.
@@ -1410,15 +1412,19 @@ s [31](#DLM356285), s [33(1)](#DLM356807)
 
 ### 1 General
 
-This is an eprint of the Misuse of Drugs Amendment Act 2005. It incorporates all the amendments to the Act as at 1April 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Misuse of Drugs Amendment Act 2005. The eprint incorporates all the amendments to the Act as at 9 August 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
-### 3 List of amendments incorporated in this eprint (mostrecentfirst)
+### 3 List of amendments incorporated in this eprint (most recent first)
 
-Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No34): [section 861](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401902)
+Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54): [section 15](../2011/54-misuse-of-drugs-amendment-act-no-2-2011.md#DLM3924308)
+
+Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34): [section 861](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401902)
 
 Misuse of Drugs (Classification of BZP) Amendment Act 2008 (2008 No 5): [section 8](../2008/5-misuse-of-drugs-classification-of-bzp-amendment-act-2008.md#DLM1152235)
 
