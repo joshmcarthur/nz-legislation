@@ -9,9 +9,9 @@ assent: "1996-06-04"
 
 # Customs and Excise Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/27/en/2011-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/27/en/2011-08-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2011
+**Version as at:** 9 August 2011
 
 **Assent:** 4 June 1996
 
@@ -395,7 +395,7 @@ Except as provided in [section 4](#DLM378146), this Act binds the Crown.
 
 #### 4 Application of Act in certain cases
 
-(1) The circumstances in which and the conditions on which the powers conferred by [Part 12](#DLM378945)  may be exercised in relation to—
+(1) The circumstances in which and the conditions on which the powers conferred by [Part 12](#DLM378945) may be exercised in relation to—
 
 - (a) a member of the Armed Forces; or
 - (b) access to a defence area; or
@@ -409,7 +409,7 @@ shall be prescribed by regulations, and those powers may only be exercised in th
 - (b) access to a defence area; or
 - (c) a craft under the control of the Defence Force.
 
-(3) Subject to subsection (6),  [sections 30 to 37](#DLM378217) shall not apply to any member of the Armed Forces or any craft under the control of the Defence Force during such time as that person or craft is required to respond to an emergency.
+(3) Subject to subsection (6), [sections 30 to 37](#DLM378217) shall not apply to any member of the Armed Forces or any craft under the control of the Defence Force during such time as that person or craft is required to respond to an emergency.
 
 (4) For the purposes of this section, **emergency** means—
 
@@ -2409,12 +2409,6 @@ if, in the opinion of the Governor-General, the prohibition is necessary in the 
 (8) All Orders in Council made under the Customs Act 1966 in force at the commencement of this Act prohibiting the importation of goods into New Zealand are deemed to have been made and confirmed under this section and shall continue in force in accordance with the provisions of [section 55](#DLM378464).
 
 1966 No 19 s 48(2), (3)(a), (4), (5), (6), (12)
-
-2012-01-01
-
-[Customs Import Prohibition (Trout) Order 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/357-customs-import-prohibition-trout-order-2010.md)
-
-This Order deemed expired on close of 31 December 2011 unless confirmed prior to that date.
 
 <details><summary>Amendment history</summary>
 
@@ -9526,10 +9520,11 @@ Goods manufactured or produced wholly or in part by prison labour, or within or 
 
 Every article whose sale in New Zealand would be an offence against the [Food Act 1981](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md) or the [Food (Safety) Regulations 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/396-food-safety-regulations-2002.md).
 
-Every pipe or other utensil whose importation into New Zealand is absolutely prohibited by a notice issued under [section 22(1A)](../1975/116-misuse-of-drugs-act-1975.md#DLM436453) of the Misuse of Drugs Act 1975.
+Every pipe, other utensil, or identifiable component of a pipe or other utensil whose importation into New Zealand is absolutely prohibited by a notice issued under [section 22(1A)](../1975/116-misuse-of-drugs-act-1975.md#DLM436453) of the Misuse of Drugs Act 1975.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 9 August 2011, by [section 13(2)](../2011/54-misuse-of-drugs-amendment-act-no-2-2011.md#DLM2827725) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
 - Schedule 1: amended, on 6 March 2007, by [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
 - Schedule 1: amended, on 22 February 2005, by [section 44](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333754) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
 - Schedule 1: amended, on 21 August 1997, by [section 3](../1997/57-misuse-of-drugs-amendment-act-1997.md#DLM410757) of the Misuse of Drugs Amendment Act 1997 (1997 No 57).
@@ -11113,7 +11108,7 @@ Sections 231 to 235 of the principal Act, as in force before the commencement of
 
 ### 1 General
 
-This is a reprint of the Customs and Excise Act 1996. The reprint incorporates all the amendments to the Act as at 1 January 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Customs and Excise Act 1996. The reprint incorporates all the amendments to the Act as at 9 August 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -11125,7 +11120,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -11153,6 +11148,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54): [section 13(2)](../2011/54-misuse-of-drugs-amendment-act-no-2-2011.md#DLM2827725)
 
 Limitation Act 2010 (2010 No 110): [section 58](../2010/110-limitation-act-2010.md#DLM2033287)
 
