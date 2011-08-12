@@ -10,9 +10,9 @@ gazetted: "2001-06-29"
 
 # Takeovers Code (Class Exemptions) Notice (No 2) 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/170-takeovers-code-class-exemptions-notice-no-2-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/170-takeovers-code-class-exemptions-notice-no-2-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/170-takeovers-code-class-exemptions-notice-no-2-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/170/en/2011-07-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/170-takeovers-code-class-exemptions-notice-no-2-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/170-takeovers-code-class-exemptions-notice-no-2-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/170-takeovers-code-class-exemptions-notice-no-2-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/170/en/2011-08-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 July 2011
+**Version as at:** 12 August 2011
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
@@ -429,15 +429,20 @@ This notice comes into force on 1 July 2001.
 
 <a id="DLM59538"></a>
 
-#### 26 Exemption for share register disclosure
+#### 26 Exemption for certain oversubscribed partial offers
+
+(1) Every offeror who makes a partial offer is exempted from [rules 12](../2000/210-takeovers-code-approval-order-2000.md#DLM10330) and [13](../2000/210-takeovers-code-approval-order-2000.md#DLM10335) of the Code in respect of voting securities that are identified in a certificate that—
+
+- (a) complies with [clause 4](#DLM3940019) of Schedule 3; and
+- (b) is provided to the offeror by an offeree who is a custodian (as defined in [clause 1](#DLM3940010) of Schedule 3).
+
+(2) The exemption is subject to the conditions in [Schedule 3](#DLM3940009).
 
 <details><summary>Amendment history</summary>
 
-- Clause 26: revoked, on 1 July 2007, by [clause 5](../2007/158-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-2007.md#DLM439729) of the Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2007 (SR 2007/158).
+- Clause 26: substituted, on 12 August 2011, by [clause 4](#DLM59510) of the Takeovers Code (Class Exemptions—Partial Offers) Amendment Notice 2011 (SR 2011/271).
 
 </details>
-
-*\[Revoked\]*
 
 <a id="DLM59540"></a>
 
@@ -780,6 +785,88 @@ Until the end of the allotment period, person P must not hold or control a perce
 - (b) a statement, as at the date of the notice of meeting containing the resolution to approve the change of control, of the numbers and percentages referred to in [clause 5(2)(b)](#DLM3463375):
 - (c) a statement of the assumptions on which the particulars referred to in paragraph (b) are based.
 
+<a id="DLM3940009"></a>
+
+## Schedule 3 Conditions of exemption for certain oversubscribed partial offers
+
+[cl 26(2)](#DLM59538)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3: added, on 12 August 2011, by [clause 5](#DLM59512) of the Takeovers Code (Class Exemptions—Partial Offers) Amendment Notice 2011 (SR 2011/271).
+
+</details>
+
+<a id="DLM3940010"></a>
+
+#### 1 Interpretation
+
+In this schedule, unless the context otherwise requires,—
+
+**custodian** means an offeree under a partial offer that is—
+
+- (a) a trustee corporation or nominee company that holds voting securities by reason of acting, directly or indirectly, on behalf of a client in the ordinary course of the trustee corporation's or nominee company's business; or
+- (b) a person who holds voting securities as the bare trustee of a trust to which the voting securities are subject
+
+**relevant client** means a client of a custodian on whose behalf, directly or indirectly, and through whatever arrangements, the custodian holds voting securities
+
+**voting security** means a voting security in the target company.
+
+<a id="DLM3940017"></a>
+
+#### 2 Offer document
+
+The offer document must include—
+
+- (a) a statement that, if the offer is accepted in respect of more voting securities than are sought by the offeror, the offeror intends to rely on the exemption in [clause 26](#DLM59538) of the Takeovers Code (Class Exemptions) Notice (No 2) 2001; and
+- (b) the specified summary set out in [clause 3](#DLM3940018); and
+- (c) a request that any offeree who holds voting securities as a custodian provides, no later than the close of the last day of the offer period, a certificate that complies with [clause 4](#DLM3940019) to—
+  - (i) the offeror; and
+  - (ii) the person who administers the target company's share register.
+
+<a id="DLM3940018"></a>
+
+#### 3 Content of specified summary
+
+The specified summary must be as follows:
+
+The exemption in clause 26 of the Takeovers Code (Class Exemptions) Notice (No 2) 2001 addresses anomalies that can arise under the scaling formulas contained in rules 12 and 13 of the Code. The formulas apply when a partial offer for voting securities in a target company is oversubscribed.
+
+The scaling formulas do not take into account the underlying beneficial ownership of voting securities. They treat any trustee corporation, nominee company, or bare trustee recorded on the share register (a **custodian**) as a single offeree, even though a custodian may hold voting securities on behalf of multiple beneficial owners.
+
+As a result, the scaling formulas can produce materially different scaling outcomes for beneficial owners of voting securities who hold securities through a custodian compared with the outcomes that would be achieved if the beneficial owners held their voting securities directly.
+
+The exemption in clause 26 of the notice enables the offeror to avoid these anomalies by, in effect, scaling acceptances relating to beneficial owners who hold their voting securities through a custodian on the same basis as beneficial owners who hold their voting securities directly.
+
+Under this offer, the offeror has volunteered to rely on the exemption in clause 26. The effect of the exemption will be that beneficial owners who have accepted for more than the specified percentage of voting securities sought by the offeror under the offer may have fewer of their voting securities taken up under the scaling process than if the exemption did not apply.
+
+<a id="DLM3940019"></a>
+
+#### 4 Requirements of certificate
+
+A certificate provided under clause (2)(c) must—
+
+- (a) state the date of the certificate; and
+- (b) include a statement that the offeree holds voting securities as a custodian on behalf of relevant clients; and
+- (c) state the total number and class of voting securities that are held by the offeree on behalf of relevant clients; and
+- (d) state the number of relevant clients on whose behalf the offeree holds those voting securities; and
+- (e) identify as **Pool A**—
+  - (i) the number of relevant clients who have not accepted any voting securities under the offer, along with the number and class of voting securities held by the custodian on behalf of each such relevant client; and
+  - (ii) the number of relevant clients who have accepted the offer for the specified percentage, or any smaller percentage, of voting securities that are held by the custodian on behalf of each such relevant client, along with the number and class of voting securities that are held by the custodian on behalf of each such relevant client and to which the acceptance relates; and
+- (f) identify as **Pool B** the number of relevant clients who have accepted the offer in relation to more than the specified percentage of voting securities that are held by the custodian on behalf of each such relevant client, along with the number and class of voting securities that are held by the custodian on behalf of each such relevant client and to which that acceptance relates; and
+- (g) state the total number of voting securities and acceptance in each of Pool A and Pool B.
+
+<a id="DLM3940022"></a>
+
+#### 5 Offeror's obligations on receiving certificate
+
+(1) An offeror who receives a certificate that complies with [clause 4](#DLM3940019) must,—
+
+- (a) in relation to Pool A, take up all the voting securities accepted; and
+- (b) in relation to Pool B, take up all the voting securities accepted, as if each relevant client in pool B were an offeree, in accordance with [rules 12](../2000/210-takeovers-code-approval-order-2000.md#DLM10330) and [13](../2000/210-takeovers-code-approval-order-2000.md#DLM10335) of the Code.
+
+(2) Subclause (1) does not require an offeror to take up voting securities directly from a relevant client, but the offeror must instead take up the voting securities from the custodian that provided the certificate.
+
 Dated at Wellington this 27th day of June 2001.
 
 The Common Seal of the Takeovers Panel was affixed in the presence of:
@@ -794,9 +881,9 @@ J C King,<br>Chairperson.
 
 **Note: The following statement of reasons should be read in conjunction with the statement(s) of reasons appended to the:**
 
+- [**Takeovers Code (Class Exemptions—Partial Offers) Amendment Notice 2011**](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/271-takeovers-code-class-exemptionspartial-offers-amendment-notice-2011.md)
 - [**Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2011**](../2011/262-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-2011.md#DLM3893617)
 - **[Takeovers Code (Class Exemptions—Buybacks and Rule 16(b)) Amendment Notice 2010](../2010/451-takeovers-code-class-exemptionsbuybacks-and-rule-16-b-amendment-notice-2010.md#DLM3384900)**
-- **Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2007**
 
 The Takeovers Panel has granted exemptions for certain classes of persons, transactions, and offers from compliance with [rule 6(1)](../2000/210-takeovers-code-approval-order-2000.md#DLM10310) of the Takeovers Code. These exemptions, which are set out in this notice, come into force on 1 July 2001. The terms and conditions of the exemptions are designed to ensure that the underlying purpose and intent of the Code is fulfilled.
 
@@ -848,9 +935,9 @@ The exemption in *[clause 26](#DLM59538)* is appropriate and is consistent with 
 
 **Note: The preceding statement of reasons should be read in conjunction with the statement(s) of reasons appended to the:**
 
+- [**Takeovers Code (Class Exemptions—Partial Offers) Amendment Notice 2011**](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/271-takeovers-code-class-exemptionspartial-offers-amendment-notice-2011.md)
 - [**Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2011**](../2011/262-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-2011.md#DLM3893617)
 - **[Takeovers Code (Class Exemptions—Buybacks and Rule 16(b)) Amendment Notice 2010](../2010/451-takeovers-code-class-exemptionsbuybacks-and-rule-16-b-amendment-notice-2010.md#DLM3384900)**
-- **Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2007**
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
@@ -862,19 +949,13 @@ Pursuant to section 45 of the Takeovers Act 1993, the Takeovers Panel gives the 
 
 **Notice**
 
-<a id="DLM2549602"></a>
-
 #### 1 Title
 
 This notice is the [Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2007](../2007/158-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-2007.md#DLM439721).
 
-<a id="DLM2549603"></a>
-
 #### 2 Commencement
 
 This notice comes into force on 1 July 2007.
-
-<a id="DLM2549604"></a>
 
 #### 6 Transitional provision
 
@@ -896,7 +977,7 @@ Date of notification in *Gazette*: 21 June 2007.
 
 ### 1 General
 
-This is a reprint of the Takeovers Code (Class Exemptions) Notice (No 2) 2001. The reprint incorporates all the amendments to the notice as at 29 July 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Takeovers Code (Class Exemptions) Notice (No 2) 2001. The reprint incorporates all the amendments to the notice as at 12 August 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -908,7 +989,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -937,11 +1018,11 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
+[Takeovers Code (Class Exemptions—Partial Offers) Amendment Notice 2011](#DLM58763) (SR 2011/271)
+
 [Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2011](../2011/262-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-2011.md#DLM3893617) (SR 2011/262)
 
 [Takeovers Code (Class Exemptions—Buybacks and Rule 16(b)) Amendment Notice 2010](../2010/451-takeovers-code-class-exemptionsbuybacks-and-rule-16-b-amendment-notice-2010.md#DLM3384900) (SR 2010/451)
-
-[Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2007](../2007/158-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-2007.md#DLM439721) (SR 2007/158)
 
 [Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2006](../2006/126-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-2006.md#DLM382432) (SR 2006/126)
 
