@@ -9,9 +9,9 @@ assent: "1995-06-23"
 
 # Appropriation (1994/95 Supplementary Estimates) Act 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/29-appropriation-1994-95-supplementary-estimates-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/29-appropriation-1994-95-supplementary-estimates-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/29-appropriation-1994-95-supplementary-estimates-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/29/en/1996-06-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/29-appropriation-1994-95-supplementary-estimates-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/29-appropriation-1994-95-supplementary-estimates-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/29-appropriation-1994-95-supplementary-estimates-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/29/en/2011-08-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 June 1996
+**Version as at:** 13 August 2011
 
 **Assent:** 23 June 1995
 
@@ -22,6 +22,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 This Act is administered by the Treasury.
+
+<details><summary>Amendment history</summary>
+
+- Appropriation (1994/95 Supplementary Estimates) Act 1995: repealed, on 13 August 2011, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/55-appropriation-2011-12-estimates-act-2011.md) of the Appropriation (2011/12 Estimates) Act 2011 (2011 No 55).
+
+</details>
 
 An Act—
 
@@ -156,7 +162,7 @@ Whereas the Crown’s statement of financial position as at 30 June 1994 include
 
 ### 1 General
 
-This is a reprint of the Appropriation (1994/95 Supplementary Estimates) Act 1995. The reprint incorporates all the amendments to the Act as at 24 June 1996, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Appropriation (1994/95 Supplementary Estimates) Act 1995. The reprint incorporates all the amendments to the Act as at 13 August 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -196,6 +202,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Appropriation (2011/12 Estimates) Act 2011 (2011 No 55): [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/55-appropriation-2011-12-estimates-act-2011.md)
 
 Appropriation (1995/96 Supplementary Estimates) Act 1996 (1996 No 44): section 7(5)
 
