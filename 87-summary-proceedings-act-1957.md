@@ -9,9 +9,9 @@ assent: "1957-10-24"
 
 # Summary Proceedings Act 1957
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2011-07-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2011-08-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 July 2011
+**Version as at:** 17 August 2011
 
 **Assent:** 24 October 1957
 
@@ -8675,7 +8675,7 @@ The enactments specified in [Schedule 3](#DLM314549) are hereby amended in the m
 
 ### Part 2 Indictable offences under other enactments
 
-| **Title of Act** |  | **Section of Act** |  | **Offence** |
+| **Title of Act**<br>Adoption Act 1955 |  | **Section of Act**<br>[27A](../1955/93-adoption-act-1955.md#DLM3955702) |  | **Offence**<br>Inducing consent to an adoption |
 | --- | --- | --- | --- | --- |
 | [Animal Welfare Act 1999](../1999/142-animal-welfare-act-1999.md#DLM49663) |  | 28 |  | Wilful ill-treatment of animals |
 |  |  | [28A](../1999/142-animal-welfare-act-1999.md#DLM3094404) |  | Reckless ill-treatment of animals |
@@ -8896,6 +8896,7 @@ The enactments specified in [Schedule 3](#DLM314549) are hereby amended in the m
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Part 2: amended, on 17 August 2011, by [section 7(2)](../2011/60-adoption-amendment-act-2011.md#DLM3314954) of the Adoption Amendment Act 2011 (2011 No 60).
 - Schedule 1 Part 2: amended, on 1 July 2011, by [section 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Schedule 1 Part 2: amended, on 10 May 2011, by [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Schedule 1 Part 2: amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
@@ -9782,7 +9783,7 @@ Section 5 does not apply to the following legal proceedings:
 
 ### 1 General
 
-This is an eprint of the Summary Proceedings Act 1957. It incorporates all the amendments to the Act as at 23 July 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Summary Proceedings Act 1957. The eprint incorporates all the amendments to the Act as at 17 August 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -9791,6 +9792,8 @@ Relevant provisions of any amending enactments that contain transitional, saving
 This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Adoption Amendment Act 2011 (2011 No 60): [section 7(2)](../2011/60-adoption-amendment-act-2011.md#DLM3314954)
 
 Summary Proceedings Amendment Act 2011 (2011 No 32): [sections 3](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3557947), [17](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558620), [27](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558631), [31](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558636), [45](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558710)
 
