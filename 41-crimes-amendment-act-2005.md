@@ -9,9 +9,9 @@ assent: "2005-04-20"
 
 # Crimes Amendment Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/41-crimes-amendment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/41-crimes-amendment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/41-crimes-amendment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/41/en/2008-06-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/41-crimes-amendment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/41-crimes-amendment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/41-crimes-amendment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/41/en/2011-08-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 June 2008
+**Version as at:** 17 August 2011
 
 **Assent:** 20 April 2005
 
@@ -107,7 +107,7 @@ The Parliament of New Zealand enacts as follows:
 
 <a id="DLM346171"></a>
 
-#### 5 Attorney-General's consent when jurisdiction claimed under section [7A](../1961/43-crimes-act-1961.md#DLM328025)
+#### 5 Attorney-General's consent when jurisdiction claimed under section 7A
 
 Section [7B](../1961/43-crimes-act-1961.md#DLM328032) of the principal Act is amended—
 
@@ -116,7 +116,7 @@ Section [7B](../1961/43-crimes-act-1961.md#DLM328032) of the principal Act is am
 
 <a id="DLM346172"></a>
 
-#### 6 New section [98AA](../1961/43-crimes-act-1961.md#DLM328588) inserted
+#### 6 New section 98AA inserted
 
 The principal Act is amended by inserting, after section [98](../1961/43-crimes-act-1961.md#DLM328579), the following section:
 
@@ -178,7 +178,7 @@ The principal Act is amended by inserting, after section [98](../1961/43-crimes-
 
 <a id="DLM346175"></a>
 
-#### 7 New sections [127 to 138](../1961/43-crimes-act-1961.md#DLM329049) substituted
+#### 7 New sections 127 to 138 substituted
 
 The principal Act is amended by repealing sections [127 to 142](../1961/43-crimes-act-1961.md#DLM329049), and substituting the following sections:
 
@@ -425,7 +425,7 @@ The principal Act is amended by repealing sections [127 to 142](../1961/43-crime
 
 <a id="DLM346408"></a>
 
-#### 8 New section [144A](../1961/43-crimes-act-1961.md#DLM329264) substituted
+#### 8 New section 144A substituted
 
 The principal Act is amended by repealing section [144A](../1961/43-crimes-act-1961.md#DLM329264), and substituting the following section:
 
@@ -466,7 +466,7 @@ The principal Act is amended by repealing section [144A](../1961/43-crimes-act-1
 
 <a id="DLM346411"></a>
 
-#### 9 New sections [208 to 210A](../1961/43-crimes-act-1961.md#DLM329771) substituted
+#### 9 New sections 208 to 210A substituted
 
 The principal Act is amended by repealing sections [208 to 210](../1961/43-crimes-act-1961.md#DLM329771), and substituting the following sections:
 
@@ -523,17 +523,11 @@ The principal Act is amended by repealing sections [208 to 210](../1961/43-crime
 
 The enactments specified in Schedule [1](#DLM346423) are amended in the manner indicated in that schedule.
 
-OIC
+OIC LI 2017/68 2017-06-01
 
 [Extradition Act 1999](../1999/55-extradition-act-1999.md#DLM25627) [Mutual Assistance in Criminal Matters Act 1992](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM273056)
 
-See section 2(2) — no OIC to date.
-
-2011-08-17
-
-[Crimes Amendment Act 2005](#DLM346154)
-
-In regard to section 101C of the Extradition Act 1999. Because this section is still to be brought into force by OIC, it is still required to be amended here by the amendments shown in s 8 of the Adoption Amendment Act 2011 (2011 No 60). Show as beieng “Pursuant to”. GM
+LI 2017/68 made 18 April 2017
 
 <a id="DLM346420"></a>
 
@@ -721,11 +715,11 @@ Omit from section [4](../2004/36-criminal-records-clean-slate-act-2004.md#DLM280
 
 ###### [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) (1947 No 16)
 
-Insert in section [28A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md), after the words “this Act”, the words “(including any offence against section 128 of the Crimes Act 1961 arising out of an act or omission occurring before 1 February 1986)”.
+Insert in section 28A, after the words “this Act”, the words “(including any offence against section 128 of the Crimes Act 1961 arising out of an act or omission occurring before 1 February 1986)”.
 
-Omit from Part [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of Schedule 1A the item relating to section [142](../1961/43-crimes-act-1961.md#DLM329251) of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381).
+Omit from Part 1 of Schedule 1A the item relating to section [142](../1961/43-crimes-act-1961.md#DLM329251) of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381).
 
-Omit from Part [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of Schedule 1A the items relating to sections [128 to 132(1)](../1961/43-crimes-act-1961.md#DLM329051) of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) and substitute:
+Omit from Part 2 of Schedule 1A the items relating to sections [128 to 132(1)](../1961/43-crimes-act-1961.md#DLM329051) of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) and substitute:
 
 > |  |  |
 > | --- | --- |
@@ -736,7 +730,7 @@ Omit from Part [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act
 > | 132(2) | Attempted sexual connection with child under 12 |
 > | 132(3) | Indecent act on child under 12 |
 
-Omit from Part [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of Schedule 1A the item relating to section [208](../1961/43-crimes-act-1961.md#DLM329771) of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) and substitute:
+Omit from Part 2 of Schedule 1A the item relating to section [208](../1961/43-crimes-act-1961.md#DLM329771) of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) and substitute:
 
 > |  |  |
 > | --- | --- |
@@ -756,9 +750,10 @@ Insert, after section [101B](../1999/55-extradition-act-1999.md#DLM27306):
 >
 > - (a) every offence against section 98AA of the Crimes Act 1961 is deemed to be an offence described in any extradition treaty concluded before the commencement of section 10 of the Crimes Amendment Act 2005 and for the time being in force between New Zealand and any foreign country that is a party to the protocol referred to in subsection (5); and
 > - (b) every offence against section 144A of the Crimes Act 1961 is deemed to be an offence described in any extradition treaty concluded before the commencement of section 10 of the Crimes Amendment Act 2005 and for the time being in force between New Zealand and any foreign country that is a party to the protocol referred to in subsection (5); and
-> - (c) every offence against section 23(1) of the Prostitution Reform Act 2003 is deemed to be an offence described in any extradition treaty concluded before the commencement of section 10 of the Crimes Amendment Act 2005 and for the time being in force between New Zealand and any foreign country that is a party to the protocol referred to in subsection (5).
+> - (c) every offence against section 23(1) of the Prostitution Reform Act 2003 is deemed to be an offence described in any extradition treaty concluded before the commencement of section 10 of the Crimes Amendment Act 2005 and for the time being in force between New Zealand and any foreign country that is a party to the protocol referred to in subsection (5); and
+> - (d) every offence against section 27A of the Adoption Act 1955 is deemed to be an offence described in any extradition treaty concluded before the commencement of section 6 of the Adoption Amendment Act 2011 and for the time being in force between New Zealand and any foreign country that is a party to the protocol referred to in subsection (5).
 >
-> (2) A person whose surrender is sought from New Zealand in respect of an act that amounts to an offence deemed by subsection (1) to be an offence described in an extradition treaty is liable to be surrendered in accordance with this Act and the applicable extradition treaty, whether the act occurred before or after the commencement of section 10 of the Crimes Amendment Act 2005.
+> (2) A person whose surrender is sought from New Zealand in respect of an act that amounts to an offence deemed by subsection (1) to be an offence described in an extradition treaty is liable to be surrendered in accordance with this Act and the applicable extradition treaty, whether the act occurred before or after the commencement referred to in subsection (1)(a), (b), (c), or (d), as the case requires.
 >
 > (3) Subsection (2) does not apply in respect of an act that, had it occurred within the jurisdiction of New Zealand, would not, at the time that it occurred, have constituted an offence under New Zealand law.
 >
@@ -770,7 +765,7 @@ Insert, after section [101B](../1999/55-extradition-act-1999.md#DLM27306):
 >
 > - (a) the foreign country's government is responsible for the territory's international relations; and
 > - (b) an extradition treaty is in force between New Zealand and the foreign country; and
-> - (c) the the protocol referred to in subsection (5) extends to the territory.
+> - (c) the protocol referred to in subsection (5) extends to the territory.
 
 <a id="DLM346441"></a>
 
@@ -872,7 +867,7 @@ Repeal section [107B(2)](../2002/10-parole-act-2002.md#DLM139607) and substitute
 
 Omit from section [185B(1)(d)](../1957/87-summary-proceedings-act-1957.md#DLM313738) the words “inducing sexual connection by coercion” and substitute the words “sexual connection with consent induced by certain threats”.
 
-Omit from Part [1](../1957/87-summary-proceedings-act-1957.md#DLM314308) of Schedule 1 the items relating to sections [130 to 142](../1961/43-crimes-act-1961.md#DLM329081) of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) and substitute:
+Omit from Part 1 of Schedule 1 the items relating to sections [130 to 142](../1961/43-crimes-act-1961.md#DLM329081) of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) and substitute:
 
 > |  |  |
 > | --- | --- |
@@ -890,6 +885,13 @@ Omit from Part [1](../1957/87-summary-proceedings-act-1957.md#DLM314308) of Sche
 > | 138(1) | Exploitative sexual connection with person with significant impairment |
 > | 138(2) | Attempted exploitative sexual connection with person with significant impairment |
 > | 138(4) | Exploitative indecent act with person with significant impairment |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1: amended, on 17 August 2011, pursuant to [section 8(2)](../2011/60-adoption-amendment-act-2011.md#DLM3314956) of the Adoption Amendment Act 2011 (2011 No 60).
+- Schedule 1: amended, on 17 August 2011, pursuant to [section 8(3)](../2011/60-adoption-amendment-act-2011.md#DLM3314956) of the Adoption Amendment Act 2011 (2011 No 60).
+
+</details>
 
 <a id="DLM346448"></a>
 
@@ -931,7 +933,7 @@ Section 2.
 
 ###### [Homosexual Law Reform Act 1986](../1986/33-homosexual-law-reform-act-1986.md#DLM93150) (1986 No 33)
 
-Sections [3 to 5](../1986/33-homosexual-law-reform-act-1986.md#DLM93158).
+Sections 3 to 5.
 
 <a id="DLM346456"></a>
 
@@ -943,12 +945,14 @@ So much of the Schedule as relates to the principal Act.
 
 ### 1 General
 
-This is an eprint of the Crimes Amendment Act 2005. It incorporates all the amendments to the Crimes Amendment Act 2005 as at 26 June 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Crimes Amendment Act 2005. It incorporates all the amendments to the Crimes Amendment Act 2005 as at 17 August 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Adoption Amendment Act 2011 (2011 No 60): [section 8](../2011/60-adoption-amendment-act-2011.md#DLM3314956)
 
 Crimes Amendment Act (No 2) 2008 (2008 No 37): [section 18(2)](../2008/37-crimes-amendment-act-no-2-2008.md#DLM1378665)
