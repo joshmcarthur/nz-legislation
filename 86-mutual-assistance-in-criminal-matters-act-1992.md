@@ -9,9 +9,9 @@ assent: "1992-09-25"
 
 # Mutual Assistance in Criminal Matters Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/86/en/2010-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/86/en/2011-08-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 November 2010
+**Version as at:** 17 August 2011
 
 **Assent:** 25 September 1992
 
@@ -1857,7 +1857,10 @@ Mutual Assistance in Criminal Matters Act 1987 s 44 (Aust)
 |  | [10](../2004/69-mercenary-activities-prohibition-act-2004.md#DLM304849) |  | training prospective mercenary |  |
 |  | [11](../2004/69-mercenary-activities-prohibition-act-2004.md#DLM304850) |  | training mercenary |  |
 |  | [12](../2004/69-mercenary-activities-prohibition-act-2004.md#DLM304852) |  | mercenary taking part in hostilities or concerted act of violence |  |
-| - (29) The Optional Protocol to the Convention on the Rights of the Child on the Sale of Children, Child Prostitution and Child Pornography, adopted by the General Assembly of the United Nations at New York on 25 May 2000 |  | An offence—<br>- (a) against any of the following sections of the [Films, Videos, and Publications Classification Act 1993](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM312894):<br>|  |  |
+| - (29) The Optional Protocol to the Convention on the Rights of the Child on the Sale of Children, Child Prostitution and Child Pornography, adopted by the General Assembly of the United Nations at New York on 25 May 2000 |  | An offence against the following section of the [Adoption Act 1955](../1955/93-adoption-act-1955.md#DLM292660): |  |  |
+|  | *section* |  | *subject matter* |  |
+|  | [27A](../1955/93-adoption-act-1955.md#DLM3955702) |  | Offence to induce consent |  |
+|  |  | An offence—<br>- (a) against any of the following sections of the [Films, Videos, and Publications Classification Act 1993](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM312894):<br>|  |  |
   | --- | --- |
   | *section* | *subject matter* |
   | [124(1)](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314148) | knowingly making or supplying objectionable publications, etc |
@@ -1903,6 +1906,7 @@ Mutual Assistance in Criminal Matters Act 1987 s 44 (Aust)
 - Schedule 1 item 27: added, on 18 January 2004, by [section 18](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219902) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
 - Schedule 1 item 28: added, on 22 October 2004, by [section 23](../2004/69-mercenary-activities-prohibition-act-2004.md#DLM304873) of the Mercenary Activities (Prohibition) Act 2004 (2004 No 69).
 - Schedule 1 item 29: added, on 22 February 2005, by [section 45](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333756) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Schedule 1 item 29: amended, on 17 August 2011, by [section 9](../2011/60-adoption-amendment-act-2011.md#DLM3314957) of the Adoption Amendment Act 2011 (2011 No 60).
 - Schedule 1 item 30: added, on 20 November 2007, by [section 48(2)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034488) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 
 </details>
@@ -1954,7 +1958,7 @@ The Mutual Assistance in Criminal Matters Act 1992 continues in force as it did 
 
 ### 1 General
 
-This is a reprint of the Mutual Assistance in Criminal Matters Act 1992. The reprint incorporates all the amendments to the Act as at 29 November 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Mutual Assistance in Criminal Matters Act 1992. The reprint incorporates all the amendments to the Act as at 17 August 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1994,6 +1998,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Adoption Amendment Act 2011 (2011 No 60): [section 9](../2011/60-adoption-amendment-act-2011.md#DLM3314957)
 
 Immigration Act 2009 (2009 No 51): [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347)
 
