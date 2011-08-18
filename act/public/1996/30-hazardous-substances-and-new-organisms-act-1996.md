@@ -9,9 +9,9 @@ assent: "1996-06-10"
 
 # Hazardous Substances and New Organisms Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/30/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/30/en/2011-08-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2011
+**Version as at:** 18 August 2011
 
 **Assent:** 10 June 1996
 
@@ -7907,7 +7907,7 @@ Done at Stockholm on this twenty-second day of May, two thousand and one.
 
 <a id="DLM386013"></a>
 
-## Schedule A Elimination
+## Annex A Elimination
 
 <a id="DLM386014"></a>
 
@@ -7918,29 +7918,56 @@ Done at Stockholm on this twenty-second day of May, two thousand and one.
 | Chemical | Activity | Specific exemption |
 | Aldrin\*<br>CAS No: 309-00-2 | Production | None |
 | Use | Local ectoparasiticide<br>Insecticide |  |
+| Alpha hexachlorocyclohexane\*<br>CAS No: 319-84-6 | Production | None |
+| Use | None |  |
+| Beta hexachlorocyclohexane\*<br>CAS No: 319-85-7 | Production | None |
+| Use | None |  |
 | Chlordane\*<br>CAS No: 57-74-9 | Production | As allowed for the Parties listed in the Register |
 | Use | Local ectoparasiticide<br>Insecticide<br>Termiticide<br>Termiticide in buildings and dams<br>Termiticide in roads<br>Additive in plywood adhesives |  |
+| Chlordecone\*<br>CAS No: 143-50-0 | Production | None |
+| Use | None |  |
 | Dieldrin\*<br>CAS No: 60-57-1 | Production | None |
 | Use | In agricultural operations |  |
 | Endrin\*<br>CAS No: 72-20-8 | Production | None |
 | Use | None |  |
 | Heptachlor\*<br>CAS No: 76-44-8 | Production | None |
 | Use | Termiticide<br>Termiticide in structures of houses<br>Termiticide (subterranean)<br>Wood treatment<br>In use in underground cable boxes |  |
+| Hexabromobiphenyl\*<br>CAS No: 36355-01-8 | Production | None |
+| Use | None |  |
+| Hexabromodiphenyl ether\* and<br>heptabromodiphenyl ether\* | Production | None |
+| Use | Articles in accordance with the provisions of Part IV of this Annex |  |
 | Hexachlorobenzene<br>CAS No: 118-74-1 | Production | As allowed for the Parties listed in the Register |
 | Use | Intermediate<br>Solvent in pesticide<br>Closed system site limited intermediate |  |
+| Lindane\*<br>CAS No: 58-89-9 | Production | None |
+| Use | Human health pharmaceutical for control of head lice and scabies as second line treatment |  |
 | Mirex\*<br>CAS No: 2385-85-5 | Production | As allowed for the Parties listed in the Register |
 | Use | Termiticide |  |
-| Toxaphene\*<br>CAS No: 8001-35-2 | Production | None |
+| Pentachlorobenzene\*<br>CAS No: 608-93-5 | Production | None |
 | Use | None |  |
 | Polychlorinated Biphenyls (PCB)\* | Production | None |
 | Use | Articles in use in accordance with the provisions of Part II of this Annex |  |
+| Technical endosulfan\*<br>CAS No: 115-29-7 and its related isomers\* CAS No: 959-98-8 and CAS No: 33213-65-9 | Production | As allowed for the parties listed in the Register of Specific Exemptions |
+| Use | Crop-pest complexes as listed in accordance with the provisions of Part VI of this Annex |  |
+| Tetrabromodiphenyl ether\* and<br>pentabromodiphenyl ether\* | Production | None |
+| Use | Articles in accordance with the provisions of Part IV of this Annex |  |
+| Toxaphene\*<br>CAS No: 8001-35-2 | Production | None |
+| Use | None |  |
 
 Notes:
 
 - (i) Except as otherwise specified in this Convention, quantities of a chemical occurring as unintentional trace contaminants in products and articles shall not be considered to be listed in this Annex;
 - (ii) This note shall not be considered as a production and use specific exemption for purposes of paragraph 2 of Article 3. Quantities of a chemical occurring as constituents of articles manufactured or already in use before or on the date of entry into force of the relevant obligation with respect to that chemical, shall not be considered as listed in this Annex, provided that a Party has notified the Secretariat that a particular type of article remains in use within that Party. The Secretariat shall make such notifications publicly available;
 - (iii) This note, which does not apply to a chemical that has an asterisk following its name in the Chemical column in Part I of this Annex, shall not be considered as a production and use specific exemption for purposes of paragraph 2 of Article 3. Given that no significant quantities of the chemical are expected to reach humans and the environment during the production and use of a closed-system site-limited intermediate, a Party, upon notification to the Secretariat, may allow the production and use of quantities of a chemical listed in this Annex as a closed-system site-limited intermediate that is chemically transformed in the manufacture of other chemicals that, taking into consideration the criteria in paragraph 1 of Annex D, do not exhibit the characteristics of persistent organic pollutants. This notification shall include information on total production and use of such chemical or a reasonable estimate of such information and information regarding the nature of the closed-system site-limited process including the amount of any non-transformed and unintentional trace contamination of the persistent organic pollutant-starting material in the final product. This procedure applies except as otherwise specified in this Annex. The Secretariat shall make such notifications available to the Conference of the Parties and to the public. Such production or use shall not be considered a production or use specific exemption. Such production and use shall cease after a ten-year period, unless the Party concerned submits a new notification to the Secretariat, in which case the period will be extended for an additional ten years unless the Conference of the Parties, after a review of the production and use decides otherwise. The notification procedure can be repeated;
-- (iv) All the specific exemptions in this Annex may be exercised by Parties that have registered exemptions in respect of them in accordance with Article 4 with the exception of the use of polychlorinated biphenyls in articles in use in accordance with the provisions of Part II of this Annex, which may be exercised by all Parties.
+- (iv) All the specific exemptions in this Annex may be exercised by Parties that have registered exemptions in respect of them in accordance with Article 4 with the exception of the use of polychlorinated biphenyls in articles in use in accordance with the provisions of Part II, and the use of hexabromodiphenyl ether and heptabromodiphenyl ether in accordance with the provisions of Part IV, and the use of tetrabromodiphenyl ether and pentabromodiphenyl ether in accordance with the provisions of Part V of this Annex, which may be exercised by all Parties;
+- (v) Technical endosulfan (CAS No:115-29-7), its related isomers (CAS No: 959-98-8 and CAS No: 33213-65-9) and endosulfan sulfate (CAS No: 1031-07-8) were assessed and identified as persistent organic pollutants.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Annex A Part I table: amended, on 18 August 2011, by [clause 3](../../../secondary-legislation/pco-drafted/2011/255-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2011.md#DLM3867071) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2011 (SR 2011/255).
+- Schedule 1AA Annex A Part I note (iv): substituted, on 18 August 2011, by [clause 3](../../../secondary-legislation/pco-drafted/2011/255-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2011.md#DLM3867071) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2011 (SR 2011/255).
+- Schedule A Annex A Part I note (v): added, on 18 August 2011, by [clause 3](../../../secondary-legislation/pco-drafted/2011/255-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2011.md#DLM3867071) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2011 (SR 2011/255).
+
+</details>
 
 <a id="DLM386016"></a>
 
@@ -7963,21 +7990,124 @@ Each Party shall:
 - (g) Provide a report every five years on progress in eliminating polychlorinated biphenyls and submit it to the Conference of the Parties pursuant to Article 15;
 - (h) The reports described in subparagraph (g) shall, as appropriate, be considered by the Conference of the Parties in its reviews relating to polychlorinated biphenyls. The Conference of the Parties shall review progress towards elimination of polychlorinated biphenyls at five year intervals or other period, as appropriate, taking into account such reports.
 
+<a id="DLM3950603"></a>
+
+### Part III Definitions
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Annex A Part III: added, on 18 August 2011, by [clause 3](../../../secondary-legislation/pco-drafted/2011/255-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2011.md#DLM3867071) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2011 (SR 2011/255).
+
+</details>
+
+For the purpose of this Annex:
+
+- (a) “Hexabromodiphenyl ether and heptabromodiphenyl ether” mean 2,2′,4,4′,5,5′-hexabromodiphenyl ether (BDE-153, CAS No: 68631-49-2), 2,2′,4,4′,5,6′-hexabromodiphenyl ether (BDE-154, CAS No: 207122-15-4), 2,2′,3,3′,4,5′,6-heptabromodiphenyl ether (BDE-175, CAS No: 446255-22-7), 2,2′,3,4,4′,5′,6-heptabromodiphenyl ether (BDE-183, CAS No: 207122-16-5) and other hexa- and heptabromodiphenyl ethers present in commercial octabromodiphenyl ether.
+- (b) “Tetrabromodiphenyl ether and pentabromodiphenyl ether” means 2,2′,4,4′-tetrabromodiphenyl ether (BDE-47, CAS No: 5436-43-1) and 2,2′,4,4′,5-pentabromodiphenyl ether (BDE-99, CAS No: 60348-60-9) and other tetra- and pentabromodiphenyl ethers present in commercial pentabromodiphenyl ether.
+
+<a id="DLM3950605"></a>
+
+### Part IV Hexabromodiphenyl ether and heptabromodiphenyl ether
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Annex A Part IV: added, on 18 August 2011, by [clause 3](../../../secondary-legislation/pco-drafted/2011/255-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2011.md#DLM3867071) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2011 (SR 2011/255).
+
+</details>
+
+<a id="DLM3950606"></a>
+
+#### 1.
+
+A Party may allow recycling of articles that contain or may contain hexabromodiphenyl ether and heptabromodiphenyl ether, and the use and final disposal of articles manufactured from recycled materials that contain or may contain hexabromodiphenyl ether and heptabromodiphenyl ether, provided that:
+
+- (a) The recycling and final disposal is carried out in an environmentally sound manner and does not lead to recovery of hexabromodiphenyl ether and heptabromodiphenyl ether for the purpose of their reuse;
+- (b) The Party takes steps to prevent exports of such articles that contain levels/concentrations of hexabromodiphenyl ether and heptabromodiphenyl ether exceeding those permitted for the sale, use, import or manufacture of those articles within the territory of the Party; and
+- (c) The Party has notified the Secretariat of its intention to make use of this exemption.
+
+<a id="DLM3950607"></a>
+
+#### 2.
+
+At its sixth ordinary meeting and at every second ordinary meeting thereafter the Conference of the Parties shall evaluate the progress that Parties have made towards achieving their ultimate objective of elimination of hexabromodiphenyl ether and heptabromodiphenyl ether contained in articles and review the continued need for this specific exemption. This specific exemption shall in any case expire at the latest in 2030.
+
+<a id="DLM3950609"></a>
+
+### Part V Tetrabromodiphenyl ether and pentabromodiphenyl ether
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Annex A Part V: added, on 18 August 2011, by [clause 3](../../../secondary-legislation/pco-drafted/2011/255-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2011.md#DLM3867071) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2011 (SR 2011/255).
+
+</details>
+
+<a id="DLM3950610"></a>
+
+#### 1.
+
+A Party may allow recycling of articles that contain or may contain tetrabromodiphenyl ether and pentabromodiphenyl ether, and the use and final disposal of articles manufactured from recycled materials that contain or may contain tetrabromodiphenyl ether and pentabromodiphenyl ether, provided that:
+
+- (a) The recycling and final disposal is carried out in an environmentally sound manner and does not lead to recovery of tetrabromodiphenyl ether and pentabromodiphenyl ether for the purpose of their reuse;
+- (b) The Party does not allow this exemption to lead to the export of articles containing levels/concentrations of tetrabromodiphenyl ether and pentabromodiphenyl ether that exceed those permitted to be sold within the territory of the Party; and
+- (c) The Party has notified the Secretariat of its intention to make use of this exemption.
+
+<a id="DLM3950611"></a>
+
+#### 2.
+
+At its sixth ordinary meeting and at every second ordinary meeting thereafter the Conference of the Parties shall evaluate the progress that Parties have made towards achieving their ultimate objective of elimination of tetrabromodiphenyl ether and pentabromodiphenyl ether contained in articles and review the continued need for this specific exemption. This specific exemption shall in any case expire at the latest in 2030.
+
+<a id="DLM3950613"></a>
+
+### Part VI Technical endosulfan and its related isomers (endosulfan)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Annex A Part VI: added, on 18 August 2011, by [clause 3](../../../secondary-legislation/pco-drafted/2011/255-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2011.md#DLM3867071) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2011 (SR 2011/255).
+
+</details>
+
+The production and use of endosulfan shall be eliminated except for parties that have notified the Secretariat of their intention to produce and/or use it in accordance with Article 4 of the Convention. Specific exemptions may be available for the use of endosulfan for the following crop-pest complexes:
+
+| **Crop** | **Pest** |
+| --- | --- |
+| Cotton | Cotton bollworms, pink bollworm, aphids, jassids, whiteflies, thrips, leafroller |
+| Jute | Bihar hairy caterpillar, yellow mite |
+| Coffee | Berry borer, stem borer |
+| Tea | Aphids, caterpillars, tea mosquito bugs, mealybugs, scale insects, thrips, flushworm, smaller green leaf hopper, tea geometrid |
+| Tobacco | Oriental tobacco bud worm, aphids |
+| Cow peas, beans, tomato | Whiteflies, aphids, leaf miner |
+| Okra, tomato, eggplant | Fruit and shoot borer, diamondback moth, aphids, jassids |
+| Onion, potato, chillies | Aphids, jassids |
+| Apple | Yellow aphids |
+| Mango | Hopper, fruit fly |
+| Gram, arhar | Aphids, caterpillars, pod borer, pea semilooper |
+| Maize | Aphids, stem borer, pink borer |
+| Paddy/rice | White jassids, stem borer, gall midge, rice hispa |
+| Wheat | Aphids, termites, pink borer |
+| Groundnuts | Aphids |
+| Mustard | Aphids, gall midge |
+
 <a id="DLM386017"></a>
 
-## Schedule B Restriction
+## Annex B Restriction
 
 <a id="DLM386018"></a>
 
 ### Part I
 
-|  |  |  |
-| --- | --- | --- |
-| Chemical | Activity | Acceptable purpose or specific exemption |
-| DDT<br>(1,1,1-trichloro-2,2-bis(4-chlorophenyl)ethane)<br>CAS No: 50-29-3 | Production | Acceptable purpose:<br>Disease vector control use in accordance with Part II of this Annex |
-| Specific exemption:<br>Intermediate in production of dicofol<br>Intermediate |  |  |
-| Use | Acceptable purpose:<br>Disease vector control in accordance with Part II of this Annex |  |
-| Specific exemption:<br>Production of dicofol<br>Intermediate |  |  |
+| **Chemical** |  | **Activity** | **Acceptable purpose or specific exemption** |
+| --- | --- | --- | --- |
+| DDT (1,1,1-trichloro-2,2-bis(4-chlorophenyl)ethane)<br>CAS NO: 50-29-3 |  | Production | Acceptable purpose:<br>Disease vector control use in accordance with Part II of this Annex |
+|  |  |  | Specific exemption:<br>Intermediate in production of dicofol<br>Intermediate |
+|  |  | Use | Acceptable purpose:<br>Disease vector control in accordance with Part II of this Annex |
+|  |  |  | Specific exemption:<br>Production of dicofol<br>Intermediate |
+| Perfluorooctane sulfonic acid (CAS No: 1763-23-1), its salts<sup>a</sup> and perfluorooctane sulfonyl fluoride (CAS No: 307-35-7) |  | Production | Acceptable purpose:<br>In accordance with Part III of this Annex, production of other chemicals to be used solely for the uses below. Production for uses listed below. |
+|  |  |  |  |
+| <sup>a</sup>For example: potassium perfluorooctane sulfonate (CAS No: 2795-39-3); lithium perfluorooctane sulfonate (CAS No: 29457-72-5); ammonium perfluorooctane sulfonate (CAS No: 29081-56-9); diethanolammonium perfluorooctane sulfonate (CAS No: 70225-14-8); tetraethylammonium perfluorooctane sulfonate (CAS No: 56773-42-3); didecyldimethylammonium perfluorooctane sulfonate (CAS No: 251099-16-8) |  |  | Specific exemption:<br>As allowed for Parties listed in the Register |
+|  | Use |  | Acceptable purpose:<br>In accordance with Part III of this Annex for the following acceptable purposes, or as an intermediate in the production of chemicals with the following acceptable purposes:<br>- Photo-imaging<br>- Photo-resist and anti-reflective coatings for semi-conductors<br>- Etching agent for compound semi-conductors and ceramic filters<br>- Aviation hydraulic fluids<br>- Metal plating (hard metal plating) only in closed-loop systems<br>- Certain medical devices (such as ethylene tetrafluoroethylene copolymer (ETFE) layers and radio-opaque ETFE production, in-vitro diagnostic medical devices, and CCD colour filters)<br>- Fire-fighting foam<br>- Insect baits for control of leaf-cutting ants from *Atta spp.* and *Acromyrmex spp.* |
+|  |  |  | Specific exemption:<br>For the following specific uses, or as an intermediate in the production of chemicals with the following specific uses:<br>- Photo masks in the semiconductor and liquid crystal display (LCD) industries<br>- Metal plating (hard metal plating)<br>- Metal plating (decorative plating)<br>- Electric and electronic parts for some colour printers and colour copy machines<br>- Insecticides for control of red imported fire ants and termites<br>- Chemically driven oil production<br>- Carpets<br>- Leather and apparel<br>- Textiles and upholstery<br>- Paper and packaging<br>- Coatings and coating additives<br>- Rubber and plastics |
+|  |  |  |  |
 
 Notes:
 
@@ -7985,6 +8115,12 @@ Notes:
 - (ii) This note shall not be considered as a production and use acceptable purpose or specific exemption for purposes of paragraph 2 of Article 3. Quantities of a chemical occurring as constituents of articles manufactured or already in use before or on the date of entry into force of the relevant obligation with respect to that chemical, shall not be considered as listed in this Annex, provided that a Party has notified the Secretariat that a particular type of article remains in use within that Party. The Secretariat shall make such notifications publicly available;
 - (iii) This note shall not be considered as a production and use specific exemption for purposes of paragraph 2 of Article 3. Given that no significant quantities of the chemical are expected to reach humans and the environment during the production and use of a closed-system site-limited intermediate, a Party, upon notification to the Secretariat, may allow the production and use of quantities of a chemical listed in this Annex as a closed-system site-limited intermediate that is chemically transformed in the manufacture of other chemicals that, taking into consideration the criteria in paragraph 1 of Annex D, do not exhibit the characteristics of persistent organic pollutants. This notification shall include information on total production and use of such chemical or a reasonable estimate of such information and information regarding the nature of the closed-system site-limited process including the amount of any non-transformed and unintentional trace contamination of the persistent organic pollutant-starting material in the final product. This procedure applies except as otherwise specified in this Annex. The Secretariat shall make such notifications available to the Conference of the Parties and to the public. Such production or use shall not be considered a production or use specific exemption. Such production and use shall cease after a ten-year period, unless the Party concerned submits a new notification to the Secretariat, in which case the period will be extended for an additional ten years unless the Conference of the Parties, after a review of the production and use decides otherwise. The notification procedure can be repeated;
 - (iv) All the specific exemptions in this Annex may be exercised by Parties that have registered in respect of them in accordance with Article 4.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Annex B Part I table: substituted, on 18 August 2011, by [clause 3](../../../secondary-legislation/pco-drafted/2011/255-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2011.md#DLM3867071) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2011 (SR 2011/255).
+
+</details>
 
 <a id="DLM386020"></a>
 
@@ -8006,9 +8142,82 @@ Notes:
   - (c) Progress in strengthening the capacity of countries to transfer safely to reliance on such alternatives.
 - (7.) A Party may, at any time, withdraw its name from the DDT Registry upon written notification to the Secretariat. The withdrawal shall take effect on the date specified in the notification.
 
+<a id="DLM3950617"></a>
+
+### Part III Perfluorooctane sulfonic acid, its salts and perfluorooctane sulfonyl fluoride
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Annex B Part III: added, on 18 August 2011, by [clause 3](../../../secondary-legislation/pco-drafted/2011/255-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2011.md#DLM3867071) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2011 (SR 2011/255).
+
+</details>
+
+<a id="DLM3950618"></a>
+
+#### 1.
+
+The production and use of perfluorooctane sulfonic acid (PFOS), its salts and perfluorooctane sulfonyl fluoride (PFOSF) shall be eliminated by all Parties except as provided in Part I of this Annex for Parties that have notified the Secretariat of their intention to produce and/or use them for acceptable purposes. A Register of Acceptable Purposes is hereby established and shall be available to the public. The Secretariat shall maintain the Register of Acceptable Purposes. In the event that a Party not listed in the Register determines that it requires the use of PFOS, its salts or PFOSF for the acceptable purposes listed in Part I of this Annex it shall notify the Secretariat as soon as possible in order to have its name added forthwith to the Register.
+
+<a id="DLM3950619"></a>
+
+#### 2.
+
+Parties that produce and/or use these chemicals shall take into account, as appropriate, guidance such as that given in the relevant parts of the general guidance on best available techniques and best environmental practices given in Part V of Annex C of the Convention.
+
+<a id="DLM3950620"></a>
+
+#### 3.
+
+Every four years, each Party that uses and/or produces these chemicals shall report on progress made to eliminate PFOS, its salts and PFOSF and submit information on such progress to the Conference of the Parties pursuant to and in the process of reporting under Article 15 of the Convention.
+
+<a id="DLM3950621"></a>
+
+#### 4.
+
+With the goal of reducing and ultimately eliminating the production and/or use of these chemicals, the Conference of the Parties shall encourage:
+
+- (a) Each Party using these chemicals to take action to phase out uses when suitable alternatives substances or methods are available;
+- (b) Each Party using and/or producing these chemicals to develop and implement an action plan as part of the implementation plan specified in Article 7 of the Convention;
+- (c) The Parties, within their capabilities, to promote research on and development of safe alternative chemical and non-chemical products and processes, methods and strategies for Parties using these chemicals, relevant to the conditions of those Parties. Factors to be promoted when considering alternatives or combinations of alternatives shall include the human health risks and environmental implications of such alternatives.
+
+<a id="DLM3950622"></a>
+
+#### 5.
+
+The Conference of the Parties shall evaluate the continued need for these chemicals for the various acceptable purposes and specific exemptions on the basis of available scientific, technical, environmental and economic information, including:
+
+- (a) Information provided in the reports described in paragraph 3;
+- (b) Information on the production and use of these chemicals;
+- (c) Information on the availability, suitability and implementation of alternatives to these chemicals;
+- (d) Information on progress in building the capacity of countries to transfer safely to reliance on such alternatives.
+
+<a id="DLM3950623"></a>
+
+#### 6.
+
+The evaluation referred to in the preceding paragraph shall take place no later than in 2015 and every four years thereafter, in conjunction with a regular meeting of the Conference of the Parties.
+
+<a id="DLM3950624"></a>
+
+#### 7.
+
+Due to the complexity of the use and the many sectors of society involved in the use of these chemicals, there might be other uses of these chemicals of which countries are not presently aware. Parties which become aware of other uses are encouraged to inform the Secretariat as soon as possible.
+
+<a id="DLM3950625"></a>
+
+#### 8.
+
+A Party may, at any time, withdraw its name from the Register of acceptable purposes upon written notification to the Secretariat. The withdrawal shall take effect on the date specified in the notification.
+
+<a id="DLM3950626"></a>
+
+#### 9.
+
+The provisions of note (iii) of Part I of Annex B shall not apply to these chemicals.
+
 <a id="DLM386028"></a>
 
-## Schedule C Unintentional production
+## Annex C Unintentional production
 
 <a id="DLM386029"></a>
 
@@ -8019,13 +8228,19 @@ This Annex applies to the following persistent organic pollutants when formed an
 |  |
 | --- |
 | Chemical |
-| Polychlorinated dibenzo-p-dioxins and dibenzofurans (PCDD/PCDF)<br>Hexachlorobenzene (HCB) (CAS No: 118-74-1)<br>Polychlorinated biphenyls (PCB) |
+| Polychlorinated dibenzo-p-dioxins and dibenzofurans (PCDD/PCDF)<br>Hexachlorobenzene (HCB) (CAS No: 118-74-1)<br>Pentachlorobenzene (PeCB) (CAS No: 608-93-5)<br>Polychlorinated biphenyls (PCB) |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Annex C Part I table: amended, on 18 August 2011, by [clause 3](../../../secondary-legislation/pco-drafted/2011/255-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2011.md#DLM3867071) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2011 (SR 2011/255).
+
+</details>
 
 <a id="DLM386031"></a>
 
 ### Part II Source categories
 
-Polychlorinated dibenzo-p-dioxins and dibenzofurans, hexachlorobenzene and polychlorinated biphenyls are unintentionally formed and released from thermal processes involving organic matter and chlorine as a result of incomplete combustion or chemical reactions. The following industrial source categories have the potential for comparatively high formation and release of these chemicals to the environment:
+Hexachlorobenzene, pentachlorobenzene, polychlorinated biphenyls, and polychlorinated dibenzo-p-dioxins and dibenzofurans are unintentionally formed and released from thermal processes involving organic matter and chlorine as a result of incomplete combustion or chemical reactions. The following industrial source categories have the potential for comparatively high formation and release of these chemicals to the environment:
 
 - (a) Waste incinerators, including co-incinerators of municipal, hazardous or medical waste or of sewage sludge;
 - (b) Cement kilns firing hazardous waste;
@@ -8036,11 +8251,17 @@ Polychlorinated dibenzo-p-dioxins and dibenzofurans, hexachlorobenzene and polyc
   - (iii) Secondary aluminium production;
   - (iv) Secondary zinc production.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Annex C Part II: amended, on 18 August 2011, by [clause 3](../../../secondary-legislation/pco-drafted/2011/255-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2011.md#DLM3867071) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2011 (SR 2011/255).
+
+</details>
+
 <a id="DLM386032"></a>
 
 ### Part III Source categories
 
-Polychlorinated dibenzo-p-dioxins and dibenzofurans, hexachlorobenzene and polychlorinated biphenyls may also be unintentionally formed and released from the following source categories, including:
+Hexachlorobenzene, pentachlorobenzene, polychlorinated biphenyls, and polychlorinated dibenzo-p-dioxins and dibenzofurans may also be unintentionally formed and released from the following source categories, including:
 
 - (a) Open burning of waste, including burning of landfill sites;
 - (b) Thermal processes in the metallurgical industry not mentioned in Part II;
@@ -8055,6 +8276,12 @@ Polychlorinated dibenzo-p-dioxins and dibenzofurans, hexachlorobenzene and polyc
 - (k) Shredder plants for the treatment of end of life vehicles;
 - (l) Smouldering of copper cables;
 - (m) Waste oil refineries.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Annex C Part III: amended, on 18 August 2011, by [clause 3](../../../secondary-legislation/pco-drafted/2011/255-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2011.md#DLM3867071) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2011 (SR 2011/255).
+
+</details>
 
 <a id="DLM386033"></a>
 
@@ -8116,7 +8343,7 @@ The Conference of the Parties may develop guidance with regard to best environme
 
 <a id="DLM386040"></a>
 
-## Schedule D Information requirements and screening criteria
+## Annex D Information requirements and screening criteria
 
 - (1.) A Party submitting a proposal to list a chemical in Annexes A, B and/or C shall identify the chemical in the manner described in subparagraph (a) and provide the information on the chemical, and its transformation products where relevant, relating to the screening criteria set out in subparagraphs (b) to (e):
   - (a) Chemical identity:
@@ -8141,7 +8368,7 @@ The Conference of the Parties may develop guidance with regard to best environme
 
 <a id="DLM386044"></a>
 
-## Schedule E Information requirements for the risk profile
+## Annex E Information requirements for the risk profile
 
 The purpose of the review is to evaluate whether the chemical is likely, as a result of its long-range environmental transport, to lead to significant adverse human health and/or environmental effects, such that global action is warranted. For this purpose, a risk profile shall be developed that further elaborates on, and evaluates, the information referred to in Annex D and includes, as far as possible, the following types of information:
 
@@ -8158,7 +8385,7 @@ The purpose of the review is to evaluate whether the chemical is likely, as a re
 
 <a id="DLM386045"></a>
 
-## Schedule F Information on socio-economic considerations
+## Annex F Information on socio-economic considerations
 
 An evaluation should be undertaken regarding possible control measures for chemicals under consideration for inclusion in this Convention, encompassing the full range of options, including management and elimination. For this purpose, relevant information should be provided relating to socio-economic considerations associated with possible control measures to enable a decision to be taken by the Conference of the Parties. Such information should reflect due regard for the differing capabilities and conditions among the Parties and should include consideration of the following indicative list of items:
 
@@ -8263,15 +8490,31 @@ An evaluation should be undertaken regarding possible control measures for chemi
 | **Substance** | **Use or storage** | **Manufacture** | **Expiry of permitted use or storage** |
 | --- | --- | --- | --- |
 | Aldrin<br>CAS No: 309-00-2 |  |  |  |
+| Alpha hexachlorocyclohexane<br>CAS No: 319-84-6 |  |  |  |
+| Beta hexachlorocyclohexane<br>CAS No: 319-85-7 |  |  |  |
 | Chlordane<br>CAS No: 57-74-9 |  |  |  |
+| Chlordecone<br>CAS No: 143-50-0 |  |  |  |
+| DDT (1,1,1-trichloro-2,2-bis(4-chlorophenyl)ethane)<br>CAS No: 50-29-3 |  |  |  |
 | Dieldrin<br>CAS No: 60-57-1 |  |  |  |
 | Endrin<br>CAS No: 72-20-8 |  |  |  |
 | Heptachlor<br>CAS No: 76-44-8 |  |  |  |
+| Hexabromobiphenyl<br>CAS No: 36355-01-8 |  |  |  |
+| Hexabromodiphenyl ether and heptabromodiphenyl ether |  |  |  |
 | Hexachlorobenzene<br>CAS No: 118-74-1 |  |  |  |
+| Lindane<br>CAS No: 58-89-9 | In accordance with an exemption registered under article 4 of the Stockholm Convention:<br>Human health pharmaceutical for control of head lice and scabies as second line treatment |  | 25 August 2015 |
 | Mirex<br>CAS No: 2385-85-5 |  |  |  |
-| Toxaphene<br>CAS No: 8001-35-2 |  |  |  |
+| Pentachlorobenzene<br>CAS No: 608-93-5 |  |  |  |
+| Perfluorooctane sulfonic acid (CAS No: 1763-23-1), its salts and perfluorooctane sulfonyl fluoride (CAS No: 307-35-7) |  |  |  |
 | Polychlorinated Biphenyls (PCB) | in accordance with an exemption—<br>- (a) granted under regulation 49I or regulation 49J of the Toxic Substances Regulations 1983; and<br>- (b) that is in force immediately before the commencement of the [Hazardous Substances and New Organisms (Stockholm Convention) Amendment Act 2003](../2003/37-hazardous-substances-and-new-organisms-stockholm-convention-amendment-act-2003.md#DLM198983) |  | at the expiry of—<br>- (a) the exemption; or<br>- (b) an extension of the expiry of the exemption (being not later than the close of 2016) granted by the Authority |
-| DDT (1,1,1-trichloro-2,2-bis(4-chlorophenyl)ethane)<br>CAS No: 50-29-3 |  |  |  |
+| Technical endosulfan (CAS No: 115-29-7) and its related isomers (CAS No: 959-98-8 and CAS No: 33213-65-9) |  |  |  |
+| Tetrabromodiphenyl ether and pentabromodiphenyl ether |  |  |  |
+| Toxaphene<br>CAS No: 8001-35-2 |  |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2A: amended, on 18 August 2011, by [clause 4](../../../secondary-legislation/pco-drafted/2011/255-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2011.md#DLM3867073) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2011 (SR 2011/255).
+
+</details>
 
 <a id="DLM386562"></a>
 
@@ -9012,7 +9255,7 @@ Anything done, before the commencement of this Act, in enforcing the principal A
 
 ### 1 General
 
-This is a reprint of the Hazardous Substances and New Organisms Act 1996. The reprint incorporates all the amendments to the Act as at 1 July 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Hazardous Substances and New Organisms Act 1996. The reprint incorporates all the amendments to the Act as at 18 August 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -9052,6 +9295,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2011](../../../secondary-legislation/pco-drafted/2011/255-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2011.md#DLM3867090) (SR 2011/255)
 
 [Hazardous Substances and New Organisms Amendment Act 2011](../2011/16-hazardous-substances-and-new-organisms-amendment-act-2011.md#DLM3719003) (2011 No 16)
 
