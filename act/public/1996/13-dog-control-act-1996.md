@@ -9,9 +9,9 @@ assent: "1996-05-02"
 
 # Dog Control Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/13-dog-control-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/13-dog-control-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/13-dog-control-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/13/en/2011-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/13-dog-control-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/13-dog-control-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/13-dog-control-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/13/en/2011-08-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2011
+**Version as at:** 18 August 2011
 
 **Assent:** 2 May 1996
 
@@ -2946,11 +2946,19 @@ Dogo Argentino
 
 Japanese Tosa
 
+Perro de Presa Canario
+
 <a id="DLM375801"></a>
 
 ### Part 2 Type of dog
 
 American Pit Bull Terrier
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 Part 1: amended, on 18 August 2011, by [clause 3](../../../secondary-legislation/pco-drafted/2010/369-dog-control-perro-de-presa-canario-order-2010.md#DLM3282506) of the Dog Control (Perro de Presa Canario) Order 2010 (SR 2010/369).
+
+</details>
 
 **Dog Control Amendment Act 2003**
 
@@ -3015,7 +3023,7 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 ### 1 General
 
-This is a reprint of the Dog Control Act 1996. The reprint incorporates all the amendments to the Act as at 1 April 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Dog Control Act 1996. The reprint incorporates all the amendments to the Act as at 18 August 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3055,6 +3063,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Dog Control (Perro de Presa Canario) Order 2010 (SR 2010/369): [clause 3](../../../secondary-legislation/pco-drafted/2010/369-dog-control-perro-de-presa-canario-order-2010.md#DLM3282506)
 
 Private Security Personnel and Private Investigators Act 2010 (2010 No 115): [section 121(1)](../2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594656)
 
