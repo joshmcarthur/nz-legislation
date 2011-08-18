@@ -10,9 +10,9 @@ gazetted: "2004-07-01"
 
 # Imports and Exports (Restrictions) Prohibition Order (No 2) 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/202/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/202/en/2011-08-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2011
+**Version as at:** 18 August 2011
 
 Dame Sian Elias, Administrator of the Government
 
@@ -307,7 +307,13 @@ The importation of wastes is prohibited, except as provided in [clause 13](#DLM2
 
 Aldrin
 
+Alpha hexachlorocyclohexane
+
+Beta hexachlorocyclohexane
+
 Chlordane
+
+Chlordecone
 
 DDT
 
@@ -317,9 +323,19 @@ Endrin
 
 Heptachlor
 
+Hexabromobiphenyl
+
+Hexabromodiphenyl ether and heptabromodiphenyl ether
+
 Hexachlorobenzene
 
+Lindane
+
 Mirex
+
+Pentachlorobenzene
+
+Perfluorooctane sulfonic acid (PFOS), its salts, and perfluorooctane sulfonyl fluoride (PFOSF)
 
 Polychlorinated biphenyls (PCB)
 
@@ -327,7 +343,17 @@ Polychlorinated dibenzo-p-dioxins (PCDD)
 
 Polychlorinated dibenzofurans (PCDF)
 
+Technical endosulfan and its related isomers
+
+Tetrabromodiphenyl ether and pentabromodiphenyl ether
+
 Toxaphene
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1: amended, on 18 August 2011, by [clause 4](../2011/253-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md#DLM3867482) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2011 (SR 2011/253).
+
+</details>
 
 <a id="DLM271764"></a>
 
@@ -335,45 +361,45 @@ Toxaphene
 
 [c1 4](#DLM271707)
 
-1,2-dibromoethane (EDB)
+<details><summary>Amendment history</summary>
 
-2,4,5-T
+- Schedule 2: substituted, on 18 August 2011, by [clause 5](../2011/253-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md#DLM3867484) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2011 (SR 2011/253).
 
-Captafol
+</details>
 
-Chlordimeform
-
-Chlorobenzilate
-
-Crocidolite
-
-Dinoseb and dinoseb salts
-
-Fluoroacetamide
-
-HCH (mixed isomers)
-
-Lindane
-
-Mercury compounds, including inorganic mercury compounds, alkyl mercury compounds, and alkyloxyalkyl and aryl mercury compounds
-
-Methamidophos (soluble liquid formulations of the substance that exceed 600 g active ingredient/ℓ)
-
-Methyl-parathion (emulsifiable concentrates (EC) with 19.5%, 40%, 50%, and 60% active ingredient and dusts containing 1.5%, 2%, and 3% active ingredient)
-
-Monocrotophos (soluble liquid formulations of the substance that exceed 600 g active ingredient/ℓ)
-
-Parathion (all formulations—aerosols, dustable powder (DP), emulsifiable concentrate (EC), granules (GR), and wettable powders (WP)—of this substance are included, except capsule suspensions (CS))
-
-Pentachlorophenol
-
-Phosphamidon (soluble liquid formulations of the substance that exceed 1 000 g active ingredient/ℓ)
-
-Polybrominated biphenyls (PBB)
-
-Polychlorinated terphenyls (PCT)
-
-Tris (2,3-dibromopropyl) phosphate
+|  |  |
+| --- | --- |
+| 1 | 1,2-dibromoethane (EDB) |
+| 2 | 2,4,5-T and its salts and esters |
+| 3 | Actinolite asbestos |
+| 4 | Amosite asbestos |
+| 5 | Anthophyllite asbestos |
+| 6 | Binapacryl |
+| 7 | Captafol |
+| 8 | Chlordimeform |
+| 9 | Chlorobenzilate |
+| 10 | Crocidolite |
+| 11 | Dinitro-ortho-cresol (DNOC) and its salts (including ammonium salt, potassium salt, and sodium salt) |
+| 12 | Dinoseb and its salts and esters |
+| 13 | Dustable powders containing a combination of benomyl at or above 7%, carbofuran at or above 10%, and thiram at or above 15% |
+| 14 | Ethylene dichloride |
+| 15 | Ethylene oxide |
+| 16 | Fluoroacetamide |
+| 17 | HCH (mixed isomers) |
+| 18 | Mercury compounds, including inorganic mercury compounds, alkyl mercury compounds, and alkyloxyalkyl and aryl mercury compounds |
+| 19 | Methamidophos (soluble liquid formulations of the substance that exceed 600 g active ingredient/ℓ) |
+| 20 | Methyl-parathion (emulsifiable concentrates (EC) at or above 19.5% active ingredient and dusts at or above 1.5% active ingredient) |
+| 21 | Monocrotophos |
+| 22 | Parathion |
+| 23 | Pentachlorophenol and its salts and esters |
+| 24 | Phosphamidon (soluble liquid formulations of the substance that exceed 1 000 g active ingredient/ℓ) |
+| 25 | Polybrominated biphenyls (PBB) |
+| 26 | Polychlorinated terphenyls (PCT) |
+| 27 | Tetraethyl lead |
+| 28 | Tetramethyl lead |
+| 29 | Tremolite asbestos |
+| 30 | Tributylin compounds |
+| 31 | Tris (2,3-dibromopropyl) phosphate |
 
 <a id="DLM1849003"></a>
 
@@ -732,7 +758,7 @@ Date of notification in *Gazette*: 1 July 2004.
 
 ### 1 General
 
-This is a reprint of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004. The reprint incorporates all the amendments to the order as at 1 July 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004. The reprint incorporates all the amendments to the order as at 18 August 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -772,5 +798,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2011](../2011/253-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md#DLM3867496) (SR 2011/253)
 
 Environmental Protection Authority Act 2011 (2011 No 14): [section 54](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616290)
