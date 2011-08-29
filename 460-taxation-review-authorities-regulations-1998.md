@@ -10,9 +10,9 @@ gazetted: "1998-12-22"
 
 # Taxation Review Authorities Regulations 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/460-taxation-review-authorities-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/460-taxation-review-authorities-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/460-taxation-review-authorities-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/460/en/2010-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/460-taxation-review-authorities-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/460-taxation-review-authorities-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/460-taxation-review-authorities-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/460/en/2011-08-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 October 2010
+**Version as at:** 29 August 2011
 
 Michael Hardie Boys, Governor-General
 
@@ -78,7 +78,7 @@ under a tax law
 
 **interlocutory application** means an application to the Authority in any challenge or objection for an order relating to a matter of procedure; and includes an application for a rehearing under [section 20(2)](../../../act/public/1994/165-taxation-review-authorities-act-1994.md#DLM348307) of the Taxation Review Authorities Act 1994 and an application to review an order made, or a direction given, on any interlocutory application
 
-**notice of claim** means a document in the form prescribed by [regulation 7](#DLM272204) for filing a challenge in the general jurisdiction or small claims jurisdiction of an Authority
+**notice of claim** means a document in the form prescribed by [regulation 7](#DLM272204) for filing a challenge in the general jurisdiction of an Authority
 
 **notice of proposed adjustment** means a notice of proposed adjustment issued by the Commissioner under [section 89B](../../../act/public/1994/166-tax-administration-act-1994.md#DLM353143) of the Tax Administration Act 1994 or by the disputant under [section 89D](../../../act/public/1994/166-tax-administration-act-1994.md#DLM353160) of that Act
 
@@ -103,6 +103,7 @@ under a tax law
 <details><summary>Amendment history</summary>
 
 - Regulation 2 **disputable decision**: substituted, on 1 April 2005, by [section 165](../../../act/public/2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326468) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Regulation 2 **notice of claim**: amended, on 29 August 2011 (applying for a dispute or challenge, in relation to which there has been no election into the small claims jurisdiction of a Taxation Review Authority before 29 August 2011), by [section 224(1)](../../../act/public/2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389069) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
 </details>
 
@@ -117,9 +118,16 @@ A person may bring proceedings before an Authority—
 
 <a id="DLM272200"></a>
 
-#### 4 Application of District Courts Rules 1992
+#### 4 Application of District Courts Rules 2009
 
-To the extent that they are not inconsistent with these regulations, or the provisions of the [Taxation Review Authorities Act 1994](../../../act/public/1994/165-taxation-review-authorities-act-1994.md#DLM347443), or the [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md#DLM348342), the [District Courts Rules 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) apply to the commencement, interlocutory steps, and conduct of proceedings in the Authority as if those proceedings were civil proceedings in the District Court.
+To the extent that they are not inconsistent with these regulations, or the provisions of the [Taxation Review Authorities Act 1994](../../../act/public/1994/165-taxation-review-authorities-act-1994.md#DLM347443), or the [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md#DLM348342), the [District Courts Rules 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) apply to the commencement, interlocutory steps, and conduct of proceedings in the Authority as if those proceedings were civil proceedings in the District Court.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4 heading: amended, on 29 August 2011, by [section 225(1)](../../../act/public/2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389071) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Regulation 4: amended, on 29 August 2011, by [section 225(2)](../../../act/public/2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389071) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+
+</details>
 
 <a id="DLM272201"></a>
 
@@ -129,7 +137,13 @@ To the extent that they are not inconsistent with these regulations, or the prov
 
 #### 5 Proceedings generally
 
-This Part applies to proceedings in both the general jurisdiction and the small claims jurisdiction of an Authority.
+This Part applies to proceedings in the general jurisdiction of an Authority.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5: amended, on 29 August 2011 (applying for a dispute or challenge, in relation to which there has been no election into the small claims jurisdiction of a Taxation Review Authority before 29 August 2011), by [section 226(1)](../../../act/public/2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389072) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+
+</details>
 
 <a id="DLM272203"></a>
 
@@ -141,9 +155,15 @@ The parties to a challenge are the disputant and the Commissioner.
 
 #### 7 Form
 
-(1) A notice of claim filed in either the general jurisdiction or the small claims jurisdiction must be in [form 1](#DLM272242) of the Schedule.
+(1) A notice of claim filed in the general jurisdiction must be in [form 1](#DLM272242) of the Schedule.
 
 (2) Variations to the notice of claim may be made if required by the circumstances of the challenge.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7(1): amended, on 29 August 2011 (applying for a dispute or challenge, in relation to which there has been no election into the small claims jurisdiction of a Taxation Review Authority before 29 August 2011), by [section 227(1)](../../../act/public/2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389073) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+
+</details>
 
 <a id="DLM272205"></a>
 
@@ -285,10 +305,13 @@ The disputant must pay a filing fee of $400 to the Registrar at the time of fili
 
 (1) If the Commissioner did not issue a disclosure notice, the Commissioner must file and serve a notice of defence containing such information as the Commissioner would have had to include in the Commissioner's statement of position, had such a disclosure notice been served.
 
-(2) The notice of defence must be filed and served by the Commissioner,—
+(2) The notice of defence must be filed and served by the Commissioner within 25 working days of the service of the notice of claim.
 
-- (a) in the case of a challenge in the general jurisdiction, within 40 working days of service of the notice of claim; or
-- (b) in the case of a challenge in the small claims jurisdiction, within 20 working days of service of the notice of claim.
+<details><summary>Amendment history</summary>
+
+- Regulation 11(2): substituted, on 29 August 2011 (applying for a dispute or challenge, in relation to which there has been no election into the small claims jurisdiction of a Taxation Review Authority before 29 August 2011), by [section 228(1)](../../../act/public/2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389074) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+
+</details>
 
 <a id="DLM272209"></a>
 
@@ -296,10 +319,7 @@ The disputant must pay a filing fee of $400 to the Registrar at the time of fili
 
 (1) A party to a challenge in the general jurisdiction of an Authority may make an interlocutory application at any time before a hearing.
 
-(2) A party to a challenge in the small claims jurisdiction of an Authority may not make an interlocutory application, except as follows:
-
-- (a) the Commissioner may apply to the Authority to transfer a challenge to the general jurisdiction of the Authority under [section 138N(2)(a)(i)](../../../act/public/1994/166-tax-administration-act-1994.md#DLM355994) or [section 138O(1)(e)](../../../act/public/1994/166-tax-administration-act-1994.md#DLM355996) of the Tax Administration Act 1994:
-- (b) either party may apply to the Authority for a rehearing under [section 20(2)](../../../act/public/1994/165-taxation-review-authorities-act-1994.md#DLM348307) of the Taxation Review Authorities Act 1994, which relates to the determination or dismissal of proceedings in the absence of a party.
+(2) *\[Revoked\]*
 
 (3) The applicant must file a written application with the Registrar and serve a copy on the other party.
 
@@ -308,6 +328,12 @@ The disputant must pay a filing fee of $400 to the Registrar at the time of fili
 (5) An applicant for an order directing a party to supply further information to the applicant must satisfy the Authority that the order is justified in the circumstances and in light of the purposes of [Part 4](../../../act/public/1994/166-tax-administration-act-1994.md#DLM352408) of the Tax Administration Act 1994.
 
 (6) Subclause (5) is subject to [section 138G](../../../act/public/1994/166-tax-administration-act-1994.md#DLM355961) of the Tax Administration Act 1994.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 12(2): revoked, on 29 August 2011 (applying for a dispute or challenge, in relation to which there has been no election into the small claims jurisdiction of a Taxation Review Authority before 29 August 2011), by [section 229(1)](../../../act/public/2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389075) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+
+</details>
 
 <a id="DLM272210"></a>
 
@@ -329,67 +355,71 @@ Every notice, application, or other document required by these regulations to be
 
 ## Part 3 Challenge filed in small claims jurisdiction
 
+<details><summary>Amendment history</summary>
+
+- Part 3: revoked, on 29 August 2011 (applying for a dispute or challenge, in relation to which there has been no election into the small claims jurisdiction of a Taxation Review Authority before 29 August 2011), by [section 230(1)](../../../act/public/2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389076) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+
+</details>
+
 <a id="DLM272212"></a>
 
 #### 14 Proceedings in small claims jurisdiction
 
-This Part applies to a challenge filed in the small claims jurisdiction of an Authority.
+<details><summary>Amendment history</summary>
+
+- Regulation 14: revoked, on 29 August 2011 (applying for a dispute or challenge, in relation to which there has been no election into the small claims jurisdiction of a Taxation Review Authority before 29 August 2011), by [section 230(1)](../../../act/public/2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389076) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM272213"></a>
 
 #### 15 Transfer to general jurisdiction
 
-If an Authority transfers a challenge to the general jurisdiction of the Authority under [section 138N](../../../act/public/1994/166-tax-administration-act-1994.md#DLM355994) or section [138O](../../../act/public/1994/166-tax-administration-act-1994.md#DLM355996) of the Tax Administration Act 1994, the Authority may at that time make any order concerning the conduct of the challenge that it could make at a directions hearing for a challenge filed in the general jurisdiction of the Authority.
+<details><summary>Amendment history</summary>
+
+- Regulation 15: revoked, on 29 August 2011 (applying for a dispute or challenge, in relation to which there has been no election into the small claims jurisdiction of a Taxation Review Authority before 29 August 2011), by [section 230(1)](../../../act/public/2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389076) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM272214"></a>
 
 #### 16 Hearing on written submissions
 
-If the parties consent, an Authority may determine a challenge on the basis of the written information provided by the parties.
+<details><summary>Amendment history</summary>
+
+- Regulation 16: revoked, on 29 August 2011 (applying for a dispute or challenge, in relation to which there has been no election into the small claims jurisdiction of a Taxation Review Authority before 29 August 2011), by [section 230(1)](../../../act/public/2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389076) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM272215"></a>
 
 #### 17 Hearing on oral evidence
 
-(1) If [regulation 16](#DLM272214) does not apply, the Registrar must appoint a time and place for hearing the challenge, having due regard to the convenience of the parties.
+<details><summary>Amendment history</summary>
 
-(2) The Registrar must give reasonable notice to the parties of the time and place for hearing the challenge.
+- Regulation 17: revoked, on 29 August 2011 (applying for a dispute or challenge, in relation to which there has been no election into the small claims jurisdiction of a Taxation Review Authority before 29 August 2011), by [section 230(1)](../../../act/public/2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389076) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM272216"></a>
 
 #### 18 Decisions
 
-(1) A decision of an Authority acting in its small claims jurisdiction must be based on—
-
-- (a) tax laws and relevant case authorities, excluding a decision by an Authority in its small claims jurisdiction; and
-- (b) any other legal principles that the Authority considers appropriate.
-
-(2) An Authority acting in its small claims jurisdiction must endeavour to—
-
-- (a) give a decision orally at the end of the hearing and issue a written minute as soon as practicable after the hearing; or
-- (b) issue a written decision as soon as practicable after the hearing.
-
-(3) The decision of an Authority acting in its small claims jurisdiction may contain—
-
-- (a) a brief summary of the facts; and
-- (b) the relevant tax laws; and
-- (c) the relevant legal issues; and
-- (d) the Authority's reasoning in reaching its decision.
-
-(4) An Authority is not required to publish or authorise the publication of details of any challenge brought before the Authority in its small claims jurisdiction or any decision of a challenge given by the Authority in that jurisdiction.
-
-(5) A determination of a challenge by an Authority acting in its small claims jurisdiction may not be—
-
-- (a) appealed; or
-- (b) cited as a precedent in any proceedings or for any other purpose.
-
-(6) In subclause (5), **precedent** means a decision of the Authority that affects or may affect the outcome of a separate and unrelated dispute between the Commissioner and a taxpayer other than the disputant.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 18(6): added, on 21 December 2004, by [section 166(1)](../../../act/public/2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326471) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Regulation 18: revoked, on 29 August 2011 (applying for a dispute or challenge, in relation to which there has been no election into the small claims jurisdiction of a Taxation Review Authority before 29 August 2011), by [section 230(1)](../../../act/public/2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389076) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM272219"></a>
 
@@ -512,9 +542,15 @@ This Part applies to challenge proceedings in both the general jurisdiction and 
 
 (1) The Registrar must appoint a time and place for a directions hearing in respect of proceedings in the general jurisdiction of an Authority and objection proceedings.
 
-(2) The Registrar may appoint a time and place for a directions hearing in respect of proceedings in the small claims jurisdiction of an Authority if the Authority considers that a directions hearing is appropriate.
+(2) *\[Revoked\]*
 
 (3) The Registrar must give the parties reasonable notice in writing of the time and place for the directions hearing.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 27(2): revoked, on 29 August 2011 (applying for a dispute or challenge, in relation to which there has been no election into the small claims jurisdiction of a Taxation Review Authority before 29 August 2011), by [section 231(1)](../../../act/public/2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389077) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+
+</details>
 
 <a id="DLM272230"></a>
 
@@ -523,8 +559,14 @@ This Part applies to challenge proceedings in both the general jurisdiction and 
 The time for a directions hearing must be,—
 
 - (a) in the case of challenge proceedings in an Authority's general jurisdiction, the earliest practicable date, being a date not less than 90 working days after filing of the notice of claim or a date agreed by the parties; or
-- (b) in the case of challenge proceedings in an Authority's small claims jurisdiction, as soon as reasonably practicable in all the circumstances; or
+- (b) *\[Revoked\]*
 - (c) in the case of objection proceedings, as soon as practicable after the filing of the case by the Commissioner.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28(b): revoked, on 29 August 2011 (applying for a dispute or challenge, in relation to which there has been no election into the small claims jurisdiction of a Taxation Review Authority before 29 August 2011), by [section 232(1)](../../../act/public/2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389078) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+
+</details>
 
 <a id="DLM272231"></a>
 
@@ -651,7 +693,6 @@ In the Taxation Review Authority
 |  |  |  |
 | --- | --- | --- |
 |  | No \_\_\_\_ | / \_\_\_\_ . |
-| *Jurisdiction* | \[*specify general or small claims*\] |  |
 | *In the matter of* | \[*specify the appropriate Act(s), for example the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), the [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md#DLM1512300), or the [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md#DLM81034)*\] |  |
 | *Between* | \[*full name, address, and occupation*\] |  |
 |  | **Disputant** |  |
@@ -675,7 +716,7 @@ The disputant says that:
 
 - (1) \[*Set out the claim in numbered paragraphs. Either give such particulars of time, place, amounts, names of persons, nature, and dates of instruments and other circumstances as will enable the Authority and the Commissioner of Inland Revenue to be sufficiently informed about the claim or, if statements of position have been issued under [section 89M](../../../act/public/1994/166-tax-administration-act-1994.md#DLM353308) of the Tax Administration Act 1994, attach a copy of both the disputant's and the Commissioner's statements of position, and state which of the propositions in them are accepted and which are not accepted.*\]
 - (2) On \[*date*\], the Commissioner made a disputable decision, namely \[*provide details*\]. A written notice of this disputable decision is attached.
-- (3) The disputant challenges this disputable decision on the following grounds: \[*specify the grounds of challenge. Note that where a disclosure notice has been issued, [section 138G](../../../act/public/1994/166-tax-administration-act-1994.md#DLM355961) of the Tax Administration Act 1994 prevents the introduction of facts, evidence, issues, and propositions of law which have not been disclosed in either the disputant's or the Commissioner's statement of position.*\]
+- (3) The disputant challenges this disputable decision on the following grounds: \[*specify the grounds of challenge. Note that where a disclosure notice has been issued, [section 138G](../../../act/public/1994/166-tax-administration-act-1994.md#DLM355961) of the Tax Administration Act 1994 prevents the introduction of issues and propositions of law which have not been disclosed in either the disputant's or the Commissioner's statement of position.*\]
 
 ###### Attachments
 
@@ -689,6 +730,8 @@ This document is filed by \[*name*\], on behalf of the disputant whose address f
 
 <details><summary>Amendment history</summary>
 
+- Schedule form 1: amended, on 29 August 2011 (applying for a dispute or challenge, in relation to which there has been no election into the small claims jurisdiction of a Taxation Review Authority before 29 August 2011), by [section 233(1)](../../../act/public/2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389079) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Schedule form 1: amended, on 29 August 2011 (applying for a dispute or challenge, in relation to which a disclosure notice is issued on or after 29 August 2011), by [section 233(2)](../../../act/public/2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389079) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Schedule form 1: amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../../../act/public/2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
@@ -757,9 +800,9 @@ This Act is the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004
 
 ### 1 General
 
-This is a reprint of the Taxation Review Authorities Regulations 1998. The reprint incorporates all the amendments to the regulations as at 18 October 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Taxation Review Authorities Regulations 1998. The reprint incorporates all the amendments to the regulations as at 29 August 2011, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -797,6 +840,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63): [sections 224–233](../../../act/public/2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389069)
 
 [Taxation Review Authorities Amendment Regulations 2010](../2010/252-taxation-review-authorities-amendment-regulations-2010.md#DLM3165700) (SR 2010/252)
 
