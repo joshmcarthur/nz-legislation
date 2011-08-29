@@ -9,9 +9,9 @@ assent: "2004-05-07"
 
 # Income Tax Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/35-income-tax-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/35-income-tax-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/35/en/2010-12-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/35-income-tax-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/35-income-tax-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/35/en/2011-08-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 December 2010
+**Version as at:** 29 August 2011
 
 **Assent:** 7 May 2004
 
@@ -6865,6 +6865,37 @@ amount , exempt income , forestry company , holding company , Maori incorporatio
 
 </details>
 
+<a id="DLM4011706"></a>
+
+#### CW 1B Treaty of Waitangi claim settlements: rights to take timber
+
+**When this section applies**
+
+(1) This section applies when a person's right to take timber (the **old right**) is extinguished, and new rights (the **new rights**) to take timber are granted to the person in place of the old right, if––
+
+- (a) the sole reason for the new rights replacing the old right is to facilitate a Treaty of Waitangi claim settlement process; and
+- (b) the rights and obligations of the new rights are equivalent to the old right, ignoring differences that are solely for the reason in paragraph (a).
+
+**Exempt income**
+
+(2) An amount under [section CB 22(1)(b)](#DLM246102) (Disposal of timber or right to take timber) for the extinguishing of the old right, or for the granting of the new rights, is exempt income of the relevant person. The amount is not income under that section.
+
+**Exception**
+
+(3) Subsection (2) does not apply to an amount to the extent it is compensation paid, for the new rights replacing the old right, to the person who is granted the new rights.
+
+**Relationship with section DP 8B**
+
+(4) [Section DP 8B](#DLM4012100) (Treaty of Waitangi claim settlements: rights to take timber) deals with the cost of the new rights for the person who is granted them.
+
+amount , exempt income , income , pay , person , right to take timber
+
+<details><summary>Amendment history</summary>
+
+- Section CW 1B: inserted (with effect on 1 April 2005), on 29 August 2011, by [section 192](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3945142) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+
+</details>
+
 <a id="DLM248525"></a>
 
 #### CW 2 Forestry encouragement agreements
@@ -10811,7 +10842,13 @@ amount , capital limitation , depreciation loss
 
 ### Subpart DB Specific rules for expenditure types
 
-### Taxes
+### Taxes and other amounts
+
+<details><summary>Amendment history</summary>
+
+- Heading: substituted (with effect on 1 April 2005), on 29 August 2011, by [section 193](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389041) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+
+</details>
 
 <a id="DLM250413"></a>
 
@@ -10965,6 +11002,30 @@ amount , assessment , business , capital limitation , deduction , employment lim
 - Subsection (2)(a) to (d) was amended, as from 21 December 2004, by section [270](111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM327263) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the expression “:” for the expression “; or”.
 - Section DB 3(4): substituted (with effect on 1 April 2005), on 6 October 2009, by [section 754(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2179000) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DB 3 list of defined terms **capital limitation**: inserted (with effect on 1 April 2005), on 6 October 2009, by [section 754(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2179000) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM4011901"></a>
+
+#### DB 3B Use of money interest
+
+**Deduction**
+
+(1) A person is allowed a deduction for an amount of interest they are liable to pay under [Part 7](../1994/166-tax-administration-act-1994.md#DLM354985) of the Tax Administration Act 1994.
+
+**Timing of deduction**
+
+(2) The deduction is allocated under [section EF 5](#DLM255931) (Use of money interest payable by person).
+
+**Link with subpart DA**
+
+(3) This section supplements the general permission and overrides the capital limitation, the private limitation, and the employment limitation. The other general limitations still apply.
+
+amount , capital limitation , deduction , employment limitation , general limitation , general permission , private limitation
+
+<details><summary>Amendment history</summary>
+
+- Section DB 3B: inserted (with effect on 1 April 2005), on 29 August 2011, by [section 194(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389042) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
 </details>
 
@@ -14613,7 +14674,7 @@ assessable income , business , capital limitation , deduction , diminished value
 
 (6) The first amount is calculated using the formula
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_111_bdy_pt.4_s.183_gph.18_v1.jpg)
+![Image](35-income-tax-act-2004/act_nzl_pub.2004_111_bdy_pt.4_s.183_gph.18_v10.jpg)
 
 **Definition of items in formula**
 
@@ -15188,6 +15249,26 @@ business , forestry business , forestry company , holding company , Maori incorp
 
 </details>
 
+<a id="DLM4012100"></a>
+
+#### DP 8B Treaty of Waitangi claim settlements: rights to take timber
+
+**When this section applies**
+
+(1) This section applies when a person's right to take timber (the **old right**) has been extinguished, and new rights (the **new rights**) to take timber are granted to the person in place of the old right, if [section CW 1B](#DLM4011706) (Treaty of Waitangi claim settlements: rights to take timber) applied to exempt income for the extinguishing of the old right.
+
+**Cost of acquiring new rights**
+
+(2) The person who is granted the new rights is treated, for each new right, as having acquired the new right for a cost equal to the expenditure they incurred in relation to the old right, but only to the extent that the expenditure relates to the land covered by the new right and has not been deducted previously.
+
+exempt income , land , person , right to take timber
+
+<details><summary>Amendment history</summary>
+
+- Section DP 8B: inserted (with effect on 1 April 2005), on 29 August 2011, by [section 195](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3945145) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+
+</details>
+
 <a id="DLM252542"></a>
 
 #### DP 9 Cost of acquiring timber or right to take timber: other cases
@@ -15239,16 +15320,20 @@ amount , dispose , income , right to take timber , standing timber , timber
 - (b) the grant of a licence or an easement in relation to timber:
 - (c) the creation of a forestry right as defined in [section 2](../1983/42-forestry-rights-registration-act-1983.md#DLM72454) of the Forestry Rights Registration Act 1983, other than a right in favour of the proprietor in relation to establishing, maintaining, and harvesting timber.
 
+(4B) Subsection (2) does not apply if the amount of income of the person under [section CB 22](#DLM246102) would be exempt income under [section CW 1B](#DLM4011706) (Treaty of Waitangi claim settlements: rights to take timber) but for section CW 1B(3).
+
 **Link with subpart DA**
 
 (5) This section supplements the general permission and overrides the capital limitation. The other general limitations still apply.
 
-amount , business , capital limitation , cost of timber , deduction , dispose , general permission , income year , timber , trading stock
+amount , business , capital limitation , cost of timber , deduction , dispose , exempt income , general permission , income year , timber , trading stock
 
 <details><summary>Amendment history</summary>
 
 - Section DP 10: substituted (with effect on 1 April 2005), on 7 December 2009, by [section 155(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226683) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Subsection (1)(b) was substituted, as from 1 October 2005, by section [20(1)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM354306) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application for expenditure incurred by a person in an income year starting on or after 10 June 2005.
+- Section DP 10(4B): inserted (with effect on 1 April 2005), on 29 August 2011, by [section 196(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3945148) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section DP 10 list of defined terms **exempt income**: inserted (with effect on 1 April 2005), on 29 August 2011, by [section 196(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3945148) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
 </details>
 
@@ -15933,10 +16018,7 @@ consideration , dispose , exploration permit , income year , petroleum , petrole
 
 **No deduction**
 
-(2) The miner is denied a deduction for—
-
-- (a) the amount that section [EJ 14(2)](#DLM257296) (Disposal of petroleum mining asset to associate) prevents the miner from taking; and
-- (b) the amount of the deduction allocated under [section EJ 11](#DLM257290) or [EJ 11B](#DLM2481444) to the income years after the income year in which the miner disposes of the asset.
+(2) The miner is denied a deduction for the amount that [section EJ 15(2)](#DLM257299) (Partnership interests and disposal of part of asset) prevents from being allocated to the income year in which the miner disposes of the asset.
 
 **Link with subpart [DA](#DLM250402)**
 
@@ -15949,7 +16031,7 @@ amount , associated person , deduction , dispose , general permission , income y
 <details><summary>Amendment history</summary>
 
 - Section DT 9(1)(b): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 766(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401763) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section DT 9(2)(b): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 766(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401763) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DT 9(2): substituted (with effect on 1 April 2005), on 29 August 2011 (applying for the 2005–06 and later income years), by [section 197(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389045) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
 </details>
 
@@ -19267,11 +19349,17 @@ class, Commissioner, income year, national average market value, specified lives
 
 **Determining opening value**
 
-(3) The opening value of herd livestock in an income year is either its herd value for the income year or, if the person has adopted a herd value ratio, its herd value for the income year multiplied by its herd value ratio for the previous income year. This subsection overrides section [DB 40(5)](#DLM250887) (Adjustment for opening values of trading stock, livestock, and excepted financial arrangements).
+(3) The opening value of herd livestock in an income year is either its herd value for the income year or, if the person has adopted a herd value ratio, its herd value for the income year multiplied by its herd value ratio for the previous income year. This subsection overrides [section DB 40(3)](#DLM250887) (Adjustment for opening values of trading stock, livestock, and excepted financial arrangements).
 
 herd livestock, herd scheme, herd value, herd value ratio, income year
 
 1994 No 164 s EL 5(1), (2)
+
+<details><summary>Amendment history</summary>
+
+- Section EC 16(3): amended (with effect on 1 April 2005), on 29 August 2011 (applying for the 2005–06 and later income years), by [section 198(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819766) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+
+</details>
 
 <a id="DLM254216"></a>
 
@@ -27445,10 +27533,10 @@ amount, financial arrangement, IFRS taxpayer method, income, income year, spread
 
 - (a) all consideration that has been paid, and all consideration that is or will be payable, to the person for or under the financial arrangement, ignoring—
   - (i) non-contingent fees, if the relevant method is not the IFRS method described in [section EW 15C](#DLM1278171):
-  - (ii) non-integral fees, if the relevant method is the IFRS method described in [section EW 15C](#DLM1278171); and
+  - (ii) non-integral fees, if the relevant method is the IFRS method described in [section EW 15C](#DLM1278171) or the equity-free fair value method in [section EW 15E](#DLM1278177); and
 - (b) all consideration that has been paid, and all consideration that is or will be payable, by the person for or under the financial arrangement, ignoring—
   - (i) non-contingent fees, if the relevant method is not the IFRS method described in [section EW 15C](#DLM1278171):
-  - (ii) non-integral fees, if the relevant method is the IFRS method described in [section EW 15C](#DLM1278171); and
+  - (ii) non-integral fees, if the relevant method is the IFRS method described in [section EW 15C](#DLM1278171) or the equity-free fair value method in [section EW 15E](#DLM1278177); and
 - (c) all amounts that have been remitted, and all amounts that are to be remitted, by the person under the financial arrangement; and
 - (d) all amounts that would have been payable to the person under the financial arrangement if the amounts had not been remitted by law.
 
@@ -27465,9 +27553,11 @@ amount, consideration, financial arrangement, income, non-contingent fee, non-in
 - Section EW 15(1)(a): amended (with effect from 1 April 2007), on 19 December 2007, by [section 59(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171804) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EW 15(1)(a)(i): added (with effect from 1 April 2007), on 19 December 2007, by [section 59(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171804) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EW 15(1)(a)(ii): added (with effect from 1 April 2007), on 19 December 2007, by [section 59(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171804) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 15(1)(a)(ii): amended (with effect on 1 April 2007), on 29 August 2011, by [section 199(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389046) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section EW 15(1)(b): amended (with effect from 1 April 2007), on 19 December 2007, by [section 59(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171804) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EW 15(1)(b)(i): added (with effect from 1 April 2007), on 19 December 2007, by [section 59(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171804) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EW 15(1)(b)(ii): added (with effect from 1 April 2007), on 19 December 2007, by [section 59(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171804) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 15(1)(b)(ii): amended (with effect on 1 April 2007), on 29 August 2011, by [section 199(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389046) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section EW 15 list of defined terms **non-integral fee**: inserted (with effect from 1 April 2007), on 19 December 2007, by [section 59(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171804) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 </details>
@@ -27576,7 +27666,9 @@ equity instrument, financial arrangement, financial arrangements rules, financia
 (2B) A person must not use the fair value method for a financial arrangement if—
 
 - (a) the financial arrangement is treated under IFRSs by the person as a hedge of another financial arrangement; and
-- (b) the person uses a method other than the IFRS method for the other financial arrangement.
+- (b) the person uses for the other financial arrangement a method that is neither of the following:
+  - (i) the IFRS method:
+  - (ii) the method required under *Determination G29: Agreements for sale and purchase of property denominated in foreign currency: exchange rate to determine the acquisition price and method for spreading income and expenditure*.
 
 **Modification of IFRS method**
 
@@ -27600,6 +27692,7 @@ amount, Commissioner, derivative instrument, fair value method, financial arrang
 - Section EW 15C: inserted (with effect from 1 April 2007), on 19 December 2007, by [section 60(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171805) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EW 15C(2B) heading: inserted (with effect on 1 April 2007), on 6 October 2009, by [section 781(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2179014) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 15C(2B): inserted (with effect on 1 April 2007), on 6 October 2009, by [section 781(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2179014) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 15C(2B)(b): substituted (with effect on 1 April 2007), on 29 August 2011, by [section 200(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819767) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section EW 15C(3)(a): substituted (with effect on 1 April 2007), on 6 October 2009, by [section 781(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2179014) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 15C(3)(ab): inserted (with effect on 1 April 2007), on 6 October 2009, by [section 781(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2179014) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 15C list of defined terms **derivative instrument**: inserted (with effect on 1 April 2007), on 6 October 2009, by [section 781(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2179014) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -28316,7 +28409,7 @@ business, cash basis person, consideration, financial arrangement, fixed establi
 
 **Negative base price adjustment**
 
-(4) A base price adjustment, if negative, is expenditure incurred by the person in the income year for which the calculation is made. The person is allowed a deduction for the expenditure under section [DB 9](#DLM250445) (Negative base price adjustment).
+(4) A base price adjustment, if negative, is expenditure incurred by the person in the income year for which the calculation is made. The person is allowed a deduction for the expenditure under [sections DB 6 to DB 8](#DLM250438) (which relate to deductions for interest) or, if none of those sections applies, under [section DB 9](#DLM250445) (Negative base price adjustment).
 
 **Formula**
 
@@ -28364,6 +28457,7 @@ amount, consideration, deduction, dividend, financial arrangement, income, incom
 
 <details><summary>Amendment history</summary>
 
+- Section EW 31(4): amended (with effect on 1 April 2005), on 29 August 2011 (applying for the 2005–06 and later income years), by [section 201(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819768) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section EW 31(7): amended (with effect on 1 April 2007), on 6 October 2009, by [section 789(1)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2179020) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 31(7): amended (with effect on 1 April 2007), on 6 October 2009, by [section 789(1)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2179020) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 31(7): amended (with effect from 1 April 2007), on 19 December 2007, by [section 73(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171833) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -28947,15 +29041,17 @@ amount, consideration, financial arrangement, legal defeasance, money
 (1) This section applies to a party to a financial arrangement who, for the financial arrangement,—
 
 - (a) changes from the fair value method under the IFRS method described in [section EW 15C](#DLM1278171) to any other method; and
-- (b) must calculate a base price adjustment as at the date of the change, as provided by [section EW 29(13)](#DLM258105).
+- (b) must calculate a base price adjustment as at the end of the first income year for which the replacement method is used for the financial arrangement, as provided by [section EW 29(13)](#DLM258105).
 
-(2) A person is treated as having been paid, on the date of the change, an amount of consideration equal to the financial arrangement's market value on that date.
+(2) A person is treated as having been paid, at the end of the first income year for which the replacement method is used for the financial arrangement, an amount of consideration equal to the financial arrangement's market value on that date.
 
 amount, consideration, fair value method, financial arrangement
 
 <details><summary>Amendment history</summary>
 
 - Section EW 48B: inserted (with effect from 1 April 2007), on 19 December 2007, by [section 74(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171834) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 48B(1)(b): amended (with effect on 1 April 2007), on 29 August 2011, by [section 202(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819769) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section EW 48B(2): amended (with effect on 1 April 2007), on 29 August 2011, by [section 202(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819769) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
 </details>
 
@@ -32797,7 +32893,7 @@ accounting period, accounting profits method, amount, attributing interest, bran
 
 (7) If the change occurs during an accounting period of the FIF and the person uses the accounting profits methods or the branch equivalent method to calculate FIF income or loss from the interest for that period, the FIF income or loss is reduced by subtracting the amount calculated using the formula—
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.e_spt.ex_sg.3827_sg.3982_s.ex_53_ssg.3992_ss.3_eqn.3993_gph.4046_v3.jpg)
+![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.e_spt.ex_sg.3827_sg.3982_s.ex_53_ssg.3992_ss.3_eqn.3993_gph.4046_v30.jpg)
 
 **Definition of items in formula**
 
@@ -32848,7 +32944,7 @@ accounting period, accounting profits method, amount, attributing interest, bran
 
 (3) If the change occurs during an accounting period of the FIF and the person uses the accounting profits method or branch equivalent method to calculate FIF income or loss from the rights for that period, section [EX 25](#DLM258814) does not apply and the FIF income or loss is reduced by subtracting the amount calculated using the formula—
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.e_spt.ex_sg.3827_sg.3982_s.ex_53_ssg.3992_ss.3_eqn.3993_gph.4046_v3.jpg)
+![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.e_spt.ex_sg.3827_sg.3982_s.ex_53_ssg.3992_ss.3_eqn.3993_gph.4046_v30.jpg)
 
 **Definition of items in formula**
 
@@ -42266,7 +42362,7 @@ where—
 - (a) the maximum imputation credit which may be attached to that dividend by virtue of [section ME 8(1)](#DLM267598); and
 - (b) an amount calculated in accordance with the following formula:
 
-  ![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.h_spt.hg_s.hg_13_ss.1_p.a_p.i_eqn.18_gph.19_v3.jpg)
+  ![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.h_spt.hg_s.hg_13_ss.1_p.a_p.i_eqn.18_gph.19_v30.jpg)
 
   where—
 
@@ -44050,7 +44146,8 @@ associated person, company, defined benefit fund, foreign investment vehicle, gr
   - (iv) proceeds from the disposal of property referred to in subsection (1)(a) to (d):
   - (v) FIF income:
   - (vi) portfolio investor allocated income:
-  - (vii) distributions from superannuation funds.
+  - (vii) distributions from superannuation funds:
+  - (viii) an amount of income under [section CW 4](#DLM248530) (Annuities under life insurance policies) or [CX 34](#DLM249877) (Superannuation fund deriving amount from life insurance policy).
 
 **Entity shareholding investment requirement**
 
@@ -44100,6 +44197,7 @@ amount, company, dividend, excepted financial arrangement, FIF income, financial
 - Section HL 10(2)(b)(v): amended, on 1 October 2007, by [section 20(2)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408112) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section HL 10(2)(b)(vi): added, on 1 October 2007, by [section 20(2)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408112) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section HL 10(2)(b)(vii): added, on 1 October 2007, by [section 20(2)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408112) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section HL 10(2)(b)(viii): added (with effect on 1 October 2007), on 29 August 2011, by [section 203](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389047) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section HL 10(3)(a): substituted, on 1 October 2007, by [section 20(3)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408112) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section HL 10(3)(b): substituted, on 1 October 2007, by [section 20(3)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408112) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section HL 10(4): amended (with effect from 1 October 2007), on 19 December 2007, by [section 113(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171954) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -44665,7 +44763,14 @@ amount, deduction, income, NZIAS 39, portfolio allocation period, portfolio inve
 
 (12) **Rebates** is the amount of rebates of fees paid or credited by the entity to the account of the investor as a member of the portfolio investor class on the day in the portfolio allocation period.
 
-amount, investor, portfolio allocation period, portfolio class taxable income, portfolio investor class, portfolio investor interest fraction, portfolio investor rate, portfolio tax rate entity, tax year
+**Determining investors' prescribed investor rate**
+
+(13) For the purposes of determining the item **rate** in subsection (9), the taxable income of the investor does not include an amount that—
+
+- (a) arises because their portfolio investor rate is lower than their prescribed investor rate; and
+- (b) is treated as taxable income because [section CX 44D](#DLM250031) (Portfolio investor allocated income and distributions of income by portfolio investment entities) does not apply.
+
+amount, investor, portfolio allocation period, portfolio class taxable income, portfolio investor class, portfolio investor interest fraction, portfolio investor rate, portfolio tax rate entity , prescribed investor rate , tax year , taxable income
 
 <details><summary>Amendment history</summary>
 
@@ -44685,6 +44790,10 @@ amount, investor, portfolio allocation period, portfolio class taxable income, p
 - Section HL 20(11): added, on 1 October 2007, by [section 27(7)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408121) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section HL 20(12) heading: added, on 1 October 2007, by [section 27(7)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408121) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section HL 20(12): added, on 1 October 2007, by [section 27(7)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408121) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section HL 20(13) heading:added, (with effect on 1 October 2007), on 29 August 2011, by [section 204(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819770) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section HL 20(13): added (with effect on 1 October 2007), on 29 August 2011, by [section 204(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819770) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section HL 20 list of defined terms  **prescribed investor rate**: inserted  (with effect on 1 October 2007), on 29 August 2011, by [section 204(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819770) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section HL 20 list of defined terms  **taxable income**: inserted  (with effect on 1 October 2007), on 29 August 2011, by [section 204(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819770) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
 </details>
 
@@ -47401,7 +47510,7 @@ where—
 
 (5) The formula is—
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.k_spt.kd_s.kd_3_ss.3_eqn.32_gph.33_v3.jpg)
+![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.k_spt.kd_s.kd_3_ss.3_eqn.32_gph.33_v30.jpg)
 
 where—
 
@@ -48615,7 +48724,7 @@ where—
 
 (4) The amount of an imputation credit or dividend withholding payment credit, in relation to a partner of a partnership that, during an income year, derives dividends with an imputation credit or dividend withholding payment credit attached by reason of being a partner of the partnership is, for the purposes of subsection [(1)(b)](#DLM266089), an amount calculated in accordance with the following formula:
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.l_spt.lb_s.lb_1_ss.3_eqn.23_gph.24_v3.jpg)
+![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.l_spt.lb_s.lb_1_ss.3_eqn.23_gph.24_v30.jpg)
 
 where—
 
@@ -54053,7 +54162,7 @@ elect, on or before the day it makes the distribution, by notice to the Commissi
 
 (1) Where a co-operative company determines under section [ME 35(1)(a)](#DLM268192) to attach an imputation credit to a cash distribution, the aggregate of all imputation credits to be attached in respect of the distribution is an amount calculated in accordance with the following formula:
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.m_spt.me_sg.20_s.me_31_ss.1_eqn.84_gph.85_v2.jpg)
+![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.m_spt.me_sg.20_s.me_31_ss.1_eqn.84_gph.85_v20.jpg)
 
 where—
 
@@ -54089,7 +54198,7 @@ where—
 
 Where a co-operative company determines under section [ME 35(1)(b)](#DLM268192) to make a notional distribution with an imputation credit attached, the amount of the imputation credit is, in relation to each person who was a shareholder of the cooperative company during the year of determination, an amount calculated in accordance with the following formula:
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.m_spt.me_sg.20_s.me_32_ss.2_eqn.88_gph.89_v2.jpg)
+![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.m_spt.me_sg.20_s.me_32_ss.2_eqn.88_gph.89_v20.jpg)
 
 where—
 
@@ -55159,7 +55268,7 @@ where—
 
 (1) Where a company pays a dividend with both an imputation credit and a dividend withholding payment credit attached, the company must ensure that the combined imputation and dividend withholding payment ratio of the dividend does not exceed the ratio calculated in accordance with the following formula:
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.m_spt.me_sg.7_s.me_8_ss.1_eqn.80_gph.81_v2.jpg)
+![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.m_spt.me_sg.7_s.me_8_ss.1_eqn.80_gph.81_v20.jpg)
 
 where—
 
@@ -56211,6 +56320,7 @@ A company is a conduit tax relief company, whether or not it has so elected unde
 - (c) the amount of further income tax paid by the Maori authority during the imputation year under section [MK 8](#DLM269703):
 - (d) the amount of a Maori authority credit attached to a distribution that is made to the Maori authority during the imputation year:
 - (e) the amount of an imputation credit attached to a dividend that is paid to the Maori authority during the imputation year:
+- (eb) the amount of an imputation credit attributed to it during the imputation year under [section HL 27(7)(b)](#DLM264630):
 - (f) the amount of any dividend withholding payment credit attached to a dividend paid to the Maori authority during the imputation year at a time when the Maori authority is not a dividend withholding payment account company:
 - (g) an amount equal to any amount of a debit arising to the Maori authority credit account under section [MK 5(1)(h)](#DLM269191) (which relates to debits arising in respect of Maori authority credits determined to have been the subject of an arrangement to obtain a tax advantage), to the extent that it is subsequently established that the relevant Maori authority credit should not have been determined to be the subject of such an arrangement:
 - (h) the amount of a resident withholding tax deduction deemed, under section [NF 12(b)](#DLM271307), to have been derived by the Maori authority during the imputation year.
@@ -56220,6 +56330,7 @@ A company is a conduit tax relief company, whether or not it has so elected unde
 - (a) in the case of the credits referred to in subsection [(1)(a)](#DLM269190), [(b)](#DLM269190), and [(c)](#DLM269190), on the date the relevant tax is paid:
 - (b) in the case of a credit referred to in subsection [(1)(d)](#DLM269190), on the date the relevant distribution is made:
 - (c) in the case of a credit referred to in subsection [(1)(e)](#DLM269190) and [(f)](#DLM269190), on the date the relevant dividend is paid:
+- (cb) in the case of a credit referred to in subsection (1)(eb), on the day the amount is attributed:
 - (d) in the case of a credit referred to in subsection [(1)(g)](#DLM269190), on the date that the relevant debit arose under section [MK 5(2)(h)](#DLM269191):
 - (e) in the case of a credit referred to in subsection [(1)(h)](#DLM269190), on the date that the resident withholding tax is deducted from the resident withholding income.
 
@@ -56228,6 +56339,8 @@ A company is a conduit tax relief company, whether or not it has so elected unde
 <details><summary>Amendment history</summary>
 
 - Section MK 4(1)(b): amended, on 1 October 2007, by [section 160(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369957) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section MK 4(1)(eb): inserted (with effect on 1 October 2007), on 29 August 2011, by [section 205(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819771) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section MK 4(2)(cb): inserted (with effect on 1 October 2007), on 29 August 2011, by [section 205(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819771) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
 </details>
 
@@ -60527,7 +60640,7 @@ and to a refund of any late payment penalty imposed under section [139B](../1994
 
 (6) Where a company is paid a refund under subsection [(5)](#DLM1308178), the amount of the net loss referred to in that subsection is reduced by an amount calculated in accordance with the following formula:
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.l_spt.lb_s.lb_2_ss.3_eqn.27_gph.28_v6.jpg)
+![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.l_spt.lb_s.lb_2_ss.3_eqn.27_gph.28_v60.jpg)
 
 where—
 
@@ -60575,7 +60688,7 @@ section [NH 3(2)](#DLM1308172) does not apply, but where—
 
 the nominated company may by notice to the Commissioner elect, within the period for payment specified in section [NH 3(1)](#DLM1308172), that payment of all or part of the dividend withholding payment is satisfied by reducing any such net loss, so far as the balance of the net loss extends, by an amount not exceeding an amount calculated in accordance with the following formula:
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.l_spt.lb_s.lb_2_ss.3_eqn.27_gph.28_v6.jpg)
+![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.l_spt.lb_s.lb_2_ss.3_eqn.27_gph.28_v60.jpg)
 
 where—
 
@@ -60616,7 +60729,7 @@ the company is, upon application in writing to the Commissioner, entitled to a r
 
 and the amount of the loss is reduced by an amount calculated in accordance with the following formula:
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.l_spt.lb_s.lb_2_ss.3_eqn.27_gph.28_v6.jpg)
+![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.l_spt.lb_s.lb_2_ss.3_eqn.27_gph.28_v60.jpg)
 
 where—
 
@@ -62049,7 +62162,7 @@ where—
 
 **dividend withholding payment ratio** means an amount calculated using the formula—
 
-![Image](35-income-tax-act-2004/10649919.jpg)
+![Image](35-income-tax-act-2004/106499190.jpg)
 
 where—
 
@@ -63183,7 +63296,7 @@ where—
 
 **imputation ratio** means an amount calculated using the formula—
 
-![Image](35-income-tax-act-2004/10649919.jpg)
+![Image](35-income-tax-act-2004/106499190.jpg)
 
 where—
 
@@ -67656,10 +67769,12 @@ the requirements of that continuity provision in respect of that company are dee
 (8) For the purposes of this Act, where, and to the extent to which, in respect of any company and any of the continuity provisions at any time,—
 
 - (a) the requirements of that continuity provision would not have been satisfied but for the application, in the case of any 1 or more voting or market value interests in the company and any period or periods of time, of either or both of subsections [(5)](#DLM276590) and [(6)](#DLM276590); and
-- (b) the failure, but for that application, to meet those requirements was not by reason only of—
-  - (i) the sale of shares in a company in the ordinary course of trading on a recognised exchange between persons; or
-  - (ii) the redemption or other cancellation of shares in a company which is a unit trust that falls within any of paragraphs (a), (b), and (c) of the definition of the term **widely-held trust** in section [OB 1](#DLM271382), held by persons; or
-  - (iii) the redemption or other cancellation of shares in a company which is a unit trust that falls within any of paragraphs (a), (b), and (c) of the definition of the term **widely-held trust** in section [OB 1](#DLM271382), which were acquired by the manager or trustee of the unit trust in the ordinary course of the manager's or trustee's activities in respect of the unit trust from persons—
+- (b) the failure, but for that concessionary application, to meet the requirements would have occurred in the absence of transactions of the following types:
+  - (i) the sale of shares in a company in the ordinary course of trading on a recognised exchange between persons, each of which is not a company associated with the company and has a direct voting interest or direct market value interest of less than 10%, calculated before the application of [sections OD 3(3)(d)](#DLM276588) and [OD 4(3)(d)](#DLM276589):
+  - (ii) the redemption or other cancellation of shares in a company which is a unit trust that falls within any of paragraphs (a), (b), and (c) of the definition of the term **widely-held trust** in section OB 1, held by persons, each of which is not a company associated with the company and has a direct voting interest or direct market value interest of less than 10% calculated before the application of [sections OD 3(3)(d)](#DLM276588) and [OD 4(3)(d)](#DLM276589):
+  - (iii) the redemption or other cancellation of shares in a company which is a unit trust that falls within any of paragraphs (a), (b), and (c) of the definition of the term **widely-held trust** in section OB 1, which were acquired by the manager or trustee of the unit trust in the ordinary course of the manager's or trustee's activities in respect of the unit trust from persons, each of which is not a company associated with the company and has a direct voting interest or direct market value interest of less than 10% calculated before the application of [sections OD 3(3)(d)](#DLM276588) and [OD 4(3)(d)](#DLM276589):
+  - (iv) the transfer of shares in a company other than in the ordinary course of trading on a recognised exchange between persons, each of which is not a company associated with the company and has a direct voting interest or direct market value interest of less than 5%, calculated before the application of [sections OD 3(3)(d)](#DLM276588) and [OD 4(3)(d)](#DLM276589):
+  - (v) the issue, redemption, or cancellation by a company, or the transfer to or from the company, or the transfer to an employee of the company from a trustee of a trust with no beneficiary other than the company and the company's employees, of shares in the company, or options over shares in the company, that in total for the company's income year would be a direct voting interest or direct market value interest of less than 5% if held by a single person; and
 
 whose direct voting interests or direct market value interests in the company or unit trust were at all relevant times interests to which subsection [(5)](#DLM276590) applied; and
 
@@ -67681,7 +67796,8 @@ the requirements of that continuity provision in respect of that company are dee
 
 <details><summary>Amendment history</summary>
 
-- Subsection (6F) was amended, as from 1 April 2005, by section [156(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401563) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting “sections OD 3(3)(d), OD 4(3)(d), and OD 9” for “sections OD 3(3)(b) and OD 4(3)(b) and (d)”. *See* section [156(2)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401563) and [156(3)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401563) of that Act as to the application of this amendment for a person as from the 2005–06 income year.
+- Subsection (6F) was amended, as from 1 April 2005, by section [156(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401563) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section OD 5(8)(b): substituted (with effect on 1 April 2005), on 29 August 2011 (applying for the 2005–06 and later income years), by [section 206(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389048) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Subsection (10) was repealed, as from 3 April 2006, by section [195](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370218) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 
 </details>
@@ -68329,6 +68445,30 @@ Section 394L(4A) of the Income Tax Act 1976 (Further tax payable where end of ye
 <details><summary>Amendment history</summary>
 
 - Section YA 5B was inserted, as from 1 April 2005, by section [199(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370229) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application as from the income year corresponding to the 2005–06 tax year.
+
+</details>
+
+<a id="DLM4020300"></a>
+
+#### YA 5C Saving effect of section DF 5 of Income Tax Act 1994
+
+**When this section applies**
+
+(1) This section applies when a person—
+
+- (a) has made a payment to which [section DC 1](#DLM251221) (Lump sum payments on retirement) would otherwise apply in the absence of this section; and
+- (b) has allocated the deduction for the payment to an income year relying on the wording used in section DF 5 (Retiring allowances payable to employees) of the Income Tax Act 1994; and
+- (c) has taken the tax position for the allocation before 22 February 2011.
+
+**Savings provision**
+
+(2) Despite the express wording used in [section DC 1](#DLM251221), section DF 5 continues to apply for the person in relation to the tax position in the same manner as it applied immediately before the repeal of the [Income Tax Act 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/164-income-tax-act-1994.md) by the [Income Tax Act 2004](#DLM245341).
+
+deduction , income year , pay
+
+<details><summary>Amendment history</summary>
+
+- Section YA 5C: inserted (with effect on 1 April 2005), on 29 August 2011 (applying for the 2005–06 and later income years), by [section 207(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819772) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
 </details>
 
@@ -74667,7 +74807,7 @@ In the schedule, insert “Income Tax Act 2004” after “Estate Duty Repeal Ac
 
 ## Schedule 22A Identified policy changes
 
-s [YA 3](#DLM277148)
+[s YA 3](#DLM277148)
 
 |  |  |
 | --- | --- |
@@ -74684,6 +74824,7 @@ s [YA 3](#DLM277148)
 | [CW 32(3)](#DLM248969) | The amounts excepted from the exemption are amounts that a local authority receives as a trustee |
 | [CX 34(1)](#DLM248976) | The exclusion applies to life insurance policies offered or entered into in New Zealand |
 | [DB 7(6)](#DLM250440) | A non-resident company that has a fixed establishment in New Zealand has a deduction for interest incurred on money borrowed to acquire shares in a group company |
+| DC 1 | A deduction related to lump sum payments on retirement is allocated to the income year in which payment is made. |
 | [DD 2(6)](#DLM251286) | The limit on the deduction for entertainment expenditure applies to an area reserved for senior staff, rather than an area reserved for senior staff and their guests |
 | [DE 12](#DLM251872) | Inland Revenue mileage rates may be used to measure business use of a motor vehicle |
 | [DO 4(2)(c)](#DLM252243) and [(3)(c)](#DLM252243) | Expenditure on an asset deducted in the year of incurrence cannot also be deducted over the life of the asset |
@@ -74699,6 +74840,7 @@ s [YA 3](#DLM277148)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 22A: amended (with effect on 1 April 2005), on 29 August 2011 (applying for the 2005–06 and later income years), by [section 208(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819775) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Schedule 22A: amended (with effect on 1 April 2005), on 21 December 2010 (applying for the 2005–06 and later income years), by [section 170(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123584) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Schedule 22A: amended (with effect on 1 April 2005), on 21 December 2010 (applying for the 2005–06 and later income years), by [section 170(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123584) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Schedule 22A: amended (with effect on 1 April 2005), on 7 September 2010 (applying for the 2005–06 and later income years), by [section 208(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955236) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
@@ -81980,11 +82122,104 @@ This Act is the [Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiS
   - (i) before 19 November 2009; and
   - (ii) relying on the provision amended by this section as it was immediately before the amendment made by this section.
 
+**Taxation (Tax Administration and Remedial Matters) Act 2011**
+
+2011-08-29
+
+see section 2
+
+<a id="DLM4011700"></a>
+
+#### 1 Title
+
+This Act is the [Taxation (Tax Administration and Remedial Matters) Act 2011](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388802).
+
+<a id="DLM4011701"></a>
+
+#### 2 Commencement
+
+(1) This Act comes into force on the date on which it receives the Royal assent, except as provided in this section.
+
+(2) Sections 219 and 222 are treated as coming into force on 1 April 1995.
+
+(3) Sections 220 and 221 are treated as coming into force on 1 April 1997.
+
+(4) Sections 192, 193, 194, 195, 196, 197, 198, 201, 206, 207, and 208 are treated as coming into force on 1 April 2005.
+
+(5) Sections 199, 200, and 202 are treated as coming into force on 1 April 2007.
+
+(6) Sections 203, 204, and 205 are treated as coming into force on 1 October 2007.
+
+(7) Sections 4, 7, 12, 13, 17, 18, 19, 20, 22, 31, 32, 33, 34, 35, 40, 41, 45(1), (3), (4), and (6), 46, 48, 49, 50, 91, 92(1) and (3), 93, 94(1), (3), (7), (8), and (10), 96(1), (3), (4), and (5), 97(1), (2), (3), (6), and (8), 98, 99, 100, 101, 102, 103, 104, 108, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 124, 130(3), (5), (10), (15), (16), and (19), 131, 133, 135, 140, 161, and 210 are treated as coming into force on 1 April 2008.
+
+(8) Section 130(14) is treated as coming into force on 1 January 2009.
+
+(9) Sections 21(1) and (3), 37(1), (3), and (5), 39, 42, 44(1) and (3), 94(4), (5), (6), (9), and (11), 95, 96(2) and (6), 97(5), (7), and (9), and 130(6), (8), and (17) come into force on 30 June 2009.
+
+(10) Sections 109 and 110 come into force on 5 January 2010.
+
+(11) Sections 53, 54(1) and (5), 59(1) and (2), 65, 80(1), (3), (4), and (5), 106(1) and (3), and 130(9) and (18) are treated as coming into force on 1 April 2010.
+
+(12) Section 237 comes into force on 1 July 2010.
+
+(13) Sections 5, 11, 23, 24, 25, 26, 27, 43, and 188 are treated as coming into force on 4 September 2010.
+
+(14) Sections 47, 130(2), and 160 are treated as coming into force on 30 September 2010.
+
+(15) Section 136(8) is treated as coming into force on 1 October 2010.
+
+(16) Section 45(2) and (5) are treated as coming into force on the day of introduction for the Taxation (Tax Administration and Remedial Matters) Bill.
+
+(17) Sections 28, 29, 30, 88, 89, 107, 134, 136(1), (2), (3), (6), (7), and (9), 139, 209, 235(1)(b) and (c), (2), and (3), 236, 238, 239, 240, 241, 243, 244(2) and (3) are treated as coming into force on 1 April 2011.
+
+(18) Section 132 is treated as coming into force on 1 May 2011.
+
+(19) Sections 92(2), 94(2) and (12), and 97(4) and (10) come into force on 1 July 2011.
+
+(20) Section 245 comes into force on 1 October 2011.
+
+(21) Sections 9(3) and (5), 71, 81, 106(2) and (4), 123, 130(13) and (20), 136(4) and (5), and 138 come into force on 1 April 2012.
+
+(22) Sections 21(2) and (4), 37(2), (4), and (6), and 44(2) and (4) come into force on 30 June 2013.
+
+## Part 3 Remedial matters and abolition of gift duty
+
+### Amendments to Income Tax Act 2004
+
+#### 194 New section DB 3B
+
+(1) *Amendment(s) incorporated in the Act(s)*.
+
+(2) Subsection (1) applies for the 2005–06 and later income years but only in relation to an amount of interest imposed under Part 7 of the Tax Administration Act 1994 that the person has treated as a deduction—
+
+- (a) in a return of income that they have furnished on or before 24 November 2010:
+- (b) in a notice of proposed adjustment that is issued on or before 24 November 2010.
+
+#### 199 What is included when spreading methods used
+
+(1)–(2) *Amendment(s) incorporated in the Act(s)*.
+
+(3) Subsections (1) and (2) apply for—
+
+- (a) the 2007–08 and later income years, if paragraphs (b) and (c) do not apply; or
+- (b) the first income year for which a person adopts IFRSs for the purposes of financial reporting and later income years, if that first income year is before the 2007–08 income year and the person chooses to apply the IFRS taxpayer method in a return of income for that first year; or
+- (c) the 2008–09 and later income years, if a person's 2008–09 income starts before 1 January 2008 and the person has not adopted IFRSs for the purposes of financial reporting before 1 January 2007.
+
+#### 200 IFRS method
+
+(1) *Amendment(s) incorporated in the Act(s)*.
+
+(2) Subsection (1)—
+
+- (a) applies for the 2007–08 and later income years, unless paragraph (b) or (c) applies; or
+- (b) applies for the first income year for which a person adopts IFRSs for the purposes of financial reporting and later income years, if that first income year is before the 2007–08 income year and the person chooses to apply the IFRS taxpayer method in a return of income for that first year; or
+- (c) does not apply if a person's 2008–09 income year starts before 1 January 2008 and the person has not adopted IFRSs for the purposes of financial reporting before 1 January 2007.
+
 **Notes**
 
 ### 1 General
 
-This is an eprint of the Income Tax Act 2004. The eprint incorporates all the amendments to the Act as at 21 December 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Income Tax Act 2004. The eprint incorporates all the amendments to the Act as at 29 August 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -81993,6 +82228,8 @@ Relevant provisions of any amending enactments that contain transitional, saving
 This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63): [sections 192–208](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3945142)
 
 Taxation (GST and Remedial Matters) Act 2010 (2010 No 130): [sections 164–170](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123577)
 
