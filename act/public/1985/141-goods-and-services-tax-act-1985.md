@@ -9,17 +9,19 @@ assent: "1985-12-03"
 
 # Goods and Services Tax Act 1985
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2011-08-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2011
+**Version as at:** 29 August 2011
 
 **Assent:** 3 December 1985
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+**Commencement:** 3 December 1985
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
-This Act is administered in the Inland Revenue Department.
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Inland Revenue Department.
 
 An Act to make provision for the imposition and collection of goods and services tax
 
@@ -31,12 +33,12 @@ An Act to make provision for the imposition and collection of goods and services
 
 (2) This Act, other than [section 12](#DLM83048), is hereby declared to be one of the Inland Revenue Acts within the meaning of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342).
 
-(3) [Section 12](#DLM83048) of this Act shall be deemed to be part of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md).
+(3) [Section 12](#DLM83048) shall be deemed to be part of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md).
 
 <details><summary>Amendment history</summary>
 
-- Section 1(2): substituted, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
-- Section 1(2): amended, on 1 October 1996, by [section 51](../1998/7-taxation-remedial-provisions-act-1998.md#DLM424950) of the Taxation (Remedial Provisions) Act 1998 (1998 No 7).
+- Section 1(2): substituted, on 1 April 1995 (applying with respect to the tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 1(2): amended (with effect on 1 October 1996), on 27 March 1998, by [section 51](../1998/7-taxation-remedial-provisions-act-1998.md#DLM424950) of the Taxation (Remedial Provisions) Act 1998 (1998 No 7).
 - Section 1(3): substituted, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
 
 </details>
@@ -51,7 +53,7 @@ An Act to make provision for the imposition and collection of goods and services
 
 (1) In this Act, other than in [section 12](#DLM83048), unless the context otherwise requires,—
 
-**adjustment period**, for a supply of goods or services to which [sections 8(4B)(b)](#DLM82299), [9(2)(h)](#DLM82419), [20(3C) to (3J)](#DLM83479), and [21 to 21H](#DLM83898) apply, means a first or subsequent adjustment period referred to in [section 21G(2)](#DLM83947):
+**adjustment period**, for a supply of goods or services to which [sections 8(4B)(b)](#DLM82299), [9(2)(h)](#DLM82419), [20(3C) to (3J)](#DLM83479), and [21 to 21H](#DLM83898) apply, means a first or subsequent adjustment period referred to in [section 21G(2)](#DLM83947)
 
 **associated supply** means—
 
@@ -79,9 +81,9 @@ as the context requires; and any variant of the word **challenge** is to have a 
   - (v) premises of a similar kind to those referred to in subparagraphs (i) to (iv); and
 - (b) excludes—
   - (i) a hospital except to the extent to which the hospital is a residential establishment:
-  - (ii) a dwelling situated in a retirement village or rest home if the consideration paid or payable for the supply of accommodation in the dwelling is for the right to occupy the dwelling:
+  - (ii) a dwelling situated in a retirement village or rest home if the consideration paid or payable for the supply of accommodation in the dwelling is for the right to occupy the dwelling
 
-**Commissioner** means the **Commissioner of Inland Revenue** as defined in the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342)
+**Commissioner** means the Commissioner of Inland Revenue as defined in the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342)
 
 **company** means any body corporate, whether incorporated in New Zealand or elsewhere, and any limited partnership registered under the [Limited Partnerships Act 2008](../2008/1-limited-partnerships-act-2008.md#DLM1139100); but does not include a local authority or a public authority
 
@@ -89,21 +91,21 @@ as the context requires; and any variant of the word **challenge** is to have a 
 
 **consideration in money** includes consideration expressed as an amount of money
 
-**content** means the signals, writing, images, sounds or information of any kind that are transmitted, emitted or received by a telecommunications service.
+**content** means the signals, writing, images, sounds or information of any kind that are transmitted, emitted or received by a telecommunications service
 
-**credit note** means a document provided pursuant to [section 25(3)(a)](#DLM83995) of this Act, and includes a document deemed to be a credit note under [section 25(3A)](#DLM83995) of this Act
+**credit note** means a document provided pursuant to [section 25(3)(a)](#DLM83995), and includes a document deemed to be a credit note under section 25(3A)
 
 **dealer in fine metal** means any person who satisfies the Commissioner that a principal part of that person's business is the regular purchase and supply, for use as an investment item, of any fine metal
 
-**debit note** means a document provided pursuant to [section 25(3)(b)](#DLM83995) of this Act, and includes a document deemed to be a debit note under [section 25(3A)](#DLM83995) of this Act
+**debit note** means a document provided pursuant to [section 25(3)(b)](#DLM83995), and includes a document deemed to be a debit note under section 25(3A)
 
-**document** includes any electronic data, computer programmes, computer tapes, and computer discs
+**document** means a document as defined in the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342)
 
 **domestic goods and services** means the right to occupy the whole or part of any commercial dwelling, including, where it is provided as part of the right to so occupy, the supply of—
 
 - (a) cleaning and maintenance:
 - (b) electricity, gas, air-conditioning, or heating:
-- (c) telephone, television, radio, or any other similar chattel:
+- (c) telephone, television, radio, or any other similar chattel
 
 **donated goods and services** means goods and services which are gifted to a non-profit body and are intended for use in the carrying on or carrying out of the purposes of that non-profit body
 
@@ -117,30 +119,30 @@ as the context requires; and any variant of the word **challenge** is to have a 
 - (b) includes—
   - (i) accommodation provided to a person who is occupying the same premises, or part of the same premises, as the supplier of the accommodation and who meets the requirements of paragraph (a)(i):
   - (ii) any appurtenances belonging to or used with the premises; and
-- (c) excludes a commercial dwelling:
+- (c) excludes a commercial dwelling
 
 **emissions unit** means a unit as defined in [section 4(1)](../2002/40-climate-change-response-act-2002.md#DLM158592) of the Climate Change Response Act 2002
 
-**exempt supply** means a supply that is exempt from tax pursuant to [section 14](#DLM83078) of this Act
+**exempt supply** means a supply that is exempt from tax pursuant to [section 14](#DLM83078)
 
 **fine metal** means—
 
-- (a) gold, in any form, being gold of a fineness of not less than 99.5 percent:
-- (b) silver, in any form, being silver of a fineness of not less than 99.9 percent:
-- (c) platinum, in any form, being platinum of a fineness of not less than 99.0 percent:
-- (d) any other substance that the Governor-General may, from time to time, by Order in Council, declare to be fine metal for the purposes of this definition:
+- (a) gold, in any form, being gold of a fineness of not less than 99.5%:
+- (b) silver, in any form, being silver of a fineness of not less than 99.9%:
+- (c) platinum, in any form, being platinum of a fineness of not less than 99.0%:
+- (d) any other substance that the Governor-General may, from time to time, by Order in Council, declare to be fine metal for the purposes of this definition
 
 **going concern**, in relation to a supplier and a recipient, means the situation where—
 
 - (a) there is a supply of a taxable activity, or of a part of a taxable activity where that part is capable of separate operation; and
 - (b) all of the goods and services that are necessary for the continued operation of that taxable activity or that part of a taxable activity are supplied to the recipient; and
-- (c) the supplier carries on, or is to carry on, that taxable activity or that part of a taxable activity up to the time of its transfer to the recipient:
+- (c) the supplier carries on, or is to carry on, that taxable activity or that part of a taxable activity up to the time of its transfer to the recipient
 
 **goods** means all kinds of personal or real property; but does not include choses in action, money or a product that is transmitted by a non-resident to a resident by means of a wire, cable, radio, optical or other electromagnetic system or by means of a similar technical system
 
 **hire**, in relation to goods, includes a letting on any terms, including a lease
 
-**hire purchase agreement** has the same meaning as in section YA 1 of the Income Tax Act 2007; but includes an agreement that would be a hire purchase agreement but for the exclusion in paragraph (f) of the definition of that term in that section
+**hire purchase agreement** has the same meaning as in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007; but includes an agreement that would be a hire purchase agreement but for the exclusion in paragraph (f) of the definition of that term in that section
 
 **hospital**—
 
@@ -149,15 +151,15 @@ as the context requires; and any variant of the word **challenge** is to have a 
   - (ii) whose principal purpose is to receive and treat people needing medical treatment or suffering from a disease; and
 - (b) includes all clinics, dispensaries, offices, outpatient departments, services, and undertakings, maintained in connection with, or incidental to, such an institution
 
-**income year** means an income year as defined in section YA 1 of the Income Tax Act 2007
+**income year** means an income year as defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
-**insurance** means insurance or guarantee against loss, damage, injury, or risk of any kind whatever, whether pursuant to any contract or any enactment; and includes reinsurance; and **contract of insurance** includes a policy of insurance, an insurance cover, and a renewal of a contract of insurance
+**insurance** means insurance or guarantee against loss, damage, injury, or risk of any kind whatever, whether pursuant to any contract or any enactment; and includes reinsurance; and **contract of insurance** includes a policy of insurance, an insurance cover, and a renewal of a contract of insurance:
 
-Provided that nothing in this definition shall apply to any insurance specified in [section 3](#DLM81823) of this Act:
+provided that nothing in this definition shall apply to any insurance specified in [section 3](#DLM81823)
 
 **invoice** means a document notifying an obligation to make payment
 
-**land**, in [sections 5(24)](#DLM81877), [11(1)(mb)](#DLM82734), [21E](#DLM83938), [21G(5)](#DLM83947), [21H(3)](#DLM83952), [60B(6)](#DLM3645112), [75(3B)](#DLM85281), and [78F](#DLM3645186),—
+**land**, in [sections 5(24)](#DLM81877), [11(1)(mb)](#DLM82734), [60B(6)](#DLM3645112), [75(3B)](#DLM85281), and [78F](#DLM3645186),—
 
 - (a) includes—
   - (i) an estate or interest in land:
@@ -201,7 +203,7 @@ whether of New Zealand or any other country, but does not include a collector's 
 **name**, in relation to a registered person, includes—
 
 - (a) the name (if any) specified by the registered person as a trading name in the person's application for registration under this Act; or
-- (b) any trading name subsequently notified to the Commissioner under [section 53(2)](#DLM84846) of this Act as the name the registered person wishes to use for the purpose of issuing or creating tax invoices and credit or debit notes under this Act:
+- (b) any trading name subsequently notified to the Commissioner under [section 53(2)](#DLM84846) as the name the registered person wishes to use for the purpose of issuing or creating tax invoices and credit or debit notes under this Act
 
 **new fine metal** means any fine metal which has been refined into fine metal by a refiner of fine metal
 
@@ -210,7 +212,7 @@ whether of New Zealand or any other country, but does not include a collector's 
 **non-profit body** means any society, association, or organisation, whether incorporated or not,—
 
 - (a) which is carried on other than for the purposes of profit or gain to any proprietor, member, or shareholder; and
-- (b) which is, by the terms of its constitution, rules, or other document constituting or governing the activities of that society, association, or organisation, prohibited from making any distribution whether by way of money, property, or otherwise howsoever, to any such proprietor, member, or shareholder:
+- (b) which is, by the terms of its constitution, rules, or other document constituting or governing the activities of that society, association, or organisation, prohibited from making any distribution whether by way of money, property, or otherwise howsoever, to any such proprietor, member, or shareholder
 
 **non-resident** means a person to the extent that the person is not resident in New Zealand
 
@@ -219,13 +221,13 @@ whether of New Zealand or any other country, but does not include a collector's 
 - (a) the Parliamentary Commissioner for the Environment:
 - (b) *\[Repealed\]*
 - (c) the Ombudsmen:
-- (d) the Controller and Auditor-General:
+- (d) the Controller and Auditor-General
 
-**Officer of the Department** means an officer of the department as defined in the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342)
+**officer of the department** means an officer of the department as defined in the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342)
 
-**output tax**, in relation to any registered person, means the tax charged pursuant to [section 8(1)](#DLM82299) of this Act in respect of the supply of goods and services made by that person
+**output tax**, in relation to any registered person, means the tax charged pursuant to [section 8(1)](#DLM82299) in respect of the supply of goods and services made by that person
 
-**Partnership** and **Partner** have the meanings set out in the [Partnership Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/139-partnership-act-1908.md)
+**partnership** and **partner** have the meanings set out in the [Partnership Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/139-partnership-act-1908.md)
 
 **percentage actual use** is defined in [section 21G(1)(a)](#DLM83947) for the purposes of [sections 8(4B)(b)](#DLM82299), [9(2)(h)](#DLM82419), and [21 to 21H](#DLM83898)
 
@@ -237,45 +239,45 @@ whether of New Zealand or any other country, but does not include a collector's 
 
 **previous actual use** has the meaning given in [section 21C(b)(i)](#DLM83934)
 
-**principal place of residence**, in the definition of **dwelling** and in [sections 5(15)](#DLM81877), [11(1)(mb)](#DLM82734), and [78F(2)](#DLM3645186), means a place that a person occupies as their main residence for the period to which the agreement for the supply of accommodation relates
+**principal place of residence**, in the definition of **dwelling** means a place that a person occupies as their main residence for the period to which the agreement for the supply of accommodation relates
 
-**provisional tax** means provisional tax as defined in section YA 1 of the Income Tax Act 2007
+**provisional tax** means provisional tax as defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
 **public authority** means all instruments of the Crown in respect of the Government of New Zealand, whether departments, Crown entities, State enterprises, or other instruments; and includes offices of Parliament, the Parliamentary Service, and the Office of the Clerk of the House of Representatives; but does not include the Governor-General, members of the Executive Council, Ministers of the Crown, or members of Parliament
 
 **recipient**, in relation to any supply of goods and services, means the person receiving the supply
 
-**refiner of fine metal** means any person who satisfies the Commissioner that, in the regular course of business, that person converts or refines any fine metal:
+**refiner of fine metal** means any person who satisfies the Commissioner that, in the regular course of business, that person converts or refines any fine metal
 
 **registered person** means a person who is registered or is liable to be registered under this Act
 
 **registration number**, in relation to any registered person, means the number allocated to that registered person for the purposes of this Act
 
-**resident** means resident as determined in accordance with sections YD 1 and YD 2 (excluding section YD 2(2)) of the Income Tax Act 2007
+**resident** means resident as determined in accordance with [sections YD 1](../2007/97-income-tax-act-2007.md#DLM1523134) and [YD 2](../2007/97-income-tax-act-2007.md#DLM1523137) (excluding section YD 2(2)) of the Income Tax Act 2007:
 
-Provided that, notwithstanding anything in those sections,—
+provided that, notwithstanding anything in those sections,—
 
 - (a) a person shall be deemed to be resident in New Zealand to the extent that that person carries on, in New Zealand, any taxable activity or any other activity, while having any fixed or permanent place in New Zealand relating to that taxable activity or other activity:
-- (b) a person who is an unincorporated body is deemed to be resident in New Zealand if the body has its centre of administrative management in New Zealand:
+- (b) a person who is an unincorporated body is deemed to be resident in New Zealand if the body has its centre of administrative management in New Zealand
 
-**residential establishment** means any commercial dwelling in which not less than 70 percent of the individuals to whom domestic goods and services are supplied reside, or are expected to reside, for a period of, or in excess of, 4 weeks; and also includes any hospital to the extent that it is used to provide domestic goods and services in a way similar to any such residential establishment:
+**residential establishment** means any commercial dwelling in which not less than 70% of the individuals to whom domestic goods and services are supplied reside, or are expected to reside, for a period of, or in excess of, 4 weeks; and also includes any hospital to the extent that it is used to provide domestic goods and services in a way similar to any such residential establishment
 
-**return** means any return required to be furnished under [Part 3](#DLM83095) of this Act
+**return** means any return required to be furnished under [Part 3](#DLM83095)
 
 **return of income** means a return of income required under [section 33](../1994/166-tax-administration-act-1994.md#DLM351027) of the Tax Administration Act 1994
 
 **revenue from the Crown** means any amount brought to charge from the Crown (not being revenue received from any other public authority) by any public authority for the supply of outputs (within the meaning of the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808)) by that public authority; but does not include—
 
 - (a) any goods and services tax, chargeable in accordance with the provisions of this Act, on the supply of outputs by that public authority:
-- (b) any revenue collected by that public authority as agent on behalf of the Crown:
+- (b) any revenue collected by that public authority as agent on behalf of the Crown
 
 **secondhand goods**, does not include—
 
 - (a) secondhand goods consisting of any fine metal; or
 - (b) secondhand goods which are, or to the extent to which they are, manufactured or made from gold, silver, platinum, or any other substance which, if it were of the required fineness, would be fine metal; or
-- (c) livestock:
+- (c) livestock
 
-**service occupancy agreement** means a licence whereby a person occupies a dwelling for no consideration:
+**service occupancy agreement** means a licence whereby a person occupies a dwelling for no consideration
 
 **services** means anything which is not goods or money
 
@@ -285,27 +287,27 @@ Provided that, notwithstanding anything in those sections,—
 
 **tax** means goods and services tax
 
-**tax file number** has the meaning assigned to that term by section YA 1 of the Income Tax Act 2007
+**tax file number** has the meaning assigned to that term by [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
-**tax fraction** means the fraction calculated in accordance with the following formula
+**tax fraction** means the fraction calculated in accordance with the following formula:
 
-![Image](141-goods-and-services-tax-act-1985/act_nzl_pub.1985_141_bdy_pt.i_s.2_ss.1_dfp.94_eqn.95_gph.96_v1.jpg) a ——————— 100 + a
+![Image](141-goods-and-services-tax-act-1985/act_nzl_pub.1985_141_bdy_pt.i_s.2_ss.1_dfp.94_eqn.95_gph.96_v1.jpg)
 
 where—
 
-- (a) is the rate of tax specified in [section 8(1)](#DLM82299) of this Act:
+*a* is the rate of tax specified in [section 8(1)](#DLM82299)
 
-**tax invoice** means a document provided pursuant to [sections 24](#DLM83975) and [24BA](#DLM1198226) of this Act
+**tax invoice** means a document provided pursuant to [sections 24](#DLM83975) and [24BA](#DLM1198226)
 
-**tax payable** means an amount of tax calculated in accordance with [section 19C](#DLM83461) and [section 20](#DLM83479) of this Act; and includes—
+**tax payable** means an amount of tax calculated in accordance with [section 19C](#DLM83461) and [section 20](#DLM83479); and includes—
 
-- (a) any amount referred to in [section 17(2)](#DLM83435) or [section 51B](#DLM84834) of this Act:
+- (a) any amount referred to in [section 17(2)](#DLM83435) or [section 51B](#DLM84834):
 - (b) any late payment penalty or shortfall penalty:
-- (c) any amount of tax refundable by the Commissioner pursuant to [section 19C](#DLM83461) or [section 20](#DLM83479) of this Act; and, for the purposes of [section 57](#DLM84893), includes interest payable under [Part 7](../1994/166-tax-administration-act-1994.md#DLM354985) of the Tax Administration Act 1994:
+- (c) any amount of tax refundable by the Commissioner pursuant to [section 19C](#DLM83461) or [section 20](#DLM83479); and, for the purposes of [section 57](#DLM84893), includes interest payable under [Part 7](../1994/166-tax-administration-act-1994.md#DLM354985) of the Tax Administration Act 1994
 
-**tax year** means a tax year as defined in section YA 1 of the Income Tax Act 2007
+**tax year** means a tax year as defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
-**taxable period**, in relation to a registered person, means a taxable period determined under [sections 15 to 15E](#DLM83096) of this Act
+**taxable period**, in relation to a registered person, means a taxable period determined under [sections 15 to 15E](#DLM83096)
 
 **taxable supply** means a supply of goods and services in New Zealand that is charged with tax under [section 8](#DLM82299) and includes a supply that [section 11](#DLM82734), [11A](#DLM83012), [11AB](#DLM83035) or [11B](#DLM83039) requires to be charged at the rate of 0%
 
@@ -315,131 +317,120 @@ where—
 
 **telecommunications supplier** means a person whose principal activity is the supply of telecommunications services
 
-**Trustee** includes an executor and administrator; and also includes Public Trust and the Maori Trustee
+**trustee** includes an executor and administrator; and also includes Public Trust and the Māori Trustee
 
-**unconditional gift** means a payment voluntarily made to any non-profit body for the carrying on or carrying out of the purposes of that non-profit body and in respect of which no identifiable direct valuable benefit arises or may arise in the form of a supply of goods and services to the person making that payment, or any other person where that person and that other person are associated persons; but does not include any payment made by the Crown or a public authority:
+**unconditional gift** means a payment voluntarily made to any non-profit body for the carrying on or carrying out of the purposes of that non-profit body and in respect of which no identifiable direct valuable benefit arises or may arise in the form of a supply of goods and services to the person making that payment, or any other person where that person and that other person are associated persons; but does not include any payment made by the Crown or a public authority
 
 **unincorporated body** means an unincorporated body of persons, including a partnership, a joint venture, and the trustees of a trust
 
-**warranty**, in respect of goods supplied, means an undertaking given under the supply agreement to remedy any defect in the goods that appears during a certain period of time after the goods are supplied or before a certain level of usage is reached.
+**warranty**, in respect of goods supplied, means an undertaking given under the supply agreement to remedy any defect in the goods that appears during a certain period of time after the goods are supplied or before a certain level of usage is reached
 
 **working day** means any day of the week other than—
 
 - (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's birthday, and Waitangi Day; and
-- (b) a day in the period commencing with the 25th day of December in any year and ending with the 15th day of January in the following year.
+- (b) a day in the period commencing with 25 December in any year and ending with 15 January in the following year.
 
 (2) For the purposes of this Act, a reference to goods and services includes a reference to goods or services.
 
 <details><summary>Amendment history</summary>
 
-- Section 2(1): amended, by [section 82(2)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70851) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 2(1): amended, on 1 October 2000 (applying on and after 10 October 1996), by [section 82(2)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70851) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 2(1) **additional tax**: repealed, on 26 July 1996 (applying with respect to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing on or after 1 April 1997 (unless necessary for the enforcement of other provisions in this Act)), by [section 2(1)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393227) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
 - Section 2(1) **adjustment period**: inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 4(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123418) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 2(1) **additional tax**: repealed, on 1 April 1997, by [section 2(1)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393227) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
-- Section 2(1) **associated persons**: repealed, on 1 October 2000, by [section 82(3)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70851) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 2(1) **associated persons**: repealed, on 10 October 2000 (applying on 10 October 2000), by [section 82(3)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70851) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 2(1) **associated supply**: inserted, on 3 April 2006, by [section 283(2)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370704) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 2(1) **balance date**: substituted, on 1 October 2007, by [section 283(4)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370704) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 2(1) **challenge**: inserted, on 1 October 1996, by [section 2(2)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393227) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
+- Section 2(1) **challenge**: inserted, on 1 October 1996 (applying on and after 1 October 1996 (unless necessary for the enforcement of other provisions in this Act)), by [section 2(2)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393227) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
 - Section 2(1) **commercial dwelling**: substituted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 4(3)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123418) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 2(1) **Commissioner**: amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
-- Section 2(1) **Commissioner**: amended, on 1 April 1995, by [section 51(1)](../1996/159-taxation-remedial-provisions-act-1996.md#DLM407439) of the Taxation (Remedial Provisions) Act 1996 (1996 No 159).
+- Section 2(1) **Commissioner**: amended, on 1 April 1995 (applying with respect to the tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
 - Section 2(1) **company**: amended, on 1 April 2008, by [section 30](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185187) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
-- Section 2(1) **consideration**: amended, by section 2(1) of the Goods and Services Tax Amendment Act (No 3) 1988 (1988 No 125).
-- Section 2(1) **consideration**: amended, on 3 December 1985, by section 2(4) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 2(1) **consideration**: amended, on 1 October 1988 (applying with respect to payments made on or after 1 October 1988), by section 2(1) of the Goods and Services Tax Amendment Act (No 3) 1988 (1988 No 125).
+- Section 2(1) **consideration**: amended (with effect on 3 December 1985), on 8 August 1986, by section 2(4) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 2(1) **content**: inserted, on 1 July 2003, by [section 152(2)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187107) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 2(1) **credit note**: inserted, on 13 March 1992, by section 2 of the Goods and Services Tax Amendment Act 1992 (1992 No 2).
-- Section 2(1) **dealer in fine metal**: inserted, on 3 December 1992, by section 2(9) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 2(1) **dealer in fine metal**: inserted (with effect on 3 December 1985), on 8 August 1986, by section 2(9) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 2(1) **debit note**: inserted, on 13 March 1992, by section 2 of the Goods and Services Tax Amendment Act 1992 (1992 No 2).
-- Section 2(1) **due date**: substituted by [section 82(4)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70851) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 2(1) **District Commissioner**: repealed (with effect on 1 April 1995), on 2 September 1996, by [section 51(1)](../1996/159-taxation-remedial-provisions-act-1996.md#DLM407439) of the Taxation (Remedial Provisions) Act 1996 (1996 No 159).
+- Section 2(1) **document**: substituted, on 29 August 2011, by [section 235(1)(a)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819781) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 2(1) **due date**: substituted, on 10 October 2000 (applying on and after 10 October 2000), by [section 82(4)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70851) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 2(1) **dwelling**: substituted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 4(4)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123418) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 2(1) **emissions unit**: substituted (with effect on 1 January 2009), on 6 October 2009, by [section 704(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401698) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 2(1) **fine metal**: inserted, on 3 December 1985, by section 2(9) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 2(1) **going concern**: inserted, on 10 April 1995, by section 2(1) of the Goods and Services Tax Amendment Act 1995 (1995 No 22).
-- Section 2(1) **goods**: amended, on 1 January 2005, by [section 140(2)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232924) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003.
+- Section 2(1) **fine metal**: inserted (with effect on 3 December 1985), on 8 August 1986, by section 2(9) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 2(1) **going concern**: inserted, on 10 April 1995 (applying with respect to supplies made pursuant to a contract or agreement entered into on or after 10 April 1995), by section 2(1) of the Goods and Services Tax Amendment Act 1995 (1995 No 22).
+- Section 2(1) **goods**: amended, on 1 January 2005, by [section 140(2)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232924) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 2(1) **hire purchase agreement**: inserted, on 1 April 2005, by [section 139](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213532) of the Credit Contracts and Consumer Finance Act 2003 (2003 No 52).
-- Section 2(1) **hire purchase agreement**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 2(1) **hire purchase agreement**: amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 2(1) **hire purchase agreement**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 2(1) **hospital**: substituted, on 1 October 2002, by [section 58(1)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
 - Section 2(1) **income year**: inserted, on 1 October 2007, by [section 283(5)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370704) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 2(1) **income year**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 2(1) **input tax** paragraph (b): substituted, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27)
-- Section 2(1) **input tax** paragraph (c): amended, on 12 December 1995, by [section 2(2)](../1995/75-goods-and-services-tax-amendment-act-no-2-1995.md#DLM371273) of the Goods and Services Tax Amendment Act (No 2) 1995 (1995 No 75).
-- Section 2(1) **input tax** paragraph (c): amended, on 23 March 1989, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/13-finance-act-1989.md) of the Finance Act 1989 (1989 No 13).
-- Section 2(1) **input tax** paragraph (c): amended, on 22 March 1989, by section 2(2) of the Goods and Services Tax Amendment Act 1989 (1989 No 8)
-- Section 2(1) **input tax** paragraph (c)(i): inserted, on 12 December 1995, by [section 2(2)](../1995/75-goods-and-services-tax-amendment-act-no-2-1995.md#DLM371273) of the Goods and Services Tax Amendment Act (No 2) 1995 (1995 No 75).
-- Section 2(1) **input tax** paragraph (c)(i): amended, on 1 October 1996, by [section 52](../1998/7-taxation-remedial-provisions-act-1998.md#DLM424951) of the Taxation (Remedial Provisions) Act 1998 (1998 No 7).
-- Section 2(1) **input tax** paragraph (c)(ii): inserted, on 12 December 1995, by [section 2(2)](../1995/75-goods-and-services-tax-amendment-act-no-2-1995.md#DLM371273) of the Goods and Services Tax Amendment Act (No 2) 1995 (1995 No 75).
-- Section 2(1) **input tax** proviso: inserted, on 3 December 1985, by section 2(5) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 2(1) **input tax** proviso: amended, on 22 March 1989, by section 2(3) of the Goods and Services Tax Amendment Act 1989 (1989 No 8).
+- Section 2(1) **income year**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 2(1) **input tax**: repealed, on 10 October 2000 (applying on 10 October 2000), by [section 82(3)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70851) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 2(1) **land**: inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 4(5)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123437) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 2(1) **late payment penalty**: inserted, by [section 2(3)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393227) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
-- Section 2(1) **licence to occupy**: inserted, on 1 August 1990, by [section 2(2)](../1990/64-goods-and-services-tax-amendment-act-1990.md#DLM212698) of the Goods and Services Tax Amendment Act 1990 (1990 No 64).
+- Section 2(1) **land**: amended (with effect on 1 April 2011), on 29 August 2011, by [section 235(1)(b)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819781) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 2(1) **late payment penalty**: inserted, on 26 July 1996 (applying with respect to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing on or after 1 April 1997 (unless necessary for the enforcement of other provisions in this Act)), by [section 2(3)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393227) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
+- Section 2(1) **licence to occupy**: inserted, on 1 August 1990 (applying to supplies made on or after 1 August 1990), by [section 2(2)](../1990/64-goods-and-services-tax-amendment-act-1990.md#DLM212698) of the Goods and Services Tax Amendment Act 1990 (1990 No 64).
 - Section 2(1) **local authority**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) **local authority** paragraph (b)(vii): substituted, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
-- Section 2(1) **loyalty programme**: inserted, on 6 October 2009, by [section 704(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401698) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 4).
-- Section 2(1) **member**: inserted, by [section 82(5)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70851) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 2(1) **local authority** paragraph (b)(viii): added, on 1 July 2004, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/57-local-government-auckland-amendment-act-2004.md) of the Local Government (Auckland) Amendment Act 2004 (2004 No 57).
+- Section 2(1) **loyalty programme**: inserted, on 6 October 2009, by [section 704(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401698) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 2(1) **member**: inserted, on 10 October 2000 (applying on and after 10 October 2000), by [section 82(5)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70851) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 2(1) **name**: inserted, on 13 March 1992, by section 2 of the Goods and Services Tax Amendment Act 1992 (1992 No 2).
-- Section 2(1) **new fine metal**: inserted, on 3 December 1985, by section 2(9) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 2(1) **New Zealand**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 2(1) **New Zealand**: amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 2(1) **New Zealand**: amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 2(1) **new fine metal**: inserted (with effect on 3 December 1985), on 8 August 1986, by section 2(9) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 2(1) **New Zealand**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 2(1) **New Zealand unit**: repealed (with effect on 1 January 2009), on 6 October 2009, by [section 704(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401698) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 2(1) **non-profit body**: amended, on 1 July 1994, by [section 2(b)](../1994/77-goods-and-services-tax-amendment-act-1994.md#DLM333514) of the Goods and Services Tax Amendment Act 1994 (1994 No 77).
+- Section 2(1) **non-profit body** paragraph (b): amended (with effect on 1 July 1994), on 14 September 1994, by [section 2(b)](../1994/77-goods-and-services-tax-amendment-act-1994.md#DLM333514) of the Goods and Services Tax Amendment Act 1994 (1994 No 77).
 - Section 2(1) **non-resident**: inserted, on 25 November 2003, by [section 140(3)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232924) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 2(1) **Office of Parliament**: inserted, on 1 July 1991, by section 2(2) of the Goods and Services Tax Amendment Act 1991 (1991 No 11).
 - Section 2(1) **Office of Parliament** paragraph (b): repealed, on 1 July 1993, by [section 129(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 (1993 No 28).
-- Section 2(1) **Officer of the Department**: inserted, on 1 April 1995, by [section 51(2)](../1996/159-taxation-remedial-provisions-act-1996.md#DLM407439) of the Taxation (Remedial Provisions) Act 1996 (1996 No 159).
-- Section 2(1) **Partnership** and **Partner**: inserted, on 10 October 2000, by [section 82(6)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70851) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 2(1) **penal tax**: repealed, by [section 2(4)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393227) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
+- Section 2(1) **officer of the department**: inserted (with effect on 1 April 1995), on 2 September 1996, by [section 51(2)](../1996/159-taxation-remedial-provisions-act-1996.md#DLM407439) of the Taxation (Remedial Provisions) Act 1996 (1996 No 159).
+- Section 2(1) **partnership** and **partner**: inserted, on 10 October 2000 (applying on and after 10 October 2000), by [section 82(6)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70851) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 2(1) **penal tax**: repealed, on 26 July 1996 (applying with respect to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing on or after 1 April 1997 (unless necessary for the enforcement of other provisions in this Act)), by [section 2(4)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393227) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
 - Section 2(1) **percentage actual use**: inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 4(6)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123438) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 2(1) **percentage difference**: inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 4(6)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123438) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 2(1) **percentage intended use**: inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 4(6)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123438) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 2(1) **previous actual use**: inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 4(6)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123438) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 2(1) **principal place of residence**: inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 4(7)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123439) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 2(1) **principal place of residence**: amended (with effect from 1 April 2011), on 29 August 2011, by [section 235(1)(c)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819781) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 2(1) **provisional tax**: inserted, on 1 October 2007, by [section 283(6)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370704) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 2(1) **provisional tax**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 2(1) **public authority**: amended (with effect on 1 August 1988), on 6 October 2009, by [section 704(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401698) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 2(1) **public authority**: amended (with effect on 1 October 1986), on 6 October 2009, by [section 704(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401698) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 2(1) **provisional tax**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 2(1) **public authority**: amended (with effect in relation to the Parliamentary Service on 1 October 1986 and in relation to the Office of the Clerk of the House of Representatives on 1 August 1988), on 6 October 2009, by [section 704(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401698) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 2(1) **public authority**: amended, on 10 April 1995, by section 2(2)(a) of the Goods and Services Tax Amendment Act 1995 (1995 No 22).
-- Section 2(1) **public authority**: amended, on 1 July 1991, by section 2(3) of the Goods and Services Tax Amendment Act 1991 (1991 No 11).
-- Section 2(1) **refiner of fine metal**: inserted, on 3 December 1985, by section 2(9) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 2(1) **resident**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 2(1) **resident**: amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 2(1) **resident**: amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
-- Section 2(1) **resident** proviso: substituted, on 3 December 1985, by section 2(6) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 2(1) **refiner of fine metal**: inserted (with effect on 3 December 1985), on 8 August 1986, by section 2(9) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 2(1) **resident**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 2(1) **resident** proviso: substituted (with effect on 3 December 1985), on 8 August 1986, by section 2(6) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 2(1) **resident** proviso: amended, on 21 December 2004, by [section 144(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326441) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 2(1) **resident** proviso paragraph (b): substituted, by [section 82(7)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70851) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 2(1) **residential establishment**: inserted, on 3 December 1985, by section 2(9) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 2(1) **resident** proviso paragraph (b): substituted, on 10 October 2000 (applying on and after 10 October 2000), by [section 82(7)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70851) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 2(1) **residential establishment**: inserted (with effect on 3 December 1985), on 8 August 1986, by section 2(9) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 2(1) **return of income**: inserted, on 1 October 2007, by [section 283(7)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370704) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 2(1) **revenue from the Crown**: substituted, on 1 July 1989, by section 2(1) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
+- Section 2(1) **revenue from the Crown**: substituted (with effect on 1 July 1989), on 19 December 1989 (applying to supplies made on or after 1 July 1989), by section 2(1) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
 - Section 2(1) **revenue from the Crown**: amended, on 10 April 1995, by section 2(2)(b) of the Goods and Services Tax Amendment Act 1995 (1995 No 22).
-- Section 2(1) **secondhand goods**: substituted, on 24 March 1988, by section 2(1) of the Goods and Services Tax Amendment Act 1988 (1988 No 7).
-- Section 2(1) **secondhand goods** paragraph (b): amended, on 22 March 1989, by section 2(4) of the Goods and Services Tax Amendment Act 1989 (1989 No 8).
-- Section 2(1) **secondhand goods** paragraph (c): inserted, on 22 March 1989, by section 2(4) of the Goods and Services Tax Amendment Act 1989 (1989 No 152).
-- Section 2(1) **service occupancy agreement**: inserted, on 22 March 1989, by section 2(2) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
-- Section 2(1) **shortfall penalty**: inserted, by [section 2(5)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393227) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
+- Section 2(1) **secondhand goods**: substituted, on 24 March 1988 (applying to supplies made on or after 24 March 1988), by section 2(1) of the Goods and Services Tax Amendment Act 1988 (1988 No 7).
+- Section 2(1) **secondhand goods** paragraph (b): amended, on 22 March 1989 (applying to supplies made on or after 22 March 1989), by section 2(4) of the Goods and Services Tax Amendment Act 1989 (1989 No 8).
+- Section 2(1) **secondhand goods** paragraph (c): added, on 22 March 1989 (applying to supplies made on or after 22 March 1989), by section 2(4) of the Goods and Services Tax Amendment Act 1989 (1989 No 8).
+- Section 2(1) **service occupancy agreement**: inserted, on 19 December 1989, by section 2(2) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
+- Section 2(1) **shortfall penalty**: inserted, on 26 July 1996 (applying with respect to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing on or after 1 April 1997 (unless necessary for the enforcement of other provisions in this Act)), by [section 2(5)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393227) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
 - Section 2(1) **tax file number**: inserted, on 23 September 1997, by [section 109](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412952) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
-- Section 2(1) **tax file number**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 2(1) **tax file number**: amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 2(1) **tax file number**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 2(1) **tax invoice**: amended, on 19 December 2007, by [section 271(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172269) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 2(1) **tax payable**: amended, by [section 2(7)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393227) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
 - Section 2(1) **tax payable**: amended, on 1 April 1991, by section 2(4) of the Goods and Services Tax Amendment Act 1991 (1991 No 11).
-- Section 2(1) **tax payable** paragraph (a): amended, on 21 December 2004, by [section 144(2)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326441) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 2(1) **tax payable** paragraph (b): substituted, by [section 2(6)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393227) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
-- Section 2(1) **tax payable** paragraph (c): inserted, on 3 December 1985, by section 2(8) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 2(1) **tax payable** paragraph (a): amended, on 21 December 2004 (applying for taxable periods beginning on or after 1 April 2005), by [section 144(2)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326441) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 2(1) **tax payable** paragraph (b): substituted, on 26 July 1996 (applying with respect to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing on or after 1 April 1997 (unless necessary for the enforcement of other provisions in this Act)), by [section 2(6)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393227) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
+- Section 2(1) **tax payable** paragraph (c): added (with effect on 3 December 1985), on 8 August 1986, by section 2(8) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 2(1) **tax payable** paragraph (c): amended, on 26 July 1996 (applying with respect to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing on or after 1 April 1997 (unless necessary for the enforcement of other provisions in this Act)), by [section 2(7)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393227) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
+- Section 2(1) **tax payable** paragraph (c): amended, on 1 April 1991, by section 2(4) of the Goods and Services Tax Amendment Act 1991 (1991 No 11).
 - Section 2(1) **tax year**: inserted, on 1 October 2007, by [section 283(8)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370704) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 2(1) **tax year**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 2(1) **tax year**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 2(1) **taxable period**: amended, on 1 October 2007, by [section 283(9)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370704) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 2(1) **taxable period**: amended, on 17 March 1988 by [section 2(2)](../1988/15-goods-and-services-tax-amendment-act-no-2-1988.md#DLM128766) of the Goods and Services Tax Amendment Act (No 2) 1988 (1988 No 15).
-- Section 2(1) **taxable supply**: substituted by [section 82(8)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70851) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 2(1) **taxable supply**: substituted, on 10 October 2000 (applying on and after 10 October 2000), by [section 82(8)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70851) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 2(1) **taxable supply**: amended, on 1 July 2003, by [section 152(3)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187107) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 2(1) **Taxation Review Authority**: amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 2(1) **Taxation Review Authority**: amended, on 1 April 1995 (applying with respect to the tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
 - Section 2(1) **telecommunications services**: inserted, on 1 July 2003, by [section 152(4)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187107) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 2(1) **telecommunications supplier**: inserted, on 1 July 2003, by [section 152(4)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187107) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 2(1) **trustee**: amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 2(1) **trustee**: amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
-- Section 2(1) **unconditional gift**: inserted, on 3 December 1985, by section 2(9) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 2(1) **unconditional gift**: amended, on 22 June 1987, by section 2(1) of the Goods and Services Tax Amendment Act 1987 (1987 No 103).
-- Section 2(1) **unincorporated body**: inserted, by [section 82(9)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70851) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 2(1) **warranty**: inserted, by [section 96(1)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149764) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 2(1) **unconditional gift**: inserted (with effect on 3 December 1985), on 8 August 1986, by section 2(9) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 2(1) **unconditional gift**: amended (with effect on 3 December 1985), on 22 June 1987 (applying to supplies made on or after 3 December 1985), by section 2(1) of the Goods and Services Tax Amendment Act 1987 (1987 No 103).
+- Section 2(1) **unincorporated body**: inserted, on 10 October 2000 (applying on and after 10 October 2000), by [section 82(9)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70851) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 2(1) **warranty**: inserted, on 17 October 2002 (applying on and after 1 August 2002), by [section 96(1)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149764) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 
 </details>
 
@@ -449,7 +440,7 @@ where—
 
 (1) In this Act, **associated persons** or persons associated with each other are—
 
-- (a)
+- (a) two companies if a group of persons—
   - (i) has voting interests in each of those companies of 50% or more when added together; or
   - (ii) has market value interests in each of those companies of 50% or more when added together and a market value circumstance exists in respect of either company; or
   - (iii) has control of each of those companies by any other means whatsoever:
@@ -478,13 +469,13 @@ where—
   - (i) person B is associated with a third person (person C) under any one of paragraphs (a) to (h); and
   - (ii) person C is associated with person A under any one of paragraphs (a) to (h).
 
-(2) For the purpose of subsection (1)(a), **group of persons** has the meaning set out in section YA 1 of the Income Tax Act 2007.
+(2) For the purpose of subsection (1)(a), **group of persons** has the meaning set out in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007.
 
 (3) For the purpose of subsection (1)(a) and (1)(b)—
 
-- (a) **market value circumstance** has the meaning set out in section YA 1 of the Income Tax Act 2007, as if the reference to this Act in paragraph (e) of the definition were to “the Goods and Services Tax Act 1985”:
-- (b) **market value interest** has the meaning set out in paragraph (a) of the definition of **market value interest** in section YA 1 of the Income Tax Act 2007:
-- (c) **voting interest** has the meaning set out in paragraph (a) of the definition of **voting interest** in section YA 1 of the Income Tax Act 2007.
+- (a) **market value circumstance** has the meaning set out in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007, as if the reference to “this Act” in paragraph (e) of the definition were to “the Goods and Services Tax Act 1985”:
+- (b) **market value interest** has the meaning set out in paragraph (a) of the definition of **market value interest** in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007:
+- (c) **voting interest** has the meaning set out in paragraph (a) of the definition of **voting interest** in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007.
 
 (4) For the purpose of subsection (1)(a) and (1)(b), if a person (person A) and another person (person B) are **associated persons** under any of subsection (1)(c) to (1)(i), person A is treated as holding anything held by person B.
 
@@ -496,41 +487,37 @@ where—
 - (b) persons are connected by marriage, civil union or de facto relationship if one is in a marriage, civil union or de facto relationship with the other or with a person who is connected by blood relationship to the other:
 - (c) persons are connected by adoption if one has been adopted as the child of the other or as a child of a person who is within the first degree of relationship to the other.
 
-(7) For the purpose of subsection (1)(g) and (1)(h), **settlor** has the meaning set out in section YA 1 of the Income Tax Act 2007.
+(7) For the purpose of subsection (1)(g) and (1)(h), **settlor** has the meaning set out in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007.
 
 (8) Subsection (1)(i) does not apply if 2 persons (persons A and B) are both associated with a third person (person C) under subsection (1)(c).
 
 <details><summary>Amendment history</summary>
 
-- Section 2A: inserted, by [section 83(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70862) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 2A: inserted, on 10 October 2000 (applying on and after 10 October 2000), by [section 83(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70862) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 2A(1)(bb): inserted, on 1 January 2005, by [section 141](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232927) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 2A(1)(c): substituted, on 26 April 2005, by [section 3(1)](../2005/9-goods-and-services-tax-amendment-act-2005.md#DLM335510) of the Goods and Services Tax Amendment Act 2005 (2005 No 9).
 - Section 2A(1)(c)(iv): repealed, on 18 December 2006, by [section 211(a)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401648) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 2A(1)(cb): inserted, on 18 December 2006, by [section 211(b)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401648) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 2A(1)(f): substituted, on 8 December 2009, by [section 145(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226670) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section 2A(1)(g): substituted, by [section 61(1)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86462) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
+- Section 2A(1)(g): substituted, on 27 March 2001 (applying on and after 10 October 2000), by [section 61(1)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86462) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
 - Section 2A(1)(h): substituted, on 8 December 2009, by [section 145(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226670) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section 2A(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 2A(2): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 2A(3)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 2A(3)(a): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 2A(3)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 2A(3)(b): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 2A(3)(c): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 2A(3)(c): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 2A(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 2A(3)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 2A(3)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 2A(3)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 2A(3)(c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 2A(5): repealed, on 26 April 2005, by [section 3(1)](../2005/9-goods-and-services-tax-amendment-act-2005.md#DLM335510) of the Goods and Services Tax Amendment Act 2005 (2005 No 9).
 - Section 2A(6): amended, on 26 April 2005, by [section 3(1)](../2005/9-goods-and-services-tax-amendment-act-2005.md#DLM335510) of the Goods and Services Tax Amendment Act 2005 (2005 No 9).
 - Section 2A(6)(b): substituted, on 1 April 2007, by [section 3(2)](../2005/9-goods-and-services-tax-amendment-act-2005.md#DLM335510) of the Goods and Services Tax Amendment Act 2005 (2005 No 9).
-- Section 2A(7): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 2A(7): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 2A(7): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
 <a id="DLM81823"></a>
 
-#### 3 Meaning of term **financial services**
+#### 3 Meaning of term financial services
 
-(1) For the purposes of this Act, the term **financial services** means any one or more of the following activities:
+(1) For the purposes of this Act, the term **financial services** means any 1 or more of the following activities:
 
 - (a) the exchange of currency (whether effected by the exchange of bank notes or coin, by crediting or debiting accounts, or otherwise):
 - (b) the issue, payment, collection, or transfer of ownership of a cheque or letter of credit:
@@ -539,7 +526,7 @@ where—
 - (e) underwriting or sub-underwriting the issue of an equity security, debt security, or participatory security:
 - (f) the provision of credit under a credit contract:
 - (g) the renewal or variation of a debt security, equity security, participatory security, or credit contract:
-- (h) the provision, taking, variation, or release of a guarantee, indemnity, security, or bond in respect of the performance of obligations under a cheque, credit contract, equity security, debt security, or participatory security, or in respect of the activities specified in paragraphs (b) to (g) of this subsection:
+- (h) the provision, taking, variation, or release of a guarantee, indemnity, security, or bond in respect of the performance of obligations under a cheque, credit contract, equity security, debt security, or participatory security, or in respect of the activities specified in paragraphs (b) to (g):
 - (i) the provision, or transfer of ownership, of a life insurance contract or the provision of re-insurance in respect of any such contract:
 - (j) the provision, or transfer of ownership, of an interest in a superannuation scheme, or the management of a superannuation scheme:
 - (k) the provision or assignment of a futures contract through a defined market or at arm's length if—
@@ -548,7 +535,7 @@ where—
   - (iii) the contract provides for the delivery of money:
 - (kaa) the provision of a financial option:
 - (ka) the payment or collection of any amount of interest, principal, dividend, or other amount whatever in respect of any debt security, equity security, participatory security, credit contract, contract of life insurance, superannuation scheme, or futures contract:
-- (l) agreeing to do, or arranging, any of the activities specified in paragraphs (a) to (ka) of this subsection, other than advising thereon:
+- (l) agreeing to do, or arranging, any of the activities specified in paragraphs (a) to (ka), other than advising thereon:
 - (m) the investment in an entity, if—
   - (i) the investment is in an equity security equal to or greater than 10% of all equity securities issued by the entity or in a participatory security equal to or greater than 10% of all participatory securities issued by the entity; and
   - (ii) the investment allows the investor, or a person acting on behalf of the investor, to influence the management of the business of the entity:
@@ -571,9 +558,9 @@ where—
 - (a) the provision of any financial clearing system which may form part of a settlement process; and
 - (b) the posting of transactions to customers' accounts; and
 - (c) the maintenance of those customers' accounts; and
-- (d) the provision of any ancillary services (such as network management, software support and development) supplied in relation to the services referred to in any of paragraphs (a), (b), and (c) of this definition,—
+- (d) the provision of any ancillary services (such as network management, software support and development) supplied in relation to the services referred to in any of paragraphs (a), (b), and (c),—
 
-but does not include the services referred to in paragraphs (a) to (d) of this definition where those services are supplied by a supplier of a financial service and are reasonably incidental and necessary to the supply of that financial service by that supplier of the financial service
+but does not include the services referred to in paragraphs (a) to (d) where those services are supplied by a supplier of a financial service and are reasonably incidental and necessary to the supply of that financial service by that supplier of the financial service
 
 **life insurance contract** means a contract lawfully entered into to the extent that it places a sum or sums at risk upon the contingency of the termination or continuance of human life, marriage, civil union or de facto relationship, or the birth of a child, but not to the extent that it provides for entitlements under Schedule 1, Part 5 of the Accident Insurance Act 1998 (which relates to entitlements arising from fatal injuries)
 
@@ -581,7 +568,7 @@ but does not include the services referred to in paragraphs (a) to (d) of this d
 
 **superannuation scheme** means a superannuation scheme as defined in the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md).
 
-(3) Notwithstanding subsection (2) of this section, the terms **debt security**, **equity security**, and **participatory security** do not include any of the following:
+(3) Notwithstanding subsection (2), the terms **debt security**, **equity security**, and **participatory security** do not include any of the following:
 
 - (a) a life insurance contract or any other contract of insurance:
 - (b) *\[Repealed\]*
@@ -601,25 +588,24 @@ but does not include the services referred to in paragraphs (a) to (d) of this d
 
 <details><summary>Amendment history</summary>
 
-- Section 3(1)(k): substituted, by [section 83(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70862) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 3(1)(kaa): inserted, by [section 83(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70862) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 3(1)(ka): inserted, on 3 December 1985, by section 3(1) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 3(1)(l): amended, on 18 December 2006, by [section 212](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401651) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81)
-- Section 3(1)(l): amended, on 3 December 1985, by section 3(2) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 3(1)(k): substituted, on 10 October 2000 (applying on and after 10 October 2000), by [section 84(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70872) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 3(1)(kaa): inserted, on 10 October 2000 (applying on and after 10 October 2000), by [section 84(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70872) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 3(1)(ka): inserted (with effect on 3 December 1985), on 8 August 1986, by section 3(1) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 3(1)(l): amended, on 18 December 2006, by [section 212](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401651) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 3(1)(l): amended (with effect on 3 December 1985), on 8 August 1986, by section 3(2) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 3(1)(m): added, on 18 December 2006, by [section 212](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401651) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 3(1)(n): added, on 18 December 2006, by [section 212](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401651) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Section 3(2) **credit contract**: substituted, on 1 April 2005, by [section 284(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370719) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 3(2) **general accounting and record package services**: inserted, on 19 December 1989, by section 3(1) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
-- Section 3(2) **life insurance contract**: substituted by [section 78(1)](../1999/98-taxation-remedial-matters-act-1999.md#DLM39099) of the Taxation (Remedial Matters) Act 1999 (1999 No 98).
+- Section 3(2) **credit contract**: substituted (with effect on 1 April 2005), on 3 April 2006, by [section 284(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370719) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 3(2) **general accounting and record package services**: inserted, on 19 December 1989 (applying to supplies made on or after 19 December 1989), by section 3(1) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
+- Section 3(2) **life insurance contract**: substituted, on 8 September 1999 (applying on and after 1 April 1999), by [section 78(1)](../1999/98-taxation-remedial-matters-act-1999.md#DLM39099) of the Taxation (Remedial Matters) Act 1999 (1999 No 98).
 - Section 3(2) **life insurance contract**: amended, on 1 April 2007, by [section 3(2)](../2005/9-goods-and-services-tax-amendment-act-2005.md#DLM335510) of the Goods and Services Tax Amendment Act 2005 (2005 No 9).
-- Section 3(2) **life insurance contract**: amended, on 26 April 2005, by [section 3(1)](../2005/9-goods-and-services-tax-amendment-act-2005.md#DLM335510) of the Goods and Services Tax Amendment Act 2005 (2005 No 9).
-- Section 3(2) **superannuation scheme**: substituted, on 1 July 1989, by [section 2(3)](../1990/64-goods-and-services-tax-amendment-act-1990.md#DLM212698) of the Goods and Services Tax Amendment Act 1990 (1990 No 64).
-- Section 3(3)(b): repealed, on 3 April 2006, by [section 284(2)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370719) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 3(3)(c): amended, on 1 July 1994, by [section 142](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232928) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 3(3B): inserted, on 1 April 2005, by [section 284(3)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370719) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 3(3C): inserted, on 1 April 2005, by [section 284(3)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370719) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 3(4): substituted, by [section 83(2)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70862) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 3(5): added, on 19 December 1989, by section 3(2) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
+- Section 3(2) **superannuation scheme**: substituted, on 1 August 1990, by [section 2(3)](../1990/64-goods-and-services-tax-amendment-act-1990.md#DLM212698) of the Goods and Services Tax Amendment Act 1990 (1990 No 64).
+- Section 3(3)(b): repealed, on 3 April 2006 (applying for supplies of financial services that are made on or after 3 April 2006), by [section 284(2)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370719) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 3(3)(c): amended (with effect on 1 July 1994), on 25 November 2003, by [section 142](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232928) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 3(3B): inserted (with effect on 1 April 2005), on 3 April 2006, by [section 284(3)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370719) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 3(3C): inserted (with effect on 1 April 2005), on 3 April 2006, by [section 284(3)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370719) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 3(4): substituted, on 10 October 2000 (applying on and after 10 October 2000), by [section 84(2)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70872) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 3(5): added, on 19 December 1989 (applying to supplies made on or after 19 December 1989), by section 3(2) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
 
 </details>
 
@@ -627,7 +613,7 @@ but does not include the services referred to in paragraphs (a) to (d) of this d
 
 #### 3A Meaning of input tax
 
-(1) **input tax**, in relation to a registered person, means—
+(1) **Input tax**, in relation to a registered person, means—
 
 - (a) tax charged under [section 8(1)](#DLM82299) on a supply of goods or services acquired by the person:
 - (b) tax levied under [section 12(1)](#DLM83048) on goods entered for home consumption under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) by the person:
@@ -640,8 +626,8 @@ but does not include the services referred to in paragraphs (a) to (d) of this d
   - (i) is a non-resident; and
   - (ii) has previously supplied the goods to a registered person who has entered them for home consumption under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md); and
 - (c) the goods acquired by the person for making taxable supplies are either—
-  - (i) not charged with tax at the rate of 0% under [section 11A(1)(q)](#DLM83012) or (r); or
-  - (ii) charged with tax at the rate of 0% under [section 11A(1)(q)](#DLM83012) or (r) and, before the acquisition, have never been owned or used by the person or an associated person.
+  - (i) not charged with tax at the rate of 0% under [section 11A(1)(q) or (r)](#DLM83012); or
+  - (ii) charged with tax at the rate of 0% under [section 11A(1)(q) or (r)](#DLM83012) and, before the acquisition, have never been owned or used by the person or an associated person.
 
 (3) The amount of input tax is—
 
@@ -650,7 +636,7 @@ but does not include the services referred to in paragraphs (a) to (d) of this d
   - (ii) the tax fraction of the purchase price; and
   - (iii) the tax fraction of the open market value of the supply; or
 - (b) if the supplier and the recipient are associated persons and the supplier is deemed to have made a supply of the goods under [section 5(3)](#DLM81877) that has been valued under [section 10(7A)](#DLM82442), the lesser of—
-  - (i) the tax fraction of the open market value of the deemed supply under section 5(3); and
+  - (i) the tax fraction of the open market value of the deemed supply under [section 5(3)](#DLM81877); and
   - (ii) the tax fraction of the purchase price; and
   - (iii) the tax fraction of the open market value of the supply; or
 - (c) if the supplier and the recipient are associated persons and the supplier is deemed to have made a supply of the goods under [section 5(3)](#DLM81877) that has been valued under [section 10(8)](#DLM82442), the lesser of—
@@ -677,11 +663,11 @@ but does not include the services referred to in paragraphs (a) to (d) of this d
 
 <details><summary>Amendment history</summary>
 
-- Section 3A: inserted, by [section 85(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70874) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 3A(1)(a): substituted, on 1 April 2011, by [section 5(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123437) of the  Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 3A(1)(b): substituted, on 1 April 2011, by [section 5(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123437) of the  Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 3A: inserted, on 10 October 2000 (applying to supplies made on and after 10 October 2000), by [section 85(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70874) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 3A(1)(a): substituted, on 1 April 2011, by [section 5(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123437) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 3A(1)(b): substituted, on 1 April 2011, by [section 5(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123437) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 3A(2)(b)(i): substituted, on 25 November 2003, by [section 143(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232929) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 3A(2)(c): substituted, on 1 April 2011, by [section 5(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123437) of the  Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 3A(2)(c): substituted, on 1 April 2011, by [section 5(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123437) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 3A(3B): inserted, on 1 April 2011, by [section 5(3)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123437) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 3A(3C): inserted, on 1 April 2011, by [section 5(3)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123437) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 3A(4A): repealed, on 1 April 2011, by [section 5(4)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123437) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
@@ -690,40 +676,40 @@ but does not include the services referred to in paragraphs (a) to (d) of this d
 
 <a id="DLM81873"></a>
 
-#### 4 Meaning of term **open market value**
+#### 4 Meaning of term open market value
 
 (1) For the purposes of this section—
 
 - (a) the term **similar supply**, in relation to a supply of goods and services, means any other supply of goods and services that, in respect of the characteristics, quality, quantity, functional components, materials, and reputation of the goods and services first mentioned, is the same as, or closely or substantially resembles, that supply of goods and services:
-- (b) the open market value of a supply shall include any goods and services tax charged pursuant to [section 8(1)](#DLM82299) of this Act on that supply.
+- (b) the open market value of a supply shall include any goods and services tax charged pursuant to [section 8(1)](#DLM82299) on that supply.
 
 (2) For the purposes of this Act, the open market value of any supply of goods and services at any date shall be the consideration in money which the supply of those goods and services would generally fetch if supplied in similar circumstances at that date in New Zealand, being a supply freely offered and made between persons who are not associated persons.
 
-(3) Where the open market value of any supply of goods and services cannot be determined under subsection (2) of this section, the open market value shall be the consideration in money which a similar supply would generally fetch if supplied in similar circumstances at that date in New Zealand, being a supply freely offered and made between persons who are not associated persons.
+(3) Where the open market value of any supply of goods and services cannot be determined under subsection (2), the open market value shall be the consideration in money which a similar supply would generally fetch if supplied in similar circumstances at that date in New Zealand, being a supply freely offered and made between persons who are not associated persons.
 
-(4) Where the open market value of any supply of goods and services cannot be determined pursuant to subsection (2) or subsection (3) of this section, the open market value shall be determined in accordance with a method approved by the Commissioner which provides a sufficiently objective approximation of the consideration in money which could be obtained for that supply of those goods and services.
+(4) Where the open market value of any supply of goods and services cannot be determined pursuant to subsection (2) or subsection (3), the open market value shall be determined in accordance with a method approved by the Commissioner which provides a sufficiently objective approximation of the consideration in money which could be obtained for that supply of those goods and services.
 
 (5) For the purposes of this Act the open market value of any consideration, not being consideration in money, for a supply of goods and services shall be ascertained in the same manner, with any necessary modifications, as the open market value of any supply of goods and services is ascertained pursuant to the foregoing provisions of this section.
 
 <details><summary>Amendment history</summary>
 
-- Section 4(1)(b): substituted, on 3 December 1985, by section 4 of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 4(3): amended, on 24 March 1988, by section 3 of the Goods and Services Tax Amendment Act 1988 (1988 No 7).
+- Section 4(1)(b): substituted (with effect on 3 December 1985), on 8 August 1986, by section 4 of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 4(3): amended, on 24 March 1988 (applying to supplies made on or after 24 March 1988), by section 3 of the Goods and Services Tax Amendment Act 1988 (1988 No 7).
 
 </details>
 
 <a id="DLM81877"></a>
 
-#### 5 Meaning of term **supply**
+#### 5 Meaning of term supply
 
 (1) For the purposes of this Act, the term **supply** includes all forms of supply.
 
-(2) For the purposes of this Act, where any goods acquired (whether in terms of a hire purchase agreement or otherwise) or produced by a person (that person being referred to hereafter in this subsection as the first person) are sold, under a power exercisable by another person (that person being referred to hereafter in this subsection as the second person), in or towards the satisfaction of a debt owed by the first person, those goods shall be deemed to be supplied in the course or furtherance of a taxable activity carried on by the first person (being deemed a registered person), unless—
+(2) For the purposes of this Act, where any goods acquired (whether in terms of a hire purchase agreement or otherwise) or produced by a person (that person being referred to hereafter in this subsection as the **first person**) are sold, under a power exercisable by another person (that person being referred to hereafter in this subsection as the **second person**), in or towards the satisfaction of a debt owed by the first person, those goods shall be deemed to be supplied in the course or furtherance of a taxable activity carried on by the first person (being deemed a registered person), unless—
 
 - (a) the first person has furnished, to the second person, a statement in writing that the supply of those goods would not be a taxable supply if those goods were sold by the first person (notwithstanding that the first person may not be the owner of those goods), and stating fully the reasons why that supply would not be a taxable supply; or
-- (b) where the second person has been unable to obtain the written statement referred to in paragraph (a) of this subsection, that person may determine, in relation to any reasonable information held, that the supply of those goods would not have been a taxable supply if those goods had been sold by the first person (notwithstanding that the first person may not be the owner of those goods).
+- (b) where the second person has been unable to obtain the written statement referred to in paragraph (a), that person may determine, in relation to any reasonable information held, that the supply of those goods would not have been a taxable supply if those goods had been sold by the first person (notwithstanding that the first person may not be the owner of those goods).
 
-(3) For the purposes of this Act, where a person ceases to be a registered person, any goods and services then forming part of the assets of a taxable activity carried on by that person shall be deemed to be supplied by that person in the course of that taxable activity at a time immediately before that person ceases to be a registered person, unless the taxable activity is carried on by another person who, pursuant to [section 58](#DLM85203) of this Act, is deemed to be a registered person.
+(3) For the purposes of this Act, where a person ceases to be a registered person, any goods and services then forming part of the assets of a taxable activity carried on by that person shall be deemed to be supplied by that person in the course of that taxable activity at a time immediately before that person ceases to be a registered person, unless the taxable activity is carried on by another person who, pursuant to [section 58](#DLM85203), is deemed to be a registered person.
 
 (3A) *\[Repealed\]*
 
@@ -731,12 +717,12 @@ but does not include the services referred to in paragraphs (a) to (d) of this d
 
 (5) For the purposes of this Act, any contract that is a layby sale to which the [Layby Sales Act 1971](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/80-layby-sales-act-1971.md) applies shall not constitute a supply of goods and services unless the goods which are the subject of the contract are delivered to the buyer and the property therein is transferred to the buyer:
 
-Provided that a supply of services shall, in respect of any such contract, be deemed to have taken place where—
+provided that a supply of services shall, in respect of any such contract, be deemed to have taken place where—
 
 - (a) a layby sale is cancelled pursuant to the [Layby Sales Act 1971](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/80-layby-sales-act-1971.md); and
 - (b) the seller either—
   - (i) retains any amount paid to the seller to recoup that seller's selling costs in respect of the layby sale; or
-  - (ii) recovers any amount (including, or in addition to, the amount referred to in subparagraph (i) of this paragraph) from the buyer,—
+  - (ii) recovers any amount (including, or in addition to, the amount referred to in subparagraph (i)) from the buyer,—
 
   pursuant to [section 9(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/80-layby-sales-act-1971.md) of the Layby Sales Act 1971.
 
@@ -752,7 +738,7 @@ Provided that a supply of services shall, in respect of any such contract, be de
 - (b) a payment made by a waste disposal facility operator to the Secretary for the Ministry for the Environment; and
 - (c) a payment made by the Secretary to a funding recipient or territorial authority to fund waste minimisation activities in the community as described in [section 30](../2008/89-waste-minimisation-act-2008.md#DLM1154598) of the Waste Minimisation Act 2008.
 
-(6B) For the purposes of this Act, any amount of road user charge paid on or after the 26th day of April 1993 pursuant to [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md) of the Road User Charges Act 1977 shall be deemed to be a consideration for a supply of services in the course or furtherance of a taxable activity carried on by the New Zealand Transport Agency.
+(6B) For the purposes of this Act, any amount of road user charge paid on or after 26 April 1993 pursuant to [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md) of the Road User Charges Act 1977 shall be deemed to be a consideration for a supply of services in the course or furtherance of a taxable activity carried on by the New Zealand Transport Agency.
 
 (6C) For the purposes of this Act, the amount of any deposit specified in, and paid under, [section 127A](../1993/87-electoral-act-1993.md#DLM309440) or [section 144](../1993/87-electoral-act-1993.md#DLM309498) or [section 146F](../1993/87-electoral-act-1993.md#DLM309617) of the Electoral Act 1993 is deemed to be consideration (inclusive of tax) for a supply of services by the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518) in the course or furtherance of a taxable activity, and that supply is deemed to take place when and if the deposit is forfeited under section 127A(3) or section 144(3) or section 146F(3) of that Act.
 
@@ -765,15 +751,15 @@ Provided that a supply of services shall, in respect of any such contract, be de
 
 that payment shall be deemed to be consideration for a supply of goods and services by the person to whom or for whose benefit the payment is made in the course or furtherance of that person's taxable activity.
 
-(6E) For the purposes of subsection (6D) of this section, the term **payment in the nature of a grant or subsidy**—
+(6E) For the purposes of subsection (6D), the term **payment in the nature of a grant or subsidy**—
 
 - (a) includes—
   - (i) any suspensory loan or advance, when that loan or advance becomes non-repayable by reason of its conditions for non-repayment being satisfied; and
-  - (ii) any payment in the nature of a grant or subsidy of a kind that is declared by the Governor-General by Order in Council to be a taxable grant or subsidy for the purposes of subsection (6D) of this section, being a payment that, but for such declaration, would be excluded from this definition by virtue of paragraph (b)(ii) of this subsection:
+  - (ii) any payment in the nature of a grant or subsidy of a kind that is declared by the Governor-General by Order in Council to be a taxable grant or subsidy for the purposes of subsection (6D), being a payment that, but for such declaration, would be excluded from this definition by virtue of paragraph (b)(ii):
 - (b) does not include—
   - (i) any payment of a benefit paid under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md); or
-  - (ii) subject to paragraph (a)(ii) of this subsection, any other payment made to a person where the payment is for the personal use and benefit of the person or, as the case may be, a relative (as defined in paragraphs (c) and (d) of the definition of that term in section YA 1 of the Income Tax Act 2007) of the person; or
-  - (iii) any payment of a kind that is declared by the Governor-General by Order in Council not to be a taxable grant or subsidy for the purposes of subsection (6D) of this section.
+  - (ii) subject to paragraph (a)(ii), any other payment made to a person where the payment is for the personal use and benefit of the person or, as the case may be, a relative (as defined in paragraphs (c) and (d) of the definition of that term in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007) of the person; or
+  - (iii) any payment of a kind that is declared by the Governor-General by Order in Council not to be a taxable grant or subsidy for the purposes of subsection (6D).
 
 (7) For the purposes of this Act—
 
@@ -794,7 +780,7 @@ that payment shall be deemed to be consideration for a supply of goods and servi
 
 (7E) *\[Repealed\]*
 
-(8) Despite any other provision of this Act, for the purposes of this Act, if any racing betting or sports betting (within the meaning of [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) of the Racing Act 2003) is conducted by the Board (as defined in [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) of the Racing Act 2003), the betting must be regarded as a supply of services by the Board.
+(8) Despite any other provision of this Act, for the purposes of this Act, if any racing betting or sports betting (within the meaning of [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) of the Racing Act 2003) is conducted by the Board (as defined in section 5 of the Racing Act 2003), the betting must be regarded as a supply of services by the Board.
 
 (9) *\[Repealed\]*
 
@@ -849,12 +835,12 @@ the money paid must be treated as payment for the supply of services by the hold
 - (a) on the day the registered person receives the payment; and
 - (b) in the course or furtherance of the registered person's taxable activity:
 
-Provided that this subsection shall not apply in respect of any payment received pursuant to a contract of insurance where—
+provided that this subsection shall not apply in respect of any payment received pursuant to a contract of insurance where—
 
-- (a) the supply of that contract of insurance is not a supply charged with tax pursuant to [section 8(1)](#DLM82299) of this Act; or
-- (b) that payment is in respect of an entitlement for any loss of earnings (being earnings within the meaning of the Accident Compensation Act 1982 or the Accident Rehabilitation and Compensation Insurance Act 1992 or the Accident Insurance Act 1998) or the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493)..
+- (a) the supply of that contract of insurance is not a supply charged with tax pursuant to [section 8(1)](#DLM82299); or
+- (b) that payment is in respect of an entitlement for any loss of earnings (being earnings within the meaning of the Accident Compensation Act 1982 or the Accident Rehabilitation and Compensation Insurance Act 1992 or the Accident Insurance Act 1998 or the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493)).
 
-(13A) For the purposes of this Act, if a registered person receives any refund of excise duty or excise-equivalent duty paid out of the Crown Bank Account under [section 41](../2003/118-land-transport-management-act-2003.md#DLM227543) of the Land Transport Management Act 2003, that refund is, to the extent that it relates to excise duty or excise-equivalent duty incurred for the principal purpose of making taxable supplies, deemed to be consideration received for a supply of services by that registered person in the course or furtherance of that person's taxable activity.
+(13A) For the purposes of this Act, if a registered person receives any refund of excise duty or excise-equivalent duty paid out of a Crown Bank Account under [section 41](../2003/118-land-transport-management-act-2003.md#DLM227543) of the Land Transport Management Act 2003, that refund is, to the extent that it relates to excise duty or excise-equivalent duty incurred for the principal purpose of making taxable supplies, deemed to be consideration received for a supply of services by that registered person in the course or furtherance of that person's taxable activity.
 
 (13B) For the purposes of this Act, where—
 
@@ -867,23 +853,26 @@ the amount recovered is deemed to be consideration received for a supply of serv
 
 (14B) If part of a supply of an equity security or participatory security is the supply of a right to receive supplies of goods and services that are not exempt supplies, the supply of the right is treated as being a supply of goods and services made for a consideration.
 
-(15) When a principal place of residence is included in a supply, the supply of the residence is deemed to be a separate supply from the supply of any other real property included in the supply.
+(15) When either of the following supplies are included in a supply, they are deemed to be a separate supply from the supply of any other real property that is included in the supply:
 
-(16) Where a registered person has claimed a deduction in accordance with [section 20(3)](#DLM83479) of this Act in respect of the supply of a dwelling, any subsequent supply by the registered person of—
+- (a) a supply of a principal place of residence:
+- (b) a supply referred to in [section 14(1)(d)](#DLM83078).
+
+(16) Where a registered person has claimed a deduction in accordance with [section 20(3)](#DLM83479) in respect of the supply of a dwelling, any subsequent supply by the registered person of—
 
 - (a) the dwelling; or
 - (b) any land or other part of the dwelling that has ceased or will by reason of the supply cease to be appurtenant to or enjoyed with the dwelling,—
 
-will, for the avoidance of doubt but subject to subsections (17), (18), and (19)(b) of this section, be deemed to be a taxable supply.
+will, for the avoidance of doubt but subject to subsections (17), (18), and (19)(b), be deemed to be a taxable supply.
 
 (17) *\[Repealed\]*
 
-(18) Where a registered person has claimed a deduction in accordance with [section 20(3)](#DLM83479) of this Act in respect of a proportion of a dwelling, the supply of that dwelling shall be deemed to be a taxable supply only to the extent that the proportion claimed bears to the whole dwelling.
+(18) Where a registered person has claimed a deduction in accordance with [section 20(3)](#DLM83479) in respect of a proportion of a dwelling, the supply of that dwelling shall be deemed to be a taxable supply only to the extent that the proportion claimed bears to the whole dwelling.
 
-(19) A registered person who has claimed a deduction in accordance with [section 20(3)](#DLM83479) of this Act in respect of the supply of a dwelling that is not used by the person principally for the purpose of making taxable supplies may, by notification to the Commissioner in such form as the Commissioner may approve made before the 1st day of August 1996, elect to treat that dwelling as being supplied by the registered person in the taxable period in which that notification is given; in which case—
+(19) A registered person who has claimed a deduction in accordance with [section 20(3)](#DLM83479) in respect of the supply of a dwelling that is not used by the person principally for the purpose of making taxable supplies may, by notification to the Commissioner in such form as the Commissioner may approve made before 1 August 1996, elect to treat that dwelling as being supplied by the registered person in the taxable period in which that notification is given; in which case—
 
-- (a) that supply will be treated by virtue of subsection (16) of this section as a taxable supply; but
-- (b) without prejudice to the application of any other provision of this Act, subsection (16) of this section will not apply to any subsequent supply of the dwelling by the registered person.
+- (a) that supply will be treated by virtue of subsection (16) as a taxable supply; but
+- (b) without prejudice to the application of any other provision of this Act, subsection (16) will not apply to any subsequent supply of the dwelling by the registered person.
 
 (20) A supply of services to which [section 11A(1)(ma)](#DLM83012) applies is treated as the only supply of services for the consideration provided by the warrantor.
 
@@ -897,43 +886,30 @@ will, for the avoidance of doubt but subject to subsections (17), (18), and (19)
 
 <details><summary>Amendment history</summary>
 
-- Section 5(2): substituted, on 22 March 1989, by section 4(1) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
+- Section 5(2): substituted, on 19 December 1989, by section 4(1) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
 - Section 5(2): amended, on 1 April 2005, by [section 139](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213532) of the Credit Contracts and Consumer Finance Act 2003 (2003 No 52).
-- Section 5(3): amended, on 22 June 1987, by section 3(3) of the Goods and Services Tax Amendment Act 1987 (1987 No 103).
-- Section 5(3A): repealed, by [section 86(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70879) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 5(3): amended (with effect on 3 December 1985), on 22 June 1987 (applying to supplies made on or after 3 December 1985), by section 3(3) of the Goods and Services Tax Amendment Act 1987 (1987 No 103).
+- Section 5(3A): repealed, on 10 October 2000 (applying on 10 October 2000), by [section 86(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70879) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 5(6): substituted, on 10 April 1995, by section 3(1) of the Goods and Services Tax Amendment Act 1995 (1995 No 22).
 - Section 5(6A): substituted, on 1 May 2011, by [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
-- Section 5(6AB): inserted, on 1 October 1986, by [section 155](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356092) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
-- Section 5(6AC): inserted (with effect on 1 July 2009), on 7 December 2009, by [section 147](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226671) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section 5(6B): substituted, on 26 April 1993, by section 3(1) of the Goods and Services Tax Amendment Act 1993 (1993 No 10), with respect to road user charges paid on or after that date.
+- Section 5(6AB): inserted (with effect on 1 October 1986), on 21 June 2005, by [section 155](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356092) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 5(6AC): inserted (with effect on 1 July 2009), on 8 December 2009, by [section 147](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226671) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section 5(6B): substituted, on 26 April 1993 (applying with respect to road user charges paid on or after 26 April 1993), by section 3(1) of the Goods and Services Tax Amendment Act 1993 (1993 No 10).
 - Section 5(6B): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 5(6B): amended, on 1 December 2004, by [section 19(1)](../2004/97-land-transport-management-amendment-act-2004.md#DLM321838) of the Land Transport Management Amendment Act 2004 (2004 No 97).
-- Section 5(6B): amended, on 10 April 1995, by section 3(2)(b) of the Goods and Services Tax Amendment Act 1995 (1995 No 22).
 - Section 5(6C): substituted, on 28 February 2002, by [section 102(1)](../2002/1-electoral-amendment-act-2002.md#DLM131139) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 5(6CA): inserted, on 28 February 2002, by [section 102(1)](../2002/1-electoral-amendment-act-2002.md#DLM131139) of the Electoral Amendment Act 2002 (2002 No 1).
-- Section 5(6D): inserted, on 1 October 1986, by [section 2(1)](../1991/48-goods-and-services-tax-amendment-act-no-3-1991.md#DLM229837) of the Goods and Services Tax Amendment Act (No 3) 1991 (1991 No 48).
-- Section 5(6E): inserted, on 1 October 1986, by [section 2(1)](../1991/48-goods-and-services-tax-amendment-act-no-3-1991.md#DLM229837) of the Goods and Services Tax Amendment Act (No 3) 1991 (1991 No 48).
+- Section 5(6D): inserted (with effect on 1 October 1986), on 28 June 1991, by [section 2(1)](../1991/48-goods-and-services-tax-amendment-act-no-3-1991.md#DLM229837) of the Goods and Services Tax Amendment Act (No 3) 1991 (1991 No 48).
+- Section 5(6E): inserted (with effect on 1 October 1986), on 28 June 1991, by [section 2(1)](../1991/48-goods-and-services-tax-amendment-act-no-3-1991.md#DLM229837) of the Goods and Services Tax Amendment Act (No 3) 1991 (1991 No 48).
 - Section 5(6E)(b)(i): amended, on 1 October 1998, by [section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 5(6E)(b)(ii): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 5(6E)(b)(ii): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 5(6E)(b)(ii): amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
-- Section 5(7)(a): substituted, on 3 December 1985, by section 5(2) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 5(6E)(b)(ii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 5(6E)(b)(ii): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 5(7)(a): substituted (with effect on 3 December 1985), on 8 August 1986, by section 5(2) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 5(7)(a) proviso: repealed, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
-- Section 5(7)(b): substituted, by [section 86(3)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70879) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 5(7)(b): substituted, on 10 October 2000 (applying on and after 1 November 1995), by [section 86(3)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70879) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 5(7B): inserted, on 25 November 2003, by [section 144(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232930) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 5(7C): inserted, on 25 November 2003, by [section 144(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232930) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 5(7D): repealed, on 6 August 2010, by [section 5(2)](../2010/101-affordable-housing-enabling-territorial-authorities-act-repeal-act-2010.md#DLM2925109) of the Affordable Housing: Enabling Territorial Authorities Act Repeal Act 2010 (2010 No 101).
 - Section 5(7E): repealed, on 6 August 2010, by [section 5(2)](../2010/101-affordable-housing-enabling-territorial-authorities-act-repeal-act-2010.md#DLM2925109) of the Affordable Housing: Enabling Territorial Authorities Act Repeal Act 2010 (2010 No 101).
-- Section 5(8)(a): substituted, on 19 December 1989, by section 4(3) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
-- Section 5(8)(a)(iii): amended, by section 3(3)(a) of the Goods and Services Tax Amendment Act 1995 (1995 No 22).
-- Section 5(8)(b)(i): substituted, on 19 December 1989, by section 4(4) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
-- Section 5(8)(b)(ii): amended, on 19 December 1989, by section 4(5) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
-- Section 5(8)(b)(i)(B): amended, by section 3(3)(b) of the Goods and Services Tax Amendment Act 1995 (1995 No 22).
-- Section 5(8)(b)(iv): inserted, on 15 December 1995, by section 2(2) of the Goods and Services Tax Amendment Act (No 4) 1995 (1995 No 83).
-- Section 5(8)(c): amended, by section 3(3)(c) of the Goods and Services Tax Amendment Act 1995 (1995 No 22).
-- Section 5(8)(c)(i): amended, by section 3(3)(d) of the Goods and Services Tax Amendment Act 1995 (1995 No 22).
-- Section 5(8)(c)(ii): amended, by section 3(3)(e) of the Goods and Services Tax Amendment Act 1995 (1995 No 22).
-- Section 5(8)(c)(iii): added, on 10 April 1995, by section 3(4) of the Goods and Services Tax Amendment Act 1995 (1995 No 22).
 - Section 5(8): substituted, on 1 August 2003, by [section 69(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) of the Racing Act 2003 (2003 No 3).
 - Section 5(9): repealed, on 1 August 2003, by [section 69(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) of the Racing Act 2003 (2003 No 3).
 - Section 5(10): substituted, on 1 July 2004, by [section 374](../2003/51-gambling-act-2003.md#DLM210735) of the Gambling Act 2003 (2003 No 51).
@@ -941,40 +917,39 @@ will, for the avoidance of doubt but subject to subsections (17), (18), and (19)
 - Section 5(11A): repealed, on 1 August 1990, by [section 3(1)](../1990/64-goods-and-services-tax-amendment-act-1990.md#DLM213000) of the Goods and Services Tax Amendment Act 1990 (1990 No 64).
 - Section 5(11B): substituted, on 1 July 2004, by [section 374](../2003/51-gambling-act-2003.md#DLM210735) of the Gambling Act 2003 (2003 No 51).
 - Section 5(11C): substituted, on 1 July 2004, by [section 374](../2003/51-gambling-act-2003.md#DLM210735) of the Gambling Act 2003 (2003 No 51).
-- Section 5(11D): inserted, by [section 86(4)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70879) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 5(11D): amended, by [section 62(1)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86463) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
-- Section 5(11E): inserted, by [section 86(4)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70879) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 5(11E): amended, by [section 62(2)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86463) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
-- Section 5(11EA): inserted, by [section 62(3)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86463) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
-- Section 5(11F): substituted, by [section 62(4)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86463) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
-- Section 5(11G): substituted, by [section 62(4)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86463) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
-- Section 5(11G): amended, by [section 238(1)(a)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116834) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
-- Section 5(11G)(a): amended, by [section 238(1)(b)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116834) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
-- Section 5(11G)(b): amended, by [section 238(1)(c)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116834) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
-- Section 5(11GA): inserted, by [section 62(4)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86463) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
-- Section 5(11H): inserted, by [section 86(4)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70879) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 5(11I): inserted, by [section 86(4)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70879) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 5(11I)(a): substituted, on 3 April 2006, by [section 285(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370722) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 5(13): amended, by [section 86(5)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70879) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 5(13): amended, on 3 December 1985, by section 5(4) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 5(13)(b): substituted, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
-- Section 5(13) proviso: amended, on 1 April 2002, by [section 338](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104118) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
-- Section 5(13) proviso: amended, by [section 86(6)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70879) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 5(13) proviso: amended, on 1 April 1992, by section 178 of the Accident Rehabilitation and Compensation Insurance Act 1992 (1992 No 13).
-- Section 5(13) proviso: substituted, on 23 September 1987, by section 2(1) of the Goods and Services Tax Amendment Act (No 2) 1987 (1987 No 191).
-- Section 5(13) proviso (b): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 5(11D): inserted, on 10 October 2000 (applying on and after 10 October 2000), by [section 86(4)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70879) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 5(11D): amended, on 27 March 2001 (applying on and after 10 October 2000), by [section 62(1)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86463) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
+- Section 5(11E): inserted, on 10 October 2000 (applying on and after 10 October 2000), by [section 86(4)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70879) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 5(11E): amended, on 27 March 2001 (applying on and after 10 October 2000), by [section 62(2)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86463) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
+- Section 5(11EA): inserted, on 27 March 2001 (applying on and after 10 October 2000), by [section 62(3)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86463) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
+- Section 5(11F): substituted, on 27 March 2001 (applying on and after 10 October 2000), by [section 62(4)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86463) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
+- Section 5(11G): substituted, on 27 March 2001 (applying on and after 10 October 2000), by [section 62(5)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86463) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
+- Section 5(11G): amended, on 24 October 2001 (applying on and after 10 October 2000), by [section 238(1)(a)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116834) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 5(11G)(a): amended, on 24 October 2001 (applying on and after 10 October 2000), by [section 238(1)(b)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116834) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 5(11G)(b): amended, on 24 October 2001 (applying on and after 10 October 2000), by [section 238(1)(c)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116834) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 5(11GA): inserted, on 27 March 2001 (applying on and after 10 October 2000), by [section 62(5)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86463) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
+- Section 5(11H): inserted, on 10 October 2000 (applying on and after 10 October 2000), by [section 86(4)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70879) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 5(11I): inserted, on 10 October 2000 (applying on and after 10 October 2000), by [section 86(4)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70879) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 5(11I)(a): substituted, on 3 April 2006 (applying for supplies that are made on or after 3 April 2006), by [section 285(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370722) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 5(13): amended, on 10 October 2000 (applying on and after 10 October 2000), by [section 86(5)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70879) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 5(13) proviso: substituted (with effect on 23 September 1987), on 11 December 1987 (applying to supplies made on or after 23 September 1987), by section 2(1) of the Goods and Services Tax Amendment Act (No 2) 1987 (1987 No 191).
+- Section 5(13) proviso: amended, on 10 October 2000 (applying on and after 10 October 2000), by [section 86(6)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70879) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 5(13) proviso paragraph (b): substituted, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
+- Section 5(13) proviso paragraph (b): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 5(13) proviso paragraph (b): amended, on 1 April 2002, by [section 338](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104118) of the Accident Compensation Act 2001 (2001 No 49).
 - Section 5(13A): substituted, on 13 November 2003, by [section 90](../2003/118-land-transport-management-act-2003.md#DLM228040) of the Land Transport Management Act 2003 (2003 No 118).
-- Section 5(13B): inserted by [section 52(1)](../1996/159-taxation-remedial-provisions-act-1996.md#DLM407441) of the Taxation (Remedial Provisions) Act 1996 (1996 No 159).
-- Section 5(13B)(b): substituted, by [section 86(8)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70879) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 5(13A): amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
+- Section 5(13B): inserted, on 2 September 1996 (applying to supplies made on or after 1 October 1986), by [section 52(1)](../1996/159-taxation-remedial-provisions-act-1996.md#DLM407441) of the Taxation (Remedial Provisions) Act 1996 (1996 No 159).
+- Section 5(13B)(b): substituted, on 10 October 2000 (applying on and after 10 October 2000), by [section 86(8)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70879) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 5(14): substituted, on 6 October 2009, by [section 705](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401706) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 5(14B): inserted, on 3 April 2006, by [section 285(2)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370722) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 5(15): substituted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 6(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123438) of the  Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 5(16): added, by [section 3(1)](../1995/75-goods-and-services-tax-amendment-act-no-2-1995.md#DLM371275) of the Goods and Services Tax Amendment Act (No 2) 1995 (1995 No 75).
+- Section 5(14B): inserted, on 3 April 2006 (applying for supplies of financial services that are made on or after 3 April 2006), by [section 285(2)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370722) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 5(15): substituted (with effect on 1 April 2011), on 29 August 2011 (applying to supplies made on or after 1 April 2011), by [section 236(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819788) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 5(16): added, on 12 December 1995, by [section 3(1)](../1995/75-goods-and-services-tax-amendment-act-no-2-1995.md#DLM371275) of the Goods and Services Tax Amendment Act (No 2) 1995 (1995 No 75).
 - Section 5(17): repealed, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 6(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123438) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 5(18): added, by [section 3(1)](../1995/75-goods-and-services-tax-amendment-act-no-2-1995.md#DLM371275) of the Goods and Services Tax Amendment Act (No 2) 1995 (1995 No 75).
-- Section 5(19): added, by [section 3(1)](../1995/75-goods-and-services-tax-amendment-act-no-2-1995.md#DLM371275) of the Goods and Services Tax Amendment Act (No 2) 1995 (1995 No 75).
-- Section 5(20): added, by [section 98(1)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149768) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
-- Section 5(21): added, by [section 98(1)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149768) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 5(18): added, on 12 December 1995, by [section 3(1)](../1995/75-goods-and-services-tax-amendment-act-no-2-1995.md#DLM371275) of the Goods and Services Tax Amendment Act (No 2) 1995 (1995 No 75).
+- Section 5(19): added, on 12 December 1995, by [section 3(1)](../1995/75-goods-and-services-tax-amendment-act-no-2-1995.md#DLM371275) of the Goods and Services Tax Amendment Act (No 2) 1995 (1995 No 75).
+- Section 5(20): added, on 17 October 2002 (applying on and after 1 August 2002), by [section 98(1)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149768) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 5(21): added, on 17 October 2002 (applying on and after 1 August 2002), by [section 98(1)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149768) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 5(22): added, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 6(3)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123438) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 5(23): added, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 6(3)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123438) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 5(24): added, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 6(3)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123438) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
@@ -996,25 +971,25 @@ For the purpose of the definition of output tax and [sections 8(1)](#DLM82299), 
 
 <a id="DLM82290"></a>
 
-#### 6 Meaning of term **taxable activity**
+#### 6 Meaning of term taxable activity
 
 (1) For the purposes of this Act, the term **taxable activity** means—
 
 - (a) any activity which is carried on continuously or regularly by any person, whether or not for a pecuniary profit, and involves or is intended to involve, in whole or in part, the supply of goods and services to any other person for a consideration; and includes any such activity carried on in the form of a business, trade, manufacture, profession, vocation, association, or club:
-- (b) without limiting the generality of paragraph (a) of this subsection, the activities of any public authority or any local authority.
+- (b) without limiting the generality of paragraph (a), the activities of any public authority or any local authority.
 
 (2) Anything done in connection with the beginning or ending, including a premature ending, of a taxable activity is treated as being carried out in the course or furtherance of the taxable activity.
 
-(3) Notwithstanding anything in subsections (1) and (2) of this section, for the purposes of this Act the term **taxable activity** shall not include, in relation to any person,—
+(3) Notwithstanding anything in subsections (1) and (2), for the purposes of this Act the term **taxable activity** shall not include, in relation to any person,—
 
 - (a) being a natural person, any activity carried on essentially as a private recreational pursuit or hobby; or
 - (aa) not being a natural person, any activity which, if it were carried on by a natural person, would be carried on essentially as a private recreational pursuit or hobby; or
 - (b) any engagement, occupation, or employment under any contract of service or as a director of a company:
 
-  Provided that where any person, in carrying on any taxable activity, accepts any office, any services supplied by that person as the holder of that office shall be deemed to be supplied in the course or furtherance of that taxable activity; or
+  provided that where any person, in carrying on any taxable activity, accepts any office, any services supplied by that person as the holder of that office shall be deemed to be supplied in the course or furtherance of that taxable activity; or
 
 - (c) any engagement, occupation, or employment—
-  - (i) pursuant to the [Civil List Act 1979](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/33-civil-list-act-1979.md) or the Governor-General Act 2010:
+  - (i) pursuant to the [Civil List Act 1979](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/33-civil-list-act-1979.md) or the [Governor-General Act 2010](../2010/122-governor-general-act-2010.md#DLM2999100):
   - (ii) as a Judge, Solicitor-General, Controller and Auditor-General, or Ombudsman:
   - (iia) pursuant to an appointment made by the Governor-General or the Governor-General in Council and evidenced by a warrant or by an Order in Council or by a notice published in the *Gazette* in accordance with [section 2(2)](../1919/18-official-appointments-and-documents-act-1919.md#DLM190788) of the Official Appointments and Documents Act 1919:
   - (iii) as a Chairman or member of any local authority or any statutory board, council, committee, or other body; or
@@ -1022,12 +997,12 @@ For the purpose of the definition of output tax and [sections 8(1)](#DLM82299), 
 
 <details><summary>Amendment history</summary>
 
-- Section 6(1)(b): amended, on 3 December 1985, by section 6 of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 6(2): substituted, by [section 87(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70881) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 6(3)(a): amended, on 3 December 1985, by section 5(1) of the Goods and Services Tax Amendment Act 1988 (1988 No 7).
-- Section 6(3)(aa) and (c)(iia): inserted, on 3 December 1985, by section 5 of the Goods and Services Tax Amendment Act 1988 (1988 No 7).
+- Section 6(1)(b): amended (with effect on 3 December 1985), on 8 August 1986, by section 6 of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 6(2): substituted, on 10 October 2000 (applying on and after 10 October 2000), by [section 87(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70881) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 6(3)(a): amended (with effect on 3 December 1985), on 24 March 1988 (applying to supplies made on or after 24 March 1988), by section 5(1) of the Goods and Services Tax Amendment Act 1988 (1988 No 7).
+- Section 6(3)(aa): inserted (with effect on 3 December 1985), on 24 March 1988 (applying to supplies made on or after 24 March 1988), by section 5(2) of the Goods and Services Tax Amendment Act 1988 (1988 No 7).
 - Section 6(3)(c)(i): amended, on 23 November 2010, by [section 21(2)](../2010/122-governor-general-act-2010.md#DLM3324300) of the Governor-General Act 2010 (2010 No 122).
-- Section 6(3)(c)(iia): inserted, on 3 December 1985, by section 5 of the Goods and Services Tax Amendment Act 1988 (1988 No 7).
+- Section 6(3)(c)(iia): inserted (with effect on 3 December 1985), on 24 March 1988 (applying to supplies made on or after 24 March 1988), by section 5(3) of the Goods and Services Tax Amendment Act 1988 (1988 No 7).
 
 </details>
 
@@ -1045,9 +1020,9 @@ This Act shall bind the Crown.
 
 #### 8 Imposition of goods and services tax on supply
 
-(1) Subject to this Act, a tax, to be known as goods and services tax, shall be charged in accordance with the provisions of this Act at the rate of 15 percent on the supply (but not including an exempt supply) in New Zealand of goods and services, on or after the 1st day of October 1986, by a registered person in the course or furtherance of a taxable activity carried on by that person, by reference to the value of that supply.
+(1) Subject to this Act, a tax, to be known as goods and services tax, shall be charged in accordance with the provisions of this Act at the rate of 15% on the supply (but not including an exempt supply) in New Zealand of goods and services, on or after 1 October 1986, by a registered person in the course or furtherance of a taxable activity carried on by that person, by reference to the value of that supply.
 
-(2) For the purposes of this Act, goods and services shall be deemed to be supplied in New Zealand if the supplier is resident in New Zealand, and shall be deemed to be supplied outside New Zealand if the supplier is a non-resident:
+(2) For the purposes of this Act, goods and services shall be deemed to be supplied in New Zealand if the supplier is resident in New Zealand, and shall be deemed to be supplied outside New Zealand if the supplier is a non-resident.
 
 (2B) To the extent to which a supply of services consists of the facilitation of inbound tour operations, the supply is chargeable with tax under subsection (1), and [section 11A](#DLM83012) does not apply to that part of the supply.
 
@@ -1102,15 +1077,15 @@ This Act shall bind the Crown.
 
 <details><summary>Amendment history</summary>
 
-- Section 8(1): amended, on 1 October 2010 (applying for supplies made on or after 1 October 2010), by [section 45(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981085) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section 8(1): amended, on 1 July 1989, by section 15(1) of the Finance Act 1989 (1989 No 13).
+- Section 8(1): amended, on 20 May 2010 (applying to supplies made on or after 1 October 2010), by [section 45(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981085) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section 8(1): amended, on 1 July 1989 (applying to supplies made on or after 1 July 1989), by [section 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/13-finance-act-1989.md) of the Finance Act 1989 (1989 No 13).
 - Section 8(2): amended, on 25 November 2003, by [section 146(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232933) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 8(2) proviso: repealed, on 1 July 2003, by [section 154](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187115) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 8(2B): inserted (with effect on 1 July 2007), on 7 December 2009, by [section 146](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586227) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section 8(2C): inserted (with effect on 1 July 2007), on 7 December 2009, by [section 146](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586227) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section 8(2D): inserted (with effect on 1 July 2007), on 7 December 2009, by [section 146](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586227) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section 8(2E): inserted (with effect on 1 July 2007), on 7 December 2009, by [section 146](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586227) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section 8(2F): inserted (with effect on 1 July 2007), on 7 December 2009, by [section 146](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586227) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section 8(2B): inserted (with effect on 1 July 2007), on 8 December 2009, by [section 146](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586227) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section 8(2C): inserted (with effect on 1 July 2007), on 8 December 2009, by [section 146](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586227) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section 8(2D): inserted (with effect on 1 July 2007), on 8 December 2009, by [section 146](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586227) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section 8(2E): inserted (with effect on 1 July 2007), on 8 December 2009, by [section 146](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586227) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section 8(2F): inserted (with effect on 1 July 2007), on 8 December 2009, by [section 146](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586227) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section 8(3): added, on 1 July 2003, by [section 154](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187115) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 8(3): amended, on 25 November 2003, by [section 146(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232933) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 8(4): added, on 1 July 2003, by [section 154](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187115) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
@@ -1121,11 +1096,11 @@ This Act shall bind the Crown.
 - Section 8(5): added, on 1 July 2003, by [section 154](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187115) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 8(5): amended, on 1 January 2005, by [section 146(3)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232933) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 8(6): added, on 1 July 2003, by [section 154](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187115) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 8(6): amended, on 25 November 2003 by [section 146(4)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232933) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 8(6): amended, on 25 November 2003, by [section 146(4)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232933) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 8(7): added, on 1 July 2003, by [section 154](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187115) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 8(8): added, on 1 July 2003, by [section 154](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187115) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 8(8): amended, on 25 November 2003 by [section 146(5)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232933) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 8(9): substituted, on 25 November 2003 by [section 146(6)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232933) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 8(8): amended (with effect on 1 July 2003), on 25 November 2003, by [section 146(5)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232933) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 8(9): substituted (with effect on 1 July 2003), on 25 November 2003, by [section 146(6)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232933) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 
 </details>
 
@@ -1133,11 +1108,11 @@ This Act shall bind the Crown.
 
 #### 8A Certain supplies of telecommunications services
 
-(1) Despite [section 8(2)](#DLM82299), if a telecommunications supplier cannot apply [section 8(6)](#DLM82299) because it is impractical for the supplier to determine the physical location of a person due to the type of service or to the class of customer to which the person belongs, the supplier must treat a supply of telecommunications services as being supplied in New Zealand if the person's address for receiving invoices from the supplier is in New Zealand.
+(1) Despite [section 8(2)](#DLM82299), if a telecommunications supplier cannot apply section 8(6) because it is impractical for the supplier to determine the physical location of a person due to the type of service or to the class of customer to which the person belongs, the supplier must treat a supply of telecommunications services as being supplied in New Zealand if the person's address for receiving invoices from the supplier is in New Zealand.
 
 (2) Subsection (1) does not apply to supplies made between telecommunications suppliers.
 
-(3) If subsection (1) applies, the telecommunications supplier must satisfy subsection subsection (1) for all supplies of telecommunications services made for the type of service or the class of customer.
+(3) If subsection (1) applies, the telecommunications supplier must satisfy subsection (1) for all supplies of telecommunications services made for the type of service or the class of customer.
 
 (4) In this section, **address** means the physical residential or business address of a person to which invoices are sent, and does not include a post office box number.
 
@@ -1153,22 +1128,22 @@ This Act shall bind the Crown.
 
 (1) Subject to this Act, for the purposes of this Act a supply of goods and services shall be deemed to take place at the earlier of the time an invoice is issued by the supplier or the recipient or the time any payment is received by the supplier, in respect of that supply.
 
-(2) Notwithstanding anything in subsection (1) of this section, a supply of goods and services shall be deemed to take place—
+(2) Notwithstanding anything in subsection (1), a supply of goods and services shall be deemed to take place—
 
 - (a) if the supply is an associated supply,—
   - (i) in the case of a supply of goods which are to be removed, at the time of the removal; and
   - (ii) in the case of a supply of goods which are not to be removed, at the time when they are made available to the recipient; and
-  - (iii) in the case of a supply of services, at the time the services are performed, unless subparagraph (iv) applies; and:
+  - (iii) in the case of a supply of services, at the time the services are performed, unless subparagraph (iv) applies; and
   - (iv) in the case of a supply of services that is treated by [section 8(4B)](#DLM82299) as being made in New Zealand, at the end of the taxable period that includes the date that is 2 months after the first balance date of the recipient that follows the completion of the performance of the services:
 
-  Provided that this paragraph shall not apply in any case where an invoice is issued, or any payment is made, in respect of that supply, on or before the last day for furnishing the return in relation to the taxable period during which, but for this proviso, that supply would have been made:
+  provided that this paragraph shall not apply in any case where an invoice is issued, or any payment is made, in respect of that supply, on or before the last day for furnishing the return in relation to the taxable period during which, but for this proviso, that supply would have been made:
 
-- (b) where that supply is a supply to which [section 5(4)](#DLM81877) of this Act refers, on the day after the last day of the period during which the recipient may exercise the right under [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/126-door-to-door-sales-act-1967.md) of the Door to Door Sales Act 1967 to cancel the agreement:
-- (c) where that supply is a supply to which [section 5(5)](#DLM81877) of this Act refers, at the time at which the property in the goods is transferred to the recipient:
+- (b) where that supply is a supply to which [section 5(4)](#DLM81877) refers, on the day after the last day of the period during which the recipient may exercise the right under [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/126-door-to-door-sales-act-1967.md) of the Door to Door Sales Act 1967 to cancel the agreement:
+- (c) where that supply is a supply to which [section 5(5)](#DLM81877) refers, at the time at which the property in the goods is transferred to the recipient:
 
-  Provided that in any case in which a supply of services is deemed to take place pursuant to the proviso to that subsection, that supply of services shall be deemed to take place at the time that the layby sale is cancelled pursuant to the [Layby Sales Act 1971](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/80-layby-sales-act-1971.md):
+  provided that in any case in which a supply of services is deemed to take place pursuant to the proviso to that subsection, that supply of services shall be deemed to take place at the time that the layby sale is cancelled pursuant to the [Layby Sales Act 1971](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/80-layby-sales-act-1971.md):
 
-- (d) where that supply is deemed to be made pursuant to [section 5(8)](#DLM81877) of this Act, when and to the extent that the amount of the money is dealt with as specified in that section:
+- (d) where that supply is deemed to be made pursuant to [section 5(8)](#DLM81877), when and to the extent that the amount of the money is dealt with as specified in that section:
 - (e) if the supply is treated as having been made under [section 5(10)](#DLM81877) on the date on which the first drawing or determination of a result of the gambling (including a New Zealand lottery) commences, provided that this paragraph does not apply to an instant game that is a **New Zealand lottery** or **gambling** played by means of a gaming machine (as those terms are defined in [section 4(1)](../2003/51-gambling-act-2003.md#DLM207804) of the Gambling Act 2003):
 - (f) where the supply is for a consideration in money received by the supplier by means of any machine, meter, or other device operated by a coin or token, at the time any such coin or token is taken from that machine, meter, or other device by or on behalf of the supplier:
 - (g) if the supply is treated as having been made under [section 5(11B)](#DLM81877) at the time a casino count takes place:
@@ -1178,14 +1153,14 @@ This Act shall bind the Crown.
 
 (2B) If [section 5(11H)](#DLM81877) applies, the excess consideration is treated as consideration in money for a supply that takes place at the time the token, stamp or voucher is issued.
 
-(3) Notwithstanding anything in subsection (1) or subsection (2) of this section,—
+(3) Notwithstanding anything in subsection (1) or subsection (2),—
 
 - (a) where goods are supplied under an agreement to hire, or where services are supplied under any agreement or enactment which provides for periodic payments, they shall be deemed to be successively supplied for successive parts of the period of the agreement or the enactment, and each of the successive supplies shall be deemed to take place when a payment becomes due or is received, whichever is the earlier:
 - (aa) where and to the extent that—
   - (i) goods are supplied progressively or periodically pursuant to any agreement or enactment which provides for the consideration for that supply to be paid in instalments or periodically and in relation to the periodic or progressive supply of those goods; or
   - (ii) goods and services supplied directly in the construction, major reconstruction, manufacture, or extension of a building or an engineering work are supplied pursuant to any agreement or enactment which provides for the consideration for that supply to become due and payable in instalments or periodically in relation to the progressive nature of that construction, manufacture, or extension—
 
-  those goods and services shall be deemed to be successively supplied, and each such successive supply shall be deemed to take place whenever any payment in respect of any supply becomes due, is received, or any invoice relating only to that payment is issued, whichever is the earlier:
+  those goods and services shall be deemed to be successively supplied, and each such successive supply shall be deemed to take place whenever any payment in respect of that supply becomes due, is received, or any invoice relating only to that payment is issued, whichever is the earlier:
 
 - (b) where goods and services are supplied under a hire purchase agreement, that supply shall be deemed to take place at the time the agreement is entered into:
 - (c) for the purposes of this subsection, the term **agreement to hire** means an agreement for the bailment of goods for hire and includes a lease of goods and a rental agreement; but does not include—
@@ -1196,17 +1171,17 @@ This Act shall bind the Crown.
 
 (5) *\[Repealed\]*
 
-(6) Subject to subsection (2)(a) of this section , where goods are supplied under an agreement, other than an agreement to hire (as defined in subsection (3)(c) of this section), and the goods or part of them are appropriated under that agreement by the recipient in circumstances where the whole of the consideration is not determined at the time they are appropriated, that supply shall be deemed to take place when and to the extent that any payment under the agreement is due or is received or an invoice relating to the supply is issued by the supplier or the recipient, whichever is the earlier.
+(6) Subject to subsection (2)(a), where goods are supplied under an agreement, other than an agreement to hire (as defined in subsection (3)(c)), and the goods or part of them are appropriated under that agreement by the recipient in circumstances where the whole of the consideration is not determined at the time they are appropriated, that supply shall be deemed to take place when and to the extent that any payment under the agreement is due or is received or an invoice relating to the supply is issued by the supplier or the recipient, whichever is the earlier.
 
-(7) Notwithstanding anything in this section, where any public authority is deemed to have supplied goods and services pursuant to [section 5(6)](#DLM81877) of this Act, the supply shall, to the extent that the supply is brought to charge as revenue from the Crown, be deemed to take place in the taxable period in which the bringing to charge applies.
+(7) Notwithstanding anything in this section, where any public authority is deemed to have supplied goods and services pursuant to [section 5(6)](#DLM81877), the supply shall, to the extent that the supply is brought to charge as revenue from the Crown, be deemed to take place in the taxable period in which the bringing to charge applies.
 
 (8) Despite subsection (1), if a local authority makes a supply to which [section 5(7)(a)](#DLM81877) applies, the supply is treated as taking place on the earlier of the following dates:
 
 - (a) the date on which an instalment notice is issued if the instalment notice requires payment of an instalment by a particular date:
 - (b) the date on which payment is required by the instalment notice:
-- (c) the date on which payment is received
+- (c) the date on which payment is received.
 
-(9) Despite subsection (1), an operator of a loyalty programme who meets the requirements of [section 11C](#DLM2457234) may treat a supply of services in a loyalty transaction as taking place at the time at which the loyalty points are redeemed for reward. But this subsection does not apply to a token, stamp, or voucher to which [section 5(11D)](#DLM81877) to (11H) applies.
+(9) Despite subsection (1), an operator of a loyalty programme who meets the requirements of [section 11C](#DLM2457234) may treat a supply of services in a loyalty transaction as taking place at the time at which the loyalty points are redeemed for reward. But this subsection does not apply to a token, stamp, or voucher to which [section 5(11D) to (11H)](#DLM81877) applies.
 
 (10) For the purposes of subsection (9), in a case where the operator is not resident in New Zealand but the supply of services is treated under [section 8(4B)](#DLM82299) as made in New Zealand, the purchaser referred to in [section 11C](#DLM2457234) may treat the supply as taking place at the time at which the loyalty points are redeemed for reward if—
 
@@ -1215,33 +1190,32 @@ This Act shall bind the Crown.
 
 <details><summary>Amendment history</summary>
 
-- Section 9(1): amended, on 24 March 1988, by section 6(1) of the Goods and Services Tax Amendment Act 1988 (1988 No 7).
+- Section 9(1): amended, on 24 March 1988 (applying to supplies made on or after 24 March 1988), by section 6(1) of the Goods and Services Tax Amendment Act 1988 (1988 No 7).
 - Section 9(2)(a): amended, on 3 April 2006, by [section 286](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370723) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 9(2)(a)(iii): amended, on 1 January 2005, by [section 147](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232934) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 9(2)(a)(iv): added, on 1 January 2005, by [section 147](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232934) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003.
-- Section 9(2)(d): substituted, on 3 December 1985, by section 7(1) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 9(2)(a)(iv): added, on 1 January 2005, by [section 147](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232934) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 9(2)(d): substituted (with effect on 3 December 1985), on 8 August 1986, by section 7(1) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 9(2)(e): substituted, on 1 July 2004, by [section 374](../2003/51-gambling-act-2003.md#DLM210735) of the Gambling Act 2003 (2003 No 51).
 - Section 9(2)(g): substituted, on 1 July 2004, by [section 374](../2003/51-gambling-act-2003.md#DLM210735) of the Gambling Act 2003 (2003 No 51).
 - Section 9(2)(g): amended, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 8(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123440) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 9(2)(h): added, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 8(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123440) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 9(2A): inserted, by [section 88(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70882) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 9(2B): inserted, by [section 88(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70882) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 9(3)(a): amended, on 3 December 1985, by section 7(2)(a) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 9(3)(a): amended, on 3 December 1985, by section 7(2)(b) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 9(3)(aa): inserted, on 3 December 1985, by section 7(3) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 9(2A): inserted, on 10 October 2000 (applying on and after 10 October 2000), by [section 88(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70882) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 9(2B): inserted, on 10 October 2000 (applying on and after 10 October 2000), by [section 88(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70882) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 9(3)(a): amended (with effect on 3 December 1985), on 8 August 1986, by section 7(2)(a) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 9(3)(a): amended (with effect on 3 December 1985), on 8 August 1986, by section 7(2)(b) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 9(3)(aa): inserted (with effect on 3 December 1985), on 8 August 1986, by section 7(3) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 9(3)(aa)(ii): amended, on 19 December 1989, by section 5 of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
 - Section 9(3)(b): amended, on 1 April 2005, by [section 139](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213532) of the Credit Contracts and Consumer Finance Act 2003 (2003 No 52).
-- Section 9(3)(b): amended, on 1 December 1985, by section 7(4)(a) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 9(3)(c)(i): amended, on 1 December 1985, by section 7(4)(b) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 9(3)(b): amended (with effect on 3 December 1985), on 8 August 1986, by section 7(4)(a) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 9(3)(c)(i): amended (with effect on 3 December 1985), on 8 August 1986, by section 7(4)(b) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 9(3)(c)(ii): amended, on 1 April 2005, by [section 139](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213532) of the Credit Contracts and Consumer Finance Act 2003 (2003 No 52).
-- Section 9(4): repealed, on 3 December 1985, by section 7(5) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 9(5): repealed, on 3 December 1985, by section 7(5) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 9(4): repealed (with effect on 3 December 1985), on 8 August 1986, by section 7(5) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 9(5): repealed (with effect on 3 December 1985), on 8 August 1986, by section 7(5) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 9(6): amended, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 8(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123440) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 9(6): amended, by [section 88(2)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70882) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 9(6): amended, on 24 March 1988, by section 6(2) of the Goods and Services Tax Amendment Act 1988 (1988 No 7).
-- Section 9(7): added, on 1 July 1989, by [section 86](../1989/44-public-finance-act-1989.md#DLM163175) of the Public Finance Act 1989 (1989 No 44).
+- Section 9(6): amended, on 24 March 1988 (applying to supplies made on or after 24 March 1988), by section 6(2) of the Goods and Services Tax Amendment Act 1988 (1988 No 7).
+- Section 9(7): added (with effect on 1 July 1989), on 26 July 1989 (applying to supplies made on or after 1 July 1989), by [section 86(1)](../1989/44-public-finance-act-1989.md#DLM163175) of the Public Finance Act 1989 (1989 No 44).
 - Section 9(7): amended, on 10 April 1995, by section 4 of the Goods and Services Tax Amendment Act 1995 (1995 No 22).
-- Section 9(8): added, by [section 88(3)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70882) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 9(8): added, on 10 October 2000 (applying on and after 10 October 2000), by [section 88(3)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70882) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 9(9): added, on 6 October 2009, by [section 707](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401707) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 9(10): added, on 6 October 2009, by [section 707](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401707) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
@@ -1256,13 +1230,23 @@ This Act shall bind the Crown.
 (2) Subject to this section, the value of a supply of goods and services shall be such amount as, with the addition of the tax charged, is equal to the aggregate of,—
 
 - (a) to the extent that the consideration for the supply is consideration in money, the amount of the money:
-- (b) to the extent that the consideration for the supply is not consideration in money, the open market value of that consideration.
+- (b) to the extent that the consideration for the supply is not consideration in money,—
+  - (i) the open market value of that consideration, if subparagraph (ii) does not apply; or
+  - (ii) the value of the consideration agreed by the supplier and the recipient, if subsection (2B) applies.
+
+(2B) The value of consideration for a supply of goods and services is determined under subsection (2)(b)(ii) if—
+
+- (a) the supply is of a right to receive a specified number of emissions units at a future date; and
+- (b) the supplier and recipient are not associated persons; and
+- (c) each of the supplier and recipient, in the transaction of which the supply is a part,—
+  - (i) makes a taxable supply; and
+  - (ii) acquires a taxable supply for use in making taxable supplies.
 
 (3) Subject to subsections (3A), (3AB), (3B), (3C), (3D) and (8), the consideration for a supply is treated as being the open market value of the supply if—
 
 - (a) the supply is made by a person for no consideration or for a consideration that is less than the open market value of the supply; and
 - (b) the supply is an associated supply; and
-- (c) the supply is not a fringe benefit that the supplier has, or is deemed to have, provided or granted under the FBT rules of the Income Tax Act 2007 to the recipient, being a person employed under a contract of service by the supplier.
+- (c) the supply is not a fringe benefit that the supplier has, or is deemed to have, provided or granted under the FBT rules of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) to the recipient, being a person employed under a contract of service by the supplier.
 
 (3A) Subsection (3) does not apply to a supply if—
 
@@ -1278,7 +1262,7 @@ This Act shall bind the Crown.
 - (a) acquires the supply for no consideration; and
 - (b) from the time of the supply, applies the goods and services for the purpose of making taxable supplies.
 
-(3B) If a supply of financial services is charged with tax at a rate of 0% under [section 11A(1)(q)](#DLM83012) or (r) or gives rise to a deduction for the supplier under [section 20C](#DLM83884)—
+(3B) If a supply of financial services is charged with tax at a rate of 0% under [section 11A(1)(q) or (r)](#DLM83012) or gives rise to a deduction for the supplier under [section 20C](#DLM83884)—
 
 - (a) subsection (3) does not apply to the supply; and
 - (b) the consideration for the supply is treated as being the open market value of the supply if—
@@ -1287,23 +1271,23 @@ This Act shall bind the Crown.
 
 (3C) Subsection (3) does not apply to a supply of services that is treated by [section 8(4B)](#DLM82299) as being made in New Zealand if—
 
-- (a) the amount of the consideration for the supply is a deduction under the Income Tax Act 2007 for the recipient of the supply; or
-- (b) the amount of the consideration for the supply would have been a deduction under the Income Tax Act 2007 for the recipient of the supply if the recipient had given any consideration for the supply.
+- (a) the amount of the consideration for the supply is a deduction under the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) for the recipient of the supply; or
+- (b) the amount of the consideration for the supply would have been a deduction under the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) for the recipient of the supply if the recipient had given any consideration for the supply.
 
 (3D) Subsection (3) does not apply to a supply of services that is treated by [section 8(4B)](#DLM82299) as being made in New Zealand if—
 
 - (a) the recipient of the supply is a branch or division that is treated by [section 56B](#DLM84891) as being a separate person; and
-- (b) the amount of the consideration for the supply would have been a deduction under the Income Tax Act 2007 for the branch or division if—
-  - (i) the branch or division were entitled to deductions under the Income Tax Act 2007:
+- (b) the amount of the consideration for the supply would have been a deduction under the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) for the branch or division if—
+  - (i) the branch or division were entitled to deductions under the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300):
   - (ii) the branch or division had given any consideration for the supply.
 
 (3E) The value of a supply of services that is treated by [section 8(4B)](#DLM82299) as being made in New Zealand is the amount that, before the addition of the tax charged, is equal to the amount of the consideration for the supply.
 
-(4) Where any supply of goods is a supply which would, but for [section 11(3)](#DLM82734) or (3C), be charged with tax at the rate of zero percent, the consideration in money for that supply shall be deemed to be an amount equal to the purchase price of those goods to the supplier:
+(4) Where any supply of goods is a supply which would, but for [section 11(3) or (3C)](#DLM82734), be charged with tax at the rate of 0%, the consideration in money for that supply shall be deemed to be an amount equal to the purchase price of those goods to the supplier:
 
-Provided that in any case where the deduction of input tax referred to in that proviso has been made by any other person (where that supplier and that other person are associated persons), the consideration in money for that supply shall be deemed to be an amount equal to the purchase price of those goods to that other person:
+provided that in any case where the deduction of input tax referred to in that proviso has been made by any other person (where that supplier and that other person are associated persons), the consideration in money for that supply shall be deemed to be an amount equal to the purchase price of those goods to that other person:
 
-Provided further that for the purposes of this subsection, the purchase price of any goods shall not be reduced by any amount of input tax deducted by the supplier or, as the case may be, any other person where the supplier and that other person are associated persons, pursuant to [section 20(3)](#DLM83479) of this Act.
+provided further that for the purposes of this subsection, the purchase price of any goods shall not be reduced by any amount of input tax deducted by the supplier or, as the case may be, any other person where the supplier and that other person are associated persons, pursuant to [section 20(3)](#DLM83479).
 
 (5) Despite subsection (2), if a supply of goods and services is made under a credit contract, the consideration in money for the supply is treated as being the higher of the cash price of the goods and services and the price the supplier would have charged the purchaser if the purchaser had paid in full at the time the credit contract was entered into.
 
@@ -1311,39 +1295,37 @@ Provided further that for the purposes of this subsection, the purchase price of
 
 **cash price** has the same meaning as in [section 5](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211520) of the Credit Contracts and Consumer Finance Act 2003
 
-**credit contract** has the same meaning as in section 3 of the Credit Contracts Act 1981 immediately before the repeal of that Act
+**credit contract** has the same meaning as in section 3 of the Credit Contracts Act 1981 immediately before the repeal of that Act.
 
 (5B) Despite subsection (5A), a person who is a party to an arrangement that is a credit contract but is not a credit contract under [section 7](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM212734) of the Credit Contracts and Consumer Finance Act 2003 may elect that the arrangement be treated under this section as not being a credit contract in relation to the person.
 
 (5C) Despite subsection (5A), a person who is a party to an arrangement that is not a credit contract but is a credit contract under [section 7](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM212734) of the Credit Contracts and Consumer Finance Act 2003 may elect that the arrangement be treated under this section as being a credit contract in relation to the person.
 
-(6) Where and to the extent that any supply of goods and services consists of the supply, to any individual, of domestic goods and services in a commercial dwelling, the value attributable to that part of that supply of domestic goods and services that is for a period in excess of 4 weeks shall be deemed to be reduced to an amount equal to 60 percent of the amount that would, if that part of that supply were chargeable with tax at the rate of 9 percent, be the value of that part of that supply of domestic goods and services:
+(6) Where and to the extent that any supply of goods and services consists of the supply, to any individual, of domestic goods and services in a commercial dwelling, the value attributable to that part of that supply of domestic goods and services that is for a period in excess of 4 weeks shall be deemed to be reduced to an amount equal to 60% of the amount that would, if that part of that supply were chargeable with tax at the rate of 9%, be the value of that part of that supply of domestic goods and services:
 
-Provided that to the extent that any supply is a supply of domestic goods and services, and where that commercial dwelling is a residential establishment, and where the supplier and the recipient have agreed that that supply shall be for a period of or in excess of 4 weeks, or for a number of periods which in the aggregate will exceed 4 weeks, the value attributable to that supply of domestic goods and services shall, from the commencement of that supply, be deemed to be reduced to an amount equal to 60 percent of the amount that would, if that supply were chargeable with tax at the rate of 9 percent, be the value of that supply of domestic goods and services.
+provided that to the extent that any supply is a supply of domestic goods and services, and where that commercial dwelling is a residential establishment, and where the supplier and the recipient have agreed that that supply shall be for a period of or in excess of 4 weeks, or for a number of periods which in the aggregate will exceed 4 weeks, the value attributable to that supply of domestic goods and services shall, from the commencement of that supply, be deemed to be reduced to an amount equal to 60% of the amount that would, if that supply were chargeable with tax at the rate of 9%, be the value of that supply of domestic goods and services.
 
 (7) If goods and services are treated by [section 21I(1)](#DLM83958) as being supplied by a person, the consideration in money for the supply is—
 
-- (a) an amount equal to the taxable value of the fringe benefit as determined by sections CX 20, and RD 54 to RD 57 of the Income Tax Act 2007, if paragraph (b) does not apply; or
+- (a) an amount equal to the taxable value of the fringe benefit as determined by [sections CX 20](../2007/97-income-tax-act-2007.md#DLM1513374), and [RD 54 to RD 57](../2007/97-income-tax-act-2007.md#DLM1520110) of the Income Tax Act 2007, if paragraph (b) does not apply; or
 - (b) nil, if the person would not have a deduction under [section 20(3)](#DLM83479) relating to the supply of the fringe benefit if the consideration in money for the supply were given by paragraph (a).
-
-Amendment from s 272(1) of 2007 No 109 not incorporated as it relates to historical text.
 
 (7A) If goods and services are deemed to be supplied by a person under [section 5(3)](#DLM81877), the consideration in money for the supply is treated as being the open market value of the supply.
 
 (7B) If goods and services are treated as supplied by a person under [section 5(23)](#DLM81877), the value of the supply is an amount equal to the consideration for the supply first made to the recipient.
 
-(8) Where goods and services are deemed to be supplied by a person under [section 5(3)](#DLM81877) and the goods and services were acquired before 1 October 1986 , the consideration in money for either supply shall be deemed to be the lesser of—
+(8) Where goods and services are deemed to be supplied by a person under [section 5(3)](#DLM81877) and the goods and services were acquired before 1 October 1986, the consideration in money for either supply shall be deemed to be the lesser of—
 
 - (a) the cost of those goods and services to the supplier, including any input tax deduction claimed in respect of the supply of those goods and services to that supplier:
 - (b) the open market value of that supply.
 
-(9) Where a supply of services is deemed to be made under the proviso to [section 5(5)](#DLM81877) of this Act, the consideration in money for the supply shall be deemed to be an amount equal to the amount referred to in paragraph (b) of that proviso as being retained or recoverable.
+(9) Where a supply of services is deemed to be made under the proviso to [section 5(5)](#DLM81877), the consideration in money for the supply shall be deemed to be an amount equal to the amount referred to in paragraph (b) of that proviso as being retained or recoverable.
 
-(10) Notwithstanding anything in this section, where goods and services are, or are deemed to be, supplied by any public authority pursuant to [section 5(6)](#DLM81877) of this Act, the value of any such supply shall be an amount equal to any amount that is brought to charge as revenue from the Crown for the supply of outputs by the public authority.
+(10) Notwithstanding anything in this section, where goods and services are, or are deemed to be, supplied by any public authority pursuant to [section 5(6)](#DLM81877), the value of any such supply shall be an amount equal to any amount that is brought to charge as revenue from the Crown for the supply of outputs by the public authority.
 
-(11) Notwithstanding anything in this section, where goods and services are, or are deemed to be, supplied to any person by any local authority pursuant to [section 5(7)](#DLM81877) of this Act, the consideration in money for any such supply shall be an amount equal to any amount from time to time paid or payable by or on behalf of that person for that supply.
+(11) Notwithstanding anything in this section, where goods and services are, or are deemed to be, supplied to any person by any local authority pursuant to [section 5(7)](#DLM81877), the consideration in money for any such supply shall be an amount equal to any amount from time to time paid or payable by or on behalf of that person for that supply.
 
-(12) The consideration in money for the supply of services for-
+(12) The consideration in money for the supply of services for—
 
 - (a) racing betting or sports betting is treated as the amount received by the New Zealand Racing Board or its agents, plus the net return of bets laid off by the Board less the sum of all refunds and winning dividends; and
 - (b) equalisator betting is treated as the amount received by a racing club.
@@ -1363,14 +1345,14 @@ Amendment from s 272(1) of 2007 No 109 not incorporated as it relates to histori
 
 (15B) For the purposes of subsection (15A), the terms **casino venue**, **chip**, and **gambling** have the meanings set out in [section 4(1)](../2003/51-gambling-act-2003.md#DLM207804) of the Gambling Act 2003.
 
-(15C) If a non-resident makes a supply of services to a resident who is a member of the same group of companies under section IA 6 of the Income Tax Act 2007 as the supplier, or who is treated by [section 56B](#DLM84891) as being a separate person from the supplier, and the supply is treated by [sections 5B](#DLM82288) and [8(4B)](#DLM82299) as being made in New Zealand by the recipient of the supply, the value of the supply is determined as if the consideration for the supply did not include—
+(15C) If a non-resident makes a supply of services to a resident who is a member of the same group of companies under [section IA 6](../2007/97-income-tax-act-2007.md#DLM1517703) of the Income Tax Act 2007 as the supplier, or who is treated by [section 56B](#DLM84891) as being a separate person from the supplier, and the supply is treated by [sections 5B](#DLM82288) and [8(4B)](#DLM82299) as being made in New Zealand by the recipient of the supply, the value of the supply is determined as if the consideration for the supply did not include—
 
 - (a) the amount of the consideration for the supply that represents salary or wages paid to an employee of—
   - (i) the non-resident:
-  - (ii) a company that is in a wholly-owned group with the non-resident under section IA 6 of the Income Tax Act 2007; and
+  - (ii) a company that is in a wholly-owned group with the non-resident under [section IA 6](../2007/97-income-tax-act-2007.md#DLM1517703) of the Income Tax Act 2007; and
 - (b) the amount of the consideration for the supply that represents interest incurred by—
   - (i) the non-resident:
-  - (ii) a company that is in a wholly-owned group with the non-resident under section IA 6 of the Income Tax Act 2007.
+  - (ii) a company that is in a wholly-owned group with the non-resident under [section IA 6](../2007/97-income-tax-act-2007.md#DLM1517703) of the Income Tax Act 2007.
 
 (16) *\[Repealed\]*
 
@@ -1388,50 +1370,45 @@ Amendment from s 272(1) of 2007 No 109 not incorporated as it relates to histori
 
 <details><summary>Amendment history</summary>
 
-- Section 10(2)(b): amended, on 3 December 1985, by section 8(1) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 10(3): substituted, on 1 April 1989, by section 3(1) of the Goods and Services Tax Amendment Act 1989 (1989 No 8).
+- Section 10(2)(b): substituted (with effect on 1 July 2010), on 29 August 2011, by [section 237(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819789) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 10(2B): inserted (with effect on 1 July 2010), on 29 August 2011, by [section 237(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819789) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 10(3): substituted, on 10 October 2000 (applying on and after 10 October 2000), by [section 89(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70883) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 10(3): amended, on 3 April 2006 (applying for supplies made on or after 1 October 1986), by [section 287(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370724) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 10(3): amended, on 1 January 2005, by [section 148(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232935) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 10(3): amended, on 3 April 2006, by [section 287(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370724) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 10(3)(b): substituted, on 3 April 2006, by [section 287(2)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370724) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 10(3)(c): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 10(3)(c): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 10(3)(c): amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 10(3)(b): substituted, on 3 April 2006 (applying for supplies made on or after 1 October 1986), by [section 287(2)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370724) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 10(3)(c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 10(3A): substituted, on 1 January 2005, by [section 148(2)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232935) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 10(3AB): inserted, on 3 April 2006, by [section 287(3)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370724) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 10(3AB): inserted, on 3 April 2006 (applying for supplies made on or after 1 October 1986), by [section 287(3)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370724) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 10(3B): inserted, on 1 January 2005, by [section 148(2)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232935) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 10(3C): inserted, on 1 January 2005, by [section 148(2)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232935) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 10(3C): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 10(3C)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 10(3C)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 10(3C)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 10(3C)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 10(3D): inserted, on 1 January 2005, by [section 148(2)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232935) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 10(3D): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 10(3D)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 10(3D)(b)(i): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 10(3D)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 10(3D)(b)(i): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 10(3E): inserted, on 1 January 2005, by [section 148(2)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232935) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 10(3F): inserted, on 1 January 2005, by [section 148(2)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232935) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 10(4): substituted, on 3 December 1985, by section 8(4) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 10(4): substituted (with effect on 3 December 1985), on 8 August 1986, by section 8(4) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 10(4): amended, on 6 October 2009, by [section 708](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401708) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 10(4): amended, by [section 89(3)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70883) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 10(4) first proviso: amended, on 1 April 1993, by section 4 of the Goods and Services Tax Amendment Act 1993 (1993 No 10).
-- Section 10(5): substituted, by [section 89(4)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70883) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 10(5): substituted, on 10 October 2000 (applying on and after 10 October 2000), by [section 89(4)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70883) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 10(5A): substituted, on 1 April 2005, by [section 139](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213532) of the Credit Contracts and Consumer Finance Act 2003 (2003 No 52).
-- Section 10(5A) **credit contract**: substituted, on 1 April 2005, by [section 287(4)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370724) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 10(5B): inserted, on 1 April 2005, by [section 287(5)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370724) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 10(5C): inserted, on 1 April 2005, by [section 287(5)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370724) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 10(6): substituted, on 3 December 1985, by section 8(6) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 10(6): amended, on 1 October 2010 (applying for supplies made on or after 1 October 2010), by [section 46(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981086) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section 10(6): amended, on 1 July 1989, by [section 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/13-finance-act-1989.md) of the Finance Act 1989 (1989 No 13).
-- Section 10(6) proviso: amended, on 1 October 2010 (applying for supplies made on or after 1 October 2010), by [section 46(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981086) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section 10(7): substituted, on 18 December 2006, by [section 213(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401652) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 10(5A) **credit contract**: substituted (with effect on 1 April 2005), on 3 April 2006, by [section 287(4)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370724) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 10(5B): inserted (with effect on 1 April 2005), on 3 April 2006, by [section 287(5)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370724) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 10(5C): inserted (with effect on 1 April 2005), on 3 April 2006, by [section 287(5)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370724) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 10(6): substituted (with effect on 3 December 1985), on 8 August 1986, by section 8(6) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 10(6): amended, on 20 May 2010 (applying to supplies made on or after 1 October 2010), by [section 46(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981086) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section 10(6): amended, on 1 July 1989 (applying to supplies made on and after 1 July 1989), by [section 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/13-finance-act-1989.md) of the Finance Act 1989 (1989 No 13).
+- Section 10(6) proviso: amended, on 20 May 2010 (applying to supplies made on or after 1 October 2010), by [section 46(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981086) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section 10(6) proviso: amended, on 1 July 1989 (applying to supplies made on and after 1 July 1989), by [section 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/13-finance-act-1989.md) of the Finance Act 1989 (1989 No 13).
+- Section 10(7): substituted, on 18 December 2006 (applying for fringe benefits provided or granted on or after 18 December 2006), by [section 213(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401652) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 10(7)(a): amended, on 1 April 2008, by [section 272(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172270) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 10(7)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 10(7A): inserted, by [section 89(6)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70883) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 10(7)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 10(7A): inserted, on 10 October 2000 (applying on and after 10 October 2000), by [section 89(6)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70883) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 10(7B): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 9(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123441) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 10(8): amended, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 9(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123441) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 10(8): amended, by [section 89(7)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70883) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 10(8): amended, on 3 December 1985, by section 8(7)(a) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 10(8): amended, on 3 December 1985, by section 8(7)(b) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 10(8): amended, on 10 October 2000 (applying on and after 10 October 2000), by [section 89(7)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70883) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 10(8)(a): amended, on 12 December 1995, by [section 4(1)](../1995/75-goods-and-services-tax-amendment-act-no-2-1995.md#DLM371278) of the Goods and Services Tax Amendment Act (No 2) 1995 (1995 No 75).
+- Section 10(8)(a): amended (with effect on 3 December 1985), on 8 August 1986, by section 8(7)(b) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 10(10): substituted, on 10 April 1995, by section 5(1) of the Goods and Services Tax Amendment Act 1995 (1995 No 22).
 - Section 10(12): substituted, on 1 August 2003, by [section 69(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) of the Racing Act 2003 (2003 No 3).
 - Section 10(12A): repealed, on 1 August 2003, by [section 69(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) of the Racing Act 2003 (2003 No 3).
@@ -1441,15 +1418,14 @@ Amendment from s 272(1) of 2007 No 109 not incorporated as it relates to histori
 - Section 10(15A): substituted, on 1 July 2004, by [section 374](../2003/51-gambling-act-2003.md#DLM210735) of the Gambling Act 2003 (2003 No 51).
 - Section 10(15B): substituted, on 1 July 2004, by [section 374](../2003/51-gambling-act-2003.md#DLM210735) of the Gambling Act 2003 (2003 No 51).
 - Section 10(15C): inserted, on 1 January 2005, by [section 148(3)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232935) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 10(15C): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 10(15C): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 10(15C)(a)(ii): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 10(15C)(b)(ii): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 10(16): repealed, by [section 89(9)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70883) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 10(16A): repealed, by [section 89(9)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70883) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 10(17): repealed, by [section 89(9)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70883) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 10(17A): repealed, by [section 89(9)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70883) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 10(20): repealed, by [section 89(9)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70883) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 10(15C): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 10(15C)(a)(ii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 10(15C)(b)(ii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 10(16): repealed, on 10 October 2000 (applying on 10 October 2000), by [section 89(9)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70883) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 10(16A): repealed, on 10 October 2000 (applying on 10 October 2000), by [section 89(9)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70883) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 10(17): repealed, on 10 October 2000 (applying on 10 October 2000), by [section 89(9)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70883) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 10(17A): repealed, on 10 October 2000 (applying on 10 October 2000), by [section 89(9)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70883) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 10(20): repealed, on 10 October 2000 (applying on 10 October 2000), by [section 89(9)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70883) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 
 </details>
 
@@ -1474,7 +1450,7 @@ Amendment from s 272(1) of 2007 No 109 not incorporated as it relates to histori
   - (vii) do not leave New Zealand in the possession of a passenger or crew member of an aircraft or ship; or
 - (f) goods that would otherwise have been exported are destroyed, die or cease to exist in circumstances beyond the control of both the supplier and the recipient; or
 - (g) subject to subsection (6), the goods are supplied by a supplier who is licensed under [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996, if—
-  - (i) the supplier has been licensed by the Chief Executive of the New Zealand Customs Service to operate a sealed bag system; and
+  - (i) the supplier has been licensed by the chief executive of the New Zealand Customs Service to operate a sealed bag system; and
   - (ii) the goods are supplied in accordance with the sealed bag system; and
   - (iii) the goods are entered, or are deemed to be entered, for export under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md); or
 - (h) the goods and services are supplied—
@@ -1487,7 +1463,7 @@ Amendment from s 272(1) of 2007 No 109 not incorporated as it relates to histori
 - (j) the goods are not situated in New Zealand at the time of supply and—
   - (i) the goods are not situated in New Zealand at the time of delivery to the recipient:
   - (ii) the recipient pays tax under [section 12](#DLM83048) on the importation of the goods into New Zealand; or
-- (k) the goods have been supplied in the course of repairing, renovating, modifying or treating goods to which [section 11A(1)(h)](#DLM83012) or 11A(1)(i) applies and the goods supplied—
+- (k) the goods have been supplied in the course of repairing, renovating, modifying or treating goods to which [section 11A(1)(h) or 11A(1)(i)](#DLM83012) applies and the goods supplied—
   - (i) are wrought into, affixed to, attached to or otherwise form part of those other goods; or
   - (ii) are consumable goods that become unusable or worthless as a direct result of being used in the repair, renovation, modification or treatment process; or
 - (ka) the goods are supplied for use on, or the use of, a pleasure craft, being a temporary import within the meaning of [section 116](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996, that cause or enable the craft to sail, or that ensure the safety of passengers and crew on the craft; or
@@ -1536,7 +1512,7 @@ Amendment from s 272(1) of 2007 No 109 not incorporated as it relates to histori
 - (a) circumstances beyond the control of the supplier and the recipient have prevented, or will prevent, the export of the goods within 28 days beginning on the day of the time of supply; or
 - (b) due to the nature of the supply, it is not practicable for the supplier to export the goods, or a class of the goods, within 28 days beginning on the day of the time of supply.
 
-(6) If subsection (1)(g) applies and the goods cannot be evidenced, as specified by the Chief Executive of the New Zealand Customs Service in accordance with the sealed bag system, as being exported within 28 days beginning on the day of the time of supply, despite subsection (1)(g), the supply must be charged with tax at the rate specified in [section 8](#DLM82299).
+(6) If subsection (1)(g) applies and the goods cannot be evidenced, as specified by the chief executive of the New Zealand Customs Service in accordance with the sealed bag system, as being exported within 28 days beginning on the day of the time of supply, despite subsection (1)(g), the supply must be charged with tax at the rate specified in [section 8](#DLM82299).
 
 (7) Subsection (1)(i) applies to the supply of a boat or an aircraft, if—
 
@@ -1550,7 +1526,7 @@ Amendment from s 272(1) of 2007 No 109 not incorporated as it relates to histori
 
 (8B) Whether a supply of goods is zero-rated under subsection (1)(mb) is determined at the time of settlement of the transaction relating to the supply.
 
-(8C) Despite subsections (1)(mb) and (8B), a supplier may choose to apply the provisions of this Act applying before the changes made by the [Taxation (GST and Remedial Matters) Act 2010](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123402) if they enter into a binding agreement before 1 April 2011 for which the time of supply is after that date.
+(8C) Despite subsections (1)(mb) and (8B), a supplier may choose to apply the provisions of this Act applying before the changes made by the [Taxation (GST and Remedial Matters) Act 2010](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123402) if they enter into a binding agreement before 1 April 2011 for which the time of supply is on or after that date.
 
 (9) For the purpose of this section—
 
@@ -1559,11 +1535,11 @@ Amendment from s 272(1) of 2007 No 109 not incorporated as it relates to histori
 **consumable stores** means—
 
 - (a) goods that passengers and crew on board an aircraft or a ship have available to consume; and
-- (b) goods necessary to operate or maintain an aircraft or a ship, including fuel and lubricants but excluding spare parts and equipment.
+- (b) goods necessary to operate or maintain an aircraft or a ship, including fuel and lubricants but excluding spare parts and equipment
 
 **fishing ship** has the meaning set out in section 2 of the Maritime Transport Act 1994
 
-**foreign-going ship** means a ship on a voyage, or going, to a destination outside New Zealand, other than a pleasure craft or a fishing ship.
+**foreign-going ship** means a ship on a voyage, or going, to a destination outside New Zealand, other than a pleasure craft or a fishing ship
 
 **New Zealand fisheries waters** has the meaning set out in section 2 of the Fisheries Act 1996
 
@@ -1572,38 +1548,39 @@ Amendment from s 272(1) of 2007 No 109 not incorporated as it relates to histori
 **sealed bag system** means a system under which a supplier—
 
 - (a) is licensed to operate an export warehouse; and
-- (b) may, with the authorisation of the Chief Executive of the New Zealand Customs Service, and subject to any conditions that the Chief Executive may specify, supply goods in a sealed bag to individuals intending to travel overseas within 5 days beginning on the day of the time of supply; and
-- (c) must provide evidence that the goods have been exported from New Zealand within 5 days beginning on the day of the time of supply, and if conditions have been specified by the Chief Executive of the New Zealand Customs Service, in accordance with those conditions.
+- (b) may, with the authorisation of the chief executive of the New Zealand Customs Service, and subject to any conditions that the chief executive may specify, supply goods in a sealed bag to individuals intending to travel overseas within 5 days beginning on the day of the time of supply; and
+- (c) must provide evidence that the goods have been exported from New Zealand within 5 days beginning on the day of the time of supply, and if conditions have been specified by the chief executive of the New Zealand Customs Service, in accordance with those conditions
 
 **ship** has the meaning set out in section 2 of the Maritime Transport Act 1994.
 
 <details><summary>Amendment history</summary>
 
-- Section 11: substituted, by [section 90(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70886) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 11(1)(eb): inserted (with effect from 17 May 2007), on 19 December 2007, by [section 273(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172271) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 11(1)(f): amended, by [section 62(4)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86463) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
-- Section 11(1)(j): substituted, on 3 April 2006, by [section 288(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370727) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 11(1)(ka): inserted, by [section 240(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116837) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
-- Section 11(1)(l): substituted, by [section 240(2)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116837) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
-- Section 11(1)(l): amended (with effect from 24 October 2001), on 19 December 2007, by [section 273(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172271) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 11(1)(l)(i): substituted (with effect from 24 October 2001), on 19 December 2007, by [section 273(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172271) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 11(1)(l)(ii): substituted (with effect from 24 October 2001), on 19 December 2007, by [section 273(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172271) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 11(1)(l)(iib): inserted (with effect from 24 October 2001), on 19 December 2007, by [section 273(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172271) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 11: substituted, on 10 October 2000 (applying on and after 10 October 2000), by [section 90(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70886) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 11(1)(eb): inserted (with effect on 17 May 2007), on 19 December 2007, by [section 273(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172271) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 11(1)(f): amended, on 27 March 2001 (applying on and after 10 October 2000), by [section 63(1)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86464) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
+- Section 11(1)(j): substituted, on 3 April 2006 (applying for supplies made on or after 19 May 2005), by [section 288(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370727) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 11(1)(ka): inserted, on 24 October 2001 (applying on and after 24 October 2001), by [section 240(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116837) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 11(1)(l): substituted, on 24 October 2001 (applying on and after 24 October 2001), by [section 240(2)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116837) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 11(1)(l): amended (with effect on 24 October 2001), on 19 December 2007, by [section 273(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172271) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 11(1)(l)(i): substituted (with effect on 24 October 2001), on 19 December 2007, by [section 273(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172271) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 11(1)(l)(ii): substituted (with effect on 24 October 2001), on 19 December 2007, by [section 273(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172271) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 11(1)(l)(iib): inserted (with effect on 24 October 2001), on 19 December 2007, by [section 273(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172271) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 11(1)(mb): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 10(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123442) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 11(1)(n): amended, on 1 January 2009, by [section 79(1)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1585529) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 11(1)(n): amended, on 1 January 2009 (applying to supplies made on or after 1 January 2009), by [section 79(1)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1585529) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 11(1)(o): substituted (with effect on 1 July 2010), on 21 December 2010, by [section 10(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123442) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 11(3B): inserted, on 6 October 2009, by [section 709](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401709) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 11(3C): inserted, on 6 October 2009, by [section 709](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401709) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 11(3D): inserted, on 6 October 2009, by [section 709](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401709) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 11(4): amended (with effect from 17 May 2007), on 19 December 2007, by [section 273(3)(a)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172271) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 11(4): amended (with effect from 17 May 2007), on 19 December 2007, by [section 273(3)(b)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172271) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 11(8B) : inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 10(3)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123442) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 11(8C) : inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 10(3)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123442) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 11(9) **consumable stores**: inserted, by [section 240(3)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116837) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
-- Section 11(9) **consumable stores** paragraph (a): amended (with effect from 24 October 2001), on 19 December 2007, by [section 273(4)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172271) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 11(9) **foreign-going ship**: substituted (with effect from 24 October 2001), on 19 December 2007, by [section 273(5)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172271) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 11(9) **pleasure craft**: amended, by [section 240(5)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116837) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
-- Section 11(9) **ship**: amended, by [section 240(6)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116837) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 11(4): amended (with effect on 17 May 2007), on 19 December 2007, by [section 273(3)(a)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172271) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 11(4): amended (with effect on 17 May 2007), on 19 December 2007, by [section 273(3)(b)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172271) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 11(8B): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 10(3)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123442) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 11(8C): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 10(3)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123442) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 11(8C): amended (with effect on 1 April 2011), on 29 August 2011 (applying to supplies made on or after 1 April 2011), by [section 238(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819790) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 11(9) **consumable stores**: inserted, on 24 October 2001 (applying on and after 24 October 2001), by [section 240(3)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116837) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 11(9) **consumable stores** paragraph (a): amended (with effect on 24 October 2001), on 19 December 2007, by [section 273(4)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172271) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 11(9) **foreign-going ship**: substituted (with effect on 24 October 2001), on 19 December 2007, by [section 273(5)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172271) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 11(9) **pleasure craft**: inserted, on 24 October 2001 (applying on and after 24 October 2001), by [section 240(5)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116837) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 11(9) **ship**: added, on 24 October 2001 (applying on and after 24 October 2001), by [section 240(6)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116837) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 
 </details>
 
@@ -1653,14 +1630,14 @@ Amendment from s 272(1) of 2007 No 109 not incorporated as it relates to histori
 - (q) the services are financial services that are supplied in respect of a taxable period, by a registered person who has made an election under [section 20F](#DLM83894), to a registered person who makes supplies of goods and services such that taxable supplies that are not charged with tax at the rate of 0% under this paragraph or under paragraph (r) make up not less than 75% of the total value of the supplies in respect of—
   - (i) a 12-month period that includes the taxable period; or
   - (ii) a period acceptable to the Commissioner; or
-- (r) the services are financial services that are supplied in respect of a taxable period, by a registered person who has made an election under [section 20F](#DLM83894), to a person who is a member of a group of companies for the purposes of section IA 6 of the Income Tax Act 2007 and—
+- (r) the services are financial services that are supplied in respect of a taxable period, by a registered person who has made an election under [section 20F](#DLM83894), to a person who is a member of a group of companies for the purposes of [section IA 6](../2007/97-income-tax-act-2007.md#DLM1517703) of the Income Tax Act 2007 and—
   - (i) the members of the group make supplies of goods and services to persons who are not members of the group in respect of—
     - (A) a 12-month period that includes the taxable period; or
     - (B) a period acceptable to the Commissioner; and
   - (ii) not less than 75% of the total value of the supplies referred to in subparagraph (i) consists of taxable supplies that are not charged with tax at the rate of 0% under this paragraph or under paragraph (q); or
 - (s) the services are an emissions unit and the supply is the transfer of the emissions unit, other than a transfer by the Crown under—
   - (i) an agreement relating to a project to reduce emissions:
-  - (ii) a negotiated greenhouse agreement, to a person because the person exceeds the milestone targets under the agreement.
+  - (ii) a negotiated greenhouse agreement, to a person because the person exceeds the milestone targets under the agreement:
 - (t) the services are an emissions unit, and the supply is the surrender of the emissions unit under [section 63](../2002/40-climate-change-response-act-2002.md#DLM1662493) of the Climate Change Response Act 2002; or
 - (u) the services are supplied to or by the Crown as consideration for a supply—
   - (i) for which there is no payment of a price; and
@@ -1693,36 +1670,32 @@ Amendment from s 272(1) of 2007 No 109 not incorporated as it relates to histori
 
 <details><summary>Amendment history</summary>
 
-- Section 11A: inserted, by [section 90(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70886) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 11A: inserted, on 10 October 2000 (applying on and after 10 October 2000), by [section 90(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70886) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 11A(1)(b): amended, on 1 June 2004, by [section 41(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
 - Section 11A(1)(bb): inserted, on 26 March 2003, by [section 156(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187118) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 11A(1)(cb): inserted, by [section 149(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232936) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 11A(1)(d): amended, by [section 149(2)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232936) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 11A(1)(cb): inserted, on 25 November 2003 (applying to supplies made on or after 25 November 2003), by [section 149(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232936) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 11A(1)(d): amended, on 25 November 2003 (applying to supplies made on or after 25 November 2003), by [section 149(2)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232936) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 11A(1)(k): amended, on 25 November 2003, by [section 149(3)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232936) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 11A(1)(l): amended, on 25 November 2003, by [section 149(3)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232936) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 11A(1)(m): substituted, on 25 November 2003, by [section 149(4)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232936) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 11A(1)(m)(i): amended (with effect from 17 May 2007), on 19 December 2007, by [section 274](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172274) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 11A(1)(ma): inserted, by [section 100(1)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149770) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 11A(1)(m)(i): amended (with effect on 17 May 2007), on 19 December 2007, by [section 274](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172274) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 11A(1)(ma): inserted, on 17 October 2002 (applying on and after 1 August 2002), by [section 100(1)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149770) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 11A(1)(ma)(ii): amended, on 25 November 2003, by [section 149(3)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232936) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 11A(1)(p): amended, on 1 January 2005 by [section 149(5)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232936) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 11A(1)(q): added, on 1 January 2005 by [section 149(5)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232936) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 11A(1)(r): added, on 1 January 2005 by [section 149(5)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232936) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 11A(1)(r): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 11A(1)(r): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 11A(1)(r)(ii): amended, on 1 January 2009, by [section 80(1)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1585530) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 11A(1)(p): amended, on 1 January 2005, by [section 149(5)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232936) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 11A(1)(q): added, on 1 January 2005, by [section 149(5)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232936) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 11A(1)(r): added, on 1 January 2005, by [section 149(5)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232936) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 11A(1)(r): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 11A(1)(r)(ii): amended, on 1 January 2009 (applying to supplies made on or after 1 January 2009), by [section 80(1)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1585530) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 11A(1)(s): substituted (with effect on 1 July 2010), on 7 September 2010, by [section 191(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186465) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section 11A(1)(s): substituted, on 6 October 2009, by [section 710(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1914433) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 11A(1)(t): added, on 1 January 2009, by [section 80(1)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1585530) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 11A(1)(u): substituted, (with effect on 1 July 2010), on 1 April 2011, by [section 11](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425500) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 11A(1)(t): added, on 1 January 2009 (applying to supplies made on or after 1 January 2009), by [section 80(1)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1585530) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 11A(1)(u): substituted (with effect on 1 July 2010), on 21 December 2010, by [section 11](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425500) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 11A(1)(v): repealed (with effect on 1 July 2010), on 7 September 2010, by [section 191(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186465) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section 11A(1)(v): substituted, on 6 October 2009, by [section 710(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1914433) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 11A(1)(v): amended, on 1 April 2010, by [section 710(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1914433) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 11A(1)(w): added, on 1 April 2010, by [section 710(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1914433) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 11A(1B): substituted, on 1 January 2005, by [section 145(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326442) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 11A(2): amended, on 25 November 2003, by [section 149(7)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232936) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 11A(3): amended, by [section 100(2)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149770) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
-- Section 11A(4): amended, on 25 November 2003, by [section 149(7)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232936) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 11A(5): repealed, on 1 January 2005, by [section 145(2)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326442) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 11A(3): amended, on 17 October 2002 (applying on and after 1 August 2002), by [section 100(2)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149770) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 11A(4)(b): amended, on 25 November 2003, by [section 149(7)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232936) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 11A(5): added, on 1 July 2003, by [section 156(2)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187118) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 11A(6): added, on 1 January 2005, by [section 145(2)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326442) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 
 </details>
@@ -1740,7 +1713,7 @@ A supply of services that is chargeable with tax under [section 8](#DLM82299) mu
 
 - Section 11AB: inserted, on 1 July 2003, by [section 157](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187119) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 11AB(a): amended, on 25 November 2003, by [section 150(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232937) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 11AB(b): amended, on 1 July 2003, by [section 150(2)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232937) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 11AB(b): amended (with effect on 1 July 2003), on 25 November 2003, by [section 150(2)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232937) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 
 </details>
 
@@ -1760,16 +1733,16 @@ A supply of services that is chargeable with tax under [section 8](#DLM82299) mu
 
 (2) For the purpose of subsection (1)—
 
-**territorial authority** means a territorial authority within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)
+**local authorities petroleum tax** is local authorities petroleum tax levied in accordance with [Part 11](../1974/66-local-government-act-1974.md#DLM419245) of the Local Government Act 1974
 
-**local authorities petroleum tax** is local authorities petroleum tax levied in accordance with [Part 11](../1974/66-local-government-act-1974.md#DLM419245) of the Local Government Act 1974.
+**territorial authority** means a territorial authority within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872).
 
 <details><summary>Amendment history</summary>
 
-- Section 11B: inserted, by [section 90(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70886) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 11B: inserted, on 10 October 2000 (applying on and after 10 October 2000), by [section 90(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70886) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 11B heading: amended, on 25 November 2003, by [section 151(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232938) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 11B(1B): inserted, by [section 151(2)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232938) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 11B(1C): inserted, by [section 151(2)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232938) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 11B(1B): inserted, on 25 November 2003 (applying to contributions that are made on or after 25 November 2003), by [section 151(2)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232938) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 11B(1C): inserted, on 25 November 2003 (applying to contributions that are made on or after 25 November 2003), by [section 151(2)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232938) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 11B(1D): repealed, on 6 August 2010, by [section 5(3)](../2010/101-affordable-housing-enabling-territorial-authorities-act-repeal-act-2010.md#DLM2925109) of the Affordable Housing: Enabling Territorial Authorities Act Repeal Act 2010 (2010 No 101).
 - Section 11B(1E): repealed, on 6 August 2010, by [section 5(3)](../2010/101-affordable-housing-enabling-territorial-authorities-act-repeal-act-2010.md#DLM2925109) of the Affordable Housing: Enabling Territorial Authorities Act Repeal Act 2010 (2010 No 101).
 - Section 11B(2) **territorial authority**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
@@ -1789,7 +1762,7 @@ A supply of services that is chargeable with tax under [section 8](#DLM82299) mu
 - (a) may be met by including the taxable activity of an associated person:
 - (b) must be met for the 12-month period that ends with the month in which the supply of services under the loyalty transaction is made, and the operator must have reasonable grounds for believing the threshold will be met for the 12-month period that begins with the month in which that supply of services is made.
 
-(4) The second requirement is that —
+(4) The second requirement is that—
 
 - (a) the operator or an associated person must make supplies of goods or services in a business activity (the **main business activity**) that is an activity other than a business of operating a loyalty programme; and
 - (b) the loyalty points supplied by the operator must only be able to be redeemed for reward as part of the main business activity.
@@ -1811,39 +1784,39 @@ A supply of services that is chargeable with tax under [section 8](#DLM82299) mu
 
 #### 12 Imposition of goods and services tax on imports
 
-(1) Notwithstanding anything in this Act, a tax to be known as goods and services tax shall be levied, collected, and paid in accordance with the provisions of this section at the rate of 15 percent on the importation of goods (not being fine metal) into New Zealand, being goods that are—
+(1) Notwithstanding anything in this Act, a tax to be known as goods and services tax shall be levied, collected, and paid in accordance with the provisions of this section at the rate of 15% on the importation of goods (not being fine metal) into New Zealand, being goods that are—
 
 - (a) entered therein, or delivered, for home consumption under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md); or
-- (b) entered for delivery to a manufacturing area licensed under section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md); or
+- (b) entered for delivery to a manufacturing area licensed under [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996; or
 - (c) before their entry, or delivery, for home consumption or, as the case may be, entry for delivery to a manufacturing area licensed under [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996, dealt with in breach of any provision of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md),—
 
-by reference to the value of the goods as determined under subsection (2) of this section.
+by reference to the value of the goods as determined under subsection (2).
 
-(1A) Goods and services tax is not payable under subsection (1) for any goods if the Chief Executive of the New Zealand Customs Service is satisfied that, at the time of importation or entry for home consumption under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md),—
+(1A) Goods and services tax is not payable under subsection (1) for any goods if the chief executive of the New Zealand Customs Service is satisfied that, at the time of importation or entry for home consumption under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md),—
 
-- (a) the goods are intended solely for the use of an organisation, visiting force, expedition, or other body approved by the Chief Executive of the New Zealand Customs Service that may be established or temporarily based in New Zealand under an agreement or arrangement entered into by or on behalf of the Government of New Zealand with the Government of another State, the United Nations, or any other international organisation; or
+- (a) the goods are intended solely for the use of an organisation, visiting force, expedition, or other body approved by the chief executive of the New Zealand Customs Service that may be established or temporarily based in New Zealand under an agreement or arrangement entered into by or on behalf of the Government of New Zealand with the Government of another State, the United Nations, or any other international organisation; or
 - (b) the goods are intended solely for the use of a person temporarily resident in New Zealand for the purpose of serving as a member of any approved organisation, visiting force, expedition, or other body.
 
-(2) For the purposes of subsection (1) of this section, the value of goods imported into New Zealand shall be the sum of the following amounts (excluding any tax charged under this Act):
+(2) For the purposes of subsection (1), the value of goods imported into New Zealand shall be the sum of the following amounts (excluding any tax charged under this Act):
 
-- (a) the amount of the value of the goods determined in accordance with [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) to the Customs and Excise Act 1996 (whether or not duty is payable under that Act); and
+- (a) the amount of the value of the goods determined in accordance with [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (whether or not duty is payable under that Act); and
 - (b) the amounts of duty (if any) and tax (if any) payable on those goods under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), but not including any tax levied or charged under this Act; and
-- (c) the amount paid or payable to transport the goods to New Zealand and to insure the goods for such transport, if not already included under paragraph (a) of this subsection.
+- (c) the amount paid or payable to transport the goods to New Zealand and to insure the goods for such transport, if not already included under paragraph (a).
 
-(3) Subject to this section, tax levied under subsection (1) of this section shall be collected and paid in accordance with the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md).
+(3) Subject to this section, tax levied under subsection (1) shall be collected and paid in accordance with the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md).
 
-(4) The following provisions shall apply to the collection, payment, and enforcement of goods and services tax levied under subsection (1) of this section:
+(4) The following provisions shall apply to the collection, payment, and enforcement of goods and services tax levied under subsection (1):
 
-- (a) [sections 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) and [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [Parts 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) and [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) (except for [section 38)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [Part 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [Part 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [Part 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) (except for [section 81](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)), [Part 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) (except for [sections 107](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [108](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [109](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [111](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [112](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [113](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [114](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [115](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [117](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [118](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)), [Parts 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), and [17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996; and
+- (a) [sections 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) and [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [Parts 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) and [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) (except for [section 38)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [Part 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [Part 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [Part 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) (except for [section 81](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)), [Part 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) (except for [sections 107](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [108](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [109](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [111](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [112](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [113](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [114](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [115](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [117](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [118](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)), [Parts 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), and [17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996; and
 - (b) [section 109](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996:
 
-  Provided that this paragraph shall apply only in respect of goods that are imported by the same person as the person who exported them from New Zealand if, at the time of their export from New Zealand, those goods were not—
+  provided that this paragraph shall apply only in respect of goods that are imported by the same person as the person who exported them from New Zealand if, at the time of their export from New Zealand, those goods were not—
 
-  - (i) a supply of goods charged with tax at the rate of zero percent pursuant to [section 11](#DLM82734) of this Act; or
-  - (ii) a supply of goods, made before the 1st day of October 1986, that would have been charged with tax at the rate of zero percent pursuant to [section 11](#DLM82734) of this Act if the supply of those goods had taken place on the 1st day of October 1986; and
+  - (i) a supply of goods charged with tax at the rate of 0% pursuant to [section 11](#DLM82734); or
+  - (ii) a supply of goods, made before 1 October 1986, that would have been charged with tax at the rate of 0% pursuant to [section 11](#DLM82734) if the supply of those goods had taken place on 1 October 1986; and
 - (c) [sections 111](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [112](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [113](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [115](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), and [118](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996:
 
-  Provided that this paragraph shall not apply to any registered person in respect of goods imported for the purpose of carrying on that person's taxable activity if the person is entitled to make an input tax deduction under [section 20(3)](#DLM83479) in respect of the goods; and
+  provided that this paragraph shall not apply to any registered person in respect of goods imported for the purpose of carrying on that person's taxable activity if the person is entitled to make an input tax deduction under [section 20(3)](#DLM83479) in respect of the goods; and
 
 - (d) [section 117](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996, where—
   - (i) the specifications of the imported goods are not in accordance with the specifications of the goods ordered, or the imported goods are faulty; and
@@ -1856,30 +1829,31 @@ by reference to the value of the goods as determined under subsection (2) of thi
   - (ii) the goods are entitled to be entered duty free under [Part 1](../1988/155-tariff-act-1988.md#DLM137538) of the Tariff (as so defined), but would have been entitled to be entered under any of these reference numbers if the goods had been dutiable under Part 1 of the Tariff (as so defined).
 - (f) *\[Repealed\]*
 
-(5) No liability to goods and services tax shall arise under any provision of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) by virtue of the operation of subsection (3) or subsection (4) of this section.
+(5) No liability to goods and services tax shall arise under any provision of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) by virtue of the operation of subsection (3) or subsection (4).
 
-(6) For the purposes of this section,—
+(6) For the purposes of this section—
 
-- (a) the terms **fine metal**, **New Zealand**, **person**, and **registered person** have the same meanings as defined in [section 2](#DLM81045) of this Act:
-- (b) the term **taxable activity** has the same meaning as defined in [section 6](#DLM82290) of this Act.
+- (a) the terms **fine metal**, **New Zealand**, **person**, and **registered person** have the same meanings as defined in [section 2](#DLM81045):
+- (b) the term **taxable activity** has the same meaning as defined in [section 6](#DLM82290).
 
 <details><summary>Amendment history</summary>
 
 - Section 12: substituted, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
-- Section 12(1): amended, on 1 October 2010 (applying for supplies made on or after 1 October 2010), by [section 47(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981087) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section 12(1A): inserted, on 27 September 2001, by [section 3](#DLM81823) of the Goods And Services Tax Amendment Act 2001 (2001 No 68).
+- Section 12(1): amended, on 20 May 2010 (applying to the importation of goods on or after 1 October 2010), by [section 47(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981087) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section 12(1A): inserted, on 27 September 2001, by [section 3](#DLM81823) of the Goods and Services Tax Amendment Act 2001 (2001 No 68).
+- Section 12(4)(a): amended, on 10 October 2000 (applying on and after 1 October 1996), by [section 91(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71209) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 12(4)(c): amended, on 1 October 1996, by [section 53(1)](../1996/159-taxation-remedial-provisions-act-1996.md#DLM407443) of the Taxation (Remedial Provisions) Act 1996 (1996 No 159).
-- Section 12(4)(c) proviso: amended, by [section 91(2)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71209) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 12(4)(c) proviso: amended, on 10 October 2000 (applying on and after 10 October 2000), by [section 91(2)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71209) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 12(4)(d): amended, on 1 October 1996, by [section 53(2)](../1996/159-taxation-remedial-provisions-act-1996.md#DLM407443) of the Taxation (Remedial Provisions) Act 1996 (1996 No 159).
 - Section 12(4)(d)(ii): amended, on 21 June 2005, by [section 156](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356093) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 12(4)(e): substituted, on 1 January 2010, by [section 9(6)](../2009/62-tariff-amendment-act-2009.md#DLM2584133) of the Tariff Amendment Act 2009 (2009 No 62).
-- Section 12(4)(f): repealed, by [section 91(3)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71209) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 12(4)(f): repealed, on 10 October 2000 (applying on and after 10 October 2000), by [section 91(3)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71209) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 
 </details>
 
 <a id="DLM83076"></a>
 
-#### 13 Imposition of goods and services tax on goods liable to excise duty and supplied at **in bond** prices
+#### 13 Imposition of goods and services tax on goods liable to excise duty and supplied at in bond prices
 
 <details><summary>Amendment history</summary>
 
@@ -1909,14 +1883,14 @@ by reference to the value of the goods as determined under subsection (2) of thi
   - (i) any dwelling; or
   - (ii) the reversionary interest in the fee simple estate of any leasehold land,—
 
-  that has been used by the registered person for a period of 5 years or more before the date of the supply exclusively for the making of any supply or supplies referred to in paragraph (c) or paragraph (ca) of this section:
+  that has been used by the registered person for a period of 5 years or more before the date of the supply exclusively for the making of any supply or supplies referred to in paragraph (c) or paragraph (ca):
 
-- (e) the supply of any fine metal, not being a supply which, but for this paragraph, would be charged with tax at the rate of zero percent pursuant to [section 11](#DLM82734) of this Act.
+- (e) the supply of any fine metal, not being a supply which, but for this paragraph, would be charged with tax at the rate of 0% pursuant to [section 11](#DLM82734).
 
 (1B) The following supplies are excluded from the exemption under subsection (1):
 
-- (a) a supply of financial services that, in the absence of subsection (1)(a), would be charged with tax at the rate of zero per cent under [section 11A](#DLM83012):
-- (b) a supply described in paragraph (b) of the **associated supply**:
+- (a) a supply of financial services that, in the absence of subsection (1)(a), would be charged with tax at the rate of 0% under [section 11A](#DLM83012):
+- (b) a supply described in paragraph (b) of the definition of associated supply:
 - (c) a supply of goods and services which (although being part of a supply of goods and services which, but for this paragraph, would be an exempt supply under subsection (1)(a)) is not in itself, as between the supplier of that first-mentioned supply and the recipient, a supply of financial services in respect of which subsection (1)(a) applies.
 
 (2) A supplier and a recipient may agree, in writing, that a supply under subsection (1)(cb) is not an exempt supply if—
@@ -1934,19 +1908,19 @@ by reference to the value of the goods as determined under subsection (2) of thi
 
 <details><summary>Amendment history</summary>
 
-- Section 14(1)(a): substituted, on 19 December 1989, by section 8(1) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152
+- Section 14(1)(a): substituted, on 19 December 1989 (applying to supplies made on or after 19 December 1989), by section 8(1) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
 - Section 14(1)(a): amended, on 3 April 2006, by [section 289(1)(a)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370728) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 14(1)(a)(i): repealed, on 3 April 2006, by [section 289(1)(b)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370728) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 14(1)(a)(ii): repealed, on 3 April 2006, by [section 289(1)(b)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370728) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 14(1)(c): substituted, on 1 August 1990, by [section 6(1)](../1990/64-goods-and-services-tax-amendment-act-1990.md#DLM213005) of the Goods and Services Tax Amendment Act 1990 (1990 No 64).
-- Section 14(1)(ca): inserted, on 3 December 1985, by section 12(1) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 14(1)(cb): inserted, by [section 92(3)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71210) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 14(1)(d): substituted, on 1 April 1989, by [section 6(2)](../1990/64-goods-and-services-tax-amendment-act-1990.md#DLM213005) of the Goods and Services Tax Amendment Act 1990 (1990 No 64).
-- Section 14(1)(e): inserted, on 3 December 1985, by section 12(3) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 14(1)(e): amended, by [section 92(4)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71210) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 14(1B): inserted, on 3 April 2006, by [section 289(2)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370728) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 14(2): added, by [section 92(5)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71210) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 14(3): substituted, by [section 152(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232939) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 14(1)(c): substituted, on 1 August 1990 (applying to supplies made on or after 1 August 1990), by [section 6(1)](../1990/64-goods-and-services-tax-amendment-act-1990.md#DLM213005) of the Goods and Services Tax Amendment Act 1990 (1990 No 64).
+- Section 14(1)(ca): inserted (with effect on 3 December 1985), on 8 August 1986, by section 12(1) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 14(1)(cb): inserted, on 10 October 2000 (applying on and after 10 October 2000), by [section 92(3)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71210) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 14(1)(d): substituted, on 1 August 1990 (applying to supplies made on or after 1 August 1990), by [section 6(2)](../1990/64-goods-and-services-tax-amendment-act-1990.md#DLM213005) of the Goods and Services Tax Amendment Act 1990 (1990 No 64).
+- Section 14(1)(e): added (with effect on 3 December 1985), on 8 August 1986, by section 12(3) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 14(1)(e): amended, on 10 October 2000 (applying on and after 10 October 2000), by [section 92(4)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71210) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 14(1B): inserted, on 3 April 2006 (applying in relation to the insertion of section 14(1B)(b) for supplies of financial services that are made on or after 3 April 2006), by [section 289(2)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370728) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 14(2): added, on 10 October 2000 (applying on and after 10 October 2000), by [section 92(5)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71210) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 14(3): substituted, on 25 November 2003 (applying to an amount of penalty, interest, charge or fee that is imposed on or after 1 July 2003), by [section 152(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232939) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 
 </details>
 
@@ -1958,13 +1932,13 @@ by reference to the value of the goods as determined under subsection (2) of thi
 
 #### 15 Taxable periods
 
-(1) A registered person's taxable period must be 1 of the following:
+(1) A registered person's taxable period must be one of the following:
 
 - (a) a 6-month period, if subsection (2) applies:
 - (b) a 2-month period:
 - (c) a 1-month period, if subsection (3) or (4) applies.
 
-(2) A person's taxable period may be a 6-month period if
+(2) A person's taxable period may be a 6-month period if—
 
 - (a) the person's taxable supplies in a 12-month period are no more, and are not likely to be more, than $500,000; and
 - (b) the person applies to the Commissioner to pay on this basis.
@@ -1973,10 +1947,10 @@ by reference to the value of the goods as determined under subsection (2) of thi
 
 (4) A person's taxable period must be a 1-month period if the person's taxable supplies in a 12-month period are more, or are likely to be more, than $24,000,000.
 
-(5) For the purposes of subsections (2) and (4),
+(5) For the purposes of subsections (2) and (4),—
 
 - (a) the 12-month period is a period that starts on the first day of a month and ends on the last day of a month:
-- (b) the amount of a person's taxable supplies does not include the amount of taxable supplies arising as part of
+- (b) the amount of a person's taxable supplies does not include the amount of taxable supplies arising as part of—
   - (i) the ending, including a premature ending, of a taxable activity carried on by the person:
   - (ii) a substantial and permanent reduction in the size or scale of a taxable activity carried on by the person:
   - (iii) the replacement of plant or a capital asset used in a taxable activity carried on by the person:
@@ -1985,7 +1959,7 @@ by reference to the value of the goods as determined under subsection (2) of thi
 <details><summary>Amendment history</summary>
 
 - Section 15: substituted, on 1 October 2007, by [section 291(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370731) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 15(2)(a): amended, on 1 April 2009, by [section 25](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1825921) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section 15(2)(a): amended, on 30 March 2009, by [section 25](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1825921) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
 
 </details>
 
@@ -2017,32 +1991,32 @@ by reference to the value of the goods as determined under subsection (2) of thi
 
 #### 15B Taxable periods aligned with balance dates
 
-(1) Unless section 15(3) or (4) applies, a person with a provisional tax liability must have a taxable period that is either a 2-month period or a 6-month period.
+(1) Unless [section 15(3) or (4)](#DLM83096) applies, a person with a provisional tax liability must have a taxable period that is either a 2-month period or a 6-month period.
 
-(2) A person must have a taxable period that is aligned with the person's balance date under [section 33](../1994/166-tax-administration-act-1994.md#DLM351027) or [38](../1994/166-tax-administration-act-1994.md#DLM351171) of the Tax Administration Act 1994, reflecting the applicable payment dates in schedule 3, part A of the Income Tax Act 2007.
+(2) A person must have a taxable period that is aligned with the person's balance date under [section 33](../1994/166-tax-administration-act-1994.md#DLM351027) or [38](../1994/166-tax-administration-act-1994.md#DLM351171) of the Tax Administration Act 1994, reflecting the applicable payment dates in [Schedule 3](../2007/97-income-tax-act-2007.md#DLM1523249), Part A of the Income Tax Act 2007.
 
-(3) For the purposes of subsection (2), a person whose balance date changes during an income year must,
+(3) For the purposes of subsection (2), a person whose balance date changes during an income year must,—
 
 - (a) before the new balance date, use the payment frequency applying at the start of the income year:
 - (b) after the new balance date, use the cycle of taxable periods starting on the first day of the new income year.
 
 (4) If a person's GST cycle is not aligned with the person's balance date and the person has a provisional tax liability for a tax year, the Commissioner must adjust the person's taxable periods by truncating the last taxable period before the balance date so that the taxable period and income year end on the same date.
 
-(5) The Commissioner may make the adjustment in subsection (4) if
+(5) The Commissioner may make the adjustment in subsection (4) if—
 
 - (a) the person's income tax liability indicates that a provisional tax liability is likely to arise:
 - (b) the person asks for the adjustment.
 
-(6) In this section, **balance date**, for a registered person mean,
+(6) In this section, **balance date**, for a registered person mean,—
 
-- (a) if neither of paragraphs (b) and (c) applies, the person's annual balance date for their accounts for the income year corresponding to the tax year for which the person must provide a return of income under the Tax Administration Act 1994:
+- (a) if neither of paragraphs (b) and (c) applies, the person's annual balance date for their accounts for the income year corresponding to the tax year for which the person must provide a return of income under the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342):
 - (b) if the person has an income year that coincides with the tax year or is not required to provide a return of income for the tax year, 31 March:
 - (c) if the person is a non-resident company that does not have a fixed establishment in New Zealand, 31 March.
 
 <details><summary>Amendment history</summary>
 
 - Section 15B: inserted, on 1 October 2007, by [section 291(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370731) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 15B(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 15B(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -2050,9 +2024,9 @@ by reference to the value of the goods as determined under subsection (2) of thi
 
 #### 15C Changes in taxable periods
 
-(1) A person to whom [section 15(1)(b)](#DLM83096) or (c) applies may apply to the Commissioner, in a way acceptable to the Commissioner, to change the person's taxable period to a 6-month period.
+(1) A person to whom [section 15(1)(b) or (c)](#DLM83096) applies may apply to the Commissioner, in a way acceptable to the Commissioner, to change the person's taxable period to a 6-month period.
 
-(2) The factors that the Commissioner must consider in directing a change of taxable period are
+(2) The factors that the Commissioner must consider in directing a change of taxable period are—
 
 - (a) the person's history in filing returns and paying tax liabilities:
 - (b) the person's financial reporting practices:
@@ -2061,11 +2035,11 @@ by reference to the value of the goods as determined under subsection (2) of thi
 
 (3) A person to whom [section 15(1)(a)](#DLM83096) applies may apply to the Commissioner, in a way acceptable to the Commissioner, to change the person's taxable period to a 2-month period.
 
-(3B) A person to whom [section 15(1)(a)](#DLM83096) or (b) applies may apply to the Commissioner, in a way acceptable to the Commissioner, to change the person's taxable period to a 1-month period.
+(3B) A person to whom [section 15(1)(a) or (b)](#DLM83096) applies may apply to the Commissioner, in a way acceptable to the Commissioner, to change the person's taxable period to a 1-month period.
 
 (3C) A person to whom [section 15(1)(c)](#DLM83096) applies may apply to the Commissioner, in a way acceptable to the Commissioner, to change the person's taxable period to a 2-month period, unless section 15(4) applies.
 
-(4) A person whose taxable period is based on a 6-month or 2-month cycle is treated as having changed to a 1-month cycle if
+(4) A person whose taxable period is based on a 6-month or 2-month cycle is treated as having changed to a 1-month cycle if—
 
 - (a) the threshold in [section 15(4)](#DLM83096) applies at the end of a taxable period to the person's taxable supplies; and
 - (b) the person has not notified the Commissioner of a change of status under [section 53(1)(ca)](#DLM84846) before the end of the next taxable period.
@@ -2084,7 +2058,7 @@ by reference to the value of the goods as determined under subsection (2) of thi
 
 #### 15D When change in taxable period takes effect
 
-(1) This section applies if a registered person, who qualifies under [section 15](#DLM83096),
+(1) This section applies if a registered person, who qualifies under [section 15](#DLM83096),—
 
 - (a) applies under [section 15B(5)(b)](#DLM83418) or [15C](#DLM83419) to change the basis on which the person's taxable period is set; or
 - (b) is required because of [section 39B](../1994/166-tax-administration-act-1994.md#DLM351183) of the Tax Administration Act 1994 to change the basis on which the person's taxable period is set.
@@ -2093,13 +2067,13 @@ by reference to the value of the goods as determined under subsection (2) of thi
 
 (3) Despite subsection (2), for a person to whom [section 15B](#DLM83418) applies, the Commissioner must adjust the effective date of the change in taxable period if, as a result of the change, the person's taxable period is not aligned with the person's balance date.
 
-(4) Section RC 27 of the Income Tax Act 2007 override this section.
+(4) [Section RC 27](../2007/97-income-tax-act-2007.md#DLM1519893) of the Income Tax Act 2007 override this section.
 
 <details><summary>Amendment history</summary>
 
 - Section 15D: inserted, on 1 October 2007, by [section 291(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370731) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 15D(1)(a): amended, on 1 October 2007, by [section 215(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401654) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Section 15D(4): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 15D(4): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -2114,14 +2088,14 @@ by reference to the value of the goods as determined under subsection (2) of thi
 (3) Subsection (4) applies if 1 or more of the following events occurs in relation to a registered person:
 
 - (a) the natural person dies or is made bankrupt:
-- (b) the company goes into liquidation or receivership, or ceases to exist on amalgamation (as defined in section YA 1 of the Income Tax Act 2007).
+- (b) the company goes into liquidation or receivership, or ceases to exist on amalgamation (as defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007).
 
 (4) Despite subsection (1), if an event referred to in subsection (3) occurs, the date of the event is treated as the end of the person's taxable period.
 
 <details><summary>Amendment history</summary>
 
 - Section 15E: inserted, on 1 October 2007, by [section 291(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370731) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 15E(3)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 15E(3)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -2134,8 +2108,8 @@ by reference to the value of the goods as determined under subsection (2) of thi
 (2) A return required by subsection (1) must be provided on or before—
 
 - (a) the 28th of the month following the end of the taxable period, if paragraph (b) or (c) do not apply; or
-- (b) the 15th day of January, if the month following the end of the taxable period is December; or
-- (c) the 7th day of May, if the month following the end of the taxable period is April.
+- (b) 15 January, if the month following the end of the taxable period is December; or
+- (c) 7 May, if the month following the end of the taxable period is April.
 
 (3) If the circumstances of a non-profit body or a particular case mean a variation is required in the date on which a return must be provided, the Commissioner may vary the date.
 
@@ -2144,20 +2118,20 @@ by reference to the value of the goods as determined under subsection (2) of thi
 (5) A return required by subsection (4) must be provided on or before—
 
 - (a) the 28th of the month following the end of the taxable period, if paragraph (b) or (c) do not apply; or
-- (b) the 15th day of January, if the month following the end of the taxable period is December; or
-- (c) the 7th day of May, if the month following the end of the taxable period is April.
+- (b) 15 January, if the month following the end of the taxable period is December; or
+- (c) 7 May, if the month following the end of the taxable period is April.
 
 (6) A return must contain a notice of the assessment that must be made under [section 92B](../1994/166-tax-administration-act-1994.md#DLM354432) of the Tax Administration Act 1994.
 
 <details><summary>Amendment history</summary>
 
-- Section 16: substituted, on 31 March 2007, by [section 292(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370738) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 16(2)(a): substituted, on 31 March 2007, by [section 216(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401655) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Section 16(2)(b): substituted, on 31 March 2007, by [section 216(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401655) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Section 16(2)(c): inserted, on 31 March 2007, by [section 216(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401655) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Section 16(5)(a): substituted, on 31 March 2007, by [section 216(2)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401655) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Section 16(5)(b): substituted, on 31 March 2007, by [section 216(2)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401655) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Section 16(5)(c): added, on 31 March 2007, by [section 216(2)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401655) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 16: substituted, on 31 March 2007 (applying for taxable periods ending on or after 31 March 2007), by [section 292(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370738) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 16(2)(a): substituted, on 31 March 2007 (applying for taxable periods ending on or after 31 March 2007), by [section 216(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401655) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 16(2)(b): substituted, on 31 March 2007 (applying for taxable periods ending on or after 31 March 2007), by [section 216(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401655) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 16(2)(c): added, on 31 March 2007 (applying for taxable periods ending on or after 31 March 2007), by [section 216(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401655) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 16(5)(a): substituted, on 31 March 2007 (applying for taxable periods ending on or after 31 March 2007), by [section 216(2)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401655) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 16(5)(b): substituted, on 31 March 2007 (applying for taxable periods ending on or after 31 March 2007), by [section 216(2)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401655) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 16(5)(c): added, on 31 March 2007 (applying for taxable periods ending on or after 31 March 2007), by [section 216(2)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401655) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 
 </details>
 
@@ -2165,7 +2139,7 @@ by reference to the value of the goods as determined under subsection (2) of thi
 
 #### 17 Special returns
 
-(1) Where goods are deemed to be supplied by a person pursuant to [section 5(2)](#DLM81877) of this Act, the person selling the goods, whether or not that person is a registered person, shall—
+(1) Where goods are deemed to be supplied by a person pursuant to [section 5(2)](#DLM81877), the person selling the goods, whether or not that person is a registered person, shall—
 
 - (a) furnish to the Commissioner in the prescribed form a return showing—
   - (i) that person's name and address and, if registered, registration number; and
@@ -2175,15 +2149,15 @@ by reference to the value of the goods as determined under subsection (2) of thi
   - (v) the amount for which they were sold and the amount of tax charged on that supply; and
   - (vi) such other particulars as may be prescribed; and
 - (b) pay to the Commissioner the amount of tax charged on that supply; and
-- (c) furnish to the person whose goods were sold, details of the information shown on the return referred to in paragraph (a) of this subsection,—
+- (c) furnish to the person whose goods were sold, details of the information shown on the return referred to in paragraph (a),—
 
 and the person selling the goods and the person whose goods were sold shall exclude from any return, other than a return required pursuant to this subsection, which either or both may be required to furnish under this Act, the tax charged on that supply of goods.
 
 (1B) The actions required of a person under subsection (1)(a) to (c) must be completed, on or before—
 
 - (a) the 28th of the month following the end of the month in which the relevant sale was made, if paragraphs (b) or (c) do not apply; or
-- (b) the 15th day of January, if November is the month in which the relevant sale was made; or
-- (c) the 7th day of May, if March is the month in which the relevant sale was made.
+- (b) 15 January, if November is the month in which the relevant sale was made; or
+- (c) 7 May, if March is the month in which the relevant sale was made.
 
 (2) Any amount of tax charged on any supply of goods to which this section applies shall be deemed, for the purposes of this Act, to be tax payable and shall be recoverable as a debt due to the Crown.
 
@@ -2191,17 +2165,16 @@ and the person selling the goods and the person whose goods were sold shall excl
 
 <details><summary>Amendment history</summary>
 
-- Section 17(1): amended (with effect from 30 November 2007), on 19 December 2007, by [section 275(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172275) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 17(1): amended, on 31 March 2007, by [section 293(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370740) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 17(1): amended, on 8 August 1990, by section 5(1) of the Goods and Services Tax Amendment Act (No 2) 1990 (1990 No 93).
-- Section 17(1): amended, on 22 June 1987, by section 5 of the Goods and Services Tax Amendment Act 1987 (1987 No 103).
-- Section 17(1)(a): amended, on 3 December 1985, by section 15(1) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 17(a)(ii): amended, on 22 June 1987, by section 5(b) of the Goods and Services Tax Amendment Act 1987 (1987 No 103).
-- Section 17(1)(a)(vi): substituted, on 3 December 1985, by section 15(2) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 17(1): amended (with effect on 30 November 2007), on 19 December 2007 (applying for taxable periods ending on or after 30 November 2007), by [section 275(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172275) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 17(1): amended, on 22 June 1987, by section 5(a) of the Goods and Services Tax Amendment Act 1987 (1987 No 103).
+- Section 17(1): amended, on 22 June 1987, by section 5(d) of the Goods and Services Tax Amendment Act 1987 (1987 No 103).
+- Section 17(1)(a): amended (with effect on 3 December 1985), on 8 August 1986, by section 15(1) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 17(1)(a)(ii): amended, on 22 June 1987, by section 5(b) of the Goods and Services Tax Amendment Act 1987 (1987 No 103).
+- Section 17(1)(a)(vi): substituted (with effect on 3 December 1985), on 8 August 1986, by section 15(2) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 17(1)(c): substituted, on 19 December 1989, by section 10 of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
-- Section 17(1B): inserted (with effect from 30 November 2007), on 19 December 2007, by [section 275(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172275) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 17(1B): amended, on 21 December 2010 (applying to taxable periods ending on or after 30 November 2007), by [section 12(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123443) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 17(3): inserted, on 21 December 2004, by [section 147(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326444) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 17(1B): inserted (with effect on 30 November 2007), on 19 December 2007 (applying for taxable periods ending on or after 30 November 2007), by [section 275(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172275) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 17(1B): amended (with effect on 30 November 2007), on 21 December 2010 (applying to taxable periods ending on or after 30 November 2007), by [section 12(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123443) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 17(3): added, on 21 December 2004 (applying for taxable periods beginning on or after 1 April 2005), by [section 147(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326444) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 
 </details>
 
@@ -2223,27 +2196,27 @@ In addition to the returns specified in [sections 16](#DLM83422), [17](#DLM83435
 
 (1) Subject to [sections 19A to 19D](#DLM83449), every registered person must account for tax payable on an invoice basis for the purpose of [section 20](#DLM83479).
 
-(2) The Commissioner may, on application in writing in that behalf by a registered person, direct that for the purposes of [section 20](#DLM83479) of this Act the registered person account for tax payable—
+(2) The Commissioner may, on application in writing in that behalf by a registered person, direct that for the purposes of [section 20](#DLM83479) the registered person account for tax payable—
 
-- (a) on a payments basis, if the registered person satisfies the requirements of [section 19A(1)](#DLM83449) of this Act; or
+- (a) on a payments basis, if the registered person satisfies the requirements of [section 19A(1)](#DLM83449); or
 - (b) on a hybrid basis.
 
 (3) The Commissioner may, on application in writing in that behalf by a registered person who pursuant to a direction of the Commissioner accounts for tax payable on a hybrid basis or a payments basis, direct that the registered person account for tax payable—
 
 - (a) on an invoice basis; or
 - (b) on a hybrid basis; or
-- (c) on a payments basis, if the registered person satisfies the requirements of [section 19A(1)](#DLM83449) of this Act.
+- (c) on a payments basis, if the registered person satisfies the requirements of [section 19A(1)](#DLM83449).
 
-(4) Where the Commissioner gives a direction in respect of a registered person's accounting basis under subsection (2) or subsection (3) of this section or under [section 19A(2)](#DLM83449) of this Act, the registered person shall account for tax payable on the accounting basis directed by the Commissioner with effect from—
+(4) Where the Commissioner gives a direction in respect of a registered person's accounting basis under subsection (2) or subsection (3) of this section or under [section 19A(2)](#DLM83449), the registered person shall account for tax payable on the accounting basis directed by the Commissioner with effect from—
 
-- (a) the commencement of the taxable period immediately following the taxable period during which the direction is given by the Commissioner, in any case to which paragraph (b) or paragraph (c) of this subsection does not apply; or
+- (a) the commencement of the taxable period immediately following the taxable period during which the direction is given by the Commissioner, in any case to which paragraph (b) or paragraph (c) does not apply; or
 - (b) the person's registration under this Act, where the direction is given by the Commissioner before the end of the first taxable period of the person that follows that registration; or
 - (c) the commencement of such other taxable period as the Commissioner considers equitable, where the Commissioner and the person so agree.
 
 <details><summary>Amendment history</summary>
 
-- Section 19: substituted, on 31 March 1991, by section 3(1) of the Goods and Services Tax Amendment Act 1991 (1991 No 11).
-- Section 19(1): substituted, by [section 95(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71213) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 19: substituted, on 1 April 1991 (applying to allow changes in a registered person's accounting basis in respect of taxable periods commencing on and after 1 April 1991), by section 3(1) of the Goods and Services Tax Amendment Act 1991 (1991 No 11).
+- Section 19(1): substituted, on 10 October 2000 (applying on and after 10 October 2000), by [section 95(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71213) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 
 </details>
 
@@ -2251,7 +2224,7 @@ In addition to the returns specified in [sections 16](#DLM83422), [17](#DLM83435
 
 #### 19A Requirements for accounting on payments basis
 
-(1) The Commissioner shall not direct any registered person to account for tax payable on a payments basis under [section 19](#DLM83446) of this Act unless—
+(1) The Commissioner shall not direct any registered person to account for tax payable on a payments basis under [section 19](#DLM83446) unless—
 
 - (a) the registered person is—
   - (i) *\[Repealed\]*
@@ -2259,28 +2232,27 @@ In addition to the returns specified in [sections 16](#DLM83422), [17](#DLM83435
   - (iii) a non-profit body; or
 - (b) in respect of the registered person—
   - (i) at the end of any month, the total value of the person's taxable supplies in the period of 12 months then ending has not exceeded $2,000,000 (or such greater amount as the Governor-General may, from time to time, by Order in Council declare); or
-  - (ii) in the period of 12 months beginning on the first day of any month, the total value of the person's taxable supplies is not likely to exceed the amount specified in or under subparagraph (i) of this paragraph; or
+  - (ii) in the period of 12 months beginning on the first day of any month, the total value of the person's taxable supplies is not likely to exceed the amount specified in or under subparagraph (i); or
 - (c) the Commissioner is satisfied that, due to the nature, volume, and value of taxable supplies made by the registered person and the nature of the accounting system employed by the person, it would be appropriate for the person to furnish returns under this Act on a payments basis.
 
-(2) Where the Commissioner is satisfied (whether by a notification given by the registered person under [section 53(1)(cb)](#DLM84846) of this Act or otherwise) that a registered person who has been directed to account for tax payable on a payments basis has ceased to satisfy the conditions set out in paragraphs (a) to (c) of subsection (1) of this section, the Commissioner shall either—
+(2) Where the Commissioner is satisfied (whether by a notification given by the registered person under [section 53(1)(cb)](#DLM84846) or otherwise) that a registered person who has been directed to account for tax payable on a payments basis has ceased to satisfy the conditions set out in paragraphs (a) to (c) of subsection (1), the Commissioner shall either—
 
 - (a) direct that the registered person account for tax payable on an invoice basis; or
 - (b) if the registered person so requests in writing, direct that the registered person account for tax payable on a hybrid basis.
 
-(3) For the purposes of subsection (2) of this section, a registered person shall not be treated as having ceased to satisfy the conditions of subsection (1) of this section by reason only that the total value of the registered person's taxable supplies has exceeded, or as the case may be will exceed, the amount specified by or under subsection (1)(b) of this section solely as a consequence of—
+(3) For the purposes of subsection (2), a registered person shall not be treated as having ceased to satisfy the conditions of subsection (1) by reason only that the total value of the registered person's taxable supplies has exceeded, or as the case may be will exceed, the amount specified by or under subsection (1)(b) solely as a consequence of—
 
 - (a) any ending of, including a premature ending of, or any substantial and permanent reduction in the size or scale of, any taxable activity carried on by that person; or
 - (b) the replacement of any plant or other capital asset used in any taxable activity carried on by that person.
 
 <details><summary>Amendment history</summary>
 
-- Section 19A: inserted, on 31 March 1991, by section 3(1) of the Goods and Services Tax Amendment Act 1991 (1991 No 11).
-- Section 19(1)(a)(i): repealed, on 10 April 1995, by section 7 of the Goods and Services Tax Amendment Act 1995 (1995 No 22).
-- Section 19(1)(a)(ii): substituted, by [section 96(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71214) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 19A(1)(b)(i): amended, on 1 April 2009, by [section 26](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1826030) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
-- Section 19(1)(b)(i): amended, by [section 96(2)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71214) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 19(2): amended, on 23 September 1997, by [section 111](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412956) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
-- Section 19(3)(a): amended, by [section 96(3)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71214) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 19A: inserted, on 1 April 1991 (applying to allow changes in a registered person's accounting basis in respect of taxable periods commencing on and after 1 April 1991), by section 3(1) of the Goods and Services Tax Amendment Act 1991 (1991 No 11).
+- Section 19A(1)(a)(i): repealed, on 10 April 1995, by section 7 of the Goods and Services Tax Amendment Act 1995 (1995 No 22).
+- Section 19A(1)(a)(ii): substituted, on 10 October 2000 (applying on and after 1 July 2001), by [section 96(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71214) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 19A(1)(b)(i): amended, on 30 March 2009, by [section 26](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1826030) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section 19A(2): amended, on 23 September 1997, by [section 111](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412956) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 19A(3)(a): amended, on 10 October 2000 (applying on and after 10 October 2000), by [section 96(3)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71214) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 
 </details>
 
@@ -2295,7 +2267,7 @@ The Governor-General may, by Order in Council, specify—
 
 <details><summary>Amendment history</summary>
 
-- Section 19AB: inserted, by [section 97(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71215) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 19AB: inserted, on 10 October 2000 (applying on and after 10 October 2000), by [section 97(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71215) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 
 </details>
 
@@ -2303,13 +2275,13 @@ The Governor-General may, by Order in Council, specify—
 
 #### 19B Particulars to be furnished and prepared where change in accounting basis
 
-(1) Where the Commissioner directs a change in a registered person's accounting basis under [section 19](#DLM83446) or [section 19A](#DLM83449) of this Act, the registered person shall furnish to the Commissioner particulars in the prescribed form calculating the tax payable in respect of the change in accounting basis.
+(1) Where the Commissioner directs a change in a registered person's accounting basis under [section 19](#DLM83446) or [section 19A](#DLM83449), the registered person shall furnish to the Commissioner particulars in the prescribed form calculating the tax payable in respect of the change in accounting basis.
 
-(2) The particulars required to be furnished under subsection (1) of this section shall be furnished to the Commissioner not later than the last day for furnishing a return pursuant to [section 16](#DLM83422) of this Act for the taxable period preceding that in which the direction of the Commissioner takes effect.
+(2) The particulars required to be furnished under subsection (1) shall be furnished to the Commissioner not later than the last day for furnishing a return pursuant to [section 16](#DLM83422) for the taxable period preceding that in which the direction of the Commissioner takes effect.
 
 (2B) The particulars required by subsection (1) must be furnished in a return that contains a notice of the assessment that must be made under [section 92B](../1994/166-tax-administration-act-1994.md#DLM354432) of the Tax Administration Act 1994.
 
-(3) Where the Commissioner directs a change in a registered person's accounting basis under [section 19](#DLM83446) or [section 19A](#DLM83449) of this Act, the registered person shall—
+(3) Where the Commissioner directs a change in a registered person's accounting basis under [section 19](#DLM83446) or [section 19A](#DLM83449), the registered person shall—
 
 - (a) where the registered person has been directed to change from an invoice to a payments basis of accounting, or from a payments basis to an invoice basis,—
   - (i) prepare a list of creditors of the registered person in relation to that person's taxable activity, showing the amounts due by that person as at the last day of the taxable period preceding that in which the direction takes effect; and
@@ -2319,8 +2291,8 @@ The Governor-General may, by Order in Council, specify—
 
 <details><summary>Amendment history</summary>
 
-- Section 19B: inserted, on 31 March 1991, by section 3(1) of the Goods and Services Tax Amendment Act 1991 (1991 No 11).
-- Section 19B(2B): inserted, on 21 December 2004, by [section 148(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326445) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 19B: inserted, on 1 April 1991 (applying to allow changes in a registered person's accounting basis in respect of taxable periods commencing on and after 1 April 1991), by section 3(1) of the Goods and Services Tax Amendment Act 1991 (1991 No 11).
+- Section 19B(2B): inserted, on 21 December 2004 (applying for taxable periods beginning on or after 1 April 2005), by [section 148(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326445) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 
 </details>
 
@@ -2328,63 +2300,69 @@ The Governor-General may, by Order in Council, specify—
 
 #### 19C Tax payable, or refund, where change in accounting basis
 
-(1) Every registered person whose accounting basis is changed pursuant to [section 19](#DLM83446) or [section 19A](#DLM83449) of this Act shall, not later than the last day allowed under [section 19B(2)](#DLM83458) of this Act for furnishing particulars in respect of the change, pay to the Commissioner the tax payable (if any) as determined pursuant to this section.
+(1) Every registered person whose accounting basis is changed pursuant to [section 19](#DLM83446) or [section 19A](#DLM83449) shall, not later than the last day allowed under [section 19B(2)](#DLM83458) for furnishing particulars in respect of the change, pay to the Commissioner the tax payable (if any) as determined pursuant to this section.
 
-(2) Where a registered person changes from an invoice basis to a payments basis of accounting, the tax payable under subsection (1) of this section shall be an amount determined in accordance with the following formula:
+(2) Where a registered person changes from an invoice basis to a payments basis of accounting, the tax payable under subsection (1) shall be an amount determined in accordance with the following formula:
 
-a - b
-
-where—
-
-- (a) is an amount equal to the aggregate amount of the input tax deducted pursuant to [section 20(3)](#DLM83479) of this Act in relation to the amounts due that are required to be shown in the list of creditors required to be prepared by the registered person under [section 19B(3)(a)(i)](#DLM83458) of this Act; and
-- (b) is an amount equal to the aggregate amount of output tax accounted for pursuant to [section 20(3)](#DLM83479) of this Act in relation to the amounts due that are required to be shown in the list of debtors required to be prepared by the registered person under [section 19B(3)(a)(ii)](#DLM83458) of this Act.
-
-(3) Where a registered person changes from a payments basis to an invoice basis of accounting, the tax payable under subsection (1) of this section shall be an amount determined in accordance with the following formula:
-
-a - b
+a − b
 
 where—
 
-- (a) is an amount equal to the aggregate amount of output tax that would have been accounted for pursuant to [section 20(3)](#DLM83479) of this Act, in relation to the amounts due that are required to be shown in the list of debtors required to be prepared by the registered person under [section 19B(3)(a)(ii)](#DLM83458) of this Act, if the person had been accounting for tax payable on an invoice basis; and
-- (b) is an amount equal to the aggregate amount of the input tax that would have been deducted pursuant to [section 20(3)](#DLM83479) of this Act, in relation to the amounts due that are required to be shown in the list of creditors required to be prepared by the registered person under [section 19B(3)(a)(i)](#DLM83458) of this Act, if the registered person had been accounting for tax payable on an invoice basis.
+*a* is an amount equal to the aggregate amount of the input tax deducted pursuant to [section 20(3)](#DLM83479) in relation to the amounts due that are required to be shown in the list of creditors required to be prepared by the registered person under [section 19B(3)(a)(i)](#DLM83458); and
 
-(4) Where a registered person changes from a hybrid basis to an invoice basis of accounting, the tax payable under subsection (1) of this section shall be an amount determined in accordance with the following formula:
+*b* is an amount equal to the aggregate amount of output tax accounted for pursuant to [section 20(3)](#DLM83479) in relation to the amounts due that are required to be shown in the list of debtors required to be prepared by the registered person under [section 19B(3)(a)(ii)](#DLM83458).
 
-a - b
+(3) Where a registered person changes from a payments basis to an invoice basis of accounting, the tax payable under subsection (1) shall be an amount determined in accordance with the following formula:
 
-where—
-
-- (a) is zero; and
-- (b) is an amount equal to the aggregate amount of input tax that would have been deducted pursuant to [section 20(3)](#DLM83479) of this Act, in relation to the amounts due that are required to be shown in the list of creditors required to be prepared by the registered person under [section 19B(3)(b)](#DLM83458) of this Act, if the person had been accounting for tax payable on an invoice basis.
-
-(5) Where a registered person changes from a hybrid basis to a payments basis of accounting, the tax payable under subsection (1) of this section shall be an amount determined in accordance with the following formula:
-
-a - b
+a − b
 
 where—
 
-- (a) is zero; and
-- (b) is an amount equal to the aggregate amount of output tax accounted for pursuant to [section 20(3)](#DLM83479) of this Act in relation to the amounts due that are required to be shown in the list of debtors required to be prepared by the registered person under [section 19B(3)(c)](#DLM83458) of this Act.
+*a* is an amount equal to the aggregate amount of output tax that would have been accounted for pursuant to [section 20(3)](#DLM83479), in relation to the amounts due that are required to be shown in the list of debtors required to be prepared by the registered person under [section 19B(3)(a)(ii)](#DLM83458), if the person had been accounting for tax payable on an invoice basis; and
 
-(6) Where a registered person changes from an invoice basis to a hybrid basis of accounting, the tax payable under subsection (1) of this section shall be an amount determined in accordance with the following formula:
+*b* is an amount equal to the aggregate amount of the input tax that would have been deducted pursuant to [section 20(3)](#DLM83479), in relation to the amounts due that are required to be shown in the list of creditors required to be prepared by the registered person under [section 19B(3)(a)(i)](#DLM83458), if the registered person had been accounting for tax payable on an invoice basis.
 
-a - b
+(4) Where a registered person changes from a hybrid basis to an invoice basis of accounting, the tax payable under subsection (1) shall be an amount determined in accordance with the following formula:
 
-where—
-
-- (a) is an amount equal to the aggregate amount of input tax deducted pursuant to [section 20(3)](#DLM83479) of this Act in relation to the amounts due that are required to be shown in the list of creditors required to be prepared by the registered person under [section 19B(3)(b)](#DLM83458) of this Act; and
-- (b) is zero.
-
-(7) Where a registered person changes from a payments basis to a hybrid basis of accounting, the tax payable under subsection (1) of this section shall be an amount determined in accordance with the following formula:
-
-a - b
+a − b
 
 where—
 
-- (a) is an amount equal to the aggregate amount of output tax that would have been accounted for pursuant to [section 20(3)](#DLM83479) of this Act, in relation to the amounts due that are required to be shown in the list of debtors required to be prepared by the registered person under [section 19B(3)(c)](#DLM83458) of this Act, if the person had been accounting for tax payable on a hybrid basis; and
-- (b) is zero.
+*a* is zero; and
 
-(8) Subject to this Act, if, in relation to any particulars required to be furnished by [section 19B](#DLM83458) of this Act, the amount determined in accordance with subsection (2) or subsection (3) or subsection (4) or subsection (5) of this section is a negative amount, the amount of that negative amount shall be refunded to the registered person by the Commissioner pursuant to [section 46](#DLM84577) of this Act.
+*b* is an amount equal to the aggregate amount of input tax that would have been deducted pursuant to [section 20(3)](#DLM83479), in relation to the amounts due that are required to be shown in the list of creditors required to be prepared by the registered person under [section 19B(3)(b)](#DLM83458), if the person had been accounting for tax payable on an invoice basis.
+
+(5) Where a registered person changes from a hybrid basis to a payments basis of accounting, the tax payable under subsection (1) shall be an amount determined in accordance with the following formula:
+
+a − b
+
+where—
+
+*a* is zero; and
+
+*b* is an amount equal to the aggregate amount of output tax accounted for pursuant to [section 20(3)](#DLM83479) in relation to the amounts due that are required to be shown in the list of debtors required to be prepared by the registered person under [section 19B(3)(c)](#DLM83458).
+
+(6) Where a registered person changes from an invoice basis to a hybrid basis of accounting, the tax payable under subsection (1) shall be an amount determined in accordance with the following formula:
+
+a − b
+
+where—
+
+*a* is an amount equal to the aggregate amount of input tax deducted pursuant to [section 20(3)](#DLM83479) in relation to the amounts due that are required to be shown in the list of creditors required to be prepared by the registered person under [section 19B(3)(b)](#DLM83458); and
+
+*b* is zero.
+
+(7) Where a registered person changes from a payments basis to a hybrid basis of accounting, the tax payable under subsection (1) shall be an amount determined in accordance with the following formula:
+
+a − b
+
+where—
+
+*a* is an amount equal to the aggregate amount of output tax that would have been accounted for pursuant to [section 20(3)](#DLM83479), in relation to the amounts due that are required to be shown in the list of debtors required to be prepared by the registered person under [section 19B(3)(c)](#DLM83458), if the person had been accounting for tax payable on a hybrid basis; and
+
+*b* is zero.
+
+(8) Subject to this Act, if, in relation to any particulars required to be furnished by [section 19B](#DLM83458), the amount determined in accordance with subsection (2) or subsection (3) or subsection (4) or subsection (5) of this section is a negative amount, the amount of that negative amount shall be refunded to the registered person by the Commissioner pursuant to [section 46](#DLM84577).
 
 (9) For the purposes of this Act, any previous adjustment made to input tax or output tax, as the case may be, when a registered person changed—
 
@@ -2392,11 +2370,11 @@ where—
 - (b) from a payments basis to an invoice or a hybrid basis, as the case may be; or
 - (c) from a hybrid basis to an invoice or a payments basis, as the case may be,—
 
-shall be deemed to have been deducted, or accounted for, as the case may be, pursuant to [section 20(3)](#DLM83479) of this Act.
+shall be deemed to have been deducted, or accounted for, as the case may be, pursuant to [section 20(3)](#DLM83479).
 
 <details><summary>Amendment history</summary>
 
-- Section 19C: inserted, on 31 March 1991, by section 3(1) of the Goods and Services Tax Amendment Act 1991 (1991 No 11).
+- Section 19C: inserted, on 1 April 1991 (applying to allow changes in a registered person's accounting basis in respect of taxable periods commencing on and after 1 April 1991), by section 3(1) of the Goods and Services Tax Amendment Act 1991 (1991 No 11).
 - Section 19C(2): substituted, on 13 March 1992, by section 6 of the Goods and Services Tax Amendment Act 1992 (1992 No 2).
 - Section 19C(3): substituted, on 13 March 1992, by section 6 of the Goods and Services Tax Amendment Act 1992 (1992 No 2).
 - Section 19C(4): substituted, on 13 March 1992, by section 6 of the Goods and Services Tax Amendment Act 1992 (1992 No 2).
@@ -2412,7 +2390,7 @@ shall be deemed to have been deducted, or accounted for, as the case may be, pur
 
 (1) A registered person who makes a supply of goods and services for a consideration of more than $225,000 must account for tax payable on an invoice basis for that supply.
 
-(2) Subsection (1) does not apply if the supply of goods and services is a **short term agreement for the sale and purchase of property or services**, as that term is defined in section YA 1 of the Income Tax Act 2007, except the reference to 93rd day is to be read as on or before the day that is 1 year.
+(2) Subsection (1) does not apply if the supply of goods and services is a short term agreement for the sale and purchase of property or services, as that term is defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007, except that the reference to “93rd day” is to be read as “on or before the day that is 1 year”.
 
 (2B) Subsection (1) does not apply if the supplier is a non-profit body that determines on the basis of reasonable information that, at the time of supply, the recipient—
 
@@ -2423,15 +2401,15 @@ shall be deemed to have been deducted, or accounted for, as the case may be, pur
 
 (3) For the purpose of subsection (1), the Commissioner may treat a registered person as having made a supply of goods and services for a consideration of more than $225,000 if—
 
-- (a) the person has made more than one supply and the sum of the consideration for each supply is more than $225,000 irrespective of whether each supply is one to which subsection (2) applies; and
-- (b) the Commissioner considers that the person made more than one supply to avoid the application of subsection (1).
+- (a) the person has made more than 1 supply and the sum of the consideration for each supply is more than $225,000 irrespective of whether each supply is one to which subsection (2) applies; and
+- (b) the Commissioner considers that the person made more than 1 supply to avoid the application of subsection (1).
 
 <details><summary>Amendment history</summary>
 
-- Section 19D: inserted, by [section 98(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71217) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 19D(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 19D(2): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 19D(2B) : inserted, on 21 December 2010, by [section 13](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123444) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 19D: inserted, on 10 October 2000 (applying on and after 10 October 2000), by [section 98(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71217) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 19D(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 19D(2): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 19D(2B): inserted, on 21 December 2010, by [section 13](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123444) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
 </details>
 
@@ -2441,51 +2419,51 @@ shall be deemed to have been deducted, or accounted for, as the case may be, pur
 
 (1) In respect of each taxable period every registered person shall calculate the amount of tax payable by that registered person in accordance with the provisions of this section.
 
-(2) Notwithstanding any other provision in this Act, no deduction of and no deduction calculated under [section 25(2)(b)](#DLM83995) or (5) input tax shall be made in respect of a supply, unless—
+(2) Notwithstanding any other provision in this Act, no deduction of input tax and no deduction calculated under [section 25(2)(b) or (5)](#DLM83995) shall be made in respect of a supply, unless—
 
-- (a) a tax invoice or debit note or credit note, in relation to that supply, has been provided in accordance with [sections 24](#DLM83975), [24BA](#DLM1198226), and [25](#DLM83995) of this Act and is held by the registered person making that deduction at the time that any return in respect of that supply is furnished; or
-- (b) a tax invoice is not required to be issued pursuant to [section 24(5)](#DLM83975) or section 24(6) of this Act, or a debit note or credit note is not required to be issued pursuant to [section 25](#DLM83995) of this Act; or
-- (c) sufficient records are maintained as required pursuant to [section 24(7)](#DLM83975) of this Act where the supply is a supply of secondhand goods to which that section relates; or
+- (a) a tax invoice or debit note or credit note, in relation to that supply, has been provided in accordance with [sections 24](#DLM83975), [24BA](#DLM1198226), and [25](#DLM83995) and is held by the registered person making that deduction at the time that any return in respect of that supply is furnished; or
+- (b) a tax invoice is not required to be issued pursuant to [section 24(5)](#DLM83975) or section 24(6), or a debit note or credit note is not required to be issued pursuant to [section 25](#DLM83995); or
+- (c) sufficient records are maintained as required pursuant to [section 24(7)](#DLM83975) where the supply is a supply of secondhand goods to which that section relates; or
 - (d) the supply is a supply of services that is treated by [section 5B](#DLM82288) as being made by the recipient and the recipient has accounted for the output tax charged in respect of the supply; or
 - (e) the supply is a supply of goods and services that is treated as made under [section 60B](#DLM3645112) to a nominated person and that person maintains sufficient records as required by [section 24(7B)](#DLM83975):
 
-Provided that where a tax invoice or debit note or credit note in relation to that supply has been provided in accordance with this Act, the Commissioner may determine that no deduction for input tax in relation to that supply shall be made unless that tax invoice or debit note or credit note is retained in accordance with the provisions of [section 75](#DLM85281) of this Act.
+provided that where a tax invoice or debit note or credit note in relation to that supply has been provided in accordance with this Act, the Commissioner may determine that no deduction for input tax in relation to that supply shall be made unless that tax invoice or debit note or credit note is retained in accordance with the provisions of [section 75](#DLM85281).
 
 (3) Subject to this section, in calculating the amount of tax payable in respect of each taxable period, there shall be deducted from the amount of output tax of a registered person attributable to the taxable period—
 
-- (a) in the case of a registered person who is required to account for tax payable on an invoice basis pursuant to [section 19](#DLM83446) of this Act, the amount of the following:
-  - (i) input tax in relation to the supply of goods and services (not being a supply of secondhand goods to which [section 3A(1)(c)](#DLM81865) of the **input tax** definition applies), made to that registered person during that taxable period:
-  - (ia) input tax in relation to the supply of secondhand goods to which [section 3A(1)(c)](#DLM81865) of the **input tax** definition applies, to the extent that a payment in respect of that supply has been made during that taxable period:
-  - (ii) input tax invoiced or paid, whichever is the earlier, pursuant to [section 12](#DLM83048) of this Act during that taxable period:
+- (a) in the case of a registered person who is required to account for tax payable on an invoice basis pursuant to [section 19](#DLM83446), the amount of the following:
+  - (i) input tax in relation to the supply of goods and services (not being a supply of secondhand goods to which [section 3A(1)(c)](#DLM81865) of the input tax definition applies), made to that registered person during that taxable period:
+  - (ia) input tax in relation to the supply of secondhand goods to which [section 3A(1)(c)](#DLM81865) of the input tax definition applies, to the extent that a payment in respect of that supply has been made during that taxable period:
+  - (ii) input tax invoiced or paid, whichever is the earlier, pursuant to [section 12](#DLM83048) during that taxable period:
   - (iii) any amount calculated in accordance with any one of [sections 25(2)(b)](#DLM83995), 25(5), [25AA(2)(b)](#DLM84314) or 25AA(3)(b); and
-- (b) in the case of a registered person who is required to account for tax payable on a payments basis or a hybrid basis pursuant to [section 19](#DLM83446) of this Act, the amount of the following:
-  - (i) input tax in relation to the supply of goods and services made to that registered person, being a supply of goods and services which is deemed to take place pursuant to [section 9(1)](#DLM82419) or section 9(3)(a) or section 9(3)(aa) or section 9(6) of this Act, to the extent that a payment in respect of that supply has been made during the taxable period:
-  - (ii) input tax paid pursuant to [section 12](#DLM83048) of this Act during that taxable period:
-  - (iii) input tax in relation to the supply of goods and services made during that taxable period to that registered person, not being a supply of goods and services to which subparagraph (i) of this paragraph applies:
+- (b) in the case of a registered person who is required to account for tax payable on a payments basis or a hybrid basis pursuant to [section 19](#DLM83446), the amount of the following:
+  - (i) input tax in relation to the supply of goods and services made to that registered person, being a supply of goods and services which is deemed to take place pursuant to [section 9(1)](#DLM82419) or section 9(3)(a) or section 9(3)(aa) or section 9(6), to the extent that a payment in respect of that supply has been made during the taxable period:
+  - (ii) input tax paid pursuant to [section 12](#DLM83048) during that taxable period:
+  - (iii) input tax in relation to the supply of goods and services made during that taxable period to that registered person, not being a supply of goods and services to which subparagraph (i) applies:
   - (iv) any amount calculated in accordance with any one of [sections 25(2)(b)](#DLM83995), 25(5), [25AA(2)(b)](#DLM84314) or 25AA(3)(b), to the extent that a payment has been made in respect of that amount; and
 - (c) *\[Repealed\]*
 - (d) an amount equal to the tax fraction of any payment made during the taxable period by that registered person to another person pursuant to any contract of insurance:
 
-  Provided that this paragraph—
+  provided that this paragraph—
 
-  - (i) shall only apply where the supply of that contract of insurance is a taxable supply, or where the supply of that contract of insurance would have been a taxable supply if the time of performance of that supply had been on or after the 1st day of October 1986:
-  - (ii) shall not apply where that payment is in respect of the supply of goods and services to the registered person or the importation of any goods by that registered person:
-  - (iii) shall not apply where the supply of that contract of insurance is a supply charged with tax at the rate of zero percent pursuant to [section 11](#DLM82734), [11A](#DLM83012) or [11B](#DLM83039) of this Act and that other person is, at the time that that payment is made, not a registered person and a non-resident:
+  - (i) shall only apply where the supply of that contract of insurance is a taxable supply, or where the supply of that contract of insurance would have been a taxable supply if the time of performance of that supply had been on or after 1 October 1986:
+  - (ii) shall not apply where that payment is in respect of the supply of goods and services to the registered person or the importation of any goods by that registered person; and
+  - (iii) shall not apply where the supply of that contract of insurance is a supply charged with tax at the rate of 0% pursuant to [section 11](#DLM82734), [11A](#DLM83012) or [11B](#DLM83039) and that other person is, at the time that that payment is made, not a registered person and a non-resident:
   - (iv) shall not apply where that payment results from a supply of goods and services to that other person where those goods are situated outside New Zealand or those services are physically performed outside New Zealand at the time of that supply:
   - (iva) does not apply if the payment is made to a person who, on the date the payment is made, is not a registered person and is a non-resident:
-  - (v) does not apply where that payment is made in respect of any entitlement for any loss of earnings (being earnings within the meaning of the Accident Compensation Act 1982 or the Accident Rehabilitation and Compensation Insurance Act 1992 or the Accident Insurance Act 1998) or the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493); and
-- (db) an amount equal to the tax fraction of the payment of a recovered amount to which [section 5(13B)](#DLM81877) applies; and
+  - (v) does not apply where that payment is made in respect of any entitlement for any loss of earnings (being earnings within the meaning of the Accident Compensation Act 1982 or the Accident Rehabilitation and Compensation Insurance Act 1992 or the Accident Insurance Act 1998 or the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493)); and
 - (da) *\[Repealed\]*
+- (db) an amount equal to the tax fraction of the payment of a recovered amount to which [section 5(13B)](#DLM81877) applies; and
 - (e) any amount calculated under [sections 21D(1)](#DLM83936) and (3)(a), and [21F](#DLM83944); and
 - (ea) *\[Repealed\]*
-- (f) any amount of input tax in relation to any supply in respect of which paragraph (a) of, or the proviso to, subsection (2) of this section has operated to deny a deduction of input tax, and that registered person has obtained, during the taxable period, a tax invoice in relation to that supply; and
-- (g) any amount calculated in accordance with [section 20A](#DLM83849) of this Act in relation to any goods and services so supplied during that taxable period; and
+- (f) any amount of input tax in relation to any supply in respect of which paragraph (a) of, or the proviso to, subsection (2) has operated to deny a deduction of input tax, and that registered person has obtained, during the taxable period, a tax invoice in relation to that supply:
+- (g) any amount calculated in accordance with [section 20A](#DLM83849) in relation to any goods and services so supplied during that taxable period; and
 - (h) any amount calculated in accordance with [section 20C](#DLM83884) in relation to supplies of financial services in respect of that taxable period:
 - (i) any amount calculated in accordance with [section 26](#DLM84318):
 
-Provided that a registered person who is entitled to deduct an amount from the output tax attributable to a taxable period may deduct that amount from the output tax attributable to a later taxable period if the amount has not previously been deducted from the output tax of the registered person and—
+provided that a registered person who is entitled to deduct an amount from the output tax attributable to a taxable period may deduct that amount from the output tax attributable to a later taxable period if the amount has not previously been deducted from the output tax of the registered person and—
 
-- (a) the later tax period begins on or before the date that is the 2nd anniversary of the earlier of the following:
+- (a) the later tax period begins on or before the date that is the second anniversary of the earlier of the following:
   - (i) the date on which the registered person makes the payment for the taxable supply to which the deduction relates:
   - (ii) the date on which a tax invoice is issued for the taxable supply to which the deduction relates:
 - (b) the failure of the registered person to make the deduction in the earlier taxable period arises from—
@@ -2494,7 +2472,7 @@ Provided that a registered person who is entitled to deduct an amount from the o
   - (iii) a mistaken understanding on the part of the registered person that the supply to which the deduction relates was not a taxable supply:
   - (iv) a clear mistake or simple oversight of the registered person.
 
-(3A) For the purpose of subsection (3), output tax does not include the tax on the taxable value of a fringe benefit provided or granted to another person under the FBT rules of the Income Tax Act 1994.
+(3A) For the purpose of subsection (3), output tax does not include the tax on the taxable value of a fringe benefit provided or granted to another person under the FBT rules of the [Income Tax Act 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/164-income-tax-act-1994.md).
 
 (3AB) *\[Repealed\]*
 
@@ -2520,7 +2498,7 @@ Provided that a registered person who is entitled to deduct an amount from the o
 
 |  |
 | --- |
-| full input tax deduction × percentage intended use. |
+| full input tax deduction × percentage intended use |
 
 (3I) In the formula in subsection (3H),—
 
@@ -2543,87 +2521,88 @@ Provided that a registered person who is entitled to deduct an amount from the o
 - (b) in the case of a registered person who is required to account for tax payable on a payments basis under [section 19](#DLM83446)—
   - (i) to the extent that payment for the supply has been received during the taxable period, if the supply is a supply of goods and services which is deemed to take place under any one of [sections 9(1)](#DLM82419), 9(3)(a), 9(3)(aa), 9(6), 9(8), [25(2)(a)](#DLM83995), 25(4) and is not treated by [section 8(4B)](#DLM82299) as being made in New Zealand; or
   - (ib) to the extent that payment for the supply has been made during the taxable period, if the supply is a supply of services that is treated as being made in New Zealand by [section 8(4B)](#DLM82299) together with any one of [sections 9(1)](#DLM82419), 9(3)(a), 9(3)(aa), 9(6), 9(8), [25AA(2)(a)](#DLM84314) or 25AA(3)(a); or
-  - (ii) if the supply of goods and services is made during the taxable period by the registered person and neither of subparagraphs (i) and (ib) applies; or,
+  - (ii) if the supply of goods and services is made during the taxable period by the registered person and neither of subparagraphs (i) and (ib) applies; or
 - (c) in the case of a registered person who is required to account for tax payable under [section 21D(1)](#DLM83936) and (3)(b), for the relevant adjustment period.
 
 (4B) A person who is treated under [section 5(23)](#DLM81877) as a supplier of goods under [section 11(1)(mb)](#DLM82734) is denied a deduction under subsection (3) in relation to the supply. However, this subsection does not apply to a person required to account for tax under section 5(23) who later becomes a registered person under [section 51](#DLM84824) and uses the relevant goods for making taxable supplies.
 
-(5) If, in relation to any taxable period and any registered person, the total amount that may be deducted under subsection (3) exceeds the aggregate amount of the output tax of that registered person attributable to that taxable period, the amount of the excess shall, subject to this Act, be refunded to that registered person by the Commissioner pursuant to [section 46](#DLM84577) of this Act.
+(5) If, in relation to any taxable period and any registered person, the total amount that may be deducted under subsection (3) exceeds the aggregate amount of the output tax of that registered person attributable to that taxable period, the amount of the excess shall, subject to this Act, be refunded to that registered person by the Commissioner pursuant to [section 46](#DLM84577).
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) (that part before paragraph (a)) was amended, as from 25 November 2003, by section [154(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232941) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) by inserting the words “and no deduction calculated under section 25(2)(b) or (5)” after the words “input tax”.
+- Section 20(2): amended, on 25 November 2003, by [section 154(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232941) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 20(2)(a): amended, on 19 December 2007, by [section 276](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172276) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Subsection (2)(a) was amended, as from 3 December 1985, by section 17(1) Goods and Services Tax Amendment Act 1986 (1986 No 43) by inserting the words “and is held by the registered person making that deduction at the time that any return in respect of that supply is furnished”
-- Subsection (2)(b) was amended, as from 3 December 1985, by section 17(2) Goods and Services Tax Amendment Act 1986 (1986 No 43) by substituting the words “section 25 of this Act; or” for the words “section 25 of this Act:”
-- Subsection (2)(c) was inserted, as from 3 December 1985, by section 17(3) Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Subsection (2)(c) was amended, as from 1 January 2005, by section [154(2)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232941) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) by substituting the words “relates; or” for the expression “relates:”. *See* clause [2](../../../secondary-legislation/pco-drafted/2004/226-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act.md#DLM275804) [Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act Commencement Order 2004](../../../secondary-legislation/pco-drafted/2004/226-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act.md#DLM274599) (SR 2004/226).
-- Subsection (2)(d) was inserted, as from 1 January 2005, by section [154(2)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232941) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122). *See* clause [2](../../../secondary-legislation/pco-drafted/2004/226-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act.md#DLM275804) [Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act Commencement Order 2004](../../../secondary-legislation/pco-drafted/2004/226-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act.md#DLM274599) (SR 2004/226).
+- Section 20(2)(a): amended (with effect on 3 December 1985), on 8 August 1986, by section 17(1) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 20(2)(b): amended (with effect on 3 December 1985), on 8 August 1986, by section 17(2) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 20(2)(c): added (with effect on 3 December 1985), on 8 August 1986, by section 17(3) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 20(2)(c): amended, on 1 January 2005, by [section 154(2)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232941) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 20(2)(d): added, on 1 January 2005, by [section 154(2)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232941) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 20(2)(d): amended, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 14(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123445) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 20(2)(e) : inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 14(1)](#DLM83078) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Subsection (3)(a) (that part before subpara (i)) was amended, as from 25 November 2003, by section [154(3)(a)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232941) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) by substituting the words “amount of the following:” for the words “amount of input tax—”.
-- Subsection (3)(a)(i) was amended, as from 22 March 1989, by section 6(1) Goods and Services Tax Amendment Act 1989 (1989 No 8) by inserting the words “(not being a supply of secondhand goods to which paragraph (c) of the definition of the term **input tax** in section 2(1) of this Act applies),”
-- Subsection (3)(a)(i) was amended by section [99(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71220) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) by substituting the words “section 3A(1)(c) of the **input tax** definition applies” for the words “paragraph (c) of the definition of the term **input tax** in section 2(1) of this Act applies”, with application as from 10 October 2000.
-- Subsection (3)(a)(i) was amended, as from 25 November 2003, by section [154(3)(b)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232941) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) by inserting the words “input tax” before the words “in relation to”.
-- Subsection (3)(a)(ia) was inserted, as from 22 March 1989, by section 6(2) Goods and Services Tax Amendment Act 1989 (1989 No 8).
-- Subsection (3)(a)(ia) was amended by section [99(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71220) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) by substituting the words “section 3A(1)(c) of the **input tax** definition applies” for the words “paragraph (c) of the definition of the term **input tax** in section 2(1) of this Act applies”, with application as from 10 October 2000.
-- Subsection (3)(a)(ia) was amended, as from 25 November 2003, by section [154(3)(c)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232941) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) by inserting the words “input tax” before the words “in relation to”.
-- Subsection (3)(a)(ii) was amended, as from 3 December 1985, by section 17(4)(a) Goods and Services Tax Amendment Act 1986 (1986 No 43) by substituting the words “Invoiced or paid, whichever is the earlier,” for the word “paid”.
-- Subsection (3)(a)(ii) was amended, as from 3 December 1985, by section 17(4)(b) Goods and Services Tax Amendment Act 1986 (1986 No 43) by substituting the words “taxable period” for the words “taxable period; and”.
-- Subsection (3)(a)(ii) was amended, as from 1 October 1996, by section [289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) Customs and Excise Act 1996 (1996 No 27) by omitting the words “or section 13”.
-- Subsection (3)(a)(ii) was amended, as from 25 November 2003, by section [154(3)(d)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232941) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) by inserting the words “input tax” before the words “invoiced or paid”.
-- Subsection (3)(a)(iii) was substituted, as from 25 November 2003, by section [154(3)(e)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232941) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Subsection (3)(b) was amended, as from 1 April 1991, by section 4(1) Goods and Services Tax Amendment Act 1991 (1991 No 11) by inserting the words “or a hybrid basis”.
-- Subsection (3)(b) (that part before subpara (i)) was amended, as from 25 November 2003, by section [154(4)(a)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232941) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) by substituting the words “amount of the following:” for the words “amount of input tax—”.
-- Subsection (3)(b)(i) was amended, as from 3 December 1985, by section 17(6) Goods and Services Tax Amendment Act 1986 (1986 No 43) by inserting the expression “or section 9(3)(aa)”.
-- Subsection (3)(b)(i) was amended, as from 25 November 2003, by section [154(4)(b)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232941) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) by inserting the words “input tax” before the words “in relation to”.
-- Subsection (3)(b)(ii) was amended, as from 1 October 1996, by section [289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) Customs and Excise Act 1996 (1996 No 27) by omitting the words “or section 13”.
-- Subsection (3)(b)(ii) was amended, as from 25 November 2003, by section [154(4)(c)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232941) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) by inserting the words “input tax” before the word “paid”.
-- Subsection (3)(b)(iii) was amended, as from 3 December 1985, by section 17(7) Goods and Services Tax Amendment Act 1986 (1986 No 43) by substituting the word “applies” for the words “applies; and”.
-- Subsection (3)(b)(iii) was amended, as from 25 November 2003, by section [154(4)(d)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232941) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) by inserting the words “input tax” before the words “in relation to”.
-- Subsection (3)(b)(iv) was substituted, as from 25 November 2003, by section [154(4)(e)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232941) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Subsection (3)(c) was repealed, as from 3 December 1985, by section 17(9)(a) Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Subsection (3)(d) (that part before the proviso) was amended by section [99(2)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71220) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) by omitting the word “indemnify”, with application as from 10 October 2000.
-- Subsection (3)(d) proviso paragraph (i) was amended, as from 3 December 1985, by section 17(9)(b) Goods and Services Tax Amendment Act 1986 (1986 No 43), by inserting the words “, or where the supply of that contract of insurance would have been a taxable supply if the time of performance of that supply had been on or after the 1st day of October 1986”.
-- Subsection (3)(d) proviso paragraph (iii) was inserted, as from 3 December 1985, by section 17(10) Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Subsection (3)(d) proviso paragraph (iii) was amended by section [99(3)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71220) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) by substituting the words “section 11, 11A or 11B” for the words “section 11 of this Act”, with application as from 10 October 2000.
-- Subsection (3)(d) proviso paragraph (iii) was amended, as from 25 November 2003, by section [154(5)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232941) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) by substituting the words “a non-resident” for the words “not resident in New Zealand”.
-- Subsection (3)(d) proviso paragraph (iv) was inserted, as from 3 December 1985, by section 17(10) Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Subsection (3)(d) proviso paragraph (iva) was inserted by section [99(5)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71220) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39), with application as from 10 October 2000.
-- Subsection (3)(d) proviso paragraph (iva) was amended, as from 25 November 2003, by section [154(5)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232941) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) by substituting the words “a non-resident” for the words “not resident in New Zealand”.
-- Subsection (3)(d) proviso paragraph (v) was substituted, as from 19 December 1998, by section 416 Accident Insurance Act 1998 (1998 No 114).
-- Section 20(3)(d) proviso (v): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Subsection (3)(d) proviso paragraph (v) was amended, as from 1 April 2002, by section [338](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104118) Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49), by inserting, after the words “the Accident Insurance Act 1998”, the words “or the Injury Prevention, Rehabilitation, and Compensation Act 2001”. *See* Part [10](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104120) of that Act for provisions relating to transition from competitive provisions of workplace accident insurance. *See* Part [11](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104145) of that Act for transitional provisions relating to entitlements provided by Corporation.
-- Subsection (3)(da) was inserted, as from 3 December 1985, by section 17(11) Goods and Services Tax Amendment Act 1986 (1986 No 43), and repealed, as from 1 August 1990, by section [8(1)](../1990/64-goods-and-services-tax-amendment-act-1990.md#DLM213007) Goods and Services Tax Amendment Act 1990 (1990 No 64).
-- Subsection (3)(db) was inserted, after subsection (3)(d), by section [99(4)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71220) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39), with application as from 10 October 2000.
-- Section 20(3)(e): substituted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 14(2)](#DLM83078) of the  Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Subsection (3)(ea) was repealed by section [99(7)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71220) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39), with application on 10 October 2000.
-- Subsection (3)(g) was inserted, as from 24 March 1988, by section 11(2) Goods and Services Tax Amendment Act 1988 (1988 No 7).
-- Subsection (3)(g) was amended, as from 25 November 2003, by section [154(6)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232941) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) by substituting the words “period; and” for the expression “period:”.
-- Subsection (3)(h) and (i) was inserted, as from 25 November 2003, by section [154(6)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232941) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Subsection (3) second and third provisos were repealed, as from 1 April 1988, by section 10(2) Goods and Services Tax Amendment Act 1988 (1988 No 7).
-- Subsection (3) proviso was substituted, as from 21 December 2004, by section [149(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326446) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) with application for taxable periods beginning on or after 1 April 2005.
-- Subsection (3A) was repealed by section [99(7)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71220) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) with application on 10 October 2000.
-- A new subsection (3A) was inserted by section [64(1)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86465) Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4) with application to fringe benefits provided or granted: (a) as from 1 January 2002, for an employer who pays fringe benefit tax on a quarterly basis; (b) as from 1 April 2001, for an employer who pays fringe benefit tax on an annual basis; and (c) as from the 2000-01 income year, for an employer who pays fringe benefit tax on an income year basis. *See* section [64(3)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86465) of that Act which states that “if a fringe benefit is provided or granted before the relevant time in subsection (1) and the tax payable for the taxable period in which the fringe benefit is provided or granted has not yet been paid, a registered person must treat the fringe benefit as one to which subsection (1) applies.”
-- Subsection (3AB) was repealed by section [99(7)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71220) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39), with application on 10 October 2000.
-- Subsection (3B) was repealed by section [99(7)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71220) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39), with application on 10 October 2000.
-- Section 20(3C) : inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 14(3)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123445) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 20(3D) : inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 14(3)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123445) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 20(3E) : inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 14(3)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123445) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 20(3F) : inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 14(3)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123445) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 20(3G) : inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 14(3)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123445) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 20(3H) : inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 14(3)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123445) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 20(3I) : inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 14(3)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123445) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 20(3J) : inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 14(3)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123445) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 20(3K) : inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 14(3)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123445) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Subsection (4) was substituted by section [99(8)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71220) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39), with application as from 10 October 2000.
-- Subsection (4)(b)(i) was amended, as from 25 November 2003, by section [154(7)(a)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232941) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) by substituting the words “25(4) and is not treated by section 8(4B) as being made in New Zealand; or” for the words “or 25(4); or”.
-- Subsection (4)(b)(ib) was inserted, as from 25 November 2003, by section [154(7)(a)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232941) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Subsection (4)(b)(ii) was substituted, as from 25 November 2003, by section [154(7)(b)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232941) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 20(2)(e): added, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 14(1)](#DLM83078) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 20(3)(a): amended, on 25 November 2003, by [section 154(3)(a)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232941) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 20(3)(a)(i): amended, on 25 November 2003, by [section 154(3)(b)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232941) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 20(3)(a)(i): amended, on 10 October 2000 (applying on and after 10 October 2000), by [section 99(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71220) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 20(3)(a)(i): amended, on 22 March 1989 (applying to supplies made on or after 22 March 1989), by section 6(1) of the Goods and Services Tax Amendment Act 1989 (1989 No 8).
+- Section 20(3)(a)(ia): inserted, on 22 March 1989 (applying to supplies made on or after 22 March 1989), by section 6(2) of the Goods and Services Tax Amendment Act 1989 (1989 No 8).
+- Section 20(3)(a)(ia): amended, on 25 November 2003, by [section 154(3)(c)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232941) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 20(3)(a)(ia): amended, on 10 October 2000 (applying on and after 10 October 2000), by [section 99(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71220) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 20(3)(a)(ii): amended, on 25 November 2003, by [section 154(3)(d)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232941) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 20(3)(a)(ii): amended, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 20(3)(a)(ii): amended (with effect on 3 December 1985), on 8 August 1986, by section 17(4)(a) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 20(3)(a)(ii): amended (with effect on 3 December 1985), on 8 August 1986, by section 17(4)(b) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 20(3)(a)(iii): substituted, on 25 November 2003, by [section 154(3)(e)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232941) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 20(3)(b): amended, on 25 November 2003, by [section 154(4)(a)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232941) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 20(3)(b): amended, on 1 April 1991, by section 4(1) of the Goods and Services Tax Amendment Act 1991 (1991 No 11).
+- Section 20(3)(b)(i): amended, on 25 November 2003, by [section 154(4)(b)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232941) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 20(3)(b)(i): amended (with effect on 3 December 1985), on 8 August 1986, by section 17(6) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 20(3)(b)(ii): amended, on 25 November 2003, by [section 154(4)(c)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232941) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 20(3)(b)(ii): amended, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 20(3)(b)(iii): amended, on 25 November 2003, by [section 154(4)(d)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232941) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 20(3)(b)(iii): amended (with effect on 3 December 1985), on 8 August 1986, by section 17(7) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 20(3)(b)(iv): substituted, on 25 November 2003, by [section 154(4)(e)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232941) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 20(3)(c): repealed (with effect on 3 December 1985), on 8 August 1986, by section 17(9)(a) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 20(3)(d): amended, on 10 October 2000 (applying on and after 10 October 2000), by [section 99(2)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71220) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 20(3)(d) proviso subparagraph (i): amended (with effect on 3 December 1985), on 8 August 1986, by section 17(9)(b) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 20(3)(d) proviso subparagraph (iii): added (with effect on 3 December 1985), on 8 August 1986, by section 17(10) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 20(3)(d) proviso subparagraph (iii): amended, on 25 November 2003, by [section 154(5)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232941) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 20(3)(d) proviso subparagraph (iii): amended, on 10 October 2000 (applying on and after 10 October 2000), by [section 99(3)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71220) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 20(3)(d) proviso subparagraph (iv): added (with effect on 3 December 1985), on 8 August 1986, by section 17(10) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 20(3)(d) proviso subparagraph (iva): inserted, on 10 October 2000 (applying on and after 10 October 2000), by [section 99(5)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71220) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 20(3)(d) proviso subparagraph (iva): amended, on 25 November 2003, by [section 154(5)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232941) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 20(3)(d) proviso subparagraph (v): substituted, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
+- Section 20(3)(d) proviso subparagraph (v): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 20(3)(d) proviso subparagraph (v): amended, on 1 April 2002, by [section 338](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104118) of the Accident Compensation Act 2001 (2001 No 49).
+- Section 20(3)(da): repealed, on 1 August 1990, by [section 8(1)](../1990/64-goods-and-services-tax-amendment-act-1990.md#DLM213007) of the Goods and Services Tax Amendment Act 1990 (1990 No 64).
+- Section 20(3)(db): inserted, on 10 October 2000 (applying on and after 10 October 2000), by [section 99(4)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71220) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 20(3)(e): substituted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 14(2)](#DLM83078) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 20(3)(ea): repealed, on 10 October 2000 (applying on 10 October 2000), by [section 99(7)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71220) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 20(3)(g): added, on 24 March 1988 (applying to supplies made on or after 24 March 1988), by section 11(2) of the Goods and Services Tax Amendment Act 1988 (1988 No 7).
+- Section 20(3)(g): amended, on 25 November 2003, by [section 154(6)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232941) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 20(3)(h): added, on 25 November 2003, by [section 154(6)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232941) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 20(3)(i): added, on 25 November 2003, by [section 154(6)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232941) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 20(3) proviso: substituted, on 21 December 2004 (applying for taxable periods beginning on or after 1 April 2005), by [section 149(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326446) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 20(3) second proviso: repealed (with effect on 1 April 1988), on 24 March 1988 (applying to supplies made on or after 1 April 1988), by section 10(2) of the Goods and Services Tax Amendment Act 1988 (1988 No 7).
+- Section 20(3) third proviso: repealed (with effect on 1 April 1988), on 24 March 1988 (applying to supplies made on or after 1 April 1988), by section 10(2) of the Goods and Services Tax Amendment Act 1988 (1988 No 7).
+- Section 20(3A): substituted, on 27 March 2001, by [section 64(1)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86465) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
+- Section 20(3AB): repealed, on 10 October 2000 (applying on 10 October 2000), by [section 99(7)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71220) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 20(3B): repealed, on 10 October 2000 (applying on 10 October 2000), by [section 99(7)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71220) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 20(3C): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 14(3)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123445) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 20(3D): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 14(3)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123445) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 20(3E): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 14(3)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123445) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 20(3F): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 14(3)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123445) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 20(3G): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 14(3)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123445) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 20(3H): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 14(3)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123445) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 20(3I): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 14(3)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123445) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 20(3J): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 14(3)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123445) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 20(3K): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 14(3)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123445) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 20(4): substituted, on 10 October 2000 (applying on and after 10 October 2000), by [section 99(8)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71220) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 20(4)(b)(i): amended, on 25 November 2003, by [section 154(7)(a)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232941) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 20(4)(b)(ib): inserted, on 25 November 2003, by [section 154(7)(a)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232941) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 20(4)(b)(ii): substituted, on 25 November 2003, by [section 154(7)(b)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232941) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 20(4)(b)(ii): amended, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 14(4)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123445) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 20(4)(c): added, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 14(4)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123445) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 20(4B) : inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 14(5)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123445) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Subsection (5) was amended by section [99(9)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71220) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) by omitting the words “of this section and section 83(2) of this Act”, with application as from 10 October 2000.
+- Section 20(4B): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 14(5)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123445) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 20(5): amended, on 10 October 2000 (applying on and after 10 October 2000), by [section 99(9)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71220) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 
 </details>
 
@@ -2635,12 +2614,12 @@ Provided that a registered person who is entitled to deduct an amount from the o
 
 **goods and services tax payable**—
 
-- (a) means an amount of goods and services tax calculated in accordance with [sections 19 to 20](#DLM83446) of this Act; and
+- (a) means an amount of goods and services tax calculated in accordance with [sections 19 to 20](#DLM83446); and
 - (b) includes—
-  - (i) any amount referred to in [section 17(2)](#DLM83435) or [section 51B](#DLM84834) of this Act; and
-  - (ii) any amount refundable by the Commissioner pursuant to [section 19C](#DLM83461) or [section 20](#DLM83479) of this Act.
+  - (i) any amount referred to in [section 17(2)](#DLM83435) or [section 51B](#DLM84834); and
+  - (ii) any amount refundable by the Commissioner pursuant to [section 19C](#DLM83461) or [section 20](#DLM83479)
 
-**Taxable income**, **tax year** and **taxpayer** have the same meanings as in section YA 1 of the Income Tax Act 2007.
+**taxable income**, **tax year** and **taxpayer** have the same meanings as in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007.
 
 (2) Subject to this section, any goods and services acquired by the registered person in connection with—
 
@@ -2649,41 +2628,41 @@ Provided that a registered person who is entitled to deduct an amount from the o
 - (c) the preparation, institution, or presentation of an objection or challenge to or an appeal against or in consequence of any determination or assessment made, in respect of the registered person, by the Commissioner under the provisions of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) or the Goods and Services Tax Act 1985:
 - (d) any contribution by the registered person towards the expenditure incurred by any other taxpayer or registered person, as the case may be, where—
   - (i) if the expenditure were incurred by the first-mentioned registered person, it would be an allowable deduction in calculating the taxable income of that person or allowable in the calculation or determination of any goods and services tax payable by that person; and
-  - (ii) the first-mentioned registered person has objected to or challenged or appealed against an assessment or determination made, in relation to the matter by, the Commissioner under the provisions of the Income Tax Act 1976 or the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) or the Goods and Services Tax Act 1985,—
+  - (ii) the first-mentioned registered person has objected to or challenged or appealed against an assessment or determination made, in relation to the matter by, the Commissioner under the provisions of the [Income Tax Act 1976](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/65-income-tax-act-1976.md) or the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) or the Goods and Services Tax Act 1985,—
 
-shall be deemed to be goods and services acquired by the registered person for the principal purpose of making taxable supplies; and the Commissioner shall allow that person to make a deduction under [section 20(3)](#DLM83479) of this Act of the tax charged thereon.
+shall be deemed to be goods and services acquired by the registered person for the principal purpose of making taxable supplies; and the Commissioner shall allow that person to make a deduction under [section 20(3)](#DLM83479) of the tax charged thereon.
 
 (3) This section shall not apply in relation to any goods and services acquired by the registered person in connection with—
 
-- (a) any matter or assessment arising from a return (being a return of income furnished under the provisions of the Income Tax Act 1976 or the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) or a return furnished under the provisions of the Goods and Services Tax Act 1985) that, in the opinion of the Commissioner, was fraudulent or wilfully misleading:
+- (a) any matter or assessment arising from a return (being a return of income furnished under the provisions of the [Income Tax Act 1976](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/65-income-tax-act-1976.md) or the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) or a return furnished under the provisions of the Goods and Services Tax Act 1985) that, in the opinion of the Commissioner, was fraudulent or wilfully misleading:
 - (b) any offence under any of the Inland Revenue Acts:
-- (c) any assessment of penal tax under the Income Tax Act 1976 or the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) or the Goods and Services Tax Act 1985 (not being an assessment which is subsequently cancelled):
+- (c) any assessment of penal tax under the [Income Tax Act 1976](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/65-income-tax-act-1976.md) or the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) or the Goods and Services Tax Act 1985 (not being an assessment which is subsequently cancelled):
 - (ca) any assessment of a shortfall penalty under the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) (not being an assessment which is subsequently cancelled):
 - (d) any objection or challenge or appeal which, in the opinion of the Commissioner, is of an inconsequential or frivolous nature.
 
-(4) Any amount received by the registered person at any time, whether by way of reimbursement, award of the Court, recovery, or otherwise howsoever in respect of goods and services deemed under this section to be acquired by the registered person for the principal purpose of making taxable supplies, shall be deemed to be supplied by that registered person in the course of a taxable activity in the taxable period in which it is received.
+(4) Any amount received by the registered person at any time, whether by way of reimbursement, award of the court, recovery, or otherwise howsoever in respect of goods and services deemed under this section to be acquired by the registered person for the principal purpose of making taxable supplies, shall be deemed to be supplied by that registered person in the course of a taxable activity in the taxable period in which it is received.
 
 <details><summary>Amendment history</summary>
 
-- Section 20A was inserted, as from 24 March 1988, by section 11(1) Goods and Services Tax Amendment Act 1988 (1988 No 7).
-- Section 20A (1) Assessable income: repealed by section 484 Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from 1 April 1997.
-- goods and Services tax payable: paragraph (a) was amended, as from 1 April 1991, section 5(1) Goods and Services Tax Amendment Act 1991 (1991 No 11) by substituting the words “sections 19 to 20” for the words “sections 19 and 20”, and by substituting, in para (b) of that definition, the expression “section 19C” for the expression “section 19”.
-- goods and Services tax payable: paragraph (b) was amended, as from 21 December 2004, by section [150](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326447) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the words “section 51B” for the words “section 27(6)”.
-- Taxable income, income year and taxpayer: this definition was inserted by section 484 Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from 1 April 1997.
-- Section 20A(1) **taxable income, tax year, and taxpayer**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Taxable income, income year and taxpayer: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
-- Taxable income, income year and taxpayer: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “tax year” for the words “income year”.
-- Subsection (2)(a) was amended by section 484 Taxation (Core Provisions) Act 1996 (1996 No 67) by substituting the words “of the taxable” for the words “or determination of the assessable” with application as from 1 April 1997.
-- Subsection (2)(c) was amended, as from 1 October 1996, by section [3(1)(a)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393228) Goods and Services Tax Amendment Act 1996 (1996 No 59) by inserting, after the word “objection”, the words “or challenge”. *See* section [1(3)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393224) of that Act as to the application of this amendment in relation to other provisions of this Act.
-- Subsection (2)(c) was amended by section 484 Taxation (Core Provisions) Act 1996 (1996 No 67) by substituting the words “Tax Administration Act 1994” for the words “Income Tax Act 1976” with application as from 1 April 1997.
-- Subsection (2)(d)(i) was substituted by section 484 Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from 1 April 1997.
-- Subsection (2)(d)(ii) was amended, as from 1 October 1996, by section [3(1)(b)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393228) Goods and Services Tax Amendment Act 1996 (1996 No 59) by inserting the words “or challenged”. *See* section [1(3)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393224) of that Act as to the application of this amendment in relation to other provisions of this Act.
-- Subsection (2)(d)(ii) was amended by section 484 Taxation (Core Provisions) Act 1996 (1996 No 67) by inserting the words “or the Tax Administration Act 1994” with application as from 1 April 1997.
-- Subsection (2) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “tax year” for the words “income year”.
-- Subsection (3)(a) was amended by section 484 Taxation (Core Provisions) Act 1996 (1996 No 67) by inserting the words “or the Tax Administration Act 1994” with application as from 1 April 1997.
-- Subsection (3)(ca) was inserted by section [3(2)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393228) Goods and Services Tax Amendment Act 1996 (1996 No 59) with application to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing as from 1 April 1997. *See* section [1(3)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393224) of that Act as to the application of this amendment in relation to other provisions of this Act.
-- Subsection (3)(c) was amended by section 484 Taxation (Core Provisions) Act 1996 (1996 No 67) by inserting the words “or the Tax Administration Act 1994” with application as from 1 April 1997.
-- Subsection (3)(d) was amended, as from 1 October 1996, by section [3(3)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393228) Goods and Services Tax Amendment Act 1996 (1996 No 59) by inserting, after the words “objection or”, the words “challenge or”. See section 1(3) of that Act as to the application of this amendment in relation to other provisions of this Act.
+- Section 20A: inserted, on 24 March 1988 (applying to supplies made on or after 24 March 1988), by section 11(1) of the Goods and Services Tax Amendment Act 1988 (1988 No 7).
+- Section 20A(1) **assessable income**, **income year**, and **taxpayer**: repealed, on 26 July 1996 (applying to the 1997–98 and subsequent income years), by section 484 of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 20A(1) **goods and services tax payable** paragraph (a): amended, on 1 April 1991, by section 5(1)(a) of the Goods and Services Tax Amendment Act 1991 (1991 No 11).
+- Section 20A(1) **goods and services tax payable** paragraph (b): amended, on 21 December 2004 (applying for taxable periods beginning on or after 1 April 2005), by [section 150(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326447) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 20A(1) **goods and services tax payable** paragraph (b)(ii): amended, on 1 April 1991, by section 5(1)(b) of the Goods and Services Tax Amendment Act 1991 (1991 No 11).
+- Section 20A(1) **taxable income**, **income year** and **taxpayer**: inserted, on 26 July 1996 (applying to the 1997–98 and subsequent income years), by section 484 of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 20A(1) **taxable income**, **tax year** and **taxpayer**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 20A(1) **taxable income**, **tax year** and **taxpayer**: amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 20A(2)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 20A(2)(a): amended, on 26 July 1996 (applying to the 1997–98 and subsequent income years), by section 484 of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 20A(2)(c): amended, on 1 October 1996 (applying with respect to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing on or after 1 April 1997 (unless necessary for the enforcement of other provisions in this Act)), by [section 3(1)(a)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393228) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
+- Section 20A(2)(c): amended, on 26 July 1996 (applying to the 1997–98 and subsequent income years), by section 484 of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 20A(2)(d)(i): substituted, on 26 July 1996 (applying to the 1997–98 and subsequent income years), by section 484 of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 20A(2)(d)(ii): amended, on 1 October 1996 (applying with respect to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing on or after 1 April 1997 (unless necessary for the enforcement of other provisions in this Act)), by [section 3(1)(b)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393228) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
+- Section 20A(2)(d)(ii): amended, on 26 July 1996 (applying to the 1997–98 and subsequent income years), by section 484 of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 20A(3)(a): amended, on 26 July 1996 (applying to the 1997–98 and subsequent income years), by section 484 of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 20A(3)(c): amended, on 26 July 1996 (applying to the 1997–98 and subsequent income years), by section 484 of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 20A(3)(ca): inserted, on 26 July 1996 (applying with respect to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing on or after 1 April 1997 (unless necessary for the enforcement of other provisions in this Act)), by [section 3(2)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393228) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
+- Section 20A(3)(d): amended, on 1 October 1996 (applying with respect to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing on or after 1 April 1997 (unless necessary for the enforcement of other provisions in this Act)), by [section 3(3)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393228) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
 
 </details>
 
@@ -2701,15 +2680,15 @@ shall be deemed to be goods and services acquired by the registered person for t
 
 (2) For the purposes of this Act, in any case where, upon investigation by the Commissioner of the liability of a registered person for tax, the Commissioner has calculated or otherwise ascertained a discrepancy in relation to any specified period then,—
 
-- (a) subject to paragraphs (b) and (c) of this subsection, the amount of the discrepancy shall be deemed to be taxable supplies made or received (as the case may be) by the registered person at a uniform daily rate throughout that specified period, and those taxable supplies shall be deemed to have been so made or received by the registered person in the taxable periods, or parts thereof, included in the specified period:
-- (b) subject to paragraph (c) of this subsection, where the Commissioner is satisfied that the registered person did not carry on the taxable activity for any part of any specified period, the amount of the discrepancy shall be deemed to be taxable supplies made or received (as the case may be) by the registered person at a uniform daily rate throughout the part of the specified period in which the taxable activity was carried on, and those taxable supplies shall be deemed to be so made or received by the registered person in the taxable periods, or parts thereof, in which the taxable activity was carried on during the specified period:
-- (c) where the registered person satisfies the Commissioner that it would be appropriate for the amount of the discrepancy to be allocated on a basis otherwise than in accordance with paragraph (a) or paragraph (b) of this subsection, the amount of the discrepancy shall be allocated on that basis, and the amount so allocated shall be deemed to be taxable supplies made or received (as the case may be) by the registered person in the taxable periods, or parts thereof, to which the discrepancy has been so allocated.
+- (a) subject to paragraphs (b) and (c), the amount of the discrepancy shall be deemed to be taxable supplies made or received (as the case may be) by the registered person at a uniform daily rate throughout that specified period, and those taxable supplies shall be deemed to have been so made or received by the registered person in the taxable periods, or parts thereof, included in the specified period:
+- (b) subject to paragraph (c), where the Commissioner is satisfied that the registered person did not carry on the taxable activity for any part of any specified period, the amount of the discrepancy shall be deemed to be taxable supplies made or received (as the case may be) by the registered person at a uniform daily rate throughout the part of the specified period in which the taxable activity was carried on, and those taxable supplies shall be deemed to be so made or received by the registered person in the taxable periods, or parts thereof, in which the taxable activity was carried on during the specified period:
+- (c) where the registered person satisfies the Commissioner that it would be appropriate for the amount of the discrepancy to be allocated on a basis otherwise than in accordance with paragraph (a) or paragraph (b), the amount of the discrepancy shall be allocated on that basis, and the amount so allocated shall be deemed to be taxable supplies made or received (as the case may be) by the registered person in the taxable periods, or parts thereof, to which the discrepancy has been so allocated.
 
-(3) For the purposes of [section 20](#DLM83479) of this Act, where a discrepancy has been deemed pursuant to this section to be taxable supplies made or received by a registered person in respect of any taxable period or any part of a taxable period, the tax discrepancy calculated in respect of the discrepancy shall be deemed to be output tax or, as the case may be, input tax in respect of that taxable period or part of a taxable period.
+(3) For the purposes of [section 20](#DLM83479), where a discrepancy has been deemed pursuant to this section to be taxable supplies made or received by a registered person in respect of any taxable period or any part of a taxable period, the tax discrepancy calculated in respect of the discrepancy shall be deemed to be output tax or, as the case may be, input tax in respect of that taxable period or part of a taxable period.
 
 <details><summary>Amendment history</summary>
 
-- Section 20B: inserted, on 22 March 1989, by section 7(1) of the Goods and Services Tax Amendment Act 1989 (1989 No 8).
+- Section 20B: inserted, on 22 March 1989 (applying to any assessment issued on or after 22 March 1989), by section 7(1) of the Goods and Services Tax Amendment Act 1989 (1989 No 8).
 
 </details>
 
@@ -2723,17 +2702,19 @@ Subject to this section, a registered person who has made an election under [sec
 
 where—
 
-- (a) is the total amount in respect of the taxable period that the registered person—
-  - (a) would not be able to deduct under [section 20(3)](#DLM83479) in the absence of this section; and
-  - (b) would be able to deduct under [section 20(3)](#DLM83479), other than under [section 20(3)(h)](#DLM83479), if all supplies of financial services by the registered person were taxable supplies:
-- (b) is the total value of exempt supplies of financial services by the registered person to the direct supplier in respect of the taxable period:
-- (c) is the total value of exempt supplies of financial services by the registered person in respect of the taxable period:
-- (d) is the total value of taxable supplies by the direct supplier in respect of the taxable period, determined under [section 20D](#DLM83890):
-- (e) is the total value of supplies by the direct supplier in respect of the taxable period, determined under [section 20D](#DLM83890).
+*a* is the total amount in respect of the taxable period that the registered person—<br>- (a) would not be able to deduct under [section 20(3)](#DLM83479) in the absence of this section; and<br>- (b) would be able to deduct under [section 20(3)](#DLM83479), other than under section 20(3)(h), if all supplies of financial services by the registered person were taxable supplies
+
+*b* is the total value of exempt supplies of financial services by the registered person to the direct supplier in respect of the taxable period
+
+*c* is the total value of exempt supplies of financial services by the registered person in respect of the taxable period
+
+*d* is the total value of taxable supplies by the direct supplier in respect of the taxable period, determined under [section 20D](#DLM83890)
+
+*e* is the total value of supplies by the direct supplier in respect of the taxable period, determined under [section 20D](#DLM83890).
 
 <details><summary>Amendment history</summary>
 
-- Section 20C: inserted, on 1 January 2005, by [section 155](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232942) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122)
+- Section 20C: inserted, on 1 January 2005, by [section 155](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232942) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 20C formula item a: substituted, on 1 January 2005, by [section 151](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326448) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 20C formula item c: substituted (with effect on 1 January 2005), on 7 September 2010 (applying for taxable periods beginning on or after 1 January 2005), by [section 192(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546449) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
@@ -2747,7 +2728,7 @@ If a person makes a return that includes a figure for a deduction under [section
 
 <details><summary>Amendment history</summary>
 
-- Section 20D: inserted, on 1 January 2005, by [section 155](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232942) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122)
+- Section 20D: inserted, on 1 January 2005, by [section 155](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232942) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 
 </details>
 
@@ -2762,7 +2743,7 @@ If a person makes a return that includes a figure for the value of supplies char
 
 <details><summary>Amendment history</summary>
 
-- Section 20E: inserted, on 1 January 2005, by [section 155](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232942) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122)
+- Section 20E: inserted, on 1 January 2005, by [section 155](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232942) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 
 </details>
 
@@ -2770,7 +2751,7 @@ If a person makes a return that includes a figure for the value of supplies char
 
 #### 20F Election that sections 11A(1)(q) and (r) and 20C apply
 
-(1) A person may give notice to the Commissioner of an election that the person be subject to [sections 11A(1)(q)](#DLM83012) and (r) and [20C](#DLM83884).
+(1) A person may give notice to the Commissioner of an election that the person be subject to [sections 11A(1)(q) and (r)](#DLM83012) and [20C](#DLM83884).
 
 (2) An election under subsection (1)—
 
@@ -2782,9 +2763,11 @@ If a person makes a return that includes a figure for the value of supplies char
 
 <details><summary>Amendment history</summary>
 
-- Section 20F: inserted, on 1 January 2005, by [section 155](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232942) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122)
-- Section 20F: amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 20F: inserted, on 1 January 2005, by [section 155](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232942) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 20F(1): amended, on 18 December 2006, by [section 217](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401656) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 20F(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 20F(2)(b)(ii): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 20F(2)(b)(iii): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 
 </details>
 
@@ -2810,7 +2793,7 @@ If a person makes a return that includes a figure for the value of supplies char
 
 <details><summary>Amendment history</summary>
 
-- Section 21: substituted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 15(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123449) of the  Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 21: substituted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 15(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123449) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
 </details>
 
@@ -2826,36 +2809,41 @@ A registered person must, at the end of an adjustment period,—
 
 <details><summary>Amendment history</summary>
 
-- Section 21A: substituted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 15(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123449) of the  Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 21A: substituted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 15(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123449) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
 </details>
 
 <a id="DLM83928"></a>
 
-#### 21B Adjustments when person becomes registered after acquiring goods and services
+#### 21B Adjustments when person or partnership becomes registered after acquiring goods and services
 
 (1) This section applies when—
 
 - (a) before becoming a registered person, a person acquires goods or services that were chargeable with tax under [section 8(1)](#DLM82299); and
-- (b) at the time of registration or at a later time, the person uses the goods or services for making taxable supplies.
+- (b) at the time of registration or at a later time, the person or, if the person is a member of a partnership, the partnership uses the goods or services for making taxable supplies.
 
-(2) The person may make an adjustment under [sections 21 and 21A](#DLM83898), treating as the first adjustment period, the period that—
+(2) The person or partnership, as applicable, may make an adjustment under [sections 21](#DLM83898) and [21A](#DLM83924), treating as the first adjustment period, the period that—
 
 - (a) starts on the date of the acquisition of the goods or services; and
 - (b) ends on the first balance date that falls after the events referred to in subsection (1)(b).
 
 (3) For the purposes of this section,—
 
-- (a) the person must either—
+- (a) the person or partnership, as applicable, must either—
   - (i) provide a tax invoice in relation to the supply, as required by [section 20(2)](#DLM83479); or
   - (ii) have adequate records that enable the identification of the particulars of an invoice as required by [section 24(3)](#DLM83975):
-- (b) in identifying the percentage actual use of the goods or services in the first adjustment period referred to in subsection (2), the person may use a method that provides a fair and reasonable result.
+- (b) in identifying the percentage actual use of the goods or services in the first adjustment period referred to in subsection (2), the person or partnership, as applicable, may use a method that provides a fair and reasonable result.
 
 (4) This section does not apply if the original cost of the goods or services, excluding GST, was $5,000 or less.
 
 <details><summary>Amendment history</summary>
 
-- Section 21B: substituted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 15(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123449) of the  Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 21B: substituted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 15(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123449) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 21B heading: amended (with effect on 1 April 2011), on 29 August 2011 (applying to supplies made on or after 1 April 2011), by [section 239(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819791) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 21B(1)(b): amended (with effect on 1 April 2011), on 29 August 2011 (applying to supplies made on or after 1 April 2011), by [section 239(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819791) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 21B(2): amended (with effect on 1 April 2011), on 29 August 2011 (applying to supplies made on or after 1 April 2011), by [section 239(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819791) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 21B(3)(a): amended (with effect on 1 April 2011), on 29 August 2011 (applying to supplies made on or after 1 April 2011), by [section 239(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819791) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 21B(3)(b): amended (with effect on 1 April 2011), on 29 August 2011 (applying to supplies made on or after 1 April 2011), by [section 239(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819791) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
 </details>
 
@@ -2872,7 +2860,7 @@ For the purposes of [section 21A(b)](#DLM83924),—
 
 <details><summary>Amendment history</summary>
 
-- Section 21C: substituted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 15(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123449) of the  Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 21C: substituted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 15(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123449) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
 </details>
 
@@ -2896,7 +2884,7 @@ For the purposes of [section 21A(b)](#DLM83924),—
 
 |  |
 | --- |
-| full input tax deduction × percentage difference. |
+| full input tax deduction × percentage difference |
 
 (2) In the formula,—
 
@@ -2910,7 +2898,7 @@ For the purposes of [section 21A(b)](#DLM83924),—
 
 <details><summary>Amendment history</summary>
 
-- Section 21D: substituted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 15(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123449) of the  Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 21D: substituted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 15(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123449) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
 </details>
 
@@ -2918,7 +2906,7 @@ For the purposes of [section 21A(b)](#DLM83924),—
 
 #### 21E Concurrent uses of land
 
-(1) This section applies when a registered person uses all or part of an area of land during an adjustment period for making concurrent taxable and non-taxable supplies. The percentages determined under this section apply for the purposes of [sections 21A and 21G](#DLM83924).
+(1) This section applies when a registered person uses all or part of an area of land during an adjustment period for making concurrent taxable and non-taxable supplies. The percentages determined under this section apply for the purposes of [sections 21A](#DLM83924) and [21G](#DLM83947).
 
 (2) This section does not apply if the Commissioner agrees that the registered person may use another calculation method.
 
@@ -2926,7 +2914,7 @@ For the purposes of [section 21A(b)](#DLM83924),—
 
 |  |  |  |
 | --- | --- | --- |
-|  | consideration for taxable supply | × 100. |
+|  | consideration for taxable supply | × 100 |
 | total consideration for supply |  |  |
 
 (4) In the formula in subsection (3),—
@@ -2946,7 +2934,7 @@ For the purposes of [section 21A(b)](#DLM83924),—
 
 |  |  |  |
 | --- | --- | --- |
-|  | months | × result under subsection (3). |
+|  | months | × result under subsection (3) |
 | total months |  |  |
 
 (8) In the formula in subsection (7),—
@@ -2956,7 +2944,7 @@ For the purposes of [section 21A(b)](#DLM83924),—
 
 <details><summary>Amendment history</summary>
 
-- Section 21E: substituted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 15(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123449) of the  Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 21E: substituted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 15(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123449) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
 </details>
 
@@ -2974,18 +2962,38 @@ For the purposes of [section 21A(b)](#DLM83924),—
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
 | tax fraction × consideration × | \[ | 1− | actual deduction | \] |
-| full input tax deduction. |  |  |  |  |
+| full input tax deduction |  |  |  |  |
 
-(3) For the purposes of the formula,—
+(3) For the purposes of the formula in subsection (2),—
 
-- (a) **tax fraction** has the meaning given in [section 2(1)](#DLM81045):
+- (a) **tax fraction** has the meaning given in [section 2(1)](#DLM81045), unless subsection (7) applies to the disposal:
 - (b) **consideration** is the amount of consideration received, or treated as received, for the supply:
 - (c) **actual deduction** is the amount of deduction already claimed, taking into account adjustments made up to the date of disposal:
 - (d) the amount, when added to any deduction already claimed, must not be more than the amount of the **full input tax deduction** on acquisition referred to in [section 21D(2)](#DLM83936).
 
+(4) Despite subsection (2), if the acquisition referred to in subsection (1)(a) relates to a supply that is charged at the rate of 0% under [section 11(1)(mb)](#DLM82734), on a disposal referred to in subsection (1)(b), the person must make a final adjustment of an amount calculated using the formula—
+
+tax fraction × consideration × (1 – previous use)
+
+(5) For the purposes of the formula in subsection (4),—
+
+- (a) **tax fraction** has the meaning given in [section 2(1)](#DLM81045), unless subsection (7) applies to the disposal:
+- (b) **consideration** is the amount of consideration received, or treated as received, for the supply:
+- (c) **previous use** is the percentage intended use or the previous actual use in the period before the period in which the disposal occurs.
+
+(6) The amount given by the formula in subsection (4) must not be more than the amount of output tax that is accounted for by the person under [section 20(3J)(a)(iii)](#DLM83479), taking into account any later adjustments made under the apportionment rules in [sections 21 to 21H](#DLM83898).
+
+(7) In the formulas in subsections (2) and (4), on the disposal of the goods or services, if the supply is charged at the rate of 0%, the item **tax fraction** is treated as 15%.
+
 <details><summary>Amendment history</summary>
 
-- Section 21F: substituted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 15(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123449) of the  Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 21F: substituted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 15(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123449) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 21F(3): amended (with effect on 1 April 2011), on 29 August 2011 (applying to supplies made on or after 1 April 2011), by [section 240(1)(a)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819792) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 21F(3)(a): amended (with effect on 1 April 2011), on 29 August 2011 (applying to supplies made on or after 1 April 2011), by [section 240(1)(b)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819792) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 21F(4): added (with effect on 1 April 2011), on 29 August 2011 (applying to supplies made on or after 1 April 2011), by [section 240(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819792) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 21F(5): added (with effect on 1 April 2011), on 29 August 2011 (applying to supplies made on or after 1 April 2011), by [section 240(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819792) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 21F(6): added (with effect on 1 April 2011), on 29 August 2011 (applying to supplies made on or after 1 April 2011), by [section 240(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819792) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 21F(7): added (with effect on 1 April 2011), on 29 August 2011 (applying to supplies made on or after 1 April 2011), by [section 240(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819792) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
 </details>
 
@@ -3033,7 +3041,7 @@ For the purposes of [section 21A(b)](#DLM83924),—
 
 <details><summary>Amendment history</summary>
 
-- Section 21G: substituted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 15(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123449) of the  Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 21G: substituted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 15(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123449) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
 </details>
 
@@ -3053,7 +3061,23 @@ For the purposes of [section 21A(b)](#DLM83924),—
 
 <details><summary>Amendment history</summary>
 
-- Section 21H: substituted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 15(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123449) of the  Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 21H: substituted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 15(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123449) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+
+</details>
+
+<a id="DLM4008991"></a>
+
+#### 21HB Transitional rule related to treatment of dwellings
+
+(1) This section applies when goods or services acquired or produced before 1 April 2011 were not acquired or produced for the principal purpose of making taxable supplies but, because of the changes made by [section 4(3) and (4)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123418) of the Taxation (GST and Remedial Matters) Act 2010 to the definitions of **commercial dwelling** and **dwelling**, the goods or services are treated from 1 April 2011 as being used for making taxable supplies. For the purposes of this section, the person must be a person registered under [section 51(1)](#DLM84824) before or after 1 April 2011.
+
+(2) Input tax in relation to the acquisition referred to in subsection (3) may be deducted under [section 20(3C)](#DLM83479) to the extent to which a deduction has not been made under the old apportionment rules.
+
+(3) The person must treat the goods or services as acquired on 1 April 2011 at the original cost of the supply.
+
+<details><summary>Amendment history</summary>
+
+- Section 21HB: inserted (with effect on 1 April 2011), on 29 August 2011 (applying to supplies made on or after 1 April 2011), by [section 241(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819797) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
 </details>
 
@@ -3061,7 +3085,7 @@ For the purposes of [section 21A(b)](#DLM83924),—
 
 #### 21I Fringe benefits and entertainment expenses
 
-(1) If a registered person has or is deemed to have provided or granted a fringe benefit to another person under the FBT rules of the Income Tax Act 2007, the providing or granting of the fringe benefit is treated as being a supply of goods and services made by the registered person in the course or furtherance of their taxable activity.
+(1) If a registered person has or is deemed to have provided or granted a fringe benefit to another person under the FBT rules of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300), the providing or granting of the fringe benefit is treated as being a supply of goods and services made by the registered person in the course or furtherance of their taxable activity.
 
 (2) Subsection (1) does not apply to the extent that—
 
@@ -3072,9 +3096,9 @@ For the purposes of [section 21A(b)](#DLM83924),—
 
 (3) Despite [sections 9](#DLM82419) and [21C](#DLM83934), the supply of goods and services is treated as taking place at the time the fringe benefit is or is deemed to be provided or granted.
 
-(4) If sections DD 1 to DD 3 of the Income Tax Act 2007 apply to limit the deduction under that Act for expenditure or loss (including depreciation loss) that a registered person is allowed in the course of or furtherance of a taxable activity with respect to entertainment, as described by section DD 2 of that Act,—
+(4) If [sections DD 1 to DD 3](../2007/97-income-tax-act-2007.md#DLM1513809) of the Income Tax Act 2007 apply to limit the deduction under that Act for expenditure or loss (including depreciation loss) that a registered person is allowed in the course of or furtherance of a taxable activity with respect to entertainment, as described by [section DD 2](../2007/97-income-tax-act-2007.md#DLM1513812) of that Act,—
 
-- (a) the registered person is treated as having supplied entertainment for a consideration in money equal to the amount of the deduction prevented by sections DD 1 and DD 2 of that Act; and
+- (a) the registered person is treated as having supplied entertainment for a consideration in money equal to the amount of the deduction prevented by [sections DD 1](../2007/97-income-tax-act-2007.md#DLM1513809) and [DD 2](../2007/97-income-tax-act-2007.md#DLM1513812) of that Act; and
 - (b) unless subsection (4B) applies, the time of the supply is treated as being the earlier of—
   - (i) the date on which the person furnishes a return of income under [section 37](../1994/166-tax-administration-act-1994.md#DLM351161) of the Tax Administration Act 1994 for the tax year for which the deduction is allowed; and
   - (ii) the date by which the person must furnish a return of income under [section 37](../1994/166-tax-administration-act-1994.md#DLM351161) of the Tax Administration Act 1994 for the tax year for which the deduction is allowed.
@@ -3084,22 +3108,20 @@ For the purposes of [section 21A(b)](#DLM83924),—
 - (a) the relevant expenditure or loss for the entertainment is incurred before 1 October 2010; and
 - (b) the registered person chooses to apply this section.
 
-(5) For the purpose of subsection (4), expenditure does not include an entertainment allowance to an employee or a reimbursing payment that is exempt income under [section CW 17](../2007/97-income-tax-act-2007.md#DLM1513183), CW 17B, CW 17C, or [CW 18](../2007/97-income-tax-act-2007.md#DLM1513185) of the Income Tax Act 2007.
+(5) For the purpose of subsection (4), expenditure does not include an entertainment allowance to an employee or a reimbursing payment that is exempt income under [section CW 17](../2007/97-income-tax-act-2007.md#DLM1513183), [CW 17B](../2007/97-income-tax-act-2007.md#DLM2539604), [CW 17C](../2007/97-income-tax-act-2007.md#DLM2539606), or [CW 18](../2007/97-income-tax-act-2007.md#DLM1513185) of the Income Tax Act 2007.
 
 <details><summary>Amendment history</summary>
 
-- Section 21I: inserted, by [section 100(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71221) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 21I(1): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 21I(1): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 21I: inserted, on 10 October 2000 (applying to goods and services treated as being supplied on and after 10 October 2000), by [section 100(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71221) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 21I(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 21I(2)(c): amended, on 1 July 2003, by [section 158](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187121) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 21I(3): substituted, by [section 68(1)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86471) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
-- Section 21I(4): substituted, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 21I(4): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 21I(4)(b): amended, on 1 October 2010, by [section 50(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981092) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section 21I(4B): inserted, on 1 October 2010, by [section 50(2)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981092) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section 21I(3): substituted, on 27 March 2001, by [section 68(1)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86471) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
+- Section 21I(4): substituted, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 21I(4): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 21I(4)(b): amended, on 20 May 2010, by [section 50(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981092) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section 21I(4B): inserted, on 20 May 2010, by [section 50(2)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981092) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section 21I(5): amended (with effect on 1 April 2005), on 6 October 2009, by [section 712](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178966) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 21I(5): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 21I(5): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 21I(5): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -3107,14 +3129,14 @@ For the purposes of [section 21A(b)](#DLM83924),—
 
 #### 22 Goods and services acquired before incorporation
 
-Any company, being a registered person, shall, where any amount of tax has been charged or levied pursuant to [section 8(1)](#DLM82299) or [section 12(1)](#DLM83048) of this Act in relation to the acquisition of goods and services for or on behalf of that company or in connection with the incorporation of that company, and where those goods and services were acquired prior to incorporation by a person who—
+Any company, being a registered person, shall, where any amount of tax has been charged or levied pursuant to [section 8(1)](#DLM82299) or [section 12(1)](#DLM83048) in relation to the acquisition of goods and services for or on behalf of that company or in connection with the incorporation of that company, and where those goods and services were acquired prior to incorporation by a person who—
 
 - (a) became a member, officer, or employee of the company and was reimbursed by the company for the whole amount of the consideration paid for the goods and services; and
 - (b) acquired those goods and services for the purpose of a taxable activity to be carried on by the company and has not used those goods and services for any purpose other than such taxable activity,—
 
-be deemed to be the recipient of the goods and services and to have paid any tax charged or levied pursuant to [section 8(1)](#DLM82299) or [section 12(1)](#DLM83048) of this Act as if the supply or the payment of the tax had been made during the taxable period in which the reimbursement referred to in paragraph (a) of this section is made:
+be deemed to be the recipient of the goods and services and to have paid any tax charged or levied pursuant to [section 8(1)](#DLM82299) or [section 12(1)](#DLM83048) as if the supply or the payment of the tax had been made during the taxable period in which the reimbursement referred to in paragraph (a) is made:
 
-Provided that this section shall not apply in relation to any goods and services where—
+provided that this section shall not apply in relation to any goods and services where—
 
 - (c) the supply of those goods and services by that person to the company is a taxable supply, or is a supply of secondhand goods not being a taxable supply; or
 - (d) those goods and services were so acquired more than 6 months prior to the date of incorporation of the company; or
@@ -3130,7 +3152,7 @@ Provided that this section shall not apply in relation to any goods and services
 
 #### 23 Payment of tax
 
-(1) Every registered person, for each taxable period, shall, not later than the last day allowed under this Act for furnishing a return for that taxable period, pay to the Commissioner the tax payable for that period as calculated pursuant to [section 20](#DLM83479) of this Act.
+(1) Every registered person, for each taxable period, shall, not later than the last day allowed under this Act for furnishing a return for that taxable period, pay to the Commissioner the tax payable for that period as calculated pursuant to [section 20](#DLM83479).
 
 (2) *\[Repealed\]*
 
@@ -3140,8 +3162,8 @@ Provided that this section shall not apply in relation to any goods and services
 
 <details><summary>Amendment history</summary>
 
-- Section 23(2): repealed, by [section 101(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71235) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 23(3): repealed, on 21 December 2004, by [section 153(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326450) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 23(2): repealed, on 10 October 2000 (applying on 10 October 2000), by [section 101(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71235) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 23(3): repealed, on 21 December 2004 (applying for taxable periods beginning on or after 1 April 2005), by [section 153(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326450) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 
 </details>
 
@@ -3149,17 +3171,16 @@ Provided that this section shall not apply in relation to any goods and services
 
 #### 23A Payment of tax relating to fringe benefits
 
-(1) A registered person who provides or grants a fringe benefit to another person under the Income Tax Act 2007 must pay the tax on the taxable value of the fringe benefit in the person's FBT return by the time specified in sections RA 15, and RD 59 to RD 62 of the Income Tax Act 2007 and [sections 46B to 46D](../1994/166-tax-administration-act-1994.md#DLM1258153) of the Tax Administration Act 1994 as is appropriate.
+(1) A registered person who provides or grants a fringe benefit to another person under the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) must pay the tax on the taxable value of the fringe benefit in the person's FBT return by the time specified in [sections RA 15](../2007/97-income-tax-act-2007.md#DLM1519761), and [RD 59 to RD 62](../2007/97-income-tax-act-2007.md#DLM1520127) of the Income Tax Act 2007 and [sections 46B to 46D](../1994/166-tax-administration-act-1994.md#DLM1258153) of the Tax Administration Act 1994 as is appropriate.
 
 (2) Payment of the tax on the taxable value of the fringe benefit is treated as a payment of FBT for the purposes of filing the fringe benefit return and [Parts 4A](../1994/166-tax-administration-act-1994.md#DLM353135), [6](../1994/166-tax-administration-act-1994.md#DLM354188), [7](../1994/166-tax-administration-act-1994.md#DLM354985), [9](../1994/166-tax-administration-act-1994.md#DLM356110), [10](../1994/166-tax-administration-act-1994.md#DLM356976) and [11](../1994/166-tax-administration-act-1994.md#DLM358317) of the Tax Administration Act 1994.
 
 <details><summary>Amendment history</summary>
 
-- Section 23A: inserted, by [section 69(1)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86472) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
-- Section 23A: amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 23A(1): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 23A(2): added, by [section 105(1)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149775) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
-- Section 23A(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 23A: inserted, on 27 March 2001, by [section 69(1)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86472) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
+- Section 23A(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 23A(2): added, on 17 October 2002, by [section 105(1)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149775) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 23A(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -3169,28 +3190,28 @@ Provided that this section shall not apply in relation to any goods and services
 
 (1) Except as otherwise provided in this section, a supplier, being a registered person, making a taxable supply to a recipient, being a registered person, shall, at the request of the recipient, provide that recipient, within 28 days of the making of that request, with a tax invoice containing such particulars as are specified in this section:
 
-Provided that—
+provided that—
 
-- (a) it shall not be lawful to issue more than one tax invoice for each taxable supply:
-- (b) if a registered person claims to have lost the original tax invoice, the supplier or the recipient, as the case may be, may provide a copy clearly marked **copy only**.
+- (a) it shall not be lawful to issue more than 1 tax invoice for each taxable supply:
+- (b) if a registered person claims to have lost the original tax invoice, the supplier or the recipient, as the case may be, may provide a copy clearly marked “copy only”.
 
-(2) Where a recipient, being a registered person, creates a document containing the particulars specified in this section and purporting to be a tax invoice in respect of a taxable supply of goods and services made to the recipient by a supplier, being a registered person, that document shall be deemed to be a tax invoice provided by the supplier under subsection (1) of this section where—
+(2) Where a recipient, being a registered person, creates a document containing the particulars specified in this section and purporting to be a tax invoice in respect of a taxable supply of goods and services made to the recipient by a supplier, being a registered person, that document shall be deemed to be a tax invoice provided by the supplier under subsection (1) where—
 
 - (a) the Commissioner has granted prior approval for the issue of such documents by a recipient or class or classes of recipients in relation to the taxable supplies or class or classes of taxable supplies to which the documents relate; and
 - (b) the supplier and the recipient agree that the supplier shall not issue a tax invoice in respect of any taxable supply to which this subsection applies; and
 - (c) the document is provided to the supplier and a copy is retained by the recipient; and
-- (d) the words **buyer created tax invoice-IRD approved** are contained in a prominent place on that document:
+- (d) the words “buyer created tax invoice—IRD approved” are contained in a prominent place on that document:
 
-Provided that where a tax invoice is issued pursuant to this subsection any tax invoice issued by the supplier in respect of that taxable supply shall be deemed not to be a tax invoice for the purposes of this Act.
+provided that where a tax invoice is issued pursuant to this subsection any tax invoice issued by the supplier in respect of that taxable supply shall be deemed not to be a tax invoice for the purposes of this Act.
 
-(2A) Subject to subsection (2B) of this section, for the purposes of subsection (1) of this section, where goods are deemed to be supplied by a person pursuant to [section 5(2)](#DLM81877) of this Act, the person selling those goods, whether or not that person is a registered person, in making that taxable supply to a recipient, shall be deemed to be the supplier of those goods.
+(2A) Subject to subsection (2B), for the purposes of subsection (1), where goods are deemed to be supplied by a person pursuant to [section 5(2)](#DLM81877), the person selling those goods, whether or not that person is a registered person, in making that taxable supply to a recipient, shall be deemed to be the supplier of those goods.
 
-(2B) In any case where subsection (2A) of this section applies and the person who is deemed to be the supplier is not a registered person, the reference to the registration number of the supplier in paragraph (b) of subsections (3) and (4) of this section shall be read as if that reference were to the tax file number of the supplier.
+(2B) In any case where subsection (2A) applies and the person who is deemed to be the supplier is not a registered person, the reference to the registration number of the supplier in paragraph (b) of subsections (3) and (4) shall be read as if that reference were to the tax file number of the supplier.
 
 (3) Except as the Commissioner may otherwise allow, and subject to this section, a tax invoice shall contain the following particulars:
 
-- (a) the words **tax invoice** in a prominent place:
-- (b) the name, and registration number of the supplier:
+- (a) the words “tax invoice” in a prominent place:
+- (b) the name and registration number of the supplier:
 - (c) the name and address of the recipient:
 - (d) the date upon which the tax invoice is issued:
 - (e) a description of the goods and services supplied:
@@ -3199,24 +3220,24 @@ Provided that where a tax invoice is issued pursuant to this subsection any tax 
   - (i) the total amount of the tax charged, the consideration, excluding tax, and the consideration, inclusive of tax for the supply; or
   - (ii) where the amount of tax charged is the tax fraction of the consideration, the consideration for the supply and a statement that it includes a charge in respect of the tax.
 
-(4) Notwithstanding anything in subsection (3) of this section, where the consideration in money for a supply does not exceed $1,000 (or such greater amount as the Governor-General may, from time to time, by Order in Council declare), a tax invoice shall contain the particulars specified in that subsection or the following particulars:
+(4) Notwithstanding anything in subsection (3), where the consideration in money for a supply does not exceed $1,000 (or such greater amount as the Governor-General may, from time to time, by Order in Council declare), a tax invoice shall contain the particulars specified in that subsection or the following particulars:
 
-- (a) the words **tax invoice** in a prominent place:
+- (a) the words “tax invoice” in a prominent place:
 - (b) the name and registration number of the supplier:
 - (c) the date upon which the tax invoice is issued:
 - (d) a description of the goods and services supplied:
 - (e) the consideration for the supply and a statement that it includes a charge in respect of tax:
 
-Provided that this subsection shall not apply to a supply that is charged with tax pursuant to [section 11](#DLM82734), [11A](#DLM83012), [11AB](#DLM83035) or [11B](#DLM83039).
+provided that this subsection shall not apply to a supply that is charged with tax pursuant to [section 11](#DLM82734), [11A](#DLM83012), [11AB](#DLM83035) or [11B](#DLM83039).
 
 (5) Notwithstanding any other provision of this Act, a supplier shall not be required to provide a tax invoice if the consideration in money for a supply does not exceed $50 (or such greater amount as the Governor-General may, from time to time, by Order in Council declare).
 
 (6) Where the Commissioner is satisfied that there are or will be sufficient records available to establish the particulars of any supply or class of supplies, and that it would be impractical to require that a tax invoice be issued pursuant to this section, the Commissioner may determine that, subject to any conditions that the Commissioner may consider necessary,—
 
-- (a) any one or more of the particulars specified in subsection (3) or subsection (4) of this section shall not be contained on a tax invoice; or
+- (a) any 1 or more of the particulars specified in subsection (3) or subsection (4) shall not be contained on a tax invoice; or
 - (b) a tax invoice is not required to be issued.
 
-(6A) Any tax invoice issued pursuant to subsection (6)(a) of this section shall contain the words **modified tax invoice-IRD approved** in a prominent place.
+(6A) Any tax invoice issued pursuant to subsection (6)(a) shall contain the words “modified tax invoice—IRD approved” in a prominent place.
 
 (7) Notwithstanding anything in this section, where a supplier makes a supply, not being a taxable supply, of secondhand goods to a recipient, being a registered person, the recipient shall maintain sufficient records to enable the following particulars to be ascertained:
 
@@ -3226,7 +3247,7 @@ Provided that this subsection shall not apply to a supply that is charged with t
 - (d) the quantity or volume of the goods supplied:
 - (e) the consideration for the supply:
 
-Provided that this subsection shall not require that recipient to keep such records where the consideration in money for that supply does not exceed $50 (or such greater amount as the Governor-General may, from time to time, by Order in Council declare).
+provided that this subsection shall not require that recipient to keep such records where the consideration in money for that supply does not exceed $50 (or such greater amount as the Governor-General may, from time to time, by Order in Council declare).
 
 (7B) Despite subsections (1) and (3), if a tax invoice is not available in relation to a supply of goods to which [section 60B(3) to (5)](#DLM3645112) apply, the nominated person must maintain sufficient records to enable the following particulars to be ascertained:
 
@@ -3238,32 +3259,37 @@ Provided that this subsection shall not require that recipient to keep such reco
 (8) Where any amount of tax charged is required to be shown on any tax invoice, and that amount consists of any number of dollars and cents together with any fraction or part of a cent, that fraction or part of that cent,—
 
 - (a) if less than or equal to half of that cent, may be disregarded for the purposes of this section:
-- (b) if in excess of half of that cent, shall be deemed for the purposes of this section to be an amount equal to one cent.
+- (b) if in excess of half of that cent, shall be deemed for the purposes of this section to be an amount equal to 1 cent.
 
-(9) Where approval has been granted by the Commissioner to issue tax invoices pursuant to subsection (2) of this section, that approval may be withdrawn at any time where the Commissioner is satisfied that the conditions of that approval have not been complied with.
+(9) Where approval has been granted by the Commissioner to issue tax invoices pursuant to subsection (2), that approval may be withdrawn at any time where the Commissioner is satisfied that the conditions of that approval have not been complied with.
 
-(10) Where the Commissioner has determined that a tax invoice may be issued pursuant to subsection (6)(a) of this section, or is not required to be issued pursuant to subsection (6)(b) of this section, that determination may be revoked where the Commissioner is satisfied that any conditions specified have not been complied with.
+(10) Where the Commissioner has determined that a tax invoice may be issued pursuant to subsection (6)(a), or is not required to be issued pursuant to subsection (6)(b), that determination may be revoked where the Commissioner is satisfied that any conditions specified have not been complied with.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was amended, as from 19 December 1989, in 5 places, by section 11(1) Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152) by inserting the word “taxable”
-- Subsection (2)(c) and (d) were substituted, as from 19 December 1989, by section 11(2) Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
-- Subsections (2A) and (2B) were inserted, as from 19 December 1989, by section 11(3) Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
-- Subsection (2B) was substituted, as from 23 September 1997, by section [112](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412957) Taxation (Remedial Provisions) Act 1997 (1997 No 74).
-- Subsection (3)(b) was amended, as from 3 December 1985, by section 19(1)(a) Goods and Services Tax Amendment Act 1986 (1986 No 43) by omitting the word “address”
-- Subsection (3)(d) was amended, as from 3 December 1985, by section 19(1)(b) Goods and Services Tax Amendment Act 1986 (1986 No 43) by omitting the words “An individual serialised number and”
-- Subsection (4) was amended, as from 8 August 1990, by section 7(1)(a) Goods and Services Tax Amendment Act (No 2) 1990 (1990 No 93) by substituting the expression “$200” for the expression “$100”
-- Subsection (4) was amended by section [102(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71236) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) by substituting the expression “$1,000” for the expression “$200” with application as from 1 October 2000.
-- Subsection (4) proviso was amended by section [102(2)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71236) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) by substituting the expression “section 11, 11A or 11B” for the expression “section 11 of this Act” with application as from 10 October 2000.
-- Subsection (4) proviso was amended, as from 1 July 2003, by section [159](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187122) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) by inserting the expression “, 11AB” after the expression “11A”.
-- Subsection (5) was amended, as from 8 August 1990, by section 7(1)(b) Goods and Services Tax Amendment Act (No 2) 1990 (1990 No 93) by substituting the expression “$50” for the expression “$20”
-- Subsection (6) was amended, as from 3 December 1985, by section 19(2) Goods and Services Tax Amendment Act 1986 (1986 No 43) by inserting the words “, subject to any conditions that the Commissioner may consider necessary,”
-- Subsection (6A) was inserted, as from 19 December 1989, by section 11(4) Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
-- Subsection (7) was amended, as from 3 December 1985, by section 19(3) Goods and Services Tax Amendment Act 1986 (1986 No 43) by substituting the words “supplier makes a supply, not being a taxable supply,” for the words “supplier, not being a registered person, makes a supply”
-- Subsection (7) proviso was inserted, as from 3 December 1985, by section 19(4) Goods and Services Tax Amendment Act 1986 (1986 No 43), and was amended, as from 28 September 1993, by section 3(1) Goods and Services Tax Amendment Act (No 2) 1993 (1993 No 31) by substituting the expression “$50” for the expression “$20”. *See* section 3(2) Goods and Services Tax Amendment Act (No 2) 1993 as to that section applying with respect to supplies of secondhand goods made on or after 28 September 1993.
-- Section 24(7B) : inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 16(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123472) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Subsection (8) was inserted, as from 3 December 1985, by section 19(5) Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Subsections (9) and (10) were inserted, as from 19 December 1989, by section 11(5) Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
+- Section 24(2): amended, on 19 December 1989, by section 11(1)(a) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
+- Section 24(2)(a): amended, on 19 December 1989, by section 11(1)(b) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
+- Section 24(2)(b): amended, on 19 December 1989, by section 11(1)(c) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
+- Section 24(2)(c): substituted, on 19 December 1989, by section 11(2) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
+- Section 24(2)(d): added, on 19 December 1989, by section 11(2) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
+- Section 24(2) proviso: amended, on 19 December 1989, by section 11(1)(d) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
+- Section 24(2A): inserted, on 19 December 1989, by section 11(3) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
+- Section 24(2B): substituted, on 23 September 1997, by [section 112](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412957) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 24(3)(b): amended (with effect on 3 December 1985), on 8 August 1986, by section 19(1)(a) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 24(3)(d): amended (with effect on 3 December 1985), on 8 August 1986, by section 19(1)(b) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 24(4): amended, on 10 October 2000 (applying on and after 1 October 2000), by [section 102(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71236) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 24(4) proviso: amended, on 1 July 2003, by [section 159](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187122) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 24(4) proviso: amended, on 10 October 2000 (applying on and after 1 October 2000), by [section 102(2)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71236) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 24(5): amended, on 8 August 1990 (applying with respect to taxable supplies made on or after 1 October 1990), by section 7(1)(b) of the Goods and Services Tax Amendment Act (No 2) 1990 (1990 No 93).
+- Section 24(6): amended (with effect on 3 December 1985), on 8 August 1986, by section 19(2) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 24(6A): inserted, on 19 December 1989, by section 11(4) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
+- Section 24(7): amended (with effect on 3 December 1985), on 8 August 1986, by section 19(3) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 24(7) proviso: added (with effect on 3 December 1985), on 8 August 1986, by section 19(4) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 24(7) proviso: amended, on 28 September 1993 (applying with respect to supplies of secondhand goods made on or after 28 September 1993), by section 3(1) of the Goods and Services Tax Amendment Act (No 2) 1993 (1993 No 131).
+- Section 24(7B): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 16(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123472) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 24(8): added (with effect on 3 December 1985), on 8 August 1986, by section 19(5) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 24(9): added, on 19 December 1989, by section 11(5) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
+- Section 24(10): added, on 19 December 1989, by section 11(5) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
 
 </details>
 
@@ -3338,18 +3364,18 @@ A registered person who receives a supply of services that is treated by [sectio
 
 and the supplier has—
 
-- (d) provided a tax invoice in relation to that supply and as a result of any one or more of the above events, the amount shown thereon as tax charged on that supply is incorrect; or
-- (e) furnished a return in relation to the taxable period for which output tax on that supply is attributable and, as a result of any one or more of the above events, has accounted for an incorrect amount of output tax on that supply.
+- (d) provided a tax invoice in relation to that supply and as a result of any 1 or more of the above events, the amount shown thereon as tax charged on that supply is incorrect; or
+- (e) furnished a return in relation to the taxable period for which output tax on that supply is attributable and, as a result of any 1 or more of the above events, has accounted for an incorrect amount of output tax on that supply.
 
-(2) Where a supplier has accounted for an incorrect amount of output tax as specified in subsection (1)(e) of this section, that supplier shall make an adjustment in calculating the tax payable by that supplier in the return for the taxable period during which it has become apparent that the output tax is incorrect, and if—
+(2) Where a supplier has accounted for an incorrect amount of output tax as specified in subsection (1)(e), that supplier shall make an adjustment in calculating the tax payable by that supplier in the return for the taxable period during which it has become apparent that the output tax is incorrect, and if—
 
 - (a) the output tax properly charged in relation to that supply exceeds the output tax actually accounted for by the supplier, the amount of that excess shall be deemed to be tax charged on a taxable supply made by that supplier and be attributable to the taxable period in which the adjustment is to be made, and not attributable to any prior taxable period:
-- (b) the output tax actually accounted for exceeds the output tax properly charged in relation to that supply, that supplier shall make a deduction under [section 20(3)](#DLM83479) of this Act of the amount of that excess.
+- (b) the output tax actually accounted for exceeds the output tax properly charged in relation to that supply, that supplier shall make a deduction under [section 20(3)](#DLM83479) of the amount of that excess.
 
-(3) Subject to this section, where a tax invoice has been provided as specified in subsection (1)(d) of this section, and—
+(3) Subject to this section, where a tax invoice has been provided as specified in subsection (1)(d), and—
 
 - (a) the amount shown as tax charged on that tax invoice exceeds the actual tax charged in respect of that supply, the supplier shall provide the recipient with a credit note, containing the following particulars:
-  - (i) the words **credit note** in a prominent place:
+  - (i) the word “credit note” in a prominent place:
   - (ii) the name and registration number of the registered person:
   - (iii) the name and address of the recipient:
   - (iv) the date on which the credit note was issued:
@@ -3359,7 +3385,7 @@ and the supplier has—
   - (vi) *\[Repealed\]*
   - (vii) a brief explanation of the circumstances giving rise to the issuing of the credit note:
 - (b) the actual tax charged in respect of that supply exceeds the tax charged shown on the tax invoice, the supplier shall provide the recipient with a debit note, containing the following particulars:
-  - (i) the words “debit note” in a prominent place:
+  - (i) the word “debit note” in a prominent place:
   - (ii) the name and registration number of the registered person:
   - (iii) the name and address of the recipient:
   - (iv) the date on which the debit note was issued:
@@ -3369,67 +3395,68 @@ and the supplier has—
   - (vi) *\[Repealed\]*
   - (vii) a brief explanation of the circumstances giving rise to the issuing of the debit note:
 
-Provided that—
+provided that—
 
-- (c) it shall not be lawful to issue more than one credit note or debit note for the amount of the excess:
-- (d) if any registered person claims to have lost the original credit note or debit note, the supplier or recipient, as the case may be, may provide a copy clearly marked **copy only**:
-- (e) a supplier shall not be required to provide a recipient with a credit note pursuant to paragraph (a) of this subsection in any case where and to the extent that the amount of the excess referred to in that paragraph arises as a result of the recipient taking up a prompt payment discount offered by the supplier and that the terms of the prompt payment discount offer are clearly stated on the face of the tax invoice:
+- (c) it shall not be lawful to issue more than 1 credit note or debit note for the amount of the excess:
+- (d) if any registered person claims to have lost the original credit note or debit note, the supplier or recipient, as the case may be, may provide a copy clearly marked “copy only”:
+- (e) a supplier shall not be required to provide a recipient with a credit note pursuant to paragraph (a) in any case where and to the extent that the amount of the excess referred to in that paragraph arises as a result of the recipient taking up a prompt payment discount offered by the supplier and that the terms of the prompt payment discount offer are clearly stated on the face of the tax invoice:
 - (f) in the case of a supply to which subsection (1)(ab) applies, a credit note may not be issued after 7 years from the date of settlement of the transaction relating to the supply.
 
-(3A) Where a recipient, being a registered person, creates a document containing the particulars specified in this section and purporting to be a credit note or a debit note in respect of a supply of goods and services made to the recipient by a supplier, being a registered person, that document shall be deemed to be a credit note or, as the case may be, a debit note provided by the supplier under subsection (3) of this section where—
+(3A) Where a recipient, being a registered person, creates a document containing the particulars specified in this section and purporting to be a credit note or a debit note in respect of a supply of goods and services made to the recipient by a supplier, being a registered person, that document shall be deemed to be a credit note or, as the case may be, a debit note provided by the supplier under subsection (3) where—
 
 - (a) the Commissioner has granted prior approval for the issue of such documents by a recipient or class or classes of recipients in relation to the supplies or class or classes of supplies to which the documents relate; and
 - (b) the supplier and the recipient agree that the supplier shall not issue a credit note or, as the case may be, a debit note in respect of any supply to which this subsection applies; and
 - (c) a copy of any such document is provided to the supplier and another copy is retained by the recipient:
 
-Provided that—
+provided that—
 
 - (d) where a credit note is issued pursuant to this subsection, any credit note issued by the supplier in respect of that supply shall be deemed not to be a credit note for the purposes of this Act:
 - (e) where a debit note is issued pursuant to this subsection, any debit note issued by the supplier in respect of that supply shall be deemed not to be a debit note for the purposes of this Act.
 
 (3B) Where the Commissioner is satisfied that there are or will be sufficient records available to establish the particulars of any supply or class of supplies, and that it would be impractical to require that a credit note or a debit note be issued pursuant to this section, the Commissioner may determine that, subject to any conditions that the Commissioner may consider necessary,—
 
-- (a) any one or more of the particulars specified in paragraph (a) or, as the case may be, paragraph (b) of subsection (3) of this section shall not be contained in a credit note or, as the case may be, a debit note; or
+- (a) any 1 or more of the particulars specified in paragraph (a) or, as the case may be, paragraph (b) of subsection (3) shall not be contained in a credit note or, as the case may be, a debit note; or
 - (b) a credit note or, as the case may be, a debit note is not required to be issued.
 
-(3C) Notwithstanding anything in subsection (3) of this section where, in relation to any taxable supplies, or a class or classes of taxable supplies, made by a supplier to a recipient, or a class or classes of recipients,—
+(3C) Notwithstanding anything in subsection (3) where, in relation to any taxable supplies, or a class or classes of taxable supplies, made by a supplier to a recipient, or a class or classes of recipients,—
 
-- (a) the supplier has provided, in terms of [section 24](#DLM83975) of this Act, one or more tax invoices to a recipient in respect of those taxable supplies; and
+- (a) the supplier has provided, in terms of [section 24](#DLM83975), 1 or more tax invoices to a recipient in respect of those taxable supplies; and
 - (b) the Commissioner is satisfied that there are or will be sufficient records available to establish the particulars of those taxable supplies to a recipient,—
 
-the Commissioner may determine in respect of any recipient, or class or classes of recipients, that, subject to any conditions that the Commissioner may consider necessary, the supplier may issue one credit note or debit note to each recipient with respect to those tax invoices.
+the Commissioner may determine in respect of any recipient, or class or classes of recipients, that, subject to any conditions that the Commissioner may consider necessary, the supplier may issue 1 credit note or debit note to each recipient with respect to those tax invoices.
 
-(4) Where any recipient, being a registered person, has been issued with a credit note pursuant to subsection (3)(a) of this section, or has written or other notice or otherwise knows that any tax invoice which that registered person holds is incorrect as a result of any one or more of the events specified in any of paragraphs (a), (aa), (b), and (c) of subsection (1) of this section, and has made a deduction of any amount of input tax in any taxable period in respect of that supply of goods and services to which the credit note or that notice or other knowledge, as the case may be, relates, the amount of the excess referred to in subsection (3)(a) of this section shall be deemed to be tax charged in relation to a taxable supply made by the recipient attributable to the taxable period in which the credit note was issued, or that notice or, as the case may be, other knowledge was received, to the extent that the input tax deducted exceeds the output tax properly charged.
+(4) Where any recipient, being a registered person, has been issued with a credit note pursuant to subsection (3)(a), or has written or other notice or otherwise knows that any tax invoice which that registered person holds is incorrect as a result of any 1 or more of the events specified in any of paragraphs (a), (aa), (b), and (c) of subsection (1), and has made a deduction of any amount of input tax in any taxable period in respect of that supply of goods and services to which the credit note or that notice or other knowledge, as the case may be, relates, the amount of the excess referred to in subsection (3)(a) shall be deemed to be tax charged in relation to a taxable supply made by the recipient attributable to the taxable period in which the credit note was issued, or that notice or, as the case may be, other knowledge was received, to the extent that the input tax deducted exceeds the output tax properly charged.
 
-(5) Where any recipient, being a registered person, has been issued with a debit note pursuant to subsection (3)(b) of this section, and has made a deduction of any amount of input tax in any taxable period in respect of that supply of goods and services to which that debit note relates, the recipient shall make a deduction under [section 20(3)](#DLM83479) of this Act of the amount of the excess referred to in subsection (3)(b) of this section in the taxable period in which the debit note is issued, to the extent that the output tax properly charged exceeds the input tax deducted.
+(5) Where any recipient, being a registered person, has been issued with a debit note pursuant to subsection (3)(b), and has made a deduction of any amount of input tax in any taxable period in respect of that supply of goods and services to which that debit note relates, the recipient shall make a deduction under [section 20(3)](#DLM83479) of the amount of the excess referred to in subsection (3)(b) in the taxable period in which the debit note is issued, to the extent that the output tax properly charged exceeds the input tax deducted.
 
 (6) Where any amount of tax charged is required to be shown on any credit note or debit note, and that amount consists of any number of dollars and cents together with any fraction or part of a cent, that fraction or part of that cent,—
 
 - (a) if less than or equal to half of that cent, may be disregarded for the purposes of this section:
-- (b) if in excess of half of that cent, shall be deemed for the purposes of this section to be an amount equal to one cent.
+- (b) if in excess of half of that cent, shall be deemed for the purposes of this section to be an amount equal to 1 cent.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(aa) was inserted, as from 3 December 1985, by section 20(1) Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 25(1)(ab) : inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 17(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3353305) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Subsection (2)(a) was amended, as from 21 June 2005, by section [157](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356094) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by substituting the words “tax charged on a taxable supply made by that supplier and be” for the words “tax charged by that supplier in relation to a taxable supply”.
-- Subsection (2)(b) was amended, as from 3 December 1985, by section 20(2) Goods and Services Tax Amendment Act 1986 (1986 No 43) by inserting the words “of input tax”
-- Subsection (2)(b) was amended, as from 25 November 2003, by section [159(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232954) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) by substituting the word “deduction” for the words “deduction of input tax”.
-- Subsection (3)(a)(ii) was amended, as from 24 March 1988, by section 12 Goods and Services Tax Amendment Act 1988 (1988 No 7) by omitting the word “, address,”
-- Subsection (3)(a)(v) was substituted, as from 3 December 1985, for the original subparagraphs (v) and (vi) by section 20(3) Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Subsection 3(a)(vi) was repealed, as from 3 December 1985, by section 20(3) Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Subsection (3)(b)(ii) was amended, as from 24 March 1988, by section 12 Goods and Services Tax Amendment Act 1988 (1988 No 7) by omitting the word “, address,”
-- Subsection (3)(b)(v) was substituted, as from 3 December 1985, for the original subparas (v) and (vi) by section 20(4) Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Subsection 3(b)(vi) was repealed, as from 3 December 1985, by section 20(4) Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Subsection (3)(c) and (d) were amended, as from 3 December 1985, by section 20(5) Goods and Services Tax Amendment Act 1986 (1986 No 43) by inserting the words “or debit note”
-- Subsection (3)(e) was amended, as from 3 December 1985, by section 20(6) Goods and Services Tax Amendment Act 1986 (1986 No 43) by inserting the words “and that the terms of the prompt payment discount offer are clearly stated on the face of the tax invoice”
+- Section 25(1)(aa): inserted (with effect on 3 December 1985), on 8 August 1986, by section 20(1) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 25(1)(ab): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 17(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3353305) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 25(2)(a): amended, on 21 June 2005, by [section 157](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356094) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 25(2)(b): amended, on 25 November 2003, by [section 159(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232954) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 25(3)(a)(ii): amended, on 24 March 1988 (applying to supplies made on or after 24 March 1988), by section 12 of the Goods and Services Tax Amendment Act 1988 (1988 No 7).
+- Section 25(3)(a)(v): substituted (with effect on 3 December 1985), on 8 August 1986, by section 20(3) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 25(3)(a)(vi): repealed (with effect on 3 December 1985), on 8 August 1986, by section 20(3) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 25(3)(b)(ii): amended, on 24 March 1988 (applying to supplies made on or after 24 March 1988), by section 12 of the Goods and Services Tax Amendment Act 1988 (1988 No 7).
+- Section 25(3)(b)(v): substituted (with effect on 3 December 1985), on 8 August 1986, by section 20(4) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 25(3)(b)(vi): repealed (with effect on 3 December 1985), on 8 August 1986, by section 20(4) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 25(3)(c): amended (with effect on 3 December 1985), on 8 August 1986, by section 20(5) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 25(3)(d): amended (with effect on 3 December 1985), on 8 August 1986, by section 20(5) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 25(3)(e): amended (with effect on 3 December 1985), on 8 August 1986, by section 20(6) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 25(3)(f): added, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 17(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3353305) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Subsections (3A) and (3B) were inserted, as from 3 December 1985, by section 20(7) Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Subsection (3C) was inserted, as from 19 December 1989, by section 12 Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
-- Subsection (4) was substituted, as from 3 December 1985, by section 20(8) Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Subsection (5) was amended, as from 3 December 1985, by section 20(9) Goods and Services Tax Amendment Act 1986 (1986 No 43) by substituting the words “of input tax pursuant to section 20(3)” for the words “pursuant to section 20(3)(c)”
-- Subsection (5) was amended, as from 25 November 2003, by section [159(2)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232954) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) by substituting the words “deduction under” for the words “deduction of input tax pursuant to”.
-- Subsection (6) was inserted, as from 3 December 1985, by section 20(10) Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 25(3A): inserted (with effect on 3 December 1985), on 8 August 1986, by section 20(7) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 25(3B): inserted (with effect on 3 December 1985), on 8 August 1986, by section 20(7) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 25(3C): inserted, on 19 December 1989, by section 12 of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
+- Section 25(4): substituted (with effect on 3 December 1985), on 8 August 1986, by section 20(8) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 25(5): amended, on 25 November 2003, by [section 159(2)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232954) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 25(5): amended (with effect on 3 December 1985), on 8 August 1986, by section 20(9) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 25(6): added (with effect on 3 December 1985), on 8 August 1986, by section 20(10) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 
 </details>
 
@@ -3458,7 +3485,7 @@ the Commissioner may determine in respect of any recipient, or class or classes 
 
 <details><summary>Amendment history</summary>
 
-- Section 25AA: inserted, on 1 January 2005, by section [160](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232955) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122). *See* clause [2](../../../secondary-legislation/pco-drafted/2004/226-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act.md#DLM275804) [Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act Commencement Order 2004](../../../secondary-legislation/pco-drafted/2004/226-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act.md#DLM274599) (SR 2004/226).
+- Section 25AA: inserted, on 1 January 2005, by [section 160](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232955) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 
 </details>
 
@@ -3466,7 +3493,7 @@ the Commissioner may determine in respect of any recipient, or class or classes 
 
 #### 25A Commissioner may approve use of symbols, etc, on electronically transmitted invoices and credit and debit notes
 
-(1) The Commissioner may, for the purpose of facilitating the electronic transfer of tax invoices and credit or debit notes, approve the use in any such electronic transfer of symbols, abbreviations, or other notations to represent any particulars required by [section 24](#DLM83975) or [25](#DLM83995) of this Act to be contained in a tax invoice or a credit or debit note.
+(1) The Commissioner may, for the purpose of facilitating the electronic transfer of tax invoices and credit or debit notes, approve the use in any such electronic transfer of symbols, abbreviations, or other notations to represent any particulars required by [section 24](#DLM83975) or [25](#DLM83995) to be contained in a tax invoice or a credit or debit note.
 
 (2) Any such approval—
 
@@ -3490,34 +3517,32 @@ the Commissioner may determine in respect of any recipient, or class or classes 
 - (b) has furnished a return in relation to the taxable period during which the output tax on the supply was attributable and has properly accounted for the output tax on that supply as required under this Act; and
 - (c) has written off as a bad debt the whole or part of the consideration not paid to that person,—
 
-that registered person shall make a deduction under [section 20(3)](#DLM83479) of this Act of that portion of the amount of tax charged in relation to that supply as the amount written off as a bad debt bears to the total consideration for the supply:
+that registered person shall make a deduction under [section 20(3)](#DLM83479) of that portion of the amount of tax charged in relation to that supply as the amount written off as a bad debt bears to the total consideration for the supply:
 
-Provided that where goods are supplied under a hire purchase agreement, the registered person shall only make a deduction under [section 20(3)](#DLM83479) of this Act of the tax fraction (being the tax fraction applicable at the time that the hire purchase agreement was entered into) of that portion of the amount written off as a bad debt as the cash price bears to the total amount payable under the hire purchase agreement:
+provided that where goods are supplied under a hire purchase agreement, the registered person shall only make a deduction under [section 20(3)](#DLM83479) of the tax fraction (being the tax fraction applicable at the time that the hire purchase agreement was entered into) of that portion of the amount written off as a bad debt as the cash price bears to the total amount payable under the hire purchase agreement:
 
 (1AA) Subsection (1) also applies if a registered person sells a debt to a third party and then reacquires the debt.
 
 (1AB) A registered person who is required to account for tax payable on a payments basis under either [section 19](#DLM83446) or [section 19A](#DLM83449) must apply this section only to supplies made by the person to which any one of [sections 9(2)(b)](#DLM82419), 9(3)(b) and [26A](#DLM84327) applies.
 
-(1A) Where a registered person has, in respect of the supply by that registered person of any contract of insurance (being a supply charged with tax pursuant to [section 8(1)](#DLM82299) of this Act),—
+(1A) Where a registered person has, in respect of the supply by that registered person of any contract of insurance (being a supply charged with tax pursuant to [section 8(1)](#DLM82299)),—
 
-- (a) paid any amount to the Earthquake and War Damage Commission pursuant to the Earthquake and War Damage Act 1944 or to the New Zealand Fire Service Commission pursuant to the [Fire Service Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md); and
+- (a) paid any amount to the Earthquake and War Damage Commission pursuant to the Earthquake and War Damage Act 1944 or to the Fire Service Commission pursuant to the [Fire Service Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md); and
 - (b) sought to recover that amount, together with the consideration for that supply, from the recipient of that supply; and
 - (c) written off as a bad debt the whole or part of that amount not paid to that registered person,—
 
-that registered person shall make a deduction under [section 20(3)](#DLM83479) of this Act of the tax fraction of that amount or that part of that amount written off.
+that registered person shall make a deduction under [section 20(3)](#DLM83479) of the tax fraction of that amount or that part of that amount written off.
 
-(2) Where any amount in respect of which a deduction has been made in accordance with subsection (1) of this section is at any time wholly or partly recovered by the registered person, that portion of the amount of the deduction allowable under subsection (1) of this section as the amount of the bad debt recovered bears to the bad debt written off shall be deemed to be the tax charged in relation to a taxable supply made during the taxable period in which the bad debt is wholly or partly recovered.
+(2) Where any amount in respect of which a deduction has been made in accordance with subsection (1) is at any time wholly or partly recovered by the registered person, that portion of the amount of the deduction allowable under subsection (1) as the amount of the bad debt recovered bears to the bad debt written off shall be deemed to be the tax charged in relation to a taxable supply made during the taxable period in which the bad debt is wholly or partly recovered.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 3 December 1985, by section 21(1) Goods and Services Tax Amendment Act 1986 (1986 No 43) by omitting the words “who is required to account for tax payable on an invoice basis pursuant to section 19 of this Act”
-- Subsection (1) first proviso was amended, as from 1 April 2005, by section [139](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213532) Credit Contracts and Consumer Finance Act 2003 (2003 No 52) by omitting the words “to which the Hire Purchase Act 1971 applies”. *See* sections [141 to 143](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213535) of that Act as to the transitional provisions.
-- Subsection (1) second proviso was inserted, as from 3 December 1985, by section 21(2) Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Subsection (1) second proviso was amended, as from 1 April 1991, by section 5(2) Goods and Services Tax Amendment Act 1991 (1991 No 11) by inserting the expression “or section 19A”.
-- Subsection (1) second proviso was repealed by section [103(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71237) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) with application on 10 October 2000.
-- Subsections (1AA) and (1AB) were inserted by section [103(2)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71237) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) with application as from 10 October 2000.
-- Subsection (1A) was inserted, as from 3 December 1985, by section 21(3) Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- In subsection (1A)(a) the reference to the New Zealand Fire Service Commission was substituted for a reference to the Fire Service Commission by section [4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) of the Fire Service Act 1975 (1975 No 42)).
+- Section 26(1): amended (with effect on 3 December 1985), on 8 August 1986, by section 21(1) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 26(1) first proviso: amended, on 1 April 2005, by [section 139](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213532) of the Credit Contracts and Consumer Finance Act 2003 (2003 No 52).
+- Section 26(1) second proviso: repealed, on 10 October 2000 (applying on 10 October 2000), by [section 103(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71237) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 26(1AA): inserted, on 10 October 2000 (applying on and after 10 October 2000), by [section 103(2)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71237) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 26(1AB): inserted, on 10 October 2000 (applying on and after 10 October 2000), by [section 103(2)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71237) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 26(1A): inserted (with effect on 3 December 1985), on 8 August 1986, by section 21(3) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 
 </details>
 
@@ -3547,7 +3572,7 @@ that registered person shall make a deduction under [section 20(3)](#DLM83479) o
 
 <details><summary>Amendment history</summary>
 
-- Part 4: repealed, on 21 December 2004, by [section 154(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326451) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Part 4: repealed, on 21 December 2004 (applying for taxable periods beginning on or after 1 April 2005), by [section 154(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326451) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 
 </details>
 
@@ -3557,7 +3582,7 @@ that registered person shall make a deduction under [section 20(3)](#DLM83479) o
 
 <details><summary>Amendment history</summary>
 
-- Section 27: repealed, on 21 December 2004, by [section 154(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326451) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 27: repealed, on 21 December 2004 (applying for taxable periods beginning on or after 1 April 2005), by [section 154(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326451) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 
 </details>
 
@@ -3569,7 +3594,7 @@ that registered person shall make a deduction under [section 20(3)](#DLM83479) o
 
 <details><summary>Amendment history</summary>
 
-- Section 28: repealed, on 21 December 2004, by [section 154(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326451) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 28: repealed, on 21 December 2004 (applying for taxable periods beginning on or after 1 April 2005), by [section 154(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326451) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 
 </details>
 
@@ -3581,7 +3606,7 @@ that registered person shall make a deduction under [section 20(3)](#DLM83479) o
 
 <details><summary>Amendment history</summary>
 
-- Section 29: repealed, on 21 December 2004, by [section 154(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326451) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 29: repealed, on 21 December 2004 (applying for taxable periods beginning on or after 1 April 2005), by [section 154(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326451) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 
 </details>
 
@@ -3593,7 +3618,7 @@ that registered person shall make a deduction under [section 20(3)](#DLM83479) o
 
 <details><summary>Amendment history</summary>
 
-- Section 30: repealed, on 21 December 2004, by [section 154(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326451) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 30: repealed, on 21 December 2004 (applying for taxable periods beginning on or after 1 April 2005), by [section 154(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326451) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 
 </details>
 
@@ -3605,7 +3630,7 @@ that registered person shall make a deduction under [section 20(3)](#DLM83479) o
 
 <details><summary>Amendment history</summary>
 
-- Section 31: repealed, on 21 December 2004, by [section 154(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326451) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 31: repealed, on 21 December 2004 (applying for taxable periods beginning on or after 1 April 2005), by [section 154(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326451) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 
 </details>
 
@@ -3617,7 +3642,7 @@ that registered person shall make a deduction under [section 20(3)](#DLM83479) o
 
 <details><summary>Amendment history</summary>
 
-- Part 5: repealed, on 1 October 1996, by [section 8(1)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393234) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
+- Part 5: repealed, on 1 October 1996 (applying with respect to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing on or after 1 April 1997 (unless necessary for the enforcement of other provisions in this Act)), by [section 8(1)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393234) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
 
 </details>
 
@@ -3627,7 +3652,7 @@ that registered person shall make a deduction under [section 20(3)](#DLM83479) o
 
 <details><summary>Amendment history</summary>
 
-- Section 32: repealed, on 1 October 1996, by [section 8(1)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393234) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
+- Section 32: repealed, on 1 October 1996 (applying with respect to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing on or after 1 April 1997 (unless necessary for the enforcement of other provisions in this Act)), by [section 8(1)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393234) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
 
 </details>
 
@@ -3639,7 +3664,7 @@ that registered person shall make a deduction under [section 20(3)](#DLM83479) o
 
 <details><summary>Amendment history</summary>
 
-- Section 33: repealed, on 1 October 1996, by [section 8(1)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393234) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
+- Section 33: repealed, on 1 October 1996 (applying with respect to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing on or after 1 April 1997 (unless necessary for the enforcement of other provisions in this Act)), by [section 8(1)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393234) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
 
 </details>
 
@@ -3651,7 +3676,7 @@ that registered person shall make a deduction under [section 20(3)](#DLM83479) o
 
 <details><summary>Amendment history</summary>
 
-- Section 34: repealed, on 1 October 1996, by [section 8(1)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393234) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
+- Section 34: repealed, on 1 October 1996 (applying with respect to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing on or after 1 April 1997 (unless necessary for the enforcement of other provisions in this Act)), by [section 8(1)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393234) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
 
 </details>
 
@@ -3663,7 +3688,7 @@ that registered person shall make a deduction under [section 20(3)](#DLM83479) o
 
 <details><summary>Amendment history</summary>
 
-- Section 35: repealed, on 1 October 1996, by [section 8(1)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393234) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
+- Section 35: repealed, on 1 October 1996 (applying with respect to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing on or after 1 April 1997 (unless necessary for the enforcement of other provisions in this Act)), by [section 8(1)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393234) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
 
 </details>
 
@@ -3675,7 +3700,7 @@ that registered person shall make a deduction under [section 20(3)](#DLM83479) o
 
 <details><summary>Amendment history</summary>
 
-- Section 36: repealed, on 1 October 1996, by [section 8(1)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393234) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
+- Section 36: repealed, on 1 October 1996 (applying with respect to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing on or after 1 April 1997 (unless necessary for the enforcement of other provisions in this Act)), by [section 8(1)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393234) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
 
 </details>
 
@@ -3687,7 +3712,7 @@ that registered person shall make a deduction under [section 20(3)](#DLM83479) o
 
 <details><summary>Amendment history</summary>
 
-- Section 36A: repealed, on 1 October 1996, by [section 8(1)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393234) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
+- Section 36A: repealed, on 1 October 1996 (applying with respect to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing on or after 1 April 1997 (unless necessary for the enforcement of other provisions in this Act)), by [section 8(1)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393234) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
 
 </details>
 
@@ -3699,7 +3724,7 @@ that registered person shall make a deduction under [section 20(3)](#DLM83479) o
 
 <details><summary>Amendment history</summary>
 
-- Section 37: repealed, on 1 October 1996, by [section 8(1)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393234) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
+- Section 37: repealed, on 1 October 1996 (applying with respect to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing on or after 1 April 1997 (unless necessary for the enforcement of other provisions in this Act)), by [section 8(1)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393234) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
 
 </details>
 
@@ -3711,7 +3736,7 @@ that registered person shall make a deduction under [section 20(3)](#DLM83479) o
 
 <details><summary>Amendment history</summary>
 
-- Section 38: repealed, on 1 October 1996, by [section 8(1)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393234) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
+- Section 38: repealed, on 1 October 1996 (applying with respect to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing on or after 1 April 1997 (unless necessary for the enforcement of other provisions in this Act)), by [section 8(1)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393234) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
 
 </details>
 
@@ -3723,7 +3748,7 @@ that registered person shall make a deduction under [section 20(3)](#DLM83479) o
 
 <details><summary>Amendment history</summary>
 
-- Section 39: repealed, on 1 October 1996, by [section 8(1)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393234) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
+- Section 39: repealed, on 1 October 1996 (applying with respect to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing on or after 1 April 1997 (unless necessary for the enforcement of other provisions in this Act)), by [section 8(1)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393234) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
 
 </details>
 
@@ -3735,7 +3760,7 @@ that registered person shall make a deduction under [section 20(3)](#DLM83479) o
 
 <details><summary>Amendment history</summary>
 
-- Section 40: repealed, on 1 October 1996, by [section 8(1)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393234) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
+- Section 40: repealed, on 1 October 1996 (applying with respect to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing on or after 1 April 1997 (unless necessary for the enforcement of other provisions in this Act)), by [section 8(1)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393234) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
 
 </details>
 
@@ -3751,7 +3776,7 @@ that registered person shall make a deduction under [section 20(3)](#DLM83479) o
 
 <details><summary>Amendment history</summary>
 
-- Section 41: repealed, on 1 October 1996, by [section 8(1)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393234) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
+- Section 41: repealed, on 26 July 1996 (applying with respect to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing on or after 1 April 1997 (unless necessary for the enforcement of other provisions in this Act)), by [section 9(1)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393235) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
 
 </details>
 
@@ -3763,17 +3788,17 @@ that registered person shall make a deduction under [section 20(3)](#DLM83479) o
 
 (1) Tax payable by any person shall be recoverable as a debt due to the Crown.
 
-(2) Where a person has not paid the amount of the tax payable or any part thereof in the manner required by [Part 3](#DLM83095) of this Act, the amount of the tax for the time being unpaid to the Commissioner shall, in the application of the assets of the person, rank as follows:
+(2) Where a person has not paid the amount of the tax payable or any part thereof in the manner required by [Part 3](#DLM83095), the amount of the tax for the time being unpaid to the Commissioner shall, in the application of the assets of the person, rank as follows:
 
 - (a) where the person is an individual, whether or not a member of an unincorporated body, upon that person's bankruptcy or upon that person making an assignment for the benefit of that person's creditors, the amount of the tax payable shall rank without limitation in amount, in order of priority immediately after preferential claims for wages or other sums payable to or on account of any servant or worker or apprentice or articled clerk, and in priority to all other claims:
-- (b) where the person is a company, upon the liquidation of the company, the amount of the tax payable shall have the ranking provided for in [Schedule 7](../1993/105-companies-act-1993.md#DLM323545) to the Companies Act 1993 (whether or not the company has been incorporated or registered under that Act):
-- (ba) where the person is a company, upon the appointment of a receiver on behalf of the holder of any debenture given by the company secured by a charge over any property of the company or upon possession being taken on behalf of the debenture holder of the property, the amount of the tax payable shall have the ranking provided for in [Schedule 7](../1993/105-companies-act-1993.md#DLM323545) to the Companies Act 1993 (whether or not the company has been incorporated or registered under that Act), as if the receiver or person taking possession were a liquidator:
+- (b) where the person is a company, upon the liquidation of the company, the amount of the tax payable shall have the ranking provided for in [Schedule 7](../1993/105-companies-act-1993.md#DLM323545) of the Companies Act 1993 (whether or not the company has been incorporated or registered under that Act):
+- (ba) where the person is a company, upon the appointment of a receiver on behalf of the holder of any debenture given by the company secured by a charge over any property of the company or upon possession being taken on behalf of the debenture holder of the property, the amount of the tax payable shall have the ranking provided for in [Schedule 7](../1993/105-companies-act-1993.md#DLM323545) of the Companies Act 1993 (whether or not the company has been incorporated or registered under that Act), as if the receiver or person taking possession were a liquidator:
 - (c) if a person is an unincorporated body, on the appointment of a receiver on behalf of any person, the amount of tax payable—
   - (i) ranks immediately after any preferential claims for any wages or other sums payable to or on account of any servant, worker, apprentice, or articled clerk; and
   - (ii) ranks in priority over any claims of any person under a security interest to the extent that the security interest—
     - (A) is over all or any part of the unincorporated body's accounts receivable and inventory or all or any part of either of them; and
     - (B) is not a purchase money security interest that has been perfected at the time specified in [section 74](../1999/126-personal-property-securities-act-1999.md#DLM46737) of the Personal Property Securities Act 1999; and
-    - (C) is not a security interest that has been perfected under the Personal Property Securities Act 1999 at the time of the receiver’s appointment and that arises from the transfer of an account receivable for which new value is provided by the transferee for the acquisition of that account receivable (whether or not the transfer of the account receivable secures payment or performance of an obligation); and
+    - (C) is not a security interest that has been perfected under the [Personal Property Securities Act 1999](../1999/126-personal-property-securities-act-1999.md#DLM45599) at the time of the receiver’s appointment and that arises from the transfer of an account receivable for which new value is provided by the transferee for the acquisition of that account receivable (whether or not the transfer of the account receivable secures payment or performance of an obligation); and
   - (iii) must be paid accordingly out of any accounts receivable and inventory that are subject to the security interest (or their proceeds).
 
 (3) This section shall apply notwithstanding anything in any other Act.
@@ -3784,17 +3809,15 @@ that registered person shall make a deduction under [section 20(3)](#DLM83479) o
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was amended, as from 1 April 1993, by section 7(a) and (b) Goods and Services Tax Amendment Act 1993 (1993 No 10) by inserting the words “section 12 or section 13 and” and the words “, or, as the case may be, the Comptroller of Customs”.
-- Subsection (2) was amended, as from 30 March 1995, by section 30 March 1995 by omitting the words “section 12 or section 13 and” and the words “, or, as the case may be, the Comptroller of Customs”.
-- Subsection (2)(a) was amended by section [106(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71241) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) by substituting the words “an individual, whether or not a member of an unincorporated body” for the words “an individual”, with application as from 10 October 2000.
-- Subsection (2)(b) was substituted and subsection (2)(ba) was inserted, as from 1 July 1994, by section [5](../1994/77-goods-and-services-tax-amendment-act-1994.md#DLM333517) Goods and Services Tax Amendment Act 1994 (1994 No 77).
-- Subsection (2)(c) was inserted, as from 1 August 1990, by section [11](../1990/64-goods-and-services-tax-amendment-act-1990.md#DLM213011) Goods and Services Tax Amendment 1990 (1990 No 64).
-- Subsection (2)(c) was amended by section [69(1)(a)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86472) Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4) by substituting the words “pursuant to any order by the Court” for the words “a body (as defined in section 57(1))”, with application as from 10 October 2000. It would appear that the intention was to replace the words “a body (as defined in section 57(1) of this Act)”.
-- Subsection (2)(c) was amended by section [69(1)(b)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86472) Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4) by omitting the words “pursuant to any order by the Court”, with application as from 10 October 2000.
-- Subsection (2)(c) was substituted, as from 1 May 2002, by section [191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639) Personal Property Securities Act 1999 (1999 No 126). *See* also Part [12](../1999/126-personal-property-securities-act-1999.md#DLM47641) of that Act for transitional provisions.
+- Section 42(2): amended, on 30 March 1995, by section 3(5) of the Customs Amendment Act 1995 (1995 No 7).
+- Section 42(2)(a): amended, on 10 October 2000 (applying on and after 10 October 2000), by [section 106(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71241) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 42(2)(b): substituted (with effect on 1 July 1994), on 14 September 1994, by [section 5](../1994/77-goods-and-services-tax-amendment-act-1994.md#DLM333517) of the Goods and Services Tax Amendment Act 1994 (1994 No 77).
+- Section 42(2)(ba): inserted (with effect on 1 July 1994), on 14 September 1994, by [section 5](../1994/77-goods-and-services-tax-amendment-act-1994.md#DLM333517) of the Goods and Services Tax Amendment Act 1994 (1994 No 77).
+- Section 42(2)(c): substituted, on 1 May 2002, by [section 191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639) of the Personal Property Securities Act 1999 (1999 No 126).
 - Section 42(2)(c)(ii)(B): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 - Section 42(2)(c)(ii)(C): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
-- Subsection (4) was substituted, and subsection (5) was inserted, as from 1 May 2002, by section [191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639) Personal Property Securities Act 1999 (1999 No 126). *See* also Part [12](../1999/126-personal-property-securities-act-1999.md#DLM47641) of that Act for transitional provisions.
+- Section 42(4): substituted, on 1 May 2002, by [section 191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639) of the Personal Property Securities Act 1999 (1999 No 126).
+- Section 42(5): added, on 1 May 2002, by [section 191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639) of the Personal Property Securities Act 1999 (1999 No 126).
 
 </details>
 
@@ -3806,14 +3829,14 @@ that registered person shall make a deduction under [section 20(3)](#DLM83479) o
 
 **amount payable**, in relation to a person and to any registered person means—
 
-- (a) Any amount that, on the day on which a notice to the person is given under subsection (2) of this section in relation to the registered person, is payable by the person (whether on that person's own account, or as an agent, or as a trustee, or otherwise howsoever) to the registered person:
-- (b) any amount that, on any day following the day referred to in paragraph (a) of this definition, is, or becomes, before any revocation (under subsection (4) of this section) of the notice so given, payable by the person (whether on that person's own account, or as an agent, or as a trustee, or otherwise howsoever) to the registered person,—
+- (a) any amount that, on the day on which a notice to the person is given under subsection (2) in relation to the registered person, is payable by the person (whether on that person's own account, or as an agent, or as a trustee, or otherwise howsoever) to the registered person:
+- (b) any amount that, on any day following the day referred to in paragraph (a), is, or becomes, before any revocation (under subsection (4)) of the notice so given, payable by the person (whether on that person's own account, or as an agent, or as a trustee, or otherwise howsoever) to the registered person,—
 
 and includes—
 
 - (c) where the person is a bank, money (including any interest thereon) that—
-  - (i) on the day on which a notice to the person is given under subsection (2) of this section in relation to the registered person, is on deposit or is deposited with the person to the credit of the registered person; or
-  - (ii) on any day following the day referred to in subparagraph (i) of this paragraph is on deposit or is deposited, before any revocation (under subsection (4) of this section) of the notice so given, with the person to the credit of the registered person,—
+  - (i) on the day on which a notice to the person is given under subsection (2) in relation to the registered person, is on deposit or is deposited with the person to the credit of the registered person; or
+  - (ii) on any day following the day referred to in subparagraph (i) is on deposit or is deposited, before any revocation (under subsection (4)) of the notice so given, with the person to the credit of the registered person,—
 
   whether the deposit or the depositing is on current account, or so as to bear interest for a fixed term or without limitation of time, and whether or not the registered person has made any application to withdraw or uplift the money,—
 
@@ -3822,7 +3845,7 @@ but does not include money deposited in any account that is—
 - (d) a Home Layby Account within the meaning of the Post Office Act 1959; or
 - (e) a Home Ownership Account within the meaning of the [Home Ownership Savings Act 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/51-home-ownership-savings-act-1974.md); or
 - (f) a Farm Ownership Account within the meaning of the [Farm Ownership Savings Act 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/45-farm-ownership-savings-act-1974.md); or
-- (g) a Fishing Vessel Ownership Account within the meaning of the [Fishing Vessel Ownership Savings Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/62-fishing-vessel-ownership-savings-act-1977.md):
+- (g) a Fishing Vessel Ownership Account within the meaning of the [Fishing Vessel Ownership Savings Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/62-fishing-vessel-ownership-savings-act-1977.md)
 
 **bank** means—
 
@@ -3830,7 +3853,7 @@ but does not include money deposited in any account that is—
 - (b) *\[Repealed\]*
 - (c) *\[Repealed\]*
 - (d) any building society registered under the [Building Societies Act 1965](../1965/22-building-societies-act-1965.md#DLM367767), in respect of any deposits with the building society:
-- (e) any person (not being a person of any of the kinds referred to in paragraphs (a) to (d) of this definition) that is a bank within the meaning of the Banking Act 1982.
+- (e) any person (not being a person of any of the kinds referred to in paragraphs (a) to (d)) that is a bank within the meaning of the Banking Act 1982.
 
 (1B) For the purposes of the definition of **amount payable** in subsection (1), money that is on deposit or is deposited to the credit of a registered person includes money that—
 
@@ -3844,7 +3867,7 @@ but does not include money deposited in any account that is—
 - (a) deduct or extract, in one sum, from any amount that is, or becomes, an amount payable in relation to that registered person such sum as is equal to the lesser of—
   - (i) the amount that, pursuant to the notice, is required to be deducted or extracted:
   - (ii) the amount that, at the time at which the deduction or extraction is required to be made in compliance with the notice, is the said amount payable:
-- (b) subject to subsection (3) of this section, deduct or extract from time to time, by way of instalment, from any amount that is or, as the case may be, from time to time becomes, an amount payable in relation to the registered person such sum as is equal to the lesser of—
+- (b) subject to subsection (3), deduct or extract from time to time, by way of instalment, from any amount that is or, as the case may be, from time to time becomes, an amount payable in relation to the registered person such sum as is equal to the lesser of—
   - (i) the amount that, at the time at which the deduction or extraction is required to be made in compliance with the notice, is the amount required to be so deducted or extracted:
   - (ii) the amount that, pursuant to the notice, at the time at which the amount of the instalment is required to be deducted or extracted, is the said amount payable,—
 
@@ -3857,13 +3880,13 @@ and require that person to pay to the Commissioner, within such time as is speci
 (3) Where any notice under this section relates to any amount payable that consists of wages or salary, the sums required to be deducted therefrom shall be calculated so as to not exceed the greater of—
 
 - (a) an amount equal to the lesser of the following amounts:
-  - (i) an amount calculated at the rate of 10 percent per week of the unpaid tax of the registered person at the date of the notice:
-  - (ii) an amount calculated at the rate of 20 percent of the said wages or salary payable:
+  - (i) an amount calculated at the rate of 10% per week of the unpaid tax of the registered person at the date of the notice:
+  - (ii) an amount calculated at the rate of 20% of the said wages or salary payable:
 - (b) the amount of $10 per week.
 
-(4) Any notice under this section may be at any time revoked by the Commissioner by a subsequent notice to the person to whom the original notice was given (in this section referred to as the debtor), and shall be so revoked at the request of the registered person at any time when the Commissioner is satisfied that all unpaid tax then due and payable by the registered person has been paid.
+(4) Any notice under this section may be at any time revoked by the Commissioner by a subsequent notice to the person to whom the original notice was given (in this section referred to as **the debtor**), and shall be so revoked at the request of the registered person at any time when the Commissioner is satisfied that all unpaid tax then due and payable by the registered person has been paid.
 
-(5) A copy of every notice given, under subsection (2) or subsection (4) of this section, to any person in respect of any unpaid tax shall be given forthwith by the Commissioner to the registered person; and, for the purposes of [section 17](../1994/166-tax-administration-act-1994.md#DLM350197) of the Tax Administration Act 1994, every such copy shall be deemed to be a notice required by this Act to be given by the Commissioner to the registered person.
+(5) A copy of every notice given, under subsection (2) or subsection (4), to any person in respect of any unpaid tax shall be given forthwith by the Commissioner to the registered person; and, for the purposes of [section 17](../1994/166-tax-administration-act-1994.md#DLM350197) of the Tax Administration Act 1994, every such copy shall be deemed to be a notice required by this Act to be given by the Commissioner to the registered person.
 
 (6) Whenever, pursuant to a notice under this section, any deduction or extraction is made from any amount payable to any registered person, that registered person shall be entitled to receive from the debtor a statement in writing of the fact of the deduction or extraction and of the purpose for which it was made.
 
@@ -3873,8 +3896,8 @@ and require that person to pay to the Commissioner, within such time as is speci
 
 (9) Where, in relation to any notice under this section and during any period, that period being,—
 
-- (a) where a notice under subsection (2) of this section requires any person, being a bank, to deduct or extract no more than one sum, the period that commences on the day on which the notice to the person is given and expires with the day on which the deduction or extraction is required to be made in compliance with the notice:
-- (b) where a notice under subsection (2) of this section requires any person, being a bank, to deduct or extract more than one sum, by way of instalment,—
+- (a) where a notice under subsection (2) requires any person, being a bank, to deduct or extract no more than 1 sum, the period that commences on the day on which the notice to the person is given and expires with the day on which the deduction or extraction is required to be made in compliance with the notice:
+- (b) where a notice under subsection (2) requires any person, being a bank, to deduct or extract more than 1 sum, by way of instalment,—
   - (i) in relation to the sum first required to be deducted or extracted in compliance with the notice, the period that commences on the day on which the notice to the person is given and expires with the day on which the deduction or extraction is so required to be made:
   - (ii) in relation to each succeeding sum required to be deducted or extracted in compliance with the notice, the period that commences on the day immediately following the day on which the previous deduction or extraction (being the deduction or extraction that, in relation to that succeeding sum, was the deduction or extraction last required to be made therebefore) was required to be made in compliance with the notice and expires with the day on which that succeeding sum is so required to be deducted or extracted,—
 
@@ -3882,14 +3905,15 @@ any amount is, or becomes, an amount payable in relation to the registered perso
 
 <details><summary>Amendment history</summary>
 
-- In subsection (1), paragraph (a) of the definition of the term bank was substituted, as from 1 April 1987, by section 16(4) State Services Conditions of Employment Amendment Act 1987 (1987 No 17). This amendment was declared to remain in force by section [112](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1986 No 43)) notwithstanding the repeal of the said section 16(4) by section [88(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) State Sector Act 1988 (1988 No 20). In paragraph (b) of that definition, the Trustee Banks Act 1983 was repealed, as from 23 September 1988, by section 40(1) of the Trustee Banks Restructuring Act 1988 (1988 No 90).
-- Subsection (1) “Bank” paragraphs (a)-(c) were repealed, as from 1 July 1994, by section [6](../1994/77-goods-and-services-tax-amendment-act-1994.md#DLM333518) Goods and Services Tax Amendment Act 1994 (1994 No 77)
-- In subsection (1), paragraph (d) of the definition amount payable, the Post Office Act 1959 was repealed, as from 1 January 1988, by section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/115-post-office-act-repeal-act-1987.md) of the Post Office Act Repeal Act 1987 (1987 No 115). As to paragraphs (e), (f), and (g), see section 41 of the Trustee Banks Restructuring Act 1988 (1988 No 90).
-- Section 43(1B) : inserted, on 21 December 2010, by [section 18](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123473) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 43(1C) : inserted, on 21 December 2010, by [section 18](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123473) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Subsection (2) was amended by section [10](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393236) Goods and Services Tax Amendment Act 1996 (1996 No 59) by substituting the words “or interest or late payment penalty or shortfall penalty payable by the registered person under this Act or the Tax Administration Act 1994, or any part of any such interest or tax or penalty, (collectively referred to in this section as **unpaid tax**)” for the words “or additional tax or penal tax payable by the registered person under this Act, or any part of such tax” with application to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing as from 1 April 1997. *See* section [1(3)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393224) of that Act as to the application of this amendment in relation to other provisions of this Act.
-- Subsections (2A) and (2B) were inserted, as from 1 April 1997, by section [114](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412959) Taxation (Remedial Provisions) Act 1997 (1997 No 74).
-- Subsection (5) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “section 17 of the Tax Administration Act 1994” for the words “section 21C of the Inland Revenue Department Act 1974”.
+- Section 43(1) **bank** paragraph (a): repealed (with effect on 1 July 1994), on 14 September 1994, by [section 6](../1994/77-goods-and-services-tax-amendment-act-1994.md#DLM333518) of the Goods and Services Tax Amendment Act 1994 (1994 No 77).
+- Section 43(1) **bank** paragraph (b): repealed (with effect on 1 July 1994), on 14 September 1994, by [section 6](../1994/77-goods-and-services-tax-amendment-act-1994.md#DLM333518) of the Goods and Services Tax Amendment Act 1994 (1994 No 77).
+- Section 43(1) **bank** paragraph (c): repealed (with effect on 1 July 1994), on 14 September 1994, by [section 6](../1994/77-goods-and-services-tax-amendment-act-1994.md#DLM333518) of the Goods and Services Tax Amendment Act 1994 (1994 No 77).
+- Section 43(1B): inserted, on 21 December 2010, by [section 18](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123473) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 43(1C): inserted, on 21 December 2010, by [section 18](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123473) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 43(2): amended, on 26 July 1996 (applying with respect to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing on or after 1 April 1997 (unless necessary for the enforcement of other provisions in this Act)), by [section 10](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393236) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
+- Section 43(2A): inserted (with effect on 1 April 1997), on 23 September 1997, by [section 114(1)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412959) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 43(2B): inserted (with effect on 1 April 1997), on 23 September 1997, by [section 114(1)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412959) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 43(5): amended, on 1 April 1995 (applying with respect to the tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
 
 </details>
 
@@ -3899,7 +3923,7 @@ any amount is, or becomes, an amount payable in relation to the registered perso
 
 <details><summary>Amendment history</summary>
 
-- Section 44: repealed, by [section 11](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393237) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
+- Section 44: repealed, on 26 July 1996 (applying with respect to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing on or after 1 April 1997 (unless necessary for the enforcement of other provisions in this Act)), by [section 11](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393237) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
 
 </details>
 
@@ -3924,7 +3948,7 @@ any amount is, or becomes, an amount payable in relation to the registered perso
 - (b) the Commissioner is satisfied that the amount represents an excess over the amount properly payable for a taxable period; and
 - (c) the 4-year period beginning from the end of the year in which the assessment was amended has not ended.
 
-(3) Despite [section 20(5)](#DLM83479), the Commissioner must refund an amount to a person if——
+(3) Despite [section 20(5)](#DLM83479), the Commissioner must refund an amount to a person if—
 
 - (a) *\[Repealed\]*
 - (b) the person has received a refund under [section 19C(8)](#DLM83461), [20(5)](#DLM83479) or [46](#DLM84577); and
@@ -3940,22 +3964,16 @@ any amount is, or becomes, an amount payable in relation to the registered perso
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was substituted, except for the proviso, as from 3 December 1985, by section 24(1) Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Subsection (1) was amended by section 9(1) Goods and Services Tax Amendment Act (No 2) 1992 (1992 No 116) by substituting the words “assessed under section 27 of” for the words “payable properly calculated in accordance with”. This amendment shall apply with respect to tax payable in respect of returns due to be made (and if there is no due date for a return, supplies made) on or after 14 December 1992.
-- Subsection (1) was amended by section [12](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393238) Goods and Services Tax Amendment Act 1996 (1996 No 59) by inserting the words “and Part 11 of the Tax Administration Act 1994” with application to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing as from 1 April 1997. *See* section [1(3)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393224) of that Act as to the application of this amendment in relation to other provisions of this Act.
-- Subsection (2) was substituted, except for the proviso, as from 3 December 1985, by section 24(2) Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Subsection (2)(a) was amended by section 9(2) Goods and Services Tax Amendment Act (No 2) 1992 (1992 No 116) by substituting the words “so assessed” for the words “properly payable” . This amendment shall apply with respect to tax payable in respect of returns due to be made (and if there is no due date for a return, supplies made) on or after 14 December 1992.
-- Subsection (2)(b) was amended, as from 1 April 1991, by section 5(4) Goods and Services Tax Amendment Act 1991 (1991 No 11) by substituting the expression “section 19C(8)” for the expression “section 19(9)”.
-- Section 45 was substituted, as from 21 December 2004, by section [155](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326452) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) with application for taxable periods beginning as from 1 April 2005.
-- Subsection (1)(a) was amended, as from 21 December 2004, by section [159(1)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356097) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by substituting the words “properly payable” for the words “properly assessed” with application for taxable periods beginning as from 1 April 2005.
-- Subsection (1)(b) was amended, as from 21 December 2004, by section [159(2)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356097) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by substituting the word “ended” for the word “expired” with application for taxable periods beginning as from 1 April 2005.
-- Subsection (2)(a) was amended, as from 21 December 2004, by section [159(3)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356097) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by substituting the words “amendment to an assessment that increased” for the words “assessment that changed” with application for taxable periods beginning as from 1 April 2005.
-- Subsection (2)(b) was amended, as from 21 December 2004, by section [159(4)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356097) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by substituting the words “properly payable” for the words “properly assessed” with application for taxable periods beginning as from 1 April 2005.
-- Subsection (2)(c) was amended, as from 21 December 2004, by section [159(5)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356097) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by substituting the words “amended has not ended” for the words “made has not expired” with application for taxable periods beginning as from 1 April 2005.
-- Subsection (3) was amended, as from 21 December 2004, by section [159(6)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356097) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by substituting the words before para (a) with application for taxable periods beginning as from 1 April 2005.
-- Subsection (3)(a) was repealed, as from 21 December 2004, by section [159(6)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356097) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application for taxable periods beginning as from 1 April 2005.
-- Subsection (3)(c) was substituted, as from 21 December 2004, by section [159(7)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356097) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application for taxable periods beginning as from 1 April 2005.
-- Subsection (3)(d) was amended, as from 21 December 2004, by section [159(8)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356097) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by substituting the word “ended” for the word “expired” with application for taxable periods beginning as from 1 April 2005.
+- Section 45: substituted, on 21 December 2004 (applying for taxable periods beginning on or after 1 April 2005), by [section 155(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326452) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 45(1)(a): amended (with effect on 21 December 2004), on 21 June 2005 (applying for taxable periods beginning on or after 1 April 2005), by [section 159(1)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356097) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 45(1)(b): amended (with effect on 21 December 2004), on 21 June 2005 (applying for taxable periods beginning on or after 1 April 2005), by [section 159(2)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356097) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 45(2)(a): amended (with effect on 21 December 2004), on 21 June 2005 (applying for taxable periods beginning on or after 1 April 2005), by [section 159(3)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356097) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 45(2)(b): amended (with effect on 21 December 2004), on 21 June 2005 (applying for taxable periods beginning on or after 1 April 2005), by [section 159(4)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356097) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 45(2)(c): amended (with effect on 21 December 2004), on 21 June 2005 (applying for taxable periods beginning on or after 1 April 2005), by [section 159(5)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356097) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 45(3): amended (with effect on 21 December 2004), on 21 June 2005 (applying for taxable periods beginning on or after 1 April 2005), by [section 159(6)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356097) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 45(3)(a): repealed (with effect on 21 December 2004), on 21 June 2005 (applying for taxable periods beginning on or after 1 April 2005), by [section 159(6)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356097) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 45(3)(c): substituted (with effect on 21 December 2004), on 21 June 2005 (applying for taxable periods beginning on or after 1 April 2005), by [section 159(7)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356097) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 45(3)(d): amended (with effect on 21 December 2004), on 21 June 2005 (applying for taxable periods beginning on or after 1 April 2005), by [section 159(8)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356097) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 
 </details>
 
@@ -3963,7 +3981,7 @@ any amount is, or becomes, an amount payable in relation to the registered perso
 
 #### 46 Commissioner's right to withhold payments
 
-(1) Subject to this section, if the Commissioner is required to refund an amount to a registered person under [section 19C(8)](#DLM83461) or [section 20(5)](#DLM83479) of this Act, the Commissioner shall refund the amount—
+(1) Subject to this section, if the Commissioner is required to refund an amount to a registered person under [section 19C(8)](#DLM83461) or [section 20(5)](#DLM83479), the Commissioner shall refund the amount—
 
 - (a) except when paragraph (b) applies, not later than 15 working days following the day on which the registered person's return was received by the Commissioner; or
 - (b) the day after the working day on which the Commissioner—
@@ -4001,7 +4019,7 @@ within 15 working days following the day on which the return is received by the 
 - (a) tax that is payable by the person:
 - (b) an amount that is payable by the person under another Inland Revenue Act.
 
-(7) If, but for this subsection, a person who is a specified agent of an incapacitated person, as those terms are defined in [section 58(1)](#DLM85203), would be allowed an amount as a deduction under [section 20(3)](#DLM83479) by virtue of [section 58(1C)](#DLM85203), the Commissioner may apply the amount in payment of—
+(7) If, but for this subsection, a person who is a specified agent of an incapacitated person, as those terms are defined in [section 58(1)](#DLM85203), would be allowed an amount as a deduction under [section 20(3)](#DLM83479) by virtue of section 58(1C), the Commissioner may apply the amount in payment of—
 
 - (a) tax that is payable by the incapacitated person:
 - (b) an amount that is payable by the incapacitated person under another Inland Revenue Act.
@@ -4012,37 +4030,18 @@ within 15 working days following the day on which the return is received by the 
 
 <details><summary>Amendment history</summary>
 
-- In subsections (1), (1B), (2), (3), and (5) of the original section 46 the expression “section 19C(8)” was substituted, as from 1 April 1991, for the expression “section 19(9)” by section 5(5) Goods and Services Tax Amendment Act 1991 (1991 No 11).
-- In subsections (1), (4), and (5) of the original section 46 the words “15 working days following” were substituted, as from 3 December 1985, for the words “15 working days from” by section 25(1)(a) Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- In subsection (1) of the original section 46 a proviso was repealed, as from 1 August 1990, by section [12(1)](../1990/64-goods-and-services-tax-amendment-act-1990.md#DLM213012) Goods and Services Tax Amendment Act 1990 (1990 No 64).
-- Subsections (1A) and (1B) of the original section [46](#DLM84577) were inserted, as from 1 August 1990, by section [12(2)](../1990/64-goods-and-services-tax-amendment-act-1990.md#DLM213012) Goods and Services Tax Amendment Act 1990 (1990 No 64).
-- In subsection (2) of the original section 46 the expression “subsections (3), (5), and (5A)” was substituted, as from 1 August 1990, for the expression “subsection (3)” by section [12(3)(a)](../1990/64-goods-and-services-tax-amendment-act-1990.md#DLM213012) Goods and Services Tax Amendment Act 1990 (1990 No 64). The words “and subsection (4)” were omitted, as from 3 December 1985, by section 25(1)(b) Goods and Services Tax Amendment Act 1986 (1986 No 43). The words “or any amount of … this section” were inserted, as from 3 December 1985, by section 25(1)(c) Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- In subsection (3) of the original section 46 the expression “subsections (5) and (5A)” was substituted, as from 1 August 1990, for the expression “subsection (5)” by section [12(3)(b)](../1990/64-goods-and-services-tax-amendment-act-1990.md#DLM213012) Goods and Services Tax Amendment Act 1990 (1990 No 64). The words “or any amount of interest payable under this section” were inserted, as from 3 December 1985, by section 25(1)(c) Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- In subsection (4) of the original section 46 the expression “subsection (1A)” was substituted, as from 1 August 1990, for the expression “the proviso to subsection (1)” by section [12(3)(c)](../1990/64-goods-and-services-tax-amendment-act-1990.md#DLM213012) Goods and Services Tax Amendment Act 1990 (1990 No 64).
-- Subsection (4A) of the original section 46 was inserted, as from 1 August 1990, by section [12(4)](../1990/64-goods-and-services-tax-amendment-act-1990.md#DLM213012) Goods and Services Tax Amendment Act 1990 (1990 No 64).
-- In subsection (5) of the original section 46 the words “subject to subsections … this section,” were substituted, as from 1 August 1990, for the words “Subject to the proviso to subsection (1) and to subsections (2) and (3) of this section” (as inserted, as from 3 December 1985, by section [25(1)(d)](#DLM83995) Goods and Services Tax Amendment Act 1986 (1986 No 43)) by section [12(5)(a)](../1990/64-goods-and-services-tax-amendment-act-1990.md#DLM213012) Goods and Services Tax Amendment Act 1990 (1990 No 64). A proviso was omitted, as from 1 August 1990, by section [12(5)(b)](../1990/64-goods-and-services-tax-amendment-act-1990.md#DLM213012) of that Act.
-- Subsection (5A) of the original section 46 was inserted, as from 1 August 1990, by section [12(6)](../1990/64-goods-and-services-tax-amendment-act-1990.md#DLM213012) Goods and Services Tax Amendment Act 1990 (1990 No 64).
-- Section 46(6): amended, on 1 October 2010, by [section 51](../2010/27-taxation-budget-measures-act-2010.md#DLM2981093) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- In subsection (6) of the original section 46 item x was substituted, as from 1 August 1990, for the original item x by section [12(7)](../1990/64-goods-and-services-tax-amendment-act-1990.md#DLM213012) Goods and Services Tax Amendment Act 1990 (1990 No 64).
-- In subsection (6) of the original section 46 item x was amended from 3 December 1985 by section 25(1)(a) Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Subsection (6) item z, the expression “subsection (9)” was substituted, as from 3 December 1985, for the expression “subsection (8)” by section 25(1)(e) Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Subsection (6) proviso (as inserted from 3 December 1985 by section 25(2) Goods and Services Tax Amendment Act 1986 (1986 No 43)) was omitted, as from 1 August 1990, by section [12(8)](../1990/64-goods-and-services-tax-amendment-act-1990.md#DLM213012) Goods and Services Tax Amendment Act 1990 (1990 No 64).
-- Subsection (6A) of the original section 46 was inserted, as from 1 August 1990, by section [12(9)](../1990/64-goods-and-services-tax-amendment-act-1990.md#DLM213012) Goods and Services Tax Amendment Act 1990 (1990 No 64).
-- In subsection (8) of the original section 46 the reference to the Crown Bank Account was substituted, as from 1 July 1989, for a reference to the Consolidated Account by section [83(7)](../1989/44-public-finance-act-1989.md#DLM163167) of the Public Finance Act 1989 (1989 No 44).
-- Subsection (9) of the original section 46 was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “section 120(5) of the Tax Administration Act 1994, and that rate shall have application for the same period as specified for the purposes of section 120 of that Act” for the words “subsection (8) of section 34A of the Income Tax Act 1976, and that rate shall have application for the same period as specified for the purposes of the said section 34A”.
-- Section 46 was substituted by section [13(1)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393239) Goods and Services Tax Amendment Act 1996 (1996 No 59) with application to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing as from 1 April 1997. *See* section [13(2)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393239) of that Act as to the transitional provisions. *See* section [1(3)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393224) of that Act as to the application of this amendment in relation to other provisions of this Act.
-- Subsection (6), (that part between paras (b) and (c)), was amended by section [106(1)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149776) Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32) by inserting the words “in accordance with that person's, or their agent's, request under section 173T of the Tax Administration Act 1994 or otherwise” after the words “set off” with application to goods and services tax paid in excess, being goods and services tax payable on supplies made in taxable periods beginning on or after 1 April 2002.
-- Subsection (6) was substituted by section [161(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232957) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) with application to refunds, interest and deductions relating to supplies made in taxable periods beginning on or after 1 April 2002.
-- Subsection (7) was inserted by section [107(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71243) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) with application as from 10 October 2000.
-- Subsection (7) was substituted by section [161(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232957) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) with application to refunds, interest and deductions relating to supplies made in taxable periods beginning on or after 1 April 2002.
-- Subsections (8) and (9) were inserted by section [107(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71243) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) with application as from 10 October 2000.
-- Subsections (8) and (9) were repealed by section [161(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232957) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) with application to refunds, interest and deductions relating to supplies made in taxable periods beginning on or after 1 April 2002.
+- Section 46: substituted, on 26 July 1996 (applying with respect to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing on or after 1 April 1997 (unless necessary for the enforcement of other provisions in this Act)), by [section 13(1)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393239) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
+- Section 46(6): substituted, on 25 November 2003 (applying to refunds, interest and deductions relating to supplies made in taxable periods beginning on or after 1 April 2002), by [section 161(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232957) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 46(6): amended, on 20 May 2010, by [section 51](../2010/27-taxation-budget-measures-act-2010.md#DLM2981093) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section 46(7): substituted, on 25 November 2003 (applying to refunds, interest and deductions relating to supplies made in taxable periods beginning on or after 1 April 2002), by [section 161(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232957) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 46(8): repealed, on 25 November 2003 (applying to refunds, interest and deductions relating to supplies made in taxable periods beginning on or after 1 April 2002), by [section 161(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232957) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 46(9): repealed, on 25 November 2003 (applying to refunds, interest and deductions relating to supplies made in taxable periods beginning on or after 1 April 2002), by [section 161(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232957) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 
 </details>
 
 <a id="DLM84802"></a>
 
-#### 47 Tax paid in excess may be set off against tax payable when assessment re-opened
+#### 47 Tax paid in excess may be credited towards tax payable when assessment re-opened
 
 In any case where, upon the investigation by the Commissioner of the liability of a registered person for tax over a number of taxable periods,—
 
@@ -4053,7 +4052,8 @@ the Commissioner may, in the Commissioner's discretion and to the extent that in
 
 <details><summary>Amendment history</summary>
 
-- Section 47: amended, by [section 14](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393240) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
+- Section 47 heading: amended, on 26 July 1996 (applying with respect to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing on or after 1 April 1997 (unless necessary for the enforcement of other provisions in this Act)), by [section 14](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393240) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
+- Section 47: amended, on 26 July 1996 (applying with respect to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing on or after 1 April 1997 (unless necessary for the enforcement of other provisions in this Act)), by [section 14](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393240) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
 
 </details>
 
@@ -4063,7 +4063,7 @@ the Commissioner may, in the Commissioner's discretion and to the extent that in
 
 <details><summary>Amendment history</summary>
 
-- Section 48: repealed, by [section 15](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393241) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
+- Section 48: repealed, on 26 July 1996 (applying with respect to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing on or after 1 April 1997 (unless necessary for the enforcement of other provisions in this Act)), by [section 15](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393241) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
 
 </details>
 
@@ -4073,7 +4073,7 @@ the Commissioner may, in the Commissioner's discretion and to the extent that in
 
 #### 48A Relief from tax where new start grant made
 
-(1) In this section, **new start grant** has the meaning given to the term by section YA 1 of the Income Tax Act 2007.
+(1) In this section, **new start grant** has the meaning given to the term by [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007.
 
 (2) Where, in respect of a taxable activity, a registered person—
 
@@ -4087,29 +4087,25 @@ the Commissioner may remit, in whole or in part, any amount of tax payable by th
 
 (3) Where, in relation to a taxable activity in respect of which a person has received a new start grant,—
 
-- (a) any registered person is a person or entity associated with the person who received the new start grant within the meaning of section CX 48(4) or EW 46(4) of the Income Tax Act 2007; and
+- (a) any registered person is a person or entity associated with the person who received the new start grant within the meaning of [section CX 48(4)](../2007/97-income-tax-act-2007.md#DLM1513450) or [EW 46(4)](../2007/97-income-tax-act-2007.md#DLM1515343) of the Income Tax Act 2007; and
 - (b) that registered person is liable for tax in respect of—
   - (i) the taxable activity, including its ending, whether premature or otherwise; or
   - (ii) land on which the taxable activity was carried on (including its sale or other disposal); and
 - (c) that registered person has furnished all returns required under this Act,—
 
-the Commissioner may, having regard to the matters referred to in section CX 48(4) and or EW 46(4) and (5) of the Income Tax Act 2007, remit in whole or in part any amount of tax payable by that registered person that relates to that taxable activity on that land.
+the Commissioner may, having regard to the matters referred to in [section CX 48(4) and (5)](../2007/97-income-tax-act-2007.md#DLM1513450) or [EW 46(4) and (5)](../2007/97-income-tax-act-2007.md#DLM1515343) of the Income Tax Act 2007, remit in whole or in part any amount of tax payable by that registered person that relates to that taxable activity on that land.
 
 <details><summary>Amendment history</summary>
 
-- Section 48A was inserted, as from 4 November 1988, by section 9(1) Goods and Services Tax Amendment Act 1989 (1989 No 8).
-- The heading to section 48A was amended, as from 1 February 2004, by section [156(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326454) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by omitting the words “in respect of drought relief” with application as from the 2003–04 income year.
-- Subsection (1) was substituted, as from 1 February 2004, by section [156(2)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326454) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) with application as from the 2003–04 income year.
-- Section 48A(1): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (1) was amended, as from 4 November 1988, by section 13(1) Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152) by inserting the words “or, as the case may be, extreme rainfall relief”.
-- Subsection (2) was amended, as from 4 November 1988, by section 13(2) Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152) by substituting the words “may remit, in whole or in part,” for the words “shall remit”.
-- Subsection (2)(c)(ii) was amended by section [108(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71245) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) by substituting the words “, including its ending, whether premature or otherwise” for the words “(including its termination)”, with application as from 10 October 2000.
+- Section 48A: inserted (with effect on 4 November 1988), on 22 March 1989 (applying to supplies made on or after 22 March 1989), by section 9(1) of the Goods and Services Tax Amendment Act 1989 (1989 No 8).
+- Section 48A heading: amended (with effect on 1 February 2004), on 21 December 2004 (applying for the 2003–04 and subsequent income years), by [section 156(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326454) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 48A(1): substituted (with effect on 1 February 2004), on 21 December 2004 (applying for the 2003–04 and subsequent income years), by [section 156(2)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326454) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 48A(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 48A(2): amended (with effect on 4 November 1988), on 19 December 1989, by section 13(2) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
+- Section 48A(2)(c)(ii): amended, on 10 October 2000 (applying on and after 10 October 2000), by [section 108(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71245) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 48A(3): amended, on 1 April 2008, by [section 278(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172283) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Subsection (3) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “section EZ 9(3) of the Income Tax Act 1994” for the words “section 64FB(3) of the Income Tax Act 1976”.
-- Subsection (3) was amended, as from 1 February 2004, by section [156(3)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326454) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the words “section EZ 9(3) and (4)” for the words “section EZ 9(3)” with application as from the 2003–04 income year.
-- Subsection (3) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “section CX 41B(4) and (5) or section EW 47B(4) and (5) of the Income Tax Act 2004” for “section EZ 9(3) and (4) of the Income Tax Act 1994”.
 - Section 48A(3)(a): amended, on 1 April 2008, by [section 278(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172283) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Subsection (3)(b)(i) was amended by section [108(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71245) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) by substituting the words “, including its ending, whether premature or otherwise” for the words “(including its termination)”, with application as from 10 October 2000.
+- Section 48A(3)(b)(i): amended, on 10 October 2000 (applying on and after 10 October 2000), by [section 108(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71245) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 
 </details>
 
@@ -4119,7 +4115,7 @@ the Commissioner may, having regard to the matters referred to in section CX 48(
 
 <details><summary>Amendment history</summary>
 
-- Section 49: repealed, by [section 16](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393242) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
+- Section 49: repealed, on 26 July 1996 (applying with respect to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing on or after 1 April 1997 (unless necessary for the enforcement of other provisions in this Act)), by [section 16](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393242) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
 
 </details>
 
@@ -4145,23 +4141,23 @@ the Commissioner may, having regard to the matters referred to in section CX 48(
 
 #### 51 Persons making supplies in course of taxable activity to be registered
 
-(1) Subject to this Act, every person who, on or after the 1st day of October 1986, carries on any taxable activity and is not registered, becomes liable to be registered—
+(1) Subject to this Act, every person who, on or after 1 October 1986, carries on any taxable activity and is not registered, becomes liable to be registered—
 
 - (a) at the end of any month where the total value of supplies made in New Zealand in that month and the 11 months immediately preceding that month in the course of carrying on all taxable activities has exceeded $60,000 (or such larger amount as the Governor-General may, from time to time, by Order in Council declare):
 
-  Provided that a person does not become liable to be registered by virtue of this paragraph where the Commissioner is satisfied that the value of those supplies in the period of 12 months beginning on the day after the last day of the period referred to in the said paragraph will not exceed that amount:
+  provided that a person does not become liable to be registered by virtue of this paragraph where the Commissioner is satisfied that the value of those supplies in the period of 12 months beginning on the day after the last day of the period referred to in the said paragraph will not exceed that amount:
 
-- (b) at the commencement of any month where there are reasonable grounds for believing that the total value of the supplies to be made in New Zealand in that month and the 11 months immediately following that month will exceed the amount specified in paragraph (a) of this section:
+- (b) at the commencement of any month where there are reasonable grounds for believing that the total value of the supplies to be made in New Zealand in that month and the 11 months immediately following that month will exceed the amount specified in paragraph (a):
 
-  Provided that any such person shall not become liable where the Commissioner is satisfied that that value will exceed that amount in that period solely as a consequence of—
+provided that any such person shall not become liable where the Commissioner is satisfied that that value will exceed that amount in that period solely as a consequence of—
 
 - (c) any ending of, including a premature ending of, or any substantial and permanent reduction in the size or scale of, any taxable activity carried on by that person; or
-- (d) the replacement of any plant or other capital asset used in any taxable activity carried on by that person; or.
+- (d) the replacement of any plant or other capital asset used in any taxable activity carried on by that person; or
 - (e) the supply, to persons who are non-residents but are physically present in New Zealand, of telecommunications services that are treated as being supplied in New Zealand under [sections 8(6)](#DLM82299) and [8A](#DLM82416).
 
-(2) Every person who, by virtue of subsection (1) of this section, becomes liable to be registered shall apply to the Commissioner in the prescribed form for registration under this Act, within 21 days of becoming so liable, and provide the Commissioner with such further particulars as the Commissioner may require for the purpose of registering that person.
+(2) Every person who, by virtue of subsection (1), becomes liable to be registered shall apply to the Commissioner in the prescribed form for registration under this Act, within 21 days of becoming so liable, and provide the Commissioner with such further particulars as the Commissioner may require for the purpose of registering that person.
 
-(3) Notwithstanding subsections (1) and (2) of this section, every person who satisfies the Commissioner that, on or after the 1st day of October 1986,—
+(3) Notwithstanding subsections (1) and (2), every person who satisfies the Commissioner that, on or after 1 October 1986,—
 
 - (a) that person is carrying on any taxable activity; or
 - (b) that person intends to carry on any taxable activity from a specified date,—
@@ -4170,10 +4166,10 @@ may apply to the Commissioner in the prescribed form for registration under this
 
 (4) Where any person has—
 
-- (a) made application for registration pursuant to subsection (2) or subsection (3) of this section, and the Commissioner is satisfied that that person is eligible to be registered under this Act, that person shall be a registered person for the purposes of this Act with effect from such date as the Commissioner may determine; or
-- (b) not made application for registration pursuant to subsection (2) of this section, and the Commissioner is satisfied that that person is liable to be registered under this Act, that person shall be a registered person for the purposes of this Act with effect from the date on which that person first became liable to be registered under this Act:
+- (a) made application for registration pursuant to subsection (2) or subsection (3), and the Commissioner is satisfied that that person is eligible to be registered under this Act, that person shall be a registered person for the purposes of this Act with effect from such date as the Commissioner may determine; or
+- (b) not made application for registration pursuant to subsection (2), and the Commissioner is satisfied that that person is liable to be registered under this Act, that person shall be a registered person for the purposes of this Act with effect from the date on which that person first became liable to be registered under this Act:
 
-  Provided that the Commissioner may, having regard to the circumstances of the case, determine that person to be a registered person from such later date as the Commissioner considers equitable.
+  provided that the Commissioner may, having regard to the circumstances of the case, determine that person to be a registered person from such later date as the Commissioner considers equitable.
 
 (5) Notwithstanding anything in this Act, where any taxable activity is carried on by any non-profit body in branches or divisions, that non-profit body may apply in writing to the Commissioner for any such branch or division to be a separate person for the purposes of this section, and if each such branch or division maintains an independent system of accounting and can be separately identified by reference to the nature of the activities carried on or the location of that branch or division, each such branch or division shall be deemed to be a separate person, and not a part of the non-profit body, and, where any such branch or division is a separate person pursuant to this subsection, any taxable activity carried on by that branch or division shall, to that extent, be deemed not to be carried on by the non-profit body first mentioned in this subsection.
 
@@ -4183,16 +4179,15 @@ may apply to the Commissioner in the prescribed form for registration under this
 
 <details><summary>Amendment history</summary>
 
-- Section 51(1)(a): amended, on 1 April 2009, by [section 27](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1825922) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
-- Subsection (1)(a) and (b) were amended, as from 3 December 1985, by section 26(a) and (b) Goods and Services Tax Amendment Act 1986 (1986 No 43) by inserting the words “in New Zealand”.
-- Subsection (1)(a) was amended, as from 8 August 1990, by section 9(1) Goods and Services Tax Amendment Act (No 2) 1990 (1990 No 93) by substituting the expression “$30,000” for the expression “$24,000”.
-- Subsection (1)(a) was amended by section 109(1) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) by substituting the expression “$40,000” for the expression “$30,000”, with application as from 1 October 2000.
-- Subsection (1)(c) was amended by section [109(2)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71246) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) by substituting the words “any ending of, including a premature ending of” for the words “Any cessation of”, with application as from 10 October 2000.
-- Subsection (1)(d) was amended, as from 1 July 2003, by section [160](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187123) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) by substituting the words “person; or” for the expression “person.”
-- Subsection (1)(e) was inserted, as from 1 July 2003, by section [160](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187123) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Subsection (1)(e) was amended, as from 25 November 2003, by section [162](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232958) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) by substituting the words “non-residents” for the words “not resident in New Zealand”.
-- Subsection (4)(b) was amended, as from 24 March 1988, by section 15(1) Goods and Services Tax Amendment Act 1988 (1988 No 7) by omitting the words “21 days after the date”.
-- Subsection (7) was inserted, as from 19 December 1989, by section 14 Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
+- Section 51(1)(a): amended, on 30 March 2009, by [section 27](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1825922) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section 51(1)(a): amended (with effect on 3 December 1985), on 8 August 1986, by section 26(a) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 51(1)(b): amended (with effect on 3 December 1985), on 8 August 1986, by section 26(b) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 51(1)(c): amended, on 10 October 2000 (applying on and after 10 October 2000), by [section 109(2)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71246) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 51(1)(d): amended, on 1 July 2003, by [section 160](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187123) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 51(1)(e): added, on 1 July 2003, by [section 160](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187123) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 51(1)(e): amended, on 25 November 2003, by [section 162](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232958) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 51(4)(b): amended, on 24 March 1988 (applying to every person who becomes liable to be registered under this Act on or after 24 March 1988), by section 15(1) of the Goods and Services Tax Amendment Act 1988 (1988 No 7).
+- Section 51(7): added, on 19 December 1989, by section 14 of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
 
 </details>
 
@@ -4226,7 +4221,7 @@ may apply to the Commissioner in the prescribed form for registration under this
 
 <details><summary>Amendment history</summary>
 
-- Section 51B: inserted, on 21 December 2004, by [section 158](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326457) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 51B: inserted, on 21 December 2004 (applying for taxable periods beginning on or after 1 April 2005), by [section 158(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326457) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 51B(4): added, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 19(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123474) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 51B(5): added, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 19(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123474) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 51B(6): added, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 19(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123474) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
@@ -4237,19 +4232,19 @@ may apply to the Commissioner in the prescribed form for registration under this
 
 #### 52 Cancellation of registration
 
-(1) Subject to this Act, every registered person who carries on any taxable activity shall cease to be liable to be registered where at any time the Commissioner is satisfied that the value of that person's taxable supplies in the period of 12 months then beginning will be not more than the amount specified for the purposes of [section 51(1)](#DLM84824) of this Act.
+(1) Subject to this Act, every registered person who carries on any taxable activity shall cease to be liable to be registered where at any time the Commissioner is satisfied that the value of that person's taxable supplies in the period of 12 months then beginning will be not more than the amount specified for the purposes of [section 51(1)](#DLM84824).
 
-(2) Every person who, by virtue of subsection (1) of this section, ceases to be liable to be registered may request the Commissioner by notice in writing or by telephone to cancel that person's registration, and if the Commissioner is at any time satisfied, as mentioned in subsection (1) of this section, the Commissioner shall cancel that person's registration with effect from the last day of the taxable period during which the Commissioner was so satisfied, or from such other date as may be determined by the Commissioner, and shall notify that person of the date on which the cancellation of the registration takes effect.
+(2) Every person who, by virtue of subsection (1), ceases to be liable to be registered may request the Commissioner by notice in writing or by telephone to cancel that person's registration, and if the Commissioner is at any time satisfied, as mentioned in subsection (1), the Commissioner shall cancel that person's registration with effect from the last day of the taxable period during which the Commissioner was so satisfied, or from such other date as may be determined by the Commissioner, and shall notify that person of the date on which the cancellation of the registration takes effect.
 
 (3) Every registered person who ceases to carry on all taxable activities shall inform the Commissioner of that fact by notice in writing or by telephone within 21 days of the date of cessation and the Commissioner shall cancel the registration of any such person with effect from the last day of the taxable period during which all such taxable activities ceased, or from such other date as may be determined by the Commissioner:
 
-Provided that the Commissioner shall not at any time cancel the registration of any such registered person if there are reasonable grounds for believing that the registered person will carry on any taxable activity at any time within 12 months from that date of cessation.
+provided that the Commissioner shall not at any time cancel the registration of any such registered person if there are reasonable grounds for believing that the registered person will carry on any taxable activity at any time within 12 months from that date of cessation.
 
 (4) Any information provided by a registered person to the Commissioner under subsection (3) must include the date on which the person ceased to carry on all taxable activities and whether or not the person intends to carry on any taxable activity within 12 months from that date.
 
 (5) Where the Commissioner is satisfied that a registered person is not carrying on a taxable activity the Commissioner may cancel that person's registration with effect from the last day of the taxable period during which the Commissioner was so satisfied, or from such other date as may be determined by the Commissioner, and shall notify that person of the date on which the cancellation of the registration takes effect.
 
-(5A) Any date determined by the Commissioner for the cancellation of registration under subsection (5) of this section may be retrospective to a date not earlier than—
+(5A) Any date determined by the Commissioner for the cancellation of registration under subsection (5) may be retrospective to a date not earlier than—
 
 - (a) the last day of the taxable period during which taxable activity by the person ceased; or
 - (b) the date on which the person was registered under this Act, if the Commissioner is satisfied that the person did not, from that date, carry on any taxable activity.
@@ -4260,15 +4255,15 @@ Provided that the Commissioner shall not at any time cancel the registration of 
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 22 June 1987, by section 9 Goods and Services Tax Amendment Act 1987 (1987 No 103) by omitting the words “, if that person has been registered for the whole of the 2 years then ending”.
-- Subsection (2) was amended, as from 25 November 2003, by section [163(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232959) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) by substituting the words “by notice in writing or by telephone” for the words “in writing”.
-- Subsection (3) was amended, as from 3 December 1985, by section 27(1) Goods and Services Tax Amendment Act 1986 (1986 No 43) by inserting the words “with effect from the last day of the taxable period during which all such taxable activities ceased, or from such other date as may be determined by the Commissioner”.
-- Subsection (3) was amended, as from 25 November 2003, by section [163(2)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232959) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) by substituting the words “inform the Commissioner of that fact by notice in writing or by telephone” for the words “notify the Commissioner of that fact”.
-- Subsection (4) was substituted, as from 25 November 2003, by section [163(3)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232959) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Subsection (5) was substituted, as from 4 November 1988, by section [13](../1990/64-goods-and-services-tax-amendment-act-1990.md#DLM213014) Goods and Services Tax Amendment Act 1990 (1990 No 64).
-- Subsection (5A) was inserted, as from 4 November 1988, by section [13](../1990/64-goods-and-services-tax-amendment-act-1990.md#DLM213014) Goods and Services Tax Amendment Act 1990 (1990 No 64).
-- Subsection (6) was repealed, as from 3 December 1985, by section 27(2) Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Subsection (7) was inserted, as from 21 June 2005, by section [160(1)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356098) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application to a person who becomes registered under this Act as from 21 June 2005.
+- Section 52(1): amended, on 22 June 1987, by section 9 of the Goods and Services Tax Amendment Act 1987 (1987 No 103).
+- Section 52(2): amended, on 25 November 2003, by [section 163(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232959) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 52(3): amended, on 25 November 2003, by [section 163(2)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232959) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 52(3): amended (with effect on 3 December 1985), on 8 August 1986, by section 27(1) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 52(4): substituted, on 25 November 2003, by [section 163(3)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232959) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 52(5): substituted, on 1 August 1990, by [section 13](../1990/64-goods-and-services-tax-amendment-act-1990.md#DLM213014) of the Goods and Services Tax Amendment Act 1990 (1990 No 64).
+- Section 52(5A): inserted, on 1 August 1990, by [section 13](../1990/64-goods-and-services-tax-amendment-act-1990.md#DLM213014) of the Goods and Services Tax Amendment Act 1990 (1990 No 64).
+- Section 52(6): repealed (with effect on 3 December 1985), on 8 August 1986, by section 27(2) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 52(7): added, on 21 June 2005 (applying to a person who becomes registered under this Act on or after 21 June 2005), by [section 160(1)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356098) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 
 </details>
 
@@ -4280,12 +4275,12 @@ Provided that the Commissioner shall not at any time cancel the registration of 
 
 - (a) any change in the name, address, constitution, or nature of the principal taxable activity or activities of that registered person:
 - (b) any change of address from which, or the name in which, any taxable activity is carried on by that registered person:
-- (c) any change whereby that registered person, if in category C, ceases to satisfy the conditions of [section 15(2)](#DLM83096) of this Act:
-- (ca) any change whereby that registered person now satisfies the conditions of either subparagraph (i) or subparagraph (ii) of subsection (4)(b) of [section 15](#DLM83096) of this Act:
-- (cb) any change whereby that registered person ceases to satisfy the conditions of [section 19A](#DLM83449) of this Act, where the Commissioner has made a direction in respect of that registered person under that section:
-- (d) any change where that registered person, being a member of a group within the meaning of [section 55](#DLM84853) of this Act, ceases to be eligible to be a member of that group:
+- (c) any change whereby that registered person, if in category C, ceases to satisfy the conditions of [section 15(2)](#DLM83096):
+- (ca) any change whereby that registered person now satisfies the conditions of either subparagraph (i) or subparagraph (ii) of subsection (4)(b) of [section 15](#DLM83096):
+- (cb) any change whereby that registered person ceases to satisfy the conditions of [section 19A](#DLM83449), where the Commissioner has made a direction in respect of that registered person under that section:
+- (d) any change where that registered person, being a member of a group within the meaning of [section 55](#DLM84853), ceases to be eligible to be a member of that group:
 
-Provided that paragraphs (a) to (cb) of this section shall not apply to the notification of any changes in the ownership of any company.
+provided that paragraphs (a) to (cb) shall not apply to the notification of any changes in the ownership of any company.
 
 (2) Any registered person who wishes to change, or to adopt, any trading name used or to be used by the registered person for the purpose of issuing or creating tax invoices and credit and debit notes under this Act, shall notify the Commissioner in writing of—
 
@@ -4294,11 +4289,13 @@ Provided that paragraphs (a) to (cb) of this section shall not apply to the noti
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(c), (ca), and (cb) were substituted, as from 17 March 1988, for the original paragraph (c) (as amended from 3 December 1985 by section 28(a) and (b) Goods and Services Tax Amendment Act 1986 (1986 No 43)) by section [2(4)](../1988/15-goods-and-services-tax-amendment-act-no-2-1988.md#DLM128766) Goods and Services Tax Amendment Act (No 2) 1988 (1988 No 15).
+- Section 53(1)(c): substituted (with effect on 17 March 1988), on 24 March 1988, by [section 2(4)](../1988/15-goods-and-services-tax-amendment-act-no-2-1988.md#DLM128766) of the Goods and Services Tax Amendment Act (No 2) 1988 (1988 No 15).
 - Section 53(1)(c): amended, on 1 October 2007, by [section 294](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370741) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Subsection (1)(cb) was amended, as from 1 April 1991, by section 5(6) Goods and Services Tax Amendment Act 1991 (1991 No 11) by substituting the expression “section 19A” for the expression “section 19(2)”.
-- In the proviso to subsection (1), the expression “(cb)” was substituted, as from 17 March 1988, for the expression “(c)” by section [2(5)](../1988/15-goods-and-services-tax-amendment-act-no-2-1988.md#DLM128766) Goods and Services Tax Amendment Act (No 2) 1988 (1988 No 15).
-- Subsection (2) was inserted, as from 13 March 1992, by section 9 Goods and Services Tax Amendment Act 1992 (1992 No 2).
+- Section 53(1)(ca): inserted (with effect on 17 March 1988), on 24 March 1988, by [section 2(4)](../1988/15-goods-and-services-tax-amendment-act-no-2-1988.md#DLM128766) of the Goods and Services Tax Amendment Act (No 2) 1988 (1988 No 15).
+- Section 53(1)(cb): inserted (with effect on 17 March 1988), on 24 March 1988, by [section 2(4)](../1988/15-goods-and-services-tax-amendment-act-no-2-1988.md#DLM128766) of the Goods and Services Tax Amendment Act (No 2) 1988 (1988 No 15).
+- Section 53(1)(cb): amended, on 1 April 1991, by section 5(6) of the Goods and Services Tax Amendment Act 1991 (1991 No 11).
+- Section 53(1) proviso: amended (with effect on 17 March 1988), on 24 March 1988, by [section 2(5)](../1988/15-goods-and-services-tax-amendment-act-no-2-1988.md#DLM128766) of the Goods and Services Tax Amendment Act (No 2) 1988 (1988 No 15).
+- Section 53(2): added, on 13 March 1992, by section 9 of the Goods and Services Tax Amendment Act 1992 (1992 No 2).
 
 </details>
 
@@ -4318,37 +4315,38 @@ The obligations and liabilities under this Act of any person in respect of anyth
 
 (1) For the purposes of this Act, 2 or more companies (the **companies**) are eligible to be a group of companies at a time if,—
 
-- (a) at the time and under section IC 3 of the Income Tax Act 2007, the companies—
+- (a) at the time and under [section IC 3](../2007/97-income-tax-act-2007.md#DLM1517723) of the Income Tax Act 2007, the companies—
   - (i) are a group of companies:
   - (ii) are part of a group of companies:
-  - (iii) would be a group of companies or part of a group of companies but for 1 or more of the companies being a multi-rate PIE; and
+  - (iii) would be a group of companies or part of a group of companies but for 1 or more of the companies being a multi-rate PIE:
+  - (iv) would be a group of companies or part of a group of companies but for 1 or more of the companies being a listed PIE; and
 - (b) the companies,—
   - (i) at the time, are each a registered person:
   - (ii) in a 12-month period that includes the time, make a total value of taxable supplies to persons other than the companies that is at least 75% of the total value of all supplies made in that period by the companies to persons other than the companies.
 
-(2) Where 2 or more companies apply to be members of a group of companies for the purposes of this section, and the Commissioner is satisfied that they are eligible to be members of a group of companies pursuant to subsection (1) of this section, they shall be members of a group of companies from the beginning of such taxable period as is determined by the Commissioner.
+(2) Where 2 or more companies apply to be members of a group of companies for the purposes of this section, and the Commissioner is satisfied that they are eligible to be members of a group of companies pursuant to subsection (1), they shall be members of a group of companies from the beginning of such taxable period as is determined by the Commissioner.
 
-(3) In any application made under subsection (2) of this section by 2 or more companies—
+(3) In any application made under subsection (2) by 2 or more companies—
 
 - (a) one of the companies shall be nominated to be the representative member; and
 - (b) the company nominated under paragraph (a) must be a registered person.
 
-(4) Where any companies are members of a group of companies, the representative member nominated under subsection (3) of this section may apply to the Commissioner for—
+(4) Where any companies are members of a group of companies, the representative member nominated under subsection (3) may apply to the Commissioner for—
 
 - (a) a further company eligible to be a member of that group of companies to be a member of that group of companies; or
 - (b) one of the members of that group of companies to be excluded from that group of companies; or
-- (c) another member of the group of companies to be nominated as the representative member, and the member nominated under subsection (3) of this section to no longer be the representative member; or
+- (c) another member of the group of companies to be nominated as the representative member, and the member nominated under subsection (3) to no longer be the representative member; or
 - (d) that group of companies to no longer be a group of companies for the purposes of this section,—
 
 and the Commissioner shall grant the application from the beginning of such taxable period as is determined by the Commissioner.
 
 (4AA) *\[Repealed\]*
 
-(4A) The appointment of a **specified agent**, as defined in [section 58(1)](#DLM85203), does not affect the membership of a group of companies.
+(4A) The appointment of a specified agent, as defined in [section 58(1)](#DLM85203), does not affect the membership of a group of companies.
 
 (5) Where any member of a group of companies has ceased to be eligible to be a member of that group, and—
 
-- (a) that member or the representative member of that group of companies notifies the Commissioner of that cessation pursuant to [section 53(1)(d)](#DLM84846) of this Act; or
+- (a) that member or the representative member of that group of companies notifies the Commissioner of that cessation pursuant to [section 53(1)(d)](#DLM84846); or
 - (b) the Commissioner is otherwise satisfied that any member of a group of companies has ceased to be so eligible,—
 
 the Commissioner shall, by notice in writing given to that member or that representative member, terminate that membership from such date as may be specified in the notice.
@@ -4358,20 +4356,20 @@ the Commissioner shall, by notice in writing given to that member or that repres
 (7) Subject to subsection (7B), where any companies are a group of companies for the purposes of this section,—
 
 - (a) any taxable activity carried on by a member of the group shall be deemed to be carried on by the representative member and not to be carried on by any other member of the group; and
-- (b) all members of the group shall have the same taxable period pursuant to [sections 15 to 15E](#DLM83096) of this Act and the same accounting basis pursuant to [section 19](#DLM83446) or section [19A](#DLM83449) of this Act; and
-- (c) subject to paragraphs (db) and (dc) of this subsection, any taxable supply of goods and services by a member of the group to another member of the group may be disregarded; and
+- (b) all members of the group shall have the same taxable period pursuant to [sections 15 to 15E](#DLM83096) and the same accounting basis pursuant to [section 19](#DLM83446) or [section 19A](#DLM83449); and
+- (c) subject to paragraphs (db) and (dc), any taxable supply of goods and services by a member of the group to another member of the group may be disregarded; and
 - (d) any other taxable supply of goods and services by a member of the group shall be deemed to be a taxable supply by the representative member; and
 - (da) any supply of goods and services, other than a taxable supply, made by a member of the group, shall be deemed to be made by the representative member; and
 - (dab) subject to paragraph (c), any supply of goods and services to a member of the group is a supply to the representative member; and
-- (db) to the extent that goods and services acquired or produced or applied by any member of a group for the principal purpose of making taxable supplies are applied by the representative member of that group for a purpose other than that of making taxable supplies, that acquisition or production or application of those goods and services shall, for the purposes of [section 21(1)](#DLM83898) of this Act, be deemed to have been made by the representative member of that group; and
-- (dc) to the extent that goods and services acquired or produced on or after the 1st day of October 1986 by any member of a group other than for the principal purpose of making taxable supplies are applied by the representative member of that group for a purpose of making taxable supplies, that acquisition or production of those goods and services shall, for the purposes of [section 21E](#DLM83938), be deemed to have been made by the representative member of that group; and
+- (db) to the extent that goods and services acquired or produced or applied by any member of a group for the principal purpose of making taxable supplies are applied by the representative member of that group for a purpose other than that of making taxable supplies, that acquisition or production or application of those goods and services shall, for the purposes of [section 21(1)](#DLM83898), be deemed to have been made by the representative member of that group; and
+- (dc) to the extent that goods and services acquired or produced on or after 1 October 1986 by any member of a group other than for the principal purpose of making taxable supplies are applied by the representative member of that group for a purpose of making taxable supplies, that acquisition or production of those goods and services shall, for the purposes of [section 21E](#DLM83938), be deemed to have been made by the representative member of that group; and
 - (e) any input tax paid or payable by a member of the group shall be deemed to be paid or payable by the representative member; and
-- (f) any obligation on any member of the group, other than the representative member, pursuant to [section 16](#DLM83422) of this Act, shall be disregarded:
+- (f) any obligation on any member of the group, other than the representative member, pursuant to [section 16](#DLM83422), shall be disregarded:
 
-Provided that—
+provided that—
 
 - (g) all members of the group shall remain liable jointly and severally for any tax payable by the representative member; and
-- (h) the provisions of [section 24](#DLM83975), [section 75](#DLM85281), and [Part 8](#DLM84823) of this Act shall continue to apply to all such members of the group.
+- (h) the provisions of [section 24](#DLM83975), [section 75](#DLM85281), and [Part 8](#DLM84823) shall continue to apply to all such members of the group.
 
 (7B) Subsection (7), apart from paragraphs (b) and (e) to (h), does not apply to a group of companies in relation to a supply of services that is treated by [section 8(4B)](#DLM82299) as being made in New Zealand.
 
@@ -4379,42 +4377,39 @@ Provided that—
 
 - (a) one of them controls each of the others; or
 - (b) one person controls all of them; or
-- (c) two or more persons carrying on a taxable activity in partnership control all of them,—
+- (c) 2 or more persons carrying on a taxable activity in partnership control all of them,—
 
-the Commissioner may deem those registered persons to be members of a group, and subsections (2) to (7) of this section shall apply as if every reference in the said subsections to a group of companies were a reference to that group, and as if every reference in the said subsections (2) to (7) to companies were a reference to the members of the group.
+the Commissioner may deem those registered persons to be members of a group, and subsections (2) to (7) shall apply as if every reference in the said subsections to a group of companies were a reference to that group, and as if every reference in the said subsections (2) to (7) to companies were a reference to the members of the group.
 
 <details><summary>Amendment history</summary>
 
-- Section 55(1): substituted (with effect from 1 October 2007), on 19 December 2007, by [section 279(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172284) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 55(1): substituted (with effect on 1 October 2007), on 19 December 2007, by [section 279(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172284) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 55(1)(a): amended, on 1 April 2008, by [section 279(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172284) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 55(1)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 55(1)(a)(iii): amended, on 1 April 2010, by [section 713](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401718) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 55(3): substituted, on 1 October 2001, by [section 218(3)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401657) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 55(1)(a)(iii): amended, on 29 August 2011, by [section 242](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819801) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 55(1)(a)(iv): added, on 29 August 2011, by [section 242](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819801) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 55(3): substituted (with effect on 1 October 2001), on 18 December 2006, by [section 218(3)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401657) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 55(4): amended, on 18 December 2006, by [section 218(6)(b)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401657) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Section 55(4): amended, on 1 October 2001, by [section 218(4)(b)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401657) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 55(4)(d): amended, on 18 December 2006, by [section 218(6)(a)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401657) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Section 55(4)(d): amended, on 1 October 2001, by [section 218(4)(a)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401657) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 55(4AA): repealed, on 18 December 2006, by [section 218(7)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401657) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Section 55(4A): inserted, by [section 110(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71247) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 55(5)(a): substituted, on 1 April 1997, by [section 115](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412960) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 55(4A): inserted, on 10 October 2000 (applying on and after 10 October 2000), by [section 110(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71247) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 55(5)(a): substituted, on 23 September 1997, by [section 115](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412960) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 55(7): amended, on 1 January 2005, by [section 164(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232960) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 55(7)(b): amended, on 1 October 2007, by [section 295](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370742) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 55(7)(b): amended, on 1 April 1991, by section 5(7) of the Goods and Services Tax Amendment Act 1991 (1991 No 11).
-- Section 55(7)(b): amended, on 17 March 1988, by [section 2(6)](../1988/15-goods-and-services-tax-amendment-act-no-2-1988.md#DLM128766) of the Goods and Services Tax Amendment Act (No 2) 1988 (1988 No 15).
-- Section 55(7)(c): substituted, on 22 March 1989, by section 10(1) of the Goods and Services Tax Amendment Act 1989 (1989 No 8).
+- Section 55(7)(c): substituted, on 22 March 1989 (applying to supplies made on or after 22 March 1989), by section 10(1) of the Goods and Services Tax Amendment Act 1989 (1989 No 8).
 - Section 55(7)(d): amended, on 1 January 2005, by [section 164(2)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232960) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 55(7)(da): inserted, on 3 December 1985, by section 29(3) of the Goods and Services Act Amendment Act 1986 (1986 No 43).
+- Section 55(7)(da): inserted (with effect on 3 December 1985), on 8 August 1986, by section 29(3) of the Goods and Services Act Amendment Act 1986 (1986 No 43).
 - Section 55(7)(dab): inserted, on 1 January 2005, by [section 164(3)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232960) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 55(7)(db): inserted, on 22 March 1989, by section 10(2) of the Goods and Services Tax Amendment Act 1989 (1989 No 8).
+- Section 55(7)(db): inserted, on 22 March 1989 (applying to supplies made on or after 22 March 1989), by section 10(2) of the Goods and Services Tax Amendment Act 1989 (1989 No 8).
 - Section 55(7)(db): amended, on 25 November 2003, by [section 164(4)(a)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232960) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 55(7)(db): amended, on 25 November 2003, by [section 164(4)(b)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232960) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 55(7)(db): amended, on 25 November 2003, by [section 164(4)(c)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232960) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 55(7)(dc): amended, by [section 110(2)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71247) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 55(7)(dc): inserted, on 22 March 1989, by section 10(2) of the Goods and Services Tax Amendment Act 1989 (1989 No 8).
+- Section 55(7)(dc): inserted, on 22 March 1989 (applying to supplies made on or after 22 March 1989), by section 10(2) of the Goods and Services Tax Amendment Act 1989 (1989 No 8).
 - Section 55(7)(dc): amended, on 25 November 2003, by [section 164(5)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232960) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 55(7)(dc): amended, on 10 October 2000 (applying on and after 10 October 2000), by [section 110(2)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71247) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 55(7B): inserted, on 1 January 2005, by [section 164(6)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232960) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 55(8): amended, on 1 July 1994, by [section 7](../1994/77-goods-and-services-tax-amendment-act-1994.md#DLM333519) of the Goods and Services Tax Amendment Act 1994 (1994 No 77).
-- Section 55(8): amended, on 3 December 1985, by section 29(4) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 55(8): amended (with effect on 1 July 1994), on 14 September 1994, by [section 7](../1994/77-goods-and-services-tax-amendment-act-1994.md#DLM333519) of the Goods and Services Tax Amendment Act 1994 (1994 No 77).
+- Section 55(8): amended (with effect on 3 December 1985), on 8 August 1986, by section 29(4) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 55(8)(c): amended, on 1 August 1990, by [section 14](../1990/64-goods-and-services-tax-amendment-act-1990.md#DLM213015) of the Goods and Services Tax Amendment Act 1990 (1990 No 64).
 
 </details>
@@ -4425,21 +4420,21 @@ the Commissioner may deem those registered persons to be members of a group, and
 
 (1) Where a taxable activity is carried on by any registered person in branches or divisions, that registered person may apply in writing to the Commissioner for any such branch or division to be registered as a separate registered person for the purposes of this Act.
 
-(2) The Commissioner shall, upon application made pursuant to subsection (1) of this section, register any branch or division as a separate registered person if each such branch or division maintains an independent system of accounting and can be separately identified by reference to the nature of the activities carried on or the location of the branch or division, and where any such branch or division is so separately registered, any taxable activity carried on by that branch or division shall, to that extent, be deemed not to be carried on by the registered person first mentioned in subsection (1) of this section.
+(2) The Commissioner shall, upon application made pursuant to subsection (1), register any branch or division as a separate registered person if each such branch or division maintains an independent system of accounting and can be separately identified by reference to the nature of the activities carried on or the location of the branch or division, and where any such branch or division is so separately registered, any taxable activity carried on by that branch or division shall, to that extent, be deemed not to be carried on by the registered person first mentioned in subsection (1).
 
-(3) The registered person first mentioned in subsection (1) of this section may, at any time, apply in writing to the Commissioner for any branch or division separately registered under subsection (2) of this section to cease to be so registered, and the Commissioner shall cancel that separate registration with effect from the last day of the taxable period of the branch or division during which that application was made, and any taxable activity carried on by that branch or division shall thereafter, to that extent, be deemed to be carried on by the registered person first mentioned in subsection (1) of this section.
+(3) The registered person first mentioned in subsection (1) may, at any time, apply in writing to the Commissioner for any branch or division separately registered under subsection (2) to cease to be so registered, and the Commissioner shall cancel that separate registration with effect from the last day of the taxable period of the branch or division during which that application was made, and any taxable activity carried on by that branch or division shall thereafter, to that extent, be deemed to be carried on by the registered person first mentioned in subsection (1).
 
-(4) The Commissioner shall cancel the separate registration of any branch or division on the cancellation of the registration of the registered person first mentioned in subsection (1) of this section.
+(4) The Commissioner shall cancel the separate registration of any branch or division on the cancellation of the registration of the registered person first mentioned in subsection (1).
 
-(5) Where any branch or division separately registered pursuant to this section makes default in doing anything required to be done under this Act, the liability for the doing of that thing shall revert to the registered person first mentioned in subsection (1) of this section.
+(5) Where any branch or division separately registered pursuant to this section makes default in doing anything required to be done under this Act, the liability for the doing of that thing shall revert to the registered person first mentioned in subsection (1).
 
-(6) Notwithstanding the forgoing provisions of this section, for the purposes of [sections 15 to 15E](#DLM83096), [19](#DLM83446), and [19A](#DLM83449) of this Act this section shall be deemed not to have applied, and any placement or direction made pursuant to the said [sections 15 to 15E](#DLM83096), [19](#DLM83446), and [19A](#DLM83449) in respect of the registered person first mentioned in subsection (1) of this section shall, for the purposes of this Act, apply equally to each branch or division separately registered pursuant to this section.
+(6) Notwithstanding the forgoing provisions of this section, for the purposes of [sections 15 to 15E](#DLM83096), [19](#DLM83446), and [19A](#DLM83449) this section shall be deemed not to have applied, and any placement or direction made pursuant to the said sections 15 to 15E, 19, and 19A in respect of the registered person first mentioned in subsection (1) shall, for the purposes of this Act, apply equally to each branch or division separately registered pursuant to this section.
 
 <details><summary>Amendment history</summary>
 
 - Section 56(6): amended, on 1 October 2007, by section 296(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Subsection (6) was amended, as from 17 March 1988, by section [2(7)(b)](../1988/15-goods-and-services-tax-amendment-act-no-2-1988.md#DLM128766) Goods and Services Tax Amendment Act (No 2) 1988 (1988 No 15) by substituting the word “placement” for the word “determination”.
-- In subsection (6) the expression “sections 15, 15A, 19, and 19A” was substituted, as from 1 April 1991, in 2 places for the expression “sections 15, 15A, and 19” (as amended from 17 March 1988 by section [2(7)(a)](../1988/15-goods-and-services-tax-amendment-act-no-2-1988.md#DLM128766) Goods and Services Tax Amendment Act (No 2) 1988 (1988 No 15) by inserting the expression “, 15A,” in both places) by section 5(8) Goods and Services Tax Amendment Act 1991 (1991 No 11).
+- Section 56(6): amended, on 1 April 1991, by section 5(8) of the Goods and Services Tax Amendment Act 1991 (1991 No 11).
+- Section 56(6): amended (with effect on 17 March 1988), on 24 March 1988, by [section 2(7)(b)](../1988/15-goods-and-services-tax-amendment-act-no-2-1988.md#DLM128766) of the Goods and Services Tax Amendment Act (No 2) 1988 (1988 No 15).
 
 </details>
 
@@ -4454,7 +4449,7 @@ the Commissioner may deem those registered persons to be members of a group, and
 - (a) each branch or division is treated as being a separate person; and
 - (b) a branch or division inside New Zealand is treated as being a resident; and
 - (c) a branch or division outside New Zealand is treated as being a non-resident; and
-- (d) an activity earned on by a branch or division is treated as being carried on separately by the branch or division.
+- (d) an activity carried on by a branch or division is treated as being carried on separately by the branch or division.
 
 (3) For the purpose of this section, a head office of a company is a branch or division of the company.
 
@@ -4476,7 +4471,7 @@ the Commissioner may deem those registered persons to be members of a group, and
 
 - (a) the members of that body shall not themselves be registered or liable to be registered under this Act in relation to the carrying on of that taxable activity; and
 - (b) any supply of goods and services made in the course of carrying on that taxable activity shall be deemed for the purposes of this Act to be supplied by that body, and shall be deemed not to be made by any member of that body; and
-- (c) any supply of goods and services to, or acquisition of goods by, any member of that body acting in the capacity as a member of that body and in the course of carrying on that taxable activity, not being a supply to which paragraph (b) of this subsection applies, shall be deemed for the purposes of this Act to be supplied to or acquired by that body, and shall be deemed not to be supplied to or acquired by that member; and
+- (c) any supply of goods and services to, or acquisition of goods by, any member of that body acting in the capacity as a member of that body and in the course of carrying on that taxable activity, not being a supply to which paragraph (b) applies, shall be deemed for the purposes of this Act to be supplied to or acquired by that body, and shall be deemed not to be supplied to or acquired by that member; and
 - (d) that registration shall be in the name of the body, or where that body is the trustees of a trust, in the name of the trust; and
 - (e) subject to subsections (3) to (3B), any change of members of that body shall have no effect for the purposes of this Act.
 
@@ -4488,28 +4483,30 @@ the Commissioner may deem those registered persons to be members of a group, and
 
 (4) For the purposes of this Act, any notice served in accordance with this Act which is addressed to an unincorporated body by the name in which it is registered pursuant to this Act, shall be deemed to be served on that body and on all members of that body.
 
-(5) Subject to subsection (6) of this section, where anything is required to be done pursuant to this Act by or on behalf of an unincorporated body, it shall be the joint and several liability of all the members to do any such thing:
+(5) Subject to subsection (6), where anything is required to be done pursuant to this Act by or on behalf of an unincorporated body, it shall be the joint and several liability of all the members to do any such thing:
 
-Provided that any such thing done by one member shall be sufficient compliance with any such requirement.
+provided that any such thing done by 1 member shall be sufficient compliance with any such requirement.
 
 (6) Notwithstanding anything in this section, but subject to subsections (3) to (3B), where anything is required to be done pursuant to this Act by or on behalf of an unincorporated body, not being a partnership, joint venture, or trustees of a trust, the affairs of which are managed by its members or a committee or committees of its members, it shall be the joint and several responsibility of—
 
 - (a) every member holding office as president, chairman, treasurer, secretary, or any similar office; or
 - (b) in default of any such member, every member holding office as a member of a committee:
 
-Provided that if it is done by any official or committee member, referred to in paragraph (a) or paragraph (b) of this subsection, that shall be sufficient compliance with any such requirement.
+provided that if it is done by any official or committee member, referred to in paragraph (a) or paragraph (b), that shall be sufficient compliance with any such requirement.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was repealed by section [111(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71249) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) with application on 10 October 2000.
-- Subsection (2) was amended by section [111(2)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71249) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) by substituting the words “an unincorporated body” for the words “a body” with application as from 10 October 2000.
-- Subsection (2)(e) was amended by section [111(3)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71249) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) by substituting the words “subsections (3) to (3B)” for the words “subsection (3) of this section” with application as from 10 October 2000.
-- Subsections (3) was substituted, and subsections (3A) and (3b) were inserted, by section [111(4)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71249) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) with application as from 10 October 2000.
-- Subsection (4) was amended by section [111(5)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71249) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) by substituting the words “an unincorporated body” for the words “a body” with application as from 10 October 2000.
-- Subsection (5) was amended by section [111(6)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71249) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) by substituting the words “an unincorporated body” for the words “any body” with application as from 10 October 2000.
-- Subsection (6) was amended, as from 3 December 1985, by section 30 Goods and Services Tax Amendment Act 1986 (1986 No 43) by inserting the words “but subject to subsection (3) of this section”.
-- Subsection (6) was amended by section [111(6)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71249) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) by substituting the words “an unincorporated body” for the words “any body” with application as from 10 October 2000.
-- Subsection (6) was amended by section 111(6) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) by substituting the expression “subsections (3) to (3B)” for the expression “subsection (3) of this section” with application as from 10 October 2000.
+- Section 57(1): repealed, on 10 October 2000 (applying on 10 October 2000), by [section 111(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71249) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 57(2): amended, on 10 October 2000 (applying on and after 10 October 2000), by [section 111(2)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71249) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 57(2)(e): amended, on 10 October 2000 (applying on and after 10 October 2000), by [section 111(3)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71249) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 57(3): substituted, on 10 October 2000 (applying on and after 10 October 2000), by [section 111(4)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71249) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 57(3A): inserted, on 10 October 2000 (applying on and after 10 October 2000), by [section 111(4)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71249) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 57(3B): inserted, on 10 October 2000 (applying on and after 10 October 2000), by [section 111(4)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71249) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 57(4): amended, on 10 October 2000 (applying on and after 10 October 2000), by [section 111(5)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71249) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 57(5): amended, on 10 October 2000 (applying on and after 10 October 2000), by [section 111(6)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71249) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 57(6): amended, on 10 October 2000 (applying on and after 10 October 2000), by [section 111(6)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71249) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 57(6): amended, on 10 October 2000 (applying on and after 10 October 2000), by [section 111(7)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71249) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 57(6): amended (with effect on 3 December 1985), on 8 August 1986, by section 30 of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 
 </details>
 
@@ -4522,7 +4519,7 @@ Provided that if it is done by any official or committee member, referred to in 
 **agency period** means the period beginning on the date on which a person becomes entitled to act as a specified agent carrying on a taxable activity in relation to an incapacitated person and ending on the earlier of—
 
 - (a) the date on which some person other than the incapacitated person or the specified agent is registered in respect of the taxable activity; or
-- (b) the date on which there is no longer a person acting as a specified agent in relation to the incapacitated person.
+- (b) the date on which there is no longer a person acting as a specified agent in relation to the incapacitated person
 
 **incapacitated person** means a registered person who dies, or goes into liquidation or receivership, or becomes bankrupt or incapacitated
 
@@ -4542,15 +4539,15 @@ Provided that if it is done by any official or committee member, referred to in 
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was substituted, as from 14 December 1992, by section 11(1) Goods and Services Tax Amendment Act (No 2) 1992 (1992 No 116).
-- Subsection (1) was amended by section [112(1)(a)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71250) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) by substituting the words “In this section and sections 46 and 55” for the words “In this section,”, with application as from 10 October 2000.
-- Subsection (1) agency period: paragraph (b) of this definition was substituted by section [112(1)(b)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71250) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) with application as from 10 October 2000.
-- Subsection (1A) was inserted, as from 14 December 1992, by section 11(1) Goods and Services Tax Amendment Act (No 2) 1992 (1992 No 116).
-- Subsection (1A) was substituted, by section [112(2)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71250) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) with application as from 10 October 2000.
-- Subsections (1B) and (1CB) were inserted, by section [112(2)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71250) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) with application as from 10 October 2000.
-- Subsection (1C) was amended by section [166(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232963) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) by substituting the expression “section 46(7)” for the expression “section 46(8)” with application to deductions relating to supplies made in taxable periods beginning on or after 1 April 2002.
-- Subsection (1D) was inserted, by section [112(2)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71250) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) with application as from 10 October 2000.
-- Subsection (3) was amended, as from 14 December 1992, by section 11(2) Goods and Services Tax Amendment Act (No 2) 1992 (1992 No 116) by substituting the words “Any person who … of the mortgagor” for the words “Any person carrying on such taxable activity as aforesaid shall, within 21 days of commencing to do so”.
+- Section 58(1): substituted, on 14 December 1992, by section 11(1) of the Goods and Services Tax Amendment Act (No 2) 1992 (1992 No 116).
+- Section 58(1): amended, on 10 October 2000 (applying on and after 10 October 2000), by [section 112(1)(a)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71250) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 58(1) **agency period** paragraph (b): substituted, on 10 October 2000 (applying on and after 10 October 2000), by [section 112(1)(b)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71250) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 58(1A): substituted, on 10 October 2000 (applying on and after 10 October 2000), by [section 112(2)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71250) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 58(1B): inserted, on 10 October 2000 (applying on and after 10 October 2000), by [section 112(2)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71250) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 58(1C): inserted, on 10 October 2000 (applying on and after 10 October 2000), by [section 112(2)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71250) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 58(1C): amended, on 25 November 2003 (applying to deductions relating to supplies made in taxable periods beginning on or after 1 April 2002), by [section 166(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232963) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 58(1D): inserted, on 10 October 2000 (applying on and after 10 October 2000), by [section 112(2)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71250) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 58(3): amended, on 14 December 1992, by section 11(2) of the Goods and Services Tax Amendment Act (No 2) 1992 (1992 No 116).
 
 </details>
 
@@ -4572,27 +4569,27 @@ Provided that if it is done by any official or committee member, referred to in 
 
 (1) Subject to this section, for the purposes of this Act, where an agent makes a supply of goods and services for and on behalf of any other person who is the principal of that agent, that supply shall be deemed to be made by that principal and not by that agent:
 
-Provided that, where that supply is a taxable supply, that agent, being a registered person, may, notwithstanding anything in this Act, issue a tax invoice or a credit note or a debit note in relation to that supply as if that agent had made a taxable supply, and to the extent that that tax invoice or credit note or debit note relates to that supply, that principal shall not also issue, as the case may be, a tax invoice or a credit note or a debit note.
+provided that, where that supply is a taxable supply, that agent, being a registered person, may, notwithstanding anything in this Act, issue a tax invoice or a credit note or a debit note in relation to that supply as if that agent had made a taxable supply, and to the extent that that tax invoice or credit note or debit note relates to that supply, that principal shall not also issue, as the case may be, a tax invoice or a credit note or a debit note.
 
 (2) Subject to this section, for the purposes of this Act, where any registered person makes a taxable supply of goods and services to an agent who is acting on behalf of another person who is the principal for the purposes of that supply, that supply shall be deemed to be made to that principal and not to that agent:
 
-Provided that that agent may nevertheless request that that agent be issued with a tax invoice and that registered person may issue a tax invoice or a credit note or debit note as if the supply were made to that agent.
+provided that that agent may nevertheless request that that agent be issued with a tax invoice and that registered person may issue a tax invoice or a credit note or a debit note as if the supply were made to that agent.
 
-(3) Where a tax invoice or a credit note or debit note in relation to a supply has been issued—
+(3) Where a tax invoice or a credit note or a debit note in relation to a supply has been issued—
 
-- (a) by an agent pursuant to subsection (1) of this section; or
-- (b) to an agent pursuant to subsection (2) of this section,—
+- (a) by an agent pursuant to subsection (1); or
+- (b) to an agent pursuant to subsection (2),—
 
 the agent shall maintain sufficient records to enable the name and address and registration number (if any) of the principal to be ascertained.
 
-(4) For the purposes of subsection (5) of this section, the expression **auctioneer** means a registered person carrying on a taxable activity which comprises or includes the supply by auction of goods as an auctioneer or agent for or on behalf of another person (hereafter in this section referred to as a principal).
+(4) For the purposes of subsection (5), the expression **auctioneer** means a registered person carrying on a taxable activity which comprises or includes the supply by auction of goods as an auctioneer or agent for or on behalf of another person (hereafter in this section referred to as a **principal**).
 
 (5) Notwithstanding anything in the foregoing provisions of this section, where the principal and the auctioneer agree to have a supply by auction of any goods, not being a taxable supply, treated as if that supply had been made by that auctioneer and not by that principal, that supply shall be charged with tax as if it were made by that auctioneer in the course or furtherance of that auctioneer's taxable activity and that auctioneer may—
 
-- (a) recover the amount of tax charged on that supply from that principal as a debt together with the costs of recovery in any Court of competent jurisdiction; or
+- (a) recover the amount of tax charged on that supply from that principal as a debt together with the costs of recovery in any court of competent jurisdiction; or
 - (b) retain or deduct the same out of any money in that auctioneer's hands belonging or payable to that principal.
 
-(6) Notwithstanding anything in subsection (2) of this section, where any registered person makes a taxable supply (not being a supply that is charged with tax at the rate of zero percent pursuant to [section 11](#DLM82734), [11A](#DLM83012), [11AB](#DLM83035) or [11B](#DLM83039)) of goods and services to an agent, being a registered person, who is acting for or on behalf of another person who is the principal for the purposes of that supply, and—
+(6) Notwithstanding anything in subsection (2), where any registered person makes a taxable supply (not being a supply that is charged with tax at the rate of 0% pursuant to [section 11](#DLM82734), [11A](#DLM83012), [11AB](#DLM83035) or [11B](#DLM83039)) of goods and services to an agent, being a registered person, who is acting for or on behalf of another person who is the principal for the purposes of that supply, and—
 
 - (a) that principal is a non-resident and is not a registered person; and
 - (b) that supply is directly in connection with either the exportation, or the arranging thereof, of goods from New Zealand to any country or place outside New Zealand, or the importation, or the arranging thereof, of goods to New Zealand from any country or place outside New Zealand, including, in either case, the transportation of those goods within New Zealand as part of that exportation or, as the case may be, importation,—
@@ -4607,16 +4604,16 @@ this Act shall, where that agent and that principal agree, have effect as if tha
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was substituted, as from 3 December 1985, by section 1 (1) Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Subsection (2) proviso was amended, as from 3 December 1985, by section 31(2)(a) Goods and Services Tax Amendment Act 1986 (1986 No 43) by inserting the words “or credit note or debit note”
-- Subsection (3) was amended, as from 3 December 1985, by section 31(2)(b) Goods and Services Tax Amendment Act 1986 (1986 No 43) by inserting the words “or credit note or debit note”
-- Subsection (6) was inserted, as from 3 December 1985, by section 31(3) Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Subsection (6) was amended, by section [113(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71251) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) by substituting the expression “section 11, 11A or 11B” for the expression “section 11 of this Act”, with application as from 10 October 2000.
-- Subsection (6) was amended, as from 1 July 2003, by section [161](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187124) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) by inserting the expression “, 11AB” after the expression “11A”.
-- Subsection (6)(a) was amended, as from 25 November 2003, by section [167(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232964) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) by substituting the words “a non-resident” for the words “not resident in New Zealand”.
-- Subsection (7) was inserted, by section [113(2)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71251) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) with application as from 10 October 2000.
-- Subsection (7)(a) was amended, as from 25 November 2003, by section [167(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232964) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) by substituting the words “a non-resident” for the words “not resident in New Zealand”.
-- Subsection (7)(b) was amended, as from 25 November 2003, by section [167(2)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232964) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) by substituting the words “a resident” for the words “resident in New Zealand”.
+- Section 60(1): substituted (with effect on 3 December 1985), on 8 August 1986, by section 31(1) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 60(2) proviso: amended (with effect on 3 December 1985), on 8 August 1986, by section 31(2)(a) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 60(3): amended (with effect on 3 December 1985), on 8 August 1986, by section 31(2)(b) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 60(6): added (with effect on 3 December 1985), on 8 August 1986, by section 31(3) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 60(6): amended, on 1 July 2003, by [section 161](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187124) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 60(6): amended, on 10 October 2000 (applying on and after 10 October 2000), by [section 113(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71251) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 60(6)(a): amended, on 25 November 2003, by [section 167(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232964) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 60(7): added, on 10 October 2000 (applying on and after 10 October 2000), by [section 113(2)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71251) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 60(7)(a): amended, on 25 November 2003, by [section 167(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232964) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 60(7)(b): amended, on 25 November 2003, by [section 167(2)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232964) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 
 </details>
 
@@ -4651,22 +4648,20 @@ this Act shall, where that agent and that principal agree, have effect as if tha
 
 #### 61 Liability for tax payable by company left with insufficient assets
 
-Section HD 15 of the Income Tax Act 2007, with any necessary modifications, applies for the purpose of this Act as if the terms **income tax** or **tax** read **goods and services tax**.
+[Section HD 15](../2007/97-income-tax-act-2007.md#DLM1517413) of the Income Tax Act 2007, with any necessary modifications, applies for the purpose of this Act as if the terms income tax or tax read goods and services tax.
 
 <details><summary>Amendment history</summary>
 
-- Section 61 was substituted, by section [114(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71252) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) with application as from 10 October 2000.
-- Section 61: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 61 was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
-- Section 61 was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “Section HK 11 of the Income Tax Act 1994” for the words “Section 276 of the Income Tax Act 1976”.
+- Section 61: substituted, on 10 October 2000 (applying on and after 10 October 2000), by [section 114(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71252) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 61: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
 <a id="DLM85237"></a>
 
-#### 61A Company Amalgamations
+#### 61A Company amalgamations
 
-(1) For the purposes of this section, the terms **amalgamated company**, **amalgamating company**, and **amalgamation** have the same meanings as in section YA 1 of the Income Tax Act 2007.
+(1) For the purposes of this section, the terms **amalgamated company**, **amalgamating company**, and **amalgamation** have the same meanings as in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007.
 
 (2) In any case where—
 
@@ -4679,7 +4674,7 @@ Section HD 15 of the Income Tax Act 2007, with any necessary modifications, appl
 then for the purposes of this Act—
 
 - (d) the amalgamating company shall be deemed not to have made a supply of those goods and services; and
-- (e) except to the extent to which paragraph (f) of this subsection applies, the amalgamated company shall be deemed not to have paid or provided any consideration for the acquisition of those goods and services; and
+- (e) except to the extent to which paragraph (f) applies, the amalgamated company shall be deemed not to have paid or provided any consideration for the acquisition of those goods and services; and
 - (f) [sections 21 to 21H](#DLM83898) shall apply as if the amalgamated company had acquired those goods and services—
   - (i) at the same time; and
   - (ii) with the same purposes; and
@@ -4699,27 +4694,26 @@ then for the purposes of this Act the goods and services shall be deemed to have
 (4) Where—
 
 - (a) an amalgamating company ceases to exist on an amalgamation; and
-- (b) but for this subsection, [section 21I(3)](#DLM83958) or [21I(4)](#DLM83958) would deem the amalgamating company to make a supply on a date after the amalgamation,—
+- (b) but for this subsection, [section 21I(3)](#DLM83958) or 21I(4) would deem the amalgamating company to make a supply on a date after the amalgamation,—
 
 then for the purposes of this Act the supply shall be deemed to be made by the amalgamated company (as if, in any case where the amalgamated company is not at that date a registered person, the amalgamated company were a registered person), and not by the amalgamating company, on that date.
 
 (5) Where—
 
 - (a) an amalgamating company ceases to exist on an amalgamation; and
-- (b) if the amalgamated company were the same person as the amalgamating company, a deduction would have been available to, or tax would have been charged to, the amalgamated company under [section 26](#DLM84318) of this Act,—
+- (b) if the amalgamated company were the same person as the amalgamating company, a deduction would have been available to, or tax would have been charged to, the amalgamated company under [section 26](#DLM84318),—
 
 the deduction shall be available to, or tax will be charged to, the amalgamated company.
 
-(6) Where an amalgamating company ceases to exist on an amalgamation, [section 51(1)(a)](#DLM84824) of this Act shall apply as if all supplies made by the amalgamating company had been made by the amalgamated company.
+(6) Where an amalgamating company ceases to exist on an amalgamation, [section 51(1)(a)](#DLM84824) shall apply as if all supplies made by the amalgamating company had been made by the amalgamated company.
 
 <details><summary>Amendment history</summary>
 
-- Section 61A was inserted, as from 1 July 1994, by section [8](../1994/77-goods-and-services-tax-amendment-act-1994.md#DLM333520) Goods and Services Tax Amendment Act 1994 (1994 No 77).
-- Subsection (1) was substituted, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164).
-- Section 61A(1): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (1) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
-- Subsection (2)(f) was amended by section [115(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71257) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) by substituting the expression “section 21 to 21H” for the expression “section 21 of this Act”, with application as from 10 October 2000
-- Subsection (4)(b) was amended by section [115(2](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71257) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) by substituting the expression “section 21I(3) or 21I(4)” for the expression “subsection (3B) or subsection (4) of section 21 of this Act”, with application as from 10 October 2000
+- Section 61A: inserted (with effect on 1 July 1994), on 14 September 1994, by [section 8](../1994/77-goods-and-services-tax-amendment-act-1994.md#DLM333520) of the Goods and Services Tax Amendment Act 1994 (1994 No 77).
+- Section 61A(1): substituted, on 1 April 1995 (applying with respect to the tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 61A(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 61A(2)(f): amended, on 10 October 2000 (applying on and after 10 October 2000), by [section 115(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71257) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 61A(4)(b): amended, on 10 October 2000 (applying on and after 10 October 2000), by [section 115(2)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71257) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 
 </details>
 
@@ -4729,7 +4723,7 @@ the deduction shall be available to, or tax will be charged to, the amalgamated 
 
 <details><summary>Amendment history</summary>
 
-- Section 61B was repealed, as from 21 December 2004, by section [159](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326459) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 61B: repealed, on 21 December 2004, by [section 159](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326459) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 
 </details>
 
@@ -4741,7 +4735,7 @@ the deduction shall be available to, or tax will be charged to, the amalgamated 
 
 <details><summary>Amendment history</summary>
 
-- Part 10 (comprising sections 62 to 74) was repealed by section [19(1)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393245) Goods and Services Tax Amendment Act 1996 (1996 No 59) with application to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing as from 1 April 1997. *See* section [19(2)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393245) of that Act as to the transitional provisions. See section [1(3)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393224) of that Act as to the application of this amendment in relation to other provisions of this Act.
+- Part 10: repealed, on 26 July 1996 (applying with respect to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing on or after 1 April 1997 (unless necessary for the enforcement of other provisions in this Act)), by [section 19(1)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393245) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
 
 </details>
 
@@ -4751,7 +4745,7 @@ the deduction shall be available to, or tax will be charged to, the amalgamated 
 
 <details><summary>Amendment history</summary>
 
-- Part 10 (comprising sections 62 to 74) was repealed by section [19(1)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393245) Goods and Services Tax Amendment Act 1996 (1996 No 59) with application to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing as from 1 April 1997. *See* section [19(2)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393245) of that Act as to the transitional provisions. See section [1(3)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393224) of that Act as to the application of this amendment in relation to other provisions of this Act.
+- Section 62: repealed, on 26 July 1996 (applying with respect to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing on or after 1 April 1997 (unless necessary for the enforcement of other provisions in this Act)), by [section 19(1)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393245) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
 
 </details>
 
@@ -4763,7 +4757,7 @@ the deduction shall be available to, or tax will be charged to, the amalgamated 
 
 <details><summary>Amendment history</summary>
 
-- Part 10 (comprising sections 62 to 74) was repealed by section [19(1)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393245) Goods and Services Tax Amendment Act 1996 (1996 No 59) with application to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing as from 1 April 1997. *See* section [19(2)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393245) of that Act as to the transitional provisions. See section [1(3)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393224) of that Act as to the application of this amendment in relation to other provisions of this Act.
+- Section 63: repealed, on 26 July 1996 (applying with respect to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing on or after 1 April 1997 (unless necessary for the enforcement of other provisions in this Act)), by [section 19(1)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393245) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
 
 </details>
 
@@ -4775,7 +4769,7 @@ the deduction shall be available to, or tax will be charged to, the amalgamated 
 
 <details><summary>Amendment history</summary>
 
-- Part 10 (comprising sections 62 to 74) was repealed by section [19(1)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393245) Goods and Services Tax Amendment Act 1996 (1996 No 59) with application to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing as from 1 April 1997. *See* section [19(2)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393245) of that Act as to the transitional provisions. See section [1(3)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393224) of that Act as to the application of this amendment in relation to other provisions of this Act.
+- Section 64: repealed, on 26 July 1996 (applying with respect to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing on or after 1 April 1997 (unless necessary for the enforcement of other provisions in this Act)), by [section 19(1)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393245) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
 
 </details>
 
@@ -4787,7 +4781,7 @@ the deduction shall be available to, or tax will be charged to, the amalgamated 
 
 <details><summary>Amendment history</summary>
 
-- Part 10 (comprising sections 62 to 74) was repealed by section [19(1)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393245) Goods and Services Tax Amendment Act 1996 (1996 No 59) with application to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing as from 1 April 1997. *See* section [19(2)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393245) of that Act as to the transitional provisions. See section [1(3)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393224) of that Act as to the application of this amendment in relation to other provisions of this Act.
+- Section 65: repealed, on 26 July 1996 (applying with respect to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing on or after 1 April 1997 (unless necessary for the enforcement of other provisions in this Act)), by [section 19(1)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393245) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
 
 </details>
 
@@ -4799,7 +4793,7 @@ the deduction shall be available to, or tax will be charged to, the amalgamated 
 
 <details><summary>Amendment history</summary>
 
-- Part 10 (comprising sections 62 to 74) was repealed by section [19(1)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393245) Goods and Services Tax Amendment Act 1996 (1996 No 59) with application to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing as from 1 April 1997. *See* section [19(2)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393245) of that Act as to the transitional provisions. See section [1(3)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393224) of that Act as to the application of this amendment in relation to other provisions of this Act.
+- Section 66: repealed, on 26 July 1996 (applying with respect to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing on or after 1 April 1997 (unless necessary for the enforcement of other provisions in this Act)), by [section 19(1)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393245) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
 
 </details>
 
@@ -4811,7 +4805,7 @@ the deduction shall be available to, or tax will be charged to, the amalgamated 
 
 <details><summary>Amendment history</summary>
 
-- Part 10 (comprising sections 62 to 74) was repealed by section [19(1)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393245) Goods and Services Tax Amendment Act 1996 (1996 No 59) with application to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing as from 1 April 1997. *See* section [19(2)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393245) of that Act as to the transitional provisions. See section [1(3)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393224) of that Act as to the application of this amendment in relation to other provisions of this Act.
+- Section 67: repealed, on 26 July 1996 (applying with respect to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing on or after 1 April 1997 (unless necessary for the enforcement of other provisions in this Act)), by [section 19(1)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393245) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
 
 </details>
 
@@ -4823,7 +4817,7 @@ the deduction shall be available to, or tax will be charged to, the amalgamated 
 
 <details><summary>Amendment history</summary>
 
-- Part 10 (comprising sections 62 to 74) was repealed by section [19(1)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393245) Goods and Services Tax Amendment Act 1996 (1996 No 59) with application to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing as from 1 April 1997. *See* section [19(2)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393245) of that Act as to the transitional provisions. See section [1(3)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393224) of that Act as to the application of this amendment in relation to other provisions of this Act.
+- Section 68: repealed, on 26 July 1996 (applying with respect to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing on or after 1 April 1997 (unless necessary for the enforcement of other provisions in this Act)), by [section 19(1)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393245) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
 
 </details>
 
@@ -4835,7 +4829,7 @@ the deduction shall be available to, or tax will be charged to, the amalgamated 
 
 <details><summary>Amendment history</summary>
 
-- Part 10 (comprising sections 62 to 74) was repealed by section [19(1)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393245) Goods and Services Tax Amendment Act 1996 (1996 No 59) with application to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing as from 1 April 1997. *See* section [19(2)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393245) of that Act as to the transitional provisions. See section [1(3)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393224) of that Act as to the application of this amendment in relation to other provisions of this Act.
+- Section 69: repealed, on 26 July 1996 (applying with respect to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing on or after 1 April 1997 (unless necessary for the enforcement of other provisions in this Act)), by [section 19(1)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393245) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
 
 </details>
 
@@ -4847,7 +4841,7 @@ the deduction shall be available to, or tax will be charged to, the amalgamated 
 
 <details><summary>Amendment history</summary>
 
-- Part 10 (comprising sections 62 to 74) was repealed by section [19(1)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393245) Goods and Services Tax Amendment Act 1996 (1996 No 59) with application to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing as from 1 April 1997. *See* section [19(2)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393245) of that Act as to the transitional provisions. See section [1(3)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393224) of that Act as to the application of this amendment in relation to other provisions of this Act.
+- Section 70: repealed, on 26 July 1996 (applying with respect to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing on or after 1 April 1997 (unless necessary for the enforcement of other provisions in this Act)), by [section 19(1)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393245) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
 
 </details>
 
@@ -4859,7 +4853,7 @@ the deduction shall be available to, or tax will be charged to, the amalgamated 
 
 <details><summary>Amendment history</summary>
 
-- Part 10 (comprising sections 62 to 74) was repealed by section [19(1)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393245) Goods and Services Tax Amendment Act 1996 (1996 No 59) with application to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing as from 1 April 1997. *See* section [19(2)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393245) of that Act as to the transitional provisions. See section [1(3)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393224) of that Act as to the application of this amendment in relation to other provisions of this Act.
+- Section 71: repealed, on 26 July 1996 (applying with respect to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing on or after 1 April 1997 (unless necessary for the enforcement of other provisions in this Act)), by [section 19(1)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393245) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
 
 </details>
 
@@ -4871,7 +4865,7 @@ the deduction shall be available to, or tax will be charged to, the amalgamated 
 
 <details><summary>Amendment history</summary>
 
-- Part 10 (comprising sections 62 to 74) was repealed by section [19(1)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393245) Goods and Services Tax Amendment Act 1996 (1996 No 59) with application to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing as from 1 April 1997. *See* section [19(2)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393245) of that Act as to the transitional provisions. See section [1(3)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393224) of that Act as to the application of this amendment in relation to other provisions of this Act.
+- Section 72: repealed, on 26 July 1996 (applying with respect to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing on or after 1 April 1997 (unless necessary for the enforcement of other provisions in this Act)), by [section 19(1)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393245) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
 
 </details>
 
@@ -4883,7 +4877,7 @@ the deduction shall be available to, or tax will be charged to, the amalgamated 
 
 <details><summary>Amendment history</summary>
 
-- Part 10 (comprising sections 62 to 74) was repealed by section [19(1)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393245) Goods and Services Tax Amendment Act 1996 (1996 No 59) with application to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing as from 1 April 1997. *See* section [19(2)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393245) of that Act as to the transitional provisions. See section [1(3)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393224) of that Act as to the application of this amendment in relation to other provisions of this Act.
+- Section 73: repealed, on 26 July 1996 (applying with respect to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing on or after 1 April 1997 (unless necessary for the enforcement of other provisions in this Act)), by [section 19(1)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393245) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
 
 </details>
 
@@ -4895,7 +4889,7 @@ the deduction shall be available to, or tax will be charged to, the amalgamated 
 
 <details><summary>Amendment history</summary>
 
-- Part 10 (comprising sections 62 to 74) was repealed by section [19(1)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393245) Goods and Services Tax Amendment Act 1996 (1996 No 59) with application to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing as from 1 April 1997. *See* section [19(2)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393245) of that Act as to the transitional provisions. See section [1(3)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393224) of that Act as to the application of this amendment in relation to other provisions of this Act.
+- Section 74: repealed, on 26 July 1996 (applying with respect to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing on or after 1 April 1997 (unless necessary for the enforcement of other provisions in this Act)), by [section 19(1)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393245) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
 
 </details>
 
@@ -4911,42 +4905,53 @@ the deduction shall be available to, or tax will be charged to, the amalgamated 
 
 (1) For the purposes of this section, the term **records** includes books of account (whether contained in a manual, mechanical, or electronic format) recording receipts or payments or income or expenditure, and also includes vouchers, bank statements, invoices, tax invoices, credit notes, debit notes, receipts, and such other documents as are necessary to verify the entries in any such books of account.
 
-(2) Without limiting the generality of subsection (1) of this section, the records required to be kept and retained, pursuant to subsection (3) of this section, shall contain—
+(2) Without limiting the generality of subsection (1), the records required to be kept and retained, pursuant to subsection (3), shall contain—
 
 - (a) a record of all goods and services supplied by or to that registered person showing the goods and services, and the suppliers or their agents, in sufficient detail to enable the goods and services, the suppliers, or the agents to be readily identified by the Commissioner, and all invoices, tax invoices, credit notes, and debit notes relating thereto; and
 - (b) the charts and codes of account, the accounting instruction manuals, and the system and programme documentation which describes the accounting system used in each taxable period in the supply of goods and services; and
-- (c) any list required to be prepared in accordance with [section 19B(3)](#DLM83458) or [section 78B(7)](#DLM85512) of this Act.
+- (c) any list required to be prepared in accordance with [section 19B(3)](#DLM83458) or [section 78B(7)](#DLM85512).
 
-(3) Subject to subsections (4) and (5) of this section, every registered person who supplies in New Zealand goods and services shall keep in New Zealand copies of records issued by that registered person, and sufficient records in the English language to enable ready ascertainment by the Commissioner or any officer authorised by the Commissioner in that behalf, of that person's liability to tax and shall retain in New Zealand all such records for a period of at least 7 years after the end of the taxable period to which they relate:
+(3) Subject to subsections (4) and (5), every registered person who supplies in New Zealand goods and services shall keep in New Zealand copies of records issued by that registered person, and sufficient records in the English language to enable ready ascertainment by the Commissioner or any officer authorised by the Commissioner in that behalf, of that person's liability to tax and shall retain in New Zealand all such records for a period of at least 7 years after the end of the taxable period to which they relate:
 
-Provided that the Commissioner may, in the Commissioner's discretion, on application in writing being made to the Commissioner in that behalf, authorise any such registered person, by notification in writing, to keep and retain outside New Zealand or, as the case may be, in a language other than the English language, such of those records as the Commissioner determines.
+provided that the Commissioner may, in the Commissioner's discretion, on application in writing being made to the Commissioner in that behalf, authorise any such registered person, by notification in writing, to keep and retain outside New Zealand or, as the case may be, in a language other than the English language, such of those records as the Commissioner determines.
 
 (3B) For the purposes of [section 11(1)(mb)](#DLM82734), the supplier must maintain sufficient records to enable the following particulars in relation to the supply to be ascertained:
 
 - (a) the name and address of the recipient; and
 - (b) the registration number of the recipient; and
-- (c) a description of land; and
+- (c) a description of the land; and
 - (d) the consideration for the supply.
+
+(3C) Subsections (3D) and (3E) apply when a supply that wholly or partly consists of land is made to a person who is, for the purposes of the supply, an agent acting on behalf of an undisclosed principal.
+
+(3D) The requirements of subsection (3B)(a) and (b) are met if the supplier maintains sufficient records to enable the particulars of the name, address, and registration number of the agent to be ascertained.
+
+(3E) The agent must maintain sufficient records in relation to the undisclosed principal to enable the name, address, and registration number of the principal to be ascertained.
 
 (4) This section shall not require the retention of any records—
 
 - (a) in respect of which the Commissioner has given notice in writing that retention is not required:
 - (b) of a company which has been liquidated.
 
-(5) The Commissioner may, by notice in writing given before the expiry of the 7-year retention period specified in subsection (3) of this section, require a registered person to retain the records specified in that subsection for a further period not exceeding 3 years following the expiry of the 7-year period where—
+(5) The Commissioner may, by notice in writing given before the expiry of the 7-year retention period specified in subsection (3), require a registered person to retain the records specified in that subsection for a further period not exceeding 3 years following the expiry of the 7-year period where—
 
 - (a) the affairs of the registered person are or have been under audit or investigation by the Commissioner; or
 - (b) the Commissioner intends to conduct such an audit or investigation before the expiry of the retention period as so extended, or is actively considering any such audit or investigation.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2)(c) was amended, as from 1 April 1991, by section 5(9) Goods and Services Tax Amendment Act 1991 (1991 No 11) by substituting the expression “section 19B(3)” for the expression “section 19(10)”..
-- Subsection (2)(c) was amended, as from 28 July 1988, by section 4(2) Goods and Services Tax Amendment Act (No 3) 1988 (1988 No 125) by inserting the expression “or section 78B(7)”.
-- Subsection (3) was amended, as from 1 April 1992, by section 10(1)(a) and (b) respectively Goods and Services Tax Amendment Act 1992 (1992 No 2) by substituting the expression “subsections (4) and (5)” for the expression “subsection (4)” and by substituting the expression “7 years” for the expression “10 years”.
-- Subsection (3) was amended, as from 19 December 1989, by section 15 Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152) by inserting the words “copies of records issued by that registered person, and”
+- Section 75(2)(c): amended, on 1 April 1991, by section 5(9) of the Goods and Services Tax Amendment Act 1991 (1991 No 11).
+- Section 75(2)(c): amended, on 28 July 1988, by section 4(2) of the Goods and Services Tax Amendment Act (No 3) 1988 (1988 No 125).
+- Section 75(3): amended, on 1 April 1992, by section 10(1)(a) of the Goods and Services Tax Amendment Act 1992 (1992 No 2).
+- Section 75(3): amended, on 1 April 1992, by section 10(1)(b) of the Goods and Services Tax Amendment Act 1992 (1992 No 2).
+- Section 75(3): amended, on 19 December 1989, by section 15 of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
 - Section 75(3B): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 21(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123477) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Subsection (4)(b) was amended, as from 1 July 1994, by section [9](../1994/77-goods-and-services-tax-amendment-act-1994.md#DLM333521) Goods and Services Amendment Act 1994 (1994 No 77) by substituting the word “liquidated” for the words “wound up and finally dissolved”.
-- Subsection (5) was inserted, as from 1 April 1992, by section 10(2) Goods and Services Tax Amendment Act 1992 (1992 No 2).
+- Section 75(3B)(c): amended (with effect on 1 April 2011), on 29 August 2011 (applying to supplies made on or after 1 April 2011), by [section 243(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819802) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 75(3C): inserted (with effect on 1 April 2011), on 29 August 2011 (applying to supplies made on or after 1 April 2011), by [section 243(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819802) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 75(3D): inserted (with effect on 1 April 2011), on 29 August 2011 (applying to supplies made on or after 1 April 2011), by [section 243(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819802) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 75(3E): inserted (with effect on 1 April 2011), on 29 August 2011 (applying to supplies made on or after 1 April 2011), by [section 243(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819802) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 75(4)(b): amended (with effect on 1 July 1994), on 14 September 1994, by [section 9](../1994/77-goods-and-services-tax-amendment-act-1994.md#DLM333521) of the Goods and Services Amendment Act 1994 (1994 No 77).
+- Section 75(5): added, on 1 April 1992, by section 10(2) of the Goods and Services Tax Amendment Act 1992 (1992 No 2).
 
 </details>
 
@@ -4995,7 +5000,7 @@ Provided that the Commissioner may, in the Commissioner's discretion, on applica
 
 <details><summary>Amendment history</summary>
 
-- Section 76 was substituted, by section [116(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71258) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) with application as from 10 October 2000.
+- Section 76: substituted, on 10 October 2000 (applying on and after 10 October 2000), by [section 116(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71258) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 
 </details>
 
@@ -5003,11 +5008,11 @@ Provided that the Commissioner may, in the Commissioner's discretion, on applica
 
 #### 77 New Zealand currency
 
-For the purposes of this Act, all amounts of money shall be expressed in terms of New Zealand currency, and in any case where and to the extent that such amount is consideration in money for a supply, that amount shall be expressed in terms of New Zealand currency as at the time of that supply.
+For the purposes of this Act, all amounts of money shall be expressed in terms of New Zealand currency, and in any case where and to the extent that any such amount is consideration in money for a supply, that amount shall be expressed in terms of New Zealand currency as at the time of that supply.
 
 <details><summary>Amendment history</summary>
 
-- Section 77 was amended, as from 3 December 1985, by section 33 Goods and Services Tax Amendment Act 1986 (1986 No 43) by inserting the words “, and in any case where and to the extent that such amount is consideration in money for a supply, that amount shall be expressed in terms of New Zealand currency as at the time of that supply”.
+- Section 77: amended (with effect on 3 December 1985), on 8 August 1986, by section 33 of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 
 </details>
 
@@ -5025,20 +5030,20 @@ For the purposes of this Act, all amounts of money shall be expressed in terms o
 - (a) where the alteration in the law renders that supply liable to be charged with tax or increases the amount of any tax charged or chargeable in relation to that supply, the supplier may add to the agreed price in the said agreement or contract the amount of that tax or the increase of that tax; or
 - (b) where the alteration in the law renders that supply exempt from tax or reduces the amount of tax charged or chargeable in relation to that supply, the supplier or the recipient may deduct from the agreed price in the said agreement or contract the amount of that tax or the reduction of that tax:
 
-Provided that this subsection shall not apply where that contract or agreement is entered into after the expiry of the period of 3 months that commences with the coming into force of the alteration in the law:
+provided that this subsection shall not apply where that contract or agreement is entered into after the expiry of the period of 3 months that commences with the coming into force of the alteration in the law:
 
-Provided further that this subsection shall not apply to require a public authority to alter any amount agreed to be paid by the authority in respect of any supply of goods and services where the consideration for that supply is in the nature of a grant or subsidy.
+provided further that this subsection shall not apply to require a public authority to alter any amount agreed to be paid by the authority in respect of any supply of goods and services where the consideration for that supply is in the nature of a grant or subsidy.
 
-(3) Where an alteration in the law is made, any fee, charge, or other amount, prescribed by, or determined pursuant to, any Act or by any regulation (within the meaning of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md)), in respect of any supply of goods and services shall, unless provision to the contrary is contained in that Act or regulation, be deemed to be modified as follows:
+(3) Where an alteration in the law is made, any fee, charge, or other amount, prescribed by, or determined pursuant to, any Act or by any regulation (within the meaning of the Regulations Act 1936), in respect of any supply of goods and services shall, unless provision to the contrary is contained in that Act or regulation, be deemed to be modified as follows:
 
 - (a) where the alteration in the law renders the fee, charge, or other amount prescribed by, or determined pursuant to, that Act or regulation liable to be charged with tax or increases the amount of tax charged or chargeable, the said fee, charge, or other amount so prescribed or determined shall be increased by that amount of tax charged or chargeable; or
-- (b) where the alteration in the law renders the fee, charge, or other amount prescribed, or determined pursuant to, that Act or regulation exempt from tax or reduces the amount of tax charged or chargeable, the said fee, charge, or other amount so prescribed or determined shall be exempted from tax or reduced by the amount of tax no longer charged or chargeable:
+- (b) where the alteration in the law renders the fee, charge, or other amount prescribed by, or determined pursuant to, that Act or regulation exempt from tax or reduces the amount of tax charged or chargeable, the said fee, charge, or other amount so prescribed or determined shall be exempted from tax or reduced by the amount of tax no longer charged or chargeable:
 
-Provided that where any such Act or regulation prescribes or determines either a maximum or a minimum amount in respect of any supply of goods and services, that maximum or, as the case may be, minimum amount shall, for the purposes of any such Act or regulation, be deemed to be increased or, as the case may be, decreased, by the amount of tax charged or, as the case may be, tax no longer charged by virtue of this subsection:
+provided that where any such Act or regulation prescribes or determines either a maximum or a minimum amount in respect of any supply of goods and services, that maximum or, as the case may be, minimum amount shall, for the purposes of any such Act or regulation, be deemed to be increased or, as the case may be, decreased, by the amount of tax charged or, as the case may be, tax no longer charged by virtue of this subsection:
 
-Provided further that this subsection shall not apply to any fee, charge, or other amount prescribed or determined which is required by virtue of that Act or regulation to be paid by any public authority to any person other than a public authority.
+provided further that this subsection shall not apply to any fee, charge, or other amount prescribed or determined which is required by virtue of that Act or regulation to be paid by any public authority to any person other than a public authority.
 
-(4) Where any alteration in the law takes place so as to operate retrospectively from any date, this section shall also apply retrospectively in the same manner and from the same date, and [section 94A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908 shall apply to any money paid by a recipient to a supplier in excess of the amount which by virtue of the application of this section is properly payable in respect of that agreement, contract, Act or regulation, notwithstanding [section 94A(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908.
+(4) Where any alteration in the law takes place so as to operate retrospectively from any date, this section shall also apply retrospectively in the same manner and from the same date, and [section 94A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908 shall apply to any money paid by a recipient to a supplier in excess of the amount which by virtue of the application of this section is properly payable in respect of that agreement, contract, Act or regulation, notwithstanding section 94A(2) of the Judicature Act 1908.
 
 (5) Where any supply is or becomes charged with tax pursuant to this Act, the amount of any increase in consideration in respect of that supply attributable to the tax charged on that supply shall be recoverable by the supplier from the recipient of the taxable supply.
 
@@ -5046,15 +5051,20 @@ Provided further that this subsection shall not apply to any fee, charge, or oth
 
 <details><summary>Amendment history</summary>
 
-- Section 78(2): amended, on 1 October 2010, by [section 52](../2010/27-taxation-budget-measures-act-2010.md#DLM2981094) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Subsection (2) was amended, as from 3 December 1985, by section 34(1)(a) Goods and Services Tax Amendment Act 1986 (1986 No 43) by substituting the words “has, at any time” for the words “, being a registered person, has”.
-- Subsection (2) was amended, as from 3 December 1985, by section 34(1)(b) Goods and Services Tax Amendment Act 1986 (1986 No 43) by substituting the word “where” for the words “it is clear from the terms of the agreement or contract that”.
-- Subsection (2) proviso was inserted, as from 3 December 1985, by section 34(2) Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Subsection (2) first and second provisos were substituted, as from 23 March 1989, by section [20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/13-finance-act-1989.md) Finance Act 1989 (1989 No 13).
-- In subsection (3) the Acts and Regulations Publication Act 1989 was substituted for the repealed Regulations Act 1936. In 3 places, the words “, or determined pursuant to,” were inserted, as from 3 December 1985, by section 34(3)(a) Goods and Services Tax Amendment Act 1986 (1986 No 43). In paragraphs (a) and (b) the words “or determined” were inserted, as from 3 December 1985, by section 34(3)(b) of that Act. The provisos were inserted by section 34(4) of that Act.
+- Section 78(2): amended, on 20 May 2010, by [section 52](../2010/27-taxation-budget-measures-act-2010.md#DLM2981094) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section 78(2): amended (with effect on 3 December 1985), on 8 August 1986, by section 34(1)(a) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 78(2) first proviso: substituted, on 23 March 1989, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/13-finance-act-1989.md) of the Finance Act 1989 (1989 No 13).
+- Section 78(2) second proviso: added, on 23 March 1989, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/13-finance-act-1989.md) of the Finance Act 1989 (1989 No 13).
+- Section 78(3): amended (with effect on 3 December 1985), on 8 August 1986, by section 34(3)(a) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 78(3) first proviso: added (with effect on 3 December 1985), on 8 August 1986, by section 34(4) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 78(3) second proviso: added (with effect on 3 December 1985), on 8 August 1986, by section 34(4) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 78(3) second proviso: amended (with effect on 1 October 2010), on 21 December 2010, by [section 22](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425502) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Subsection (5) was substituted, as from 3 December 1985, by section 34(5) Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Subsection (6) was inserted, as from 25 November 2003, by section [168](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232965) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 78(3)(a): amended (with effect on 3 December 1985), on 8 August 1986, by section 34(3)(a) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 78(3)(a): amended (with effect on 3 December 1985), on 8 August 1986, by section 34(3)(b) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 78(3)(b): amended (with effect on 3 December 1985), on 8 August 1986, by section 34(3)(a) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 78(3)(b): amended (with effect on 3 December 1985), on 8 August 1986, by section 34(3)(b) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 78(5): substituted (with effect on 3 December 1985), on 8 August 1986, by section 34(5) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 78(6): added, on 25 November 2003, by [section 168](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232965) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 
 </details>
 
@@ -5157,18 +5167,18 @@ Provided further that this subsection shall not apply to any fee, charge, or oth
 
 #### 78A Returns to be furnished in 2 parts for taxable period in which change in rate of tax occurs
 
-(1) Where there is a change in the rate of tax imposed by [section 8](#DLM82299) of this Act, every registered person who does not have a taxable period beginning on the same day as the date on which the new rate comes into force (other than a person with a taxable period commencing within 7 days before or after the day immediately preceding that date who furnishes returns in accordance with subsection (5) of this section) shall furnish to the Commissioner a return in 2 parts for the taxable period in which the new rate comes into force, comprising—
+(1) Where there is a change in the rate of tax imposed by [section 8](#DLM82299), every registered person who does not have a taxable period beginning on the same day as the date on which the new rate comes into force (other than a person with a taxable period commencing within 7 days before or after the day immediately preceding that date who furnishes returns in accordance with subsection (5)) shall furnish to the Commissioner a return in 2 parts for the taxable period in which the new rate comes into force, comprising—
 
-- (a) a [Part 1](#DLM81044) return, covering the period beginning on the first day of the person's taxable period and ending with the day immediately preceding the date on which the new rate comes into force; and
-- (b) a [Part 2](#DLM82298) return, covering the period beginning on the date on which the new rate comes into force and ending with the last day of the person's taxable period.
+- (a) a Part 1 return, covering the period beginning on the first day of the person's taxable period and ending with the day immediately preceding the date on which the new rate comes into force; and
+- (b) a Part 2 return, covering the period beginning on the date on which the new rate comes into force and ending with the last day of the person's taxable period.
 
 (2) Each such part shall be furnished in a form or forms prescribed by the Commissioner, and the 2 parts shall together be deemed to form a single return.
 
-(3) If the 2 parts are furnished separately, the Commissioner shall be deemed for the purposes of [section 46](#DLM84577) of this Act not to have received the return until the date on which the later furnished of the 2 parts is received by the Commissioner.
+(3) If the 2 parts are furnished separately, the Commissioner shall be deemed for the purposes of [section 46](#DLM84577) not to have received the return until the date on which the later furnished of the 2 parts is received by the Commissioner.
 
-(4) Every person, whether registered or not, who is required to make a return pursuant to [section 16(4)](#DLM83422) of this Act in respect of any period in which a new rate of tax comes into force shall (except where the new rate comes into force on the first day of that period) furnish a return in 2 parts in accordance with this section, as if the period for which the return is required to be made were a taxable period.
+(4) Every person, whether registered or not, who is required to make a return pursuant to [section 16(4)](#DLM83422) in respect of any period in which a new rate of tax comes into force shall (except where the new rate comes into force on the first day of that period) furnish a return in 2 parts in accordance with this section, as if the period for which the return is required to be made were a taxable period.
 
-(5) Any registered person who, pursuant to a determination to the Commissioner under [section 15E](#DLM83421) of this Act, has a taxable period that ends within 7 days before or after the day immediately preceding the date on which a new rate of tax comes into force may, upon written notification to the Commissioner, disregard that determination in relation to the 2 taxable periods that, but for that determination, would have—
+(5) Any registered person who, pursuant to a determination of the Commissioner under [section 15E](#DLM83421), has a taxable period that ends within 7 days before or after the day immediately preceding the date on which a new rate of tax comes into force may, upon written notification to the Commissioner, disregard that determination in relation to the 2 taxable periods that, but for that determination, would have—
 
 - (a) ended with the day immediately preceding the date on which the new rate comes into force; or
 - (b) commenced with the day on which the new tax rate comes into force;—
@@ -5180,10 +5190,10 @@ and where a person so notifies the Commissioner, that person shall accordingly f
 
 <details><summary>Amendment history</summary>
 
-- Sections 78A and 78B were inserted, as from 28 July 1988, by section 4(1) Goods and Services Tax Amendment Act (No 3) 1988 (1988 No 125).
-- In subsection (1) the words “(other than a … this section)” were inserted, as from 23 March 1989, by section [21(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/13-finance-act-1989.md) Finance Act 1989 (1989 No 13).
-- Subsection (4) was amended, as from 31 March 2007, by section [297(1)(a)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370744) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting “section 16(4)” for “section 16(2)” with application for taxable periods ending as from 31 March 2007.
-- Subsection (5) was inserted, as from 23 March 1989, by section [21(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/13-finance-act-1989.md) of the Finance Act 1989 (1989 No 13).
+- Section 78A: inserted, on 28 July 1988, by section 4(1) of the Goods and Services Tax Amendment Act (No 3) 1988 (1988 No 125).
+- Section 78A(1): amended, on 23 March 1989, by [section 21(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/13-finance-act-1989.md) of the Finance Act 1989 (1989 No 13).
+- Section 78A(4): amended, on 31 March 2007 (applying for taxable periods ending on or after 31 March 2007), by [section 297(1)(a)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370744) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 78A(5): added, on 23 March 1989, by [section 21(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/13-finance-act-1989.md) of the Finance Act 1989 (1989 No 13).
 - Section 78A(5): amended, on 1 April 2008, by [section 297(1)(b)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370744) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 
 </details>
@@ -5192,18 +5202,18 @@ and where a person so notifies the Commissioner, that person shall accordingly f
 
 #### 78B Adjustments to tax payable for persons furnishing returns following change in rate of tax
 
-(1) Where there is a change in the rate of tax imposed by [section 8](#DLM82299) of this Act,—
+(1) Where there is a change in the rate of tax imposed by [section 8](#DLM82299),—
 
 - (a) any payments that are made or received by a registered person on or after the date on which the new rate comes into force, to the extent that—
-  - (i) any such payment is made or received in respect of any qualifying supply referred to in subsection (2A)(a) of this section by a registered person who, as at that date, is required to account for tax payable on a payments basis; or
-  - (ii) any such payment is made in respect of any qualifying supply of secondhand goods referred to in subsection (2A)(b) of this section by a registered person who, as at that date, is required to account for tax payable on an invoice basis; or
-  - (iii) any such payment is made in respect of any qualifying supply referred to in subsection (2A)(aa) of this section by a registered person who, as at that date, is required to account for tax payable on a hybrid basis,—
+  - (i) any such payment is made or received in respect of any qualifying supply referred to in subsection (2A)(a) by a registered person who, as at that date, is required to account for tax payable on a payments basis; or
+  - (ii) any such payment is made in respect of any qualifying supply of secondhand goods referred to in subsection (2A)(b) by a registered person who, as at that date, is required to account for tax payable on an invoice basis; or
+  - (ii) any such payment is made in respect of any qualifying supply referred to in subsection (2A)(aa) by a registered person who, as at that date, is required to account for tax payable on a hybrid basis,—
 
   shall be deemed, notwithstanding any other provision of this Act, to be consideration for a supply made or received by that registered person on or after the date on which the new rate of tax comes into force, and the amount of any input tax or output tax in respect of any such supply shall accordingly be determined on the basis of the new rate of tax; but
 
-- (b) the amount of tax payable under [section 20](#DLM83479) of this Act by any registered person referred to in paragraph (a) of this subsection who makes or receives a qualifying supply shall be adjusted by an amount calculated in accordance with this section.
+- (b) the amount of tax payable under [section 20](#DLM83479) by any registered person referred to in paragraph (a) who makes or receives a qualifying supply shall be adjusted by an amount calculated in accordance with this section.
 
-(2) Where subsection (1)(b) of this section requires an adjustment to be made of the amount of tax payable by a registered person,—
+(2) Where subsection (1)(b) requires an adjustment to be made of the amount of tax payable by a registered person,—
 
 - (a) the calculation of the adjustment shall be recorded in a form prescribed by the Commissioner; and
 - (b) *\[Repealed\]*
@@ -5213,12 +5223,12 @@ and where a person so notifies the Commissioner, that person shall accordingly f
 - (a) in relation to a person who, as at the date on which the new rate of tax comes into force, is required to account for tax payable on a payments basis,—
   - (i) any taxable supply made by the registered person; or
   - (ii) any taxable supply made to the registered person; or
-  - (iii) any supply made to the registered person that is a supply of secondhand goods to which [section 3A(1)(c)](#DLM81865) of the **input tax** definition applies; or
-  - (iv) any supply made by the registered person that is a specified supply within the meaning of [section 86](#DLM85578) of this Act; and
+  - (iii) any supply made to the registered person that is a supply of secondhand goods to which [section 3A(1)(c)](#DLM81865) of the input tax definition applies; or
+  - (iv) any supply made by the registered person that is a specified supply within the meaning of [section 86](#DLM85578); and
 - (aa) in relation to a person who, as at the date on which the new rate of tax comes into force, is required to account for tax payable on a hybrid basis,—
   - (ia) any supply that is made by the registered person as a private training establishment granted registration by the Qualifications Authority under [section 236](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 and for which consideration is held in trust on the day before that date, if the registered person includes such supplies in the form referred to in subsection (2); or
   - (i) any taxable supply made to the registered person; or
-  - (ii) any supply made to the registered person that is a supply of secondhand goods to which [section 3A(1)(c)](#DLM81865) of the **input tax** definition applies; and
+  - (ii) any supply made to the registered person that is a supply of secondhand goods to which [section 3A(1)(c)](#DLM81865) of the input tax definition applies; and
 - (b) in relation to a person who, as at the date on which the new rate of tax comes into force, is required to account for tax payable on an invoice basis,—
   - (i) any supply made by the registered person as a private training establishment granted registration by the Qualifications Authority under [section 236](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 and for which consideration is held in trust on the day before that date, if the registered person includes such supplies in the form referred to in subsection (2); or
   - (ii) any supply made to the registered person that is a supply of secondhand goods to which [section 3A(1)(c)](#DLM81865) applies,—
@@ -5229,15 +5239,15 @@ to the extent that—
   - (i) remains unpaid; and
   - (ii) has not been written off by the registered person as a bad debt; and
 - (d) the supply is not required to be taken into account (otherwise than pursuant to this section) in calculating the tax payable by the registered person in respect of—
-  - (i) that part of the taxable period in which the new rate of tax comes into force that is required by [section 78A](#DLM85507) of this Act to be covered by a [Part 1](#DLM81044) return; or
+  - (i) that part of the taxable period in which the new rate of tax comes into force that is required by [section 78A](#DLM85507) to be covered by a Part 1 return; or
   - (ii) any other taxable period ending before the new rate of tax comes into force; and
 - (e) the supply is not charged with tax at—
-  - (i) the rate of zero percent; or
+  - (i) the rate of 0%; or
   - (ii) a rate that is unaffected by the change to [section 8](#DLM82299); and
 - (f) the supply, in the case of a supply made to the registered person, is a supply in respect of which—
-  - (i) a tax invoice or debit note or credit note has been provided in accordance with [sections 24](#DLM83975) and [25](#DLM83995) of this Act and is held by that registered person at the time the prescribed form is furnished in accordance with subsection (2) of this section; or
-  - (ii) a tax invoice is not required to be issued pursuant to [section 24(5)](#DLM83975) or section 24(6) of this Act, or a debit note or credit note is not required to be issued pursuant to [section 25](#DLM83995) of this Act; or
-  - (iii) sufficient records are maintained as required pursuant to [section 24(7)](#DLM83975) of this Act, where the supply is a supply of secondhand goods to which that section relates.
+  - (i) a tax invoice or debit note or credit note has been provided in accordance with [sections 24](#DLM83975) and [25](#DLM83995) and is held by that registered person at the time the prescribed form is furnished in accordance with subsection (2); or
+  - (ii) a tax invoice is not required to be issued pursuant to [section 24(5)](#DLM83975) or section 24(6), or a debit note or credit note is not required to be issued pursuant to [section 25](#DLM83995); or
+  - (iii) sufficient records are maintained as required pursuant to [section 24(7)](#DLM83975), where the supply is a supply of secondhand goods to which that section relates.
 
 (2B) For the purposes of this section, a taxable supply made by a registered person on or after the date on which the new rate of tax comes into force is treated as being made before that date if—
 
@@ -5249,12 +5259,12 @@ to the extent that—
 
 - (a) first determine the amount of consideration payable by the registered person on qualifying supplies made to the registered person:
 - (b) subtract the amount of the consideration payable to the registered person on qualifying supplies made by the registered person:
-- (c) multiply the resulting total by an amount equal to the old tax fraction subtracted from the new tax fraction (as respectively calculated in accordance with [section 2](#DLM81045) of this Act immediately before and immediately after the new rate of tax comes into force).
+- (c) multiply the resulting total by an amount equal to the old tax fraction subtracted from the new tax fraction (as respectively calculated in accordance with [section 2](#DLM81045) immediately before and immediately after the new rate of tax comes into force).
 
 (4) Where the amount of any adjustment calculated in accordance with this section is a positive amount, that amount shall, in relation to the registered person, be deemed to be output tax attributable to the taxable period for,––
 
-- (a) the person's part 1 return furnished under [section 78A](#DLM85507) of this Act; or
-- (b) the return for the taxable period ending with the day preceding the date on which the new rate of tax comes into force, if the person is not required to furnish a part 1 return.
+- (a) the person's Part 1 return furnished under [section 78A](#DLM85507); or
+- (b) the return for the taxable period ending with the day preceding the date on which the new rate of tax comes into force, if the person is not required to furnish a Part 1 return.
 
 (5) Where the amount so calculated is a negative amount, that amount shall be a credit to the registered person, and—
 
@@ -5262,26 +5272,26 @@ to the extent that—
 - (b) to the extent that it cannot be so set off, shall be set off against any amount of tax payable by the registered person in respect of the taxable period in which the new rate comes into force; and
 - (c) to the extent that it cannot be so set off, refunded to the person, subject to [section 46(6)](#DLM84577).
 
-(6) Subject to subsections (6A) and (6B) of this section, where a registered person who has made an adjustment pursuant to this section subsequently writes off as a bad debt any amount that was consideration for a qualifying supply,—
+(6) Subject to subsections (6A) and (6B), where a registered person who has made an adjustment pursuant to this section subsequently writes off as a bad debt any amount that was consideration for a qualifying supply,—
 
-- (a) the registered person shall make an adjustment of an amount equal to the amount written off as a bad debt, multiplied by an amount equal to the old tax fraction subtracted from the new tax fraction (as referred to in subsection (3)(c) of this section); and
+- (a) the registered person shall make an adjustment of an amount equal to the amount written off as a bad debt, multiplied by an amount equal to the old tax fraction subtracted from the new tax fraction (as referred to in subsection (3)(c)); and
 - (b) the amount of that adjustment shall, in the taxable period in which the amount is written off, be deemed to be—
   - (i) output tax where the amount of the adjustment is a positive amount; and
   - (ii) input tax where the amount of the adjustment is a negative amount.
 
 (6A) Where—
 
-- (a) at any time after the new rate of tax comes into force, a registered person has been directed by the Commissioner pursuant to [section 19](#DLM83446) or [section 19A](#DLM83449) of this Act to change from an invoice basis or a hybrid basis to a payments basis of accounting; and
+- (a) at any time after the new rate of tax comes into force, a registered person has been directed by the Commissioner pursuant to [section 19](#DLM83446) or [section 19A](#DLM83449) to change from an invoice basis or a hybrid basis to a payments basis of accounting; and
 - (b) that registered person subsequently writes off as a bad debt any amount that would have been consideration for a qualifying supply if that registered person had in fact been on the payments basis of accounting as at the date on which the new rate of tax came into force,—
 
-that registered person shall, for the purposes of subsection (6) of this section, be deemed, in respect of such amounts written off as a bad debt, to have made an adjustment pursuant to subsection (1) of this section.
+that registered person shall, for the purposes of subsection (6), be deemed, in respect of such amounts written off as a bad debt, to have made an adjustment pursuant to subsection (1).
 
 (6B) Where—
 
-- (a) at any time after the new rate of tax comes into force, any registered person has been directed by the Commissioner pursuant to [section 19](#DLM83446) or [section 19A](#DLM83449) of this Act to change from a payments basis to an invoice basis or a hybrid basis of accounting; and
+- (a) at any time after the new rate of tax comes into force, any registered person has been directed by the Commissioner pursuant to [section 19](#DLM83446) or [section 19A](#DLM83449) to change from a payments basis to an invoice basis or a hybrid basis of accounting; and
 - (b) that registered person subsequently writes off as a bad debt any amount that was consideration for a qualifying supply,—
 
-that registered person shall, for the purposes of subsection (6) of this section, be deemed, in respect of such amounts written off as a bad debt, to have not made an adjustment pursuant to subsection (1) of this section.
+that registered person shall, for the purposes of subsection (6), be deemed, in respect of such amounts written off as a bad debt, to have not made an adjustment pursuant to subsection (1).
 
 (7) For the purposes of this section, a registered person shall, in respect of all qualifying supplies made by or to that person, prepare—
 
@@ -5290,30 +5300,33 @@ that registered person shall, for the purposes of subsection (6) of this section
 
 <details><summary>Amendment history</summary>
 
-- Sections 78A and 78B were inserted, as from 28 July 1988, by section 4(1) Goods and Services Tax Amendment Act (No 3) 1988 (1988 No 125).
+- Section 78B: inserted, on 28 July 1988, by section 4(1) of the Goods and Services Tax Amendment Act (No 3) 1988 (1988 No 125).
 - Section 78B heading: amended, on 7 September 2010, by [section 194(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186468) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Subsection (1) was substituted, as from 13 July 1989, by section [22(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/13-finance-act-1989.md) Finance Act 1989 (1989 No 51).
-- Subsection (1)(a) was amended, as from 1 April 1991, by section 6(1)(a) Goods and Services Tax Amendment Act 1991 (1991 No 11) by substituting the words “basis; or” for the word “basis,—”
-- Subsection (1)(a)(iii) was inserted, , as from 1 April 1991, by section 6(1)(b) Goods and Services Tax Amendment Act 1991 (1991 No 11).
-- Subsection (2) was substituted, as from 13 July 1989, by section [22(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/13-finance-act-1989.md) Finance Act 1989 (1989 No 13).
-- Section 78B(2)(b): repealed, on 1 October 2010, by [section 53(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981095) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Subsection (2A) was inserted, as from 13 July 1989, by section [22(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/13-finance-act-1989.md) Finance Act 1989 (1989 No 51).
-- Subsection (2A)(aa) was inserted, as from 1 April 1991, by section 6(2) Goods and Services Tax Amendment Act 1991 (1991 No 11).
+- Section 78B(1): substituted, on 23 March 1989, by [section 22(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/13-finance-act-1989.md) of the Finance Act 1989 (1989 No 13).
+- Section 78B(1)(a)(ii): amended, on 1 April 1991, by section 6(1)(a) of the Goods and Services Tax Amendment Act 1991 (1991 No 11).
+- Section 78B(1)(a) second subparagraph (ii): added, on 1 April 1991, by section 6(1)(b) of the Goods and Services Tax Amendment Act 1991 (1991 No 11).
+- Section 78B(2): substituted, on 23 March 1989, by [section 22(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/13-finance-act-1989.md) of the Finance Act 1989 (1989 No 13).
+- Section 78B(2)(b): repealed, on 20 May 2010, by [section 53(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981095) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section 78B(2A): inserted, on 23 March 1989, by [section 22(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/13-finance-act-1989.md) of the Finance Act 1989 (1989 No 13).
+- Section 78B(2A)(a)(iii): amended, on 10 October 2000 (applying on and after 10 October 2000), by [section 117(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71264) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 78B(2A)(aa): inserted, on 1 April 1991, by section 6(2) of the Goods and Services Tax Amendment Act 1991 (1991 No 11).
 - Section 78B(2A)(aa)(ia): inserted, on 7 September 2010, by [section 194(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186468) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Subsection (2A)(a)(iii), (2A)(aa)(ii), and (2A)(b) was amended, by section [117(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71264) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) by substituting the words “section 3A(1)(c) of the **input tax** definition applies” for the words “paragraph (c) of the definition of the term **input tax** in section 2(1) of this Act applies”, with application as from 10 October 2000.
+- Section 78B(2A)(aa)(ii): amended, on 10 October 2000 (applying on and after 10 October 2000), by [section 117(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71264) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 78B(2A)(b): substituted, on 7 September 2010, by [section 194(3)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186468) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 78B(2A)(e): substituted, on 7 September 2010, by [section 194(4)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186468) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 78B(2B): inserted, on 7 September 2010, by [section 194(5)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186468) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section 78B(4): amended, on 1 October 2010, by [section 53(2)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981095) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Subsection (4) was amended, as from 13 July 1989, by section [22(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/13-finance-act-1989.md) Finance Act 1989 (1989 No 51) by substituting the expression “subsection (2)(b)” for the expression “subsection (1)(c)”.
-- Section 78B(4)(a): added, on 1 October 2010, by [section 53(2)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981095) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section 78B(4)(b): added, on 1 October 2010, by [section 53(2)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981095) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section 78B(5): amended, on 1 October 2010, by [section 53(3)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981095) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section 78B(5)(c): substituted, on 1 October 2010, by [section 53(3)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981095) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Subsection (6) was amended, as from 1 July 1989, by section 16(2) Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152) by inserting the words “subject to … this section”.
-- Subsections (6A) and (6B) were inserted, as from 1 July 1989, by section 16(1) Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
-- Subsection (6A) was amended, as from 1 April 1991, by section 6(3)(a) and (b) Goods and Services Tax Amendment Act 1991 (1991 No 11) by inserting the words “or section 19A” and “or a hybrid basis”.
-- Subsection (6B)(a) was amended, as from 1 April 1991, by section 6(4)(a) and (b) Goods and Services Tax Amendment Act 1991 (1991 No 11) by inserting the words “or section 19A” and “or a hybrid basis”.
+- Section 78B(4): amended, on 20 May 2010, by [section 53(2)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981095) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section 78B(4)(a): added, on 20 May 2010, by [section 53(2)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981095) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section 78B(4)(b): added, on 20 May 2010, by [section 53(2)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981095) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section 78B(5): amended, on 20 May 2010, by [section 53(3)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981095) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section 78B(5)(c): substituted, on 20 May 2010, by [section 53(3)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981095) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section 78B(6): amended (with effect on 1 July 1989), on 19 December 1989, by section 16(2) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
+- Section 78B(6A): inserted (with effect on 1 July 1989), on 19 December 1989, by section 16(1) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
+- Section 78B(6A)(a): amended, on 1 April 1991, by section 6(3)(a) of the Goods and Services Tax Amendment Act 1991 (1991 No 11).
+- Section 78B(6A)(a): amended, on 1 April 1991, by section 6(3)(b) of the Goods and Services Tax Amendment Act 1991 (1991 No 11).
+- Section 78B(6B): inserted (with effect on 1 July 1989), on 19 December 1989, by section 16(1) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
+- Section 78B(6B)(a): amended, on 1 April 1991, by section 6(4)(a) of the Goods and Services Tax Amendment Act 1991 (1991 No 11).
+- Section 78B(6B)(a): amended, on 1 April 1991, by section 6(4)(b) of the Goods and Services Tax Amendment Act 1991 (1991 No 11).
 
 </details>
 
@@ -5321,44 +5334,44 @@ that registered person shall, for the purposes of subsection (6) of this section
 
 #### 78BA Adjustments to tax payable in relation to credit and debit notes following change in rate of tax
 
-(1) Subject to subsection (6) of [section 78B](#DLM85512) of this Act, where—
+(1) Subject to subsection (6) of [section 78B](#DLM85512), where—
 
-- (a) there is a change in the rate of tax imposed by [section 8](#DLM82299) of this Act; and
-- (b) any registered person (being a supplier) has made an adjustment pursuant to [section 78B](#DLM85512) of this Act in respect of any qualifying supply made by that person; and
-- (c) that registered person subsequently issues a debit note or credit note (in accordance with [section 25](#DLM83995) of this Act) in respect of a qualifying supply made for which payment has not been received as at the time of the issue of that debit note or credit note,—
+- (a) there is a change in the rate of tax imposed by [section 8](#DLM82299); and
+- (b) any registered person (being a supplier) has made an adjustment pursuant to [section 78B](#DLM85512) in respect of any qualifying supply made by that person; and
+- (c) that registered person subsequently issues a debit note or credit note (in accordance with [section 25](#DLM83995)) in respect of a qualifying supply made for which payment has not been received as at the time of the issue of that debit note or credit note,—
 
-that registered person shall, in the taxable period in which the debit note or credit note is issued, adjust the amount of tax payable under [section 20](#DLM83479) of this Act by an amount calculated in accordance with this section.
+that registered person shall, in the taxable period in which the debit note or credit note is issued, adjust the amount of tax payable under [section 20](#DLM83479) by an amount calculated in accordance with this section.
 
 (2) Where—
 
-- (a) there is a change in the rate of tax imposed by [section 8](#DLM82299) of this Act; and
-- (b) any registered person (being a recipient) has made an adjustment pursuant to [section 78B](#DLM85512) of this Act in respect of any qualifying supply received by that person; and
+- (a) there is a change in the rate of tax imposed by [section 8](#DLM82299); and
+- (b) any registered person (being a recipient) has made an adjustment pursuant to [section 78B](#DLM85512) in respect of any qualifying supply received by that person; and
 - (c) that registered person has subsequently, in respect of any qualifying supply,—
   - (i) been issued with a debit note or credit note; or
   - (ii) received written or other notice, or otherwise knows that any tax invoice held is incorrect,—
 
   for which payment has not been made as at the time of the receipt of that debit note or credit note, or other notice, or knowledge,—
 
-that registered person shall, in the taxable period in which the debit note or credit note or other notice or knowledge was received, adjust the amount of tax payable under [section 20](#DLM83479) of this Act by an amount calculated in accordance with this section.
+that registered person shall, in the taxable period in which the debit note or credit note or other notice or knowledge was received, adjust the amount of tax payable under [section 20](#DLM83479) by an amount calculated in accordance with this section.
 
 (3) The adjustment required by this section shall be calculated as follows:
 
 - (a) subtract from the amount of consideration originally payable to, or, as the case may be, by that registered person the amount of consideration that is now payable to, or, as the case may be, by that registered person:
-- (b) multiply the resulting total by an amount equal to the old tax fraction subtracted from the new tax fraction (as respectively calculated in accordance with [section 2](#DLM81045) of this Act immediately before and immediately after the new rate of tax comes into force).
+- (b) multiply the resulting total by an amount equal to the old tax fraction subtracted from the new tax fraction (as respectively calculated in accordance with [section 2](#DLM81045) immediately before and immediately after the new rate of tax comes into force).
 
-(4) For the purposes of subsection (1) of this section, the amount of the adjustment pursuant to this section shall be deemed to be—
+(4) For the purposes of subsection (1), the amount of the adjustment pursuant to this section shall be deemed to be—
 
 - (a) output tax where the amount of the adjustment is a positive amount; and
 - (b) input tax where the amount of the adjustment is a negative amount.
 
-(5) For the purposes of subsection (2) of this section, the amount of the adjustment pursuant to this section shall be deemed to be—
+(5) For the purposes of subsection (2), the amount of the adjustment pursuant to this section shall be deemed to be—
 
 - (a) output tax where the amount of the adjustment is a negative amount; and
 - (b) input tax where the amount of the adjustment is a positive amount.
 
 <details><summary>Amendment history</summary>
 
-- Section 78BA was inserted, as from 1 July 1989, by section 17(1) Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
+- Section 78BA: inserted (with effect on 1 July 1989), on 19 December 1989, by section 17(1) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
 
 </details>
 
@@ -5368,35 +5381,36 @@ that registered person shall, in the taxable period in which the debit note or c
 
 (1) Where—
 
-- (a) there is a change in the rate of tax imposed by [section 8](#DLM82299) of this Act; and
-- (b) a registered person is required pursuant to [section 78A](#DLM85507) of this Act to furnish both a [Part 1](#DLM81044) return and a [Part 2](#DLM82298) return for any taxable period during which the new rate of tax comes into force; and
-- (c) the Commissioner has during that taxable period, at any time before the date on which the new rate of tax comes into force, pursuant to [section 19](#DLM83446) or [section 19A](#DLM83449) of this Act directed the person to change—
-  - (i) from an invoice basis to a payments basis or a hybrid basis; or
+- (a) there is a change in the rate of tax imposed by [section 8](#DLM82299); and
+- (b) a registered person is required pursuant to [section 78A](#DLM85507) to furnish both a Part 1 return and a Part 2 return for any taxable period during which the new rate of tax comes into force; and
+- (c) the Commissioner has during that taxable period, at any time before the date on which the new rate of tax comes into force, pursuant to [section 19](#DLM83446) or [section 19A](#DLM83449) directed the person to change—
+  - (i) from an invoice basis to a payments or a hybrid basis; or
   - (ii) from a payments basis to an invoice or a hybrid basis; or
   - (iii) from a hybrid basis to an invoice or a payments basis—
 
-the provisions of [sections 19 to 19C](#DLM83446) of this Act (except [section 19B(2)](#DLM83458)) shall have effect in respect of that registered person as if each of the periods for which a [Part 1](#DLM81044) return or a [Part 2](#DLM82298) return is required to be made were a separate taxable period, and the Commissioner's direction shall have effect from the commencement of the period for which a [Part 2](#DLM82298) return is required to be furnished.
+the provisions of [sections 19 to 19C](#DLM83446) (except [section 19B(2)](#DLM83458)) shall have effect in respect of that registered person as if each of the periods for which a Part 1 return or a Part 2 return is required to be made were a separate taxable period, and the Commissioner's direction shall have effect from the commencement of the period for which a Part 2 return is required to be furnished.
 
-(2) Where the Commissioner directs a change in accounting basis for any registered person pursuant to [section 19](#DLM83446) or [section 19A](#DLM83449) of this Act at any time after a new rate of tax comes into force,—
+(2) Where the Commissioner directs a change in accounting basis for any registered person pursuant to [section 19](#DLM83446) or [section 19A](#DLM83449) at any time after a new rate of tax comes into force,—
 
-- (a) for the purpose of determining under [section 19C](#DLM83461) of this Act the amount of any input tax deducted and output tax accounted for, and any input tax that would have been deducted and output tax that would have been accounted for if the person had been accounting for tax payable on a different basis,—
-  - (i) the amount of any such input tax in respect of any taxable supply, or any supply of secondhand goods to which [section 3A(1)(c)](#DLM81865) of the **input tax** definition applies, shall be deemed to be an amount equal to the new tax fraction (being the tax fraction as calculated in accordance with [section 2](#DLM81045) of this Act immediately after the coming into force of the new rate of tax) of the consideration in money for the supply or for the secondhand goods; and
+- (a) for the purpose of determining under [section 19C](#DLM83461) the amount of any input tax deducted and output tax accounted for, and any input tax that would have been deducted and output tax that would have been accounted for if the person had been accounting for tax payable on a different basis,—
+  - (i) the amount of any such input tax in respect of any taxable supply, or any supply of secondhand goods to which [section 3A(1)(c)](#DLM81865) of the input tax definition applies, shall be deemed to be an amount equal to the new tax fraction (being the tax fraction as calculated in accordance with [section 2](#DLM81045) immediately after the coming into force of the new rate of tax) of the consideration in money for the supply or for the secondhand goods; and
   - (ii) the amount of any such output tax in respect of any taxable supply shall be deemed to be an amount equal to that new tax fraction of the consideration in money for the supply,—
 
   notwithstanding that the supply may have occurred during any taxable period or part of a taxable period occurring before the date on which the new rate came into force; and
 
-- (b) for the purpose of determining the amount of any such input or output tax deducted or accounted for, or that would have been deducted or accounted for, no account shall be taken of the amount of any adjustment under [section 78B](#DLM85512) of this Act; and
+- (b) for the purpose of determining the amount of any such input or output tax deducted or accounted for, or that would have been deducted or accounted for, no account shall be taken of the amount of any adjustment under [section 78B](#DLM85512); and
 - (c) any payments that are made or received by that registered person after that change in accounting basis shall be deemed, notwithstanding any other provision of this Act, to be consideration for a supply made or received by that registered person on or after the date on which the new rate of tax comes into force, and the amount of any input tax or output tax in respect of any such supply shall accordingly be determined on the basis of the new rate of tax.
 
 <details><summary>Amendment history</summary>
 
-- Sections 78C and 78D were inserted, as from 23 March 1989, by section [23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/13-finance-act-1989.md) Finance Act 1989 (1989 No 13).
-- Subsection (1)(c) was substituted, as from 1 April 1991, by section 7(1) Goods and Services Tax Amendment Act 1991 (1991 No 11). The words “sections 19 to 19C … 19B(2))” were substituted, as from 1 April 1991, for the words “section 19 of this Act (except subsection (5) of that section)” by section 7(2)(a) of that Act.
-- Subsection (2) was amended, as from 1 April 1991, by section 7(2)(b) Goods and Services Tax Amendment Act 1991 (1991 No 11) by inserting the words “or section 19A”.
-- Subsection (2)(a) was amended, as from 1 April 1991, by section 7(2)(c) Goods and Services Tax Amendment Act 1991 (1991 No 11) by substituting the words “under section 19C” for the former words.
-- Subsection (2)(a)(i) was amended, by section [118(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71265) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) by substituting the words “section 3A(1)(c) of the **input tax** definition applies” for the words “paragraph (c) of the definition of the term **input tax** in section 2(1) of this Act”, with application as from 10 October 2000.
-- Subsection (2)(b) was amended, as from 1 July 1989, by section 18(1) Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152) by substituting the words “Act; and” for the word “Act”.
-- Subsection (2)(c) was inserted, as from 1 July 1989, by section 18(2) Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
+- Section 78C: inserted, on 23 March 1989, by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/13-finance-act-1989.md) of the Finance Act 1989 (1989 No 13).
+- Section 78C(1): amended, on 1 April 1991, by section 7(2)(a) of the Goods and Services Tax Amendment Act 1991 (1991 No 11).
+- Section 78C(1)(c): substituted, on 1 April 1991, by section 7(1) of the Goods and Services Tax Amendment Act 1991 (1991 No 11).
+- Section 78C(2): amended, on 1 April 1991, by section 7(2)(b) of the Goods and Services Tax Amendment Act 1991 (1991 No 11).
+- Section 78C(2)(a): amended, on 1 April 1991, by section 7(2)(c) of the Goods and Services Tax Amendment Act 1991 (1991 No 11).
+- Section 78C(2)(a)(i): amended, on 10 October 2000 (applying on and after 10 October 2000), by [section 118(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71265) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 78C(2)(b): amended (with effect on 1 July 1989), on 19 December 1989, by section 18(1) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
+- Section 78C(2)(c): added (with effect on 1 July 1989), on 19 December 1989, by section 18(2) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
 
 </details>
 
@@ -5411,7 +5425,7 @@ Except as otherwise expressly provided in any enactment, the repeal or amendment
 
 <details><summary>Amendment history</summary>
 
-- Sections 78C and 78D were inserted, as from 23 March 1989, by section [23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/13-finance-act-1989.md) Finance Act 1989 (1989 No 13).
+- Section 78D: inserted, on 23 March 1989, by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/13-finance-act-1989.md) of the Finance Act 1989 (1989 No 13).
 
 </details>
 
@@ -5421,16 +5435,18 @@ Except as otherwise expressly provided in any enactment, the repeal or amendment
 
 Where—
 
-- (a) a supplier and a recipient have agreed in writing that a supply is the supply of a going concern, and the supplier has accordingly treated the supply as being chargeable with tax at the rate of zero percent under [section 11(1)(m)](#DLM82734) of this Act; and
-- (b) the contract or agreement for the supply contains no provision for an increase to the agreed price arising in the event that the supply is not a supply that comes within the provisions of [section 11(1)(m)](#DLM82734), or does not otherwise contemplate or provide for the consequences if tax is not chargeable at the rate of zero percent; and
+- (a) a supplier and a recipient have agreed in writing that a supply is the supply of a going concern, and the supplier has accordingly treated the supply as being chargeable with tax at the rate of 0% under [section 11(1)(m)](#DLM82734); and
+- (b) the contract or agreement for the supply contains no provision for an increase to the agreed price arising in the event that the supply is not a supply that comes within the provisions of [section 11(1)(m)](#DLM82734), or does not otherwise contemplate or provide for the consequences if tax is not chargeable at the rate of 0%; and
 - (c) the supply does not come within the provisions of [section 11(1)(m)](#DLM82734),—
 
-the supplier may increase the consideration for the supply by an amount equal to the agreed price in the contract or agreement multiplied by a percentage equal to the percentage specified in [section 8(1)](#DLM82299) of this Act applicable to that supply.
+the supplier may increase the consideration for the supply by an amount equal to the agreed price in the contract or agreement multiplied by a percentage equal to the percentage specified in [section 8(1)](#DLM82299) applicable to that supply.
 
 <details><summary>Amendment history</summary>
 
-- Section 78E was substituted by section [6(1)](../1995/75-goods-and-services-tax-amendment-act-no-2-1995.md#DLM371280) Goods and Services Tax Amendment Act (No 2) 1995 (1995 No 75) with application to supplies made under a contract or agreement entered into as from 10 April 1995.
-- Section 78E was amended, by section [119(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71266) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) by substituting the expression “section 11(1)(m)” for the expression “section 11(1)(c) of this Act”, wherever it occurred, with application as from 10 October 2000.
+- Section 78E: substituted, on 12 December 1995 (applying with respect to supplies made under a contract or agreement entered into on or after 10 April 1995), by [section 6(1)](../1995/75-goods-and-services-tax-amendment-act-no-2-1995.md#DLM371280) of the Goods and Services Tax Amendment Act (No 2) 1995 (1995 No 75).
+- Section 78E(a): amended, on 10 October 2000 (applying on and after 10 October 2000), by [section 119(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71266) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 78E(b): amended, on 10 October 2000 (applying on and after 10 October 2000), by [section 119(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71266) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 78E(c): amended, on 10 October 2000 (applying on and after 10 October 2000), by [section 119(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71266) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 
 </details>
 
@@ -5446,15 +5462,28 @@ the supplier may increase the consideration for the supply by an amount equal to
 - (b) they are acquiring the goods with the intention of using them for making taxable supplies; and
 - (c) they do not intend to use the land as a principal place of residence for them or a person associated with them under [section 2A(1)(c)](#DLM81798).
 
+(2B) For the purposes of subsection (2)(a), a recipient who is a registered person, or who expects to be a registered person, must provide their registration number to the supplier at or before the date of settlement.
+
 (3) The supplier may rely on the information provided by the recipient in determining the tax treatment of the supply.
 
 (4) For the purposes of [section 5(2)](#DLM81877), the statement referred to in subsection (2) must be provided to the second person referred to in section 5(2).
 
 (5) For the purposes of [section 60B](#DLM3645112) and a transaction that wholly or partly consists of land, subsection (2) is modified in relation to the nominated person so that the information provided by the recipient relates to their expectation of the nominated person's circumstances.
 
+(6) When a supply is made to a person who is, for the purposes of the supply, an agent acting on behalf of an undisclosed principal, the requirements of subsection (2) are met if the agent provides a statement in writing to the supplier as to whether, at the date of settlement, the principal as recipient—
+
+- (a) is, or expects to be, a registered person; and
+- (b) is acquiring the goods or services with the intention of using them for making taxable supplies; and
+- (c) does not intend to use the land as a principal place of residence for them or a person associated with them under [section 2A(1)(c)](#DLM81798).
+
+(7) When a supply is made to a person who is, for the purposes of the supply, an agent acting on behalf of an undisclosed principal, the agent must provide their registration number to the supplier at or before the date of settlement.
+
 <details><summary>Amendment history</summary>
 
 - Section 78F: inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 24(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123478) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 78F(2B): inserted, on 29 August 2011, by [section 244(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819803) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 78F(6): added (with effect on 1 April 2011), on 29 August 2011 (applying to supplies made on or after 1 April 2011), by [section 244(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819803) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 78F(7): added (with effect on 1 April 2011), on 29 August 2011 (applying to supplies made on or after 1 April 2011), by [section 244(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819803) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
 </details>
 
@@ -5465,18 +5494,18 @@ the supplier may increase the consideration for the supply by an amount equal to
 (1) No obligation as to secrecy or other restriction upon the disclosure of information imposed by any enactment or otherwise shall prevent either—
 
 - (a) the Commissioner of Inland Revenue or any officer authorised in that behalf; and
-- (b) the Chief Executive of the New Zealand Customs Service or any officer of Customs authorised in that behalf,—
+- (b) the chief executive of the New Zealand Customs Service or any officer of Customs authorised in that behalf,—
 
 from disclosing to each other information obtained for revenue-gathering purposes and which is required to be disclosed by the persons authorised by this subsection for the same purpose to give effect to the provisions of this Act.
 
-(2) Information obtained pursuant to subsection (1) of this section shall not be disclosed except—
+(2) Information obtained pursuant to subsection (1) shall not be disclosed except—
 
 - (a) to the persons authorised under that subsection; or
 - (b) for the purpose of any proceedings connected with a matter in relation to which those persons so authorised perform their duties.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(b) was amended, as from 1 October 1996, by section [289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) Customs and Excise Act 1996 (1996 No 27) by substituting the words “The Chief Executive of the New Zealand Customs Service” for the words “The Comptroller of Customs”
+- Section 79(1)(b): amended, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
 
 </details>
 
@@ -5486,7 +5515,7 @@ from disclosing to each other information obtained for revenue-gathering purpose
 
 <details><summary>Amendment history</summary>
 
-- Section 80 was repealed, as from 21 December 2004, by section [160](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326460) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 80: repealed, on 21 December 2004, by [section 160](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326460) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 
 </details>
 
@@ -5498,7 +5527,7 @@ from disclosing to each other information obtained for revenue-gathering purpose
 
 <details><summary>Amendment history</summary>
 
-- Section 81 was repealed, as from 21 December 2004, by section [161](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326461) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 81: repealed, on 21 December 2004, by [section 161](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326461) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 
 </details>
 
@@ -5514,7 +5543,7 @@ from disclosing to each other information obtained for revenue-gathering purpose
 
 <details><summary>Amendment history</summary>
 
-- Section 82 was repealed, by section [120(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71267) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) with application on 10 October 2000.
+- Section 82: repealed, on 10 October 2000 (applying on 10 October 2000), by [section 120(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71267) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 
 </details>
 
@@ -5526,7 +5555,7 @@ from disclosing to each other information obtained for revenue-gathering purpose
 
 <details><summary>Amendment history</summary>
 
-- Section 83 was repealed, by section [121(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71268) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) with application on 10 October 2000.
+- Section 83: repealed, on 10 October 2000 (applying on 10 October 2000), by [section 121(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71268) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 
 </details>
 
@@ -5536,7 +5565,7 @@ from disclosing to each other information obtained for revenue-gathering purpose
 
 #### 84 Supplies prior to 1 October 1986
 
-(1) For the purposes of this Part of this Act, the expression **time of performance** means,—
+(1) For the purposes of this Part, the expression **time of performance** means,—
 
 - (a) in relation to a supply of goods,—
   - (i) where the goods are to be removed, the time of the removal:
@@ -5551,44 +5580,48 @@ from disclosing to each other information obtained for revenue-gathering purpose
 - (b) any payment is due, or may be made; or
 - (c) the contract or agreement is in force, or enforceable, or will have effect,—
 
-those services shall for the purposes of subsection (1)(b) of this section be deemed to be performed by that registered person continuously and uniformly during the whole of that period or those periods.
+those services shall for the purposes of subsection (1)(b) be deemed to be performed by that registered person continuously and uniformly during the whole of that period or those periods.
 
-(1B) Where any services are supplied pursuant to any contract, agreement, or enactment which provides that any right is to be granted or exerciseable by an individual for a period which will end with the termination of the life of that individual, and where that contract, agreement, or enactment provides for a single non-refundable payment as consideration for the granting or exercising of that right, those services shall, for the purposes of subsection (1)(b) of this section, be deemed to have been performed at the earlier of the time that that right is granted by the supplier or first becomes exerciseable.
+(1B) Where any services are supplied pursuant to any contract, agreement, or enactment which provides that any right is to be granted or exerciseable by an individual for a period which will end with the termination of the life of that individual, and where that contract, agreement, or enactment provides for a single non-refundable payment as consideration for the granting or exercising of that right, those services shall, for the purposes of subsection (1)(b), be deemed to have been performed at the earlier of the time that that right is granted by the supplier or first becomes exerciseable.
 
-(2) Notwithstanding anything in this Act, for the purposes of subsection (1) of this section, goods supplied under an agreement to hire as defined in [section 9(3)(c)](#DLM82419) of this Act shall be deemed to be a supply of services.
+(2) Notwithstanding anything in this Act, for the purposes of subsection (1), goods supplied under an agreement to hire as defined in [section 9(3)(c)](#DLM82419) shall be deemed to be a supply of services.
 
-(3) Subject to subsection (4) of this section and notwithstanding anything in [section 9](#DLM82419) or [sections 21 to 21H](#DLM83898), where, and to the extent that, the time of performance of any supply of goods and services—
+(3) Subject to subsection (4) and notwithstanding anything in [section 9](#DLM82419) or [sections 21 to 21H](#DLM83898), where, and to the extent that, the time of performance of any supply of goods and services—
 
-- (a) is before the 1st day of October 1986, and that supply would, but for this section, be deemed by [section 9](#DLM82419) or [sections 21 to 21H](#DLM83898) to take place on or after the 1st day of October 1986, and the value of that supply is ascertainable, that time of performance shall, for the purposes of this Act, be the time when the supply of those goods and services is deemed to take place:
-- (b) is on or after the 1st day of October 1986, and that supply would, but for this section, be deemed by [section 9](#DLM82419) or [sections 21 to 21H](#DLM83898) to take place before the 1st day of October 1986,—
-  - (i) that time of performance shall, for the purposes of [section 8](#DLM82299) of this Act, be the time when the supply of those goods and services is deemed to take place; and
-  - (ii) the time when the supply of those goods and services is made shall, for the purposes of [section 20](#DLM83479) of this Act, be deemed to be the 1st day of October 1986; and
-  - (iii) for the purposes of [sections 20(3)(b)(i)](#DLM83479) and 20(4)(b)(i) of this Act, where and to the extent that any payment has been made or, as the case may be, received in respect of that supply before the 1st day of October 1986, that payment shall be deemed to have been made or, as the case may be, received on the 1st day of October 1986.
+- (a) is before 1 October 1986, and that supply would, but for this section, be deemed by [section 9](#DLM82419) or [sections 21 to 21H](#DLM83898) to take place on or after 1 October 1986, and the value of that supply is ascertainable, that time of performance shall, for the purposes of this Act, be the time when the supply of those goods and services is deemed to take place:
+- (b) is on or after 1 October 1986, and that supply would, but for this section, be deemed by [section 9](#DLM82419) or [sections 21 to 21H](#DLM83898) to take place before 1 October 1986,—
+  - (i) that time of performance shall, for the purposes of [section 8](#DLM82299), be the time when the supply of those goods and services is deemed to take place; and
+  - (ii) the time when the supply of those goods and services is made shall, for the purposes of [section 20](#DLM83479), be deemed to be 1 October 1986; and
+  - (iii) for the purposes of [sections 20(3)(b)(i)](#DLM83479) and 20(4)(b)(i), where and to the extent that any payment has been made or, as the case may be, received in respect of that supply before 1 October 1986, that payment shall be deemed to have been made or, as the case may be, received on 1 October 1986.
 
-(4) Notwithstanding anything in subsection (3) of this section, where and to the extent that any supply of goods is the construction, major reconstruction, manufacture, or extension of a building or a civil engineering work by the supplier, and the goods—
+(4) Notwithstanding anything in subsection (3), where and to the extent that any supply of goods is the construction, major reconstruction, manufacture, or extension of a buiding or a civil engineering work by the supplier, and the goods,—
 
-- (a) are sold pursuant to any written contract entered into before the 1st day of October 1986; and
-- (b) are made available to the recipient on or after the 1st day of October 1986,—
+- (a) are sold pursuant to any written contract entered into before 1 October 1986; and
+- (b) are made available to the recipient on or after 1 October 1986,—
 
-the value of all work and materials permanently incorporated in or affixed on the site of the building or civil engineering work pursuant to that contract shall be determined as at the close of the 30th day of September 1986, and—
+the value of all work and materials permanently incorporated in or affixed on the site of the building or civil engineering work pursuant to that contract shall be determined as at the close of 30 September 1986, and—
 
-- (c) to the extent that the aggregate of the consideration in money for all supplies in respect of the sale of those goods which, pursuant to [section 9(1)](#DLM82419) or section 9(3)(aa)(ii) of this Act, took place before the 1st day of October 1986, exceeds that value, the amount of that excess shall be deemed to be consideration in money for a taxable supply made by that supplier on the 1st day of October 1986 and charged with tax pursuant to [section 8(1)](#DLM82299) of this Act:
-- (d) to the extent that that value exceeds the aggregate of the consideration in money for all supplies in respect of the sale of those goods which, pursuant to [section 9(1)](#DLM82419) or section 9(3)(aa)(ii) of this Act, took place before the 1st day of October 1986, the consideration in money for the first supply in respect of the sale of those goods which, pursuant to section 9(1) or section 9(3)(aa)(ii) of this Act, takes place on or after the 1st day of October 1986 shall be deemed to be reduced by the amount of that excess:
+- (c) to the extent that the aggregate of the consideration in money for all supplies in respect of the sale of those goods which, pursuant to [section 9(1)](#DLM82419) or section 9(3)(aa)(ii), took place before 1 October 1986, exceeds that value, the amount of that excess shall be deemed to be consideration in money for a taxable supply made by that supplier on 1 October 1986 and charged with tax pursuant to [section 8(1)](#DLM82299):
+- (d) to the extent that that value exceeds the aggregate of the consideration in money for all supplies in respect of the sale of those goods which, pursuant to [section 9(1)](#DLM82419) or section 9(3)(aa)(ii), took place before 1 October 1986, the consideration in money for the first supply in respect of the sale of those goods which, pursuant to section 9(1) or section 9(3)(aa)(ii), takes place on or after 1 October 1986 shall be deemed to be reduced by the amount of that excess:
 
-Provided that any part of the amount of that excess remaining, in any case where that consideration is reduced to nil as a result of the application of this paragraph, shall be carried forward and the consideration for any subsequent such supply shall be deemed to be reduced to that extent, and so on.:
+provided that any part of the amount of that excess remaining, in any case where that consideration is reduced to nil as a result of the application of this paragraph, shall be carried forward and the consideration for any subsequent such supply shall be deemed to be reduced to that extent, and so on:
 
-Provided that this subsection shall only apply to the extent that that value has been determined on or before the 1st day of December 1986 in a manner acceptable to the Commissioner by a competent independent valuer, or by any other competent valuer that the Commissioner may, in the Commissioner's discretion approve:
+provided that this subsection shall only apply to the extent that that value has been determined on or before 1 December 1986 in a manner acceptable to the Commissioner by a competent independent valuer, or by any other competent valuer that the Commissioner may, in the Commissioner's discretion, approve:
 
-Provided further that where any such supply is made to a registered person, exclusively for the purposes of making taxable supplies, the first proviso to this subsection shall not apply.
+provided further that where any such supply is made to a registered person, exclusively for the purposes of making taxable supplies, the first proviso to this subsection shall not apply.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(a)(ia) was inserted, as from 3 December 1985, by section 36(1) Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Subsections (1A) and (1B) were inserted, as from 3 December 1985, by section 36(2) Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Subsection (3) was amended, as from 3 December 1985, by section 36(4) Goods and Services Tax Amendment Act 1986 (1986 No 43) by inserting the words “Subject to subsection (4) of this section and”.
-- Subsection (3) was amended, by section [122(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71269) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) by substituting the expression “sections 21 to 21H” for the expression “section 21 of this Act”, in all places where it occurs, with application as from 10 October 2000.
-- Subsection (3)(b)(iii) was substituted, as from 3 December 1985, by section 36(3) Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Subsection (4) was substituted (except for the provisos), as from 3 December 1985, by section 36(5) Goods and Services Tax Amendment Act 1986 (1986 No 43). In the first proviso, the words “, or by any other competent valuer that the Commissioner may, in the Commissioner's discretion approve” were inserted, as from 3 December 1985, by section 36(6) Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 84(1)(a)(ia): inserted (with effect on 3 December 1985), on 8 August 1986, by section 36(1) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 84(1A): inserted (with effect on 3 December 1985), on 8 August 1986, by section 36(2) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 84(1B): inserted (with effect on 3 December 1985), on 8 August 1986, by section 36(2) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 84(3): amended, on 10 October 2000 (applying on and after 10 October 2000), by [section 122(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71269) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 84(3): amended (with effect on 3 December 1985), on 8 August 1986, by section 36(4) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 84(3)(a): amended, on 10 October 2000 (applying on and after 10 October 2000), by [section 122(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71269) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 84(3)(b): amended, on 10 October 2000 (applying on and after 10 October 2000), by [section 122(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71269) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 84(3)(b)(iii): substituted (with effect on 3 December 1985), on 8 August 1986, by section 36(3) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 84(4): amended (with effect on 3 December 1985), on 8 August 1986, by section 36(5) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 84(4) first proviso: amended (with effect on 3 December 1985), on 8 August 1986, by section 36(6) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 
 </details>
 
@@ -5614,10 +5647,10 @@ Provided further that where any such supply is made to a registered person, excl
 
 <details><summary>Amendment history</summary>
 
-- Section 84B was inserted, as from 25 November 2003, by section [169](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232966) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Subsection (2) was amended, as from 21 December 2004, by section [162(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326462) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the words “the services are performed” for the words “given by section 9 or sections 21 to 21H”.
-- Subsection (3) was amended, as from 21 December 2004, by section [162(2)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326462) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by omitting the words “the time given by”.
-- Subsection (3)(a) was amended, as from 21 December 2004, by section [162(3)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326462) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the words “the time the services are performed” for the words “section 9 or sections 21 to 21H”.
+- Section 84B: inserted, on 25 November 2003, by [section 169](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232966) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 84B(2): amended, on 21 December 2004, by [section 162(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326462) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 84B(3): amended, on 21 December 2004, by [section 162(2)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326462) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 84B(3)(a): amended, on 21 December 2004, by [section 162(3)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326462) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 
 </details>
 
@@ -5627,26 +5660,30 @@ Provided further that where any such supply is made to a registered person, excl
 
 (1) For the purposes of this section,—
 
-**non-reviewable contract** in relation to any supply, means any written contract, or any agreement entered into pursuant to an enactment, for the supply of goods and services where—
+**non-reviewable contract**, in relation to any supply, means any written contract, or any agreement entered into pursuant to an enactment, for the supply of goods and services where—
 
 - (a) those goods and services are specifically identified in the contract or, as the case may be, agreement; and
 - (b) the consideration in money for that supply is specified in the contract or, as the case may be, agreement either by reference to an amount of money or by way of a formula; and
-- (c) the contract or, as the case may be, agreement contains no provision for, and does not otherwise contemplate, any change to that consideration arising either directly or indirectly from the imposition of the goods and services tax; but does not include any contract that provides for or otherwise contemplates a general review of the consideration in money for that supply:
+- (c) the contract or, as the case may be, agreement contains no provision for, and does not otherwise contemplate, any change to that consideration arising either directly or indirectly from the imposition of the goods and services tax; but does not include any contract that provides for or otherwise contemplates a general review of the consideration in money for that supply
 
 **review** includes renegotiation, adjustment, or alteration
 
 **reviewable contract**, in relation to any supply, means any written contract, not being a non-reviewable contract, for the supply of goods and services where the consideration in money for that supply is specified in the contract either by reference to an amount of money or by way of a formula.
 
-(2) For the purposes of this Act, where any supply is made pursuant to any non-reviewable contract entered into on or before the 20th day of August 1985, and that supply would, but for this section, be charged with tax under [section 8](#DLM82299) of this Act, that supply shall be charged with tax at the rate of zero percent.
+(2) For the purposes of this Act, where any supply is made pursuant to any non-reviewable contract entered into on or before 20 August 1985, and that supply would, but for this section, be charged with tax under [section 8](#DLM82299), that supply shall be charged with tax at the rate of 0%.
 
-(3) For the purposes of this Act, where any supply is made pursuant to any reviewable contract entered into on or before the 20th day of August 1985, and that supply would, but for this section, be charged with tax under [section 8](#DLM82299) of this Act, that supply shall, to the extent that that supply is made prior to the first opportunity after the said 20th day of August 1985 for the review of the consideration in money for that supply, be charged with tax at the rate of zero percent:
+(3) For the purposes of this Act, where any supply is made pursuant to any reviewable contract entered into on or before 20 August 1985, and that supply would, but for this section, be charged with tax under [section 8](#DLM82299), that supply shall, to the extent that that supply is made prior to the first opportunity after the said 20 August 1985 for the review of the consideration in money for that supply, be charged with tax at the rate of 0%:
 
-Provided that the time when that supply is made shall be determined solely by reference to the time of performance of that supply.
+provided that the time when that supply is made shall be determined solely by reference to the time of performance of that supply.
 
 <details><summary>Amendment history</summary>
 
-- The definition of reviewable contract was substituted, as from 3 December 1985, by section 37(2) Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- In subsection (1) the words “, or any agreement entered into pursuant to an enactment,” were inserted, as from 3 December 1985, by section 37(1)(a) Goods and Services Tax Amendment Act 1986 (1986 No 43). The words “or, as the case may be, agreement” were inserted, as from 3 December 1985, in paragraphs (a), (b), and (c) by section 37(1)(b) of that Act. In paragraph (c) the words “; but does not include … for that supply” were inserted, as from 3 December 1985, by section 37(1)(c) of that Act.
+- Section 85(1) **non-reviewable contract**: amended (with effect on 3 December 1985), on 8 August 1986, by section 37(1)(a) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 85(1) **non-reviewable contract** paragraph (a): amended (with effect on 3 December 1985), on 8 August 1986, by section 37(1)(b) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 85(1) **non-reviewable contract** paragraph (b): amended (with effect on 3 December 1985), on 8 August 1986, by section 37(1)(b) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 85(1) **non-reviewable contract** paragraph (c): amended (with effect on 3 December 1985), on 8 August 1986, by section 37(1)(b) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 85(1) **non-reviewable contract** paragraph (c): amended (with effect on 3 December 1985), on 8 August 1986, by section 37(1)(c) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 85(1) **reviewable contract**: substituted (with effect on 3 December 1985), on 8 August 1986, by section 37(2) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 
 </details>
 
@@ -5654,21 +5691,371 @@ Provided that the time when that supply is made shall be determined solely by re
 
 #### 86 Alternative method of accounting for transitional supplies
 
-(1) For the purposes of this Act, where any registered person who is required to account for tax payable on a payments basis pursuant to [section 19](#DLM83446) of this Act makes application in writing, the Commissioner shall direct that the provisions of this section shall apply to that registered person in respect of any supply or class of supply determined at the discretion of the Commissioner (hereafter in this section referred to as a **specified supply**).
+(1) For the purposes of this Act, where any registered person who is required to account for tax payable on a payments basis pursuant to [section 19](#DLM83446) makes application in writing, the Commissioner shall direct that the provisions of this section shall apply to that registered person in respect of any supply or class of supply determined at the discretion of the Commissioner (hereafter in this section referred to as a specified supply).
 
-(2) For the purposes of this Act, in respect of any specified supply, where the Commissioner has made a determination in accordance with subsection (1) of this section,—
+(2) For the purposes of this Act, in respect of any specified supply, where the Commissioner has made a determination in accordance with subsection (1),—
 
-- (a) the supplier shall be deemed to be required to account for tax payable on an invoice basis pursuant to [section 19](#DLM83446) of this Act for each such specified supply to which [section 84](#DLM85556) of this Act applies and in respect of which an invoice has been issued or any payment received prior to the 1st day of October 1986, and shall be deemed to have received payment in full on the 1st day of October 1986 for each such supply:
-- (b) where any amount of the consideration in money for that supply (not being a supply to which paragraph (c) of this subsection applies) remains unpaid as at the end of the 30th day of September 1986 (not being an amount written off as a bad debt as at that date), the supplier shall set off against any amount of tax payable by that supplier in respect of the taxable period in which the 1st day of October 1986 occurs, an amount equal to the tax fraction of the amount of such consideration remaining unpaid, and to the extent that it cannot be so set off, that amount shall be carried forward to the next taxable period and set off against any amount of tax payable by that supplier in respect of the next taxable period, and so on:
-- (c) where any supply to which [section 84](#DLM85556) of this Act applies and in respect of which no invoice has been issued nor any payment received prior to the 1st day of October 1986, the supplier shall, in any one taxable period ending prior to the 1st day of October 1987, set off against any amount of tax payable by that supplier in respect of that taxable period, an amount equal to the tax fraction of the portion of the consideration in money in respect of any such supply that, by virtue of section 84(3)(a) of this Act, is not subject to tax pursuant to [section 8(1)](#DLM82299) of this Act, and to the extent that it cannot be so set off, that amount shall be carried forward to the next taxable period and set off against any amount of tax payable by that supplier in respect of that next taxable period, and so on:
-- (d) any payment received on or after the 1st day of October 1986 in respect of any specified supply to which paragraph (b) or paragraph (c) of this subsection applies shall, notwithstanding anything in this Act, be deemed to be consideration in money for a taxable supply made by that supplier and charged with tax pursuant to [section 8(1)](#DLM82299) of this Act, and the supplier shall include as output tax, in the taxable period during which that payment has been received, an amount equal to the tax fraction of that payment:
-- (e) where and to the extent that any amount remaining unpaid to which paragraph (b) or paragraph (c) of this subsection applies is written off as a bad debt on or after the 1st day of October 1986, that amount written off shall, notwithstanding anything in this Act, be deemed to be consideration for a taxable supply made by that supplier and charged with tax pursuant to [section 8(1)](#DLM82299) of this Act, and the supplier shall include as output tax, in the taxable period during which that amount is written off as a bad debt, an amount equal to the tax fraction of that amount written off.
+- (a) the supplier shall be deemed to be required to account for tax payable on an invoice basis pursuant to [section 19](#DLM83446) for each such specified supply to which [section 84](#DLM85556) applies and in respect of which an invoice has been issued or any payment received prior to 1 October 1986, and shall be deemed to have received payment in full on 1 October 1986 for each such supply:
+- (b) where any amount of the consideration in money for that supply (not being a supply to which paragraph (c) applies) remains unpaid as at the end of 30 September 1986 (not being an amount written off as a bad debt as at that date), the supplier shall set off against any amount of tax payable by that supplier in respect of the taxable period in which 1 October 1986 occurs, an amount equal to the tax fraction of the amount of such consideration remaining unpaid, and to the extent that it cannot be so set off, that amount shall be carried forward to the next taxable period and set off against any amount of tax payable by that supplier in respect of that next taxable period, and so on:
+- (c) where any supply to which [section 84](#DLM85556) applies and in respect of which no invoice has been issued nor any payment received prior to 1 October 1986, the supplier shall, in any one taxable period ending prior to 1 October 1987, set off against any amount of tax payable by that supplier in respect of that taxable period, an amount equal to the tax fraction of the portion of the consideration in money in respect of any such supply that, by virtue of section 84(3)(a), is not subject to tax pursuant to [section 8(1)](#DLM82299), and to the extent that it cannot be so set off, that amount shall be carried forward to the next taxable period and set off against any amount of tax payable by that supplier in respect of that next taxable period, and so on:
+- (d) any payment received on or after 1 October 1986 in respect of any specified supply to which paragraph (b) or paragraph (c) applies shall, notwithstanding anything in this Act, be deemed to be consideration in money for a taxable supply made by that supplier and charged with tax pursuant to [section 8(1)](#DLM82299), and the supplier shall include as output tax, in the taxable period during which that payment has been received, an amount equal to the tax fraction of that payment:
+- (e) where and to the extent that any amount remaining unpaid to which paragraph (b) or paragraph (c) applies is written off as a bad debt on or after 1 October 1986, that amount written off shall, notwithstanding anything in this Act, be deemed to be consideration for a taxable supply made by that supplier and charged with tax pursuant to [section 8(1)](#DLM82299), and the supplier shall include as output tax, in the taxable period during which that amount is written off as a bad debt, an amount equal to the tax fraction of that amount written off.
 
 <details><summary>Amendment history</summary>
 
-- Section 86 was inserted, as from 3 December 1985, by section 38 Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 86: added (with effect on 3 December 1985), on 8 August 1986, by section 38 of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 
 </details>
+
+**Goods and Services Tax Amendment Act (No 3) 1991**
+
+1991-06-28
+
+28 June 1991
+
+#### 1 Short Title
+
+This Act may be cited as the [Goods and Services Tax Amendment Act (No 3) 1991](../1991/48-goods-and-services-tax-amendment-act-no-3-1991.md#DLM229831), and shall be read together with and deemed part of the Goods and Services Tax Act 1985 (hereinafter referred to as “the principal Act”).
+
+#### 2 Meaning of term supply
+
+(1) *Amendment(s) incorporated in the Act(s).*
+
+(2) Subsection (1) shall be deemed to have come into force on 1 October 1986.
+
+(3) Nothing in this section shall apply to any payment made on behalf of the Crown or by any public authority to any person to the extent that any objection has, before 19 December 1990, been lodged in respect of that particular payment pursuant to Part 5 of the principal Act by a person to whom or on whose behalf the payment was made.
+
+**Goods and Services Tax Amendment Act (No 2) 1995**
+
+1995-12-12
+
+12 December 1995
+
+<a id="DLM3936431"></a>
+
+#### 1 Short Title
+
+This Act may be cited as the [Goods and Services Tax Amendment Act (No 2) 1995](../1995/75-goods-and-services-tax-amendment-act-no-2-1995.md#DLM371267), and shall be read together with and deemed part of the Goods and Services Tax Act 1985 (hereinafter referred to as “the principal Act”).
+
+<a id="DLM3936432"></a>
+
+#### 3 Meaning of term supply
+
+(1) *Amendment(s) incorporated in the Act(s).*
+
+(2) Subject to subsections (3) and (4), this section applies with respect to—
+
+- (a) any supply made on or after 11 August 1995; and
+- (b) any supply made before that date to—
+  - (i) a registered person who has not, before that date, furnished a return in which a deduction for input tax in relation to that supply has been made; or
+  - (ii) a registered person who has made such a deduction but has had it denied by the Commissioner in an assessment made before that date and has not as at that date a live objection or appeal in respect of the deduction.
+
+(3) Notwithstanding subsection (2)(b)(i), this section does not apply where—
+
+- (a) there is a supply by way of sale under an unconditional contract entered into before 11 August 1995 or a conditional contract entered into before 11 August 1995 that became unconditional before that date; and
+- (b) no return was furnished on or before 11 August 1995 for the taxable period in which payment was made.
+
+(4) Nothing in subsection (2) or subsection (3) limits the ability of any person to make an election under section 5(19) of the principal Act in respect of a supply made before 11 August 1995.
+
+<details><summary>Amendment history</summary>
+
+- Section 3(3): substituted (with effect on 11 August 1995), on 2 September 1996, by [section 49(1)](../1996/159-taxation-remedial-provisions-act-1996.md#DLM407434) of the Taxation (Remedial Provisions) Act 1996 (1996 No 159).
+
+</details>
+
+**Goods and Services Tax Amendment Act 1996**
+
+1996-07-26
+
+see section 1
+
+<a id="DLM3934856"></a>
+
+#### 1 Short Title, application, and commencement
+
+(1) This Act may be cited as the [Goods and Services Tax Amendment Act 1996](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393219), and shall be read together with and deemed part of the Goods and Services Tax Act 1985 (in this Act referred to as “the principal Act”).
+
+(2) Except as provided in subsections (3) and (4), the provisions of this Act shall apply with respect to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing on or after 1 April 1997.
+
+(3) Except as provided in subsection (4), sections 2(2), 3(1) and (3), 5(1)(a), (b), and (d), 6, 7, 8, and 17 come into force on 1 October 1996.
+
+(4) Where—
+
+- (a) a provision of this Act amends, inserts, or repeals a provision (**the relevant provision**) of the principal Act; and
+- (b) the relevant provision is referred to in, or necessary for the purposes of, another provision (**the other provision**) of the principal Act; and
+- (c) the other provision—
+  - (i) is amended, inserted, or repealed by this Act; and
+  - (ii) has an application date that is not the same as the general application date for the relevant provision,—
+
+  the relevant provision shall, for all purposes in regard to the other provision, have the same application date as the other provision.
+
+<a id="DLM3934859"></a>
+
+#### 8 Repeal of Part 5—objections
+
+(1) *Amendment(s) incorporated in the Act(s).*
+
+(2) Notwithstanding subsection (1), Part 5 of the principal Act continues to apply as if it had not been repealed to every notice of assessment or reassessment—
+
+- (a) issued by the Commissioner under the principal Act before 1 October 1996; or
+- (b) that is referred to in section 31(2) of the principal Act (as inserted by section 7 of this Act).
+
+(3) The Commissioner may, with the written agreement of a registered person, specify that a notice of assessment or reassessment—
+
+- (a) issued before 1 October 1996, is to be treated as if it had been issued after that date (in which case the provisions of Parts 4A and 8A of the Tax Administration Act 1994 apply to the notice):
+- (b) issued on or after 1 April 1996, is to be treated as if it had been issued before that date (in which case the provisions of Part 5 of the principal Act continue to apply to the notice).
+
+(4) For the purposes of a notice referred to in subsection (2) or subsection (3)(b), any section of the Tax Administration Act 1994 specified in Part 5 of the principal Act that is repealed by the Tax Administration Amendment Act (No 2) 1996 continues to apply as if it had not been repealed.
+
+(5) *Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM3934860"></a>
+
+#### 9 Additional tax to be payable if default made in payment of tax
+
+(1) *Amendment(s) incorporated in the Act(s).*
+
+(2) Notwithstanding subsection (1), section 41 of the principal Act as it applied immediately before its repeal by this Act continues to apply to a person's obligations in respect of all taxable periods commencing before 1 April 1997 as if—
+
+- (a) that section 41; and
+- (b) any provision giving rise to a liability on the part of a person under that section 41; and
+- (c) any provision that exists interdependently with, or has effect for the purposes of (including for the purposes of providing a right of relief or remission), a provision in that section 41—
+
+had not been repealed or varied by this Act or the Tax Administration Amendment Act (No 2) 1996.
+
+(3) *Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM3934861"></a>
+
+#### 13 Commissioner's right to withhold payments
+
+(1) *Amendment(s) incorporated in the Act(s).*
+
+(2) Notwithstanding subsection (1), section 46 of the principal Act as it applied immediately before its repeal by this Act continues to apply in respect of all taxable periods commencing before 1 April 1997 as if—
+
+- (a) that section 46; and
+- (b) any provision giving rise to a liability on the part of the Commissioner or a person under that section 46; and
+- (c) any provision that exists interdependently with, or has effect for the purposes of (including for the purposes of providing a right of relief or remission) a provision in that section 46,—
+
+had not been varied or repealed by this Act or the Tax Administration Amendment Act (No 2) 1996.
+
+(3) *Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM3934862"></a>
+
+#### 19 Repeal of Part 10—penalties
+
+(1) *Amendment(s) incorporated in the Act(s).*
+
+(2) Notwithstanding subsection (1), Part 10 of the principal Act as it applied immediately before its repeal by this Act continues to apply to a person's obligations in respect of all taxable periods that commence before 1 April 1997 as if—
+
+- (a) that Part 10; and
+- (b) any provision giving rise to a liability on the part of a person under that Part 10; and
+- (c) any provision that exists interdependently with, or has effect for the purposes of (including for the purposes of providing a right of relief or remission), a provision in that Part 10—
+
+had not been repealed or varied by this Act or the Tax Administration Amendment Act (No 2) 1996.
+
+(3) *Amendment(s) incorporated in the Act(s).*
+
+**Taxation (Remedial Provisions) Act 1996**
+
+1996-09-02
+
+2 September 1996
+
+#### 1 Short Title
+
+This Act may be cited as the [Taxation (Remedial Provisions) Act 1996](../1996/159-taxation-remedial-provisions-act-1996.md#DLM407230).
+
+## Part 6 Amendments to Goods and Services Tax Act 1985
+
+#### 52 Meaning of term supply
+
+(1) *Amendment(s) incorporated in the Act(s).*
+
+(2) Subject to subsection (3), this section is deemed to apply to supplies made on or after 1 October 1986.
+
+(3) This section does not apply to a supply—
+
+- (a) made by a registered person who has not accounted for output tax in relation to that supply, if the last day for furnishing the return for the taxable period to which the output tax is attributable occurred before 21 May 1996; and
+- (b) made by a registered person who before 21 May 1996 made an objection—
+  - (i) to an assessment in which a subrogation payment to which subsection (1) refers was treated as consideration received for a supply of services; and
+  - (ii) the objection has not been disallowed.
+
+**Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001**
+
+2001-03-27
+
+see section 2
+
+<a id="DLM3914806"></a>
+
+#### 1 Title
+
+This Act is the [Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM85952).
+
+<a id="DLM3914807"></a>
+
+#### 2 Commencement
+
+This Act comes into force on the date on which it receives the Royal assent.
+
+<a id="DLM3914808"></a>
+
+## Part 4 Amendments to Goods and Services Tax Act 1985
+
+<a id="DLM3914813"></a>
+
+#### 64 Calculation of tax payable
+
+(1) *Amendment(s) incorporated in the Act(s).*
+
+(2) Subsection (1) applies to fringe benefits provided or granted—
+
+- (a) on and after 1 January 2002, for an employer who pays fringe benefit tax on a quarterly basis; and
+- (b) on and after 1 April 2001, for an employer who pays fringe benefit tax on an annual basis; and
+- (c) during the 2000–01 and subsequent income years, for an employer who pays fringe benefit tax on an income year basis.
+
+(3) If a fringe benefit is provided or granted before the relevant time in subsection (2) and the tax payable for the taxable period in which the fringe benefit is provided or granted has not yet been paid, a registered person must treat the fringe benefit as one to which subsection (1) applies.
+
+<details><summary>Amendment history</summary>
+
+- Section 64(3): amended, on 24 October 2001 (applying on and after 27 March 2001), by [section 269(2)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116888) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+
+</details>
+
+<a id="DLM3914819"></a>
+
+#### 68 Fringe benefits and entertainment expenses
+
+(1) *Amendment(s) incorporated in the Act(s).*
+
+(2) Subsection (1) applies to fringe benefits provided or granted—
+
+- (a) on and after 1 January 2002, for an employer who pays fringe benefit tax on a quarterly basis; and
+- (b) on and after 1 April 2001, for an employer who pays fringe benefit tax on an annual basis; and
+- (c) during the 2000–01 and subsequent income years, for an employer who pays fringe benefit tax on an income year basis.
+
+<a id="DLM3914820"></a>
+
+#### 69 New section 23A inserted
+
+(1) *Amendment(s) incorporated in the Act(s).*
+
+(2) Subsection (1) applies to fringe benefit tax returns due—
+
+- (a) on and after 31 May 2002, for an employer who pays fringe benefit tax on a quarterly or an annual basis; and
+- (b) by the terminal tax date for the 2000–01 income year, for an employer who pays fringe benefit tax on an income year basis, and to subsequent fringe benefit tax returns required to be filed on an income year basis.
+
+**Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002**
+
+2002-10-17
+
+see section 2
+
+<a id="DLM3913601"></a>
+
+#### 1 Title
+
+This Act is the [Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149037).
+
+<a id="DLM3913602"></a>
+
+#### 2 Commencement
+
+This Act comes into force on the date on which it receives the Royal assent.
+
+<a id="DLM3913608"></a>
+
+## Part 3 Amendments to other Inland Revenue Acts
+
+### Amendments to Goods and Services Tax Act 1985
+
+<a id="DLM3913622"></a>
+
+#### 105 Payment of tax relating to fringe benefits
+
+(1) *Amendment(s) incorporated in the Act(s).*
+
+(2) Subsection (1) applies to tax paid on fringe benefits included in fringe benefit tax returns due—
+
+- (a) on and after 31 May 2002, for an employer who pays fringe benefit tax on a quarterly or an annual basis; and
+- (b) by the terminal tax date for the 2000–01 income year, for an employer who pays fringe benefit tax on an income year basis, and to subsequent fringe benefit tax returns required to be filed on an income year basis.
+
+**Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003**
+
+2003-11-25
+
+see section 2
+
+<a id="DLM3914175"></a>
+
+#### 1 Title
+
+This Act is the [Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM231360).
+
+<a id="DLM3914176"></a>
+
+#### 2 Commencement
+
+(1) This Act comes into force on the day on which it receives the Royal assent, except as provided in this section.
+
+(2) Section 142 is treated as coming into force on 1 July 1994.
+
+(3) Sections 59(2) and 62(2) are treated as coming into force on 20 December 1994.
+
+(4) Section 104 is treated as coming into force on 1 April 1995.
+
+(5) Sections 60(1) and 63(1) are treated as coming into force on 26 July 1996.
+
+(6) Section 124 is treated as coming into force on 1 October 1996.
+
+(7) Sections 46(2), 131 and 138 are treated as coming into force on 1 April 1998.
+
+(8) Section 16(a) is treated as coming into force on 1 July 1999.
+
+(9) Section 16(b) is treated as coming into force on 1 April 2002.
+
+(10) Sections 121 and 122 are treated as coming into force on 17 October 2002.
+
+(11) Sections 23, 95(20), 95(33), 107(1) to (3), 129, 130, 135, 136 and 172 are treated as coming into force on 26 March 2003.
+
+(12) Sections 19, 36 to 38, 41 to 43(1), 44, 45, 46(3), 47 to 58, 79, 87, 92, 95(1), 95(3), 95(7), 95(8), 95(12) to (15), 95(26), 95(28), 95(31), 95(34), 96, 99(1), 106, 109 to 112, 114, 128 and 132 are treated as coming into force on 1 April 2003.
+
+(13) Sections 146(5), 146(6) and 150(2) are treated as coming into force on 1 July 2003.
+
+(14) Section 174(2) to (4) are treated as coming into force on 1 August 2003.
+
+(15) Sections 43(2) and 88 are treated as coming into force on 1 October 2003.
+
+(16) Section 174(1) comes into force on the first day of the month that immediately follows the month in which this Act receives the Royal assent.
+
+(17) Sections 69 to 76 come into force on 15 January 2004.
+
+(18) Sections 77(3), 80 to 83, 100(2) and (3) come into force on 1 April 2004.
+
+(19) Sections 140(2), 141, 143(2), 145, 146(2), 146(3), 147, 148, 149(5), 149(6), 149(8), 154(2), 155, 156, 157(1), 158, 160, 164(1) to (3), 164(6) and 165 come into force on a date that is the first day of a January, April, July or October and is not less than 1 year after the day on which this Act receives the Royal assent and is to be appointed by the Governor-General by Order in Council.
+
+<a id="DLM3913680"></a>
+
+## Part 3 Amendments to other Acts
+
+### Amendments to Goods and Services Tax Act 1985
+
+<a id="DLM3913689"></a>
+
+#### 144 Meaning of term supply
+
+(1) *Amendment(s) incorporated in the Act(s).*
+
+(2) Subsection (1) applies to a financial contribution that is a condition of a resource consent under the Resource Management Act 1991 if—
+
+- (a) the requirement for the contribution is imposed on or after the day on which this Act receives the Royal assent:
+- (b) the requirement for the contribution is imposed on or after 1 October 1991, and before the day on which this Act receives the Royal assent, and the local authority treated—
+  - (i) the contribution as being made in relation to a taxable supply; and
+  - (ii) the taxable supply as being charged with tax at a rate other than 0%.
+
+(3) Subsection (1) applies to a development contribution under the Local Government Act 2002 if the requirement for the contribution is imposed on or after the day on which this Act receives the Royal assent.
 
 **Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006**
 
@@ -5678,49 +6065,49 @@ see section 2
 
 #### 1 Title
 
-This Act is the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006.
+This Act is the [Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368803).
 
 #### 2 Commencement
 
 (1) This Act comes into force on the date on which it receives the Royal assent, except as provided in this section.
 
-(2) [Sections 267](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370462) and [279(6)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370479) are treated as coming into force on 1 April 1995.
+(2) Sections 267 and 279(6) are treated as coming into force on 1 April 1995.
 
-(3) [Sections 274](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370474) and [278](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370478) are treated as coming into force on 1 April 2003.
+(3) Sections 274 and 278 are treated as coming into force on 1 April 2003.
 
-(4) [Section 231](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370406) is treated as coming into force on 25 November 2003.
+(4) Section 231 is treated as coming into force on 25 November 2003.
 
-(5) [Sections 121](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369490) and [122](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369491) are treated as coming into force on 4 June 2004.
+(5) Sections 121 and 122 are treated as coming into force on 4 June 2004.
 
-(6) [Section 281](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370700) is treated as coming into force on 1 July 2004.
+(6) Section 281 is treated as coming into force on 1 July 2004.
 
-(7) [Sections 230(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370405), [234](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370409), and [270](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370465) are treated as coming into force on 21 December 2004.
+(7) Sections 230(1), 234, and 270 are treated as coming into force on 21 December 2004.
 
-(8) [Sections 11(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368832), [12](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368833), [40](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369104), [57](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369134), [65](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369146), [80](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369184), [93](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369412), [104](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369460), [105](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369461), [143(5)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369937), [180(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370103), [(2)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370103), and [(3)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370103), [187](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370114), [191(9)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), [(12)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), [(21)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), [(49)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), and [(60)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), [193](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370216), [199](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370229), [202](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370249), [206](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370254), [207](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370255), [208](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370257), [210(19)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260), [211(1) to (4)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370277) and [(6) to (8)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370277), [212](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370278), [223 to 229](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370298), [237](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370412), [240](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370415), [257](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370448), [284(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370719) and [(3)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370719), [287(4)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370724) and [(5)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368812), and [303](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370762) are treated as coming into force on 1 April 2005.
+(8) Sections 11(1), 12, 40, 57, 65, 80, 93, 104, 105, 143(5), 180(1), (2), and (3), 187, 191(9), (12), (21), (49), and (60), 193, 199, 202, 206, 207, 208, 210(19), 211(1) to (4) and (6) to (8), 212, 223 to 229, 237, 240, 257, 284(1) and (3), 287(4) and (5), and 303 are treated as coming into force on 1 April 2005.
 
-(9) [Section 73](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369177) is treated as coming into force on 19 May 2005.
+(9) Section 73 is treated as coming into force on 19 May 2005.
 
-(10) [Sections 144(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369938) and (7), [146](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369941), and [191(5)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118) are treated as coming into force on 21 July 2005.
+(10) Sections 144(1) and (7), 146, and 191(5) are treated as coming into force on 21 July 2005.
 
-(11) [Sections 13](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368834), [15(2)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368845) and (3), [21](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368859), [22](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368860), [23](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368861), [25](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368868), [50](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369125), [51](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369126), [53](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369128), [68](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369149), [75](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369179), [81](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369185), [83(2)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369185), [84](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369193), [85](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369194), [87](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369400), [88](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369401), [94](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369413), [95](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369414), [100](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369430), [106](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369462), [113](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369481), [116](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369484), [117(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369486) and (2), [120](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369489), [123](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369492), [141](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369935), [150](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369945), [188](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370115), [191(10)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), (15), (17), (18) to (20), (43), (46), (47), (53), (57), and (69), and [198](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370228) are treated as coming into force on 1 October 2005.
+(11) Sections 13, 15(2) and (3), 21, 22, 23, 25, 50, 51, 53, 68, 75, 81, 83(2), 84, 85, 87, 88, 94, 95, 100, 106, 113, 116, 117(1) and (2), 120, 123, 141, 150, 188, 191(10), (15), (17), (18) to (20), (43), (46), (47), (53), (57), and (69), and 198 are treated as coming into force on 1 October 2005.
 
-(12) [Section 191(2)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118) and (72) is treated as coming into force on 21 December 2005.
+(12) Section 191(2) and (72) is treated as coming into force on 21 December 2005.
 
-(13) [Sections 8(2)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368817), [15(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368845), [16](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368848), [17](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368849), [28](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368878), [29 to 37](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368879), [45](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369115), [91](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369410), [92](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369411), [97](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369421), [98](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369424), [111](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369478), [125](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369494), [131 to 134](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369701), [166 to 178](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369973), [191(6)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), (11), (22), (31), (51), and (70), [194(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370217) and (2), [197(a)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370227), and [200](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370231) come into force on 1 April 2006.
+(13) Sections 8(2), 15(1), 16, 17, 28, 29 to 37, 45, 91, 92, 97, 98, 111, 125, 131 to 134, 166 to 178, 191(6), (11), (22), (31), (51), and (70), 194(1) and (2), 197(a), and 200 come into force on 1 April 2006.
 
-(14) [Sections 7](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368816), [8(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368817), [14](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368841), [20](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368858), [39](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369100), [41](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369106), [44](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369114), [59](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369138), [66](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369147), [67](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369148), [83(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369192), [86](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369195), [110](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369476), [112](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369480), [124](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369493), [128 to 130](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369498), [142](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369936), [143(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369937) and (3), [145](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369939), [147(2)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369942) and (4), [148(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369943) and (3), [152](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369949), [153](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369950), [155](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369952), [156](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369953), [179](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370102), [180(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370103) and (6), [181 to 184](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370107), [185(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370111), [186](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370112), [191(8)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), (27), (28), (38), (40), (42), (52), (55), (58), and (59), [197(b)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370227), [205](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370253), and [214](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370280) come into force on 1 July 2006.
+(14) Sections 7, 8(1), 14, 20, 39, 41, 44, 59, 66, 67, 83(1), 86, 110, 112, 124, 128 to 130, 142, 143(1) and (3), 145, 147(2) and (4), 148(1) and (3), 152, 153, 155, 156, 179, 180(1) and (6), 181 to 184, 185(1), 186, 191(8), (27), (28), (38), (40), (42), (52), (55), (58), and (59), 197(b), 205, and 214 come into force on 1 July 2006.
 
-(15) [Sections 5](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368812), [42](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369112), [43](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369113), [103](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369457), [108](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369474), [117(3)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369486), [119](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369488), [191(48)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), (54), and (68), [210(3)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260), (9), and (11), [211(2)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370277), (5), (7), (8)(a), and (9), [221](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370295), [222](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370297), [230(2)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370405), [254](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370443), [255](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370444), and [256](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370445) come into force on 1 October 2006.
+(15) Sections 5, 42, 43, 103, 108, 117(3), 119, 191(48), (54), and (68), 210(3), (9), and (11), 211(2), (5), (7), (8)(a), and (9), 221, 222, 230(2), 254, 255, and 256 come into force on 1 October 2006.
 
-(16) [Sections 292](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370738), [293](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370740), and [297(1)(a)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370744) come into force on 31 March 2007.
+(16) Sections 292, 293, and 297(1)(a) come into force on 31 March 2007.
 
-(17) [Section 180(7)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370103) comes into force on 1 April 2007.
+(17) Section 180(7) comes into force on 1 April 2007.
 
-(18) [Sections 77](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369181), [114](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369482), [115](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369483), [118](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369487), [137 to 140](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369708), [143(2)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369937) and (4), [147(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369942) and (3), [148(2)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369943), [149](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369944), [160 to 163](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369957), [165](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369972), [190](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370117), [191(4)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), (7), (16), (26), (29), (30), (44), (45), (50), (56), (61), and (65) to (67), [194(3)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370217), [204](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370252), [210(4)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260), (5) to (7), (8), (10), (12), (14), (17), and (18), [217](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370290), [218](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370291), [241 to 251](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370416), [258 to 260](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370449), [283(4) to (9)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370704), [291](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370731), [294 to 296](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370741), and [300](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370749) come into force on 1 October 2007.
+(18) Sections 77, 114, 115, 118, 137 to 140, 143(2) and (4), 147(1) and (3), 148(2), 149, 160 to 163, 165, 190, 191(4), (7), (16), (26), (29), (30), (44), (45), (50), (56), (61), and (65) to (67), 194(3), 204, 210(4), (5) to (7), (8), (10), (12), (14), (17), and (18), 217, 218, 241 to 251, 258 to 260, 283(4) to (9), 291, 294 to 296, and 300 come into force on 1 October 2007.
 
-(19) [Sections 18](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368853), [19](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368857), [26](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368872), [47](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369120), [49](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369122), [127](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369496), [192](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370215), [215](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370283), [216](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370284), and [297(1)(b)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370744) come into force on 1 April 2008.
+(19) Sections 18, 19, 26, 47, 49, 127, 192, 215, 216, and 297(1)(b) come into force on 1 April 2008.
 
-(20) [Sections 61 to 64](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369142), [101](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369431), [301](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370750), and [302](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370753) come into force on 1 August 2006.
+(20) Sections 61 to 64, 101, 301, and 302 come into force on 1 August 2006.
 
 ## Part 3 Amendments to other Acts
 
@@ -5730,21 +6117,7 @@ This Act is the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscel
 
 (1) This section amends section 2.
 
-(2) *Amendment incorporated in the principal Act.*
-
-(3) *Amendment incorporated in the principal Act.*
-
-(4) *Amendment incorporated in the principal Act.*
-
-(5) *Amendment incorporated in the principal Act.*
-
-(6) *Amendment incorporated in the principal Act.*
-
-(7) *Amendment incorporated in the principal Act.*
-
-(8) *Amendment incorporated in the principal Act.*
-
-(9) *Amendment incorporated in the principal Act.*
+(2)–(9) *Amendment(s) incorporated in the Act(s).*
 
 (10) Subsection (3) applies for taxable periods of a registered person that begin on or after the beginning of the person's 2007–08 income year.
 
@@ -5755,34 +6128,34 @@ This Act is the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscel
 
 #### 291 Sections 15 to 15AB replaced
 
-(1) *Amendments incorporated in the principal Act.*
+(1) *Amendment(s) incorporated in the Act(s).*
 
-(2) Subsection (1) applies for a registered person for
+(2) Subsection (1) applies for a registered person for—
 
 - (a) a taxable period that begins on or after the beginning of the registered person's income year corresponding to the 2008–09 tax year, if the registered person derives assessable income in that income year:
 - (b) a taxable period that begins on or after 1 April 2008, if paragraph (a) does not apply.
 
 #### 296 Branches and divisions
 
-(1) *Amendments incorporated in the principal Act.*
+(1) *Amendment(s) incorporated in the Act(s).*
 
-(2) Subsection (1) applies for a registered person for
+(2) Subsection (1) applies for a registered person for—
 
 - (a) a taxable period that begins on or after the beginning of the registered person's income year corresponding to the 2008–09 tax year, if the registered person derives assessable income in that income year:
 - (b) a taxable period that begins on or after 1 April 2008, if paragraph (a) does not apply.
 
 #### 297 Returns to be furnished in 2 parts for taxable period in which change in rate of tax occurs
 
-(1) *Amendments incorporated in the principal Act.*
+(1) *Amendment(s) incorporated in the Act(s).*
 
 (2) Subsection (1)(a) applies for taxable periods ending on or after 31 March 2007.
 
-(3) Subsection (1)(b) applies for a registered person for
+(3) Subsection (1)(b) applies for a registered person for—
 
 - (a) a taxable period that begins on or after the beginning of the registered person's income year corresponding to the 2008–09 tax year, if the registered person derives assessable income in that income year:
 - (b) a taxable period that begins on or after 1 April 2008, if paragraph (a) does not apply.
 
-**Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006**
+**Taxation (Savings Investment and Miscellaneous Provisions) Act 2006**
 
 18 December 2006
 
@@ -5790,53 +6163,53 @@ see section 2
 
 #### 1 Title
 
-This Act is the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006.
+This Act is the [Taxation (Savings Investment and Miscellaneous Provisions) Act 2006](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398969).
 
 #### 2 Commencement
 
 (1) This Act comes into force on the date on which it receives the Royal assent, except as provided in this section.
 
-(2) [Section 209](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401645) is treated as coming into force on 30 November 1993.
+(2) Section 209 is treated as coming into force on 30 November 1993.
 
-(3) [Section 201](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401628) is treated as coming into force on 1 April 1995.
+(3) Section 201 is treated as coming into force on 1 April 1995.
 
-(4) [Section 207(2)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401636) is treated as coming into force on 26 July 1996.
+(4) Section 207(2) is treated as coming into force on 26 July 1996.
 
-(5) [Section 207(4)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401636) is treated as coming into force on 20 May 1999.
+(5) Section 207(4) is treated as coming into force on 20 May 1999.
 
-(6) [Section 206](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401635) is treated as coming into force on 1 April 2000.
+(6) Section 206 is treated as coming into force on 1 April 2000.
 
-(7) [Section 218(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401657), (3), (4), and (5) is treated as coming into force on 1 October 2001.
+(7) Section 218(1), (3), (4), and (5) is treated as coming into force on 1 October 2001.
 
-(8) [Section 205](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401634) is treated as coming into force on 26 March 2003.
+(8) Section 205 is treated as coming into force on 26 March 2003.
 
-(9) [Sections 202](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401629), [204](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401632), and [207(3)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401636) are treated as coming into force on 1 April 2003.
+(9) Sections 202, 204, and 207(3) are treated as coming into force on 1 April 2003.
 
-(10) [Section 25(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399429), (2), (4), (5), and (7) are treated as coming into force on 1 February 2004.
+(10) Section 25(1), (2), (4), (5), and (7) are treated as coming into force on 1 February 2004.
 
-(11) [Sections 6](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398981), [12](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398997), [13](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399400), [16](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399408), [17](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399411), [20(1)(a)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399416), [27](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399431), [31](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399452), [40](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399472), [58](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399807), [59(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399808), [60](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399809), [62](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399826), [63](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399829), [77(4)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400109), [78(1)(a)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400110), (3), (4)(a), (6), and (7), [80(1)(c)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400117) and (2), [82](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400122), [85](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400129), [88](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400138), [94](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400146), [96](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400148), [129](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401211), [138](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401225), [139](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401226), [140](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401227), [141](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401228), [152(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401254) and (3), [155(3)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401257), (4), (10), (11), (17), (19)(a), (21), (22), (36), and (45), [156](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401563), [158(2)(a)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401565), [166](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401578), [167](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401580), [169(3)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401583), [170](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401586), [171](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401587), [172](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401588), [179](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401597), [183](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401602), and [218(2)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401657) are treated as coming into force on 1 April 2005.
+(11) Sections 6, 12, 13, 16, 17, 20(1)(a), 27, 31, 40, 58, 59(1), 60, 62, 63, 77(4), 78(1)(a), (3), (4)(a), (6), and (7), 80(1)(c) and (2), 82, 85, 88, 94, 96, 129, 138, 139, 140, 141, 152(1) and (3), 155(3), (4), (10), (11), (17), (19)(a), (21), (22), (36), and (45), 156, 158(2)(a), 166, 167, 169(3), 170, 171, 172, 179, 183, and 218(2) are treated as coming into force on 1 April 2005.
 
-(12) [Sections 19](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399413) and [195](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401618) are treated as coming into force on 21 June 2005.
+(12) Sections 19 and 195 are treated as coming into force on 21 June 2005.
 
-(13) [Sections 14](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399401), [32](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399454), [33](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399455), [37](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399465), [38](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399466), [43](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399481), [48](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399489), [49](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399490), [50](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399491), [54](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399803), [55](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399804), [56](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399805), [77(3)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400109), [86](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400131), [87](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400133), [90](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400140), [91](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400141), [92(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400143), (2), (4), and (6), [95](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400147), [102](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400971), [147(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401245) and (2), [148](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401246), [155(2)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401257), (9), and (33), [159](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401566), and [163](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401575) are treated as coming into force on 1 October 2005.
+(13) Sections 14, 32, 33, 37, 38, 43, 48, 49, 50, 54, 55, 56, 77(3), 86, 87, 90, 91, 92(1), (2), (4), and (6), 95, 102, 147(1) and (2), 148, 155(2), (9), and (33), 159, and 163 are treated as coming into force on 1 October 2005.
 
-(14) [Sections 22](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399421), [110](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400983), [119](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400997), [137](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401224), [155(23)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401257), and [161(2)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401569) are treated as coming into force on 1 April 2006.
+(14) Sections 22, 110, 119, 137, 155(23), and 161(2) are treated as coming into force on 1 April 2006.
 
-(15) [Sections 34](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399462), [35](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399463), [36](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399464), [135](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401222), [136](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401223), [149](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401251), [153](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401255), [155(32)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401257), [157](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401564), [177](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401595), [186](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401606), [187](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401607), and [208](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401643) are treated as coming into force on 3 April 2006.
+(15) Sections 34, 35, 36, 135, 136, 149, 153, 155(32), 157, 177, 186, 187, and 208 are treated as coming into force on 3 April 2006.
 
-(16) [Sections 29](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399450), [39](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399471), [44](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399482), [45](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399483), [46](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399484), [92(3)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400143), (5), and (7), and [131(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401218) are treated as coming into force on 17 May 2006.
+(16) Sections 29, 39, 44, 45, 46, 92(3), (5), and (7), and 131(1) are treated as coming into force on 17 May 2006.
 
-(17) [Sections 117](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400993), [132](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401219), [151](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401253), [155(24)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401257), and [178](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401596) are treated as coming into force on 1 July 2006.
+(17) Sections 117, 132, 151, 155(24), and 178 are treated as coming into force on 1 July 2006.
 
-(18) [Section 11](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398989) comes into force 3 months after the date on which this Act receives the Royal assent.
+(18) Section 11 comes into force 3 months after the date on which this Act receives the Royal assent.
 
-(19) [Sections 191](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401612) and [216](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401655) come into force on 31 March 2007.
+(19) Sections 191 and 216 come into force on 31 March 2007.
 
-(20) [Sections 5(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398980) and (2), [8(2)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398986), (3), (4), and (5), [24(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399428), [25(3)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399429), (6), (8), and (9), [26(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399430), [61(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399810), [64(1) to (3)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399830), [65(1) to (3)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399831), [66(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399833), [67(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399836) and (2), [68(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399837), [69(1) to (3)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399838), [70(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399839), [71(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399884), [72(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399885), [73(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400105), [74(1) to (3)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400106), [75(1) to (3)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400107), [76(1) to (3)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400108), [77(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400109), (2), and (6), [78(1)(b)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400110), (2), (4)(b), (5), and (8), [79(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400111), [80(1)(a)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400117) and (b), (3), (4), and (5), [81(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400121) and (2), [83(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400123), [89(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400139), [93(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400145) and (2), [99(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400968), [101(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400970) and (2), [142](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401229), [143](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401230), [144](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401231), [145(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401233), [155(5)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401257), (7), (13), (15), (16), (18), (19)(b), (29), (42), (44), and (46), [160](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401567), [162](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401574), [181](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401600), [189](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401610), and [193](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401614) come into force on 1 April 2007.
+(20) Sections 5(1) and (2), 8(2), (3), (4), and (5), 24(1), 25(3), (6), (8), and (9), 26(1), 61(1), 64(1) to (3), 65(1) to (3), 66(1), 67(1) and (2), 68(1), 69(1) to (3), 70(1), 71(1), 72(1), 73(1), 74(1) to (3), 75(1) to (3), 76(1) to (3), 77(1), (2), and (6), 78(1)(b), (2), (4)(b), (5), and (8), 79(1), 80(1)(a) and (b), (3), (4), and (5), 81(1) and (2), 83(1), 89(1), 93(1) and (2), 99(1), 101(1) and (2), 142, 143, 144, 145(1), 155(5), (7), (13), (15), (16), (18), (19)(b), (29), (42), (44), and (46), 160, 162, 181, 189, and 193 come into force on 1 April 2007.
 
-(21) [Sections 145(2) to (6)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401233), [146](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401236), [155(26)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401257) and (27), and [220 to 227](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401662) come into force on 1 July 2007.
+(21) Sections 145(2) to (6), 146, 155(26) and (27), and 220 to 227 come into force on 1 July 2007.
 
-(22) [Sections 4](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398977), [7](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398982), [10](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398988), [15](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399402), [18](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399412), [21](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399417), [28](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399449), [51](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399494), [97](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400149), [98](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400967), [100](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400969), [103(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400972), [112](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400985), [113](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400989), [114](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400990), [115](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400991), [116](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400992), [118](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400994), [120](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400998), [121](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400999), [122](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401201), [123](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401203), [124](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401204), [125](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401205), [126](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401206), [127](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401208), [128](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401210), [131(2)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401218), [133](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401220), [134](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401221), [147(3)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401245), [150](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401252), [152(2)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401254), [154](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401256), [155(20)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401257), (25), (30), (35), (37), (39), (43), and (47), [158(2)(b)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401565), [165](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401577), [176](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401593), [180](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401598), [182](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401601), [184](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401603), [185](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401605), [188](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401608), [196](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401619), [197](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401621), [198](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401623), [199](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401624), [214](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401653), [215](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401654), [219](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401660), [229](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401677), [230](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401680), [232](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401684), [233](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401689), [240](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401906), [241](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401906), [243](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401911), [244](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401914), [246](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401918), and [247](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401921) come into force on 1 October 2007.
+(22) Sections 4, 7, 10, 15, 18, 21, 28, 51, 97, 98, 100, 103(1), 112, 113, 114, 115, 116, 118, 120, 121, 122, 123, 124, 125, 126, 127, 128, 131(2), 133, 134, 147(3), 150, 152(2), 154, 155(20), (25), (30), (35), (37), (39), (43), and (47), 158(2)(b), 165, 176, 180, 182, 184, 185, 188, 196, 197, 198, 199, 214, 215, 219, 229, 230, 232, 233, 240, 241, 243, 244, 246, and 247 come into force on 1 October 2007.
 
 ## Part 3 Amendments to other Acts and regulations
 
@@ -5844,7 +6217,7 @@ This Act is the Taxation (Savings Investment and Miscellaneous Provisions) Act 2
 
 #### 214 Changes in taxable periods
 
-(1) *Amendments incorporated in the principal Act.*
+(1) *Amendment(s) incorporated in the Act(s).*
 
 (2) Subsection (1) applies for a registered person for—
 
@@ -5853,177 +6226,295 @@ This Act is the Taxation (Savings Investment and Miscellaneous Provisions) Act 2
 
 #### 215 When change in taxable period takes effect
 
-(1) *Amendment incorporated in the principal Act.*
+(1) *Amendment(s) incorporated in the Act(s).*
 
 (2) Subsection (1) applies for a registered person for—
 
 - (a) a taxable period that begins on or after the beginning of the registered person's income year corresponding to the 2008–09 tax year, if the registered person derives assessable income in that income year:
 - (b) a taxable period that begins on or after 1 April 2008, if paragraph (a) does not apply.
 
-**Taxation (Business Taxation and Remedial Matters) Act 2007**
+**Taxation (Tax Administration and Remedial Matters) Act 2011**
 
-19 December 2007
+2011-08-29
 
 see section 2
 
+<a id="DLM4008907"></a>
+
 #### 1 Title
 
-This Act is the Taxation (Business Taxation and Remedial Matters) Act 2007.
+This Act is the [Taxation (Tax Administration and Remedial Matters) Act 2011](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388802).
+
+<a id="DLM4008908"></a>
 
 #### 2 Commencement
 
 (1) This Act comes into force on the date on which it receives the Royal assent, except as provided in this section.
 
-(2) [Section 284](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172291) is treated as coming into force on 1 April 1995.
+(2) Sections 219 and 222 are treated as coming into force on 1 April 1995.
 
-(3) [Sections 286](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172293) and [287](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172295) are treated as coming into force on 1 April 1997.
+(3) Sections 220 and 221 are treated as coming into force on 1 April 1997.
 
-(4) [Sections 241(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172217) and (3) and [269(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172266) are treated as coming into force on 1 April 1999.
+(4) Sections 192, 193, 194, 195, 196, 197, 198, 201, 206, 207, and 208 are treated as coming into force on 1 April 2005.
 
-(5) [Sections 281](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172288) and [282(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172289) are treated as coming into force on 1 April 2001.
+(5) Sections 199, 200, and 202 are treated as coming into force on 1 April 2007.
 
-(6) [Section 273(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172271), (4), and (5) are treated as coming into force on 24 October 2001.
+(6) Sections 203, 204, and 205 are treated as coming into force on 1 October 2007.
 
-(7) [Section 285](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172292) is treated as coming into force on 1 April 2002.
+(7) Sections 4, 7, 12, 13, 17, 18, 19, 20, 22, 31, 32, 33, 34, 35, 40, 41, 45(1), (3), (4), and (6), 46, 48, 49, 50, 91, 92(1) and (3), 93, 94(1), (3), (7), (8), and (10), 96(1), (3), (4), and (5), 97(1), (2), (3), (6), and (8), 98, 99, 100, 101, 102, 103, 104, 108, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 124, 130(3), (5), (10), (15), (16), and (19), 131, 133, 135, 140, 161, and 210 are treated as coming into force on 1 April 2008.
 
-(8) [Section 269(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172266) is treated as coming into force on 1 April 2003.
+(8) Section 130(14) is treated as coming into force on 1 January 2009.
 
-(9) [Section 133(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171977) is treated as coming into force on 4 June 2004.
+(9) Sections 21(1) and (3), 37(1), (3), and (5), 39, 42, 44(1) and (3), 94(4), (5), (6), (9), and (11), 95, 96(2) and (6), 97(5), (7), and (9), and 130(6), (8), and (17) come into force on 30 June 2009.
 
-(10) [Section 288(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172297) is treated as coming into force on 16 November 2004.
+(10) Sections 109 and 110 come into force on 5 January 2010.
 
-(11) [Sections 6](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171716), [7](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171719), [8](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171720), [9](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171721), [10](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171722), [13](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171725), [18](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171733), [19](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171735), [22](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171744), [23](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171745), [24](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171746), [25](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171747), [35](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171770), [39](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171781), [40](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171782), [41](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171783), [54](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171799), [55](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171800), [56](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171801), [76](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171839), [77](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171840), [79](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171842), [102](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171929), [128](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171971), [154](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172016), [165](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172027), [167](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172030), [182(25)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067), (28), (33), and (55), [185(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172137), [230(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172204) and (2), and [272(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172270) are treated as coming into force on 1 April 2005.
+(11) Sections 53, 54(1) and (5), 59(1) and (2), 65, 80(1), (3), (4), and (5), 106(1) and (3), and 130(9) and (18) are treated as coming into force on 1 April 2010.
 
-(12) [Section 129(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171972) is treated as coming into force on 1 July 2005.
+(12) Section 237 comes into force on 1 July 2010.
 
-(13) [Sections 176](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172040) and [177](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172041) are treated as coming into force on 1 April 2006.
+(13) Sections 5, 11, 23, 24, 25, 26, 27, 43, and 188 are treated as coming into force on 4 September 2010.
 
-(14) [Sections 130](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171973), [182(44)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067), and [185(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172137) are treated as coming into force on 1 December 2006.
+(14) Sections 47, 130(2), and 160 are treated as coming into force on 30 September 2010.
 
-(15) [Sections 4](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171708), [16](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171731), [26](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171753), [27](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171754), [31](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171760), [32](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171761), [38](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171780), [43](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171787), [44](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171789), [45](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171790), [46](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171791), [47](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171792), [49](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171794), [58](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171803), [59](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171804), [60](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171805), [61](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171818), [62](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171819), [63](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171820), [64](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171821), [65](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171822), [66](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171823), [67](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171824), [68](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171825), [69](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171826), [70](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171827), [71](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171830), [72](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171832), [73](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171833), [74](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171834), [80](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171843), [81](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171845), [82](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171850), [83](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171851), [84](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171862), [85](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171866), [87](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171868), [88](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171869), [89](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171870), [90](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171876), [91](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171884), [92](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171885), [94](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171887), [95](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171888), [96](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171889), [97](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171892), [100](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171915), [104](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171935), [131](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171975), [132](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171976), [135(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171979), [136](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171980), [138](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171998), [140](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172001), [153](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172015), [178](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172042), [179(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172063) and (3), [181](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172065), [182(5)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067), (6), (7), (8), (9), (10), (11), (12), (13), (14), (15), (16), (18), (19), (20), (22), (24), (27), (29), (30), (43), (45), (46), (47), [(48)(a)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067) and (b), (49), (50), (51), (52), (53), (54), and (56), [184](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172136), [189(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172146) and (5), [192](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172150), [193(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172152), [194(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172153), [202](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172165), [210](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172178), [224(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172194) and (4), [227(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172199), [228(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172200) and (3), [231(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172205), [252(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172237), [262(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172254), [295](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172333), [299](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172339), [300](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172341), [302](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172346), [304](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172351), and [305](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172353) are treated as coming into force on 1 April 2007.
+(15) Section 136(8) is treated as coming into force on 1 October 2010.
 
-(16) [Sections 156(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172018) and (2), [256](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172247), [258](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172249), [273(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172271) and (3), and [274](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172274) are treated as coming into force on 17 May 2007.
+(16) Section 45(2) and (5) are treated as coming into force on the day of introduction for the Taxation (Tax Administration and Remedial Matters) Bill.
 
-(17) [Sections 50](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171795), [51](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171796), [52](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171797), [78](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171841), [101](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171918), and [182(17)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067), (26), and (59) are treated as coming into force on 20 June 2007.
+(17) Sections 28, 29, 30, 88, 89, 107, 134, 136(1), (2), (3), (6), (7), and (9), 139, 209, 235(1)(b) and (c), (2), and (3), 236, 238, 239, 240, 241, 243, 244(2) and (3) are treated as coming into force on 1 April 2011.
 
-(18) [Sections 5](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171709), [12](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171724), [28](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171757), [29](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171758), [30](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171759), [34](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171769), [75](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171838), [98](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171894), [99](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171900), [103](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171930), [105](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171936), [106](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171937), [107](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171938), [108](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171941), [109](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171942), [110](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171951), [111](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171952), [112](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171953), [113](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171954), [114](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171955), [115](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171956), [116](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171957), [117](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171958), [118](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171959), [119](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171960), [120](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171962), [121](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171963), [122](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171964), [123](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171965), [124](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171967), [125](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171968), [126](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171969), [127](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171970), [134](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171978), [135(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171979), [139](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172000), [141](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172003), [142](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172004), [143](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172005), [144](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172006), [145](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172007), [146](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172008), [147](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172009), [148](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172010), [149](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172011), [150](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172012), [151](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172013), [152](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172014), [157](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172019), [158](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172020), [159](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172021), [160](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172022), [161](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172023), [162](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172024), [163](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172025), [164(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172026), [166(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172029), [168](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172032), [169](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172033), [170](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172034), [171](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172035), [172](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172036), [173](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172037), [174](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172038), [175](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172039), [179(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172063), [180](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172064), [182(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067), (4), (23), (31), (35), (36), (37), (38), (39), (40), (41), and (42), [186](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172138), [190](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172147), [195](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172154), [196(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172155), (2), and (4), [207(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172173), (5), (6), (8), and (9), [208(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172174), [236](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172212), [237](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172213), [238](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172214), [239](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172215), [240](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172216), [245](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172225), [246](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172226), [247](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172227), [248](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172229), [249](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172230), and [279(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172284) are treated as coming into force on 1 October 2007.
+(18) Section 132 is treated as coming into force on 1 May 2011.
 
-(19) [Section 275](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172275) is treated as coming into force on 30 November 2007.
+(19) Sections 92(2), 94(2) and (12), and 97(4) and (10) come into force on 1 July 2011.
 
-(20) [Sections 191](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172148), [193(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172152) and (3), [194(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172153) and (3), [196(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172155) and (5), [201](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172164), [203(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172166), [204(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172168), [205](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172169), [206(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172171) and (3), [207(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172173), (3) , (4) , (7), and (10), [208(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172174), [211](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172179), [212](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172180), [213](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172181), [214](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172182), [215](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172183), [216](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172184), [217](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172185), [218](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172186), [219](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172187), [222](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172190), [223](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172191), [224(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172194), (3), and (5), [227(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172199), [228(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172200), [231(2) to (4)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172205), [241(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172217), [242](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172218), [243](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172221), [244](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172224), [250(1) to (3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172232), [251](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172236), [252(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172237), (3), and (4), [253](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172238), [254](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172239), [255](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172240), [257](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172248), [259](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172250), [260](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172251), [261](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172252), [262(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172254), [263](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172255), [264](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172256), [265](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172257), [266](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172258), [267](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172259), [269(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172266) and (4), [272(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172270), [278](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172283), [279(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172284), [290](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172304), [294](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172331), [307 to 318](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172356), [321 to 328](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172381), [330 to 342](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172400), [344 to 437](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172433), [438(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172636), [439 to 538](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172654), [540 to 549](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172919), [550(2) to (41)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) and (43) to (68), [551 to 553](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1173053), [554(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1173056) and (2), and [555 to 562](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1173060) come into force on 1 April 2008.
+(20) Section 245 comes into force on 1 October 2011.
 
-(21) [Sections 14](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171726), [15](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171730), [21](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171740), [36](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171771), [37](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171772), [137](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171982), [182(32)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067), [183](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172135), [197(1) to (3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172156), [198](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172157), [303](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172348), [319](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172377), [320](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172380), [329](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172397), [343](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172426), [438(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172636), [539](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172918), [550(42)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953), and [554(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1173056) come into force on 1 July 2008.
+(21) Sections 9(3) and (5), 71, 81, 106(2) and (4), 123, 130(13) and (20), 136(4) and (5), and 138 come into force on 1 April 2012.
 
-(22) [Sections 220(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172188), [293](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172310), [297](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172336), and [298](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172337) come into force on the earlier of the following:
+(22) Sections 21(2) and (4), 37(2), (4), and (6), and 44(2) and (4) come into force on 30 June 2013.
 
-- (a) a date to be fixed by the Governor-General by Order in Council:
-- (b) 1 April 2009.
+## Part 3 Remedial matters and abolition of gift duty
 
-(23) [Section 229](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172201) comes into force on the earlier of the following:
+### Amendments to Goods and Services Tax Act 1985
 
-- (a) a date to be fixed by the Governor-General by Order in Council:
-- (b) 1 April 2010.
+#### 234 Goods and Services Tax Act 1985
 
-## Part 3 Amendments to other Acts and Regulations
+Sections 235 to 244 amend the Goods and Services Tax Act 1985.
 
-### Goods and Services Tax Act 1985
+#### 235 Interpretation
 
-#### 275 Special returns
+(1) *Amendment(s) incorporated in the Act(s).*
 
-(1) *Amendment incorporated in the principal Act.*
+(2) Subsection (1)(b) applies to supplies made on or after 1 April 2011. However, subsection (1)(b) does not apply if a person has taken a tax position—
 
-(2) *Amendment incorporated in the principal Act.*
+- (a) for an adjustment period that ends before the date of the Royal assent of this Act:
+- (b) in relation to the use of land to which section 21E applies:
+- (c) relying on the definition of **land** in section 2(1) as it was before the amendment made by subsection (1)(b).
 
-(3) Subsections (1) and (2) apply for taxable periods ending on or after 30 November 2007.
+(3) Subsection (1)(c) applies to supplies made on or after 1 April 2011. However, subsection (1)(c) does not apply if a person takes a tax position—
 
-**Climate Change Response (Emissions Trading) Amendment Act 2008**
-
-25 September 2008
-
-see section 2
-
-<a id="DLM1788522"></a>
-
-#### 1 Title
-
-This Act is the Climate Change Response (Emissions Trading) Amendment Act 2008.
-
-<a id="DLM1788523"></a>
-
-#### 2 Commencement
-
-(1) Sections 165 and 182 of the Climate Change Response Act 2002 (as inserted by [section 50](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131123) of this Act) come into force on a date to be appointed by the Governor-General by Order in Council on the recommendation of the Minister responsible for the administration of the Climate Change Response Act 2002 made in accordance with [section 53](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1370225) of this Act.
-
-(2) [Sections 77 to 80](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1585523) of this Act come into force on 1 January 2009.
-
-(3) The rest of this Act comes into force on the day after the date on which it receives the Royal assent.
-
-<a id="DLM1788530"></a>
-
-#### 79 Zero-rating of goods
-
-(1) *Amendments incorporated in the principal Act.*
-
-(2) Subsection (1) applies to supplies made on or after 1 January 2009.
-
-<a id="DLM1788531"></a>
-
-#### 80 Zero-rating of services
-
-(1) *Amendments incorporated in the principal Act.*
-
-(2) Subsection (1) applies to supplies made on or after 1 January 2009.
+- (a) in relation to a supply––
+  - (i) made on or before the date of the Royal assent of this Act; and
+  - (ii) to which sections 11(1)(mb) and 78F apply:
+- (b) relying on the definition of **principal place of residence** in section 2(1) as it was before the amendment made by subsection (1)(c).
 
 **Notes**
 
 ### 1 General
 
-This is an eprint of the Goods and Services Tax Act 1985. The eprint incorporates all the amendments to the Act as at 1 May 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is a reprint of the Goods and Services Tax Act 1985. The reprint incorporates all the amendments to the Act as at 29 August 2011, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
-### 2 About this eprint
+### 2 Status of reprints
 
-This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
 
-Taxation (GST and Remedial Matters) Act 2010 (2010 No 130): [sections 4–10](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123418), [11](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425500), [12](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123443), [13](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123444), [14–17](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123445), [18](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123473), [19–21](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123474), [22](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425501), [23](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425502), [24](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123478), [189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614)
+### 3 How reprints are prepared
 
-Governor-General Act 2010 (2010 No 122): [section 21(2)](../2010/122-governor-general-act-2010.md#DLM3324300)
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
-Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): [section 113](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880)
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63): [sections 234–244](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819780)
+
+Taxation (GST and Remedial Matters) Act 2010 (2010 No 130): [sections 4–24](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123418), [189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614)
+
+Governor-General Act 2010 (2010 No 122): [section 21](../2010/122-governor-general-act-2010.md#DLM3324300)
 
 Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109): [sections 191–194](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186465)
 
 Affordable Housing: Enabling Territorial Authorities Act Repeal Act 2010 (2010 No 101): [section 5](../2010/101-affordable-housing-enabling-territorial-authorities-act-repeal-act-2010.md#DLM2925109)
 
-Taxation (Budget Measures) Act 2010 (2010 No 27): [sections 45–53](../2010/27-taxation-budget-measures-act-2010.md#DLM2981085)
+Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880)
+
+Taxation (Budget Measures) Act 2010 (2010 No 27): [sections 45–47](../2010/27-taxation-budget-measures-act-2010.md#DLM2981085), [50–53](../2010/27-taxation-budget-measures-act-2010.md#DLM2981092)
 
 Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63): [sections 145–147](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226670)
 
 Tariff Amendment Act 2009 (2009 No 62): [section 9(6)](../2009/62-tariff-amendment-act-2009.md#DLM2584133)
 
-Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34): [sections 704–713](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401698)
+Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34): [sections 704–712](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401698)
 
 Land Transport Amendment Act 2009 (2009 No 17): [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063)
 
+Māori Trustee Amendment Act 2009 (2009 No 12): [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888)
+
 Taxation (Business Tax Measures) Act 2009 (2009 No 5): [sections 25–27](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1825921)
 
-Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85): [sections 78–80](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1585524)
-
-Affordable Housing: Enabling Territorial Authorities Act 2008 (2008 No 67): [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/67-affordable-housing-enabling-territorial-authorities-act-2008.md)
+Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85): [sections 79](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1585529), [80](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1585530)
 
 Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
 
 Taxation (Limited Partnerships) Act 2008 (2008 No 2): [section 30](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185187)
 
-Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109): [sections 271 to 279](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172269)
+Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109): [sections 271–279](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172269)
 
 Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176)
 
-Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81): [sections 214](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401653), [215](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401654)
+Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81): [sections 211–218](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401648)
 
 Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
 
-Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3): [sections 283(4)-(9)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370704), [294–297](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370741)
+Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3): [sections 283–289](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370704), [291](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370731), [294–297](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370741)
+
+Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79): [sections 155–160](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356092)
+
+[Goods and Services Tax Amendment Act 2005](../2005/9-goods-and-services-tax-amendment-act-2005.md#DLM335504) (2005 No 9)
+
+Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111): [sections 144](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326441), [145](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326442), [147–151](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326444), [153–162](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326450)
+
+Local Government (Auckland) Amendment Act 2004 (2004 No 57): [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/57-local-government-auckland-amendment-act-2004.md)
+
+Income Tax Act 2004 (2004 No 35): [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+Civil Aviation Amendment Act 2004 (2004 No 8): [section 41(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md)
+
+Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122): [sections 140–155](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232924), [158–169](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232952)
+
+Land Transport Management Act 2003 (2003 No 118): [section 90](../2003/118-land-transport-management-act-2003.md#DLM228040)
+
+Credit Contracts and Consumer Finance Act 2003 (2003 No 52): [section 139](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213532)
+
+Gambling Act 2003 (2003 No 51): [section 374](../2003/51-gambling-act-2003.md#DLM210735)
+
+Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5): [sections 152](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187107), [154–161](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187115)
+
+Racing Act 2003 (2003 No 3): [section 69(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md)
+
+Local Government Act 2002 (2002 No 84): [section 262](../2002/84-local-government-act-2002.md#DLM174088)
+
+Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32): [sections 96](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149764), [98](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149768), [100](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149770), [105](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149775)
+
+Electoral Amendment Act 2002 (2002 No 1): [section 102(1)](../2002/1-electoral-amendment-act-2002.md#DLM131139)
+
+Public Trust Act 2001 (2001 No 100): [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529)
+
+Health and Disability Services (Safety) Act 2001 (2001 No 93): [section 58(1)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905)
+
+Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85): [sections 238](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116834), [240](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116837)
+
+[Goods and Services Tax Amendment Act 2001](../2001/68-goods-and-services-tax-amendment-act-2001.md#DLM112770) (2001 No 68)
+
+Accident Compensation Act 2001 (2001 No 49): [section 338](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104118)
+
+Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4): [sections 61–64](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86462), [68](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86471), [69](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86472)
+
+Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39): [sections 82–84](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70851), [86–92](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70879), [95–103](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71213), [106](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71241), [108–122](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71245)
+
+Personal Property Securities Act 1999 (1999 No 126): [section 191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639)
+
+Taxation (Remedial Matters) Act 1999 (1999 No 98): [section 78(1)](../1999/98-taxation-remedial-matters-act-1999.md#DLM39099)
+
+Accident Insurance Act 1998 (1998 No 114): section 416
+
+Social Security Amendment Act 1998 (1998 No 19): [section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md)
+
+Taxation (Remedial Provisions) Act 1998 (1998 No 7): [section 51](../1998/7-taxation-remedial-provisions-act-1998.md#DLM424950)
+
+Taxation (Remedial Provisions) Act 1997 (1997 No 74): [sections 109](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412952), [111](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412956), [112](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412957), [114](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412959), [115](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412960)
+
+Taxation (Remedial Provisions) Act 1996 (1996 No 159): [sections 51–53](../1996/159-taxation-remedial-provisions-act-1996.md#DLM407439)
+
+Taxation (Core Provisions) Act 1996 (1996 No 67): section 484
+
+[Goods and Services Tax Amendment Act 1996](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393219) (1996 No 59)
+
+Customs and Excise Act 1996 (1996 No 27): [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
+
+[Goods and Services Tax Amendment Act (No 2) 1995](../1995/75-goods-and-services-tax-amendment-act-no-2-1995.md#DLM371267) (1995 No 75)
+
+Banking Act Repeal Act 1995 (1995 No 32): [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/32-banking-act-repeal-act-1995.md)
+
+Goods and Services Tax Amendment Act 1995 (1995 No 22)
+
+Customs Amendment Act 1995 (1995 No 7): section 3(5)
+
+Income Tax Act 1994 (1994 No 164): section YB 1
+
+[Goods and Services Tax Amendment Act 1994](../1994/77-goods-and-services-tax-amendment-act-1994.md#DLM333508) (1994 No 77)
+
+Goods and Services Tax Amendment Act (No 2) 1993 (1993 No 131)
+
+Privacy Act 1993 (1993 No 28): [section 129(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)
+
+Goods and Services Tax Amendment Act 1993 (1993 No 10)
+
+Goods and Services Tax Amendment Act (No 2) 1992 (1992 No 116)
+
+Goods and Services Tax Amendment Act 1992 (1992 No 2)
+
+[Goods and Services Tax Amendment Act (No 3) 1991](../1991/48-goods-and-services-tax-amendment-act-no-3-1991.md#DLM229831) (1991 No 48)
+
+Goods and Services Tax Amendment Act 1991 (1991 No 11)
+
+Goods and Services Tax Amendment Act (No 2) 1990 (1990 No 93)
+
+[Goods and Services Tax Amendment Act 1990](../1990/64-goods-and-services-tax-amendment-act-1990.md#DLM212692) (1990 No 64)
+
+Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152)
+
+Public Finance Act 1989 (1989 No 44): [sections 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942), [86](../1989/44-public-finance-act-1989.md#DLM163175)
+
+Finance Act 1989 (1989 No 13): [sections 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/13-finance-act-1989.md), [16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/13-finance-act-1989.md), [20–23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/13-finance-act-1989.md)
+
+Goods and Services Tax Amendment Act 1989 (1989 No 8)
+
+Goods and Services Tax Amendment Act (No 3) 1988 (1988 No 125)
+
+Goods and Services Tax Amendment Act (No 2) 1988 (1988 No 15)
+
+Goods and Services Tax Amendment Act 1988 (1988 No 7)
+
+Goods and Services Tax Amendment Act (No 2) 1987 (1987 No 191)
+
+Goods and Services Tax Amendment Act 1987 (1987 No 103)
+
+Goods and Services Tax Amendment Act 1986 (1986 No 43)
