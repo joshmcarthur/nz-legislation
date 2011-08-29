@@ -9,9 +9,9 @@ assent: "2006-09-06"
 
 # KiwiSaver Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2011-05-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2011-08-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 May 2011
+**Version as at:** 29 August 2011
 
 **Assent:** 6 September 2006
 
@@ -281,8 +281,8 @@ This Act is the KiwiSaver Act 2006.
 **salary or wages**, in relation to any person, means salary or wages as defined in [section RD 5(1)(a) to (c)](../2007/97-income-tax-act-2007.md#DLM1519947) of the Income Tax Act 2007 (whether the salary or wages are primary or secondary employment earnings) except that, in this Act,—
 
 - (a) it excludes—
-  - (i) salary or wages described in [section RD 5(4), (6)(b), and (6)(c)](../2007/97-income-tax-act-2007.md#DLM1519947) and [RD 68](../2007/97-income-tax-act-2007.md#DLM1519955) of the Income Tax Act 2007; and
-  - (ib) allowances paid in place of a benefit under [section CE 1(c)](../2007/97-income-tax-act-2007.md#DLM1512779) of that Act; and
+  - (i) salary or wages described in [section RD 5(4), (6)(b), (6)(c), and (8)](../2007/97-income-tax-act-2007.md#DLM1519947) and [RD 68](../2007/97-income-tax-act-2007.md#DLM1519955) of the Income Tax Act 2007; and
+  - (ib) *\[Repealed\]*
   - (ii) payments that are income under [section CF (1)(b) to (e), (g), or (h)](../2007/97-income-tax-act-2007.md#DLM1512819) of that Act; and
   - (iii) expenditure on account of an employee and allowances calculated by reference to reasonable actual costs, if the expenditure or allowances are for accommodation overseas or other costs of living overseas; and
   - (iv) for the purposes of contributions to complying superannuation funds, bonuses, commissions, and other amounts not included in an employee’s gross base salary or wages by the relevant complying superannuation fund; and
@@ -363,7 +363,8 @@ This Act is the KiwiSaver Act 2006.
 - Section 4(1) **restricted KiwiSaver scheme** or **restricted scheme**: inserted, on 1 May 2011, by [section 4(7)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638121) of the KiwiSaver Amendment Act 2011 (2011 No 8).
 - Section 4(1) **salary or wages**: amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1512819) of the Income Tax Act 2007 (2007 No 97).
 - Section 4(1) **salary or wages** paragraph (a): substituted, on 1 April 2008, by [section 27(13)(b)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107191) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 4(1) **salary or wages** paragraph (a)(ib): inserted (with effect on 1 April 2008), on 29 May 2008, by [section 58(2)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328113) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section 4(1) **salary or wages** paragraph (a)(i): amended (with effect on 1 April 2008), on 29 August 2011, by [section 210(a)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819777) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 4(1) **salary or wages** paragraph (a)(ib): repealed (with effect on 1 April 2008), on 29 August 2011, by [section 210(b)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819777) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 4(1) **salary or wages** paragraph (a)(v)(B): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 4(1) **salary or wages** paragraph (b): substituted, on 1 April 2008, by [section 27(13)(b)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107191) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) **SSCWT rules**: repealed, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1512819) of the Income Tax Act 2007 (2007 No 97).
@@ -2052,6 +2053,18 @@ The Commissioner must supply, to the provider of a KiwiSaver scheme to which the
 <details><summary>Amendment history</summary>
 
 - Section 81(1): amended, on 19 December 2007, by [section 55](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107253) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+
+</details>
+
+<a id="DLM3999500"></a>
+
+#### 81B Residual refunds
+
+If the Commissioner can not process an amount held in the holding account in accordance with this Act, or the amount is in excess of what this Act or a Revenue Act requires to be in the holding account, then the Commissioner may refund the amount to the person that the Commissioner considers has the best claim to it.
+
+<details><summary>Amendment history</summary>
+
+- Section 81B: inserted, on 29 August 2011, by [section 211](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389054) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
 </details>
 
@@ -6980,7 +6993,7 @@ Unless the context otherwise requires, a reference (express or implied) to the d
 
 ### 1 General
 
-This is a reprint of the KiwiSaver Act 2006. The reprint incorporates all the amendments to the Act as at 24 May 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the KiwiSaver Act 2006. The reprint incorporates all the amendments to the Act as at 29 August 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -7020,6 +7033,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63): [sections 210](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819777), [211](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389054)
 
 Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23): [section 15](../2011/23-taxation-annual-rates-and-budget-measures-act-2011.md#DLM3758002)
 
