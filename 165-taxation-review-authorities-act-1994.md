@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Taxation Review Authorities Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/165-taxation-review-authorities-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/165-taxation-review-authorities-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/165-taxation-review-authorities-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/165/en/2009-10-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/165-taxation-review-authorities-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/165-taxation-review-authorities-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/165-taxation-review-authorities-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/165/en/2011-08-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 October 2009
+**Version as at:** 29 August 2011
 
 **Assent:** 20 December 1994
 
@@ -209,11 +209,12 @@ Every Authority established under [section 5](#DLM347466) has a general jurisdic
 - (a) to hear and determine objections that this Act and the [Taxation Administration Act 1994](166-tax-administration-act-1994.md#DLM348342) authorise the Authority to hear and determine; and
 - (b) to hear and determine challenges—
   - (i) that this Act and the [Taxation Administration Act 1994](166-tax-administration-act-1994.md#DLM348342) authorise the Authority to hear and determine; and
-  - (ii) that are not heard in the small claims jurisdiction of an Authority established under [section 13B](#DLM347481).
+  - (ii) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 13A: inserted, on 26 July 1996 (applying on and after 1 October 1996), by section 3 of the Taxation Review Authorities Amendment Act 1996 (1996 No 57).
+- Section 13A(b)(ii): repealed, on 29 August 2011 (applying for a dispute or challenge, in relation to which there has been no election into the small claims jurisdiction of a Taxation Review Authority before 29 August 2011), by [section 213(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389058) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
 </details>
 
@@ -221,23 +222,13 @@ Every Authority established under [section 5](#DLM347466) has a general jurisdic
 
 #### 13B Small claims jurisdiction of Authorities
 
-(1) Every Authority established under [section 5](#DLM347466) has a small claims jurisdiction to determine challenges in respect of which the facts are clear and not in dispute—
-
-- (a) that may involve tax to pay or have a tax effect of up to $30,000; and
-- (b) that do not involve significant legal issues, the decision of which affects or may affect the outcome of a separate and unrelated dispute between the Commissioner and a taxpayer other than the disputant.
-
-(2) For the purposes of subsection (1), **tax effect** means the value of an adjustment or amendment to an assessment, determined by applying—
-
-- (a) the marginal rate or rates of tax applicable to the disputant during the return period for which the adjustment or amendment is made; and
-- (b) where the disputant has no tax to pay in the return period, the rate of tax or lowest marginal rate of tax that would apply to a disputant of that type during the return period.
-
 <details><summary>Amendment history</summary>
 
-- Section 13B: inserted, on 26 July 1996 (applying on and after 1 October 1996), by section 3 of the Taxation Review Authorities Amendment Act 1996 (1996 No 57).
-- Section 13B(1)(a): amended, on 21 December 2004 (applying to disputes that are commenced under [Part 4A](166-tax-administration-act-1994.md#DLM353135) of the Tax Administration Act 1994 on or after 1 April 2005), by [section 163(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326464) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 13B(1)(b): amended, on 21 June 2005 (applying for disputes that begin under [Part 4A](166-tax-administration-act-1994.md#DLM353135) of the Tax Administration Act 1994 on or after 1 April 2005), by [section 162(1)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356204) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 13B: repealed, on 29 August 2011 (applying for a dispute or challenge, in relation to which there has been no election into the small claims jurisdiction of a Taxation Review Authority before 29 August 2011), by [section 214(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389059) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM347486"></a>
 
@@ -253,9 +244,15 @@ Every Authority shall have a seal which shall be judicially noticed in all court
 
 (1) Every Authority shall, within the scope of the Authority’s jurisdiction, be deemed to be a commission of inquiry under the [Commissions of Inquiry Act 1908](../1908/25-commissions-of-inquiry-act-1908.md#DLM139130), and, subject to this Act and any regulations made under this Act, all the provisions of that Act, except [sections 11](../1908/25-commissions-of-inquiry-act-1908.md#DLM139172) and [12](../1908/25-commissions-of-inquiry-act-1908.md#DLM139174) (which relate to costs), shall apply accordingly.
 
-(2) An Authority, or the Registrar or Deputy Registrar purporting to act by direction or with the authority of an Authority, may issue summonses requiring the attendance of witnesses before the Authority or the production of any book or document, or may do any other act preliminary or incidental to the hearing of any matter by the Authority.
+(2) An Authority, or the Registrar or Deputy Registrar purporting to act by direction or with the authority of an Authority, may issue summonses requiring the attendance of witnesses before the Authority or the production of any document, or may do any other act preliminary or incidental to the hearing of any matter by the Authority.
 
 1974 No 133 s 33
+
+<details><summary>Amendment history</summary>
+
+- Section 15(2): amended, on 29 August 2011, by [section 215](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389060) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+
+</details>
 
 <a id="DLM347488"></a>
 
@@ -302,17 +299,12 @@ Every Authority shall have a seal which shall be judicially noticed in all court
 - (a) a copy, duly certified as correct by any responsible officer of a bank or of a widely-held company or co-operative company, of any person’s account with that bank or company, and may take into consideration any entry or particular contained in that account:
 - (b) a copy, duly certified as correct by any responsible officer of a local authority or public authority, of any document in the possession of that authority, and may take into consideration any statement or particular contained in that document.
 
-(2A) Unless subsection (2B) applies, if the Commissioner issues a disclosure notice to a disputant, and the disputant challenges the disputable decision, the Commissioner and the disputant may raise in the challenge only—
+(2A) Unless subsection (2B) applies, if the Commissioner issues a disclosure notice to a disputant, and the disputant challenges the disputable decision, the Commissioner and the disputant may raise in the challenge only the issues and the propositions of law that are disclosed in the Commissioner's and disputant's statements of position.
 
-- (a) the facts and evidence, and the issues arising from them; and
-- (b) the propositions of law—
+(2B) An Authority may, on application by a party to a challenge to a disputable decision, allow the applicant to raise in the challenge new propositions of law, and new issues, if satisfied that—
 
-that are disclosed in the Commissioner’s statement of position and in the disputant’s statement of position.
-
-(2B) An Authority may, on application by a party to a challenge to a disputable decision, allow the applicant to raise in the challenge new facts and evidence, and new propositions of law, and new issues, if satisfied that—
-
-- (a) the applicant could not at the time of delivery of the applicant’s statement of position, with due diligence, discover those facts or evidence; or discern those propositions of law or issues; and
-- (b) having regard to the provisions of [section 89A](166-tax-administration-act-1994.md#DLM353137) of the Tax Administration Act 1994 and the conduct of the parties, the Authority considers admission of those facts or evidence or propositions of law, or issues is necessary to avoid manifest injustice to the Commissioner or the disputant.
+- (a) the applicant could not at the time of delivery of the applicant’s statement of position, with due diligence, discern those propositions of law or issues; and
+- (b) having regard to the provisions of [section 89A](166-tax-administration-act-1994.md#DLM353137) of the Tax Administration Act 1994 and the conduct of the parties, the Authority considers admission of those propositions of law, or issues is necessary to avoid manifest injustice to the Commissioner or the disputant.
 
 (2C) For the purposes of subsection (2A), a statement of position includes additional information which the Commissioner and the disputant agree (under [section 89M(13)](166-tax-administration-act-1994.md#DLM353308) of the Tax Administration Act 1994) to add to the statement of position.
 
@@ -332,8 +324,11 @@ that are disclosed in the Commissioner’s statement of position and in the disp
 <details><summary>Amendment history</summary>
 
 - Section 17(1): amended, on 26 July 1996 (applying on and after 1 October 1996), by section 5(1) of the Taxation Review Authorities Amendment Act 1996 (1996 No 57).
-- Section 17(2A): inserted, on 26 July 1996 (applying on and after 1 October 1996), by section 5(2) of the Taxation Review Authorities Amendment Act 1996 (1996 No 57).
+- Section 17(2A): substituted, on 29 August 2011 (applying for a dispute or challenge, in relation to which a disclosure notice is issued on or after 29 August 2011), by [section 216(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819779) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 17(2B): inserted, on 26 July 1996 (applying on and after 1 October 1996), by section 5(2) of the Taxation Review Authorities Amendment Act 1996 (1996 No 57).
+- Section 17(2B): amended, on 29 August 2011 (applying for a dispute or challenge, in relation to which a disclosure notice is issued on or after 29 August 2011), by [section 216(2)(a)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819779) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 17(2B)(a): amended, on 29 August 2011 (applying for a dispute or challenge, in relation to which a disclosure notice is issued on or after 29 August 2011), by [section 216(2)(b)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819779) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 17(2B)(b): amended, on 29 August 2011 (applying for a dispute or challenge, in relation to which a disclosure notice is issued on or after 29 August 2011), by [section 216(2)(c)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819779) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 17(2C): inserted, on 26 July 1996 (applying on and after 1 October 1996), by section 5(2) of the Taxation Review Authorities Amendment Act 1996 (1996 No 57).
 - Section 17(2C): amended, on 23 September 1997, by [section 122(2)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412971) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 17(3): amended, on 1 August 2007, by [section 216](../2006/69-evidence-act-2006.md#DLM394552) of the Evidence Act 2006 (2006 No 69).
@@ -546,10 +541,7 @@ but shall be final and conclusive in all other cases.
 - (a) the amount of tax involved in the appeal is $2,000 or more; or
 - (b) the amount of net loss involved in the appeal is $4,000 or more.
 
-(2) The determination by an Authority of a challenge may not be appealed to the High Court if the determination was made by the Authority—
-
-- (a) acting in its small claims jurisdiction; or
-- (b) under a tax law that provides for the Authority’s determination to be final.
+(2) The determination by an Authority of a challenge may not be appealed to the High Court if the determination was made by the Authority under a tax law that provides for the Authority's determination to be final.
 
 (3) This section applies only to challenges commenced under [Part 8A](166-tax-administration-act-1994.md#DLM355922) of the Tax Administration Act 1994.
 
@@ -557,6 +549,7 @@ but shall be final and conclusive in all other cases.
 
 - Section 26A: inserted, on 26 July 1996 (applying on and after 1 October 1996), by section 13 of the Taxation Review Authorities Amendment Act 1996 (1996 No 57).
 - Section 26A(1)(b): amended, on 26 July 1996 (applying to the 1997–98 and subsequent income years), by section 484 of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 26A(2): substituted, on 29 August 2011 (applying for a dispute or challenge, in relation to which there has been no election into the small claims jurisdiction of a Taxation Review Authority before 29 August 2011), by [section 217(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389061) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
 </details>
 
@@ -647,7 +640,7 @@ The decision of the High Court on any case on appeal under [section 26](#DLM3483
 
 ### 1 General
 
-This is a reprint of the Taxation Review Authorities Act 1994. It incorporates all the amendments to the Act as at 6 October 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Taxation Review Authorities Act 1994. It incorporates all the amendments to the Act as at 29 August 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -687,6 +680,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63): [sections 213–217](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389058)
 
 Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34): [section 859](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2179065)
 
