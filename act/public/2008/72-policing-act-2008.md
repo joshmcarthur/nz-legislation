@@ -9,9 +9,9 @@ assent: "2008-09-16"
 
 # Policing Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/72-policing-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/72-policing-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/72-policing-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/72/en/2011-05-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/72-policing-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/72-policing-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/72-policing-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/72/en/2011-08-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 May 2011
+**Version as at:** 30 August 2011
 
 **Assent:** 16 September 2008
 
@@ -590,19 +590,48 @@ SR 1992/14 [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 
 <a id="DLM1351207"></a>
 
-#### 34 Storage, etc, of identifying particulars on Police information recording system
+#### 34 Storage, etc, on Police information recording system of identifying particulars
 
-The identifying particulars of a person that are obtained under [section 32](#DLM1351201) or [33](#DLM1351206)—
+(1) The identifying particulars of a person that are obtained under [section 32](#DLM1351201) or [33](#DLM1351206) may be entered, recorded, and stored on a Police information recording system.
 
-- (a) may be entered, recorded, and stored on a Police information recording system; but
-- (b) any photographs or visual images of a person and any impressions of a person's fingerprints, palm-prints, or footprints that are obtained under [section 32](#DLM1351201) or [33](#DLM1351206) must, as soon as practicable, be destroyed—
-  - (i) after a decision is made not to bring proceedings against the person in respect of the offence for which the particulars were taken:
-  - (ii) after the completion of proceedings against the person in respect of the offence for which the particulars were taken, unless—
-    - (A) the person is convicted; or
-    - (B) the person is discharged under [section 106](../2002/9-sentencing-act-2002.md#DLM136807) of the Sentencing Act 2002; or
-    - (C) an alternative resolution is imposed where the person admits to an offence (for example, diversion).
+(2) But photographs or visual images of a person, and impressions of a person's fingerprints, palm-prints, or footprints, that are obtained under [section 32](#DLM1351201) or [33](#DLM1351206) must be destroyed as soon as practicable after—
+
+- (a) a decision is made not to commence criminal prosecution proceedings against the person in respect of the offence for which the particulars were taken; or
+- (b) criminal prosecution proceedings that are commenced against the person in respect of the offence for which the particulars were taken are completed with an outcome (for example, an acquittal) that is not an outcome (specified in [section 34A](#DLM3977905)) that authorises continued storage.
+
+(3) In this section and [section 34A](#DLM3977905),—
+
+**criminal prosecution proceedings** against a person in respect of the offence for which particulars were taken, means proceedings—
+
+- (a) commenced against the person in respect of that offence or offences including that offence under the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381), or under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) (alone or, if the person is a child or a young person as defined in [section 2(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Children, Young Persons, and Their Families Act 1989, in conjunction with that Act); and
+- (b) some or all of which (for example, any committal process proceedings) are heard or determined, at first instance, in a District Court, the High Court, a Youth Court, or a combination of those courts
+
+**the offence for which the particulars were taken** includes (without limitation) an offence that arose from the same event or series of events as, and that replaces, that offence.
 
 1958 No 109 [s 57(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 34: substituted, on 30 August 2011 (applying at all times from 1 October 2008), by [section 6](../2011/65-policing-storage-of-youth-identifying-particulars-amendment-act-2011.md#DLM3937722) of the Policing (Storage of Youth Identifying Particulars) Amendment Act 2011 (2011 No 65).
+
+</details>
+
+<a id="DLM3977905"></a>
+
+#### 34A Outcomes authorising continued storage of certain particulars
+
+The outcomes mentioned in [section 34(2)(b)](#DLM1351207) are as follows:
+
+- (a) the person admits to, and completes a programme of diversion (being a programme conducted by the Police) for, the offence for which the particulars were taken:
+- (b) the person is convicted of the offence for which the particulars were taken (for example, by virtue of a District Court or the High Court entering a conviction, or a Youth Court entering a conviction and making an order under [section 283(o)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153436) of the Children, Young Persons, and Their Families Act 1989):
+- (c) the Youth Court makes an order under any of paragraphs (a) to (n) of [section 283](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153436) of the Children, Young Persons, and Their Families Act 1989 in respect of the person and the offence for which the particulars were taken:
+- (d) the person is discharged under [section 106](../2002/9-sentencing-act-2002.md#DLM136807) of the Sentencing Act 2002 in respect of the offence for which the particulars were taken.
+
+<details><summary>Amendment history</summary>
+
+- Section 34A: inserted, on 30 August 2011 (applying at all times from 1 October 2008), by [section 6](../2011/65-policing-storage-of-youth-identifying-particulars-amendment-act-2011.md#DLM3937722) of the Policing (Storage of Youth Identifying Particulars) Amendment Act 2011 (2011 No 65).
+
+</details>
 
 ### Other Police powers
 
@@ -3056,7 +3085,7 @@ Definition of **police officer** in regulation 2: omit “rank,” and substitut
 
 ### 1 General
 
-This is a reprint of the Policing Act 2008. The reprint incorporates all the amendments to the Act as at 10 May 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Policing Act 2008. The reprint incorporates all the amendments to the Act as at 30 August 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3096,6 +3125,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Policing (Storage of Youth Identifying Particulars) Amendment Act 2011](../2011/65-policing-storage-of-youth-identifying-particulars-amendment-act-2011.md#DLM3937702) (2011 No 65)
 
 Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293)
 
