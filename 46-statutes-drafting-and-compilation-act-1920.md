@@ -9,11 +9,17 @@ assent: "1920-11-05"
 
 # Statutes Drafting and Compilation Act 1920
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1920/46-statutes-drafting-and-compilation-act-1920.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1920/46-statutes-drafting-and-compilation-act-1920.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1920/46-statutes-drafting-and-compilation-act-1920.md) · [Official version](https://www.legislation.govt.nz/act/public/1920/46/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1920/46-statutes-drafting-and-compilation-act-1920.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1920/46-statutes-drafting-and-compilation-act-1920.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1920/46-statutes-drafting-and-compilation-act-1920.md) · [Official version](https://www.legislation.govt.nz/act/public/1920/46/en/2011-08-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 30 August 2011
 
 **Assent:** 5 November 1920
 
-This Act is administered in the Parliamentary Counsel Office
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+This Act is administered in the Parliamentary Counsel Office.
 
 An Act to provide for the establishment of a Parliamentary Counsel Office, and for the appointment of a Chief Parliamentary Counsel, a Compiler of Statutes, and other officers
 
@@ -181,6 +187,64 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 </details>
 
+<a id="DLM3978631"></a>
+
+#### 8B Delegation of functions, responsibilities, duties, or powers
+
+(1) The Chief Parliamentary Counsel—
+
+- (a) may from time to time, either generally or particularly, delegate to any Parliamentary Counsel or other staff member of the Parliamentary Counsel Office any of the functions, responsibilities, duties, or powers of the Chief Parliamentary Counsel, including functions or powers delegated to the Chief Parliamentary Counsel under any Act:
+- (b) must ensure that an appropriate delegation is at all times in place under this section to enable a person to act in place of the Chief Parliamentary Counsel during any absence or incapacity of the Chief Parliamentary Counsel or during any vacancy in the office of Chief Parliamentary Counsel.
+
+(2) The person to whom any functions, responsibilities, duties, or powers are delegated under this section may perform or exercise those functions, responsibilities, duties, or powers in the same manner and with the same effect as if they had been conferred on that person directly by this Act and not by delegation.
+
+(3) Subsection (2) is subject to any general or special directions given or conditions imposed by the Chief Parliamentary Counsel.
+
+(4) A person purporting to act under any delegation under this section is, in the absence of proof to the contrary, presumed to be acting in accordance with the terms of the delegation.
+
+(5) A delegation under this section may be made to—
+
+- (a) a specified person or persons of a specified class; or
+- (b) the holder or holders for the time being of a specified position, or of a specified class of positions.
+
+(6) No delegation under this section affects or prevents the performance or exercise of any function, responsibility, duty, or power by the Chief Parliamentary Counsel, or affects the responsibility of the Chief Parliamentary Counsel for the actions of any person acting under the delegation.
+
+<details><summary>Amendment history</summary>
+
+- Section 8B: inserted, on 30 August 2011, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/64-duties-of-statutory-officers-census-and-other-remedial-provisions-act-2011.md) of the Duties of Statutory Officers (Census and Other Remedial Provisions) Act 2011 (2011 No 64).
+
+</details>
+
+<a id="DLM3978633"></a>
+
+#### 8C Absence or incapacity of Chief Parliamentary Counsel or vacancy
+
+(1) A person who holds a delegation referred to in [section 8B(1)(b)](#DLM3978631) may act in place of the Chief Parliamentary Counsel while the Chief Parliamentary Counsel is absent or incapacitated or during any vacancy in the office of Chief Parliamentary Counsel.
+
+(2) No acts done by the person acting in place of the Chief Parliamentary Counsel under subsection (1) may, in any proceedings, be questioned on the ground that the occasion for the authorisation had not arisen or had ceased.
+
+<details><summary>Amendment history</summary>
+
+- Section 8C: inserted, on 30 August 2011, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/64-duties-of-statutory-officers-census-and-other-remedial-provisions-act-2011.md) of the Duties of Statutory Officers (Census and Other Remedial Provisions) Act 2011 (2011 No 64).
+
+</details>
+
+<a id="DLM3978635"></a>
+
+#### 8D Revocation of delegations
+
+(1) A delegation under [section 8B](#DLM3978631) is revocable at any time in writing.
+
+(2) A delegation, until it is revoked, continues to have effect according to its terms even if the Chief Parliamentary Counsel by whom it was made has ceased to hold office.
+
+(3) A delegation made by a Chief Parliamentary Counsel who has ceased to hold office continues to have effect as if made by the successor in office of that Chief Parliamentary Counsel.
+
+<details><summary>Amendment history</summary>
+
+- Section 8D: inserted, on 30 August 2011, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/64-duties-of-statutory-officers-census-and-other-remedial-provisions-act-2011.md) of the Duties of Statutory Officers (Census and Other Remedial Provisions) Act 2011 (2011 No 64).
+
+</details>
+
 <a id="DLM192019"></a>
 
 #### 9 Repeals
@@ -191,9 +255,25 @@ The enactments mentioned in the Schedule to this Act are hereby repealed.
 
 ## Schedule
 
-Section [9](#DLM192019)
+[Section 9](#DLM192019)
 
 - 1895, No 24—The Reprint of Statutes Act 1895.
 - 1908, No 186—The Statutes Compilation Act 1908.
 - 1913, No 9—The Amendments Incorporation Act 1913.
 - 1915, No 6—The Statutes Compilation Amendment Act 1915.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Statutes Drafting and Compilation Act 1920. The eprint incorporates all the amendments to the Act as at 30 August 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Duties of Statutory Officers (Census and Other Remedial Provisions) Act 2011 (2011 No 64): [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/64-duties-of-statutory-officers-census-and-other-remedial-provisions-act-2011.md)
