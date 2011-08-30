@@ -9,9 +9,9 @@ assent: "1992-12-21"
 
 # Student Loan Scheme Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/141-student-loan-scheme-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/141-student-loan-scheme-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/141/en/2010-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/141-student-loan-scheme-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/141-student-loan-scheme-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/141/en/2011-08-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2010
+**Version as at:** 30 August 2011
 
 **Assent:** 21 December 1992
 
@@ -1948,7 +1948,10 @@ In this section and [sections 45B to 45H](#DLM288161), unless the context otherw
 
 (1) If a borrower's IRD loan balance will be fully repaid as a result of it being reduced by a 10% bonus, that bonus must be credited to that borrower's IRD loan balance as at the date on which the final excess repayment was made.
 
-(2) If a borrower's IRD loan balance will not be fully repaid as a result of it being reduced by a 10% bonus, that bonus must be credited to that borrower's IRD loan balance as at 1 April in the tax year that follows the tax year in respect of which the excess repayments were made.
+(2) If a borrower's loan balance will not be fully repaid as a result of being reduced by a 10% bonus, that bonus must be credited to the borrower's loan balance with effect from—
+
+- (a) 1 April in the tax year that follows the tax year for which the excess repayments were made; or
+- (b) any other date that the Commissioner considers appropriate if the borrower dies or is declared bankrupt.
 
 (3) Nothing in subsection (1) or (2) requires the Commissioner to credit a 10% bonus to a borrower's IRD loan balance before the Commissioner has determined that borrower's total excess repayments in respect of a tax year.
 
@@ -1965,6 +1968,7 @@ In this section and [sections 45B to 45H](#DLM288161), unless the context otherw
 <details><summary>Amendment history</summary>
 
 - Section 45F: inserted, on 1 April 2010, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/33-student-loan-scheme-repayment-bonus-amendment-act-2009.md) of the Student Loan Scheme (Repayment Bonus) Amendment Act 2009 (2009 No 33).
+- Section 45F(2): substituted, on 30 August 2011, by [section 222](../2011/62-student-loan-scheme-act-2011.md#DLM3180445) of the Student Loan Scheme Act 2011 (2011 No 62).
 
 </details>
 
@@ -2405,13 +2409,15 @@ the Commissioner shall—
 
 <a id="DLM288229"></a>
 
-#### 57B No refunds for deductions or payments made prior to 1 April 2004
+#### 57B No refunds for deductions or payments made prior to 31 March 2006
 
-No refund may be made under [section 56](#DLM288214) or [section 57](#DLM288222) of any amount that was deducted or paid in excess (as set out in section 56(1)(a) to (e) or section 57(1)) prior to 1 April 2004.
+No refund may be made under [section 56](#DLM288214) or [section 57](#DLM288222) of any amount that was deducted or paid in excess (as set out in section 56(1)(a) to (e) or section 57(1)) prior to 31 March 2006.
 
 <details><summary>Amendment history</summary>
 
 - Section 57B: inserted, on 22 December 2005, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) of the Student Loan Scheme Amendment Act 2005 (2005 No 122).
+- Section 57B heading: amended, on 30 August 2011, by [section 222](../2011/62-student-loan-scheme-act-2011.md#DLM3180445) of the Student Loan Scheme Act 2011 (2011 No 62).
+- Section 57B: amended, on 30 August 2011, by [section 222](../2011/62-student-loan-scheme-act-2011.md#DLM3180445) of the Student Loan Scheme Act 2011 (2011 No 62).
 
 </details>
 
@@ -2698,6 +2704,249 @@ A loan contract entered into by a borrower (whether before or after the commence
 <details><summary>Amendment history</summary>
 
 - Section 63A: inserted, on 19 September 2000 (applying to or affects any loan contract that is subject of proceedings commenced before 5 October 1999, being the date on which this Act was introduced as a Bill into the House of Representatives), by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/33-student-loan-scheme-amendment-act-2000.md) of the Student Loan Scheme Amendment Act 2000 (2000 No 33).
+
+</details>
+
+<a id="DLM3976903"></a>
+
+#### 63B Initial disclosure
+
+The loan manager must provide a borrower with a copy of the borrower's student loan contract before the day that is 6 working days after the day on which the contract is entered into.
+
+SR 2010/341 [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/341-credit-contracts-and-consumer-finance-student-loan-contract-exemption.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 63B: inserted, on 30 August 2011, by [section 222](../2011/62-student-loan-scheme-act-2011.md#DLM3180445) of the Student Loan Scheme Act 2011 (2011 No 62).
+
+</details>
+
+<a id="DLM3976904"></a>
+
+#### 63C Certain information must be disclosed in loan contract
+
+(1) Every loan contract entered into on or after the date on which this section comes into force must specify the following information that applies at the date the loan contract is entered into:
+
+- (a) the repayment threshold:
+- (b) the total interest rate:
+- (c) the repayment percentage:
+- (d) the amount of any student loan establishment fee:
+- (e) the amount of the annual administration fee charged under [section 63L](#DLM3976913):
+- (f) any other matters specified in regulations.
+
+(2) The Commissioner must inform borrowers in accordance with [section 63D](#DLM3976905) if any of the information specified in accordance with subsection (1) changes.
+
+<details><summary>Amendment history</summary>
+
+- Section 63C: inserted, on 30 August 2011, by [section 222](../2011/62-student-loan-scheme-act-2011.md#DLM3180445) of the Student Loan Scheme Act 2011 (2011 No 62).
+
+</details>
+
+<a id="DLM3976905"></a>
+
+#### 63D Method of informing borrowers
+
+For the purposes of [section 63C(2)](#DLM3976904), the Commissioner must inform a borrower—
+
+- (a) by—
+  - (i) providing the information free of charge on an Internet site that allows the borrower to access the information at all reasonable times; and
+  - (ii) making the information available for inspection free of charge, and for purchase at a reasonable price, at each office of the Inland Revenue Department during the period from 8 am to 4.30 pm each working day; or
+- (b) by giving public notice.
+
+<details><summary>Amendment history</summary>
+
+- Section 63D: inserted, on 30 August 2011, by [section 222](../2011/62-student-loan-scheme-act-2011.md#DLM3180445) of the Student Loan Scheme Act 2011 (2011 No 62).
+
+</details>
+
+<a id="DLM3976906"></a>
+
+#### 63E Continuing disclosure of information
+
+(1) The loan manager or the Commissioner must disclose the information set out in [section 63F](#DLM3976907) to the borrower under a student loan contract.
+
+(2) The information must—
+
+- (a) be disclosed at least once in each 6-month period following the day on which the contract is entered into; and
+- (b) relate to the previous 6-month period.
+
+SR 2010/341 [r 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/341-credit-contracts-and-consumer-finance-student-loan-contract-exemption.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 63E: inserted, on 30 August 2011, by [section 222](../2011/62-student-loan-scheme-act-2011.md#DLM3180445) of the Student Loan Scheme Act 2011 (2011 No 62).
+
+</details>
+
+<a id="DLM3976907"></a>
+
+#### 63F Content of information disclosed
+
+Each disclosure of information in accordance with [section 63E](#DLM3976906) must contain as much of the following information as is applicable to the borrower or the student loan contract:
+
+- (a) the opening and closing dates of the period covered by the disclosure; and
+- (b) the loan balance on the opening and closing dates; and
+- (c) the date and amount, and a description, of each amount advanced to the borrower under the contract during the period covered by the disclosure; and
+- (d) the date and amount of any interest charged to the borrower during the period covered by the disclosure; and
+- (e) the total interest rate that applies during the period covered by the disclosure; and
+- (f) the date and amount, and a description, of each fee charged to the borrower during the period covered by the disclosure; and
+- (g) the date and amount, and a description, of each penalty charged to the borrower during the period covered by the disclosure.
+
+SR 2010/341 [r 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/341-credit-contracts-and-consumer-finance-student-loan-contract-exemption.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 63F: inserted, on 30 August 2011, by [section 222](../2011/62-student-loan-scheme-act-2011.md#DLM3180445) of the Student Loan Scheme Act 2011 (2011 No 62).
+
+</details>
+
+<a id="DLM3976908"></a>
+
+#### 63G Disclosure of changes to obligations under student loan contract
+
+(1) Subsection (2) applies if—
+
+- (a) a change is made to a borrower's obligations under a student loan contract; and
+- (b) that change increases the borrower's obligations under that contract in a more than minor way, including a change to—
+  - (i) the borrower's repayment obligations; or
+  - (ii) the repayment percentage; or
+  - (iii) the total interest rate; and
+- (c) that change is made—
+  - (i) without the borrower's prior agreement; or
+  - (ii) by, or as a consequence of, an enactment.
+
+(2) Details of the change must be disclosed to the borrower within 7 months after the day on which the change is made.
+
+SR 2010/341 [r 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/341-credit-contracts-and-consumer-finance-student-loan-contract-exemption.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 63G: inserted, on 30 August 2011, by [section 222](../2011/62-student-loan-scheme-act-2011.md#DLM3180445) of the Student Loan Scheme Act 2011 (2011 No 62).
+
+</details>
+
+<a id="DLM3976909"></a>
+
+#### 63H Direct disclosure of information and changes
+
+(1) Disclosure under [sections 63E to 63G](#DLM3976906) must be made—
+
+- (a) by means of information that is printed, typewritten, or otherwise visibly represented, copied, or reproduced on paper and is given by personal delivery, post, or fax; or
+- (b) by an electronic means (except a fax), if the person making the disclosure complies with the [Electronic Transactions Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md), including by email or the Internet (if the borrower for whom the disclosure is intended is directly alerted to it in some manner).
+
+(2) Despite subsection (1)(b) of this section and [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md) of the Electronic Transactions Act 2002, the consent of a borrower is not required in order for disclosure to be made in an electronic form.
+
+(3) However, subsection (1) does not apply if the loan manager or the Commissioner, as applicable, cannot reasonably locate the borrower.
+
+SR 2010/341 [r 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/341-credit-contracts-and-consumer-finance-student-loan-contract-exemption.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 63H: inserted, on 30 August 2011, by [section 222](../2011/62-student-loan-scheme-act-2011.md#DLM3180445) of the Student Loan Scheme Act 2011 (2011 No 62).
+
+</details>
+
+<a id="DLM3976910"></a>
+
+#### 63I Public disclosure of changes
+
+Disclosure under [section 63G](#DLM3976908) must also be made—
+
+- (a) by providing the information free of charge on an Internet site that allows a borrower to access the information at all reasonable times; and
+- (b) by giving public notice that the information is available on that Internet site.
+
+SR 2010/341 [r 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/341-credit-contracts-and-consumer-finance-student-loan-contract-exemption.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 63I: inserted, on 30 August 2011, by [section 222](../2011/62-student-loan-scheme-act-2011.md#DLM3180445) of the Student Loan Scheme Act 2011 (2011 No 62).
+
+</details>
+
+<a id="DLM3976911"></a>
+
+#### 63J Satisfaction of requirements to disclose
+
+If disclosure is made in accordance with [sections 63E to 63H](#DLM3976906), the requirements to disclose under those sections are satisfied regardless of whether the borrower receives the information that was disclosed.
+
+SR 2010/341 [r 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/341-credit-contracts-and-consumer-finance-student-loan-contract-exemption.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 63J: inserted, on 30 August 2011, by [section 222](../2011/62-student-loan-scheme-act-2011.md#DLM3180445) of the Student Loan Scheme Act 2011 (2011 No 62).
+
+</details>
+
+<a id="DLM3976912"></a>
+
+#### 63K Cap on student loan establishment fees
+
+A student loan establishment fee charged by the loan manager to a borrower under a student loan contract must not exceed $60.
+
+SR 2010/341 [r 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/341-credit-contracts-and-consumer-finance-student-loan-contract-exemption.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 63K: inserted, on 30 August 2011, by [section 222](../2011/62-student-loan-scheme-act-2011.md#DLM3180445) of the Student Loan Scheme Act 2011 (2011 No 62).
+
+</details>
+
+<a id="DLM3976913"></a>
+
+#### 63L Annual administration fee
+
+(1) If a borrower has a loan balance of $20 or more on the close of 31 March 2012,—
+
+- (a) an annual administration fee of $40 must be charged by the Commissioner to that borrower for the 1 April 2011 to 31 March 2012 tax year; and
+- (b) that borrower's loan balance is increased on 1 April 2012 by the amount of that fee.
+
+(2) However, no fee may be charged under subsection (1) to a borrower if that borrower is charged with a student loan establishment fee during the period starting on 1 April 2011 and ending on 31 March 2012.
+
+<details><summary>Amendment history</summary>
+
+- Section 63L: inserted, on 30 August 2011, by [section 222](../2011/62-student-loan-scheme-act-2011.md#DLM3180445) of the Student Loan Scheme Act 2011 (2011 No 62).
+
+</details>
+
+<a id="DLM3976914"></a>
+
+#### 63M Student loan contracts are not credit contracts
+
+(1) A loan contract is not—
+
+- (a) a credit contract for the purposes of the Credit Contracts Act 1981:
+- (b) a credit contract or a consumer credit contract for the purposes of the [Credit Contracts and Consumer Finance Act 2003](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211511).
+
+(2) No cause of action exists under the Credit Contracts Act 1981 or the [Credit Contracts and Consumer Finance Act 2003](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211511) in relation to a loan contract.
+
+(3) This section applies—
+
+- (a) to all loan contracts regardless of when they were entered into; and
+- (b) despite anything to the contrary.
+
+<details><summary>Amendment history</summary>
+
+- Section 63M: inserted, on 30 August 2011, by [section 222](../2011/62-student-loan-scheme-act-2011.md#DLM3180445) of the Student Loan Scheme Act 2011 (2011 No 62).
+
+</details>
+
+<a id="DLM3976915"></a>
+
+#### 63N Commissioner may exercise rights in loan contracts to recall loans
+
+(1) The Commissioner may exercise any right or power in a loan contract to recall or demand repayment of all or any part of a loan balance.
+
+(2) To avoid doubt, the right or power may be exercised in the name of the Commissioner without any assignment by the lender.
+
+(3) This section applies—
+
+- (a) whether or not the Commissioner is the lender under the loan contract or a person on whom the loan contract confers the right or power; and
+- (b) despite [section 63](#DLM288283) or anything in the loan contract or any other Act; and
+- (c) whether the loan contract was signed before or after the date on which this section comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Section 63N: inserted, on 30 August 2011, by [section 222](../2011/62-student-loan-scheme-act-2011.md#DLM3180445) of the Student Loan Scheme Act 2011 (2011 No 62).
 
 </details>
 
@@ -3197,6 +3446,7 @@ If any borrower evades, or attempts to evade, or does any act with intent to eva
 - (b) *\[Repealed\]*
 - (ba) *\[Repealed\]*
 - (bb) specifying a list of charitable organisations for the purposes of [section 38AE(1)(b)](#DLM287923):
+- (bc) specifying further information requirements in accordance with [section 63C(1)(f)](#DLM3976904):
 - (c) prescribing offences in respect of the contravention of or non-compliance with any regulations made under this Act, and the amounts of the fines that may be imposed in respect of any such offences, which fines shall be an amount not exceeding $500:
 - (d) providing for such matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for its due administration.
 
@@ -3218,6 +3468,7 @@ If any borrower evades, or attempts to evade, or does any act with intent to eva
 - Section 87(1)(b): repealed, on 7 March 2010, by [section 26(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/3-student-loan-scheme-exemptions-and-miscellaneous-provisions-amendment-act-2010.md) of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).
 - Section 87(1)(ba): repealed, on 1 April 2007, by [section 37(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 - Section 87(1)(bb): inserted, on 22 December 2005, by [section 16(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) of the Student Loan Scheme Amendment Act 2005 (2005 No 122).
+- Section 87(1)(bc): inserted, on 30 August 2011, by [section 222](../2011/62-student-loan-scheme-act-2011.md#DLM3180445) of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 87(2): repealed, on 22 December 2005, by [section 16(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) of the Student Loan Scheme Amendment Act 2005 (2005 No 122).
 - Section 87(3): repealed, on 22 December 2005, by [section 16(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) of the Student Loan Scheme Amendment Act 2005 (2005 No 122).
 - Section 87(4): amended, on 7 March 2010, by [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/3-student-loan-scheme-exemptions-and-miscellaneous-provisions-amendment-act-2010.md) of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).
@@ -3932,7 +4183,7 @@ This Part amends the Student Loan Scheme Act 1992.
 
 ### 1 General
 
-This is a reprint of the Student Loan Scheme Act 1992. The reprint incorporates all the amendments to the Act as at 1 April 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Student Loan Scheme Act 1992. The reprint incorporates all the amendments to the Act as at 30 August 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3972,6 +4223,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Student Loan Scheme Act 2011 (2011 No 62): [section 222](../2011/62-student-loan-scheme-act-2011.md#DLM3180445)
 
 [Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/3-student-loan-scheme-exemptions-and-miscellaneous-provisions-amendment-act-2010.md) (2010 No 3)
 
