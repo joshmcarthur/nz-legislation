@@ -9,9 +9,9 @@ assent: "1989-09-29"
 
 # Education Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2011-06-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2011-08-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 June 2011
+**Version as at:** 30 August 2011
 
 **Assent:** 29 September 1989
 
@@ -43,8 +43,6 @@ An Act to reform the administration of education
 
 (1) In this Part, and [Parts 2](#DLM177480), [3](#DLM178224), and [11](#DLM182020), unless the context otherwise requires,—
 
-**assisted student** means a foreign student who is in New Zealand to study under an assistance programme administered by the New Zealand Government
-
 **board** means a board of trustees constituted under [Part 9](#DLM180448); and,—
 
 - (a) in relation to a school, means the school's board; and
@@ -66,16 +64,9 @@ An Act to reform the administration of education
 
 - (a) a New Zealand citizen; or
 - (b) the holder of a residence class visa granted under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300) who satisfies the criteria (if any) prescribed by regulations made under subsection (4); or
-- (c) a person of a class or description of persons required by the Minister, by notice in the *Gazette*, to be treated as if they are not foreign students
+- (c) a person of a class or description of persons required by the Minister, by notice in the *Gazette*, to be treated as if they are not international students
 
 **enrolment scheme** means a scheme adopted (and not since abandoned) under [section 11H](#DLM177827); and includes any amendments to the scheme that have been adopted under [section 11M](#DLM177846)
-
-**exempt student** means a foreign student who—
-
-- (a) is in New Zealand to study under an exchange programme approved by the New Zealand Government; or
-- (b) is for the time being exempted under [section 4C](#DLM177455)
-
-**foreign student**, at any time, means a person who is not then a domestic student
 
 **government training establishment** has the same meaning as it has in [section 159](#DLM182904)
 
@@ -86,6 +77,8 @@ An Act to reform the administration of education
 **institution** has the same meaning as it has in [section 159](#DLM182904)
 
 **intermediate school** has the same meaning as in [section 145(1)](#DLM182064)
+
+**international student**, at any time, means a person who is not then a domestic student
 
 **lead provider** means a provider of secondary-tertiary programmes that is recognised by the Minister by notice in the *Gazette* under [section 31F](#DLM3487016) as a lead provider
 
@@ -154,12 +147,7 @@ An Act to reform the administration of education
 
 (2) In this Part, and [Parts 2](#DLM177480) and [3](#DLM178224), unless the context otherwise requires, a **special school**, **special class**, **special clinic**, or **special service** means a school, class, clinic, or service established under [section 98(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) of the Education Act 1964 as a special school, special class, special clinic, or special service respectively.
 
-(3) In the absence of proof to the contrary,—
-
-- (a) a certificate signed by the chief executive of the Ministry of Foreign Affairs and Trade that on a specified day, or for a specified period, a specified person was or was not, or will or will not be in New Zealand to study under an assistance programme administered by the New Zealand Government; or
-- (b) a certificate signed by the Secretary that on a specified day, or for a specified period, a specified person was or was not, or will or will not be in New Zealand to study under an exchange programme approved by the New Zealand Government,—
-
-is, for the purposes of subsection (1), conclusive evidence of the matter certified; and judicial notice shall be taken of the signature on any such certificate of the chief executive or (as the case may be) the Secretary.
+(3) *\[Repealed\]*
 
 (4) The Governor-General may, by Order in Council, make regulations prescribing criteria that the holder of a residence class visa granted under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300) must satisfy in order to fulfil the requirements of paragraph (b) of the definition of domestic student in subsection (1).
 
@@ -172,23 +160,24 @@ is, for the purposes of subsection (1), conclusive evidence of the matter certif
 
 <details><summary>Amendment history</summary>
 
-- Section 2(1) **assisted student**: inserted, on 1 January 1990, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
+- Section 2(1) **assisted student**: repealed, on 30 August 2011, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 2(1) **composite school**: inserted, on 1 January 1990, by [section 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
 - Section 2(1) **correspondence school**: substituted, on 1 January 1990, by [section 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
 - Section 2(1) **crime involving dishonesty**: inserted, on 21 December 2010, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 2(1) **criteria for registration**: inserted, on 21 December 2010, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 2(1) **doctor**: substituted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) **domestic student**: substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Section 2(1) **domestic student** paragraph (c): amended, on 30 August 2011, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 2(1) **enrolment scheme**: substituted, on 19 December 1998, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
 - Section 2(1) **enrolment scheme**: amended, on 8 July 2000, by [section 26(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
-- Section 2(1) **exempt student**: inserted, on 1 January 1990, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
-- Section 2(1) **exempt student** paragraph (b): amended, on 1 January 1992, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
-- Section 2(1) **foreign student**: substituted, on 23 July 1990, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 2(1) **exempt student**: repealed, on 30 August 2011, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 2(1) **foreign student**: repealed, on 30 August 2011, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 2(1) **government training establishment**: inserted, on 21 December 2010, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 2(1) **hostel**: inserted, on 25 October 2001, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Section 2(1) **industry training organisation**: inserted, on 21 December 2010, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 2(1) **institution**: inserted, on 21 December 2010, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 2(1) **intermediate school**: inserted, on 1 January 1990, by [section 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
+- Section 2(1) **international student**: inserted, on 30 August 2011, by [section 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 2(1) **lead provider**: inserted, on 21 December 2010, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 2(1) **managers of a private school**: inserted, on 21 December 2010, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 2(1) **Minister**: substituted, on 1 January 1992, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
@@ -207,8 +196,7 @@ is, for the purposes of subsection (1), conclusive evidence of the matter certif
 - Section 2(1) **State school**: amended, on 20 May 2010, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
 - Section 2(1) **tertiary component**: inserted, on 21 December 2010, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 2(2): substituted, on 20 May 2010, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
-- Section 2(3): added, on 1 January 1990, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
-- Section 2(3)(a): amended, on 1 July 1993, pursuant to [section 9(2)](../1993/48-foreign-affairs-amendment-act-1993.md#DLM302528) of the Foreign Affairs Amendment Act 1993 (1993 No 48).
+- Section 2(3): repealed, on 30 August 2011, by [section 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 2(4): added, on 1 January 2003, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 - Section 2(4): amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 - Section 2(5): added, on 1 January 2003, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
@@ -220,9 +208,15 @@ is, for the purposes of subsection (1), conclusive evidence of the matter certif
 
 #### 3 Right to free primary and secondary education
 
-Except as provided in this Act or the [Private Schools Conditional Integration Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/129-private-schools-conditional-integration-act-1975.md), every person who is not a foreign student is entitled to free enrolment and free education at any State school during the period beginning on the person's fifth birthday and ending on 1 January after the person's 19th birthday.
+Except as provided in this Act or the [Private Schools Conditional Integration Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/129-private-schools-conditional-integration-act-1975.md), every person who is not an international student is entitled to free enrolment and free education at any State school during the period beginning on the person's fifth birthday and ending on 1 January after the person's 19th birthday.
 
 1964 No 135 [ss 75(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md), [85(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 3: amended, on 30 August 2011, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
 
 <a id="DLM177441"></a>
 
@@ -238,32 +232,32 @@ Except as provided in this Act or the [Private Schools Conditional Integration A
 
 <a id="DLM177444"></a>
 
-#### 4 Enrolment of foreign students
+#### 4 Enrolment of international students
 
-(1) Subject to [section 4A(3)](#DLM177449), a foreign student—
+(1) Subject to [section 4A(3)](#DLM177449), an international student—
 
 - (a) shall not be enrolled at a State school without the board's consent; and
 - (b) shall not be enrolled in special education without the consent of the person or body administering the institution or service concerned.
 
-(2) Subject to [section 4B](#DLM177453) and to subsections (3) and (4) of this section, once enrolled at a State school or in special education a foreign student has the same rights to remain enrolled, and to tuition, at the school as a domestic student.
+(2) Subject to [section 4B](#DLM177453) and to subsections (3) and (4) of this section, once enrolled at a State school or in special education an international student has the same rights to remain enrolled, and to tuition, at the school as a domestic student.
 
-(3) Except as provided in subsection (5) or subsection (6), no foreign student who is not an exempt student shall be enrolled at a State school if the student's enrolment has the effect that a domestic or exempt student who is entitled to enrol there and has applied for enrolment is not able to be enrolled.
+(3) Except as provided in subsection (5), no international student may be enrolled at a State school if the student's enrolment has the effect that a domestic student who is entitled to enrol there and has applied for enrolment is not able to be enrolled.
 
-(4) Except as provided in subsection (5) or subsection (6), no foreign student who is not an exempt student shall be enrolled in any subject, course, or programme at a State school if the student's enrolment has the effect that a domestic or exempt student who is entitled to enrol in the subject or course and has applied for enrolment in it is not able to be enrolled in it.
+(4) Except as provided in subsection (5), no international student may be enrolled in any subject, course, or programme at a State school if the student's enrolment has the effect that a domestic student who is entitled to enrol in the subject, course, or programme and has applied for enrolment in it is not able to be enrolled in it.
 
-(5) Any assisted student may be enrolled at a State school, or in a subject, course, or programme at a State school, by agreement between the board and the chief executive of the Ministry of Foreign Affairs and Trade.
+(5) Although domestic students may not be able to be enrolled, an international student may be enrolled at a State school, or in any subject, course, or programme at a State school, if the enrolment is in a vacant place—
 
-(6) Notwithstanding that domestic and exempt students may not be able to be enrolled, a foreign student who is not an exempt student may be enrolled at a State school, or in any subject, course, or programme at a State school, if the enrolment is in a vacant place—
+- (a) that the board established for international students; and
+- (b) the continued availability of which is dependent on the fees payable by international students enrolled in it.
 
-- (a) that the board established for foreign students; and
-- (b) whose continued availability is dependent on the fees payable by foreign students enrolled in it.
+(6) *\[Repealed\]*
 
-(7) As soon as is practicable after a foreign student is enrolled at a State school, the principal shall give the Secretary written notice of—
+(7) As soon as is practicable after an international student is enrolled at a State school, the principal shall give the Secretary written notice of—
 
 - (a) the student's name, age, and nationality; and
 - (b) the day on which the student began (or will begin) to receive tuition at the school.
 
-(8) Notwithstanding anything in this section or [section 4B](#DLM177453), with the consent of the principal, a foreign student may, during a period of not more than 28 consecutive days (or any longer period the Secretary approves for any particular student), receive tuition at or from a State school—
+(8) Notwithstanding anything in this section or [section 4B](#DLM177453), with the consent of the principal, an international student may, during a period of not more than 28 consecutive days (or any longer period the Secretary approves for any particular student), receive tuition at or from a State school—
 
 - (a) without the consent of the board; and
 - (b) without paying the amount required by [section 4B](#DLM177453);—
@@ -273,16 +267,24 @@ but in that case the student shall not be counted for the purpose of calculating
 <details><summary>Amendment history</summary>
 
 - Section 4: substituted, on 1 January 1992, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 4 heading: amended, on 30 August 2011, by [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 4(1): amended, on 30 August 2011, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 4(1)(b): amended, on 20 May 2010, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
-- Section 4(5): amended, on 1 July 1993, pursuant to [section 9(2)](../1993/48-foreign-affairs-amendment-act-1993.md#DLM302528) of the Foreign Affairs Amendment Act 1993 (1993 No 48).
+- Section 4(2): amended, on 30 August 2011, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 4(3): substituted, on 30 August 2011, by [section 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 4(4): substituted, on 30 August 2011, by [section 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 4(5): substituted, on 30 August 2011, by [section 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 4(6): repealed, on 30 August 2011, by [section 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 4(7): amended, on 30 August 2011, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 4(8): amended, on 30 August 2011, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
 
 <a id="DLM177449"></a>
 
-#### 4A Certain foreign students may enrol at State schools as of right
+#### 4A Certain international students may enrol at State schools as of right
 
-(1) The Minister may from time to time, by notice in the *Gazette*, declare foreign students of a specified kind or description to be entitled to enrol at State schools.
+(1) The Minister may from time to time, by notice in the *Gazette*, declare international students of a specified kind or description to be entitled to enrol at State schools.
 
 (2) A notice may be unconditional, or subject to conditions specified in it.
 
@@ -291,35 +293,38 @@ but in that case the student shall not be counted for the purpose of calculating
 - (a) the conditions (if any) specified in the notice; and
 - (b) [section 4B](#DLM177453),—
 
-a foreign student of a kind or description for the time being specified in a notice under subsection (1) has the same rights to enrolment and tuition at State schools as a domestic student.
+an international student of a kind or description for the time being specified in a notice under subsection (1) has the same rights to enrolment and tuition at State schools as a domestic student.
 
 <details><summary>Amendment history</summary>
 
 - Section 4A: substituted, on 1 January 1992, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 4A heading: amended, on 30 August 2011, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 4A(1): amended, on 30 August 2011, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 4A(3): amended, on 30 August 2011, by [section 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
 
 <a id="DLM177453"></a>
 
-#### 4B Fees for foreign students
+#### 4B Fees for international students
 
-(1) Subject to [section 4(8)](#DLM177444), no foreign student shall receive tuition in any subject, course, or programme at a State school unless there has been paid to the board an amount fixed by the board that is not less than the sum of the following amounts:
+(1) Subject to [section 4(8)](#DLM177444), no international student shall receive tuition in any subject, course, or programme at a State school unless there has been paid to the board an amount fixed by the board that is not less than the sum of the following amounts:
 
 - (a) the board's best estimate of the cost to the board (including the appropriate proportion of the board's administrative and other general costs) of providing tuition in the subject, course, or programme for 1 student:
 - (b) an amount that is in the board's opinion an appropriate reflection of the use made by 1 student receiving tuition in the subject, course, or programme of the board's capital facilities:
 - (c) the amount (if any) prescribed under [section 4D](#DLM177457) for a student receiving tuition at a State school in the subject, course, or programme:
 - (d) all other fees (if any) prescribed by the board.
 
-(2) Nothing in subsection (1) prevents a board's accepting by instalments any amount required by that subsection to be paid; but subject to [section 4(8)](#DLM177444), no foreign student shall at any time continue to receive tuition in any subject, course, or programme at a State school unless the sum of the following amounts is less than the sum of the instalments paid up to that time:
+(2) Nothing in subsection (1) prevents a board's accepting by instalments any amount required by that subsection to be paid; but subject to [section 4(8)](#DLM177444), no international student shall at any time continue to receive tuition in any subject, course, or programme at a State school unless the sum of the following amounts is less than the sum of the instalments paid up to that time:
 
 - (a) the board's best estimate of the cost to the board (including the appropriate proportion of the board's administrative and other general costs and the appropriate proportion of any initial or start-up costs of the subject, course, or programme) of providing tuition in the subject, course, or programme for 1 student up to that time:
 - (b) an amount that is in the board's opinion an appropriate reflection of the use made by 1 student receiving tuition in the subject, course, or programme of the board's capital facilities:
 - (c) the appropriate proportion of the amount (if any) prescribed under [section 4D](#DLM177457) for a student receiving tuition at a State school in the subject, course, or programme:
 - (d) all other fees (if any) prescribed by the board.
 
-(3) Where a foreign student has after 31 December 1989 received tuition in a subject, course, or programme at a State school without paying the full amount required by subsection (1) in respect of the subject, course, or programme, the board may, in any court of competent jurisdiction, recover the underpayment from the student (or, as the case requires, a parent of the student), as a debt due to the board.
+(3) Where an international student has after 31 December 1989 received tuition in a subject, course, or programme at a State school without paying the full amount required by subsection (1) in respect of the subject, course, or programme, the board may, in any court of competent jurisdiction, recover the underpayment from the student (or, as the case requires, a parent of the student), as a debt due to the board.
 
-(4) In any year, the amount of any grant for a board in respect of a school it administers may be reduced from what it would otherwise have been by any amount by which (in the Secretary's opinion), by virtue of the fact that the full amount required by subsection (1) in respect of a subject, course, or programme at the school in which a foreign student was enrolled has not been paid to the board, the student's education has been subsidised by money appropriated by Parliament.
+(4) In any year, the amount of any grant for a board in respect of a school it administers may be reduced from what it would otherwise have been by any amount by which (in the Secretary's opinion), by virtue of the fact that the full amount required by subsection (1) in respect of a subject, course, or programme at the school in which an international student was enrolled has not been paid to the board, the student's education has been subsidised by money appropriated by Parliament.
 
 (5) No grant shall be reduced under subsection (4) unless the Secretary has given the board concerned written notice of the circumstances taken into account when the proposed reduction was decided on.
 
@@ -330,7 +335,7 @@ a foreign student of a kind or description for the time being specified in a not
 - (c) if, within 14 days of getting the board's notice, the Secretary has not agreed an arbitrator with the board, an arbitrator appointed jointly by the Secretary and the arbitrator originally proposed by the board shall settle the dispute:
 - (d) the arbitrator's decision is final.
 
-(7) Where at any time a foreign student withdraws from a subject, course, or programme at a State school, the board may refund to the person who paid (in respect of the student's enrolment in the subject, course, or programme) the amount of the fees referred to in subsection (1) (or the sum of any instalments paid in respect of those fees) any amount it thinks appropriate not exceeding the extent (if any) by which the amount paid exceeds the sum of the following amounts:
+(7) Where at any time an international student withdraws from a subject, course, or programme at a State school, the board may refund to the person who paid (in respect of the student's enrolment in the subject, course, or programme) the amount of the fees referred to in subsection (1) (or the sum of any instalments paid in respect of those fees) any amount it thinks appropriate not exceeding the extent (if any) by which the amount paid exceeds the sum of the following amounts:
 
 - (a) the board's best estimate of the cost to the board (including the appropriate proportion of the board's administrative and other general costs and the appropriate proportion of any initial or start-up costs of the subject, course, or programme) of providing tuition in the subject, course, or programme for 1 student up to that time:
 - (b) an amount that is in the board's opinion an appropriate reflection of the use made by 1 student receiving tuition in the subject, course, or programme of the board's capital facilities:
@@ -340,54 +345,67 @@ a foreign student of a kind or description for the time being specified in a not
 <details><summary>Amendment history</summary>
 
 - Section 4B: inserted, on 1 January 1992, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 4B heading: amended, on 30 August 2011, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 4B(1): amended, on 30 August 2011, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 4B(2): amended, on 30 August 2011, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 4B(3): amended, on 30 August 2011, by [section 8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 4B(4): amended, on 30 August 2011, by [section 8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 4B(7): amended, on 30 August 2011, by [section 8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
 
 <a id="DLM177455"></a>
 
-#### 4C Minister may exempt certain foreign students from payment of fees
+#### 4C Minister may exempt certain international students from payment of fees
 
-The Minister may, by notice in the *Gazette*, exempt foreign students of a particular kind or description from the payment of all or a specified proportion or amount of the amount required by [section 4B](#DLM177453) to be paid; and that section shall have effect accordingly.
+The Minister may, by notice in the *Gazette*, exempt international students of a particular kind or description from the payment of all or a specified proportion or amount of the amount required by [section 4B](#DLM177453) to be paid; and that section shall have effect accordingly.
 
 <details><summary>Amendment history</summary>
 
 - Section 4C: inserted, on 1 January 1992, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 4C heading: amended, on 30 August 2011, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 4C: amended, on 30 August 2011, by [section 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
 
 <a id="DLM177457"></a>
 
-#### 4D Boards to reimburse the Crown for expenditure in respect of foreign students
+#### 4D Boards to reimburse the Crown for expenditure in respect of international students
 
-(1) Before 1 July in every year, the Minister shall, by notice in the *Gazette*, set fees to be paid by boards in respect of foreign students enrolled at State schools in the following year.
+(1) Before 1 July in every year, the Minister shall, by notice in the *Gazette*, set fees to be paid by boards in respect of international students enrolled at State schools in the following year.
 
 (2) Fees may be set in respect of all or any of the following:
 
 - (a) all State schools, State schools of a specified kind or description, or specified State schools:
-- (b) all foreign students, or foreign students of a specified kind or description:
+- (b) all international students, or international students of a specified kind or description:
 - (c) all subjects, courses, and programmes; subjects, courses, and programmes of a specified kind or description; or specified subjects, courses, or programmes.
 
-(3) Within 28 days of the first day in any year on which a foreign student enrolled at a State school attends the school, the board shall pay to the Secretary the appropriate fee (if any) prescribed under subsection (1).
+(3) Within 28 days of the first day in any year on which an international student enrolled at a State school attends the school, the board shall pay to the Secretary the appropriate fee (if any) prescribed under subsection (1).
 
 (3A) The Minister may pay to the proprietors of an integrated school whose board has paid a fee under this section a portion of that fee, as determined in accordance with a formula prescribed under subsection (3B), for the purpose of reimbursing the proprietors for that part of the levy associated with the use of capital assets owned by the proprietors.
 
 (3B) The Minister must, by notice in the *Gazette*, prescribe a formula for the payment of money under subsection (3A), and may prescribe different formulae to apply to different schools or classes of school.
 
-(4) If before 1 July in any year the Minister has not set under subsection (1) fees to be paid by boards in respect of foreign students enrolled at State schools in the following year, there shall be deemed to have been set under that subsection the fees set (or deemed to have been set) in the year before.
+(4) If before 1 July in any year the Minister has not set under subsection (1) fees to be paid by boards in respect of international students enrolled at State schools in the following year, there shall be deemed to have been set under that subsection the fees set (or deemed to have been set) in the year before.
 
 <details><summary>Amendment history</summary>
 
 - Section 4D: inserted, on 1 January 1992, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 4D heading: amended, on 30 August 2011, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 4D(1): amended, on 30 August 2011, by [section 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 4D(2)(b): amended, on 30 August 2011, by [section 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 4D(3): amended, on 30 August 2011, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 4D(3A): inserted, on 17 May 2006, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 - Section 4D(3B): inserted, on 17 May 2006, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 4D(4): amended, on 30 August 2011, by [section 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
 
 <a id="DLM3486146"></a>
 
-#### 4E Courses for foreign students
+#### 4E Courses for international students
 
-(1) The board of a State school or the managers of a school registered under [section 35A](#DLM178265) must not establish, or permit any student to enrol or continue to be enrolled in, any class, course, or programme, intended exclusively or mainly for foreign students, unless the class, course, or programme is for the time being approved by the New Zealand Qualifications Authority.
+(1) The board of a State school or the managers of a school registered under [section 35A](#DLM178265) must not establish, or permit any student to enrol or continue to be enrolled in, any class, course, or programme, intended exclusively or mainly for international students, unless the class, course, or programme is for the time being approved by the New Zealand Qualifications Authority.
 
 (2) The New Zealand Qualifications Authority must not approve a class, course, or programme under subsection (1) unless satisfied on reasonable grounds that—
 
@@ -397,6 +415,8 @@ The Minister may, by notice in the *Gazette*, exempt foreign students of a parti
 <details><summary>Amendment history</summary>
 
 - Section 4E: inserted, on 21 December 2010, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 4E heading: amended, on 30 August 2011, by [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 4E(1): amended, on 30 August 2011, by [section 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
 
@@ -575,7 +595,7 @@ pursuant to an agreement or direction under subsection (1).
 (1) Subject to paragraphs (p) and (q) of subsection (6), any person's parent may, in accordance with this section, require the reconsideration of—
 
 - (a) any direction under subsection (1) of [section 9](#DLM177471) relating to the person; or
-- (b) if the person is not a foreign student, the Secretary's refusal to come to an agreement under that subsection relating to the person.
+- (b) if the person is not an international student, the Secretary's refusal to come to an agreement under that subsection relating to the person.
 
 (2) A requirement under subsection (1) shall be made to the Secretary in writing within 1 month of the direction or refusal concerned.
 
@@ -634,6 +654,7 @@ the direction shall forthwith take effect, and [section 9(2)](#DLM177471) shall 
 
 <details><summary>Amendment history</summary>
 
+- Section 10(1)(b): amended, on 30 August 2011, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 10(3)(b): amended, on 23 July 1990, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 - Section 10(6)(b): amended, on 28 February 2002, pursuant to [section 95(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Section 10(6)(ma): inserted, on 19 December 1998, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
@@ -1565,7 +1586,7 @@ that the student has been precluded, and why.
 
 #### 20 New Zealand citizens and residents between 6 and 16 to go to school
 
-(1) Except as provided in this Act, every person who is not a foreign student is required to be enrolled at a registered school at all times during the period beginning on the person's sixth birthday and ending on the person's 16th birthday.
+(1) Except as provided in this Act, every person who is not an international student is required to be enrolled at a registered school at all times during the period beginning on the person's sixth birthday and ending on the person's 16th birthday.
 
 (2) Before a child's seventh birthday, the child is not required to be enrolled at any school more than 3 kilometres walking distance from the child's residence.
 
@@ -1574,6 +1595,7 @@ that the student has been precluded, and why.
 <details><summary>Amendment history</summary>
 
 - Section 20 heading: amended, on 1 January 1993, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 20(1): amended, on 30 August 2011, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 20(1): amended, on 1 January 1993, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
 
 </details>
@@ -2208,13 +2230,16 @@ The provider group or lead provider co-ordinating a participating student's seco
 
 <a id="DLM3487023"></a>
 
-#### 31L Foreign students and secondary-tertiary programmes
+#### 31L International students and secondary-tertiary programmes
 
-A provider group or lead provider must not approve the entry of a foreign student (other than an exempt student) into a secondary-tertiary programme if to do so would result in the provider excluding from entry to the programme any domestic student, or any exempt student, who has applied for entry into the programme and is otherwise eligible to participate in the programme.
+A provider group or lead provider must not approve the entry of an international student into a secondary-tertiary programme if to do so would result in the provider excluding from entry to the programme any domestic student who has applied for entry into the programme and is otherwise eligible to participate in the programme.
 
 <details><summary>Amendment history</summary>
 
 - Section 31L: inserted, on 21 December 2010, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 31L heading: amended, on 30 August 2011, by [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 31L: amended, on 30 August 2011, by [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 31L: amended, on 30 August 2011, by [section 14(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
 
@@ -3277,8 +3302,6 @@ As soon as practicable after the end of each financial year during which a schoo
 
 In this Part, [Part 7A](#DLM180100), and [Part 8](#DLM180130), unless the context otherwise requires,—
 
-**assisted student** means a foreign student who is in New Zealand to study under an assistance programme administered by the New Zealand Government
-
 **board** means a board of trustees constituted under [Part 9](#DLM180448); and
 
 - (a) in relation to a school, means the school's board; and
@@ -3292,16 +3315,7 @@ In this Part, [Part 7A](#DLM180100), and [Part 8](#DLM180130), unless the contex
 
 **domestic student** has the same meaning as in [section 2(1)](#DLM175965)
 
-**exempt student** means a foreign student who—
-
-- (a) is in New Zealand to study under an exchange programme approved by the New Zealand Government; or
-- (b) is for the time being exempted under [section 4C](#DLM177455)
-
-**foreign student** means a person who is not a New Zealand citizen and is—
-
-- (a) a person to whom [section 15](../2009/51-immigration-act-2009.md#DLM1440598) or [16](../2009/51-immigration-act-2009.md#DLM1440599) of the Immigration Act 2009 applies; or
-- (b) a person obliged by or under that Act or any other enactment to leave New Zealand immediately by or within a specified time; or
-- (c) treated for the purposes of that Act as being unlawfully in New Zealand
+**international student** has the same meaning as in [section 2(1)](#DLM175965)
 
 **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Part
 
@@ -3328,13 +3342,13 @@ In this Part, [Part 7A](#DLM180100), and [Part 8](#DLM180130), unless the contex
 <details><summary>Amendment history</summary>
 
 - Section 60: amended, on 20 May 2010, by [section 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
-- Section 60 **assisted student**: inserted, on 1 January 1990, by [section 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
+- Section 60 **assisted student**: repealed, on 30 August 2011, by [section 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 60 **board** paragraph (a): amended, on 20 May 2010, by [section 16(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
 - Section 60 **Chief Review Officer**: inserted, on 23 July 1990, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act 1990 (1990 No 60).
-- Section 60 **domestic student**: substituted, on 20 May 2010, by [section 16(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
-- Section 60 **exempt student**: inserted, on 1 January 1990, by [section 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
-- Section 60 **exempt student** paragraph (b): amended, on 1 January 1992, by[section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
-- Section 60 **foreign student**: substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Section 60 **domestic student**: substituted, on 30 August 2011, by [section 15(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 60 **exempt student**: repealed, on 30 August 2011, by [section 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 60 **foreign student**: repealed, on 30 August 2011, by [section 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 60 **international student**: inserted, on 30 August 2011, by [section 15(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 60 **Minister**: inserted, on 1 January 1992, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
 - Section 60 **Ministry**: inserted, on 1 January 1992, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
 - Section 60 **national curriculum objective**: repealed, on 1 January 1992, by [section 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
@@ -9570,12 +9584,12 @@ and in that case the Minister may refuse to consider whether or not to take the 
 - (e) strengthens New Zealand's knowledge base and enhances the contribution of New Zealand's research capabilities to national economic development, innovation, international competitiveness, and the attainment of social and environmental goals; and
 - (f) provides for a diversity of teaching and research that fosters, throughout the system, the achievement of international standards of learning and, as relevant, scholarship.
 
-(2) In making decisions under this Part, [Parts 13A to 18](#DLM183159), and [Part 19](#DLM185939), and under the provisions of [Parts 18A](#DLM185904) and [20 to 24](#DLM185966) that relate to tertiary education, the Minister, the Commission, the Qualifications Authority, and Career Services must take into account the objects specified in subsection (1), so far as is practicable in the circumstances.
+(2) In making decisions under this Part, [Parts 13A to 18](#DLM183159), and [Part 19](#DLM185939), and under the provisions of [Parts 18A](#DLM185904) and [20 to 24](#DLM185966) that relate to tertiary education, the Minister, the Commission, the Qualifications Authority, and Careers New Zealand must take into account the objects specified in subsection (1), so far as is practicable in the circumstances.
 
 <details><summary>Amendment history</summary>
 
 - Section 159AAA: inserted, on 1 January 2003, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-- Section 159AAA(2): amended, on 1 January 2008, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 159AAA(2): amended, on 30 August 2011, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
 
@@ -9587,15 +9601,19 @@ and in that case the Minister may refuse to consider whether or not to take the 
 
 **academic year** means a period of 12 months commencing on 1 January
 
-**accreditation** means accreditation under [section 259](#DLM186252)
+**accreditation** means an accreditation granted by the Qualifications Authority under [section 250](#DLM185994)
 
-**approval**, in relation to a course of study or training, means approval of the course as a whole under [section 258](#DLM186239), and **approved**, in relation to such a course, has a corresponding meaning
+**approved programme** means a programme approved by the Qualifications Authority under [section 249](#DLM185986)
 
-**approved nationally recognised course** means a course of study or training that has been granted approval under [section 258(10)](#DLM186239), other than an approval that has been withdrawn
+**approved programme or training scheme** means an approved programme or approved training scheme
 
-**assisted student** means a foreign student who is in New Zealand to study under an assistance programme administered by the New Zealand Government
+**approved training scheme** means a training scheme approved by the Qualifications Authority under [section 251](#DLM185997)
 
-**award** includes a degree, diploma, certificate, or qualification
+**award** means—
+
+- (a) a certificate, diploma, degree, or other qualification that is listed on the Qualifications Framework; or
+- (b) a certificate or other document granted in recognition of a student's achievement and completion of a training scheme; or
+- (c) a certificate granted in recognition of a student's achievement in scholarship examinations at secondary education
 
 **chief executive**, in relation to an institution, means the person who, by whatever name the person is called, is the chief executive of the institution and includes a person for the time being performing the duties of the chief executive of the institution
 
@@ -9609,8 +9627,6 @@ and in that case the Minister may refuse to consider whether or not to take the 
 
 **council**, in relation to an institution, means the body that governs the institution in accordance with [section 165](#DLM183687)
 
-**course of study or training**, in relation to an institution, means a course of study or training leading to an award
-
 **designated polytechnic**,—
 
 - (a) after 28 February 2010 and before 1 May 2010, means a polytechnic designated for the purposes of [Part 15A](#DLM2664522) by the Governor-General by Order in Council:
@@ -9620,13 +9636,11 @@ and in that case the Minister may refuse to consider whether or not to take the 
 
 - (a) a New Zealand citizen; or
 - (b) the holder of a residence class visa granted under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300) who satisfies the criteria (if any) prescribed by regulations made under subsection (4); or
-- (c) a person of a class or description of persons required by the Minister, by notice in the *Gazette*, to be treated as if they are not foreign students
+- (c) a person of a class or description of persons required by the Minister, by notice in the *Gazette*, to be treated as if they are not international students
 
 **enrol** includes admit and **enrolment** and **enrolled** have corresponding meanings
 
 **equivalent full-time student formula** means the formula of that name that is based on the student workload that would normally be carried out by a full-time student in a single academic year
-
-**exempt student** means a foreign student who is in New Zealand to study under an exchange programme approved by the New Zealand Government
 
 **existing institution** means—
 
@@ -9634,8 +9648,6 @@ and in that case the Minister may refuse to consider whether or not to take the 
 - (b) a body that was established immediately before the day on which the [Education Amendment Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) received the Royal assent, or is established on or after that day and before 1 January 1991, as a polytechnic, institute of technology, technical institute or community college under the [Education Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md)
 
 **existing non-university institution** means an existing institution other than a body specified in [Part 1](#DLM187977) of Schedule 13
-
-**foreign student**, at any time, means a person who is not then a domestic student
 
 **functions**, except where the expression occurs in a provision setting out the functions of a body, includes duties
 
@@ -9665,13 +9677,13 @@ and in that case the Minister may refuse to consider whether or not to take the 
 - (c) a university; or
 - (d) a wananga
 
+**international student** has the meaning given in [section 2(1)](#DLM175965)
+
 **land** includes any legal or equitable estate or interest in, or right, power or privilege over, or in connection with, land
 
 **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Part
 
 **Ministry** means the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Part
-
-**nationally recognised award** means an award granted under [section 263](#DLM186273) in respect of any approved nationally recognised course of study or training
 
 **personal property** includes money
 
@@ -9691,9 +9703,13 @@ and in that case the Minister may refuse to consider whether or not to take the 
 
 **proceeding** means any legal or administrative proceeding, and includes an arbitration
 
+**programme**, in relation to an institution within the meaning of [section 249(1)](#DLM185986), means a programme of study or training leading to a qualification listed on the Qualifications Framework
+
 **proposed plan** means a proposed plan in relation to which an organisation is seeking funding approval
 
 **Qualifications Authority** means the New Zealand Qualifications Authority established by [Part 20](#DLM185966)
+
+**Qualifications Framework** means the framework referred to in [section 248](#DLM185982)
 
 **reconstitution day**,—
 
@@ -9720,6 +9736,11 @@ and in that case the Minister may refuse to consider whether or not to take the 
 - (d) any other person or body that provides, or proposes to provide, tertiary education and that is funded through non-departmental output classes from Vote Education (for example, community education providers)
 
 **tertiary education strategy** means the latest strategy document issued under [section 159AA](#DLM183147)
+
+**training scheme** means study or training that—
+
+- (a) leads to an award; but
+- (b) does not, of itself, lead to an award of a qualification listed on the Qualifications Framework
 
 **university** means, subject to subsection (3), a body referred to in [section 162(1)(a)](#DLM183668) or a body established as a university under section 162(2)
 
@@ -9753,35 +9774,51 @@ is, for the purposes of the definitions of assisted student and exempt student i
 
 - Section 159: added, on 23 July 1990, by [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 - Section 159(1): amended, on 1 January 2003, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-- Section 159(1) **accreditation**: substituted, on 25 October 2001, by [section 82(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 159(1) **association**: repealed, on1 January 2003, by [section 7(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 159(1) **accreditation**: substituted, on 30 August 2011, by [section 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 159(1) **approval**: repealed, on 30 August 2011, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 159(1) **approved nationally recognised course**: repealed, on 30 August 2011, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 159(1) **approved programme**: inserted, on 30 August 2011, by [section 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 159(1) **approved programme or training scheme**: inserted, on 30 August 2011, by [section 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 159(1) **approved training scheme**: inserted, on 30 August 2011, by [section 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 159(1) **assisted student**: repealed, on 30 August 2011, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 159(1) **association**: repealed, on 1 January 2003, by [section 7(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 - Section 159(1) **association of students**: repealed, on 8 July 2000, by [section 26(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
+- Section 159(1) **award**: substituted, on 30 August 2011, by [section 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 159(1) **charter**: repealed, on 1 January 2008, by [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 - Section 159(1) **Chief Review Officer**: repealed, on 25 June 1993, by [section 26(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/51-education-amendment-act-1993.md) of the Education Amendment Act 1993 (1993 No 51).
 - Section 159(1) **combined council**: inserted, on 18 December 2009, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/70-education-polytechnics-amendment-act-2009.md) of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
 - Section 159(1) **Commission**: inserted, on 1 January 2003, by [section 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 - Section 159(1) **constitutents**: inserted, on 18 December 2009, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/70-education-polytechnics-amendment-act-2009.md) of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
+- Section 159(1) **course of study or training**: repealed, on 30 August 2011, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 159(1) **designated polytechnic**: inserted, on 18 December 2009, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/70-education-polytechnics-amendment-act-2009.md) of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
 - Section 159(1) **domestic student**: substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Section 159(1) **domestic student**: amended, on 30 August 2011, by [section 17(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 159(1) **exempt student**: repealed, on 30 August 2011, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 159(1) **foreign student**: repealed, on 30 August 2011, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 159(1) **funding approval**: inserted, on 1 January 2008, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 - Section 159(1) **give public notice**: inserted, on 1 January 2003, by [section 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 - Section 159(1) **government training establishment**: substituted, on 25 June 1993, by [section 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/51-education-amendment-act-1993.md) of the Education Amendment Act 1993 (1993 No 51).
 - Section 159(1) **government training establishment** paragraph (a): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 159(1) **industry training organisation**: inserted, on 1 January 2003, by [section 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 - Section 159(1) **institution** paragraph (ba): inserted, on 1 January 2003, by [section 7(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 159(1) **international student**: inserted, on 30 August 2011, by [section 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 159(1) **Minister**: substituted, on 1 January 1992, by [section 2(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act No (4) 1991 (1991 No 136).
 - Section 159(1) **Ministry**: substituted, on 1 January 1992, by [section 2(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act No (4) 1991 (1991 No 136).
+- Section 159(1) **nationally recognised award**: repealed, on 30 August 2011, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 159(1) **New Zealand apprenticeship committee**: repealed, on 20 May 2010, by [section 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
 - Section 159(1) **plan**: inserted, on 1 January 2008, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 - Section 159(1) **polytechnic council**: inserted, on 18 December 2009, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/70-education-polytechnics-amendment-act-2009.md) of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
 - Section 159(1) **profile**: repealed, on 1 January 2008, by [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 159(1) **programme**: inserted, on 30 August 2011, by [section 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 159(1) **proposed plan**: inserted, on 1 January 2008, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 159(1) **Qualifications Framework**: inserted, on 30 August 2011, by [section 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 159(1) **reconstitution day**: inserted, on 18 December 2009, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/70-education-polytechnics-amendment-act-2009.md) of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
 - Section 159(1) **specialist college**: inserted, on 1 January 2003, by [section 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 - Section 159(1) **statement of tertiary education priorities**: repealed, on 1 January 2008, by [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 - Section 159(1) **tertiary education provider**: inserted, on 1 January 2003, by [section 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 - Section 159(1) **tertiary education strategy**: inserted, on 1 January 2003, by [section 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 - Section 159(1) **tertiary education strategy**: amended, on 1 January 2008, by [section 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 159(1) **training scheme**: inserted, on 30 August 2011, by [section 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 159(2)(a): amended, on 1 July 1993, pursuant to [section 9(2)](../1993/48-foreign-affairs-amendment-act-1993.md#DLM302528) of the Foreign Affairs Amendment Act 1993 (1993 No 48).
 - Section 159(3): amended, on 1 January 2003, by [section 7(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 - Section 159(4): added, on 1 January 2003, by [section 7(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
@@ -9824,12 +9861,12 @@ is, for the purposes of the definitions of assisted student and exempt student i
 
 #### 159AB Importance of tertiary education strategy
 
-In exercising their functions under this Act or any other enactment, the Commission, the Qualifications Authority, and Career Services must have regard to the tertiary education strategy.
+In exercising their functions under this Act or any other enactment, the Commission, the Qualifications Authority, and Careers New Zealand must have regard to the tertiary education strategy.
 
 <details><summary>Amendment history</summary>
 
 - Section 159AB: inserted, on 1 January 2003, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-- Section 159AB: amended, on 1 January 2008, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 159AB: amended, on 30 August 2011, by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
 
@@ -9875,7 +9912,7 @@ In exercising their functions under this Act or any other enactment, the Commiss
 
 #### 159AE Ministry may hold and disseminate information
 
-Any information collected and held by the Commission, the Qualifications Authority, or Career Services may be held by the Ministry on behalf of the relevant agency and be disclosed by the Ministry to—
+Any information collected and held by the Commission, the Qualifications Authority, or Careers New Zealand may be held by the Ministry on behalf of the relevant agency and be disclosed by the Ministry to—
 
 - (a) the agency on whose behalf it is held; and
 - (b) any other person or agency that is entitled to receive it.
@@ -9883,7 +9920,7 @@ Any information collected and held by the Commission, the Qualifications Authori
 <details><summary>Amendment history</summary>
 
 - Section 159AE: inserted, on 1 January 2003, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-- Section 159AE: amended, on 1 January 2008, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 159AE: amended, on 30 August 2011, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
 
@@ -12106,7 +12143,7 @@ No member of the council of an institution is personally liable for any act done
 (11) Nothing in this Act prevents an institution that was in existence immediately before the commencement of this section—
 
 - (a) from granting during the 2 years following that commencement an award of a kind or description that the institution, or the governing body of that institution, was entitled to grant immediately before that commencement; or
-- (b) from granting after that period an award to a person in consequence of the person's having completed a course of study or training that the person commenced to undertake before the end of that period.
+- (b) from granting after that period an award to a person in consequence of the person's having completed a programme of study or training that the person commenced to undertake before the end of that period.
 
 <details><summary>Amendment history</summary>
 
@@ -12114,6 +12151,7 @@ No member of the council of an institution is personally liable for any act done
 - Section 192(2)(aa): inserted, on 23 May 1998, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/21-education-amendment-act-1998.md) of the Education Amendment Act 1998 (1998 No 21).
 - Section 192(2)(b)(ii): amended, on 23 May 1998, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/21-education-amendment-act-1998.md) of the Education Amendment Act 1998 (1998 No 21).
 - Section 192(5)(b): amended, on 1 January 2008, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 192(11)(b): amended, on 30 August 2011, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
 
@@ -12983,7 +13021,7 @@ The submission in respect of any land or interest in land of a claim under [sect
 - (a) if the institution is incorporated in another institution, of the other institution; or
 - (b) otherwise, of such institution as the Secretary directs.
 
-(4) A person who has partially completed a course at the disestablished institution leading to an award is entitled to enrol in a similar course at,—
+(4) A person who has partially completed a programme at the disestablished institution leading to an award is entitled to enrol in a similar programme at,—
 
 - (a) if the institution is incorporated in another institution, the other institution; or
 - (b) otherwise, such other institution as the Secretary directs to enrol the person,—
@@ -13019,6 +13057,7 @@ shall give to the council of the disestablished institution any assistance that 
 <details><summary>Amendment history</summary>
 
 - Section 217: added, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 217(4): amended, on 30 August 2011, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 217(10): amended, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
 
 </details>
@@ -13130,7 +13169,6 @@ shares held by a disestablished institution in any company (whether directly or 
 - Section 220(2AA): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 220(2A): inserted, on 25 June 1993, by [section 26(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/51-education-amendment-act-1993.md) of the Education Amendment Act 1993 (1993 No 51).
 - Section 220(2A)(e)(ii): amended, on 20 May 2010, by [section 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
-- Section 220(2A)(e)(ii): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 220(2A)(f): substituted, on 1 January 2008, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 - Section 220(2B): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 220(3): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
@@ -13842,29 +13880,34 @@ If a polytechnic council requests the Minister or chief executive of the Tertiar
 
 <a id="DLM185112"></a>
 
-## Part 16 Courses and students
+## Part 16 Programmes and students
 
 <details><summary>Amendment history</summary>
 
 - Part 16: added, on 1 January 1991, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Part 16 heading: amended, on 30 August 2011, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
 
 <a id="DLM185114"></a>
 
-#### 223 Courses
+#### 223 Programmes
 
-(1) Subject to subsection (2) and [Part 20](#DLM185966), the council of each institution may determine the courses of study and training to be provided at the institution.
+(1) Subject to subsection (2) and [Part 20](#DLM185966), the council of each institution may determine the programmes of study and training to be provided at the institution.
 
-(2) If the Minister believes on reasonable grounds that the provision or the continued provision of a particular course of study or training at a particular institution would have significant implications for the allocation of the national resources available for tertiary education or vocational training, and would be contrary to the efficient use of those resources, the Minister may, after consulting the council of the institution and such other persons as the Minister considers appropriate, by written notice to the council setting out the reasons for giving the direction, direct the council that the institution is not to provide, or to continue to provide, that course.
+(2) If the Minister believes on reasonable grounds that the provision or the continued provision of a particular programme of study or training at a particular institution would have significant implications for the allocation of the national resources available for tertiary education or vocational training, and would be contrary to the efficient use of those resources, the Minister may, after consulting the council of the institution and such other persons as the Minister considers appropriate, by written notice to the council setting out the reasons for giving the direction, direct the council that the institution is not to provide, or to continue to provide, that programme.
 
-(3) The power of the Minister under subsection (2) may be exercised only in relation to a course of study or training as a whole and that subsection does not entitle the Minister to give a direction limited to particular subjects or other constituent elements of a course of study or training.
+(3) The power of the Minister under subsection (2) may be exercised only in relation to a programme of study or training as a whole and that subsection does not entitle the Minister to give a direction limited to particular subjects or other constituent elements of a programme of study or training.
 
 (4) The council of an institution shall comply with a direction given to it under subsection (2).
 
 <details><summary>Amendment history</summary>
 
 - Section 223: added, on 1 January 1991, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 223 heading: substituted, on 30 August 2011, by [section 23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 223(1): amended, on 30 August 2011, by [section 23(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 223(2): amended, on 30 August 2011, by [section 23(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 223(3): amended, on 30 August 2011, by [section 23(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
 
@@ -13874,65 +13917,64 @@ If a polytechnic council requests the Minister or chief executive of the Tertiar
 
 (1) In this section,—
 
-**eligible person**, in relation to a course of study or training at an institution, means a person who is eligible to be enrolled as a student in that course by virtue of subsection (2)
+**eligible student**, in relation to a programme or training scheme at an institution, means a person who is eligible to be enrolled as a student in that programme or scheme by virtue of subsection (2)
 
 **year** means a period of 12 months commencing on 1 January.
 
-(2) Subject to this section, a person is eligible to be enrolled as a student at any institution in a course of study or training provided by the institution if, and only if,—
+(2) Subject to this section, a person is eligible to be enrolled as a student at any institution in a programme or training scheme provided by the institution if, and only if,—
 
-- (a) 1 of the following subparagraphs applies:
-  - (i) the person is a domestic student:
-  - (ii) the person is an exempt student:
-  - (iii) the council of the institution consents; and
-- (b) the person holds the minimum entry qualifications for the course determined by the council; and
-- (c) the person has attained—
+- (a) either—
+  - (i) the person is a domestic student; or
+  - (ii) the council of the institution consents; and
+- (b) the person holds the minimum entry requirements for the programme or scheme as determined by the council; and
+- (c) the person has attained,—
   - (i) if the institution has fixed a minimum age for enrolment at the institution, the age so fixed; and
-  - (ii) if the institution has fixed a minimum age for enrolment in the course, the age so fixed.
+  - (ii) if the institution has fixed a minimum age for enrolment in the programme or scheme, the age so fixed.
 
-(3) Paragraphs (b) and (c) of subsection (2) do not apply to a person if—
+(3) Subsection (2)(b) and (c) do not apply to a person if—
 
 - (a) the person has attained the age of 20 years; or
-- (b) the council of the institution is satisfied that the person is capable of undertaking the course of study or training concerned.
+- (b) the council of the institution is satisfied that the person is capable of undertaking the programme or scheme concerned.
 
-(4) Where an eligible person applies for enrolment in a course of study or training at an institution, the person is, subject to this section, entitled to be enrolled in that course.
+(4) An eligible student who applies for enrolment in a programme or training scheme at an institution is, subject to this section, entitled to be enrolled in that programme or scheme.
 
-(5) Where the council of an institution is satisfied that it is necessary to do so because of insufficiency of staff, accommodation, or equipment, the council may determine the maximum number of students who may be enrolled in a particular course of study or training at the institution in a particular year.
+(5) If the council of an institution is satisfied that it is necessary to do so because of insufficiency of staff, accommodation, or equipment, the council may determine the maximum number of students who may be enrolled in a particular programme or training scheme at the institution in a particular year.
 
 (6) Where—
 
-- (a) the maximum number of persons who may be enrolled at an institution in a particular course in a particular year is determined by the council of the institution under subsection (5); and
-- (b) the number of eligible persons who apply for enrolment in that course in that year exceeds the maximum number so determined—
+- (a) the maximum number of students who may be enrolled at an institution in a particular programme or training scheme in a particular year is determined by the council of the institution under subsection (5); and
+- (b) the number of eligible students who apply for enrolment in that programme or training scheme in that year exceeds the maximum number so determined,—
 
-the council may, in the selection of the students to be enrolled, give preference to eligible persons who are included in a class of persons that is under-represented among the students undertaking the course.
+the council may, in the selection of the students to be enrolled, give preference to eligible persons who are included in a class of persons that is under-represented among the students undertaking the programme or training scheme.
 
-(7) The council of an institution shall not permit a foreign student to be enrolled at the institution in a course of study or training the duration of which will be or is likely to be not less than 3 months unless the course is an approved course and the institution is accredited to provide the course.
+(7) The council of an institution must not permit the enrolment at the institution of an international student for all or part of a programme unless—
 
-(8) The duration of a course of study or training for the purposes of subsection (7) is the period from and including the day on which the course starts to and including the day on which the course ends or is likely to end, as the case requires, irrespective of the number of days during that period on which study or training takes place or is proposed to take place.
+- (a) the programme is approved by the Qualifications Authority and the institution is accredited to provide the programme; or
+- (b) the programme is exempted under [section 232B](#DLM3988818).
 
-(9) Except as provided in subsection (11) or subsection (12), no foreign student other than an exempt student shall be enrolled at an institution if the student's enrolment at the institution would have the effect that a domestic student, or an exempt student, who is eligible to enrol at the institution and has applied for enrolment would not be able to be enrolled.
+(8) The council of an institution must not permit the enrolment at the institution of an international student for all or part of a training scheme unless the scheme is an approved training scheme or exempted under [section 232B](#DLM3988818).
 
-(10) Except as provided in subsection (11) or subsection (12), no foreign student other than an exempt student shall be enrolled in any course of study or training at an institution if the student's enrolment in that course would have the effect that a domestic student, or an exempt student, who is eligible to enrol in the course and has applied for enrolment in the course would not be able to be enrolled in it.
+(9) Except as provided in subsection (11), no international student may be enrolled at an institution if the student's enrolment at the institution would have the effect that a domestic student who is eligible to enrol at the institution and has applied for enrolment would not be able to be enrolled.
 
-(11) Any assisted student may be enrolled at an institution, or in a course of study or training at an institution, by agreement between the council and the chief executive of the Ministry of Foreign Affairs and Trade.
+(10) Except as provided in subsection (11), no international student may be enrolled in any programme or training scheme at an institution if the student's enrolment in that programme or scheme would have the effect that a domestic student who is eligible to enrol in the programme or scheme and has applied for enrolment in the programme or scheme would not be able to be enrolled in it.
 
-(12) Notwithstanding that domestic students and exempt students may not be able to be enrolled at an institution or in a course of study or training at an institution, a foreign student who is not an exempt student may be enrolled at the institution, or in that course of study or training at the institution, if the enrolment is in a vacant place—
+(11) Although domestic students may not be able to be enrolled at an institution or in a programme or training scheme at an institution, an international student may be enrolled at the institution, or in that programme or scheme at the institution, if the enrolment is in a vacant place—
 
-- (a) that the council of the institution established for foreign students; and
-- (b) whose continued availability is dependent on the fees payable by foreign students enrolled in it.
+- (a) that the council of the institution established for international students; and
+- (b) whose continued availability is dependent on the fees payable by international students enrolled in it.
 
-(13) Nothing in this section prevents the council of an institution from refusing to permit, or from cancelling, the enrolment of a person as a student at the institution, or in a particular course of study or training at the institution, on the ground that—
+(12) Nothing in this section prevents the council of an institution from refusing to permit, or from cancelling, the enrolment of a person as a student at the institution, or in a particular programme or scheme at the institution, on the ground that—
 
 - (a) the person is not of good character; or
 - (b) the person has been guilty of misconduct or a breach of discipline; or
 - (c) the person is enrolled for full-time instruction in another institution or in a school; or
 - (d) the person has made insufficient progress in the person's study or training after a reasonable trial at the institution or at another institution.
 
-(14) The chief executive of an institution that provides approved courses of pre-service teacher-training shall ensure that the appropriate authorities of the institution liaise with the appropriate authorities of other institutions that provide such courses so as to establish common requirements to govern the selection of people for enrolment, and the enrolment of people, in those courses.
+(13) The chief executive of an institution that provides approved programmes of pre-service teacher training must ensure that the appropriate authorities of the institution liaise with the appropriate authorities of other institutions that provide such programmes so as to establish common requirements to govern the selection of people for enrolment, and the enrolment of people, in those programmes.
 
 <details><summary>Amendment history</summary>
 
-- Section 224: added, on 1 January 1991, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
-- Section 224(11): amended, on 1 July 1993, pursuant to [section 9(2)](../1993/48-foreign-affairs-amendment-act-1993.md#DLM302528) of the Foreign Affairs Amendment Act 1993 (1993 No 48).
+- Section 224: substituted, on 30 August 2011, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
 
@@ -13942,14 +13984,16 @@ the council may, in the selection of the students to be enrolled, give preferenc
 
 (1) Each institution shall keep records that show—
 
-- (a) the progress of each student at the institution (including the principal results achieved by the student) in his or her course of study or training; and
-- (b) particulars of any allowances, grants, or other payments received by each student at the institution in respect of his or her course of study or training out of public money appropriated by Parliament.
+- (a) the progress of each student at the institution (including the principal results achieved by the student) in his or her programme of study or training; and
+- (b) particulars of any allowances, grants, or other payments received by each student at the institution in respect of his or her programme of study or training out of public money appropriated by Parliament.
 
 (2) Without limiting the generality of subsection (1), the records to be kept by an institution under that subsection include such records as will enable the institution to comply with any requirement that may be made by the Secretary under [section 226](#DLM185125).
 
 <details><summary>Amendment history</summary>
 
 - Section 225: added, on 1 January 1991, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 225(1)(a): amended, on 30 August 2011, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 225(1)(b): amended, on 30 August 2011, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
 
@@ -14007,12 +14051,12 @@ The Registrar or other appropriate officer of an institution shall, if so requir
   - (i) full names and addresses; and
   - (ii) their dates of birth:
 - (b) their identification numbers (being either or both of the identification numbers referred to in subsection (5)):
-- (c) details of their recognised courses of study or parts of the courses in which they are so enrolled, and details of the fees for those courses:
-- (d) if, during the specified period, they are enrolled for any such course or ceased to be so enrolled or ceased to be enrolled as students, the details of each such event and the respective dates on which the event occurred:
-- (e) details of their academic performance in any such course:
+- (c) details of the education or training in which they are so enrolled, and details of the fees for that education or training:
+- (d) if, during the specified period, they are enrolled for any such education or training or ceased to be so enrolled or ceased to be enrolled as students, the details of each such event and the respective dates on which the event occurred:
+- (e) details of their academic performance in any such education or training:
 - (f) details of their citizenship or residency status in New Zealand:
 - (g) details of any allowances granted to the person by the institution on behalf of the Secretary in any academic year before the 1999 academic year:
-- (h) details reasonably required by the chief executive for the administration of the student loan scheme.
+- (h) details reasonably required by the chief executive for the administration of the student loan scheme or for the determination or provision of an allowance or a benefit.
 
 (7) As soon as possible after the time or times specified in a requirement under subsection (3), an institution must supply the information required to the chief executive or any employee or agent of the department authorised by the chief executive to receive such information.
 
@@ -14030,9 +14074,12 @@ The Registrar or other appropriate officer of an institution shall, if so requir
 - Section 226A(2)(b): amended, on 1 November 1999, by [section 2(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/107-education-amendment-act-1999.md) of the Education Amendment Act 1999 (1999 No 107).
 - Section 226A(3)(a): amended, on 1 November 1999, by [section 2(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/107-education-amendment-act-1999.md) of the Education Amendment Act 1999 (1999 No 107).
 - Section 226A(3)(b): amended, on 1 November 1999, by [section 2(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/107-education-amendment-act-1999.md) of the Education Amendment Act 1999 (1999 No 107).
-- Section 226A(6)(c): amended, on 1 November 1999, by [section 2(2)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/107-education-amendment-act-1999.md) of the Education Amendment Act 1999 (1999 No 107).
+- Section 226A(6)(c): substituted, on 30 August 2011, by [section 26(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 226A(6)(d): amended, on 30 August 2011, by [section 26(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 226A(6)(d): amended, on 1 November 1999, by [section 2(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/107-education-amendment-act-1999.md) of the Education Amendment Act 1999 (1999 No 107).
+- Section 226A(6)(e): amended, on 30 August 2011, by [section 26(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 226A(6)(h): added, on 1 November 1999, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/107-education-amendment-act-1999.md) of the Education Amendment Act 1999 (1999 No 107).
+- Section 226A(6)(h): amended, on 30 August 2011, by [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 226A(9): amended, on 20 May 2010, by [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
 
 </details>
@@ -14043,11 +14090,20 @@ The Registrar or other appropriate officer of an institution shall, if so requir
 
 (1) Any institution that intentionally fails or refuses to comply with [section 226A(7)](#DLM185127) commits an offence and is liable on summary conviction to the penalty specified in subsection (2).
 
-(2) The maximum penalty for an offence against subsection (1) is a fine not exceeding $5,000, and, where the offence is a continuing one, a fine not exceeding $500 for each day the offence continues.
+(1A) An institution commits an offence and is liable on summary conviction to a penalty specified in subsection (2) if, in response to any requirement to supply information under [section 226A](#DLM185127), the institution intentionally—
+
+- (a) makes a false or misleading statement; or
+- (b) makes a statement from which any material matter has been omitted; or
+- (c) provides any false or misleading paper, document, or record; or
+- (d) provides a paper, document, or record from which any material matter has been omitted.
+
+(2) The maximum penalty for an offence against subsection (1) or (1A) is a fine not exceeding $5,000, and, where the offence is a continuing one, a fine not exceeding $500 for each day the offence continues.
 
 <details><summary>Amendment history</summary>
 
 - Section 226B: inserted, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 226B(1A): inserted, on 30 August 2011, by [section 27(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 226B(2): amended, on 30 August 2011, by [section 27(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
 
@@ -14055,13 +14111,20 @@ The Registrar or other appropriate officer of an institution shall, if so requir
 
 #### 227 Fees for domestic students
 
-(1) The council of an institution may fix, or specify a means by which there may be calculated or ascertained, a tuition fee for any course of study or training at the institution.
+(1) The council of an institution may fix, or specify a means by which there may be calculated or ascertained, a tuition fee for any programme of study or training at the institution.
 
 (1A) The council of an institution that receives funding under [section 159YA](#DLM1149687) or [159ZC](#DLM183653) must not fix, in relation to domestic students, a fee (or a fee of a particular kind) that exceeds any maximum specified in a condition imposed under [section 159YC](#DLM1149689) or [159ZD(2)](#DLM183655) (whichever is applicable) as being the maximum fee (or fee of that kind) that can be charged to a domestic student.
 
-(2) No domestic student shall be or continue to be enrolled in a course of study or training at an institution unless there have been paid to the council in respect of the student—
+(1B) The council of an institution may fix, or specify a means for calculating or ascertaining, a fee for the provision of student services that are provided by the institution or by another person or body on behalf of the institution.
+
+(1C) If the Minister gives an institution a direction under [section 227A(1)(a)](#DLM3988815) listing the categories of student services that the institution may make available, the council of the institution must ensure that any fees fixed under subsection (1B) for the provision of student services relate only to the types of student services that fall within those categories.
+
+(1D) If an institution is given a direction under [section 227A(4)](#DLM3988815), the council of the institution must not fix, in relation to the amount that students may be charged for student services, a fee that exceeds the maximum amount specified in the direction.
+
+(2) No domestic student shall be or continue to be enrolled in a programme of study or training at an institution unless there have been paid to the council in respect of the student—
 
 - (a) the tuition fee (if any) fixed, or calculated or ascertained in accordance with a means specified, under subsection (1); and
+- (ab) the fee for the provision of student services (if any) determined under subsection (1B); and
 - (b) all other fees (if any) prescribed by the council.
 
 (3) Nothing in subsection (2) prevents a council's accepting by instalments any fee required by that subsection to be paid.
@@ -14077,40 +14140,94 @@ The Registrar or other appropriate officer of an institution shall, if so requir
 <details><summary>Amendment history</summary>
 
 - Section 227: substituted, on 1 January 1992, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 227(1): amended, on 30 August 2011, by [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 227(1A): inserted, on 1 January 2003, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 - Section 227(1A): amended, on 1 January 2008, by [section 31(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 - Section 227(1A): amended, on 1 January 2008, by [section 31(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 227(1B): inserted, on 30 August 2011, by [section 28(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 227(1C): inserted, on 30 August 2011, by [section 28(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 227(1D): inserted, on 30 August 2011, by [section 28(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 227(2): amended, on 30 August 2011, by [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 227(2)(ab): inserted, on 30 August 2011, by [section 28(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+<a id="DLM3988815"></a>
+
+#### 227A Ministerial direction to institutions relating to compulsory student services fees
+
+(1) For the purpose of ensuring accountability in the use of compulsory student services fees determined under [section 227(1B)](#DLM185154), the Minister may give an institution or institutions a written direction that—
+
+- (a) lists the categories of student services that the institution or institutions may make available to students:
+- (b) requires the institution or institutions to hold the fees in a specified manner (for example, in a separate account to be used solely for the purpose of expenditure on student services) and, if the fees are to be held in an account, ensure that the account is audited:
+- (c) requires the institution or institutions to establish adequate arrangements for decisions to be made jointly or in consultation with the students enrolled at the institution, or their representatives, on all or any of the following matters:
+  - (i) the types of student services that, subject to subsection (2)(a), are to be made available to students:
+  - (ii) the categories of student services that, subject to subsection (2)(b), are to be made available to students:
+  - (iii) the maximum amount that students may be charged for the student services that are to be made available (the **student services fee**):
+  - (iv) the procurement of student services:
+  - (v) the method for authorising expenditure on student services:
+- (d) requires the institution or institutions to include in the institution’s annual report (under [section 220](#DLM184698)) a description of the services funded out of the student services fee and a statement of the fee income and expenditure for each type of student service.
+
+(2) If the Minister lists under subsection (1)(a) categories of student services that may be made available to students (**listed categories**),—
+
+- (a) the types of student services described in subsection (1)(c)(i) must fall within the listed categories; and
+- (b) the categories of student services described in subsection (1)(c)(ii) must be listed categories.
+
+(3) A direction given under subsection (1)—
+
+- (a) may include all or any of the things specified in paragraphs (a) to (d) of that subsection:
+- (b) must specify when the direction must be complied with.
+
+(4) If an institution does not comply with a direction given under subsection (1), the Minister may give a written direction to that institution specifying—
+
+- (a) the types of student services that the institution may make available to students; and
+- (b) the maximum amount that students may be charged for those services; and
+- (c) when the direction must be complied with.
+
+(5) Before giving a direction under subsection (1) or (4), the Minister must,—
+
+- (a) by notice in the *Gazette*,—
+  - (i) set out the proposed direction; and
+  - (ii) invite submissions on it; and
+  - (iii) state a final date for receipt of submissions (being a date no later than 21 days after the date of the *Gazette* notice); and
+- (b) consider the submissions (if any) on the proposed direction.
+
+(6) The council of an institution that is given a direction under subsection (1) or (4) may make statutes under [section 194(1)](#DLM184183) for the purpose of giving effect to the direction.
+
+<details><summary>Amendment history</summary>
+
+- Section 227A: inserted, on 30 August 2011, by [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
 
 <a id="DLM185158"></a>
 
-#### 228 Fees for foreign students
+#### 228 Fees for international students
 
-(1) The council of an institution shall take all reasonable steps to ensure that no person is enrolled at the institution until it has established whether the person is a domestic student or a foreign student.
+(1) The council of an institution shall take all reasonable steps to ensure that no person is enrolled at the institution until it has established whether the person is a domestic student or an international student.
 
-(2) No foreign student shall be or continue to be enrolled in any course of study or training at an institution unless there have been paid to the council in respect of the student—
+(2) No international student shall be or continue to be enrolled in any programme of study or training at an institution unless there have been paid to the council in respect of the student—
 
 - (a) an amount fixed by the council that is not less than the council's best estimate of—
-  - (i) the cost to the institution (including the institution's marginal administrative and other general costs, and the appropriate portion of any initial or start-up costs of the course) of providing tuition in the course for 1 student, in the case of a course in which no domestic student is enrolled:
-  - (ii) the marginal cost to the institution (including the institution's marginal administrative and other general costs, and any marginal initial or start-up costs of the course) of providing tuition in the course for 1 student in addition to the domestic students receiving tuition in the course, in every other case; and
-- (b) an amount fixed by the council that is not less than an amount that in the council's opinion is an appropriate reflection of the use by 1 student receiving tuition in the course of the capital facilities (if any) whose provision at the institution is necessary by virtue only of the institution's provision of tuition to foreign students in addition to domestic students; and
+  - (i) the cost to the institution (including the institution's marginal administrative and other general costs, and the appropriate portion of any initial or start-up costs of the programme) of providing tuition in the programme for 1 student, in the case of a programme in which no domestic student is enrolled:
+  - (ii) the marginal cost to the institution (including the institution's marginal administrative and other general costs, and any marginal initial or start-up costs of the programme) of providing tuition in the programme for 1 student in addition to the domestic students receiving tuition in the programme, in every other case; and
+- (b) an amount fixed by the council that is not less than an amount that in the council's opinion is an appropriate reflection of the use by 1 student receiving tuition in the programme of the capital facilities (if any) whose provision at the institution is necessary by virtue only of the institution's provision of tuition to international students in addition to domestic students; and
 - (c) all other fees (if any) prescribed by the council.
 
-(2A) Notwithstanding subsection (2), a council may accept from a foreign student in respect of any course of study or training at an institution an amount that is less than the sum of the amounts referred to in that subsection by an amount that is no greater than the sum of—
+(2A) Notwithstanding subsection (2), a council may accept from an international student in respect of any programme of study or training at an institution an amount that is less than the sum of the amounts referred to in that subsection by an amount that is no greater than the sum of—
 
-- (a) any amounts by which the council has decided to subsidise the student in respect of the course; and
-- (b) the appropriate proportion of any amounts by which the council has decided to subsidise the student in respect of courses of a kind or description that include the course; and
-- (c) the appropriate proportion of any amounts by which the council has decided to subsidise students of a kind or description that include the student in respect of the course; and
-- (d) the appropriate proportion of any amounts by which the council has decided to subsidise students of a kind or description that include the student in respect of courses of a kind or description that include the course,—
+- (a) any amounts by which the council has decided to subsidise the student in respect of the programme; and
+- (b) the appropriate proportion of any amounts by which the council has decided to subsidise the student in respect of programmes of a kind or description that include the programme; and
+- (c) the appropriate proportion of any amounts by which the council has decided to subsidise students of a kind or description that include the student in respect of the programme; and
+- (d) the appropriate proportion of any amounts by which the council has decided to subsidise students of a kind or description that include the student in respect of programmes of a kind or description that include the programme,—
 
 out of the general revenue of the council (not being funds provided under [section 159YA](#DLM1149687) or [159ZC](#DLM183653)) or out of any special supplementary grant under that section that may be used for the purpose.
 
 (2B) Nothing in subsection (2) prevents a council's accepting by instalments any fee required by that subsection to be paid.
 
-(3) Where a foreign student has after 31 December 1989 received tuition in a course of study or training at an institution without paying the full amounts required by paragraphs (a) and (b) of subsection (2) in respect of the course, the institution may, in any court of competent jurisdiction, recover the underpayment from the student, as a debt to the institution.
+(3) Where an international student has after 31 December 1989 received tuition in a programme of study or training at an institution without paying the full amounts required by paragraphs (a) and (b) of subsection (2) in respect of the programme, the institution may, in any court of competent jurisdiction, recover the underpayment from the student, as a debt to the institution.
 
-(4) In any year, the amount of any grant for an institution may be reduced from what it would otherwise have been by any amount by which (in the Secretary's opinion), by virtue of the fact that the full amount required by subsection (2)(a) in respect of a course of study or training at the institution in which a foreign student was enrolled has not been paid to the institution, the student's education has been subsidised by public money appropriated by Parliament.
+(4) In any year, the amount of any grant for an institution may be reduced from what it would otherwise have been by any amount by which (in the Secretary's opinion), by virtue of the fact that the full amount required by subsection (2)(a) in respect of a programme of study or training at the institution in which an international student was enrolled has not been paid to the institution, the student's education has been subsidised by public money appropriated by Parliament.
 
 (5) No grant shall be reduced under subsection (4) unless the Secretary has given to the council of the institution written notice of the circumstances taken into account when the proposed reduction was decided on.
 
@@ -14123,9 +14240,9 @@ out of the general revenue of the council (not being funds provided under [secti
 
 (7) The council of an institution shall—
 
-- (a) when a foreign student enrols, or resumes attendance, at the institution, give to the Secretary written notice (to the best of the council's knowledge) of the student's name, nationality, and course of study or training:
-- (b) when a foreign student ceases to be enrolled at, or ceases to attend, the institution, notify the Secretary in writing:
-- (c) comply with all accounting requirements relating to foreign students enrolled at institutions contained in any notice published by the Minister in the *Gazette* that is for the time being in force.
+- (a) when an international student enrols, or resumes attendance, at the institution, give to the Secretary written notice (to the best of the council's knowledge) of the student's name, nationality, and programme of study or training:
+- (b) when an international student ceases to be enrolled at, or ceases to attend, the institution, notify the Secretary in writing:
+- (c) comply with all accounting requirements relating to international students enrolled at institutions contained in any notice published by the Minister in the *Gazette* that is for the time being in force.
 
 (8) The council of an institution shall take all reasonable steps to ensure that when a student enrols at the institution (whether for the first time or for a subsequent time) the student is given written notice of the circumstances (if any) in which the student is or may be entitled to a refund of all or any part of fees under this section paid or to be paid to the council.
 
@@ -14138,12 +14255,34 @@ out of the general revenue of the council (not being funds provided under [secti
 <details><summary>Amendment history</summary>
 
 - Section 228: added, on 1 January 1991, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 228 heading: amended, on 30 August 2011, by [section 30(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 228(1): amended, on 30 August 2011, by [section 30(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 228(2): substituted, on 1 January 1992, by [section 25(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 228(2): amended, on 30 August 2011, by [section 30(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 228(2): amended, on 30 August 2011, by [section 30(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 228(2)(a)(i): amended, on 30 August 2011, by [section 30(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 228(2)(a)(ii): amended, on 30 August 2011, by [section 30(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 228(2)(b): amended, on 30 August 2011, by [section 30(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 228(2)(b): amended, on 30 August 2011, by [section 30(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 228(2A): inserted, on 1 January 1992, by [section 25(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 228(2A): amended, on 30 August 2011, by [section 30(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 228(2A): amended, on 30 August 2011, by [section 30(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 228(2A): amended, on 1 January 2008, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 - Section 228(2A): amended, on 1 January 2004, by [section 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 228(2A)(a): amended, on 30 August 2011, by [section 30(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 228(2A)(b): amended, on 30 August 2011, by [section 30(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 228(2A)(c): amended, on 30 August 2011, by [section 30(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 228(2A)(d): amended, on 30 August 2011, by [section 30(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 228(2B): inserted, on 1 January 1992, by [section 25(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 228(3): amended, on 30 August 2011, by [section 30(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 228(3): amended, on 30 August 2011, by [section 30(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 228(3): amended, on 1 January 1992, by [section 25(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 228(4): amended, on 30 August 2011, by [section 30(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 228(4): amended, on 30 August 2011, by [section 30(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 228(7)(a): amended, on 30 August 2011, by [section 30(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 228(7)(a): amended, on 30 August 2011, by [section 30(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 228(7)(b): amended, on 30 August 2011, by [section 30(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 228(7)(c): amended, on 30 August 2011, by [section 30(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 228(8): added, on 1 January 1992, by [section 25(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
 - Section 228(9): added, on 1 January 1992, by [section 25(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
 
@@ -14155,12 +14294,17 @@ out of the general revenue of the council (not being funds provided under [secti
 
 An institution (as defined in [section 159(1)](#DLM182904)) must ensure that prospective students receive, before enrolment is completed, full written details of—
 
-- (a) all fees associated with their courses; and
-- (b) the class or lecture materials, books, special clothing, safety equipment, tools, and other items that are or may be required by the establishment to be bought or provided by students enrolled for each course of study or training.
+- (a) all fees associated with their programmes; and
+- (b) the class or lecture materials, books, special clothing, safety equipment, tools, and other items that are or may be required by the establishment to be bought or provided by students enrolled for each programme of study or training; and
+- (c) any fee fixed under [section 227(1B)](#DLM185154) that must be paid to the institution for the provision of student services.
 
 <details><summary>Amendment history</summary>
 
 - Section 228A: inserted, on 19 December 1998, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 228A(a): amended, on 30 August 2011, by [section 31(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 228A(b): amended, on 30 August 2011, by [section 31(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 228A(b): amended, on 30 August 2011, by [section 31(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 228A(c): added, on 30 August 2011, by [section 31(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
 
@@ -14481,207 +14625,587 @@ An institution (as defined in [section 159(1)](#DLM182904)) must ensure that pro
 
 <details><summary>Amendment history</summary>
 
-- Part 18: added, on 23 July 1990, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Part 18: substituted, on 30 August 2011, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+### Interpretation
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 August 2011, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
 
 <a id="DLM185736"></a>
 
-#### 232 Courses for foreign students to be quality assured unless exempt
+#### 232 Interpretation
 
-(1) A person must not permit a foreign student to begin to undertake a course of study or training at a private training establishment unless—
+In this Part, unless the context otherwise requires,—
 
-- (a) the course is an approved course and the establishment is accredited to provide it; or
-- (b) the course is of less than 3 months' duration and is an exempt course, as provided for in subsection (2).
+**Authority** means the Qualifications Authority
 
-(2) The Qualifications Authority may, by notice in the *Gazette*, exempt courses of study or training for the purpose of subsection (1)(b).
+**code** means the code of practice established under [section 238F](#DLM185927)
 
-(3) A notice under subsection (2)—
+**governing member**, in relation to a private training establishment, means—
 
-- (a) may exempt only courses of study or training that are, or are likely to be, of less than 3 months' duration; and
-- (b) may identify courses, or classes of courses, that are exempt; and
-- (c) may identify courses by reference to a provider, or a class of provider, that offers them; and
-- (d) may be in respect of courses that have been completed, are in progress, or have not yet started; and
-- (e) is a regulation for the purposes of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) but not a regulation for the purposes of the [Acts and Regulations Publications Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+- (a) any director:
+- (b) any member occupying a position equivalent to that of a director:
+- (c) if the establishment is a trust, any trustee:
+- (d) if the establishment is a partnership, any partner:
+- (e) any senior manager:
+- (f) any shareholder with a controlling interest in the establishment
 
-(4) For the purposes of this section and [section 236(1)](#DLM185745), a course of study or training is **of less than 3 months' duration** if the period starting on the day on which the course starts, and ending on the day on which it ends (or is likely to end) is less than 3 calendar months, irrespective of the number of days during that period on which study or training is, or is proposed to be, provided.
+**senior manager**, in relation to a private training establishment, means—
+
+- (a) the chief executive officer or person occupying an equivalent position; or
+- (b) any member of staff in charge of academic issues, marketing, administration, finance, student fee trust funds, or student services.
 
 <details><summary>Amendment history</summary>
 
-- Section 232: substituted, on 1 July 2003, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 232: substituted, on 30 August 2011, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+### Programmes and training schemes in which international students enrolled
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 August 2011, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+<a id="DLM3988817"></a>
+
+#### 232A Requirements that private training establishments must comply with before enrolling international students
+
+(1) A private training establishment must not enrol an international student in, or permit an international student to begin to undertake, all or part of a programme at the establishment unless—
+
+- (a) the establishment is registered under [section 233](#DLM185739) and is a signatory to the code; and
+- (b) either—
+  - (i) the programme is an approved programme and the establishment is accredited to provide the entire programme; or
+  - (ii) the programme is of less than 3 months' duration and is exempted under [section 232B](#DLM3988818); and
+- (c) if standards from the Directory of Assessment Standards are included in the programme, the establishment has a consent to assess against standards.
+
+(2) A private training establishment must not enrol an international student to begin to undertake a training scheme at the establishment unless—
+
+- (a) the establishment is a registered establishment and is a signatory to the code; and
+- (b) either—
+  - (i) the training scheme is an approved training scheme; or
+  - (ii) the training scheme is of less than 3 months' duration and is exempted under [section 232B](#DLM3988818); and
+- (c) if standards from the Directory of Assessment Standards are included in the training scheme, the establishment has a consent to assess against those standards.
+
+(3) For the purposes of this section and [section 232B](#DLM3988818), a programme or training scheme is of less than 3 months' duration if the period starting on the day on which the programme or scheme starts and ending on the day on which it ends (or is likely to end) is less than 3 calendar months, irrespective of the number of days during that period on which the programme or training scheme is, or is proposed to be, provided.
+
+1989 No 80 [s 232](#DLM185736)
+
+<details><summary>Amendment history</summary>
+
+- Section 232A: inserted, on 30 August 2011, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+<a id="DLM3988818"></a>
+
+#### 232B Exemptions
+
+(1) The Authority may, by notice in the *Gazette*,—
+
+- (a) exempt programmes for the purposes of [section 232A(1)(b)(ii)](#DLM3988817); or
+- (b) exempt training schemes for the purposes of [section 232A(2)(b)(ii)](#DLM3988817).
+
+(2) A notice under subsection (1)—
+
+- (a) may exempt only programmes or training schemes that are, or are likely to be, of less than 3 months' duration; and
+- (b) may identify programmes or training schemes, or classes of programmes or training schemes, that are exempt; and
+- (c) may identify programmes or training schemes by reference to a provider, or a class of providers, that offers them; and
+- (d) may be in respect of programmes or training schemes that have been completed, are in progress, or have not yet started.
+
+1989 No 80 [s 232(2), (3)](#DLM185736)
+
+<details><summary>Amendment history</summary>
+
+- Section 232B: inserted, on 30 August 2011, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+<a id="DLM3988819"></a>
+
+#### 232C Requirement to be registered before providing approved programmes or training schemes
+
+A private training establishment must be registered before it can provide an approved programme or training scheme to a student.
+
+1989 No 80 [s 233](#DLM185739)
+
+<details><summary>Amendment history</summary>
+
+- Section 232C: inserted, on 30 August 2011, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+### Applications for registration
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 August 2011, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+<a id="DLM3988821"></a>
+
+#### 232D Applications for registration of private training establishments
+
+(1) A private training establishment that is a body corporate may apply to the Authority for registration of the establishment as a private training establishment for the purposes of this Act.
+
+(2) The application must—
+
+- (a) include a written statement setting out—
+  - (i) the kinds of education the establishment proposes to provide; and
+  - (ii) the outcomes it seeks to achieve through the provision of those kinds of education; and
+- (b) demonstrate how the establishment intends to meet the requirements of [sections 233(1)](#DLM185739), [233A(1)](#DLM3988824), and [233B(1) and (2)](#DLM3988826); and
+- (c) contain a statutory declaration from each governing member of the establishment in respect of—
+  - (i) any material conflicts of interest arising from the person's role as a governing member of the establishment; and
+  - (ii) any interests that the person has in organisations in the education or immigration sector that provide goods or services to tertiary students; and
+- (d) contain a statutory declaration from each governing member of the establishment in respect of the matters described in [section 233A(1)(a) to (g)](#DLM3988824); and
+- (e) describe the arrangements that the establishment has in place to manage conflicts of interest that may arise; and
+- (f) be in a form and contain any other information that the Authority requires; and
+- (g) be accompanied by an amount that the Authority requires as a deposit on the fee charged under [section 254(2)(a)(vii)](#DLM186216).
+
+(3) The Authority must not consider an application for registration if the applicant does not provide all the information required under subsection (2).
+
+1989 No 80 [ss 234](#DLM185741), [235](#DLM185743)
+
+<details><summary>Amendment history</summary>
+
+- Section 232D: inserted, on 30 August 2011, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+<a id="DLM3988822"></a>
+
+#### 232E Authority may verify identity of governing members of private training establishment
+
+(1) The Authority may require a private training establishment to provide, to the satisfaction of the Authority, evidence of the identities of its governing members—
+
+- (a) before considering an application for registration from the establishment; or
+- (b) at any time there is a change in the membership of the governing members of the establishment.
+
+(2) When acting under subsection (1), the Authority may interview any governing member of the establishment for the purpose of verifying his or her identity.
+
+<details><summary>Amendment history</summary>
+
+- Section 232E: inserted, on 30 August 2011, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+### Determination of application
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 August 2011, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
 
 <a id="DLM185739"></a>
 
-#### 233 Provision of approved courses
+#### 233 Grant or refusal of application
 
-A person shall not provide an approved course of study or training at a private training establishment unless the establishment is a registered establishment.
+(1) The Authority must grant an application for registration of a private training establishment, and may grant the application, only if it is satisfied that—
 
-<details><summary>Amendment history</summary>
-
-- Section 233: added, on 23 July 1990, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
-
-</details>
-
-<a id="DLM185741"></a>
-
-#### 234 Applications for registration
-
-(1) The governing body of a private training establishment may apply to the Qualifications Authority for registration of the establishment as a private training establishment for the purposes of this Act.
-
-(2) An application by the governing body of a private training establishment for registration of the establishment shall be in such form and contain such information as the Qualifications Authority requires and shall be accompanied by such fee (if any) as that Authority determines.
-
-<details><summary>Amendment history</summary>
-
-- Section 234: added, on 23 July 1990, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
-
-</details>
-
-<a id="DLM185743"></a>
-
-#### 235 Certain applications not to be considered
-
-The Qualifications Authority shall not consider an application for the registration of a private training establishment under [section 234](#DLM185741) unless—
-
-- (a) the establishment or the governing body of the establishment is a body corporate; and
-- (b) the application is accompanied by a written statement approved by the governing body that sets out the general goals and purposes of the establishment, being goals and purposes that relate primarily to education or training, or both.
-
-<details><summary>Amendment history</summary>
-
-- Section 235: added, on 23 July 1990, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
-
-</details>
-
-<a id="DLM185745"></a>
-
-#### 236 Grant or refusal of application
-
-(1) The Qualifications Authority must grant an application for registration of a private training establishment, and may only grant such an application, if it is satisfied that—
-
-- (a) the establishment is a suitable body to be registered having regard to the goals and purposes set out in the statement that accompanied the application in accordance with [section 235(b)](#DLM185743); and
-- (b) the establishment has, or will at the relevant time have, adequate staff, equipment, and premises to provide its courses of study or training; and
-- (ba) the establishment—
-  - (i) in the case of an establishment that is already operational, has acceptable financial management practices and performance; and
-  - (ii) in the case of an establishment that is not already operational, is likely to have acceptable financial management practices and performance; and
-- (c) the establishment complies, or is capable of complying and likely to comply, with [section 236A](#DLM185759) and the notice made under [section 236AB](#DLM6616500); and
-- (d) the establishment—
-  - (i) provides, or will provide, every prospective student with a written statement of the total course costs and other financial commitments associated with each course of study or training before accepting that student's enrolment; and
-  - (ii) allows, or will allow, every domestic student enrolled for a course of study or training (other than a course of less than 3 months' duration) to withdraw from it at any time within 7 days after the first day of the course for which the attendance of students at the establishment is required; and
-  - (iii) refunds, or will refund, to every domestic student who so withdraws, without deduction, so much of any payment, or of the sum of any payments, made by the student to the establishment in respect of that course, and, if withdrawal from that course also constitutes withdrawal from the establishment as a whole, in respect of enrolment at the establishment, as exceeds $500 or 10% of the amount of that payment or of the sum of those payments, whichever is the less; and
-  - (iiia) allows, or will allow, every foreign student enrolled for a course of study or training (other than a course of less than 3 months' duration) to withdraw from it at any time within the period specified in the notice made under [section 236AB](#DLM6616500); and
-  - (iiib) refunds, or will refund, to every foreign student who so withdraws, without deduction, at least so much of any payment, or of the sum of any payments, made by the student to the establishment in respect of that course, and, if withdrawal from that course also constitutes withdrawal from the establishment as a whole, in respect of enrolment at the establishment, as exceeds the percentage specified in the notice made under [section 236AB](#DLM6616500); and
-  - (iv) allows, or will allow, every foreign student enrolled for a course of study or training that is of less than 3 months' duration to withdraw from it within a period (being less than 7 days) specified by the Authority, and refunds, or will refund, to any student who so withdraws a minimum amount or proportion, specified by the Authority, of any payments made by the student to the establishment in respect of the course; and
-- (e) the standard of instruction that is or will be provided in the courses of study or training will be not lower than the standard that would be expected to be provided if the courses were provided at a polytechnic or college of education.
+- (a) every governing member of the establishment is a fit and proper person (after considering the criteria set out in [section 233A](#DLM3988824)); and
+- (b) the establishment has in place effective arrangements for managing any conflicts of interest that exist or may arise; and
+- (c) no governing member of the establishment has a material conflict of interest that the Authority considers is or is likely to be unmanageable; and
+- (d) no governing member of the establishment has an interest of a kind described in [section 232D(2)(c)(ii)](#DLM3988821) that the Authority considers is or is likely to be unmanageable; and
+- (e) the establishment has, or will at the relevant time have, adequate staff, equipment, and premises to provide its programmes or training schemes; and
+- (f) the establishment,—
+  - (i) in the case of an establishment that is already operational, has acceptable financial management practices and performance (for example, is able to pay its staff, taxes, and creditors); and
+  - (ii) in the case of an establishment that is not yet operational, is likely to have acceptable financial management practices and performance (for example, is likely to be able to pay its staff, taxes, and creditors); and
+- (g) the establishment complies, or is capable of complying and likely to comply, with the conditions of registration under [section 233B](#DLM3988826); and
+- (h) before accepting the enrolment of any prospective student, the establishment provides or will provide that student with a written statement of—
+  - (i) the total costs and other financial commitments associated with the programme or training scheme for which the student seeks enrolment; and
+  - (ii) any material conflicts of interest of any of the governing members of the establishment; and
+  - (iii) any interests of a kind described in [section 232D(2)(c)(ii)](#DLM3988821); and
+- (i) in the case of an establishment that intends to enrol international students, the establishment will become a signatory to the code before enrolling any international students.
 
 (2) Registration may be granted without limitation as to time or for a specified period.
 
-(3) The grant of registration to a private training establishment does not entitle the establishment or its governing body, or any of its students, to receive financial assistance out of public money appropriated by Parliament.
+(3) The grant of registration does not entitle the establishment or any of its students to receive financial assistance out of public money appropriated by Parliament.
 
-(4) The Authority must give written notice to a private training establishment when it grants or refuses to grant registration and, if it refuses registration, it must give reasons for the refusal.
+(4) The Authority may refuse to grant registration to a private training establishment or withdraw the establishment's registration (if already granted) if the Authority is satisfied that a governing member of the establishment has provided a false or misleading declaration under [section 232D(2)(c)](#DLM3988821).
 
-(5) For the purposes of this section, **first day of the course for which the attendance of students at the establishment is required** means, in relation to a student enrolled for a course of study or training at the establishment, the first day on which the establishment requires the student to attend the establishment to begin the course of study or training.
+(5) The Authority must give written notice to a private training establishment—
+
+- (a) when it grants, refuses to grant, or withdraws registration; and
+- (b) if it refuses or withdraws registration, give reasons for doing so.
 
 <details><summary>Amendment history</summary>
 
-- Section 236: added, on 23 July 1990, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
-- Section 236(1): amended, on 1 January 2003, by [section 22(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-- Section 236(1): amended, on 1 January 2003, by [section 22(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-- Section 236(1)(b): amended, on 1 January 2003, by [section 22(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-- Section 236(1)(ba): inserted, on 1 January 1992, by [section 26(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
-- Section 236(1)(c): substituted, on 1 January 1992, by [section 27(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
-- Section 236(1)(c): amended, on 20 June 2011, by [section 31(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
-- Section 236(1)(d)(ii): amended, on 20 June 2011, by [section 31(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
-- Section 236(1)(d)(ii): amended, on 1 January 2003, by [section 22(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-- Section 236(1)(d)(ii): amended, on 1 January 1992, by [section 26(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
-- Section 236(1)(d)(iii): amended, on 20 June 2011, by [section 31(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
-- Section 236(1)(d)(iiia): inserted, on 20 June 2011, by [section 31(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
-- Section 236(1)(d)(iiib): inserted, on 20 June 2011, by [section 31(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
-- Section 236(1)(d)(iv): added, on 1 January 2003, by [section 22(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-- Section 236(1)(e): amended, on 1 January 2003, by [section 22(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-- Section 236(4): added, on 1 January 2003, by [section 22(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-- Section 236(5): inserted, on 20 June 2011, by [section 31(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 233: substituted, on 30 August 2011, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
 
-<a id="DLM185757"></a>
+<a id="DLM3988824"></a>
 
-#### 236AA Conditions on registration
+#### 233A Criteria for determining whether governing member of private training establishment is fit and proper person
 
-(1) It is a condition of registration that the establishment will at all times comply with the relevant policies and criteria established by the Qualifications Authority under [section 253(1)(ca)](#DLM186208) that are currently in force, except to the extent that the Authority exempts the establishment, by a condition on its registration, from compliance.
+(1) For the purpose of determining under [section 233(1)(a)](#DLM185739) whether a governing member of a private training establishment is a fit and proper person for that position, the Authority must give any weight that it considers appropriate to all of the following matters:
 
-(2) When granting registration to an establishment, the Qualifications Authority may impose conditions on the registration that are specific to that establishment.
+- (a) the person's experience in the provision of education services (for example, any previous involvement in a registered private training establishment); and
+- (b) whether the person was a governing member of a registered private training establishment that was closed, sold due to insolvency, or taken over; and
+- (c) whether the person has been convicted of any offence involving fraud, violence, or dishonesty, or any offence under this Act or [section 352](../2009/51-immigration-act-2009.md#DLM1441160) of the Immigration Act 2009; and
+- (d) whether the person is a defendant in proceedings in respect of an offence described in paragraph (c); and
+- (e) whether the person was adjudicated bankrupt under the [Insolvency Act 2006](../2006/55-insolvency-act-2006.md#DLM385298) or the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md); and
+- (f) whether the person is prohibited from being a director or promoter of, or from being concerned or taking part in the management of, a company under any of [sections 382](../1993/105-companies-act-1993.md#DLM323249), [383](../1993/105-companies-act-1993.md#DLM323252), [385](../1993/105-companies-act-1993.md#DLM323259), and [386A](../1993/105-companies-act-1993.md#DLM323263) of the Companies Act 1993; and
+- (g) whether the person has failed to disclose any material conflict of interest as required under [section 232D(2)(c)(i)](#DLM3988821); and
+- (h) any other matter that the Authority considers relevant.
 
-(3) The Qualifications Authority may at any time, with the agreement of a registered establishment, impose new conditions on its registration, and may amend or revoke any existing conditions.
+(2) If the applicant has had direct involvement in the provision of education services that have failed, the Authority must give the applicant an opportunity to explain why the risk of this occurring again is unlikely.
 
-(4) The Qualifications Authority may, without the agreement of a registered establishment, impose conditions on its registration, or amend or revoke any existing conditions, but only if the Authority has first—
+<details><summary>Amendment history</summary>
+
+- Section 233A: inserted, on 30 August 2011, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+### Conditions and other requirements of registration
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 August 2011, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+<a id="DLM3988826"></a>
+
+#### 233B Conditions of registration
+
+(1) It is a condition of registration of a private training establishment that it will at all times comply with the requirements in the rules made under [section 253](#DLM186208), except to the extent that the Authority exempts the establishment, by a condition on its registration, from compliance.
+
+(2) It is a condition of registration that a registered establishment will keep the written statement required under [section 232D(2)(a)](#DLM3988821) up to date.
+
+(3) It is a condition of registration that a registered establishment will ensure that—
+
+- (a) existing governing members keep the declarations required under [section 232D(2)(c) and (d)](#DLM3988821) up to date; and
+- (b) any new governing member submits the declarations required under [section 232D(2)(c) and (d)](#DLM3988821) before commencing as a governing member of the establishment.
+
+(4) The Authority may impose conditions on the registration of an establishment that are specific to the establishment or a group or class of establishments.
+
+(5) The Authority may at any time, with the agreement of the establishment,—
+
+- (a) impose new conditions on the establishment's registration; or
+- (b) amend or revoke any existing conditions.
+
+(6) The Authority may, without the agreement of an establishment, impose conditions on the establishment's registration, or amend or revoke any existing conditions, but only if the Authority has first—
 
 - (a) given written notice to the establishment of its intentions; and
 - (b) given the establishment a reasonable opportunity to respond to the notice; and
 - (c) considered any submissions made by the establishment in response to the notice.
 
-(5) When conditions are imposed, amended, or revoked, the Qualifications Authority must give notice in writing to the registered establishment of the new, amended, or revoked conditions.
+(7) When conditions are imposed, amended, or revoked, the Authority must give written notice to the establishment of the new, amended, or revoked conditions.
+
+1989 No 80 [s 236AA](#DLM185757)
 
 <details><summary>Amendment history</summary>
 
-- Section 236AA: inserted, on 1 January 2003, by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 233B: inserted, on 30 August 2011, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
 
-<a id="DLM185759"></a>
+<a id="DLM3988827"></a>
 
-#### 236A Information, withdrawals, and refunds
+#### 233C Annual fee
 
-(1) Every private training establishment shall—
-
-- (a) ensure that all printed and other information made available to prospective students gives full details of—
-  - (i) the total fees for each course of study or training, including fees for class or lecture materials, books, special clothing, safety equipment, tools, and any other items that are or may be provided to students enrolled for that course, and including any students association membership fees; and
-  - (ii) the class or lecture materials, books, special clothing, safety equipment, tools, and other items that are or may be required by the establishment to be bought or provided by students enrolled for each course of study or training; and
-- (b) provide every prospective student with a written statement of the total course costs and other financial commitments associated with each course of study or training before accepting that student's enrolment; and
-- (c) allow every domestic student enrolled for a course of study or training (being a course of 3 months or more) to withdraw from it at any time within 7 days after the first day of the course for which attendance of students at the establishment is required; and
-- (d) refund to every domestic student who so withdraws, without deduction, so much of any payment, or of the sum of any payments made by the student to the establishment in respect of that course, and, if withdrawal from that course also constitutes withdrawal from the establishment as a whole, in respect of enrolment at the establishment, as exceeds $500 or 10% of the amount of that payment or of the sum of those payments, whichever is the lesser; and
-- (e) allow every foreign student enrolled for a course of study or training that is a course of 3 months or more to withdraw from it at any time within the period specified in the notice made under [section 236AB](#DLM6616500); and
-- (f) refund to every foreign student who so withdraws, without deduction, at least so much of any payment, or of the sum of any payments, made by the student to the establishment in respect of that course, and, if withdrawal from the course also constitutes withdrawal from the establishment as a whole, in respect of enrolment at the establishment, as exceeds the percentage specified in the notice made under [section 236AB](#DLM6616500); and
-- (g) allow every foreign student enrolled for a course of study or training that is of less than 3 months' duration to withdraw from it within a period (being less than 7 days) specified by the Qualifications Authority; and
-- (h) refund to every foreign student who so withdraws a minimum amount or proportion, specified by the Authority, of any payments made by the student to the establishment in respect of the course.
-
-(2) If a student has made any payment or payments to an establishment in respect of the student's enrolment or participation in a course of study or training before the expiry of the period for withdrawal from the course specified in subsection (1)(c), (e), or (g) (as the case may be),—
-
-- (a) the establishment must ensure that there is paid to an independent person approved by the Qualifications Authority for the purpose out of that payment or those payments, to be held in trust to be available for refund to the student under paragraph (d), (f), or (h) of subsection (1) (as the case may be), an amount equal to the amount required to be refunded to the student under that paragraph; and
-- (b) if satisfied that the student withdrew from the course within the period specified in subsection (1)(c), (e), or (g) (as the case may be), the person must pay the amount held to the student; and
-- (c) if satisfied that the student did not withdraw from the course within the period specified in subsection (1)(c), (e), or (g) (as the case may be), the person must (as the case requires) pay the amount held to the establishment, or hold it for the establishment's creditors.
-
-(3) For the purposes of this section, **first day of the course for which the attendance of students at the establishment is required** means, in relation to a student enrolled for a course of study or training at an establishment, the first day on which the establishment requires the student to attend the establishment to begin the course of study or training.
+Every registered private training establishment must pay the Authority an annual registration fee of an amount prescribed by or determined under rules made under [section 253](#DLM186208).
 
 <details><summary>Amendment history</summary>
 
-- Section 236A: inserted, on 1 January 1992, by [section 27(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
-- Section 236A(1)(a)(i): amended, on 8 July 2000, by [section 26(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
-- Section 236A(1)(a)(i): amended, on 11 August 1998, by section 6 of the Education (Tertiary Students Association Voluntary Membership) Amendment Act 1998 (1998 No 90).
-- Section 236A(1)(c): amended, on 20 June 2011, by [section 32(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
-- Section 236A(1)(d): amended, on 20 June 2011, by [section 32(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
-- Section 236A(1)(d): amended, on 20 June 2011, by [section 32(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
-- Section 236A(1)(e): inserted, on 20 June 2011, by [section 32(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
-- Section 236A(1)(f): inserted, on 20 June 2011, by [section 32(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
-- Section 236A(1)(g): inserted, on 20 June 2011, by [section 32(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
-- Section 236A(1)(h): inserted, on 20 June 2011, by [section 32(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
-- Section 236A(2): replaced, on 20 June 2011, by [section 32(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
-- Section 236A(3): inserted, on 20 June 2011, by [section 32(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 233C: inserted, on 30 August 2011, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
 
-<a id="DLM6616500"></a>
+### Cancellation and lapse of registration
 
-#### 236AB Refund requirements set by *Gazette* notice
+<details><summary>Amendment history</summary>
 
-(1) The Minister must specify, by notice in the *Gazette*, for the purposes of refunds under [section 236A(1)(f)](#DLM185759),—
+- Heading: inserted, on 30 August 2011, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
-- (a) the period within which a foreign student may withdraw from a course of 3 months or more and be entitled to a refund under that section; and
+</details>
+
+<a id="DLM3988829"></a>
+
+#### 233D Cancellation of registration
+
+(1) The Authority may cancel the registration of a registered private training establishment—
+
+- (a) if it is satisfied on reasonable grounds that—
+  - (i) the establishment no longer meets 1 or more of the criteria set out in [section 233(1)](#DLM185739); or
+  - (ii) the establishment is not complying, or has not complied, with 1 or more of the conditions applying to it; or
+- (b) if the establishment has provided false or misleading information in its application for registration; or
+- (c) at the written request of the establishment.
+
+(2) The Authority must cancel the registration of a private training establishment if—
+
+- (a) the establishment has been convicted of an offence against—
+  - (i) this Act; or
+  - (ii) [section 352](../2009/51-immigration-act-2009.md#DLM1441160) of the Immigration Act 2009; or
+- (b) a governing member of the establishment is convicted of any serious criminal activity or any offence referred to in paragraph (a), and the establishment fails to comply with a written notice issued by the Authority on reasonable grounds requiring that the person be removed, within 2 months of receipt of the notice, from his or her position as a governing member and from every other position in the establishment.
+
+(3) Before cancelling a registration under subsection (1)(a) or (b), the Authority must—
+
+- (a) notify the establishment that it is considering cancelling the establishment's registration, and give reasons; and
+- (b) give the establishment a reasonable opportunity to respond to the notice; and
+- (c) consider any submissions made by the establishment in response to the notice.
+
+(4) If the Authority cancels a registration, it must give notice of its decision to both the establishment and the Commission, with reasons.
+
+(5) Nothing in this section limits the Authority's powers under [section 255(7)(a)](#DLM186230) to cancel an establishment's registration.
+
+1989 No 80 [s 237](#DLM185767)
+
+<details><summary>Amendment history</summary>
+
+- Section 233D: inserted, on 30 August 2011, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+<a id="DLM3988830"></a>
+
+#### 233E Effect of cancellation
+
+(1) Cancellation of registration under [section 233D](#DLM3988829) takes effect on the date specified by the Authority in the notice given under section 233D(4) (the **date of cancellation**).
+
+(2) If the registration of a registered private training establishment is cancelled under [section 233D](#DLM3988829),—
+
+- (a) from the date of cancellation,—
+  - (i) all approved programmes or training schemes granted to the establishment are withdrawn; and
+  - (ii) all accreditations granted to the establishment are withdrawn; and
+  - (iii) all consents to assess against standards granted to the establishment are withdrawn; and
+- (b) no notice is required to be given to the establishment for those withdrawals.
+
+1989 No 80 [s 237(5), (6)](#DLM185767)
+
+<details><summary>Amendment history</summary>
+
+- Section 233E: inserted, on 30 August 2011, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+<a id="DLM185741"></a>
+
+#### 234 Lapse of registration
+
+(1) The registration of a registered private training establishment lapses—
+
+- (a) on the date that is 1 year after registration is granted if,—
+  - (i) within that period, the establishment does not provide an approved programme that it is accredited to provide to enrolled students; and
+  - (ii) within that period, the establishment does not provide an approved training scheme to enrolled students:
+- (b) on the date that is 1 year after the establishment has ceased to provide to enrolled students—
+  - (i) any approved programme it is accredited to provide; and
+  - (ii) any approved training scheme.
+
+(2) Subsection (1) does not affect the registration of a private training establishment if—
+
+- (a) the time for the lapse of the establishment's accreditation is extended under [section 250B(2)](#DLM3983177) beyond either of the dates specified in subsection (1) of this section, in which case the establishment's registration lapses when the accreditation lapses; or
+- (b) the time for the lapse of the establishment's training scheme approval is extended under [section 251C(2)](#DLM3983183) beyond either of the dates specified in subsection (1) of this section, in which case the establishment's registration lapses when the training scheme approval lapses.
+
+(3) If a registered private training establishment is required under this Act to pay any fees to the Authority, and fails to pay those fees after receiving 2 reminder notices within 3 months, the registration of the establishment lapses on the date that is 1 calendar month after the date of the second reminder notice from the Authority.
+
+(4) The Authority must give written notice of the lapse of an accreditation to the establishment.
+
+<details><summary>Amendment history</summary>
+
+- Section 234: substituted, on 30 August 2011, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+### Fees for domestic students
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 August 2011, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+<a id="DLM3983114"></a>
+
+#### 234A Fees for domestic students must not exceed maximums set in conditions of funding
+
+(1) A registered private training establishment that receives funding under [section 159YA](#DLM1149687) or [159ZC](#DLM183653) must not exceed the maximum amount when fixing a tuition fee or a fee of a particular kind for any programme or training scheme at the establishment.
+
+(2) If a registered private training establishment is given a direction under [section 235D(4)](#DLM3983132), the establishment must not fix, in relation to the amount that students may be charged for student services, a fee that exceeds the maximum amount specified in the direction.
+
+(3) In subsection (1), **the maximum amount** means the maximum specified in a condition imposed under [section 159YC](#DLM1149689) or [159ZD(2)](#DLM183655) (whichever is applicable) as being the maximum fee (or fee of that kind) that can be charged to a domestic student.
+
+1989 No 80 [s 236C](#DLM185765)
+
+<details><summary>Amendment history</summary>
+
+- Section 234A: inserted, on 30 August 2011, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+### Information that must be given to prospective students
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 August 2011, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+<a id="DLM3983117"></a>
+
+#### 234B Information that private training establishments must give prospective students
+
+Every private training establishment must—
+
+- (a) ensure that all printed and other information made available to prospective students has full details of—
+  - (i) the total fees for each programme or training scheme, including fees for class or lecture materials, books, special clothing, safety equipment, tools, and any other items that are or may be provided to students enrolled for that programme or training scheme, and including any students association membership fees; and
+  - (ii) the class or lecture materials, books, special clothing, safety equipment, tools, and other items that are or may be required by the establishment to be bought or provided by students enrolled for each programme or scheme; and
+- (b) before accepting the enrolment of any prospective student, give the student a written statement of—
+  - (i) the total costs of the programme or training scheme and all other financial commitments associated with the programme or training scheme; and
+  - (ii) the cost of fees charged for student services provided by the establishment; and
+  - (iii) any material conflicts of interest of any of the governing members of the establishment; and
+  - (iv) any interests of a kind described in any statement required under [section 232D(2)(c)(ii)](#DLM3988821); and
+- (c) give every prospective student a written statement of his or her entitlements under [sections 235](#DLM185743) and [235A](#DLM3983128), in the event that the student withdraws from a programme or training scheme.
+
+1989 No 80 [s 236A](#DLM185759)
+
+<details><summary>Amendment history</summary>
+
+- Section 234B: inserted, on 30 August 2011, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+### Protection of student fees
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 August 2011, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+<a id="DLM3983119"></a>
+
+#### 234C Interpretation
+
+(1) In [sections 234D to 235C](#DLM3983126),—
+
+**independent trustee**, in relation to a private training establishment, means a trustee that does not provide any other service to the establishment other than that referred to in [section 234E](#DLM3983127)
+
+**refund period** means, in relation to a domestic student who is enrolled in a programme or part of a programme, or enrolled in a training scheme, the 7 days after the first day of the programme or scheme for which the attendance of the student at the establishment is required
+
+**trustee** means Public Trust, a trustee company under the [Trustee Companies Act 1967](../1967/35-trustee-companies-act-1967.md#DLM381179), a chartered accountant in public practice, or a lawyer whose practising certificate allows the holding of trust funds.
+
+(2) In [sections 234D to 235C](#DLM3983126), the requirement that funds paid by or on behalf of a student be deposited with an independent trustee applies to all components of any fee payable by the student (for example, it includes any component of the fee payable by the student in respect of accommodation costs or agent commissions).
+
+<details><summary>Amendment history</summary>
+
+- Section 234C: inserted, on 30 August 2011, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+<a id="DLM3983126"></a>
+
+#### 234D Application of rules relating to student fee protection
+
+(1) This section applies to a person who receives money from a student for the purpose of enrolling, or helping the student to enrol, in a programme or training scheme at a private training establishment.
+
+(2) A person to whom this section applies must comply with the requirements of the rules made under [section 253](#DLM186208) that relate to student fee protection.
+
+<details><summary>Amendment history</summary>
+
+- Section 234D: inserted, on 30 August 2011, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+<a id="DLM3983127"></a>
+
+#### 234E Student fees must be deposited with independent trustee
+
+(1) If a private training establishment receives any funds paid by or on behalf of a student in respect of a programme or training scheme provided by the establishment, the establishment must—
+
+- (a) deposit those funds, as soon as practicable, with an independent trustee approved by the Authority; and
+- (b) hold those funds on trust for the student until they are deposited with the independent trustee.
+
+(2) If a person to whom [section 234D](#DLM3983126) applies receives any funds paid by or on behalf of a student in respect of a programme or training scheme provided by the establishment, the person must—
+
+- (a) deposit those funds, as soon as practicable, with an independent trustee approved by the Authority unless the establishment has made alternative arrangements that are acceptable to the Authority; and
+- (b) hold those funds on trust for the student until they are deposited with the independent trustee or in accordance with the alternative arrangements referred to in paragraph (a).
+
+(3) An independent trustee approved by the Authority must comply with the requirements of any rules made under [section 253](#DLM186208) relating to student fee protection.
+
+(4) The Authority—
+
+- (a) may withdraw its approval of a particular trustee if satisfied that the trustee is not managing the trust funds in accordance with the requirements of the rules; and
+- (b) must, if approval for a trustee is withdrawn, appoint a new trustee in accordance with the rules.
+
+<details><summary>Amendment history</summary>
+
+- Section 234E: inserted, on 30 August 2011, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+<a id="DLM185743"></a>
+
+#### 235 Refund entitlements of domestic students
+
+(1) A domestic student who is enrolled at a private training establishment for all or part of a programme or training scheme that is of more than 3 months' duration and who withdraws from that programme or scheme within the refund period is entitled to a refund, without deduction, of so much of any payment, or of the sum of any payments, made by the student in respect of the programme or scheme, and, if withdrawal from the programme or scheme also constitutes complete withdrawal from the establishment, in respect of enrolment at the establishment, as exceeds $500 or 10% of the amount of that payment or of the sum of those payments, whichever is the lesser.
+
+(2) If the student withdraws from a programme or training scheme within the refund period, the independent trustee must refund all payments made to it by the private training establishment in respect of the programme or scheme—
+
+- (a) to the trustee of the student's new education provider; or
+- (b) if the fee has been paid for by student loan money, to the department defined in [section 235F(1)](#DLM3983137); or
+- (c) to the student, if neither paragraph (a) nor (b) applies.
+
+(3) When the refund period, in relation to any fees paid by or behalf of a student, has expired,—
+
+- (a) the fees paid must continue to be held in trust by the independent trustee and the private training establishment must be paid from the trust in the manner prescribed in the rules made under [section 253](#DLM186208); or
+- (b) the private training establishment may, if the Authority approves, make alternative arrangements in relation to the fees paid.
+
+<details><summary>Amendment history</summary>
+
+- Section 235: substituted, on 30 August 2011, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+<a id="DLM3983128"></a>
+
+#### 235A Refund entitlements of international students
+
+(1) A private training establishment must—
+
+- (a) allow every international student enrolled for a programme or training scheme that is of 3 months' duration or more to withdraw from it at any time within the refund period; and
+- (b) refund to every international student who so withdraws, without deduction, at least so much of any payment, or of the sum of any payments, made by the student to the establishment in respect of that programme or training scheme, and, if withdrawal from the programme or scheme also constitutes withdrawal from the establishment as a whole, in respect of enrolment at the establishment, as exceeds the percentage specified in the notice made under [section 235B](#DLM3983130); and
+- (c) allow every international student enrolled for a programme or training scheme that is of less than 3 months’ duration to withdraw from it within a period (being less than 7 days) specified by the Authority; and
+- (d) refund to every international student who so withdraws a minimum amount or proportion, specified by the Authority, of any payments made by the student to the establishment in respect of the programme or training scheme.
+
+(2) For the purposes of subsection (1)(c), a programme or training scheme is of less than 3 months' duration if the period starting on the day on which the programme or scheme starts and ending on the day on which it ends (or is likely to end) is less than 3 calendar months, irrespective of the number of days during that period on which the programme or training scheme is, or is proposed to be, provided.
+
+(3) When the refund period, in relation to any fees paid by or on behalf of an international student, has expired,—
+
+- (a) the fees paid must continue to be held in trust with the independent trustee and the private training establishment must be paid from the trust in the manner prescribed in the rules made under [section 253](#DLM186208); or
+- (b) the private training establishment may, if the Authority approves, make alternative arrangements in relation to the fees paid.
+
+(4) In this section, **refund period** means the period referred to in [section 235B(1)(a)](#DLM3983130) as specified in the notice made under section 235B.
+
+<details><summary>Amendment history</summary>
+
+- Section 235A: inserted, on 30 August 2011, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+<a id="DLM3983130"></a>
+
+#### 235B Refund requirements set by *Gazette* notice
+
+(1) The Minister must specify, by notice in the *Gazette*, for the purposes of refunds under [section 235A](#DLM3983128),—
+
+- (a) the period within which an international student may withdraw from a programme or training scheme of 3 months' duration or more and be entitled to a refund under that section; and
 - (b) the maximum percentage of the payment or payments that an establishment may retain; and
 - (c) the cost components of the fee total on which the maximum percentage is determined; and
-- (d) the expenses or categories of expense that the establishment must show that it has incurred in relation to a foreign student in order to deduct the maximum percentage.
+- (d) the expenses or categories of expenses that the establishment must show that it has incurred in relation to an international student in order to deduct the maximum percentage.
 
-(2) Before giving notice in the *Gazette* under subsection (1), the Minister must consult with any 1 or more of the following, as he or she considers appropriate:
+(2) Before giving notice in the *Gazette* under subsection (1), the Minister must, as the Minister considers appropriate, consult with any 1 or more of the following:
 
 - (a) private training establishments:
 - (b) sector and industry representative organisations:
@@ -14691,79 +15215,271 @@ The Qualifications Authority shall not consider an application for the registrat
 
 <details><summary>Amendment history</summary>
 
-- Section 236AB: inserted, on 20 June 2011, by [section 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 235B: inserted, on 30 August 2011, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
+
+<a id="DLM3983131"></a>
+
+#### 235C Rules apply if students withdraw because of programme or training scheme closure
+
+Any fees paid by or on behalf of any student who withdraws from a programme or training scheme because of the closure of the programme or scheme are subject to the protections set out in the rules made under [section 253](#DLM186208).
+
+<details><summary>Amendment history</summary>
+
+- Section 235C: inserted, on 30 August 2011, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+<a id="DLM3983132"></a>
+
+#### 235D Ministerial direction to registered private training establishments relating to compulsory student services fees
+
+(1) For the purpose of ensuring accountability in the use of compulsory student services fees, the Minister may give a registered private training establishment or registered private training establishments a written direction that—
+
+- (a) lists the categories of student services that the establishment or establishments may make available to students:
+- (b) requires the establishment or establishments to hold the fees in a specified manner (for example, in a separate account to be used solely for the purpose of expenditure on student services) and, if the fees are to be held in an account, ensure that the account is audited:
+- (c) requires the establishment or establishments to establish adequate arrangements for decisions to be made jointly or in consultation with the students enrolled at the establishment, or their representatives, on all or any of the following matters:
+  - (i) the types of student services that, subject to subsection (2)(a), are to be made available to students:
+  - (ii) the categories of student services that, subject to subsection (2)(b), are to be made available to students:
+  - (iii) the maximum amount that students may be charged for the student services that are to be made available (the **student services fee**):
+  - (iv) the procurement of student services:
+  - (v) the method for authorising expenditure on student services:
+- (d) requires the establishment or establishments to provide each year to students a written report describing the services that have been funded out of the student services fee and a statement of the fee income and expenditure on each type of student service.
+
+(2) If the Minister lists under subsection (1)(a) categories of student services that may be made available to students (**listed categories**),—
+
+- (a) the types of student services described in subsection (1)(c)(i) must fall within the listed categories; and
+- (b) the categories of student services described in subsection (1)(c)(ii) must be listed categories.
+
+(3) A direction given under subsection (1)—
+
+- (a) may include all or any of the things specified in paragraphs (a) to (d) of that subsection:
+- (b) must specify when it must be complied with.
+
+(4) If a registered private training establishment does not comply with a direction given under subsection (1), the Minister may give a written direction to that establishment specifying—
+
+- (a) the types of student services that the establishment may make available to students; and
+- (b) the maximum amount that students may be charged for those services; and
+- (c) when the direction must be complied with.
+
+(5) Before giving a direction under subsection (1) or (4), the Minister must,—
+
+- (a) by notice in the *Gazette*,—
+  - (i) set out the proposed direction; and
+  - (ii) invite submissions on it; and
+  - (iii) state a final date for receipt of submissions (being a date no later than 21 days after the date of the *Gazette* notice); and
+- (b) consider the submissions (if any) on the proposed direction.
+
+(6) In subsection (1), **compulsory student services fees** are fees for the provision of student services that a student must pay to a registered private training establishment as a condition of enrolment in a programme or training scheme at the establishment.
+
+<details><summary>Amendment history</summary>
+
+- Section 235D: inserted, on 30 August 2011, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+### Information sharing with other government departments
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 August 2011, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+<a id="DLM3983136"></a>
+
+#### 235E Private training establishment to notify immigration officer if student withdraws from programme or training scheme
+
+(1) A private training establishment must ensure that, within 7 days of the withdrawal of any student from a programme or training scheme at the establishment, an immigration officer (within the meaning of [section 4](../2009/51-immigration-act-2009.md#DLM1440311) of the Immigration Act 2009) is given written notice of the name of the student and the programme or training scheme, and the day on which the student withdrew.
+
+(2) Subsection (1) does not apply to a student if the establishment is satisfied on reasonable grounds that the student is a domestic student.
+
+1989 No 80 [s 236B](#DLM185763)
+
+<details><summary>Amendment history</summary>
+
+- Section 235E: inserted, on 30 August 2011, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+<a id="DLM3983137"></a>
+
+#### 235F Disclosure of enrolment information by private training establishments
+
+(1) In this section, unless the context otherwise requires,—
+
+**allowance** means an allowance established by regulations made under [section 303](#DLM186860), or identified by *Gazette* notice under [section 307AB](#DLM187003)
+
+**benefit** means an unemployment benefit or a sickness benefit under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), or an independent youth benefit under [section 60F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act
+
+**chief executive** means the chief executive of the department
+
+**department** means the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and for the administration of [Part 25](#DLM186837) of this Act
+
+**specified period** means any period specified in a notice under subsection (3)
+
+**student loan** and **student loan scheme** have the same meanings as they have in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the Student Loan Scheme Act 1992.
+
+(2) The purpose of this section is to facilitate the disclosure of information by governing bodies of private training establishments to the department, in order to verify—
+
+- (a) the entitlement or eligibility of any person to or for any benefit or allowance or student loan; or
+- (b) the amount of any benefit or allowance or student loan to which any person is or was entitled or for which any person is or was eligible.
+
+(3) For the purpose of this section, the chief executive may from time to time, in accordance with arrangements under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) previously agreed between the chief executive and any institution (or, where they are unable to agree, in accordance with arrangements under that Act settled by the Privacy Commissioner appointed under the Privacy Act 1993), by notice in writing, or electronically, require the institution to supply all or any of the information set out in subsection (4), in respect of people—
+
+- (a) who are (or were in any specified period) enrolled as students at the private training establishment; or
+- (b) whose name and date of birth (being the name and date of birth of any person who is, or was during any specified period, receiving a benefit or allowance or student loan) is supplied to the private training establishment by the chief executive, together with the notice.
+
+(4) A notice under subsection (3) may require the private training establishment to supply the information specified in the notice either immediately or at specified times during the academic year, or both, and in the latter case may require the private training establishment to supply at those times only details of any changes to the information the private training establishment has previously supplied under this section.
+
+(5) A notice under subsection (3) may include—
+
+- (a) an identification number assigned by the chief executive to any person who is referred to in the notice; or
+- (b) an identification number assigned to any such person by the private training establishment; or
+- (c) both.
+
+(6) The details referred to in subsection (3) are—
+
+- (a) their—
+  - (i) full names and addresses; and
+  - (ii) dates of birth:
+- (b) their identification numbers (being either or both of the identification numbers referred to in subsection (5)):
+- (c) details of the education or training in which they are so enrolled, and details of the fees for that education or training:
+- (d) if, during the specified period, they enrolled for any such education or training or ceased to be so enrolled or ceased to be enrolled as a student, the details of each such event and the respective dates on which the event occurred:
+- (e) details of their academic performance in any such education or training:
+- (f) details of their citizenship or residency status in New Zealand:
+- (g) details of any allowances granted to them by the private training establishment on behalf of the Secretary in any academic year before the 1999 academic year:
+- (h) details reasonably required by the chief executive for the administration of the student loan scheme or for the provision or determination of a benefit or allowance.
+
+(7) As soon as possible after the time or times specified in a requirement under subsection (3), a private training establishment must supply the information required to the chief executive or any employee or agent of the department authorised by the chief executive to receive such information.
+
+(8) Information supplied by a private training establishment under subsection (7) must be in a form previously agreed between the private training establishment and the chief executive under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) (or, where they are unable to agree, in a form settled by the Privacy Commissioner appointed under the Privacy Act 1993), and may include coded information.
+
+(9) [Section 104](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 applies as if subsection (1) of that section also provided that, in relation to the information matching programme in [section 226A](#DLM185127) of this Act, the Commissioner, before seeking a report on any of the matters in section 104(2)(a), (d), or (e) from a private training establishment, must first seek a report on the matter from the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md).
+
+1989 No 80 [s 238B](#DLM185777)
+
+<details><summary>Amendment history</summary>
+
+- Section 235F: inserted, on 30 August 2011, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+<a id="DLM185745"></a>
+
+#### 236 Offences concerning information requests
+
+(1) A private training establishment that intentionally fails or refuses to comply with [section 235F(7)](#DLM3983137) commits an offence and is liable on summary conviction to the penalty specified in subsection (3).
+
+(2) A private training establishment commits an offence and is liable on summary conviction to the penalty specified in subsection (3) if, in response to any requirement to supply information under [section 235F(7)](#DLM3983137), the establishment intentionally—
+
+- (a) makes a false or misleading statement; or
+- (b) makes a statement from which any material matter has been omitted; or
+- (c) provides any false or misleading paper, document, or record; or
+- (d) provides a paper, document, or record from which any material matter has been omitted.
+
+(3) The maximum penalty for an offence against subsection (1) or (2) is a fine not exceeding $5,000, and, if the offence is a continuing one, a fine not exceeding $500 for each day the offence continues.
+
+1989 No 80 [s 238C](#DLM185902)
+
+<details><summary>Amendment history</summary>
+
+- Section 236: substituted, on 30 August 2011, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+<a id="DLM185757"></a>
+
+#### 236AA Conditions on registration
+
+<details><summary>Amendment history</summary>
+
+- Section 236AA: repealed, on 30 August 2011, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+*\[Repealed\]*
+
+### Student records
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 August 2011, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+<a id="DLM185759"></a>
+
+#### 236A Duties of private training establishments to maintain student records
+
+(1) Every private training establishment must—
+
+- (a) keep accurate enrolment and academic records for each student enrolled in a programme or training scheme provided by the establishment; and
+- (b) comply with rules made under [section 253(1)(n)](#DLM186208) in respect of those records; and
+- (c) ensure that the enrolment records required to be kept under this section are up to date; and
+- (d) ensure that the enrolment records are readily available, upon request, to—
+  - (i) the Authority:
+  - (ii) Immigration New Zealand:
+  - (iii) the administrator of the code (within the meaning of [Part 18A](#DLM185904)):
+  - (iv) the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and for the administration of [Part 25](#DLM186837) of this Act:
+  - (v) Public Trust, if it is approved as an independent trustee for the private training establishment.
+
+(2) If a private training establishment closes, the establishment must, in respect of each student, forward his or her records kept under this section to the student's new education provider, or to the student if there is no new education provider.
+
+<details><summary>Amendment history</summary>
+
+- Section 236A: substituted, on 30 August 2011, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+<a id="DLM6616500"></a>
+
+#### 236AB Refund requirements set by *Gazette* notice
+
+<details><summary>Amendment history</summary>
+
+- Section 236AB: repealed, on 30 August 2011, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM185763"></a>
 
 #### 236B Establishment to notify immigration officer if student withdraws from course
 
-(1) A private training establishment shall ensure that, within 7 days of the withdrawal of any student from a course of study or training at the establishment, an immigration officer (within the meaning of [section 4](../2009/51-immigration-act-2009.md#DLM1440311) of the Immigration Act 2009) is given written notice of the name of the student and the course, and the day on which the student withdrew.
-
-(2) Subsection (1) does not apply to a student if the establishment (or governing body) is satisfied on reasonable grounds that the student is a domestic student.
-
 <details><summary>Amendment history</summary>
 
-- Section 236B: inserted, on 1 January 1992, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
-- Section 236B(1): amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Section 236B: repealed, on 30 August 2011, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM185765"></a>
 
 #### 236C Fees for domestic students must not exceed maximums set in conditions of funding
 
-A registered private training establishment that receives funding under [section 159YA](#DLM1149687) or [159ZC](#DLM183653) must not fix, in relation to domestic students, a fee (or a fee of a particular kind) that exceeds any maximum specified in a condition imposed under [section 159YC](#DLM1149689) or [159ZD(2)](#DLM183655) (whichever is applicable) as being the maximum fee (or fee of that kind) that can be charged to a domestic student.
-
 <details><summary>Amendment history</summary>
 
-- Section 236C: inserted, on 1 January 2003, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-- Section 236C: amended, on 1 January 2008, by [section 33(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
-- Section 236C: amended, on 1 January 2008, by [section 33(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 236C: repealed, on 30 August 2011, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM185767"></a>
 
 #### 237 Cancellation of registration
 
-(1) The Authority may cancel the registration of a registered establishment if it is satisfied on reasonable grounds that—
-
-- (a) the establishment no longer meets 1 or more of the requirements set out in [section 236(1)](#DLM185745); or
-- (b) the establishment is not complying, or has not complied, with 1 or more of the conditions applying to it.
-
-(2) Before cancelling a registration under subsection (1), the Authority must—
-
-- (a) notify the establishment that it is considering cancelling registration, and give reasons; and
-- (b) give the establishment a reasonable opportunity to respond to the notice; and
-- (c) consider any submissions made by the establishment in response to the notice.
-
-(2A) The Authority may also cancel the registration of a registered establishment if—
-
-- (a) the Authority receives a written request to do so from the governing body of the registered establishment; and
-- (b) that request is not withdrawn by the governing body of the registered establishment after being advised by the Authority of its intention to cancel the registration of the establishment.
-
-(3) If the Authority cancels a registration, it must give notice of its decision to both the establishment and the Commission, with reasons.
-
-(4) Nothing in this section limits the Authority's powers under [section 255A(7)](#DLM186232) to cancel an establishment's registration.
-
-(5) Cancellation under this section takes effect on the date specified by the Authority in the notice given under subsection (3) (**the date of cancellation**).
-
-(6) If the registration of an establishment is cancelled under this section, then from the date of cancellation—
-
-- (a) all approvals to provide courses of study or training granted to the establishment under [section 258](#DLM186239) are withdrawn, and no notice to the governing body of the establishment is required to be given under subsection (8) or (9A) of that section; and
-- (b) all accreditations to provide approved courses of study or training granted to the establishment under [section 259](#DLM186252) are withdrawn, and no notice to the governing body of the establishment is required to be given under subsection (5) or (7) of that section.
-
 <details><summary>Amendment history</summary>
 
-- Section 237: substituted, on 1 January 2003, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-- Section 237(2): amended, on 20 September 2007, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/52-education-amendment-act-2007.md) of the Education Amendment Act 2007 (2007 No 52).
-- Section 237(2A): inserted, on 20 September 2007, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/52-education-amendment-act-2007.md) of the Education Amendment Act 2007 (2007 No 52).
-- Section 237(5): added, on 20 September 2007, by [section 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/52-education-amendment-act-2007.md) of the Education Amendment Act 2007 (2007 No 52).
-- Section 237(6): added, on 20 September 2007, by [section 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/52-education-amendment-act-2007.md) of the Education Amendment Act 2007 (2007 No 52).
+- Section 237: repealed, on 30 August 2011, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM185770"></a>
 
@@ -14793,86 +15509,25 @@ A registered private training establishment that receives funding under [section
 
 #### 238B Disclosure of enrolment information by private training establishments
 
-(1) In this section, unless the context otherwise requires,—
-
-**allowance** means an allowance established by regulations made under [section 303](#DLM186860), or identified by *Gazette* notice under [section 307AB](#DLM187003)
-
-**benefit** means an unemployment benefit or a sickness benefit under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), or an independent youth benefit under [section 60F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act
-
-**chief executive** means the chief executive of the department
-
-**department** means the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and for the administration of [Part 25](#DLM186837)
-
-**specified period** means any period specified in a notice under subsection (3)
-
-**student loan** and **student loan scheme** have the same meaning as they have in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the Student Loan Scheme Act 1992.
-
-(2) The purpose of this section is to facilitate the disclosure of information by governing bodies of private training establishments to the department, in order to verify—
-
-- (a) the entitlement or eligibility of any person to or for any benefit or allowance or student loan; or
-- (b) the amount of any benefit or allowance or student loan to which any person is or was entitled or for which any person is or was eligible.
-
-(3) For the purpose of this section, the chief executive may from time to time, in accordance with arrangements under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) previously agreed between the chief executive and any institution (or, where they are unable to agree, in accordance with arrangements under that Act settled by the Privacy Commissioner appointed under the Privacy Act 1993), by notice in writing or electronically require the institution to supply all or any of the information set out in subsection (4), in respect of people—
-
-- (a) who are (or were in any specified period) enrolled as students at the private training establishment; or
-- (b) whose name and date of birth (being the name and date of birth of any person who is, or was during any specified period, receiving a benefit or allowance or student loan) is supplied to the private training establishment by the chief executive, together with the notice.
-
-(4) A notice under subsection (3) may require the private training establishment to supply the information specified in the notice either immediately or at specified times during the academic year, or both, and in the latter case may require the private training establishment to supply at those times only details of any changes to the information the private training establishment has previously supplied under this section.
-
-(5) A notice under subsection (3) may include—
-
-- (a) an identification number assigned by the chief executive to any person who is referred to in the notice; or
-- (b) an identification number assigned to any such person by the private training establishment; or
-- (c) both.
-
-(6) The details referred to in subsection (3) are—
-
-- (a) their—
-  - (i) full names and addresses; and
-  - (ii) their dates of birth:
-- (b) their identification numbers (being either or both of the identification numbers referred to in subsection (5)):
-- (c) details of their recognised courses of study or parts of the courses in which they are so enrolled, and details of the fees for those courses:
-- (d) if, during the specified period, they enrolled for any such course or ceased to be so enrolled or ceased to be enrolled as a student, the details of each such event and the respective dates on which the event occurred:
-- (e) details of their academic performance in any such course:
-- (f) details of their citizenship or residency status in New Zealand:
-- (g) details of any allowances granted to them by the private training establishment on behalf of the Secretary in any academic year before the 1999 academic year:
-- (h) details reasonably required by the chief executive for the administration of the student loan scheme.
-
-(7) As soon as possible after the time or times specified in a requirement under subsection (3), a private training establishment must supply the information required to the chief executive or any employee or agent of the department authorised by the chief executive to receive such information.
-
-(8) Information supplied by a private training establishment under subsection (7) must be in a form previously agreed between the private training establishment and the chief executive under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) (or, where they are unable to agree, in a form settled by the Privacy Commissioner appointed under the Privacy Act 1993), and may include coded information.
-
-(9) [Section 104](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 applies as if subsection (1) of that section also provided that, in relation to the information matching programme in [section 226A](#DLM185127) of the Education Act 1989, the Commissioner, before seeking a report on any of the matters in section 104(2)(a), (d), or (e) from a private training establishment, must first seek a report on the matter from the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md).
-
 <details><summary>Amendment history</summary>
 
-- Section 238B: substituted, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 238B(1) **allowance**: amended, on 17 May 2006, by [section 45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
-- Section 238B(1) **benefit**: amended, on 1 July 2001, by [section 45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 238B(1) **student loan** and **student loan scheme**: added, on 1 November 1999, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/107-education-amendment-act-1999.md) of the Education Amendment Act 1999 (1999 No 107).
-- Section 238B(2)(a): amended, on 1 November 1999, by [section 3(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/107-education-amendment-act-1999.md) of the Education Amendment Act 1999 (1999 No 107).
-- Section 238B(2)(b): amended, on 1 November 1999, by [section 3(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/107-education-amendment-act-1999.md) of the Education Amendment Act 1999 (1999 No 107).
-- Section 238B(3)(a): amended, on 1 November 1999, by [section 3(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/107-education-amendment-act-1999.md) of the Education Amendment Act 1999 (1999 No 107).
-- Section 238B(3)(b): amended, on 1 November 1999, by [section 3(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/107-education-amendment-act-1999.md) of the Education Amendment Act 1999 (1999 No 107).
-- Section 238B(6)(c): amended, on 1 November 1999, by [section 3(2)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/107-education-amendment-act-1999.md) of the Education Amendment Act 1999 (1999 No 107).
-- Section 238B(6)(d): amended, on 1 November 1999, by [section 3(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/107-education-amendment-act-1999.md) of the Education Amendment Act 1999 (1999 No 107).
-- Section 238B(6)(h): added, on 1 November 1999, by [section 3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/107-education-amendment-act-1999.md) of the Education Amendment Act 1999 (1999 No 107).
+- Section 238B: repealed, on 30 August 2011, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM185902"></a>
 
 #### 238C Offences concerning information requests
 
-(1) A private training establishment that intentionally fails or refuses to comply with [section 238B(7)](#DLM185777) commits an offence and is liable on summary conviction to the penalty specified in subsection (2).
-
-(2) The maximum penalty for an offence against subsection (1) is a fine not exceeding $5,000, and, where the offence is a continuing one, a fine not exceeding $500 for each day the offence continues.
-
 <details><summary>Amendment history</summary>
 
-- Section 238C: inserted, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 238C: repealed, on 30 August 2011, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM185904"></a>
 
@@ -14901,13 +15556,7 @@ In this Part, unless the context otherwise requires,—
 
 - (a) *\[Repealed\]*
 - (b) is enrolled by a provider; and
-- (c) in relation to the provider, is a foreign student as defined in [section 2](#DLM175965) or [section 159](#DLM182904) (whichever is applicable)
-
-<details><summary>Amendment history</summary>
-
--
-
-</details>
+- (c) in relation to a provider, is an international student as defined in [section 2(1)](#DLM175965)
 
 **provider** means—
 
@@ -14922,6 +15571,7 @@ In this Part, unless the context otherwise requires,—
 
 - Section 238D: inserted, on 25 October 2001, by [section 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Section 238D **international student** paragraph (a): repealed, on 12 December 2002, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 238D **international student** paragraph (c): substituted, on 30 August 2011, by [section 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 238D **provider** paragraph (c): amended, on 17 May 2006, by [section 46(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 - Section 238D **provider** paragraph (d): added, on 17 May 2006, by [section 46(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 - Section 238D **provider** paragraph (d): amended, on 1 January 2008, by [section 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
@@ -14951,6 +15601,21 @@ In this Part, unless the context otherwise requires,—
 
 </details>
 
+<a id="DLM3983152"></a>
+
+#### 238EA Obligation on provider to enrol person as international student
+
+A provider must enrol a person as an international student if the person is not a domestic student and the provider—
+
+- (a) provides the person with educational instruction for more than 2 weeks; or
+- (b) accepts tuition fees from the person.
+
+<details><summary>Amendment history</summary>
+
+- Section 238EA: inserted, on 30 August 2011, by [section 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
 <a id="DLM185927"></a>
 
 #### 238F Code
@@ -14963,7 +15628,7 @@ In this Part, unless the context otherwise requires,—
 - (b) setting out requirements relating to the manner in which providers may assess and recruit prospective international students, including the information to be given by providers about courses, procedures, and costs:
 - (c) providing for the welfare of international students, including the support services to be provided by a provider and any reporting obligations:
 - (d) requiring providers to review their own performance to ensure compliance with the code, and providing for the designation or appointment of an independent person or organisation to monitor the performance of providers to ensure compliance with the code:
-- (e) establishing the IEAA to investigate and determine complaints from international students about alleged breaches of the code, after all internal grievance procedures have been exhausted, and to refer appropriate cases to the review panel; setting out rules of procedure or empowering the IEAA to regulate its own procedure; and, subject to [section 238G](#DLM185929), specifying the remedies and sanctions it may impose:
+- (e) establishing the IEAA to investigate and determine complaints from international students or their authorised representatives about alleged breaches of the code, after all internal grievance procedures have been exhausted, to investigate and determine complaints from the administrator about alleged breaches of the code, and to refer appropriate cases to the review panel; setting out rules of procedure or empowering the IEAA to regulate its own procedure; and, subject to [section 238G](#DLM185929), specifying the remedies and sanctions it may impose:
 - (f) establishing the review panel to determine whether a signatory should be removed or suspended as a signatory to the code; setting out rules of procedure or empowering the review panel to regulate its own procedure; and, subject to [section 238G](#DLM185929), specifying the remedies and sanctions it may impose:
 - (g) despite everything in the [Public Finance Act 1989](44-public-finance-act-1989.md#DLM160808), requiring providers to indemnify the administrator:
 - (h) providing for such other matters as are contemplated by or necessary for giving full effect to this Part and for its due administration.
@@ -14977,6 +15642,8 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 238F: inserted, on 25 October 2001, by [section 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+- Section 238F(2)(e): amended, on 30 August 2011, by [section 35(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 238F(2)(e): amended, on 30 August 2011, by [section 35(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
 
@@ -15020,20 +15687,22 @@ In this Part, unless the context otherwise requires,—
 (2) Without limiting subsection (1), regulations made under this section must—
 
 - (a) prescribe the amount, a method or methods for calculating the amount, or both, of export education levy payable by individual providers, and may prescribe different amounts, or different methods of calculating the amounts, payable by different classes of provider; and
-- (b) prescribe when the levy, or any part of the levy, is payable, and the period to which it, or any part of it, relates; and
+- (b) prescribe when the levy, or any part of the levy, is payable; and
 - (c) designate the agency that will administer the levy and, if that agency is the Ministry, the regulations may authorise the Ministry to delegate all or specified aspects of the levy's collection and use to another body; and
 - (d) require that a provider supplies, on request by the agency responsible for the administration of the levy, information on student numbers or any other matter that is necessary to determine or verify the amount of levy payable by the provider.
 - (e) *\[Repealed\]*
 
 (3) The Minister must consult with providers before recommending that regulations be made under subsection (1) that prescribe or amend an export education levy.
 
-(4) No regulations may be made under this section that impose a levy in respect of tuition fees received in respect of any period before 1 January 2003.
+(4) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 238H: substituted, on 12 December 2002, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 238H(2)(b): amended, on 30 August 2011, by [section 36(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 238H(2)(d): amended, on 20 May 2010, by [section 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
 - Section 238H(2)(e): repealed, on 31 August 2004, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/75-education-export-education-levy-amendment-act-2004.md) of the Education (Export Education Levy) Amendment Act 2004 (2004 No 75).
+- Section 238H(4): repealed, on 30 August 2011, by [section 36(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
 
@@ -15053,7 +15722,7 @@ In this Part, unless the context otherwise requires,—
 - (b) the administration and audit of the code:
 - (c) the general administration of the levy and associated purposes.
 
-(1A) Subsection (1B)  applies if—
+(1A) Subsection (1B) applies if—
 
 - (a) an international student is or was enrolled with a private training establishment for a course of study or training; and
 - (b) at the time of the student's enrolment the private training establishment held a current registration under [Part 18](#DLM185734); and
@@ -15154,7 +15823,8 @@ In this Part and [Schedule 14](#DLM187984), unless the context otherwise require
 The functions of the Committee are—
 
 - (a) to set up inter-university course approval and moderation procedures:
-- (b) to exercise in relation to universities under [section 260](#DLM186264) the powers of the Qualifications Authority under [sections 255A](#DLM186232), [258](#DLM186239), [258A](#DLM186250), [259](#DLM186252), and [259A](#DLM186262):
+- (b) to exercise in relation to universities in accordance with [section 253A](#DLM3983190) the powers of the Qualifications Authority under [sections 249 to 251C](#DLM185986), [254A(2)(b)](#DLM186220), and [255](#DLM186230):
+- (ba) to list university qualifications on the Qualifications Framework:
 - (c) to grant scholarships to students enrolled or proposing to enrol at universities out of money under its control on such terms as the Committee considers appropriate:
 - (d) where another body has power to grant such scholarships—
   - (i) to make recommendations to the person or authority having power to make appointments to that body as to the persons who should be appointed:
@@ -15169,7 +15839,8 @@ The functions of the Committee are—
 <details><summary>Amendment history</summary>
 
 - Section 241: added, on 23 July 1990, by [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
-- Section 241(b): amended, on 1 January 2003, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 241(b): substituted, on 30 August 2011, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 241(ba): inserted, on 30 August 2011, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
 
@@ -15261,17 +15932,27 @@ All statutes, regulations, rulings, and decisions, and all other acts of authori
 
 <details><summary>Amendment history</summary>
 
-- Part 20: added, on 23 July 1990, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Part 20: substituted, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+### Interpretation
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
 
 <a id="DLM185968"></a>
 
-#### 246 Definitions
+#### 246 Interpretation
 
-In this Part and [Schedule 15](#DLM188300), unless the context otherwise requires,—
+In this Part, unless the context otherwise requires,—
 
 **Authority** means the Qualifications Authority
+
+**chief executive** means the chief executive of the Authority
 
 **member** means a member of the Authority
 
@@ -15280,479 +15961,232 @@ In this Part and [Schedule 15](#DLM188300), unless the context otherwise require
 - (a) a secondary school (as that term is defined in [section 2(1)](#DLM175965)); or
 - (b) a composite school (as that term is defined in [section 2(1)](#DLM175965)); or
 - (c) a school that is registered under [section 35A](#DLM178265), but does not include any school registered under that section only as a primary school (as that term is defined in [section 2(1)](#DLM175965)); or
-- (d) a special school (as that term is defined in [section 2(2)](#DLM175965), except that a special school is not deemed to be a primary school for the purposes of this Part, despite the proviso to [section 98(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) of the Education Act 1964).
+- (d) a special school (as that term is defined in [section 2(2)](#DLM175965), except that a special school is not deemed to be a primary school for the purposes of this Part, despite the proviso to [section 98(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) of the Education Act 1964)
+
+**rules** means rules made under [section 253](#DLM186208).
 
 <details><summary>Amendment history</summary>
 
-- Section 246: added, on 23 July 1990, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
-- Section 246 **employee**: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 246 **relevant school**: added, on 20 May 2010, by [section 52(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
-- Section 246 **secondary school**: repealed, on 20 May 2010, by [section 52(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
+- Section 246: substituted, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+### Functions of Qualifications Authority
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+<a id="DLM3983165"></a>
+
+#### 246A Functions of Authority
+
+(1) The Authority has the following functions:
+
+- (a) to oversee the setting of standards for qualifications in relevant schools and in tertiary education:
+- (b) to monitor and regularly review, and advise the Minister on, the standards for qualifications in relevant schools and in tertiary education, either generally or in relation to a particular organisation (within the meaning of [section 159B](#DLM183164)) or a particular programme or training scheme:
+- (c) to maintain mechanisms for the recognition of learning (for example, the recognition of learning through qualifications gained and standards met):
+- (d) to maintain the Qualifications Framework and Directory of Assessment Standards:
+- (e) to make rules, not inconsistent with this Act, under any provision of this Part that empowers the Authority to make rules:
+- (f) to ensure there are mechanisms in place to guarantee that secondary schools and tertiary education providers that provide programmes or training schemes that, in the view of the Authority, require national consistency have assessment and moderation procedures that are fair, equitable, and consistent, and comply with the appropriate standards:
+- (g) to assist overseas governments, and agencies of those governments, by—
+  - (i) conducting examinations and assessments:
+  - (ii) approving programmes and training schemes:
+  - (iii) granting accreditations for the provision of approved programmes:
+  - (iv) assisting governments and agencies to develop and conduct examinations, and to develop and confer awards:
+- (h) to maintain effective liaison with overseas certifying and validating bodies, in order to recognise overseas educational and vocational qualifications in New Zealand and to achieve recognition overseas of New Zealand educational and vocational qualifications:
+- (i) to ensure that post-school educational and vocational qualifications maintain international comparability:
+- (j) to promote and monitor the delivery of inter-institutional programmes and training schemes:
+- (k) any other functions that are conferred on it by this Act or any other enactment.
+
+(2) The Authority may consult any persons, authorities, and bodies as it considers appropriate for the purposes of performing any of its functions.
+
+1989 No 80 [s 253](#DLM186208)
+
+<details><summary>Amendment history</summary>
+
+- Section 246A: inserted, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
 
 <a id="DLM185980"></a>
 
-#### 247 Object
+#### 247 Certain functions of Authority in relation to entrance to universities
 
-The object of the provisions of this Act relating to the Authority is to establish a consistent approach to the recognition of qualifications in academic and vocational areas.
+(1) In addition to its other functions, the Authority has,—
+
+- (a) in relation to the rights of people who have not attained the age of 20 years to obtain entrance to universities, the function of establishing and maintaining by any means that it considers appropriate a common educational standard as a prerequisite for entrance to a university, other than provisional entrance and entrance *ad eundem statum*; and
+- (b) the function of consulting the universities as to the criteria to be established for provisional entrance, or entrance *ad eundem statum*, to universities.
+
+(2) A person who is refused provisional entrance or entrance *ad eundem statum* to a university on grounds relating to the person's educational qualifications may appeal to the Authority against the refusal.
+
+(3) The Authority must consider the appeal and,—
+
+- (a) if it is satisfied that the person meets the criteria established by the universities, as mentioned in subsection (1)(b), must allow the appeal and direct the council of the university concerned to admit the person as a student and, where appropriate, to grant the person such status as the Authority determines; or
+- (b) if it is not so satisfied, must dismiss the appeal.
+
+(4) The council of a university must comply with a direction given to it by the Authority under subsection (3)(a).
+
+(5) Before establishing standards for entrance to universities, the Authority must consult the council of each university and the Vice-Chancellors Committee.
+
+1989 No 80 [s 257](#DLM186237)
 
 <details><summary>Amendment history</summary>
 
-- Section 247: added, on 23 July 1990, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 247: substituted, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+### New Zealand Qualifications Framework
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
 
 <a id="DLM185982"></a>
 
-#### 248 Establishment of Authority
+#### 248 New Zealand Qualifications Framework
 
-(1) A New Zealand Qualifications Authority is established.
+(1) The New Zealand Qualifications Framework—
 
-(2) The Authority is a Crown entity for the purposes of [section 7](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004.
+- (a) consists of all qualifications that have been approved and listed by the Authority in accordance with the rules made under [section 253](#DLM186208); and
+- (b) includes the rules relating to the Qualifications Framework made under that section.
 
-(3) The [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) applies to the Authority except to the extent that this Act expressly provides otherwise.
+(2) The Authority—
 
-(4) The members of the Authority are the board for the purposes of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
+- (a) must list on the Qualifications Framework all qualifications that it has approved in accordance with the rules:
+- (b) may, in accordance with the rules, amend, add to, remove, or alter the status of any qualification on the framework.
+
+(3) If a qualification is removed from the Qualifications Framework,—
+
+- (a) any programme approval held by an institution in respect of the qualification lapses; and
+- (b) any accreditation granted to an institution in respect of the qualification lapses.
+
+(4) To avoid doubt, **qualifications** includes university qualifications.
 
 <details><summary>Amendment history</summary>
 
-- Section 248: substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 248: substituted, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+### Directory of Assessment Standards
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+<a id="DLM3983169"></a>
+
+#### 248A Directory of Assessment Standards
+
+(1) In this section, **institution** includes institutions, government training establishments, registered establishments, relevant schools, and other bodies.
+
+(2) The Directory of Assessment Standards consists of all standards approved by the Authority for use by institutions as standards for the assessment of students.
+
+(3) An application to have standards listed on the Directory—
+
+- (a) may only be made by an approved standard-setting body; and
+- (b) must be made in accordance with the rules.
+
+<details><summary>Amendment history</summary>
+
+- Section 248A: inserted, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+<a id="DLM3983171"></a>
+
+#### 248B Standard-setting bodies
+
+(1) An approved standard-setting body includes—
+
+- (a) an industry training organisation within the meaning of the [Industry Training Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md); and
+- (b) the Ministry of Education; and
+- (c) the Authority; and
+- (d) any other body approved by the Authority under subsection (3).
+
+(2) A body may apply, in accordance with the rules, to the Authority for approval as a standard-setting body.
+
+(3) In deciding whether to approve a standard-setting body, the Authority must apply the criteria set out in the rules, and must be satisfied that the applicant is able to—
+
+- (a) draft standards that meet the requirements in the rules; and
+- (b) manage consistency across New Zealand in learning outcomes in the relevant subject areas; and
+- (c) carry out national moderation of assessment of students.
+
+<details><summary>Amendment history</summary>
+
+- Section 248B: inserted, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+### Approval of programmes
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
 
 <a id="DLM185986"></a>
 
-#### 249 Constitution
+#### 249 Approval of programmes
 
-(1) The Authority shall consist of not fewer than 8 nor more than 10 members.
+(1) In this section, **institution** includes any institution, government training establishment, registered establishment, relevant school, industry training organisation, or other body.
 
-(2) *\[Repealed\]*
+(2) An institution may apply to the Authority for approval of a programme.
 
-(3) In appointing members, the Minister shall consult such persons, authorities, and bodies as the Minister considers appropriate and shall have regard to the interests of industry, the professions, and the authorities and bodies that are respectively responsible for providing compulsory and post-compulsory education.
+(3) The Authority—
 
-(3A) Subsection (3) does not limit [section 29](../2004/115-crown-entities-act-2004.md#DLM329955) of the Crown Entities Act 2004.
+- (a) may grant or refuse to grant approval of the programme to the applicant; and
+- (b) is required only to consider the programme as a whole; and
+- (c) must give the applicant written notice of its decision to grant or refuse approval; and
+- (d) may grant approval without limitation as to time or for a specified period.
 
-(4) *\[Repealed\]*
+(4) If 2 or more institutions have prepared a programme together, they may make a joint application for approval of the programme.
 
-(5) *\[Repealed\]*
+(5) If the Authority considers that there may be grounds for withdrawing approval of a programme,—
 
-(6) *\[Repealed\]*
+- (a) the Authority must give written notice to the institution concerned stating the grounds on which the Authority is considering withdrawing approval; and
+- (b) the Authority must give the institution a reasonable time (as specified in the notice) to make submissions on the matter; and
+- (c) after considering those submissions, the Authority—
+  - (i) may withdraw approval if it considers there are reasonable grounds to do so; and
+  - (ii) must notify the institution of the withdrawal (if any) and the reasons for it.
 
-<details><summary>Amendment history</summary>
+(6) The Authority may withdraw approval of a programme at the written request of the institution concerned.
 
-- Section 249: added, on 23 July 1990, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
-- Section 249(2): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 249(3A): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 249(4): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 249(5): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 249(6): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+(7) This section—
 
-</details>
-
-<a id="DLM185994"></a>
-
-#### 250 Committees
-
-(1) *\[Repealed\]*
-
-(2) If the Minister makes any recommendations to the Authority as to the committees to be established by the Authority or as to the constitution of any such committees, the Authority shall consider the recommendations.
+- (a) is subject to [section 253A](#DLM3983190):
+- (b) does not limit the Authority's power to withdraw an approval under [section 255(7)](#DLM186230):
+- (c) does not apply to secondary school qualifications.
 
 <details><summary>Amendment history</summary>
 
-- Section 250: added, on 23 July 1990, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
-- Section 250(1): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 249: substituted, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
 
-<a id="DLM185997"></a>
+<a id="DLM3988831"></a>
 
-#### 251 Delegation by Authority
+#### 249A Conditions on programme approvals
 
-(1) The Authority must not delegate the power to appoint a chief executive.
+(1) Every programme approval is subject to the condition that the institution will at all times comply with the relevant rules, except to the extent that the Authority exempts the institution, by a condition on the approval, from compliance.
 
-(1A) Subsection (1) applies despite [section 73](../2004/115-crown-entities-act-2004.md#DLM330308) of the Crown Entities Act 2004.
+(2) When approving a programme, the Authority may impose conditions on the approval that are specific to the programme or to a class of programmes.
 
-(2) *\[Repealed\]*
+(3) The Authority may at any time, with the agreement of the institution that holds the programme approval,—
 
-(3) *\[Repealed\]*
+- (a) impose new conditions on the approval; or
+- (b) amend or revoke any existing conditions.
 
-(4) *\[Repealed\]*
-
-(5) *\[Repealed\]*
-
-(6) A delegation under [section 73](../2004/115-crown-entities-act-2004.md#DLM330308) of the Crown Entities Act 2004 to the chief executive shall,—
-
-- (a) *\[Repealed\]*
-- (b) if there is no chief executive for the time being, or if the chief executive is absent from duty, continue to have effect as if made to the person for the time being acting in place of the chief executive.
-
-(7) *\[Repealed\]*
-
-(8) *\[Repealed\]*
-
-(9) *\[Repealed\]*
-
-(10) *\[Repealed\]*
-
-<details><summary>Amendment history</summary>
-
-- Section 251: added, on 23 July 1990, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
-- Section 251(1): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 251(1A): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 251(2): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 251(3): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 251(4): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 251(5): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 251(6): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 251(6)(a): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 251(7): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 251(8): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 251(9): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 251(10): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-
-</details>
-
-<a id="DLM186205"></a>
-
-#### 252 Delegation by chief executive
-
-<details><summary>Amendment history</summary>
-
-- Section 252: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM186208"></a>
-
-#### 253 Functions of Authority
-
-(1) The Authority has the following functions:
-
-- (a) to oversee the setting of standards for qualifications in relevant schools and in post-school education and training:
-- (b) to monitor and regularly review, and advise the Minister on, the standards for qualifications in relevant schools and in post-school education and training, either generally or in relation to a particular institution or a particular course of study or training:
-- (c) to develop a framework for national qualifications in relevant schools and in post-school education and training in which—
-  - (i) all qualifications have a purpose and a relationship to each other that students and the public can understand; and
-  - (ii) there is a flexible system for the gaining of qualifications, with recognition of competency already achieved:
-- (ca) subject to subsection (2), to establish policies and criteria for the registration of private training establishments:
-- (d) subject to subsection (2), to establish policies and criteria for the approval of courses of study and training at institutions:
-- (e) subject to subsection (2), to establish policies and criteria that will enable institutions to be granted accreditation to provide courses of study and training:
-- (ea) to establish policies and criteria relating to the quality assurance of providers of adult and community education:
-- (f) to ensure there are mechanisms in place to guarantee that different institutions providing approved nationally recognised courses have assessment procedures that are fair, equitable, consistent, and in keeping with the required standard:
-- (g) to assist overseas governments, and agencies of those governments, by—
-  - (i) conducting examinations and assessments:
-  - (ii) approving programmes and courses of study:
-  - (iii) accrediting providers to deliver programmes and courses of study:
-  - (iv) assisting governments and agencies to develop and conduct examinations, and to develop and confer awards:
-- (h) to maintain effective liaison with overseas certifying and validating bodies, in order to recognise overseas educational and vocational qualifications in New Zealand and to achieve recognition of New Zealand educational and vocational qualifications overseas:
-- (i) to ensure that post-school educational and vocational qualifications maintain international comparability:
-- (j) to promote and monitor inter-institutional course approval and moderation procedures:
-- (k) such other functions as are conferred on it by this Act or any other enactment:
-- (l) to consult such persons, authorities, and bodies as it considers appropriate for the purposes of the performance of any of its functions.
-
-(1A) In this section, **institution** means an institution, government training establishment, registered establishment, or relevant school.
-
-(2) Before establishing policies or criteria under subsection (1)(ca), (d), (e), or (ea) in respect of a class of institutions, the Authority shall—
-
-- (a) in the case of criteria or policies in respect of universities, consult the Vice-Chancellors Committee; and
-- (ab) in the case of criteria or policies in respect of bodies that are providing adult and community education, consult—
-  - (i) those bodies; or
-  - (ii) a body that represents the interests of those bodies; and
-- (b) in the case of criteria or policies in respect of any other class of institutions in respect of which there is a body that has the function of setting up course approval and moderation procedures, consult that body;—
-
-and may consult such other bodies as the Authority considers appropriate.
-
-(3) The Authority shall cause the criteria established pursuant to subsection (1)(ca), (d), (e), and (ea) to be published in the *Gazette*.
-
-<details><summary>Amendment history</summary>
-
-- Section 253: added, on 23 July 1990, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
-- Section 253(1)(a): amended, on 20 May 2010, by [section 53(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) of the Education Amendment Act 2010 (2010 No 25).
-- Section 253(1)(b): amended, on 20 May 2010, by [section 53(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) of the Education Amendment Act 2010 (2010 No 25).
-- Section 253(1)(b): amended, on 20 May 2010, by [section 53(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) of the Education Amendment Act 2010 (2010 No 25).
-- Section 253(1)(c): amended, on 20 May 2010, by [section 53(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) of the Education Amendment Act 2010 (2010 No 25).
-- Section 253(1)(c)(i): amended, on 19 December 1998, by [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
-- Section 253(1)(ca): inserted, on 1 January 2003, by [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-- Section 253(1)(d): amended, on 20 May 2010, by [section 53(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) of the Education Amendment Act 2010 (2010 No 25).
-- Section 253(1)(e): amended, on 20 May 2010, by [section 53(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) of the Education Amendment Act 2010 (2010 No 25).
-- Section 253(1)(e): amended, on 25 October 2001, by [section 51(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 253(1)(ea): inserted, on 1 January 2008, by [section 35(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
-- Section 253(1)(f): amended, on 20 May 2010, by [section 53(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) of the Education Amendment Act 2010 (2010 No 25).
-- Section 253(1)(f): amended, on 25 October 2001, by [section 51(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 253(1)(g): substituted on 25 October 2001, by [section 51(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 253(1A): inserted, on 20 May 2010, by [section 53(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) of the Education Amendment Act 2010 (2010 No 25).
-- Section 253(2): amended, on 1 January 2008, by [section 35(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
-- Section 253(2): amended, on 1 January 2003, by [section 33(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-- Section 253(2)(ab): inserted, on 1 January 2008, by [section 35(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
-- Section 253(3): amended, on 1 January 2008, by [section 35(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
-- Section 253(3): amended, on 1 January 2003, by [section 33(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-
-</details>
-
-<a id="DLM186216"></a>
-
-#### 254 General powers of Authority
-
-(1) *\[Repealed\]*
-
-(2) *\[Repealed\]*
-
-(3) The Authority shall not consent to the granting of an award that is described as a degree unless it is satisfied that the award recognises the completion of a course of advanced learning that—
-
-- (a) is taught mainly by people engaged in research; and
-- (b) emphasises general principles and basic knowledge as the basis for self-directed work and learning.
-
-(4) The Authority shall not withhold its consent to the use of any particular term or the granting of an award that, or whose name or description, includes any particular word, unless satisfied on reasonable grounds that it should do so.
-
-(5) The Authority may delegate its power to consent to the award of a qualification described as a degree to any body referred to in [section 260(2)](#DLM186264) (other than the Vice-Chancellors Committee); and if it does so,—
-
-- (a) subsections (3) and (4), and [section 264](#DLM186277), apply to every body to whom that power is delegated as if it were the Authority; and
-- (b) the Authority may revoke any such delegation.
-
-<details><summary>Amendment history</summary>
-
-- Section 254: added, on 23 July 1990, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
-- Section 254(1): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 254(2): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 254(5): added, on 25 October 2001, by [section 52](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-
-</details>
-
-<a id="DLM186220"></a>
-
-#### 254A Child care allowances
-
-A member may be paid any allowances in respect of child care that the Authority determines.
-
-<details><summary>Amendment history</summary>
-
-- Section 254A: inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-
-</details>
-
-<a id="DLM186222"></a>
-
-#### 254B Chief executive
-
-The Authority must from time to time appoint a chief executive of the Authority, on terms and conditions agreed by the Authority and the person appointed in accordance with [section 117](../2004/115-crown-entities-act-2004.md#DLM330367) of the Crown Entities Act 2004.
-
-<details><summary>Amendment history</summary>
-
-- Section 254B: inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-
-</details>
-
-<a id="DLM186224"></a>
-
-#### 254C Membership of Government Superannuation Fund
-
-Employment in the service of the Authority is Government service within the meaning of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000).
-
-<details><summary>Amendment history</summary>
-
-- Section 254C: inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-
-</details>
-
-<a id="DLM186226"></a>
-
-#### 254D Employees transferring from other government employment
-
-Every person who,—
-
-- (a) before the commencement of [Schedule 15](#DLM188300) and while employed in the Public Service or the education service, or employed by the University Grants Committee, the Trades Certification Board or the Authority for Advanced Vocational Awards, received from the Secretary written notice that the person is designated to become an employee of the Qualifications Authority; and
-- (b) immediately before that commencement was still employed in the Public Service or the education service or by the University Grants Committee, the Trades Certification Board or the Authority for Advanced Vocational Awards,—
-
-on that commencement becomes an employee of the Qualifications Authority.
-
-<details><summary>Amendment history</summary>
-
-- Section 254D: inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-
-</details>
-
-<a id="DLM186228"></a>
-
-#### 254E Taxation
-
-(1) The Authority is deemed to be the agent of the Crown in respect of its property and the performance of its functions and is entitled accordingly to all the privileges the Crown enjoys in respect of exemption from taxation and the payment of fees or charges, and from other obligations.
-
-(2) Subsection (1) does not exempt the Authority from—
-
-- (a) the payment of goods and services tax under the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034); or
-- (b) any obligation imposed by that Act.
-
-<details><summary>Amendment history</summary>
-
-- Section 254E: inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-
-</details>
-
-<a id="DLM186230"></a>
-
-#### 255 Power to obtain information
-
-(1AA) In this section, **institution** includes institutions, government training establishments, registered establishments, relevant schools, and other bodies.
-
-(1) Subject to subsection (2), the chief executive of the Authority or a person authorised by the chief executive of the Authority may—
-
-- (a) by written notice to the Secretary, require the Secretary, within such period (being a reasonable period) as is specified in the notice, to supply to the Authority such information or documents relating to institutions, being information or documents in the possession of the Secretary, as are specified in the notice; and
-- (b) by written notice to the chief executive of an institution, require the chief executive, within such period (being a reasonable period) as is specified in the notice, to supply to the Authority such information or documents relating to the institution as are specified in the notice.
-
-(2) The powers conferred by subsection (1) may be exercised only where the obtaining of the information or documents is necessary for the purposes of the performance of the functions of the Authority.
-
-<details><summary>Amendment history</summary>
-
-- Section 255: added, on 23 July 1990, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
-- Section 255(1AA): inserted, on 1 January 2008, by [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
-- Section 255(1AA): amended, on 20 May 2010, by [section 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) of the Education Amendment Act 2010 (2010 No 25).
-
-</details>
-
-<a id="DLM186232"></a>
-
-#### 255A Compliance notices
-
-(1) In this section, **institution** includes institutions, government training establishments, registered establishments, relevant schools, and other bodies.
-
-(2) The Authority may issue a compliance notice to an institution requiring the institution to do, or refrain from doing, a particular thing in relation to the institution's registration (in the case of an institution that is a registered establishment) or to the institution's course approvals or accreditations.
-
-(3) Every compliance notice must be in writing and must—
-
-- (a) give the date on which it is issued; and
-- (b) specify a time on or before which, or a period within which, the institution must comply with the notice; and
-- (c) state the consequences or possible consequences of non-compliance with the notice.
-
-(4) The Authority may publish any compliance notice, or a summary of a compliance notice, in a manner designed to give public notice of the compliance notice.
-
-(5) An institution that receives a compliance notice must comply with it within the time or during the period specified in the notice.
-
-(6) The Authority may, before the expiry of the time or period referred to in subsection (3)(b), extend that time or period, in which case the extended time or period is for all purposes the time or period within or during which the notice must be complied with.
-
-(7) If the institution does not comply with the compliance notice, the Authority may immediately,—
-
-- (a) if the notice was issued to a registered establishment and related to a registration matter, cancel the registration of the establishment, or impose new, or amend or revoke any existing, conditions on the establishment's registration; or
-- (b) if the notice related to a course approval, withdraw any course approvals held by the institution, or impose new, or amend or revoke any existing, conditions on any course approval held by the institution; or
-- (c) if the notice related to an accreditation, withdraw any accreditations held by the institution, or impose new, or amend or revoke any existing, conditions on any accreditation.
-
-(8) The Authority may not do any of the things specified in subsection (7) until the later of—
-
-- (a) 10 days from the date of issue of the notice; and
-- (b) the expiry of the time or period referred to in subsection (3)(b).
-
-<details><summary>Amendment history</summary>
-
-- Section 255A: inserted, on 1 January 2003, by [section 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-- Section 255A(1): amended, on 20 May 2010, by [section 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
-
-</details>
-
-<a id="DLM186235"></a>
-
-#### 256 Research
-
-The Authority has power to carry out such research activities as it considers relevant to the performance of its functions.
-
-<details><summary>Amendment history</summary>
-
-- Section 256: added, on 23 July 1990, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
-
-</details>
-
-<a id="DLM186237"></a>
-
-#### 257 Entrance to universities
-
-(1) In addition to its other functions, the Authority has—
-
-- (a) in relation to the rights of people who have not attained the age of 20 years to obtain entrance to universities, the function of establishing and maintaining by such means as it considers appropriate a common educational standard as a prerequisite for entrance to a university, other than provisional entrance and entrance *ad eundem statum*; and
-- (b) the function of consulting with the universities as to the criteria to be established for provisional entrance, or entrance *ad eundem statum*, to universities.
-
-(2) A person who is refused provisional entrance or entrance *ad eundem statum* to a university on grounds relating to the person's educational qualifications may appeal to the Authority against the refusal.
-
-(3) The Authority shall consider the appeal and—
-
-- (a) if it is satisfied that the person meets the criteria established by the universities, as mentioned in subsection (1)(b), shall allow the appeal and direct the council of the university concerned to admit the person as a student and, where appropriate, to grant the person such status as the Authority determines; or
-- (b) if it is not so satisfied, shall dismiss the appeal.
-
-(4) The council of a university shall comply with a direction given to it by the Authority under subsection (3)(a).
-
-(5) Before establishing standards for entrance to universities, the Authority shall consult the council of each university and the Vice-Chancellors Committee.
-
-<details><summary>Amendment history</summary>
-
-- Section 257: added, on 23 July 1990, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
-
-</details>
-
-<a id="DLM186239"></a>
-
-#### 258 Approval of courses
-
-(1) This section has effect subject to [section 260](#DLM186264).
-
-(1A) In this section, **institution** includes institutions, government training establishments, registered establishments, relevant schools, and other bodies.
-
-(2) An institution that proposes to provide a course of study or training may apply to the Authority for the grant of approval to the course.
-
-(3) The Authority may grant or refuse approval to the course.
-
-(4) In deciding whether to grant or refuse approval to a course the Authority is required only to consider the course as a whole.
-
-(5) After a course has been approved, the course does not cease to be approved merely because of changes to the content of the course but nothing in this subsection affects the duties and powers of the Authority under subsections (8) and (9).
-
-(6) Where—
-
-- (a) there are inter-institutional procedures for the assessment and approval of courses of study or training; and
-- (b) the procedures for assessment and approval conform to the criteria established under [section 253(1)(d)](#DLM186208); and
-- (c) an application is made under subsection (2) in respect of a course that has been assessed and approved in accordance with the appropriate procedures,—
-
-the Authority shall grant approval to the course.
-
-(7) Approval may be granted to a course without limitation as to time or for a specified period.
-
-(8) If the Authority considers that there may be grounds for withdrawing an approval for a course from an institution, the Authority must give written notice to the governing body of the institution—
-
-- (a) setting out the grounds on which the Authority is considering withdrawing the approval; and
-- (b) giving the governing body of the institution a reasonable period within which to make submissions on the matter.
-
-(9) After that period and having considered any submission made by the governing body, the Authority may, on reasonable grounds, withdraw the approval.
-
-(9A) If the Authority withdraws an approval under this section, it must give notice of the withdrawal, with reasons, to the institution concerned.
-
-(9B) Nothing in this section limits the Authority's power to withdraw an approval under [section 255A(7)](#DLM186232).
-
-(10) The Authority may, on its own initiative or on application made to it, grant approval to a course of study or training as a nationally recognised course and withdraw any approval so granted, and may impose conditions on any such grant.
-
-<details><summary>Amendment history</summary>
-
-- Section 258: added, on 23 July 1990, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
-- Section 258(1A): inserted, on 25 October 2001, by [section 53(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 258(1A): amended, on 20 May 2010, by [section 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
-- Section 258(2): amended, on 25 October 2001, by [section 53(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 258(6)(c): amended, on 25 June 1993, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/51-education-amendment-act-1993.md) of the Education Amendment Act 1993 (1993 No 51).
-- Section 258(8): substituted, on 25 October 2001, by [section 53(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 258(9): amended, on 25 October 2001, by [section 53(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 258(9A): inserted, on 1 January 2003, by [section 35(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-- Section 258(9B): inserted, on 1 January 2003, by [section 35(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-- Section 258(10): amended, on 1 January 2003, by [section 35(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-
-</details>
-
-<a id="DLM186250"></a>
-
-#### 258A Conditions on course approvals
-
-(1AA) In this section, **institution** includes institutions, government training establishments, registered establishments, relevant schools, and other bodies.
-
-(1) Every course approval is subject to the condition that the institution will at all times comply with the relevant policies and criteria established by the Authority under [section 253(1)(d)](#DLM186208) that are currently in force, except to the extent that the Authority exempts the institution, by a condition on the approval, from compliance.
-
-(2) When approving a course, the Authority may impose conditions on the approval that are specific to the approval for that particular course.
-
-(3) The Authority may at any time, with the agreement of the institution that holds the course approval, impose new conditions on the approval and may amend or revoke any existing conditions.
-
-(4) The Authority may, without the agreement of the institution, impose conditions on a course approval, or amend or revoke any existing conditions, but only if the Authority has first—
+(4) The Authority may, without the agreement of the institution, impose conditions on a programme approval, or amend or revoke any existing conditions, but only if the Authority has first—
 
 - (a) given written notice to the institution of its intentions; and
 - (b) given the institution a reasonable opportunity to respond to the notice; and
@@ -15762,60 +16196,60 @@ the Authority shall grant approval to the course.
 
 <details><summary>Amendment history</summary>
 
-- Section 258A: inserted, on 1 January 2003, by [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-- Section 258A(1AA): inserted, on 20 May 2010, by [section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
+- Section 249A: inserted, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
 
-<a id="DLM186252"></a>
-
-#### 259 Accreditation to provide approved courses
-
-(1) This section has effect subject to [section 260](#DLM186264).
-
-(1A) In this section, **institution** means an institution, government training establishment, registered establishment, or relevant school.
-
-(2) An institution that proposes to provide an approved course of study or training may apply to the Authority for the grant of accreditation to provide that course.
-
-(3) The Authority may grant or refuse accreditation to an institution to provide an approved course.
-
-(4) Accreditation may be granted without limitation as to time or for a specified period.
-
-(5) If the Authority considers that there may be grounds for withdrawing an accreditation from an institution, the Authority must give written notice to the governing body of the institution—
-
-- (a) setting out the grounds on which the Authority is considering withdrawing the approval; and
-- (b) giving the governing body of the institution a reasonable period within which to make submissions on the matter.
-
-(6) After that period and having considered any submission made by the governing body, the Authority may, on reasonable grounds, withdraw the accreditation.
-
-(7) If the Authority withdraws an accreditation under this section, it must give notice of the withdrawal, with reasons, to the institution concerned.
-
-(8) Nothing in this section limits the Authority's power to withdraw an accreditation under [section 255A(7)](#DLM186232).
+### Accreditation to provide approved programmes
 
 <details><summary>Amendment history</summary>
 
-- Section 259: added, on 23 July 1990, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
-- Section 259 heading: amended, on 25 October 2001, by [section 54(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 259(1A): inserted, on 25 October 2001, by [section 54(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 259(1A): amended, on 20 May 2010, by [section 58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
-- Section 259(2): amended, on 25 October 2001, by [section 54(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 259(3): amended, on 25 October 2001, by [section 54(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 259(5): substituted, on 25 October 2001, by [section 54(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 259(6): amended, on 25 October 2001, by [section 54(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 259(7): added, on 1 January 2003, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-- Section 259(8): added, on 1 January 2003, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Heading: inserted, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
 
-<a id="DLM186262"></a>
+<a id="DLM185994"></a>
 
-#### 259A Conditions on accreditation to provide approved courses
+#### 250 Accreditation to provide approved programmes
 
-(1AA) In this section, **institution** means an institution, government training establishment, registered establishment, or relevant school.
+(1) In this section, **institution** means an institution, government training establishment, registered establishment, or relevant school.
 
-(1) Every accreditation is subject to the condition that the institution will at all times comply with the relevant policies and criteria established by the Authority under [section 253(1)(e)](#DLM186208) that are currently in force, except to the extent that the Authority exempts the institution, by a condition on the accreditation, from compliance.
+(2) An institution must not offer or provide all or part of an approved programme unless the institution is granted accreditation to provide the programme or part of the programme.
 
-(2) When granting accreditation to an institution to provide an approved course of study or training, the Authority may impose conditions on the accreditation that are specific to the accreditation.
+(3) An institution may apply to the Authority for a grant of accreditation to provide all or part of a programme.
+
+(4) If the programme for which accreditation is sought incorporates standards from the Directory of Assessment Standards, the applicant must obtain consent to assess against those standards.
+
+(5) The Authority—
+
+- (a) may grant or refuse to grant accreditation to the institution to provide all or part of the programme; and
+- (b) must give the institution written notice of its decision to grant or refuse accreditation; and
+- (c) may grant accreditation without limitation as to time or for a specified period.
+
+(6) This section—
+
+- (a) does not apply to any secondary school qualification or class of secondary school qualification that the Authority exempts, by notice in the *Gazette*, from the application of this section:
+- (b) does not apply to any workplace training components of any programmes:
+- (c) is subject to [section 253A](#DLM3983190).
+
+1989 No 80 [s 261](#DLM186267)
+
+<details><summary>Amendment history</summary>
+
+- Section 250: substituted, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+<a id="DLM3983176"></a>
+
+#### 250A Conditions on accreditation
+
+(1) Every accreditation is subject to the condition that the institution will at all times comply with the rules made under [section 253(1)(d) and (e)](#DLM186208), except to the extent that the Authority exempts the institution, by a condition on the accreditation, from compliance.
+
+(2) When granting accreditation to an institution to provide an approved programme, the Authority may impose conditions on the accreditation that are—
+
+- (a) specific to the programme or a particular class of programmes; or
+- (b) specific to the institution or a particular class of institutions.
 
 (3) The Authority may at any time, with the agreement of the accredited institution, impose new conditions on the accreditation and may amend or revoke any existing conditions.
 
@@ -15829,311 +16263,1134 @@ the Authority shall grant approval to the course.
 
 <details><summary>Amendment history</summary>
 
-- Section 259A: inserted, on 1 January 2003, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-- Section 259A(1AA): inserted, on 20 May 2010, by [section 59](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
+- Section 250A: inserted, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
+
+<a id="DLM3983177"></a>
+
+#### 250B Lapse of accreditation
+
+(1) An accreditation granted to an institution lapses when—
+
+- (a) 12 months have passed since accreditation was granted and the institution has not during that time provided all or part of the programme to which the accreditation relates; or
+- (b) 12 months have passed since the institution last provided all or part of the programme to which the accreditation relates; or
+- (c) the programme to which the accreditation relates ceases to be an approved programme; or
+- (d) the status of the qualification to which the accreditation relates is discontinued on the Qualifications Framework.
+
+(2) Despite subsection (1), the Authority may, if it considers that the circumstances so require, extend the time specified in subsection (1)(a) or (b).
+
+(3) The Authority must give written notice of the lapse of an accreditation to the institution concerned.
+
+<details><summary>Amendment history</summary>
+
+- Section 250B: inserted, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+<a id="DLM3983178"></a>
+
+#### 250C Withdrawal of accreditation
+
+(1) If the Authority considers that there may be grounds for withdrawing an accreditation from an institution, the Authority must give written notice to the institution—
+
+- (a) setting out the grounds on which the Authority is considering withdrawing the approval; and
+- (b) giving the institution a reasonable period to make submissions on the matter.
+
+(2) After that period, and having considered any submission made by the institution, the Authority may, on any reasonable grounds, withdraw the accreditation.
+
+(3) If the Authority withdraws an accreditation under subsection (2), it must give notice of the withdrawal, with reasons, to the institution concerned.
+
+(4) The Authority may withdraw an accreditation at the written request of the institution concerned.
+
+(5) This section does not limit the Authority's power to withdraw an accreditation under [section 255(7)](#DLM186230).
+
+<details><summary>Amendment history</summary>
+
+- Section 250C: inserted, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+### Training schemes and consents to assess against standards
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+<a id="DLM185997"></a>
+
+#### 251 Application for training scheme approval
+
+(1) In this section, **institution** includes any institution, government training establishment, registered establishment, relevant school, industry training organisation, or other body.
+
+(2) An institution may apply to the Authority for a grant of approval to provide a training scheme under this section.
+
+(3) An industry training organisation may apply jointly with an institution for a grant of approval to provide a training scheme if the scheme will be provided by the institution on behalf of the organisation.
+
+(4) The Authority—
+
+- (a) may grant or refuse to grant approval to the training scheme; and
+- (b) must give the institution and any joint applicant written notice of its decision to grant or refuse approval; and
+- (c) may grant approval without limitation as to time or for a specified period.
+
+(5) If the training scheme incorporates assessment standards listed on the Directory of Assessment Standards, the Authority must not grant training scheme approval until the institution has obtained consent to assess against those standards.
+
+(6) This section does not apply to—
+
+- (a) any secondary school qualification or class of secondary school qualification that the Authority exempts, by notice in the *Gazette*, from the application of this section:
+- (b) any workplace training component of any training scheme.
+
+<details><summary>Amendment history</summary>
+
+- Section 251: substituted, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+<a id="DLM3983181"></a>
+
+#### 251A Conditions of training scheme approval
+
+(1) Every training scheme approval is subject to the condition that the institution will at all times comply with the rules made under [section 253(1)(c)](#DLM186208) except to the extent that the Authority exempts the institution, by a condition on the approval, from compliance.
+
+(2) The Authority may impose conditions on a training scheme approval, and for that purpose, [section 250A(2) to (5)](#DLM3983176) apply as if each reference to accreditation were a reference to a training scheme approval under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 251A: inserted, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+<a id="DLM3983182"></a>
+
+#### 251B Withdrawal of training scheme approval
+
+(1) If the Authority considers that there may be grounds for withdrawing a training scheme approval from an institution, the Authority must give written notice to the institution—
+
+- (a) setting out the grounds on which the Authority is considering withdrawing the approval; and
+- (b) giving the institution a reasonable period to make submissions on the matter.
+
+(2) After the period referred to in subsection (1)(b), and having considered any submission made by the institution, the Authority—
+
+- (a) may, on reasonable grounds, withdraw the training scheme approval; and
+- (b) must give notice of the withdrawal, with reasons, to the institution concerned.
+
+(3) This section does not limit the Authority's power to withdraw training scheme approval under [section 255(7)](#DLM186230).
+
+(4) The Authority may withdraw a training scheme approval at the written request of the institution concerned.
+
+<details><summary>Amendment history</summary>
+
+- Section 251B: inserted, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+<a id="DLM3983183"></a>
+
+#### 251C Lapse of training scheme approval
+
+(1) A training scheme approval granted to an institution lapses when—
+
+- (a) 12 months have passed since approval was granted and the institution has not during that time provided all or part of the training scheme to which the approval relates; or
+- (b) 12 months have passed since the institution last provided all or part of the training scheme to which the approval relates.
+
+(2) Despite subsection (1), the Authority may, if it considers that the circumstances so require, extend the time specified in subsection (1)(a) or (b).
+
+(3) The Authority must give written notice of the lapse of a training scheme approval to the institution concerned.
+
+<details><summary>Amendment history</summary>
+
+- Section 251C: inserted, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+### Consent to assess against standards
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+<a id="DLM186205"></a>
+
+#### 252 Consent to assess against standards
+
+(1) In this section, **institution** includes any institution, government training establishment, registered establishment, relevant school, industry training organisation, or other body.
+
+(2) An institution that proposes to assess its students against standards listed on the Directory of Assessment Standards must apply to the Authority for a grant of consent to assess against those standards.
+
+(3) The Authority may grant or refuse consent to assess against those standards.
+
+(4) The Authority may withdraw a consent, but only after complying with subsection (5).
+
+(5) Before the Authority withdraws a consent, it must—
+
+- (a) give written notice of its intentions to the institution; and
+- (b) give the institution a reasonable opportunity to respond to the notice; and
+- (c) consider any submissions made by the institution in response to the notice.
+
+(6) The Authority must give the institution written notice of its decision under subsection (4), and must give reasons for its decision.
+
+(7) Despite subsection (4), the Authority may withdraw a consent at the written request of the institution concerned.
+
+<details><summary>Amendment history</summary>
+
+- Section 252: substituted, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+<a id="DLM3983186"></a>
+
+#### 252A Conditions
+
+(1) Every consent to assess against standards is subject to the condition that the institution will at all times comply with the rules made under [section 253(1)(c)](#DLM186208) except to the extent that the Authority exempts the institution, by a condition on the approval, from compliance.
+
+(2) The Authority may impose conditions on a consent to assess against standards, and for that purpose [section 250A(2) to (5)](#DLM3983176) apply as if each reference to accreditation were a reference to a consent to assess against standards.
+
+<details><summary>Amendment history</summary>
+
+- Section 252A: inserted, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+<a id="DLM3983187"></a>
+
+#### 252B When a consent expires or ceases to have effect
+
+(1) A consent to assess against standards expires—
+
+- (a) when any training scheme approval or accreditation to which the consent relates is withdrawn, lapses, expires, or otherwise ceases to have effect:
+- (b) when the status of all standards to which the consent relates is discontinued on the Directory of Assessment Standards.
+
+(2) If the status of any standard to which the consent relates is discontinued on the Directory of Assessment Standards, the consent ceases to have effect in respect of that standard.
+
+<details><summary>Amendment history</summary>
+
+- Section 252B: inserted, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+### Rules
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+<a id="DLM186208"></a>
+
+#### 253 Rules
+
+(1) The Authority may make rules—
+
+- (a) prescribing the process for, and the information required in, an application for—
+  - (i) registration of a private training establishment:
+  - (ii) approval of a programme:
+  - (iii) approval of a training scheme:
+  - (iv) accreditation:
+  - (v) consent to assess against standards:
+  - (vi) approval as a standard-setting body:
+  - (vii) the listing of a qualification on the Qualifications Framework:
+  - (viii) the listing of a standard on the Directory of Assessment Standards:
+- (b) prescribing criteria that the Authority must apply when considering—
+  - (i) each class of application described in paragraph (a); and
+  - (ii) different kinds of application within each class:
+- (c) prescribing requirements that the applicant must meet in order to maintain the registration, approval, accreditation, or consent granted by the Authority:
+- (d) prescribing the amount of, or the method for determining, the annual registration fee required under [section 233C](#DLM3988827):
+- (e) prescribing the requirements for the protection of student fees that must be met by a private training establishment, any person to whom [section 234D](#DLM3983126) applies, any agent or person purporting to act as an agent for a student or private training establishment, and any independent trustee:
+- (f) prescribing matters relating to the general operation of the Qualifications Framework and the Directory of Assessment Standards:
+- (g) prescribing the quality assurance requirements that must be met by providers of adult and community education:
+- (h) providing for the review, amendment, removal, or alteration of the status of qualifications and standards, including their components (including where amendments to titles occur, consequential amendments to programmes of study or training titles, accreditations, and consents to assess against standards):
+- (i) providing any special requirements for NCEA and other secondary school qualifications or awards for the purposes of the Qualifications Framework:
+- (j) providing for the conduct of assessments and examinations relating to any qualifications or awards:
+- (k) prescribing the details for credits, cross credits, recognition of prior learning, and moderation:
+- (l) prescribing requirements for qualifications in respect of which the Authority is the qualifications developer:
+- (m) prescribing requirements relating to workplace training:
+- (n) providing for the following matters for the purposes of [section 236A](#DLM185759):
+  - (i) the kinds of enrolment and academic records that must be kept:
+  - (ii) the manner in which the records must be kept:
+  - (iii) the length of time for which the records must be kept:
+- (o) prescribing reporting requirements that institutions (within the meaning of [section 254(1)](#DLM186216)) must comply with in relation to the student's record of achievement that is maintained by the Qualifications Authority:
+- (p) for the purposes of rules made under paragraph (o), specifying the qualifications or standards for which institutions are required to report the credits gained by students undertaking or who have undertaken study or training towards those qualifications or standards:
+- (q) providing for any other matters contemplated by this Part or [Part 18](#DLM185734), necessary for their administration, or necessary for giving them full effect.
+
+(2) Without limiting any power to make rules under this section, restrictions on the use of standards may be included in any rules made under subsection (1)(b) that—
+
+- (a) prescribe criteria that the Authority must apply when considering applications for approval of a programme leading to a degree or postgraduate qualification:
+- (b) prescribe criteria that the Authority must apply when considering applications for the listing of a degree or postgraduate qualification on the Qualifications Framework:
+- (c) prescribe criteria that the Authority must apply when considering applications for the listing of a standard on the Directory of Assessment Standards that relates to any programme leading to a degree or postgraduate qualification.
+
+(3) Rules made under subsection (1)(n) may specify different requirements for different qualifications.
+
+(4) Before making rules under this section that apply to a class of institutions, the Authority must consult,—
+
+- (a) if the rules relate to universities, the Vice-Chancellors Committee; and
+- (b) if the rules relate to bodies that provide adult and community education, those bodies or a body that represents their interests; and
+- (c) if the rules relate to a class of institutions in respect of which there is a body whose function is to set up programme approval and moderation procedures, the representative bodies of those institutions, and any other bodies as the Authority considers appropriate.
+
+(5) Any proposed rules under this section must be approved by the board of the Authority and the Minister before being made, but, if the rules relate to any matter described in subsection (1)(j), the approval of the Minister is not required.
+
+(6) Any rules made under this section must be—
+
+- (a) published on an Internet site maintained by or on behalf of the Authority; and
+- (b) made available in printed form for purchase at a reasonable price on request by members of the public.
+
+(7) Any rules made under this section are regulations for the purposes of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md), but are not regulations for the purposes of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+
+<details><summary>Amendment history</summary>
+
+- Section 253: substituted, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+### Functions and powers of Authority in relation to universities
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+<a id="DLM3983190"></a>
+
+#### 253A Exercise of certain powers of Authority by Vice-Chancellors Committee
+
+(1) In this section, **the powers of the Authority** means the Authority's powers under [sections 249 to 251C](#DLM185986), [254A(2)(b)](#DLM186220), and [255](#DLM186230).
+
+(2) The powers of the Authority as far as they are applicable to universities may, subject to this section, be exercised by the Vice-Chancellors Committee in relation to universities. References to the Authority in the relevant sections must be read as references to the Vice-Chancellors Committee.
+
+(3) The Vice-Chancellors Committee in exercising the powers of the Authority must apply the relevant rules made under [section 253](#DLM186208).
+
+(4) The Vice-Chancellors Committee may charge fees to an institution for the grant of any approval or accreditation.
+
+(5) The Vice-Chancellors Committee may—
+
+- (a) list or arrange for the listing of university qualifications on the Qualifications Framework; and
+- (b) correct any errors or omissions in the listing of the qualification on the framework.
+
+(6) To avoid doubt, this section does not limit the Authority's power to delegate its functions or powers under the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
+
+1989 No 80 [s 260](#DLM186264)
+
+<details><summary>Amendment history</summary>
+
+- Section 253A: inserted, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+### Granting of awards
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+<a id="DLM3983193"></a>
+
+#### 253B Powers of Authority in granting of awards
+
+(1) A person may apply to the Authority for its consent—
+
+- (a) to grant an award that is described as a degree or the description of which includes the word bachelor, master, or doctor:
+- (b) to grant an award that is described as a post-graduate qualification, for example, a post-graduate certificate or diploma.
+
+(2) The Authority may, in accordance with this section, grant or refuse its consent.
+
+(3) The Authority must not consent to the granting of an award of a kind referred to in subsection (1) unless it is satisfied that the award recognises the completion of a programme of advanced learning that—
+
+- (a) is taught mainly by people engaged in research; and
+- (b) emphasises general principles and basic knowledge as the basis for self-directed work and learning.
+
+(4) The Authority must not withhold its consent to the use of any particular term or the granting of an award that, or whose name or description, includes any particular word, unless satisfied on reasonable grounds that it should do so.
+
+1989 No 80 [s 254](#DLM186216)
+
+<details><summary>Amendment history</summary>
+
+- Section 253B: inserted, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+### Use of certain terms in name of registered establishment
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+<a id="DLM3983195"></a>
+
+#### 253C Minister may consent to registered establishments using certain terms in their names
+
+(1) In this section, **institution** means a college of education, a polytechnic, a specialist college, a university, or a wananga.
+
+(2) A registered establishment may apply to the Minister for consent to use the term university, college of education, polytechnic, or institute of technology to describe a registered establishment that is not an institution.
+
+(3) Before deciding whether to grant consent under subsection (2), the Minister must—
+
+- (a) take into account the characteristics of institutions as described in [section 162(4)](#DLM183668); and
+- (b) receive advice on the application from the Authority; and
+- (c) be satisfied that consenting to the application is in the interests of the tertiary education system and the nation as a whole; and
+- (d) consult with the institutions, organisations representing institutions, and other relevant bodies that the Minister considers appropriate.
+
+(4) In deciding whether to grant consent under subsection (2) to the use of the term “institute of technology”, the relevant characteristics that the Minister must take into account are the characteristics of a polytechnic.
+
+(5) The Minister may audit any registered establishment that has been given consent to use one of the terms in subsection (2) for continuous compliance with the requirements for consent to use the term.
+
+(6) If the Minister is not satisfied that a registered establishment is continuing to comply with the requirements for consent to use the term for which consent has been given, the Minister may—
+
+- (a) withdraw the consent; or
+- (b) suspend the consent for a specified period, at the expiry of which the Minister must either lift the suspension or withdraw the consent.
+
+1989 No 80 [s 264A](#DLM186282)
+
+<details><summary>Amendment history</summary>
+
+- Section 253C: inserted, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+### Fees
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+<a id="DLM186216"></a>
+
+#### 254 Fees
+
+(1) In this section, **institution** includes any institution, government training establishment, registered establishment, relevant school, industry training organisation, or other body.
+
+(2) The Authority may—
+
+- (a) charge fees to any person or institution for any of the following:
+  - (i) programme approval:
+  - (ii) training scheme approval:
+  - (iii) accreditation:
+  - (iv) consent to assess against standards:
+  - (v) approval to list qualifications on the Qualifications Framework:
+  - (vi) approval to list standards on the Directory of Assessment Standards:
+  - (vii) registration of a private training establishment:
+  - (viii) approval to be a standard-setting body:
+  - (ix) consent to award a degree:
+  - (x) consent for the use by a registered establishment of certain terms in its name:
+  - (xi) reporting credits for the purposes of rules made under [section 253(1)(o) and (p)](#DLM186208):
+- (b) charge fees to any person or institution for any services provided by the Authority, including fees in relation to sitting for an examination conducted by the Authority, in relation to the making of any assessment by the Authority, or in relation to the granting to any person of an award certifying that the person had passed such an examination or been so assessed:
+- (c) charge fees to any person or institution for any quality assurance activities undertaken by the Authority.
+
+(3) A fee may not be charged under subsection (2)(b) to a person who is a student at a relevant school unless the Minister has consented to the charging of the fee.
+
+(4) All fees that are to be charged under subsection (2) must be—
+
+- (a) published on an Internet site maintained by or on behalf of the Authority; and
+- (b) made available in printed form for purchase at a reasonable price on request by members of the public.
+
+1989 No 80 [s 266](#DLM186288)
+
+<details><summary>Amendment history</summary>
+
+- Section 254: substituted, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+### Enforcement powers of Authority
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+<a id="DLM186220"></a>
+
+#### 254A Power to obtain information
+
+(1) In this section, **institution** includes any institution, government training establishment, registered establishment, relevant school, industry training organisation, or other body.
+
+(2) The chief executive or a person authorised by the chief executive may, subject to subsection (3),—
+
+- (a) by written notice to the Secretary, require the Secretary, within such period (being a reasonable period) as is specified in the notice, to supply to the Authority such information or documents relating to institutions, being information or documents in the possession of the Secretary, as are specified in the notice; and
+- (b) by written notice to the chief executive of an institution, require the chief executive, within such period (being a reasonable period) as is specified in the notice, to supply to the Authority such information or documents relating to the institution as are specified in the notice.
+
+(3) The powers conferred by subsection (2) may be exercised only where the obtaining of the information or documents is necessary for the purposes of the performance of the functions of the Authority.
+
+1989 No 80 [s 255](#DLM186230)
+
+<details><summary>Amendment history</summary>
+
+- Section 254A: substituted, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+<a id="DLM186222"></a>
+
+#### 254B Chief executive
+
+<details><summary>Amendment history</summary>
+
+- Section 254B: repealed, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM186224"></a>
+
+#### 254C Membership of Government Superannuation Fund
+
+<details><summary>Amendment history</summary>
+
+- Section 254C: repealed, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM186226"></a>
+
+#### 254D Employees transferring from other government employment
+
+<details><summary>Amendment history</summary>
+
+- Section 254D: repealed, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM186228"></a>
+
+#### 254E Taxation
+
+<details><summary>Amendment history</summary>
+
+- Section 254E: repealed, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM186230"></a>
+
+#### 255 Compliance notices
+
+(1) In this section, **institution** includes any institution, government training establishment, registered establishment, relevant school, industry training organisation, or other body.
+
+(2) The Authority may issue a compliance notice to an institution requiring the institution to do, or refrain from doing, a particular thing in relation to—
+
+- (a) the institution's registration as a registered establishment; or
+- (b) the institution's programme approvals, training scheme approvals, or accreditation; or
+- (c) any consent that the institution has to assess against standards; or
+- (d) any quality assurance conditions on workplace training; or
+- (e) any notice issued under [section 254A(2)(b)](#DLM186220).
+
+(3) Every compliance notice must be in writing and must—
+
+- (a) state the date on which it is issued; and
+- (b) state a time on or before which, or a period within which, the institution must comply with the notice; and
+- (c) state the consequences or possible consequences of non-compliance with the notice.
+
+(4) The Authority may publish any compliance notice, or a summary of a compliance notice, in a manner designed to give public notice of the compliance notice.
+
+(5) An institution that receives a compliance notice must comply with it within the time or during the period stated in the notice.
+
+(6) The Authority may, before the expiry of the time or period referred to in subsection (3)(b), extend that time or period, in which case the extended time or period is for all purposes the time or period within or during which the notice must be complied with.
+
+(7) If the institution does not comply with the compliance notice, the Authority may immediately,—
+
+- (a) if the notice related to the registration of a registered establishment, cancel the registration, or impose new conditions or amend or revoke any existing conditions on the registration; or
+- (b) if the notice related to a programme or training scheme approval, withdraw the approval, or impose new, or amend or revoke any existing, conditions on the approval; or
+- (c) if the notice related to an accreditation, withdraw the accreditation, or impose new conditions, or amend or revoke any existing conditions on the accreditation; or
+- (d) if the notice related to a consent to assess against standards, withdraw the consent, impose new conditions, or amend or revoke any existing conditions on the approval; or
+- (e) if the notice related to any quality assurance conditions on workplace training, withdraw the programme or training scheme approval to which the training relates, impose new conditions, or amend or revoke any existing conditions.
+
+(8) The Authority may not do any of the things specified in subsection (7) until the later of—
+
+- (a) 10 days from the date of issue of the notice; or
+- (b) the expiry of the time or period referred to in subsection (3)(b).
+
+(9) If the Authority withdraws programme approval it must also withdraw any consent to assess against standards or any accreditation in respect of the programme approval.
+
+(10) If the Authority withdraws any training scheme approval it must also withdraw any consent to assess against standards in respect of the training scheme approval.
+
+1989 No 80 [s 255A](#DLM186232)
+
+<details><summary>Amendment history</summary>
+
+- Section 255: substituted, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+<a id="DLM186232"></a>
+
+#### 255A Powers of entry and inspection
+
+(1) For the purpose of ensuring that a private training establishment (whether registered or not) and any agent of the establishment comply with the provisions of this Act, the rules, and any approval, consent, or other authorisation granted by the Authority, the chief executive may authorise any person to do, at any reasonable time, any 1 or more of the following things:
+
+- (a) enter and inspect any premises (other than a dwellinghouse) that are occupied by the private training establishment or its agent:
+- (b) require any person to produce documents or information under the control of the person:
+- (c) inspect, photocopy, print out, or copy any documents (whether held in electronic or paper form) produced under paragraph (b) or that the authorised person believes on reasonable grounds to belong to the establishment:
+- (d) remove any document referred to in paragraph (c), whether in its original form or as an electronic or paper copy:
+- (e) require any employee or member of the establishment to make or provide statements, in any form and manner that the authorised person specifies:
+- (f) inspect any education and training work and any related materials:
+- (g) meet and talk with any person.
+
+(2) A person authorised by the chief executive under subsection (1) must—
+
+- (a) provide evidence of his or her authorisation to the person in charge of the premises when the person first enters the premises, and at any later time, at the request of the person in charge; and
+- (b) give that person a list of all documents that have been removed (if any); and
+- (c) return any documents that have been removed unless to do so would prejudice any investigation.
+
+(3) An authorisation under subsection (1) must be in writing and contain—
+
+- (a) a reference to this section; and
+- (b) the full name of the person authorised; and
+- (c) a statement of the powers conferred on that person under this section.
+
+1989 No 80 [s 78A](#DLM179571)
+
+<details><summary>Amendment history</summary>
+
+- Section 255A: substituted, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+### Research
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+<a id="DLM186235"></a>
+
+#### 256 Research
+
+The Authority has power to carry out any research activities that it considers relevant to the performance of its functions.
+
+1989 No 80 [s 256](#DLM186235)
+
+<details><summary>Amendment history</summary>
+
+- Section 256: substituted, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+### Provisions relating to continuation, constitution, and operation of New Zealand Qualifications Authority
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+<a id="DLM3984105"></a>
+
+#### 256A Continuation of New Zealand Qualifications Authority
+
+(1) There continues to be a New Zealand Qualifications Authority, which is the same body as the body of that name existing immediately before the commencement of the [Education Amendment Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md).
+
+(2) The Authority is a Crown entity for the purposes of [section 7](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004.
+
+(3) The [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) applies to the Authority except to the extent that this Act expressly provides otherwise.
+
+(4) The members of the Authority are the board for the purposes of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
+
+1989 No 80 [s 248](#DLM185982)
+
+<details><summary>Amendment history</summary>
+
+- Section 256A: inserted, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+<a id="DLM3984106"></a>
+
+#### 256B Constitution
+
+(1) The Authority must consist of not fewer than 8 nor more than 10 members.
+
+(2) In appointing members, the Minister must consult such persons, authorities, and bodies as the Minister considers appropriate and must have regard to the interests of industry, the professions, and the authorities and bodies that are respectively responsible for providing compulsory and post-compulsory education.
+
+(3) Subsection (2) does not limit [section 29](../2004/115-crown-entities-act-2004.md#DLM329955) of the Crown Entities Act 2004.
+
+1989 No 80 [s 249](#DLM185986)
+
+<details><summary>Amendment history</summary>
+
+- Section 256B: inserted, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+<a id="DLM3984107"></a>
+
+#### 256C Chief executive
+
+The Authority must from time to time appoint a chief executive of the Authority, on terms and conditions agreed by the Authority and the person appointed in accordance with [section 117](../2004/115-crown-entities-act-2004.md#DLM330367) of the Crown Entities Act 2004.
+
+1989 No 80 [s 254B](#DLM186222)
+
+<details><summary>Amendment history</summary>
+
+- Section 256C: inserted, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+<a id="DLM3984108"></a>
+
+#### 256D Delegation by Authority
+
+(1) The Authority must not delegate the power to appoint a chief executive.
+
+(2) Subsection (1) applies despite [section 73](../2004/115-crown-entities-act-2004.md#DLM330308) of the Crown Entities Act 2004.
+
+(3) A delegation under [section 73](../2004/115-crown-entities-act-2004.md#DLM330308) of the Crown Entities Act 2004 to the chief executive, if there is no chief executive for the time being, or if the chief executive is absent from duty, continues to have effect as if made to the person for the time being acting in place of the chief executive.
+
+1989 No 80 [s 251](#DLM185997)
+
+<details><summary>Amendment history</summary>
+
+- Section 256D: inserted, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+<a id="DLM3984109"></a>
+
+#### 256E Membership of Government Superannuation Fund
+
+Employment in the service of the Authority is Government service within the meaning of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000).
+
+<details><summary>Amendment history</summary>
+
+- Section 256E: inserted, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+<a id="DLM3984110"></a>
+
+#### 256F Child care allowances
+
+A member may be paid any allowances in respect of child care that the Authority determines.
+
+<details><summary>Amendment history</summary>
+
+- Section 256F: inserted, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+<a id="DLM3984111"></a>
+
+#### 256G Taxation
+
+(1) The Authority is deemed to be the agent of the Crown in respect of its property and the performance of its functions and is entitled accordingly to all the privileges the Crown enjoys in respect of exemption from taxation and the payment of fees or charges, and from other obligations.
+
+(2) Subsection (1) does not exempt the Authority from—
+
+- (a) the payment of goods and services tax under the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034); or
+- (b) any obligation imposed by that Act.
+
+1989 No 80 [s 254E](#DLM186228)
+
+<details><summary>Amendment history</summary>
+
+- Section 256G: inserted, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+<a id="DLM186237"></a>
+
+#### 257 Entrance to universities
+
+<details><summary>Amendment history</summary>
+
+- Section 257: repealed, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM186239"></a>
+
+#### 258 Approval of courses
+
+<details><summary>Amendment history</summary>
+
+- Section 258: repealed, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM186250"></a>
+
+#### 258A Conditions on course approvals
+
+<details><summary>Amendment history</summary>
+
+- Section 258A: repealed, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM186252"></a>
+
+#### 259 Accreditation to provide approved courses
+
+<details><summary>Amendment history</summary>
+
+- Section 259: repealed, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM186262"></a>
+
+#### 259A Conditions on accreditation to provide approved courses
+
+<details><summary>Amendment history</summary>
+
+- Section 259A: repealed, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM186264"></a>
 
 #### 260 Exercise of certain powers of Authority
 
-(1) The powers of the Authority under [sections 255A](#DLM186232), [258](#DLM186239), [258A](#DLM186250), [259](#DLM186252), and [259A](#DLM186262) in so far as they apply in relation to universities are, subject to this section, exercisable by the Vice-Chancellors Committee in lieu of the Authority, and references in those sections to the Authority shall, in the application of those sections to universities, be read as references to that Committee.
-
-(2) Where there is a body established by institutions, or by a class of institutions, other than universities for the purpose, or for purposes that include the purpose, of exercising the powers of the Authority under [sections 255A](#DLM186232), [258](#DLM186239), [258A](#DLM186250), [259](#DLM186252), and [259A](#DLM186262),—
-
-- (a) the Authority may by writing delegate to that body the powers of the Authority under [sections 255A](#DLM186232), [258](#DLM186239), [258A](#DLM186250), [259](#DLM186252), and [259A](#DLM186262) in relation to those institutions or institutions of that class, as the case may be; and
-- (b) while the delegation is in force, references in [sections 255A](#DLM186232), [258](#DLM186239), [258A](#DLM186250), [259](#DLM186252), and [259A](#DLM186262) to the Authority shall, in the application of those sections to the institutions or class of institutions to which the delegation relates, be read as references to that body.
-
-(3) A body exercising powers pursuant to subsection (1) or subsection (2) shall, in exercising those powers, apply the criteria established by the Authority under paragraphs (d) and (e) of [section 253(1)](#DLM186208).
-
-(4) If the Authority is of the opinion on reasonable grounds that a body exercising powers pursuant to subsection (1) or subsection (2) may not be applying the criteria referred to in subsection (3), the Authority may give written notice to the body—
-
-- (a) stating that it is of that opinion; and
-- (b) setting out the reasons why the Authority is of that opinion; and
-- (c) giving the body a reasonable opportunity to consult the Authority as to the way in which the powers have been exercised by the body,—
-
-and shall consider any views expressed by the body.
-
-(5) If, after it has complied with subsection (4) in respect of a body, the Authority is satisfied that the body is not applying the criteria referred to in subsection (3), the Authority may give a written direction to the body to apply those criteria.
-
-(6) If, after the Authority has given a direction to a body under subsection (5), the Authority is satisfied that the body has failed to comply with the direction, the Authority shall submit a written report on the matter to the Minister.
-
-(7) The Minister shall lay the report before the House of Representatives as soon as practicable after the report is received by the Minister.
-
-(8) If, in the case of a report relating to a body other than the Vice-Chancellors Committee, the Authority is satisfied after the end of a reasonable period after the report is laid before the House of Representatives that the body is still not complying with the direction given to it under subsection (5), the Authority may, by notice in writing to the body, revoke the delegation given to the body under subsection (2).
-
-(9) A delegation under subsection (2) continues in force unless and until it is revoked under subsection (8).
-
-(10) A delegation under subsection (2) to a body that is not a corporation is a delegation to the persons from time to time constituting the body.
-
-(11) The Vice-Chancellors Committee or a body to which powers are delegated under subsection (2) may charge fees to an institution for the grant of any approval or accreditation.
-
 <details><summary>Amendment history</summary>
 
-- Section 260: added, on 23 July 1990, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
-- Section 260(1): amended, on 1 January 2003, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-- Section 260(2): amended, on 1 January 2003, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-- Section 260(2)(a): amended, on 1 January 2003, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-- Section 260(2)(b): amended, on 1 January 2003, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 260: repealed, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM186267"></a>
 
 #### 261 Only accredited institutions to provide approved courses
 
-An institution (as defined in [section 259(1A)](#DLM186252)) does not have power to provide an approved course of study or training unless the institution is accredited to provide that course.
-
 <details><summary>Amendment history</summary>
 
-- Section 261: added, on 23 July 1990, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
-- Section 261 heading: amended, on 25 October 2001, by [section 82(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 261: amended, on 25 October 2001, by [section 82(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+- Section 261: repealed, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM186271"></a>
 
 #### 262 Notice
 
-(1) The Authority, the Vice-Chancellors Committee, or a body to which powers have been delegated by the Authority under [section 260(2)](#DLM186264), as the case requires, shall give to an institution or private training establishment written notice of the grant, refusal or withdrawal of approval of a course of study or training provided or to be provided at the institution or establishment, or of accreditation of the institution or establishment to provide an approved course of study or training, as soon as practicable after the decision to grant, refuse, or withdraw the approval or accreditation is made.
-
-(2) A notice of the refusal or withdrawal of approval or accreditation shall set out the reasons for the refusal or withdrawal.
-
 <details><summary>Amendment history</summary>
 
-- Section 262: added, on 23 July 1990, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 262: repealed, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM186273"></a>
 
 #### 263 Awards for approved nationally recognised courses
 
-When an institution (as defined in [section 259(1A)](#DLM186252)) provides an approved nationally recognised course that the institution is accredited to provide, the institution, or the Authority, may, subject to this Act, grant an award to a person who has completed the course stating that the course was an approved nationally recognised course.
-
 <details><summary>Amendment history</summary>
 
-- Section 263: added, on 23 July 1990, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
-- Section 263: amended, on 25 October 2001, by [section 82(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+- Section 263: repealed, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM186277"></a>
 
 #### 264 Applications for consents by Authority
 
-(1) A person may apply to the Authority for its consent—
-
-- (a) *\[Repealed\]*
-- (b) to grant an award that is described as a degree or the description of which includes the word bachelor, master or doctor.
-
-(2) Subject to [section 254](#DLM186216), the Authority may grant or refuse its consent.
-
-(3) *\[Repealed\]*
-
 <details><summary>Amendment history</summary>
 
-- Section 264: added, on 23 July 1990, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
-- Section 264(1)(a): repealed, on 25 October 2001, by [section 55(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 264(2): amended, on 25 October 2001, by [section 55(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 264(3): repealed, on 25 October 2001, by [section 55(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+- Section 264: repealed, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM186282"></a>
 
 #### 264A Minister may consent to registered establishments using certain terms in their names
 
-(1) A registered establishment may apply to the Minister for consent to use the term university, college of education, polytechnic, or institute of technology to describe a registered establishment that is not an institution.
-
-(2) Before deciding whether to give consent under subsection (1), the Minister must—
-
-- (a) take into account the characteristics of institutions as described in [section 162(4)](#DLM183668); and
-- (b) receive advice on the application from the Authority; and
-- (ba) be satisfied that consenting to the application is in the interests of the tertiary education system and the nation as a whole; and
-- (c) consult with the institutions, organisations representing institutions, and other relevant bodies that the Minister considers appropriate.
-
-(3) In deciding whether to give consent under subsection (1) to the use of the term institute of technology, the relevant characteristics that the Minister must take into account are the characteristics of a polytechnic.
-
-(4) The Minister may audit any registered establishment that has been given consent to use one of the terms in subsection (1) for continuous compliance with the requirements for consent to use the term.
-
-(5) If the Minister is not satisfied that a registered establishment is continuing to comply with the requirements for consent to use the term for which consent has been given, the Minister may—
-
-- (a) withdraw the consent; or
-- (b) suspend the consent for a specified period, at the expiry of which the Minster must either lift the suspension or withdraw the consent.
-
 <details><summary>Amendment history</summary>
 
-- Section 264A: inserted, on 25 October 2001, by [section 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 264A(2)(ba): inserted, on 1 January 2003, by [section 40(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-- Section 264A(4): added, on 1 January 2003, by [section 40(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-- Section 264A(5): added, on 1 January 2003, by [section 40(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 264A: repealed, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM186286"></a>
 
 #### 265 Examination and assessment
 
-(1) The Authority may, in accordance with such rules and procedures as it considers appropriate, set and conduct such examinations, and make such assessments, as it considers necessary for the performance of its functions.
-
-(2) For the purposes of such examinations and assessments, the Authority may make regulations, give directions and approve examiners, assessors and moderators, and may grant awards to persons who reach such standards in the examinations or assessments as are set by the Authority.
-
-(3) Until 1 February 1991, any examinations that the Authority sets and conducts under this section shall be set and conducted, and any assessments that the Authority makes under this section shall be made, in accordance with the rules and procedures applicable immediately before the commencement of this section.
-
-(4) Nothing in this Act permits the Authority, without the consent of the chief executive of the institution concerned, to set or conduct any examination, or make any assessment, in respect of the performance by any student in a course of study or training at an institution.
-
 <details><summary>Amendment history</summary>
 
-- Section 265: added, on 23 July 1990, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 265: repealed, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM186288"></a>
 
 #### 266 Fees
 
-(1) The Authority may—
-
-- (a) charge fees to an institution (as defined in [section 258(1A)](#DLM186239) or [section 259(1A)](#DLM186252), as appropriate) for the grant of any approval or accreditation; and
-- (b) charge fees to any person for any services provided by the Authority, including fees in relation to sitting for an examination conducted by the Authority, in relation to the making of any assessment by the Authority or in relation to the granting to any person of an award certifying that the person had passed such an examination or been so assessed.
-
-(2) A fee may not be charged under subsection (1)(b) to a person who is a student at a relevant school unless the Minister has consented to the charging of the fee.
-
 <details><summary>Amendment history</summary>
 
-- Section 266: added, on 23 July 1990, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
-- Section 266(1)(a): amended, on 25 October 2001, by [section 82(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 266(2): amended, on 20 May 2010, by [section 60](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
+- Section 266: repealed, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM186291"></a>
 
 #### 267 Saving of certain statutes, etc, of University of New Zealand
 
-All statutes, regulations, rulings, decisions, and other acts of authority of the Senate of the University of New Zealand or any committee or board of that Senate or University, or of the Chancellor, Vice-Chancellor or any officer of that University, so far as they relate to the University Entrance Examination and were in force immediately before the commencement of this section by virtue of section 45 of the Universities Act 1961, continue in force except so far as they are repealed, replaced, or amended by any enactment or by regulations, rulings, decisions, or other acts of authority of the Qualifications Authority or of the Council of any university under powers conferred by this Act or any other enactment.
-
 <details><summary>Amendment history</summary>
 
-- Section 267: added, on 23 July 1990, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 267: repealed, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM186293"></a>
 
 #### 268 Powers of Minister
 
-(1) In the performance of its functions under this Part, the Authority shall not establish any policy in relation to the systems of evaluation, assessment, or certification of the ability or achievement of students at relevant schools unless the Minister has approved that policy in writing.
-
-(2) [Section 103](../2004/115-crown-entities-act-2004.md#DLM330351) of the Crown Entities Act 2004 applies in the performance of the Authority's functions under this Part.
-
-(3) *\[Repealed\]*
-
 <details><summary>Amendment history</summary>
 
-- Section 268: added, on 23 July 1990, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
-- Section 268(1): amended, on 20 May 2010, by [section 61](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
-- Section 268(2): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 268(3): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 268: repealed, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
 
+*\[Repealed\]*
+
 <a id="DLM186297"></a>
 
-## Part 21 Skill New Zealand
+## Part 21 Education New Zealand
 
 <details><summary>Amendment history</summary>
 
-- Part 21: repealed, on 1 January 2003, by [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Part 21: substituted, on 30 August 2011, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
 
 <a id="DLM186401"></a>
 
-#### 269 Interpretation
+#### 269 Education New Zealand established
+
+(1) An organisation called Education New Zealand is established.
+
+(2) Education New Zealand is a Crown entity for the purposes of [section 7](../1985/141-goods-and-services-tax-act-1985.md#DLM81034) of the Crown Entities Act 2004.
+
+(3) The [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) applies to Education New Zealand except to the extent that this Act expressly provides otherwise.
 
 <details><summary>Amendment history</summary>
 
-- Section 269: repealed, on 1 January 2003, by [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 269: substituted, on 30 August 2011, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
 
-*\[Repealed\]*
+<a id="DLM3984112"></a>
+
+#### 269A Interpretation
+
+In this Part, unless the context otherwise requires, **board** means the board of Education New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Section 269A: inserted, on 30 August 2011, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
 
 <a id="DLM186406"></a>
 
-#### 270 Agency continued for purposes of this Part
+#### 270 Functions
+
+(1) In performing its functions under this Act or any other enactment, Education New Zealand must give effect to the Government’s policy on international education.
+
+(2) The functions of Education New Zealand are—
+
+- (a) to deliver strategies, programmes, and activities for promoting, together with providers and other government agencies, New Zealand education overseas; and
+- (b) to promote New Zealand as an educational destination for international students; and
+- (c) to promote the provision of New Zealand education and training services overseas; and
+- (d) to manage, in collaboration with other government agencies, activities undertaken by representatives appointed to act on behalf of the New Zealand Government in relation to international education; and
+- (e) to carry out research on international education markets and marketing strategies; and
+- (f) to administer any international programmes or activities that are consistent with the Government's policy on international education; and
+- (g) to provide information, advice, and assistance to providers on strategies to promote industry co-ordination and professional development; and
+- (h) to provide information to international students about living and studying in New Zealand; and
+- (i) to work with other agencies to ensure that international students are adequately supported while living and studying in New Zealand; and
+- (j) to foster collaborative networks with former international students; and
+- (k) to perform any other function directed by the Minister under subsection (3).
+
+(3) The Minister may direct Education New Zealand to perform any function that the Minister considers consistent with the Government’s policy on international education.
+
+(4) In this section, **providers** means any organisation that provides education, training, or education-related services.
 
 <details><summary>Amendment history</summary>
 
-- Section 270: repealed, on 1 January 2003, by [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 270: substituted, on 30 August 2011, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
-
-*\[Repealed\]*
 
 <a id="DLM186411"></a>
 
-#### 271 Function of Agency
+#### 271 International education strategy
+
+(1) The Minister may, from time to time, issue an international education strategy that sets out—
+
+- (a) the Government's long-term strategic direction for international education; and
+- (b) the Government's current and medium-term priorities for international education.
+
+(2) Before issuing the Government's international education strategy, the Minister must consult with organisations or people that, in the Minister's opinion, have a substantial interest in international education and ought to be consulted.
 
 <details><summary>Amendment history</summary>
 
-- Section 271: repealed, on 1 January 2003, by [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 271: substituted, on 30 August 2011, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
-
-*\[Repealed\]*
 
 <a id="DLM186416"></a>
 
-#### 272 Continuation of Board
+#### 272 Membership of board of Education New Zealand
+
+(1) The board of Education New Zealand consists of at least 5 members and no more than 7 members appointed by the Minister under [section 28](../2004/115-crown-entities-act-2004.md#DLM329954) of the Crown Entities Act 2004.
+
+(2) Before appointing any member to the board, the Minister must consult with—
+
+- (a) the bodies that represent the organisations involved in the provision of international education; and
+- (b) any organisations or people that, in the Minister's opinion, have a substantial interest in the board's operations.
 
 <details><summary>Amendment history</summary>
 
-- Section 272: repealed, on 1 January 2003, by [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 272: substituted, on 30 August 2011, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
 
-*\[Repealed\]*
+<a id="DLM3984115"></a>
+
+#### 272A Special advisers to the board
+
+(1) The Minister may appoint as special advisers to the board—
+
+- (a) the Secretary for Education; and
+- (b) the chief executive of the department responsible for the administration of the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300); and
+- (c) any other person as the Minister determines.
+
+(2) The function of a special adviser is to assist the board to align its strategies and activities with government policy.
+
+(3) A special adviser may attend any meeting of the board or any board committees but may not vote.
+
+(4) The board (including any board committee) must give the special advisers sufficient notice of its meetings and copies of all documents and materials to be considered at each meeting.
+
+(5) A special adviser may delegate to any person his or her functions and powers conferred by this section, and the delegate may exercise those functions and powers in the same manner and with the same effect as if they had been conferred directly by this section and not by delegation.
+
+(6) Every person purporting to act under a delegation under subsection (5) is, in the absence of proof to the contrary, presumed to be acting in accordance with the terms of the delegation.
+
+<details><summary>Amendment history</summary>
+
+- Section 272A: inserted, on 30 August 2011, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+<a id="DLM3984116"></a>
+
+#### 272B International education stakeholder advisory committee
+
+(1) The Minister may establish a stakeholder advisory committee to provide expert advice to the board on matters relating to the exercise of its functions.
+
+(2) The board must consider any advice it receives from the committee.
+
+(3) The members of the committee must be appointed by the Minister, on terms and conditions that the Minister determines, by written notice to each member.
+
+(4) When appointing members of the committee, the Minister must ensure, as far as practicable, that—
+
+- (a) the committee's membership is broadly representative of the international education industry; and
+- (b) the members collectively have sufficient experience and knowledge of the international education industry to give appropriate advice to the board.
+
+(5) The Minister may give terms of reference on the topics or subject areas on which the committee may advise the board.
+
+(6) The committee must comply with any terms of reference given by the Minister.
+
+(7) The committee may determine its own procedure.
+
+<details><summary>Amendment history</summary>
+
+- Section 272B: inserted, on 30 August 2011, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
 
 <a id="DLM186421"></a>
 
-#### 273 Charter of Agency
+#### 273 Chief executive
+
+(1) The board—
+
+- (a) must appoint a chief executive of Education New Zealand; and
+- (b) must act independently when appointing the chief executive; and
+- (c) may not delegate its duty under paragraph (a).
+
+(2) The chief executive must not be a member of the board.
 
 <details><summary>Amendment history</summary>
 
-- Section 273: repealed, on 25 June 1993, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/51-education-amendment-act-1993.md) of the Education Amendment Act 1993 (1993 No 51).
+- Section 273: substituted, on 30 August 2011, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
-
-*\[Repealed\]*
 
 <a id="DLM186424"></a>
 
-#### 273A Minister may require Board to negotiate document of accountability
+#### 273A Responsibilities of chief executive
+
+The chief executive is responsible for—
+
+- (a) the effective and efficient management and administration of Education New Zealand; and
+- (b) the achievement of outcomes identified in the statement of intent of Education New Zealand.
 
 <details><summary>Amendment history</summary>
 
-- Section 273A: repealed, on 1 January 2003, by [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 273A: substituted, on 30 August 2011, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
-
-*\[Repealed\]*
 
 <a id="DLM186427"></a>
 
-#### 273B Minister may prepare document where no agreement reached
+#### 273B Superannuation
+
+(1) Any person who, immediately before becoming an employee of Education New Zealand, is a contributor to the Government Superannuation Fund under [Part 2](../1956/47-superannuation-act-1956.md#DLM446395) or [2A](../1956/47-superannuation-act-1956.md#DLM446842) of the Government Superannuation Fund Act 1956 is deemed, for the purpose of that Act, to be employed in the Government service so long as he or she continues to be an employee of Education New Zealand.
+
+(2) The [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) applies to the person in all respects as if the person's service as an employee of Education New Zealand were Government service.
+
+(3) Subsection (1) does not entitle a person to become a contributor to the Government Superannuation Fund if the person has ceased to be a contributor.
+
+(4) For the purpose of applying the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), the chief executive of Education New Zealand is the controlling authority.
 
 <details><summary>Amendment history</summary>
 
-- Section 273B: repealed, on 1 January 2003, by [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 273B: substituted, on 30 August 2011, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
-
-*\[Repealed\]*
 
 <a id="DLM186430"></a>
 
@@ -16221,15 +17478,68 @@ All statutes, regulations, rulings, decisions, and other acts of authority of th
 
 <a id="DLM186451"></a>
 
-#### 274 Communication of government policy to the Board
+#### 274 Application of Part 2 of Commerce Act 1986
+
+(1) For the purposes of [section 43](../1986/5-commerce-act-1986.md#DLM88405) of the Commerce Act 1986, the Governor-General may, by Order in Council, specifically authorise any act, matter, or thing, or kind of act, matter or thing, to be done or omitted to be done by Education New Zealand.
+
+(2) [Part 2](../1986/5-commerce-act-1986.md#DLM88261) of the Commerce Act 1986 does not apply to any act, matter, or thing, or kind of act, matter, or thing that is specifically authorised under subsection (1).
 
 <details><summary>Amendment history</summary>
 
-- Section 274: repealed, on 25 June 1993, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/51-education-amendment-act-1993.md) of the Education Amendment Act 1993 (1993 No 51).
+- Section 274: substituted, on 30 August 2011, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
 
-*\[Repealed\]*
+<a id="DLM3984117"></a>
+
+#### 274A Transfer of Ministry employees to Education New Zealand
+
+(1) The chief executive of the Ministry of Education must identify the employees of the Ministry—
+
+- (a) whose duties are overall more closely connected with the functions of Education New Zealand than with the Ministry; and
+- (b) whose positions will, as a result of the establishment of Education New Zealand, cease to exist within the Ministry.
+
+(2) An employee who is identified under subsection (1) must be offered equivalent employment by Education New Zealand, being employment that is—
+
+- (a) in substantially the same position; and
+- (b) in the same general locality; and
+- (c) on terms and conditions that are no less favourable than those applying to the employee immediately before the date the offer of employment is made to that employee; and
+- (d) on terms that treat the period of service with the Ministry of Education (and every other period of service recognised by the Ministry of Education as continuous service) as if it were continuous service with Education New Zealand.
+
+(3) The employee is not entitled to receive any payment or other benefit on the ground that the position held by the person in the Ministry of Education has ceased to exist if—
+
+- (a) the employee’s position ceases to exist because the duties of the position are more closely connected with the functions of Education New Zealand; and
+- (b) the employee is offered employment in an equivalent position in Education New Zealand (whether or not the employee accepts the offer).
+
+(4) This section overrides any provision to the contrary in [Part 6A](../2000/24-employment-relations-act-2000.md#DLM59172) of the Employment Relations Act 2000.
+
+<details><summary>Amendment history</summary>
+
+- Section 274A: inserted, on 30 August 2011, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+<a id="DLM3984118"></a>
+
+#### 274B No compensation for technical redundancy of employees of Education New Zealand Trust
+
+(1) An employee of Education New Zealand Trust is not entitled to receive any payment or other benefit on the ground that the position held by the person in the Trust has ceased to exist if the employee's position ceases to exist because the duties of the position are more closely connected with the functions of Education New Zealand, and—
+
+- (a) the employee is offered employment in an equivalent position in Education New Zealand (whether or not the employee accepts the offer); or
+- (b) the employee is offered and accepts employment in Education New Zealand.
+
+(2) In subsection (1)(a), **employment in an equivalent position** means employment that is—
+
+- (a) in substantially the same position; and
+- (b) in the same general locality; and
+- (c) on terms and conditions that are no less favourable than those applying to the employee immediately before the date the offer of employment is made to that employee; and
+- (d) on terms that treat the period of service with Education New Zealand Trust (and every other period of service recognised by Education New Zealand Trust as continuous service) as if it were continuous service with Education New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Section 274B: inserted, on 30 August 2011, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
 
 <a id="DLM186454"></a>
 
@@ -16269,12 +17579,11 @@ All statutes, regulations, rulings, decisions, and other acts of authority of th
 
 <a id="DLM186466"></a>
 
-## Part 22 Career Services
+## Part 22 Careers New Zealand
 
 <details><summary>Amendment history</summary>
 
-- Part 22: added, on 23 July 1990, by [section 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
-- Part 22 heading: substituted, on 1 August 2000, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/117-education-change-of-name-of-education-entities-order-2000.md) of the Education (Change of Name of Education Entities) Order 2000 (SR 2000/117).
+- Part 22 heading: substituted, on 30 August 2011, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
 
@@ -16301,9 +17610,9 @@ In this Part and [Schedule 17](#DLM188313), unless the context otherwise require
 
 <a id="DLM186484"></a>
 
-#### 279 Career Services is service for purposes of this Part
+#### 279 Careers New Zealand is service for purposes of this Part
 
-(1) There is to continue to be a Service for the purposes of this Part and the Service is to be known as Career Services.
+(1) There is to continue to be a Service for the purposes of this Part and the Service is to be known as Careers New Zealand.
 
 (2) The Service is a Crown entity for the purposes of [section 7](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004.
 
@@ -16313,18 +17622,20 @@ In this Part and [Schedule 17](#DLM188313), unless the context otherwise require
 
 (5) *\[Repealed\]*
 
-(6) The Service is the same body as the Service that existed under this section immediately before the commencement of [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998.
+(6) The Service is the same body as the Service that existed under this section immediately before the commencement of [sections 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) and [41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011.
 
 <details><summary>Amendment history</summary>
 
 - Section 279: substituted, on 19 December 1998, by [section 49(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
 - Section 279 heading: substituted, on 1 January 2008, by [section 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 279 heading: amended, on 30 August 2011, by [section 41(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 279(1): amended, on 30 August 2011, by [section 41(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 279(1): amended, on 1 January 2008, by [section 37(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 - Section 279(2): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 279(3): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 279(4): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 279(5): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 279(6): substituted, on 1 January 2008, by [section 37(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 279(6): substituted, on 30 August 2011, by [section 41(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
 
@@ -16772,79 +18083,218 @@ A delegation to the member who is the general manager continues to have effect,�
 
 <a id="DLM186686"></a>
 
-#### 292 Offences
+#### 292 Offences relating to use of certain terms
 
-(1) A person connected with a body shall not falsely represent, either expressly or by implication, that the body is a registered establishment.
+(1) A person commits an offence who—
 
-(2) A person connected with a body that provides a course of study or training shall not—
-
-- (a) falsely represent, either expressly or by implication, that that course is an approved course of study or training; or
-- (b) describe that course as a nationally recognised course, or in any other way that implies that that course is a nationally recognised course, unless that course is an approved nationally recognised course.
-
-(3) A person connected with a body that provides a course of study or training shall not falsely represent, either expressly or by implication, that the body is accredited to provide that course.
-
-(4) A person must not—
-
-- (a) use the term university to describe an educational establishment or facility unless the educational establishment and facility—
+- (a) uses the term university to describe an educational establishment or facility unless the educational establishment and facility—
   - (i) is a university; or
-  - (ii) is a registered establishment that has the Minister's permission under [section 264A](#DLM186282) to use the term; or
+  - (ii) is a registered establishment that has the Minister's consent under [section 253C](#DLM3983195) to use the term; or
   - (iii) was a university but, despite being incorporated under [section 164(4)](#DLM183677) into another institution, retains the characteristics of a university as set out in [section 162(4)(a) and (b)(iii)](#DLM183668):
-- (b) use the term college of education to describe an educational establishment or facility unless the educational establishment or facility—
+- (b) uses the term college of education to describe an educational establishment or facility unless the educational establishment or facility—
   - (i) is a college of education; or
-  - (ii) is a registered establishment and the Minister has consented under [section 264A](#DLM186282) to the establishment using the term; or
+  - (ii) is a registered establishment that has the Minister's consent under [section 253C](#DLM3983195) to use the term; or
   - (iii) was a college of education but, despite being incorporated under [section 164(4)](#DLM183677) into another institution, retains the characteristics of a college of education as set out in [section 162(4)(b)(i)](#DLM183668):
-- (c) use the term polytechnic to describe an educational establishment or facility unless the educational establishment or facility—
+- (c) uses the term polytechnic to describe an educational establishment or facility unless the educational establishment or facility—
   - (i) is a polytechnic or institute of technology; or
-  - (ii) is a registered establishment that has the Minister's permission under [section 264A](#DLM186282) to use the term; or
+  - (ii) is a registered establishment that has the Minister's consent under [section 253C](#DLM3983195) to use the term; or
   - (iii) was a polytechnic or institute of technology but, despite being incorporated under [section 164(4)](#DLM183677) into another institution, retains the characteristics of a polytechnic as set out in [section 162(4)(b)(ii)](#DLM183668):
-- (d) use the term institute of technology to describe an educational establishment or facility unless the educational establishment or facility—
+- (d) uses the term institute of technology to describe an educational establishment or facility unless the educational establishment or facility—
   - (i) is an institute of technology or a polytechnic; or
-  - (ii) is a registered establishment that has the Minister's permission under [section 264A](#DLM186282) to use the term; or
+  - (ii) is a registered establishment that has the Minister's permission under [section 253C](#DLM3983195) to use the term; or
   - (iii) was an institute of technology or a polytechnic but, despite being incorporated under [section 164(4)](#DLM183677) into another institution, retains the characteristics of a polytechnic as set out in [section 162(4)(b)(ii)](#DLM183668).
 
-(5) A person (other than a university) must not grant or purport to grant an award that is described as a degree, or the description of which includes the word bachelor, master, or doctor, unless—
+(2) A person (other than a university) commits an offence who grants or purports to grant an award that is described as a degree, or the description of which includes the word bachelor, master, doctor, or postgraduate, unless—
 
-- (a) the person has the consent of the Qualifications Authority or body subject to a delegation under [section 254(5)](#DLM186216); or
+- (a) the person has the consent of the Qualifications Authority; or
 - (b) as provided by [section 192(11)](#DLM184176).
 
-(6) Except with the consent of the Qualifications Authority, a person shall not grant or purport to grant an award—
+(3) A person commits an offence who, without the consent of the Qualifications Authority, grants or purports to grant an award which, or the name or description of which, includes the word national or the words New Zealand.
 
-- (a) which, or the name or description of which, includes the word national or the words New Zealand; and
-- (b) the setting, or the oversight of the setting, of the standard of which is a function of that Authority.
+(4) A person who commits an offence against this section is liable on summary conviction to a fine not exceeding $10,000.
 
-(7) Where a person connected with a body contravenes subsection (1) or subsection (2) or subsection (3), the person commits an offence and,—
-
-- (a) if the body is an institution and the council of the institution is proved to have authorised, or to have negligently failed to prevent, the making of the relevant false representation, the institution also commits an offence; or
-- (b) if the body is not an institution and the body, or the governing body of the body, is proved to have authorised, or to have negligently failed to prevent, the making of the relevant false representation,—
-  - (i) where the body, or the governing body of the body, is a body corporate, the body corporate also commits an offence; or
-  - (ii) in any other case, each of the members of the body, or of the governing body of the body, as the case may be, also commits an offence.
-
-(8) Where a person contravenes any of subsections (4), (5), or (6), that person commits an offence.
-
-(9) Where the council of an institution contravenes [section 224(7)](#DLM185116), the institution commits an offence.
-
-(10) Where a person contravenes [section 232(1)](#DLM185736) or [section 233](#DLM185739)—
-
-- (a) if the private training establishment, or its governing body, is a body corporate, the person and the body corporate; or
-- (b) otherwise, the person and the members of the governing body of the establishment,—
-
-each commit an offence.
-
-(11) A person who commits an offence against this section is liable, on summary conviction, to a fine not exceeding $10,000.
-
-(12) Where a person has engaged, is engaging, or proposes to engage, in conduct in contravention of [section 224(7)](#DLM185116) or [section 232(1)](#DLM185736) or [section 233](#DLM185739) or this section, the High Court may, on application by the Qualifications Authority, grant an injunction or make some other appropriate order, on such terms as the High Court considers appropriate, restraining the person from engaging in that conduct or for the purpose of ensuring that the person does not engage in that conduct.
-
-(13) A reference in this section to a **person connected with a body** is a reference to—
-
-- (a) a person concerned in the management or administration of the body; or
-- (b) a person employed by, or by the governing body or chief executive of, the body.
+1989 No 80 [s 292](#DLM186686)
 
 <details><summary>Amendment history</summary>
 
-- Section 292: added, on 23 July 1990, by [section 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
-- Section 292(4): substituted, on 1 January 2003, by [section 46(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-- Section 292(5): substituted, on 1 January 2003, by [section 46(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-- Section 292(8): amended, on 1 January 2003, by [section 46(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 292: substituted, on 30 August 2011, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+<a id="DLM3988800"></a>
+
+#### 292A Offences relating to false representations
+
+(1) A person commits an offence who falsely represents, expressly or by implication, that—
+
+- (a) a qualification is listed on the Qualifications Framework; or
+- (b) a programme is an approved programme; or
+- (c) a training scheme is an approved training scheme; or
+- (d) a body is a registered establishment; or
+- (e) a programme or training scheme provided by a body—
+  - (i) is an approved programme or training scheme; or
+  - (ii) leads to a qualification listed on the Qualifications Framework; or
+- (f) a body has accreditation to provide an approved programme or training scheme; or
+- (g) a body is providing or purports to provide an approved training scheme; or
+- (h) a body is providing or purports to provide an approved programme; or
+- (i) a body has consent to assess against standards; or
+- (j) a standard is on the Directory of Assessment Standards; or
+- (k) the person is an agent of an institution (as that term is defined in [section 249(1)](#DLM185986)) when the person is not.
+
+(2) A person who commits an offence against this section is liable on summary conviction to a fine not exceeding $10,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 292A: inserted, on 30 August 2011, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+<a id="DLM3988801"></a>
+
+#### 292B Liability of body corporate and directors in respect of false representations
+
+(1) If, in proceedings in respect of conduct engaged in by a body corporate, being conduct in relation to which [section 292A(1)](#DLM3988800) applies, it is necessary to establish the state of mind of the body corporate, it is sufficient to show that a director, an employee, or an agent of the body corporate, acting within the scope of that person's actual or apparent authority, had that state of mind.
+
+(2) For the purpose of [section 292A](#DLM3988800), any conduct engaged in on behalf of a body corporate—
+
+- (a) by a director, an employee, or an agent of the body corporate, acting within the scope of that person's actual or apparent authority; or
+- (b) by any other person at the direction or with the consent or agreement (whether express or implied) of a director, an employee, or an agent of the body corporate, given within the scope of the actual or apparent authority of the director, employee or agent,—
+
+is deemed to have been engaged in also by the body corporate.
+
+(3) If a body corporate is convicted of an offence under [section 292A(1)](#DLM3988800), any director of the body corporate, and, if the body corporate is a private training establishment, any governing member of the establishment, is to be treated as having committed the same offence, if—
+
+- (a) the director or governing member approved of the act that constituted the offence; or
+- (b) the director or governing member knew the offence was to be or was being committed and failed to take all reasonable steps to prevent it.
+
+(4) A reference in this section to the state of mind of a person includes a reference to the knowledge, intention, opinion, belief or purpose of the person and the person's reasons for that intention, opinion, belief, or purpose.
+
+(5) In this section, **governing member** has the meaning given to it in [section 232](#DLM185736).
+
+1986 No 121 [s 45(1), (2), (5)](#DLM178743)
+
+<details><summary>Amendment history</summary>
+
+- Section 292B: inserted, on 30 August 2011, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+<a id="DLM3988803"></a>
+
+#### 292C Offence to issue false qualifications and falsify records
+
+(1) A person commits an offence who knowingly or recklessly issues an award that falsely represents that a person has achieved a qualification listed on the Qualifications Framework.
+
+(2) A person commits an offence who receives an award knowing that the award falsely represents that he or she has achieved a qualification listed on the Qualifications Framework.
+
+(3) A person commits an offence—
+
+- (a) who enters or changes results on a student's record of achievement, knowing that the results or changes have the effect of falsifying the student's record:
+- (b) who, without reasonable excuse or lawful authority, causes entries or changes to be made on a student's record that have the effect of falsifying the student's record.
+
+(4) A person who commits an offence against this section is liable on summary conviction to a fine not exceeding $10,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 292C: inserted, on 30 August 2011, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+<a id="DLM3988804"></a>
+
+#### 292D Offence to fail to comply with section 236A (student records)
+
+(1) A private training establishment commits an offence that fails, without reasonable excuse, to comply with the requirements of [section 236A](#DLM185759).
+
+(2) A private training establishment that commits an offence against this section is liable on summary conviction to a fine not exceeding $10,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 292D: inserted, on 30 August 2011, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+<a id="DLM3988805"></a>
+
+#### 292E Offence to provide or advertise cheating services
+
+(1) A person commits an offence if the person provides any service specified in subsection (4) with the intention of giving a student an unfair advantage over other students.
+
+(2) A person commits an offence if the person advertises any service described in subsection (4) knowing that the service has or would have the effect of giving a student an unfair advantage over other students.
+
+(3) A person commits an offence who, without reasonable excuse, publishes an advertisement for any service described in subsection (4).
+
+(4) The services referred to in subsections (1) to (3) are as follows:
+
+- (a) completing an assignment or any other work that a student is required to complete as part of a programme or training scheme:
+- (b) providing or arranging the provision of an assignment that a student is required to complete as part of a programme or training scheme:
+- (c) providing or arranging the provision of answers for an examination that a student is required to sit as part of a programme or training scheme:
+- (d) sitting an examination that a student is required to sit as part of a programme or training scheme or providing another person to sit the exam in place of the student.
+
+(5) A person who commits an offence against this section is liable on summary conviction to a fine not exceeding $10,000.
+
+(6) In this section,—
+
+**programme** has the meaning given to it in [section 159(1)](#DLM182904)
+
+**student** means a student of a programme or training scheme
+
+**training scheme** has the meaning given to it in [section 159(1)](#DLM182904).
+
+<details><summary>Amendment history</summary>
+
+- Section 292E: inserted, on 30 August 2011, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+<a id="DLM3988812"></a>
+
+#### 292F Offences relating to enrolment of international students and registration of private training establishments
+
+(1) Where the Council of an institution contravenes [section 224(7)](#DLM185116), the institution commits an offence.
+
+(2) A private training establishment that contravenes [section 232A(1)](#DLM3988817), 232A(2), or [232C](#DLM3988819) commits an offence.
+
+(3) A body that commits an offence against this section is liable, on summary conviction, to a fine not exceeding $10,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 292F: inserted, on 30 August 2011, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+<a id="DLM3988813"></a>
+
+#### 292G Offence to contravene requirements in section 234E relating to student fees
+
+(1) A private training establishment that contravenes [section 234E(1)](#DLM3983127) commits an offence.
+
+(2) A person who contravenes [section 234E(2)](#DLM3983127) commits an offence.
+
+(3) A private training establishment or person that commits an offence against this section is liable, on summary conviction, to a fine not exceeding $10,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 292G: inserted, on 30 August 2011, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+<a id="DLM3988814"></a>
+
+#### 292H Injunctions and orders of High Court
+
+(1) If a person has engaged, is engaging, or proposes to engage, in conduct that contravenes [section 224(7)](#DLM185116) or any of [sections 292 to 292F](#DLM186686), the High Court may, on application by the Qualifications Authority, grant an injunction or make any appropriate order—
+
+- (a) restraining the person from engaging in that conduct; or
+- (b) for the purpose of ensuring that the person does not engage in that conduct.
+
+(2) The court may grant an injunction or make an order under subsection (1) on any terms that it considers appropriate.
+
+1989 No 80 [s 292(12)](#DLM186686)
+
+<details><summary>Amendment history</summary>
+
+- Section 292H: inserted, on 30 August 2011, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
 
@@ -20463,10 +21913,8 @@ An Act to consolidate and amend certain enactments of the Parliament of New Zeal
 **domestic student**, at any time, means a person who is then—
 
 - (a) a New Zealand citizen; or
-- (b) the holder of a residence permit under the Immigration Act 1987; or
-- (c) by virtue of paragraph (a) or paragraph (b) or paragraph (f) of section 11(1) of that Act, exempt from the requirement to hold a permit granted under that Act; or
-- (d) exempted under section 12 of that Act from the requirement to hold a permit granted under that Act; or
-- (e) a person of a class or description of persons required by the Minister, by notice in the *Gazette*, to be treated as if they are not foreign students
+- (b) the holder of a residence class visa granted under the Immigration Act 2009; or
+- (c) a person of a class or description of persons required by the Minister, by notice in the *Gazette*, to be treated as if they are not foreign students
 
 **education authority** means a body that is a board, or the governing body of a college of education, a polytechnic, or a wananga, established under the Education Amendment Act 1990
 
@@ -20504,12 +21952,6 @@ An Act to consolidate and amend certain enactments of the Parliament of New Zeal
 
 **primary school** means a school providing a 6-year course, or an 8-year course, for pupils entering the school between the ages of 5 and 7 years; and includes such a school which in special circumstances approved by the Director-General also provides continuing education
 
-**private primary school** means any private school where there are enrolled for the purpose of receiving primary education more than 8 children of school age
-
-**private school** means any private school where there are more than 8 children over 5 years of age receiving instruction
-
-**private secondary school** means any private school where more than 8 pupils are enrolled for the purpose of receiving secondary education
-
 **property** means real and personal property of every description
 
 **public conveyance** includes any transport approved by the Director-General, whether by railway, bus, ferry, or other means of conveyance, available to children for the purpose of attending school
@@ -20526,7 +21968,7 @@ An Act to consolidate and amend certain enactments of the Parliament of New Zeal
 
 **school year** means the period of 12 months ending with 27 January in any year
 
-**secondary education** means full-time education for pupils in a secondary school or department or in a private secondary school
+**secondary education** means full-time education for pupils in a secondary school or department or in a secondary private school registered under section 35A of the Education Act 1989
 
 **secondary school or department** means a school or department established, or deemed to have been established, as a secondary school under Part 3, and providing full-time and part-time courses beyond the primary school course, and also, in circumstances approved by the Director-General, continuing education and related guidance services
 
@@ -20579,7 +22021,7 @@ An Act to consolidate and amend certain enactments of the Parliament of New Zeal
 - Section 2(1) **disciplinary offence**: inserted on 20 July 1987, by section 26(1) of the Education Amendment Act (No 2) 1987 (1987 No 177).
 - Section 2(1) **district** or **education district**: repealed, on 1 October 1989, by [section 142(1)](#DLM182043) of the Education Act 1989 (1989 No 80).
 - Section 2(1) **district high school**: repealed, on 1 October 1989, by [section 142(1)](#DLM182043) of the Education Act 1989 (1989 No 80).
-- Section 2(1) **domestic student**: substituted, on 23 July 1990, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 2(1) **domestic student**: substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 - Section 2(1) **education authority**: substituted, on 20 July 1987, pursuant to [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 - Section 2(1) **education centre**: inserted, on 20 July 1987, by section 9(2) of the Education Amendment Act (No 2) 1987 (1987 No 177).
 - Section 2(1) **education centre council**: inserted, on 20 July 1987, by section 9(2) of the Education Amendment Act (No 2) 1987 (1987 No 177).
@@ -20592,12 +22034,16 @@ An Act to consolidate and amend certain enactments of the Parliament of New Zeal
 - Section 2(1) **Maori school**: repealed, on 1 October 1989, by [section 142(1)](#DLM182043) of the Education Act 1989 (1989 No 80).
 - Section 2(1) **playcentre**: inserted, on 8 November 1974, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/136-education-amendment-act-no-2-1974.md) of the Education Amendment Act (No 2) 1974 (1974 No 136).
 - Section 2(1) **primary school**: substituted, on 8 November 1974, by [section 2(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/136-education-amendment-act-no-2-1974.md) of the Education Amendment Act (No 2) 1974 (1974 No 136).
+- Section 2(1) **private primary school**: repealed, on 21 December 2010, by [section 35(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 2(1) **private school**: repealed, on 21 December 2010, by [section 35(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 2(1) **private secondary school**: repealed, on 21 December 2010, by [section 35(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 2(1) **registered teacher**: repealed (without coming into force), on 1 October 1989, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/67-state-sector-amendment-act-1989.md) of the State Sector Amendment Act 1989 (1989 No 67).
 - Section 2(1) **Registration Board**: repealed (without coming into force), on 1 October 1989, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/67-state-sector-amendment-act-1989.md) of the State Sector Amendment Act 1989 (1989 No 67).
 - Section 2(1) **review officer**: inserted, on 1 January 1990, by [section 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
 - Section 2(1) **salary order**: substituted, on 1 April 1988, by [section 81(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
 - Section 2(1) **school district**: repealed, on 1 October 1989, by [section 142(1)](#DLM182043) of the Education Act 1989 (1989 No 80).
 - Section 2(1) **school year**: amended, on 6 December 1983, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/57-education-amendment-act-1983.md) of the Education Amendment Act 1983 (1983 No 57).
+- Section 2(1) **secondary education**: amended, on 21 December 2010, by [section 35(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 2(1) **secondary education**: amended, on 24 November 1967, by section 2 of the Education Amendment Act 1967 (1967 No 136).
 - Section 2(1) **secondary school or department**: substituted, on 8 November 1974, by [section 2(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/136-education-amendment-act-no-2-1974.md) of the Education Amendment Act (No 2) 1974 (1974 No 136).
 - Section 2(1) **special education**: amended, on 8 November 1974, by [section 2(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/136-education-amendment-act-no-2-1974.md) of the Education Amendment Act (No 2) 1974 (1974 No 136).
@@ -20869,123 +22315,6 @@ see section 1(2)
 
 This Part shall be read together with and deemed part of the Education Act 1964 (in this Part referred to as “the principal Act”).
 
-#### 20 Foreign students at tertiary institutions
-
-(1) In this section, unless the context otherwise requires,—
-
-**assisted student** means a foreign student who is in New Zealand to study under an assistance programme administered by the New Zealand Government
-
-**council** means the governing body of a tertiary institution; and, in relation to an institution, means its council
-
-**exempt student** means a foreign student who—
-
-- (a) is in New Zealand under an exchange programme approved by the New Zealand Government; or
-- (b) is for the time being exempted under subsection (3)
-
-**tertiary institution** or **institution** means a body that is a community college, college of education, or technical institute.
-
-(2) Every council shall take all reasonable steps to ensure that no person is enrolled at a tertiary institution it administers until it has established whether the person is a domestic student or a foreign student.
-
-(3) The Minister may, by notice in the *Gazette*, exempt foreign students of a particular class or description from the payment of all or a specified proportion of fees specified in the notice that would otherwise be required by subsection (4).
-
-(4) Subject to subsection (3), no foreign student shall be or continue to be enrolled in any subject, course, or programme at a tertiary institution unless there have been paid to the council—
-
-- (a) an amount fixed by the council (having regard to any guidelines the Secretary has given it) that is not less than the sum of—
-  - (i) the council's best estimate of the cost to the council (including the appropriate proportion of the council's administrative and other general costs) of providing tuition in the subject, course, or programme for 1 student; and
-  - (ii) an amount that is in the council's opinion an appropriate reflection of the use made by 1 student receiving tuition in the subject, course, or programme of the council's capital facilities; and
-- (b) all fees (if any) prescribed by the council.
-
-(5) Where a foreign student has after 31 December 1989 received tuition in a subject, course, or programme at a tertiary institution without paying the full amount required by subsection (4)(a) in respect of the subject, course, or programme, the council may, in any court of competent jurisdiction, recover the underpayment from the student, as a debt due to the council.
-
-(6) In any year, the amount of any grant for a tertiary institution may be reduced from what it would otherwise have been by any amount by which (in the Secretary's opinion), by virtue of the fact that the full amount required by subsection (4)(a) in respect of a subject, course, or programme at the institution in which a foreign student was enrolled has not been paid to the council, the student's education has been subsidised by money appropriated by Parliament.
-
-(7) No grant shall be reduced under subsection (6) unless the Secretary has given the council concerned written notice of the circumstances taken into account when the proposed reduction was decided on.
-
-(8) Where the council of a tertiary institution disputes that a grant should be reduced under subsection (6), or disputes the amount by which it should so be reduced, the following provisions shall apply:
-
-- (a) the council may, within 28 days of getting notice from the Secretary under subsection (6), by written notice to the Secretary giving the name and address of a proposed arbitrator, require the dispute to be settled by arbitration:
-- (b) if, within 14 days of getting the council's notice, the Secretary has agreed an arbitrator with the council, the agreed arbitrator shall settle the dispute:
-- (c) if, within 14 days of getting the council's notice, the Secretary has not agreed an arbitrator with the council, an arbitrator appointed jointly by the Secretary and the arbitrator originally proposed by the council shall settle the dispute:
-- (d) the arbitrator's decision is final.
-
-(9) No foreign student who is not an exempt student shall be enrolled at a tertiary institution except with the consent of the council.
-
-(10) Except as provided in subsection (12) or subsection (13), no foreign student who is not an exempt student shall be enrolled at a tertiary institution if the student's enrolment has the effect that a domestic or exempt student who is entitled to enrol there and has applied for enrolment is not able to be enrolled.
-
-(11) Except as provided in subsection (12) or subsection (13), no foreign student who is not an exempt student shall be enrolled in any subject, course, or programme at a tertiary institution if the student's enrolment has the effect that a domestic or exempt student who is entitled to enrol in the subject, course, or programme and has applied for enrolment in it is not able to be enrolled in it.
-
-(12) Any assisted student may be enrolled at a tertiary institution, or in a subject, course, or programme at a tertiary institution, by agreement between the council and the chief executive of the Ministry of External Relations and Trade.
-
-(13) Notwithstanding that domestic and exempt students may not be able to be enrolled, a foreign student who is not an exempt student may be enrolled at a tertiary institution, or in any subject, course, or programme at a tertiary institution, if the enrolment is in a vacant place—
-
-- (a) that the council established for foreign students; and
-- (b) whose continued availability is dependent on the fees payable by foreign students enrolled in it.
-
-(14) In the absence of proof to the contrary,—
-
-- (a) a certificate signed by the chief executive of the Ministry of External Relations and Trade that on a specified day, or for a specified period, a specified person was or was not, or will or will not be in New Zealand to study under an assistance programme administered by the New Zealand Government; or
-- (b) a certificate signed by the Secretary that on a specified day, or for a specified period, a specified person was or was not, or will or will not be in New Zealand to study under an exchange programme approved by the New Zealand Government,—
-
-is, for the purposes of subsection (1), conclusive evidence of the matter certified; and judicial notice shall be taken of the signature on any such certificate of the chief executive or (as the case may be) the Secretary.
-
-(15) The council of a tertiary institution shall—
-
-- (a) when a foreign student enrols, re-enrols, or resumes attendance, at the institution, give the Secretary written notice (to the best of the council's knowledge) of the student's name, nationality, and course:
-- (b) when a foreign student ceases to be enrolled at, or ceases to attend the institution, notify the Secretary in writing:
-- (c) comply with all accounting requirements relating to foreign students enrolled at the institution contained in any notice published by the Minister in the *Gazette* (being notice expressed to apply to the institution or an institution of a class or description to which the institution belongs) that is for the time being in force.
-
-<details><summary>Amendment history</summary>
-
-- Section 20(1)(b): amended, on 23 July 1990, pursuant to [section 162(1)(b)](#DLM183668) of the Education Act 1989 (1989 No 80).
-
-</details>
-
-#### 21 Bulk funding of tertiary institutions
-
-(1) In each financial year the governing body of every college of education, technical institute, and community college—
-
-- (a) shall be paid a general grant; and
-- (b) may be paid 1 or more special grants,—
-
-out of money appropriated by Parliament for the purpose.
-
-(2) The amount of every general and special grant shall be determined by the Minister.
-
-(3) The Minister shall ensure that no special grant is paid to a governing body before the Minister has given it written notice of the purposes for which the grant is to be used.
-
-(4) A governing body shall ensure that a special grant is not used except for the purposes specified for it by the Minister.
-
-(5) Subject to subsection (4), the provisions of any other enactment, and the terms of any trust or endowment,—
-
-- (a) the income and capital of a college of education, technical institute, or community college, (within the meaning of the principal Act) shall be applied in doing whatever its governing body thinks will best accomplish the purposes it was established for; and
-- (b) the governing body may from time to time, out of the income, create, maintain, or add to, a fund or funds for any one or more of the purposes for which it may be applied.
-
-(6) Paragraph (b) of subsection (5) does not limit the generality of paragraph (a).
-
-(7) *Amendment(s) incorporated in the Act(s)*.
-
-<details><summary>Amendment history</summary>
-
-- Section 21(1): amended, on 23 July 1990, pursuant to [section 162(1)(b)](#DLM183668) of the Education Act 1989 (1989 No 80).
-- Section 21(5)(a): amended, on 23 July 1990, pursuant to [section 162(1)(b)](#DLM183668) of the Education Act 1989 (1989 No 80).
-
-</details>
-
-#### 22 Borrowing powers of governing bodies of tertiary institutions
-
-(1) In this section, **tertiary authority** means the governing body of a teachers college, technical institute, or community college.
-
-(2) A tertiary authority may, with the written consent of the Minister of Education given with the concurrence of the Minister of Finance, borrow any money from any source on and subject to any terms and conditions.
-
-(3) The Minister of Education may, out of money appropriated by Parliament for the purpose, make to any tertiary authority any advance the Minister thinks fit, upon terms approved by the Minister of Finance.
-
-(4) Except for paragraphs (b) to (d) of section 122(1), sections 122 to 124 of the Local Authorities Loans Act 1956 shall (so far as they relate to illegal borrowing and with any necessary modifications) apply to the borrowing of money by tertiary authorities as if—
-
-- (a) The references to a local authority in those provisions were references to a tertiary authority; and
-- (b) The references to that Act in sections 122(1) and 124(1) were references to the principal Act.
-
-(5) For the avoidance of doubt, it is hereby declared that all actions of tertiary authorities are, and are deemed always to have been, as valid and effectual as if this section had come into force on 20 July 1987.
-
 #### 23 Bulk funding of early childhood educational institutions
 
 (1) The Minister may from time to time—
@@ -21092,7 +22421,7 @@ see section 2
 
 <details><summary>Amendment history</summary>
 
-- Section 2(2)(d): section 69 brought into force, on 1 February 2002, by the [Education Standards Act Commencement Order 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/384-education-standards-act-commencement-order-2001.md) (SR 2001/384).
+- Section 2(2)(d): brought into force, on 1 February 2002, by the [Education Standards Act Commencement Order 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/384-education-standards-act-commencement-order-2001.md) (SR 2001/384).
 
 </details>
 
@@ -21582,7 +22911,7 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 ### Transitional provision in relation to Police vetting
 
-<a id="DLM6616545"></a>
+<a id="DLM6618004"></a>
 
 #### 75 Transitional provision in relation to Police vetting
 
@@ -21595,7 +22924,7 @@ Despite sections 78C, 78CA, 319D, and 319E of the Education Act 1989 (as substit
 
 ### Validations
 
-<a id="DLM6616547"></a>
+<a id="DLM6618006"></a>
 
 #### 76 Validation in respect of Part 20
 
@@ -21606,7 +22935,7 @@ The validity of any action of the Authority must be determined as if at all mate
   - (ii) did not contain the definition of **secondary school**, as repealed by section 52 of this Act; and
 - (b) every other reference in Part 20 of the Education Act 1989 to a **secondary school** were a reference to a **relevant school**, within the meaning of that term as inserted in section 246 of that Act by section 52 of this Act.
 
-<a id="DLM6616548"></a>
+<a id="DLM6618007"></a>
 
 #### 77 Validation in respect of change of proprietor of integrated school
 
@@ -21650,6 +22979,76 @@ This Act is the [Education Amendment Act (No 3) 2010](https://github.com/joshmca
 - (a) old section 35A had not been repealed by section 11 of this Act, but continued in force; and
 - (b) he or she were considering under old section 35A whether to fully register a provisionally registered school.
 
+**Education Amendment Act 2011**
+
+2011-08-29
+
+see section 2
+
+#### 1 Title
+
+This Act is the [Education Amendment Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md).
+
+#### 2 Commencement
+
+This Act comes into force on the day after the date on which it receives the Royal assent.
+
+## Part 2 Transitional arrangements and amendments to other enactments
+
+### Transitional provisions
+
+#### 43 Qualifications and standards existing before commencement of this Act
+
+On the commencement of this Act,—
+
+- (a) all qualifications listed on the Qualifications Framework immediately before the commencement of this Act are deemed to be qualifications listed on the Qualifications Framework under section 248 of the principal Act; and
+- (b) all standards listed on the Directory of Assessment Standards immediately before the commencement of this Act are deemed to be standards listed under section 248A of the principal Act.
+
+#### 44 Policies and criteria under former section 253 and rules under former section 265
+
+(1) On the commencement of this Act,—
+
+- (a) all policies and criteria made under former section 253 of the principal Act and in force immediately before the commencement of this Act are deemed to be rules made under section 253 of the principal Act; and
+- (b) all rules made under former section 265 of the principal Act and in force immediately before the commencement of this Act are deemed to be rules made under section 253 of the principal Act.
+
+(2) All policies and criteria that exist by the operation of subsection (1)(a) and all rules that exist by the operation of subsection (1)(b) expire on the close of 31 December 2012.
+
+#### 45 Course approvals, accreditations, consents, etc
+
+(1) On the commencement of this Act,—
+
+- (a) a course approval granted under former section 258 of the principal Act and that existed immediately before commencement is deemed to be a programme approval granted under section 249 of the principal Act:
+- (b) a course approval granted under former section 258 of the principal Act that does not lead to a qualification on the New Zealand Qualifications Framework is deemed to be a training scheme approval granted under section 251 of the principal Act:
+- (c) an accreditation granted under former section 259 of the principal Act and that existed immediately before commencement is deemed to be an accreditation granted under section 250 of the principal Act:
+- (d) a consent to assess against standards granted by the Qualifications Authority and that existed immediately before commencement is deemed to be a consent to assess against standards granted under section 252 of the principal Act:
+- (e) a consent granted under former section 254 of the principal Act and that existed immediately before commencement is deemed to be a consent granted under section 253B of the principal Act:
+- (f) fees charged under former section 266 of the principal Act that, immediately before commencement, were owed to the Authority are deemed to be fees charged under section 254 of the principal Act.
+
+(2) If, immediately before commencement, an institution provided study or training under a consent to assess against standards,—
+
+- (a) the institution must, within 12 months of commencement, apply for training scheme approval for the study or training; and
+- (b) if it fails to apply for training scheme approval within that period, the consent to assess against standards that it holds by the operation of subsection (1)(d) lapses on the date that is 12 months after commencement.
+
+(3) Subsection (2) does not apply where the institution had a course approval or an accreditation to provide the study or training.
+
+(4) In this section, **commencement** means commencement of this Act.
+
+### Transitional provisions relating to private training establishments
+
+#### 46 Transitional arrangements for private training establishments
+
+(1) A registered private training establishment that existed immediately before the commencement of this Act must, in order to maintain its registration,—
+
+- (a) do the following things within 6 months of the commencement of this Act:
+  - (i) give the Authority a statutory declaration from each governing member of the establishment that satisfies the requirements of section 232D(2)(c)(i) and (ii); and
+  - (ii) satisfy the Authority that it complies with the requirements of section 233(1)(h) relating to the provision of certain information; and
+- (b) provide, within 6 months of receiving a request from the Authority, any application or information required by the Authority for the purpose of determining whether each governing member of the establishment is a fit and proper person; and
+- (c) satisfy the Authority, within 3 years of the commencement of this Act, that each governing member of the establishment is a fit and proper person.
+
+(2) A failure to comply with subsection (1) is a failure to meet the relevant criteria set out in section 233(1), and section 233D applies accordingly.
+
+(3) In subsection (1), a **registered private training establishment** means a private training establishment that was granted registration by the Authority under section 236 of the principal Act before it was amended by this Act.
+
 **Reprints notes**
 
 ### 1 General
@@ -21665,6 +23064,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Education Amendment Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) (2011 No 66)
 
 [Education Amendment Act (No 3) 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) (2010 No 134)
 
