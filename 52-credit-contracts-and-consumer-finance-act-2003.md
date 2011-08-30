@@ -9,9 +9,9 @@ assent: "2003-10-13"
 
 # Credit Contracts and Consumer Finance Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/52/en/2009-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/52/en/2011-08-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2009
+**Version as at:** 30 August 2011
 
 **Assent:** 13 October 2003
 
@@ -387,12 +387,19 @@ Consumer Credit Code (Appendix to Consumer Credit (Queensland) Act 1994) s 11(2)
   - (i) the effect of the debit is to put the account into overdraft; and
   - (ii) the creation of the overdraft has not been agreed between the creditor and the person before the debit of the account:
 - (c) a credit contract under which the debtor is a trustee acting in his or her capacity as a trustee of a family trust:
+- (ca) a loan contract (as defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the Student Loan Scheme Act 1992):
 - (d) a contract of any class prescribed by regulations to be a class of contract that is exempted from being a consumer credit contract if the person who relies on the exemption complies with the terms and conditions (if any) that apply to the exemption.
 
 (2) Subsection (1)(b) applies whether or not—
 
 - (a) the creditor knows at the time the account is debited that the debit would have the effect of putting the account into overdraft; or
 - (b) the creditor makes a charge (whether by way of an interest charge or otherwise) relating to the creation of the overdraft.
+
+<details><summary>Amendment history</summary>
+
+- Section 15(1)(ca): inserted, on 30 August 2011, by [section 222](../2011/62-student-loan-scheme-act-2011.md#DLM3180445) of the Student Loan Scheme Act 2011 (2011 No 62).
+
+</details>
 
 <a id="DLM212754"></a>
 
@@ -2757,9 +2764,9 @@ The following is information concerning a buy-back transaction as is applicable:
 
 ### 1 General
 
-This is a reprint of the Credit Contracts and Consumer Finance Act 2003. The reprint incorporates all the amendments to the Act as at 1 August 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Credit Contracts and Consumer Finance Act 2003. The reprint incorporates all the amendments to the Act as at 30 August 2011, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -2769,7 +2776,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -2797,6 +2804,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Student Loan Scheme Act 2011 (2011 No 62): [section 222](../2011/62-student-loan-scheme-act-2011.md#DLM3180445)
 
 Disputes Tribunals Amendment Act 2009 (2009 No 22): [section 8](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919616)
 
