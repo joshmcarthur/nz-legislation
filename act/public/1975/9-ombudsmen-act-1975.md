@@ -9,9 +9,9 @@ assent: "1975-06-26"
 
 # Ombudsmen Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2011-08-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2011
+**Version as at:** 30 August 2011
 
 **Assent:** 26 June 1975
 
@@ -1080,7 +1080,7 @@ Broadcasting Standards Authority
 
 Building Practitioners Board
 
-Career Services
+Careers New Zealand
 
 Charities Commission.
 
@@ -1113,6 +1113,8 @@ Drinking-water assessors appointed under [section 69ZK](../1956/65-health-act-19
 Drug Free Sport New Zealand
 
 The Earthquake Commission
+
+Education New Zealand
 
 The Electoral Commission
 
@@ -1326,6 +1328,8 @@ Te Waka Toi
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Part 2: amended, on 30 August 2011, by [section 49(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Schedule 1 Part 2: amended, on 30 August 2011, by [section 49(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Schedule 1 Part 2: amended, on 1 July 2011, by [clause 3](../../../secondary-legislation/pco-drafted/2011/229-ombudsmen-act-schedule-1dispute-resolution-services-limited-order-2011.md#DLM3823306) of the Ombudsmen Act (Schedule 1—Dispute Resolution Services Limited) Order 2011 (SR 2011/229).
 - Schedule 1 Part 2: amended, on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
 - Schedule 1 Part 2: amended, on 1 July 2011, by [section 53(1)](../2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
@@ -1927,7 +1931,7 @@ The Wellington Regional Water Board.
 
 ### 1 General
 
-This is an eprint of the Ombudsmen Act 1975. The eprint incorporates all the amendments to the Act as at 1 July 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Ombudsmen Act 1975. The eprint incorporates all the amendments to the Act as at 30 August 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -1936,6 +1940,8 @@ Relevant provisions of any amending enactments that contain transitional, saving
 This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Education Amendment Act 2011 (2011 No 66): [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md)
 
 [Ombudsmen Act (Schedule 1—Dispute Resolution Services Limited) Order 2011](../../../secondary-legislation/pco-drafted/2011/229-ombudsmen-act-schedule-1dispute-resolution-services-limited-order-2011.md#DLM3823300) (SR 2011/229)
 
