@@ -10,9 +10,9 @@ gazetted: "2008-10-02"
 
 # Climate Change (Forestry Sector) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/355/en/2011-06-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/355/en/2011-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 June 2011
+**Version as at:** 1 September 2011
 
 Anand Satyanand, Governor-General
 
@@ -74,14 +74,38 @@ These regulations apply on and after 1 January 2008.
 
 **exotic softwoods** means exotic forest species in the class *Coniferopsida* (gymnosperms), other than *Pinus radiata* or Douglas fir
 
+**FMA** means field measurement approach
+
+**FMA information** means information collected in accordance with [regulation 22B(1)(c)](#DLM3983424)
+
+**FMA participant**—
+
+- (a) means a post-1989 forest land participant who has 100 or more hectares of registered post-1989 forest land at any time during a mandatory emissions return period; but
+- (b) excludes any post-1989 forest land participant—
+  - (i) who had 100 or more hectares of registered post-1989 forest land before this definition came into force; but
+  - (ii) who otherwise has fewer than 100 hectares of registered post-1989 forest land from the date this definition comes into force until the end of the first commitment period
+
 **forest type**, in relation to a hectare of forest land, means the forest type determined under—
 
 - (a) [regulation 16(c)](#DLM1633719), if the forest land is pre-1990 forest land; or
 - (b) [regulation 22(c)](#DLM1633702), if the forest land is post-1989 forest land
 
-**post-1989 forest land participant** means a person who is a participant under section [54(1)(b)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662483) of the Act in relation to an activity listed in [Part 1 of Schedule 4](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662865) of the Act
+**mandatory emissions return period** has the same meaning as in [section 189(9)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662782) of the Act
 
-**pre-1990 forest land participant** means a person who is a participant under section [54(1)(a)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662483) of the Act in relation to an activity listed in [Part 1 of Schedule 3](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662842) of the Act
+**non-FMA participant** means a post-1989 forest land participant who is not an FMA participant
+
+**participant-specific forest carbon stock table** means a table that shows the carbon stock per hectare for an FMA participant's registered post-1989 forest land by forest type and age of trees
+
+**participant-specific residual carbon stock table** means a table that shows the carbon stock per hectare for an FMA participant’s registered post-1989 forest land from above ground residual wood and below ground roots immediately following clearing by forest type and age of trees at the time of clearing
+
+**participant-specific table** means, as the case may require, 1 or both of the following produced by the chief executive under [regulation 22D](#DLM3983427):
+
+- (a) a participant-specific forest carbon stock table:
+- (b) a participant-specific residual carbon stock table
+
+**post-1989 forest land participant** means a person who is a participant under section [54(1)(b)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662483) of the Act in relation to an activity listed in [Part 1](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662865) of Schedule 4 of the Act
+
+**pre-1990 forest land participant** means a person who is a participant under section [54(1)(a)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662483) of the Act in relation to an activity listed in [Part 1](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662842) of Schedule 3 of the Act
 
 **predominant forest species**, in relation to an area of forest land, means the particular forest species with the greatest total basal area
 
@@ -89,7 +113,17 @@ These regulations apply on and after 1 January 2008.
 
 **region** means a region specified in [Schedule 1](#DLM1633700)
 
+**registered post-1989 forest land**, in relation to a post-1989 forest land participant, means all the post-1989 forest land in respect of which the participant, regardless of the activity listed in [Part 1](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662865) of Schedule 4 of the Act to which the land relates,—
+
+- (a) is recorded as a participant under [section 188](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662781) of the Act; or
+- (b) becomes a participant under [section 192](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662791) of the Act
+
 **Registrar** means a Registrar of the Maori Land Court, the Registrar-General of Land, or the Registrar of Deeds
+
+**shrub species**—
+
+- (a) means a perennial woody-stemmed species that is self-supporting and capable of reaching at least 0.3 metres in height at maturity in the place where it is located; but
+- (b) does not include a forest species
 
 **sub-area**,—
 
@@ -99,13 +133,13 @@ These regulations apply on and after 1 January 2008.
   - (iii) where the trees of the forest type are the same age; and
 - (b) in relation to post-1989 forest land, means any area of 1 or more hectares within a single carbon accounting area—
   - (i) that has the same forest type; and
-  - (ii) that is in one region, if the forest type is *Pinus radiata*; and
+  - (ii) that, if the forest type is *Pinus radiata*, and the carbon stock change of the sub-area is required to be calculated using the tables in [Schedule 6](#DLM1633733), is in one region; and
   - (iii) where the trees of the forest type are the same age; and
   - (iv) where, if the area contains above ground residual wood and below ground roots from cleared trees that are to be treated as decaying under [regulation 22(h)](#DLM1633702), the trees that are decaying—
     - (A) are of the same forest type; and
     - (B) were the same age when cleared; and
     - (C) were cleared in the same year; and
-    - (D) are located in one region, if the trees cleared were *Pinus radiata*
+    - (D) are, if the trees cleared were *Pinus radiata*, and the carbon stock change of the sub-area is required to be calculated using the tables in [Schedule 6](#DLM1633733), in one region
 
 **timber** has the same meaning as in [section 2(1)](../../../act/public/1949/19-forests-act-1949.md#DLM255632) of the Forests Act 1949
 
@@ -122,10 +156,22 @@ These regulations apply on and after 1 January 2008.
 
 - Regulation 4(1) **area**: inserted, on 19 June 2011, by [regulation 4(4)](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733304) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
 - Regulation 4(1) **basal area**: inserted, on 1 October 2010, by [regulation 4(1)](../2010/183-climate-change-forestry-sector-amendment-regulations-2010.md#DLM3048745) of the Climate Change (Forestry Sector) Amendment Regulations 2010 (SR 2010/183).
+- Regulation 4(1) **FMA**: inserted, on 1 September 2011, by [regulation 4(1)](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733304) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
+- Regulation 4(1) **FMA information**: inserted, on 1 September 2011, by [regulation 4(1)](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733304) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
+- Regulation 4(1) **FMA participant**: inserted, on 1 September 2011, by [regulation 4(1)](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733304) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
 - Regulation 4(1) **forest type**: inserted, on 19 June 2011, by [regulation 4(4)](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733304) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
+- Regulation 4(1) **mandatory emissions return period**: inserted, on 1 September 2011, by [regulation 4(1)](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733304) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
+- Regulation 4(1) **non-FMA participant**: inserted, on 1 September 2011, by [regulation 4(1)](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733304) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
+- Regulation 4(1) **participant-specific forest carbon stock table**: inserted, on 1 September 2011, by [regulation 4(1)](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733304) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
+- Regulation 4(1) **participant-specific residual carbon stock table**: inserted, on 1 September 2011, by [regulation 4(1)](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733304) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
+- Regulation 4(1) **participant-specific table**: inserted, on 1 September 2011, by [regulation 4(1)](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733304) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
 - Regulation 4(1) **predominant forest species**: inserted, on 1 October 2010, by [regulation 4(1)](../2010/183-climate-change-forestry-sector-amendment-regulations-2010.md#DLM3048745) of the Climate Change (Forestry Sector) Amendment Regulations 2010 (SR 2010/183).
 - Regulation 4(1) **regenerate**: substituted, on 1 October 2010, by [regulation 4(2)](../2010/183-climate-change-forestry-sector-amendment-regulations-2010.md#DLM3048745) of the Climate Change (Forestry Sector) Amendment Regulations 2010 (SR 2010/183).
+- Regulation 4(1) **registered post-1989 forest land**: inserted, on 1 September 2011, by [regulation 4(1)](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733304) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
+- Regulation 4(1) **shrub species**: inserted, on 1 September 2011, by [regulation 4(1)](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733304) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
 - Regulation 4(1) **sub-area** paragraph (b): amended, on 19 June 2011, by [regulation 4(5)](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733304) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
+- Regulation 4(1) **sub-area** paragraph (b)(ii): substituted, on 1 September 2011, by [regulation 4(2)](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733304) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
+- Regulation 4(1) **sub-area** paragraph (b)(iv)(D): substituted, on 1 September 2011, by [regulation 4(3)](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733304) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
 - Regulation 4(1) **tree**: added, on 19 June 2011, by [regulation 4(4)](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733304) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
 - Regulation 4(3): added, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 
@@ -165,11 +211,17 @@ If these regulations require an application, notice, or emissions return to be s
 
 #### 7 Chief executive may issue guidelines or standards
 
-(1) The chief executive may, by notice in the *Gazette*, issue guidelines or standards in relation to the data or other information to be collected under [regulation 14](#DLM1633705) or [19](#DLM1633707).
+(1) The chief executive may, by notice in the *Gazette*, issue guidelines or standards in relation to the data or other information to be collected under [regulation 14](#DLM1633705), [19](#DLM1633707), [22B](#DLM3983424), or [22C](#DLM3983425).
 
 (2) The chief executive may, by notice in the *Gazette*, amend or revoke a guideline or standard.
 
 (3) A participant who complies with a guideline or standard that is issued under this regulation, and is in force, is to be treated as complying with the requirements of these regulations to which the guideline or standard relates.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7(1): amended, on 1 September 2011, by [regulation 5](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733306) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
+
+</details>
 
 <a id="DLM1633746"></a>
 
@@ -447,7 +499,7 @@ The geospatial mapping information specified in the second column of [Schedule 5
 
 #### 19 Collection of information by post-1989 forest land participants
 
-(1) A post-1989 forest land participant must collect the following information in relation to each carbon accounting area in respect of which the participant is recorded as carrying out an activity listed in [Part 1 of Schedule 4](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662865) of the Act in a year:
+(1) A post-1989 forest land participant must collect the following information in relation to each carbon accounting area in respect of which the participant is recorded as carrying out an activity listed in [Part 1](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662865) of Schedule 4 of the Act in a year:
 
 - (a) the area, in hectares, of each forest type in the carbon accounting area and, in relation to each hectare of that forest type,—
   - (i) the name of the forest type; and
@@ -534,8 +586,8 @@ where—
 (1) For the purposes of [regulation 20](#DLM1633731), the carbon stock of a sub-area must be calculated by—
 
 - (a) using—
-  - (i) tables 1 and 2 of [Schedule 6](#DLM1633733) to calculate the carbon stock of the sub-area from growing trees (or where trees have been cleared as part of deforestation) (**T<sub>1</sub>**); and
-  - (ii) if relevant, tables 3 and 4 of [Schedule 6](#DLM1633733) to calculate the carbon stock of the sub-area from above ground residual wood and below ground roots from any cleared trees that are to be treated as decaying on the land under [regulation 22(h)](#DLM1633702) (**T<sub>2</sub>**); and
+  - (i) table 1 or 2 of [Schedule 6](#DLM1633733) for non-FMA participants, or the table required under [regulation 22E](#DLM3983428) for FMA participants, to calculate the forest carbon stock of the sub-area other than from any above ground residual wood and below ground roots from previously cleared trees referred to in subparagraph (ii) (**T<sub>1</sub>**); and
+  - (ii) if relevant, table 3 or 4 of [Schedule 6](#DLM1633733) for non-FMA participants, or the table required under [regulation 22E](#DLM3983428) for FMA participants, to calculate the carbon stock of the sub-area from above ground residual wood and below ground roots from previously cleared trees that are to be treated as decaying on the land under [regulation 22(h)](#DLM3983431) (**T<sub>2</sub>**); and
 - (b) adding together each of the figures for carbon stock referred to in subclause (1)(a) (T<sub>1</sub> + T<sub>2</sub>).
 
 (2) The following formula must be used to calculate the carbon stock of a sub-area under subclause (1)(a)(i):
@@ -546,9 +598,9 @@ where—
 
 *A* is the area, in hectares, of land in the sub-area
 
-*C* is the figure for carbon stock per hectare from table 1 or 2 in [Schedule 6](#DLM1633733) that reflects—<br>- (a) the forest type of the sub-area; and<br>- (b) the age of the trees; and<br>- (c) if the forest type is *Pinus radiata*, the region in which the sub-area is located
+*C* is the figure for carbon stock per hectare from table 1 or 2 in [Schedule 6](#DLM1633733) for non-FMA participants, or the table required under [regulation 22E](#DLM3983428) for FMA participants, that reflects—<br>- (a) the forest type of the sub-area; and<br>- (b) the age of the trees; and<br>- (c) if the forest type is *Pinus radiata* and a table in [Schedule 6](#DLM1633733) is being used, the region in which the sub-area is located
 
-*T<sub>1</sub>* is the carbon stock of the sub-area from growing trees (or where trees have been cleared as a part of deforestation), in tonnes of carbon dioxide.
+*T<sub>1</sub>* is the forest carbon stock of the sub-area, other than from any above ground residual wood and below ground roots from previously cleared trees, in tonnes of carbon dioxide.
 
 (3) The following formula must be used to calculate the carbon stock of a sub-area under subclause (1)(a)(ii):
 
@@ -558,25 +610,32 @@ where—
 
 *A* is the area, in hectares, of land in the sub-area
 
-*C* is the figure for carbon stock per hectare in the above ground residual wood and below ground roots from cleared trees from table 3 or 4 in [Schedule 6](#DLM1633733) that reflects—<br>- (a) the forest type of the residual wood decaying on the sub-area; and<br>- (b) the age of the trees when cleared; and<br>- (c) where the forest type cleared was *Pinus radiata*, the region in which the sub-area is located
+*C* is the figure for carbon stock per hectare in the above ground residual wood and below ground roots from cleared trees from table 3 or 4 in [Schedule 6](#DLM1633733) for non-FMA participants, or the table required under [regulation 22E](#DLM3983428) for FMA participants, that reflects—<br>- (a) the forest type of the residual wood decaying on the sub-area; and<br>- (b) the age of the trees when cleared; and<br>- (c) where the forest type cleared was *Pinus radiata* and a table in [Schedule 6](#DLM1633733) is being used, the region in which the sub-area is located
 
 *Y* is 10 minus the number of years up to 10 since the trees were cleared (including the year in which the trees were cleared)
 
 *T<sub>2</sub>* is the carbon stock of the sub-area from above ground residual wood and below ground roots from any cleared trees, in tonnes of carbon dioxide.
 
-(4) Application of the tables in [Schedule 6](#DLM1633733) is subject to the rules in [regulation 22](#DLM1633702).
+(4) Application of the tables in [Schedule 6](#DLM1633733) or any participant-specific table required under [regulation 22E](#DLM3983428) is subject to the rules in [regulation 22](#DLM1633702).
 
 <details><summary>Amendment history</summary>
 
+- Regulation 21(1)(a): substituted, on 1 September 2011, by [regulation 9(1)](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733308) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
+- Regulation 21(2) formula item C: amended, on 1 September 2011, by [regulation 9(2)](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733308) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
+- Regulation 21(2) formula item C paragraph (c): amended, on 1 September 2011, by [regulation 9(3)](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733308) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
+- Regulation 21(2) formula item T<sub>1</sub>: amended, on 1 September 2011, by [regulation 9(4)](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733308) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
+- Regulation 21(3) formula item C: amended, on 1 September 2011, by [regulation 9(5)](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733308) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
+- Regulation 21(3) formula item C paragraph (c): amended, on 1 September 2011, by [regulation 9(6)](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733308) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
 - Regulation 21(3) formula item Y: amended, on 1 October 2010, by [regulation 7](../2010/183-climate-change-forestry-sector-amendment-regulations-2010.md#DLM3048755) of the Climate Change (Forestry Sector) Amendment Regulations 2010 (SR 2010/183).
+- Regulation 21(4) : amended, on 1 September 2011, by [regulation 9(7)](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733308) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
 
 </details>
 
 <a id="DLM1633702"></a>
 
-#### 22 Rules for application of tables in Schedule 6
+#### 22 Rules for application of tables in Schedule 6 or participant-specific tables
 
-The following rules must be used when applying the tables in [Schedule 6](#DLM1633733) for the purposes of calculating carbon stock under [regulation 21](#DLM1633742):
+The following rules must be used when applying the tables in [Schedule 6](#DLM1633733) or participant-specific tables for the purposes of calculating carbon stock under [regulation 21](#DLM1633742):
 
 - (a) the age of a tree is the number of years from the year of planting or regeneration of the tree, no matter when in the relevant year the tree was planted or regenerated, to (as the case may be)—
   - (i) the year of commencement of the emissions return period; or
@@ -589,7 +648,7 @@ The following rules must be used when applying the tables in [Schedule 6](#DLM16
 
   A tree is planted at any time during 1995. An emissions return is submitted for the period 1 January 2008 to 31 December 2010. For the purposes of applying the tables in Schedule 6, the tree was 13 years old (2008 − 1995) at the start of the emissions return period and 16 years old (2011 − 1995) at the end of the period.
 
-- (b) if a tree that is an exotic species regenerates on land from which a forest species has been cleared, and the regeneration occurs in the same calendar year as the clearing, the tree is to be treated for the purposes of paragraph (a) as having regenerated in the year following the year in which the forest species was cleared:
+- (b) if a tree that is an exotic forest species regenerates on land from which a forest species has been cleared, and the regeneration occurs in the same calendar year as the clearing, the tree is to be treated for the purposes of paragraph (a) as having regenerated in the year following the year in which the forest species was cleared:
 
   **Example**
 
@@ -627,10 +686,10 @@ The following rules must be used when applying the tables in [Schedule 6](#DLM16
     A participant has a hectare of intermingled *Pinus radiata* of 2 ages: 30-year-old trees and 15-year-old trees. The 30-year-old trees comprise 70% of the total basal area and the 15-year-old trees comprise 30% of the total basal area. The age of the trees is their basal area-weighted average age of 25.5 years ((30 years × 0.7) + (15 years × 0.3) = 25.5 years), which is rounded to 26 years.
 
 - (fa) if a hectare of forest land contains regenerating indigenous forest species of mixed ages as the predominant forest species, the age of all of the trees in that hectare is calculated from the time since regeneration of the first of the indigenous forest species in that hectare began:
-- (g) if, under paragraph (f),—
+- (g) if, under paragraph (f) or (fa),—
   - (i) the age of the trees is not a whole number, the age must be rounded to the nearest whole number:
   - (ii) the age of the trees includes 0.5 of a year, the number must be rounded up to the nearest whole number:
-- (h) if trees of an exotic forest species have been cleared but the land has not been deforested, the residual wood from above ground residual wood and below ground roots from the cleared trees is to be treated as decaying for a period of 10 years from the year of clearing:
+- (h) if trees have been cleared but the land has not been deforested, the residual wood from above ground residual wood and below ground roots from the cleared trees is to be treated as decaying for a period of 10 years from the year of clearing:
 - (i) if a hectare of forest land contains trees of both mixed species and mixed ages, the average age of the trees in that hectare—
   - (i) is that of the predominant forest species; and
   - (ii) is determined—
@@ -639,11 +698,535 @@ The following rules must be used when applying the tables in [Schedule 6](#DLM16
 
 <details><summary>Amendment history</summary>
 
+- Regulation 22 heading: amended, on 1 September 2011, by [regulation 10(1)](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733409) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
+- Regulation 22: amended, on 1 September 2011, by [regulation 10(2)](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733409) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
 - Regulation 22(b): substituted, on 1 October 2010, by [regulation 8(1)](../2010/183-climate-change-forestry-sector-amendment-regulations-2010.md#DLM3048756) of the Climate Change (Forestry Sector) Amendment Regulations 2010 (SR 2010/183).
+- Regulation 22(b): amended, on 1 September 2011, by [regulation 10(3)](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733409) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
 - Regulation 22(d): revoked, on 1 October 2010, by [regulation 8(2)](../2010/183-climate-change-forestry-sector-amendment-regulations-2010.md#DLM3048756) of the Climate Change (Forestry Sector) Amendment Regulations 2010 (SR 2010/183).
 - Regulation 22(f): substituted, on 1 October 2010, by [regulation 8(3)](../2010/183-climate-change-forestry-sector-amendment-regulations-2010.md#DLM3048756) of the Climate Change (Forestry Sector) Amendment Regulations 2010 (SR 2010/183).
 - Regulation 22(fa): inserted, on 1 October 2010, by [regulation 8(3)](../2010/183-climate-change-forestry-sector-amendment-regulations-2010.md#DLM3048756) of the Climate Change (Forestry Sector) Amendment Regulations 2010 (SR 2010/183).
+- Regulation 22(g): amended, on 1 September 2011, by [regulation 10(4)](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733409) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
+- Regulation 22(h): amended, on 1 September 2011, by [regulation 10(5)](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733409) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
 - Regulation 22(i): added, on 1 October 2010, by [regulation 8(4)](../2010/183-climate-change-forestry-sector-amendment-regulations-2010.md#DLM3048756) of the Climate Change (Forestry Sector) Amendment Regulations 2010 (SR 2010/183).
+
+</details>
+
+### FMA participants
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 September 2011, by [regulation 11](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733410) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
+
+</details>
+
+<a id="DLM3983423"></a>
+
+#### 22A Assignment of forest class
+
+(1) An FMA participant may, by giving notice to the chief executive, assign—
+
+- (a) a forest class of exotic to any area of the FMA participant’s registered post-1989 forest land on which 1 or more exotic forest species are growing or being managed with the intention that an exotic forest species will be the predominant forest species on each hectare of the land (or part thereof); and
+- (b) a forest class of indigenous to any area of the FMA participant’s registered post-1989 forest land on which 1 or more indigenous forest species are growing or being managed with the intention that an indigenous forest species will be the predominant forest species on each hectare of the land (or part thereof).
+
+(2) An FMA participant who assigns a forest class by notice to the chief executive under subclause (1) must assign a forest class of exotic or indigenous (as the case may be) to all areas of the FMA participant’s registered post-1989 forest land.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 22A: inserted, on 1 September 2011, by [regulation 11](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733410) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
+
+</details>
+
+<a id="DLM3983424"></a>
+
+#### 22B Field measurement-based assessment process
+
+(1) An FMA participant must, in accordance with any relevant standard issued by the chief executive,—
+
+- (a) apply to the chief executive for the allocation of permanent sample plots to be located on the FMA participant’s registered post-1989 forest land, which application must request—
+  - (i) the minimum number of plots required under [regulation 22C](#DLM3983425); or
+  - (ii) a greater number of plots than the minimum number of plots required; and
+- (b) establish a permanent sample plot at each location allocated for a plot by the chief executive under [regulation 22C](#DLM3983425); and
+- (c) at least once in each mandatory emissions return period, collect the following information in relation to each permanent sample plot located on the FMA participant's registered post-1989 forest land:
+  - (i) the identifier and location of the plot; and
+  - (ii) the following information for the plot or each part of the plot:
+    - (A) the shape, dimensions, and area; and
+    - (B) the type and dimensions of any trees present; and
+    - (C) if the FMA participant wishes, the type and dimensions of the shrub species present; and
+    - (D) silvicultural information in relation to trees (if applicable), including (but not limited to) the actual or intended dates, intensity, and types of pruning and thinning up to the expected time of clearing; and
+    - (E) information about any adverse event (for example, fire or windthrow) that has caused clearing of any trees, including (but not limited to) the date, intensity, and type of the adverse event; and
+  - (iii) the date on which any information was collected for the purpose of subparagraph (ii); and
+- (d) submit the FMA information collected under paragraph (c) for each permanent sample plot to the chief executive together with a written declaration that states that—
+  - (i) the FMA information submitted—
+    - (A) is true and correct; and
+    - (B) has been collected from the plot to which the FMA information is attributed; and
+  - (ii) the management and silvicultural regime of the FMA participant’s registered post-1989 forest land within the plot is consistent with the management and silvicultural regime of the FMA participant’s registered post-1989 forest land of the same forest type and age in the locality of the plot.
+
+(2) Subject to any waiver granted under [regulation 22K](#DLM3983438), an FMA participant who submits FMA information to the chief executive under subclause (1)(d) must submit FMA information for all the permanent sample plots that, at the date of submission of the FMA information, have been allocated to the FMA participant’s registered post-1989 forest land.
+
+(3) However, as long as the FMA participant complies with the requirements in subclauses (1)(c) and (d) to collect information from all the permanent sample plots on the FMA participant’s registered post-1989 forest land at least once in each mandatory emissions return period and submit it to the chief executive, FMA information submitted under subclause (1)(d) may be information that has already been provided to the chief executive.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 22B: inserted, on 1 September 2011, by [regulation 11](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733410) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
+
+</details>
+
+<a id="DLM3983425"></a>
+
+#### 22C Allocation of permanent sample plots
+
+(1) The chief executive must, on receipt of an application under [regulation 22B](#DLM3983424), allocate plots to an FMA participant’s registered post-1989 forest land in accordance with any standard issued by the chief executive and in accordance with the following rules:
+
+- (a) subject to paragraph (b), the minimum number of plots required for an FMA participant’s registered post-1989 forest land is—
+  - (i) 30 plots for 100 hectares of forest land:
+  - (ii) 200 plots for 10 000 or more hectares of forest land:
+  - (iii) a number determined on a sliding scale between 30 and 200 plots for forest land between 100 and 10 000 hectares:
+- (b) if an FMA participant has assigned a forest class or classes to its registered post-1989 forest land, the chief executive must determine the minimum number of plots for each of the following areas in accordance with the formula in paragraph (c):
+  - (i) the area of the FMA participant’s land to which a forest class of exotic has been assigned:
+  - (ii) the area of the FMA participant’s land to which a forest class of indigenous has been assigned:
+- (c) the formula for determination of the minimum number of plots for an area of land in an assigned forest class is—
+
+  N<sub>P-FC</sub> = A<sub>FC</sub>/A<sub>TOTAL</sub> × N<sub>P-TOTAL</sub> × C<sub>FC</sub>
+
+  where—
+
+  *N<sub>P-FC</sub>* is the minimum number of permanent sample plots for the area of the FMA participant’s registered post-1989 forest land in the assigned forest class
+
+  *A<sub>FC</sub>* is the area in hectares of the FMA participant’s registered post-1989 forest land in the assigned forest class
+
+  *A<sub>TOTAL</sub>* is the total area in hectares of the FMA participant’s registered post-1989 forest land
+
+  *N<sub>P-TOTAL</sub>* is the minimum number of permanent sample plots required for the FMA participant’s total registered post-1989 forest land under paragraph (a)
+
+  *C<sub>FC</sub>* is—<br>- (i) 1, if the assigned forest class for the area is exotic:<br>- (ii) 0.5, if the assigned forest class for the area is indigenous:
+
+- (d) the chief executive must allocate plots to the FMA participant’s post-1989 forest land as follows:
+  - (i) if the FMA participant has not assigned a forest class or classes to the land, the chief executive must allocate—
+    - (A) the minimum number of plots determined under paragraph (a) for the land; or
+    - (B) any greater number of plots requested by the FMA participant:
+  - (ii) if the FMA participant has assigned a forest class or classes to the land, the chief executive must allocate, in respect of the area of the FMA participant’s land in each of the forest class of exotic and the forest class of indigenous,—
+    - (A) the minimum number of plots determined under paragraph (c) for that area; or
+    - (B) any greater number of plots requested by the FMA participant:
+- (e) if the number of plots required to be allocated to an area of land under paragraph (d) is—
+  - (i) not a whole number, the chief executive must round the number to the nearest whole number, with 0.5 being rounded up to the nearest whole number:
+  - (ii) less than 2, the chief executive must allocate 2 plots to the area:
+- (f) the required number of plots for an area of the FMA participant’s registered post-1989 forest land must be allocated as uniformly as practicable within that area.
+
+(2) The chief executive must give notice to the FMA participant of the identifier and location of the permanent sample plots allocated to the FMA participant’s registered post-1989 forest land under subclause (1).
+
+(3) This regulation is subject to [regulation 22J(3) and (4)](#DLM3983433).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 22C: inserted, on 1 September 2011, by [regulation 11](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733410) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
+
+</details>
+
+<a id="DLM3983427"></a>
+
+#### 22D Production of participant-specific tables
+
+(1) The chief executive must, on receipt of any FMA information from an FMA participant (together with any declaration required) or when requested by an FMA participant under [regulation 22G(6)](#DLM3983430) or [22H(3)](#DLM3983431),—
+
+- (a) use the FMA information that the FMA participant has provided and, as necessary, carbon stock expansion factors from related parameters, to model forest growth and carbon yield (including forecast growth and yield) for the FMA participant’s registered post-1989 forest land with the same forest type by age of trees; and
+- (b) produce and provide to the relevant FMA participant the following tables for each forest type covered by the FMA information:
+  - (i) a participant-specific forest carbon stock table expressed as tonnes of carbon dioxide per hectare; and
+  - (ii) a participant-specific residual carbon stock table expressed as tonnes of carbon dioxide per hectare.
+
+(2) The participant-specific tables produced by the chief executive under subclause (1) must be based on national or international industry standard approaches for determination and forecasting of forest carbon stocks (for example, industry standard models or allometric equations) that have been peer reviewed by a person or persons that the chief executive considers to be expert in the fields of forest inventory, forest growth modelling, or forest carbon stock estimation.
+
+(3) The participant-specific tables may be produced automatically by a computer or other electronic means as a result of information entered or held in the computer or other electronic means, and tables produced by these means—
+
+- (a) must be treated as tables produced by the chief executive; and
+- (b) are not invalid by virtue of being produced automatically.
+
+(4) The chief executive may, if any FMA information provided by an FMA participant appears to be incomplete or abnormal, seek further information or confirmation of the information from the FMA participant before producing participant-specific tables based on the information.
+
+(5) A participant-specific table produced by the chief executive under subclause (1) must be provided to the relevant FMA participant in accordance with [section 147](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662720) of the Act as if the participant-specific table were a notice given under that section.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 22D: inserted, on 1 September 2011, by [regulation 11](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733410) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
+
+</details>
+
+<a id="DLM3983428"></a>
+
+#### 22E Use of participant-specific tables
+
+(1) A post-1989 forest land participant who is an FMA participant in the first commitment period must,—
+
+- (a) if the FMA participant is required to submit an emissions return within 3 months of the end of that period under [section 189(4)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662782) of the Act, use the following participant-specific tables to calculate carbon stock for the purposes of the emissions return:
+  - (i) a participant-specific forest carbon stock table generated from FMA information collected during the first commitment period to calculate carbon stock under [regulation 21(1)(a)(i)](#DLM1633742):
+  - (ii) a participant-specific residual carbon stock table generated from FMA information collected during the first commitment period to calculate carbon stock under [regulation 21(1)(a)(ii)](#DLM1633742); and
+- (b) use the tables required to be used by a non-FMA participant under [regulation 21](#DLM1633742) to calculate carbon stock for the purposes of any emissions return submitted in respect of any part of the first commitment period other than the emissions return referred to in paragraph (a).
+
+(2) A post-1989 forest land participant who is an FMA participant in any mandatory emissions period other than the first commitment period must,—
+
+- (a) if the FMA participant has participant-specific tables provided by the chief executive, use for any emissions return (other than the emissions return referred to in paragraph (c)) the FMA participant’s most recent—
+  - (i) participant-specific forest carbon stock table to calculate carbon stock under [regulation 21(1)(a)(i)](#DLM1633742):
+  - (ii) participant-specific residual carbon stock table to calculate carbon stock under [regulation 21(1)(a)(ii)](#DLM1633742); and
+- (b) if the FMA participant does not yet have participant-specific tables provided by the chief executive, use the tables required to be used by a non-FMA participant under [regulation 21](#DLM1633742) to calculate carbon stock for the purposes of any emissions return submitted in respect of any part of the mandatory emissions return period other than the emissions return referred to in paragraph (c); and
+- (c) if the FMA participant is required to submit an emissions return within 3 months of the end of the mandatory emissions return period under [section 189(4)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662782) of the Act, use the following participant-specific tables to calculate carbon stock for the purposes of the emissions return:
+  - (i) a participant-specific forest carbon stock table generated from FMA information collected during the mandatory emissions return period to calculate carbon stock under [regulation 21(1)(a)(i)](#DLM1633742):
+  - (ii) a participant-specific residual carbon stock table generated from FMA information collected during the mandatory emissions return period to calculate carbon stock under [regulation 21(1)(a)(ii)](#DLM1633742).
+
+(3) If an FMA participant is required by these regulations to calculate carbon stock for a forest type using participant-specific tables and those participant-specific tables do not include the forest type, the FMA participant must use the tables set out in [Schedule 6](#DLM1633733) to calculate the carbon stock as if the FMA participant were a non-FMA participant.
+
+(4) If, when calculating carbon stock for the purpose of an emissions return, an FMA participant is aware that any of the silvicultural or adverse event information on which the FMA participant’s most recent participant-specific tables are based is incomplete or no longer valid for the period covered by the emissions return (for example, because of a change in silvicultural intentions, or an intervening adverse event), the FMA participant—
+
+- (a) may not use the FMA participant’s most recent participant-specific tables to calculate carbon stock; but
+- (b) must submit FMA information that includes updated silvicultural or adverse event information to the chief executive under [regulation 22B(1)(d)](#DLM3983424), together with the declaration required by that regulation; and
+- (c) must request the chief executive to produce, and provide to the FMA participant, updated participant-specific tables that take into account the new information; and
+- (d) must use the updated participant-specific tables provided by the chief executive for the purposes of the emissions return.
+
+(5) An FMA participant must, when submitting an emissions return that shows emissions or removals calculated using a participant-specific table, also submit a declaration that states that the silvicultural and adverse event information provided for all the permanent sample plots on the FMA participant’s registered post-1989 forest land and on which the participant-specific table used for the purposes of the emissions return was based, remains valid and complete.
+
+(6) Subclauses (1) and (2) are subject to—
+
+- (a) subclause (4); and
+- (b) [regulations 22F to 22J](#DLM3983429) and [22L](#DLM3983439).
+
+(7) Subclauses (4) and (5) do not apply if the emissions return is submitted under [section 189(3)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662782) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 22E: inserted, on 1 September 2011, by [regulation 11](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733410) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
+
+</details>
+
+<a id="DLM3983429"></a>
+
+#### 22F Application for allocation of new permanent sample plots
+
+(1) An FMA participant who has permanent sample plots on the FMA participant's registered post-1989 forest land may apply for the allocation of new plots to the land if the FMA participant—
+
+- (a) has not previously applied for the allocation of plots to the land in the mandatory emissions return period in which the application is made (other than applying for additional plots as provided in [regulation 22G](#DLM3983430) or [22J](#DLM3983433)); and
+- (b) has not yet submitted an emissions return in respect of any of the FMA participant’s registered post-1989 forest land that relates to any part of the mandatory emissions return period in which the application is made.
+
+(2) Before making an application under subclause (1), the FMA participant—
+
+- (a) may, in accordance with [regulation 22A](#DLM3983423),—
+  - (i) assign a forest class or classes to the FMA participant’s registered post-1989 forest land; or
+  - (ii) notify any change to the forest class or classes assigned to the FMA participant’s registered post-1989 forest land; or
+- (b) may, by notice to the chief executive, advise that the FMA participant no longer wishes a forest class or classes to be assigned to the FMA participant’s registered post-1989 forest land.
+
+(3) An FMA participant who is allocated new permanent sample plots following an application made under this regulation must—
+
+- (a) establish those plots at the locations allocated by the chief executive; and
+- (b) use, for any emissions return submitted after the date of allocation of the plots that is in respect of the mandatory emissions return period in which the application was made, participant-specific tables produced by the chief executive based on FMA information collected from the plots allocated to the land.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 22F: inserted, on 1 September 2011, by [regulation 11](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733410) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
+
+</details>
+
+<a id="DLM3983430"></a>
+
+#### 22G Rules to apply if FMA participant's registered post-1989 forest land is reduced but remains 100 or more hectares
+
+(1) This regulation applies if—
+
+- (a) an FMA participant’s registered post-1989 forest land is reduced by—
+  - (i) the FMA participant removing a carbon accounting area or removing land from a carbon accounting area; or
+  - (ii) the operation of [section 192](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662791) of the Act; and
+- (b) despite the reduction, the FMA participant retains 100 hectares or more of registered post-1989 forest land.
+
+(2) If the number of permanent sample plots on the FMA participant’s remaining registered post-1989 forest land does not meet the minimum requirements in [regulation 22C](#DLM3983425), the FMA participant must—
+
+- (a) apply to the chief executive for allocation of—
+  - (i) additional plots that will bring the number of plots on the FMA participant’s registered post-1989 forest land up to the minimum required for the land; or
+  - (ii) any greater number of additional plots than the number required to bring the number of plots up to the minimum required for the land, that the FMA participant would like to establish; and
+- (b) establish the additional plots in the locations allocated by the chief executive.
+
+(3) If the FMA participant is unable to determine whether the number of permanent sample plots on the FMA participant’s remaining post-1989 forest land meets the minimum requirements specified in [regulation 22C](#DLM3983425),—
+
+- (a) the FMA participant may request the chief executive to determine the minimum required number of plots; and
+- (b) the chief executive must, if requested to do so by an FMA participant, determine the minimum number of plots required for the FMA participant’s registered post-1989 forest land (taking into account any forest class or classes assigned to the land) and advise the FMA participant of that number.
+
+(4) If the number of permanent sample plots on the FMA participant’s remaining registered post-1989 forest land meets the minimum requirements specified in [regulation 22C](#DLM3983425), the FMA participant—
+
+- (a) may apply to the chief executive for allocation of any additional plots that the FMA participant would like to establish; and
+- (b) must, if allocated additional plots in accordance with paragraph (a), establish the additional plots in the locations allocated by the chief executive.
+
+(5) Subject to subclause (6), the FMA participant must use, for any emissions return submitted in respect of the FMA participant's remaining registered post-1989 forest land, participant-specific tables produced by the chief executive based on FMA information collected from all the permanent sample plots allocated to the land (that is, the previously allocated plots and any additional plots) if the FMA participant—
+
+- (a) is required by [regulation 22E](#DLM3983428) to use participant-specific tables for the purposes of calculating carbon stock for any emissions return; and
+- (b) is required to have or has elected to apply for additional permanent sample plots under subclause (2)(a) or (4)(a).
+
+(6) If the FMA participant wishes to submit an emissions return under [section 189(3)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662782) of the Act before the FMA participant has been provided with participant-specific tables based on FMA information collected from all the permanent sample plots allocated to the land, the FMA participant must—
+
+- (a) request the chief executive to produce interim participant-specific tables based on FMA information previously provided in respect of the plots on the FMA participant’s remaining registered post-1989 forest land; and
+- (b) use the interim tables produced as a result of the request to calculate carbon stock under [regulation 21](#DLM1633742) for the emissions return.
+
+(7) For the purposes of subclause (6), the FMA participant must request the production of interim participant-specific tables under subclause (6)(a) when the FMA participant—
+
+- (a) applies to remove the carbon accounting area or to remove land from the carbon accounting area; or
+- (b) gives notice of transmission of the interest under [section 192](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662791) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 22G: inserted, on 1 September 2011, by [regulation 11](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733410) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
+
+</details>
+
+<a id="DLM3983431"></a>
+
+#### 22H Rules to apply if FMA participant's registered post-1989 forest land is reduced below 100 hectares
+
+(1) This regulation applies if—
+
+- (a) an FMA participant’s registered post-1989 forest land is reduced by—
+  - (i) the FMA participant removing a carbon accounting area or removing land from a carbon accounting area; or
+  - (ii) the operation of [section 192](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662791) of the Act; and
+- (b) the FMA participant has, as a result of the reduction, less than 100 hectares of registered post-1989 forest land.
+
+(2) The FMA participant must use to calculate carbon stock for the purposes of any emissions return submitted in respect of the FMA participant's remaining registered post-1989 forest land, in respect of which the FMA participant is required by [regulation 22E](#DLM3983428) to use participant-specific tables,—
+
+- (a) participant-specific tables produced by the chief executive based on FMA information collected from the permanent sample plots on the FMA participant's remaining registered post-1989 forest land if at least 2 permanent sample plots are on that land:
+- (b) the tables required to be used by a non-FMA participant to calculate carbon stock, if fewer than 2 permanent sample plots are on the FMA participant’s remaining registered post-1989 forest land.
+
+(3) For the purposes of complying with subclause (2)(a), the FMA participant may request the chief executive to produce participant-specific tables based on the FMA information that was previously submitted in respect of the permanent sample plots on the FMA participant's remaining registered post-1989 forest land.
+
+(4) However, if the tables are to be used to calculate carbon stock for the purposes of an emissions return other than a return under [section 189(3)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662782) of the Act, and the FMA participant is aware that any of the silvicultural or adverse event information previously submitted is incomplete or no longer valid (for example, because of a change in silvicultural intentions, or any intervening adverse event), the FMA participant—
+
+- (a) may not use participant-specific tables produced by the chief executive based on the previously submitted FMA information; but
+- (b) must—
+  - (i) submit FMA information for the permanent sample plots on the FMA participant's remaining registered post-1989 forest land that includes updated silvicultural or adverse event information to the chief executive under [regulation 22B(1)(d)](#DLM3983424), together with the declaration required by that regulation; and
+  - (ii) use the participant-specific tables produced by the chief executive based on the information referred to in subparagraph (i) for the purposes of calculating carbon stock for the emissions return.
+
+(5) To avoid doubt, subclauses (2), (3), and (4) do not override [regulation 22E(1)(a) or (2)(c)](#DLM3983428).
+
+(6) The FMA participant must make any request for participant-specific tables under subclause (3) when the FMA participant—
+
+- (a) applies to remove a carbon accounting area or remove land from a carbon accounting area; or
+- (b) gives notice of transmission of an interest under [section 192](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662791) of the Act.
+
+(7) An FMA participant who has 2 or more permanent sample plots on the FMA participant’s remaining registered post-1989 forest land, and who subsequently adds further post-1989 forest land but still has less than 100 hectares of registered post-1989 forest land, must, if required by [regulation 22E](#DLM3983428) to use participant-specific tables for the purposes of calculating carbon stock for any emissions return,—
+
+- (a) use, for the FMA participant's remaining registered post-1989 forest land, participant-specific tables based on FMA information from the plots on that land as referred to in subclauses (2) to (4); and
+- (b) use, for the added land, the tables that a non-FMA participant would be required to use under [regulation 21](#DLM1633742) to calculate carbon stock.
+
+(8) An FMA participant who has reduced the FMA participant’s remaining registered post-1989 forest land to less than 100 hectares and who subsequently adds further post-1989 forest land so that the FMA participant’s total registered post-1989 forest land is 100 hectares or more,—
+
+- (a) must, at the time the FMA participant adds the land that takes the FMA participant up to or over the 100-hectare threshold, apply to the chief executive for an allocation of new permanent sample plots for the FMA participant’s registered post-1989 forest land; and
+- (b) may at the same time as complying with paragraph (a) comply with [regulation 22F(2)(a) or (b)](#DLM3983429); and
+- (c) must establish those plots at the locations allocated by the chief executive; and
+- (d) must, if required by [regulation 22E](#DLM3983428) to use participant-specific tables, use participant-specific tables produced by the chief executive based on FMA information collected from the plots allocated to the land for any emissions return submitted after the date of allocation of the plots and in respect of the FMA participant's registered post-1989 forest land after the increase in the area of land.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 22H: inserted, on 1 September 2011, by [regulation 11](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733410) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
+
+</details>
+
+<a id="DLM3983432"></a>
+
+#### 22I Reconfiguration of registered post-1989 forest land
+
+(1) This regulation applies if—
+
+- (a) an FMA participant—
+  - (i) applies to remove a carbon accounting area from the FMA participant’s registered post-1989 forest land; or
+  - (ii) is removed from the register in respect of all the land in respect of which the FMA participant is recorded as carrying out an activity listed in [Part 1](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662865) of Schedule 4 of the Act; and
+- (b) within 20 working days of the matter in paragraph (a), the FMA participant applies to—
+  - (i) add a carbon accounting area or areas consisting of all the post-1989 forest land that was in the carbon accounting area removed from the FMA participant’s registered post-1989 forest land; or
+  - (ii) register as a participant under [section 57](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662487) of the Act in relation to all the post-1989 forest land in respect of which the FMA participant has ceased to be registered as a participant.
+
+(2) If this regulation applies,—
+
+- (a) the FMA participant is not required to comply with [regulation 22G](#DLM3983430) or [22H](#DLM3983431); and
+- (b) [regulations 22B to 22F](#DLM3983424) and [22K to 22M](#DLM3983438) continue to apply to the FMA participant as if there has been no change in—
+  - (i) the post-1989 forest land in respect of which the FMA participant was recorded as a participant; or
+  - (ii) the FMA participant’s registration under the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 22I: inserted, on 1 September 2011, by [regulation 11](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733410) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
+
+</details>
+
+<a id="DLM3983433"></a>
+
+#### 22J Rules to apply if FMA participant's registered post-1989 forest land is 100 hectares or more and is increased
+
+(1) This regulation applies if an FMA participant's registered post-1989 forest land is 100 hectares or more and is increased by—
+
+- (a) the FMA participant adding 1 or more carbon accounting areas to the FMA participant's registered post-1989 land; or
+- (b) the operation of [section 192](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662791) of the Act.
+
+(2) Subject to subclause (9), the FMA participant must—
+
+- (a) apply to the chief executive for allocation of—
+  - (i) the minimum number of permanent sample plots required for the FMA participant’s registered post-1989 forest land under [regulation 22C(1)(a) or (b)](#DLM3983425), as applicable; or
+  - (ii) any greater number of plots than the minimum required for the land under those provisions that the FMA participant would like; and
+- (b) establish the plots allocated by the chief executive in accordance with subclause (3).
+
+(3) Subclause (4) applies to an application made under subclause (2)(a) if—
+
+- (a) the FMA participant has not assigned a forest class or classes to the FMA participant’s registered post-1989 forest land, in respect of all the FMA participant’s registered post-1989 forest land:
+- (b) the FMA participant has assigned a forest class or classes to the FMA participant’s registered post-1989 forest land in the required locations, in respect of—
+  - (i) the area of the FMA participant’s registered post-1989 forest land to which a class of exotic has been assigned:
+  - (ii) the area of the FMA participant’s registered post-1989 forest land to which a class of indigenous has been assigned.
+
+(4) If this subclause applies, the chief executive must, when allocating permanent sample plots in respect of an area of registered post-1989 forest land,—
+
+- (a) determine the number of plots per hectare on the FMA participant’s registered post-1989 forest land (or registered post-1989 forest land in that forest class) prior to the new land being added (**D<sub>EXIST</sub>**); and
+- (b) determine, if the number of new plots applied for under subclause (2)(a) were to be allocated as uniformly as practicable across both the prior land and the added land (or the prior land in that forest class and the added land in that forest class, as applicable),—
+  - (i) the number of new plots that would, if allocated, be located on the prior land or the prior land in that forest class (**N<sub>NEW-PRIOR</sub>**); and
+  - (ii) the number of new plots that would, if allocated, be located on the added land or the added land in that forest class (**N<sub>NEW-ADDED</sub>**); and
+  - (iii) the number of new plots per hectare that would, if allocated, be located on the added land or the added land in that forest class (**D<sub>NEW-ADDED</sub>**); and
+- (c) if D<sub>NEW-ADDED</sub> is greater than D<sub>EXIST</sub>, determine the number of new plots that would be allocated to the added land if D<sub>NEW-ADDED</sub> were equal to D<sub>EXIST</sub>; and
+- (d) allocate new plots to the FMA participant’s registered post-1989 forest land (or the FMA participant’s registered post-1989 forest land in that forest class, as applicable) as follows:
+  - (i) unless paragraph (c) applies, allocate to the added land the number of new plots that is equal to N<sub>NEW-ADDED</sub>:
+  - (ii) if paragraph (c) applies, allocate to the added land the number of new plots that is equal to the number determined under paragraph (c):
+  - (iii) retain from the existing plots on the prior land and treat as newly allocated plots the number of plots equal to N<sub>NEW-PRIOR</sub>.
+
+(5) The chief executive must give notice to the FMA participant of the identifier and location of the permanent sample plots allocated to the FMA participant’s registered post-1989 forest land under subclause (4).
+
+(6) To avoid doubt, any permanent sample plots that are not retained on the prior land, or that existed on the added land before it was added to the FMA participant’s registered post-1989 forest land, are not to be treated as allocated to the FMA participant’s registered post-1989 forest land.
+
+(7) Subject to subclause (8), the FMA participant must, if required by [regulation 22E](#DLM3983428) to use participant-specific tables for the purposes of calculating carbon stock for any emissions return, use participant-specific tables produced by the chief executive based on FMA information collected from all the permanent sample plots allocated to the land under subclause (4) for any emissions return submitted in respect of the FMA participant's registered post-1989 forest land after the increase in the area of land.
+
+(8) If the FMA participant wishes to submit an emissions return under [section 189(3)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662782) of the Act before the participant-specific tables based on FMA information collected from all the permanent sample plots allocated to the land under subclause (4) are produced, the FMA participant may use,—
+
+- (a) for calculating the carbon stock of the prior land, the FMA participant’s most recent participant-specific tables generated before the addition of the land; and
+- (b) for calculating the carbon stock of the added land, the tables from the following list that lead to the lesser amount of removals or the greater amount of emissions:
+  - (i) the participant-specific tables used for the prior land under paragraph (a):
+  - (ii) the tables that a non-FMA participant would be required to use under [regulation 21](#DLM1633742) to calculate carbon stock.
+
+(9) If the FMA participant would be entitled to apply for allocation of new permanent sample plots to the FMA participant’s registered post-1989 forest land under [regulation 22F(1)](#DLM3983429), the FMA participant may, instead of complying with this regulation, comply with regulation 22F.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 22J: inserted, on 1 September 2011, by [regulation 11](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733410) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
+
+</details>
+
+<a id="DLM3983438"></a>
+
+#### 22K Permanent waivers in relation to requirement to establish permanent sample plots
+
+(1) Despite [regulation 22B](#DLM3983424), [22G](#DLM3983430), [22H](#DLM3983431), or [22J](#DLM3983433), if an FMA participant determines that establishing, or collecting FMA information from, a permanent sample plot in a location specified by the chief executive is, or has become, impractical or dangerous, the FMA participant may submit an application to the chief executive for a permanent waiver of the requirement to establish, or collect FMA information from, the plot in that location.
+
+(2) An application made under subclause (1)—
+
+- (a) may be made at any time before FMA information from the specified permanent sample plot is required to be submitted to the chief executive for the generation of participant-specific tables; and
+- (b) must specify—
+  - (i) why establishing, or collecting FMA information from, the plot is impractical or dangerous; and
+  - (ii) if an estimate of the FMA information that would otherwise be required to be collected from the plot is possible, how the estimate is to be made, including, if the FMA participant proposes to establish an alternative plot, the proposed location of that plot.
+
+(3) The chief executive may grant a permanent waiver under this regulation if the chief executive is satisfied that establishing, or collecting FMA information from, a permanent sample plot in the allocated location is impractical or dangerous.
+
+(4) An FMA participant who is granted a permanent waiver under this regulation is not required to establish the permanent sample plot in the location allocated for the plot, but must, if required by the chief executive, and in accordance with any conditions prescribed by the chief executive,—
+
+- (a) provide estimates of the FMA information that would have been collected from a plot in the location allocated for the plot when required to submit FMA information from the plot under these regulations; or
+- (b) establish a plot in an alternative location specified by the chief executive and comply with these regulations as if that plot were a plot allocated to the FMA participant’s registered post-1989 forest land.
+
+(5) If the chief executive grants a permanent waiver to an FMA participant under this regulation and does not require the FMA participant to provide estimated or actual FMA information for a permanent sample plot under subclause (4),—
+
+- (a) the FMA participant is not required to comply with these regulations in respect of the submission of FMA information from the allocated plot; and
+- (b) these regulations apply with any necessary modifications as if the FMA participant had not been allocated a sample plot in that location.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 22K: inserted, on 1 September 2011, by [regulation 11](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733410) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
+
+</details>
+
+<a id="DLM3983439"></a>
+
+#### 22L Waivers in relation to use of participant-specific tables
+
+(1) An FMA participant may apply to the chief executive for a waiver of—
+
+- (a) any requirement under [regulation 22G(5)](#DLM3983430) or [22J(7)](#DLM3983433) to use participant-specific tables generated from FMA information that includes information from additional permanent sample plots required to be established under regulation 22G or from new plots to be allocated or added under regulation 22J, when calculating carbon stock under [regulation 21](#DLM1633742), on the basis that—
+  - (i) insufficient time exists before an emissions return is required to be submitted under the [Act](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM158583) to establish the plots, or collect the required FMA information from the plots and provide it to the chief executive to enable the required participant-specific tables to be produced; or
+  - (ii) owing to circumstances beyond the FMA participant’s control, the FMA participant is unable to establish the plots, or collect the required FMA information from the plots and provide it to the chief executive to enable the required participant-specific tables to be produced; or
+- (b) the requirement for the FMA participant to use any particular participant-specific tables when calculating carbon stock under [regulation 21](#DLM1633742), on the basis that owing to circumstances beyond the FMA participant’s control, the FMA participant is unable to establish permanent sample plots, or collect the required FMA information and provide it to the chief executive to enable participant-specific tables to be produced, before an emissions return is required to be submitted under the [Act](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM158583).
+
+(2) If the chief executive grants a waiver under—
+
+- (a) subclause (1)(a), the FMA participant must,—
+  - (i) if the FMA participant’s registered post-1989 forest land has reduced,—
+    - (A) submit FMA information for the permanent sample plots already established on the FMA participant's remaining registered post-1989 forest land (that includes updated silvicultural or adverse event information) to the chief executive under [regulation 22B(1)(d)](#DLM3983424), together with the declaration required by that regulation; and
+    - (B) use the participant-specific tables produced by the chief executive based on the information referred to in subsubparagraph (A) for the purposes of calculating carbon stock for the emissions return; or
+  - (ii) if the FMA participant’s registered post-1989 forest land has increased, subject to [regulation 22E(4)](#DLM3983428), use the tables that would be required to be used under [regulation 22J(8)](#DLM3983433) to calculate carbon stock for the purposes of the emissions return; or
+- (b) subclause (1)(b), the FMA participant must,—
+  - (i) subject to [regulation 22E(4)](#DLM3983428), use the most recent participant-specific tables that apply to the FMA participant's registered post-1989 forest land to determine carbon stock under [regulation 21](#DLM1633742); or
+  - (ii) in the absence of an applicable participant-specific table, use the tables that a non-FMA participant would be required to use under [regulation 21](#DLM1633742) to calculate carbon stock.
+
+(3) An application for a waiver under—
+
+- (a) subclause (1)(a) must—
+  - (i) be made—
+    - (A) at the same time as any application or notification that relates to an addition to or a removal from the FMA participant’s registered post-1989 forest land; or
+    - (B) if the FMA participant is unable to meet the requirement of subsubparagraph (A), as soon as practicable after the circumstances requiring the waiver become apparent, but before the date by which the relevant emissions return is required to be submitted; and
+  - (ii) describe the actions that the FMA participant has taken to attempt to comply with the requirements in the regulations and state the reasons why the FMA participant has been unable to comply; and
+  - (iii) be accompanied by evidence that corroborates the information provided under subparagraph (ii):
+- (b) subclause (1)(b) must—
+  - (i) be made as soon as practicable after the circumstances requiring the waiver become apparent, but before the date by which the relevant emissions return is required to be submitted; and
+  - (ii) describe the actions that the FMA participant has taken to attempt to comply with the requirements in the regulations and state the reasons why the FMA participant has been unable to comply; and
+  - (iii) be accompanied by evidence that corroborates the information provided under subparagraph (ii).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 22L: inserted, on 1 September 2011, by [regulation 11](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733410) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
+
+</details>
+
+<a id="DLM3983440"></a>
+
+#### 22M Cost recovery for assessment under section 121 of Act
+
+(1) An FMA participant is liable to pay for any actual and reasonable costs incurred by the chief executive in making an assessment under [section 121](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662689) of the Act in respect of any matters required to be in the FMA participant’s emissions return, including (but not limited to) the costs associated with—
+
+- (a) establishing permanent sample plots at locations specified by the chief executive:
+- (b) collecting the FMA information required for each permanent sample plot:
+- (c) obtaining forest sub-area information:
+- (d) using participant-specific tables produced by the chief executive in reliance on the information collected to determine the emissions or removals from the FMA participant’s carbon accounting areas.
+
+(2) An FMA participant is liable to pay for—
+
+- (a) any services carried out by the chief executive:
+- (b) the actual and reasonable costs of services carried out by third parties on behalf of the chief executive for the purposes of making the assessment (including any time spent travelling to carry out field-based services) plus the disbursements of the third parties at actual cost.
+
+(3) An FMA participant is liable to pay for any services carried out by the chief executive for the purposes of making the assessment (including any time spent travelling to carry out field-based services) at the rate of $132.88 per hour plus disbursements at actual cost.
+
+(4) Any costs payable under subclause (1), (2), or (3) must be paid to the chief executive upon an invoice issued by or on behalf of the chief executive and within the time specified in the invoice.
+
+(5) Despite subclause (4), the chief executive may approve other arrangements for the payment of costs payable under subclause (1), (2), or (3).
+
+(6) The rate specified in subclause (3) is inclusive of goods and services tax under the [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md#DLM81034).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 22M: inserted, on 1 September 2011, by [regulation 11](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733410) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
+
+</details>
+
+<a id="DLM3983441"></a>
+
+#### 22N Form of certain documents
+
+To avoid doubt, any application, request, or notice under [regulations 22A to 22M](#DLM3983423) must be submitted, made, or given in the manner and be in the form and format, if any, prescribed by the chief executive under [section 90](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662655) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 22N: inserted, on 1 September 2011, by [regulation 11](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733410) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
+
+</details>
+
+<a id="DLM3983442"></a>
+
+#### 22O Transitional provision
+
+Despite anything in [regulations 22A to 22N](#DLM3983423), an FMA participant may not submit any FMA information to the chief executive before 1 September 2012 without the consent of the chief executive.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 22O: inserted, on 1 September 2011, by [regulation 11](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733410) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
 
 </details>
 
@@ -981,7 +1564,7 @@ Signature:
 
 ## Schedule 4 Tables of carbon stock per hectare for pre-1990 forest land
 
-[rr 15(1)](#DLM1633726), (2), [16](#DLM1633719)
+[rr 15(1), (2)](#DLM1633726), [16](#DLM1633719)
 
 <a id="DLM1634017"></a>
 
@@ -1569,7 +2152,7 @@ Date of notification in *Gazette*: 2 October 2008.
 
 ### 1 General
 
-This is a reprint of the Climate Change (Forestry Sector) Regulations 2008. The reprint incorporates all the amendments to the regulations as at 19 June 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Climate Change (Forestry Sector) Regulations 2008. The reprint incorporates all the amendments to the regulations as at 1 September 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
