@@ -2,6 +2,7 @@
 title: "Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2006"
 work: "secondary-legislation/pco-drafted/2006/397"
 number: "SR 2006/397"
+made: "2006-12-18"
 gazetted: "2006-12-21"
 ---
 
@@ -9,15 +10,23 @@ gazetted: "2006-12-21"
 
 # Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/397-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/397-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/397-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/397/en/2007-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/397-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/397-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/397-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/397/en/2011-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-These regulations are administered by the New Zealand Customs Service.
+**Version as at:** 1 September 2011
 
-<a id="DLM423973"></a>
+Anand Satyanand, Governor-General
 
-## Preamble
+**Order in Council**
 
 At Wellington this 18th day of December 2006
+
+Present:<br>His Excellency the Governor-General in Council
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+These regulations are administered by the New Zealand Customs Service.
 
 Pursuant to the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -386,7 +395,13 @@ Regulations [32 to 39](../1996/232-customs-and-excise-regulations-1996.md#DLM220
 
 #### 5 New Schedule 7 added
 
-Schedule 7 as set out in the [Schedule](#DLM424649) is added.
+<details><summary>Amendment history</summary>
+
+- Regulation 5: revoked, on 1 September 2011, by [regulation 12(2)](../2011/276-customs-and-excise-rules-of-originproduct-specific-rules-for-australian-goods.md#DLM3922336) of the Customs and Excise (Rules of Origin—Product-specific Rules for Australian Goods) Amendment Regulations 2011 (SR 2011/276).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM424649"></a>
 
@@ -394,24 +409,32 @@ Schedule 7 as set out in the [Schedule](#DLM424649) is added.
 
 r [5](#DLM424648)
 
+<details><summary>Amendment history</summary>
+
+- Schedule: revoked, on 1 September 2011, by [regulation 12(2)](../2011/276-customs-and-excise-rules-of-originproduct-specific-rules-for-australian-goods.md#DLM3922336) of the Customs and Excise (Rules of Origin—Product-specific Rules for Australian Goods) Amendment Regulations 2011 (SR 2011/276).
+
+</details>
+
 Rebecca Kitteridge,
 
 for Clerk of the Executive Council.
 
-<a id="DLM424651"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 1 January 2007, amend the [Customs and Excise Regulations 1996](../1996/232-customs-and-excise-regulations-1996.md#DLM220030).
-
-The regulations replace the provisions that determine whether goods originate from Australia. They implement an amendment, agreed between New Zealand and Australia, to the rules of origin set out in the Australia and New Zealand Closer Economic Relations Trade Agreement.
-
-The principal change relates to goods containing materials that originate from third countries. These goods will qualify for tariff preference if the production process in Australia or New Zealand has resulted in a specific change in classification under the Tariff. For certain goods a specified regional value content will apply.
-
-Traders have the option of using, until the end of 2011, the current value-added rule under which goods qualify for tariff preference if the last process in their manufacture occurred in Australia and if their regional value content is not less than 50% based on the factory cost method.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 21 December 2006.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2006. The eprint incorporates all the amendments to the regulations as at 1 September 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Customs and Excise (Rules of Origin—Product-specific Rules for Australian Goods) Amendment Regulations 2011 (SR 2011/276): [regulation 12(2)](../2011/276-customs-and-excise-rules-of-originproduct-specific-rules-for-australian-goods.md#DLM3922336)
