@@ -10,9 +10,9 @@ gazetted: "2005-09-29"
 
 # Big Wednesday Rules 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/273-big-wednesday-rules-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/273-big-wednesday-rules-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/273-big-wednesday-rules-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/273/en/2010-10-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/273-big-wednesday-rules-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/273-big-wednesday-rules-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/273-big-wednesday-rules-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/273/en/2011-09-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 October 2010
+**Version as at:** 8 September 2011
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
@@ -81,7 +81,7 @@ In these rules, unless the context otherwise requires,—
 **board**—
 
 - (a) means the following grids shown on a coupon:
-  - (i) the grid of numbers between 1 and 45 (inclusive); and
+  - (i) the grid of numbers between 1 and 50 (inclusive); and
   - (ii) either—
     - (A) the grid of letters marked “H” or “T” that corresponds with the grid of numbers; or
     - (B) the grid for the cover option; and
@@ -99,8 +99,8 @@ In these rules, unless the context otherwise requires,—
 **combo selection** means the selection of—
 
 - (a) the following numbers as a player's numbers selection:
-  - (i) each combination of 6 different numbers derived from combining a set of 5 different numbers between 1 and 45 (inclusive) (the 5 different numbers being chosen by the player), with each number between 1 and 45 (inclusive) remaining unchosen (called system 5); or
-  - (ii) each combination of 6 different numbers that can be derived from a set of 8 (called system 8), 9 (called system 9), 10 (called system 10), 11 (called system 11), 12 (called system 12), 13 (called system 13), 14 (called system 14), or 15 (called system 15) different numbers chosen by a player from the numbers between 1 and 45 (inclusive); and
+  - (i) each combination of 6 different numbers derived from combining a set of 5 different numbers between 1 and 50 (inclusive) (the 5 different numbers being chosen by the player), with each number between 1 and 50 (inclusive) remaining unchosen (called system 5); or
+  - (ii) each combination of 6 different numbers that can be derived from a set of 8 (called system 8), 9 (called system 9), 10 (called system 10), 11 (called system 11), 12 (called system 12), 13 (called system 13), 14 (called system 14), or 15 (called system 15) different numbers chosen by a player from the numbers between 1 and 50 (inclusive); and
 - (b) a letter selection for each combination of numbers selected
 
 **commercial syndicate** means a syndicate in or for which any person—
@@ -116,7 +116,7 @@ In these rules, unless the context otherwise requires,—
 
 **dip selection** means the selection of—
 
-- (a) 6 different numbers chosen from the numbers between 1 and 45 (inclusive) randomly by the Commission's computer system; and
+- (a) 6 different numbers chosen from the numbers between 1 and 50 (inclusive) randomly by the Commission's computer system; and
 - (b) either the letter “H” or the letter “T” chosen—
   - (i) by the player; or
   - (ii) randomly by the Commission's computer system
@@ -138,7 +138,7 @@ In these rules, unless the context otherwise requires,—
 
 **multi-draw selection** means a selection for 2 or more consecutive games
 
-**numbers selection** means the selection of 6 numbers between 1 and 45 (inclusive) made in conjunction with a letter selection
+**numbers selection** means the selection of 6 numbers between 1 and 50 (inclusive) made in conjunction with a letter selection
 
 **payment** includes the handing over of a prize
 
@@ -193,7 +193,7 @@ In these rules, unless the context otherwise requires,—
 
 **winning letter** means either the letter “H” (representing Heads) or the letter “T” (representing Tails) that is randomly drawn before or after the winning numbers have been drawn
 
-**winning numbers** means the first 6 numbers between 1 and 45 (inclusive) that are randomly drawn at each drawing
+**winning numbers** means the first 6 numbers between 1 and 50 (inclusive) that are randomly drawn at each drawing
 
 **winning selection** means, in relation to a game of Big Wednesday, a selection recorded on a ticket that correctly matches in that game—
 
@@ -202,12 +202,18 @@ In these rules, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Rule 3 **board** paragraph (a)(i): amended, on 8 September 2011, by [rule 4(1)](../2011/258-big-wednesday-amendment-rules-2011.md#DLM3848524) of the Big Wednesday Amendment Rules 2011 (SR 2011/258).
+- Rule 3 **combo selection** paragraph (a)(i): amended, on 8 September 2011, by [rule 4(2)](../2011/258-big-wednesday-amendment-rules-2011.md#DLM3848524) of the Big Wednesday Amendment Rules 2011 (SR 2011/258).
+- Rule 3 **combo selection** paragraph (a)(ii): amended, on 8 September 2011, by [rule 4(2)](../2011/258-big-wednesday-amendment-rules-2011.md#DLM3848524) of the Big Wednesday Amendment Rules 2011 (SR 2011/258).
 - Rule 3 **coupon**: substituted, on 28 March 2008, by [rule 5(1)](../2008/81-big-wednesday-amendment-rules-2008.md#DLM1221009) of the Big Wednesday Amendment Rules 2008 (SR 2008/81).
+- Rule 3 **dip selection** paragraph (a): amended, on 8 September 2011, by [rule 4(3)](../2011/258-big-wednesday-amendment-rules-2011.md#DLM3848524) of the Big Wednesday Amendment Rules 2011 (SR 2011/258).
 - Rule 3 **electronic**: inserted, on 28 March 2008, by [rule 5(2)](../2008/81-big-wednesday-amendment-rules-2008.md#DLM1221009) of the Big Wednesday Amendment Rules 2008 (SR 2008/81).
 - Rule 3 **maximum number of games**: substituted, on 3 October 2010, by [rule 4(1)](../2010/274-big-wednesday-amendment-rules-2010.md#DLM3166107) of the Big Wednesday Amendment Rules 2010 (SR 2010/274).
+- Rule 3 **numbers selection**: amended, on 8 September 2011, by [rule 4(4)](../2011/258-big-wednesday-amendment-rules-2011.md#DLM3848524) of the Big Wednesday Amendment Rules 2011 (SR 2011/258).
 - Rule 3 **purchased electronically**: inserted, on 28 March 2008, by [rule 5(2)](../2008/81-big-wednesday-amendment-rules-2008.md#DLM1221009) of the Big Wednesday Amendment Rules 2008 (SR 2008/81).
 - Rule 3 **threshold amount**: substituted, on 3 October 2010, by [rule 4(2)](../2010/274-big-wednesday-amendment-rules-2010.md#DLM3166107) of the Big Wednesday Amendment Rules 2010 (SR 2010/274).
 - Rule 3 **ticket**: substituted, on 28 March 2008, by [rule 5(3)](../2008/81-big-wednesday-amendment-rules-2008.md#DLM1221009) of the Big Wednesday Amendment Rules 2008 (SR 2008/81).
+- Rule 3 **winning numbers**: amended, on 8 September 2011, by [rule 4(5)](../2011/258-big-wednesday-amendment-rules-2011.md#DLM3848524) of the Big Wednesday Amendment Rules 2011 (SR 2011/258).
 
 </details>
 
@@ -554,22 +560,35 @@ Drawings must be conducted in accordance with the Act at times and places, and i
 - (b) division 2, being a numbers selection that correctly matches, in any order, the 6 winning numbers drawn in that game:
 - (c) division 3, being a numbers selection that correctly matches, in any order, 5 of the 6 winning numbers drawn in that game:
 - (d) division 4, being a numbers selection that correctly matches, in any order, 4 of the 6 winning numbers drawn in that game:
-- (e) division 5, being a numbers selection that correctly matches, in any order, 3 of the 6 winning numbers drawn in that game.
+- (e) division 5, being—
+  - (i) a numbers selection that correctly matches, in any order, 3 of the 6 winning numbers drawn in that game; and
+  - (ii) a letter selection made in conjunction with the numbers selection that correctly matches the winning letter drawn in that game:
+- (f) division 6, being a numbers selection that correctly matches, in any order, 3 of the 6 winning numbers drawn in that game.
 
 (2) The available prize pool must be allocated between the prize divisions as follows:
 
-- (a) division 1, 81.06% of the prize pool for the game after division 5 prizes have been allocated:
-- (b) division 2, 3.44% of the prize pool for the game after division 5 prizes have been allocated:
-- (c) division 3, 8.00% of the prize pool for the game after division 5 prizes have been allocated:
-- (d) division 4, 7.50% of the prize pool for the game after division 5 prizes have been allocated:
-- (e) division 5, to be paid and satisfied as a bonus ticket containing the minimum number of selections for the next game in accordance with, and subject to, [rule 45](#DLM353240).
+- (a) division 1, 67.06% of the prize pool for the game after division 6 prizes have been allocated:
+- (b) division 2, 0.66% of the prize pool for the game after division 6 prizes have been allocated:
+- (c) division 3, 3.99% of the prize pool for the game after division 6 prizes have been allocated:
+- (d) division 4, 4.29% of the prize pool for the game after division 6 prizes have been allocated:
+- (e) division 5, 24% of the prize pool for the game after division 6 prizes have been allocated:
+- (f) division 6, to be paid and satisfied as a bonus ticket containing the minimum number of selections for the next game in accordance with, and subject to, [rule 45](#DLM353240).
 
-(3) In all prize divisions, except division 5, the allocation of the available prize pool between prize divisions is not subject to rounding off.
+(3) In all prize divisions, except division 6, the allocation of the available prize pool between prize divisions is not subject to rounding off.
 
 (4) For the purposes of subclause (2)(a),—
 
 - (a) the division 1 prize pool may comprise a combination of prize money and non-cash prizes in the proportion that the Commission thinks fit; and
 - (b) if paragraph (a) applies, the sum of those prizes must be treated as 1 prize for the purposes of [rule 31](#DLM353221).
+
+<details><summary>Amendment history</summary>
+
+- Rule 22(1)(e): substituted, on 8 September 2011, by [rule 5(1)](../2011/258-big-wednesday-amendment-rules-2011.md#DLM3848530) of the Big Wednesday Amendment Rules 2011 (SR 2011/258).
+- Rule 22(1)(f): added, on 8 September 2011, by [rule 5(1)](../2011/258-big-wednesday-amendment-rules-2011.md#DLM3848530) of the Big Wednesday Amendment Rules 2011 (SR 2011/258).
+- Rule 22(2): substituted, on 8 September 2011, by [rule 5(2)](../2011/258-big-wednesday-amendment-rules-2011.md#DLM3848530) of the Big Wednesday Amendment Rules 2011 (SR 2011/258).
+- Rule 22(3): amended, on 8 September 2011, by [rule 5(3)](../2011/258-big-wednesday-amendment-rules-2011.md#DLM3848530) of the Big Wednesday Amendment Rules 2011 (SR 2011/258).
+
+</details>
 
 ### Jackpots for division 1 and division 2
 
@@ -670,7 +689,7 @@ If, in any game, there are 2 or more winning selections in division 1, each play
 
 #### 29 More than 1 winning selection in other prize divisions
 
-(1) If, in any game, there is more than 1 winning selection in any prize division (except division 5), the prize pool allocated to that division must be shared equally between each player or other claimant with a winning selection in the division.
+(1) If, in any game, there is more than 1 winning selection in any prize division (except division 6), the prize pool allocated to that division must be shared equally between each player or other claimant with a winning selection in the division.
 
 (2) On sharing the prize allocation for any prize division, the amounts distributed to each player or other claimant with a winning selection must be rounded as follows:
 
@@ -678,6 +697,12 @@ If, in any game, there are 2 or more winning selections in division 1, each play
 - (b) prize amounts that are less than 50 cents above an amount in dollars must be rounded down to the nearest dollar.
 
 (3) Any money left over after the rounding process has been carried out must be paid into the prize reserve fund.
+
+<details><summary>Amendment history</summary>
+
+- Rule 29(1): amended, on 8 September 2011, by [rule 6](../2011/258-big-wednesday-amendment-rules-2011.md#DLM3855300) of the Big Wednesday Amendment Rules 2011 (SR 2011/258).
+
+</details>
 
 <a id="DLM353220"></a>
 
@@ -710,8 +735,14 @@ Each winning selection is eligible for 1 prize only.
 (2) The Commission may, either before or after a drawing, allocate from the prize reserve fund any sum of money that it sees fit—
 
 - (a) to the total available prize pool for any game; or
-- (b) to a particular prize allocation for a prize division or divisions of any game (except division 5); or
+- (b) to a particular prize allocation for a prize division or divisions of any game (except division 6); or
 - (c) to any extraordinary prize determined in accordance with [rule 34](#DLM353225).
+
+<details><summary>Amendment history</summary>
+
+- Rule 32(2)(b): amended, on 8 September 2011, by [rule 7](../2011/258-big-wednesday-amendment-rules-2011.md#DLM3848531) of the Big Wednesday Amendment Rules 2011 (SR 2011/258).
+
+</details>
 
 <a id="DLM353224"></a>
 
@@ -955,32 +986,42 @@ Each winning selection is eligible for 1 prize only.
 
 (6) If a ticket is not validated by the Commission, the claim must be refused and the claimant notified promptly of the refusal.
 
-### Division 5 bonus ticket
+### Division 6 bonus ticket
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 8 September 2011, pursuant to [rule 8](../2011/258-big-wednesday-amendment-rules-2011.md#DLM3848532) of the Big Wednesday Amendment Rules 2011 (SR 2011/258).
+
+</details>
 
 <a id="DLM353240"></a>
 
-#### 45 Division 5 bonus ticket
+#### 45 Division 6 bonus ticket
 
-(1) If the ticket validation requirements and the other requirements of these rules are satisfied in respect of a division 5 prize, that prize must not be paid and satisfied monetarily, but must instead be paid and satisfied by the issue, to the bearer of the ticket or, in the case of a ticket purchased electronically, to the purchaser of the ticket, of a bonus ticket with a minimum number of selections for the game to be drawn next following the date of issue of the bonus ticket.
+(1) If the ticket validation requirements and the other requirements of these rules are satisfied in respect of a division 6 prize, that prize must not be paid and satisfied monetarily, but must instead be paid and satisfied by the issue, to the bearer of the ticket or, in the case of a ticket purchased electronically, to the purchaser of the ticket, of a bonus ticket with a minimum number of selections for the game to be drawn next following the date of issue of the bonus ticket.
 
 (2) The bonus ticket selections must be chosen randomly by the Commission's computer system.
 
-(3) If, when the bearer of a ticket claims a division 5 prize or when the bearer of a bonus ticket presents that ticket for validation, there is no game on sale (or, in the case of a ticket purchased electronically, the purchaser is eligible for a division 5 prize and there is no game on sale), then,—
+(3) If, when the bearer of a ticket claims a division 6 prize or when the bearer of a bonus ticket presents that ticket for validation, there is no game on sale (or, in the case of a ticket purchased electronically, the purchaser is eligible for a division 6 prize and there is no game on sale), then,—
 
 - (a) instead of the prize being a bonus selection, the prize is the monetary value of the ticket; and
 - (b) the bonus ticket may be redeemed for its monetary value (which, in the case of a ticket purchased electronically, will be credited to the purchaser).
 
-(4) The monetary value for each winning division 5 selection is the cost of the minimum number of selections for the next game.
+(4) The monetary value for each winning division 6 selection is the cost of the minimum number of selections for the next game.
 
 (5) A ticket issued in printed form by a terminal to a player in accordance with subclause (1) may not be cancelled.
 
 <details><summary>Amendment history</summary>
 
+- Rule 45 heading: amended, on 8 September 2011, by [rule 8(1)](../2011/258-big-wednesday-amendment-rules-2011.md#DLM3848532) of the Big Wednesday Amendment Rules 2011 (SR 2011/258).
+- Rule 45(1): amended, on 8 September 2011, by [rule 8(2)](../2011/258-big-wednesday-amendment-rules-2011.md#DLM3848532) of the Big Wednesday Amendment Rules 2011 (SR 2011/258).
 - Rule 45(1): amended, on 28 March 2008, by [rule 19(1)(a)](../2008/81-big-wednesday-amendment-rules-2008.md#DLM1221038) of the Big Wednesday Amendment Rules 2008 (SR 2008/81).
 - Rule 45(1): amended, on 28 March 2008, by [rule 19(1)(b)](../2008/81-big-wednesday-amendment-rules-2008.md#DLM1221038) of the Big Wednesday Amendment Rules 2008 (SR 2008/81).
+- Rule 45(3): amended, on 8 September 2011, by [rule 8(3)](../2011/258-big-wednesday-amendment-rules-2011.md#DLM3848532) of the Big Wednesday Amendment Rules 2011 (SR 2011/258).
 - Rule 45(3): amended, on 28 March 2008, by [rule 19(2)](../2008/81-big-wednesday-amendment-rules-2008.md#DLM1221038) of the Big Wednesday Amendment Rules 2008 (SR 2008/81).
 - Rule 45(3)(a): amended, on 28 March 2008, by [rule 19(3)](../2008/81-big-wednesday-amendment-rules-2008.md#DLM1221038) of the Big Wednesday Amendment Rules 2008 (SR 2008/81).
 - Rule 45(3)(b): amended, on 28 March 2008, by [rule 19(4)](../2008/81-big-wednesday-amendment-rules-2008.md#DLM1221038) of the Big Wednesday Amendment Rules 2008 (SR 2008/81).
+- Rule 45(4): amended, on 8 September 2011, by [rule 8(4)](../2011/258-big-wednesday-amendment-rules-2011.md#DLM3848532) of the Big Wednesday Amendment Rules 2011 (SR 2011/258).
 - Rule 45(4): amended, on 28 March 2008, by [rule 19(5)](../2008/81-big-wednesday-amendment-rules-2008.md#DLM1221038) of the Big Wednesday Amendment Rules 2008 (SR 2008/81).
 - Rule 45(5): amended, on 28 March 2008, by [rule 19(6)](../2008/81-big-wednesday-amendment-rules-2008.md#DLM1221038) of the Big Wednesday Amendment Rules 2008 (SR 2008/81).
 
@@ -1079,7 +1120,7 @@ Date of notification in *Gazette*: 29 September 2005.
 
 ### 1 General
 
-This is a reprint of the Big Wednesday Rules 2005. The reprint incorporates all the amendments to the rules as at 3 October 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Big Wednesday Rules 2005. The reprint incorporates all the amendments to the rules as at 8 September 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1119,6 +1160,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Big Wednesday Amendment Rules 2011](../2011/258-big-wednesday-amendment-rules-2011.md#DLM3848517) (SR 2011/258)
 
 [Big Wednesday Amendment Rules 2010](../2010/274-big-wednesday-amendment-rules-2010.md#DLM3166100) (SR 2010/274)
 
