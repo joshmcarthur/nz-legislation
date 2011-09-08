@@ -9,9 +9,9 @@ assent: "1975-10-10"
 
 # Misuse of Drugs Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/116-misuse-of-drugs-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/116/en/2011-08-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/116-misuse-of-drugs-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/116/en/2011-09-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 9 August 2011
+**Version as at:** 8 September 2011
 
 **Assent:** 10 October 1975
 
@@ -2088,6 +2088,8 @@ The substance gamma-hydroxybutyrate (**GHB**) (commonly known as fantasy) and—
 
 **DOET** (2-amino-1-(2,5-dimethoxy-4-ethylphenyl) propane)
 
+**Ephedrine**
+
 **N-ethyl MDA** (2-ethylamino-1-(3,4-methylenedioxyphenyl) propane)
 
 **N-ethylamphetamine** (2-ethylamino-1-phenylpropane)
@@ -2114,12 +2116,15 @@ The substance gamma-hydroxybutyrate (**GHB**) (commonly known as fantasy) and—
 
 **Propylhexedrine** (1-cyclohexyl-2-methylaminopropane)
 
+**Pseudoephedrine**
+
 **Pyrovalerone** (1-(4-methylphenyl)-2-(1-pyrrolidinyl)-1-pentanone).
 
 <details><summary>Amendment history</summary>
 
 - Schedule 2 Part 2 clause 1: substituted, on 13 January 1988, by section 9(2) of the Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193).
 - Schedule 2 Part 2 clause 1 **Amphetamine**: repealed, on 9 September 2005, by [clause 4(2)](../../../secondary-legislation/pco-drafted/2005/175-misuse-of-drugs-changes-to-controlled-drugs-order-2005.md#DLM335121) of the Misuse of Drugs (Changes to Controlled Drugs) Order 2005 (SR 2005/175).
+- Schedule 2 Part 2 clause 1 **Ephedrine**: inserted, on 8 September 2011, by [section 8](../2011/54-misuse-of-drugs-amendment-act-no-2-2011.md#DLM2827714) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
 - Schedule 2 Part 2 clause 1 **N-ethyl MDA**: inserted, on 2 September 1996, by section 7(3) of the Misuse of Drugs Amendment Act 1996 (1966 No 133).
 - Schedule 2 Part 2 clause 1 **N-hydroxy MDA**: inserted, on 2 September 1996, by section 7(3) of the Misuse of Drugs Amendment Act 1996 (1966 No 133).
 - Schedule 2 Part 2 clause 1 **MDMA**: repealed, on 9 September 2005, by [clause 4(2)](../../../secondary-legislation/pco-drafted/2005/175-misuse-of-drugs-changes-to-controlled-drugs-order-2005.md#DLM335121) of the Misuse of Drugs (Changes to Controlled Drugs) Order 2005 (SR 2005/175).
@@ -2127,6 +2132,7 @@ The substance gamma-hydroxybutyrate (**GHB**) (commonly known as fantasy) and—
 - Schedule 2 Part 2 clause 1 **4-methylaminorex**: inserted, on 2 September 1996, by section 7(3) of the Misuse of Drugs Amendment Act 1996 (1966 No 133).
 - Schedule 2 Part 2 clause 1 **4-methylthioamphetamine**: inserted, on 30 May 2003, by [clause 5(3)](../../../secondary-legislation/pco-drafted/2003/47-misuse-of-drugs-changes-to-controlled-drugs-order-2003.md#DLM186325) of the Misuse of Drugs (Changes to Controlled Drugs) Order 2003 (SR 2003/47).
 - Schedule 2 Part 2 clause 1 **Norpseudoephedrine**: substituted, on 2 September 1996, by section 7(2) of the Misuse of Drugs Amendment Act 1996 (1966 No 133).
+- Schedule 2 Part 2 clause 1 **Pseudoephedrine**: inserted, on 8 September 2011, by [section 8](../2011/54-misuse-of-drugs-amendment-act-no-2-2011.md#DLM2827714) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
 
 </details>
 
@@ -2593,17 +2599,13 @@ Substances containing any proportion of a substance mentioned in [clause 1](#DLM
 
 #### 6
 
-Preparations of pseudoephedrine, its salts, isomers, esters, and ethers (if any), and the salts of its isomers, esters, and ethers (if any), being preparations—
-
-- (a) in solid or liquid form; and
-- (b) containing not more than 60 mg of pseudoephedrine per dosage unit; and
-- (c) containing either a single ingredient or being in combination with other pharmacologically active ingredients, being ingredients that are not named or described in [Schedule 1](#DLM436576) or [2](#DLM436586) or in [Parts 1](#DLM436724), [2](#DLM436727), [4](#DLM436740), or [5](#DLM436749) of this schedule.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 3 Part 3 clause 6: added, on 15 October 2004, by [clause 3(1)](../../../secondary-legislation/pco-drafted/2003/354-misuse-of-drugs-classification-of-ephedrine-and-pseudoephedrine-order-2003.md#DLM227977) of the Misuse of Drugs (Classification of Ephedrine and Pseudoephedrine) Order 2003 (SR 2003/354).
+- Schedule 3 Part 3 clause 6: repealed, on 8 September 2011, by [section 9(1)](../2011/54-misuse-of-drugs-amendment-act-no-2-2011.md#DLM2827719) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM436740"></a>
 
@@ -2718,8 +2720,6 @@ Substances containing any proportion of a substance mentioned in [clause 1](#DLM
 
 **Diazepam**
 
-**Ephedrine**
-
 **Estazolam**
 
 **Ethchlorvynol** (ethyl-2-chlorovinylethynyl-carbinol)
@@ -2780,8 +2780,6 @@ Substances containing any proportion of a substance mentioned in [clause 1](#DLM
 
 **Prazepam**
 
-**Pseudoephedrine** (other than a preparation referred to in [clause 6](#DLM436738) of Part 3)
-
 **SPA** ((−)-1-dimethylamino-1,2-diphenylethane)
 
 **Temazepam**
@@ -2805,7 +2803,7 @@ Substances containing any proportion of a substance mentioned in [clause 1](#DLM
 - Schedule 3 Part 5 clause 1 **Cloxazolam**: inserted, on 1 January 1999, by [clause 2](../../../secondary-legislation/pco-drafted/1998/351-misuse-of-drugs-order-1998.md#DLM264820) of the Misuse of Drugs Order 1998 (SR 1998/351).
 - Schedule 3 Part 5 clause 1 **Delorazepam**: inserted, on 1 January 1999, by [clause 2](../../../secondary-legislation/pco-drafted/1998/351-misuse-of-drugs-order-1998.md#DLM264820) of the Misuse of Drugs Order 1998 (SR 1998/351).
 - Schedule 3 Part 5 clause 1 **Diazepam**: inserted, on 1 January 1999, by [clause 2](../../../secondary-legislation/pco-drafted/1998/351-misuse-of-drugs-order-1998.md#DLM264820) of the Misuse of Drugs Order 1998 (SR 1998/351).
-- Schedule 3 Part 5 clause 1 **Ephedrine**: inserted, on 15 October 2004, by [clause 3(2)](../../../secondary-legislation/pco-drafted/2003/354-misuse-of-drugs-classification-of-ephedrine-and-pseudoephedrine-order-2003.md#DLM227977) of the Misuse of Drugs (Classification of Ephedrine and Pseudoephedrine) Order 2003 (SR 2003/354).
+- Schedule 3 Part 5 clause 1 **Ephedrine**: repealed, on 8 September 2011, by [section 9(2)](../2011/54-misuse-of-drugs-amendment-act-no-2-2011.md#DLM2827719) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
 - Schedule 3 Part 5 clause 1 **Estazolam**: inserted, on 1 January 1999, by [clause 2](../../../secondary-legislation/pco-drafted/1998/351-misuse-of-drugs-order-1998.md#DLM264820) of the Misuse of Drugs Order 1998 (SR 1998/351).
 - Schedule 3 Part 5 clause 1 **Ethyl loflazepate**: inserted, on 1 January 1999, by [clause 2](../../../secondary-legislation/pco-drafted/1998/351-misuse-of-drugs-order-1998.md#DLM264820) of the Misuse of Drugs Order 1998 (SR 1998/351).
 - Schedule 3 Part 5 clause 1 **Fludiazepam**: inserted, on 1 January 1999, by [clause 2](../../../secondary-legislation/pco-drafted/1998/351-misuse-of-drugs-order-1998.md#DLM264820) of the Misuse of Drugs Order 1998 (SR 1998/351).
@@ -2829,7 +2827,7 @@ Substances containing any proportion of a substance mentioned in [clause 1](#DLM
 - Schedule 3 Part 5 clause 1 **Phentermine**: inserted, on 16 December 1982, by [clause 2(2)](../../../secondary-legislation/pco-drafted/1982/259-misuse-of-drugs-order-1982.md#DLM83706) of the Misuse of Drugs Order 1982 (SR 1982/259).
 - Schedule 3 Part 5 clause 1 **Pinazepam**: inserted, on 1 January 1999, by [clause 2](../../../secondary-legislation/pco-drafted/1998/351-misuse-of-drugs-order-1998.md#DLM264820) of the Misuse of Drugs Order 1998 (SR 1998/351).
 - Schedule 3 Part 5 clause 1 **Prazepam**: inserted, on 1 January 1999, by [clause 2](../../../secondary-legislation/pco-drafted/1998/351-misuse-of-drugs-order-1998.md#DLM264820) of the Misuse of Drugs Order 1998 (SR 1998/351).
-- Schedule 3 Part 5 clause 1 **Pseudoephedrine**: inserted, on 15 October 2004, by [clause 3(2)](../../../secondary-legislation/pco-drafted/2003/354-misuse-of-drugs-classification-of-ephedrine-and-pseudoephedrine-order-2003.md#DLM227977) of the Misuse of Drugs (Classification of Ephedrine and Pseudoephedrine) Order 2003 (SR 2003/354).
+- Schedule 3 Part 5 clause 1 **Pseudoephedrine**: repealed, on 8 September 2011, by [section 9(2)](../2011/54-misuse-of-drugs-amendment-act-no-2-2011.md#DLM2827719) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
 - Schedule 3 Part 5 clause 1 **Temazepam**: inserted, on 1 January 1999, by [clause 2](../../../secondary-legislation/pco-drafted/1998/351-misuse-of-drugs-order-1998.md#DLM264820) of the Misuse of Drugs Order 1998 (SR 1998/351).
 - Schedule 3 Part 5 clause 1 **Tetrazepam**: inserted, on 1 January 1999, by [clause 2](../../../secondary-legislation/pco-drafted/1998/351-misuse-of-drugs-order-1998.md#DLM264820) of the Misuse of Drugs Order 1998 (SR 1998/351).
 - Schedule 3 Part 5 clause 1 **Triazolam**: inserted, on 1 January 1999, by [clause 2](../../../secondary-legislation/pco-drafted/1998/351-misuse-of-drugs-order-1998.md#DLM264820) of the Misuse of Drugs Order 1998 (SR 1998/351).
@@ -2996,8 +2994,6 @@ The following preparations and mixtures, namely:
 
 **N-acetylanthranilic acid**
 
-**Ephedrine**
-
 **Ergometrine**
 
 **Ergotamine**
@@ -3014,14 +3010,14 @@ The following preparations and mixtures, namely:
 
 **Potassium permanganate**
 
-**Pseudoephedrine**
-
 **Safrole**.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 4 Part 1 clause 1 **Acetic anhydride**: inserted, on 22 June 2005, by [section 21(a)](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356261) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
+- Schedule 4 Part 1 clause 1 **ephedrine**: repealed, on 8 September 2011, by [section 10](../2011/54-misuse-of-drugs-amendment-act-no-2-2011.md#DLM2827720) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
 - Schedule 4 Part 1 clause 1 **Potassium permanganate**: inserted, on 22 June 2005, by [section 21(a)](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356261) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
+- Schedule 4 Part 1 clause 1 **Pseudoephedrine**: repealed, on 8 September 2011, by [section 10](../2011/54-misuse-of-drugs-amendment-act-no-2-2011.md#DLM2827720) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
 
 </details>
 
@@ -3132,9 +3128,13 @@ The salts of the substances listed in [clause 1](#DLM436782) whenever the existe
 | mCPP (1-(meta-chlorophenyl)piperazine) or 1-(3-chlorophenyl)piperazine) | 5 grams or 100 flakes, tablets, capsules, or other drug forms each containing some quantity of the drug |
 | MBZP (1-methyl-4-benzylpiperazine) | 5 grams or 100 flakes, tablets, capsules, or other drug forms each containing some quantity of the drug |
 | Methamphetamine | 5 grams, whether or not contained in a substance, preparation, or mixture |
+| Ephedrine | 10 grams, whether or not contained in a substance, preparation, or mixture |
+| Pseudoephedrine | 10 grams, whether or not contained in a substance, preparation, or mixture |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 5 clause 1 Ephedrine: added, on 8 September 2011, by [section 11](../2011/54-misuse-of-drugs-amendment-act-no-2-2011.md#DLM2827721) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
+- Schedule 5 clause 1 Pseudoephedrine: added, on 8 September 2011, by [section 11](../2011/54-misuse-of-drugs-amendment-act-no-2-2011.md#DLM2827721) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
 - Schedule 5 clause 1 Amphetamine: inserted, on 9 September 2005, by [clause 4](../../../secondary-legislation/pco-drafted/2005/174-misuse-of-drugs-presumption-of-supplyamphetamine-order-2005.md#DLM335109) of the Misuse of Drugs (Presumption of Supply—Amphetamine) Order 2005 (SR 2005/174).
 - Schedule 5 clause 1 BZP: inserted, on 1 April 2008, by [section 5](../2008/5-misuse-of-drugs-classification-of-bzp-amendment-act-2008.md#DLM1152230) of the Misuse of Drugs (Classification of BZP) Amendment Act 2008 (2008 No 5).
 - Schedule 5 clause 1 Ketamine: inserted, on 1 December 2010, by [clause 3](../../../secondary-legislation/pco-drafted/2009/256-misuse-of-drugs-presumption-of-supplyketamine-order-2009.md#DLM2270016) of the Misuse of Drugs (Presumption of Supply—Ketamine) Order 2009 (SR 2009/256)
@@ -5601,7 +5601,7 @@ This Act comes into force on 1 April 2008.
 
 ### 1 General
 
-This is a reprint of the Misuse of Drugs Act 1975. The reprint incorporates all the amendments to the Act as at 9 August 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Misuse of Drugs Act 1975. The reprint incorporates all the amendments to the Act as at 8 September 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
