@@ -9,9 +9,9 @@ assent: "1986-04-28"
 
 # Commerce Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/5-commerce-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/5-commerce-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/5-commerce-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/5/en/2010-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/5-commerce-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/5-commerce-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/5-commerce-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/5/en/2011-09-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2010
+**Version as at:** 15 September 2011
 
 **Assent:** 28 April 1986
 
@@ -7577,6 +7577,14 @@ The [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-leg
 | Energy Infrastructure Limited and Petroleum Infrastructure Limited | The 032 pipeline running from the T-junction on the Maui Pipeline at Ngatimaru Road to the Pohokura Production Station and the Methanex Motunui Methanol Plant |
 | Vector Limited | Kapuni—Faull Road Mixing Station low temperature separator gas pipeline |
 | Nova Gas Limited | All gas pipelines |
+| Origin Energy Resources NZ (Rimu) Ltd | Rimu Production Station—Mokoia Mixing station gas pipeline |
+| TAG Oil (NZ) Limited | Sidewinder Production Station—Vector 300 Line at Durham Road Upper |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6: amended, on 15 September 2011, by [clause 3](../../../secondary-legislation/pco-drafted/2011/274-commerce-part-4-regulationgas-pipeline-services-order-2011.md#DLM3893405) of the Commerce (Part 4 Regulation—Gas Pipeline Services) Order 2011 (SR 2011/274).
+
+</details>
 
 **Commerce Amendment Act 1990**
 
@@ -7669,7 +7677,7 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 ### 1 General
 
-This is a reprint of the Commerce Act 1986. The reprint incorporates all the amendments to the Act as at 1 November 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Commerce Act 1986. The reprint incorporates all the amendments to the Act as at 15 September 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -7709,6 +7717,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Commerce (Part 4 Regulation—Gas Pipeline Services) Order 2011](../../../secondary-legislation/pco-drafted/2011/274-commerce-part-4-regulationgas-pipeline-services-order-2011.md#DLM3893410) (SR 2011/274)
 
 Electricity Industry Act 2010 (2010 No 116): [sections 146–156](../2010/116-electricity-industry-act-2010.md#DLM2634577)
 
