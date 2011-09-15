@@ -10,9 +10,9 @@ gazetted: "2004-10-21"
 
 # Gambling (Class 4 Net Proceeds) Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/365-gambling-class-4-net-proceeds-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/365-gambling-class-4-net-proceeds-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/365-gambling-class-4-net-proceeds-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/365/en/2004-10-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/365-gambling-class-4-net-proceeds-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/365-gambling-class-4-net-proceeds-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/365-gambling-class-4-net-proceeds-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/365/en/2011-09-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 October 2004
+**Version as at:** 15 September 2011
 
 Silvia Cartwright, Governor-General
 
@@ -173,14 +173,21 @@ A licence holder must ensure that, in respect of gambling equipment used to cond
 
 <a id="DLM294065"></a>
 
-#### 11 Timing requirements for distribution of proceeds for authorised purposes
+#### 11 Timing requirements for application or distribution of proceeds for authorised purposes
 
-(1) A licence holder must distribute for authorised purposes,—
+(1) A licence holder must apply to, or distribute for, authorised purposes,—
 
 - (a) during each of its financial years at least every quarter, all or nearly all of the net proceeds from the class 4 gambling during the financial year, and
 - (b) within 3 months after the end of each of its financial years, any remainder of the net proceeds from the class 4 gambling during the financial year.
 
 (2) The first financial year in relation to which a licence holder must comply with subclause (1) is the financial year that commences after the commencement of this regulation.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11 heading: amended, on 15 September 2011, by [regulation 4(1)](../2011/277-gambling-class-4-net-proceeds-amendment-regulations-2011.md#DLM3928418) of the Gambling (Class 4 Net Proceeds) Amendment Regulations 2011 (SR 2011/277).
+- Regulation 11(1): amended, on 15 September 2011, by [regulation 4(2)](../2011/277-gambling-class-4-net-proceeds-amendment-regulations-2011.md#DLM3928418) of the Gambling (Class 4 Net Proceeds) Amendment Regulations 2011 (SR 2011/277).
+
+</details>
 
 <a id="DLM294066"></a>
 
@@ -201,9 +208,16 @@ A licence holder must use its best endeavours to obtain the return of money dist
 
 - (a) a grant application form that can be printed or downloaded and details of where to send the form to make an application:
 - (b) the daytime contact telephone number of the licence holder:
+- (ba) a copy of the licence holder's current annual report required to be provided to the Secretary by [section 107](../../../act/public/2003/51-gambling-act-2003.md#DLM208669) of the Act:
 - (c) the information required to be published under [section 110(2) to (4)](../../../act/public/2003/51-gambling-act-2003.md#DLM208677) of the Act.
 
 (3) The information required to be published under [section 110(4)(a) and (b)](../../../act/public/2003/51-gambling-act-2003.md#DLM208677) of the Act must be updated at least 6 monthly.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 13(2)(ba): inserted, on 15 September 2011, by [regulation 5](../2011/277-gambling-class-4-net-proceeds-amendment-regulations-2011.md#DLM3928419) of the Gambling (Class 4 Net Proceeds) Amendment Regulations 2011 (SR 2011/277).
+
+</details>
 
 <a id="DLM294068"></a>
 
@@ -227,7 +241,7 @@ A licence holder must ensure that a net proceeds committee keeps the following r
 
 #### 16 Other requirements in respect of net proceeds committees that mainly distribute net proceeds to community
 
-A licence holder to which this Part applies must ensure that a net proceeds committee—
+(1) A licence holder to which this Part applies must ensure that a net proceeds committee—
 
 - (a) provides a grant applicant with reasons for the committee’s decision if a grant application is declined; and
 - (b) does not approve a grant application unless it is made on a grant application form that includes the information required by [regulation 17](#DLM294071); and
@@ -235,11 +249,43 @@ A licence holder to which this Part applies must ensure that a net proceeds comm
 - (d) does not make a grant if the committee has information indicating that the grant applicant has received funding from another source for the same specific purpose; and
 - (e) does not make a grant to reimburse money already spent by a grant applicant; and
 - (f) pays grant money direct to a grant applicant; and
-- (g) makes a grant from available net proceeds and not on the understanding that grants will be approved in respect of net proceeds that will be available in the future; and
+- (g) makes a grant from available net proceeds; and
 - (h) makes a grant on the condition that the grant money is used only for the specific purpose for which the application was made; and
 - (i) pays grant money by—
   - (i) a cheque made out in the name of the grant applicant and crossed “Account payee only” or “Not transferable”; or
   - (ii) a fully auditable direct bank payment.
+
+(2) A grant referred to in subclause (1) may be made by instalments in relation to 1 or more years (a **multi-year grant**), but only in accordance with [regulation 16A](#DLM4024002).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 16(1)(g): amended, on 15 September 2011, by regulation 6(1) of the Gambling (Class 4 Net Proceeds) Amendment Regulations 2011 (SR 2011/277).
+- Regulation 16(2): added, on 15 September 2011, by regulation 6(2) of the Gambling (Class 4 Net Proceeds) Amendment Regulations 2011 (SR 2011/277).
+
+</details>
+
+<a id="DLM4024002"></a>
+
+#### 16A Requirements relating to multi-year grants
+
+If a net proceeds committee commits to making a multi-year grant, the licence holder must ensure that—
+
+- (a) the commitment does not exceed 4 years; and
+- (b) the grant applicant is made aware, on or before the time that the first instalment of the grant is paid, that payment of any future instalments of the grant is conditional on—
+  - (i) the licence holder continuing to hold a licence; and
+  - (ii) the licence holder continuing to have available net proceeds; and
+  - (iii) the specific authorised purpose for which the grant was made continuing to be lawful; and
+- (c) each instalment of the grant is re-confirmed by the net proceeds committee before payment; and
+- (d) the grant applicant provides the net proceeds committee with documentary evidence that previous instalments of the grant were spent for its intended purpose; and
+- (e) it discloses the existence of multi-year grants it has entered into—
+  - (i) in its current annual report required to be provided to the Secretary under [section 107](../../../act/public/2003/51-gambling-act-2003.md#DLM208669) of the Act; and
+  - (ii) with the information required to be published under [section 110(2) to (4)](../../../act/public/2003/51-gambling-act-2003.md#DLM208677) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 16A: inserted, on 15 September 2011, by regulation 7 of the Gambling (Class 4 Net Proceeds) Amendment Regulations 2011 (SR 2011/277).
+
+</details>
 
 <a id="DLM294071"></a>
 
@@ -275,44 +321,6 @@ A licence holder to which this Part applies must ensure that a net proceeds comm
 
 Diane Morcom,<br>Clerk of the Executive Council.
 
-<a id="DLM294073"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, most of which come into force on 1 December 2004, set out requirements, under the [Gambling Act 2003](../../../act/public/2003/51-gambling-act-2003.md#DLM207496) (**the Act**), for the holders of class 4 operator’s licences (“licence holders”) in respect of the net proceeds generated from gaming machines situated in venues other than casinos. Regulations relating to notices about the application or distribution of net proceeds, websites, and application forms for grants come into force on 1 July 2005.
-
-The regulations are divided into 2 Parts. *[Part 1](#DLM294056)* (*[regulations 4 to 8](#DLM294057)*) sets out requirements for all licence holders. *[Part 2](#DLM294062)* (*[regulations 9 to 17](#DLM294063)*) sets out additional requirements for licence holders that conduct class 4 gambling mainly to distribute net proceeds to the community (“licence holders that mainly distribute net proceeds”).
-
-*[Regulation 4](#DLM294057)* provides that *[Part 1](#DLM294056)* applies to all licence holders.
-
-*[Regulation 5](#DLM294058)* requires a licence holder to keep documents and data relating to the conduct of class 4 gambling up to date and accurate. A licence holder is also required to ensure that agreements or arrangements entered into for the provision of goods or services related to the gambling are in writing and set out the specifics of the goods or services. Copies of documents and data must be kept by a licence holder for 7 years. Copies of records required by game rules must be kept at the venue for at least 1 month after they are compiled or completed.
-
-*[Regulation 6](#DLM294059)* relates to the management of gambling equipment. Only vendors, technicians, or service agents may install, service, maintain, repair, or modify the equipment and modifications must comply with the requirements of the Act. The regulation also imposes restrictions on the persons who may access the internal components of the equipment, cashbox compartments, bank note devices, and the logic compartment and software of the equipment. Accurate and detailed records must be kept of servicing, maintenance, repairs, and modification of the equipment.
-
-*[Regulation 7](#DLM294060)* requires a licence holder to display a notice at each of its class 4 venues informing players about how to obtain information about the application or distribution of net proceeds.
-
-*[Regulation 8](#DLM294061)* requires a licence holder to establish a committee to make decisions on the application or distribution of net proceeds. The committee must comprise at least 3 natural persons that are key persons. Under the Act, a key person is an office holder, chief executive, or other person who exercises significant influence in the management of the licence holder.
-
-*[Regulation 9](#DLM294063)* provides that *[Part 2](#DLM294062)* imposes additional requirements on licence holders that mainly distribute net proceeds.
-
-*[Regulation 10](#DLM294064)* sets out a minimum amount of net proceeds that must be distributed by licence holders that mainly distribute net proceeds. The amount is the proportion of net proceeds equivalent to 37.12% of their GST exclusive gross proceeds each financial year.
-
-*[Regulation 11](#DLM294065)* further requires these licence holders to distribute most of the net proceeds for authorised purposes on a quarterly basis and to distribute the remainder of net proceeds to authorised purposes within 3 months after the end of each financial year.
-
-*[Regulation 12](#DLM294066)* requires licence holders that mainly distribute net proceeds to obtain the return of money distributed to a grant recipient who has received funding from another source for the same purpose or who has misused the money.
-
-*[Regulation 13](#DLM294067)* requires these licence holders to maintain a website and update the website every 6 months. The regulation sets out information and features that must be included on the website.
-
-*[Regulation 14](#DLM294068)* includes an extra function for the net proceeds committees of licence holders that mainly distribute net proceeds. In addition to their other functions, the net proceeds committees must distribute net proceeds from class 4 gambling for authorised purposes.
-
-*[Regulation 15](#DLM294069)* specifies records that must be kept by these net proceeds committees, relating to the distribution of net proceeds.
-
-*[Regulation 16](#DLM294070)* sets out further requirements relating to the approval of grant applications and the subsequent making of grants.
-
-*[Regulation 17](#DLM294071)* specifies information that must be required in a grant application form.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 21 October 2004.
@@ -321,9 +329,9 @@ Date of notification in *Gazette*: 21 October 2004.
 
 ### 1 General
 
-This is a reprint of the Gambling (Class 4 Net Proceeds) Regulations 2004. The reprint incorporates all the amendments to the regulations as at 22 October 2004, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Gambling (Class 4 Net Proceeds) Regulations 2004. The reprint incorporates all the amendments to the regulations as at 15 September 2011, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -333,7 +341,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -361,3 +369,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Gambling (Class 4 Net Proceeds) Amendment Regulations 2011](../2011/277-gambling-class-4-net-proceeds-amendment-regulations-2011.md#DLM3928411) (SR 2011/277)
