@@ -9,9 +9,11 @@ assent: "1993-03-21"
 
 # Te Ture Whenua Maori Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/4/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/4/en/2011-09-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2011
+**Version as at:** 16 September 2011
+
+**Other title:** Maori Land Act 1993
 
 **Assent:** 21 March 1993
 
@@ -693,6 +695,18 @@ The court may exercise with respect to Māori freehold land all of the powers co
 <details><summary>Amendment history</summary>
 
 - Section 24A: inserted, on 11 April 2001, by [section 4](../2001/11-te-ture-whenua-maori-amendment-act-2001.md#DLM89685) of Te Ture Whenua Maori Amendment Act 2001 (2001 No 11).
+
+</details>
+
+<a id="DLM4037800"></a>
+
+#### 24B Power to award interest on debt or damages
+
+The court, in its proceedings, has the same powers to award interest on any debt or damages as the District Court has under [section 62B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 in its own proceedings.
+
+<details><summary>Amendment history</summary>
+
+- Section 24B: inserted, on 16 September 2011, by [section 4](../2011/76-te-ture-whenua-maori-amendment-act-2011.md#DLM4009807) of the Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
 
 </details>
 
@@ -1412,6 +1426,14 @@ If additional members are appointed under [section 26S(4)](#DLM290730) or [secti
 
 </details>
 
+### Other provisions about jurisdiction and powers
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 16 September 2011, by [section 5](../2011/76-te-ture-whenua-maori-amendment-act-2011.md#DLM4009809) of the Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
+
+</details>
+
 <a id="DLM290754"></a>
 
 #### 27 Governor-General may confer special jurisdiction
@@ -1680,11 +1702,12 @@ The intent of [section 30](#DLM290757) and [sections 30B to 30I](#DLM290764) is�
 
 (5) A review under subsection (1) must be completed within 3 months of receipt of the request or application for review.
 
-(6) This section applies to advice given and determinations made under [section 30](#DLM290757) of the principal Act before this Act was passed.
+(6) This section applies to advice given and determinations made under [section 30](#DLM290757) before [Te Ture Whenua Maori Amendment Act 2002](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM143824) (the Maori Land Amendment Act 2002) was passed.
 
 <details><summary>Amendment history</summary>
 
 - Section 30I: inserted, on 1 July 2002, by [section 11](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM143861) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
+- Section 30I(6): amended, on 16 September 2011, by [section 12](../2011/76-te-ture-whenua-maori-amendment-act-2011.md#DLM4009817) of the Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
 
 </details>
 
@@ -2496,13 +2519,19 @@ Every order of the court affecting the title to Maori land or any interest in an
 
 (1) For the purpose of enforcing any order made by the court for the payment of money, a Judge may, on the application of any party or of the Judge’s own motion, transmit a copy of the order, under the Judge’s hand and the seal of the court by which the order was made, to a District Court, where it shall be filed as of record in that court.
 
-(2) On the filing of a copy of any such order, the order shall, so long as it remains in force, be deemed to be a judgment of the District Court in an action for the recovery of a debt, and may be enforced accordingly in accordance with the practice of that court.
+(2) On the filing of a copy of any such order, the order shall, so long as it remains in force, be deemed to be a judgment of the District Court in an action for the recovery of a debt, and may be enforced accordingly as if the order had been made in a proceeding of the District Court.
 
 (3) For the purposes of this section, a certificate under the hand of a Judge of the Maori Land Court, with reference to any proceedings of that court or of the Maori Appellate Court in the matter in which the order to be enforced was made, or setting forth any particulars relating to the performance or non-performance by any person of the requirements of that order, shall, unless the contrary is proved, be accepted by the District Court, and by all officers of that court, as sufficient evidence of the facts so certified.
 
 (4) The filing in the District Court under this section of a copy of an order made by the Maori Land Court or the Maori Appellate Court shall not limit or affect any right or power of rehearing, appeal, amendment, or cancellation existing in respect of that order.
 
 1953 No 94 s 65
+
+<details><summary>Amendment history</summary>
+
+- Section 81(2): amended, on 16 September 2011, by [section 6](../2011/76-te-ture-whenua-maori-amendment-act-2011.md#DLM4009811) of the Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
+
+</details>
 
 <a id="DLM290975"></a>
 
@@ -2746,7 +2775,7 @@ The principal function of the Rules Committee shall be to review and keep under 
 (3) Without limiting the generality of the foregoing provisions of this section, rules of court may be made in respect of all or any of the following matters:
 
 - (a) prescribing forms to be used for the purposes of any proceedings before the court:
-- (b) prescribing the district or office in which proceedings are to be commenced, and the procedure to be adopted where proceedings are commenced on one district or office but should, under this Act or any other enactment or the rules, have been commenced in another district or office:
+- (b) prescribing the district or office in which proceedings are to be commenced, and the procedure to be adopted where proceedings are commenced in one district or office but should, under this Act or any other enactment or the rules, have been commenced in another district or office:
 - (c) prescribing the circumstances in which proceedings may be transferred from one district to another, and the procedure consequent on such transfer:
 - (d) prescribing the form of the records of the court and providing for the custody of such records:
 - (e) providing for the receipt of and accounts for all money paid into or out of court:
@@ -2769,6 +2798,7 @@ The principal function of the Rules Committee shall be to review and keep under 
 <details><summary>Amendment history</summary>
 
 - Section 95(3)(b): substituted, on 25 November 2004, by [section 103(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) of the Foreshore and Seabed Act 2004 (2004 No 93).
+- Section 95(3)(b): amended, on 16 September 2011, by [section 12](../2011/76-te-ture-whenua-maori-amendment-act-2011.md#DLM4009817) of the Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
 - Section 95(3)(m): amended, on 20 May 1999, by [section 7](../1999/61-stamp-duty-abolition-act-1999.md#DLM29377) of the Stamp Duty Abolition Act 1999 (1999 No 61).
 
 </details>
@@ -2998,15 +3028,22 @@ The High Court may, in respect of any estate of which a grant of administration 
 
 #### 106 Special provisions relating to testamentary promises and family protection
 
-(1) Notwithstanding anything in the [Law Reform (Testamentary Promises) Act 1949](../1949/33-law-reform-testamentary-promises-act-1949.md#DLM258703) but subject to subsection (3), no order may be made under that Act in respect of any estate to which this Part applies having the effect of alienating any beneficial interest in Maori freehold land belonging to the estate of any person to whom that interest could not have been left by the deceased owner by will.
+(1) Notwithstanding anything in the [Law Reform (Testamentary Promises) Act 1949](../1949/33-law-reform-testamentary-promises-act-1949.md#DLM258703) but subject to subsection (3), no order may be made under that Act in respect of any estate to which this Part applies having the effect of alienating any beneficial interest in Maori freehold land belonging to the estate to any person to whom that interest could not have been left by the deceased owner by will.
 
-(2) Notwithstanding anything in the [Family Protection Act 1955](../1955/88-family-protection-act-1955.md#DLM291745) but subject to subsection (3), no order may be made under that Act in respect of any estate to which this Part applies having the effect of alienating any beneficial interest in Maori freehold land belonging to the estate of any person other than a child or grandchild of the deceased owner.
+(2) Notwithstanding anything in the [Family Protection Act 1955](../1955/88-family-protection-act-1955.md#DLM291745) but subject to subsection (3), no order may be made under that Act in respect of any estate to which this Part applies having the effect of alienating any beneficial interest in Maori freehold land belonging to the estate to any person other than a child or grandchild of the deceased owner.
 
 (3) Nothing in subsection (1) or subsection (2) shall limit the power of the High Court to make an order conferring the right to reside in any dwelling or affecting any income derived from any beneficial interest in Maori freehold land.
 
 (4) For the purposes of the [Family Protection Act 1955](../1955/88-family-protection-act-1955.md#DLM291745), a Maori who, before 1 April 1952, was married to another Maori in accordance with tikanga Maori, and whose marriage to the deceased was subsisting at the time of the death of the deceased, shall be deemed to have been the widower or widow of the deceased unless at the time of the death of the deceased either party was legally married to some other person.
 
 1953 No 94 s 118(4), (5); 1962 No 45 s 8(1); 1964 No 46 [s 7](../1964/46-maori-purposes-act-1964.md#DLM353424); 1967 No 124 s 80(2), (3)
+
+<details><summary>Amendment history</summary>
+
+- Section 106(1): amended, on 16 September 2011, by [section 7](../2011/76-te-ture-whenua-maori-amendment-act-2011.md#DLM4009812) of the Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
+- Section 106(2): amended, on 16 September 2011, by [section 7](../2011/76-te-ture-whenua-maori-amendment-act-2011.md#DLM4009812) of the Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
+
+</details>
 
 <a id="DLM291233"></a>
 
@@ -3957,11 +3994,19 @@ In the case of any Maori freehold land that is vested in a trustee, every person
 (3) The trustees of a trust constituted under [Part 12](#DLM291869) who execute an instrument of alienation of Maori freehold land must,—
 
 - (a) if the alienation is by way of sale or gift, get the instrument confirmed by the court under [Part 8](#DLM291539); and
-- (b) if the alienation is by way of lease, licence, or forestry right, for a term of more than 21 years (including any term or terms of renewal), or mortgage, send a copy of the instrument to the Registrar for noting; and the Registrar must note the contents of that instrument.
+- (b) if the alienation is by way of any of the following things, send a copy of the instrument to the Registrar for noting; and the Registrar must note the contents of that instrument:
+  - (i) a mortgage:
+  - (ii) an alienation other than a sale, gift, or mortgage (for example, a lease, licence, forestry right, easement, profit, or any other charge or encumbrance), for a term of more than 21 years, including any term or terms of renewal, or without a limited term.
+
+(4) The trustees of a trust constituted under [Part 12](#DLM291869) who execute or obtain a transfer, variation, discharge, or surrender of anything to which subsection (3)(b) applies must send a copy of the instrument to the Registrar for noting, and the Registrar must note the contents of the instrument.
 
 <details><summary>Amendment history</summary>
 
 - Section 150A: inserted, on 1 July 2002, by [section 24](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM143894) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
+- Section 150A(3)(b): amended, on 16 September 2011, by [section 8(1)](../2011/76-te-ture-whenua-maori-amendment-act-2011.md#DLM4009813) of the Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
+- Section 150A(3)(b)(i): added, on 16 September 2011, by [section 8(2)](../2011/76-te-ture-whenua-maori-amendment-act-2011.md#DLM4009813) of the Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
+- Section 150A(3)(b)(ii): added, on 16 September 2011, by [section 8(2)](../2011/76-te-ture-whenua-maori-amendment-act-2011.md#DLM4009813) of the Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
+- Section 150A(4): added, on 16 September 2011, by [section 8(3)](../2011/76-te-ture-whenua-maori-amendment-act-2011.md#DLM4009813) of the Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
 
 </details>
 
@@ -3979,11 +4024,19 @@ In the case of any Maori freehold land that is vested in a trustee, every person
 (3) A Maori incorporation that executes an instrument of alienation of Maori freehold land must,—
 
 - (a) if the alienation is by way of sale or gift, get the instrument confirmed by the court under [Part 8](#DLM291539); and
-- (b) if the alienation is by way of lease, licence, or forestry right, for a term of more than 21 years (including any term or terms of renewal), or mortgage, send a copy of the instrument to the Registrar for noting; and the Registrar must note the contents of that instrument.
+- (b) if the alienation is by way of any of the following things, send a copy of the instrument to the Registrar for noting; and the Registrar must note the contents of that instrument:
+  - (i) a mortgage:
+  - (ii) an alienation other than a sale, gift, or mortgage (for example, a lease, licence, forestry right, easement, profit, or any other charge or encumbrance), for a term of more than 21 years, including any term or terms of renewal, or without a limited term.
+
+(4) A Maori incorporation that executes or obtains a transfer, variation, discharge, or surrender of anything to which subsection (3)(b) applies must send a copy of the instrument to the Registrar for noting, and the Registrar must note the contents of the instrument.
 
 <details><summary>Amendment history</summary>
 
 - Section 150B: inserted, on 1 July 2002, by [section 24](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM143894) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
+- Section 150B(3)(b): amended, on 16 September 2011, by [section 9(1)](../2011/76-te-ture-whenua-maori-amendment-act-2011.md#DLM4009814) of the Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
+- Section 150B(3)(b)(i): added, on 16 September 2011, by [section 9(2)](../2011/76-te-ture-whenua-maori-amendment-act-2011.md#DLM4009814) of the Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
+- Section 150B(3)(b)(ii): added, on 16 September 2011, by [section 9(2)](../2011/76-te-ture-whenua-maori-amendment-act-2011.md#DLM4009814) of the Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
+- Section 150B(4): added, on 16 September 2011, by [section 9(3)](../2011/76-te-ture-whenua-maori-amendment-act-2011.md#DLM4009814) of the Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
 
 </details>
 
@@ -4008,11 +4061,18 @@ In the case of any Maori freehold land that is vested in a trustee, every person
 (3) A person referred to in [section 147(1)(a), (b), or (c)](#DLM291513) who executes an instrument of alienation of Maori freehold land must,—
 
 - (a) if the alienation is by way of sale or gift, get the instrument confirmed by the court under [Part 8](#DLM291539); and
-- (b) if the alienation is by way of lease, licence, forestry right, profit, mortgage, charge, or encumbrance, get a certificate of confirmation issued and noted by the Registrar under [section 160](#DLM291565).
+- (b) for any other alienation (for example, a lease, licence, forestry right, easement, profit, mortgage, charge, or encumbrance, or a transfer or variation of any of those things), get a certificate of confirmation issued and noted by the Registrar under [section 160](#DLM291565).
+
+(4) A person referred to in [section 147(1)(a)](#DLM291513), (b), or (c) who executes or obtains any of the following instruments must send a copy of the instrument to the Registrar for noting, and the Registrar must note the contents of the instrument:
+
+- (a) a transfer of anything to which subsection (3)(b) applies, if the transfer is not itself an instrument of alienation:
+- (b) a discharge or surrender of anything to which subsection (3)(b) applies.
 
 <details><summary>Amendment history</summary>
 
 - Section 150C: inserted, on 1 July 2002, by [section 24](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM143894) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
+- Section 150C(3)(b): amended, on 16 September 2011, by [section 10(1)](../2011/76-te-ture-whenua-maori-amendment-act-2011.md#DLM4009815) of the Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
+- Section 150C(4): added, on 16 September 2011, by [section 10(2)](../2011/76-te-ture-whenua-maori-amendment-act-2011.md#DLM4009815) of the Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
 
 </details>
 
@@ -4839,7 +4899,7 @@ In this Part, unless the context otherwise requires,—
 
 (2) Where a special valuation is made under [section 207](#DLM291849) of any land that is vested in trustees under [Part 12](#DLM291869) or in a Maori incorporation (not being a special valuation made at the request of the Māori Trustee), [section 208](#DLM291862) shall have effect as if—
 
-- (a) subsection (1) of that section did not require the certificate in relation to that valuation to be served on the Māori Trustee but required instead that the it be served on those trustees or on that Maori incorporation, as the case may require; and
+- (a) subsection (1) of that section did not require the certificate in relation to that valuation to be served on the Māori Trustee but required instead that it be served on those trustees or on that Maori incorporation, as the case may require; and
 - (b) subsection (2) of that section did not impose any obligations on the Māori Trustee in relation to the service of copies of the certificate in relation to that valuation but required instead that those trustees or that Maori incorporation, as the case may require, serve a copy of that certificate on the lessee; and
 - (c) subsection (6) of that section did not require the Registrar of the court to give to the Māori Trustee notice of the filing by the lessee of any objection to that valuation but required instead that the Registrar of the court give to those trustees or that Maori incorporation, as the case may require, notice of the filing by the lessee of any such objection.
 
@@ -4851,8 +4911,8 @@ In this Part, unless the context otherwise requires,—
 
 - Section 193: substituted, on 24 June 1996, by section 6(1) of Te Ture Whenua Maori Amendment Act 1996 (1996 No 35).
 - Section 193(2): amended, on 1 July 2009, by [section 30(1)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 193(2)(a): amended, on 16 September 2011, by [section 12](../2011/76-te-ture-whenua-maori-amendment-act-2011.md#DLM4009817) of the Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
 - Section 193(2)(a): amended, on 1 July 2009, by [section 30(1)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
-- Section 193(2)(a): amended, on 1 July 1998, by [section 54(1)](../1998/69-rating-valuations-act-1998.md#DLM427717) of the Rating Valuations Act 1998 (1998 No 69).
 - Section 193(2)(b): amended, on 1 July 2009, by [section 30(1)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 193(2)(c): amended, on 1 July 2009, by [section 30(1)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 193(3): amended, on 1 July 2009, by [section 30(1)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
@@ -5018,7 +5078,7 @@ to execute an instrument of renewal in accordance with the terms of the lease.
 
 (6) Until the revised rent has been determined, the lessee shall remain liable to continue paying rent at the then current rate, with an appropriate adjustment to be made between the parties when the revised rent is determined.
 
-1953 No 249A; 1959 No 90 [s 21](../1959/90-maori-purposes-act-1959.md#DLM323885); 1975 No 135 [s 4](../1975/135-maori-purposes-act-1975.md#DLM437752)
+1953 No 94 s 249A; 1959 No 90 [s 21](../1959/90-maori-purposes-act-1959.md#DLM323885); 1975 No 135 [s 4](../1975/135-maori-purposes-act-1975.md#DLM437752)
 
 <details><summary>Amendment history</summary>
 
@@ -5027,6 +5087,7 @@ to execute an instrument of renewal in accordance with the terms of the lease.
 - Section 201(2A): inserted, on 1 July 1998, by [section 54(1)](../1998/69-rating-valuations-act-1998.md#DLM427717) of the Rating Valuations Act 1998 (1998 No 69).
 - Section 201(2B): inserted, on 1 July 1998, by [section 54(1)](../1998/69-rating-valuations-act-1998.md#DLM427717) of the Rating Valuations Act 1998 (1998 No 69).
 - Section 201(3): substituted, on 1 July 1998, by [section 54(1)](../1998/69-rating-valuations-act-1998.md#DLM427717) of the Rating Valuations Act 1998 (1998 No 69).
+- Section 201 compare note: substituted, on 16 September 2011, by [section 12](../2011/76-te-ture-whenua-maori-amendment-act-2011.md#DLM4009817) of the Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
 
 </details>
 
@@ -5582,7 +5643,7 @@ In this Part, unless the context otherwise requires,—
 - (b) a Maori Trust Board constituted under the [Maori Trust Boards Act 1955](../1955/37-maori-trust-boards-act-1955.md#DLM289314) or any other enactment, or any body corporate constituted by or under any enactment; or
 - (c) a Maori incorporation; or
 - (d) the Māori Trustee; or
-- (e) Public Trust:
+- (e) Public Trust; or
 - (f) a trustee company within the meaning of the [Trustee Companies Act 1967](../1967/35-trustee-companies-act-1967.md#DLM381179).
 
 (2) The court, in deciding whether to appoint any individual or body to be a trustee of a trust constituted under this Part,—
@@ -5600,6 +5661,7 @@ In this Part, unless the context otherwise requires,—
 
 - Section 222(1)(d): amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 222(1)(e): substituted, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
+- Section 222(1)(e): amended, on 16 September 2011, by [section 12](../2011/76-te-ture-whenua-maori-amendment-act-2011.md#DLM4009817) of the Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
 
 </details>
 
@@ -6050,9 +6112,15 @@ In this Part, unless the context otherwise requires,—
 
 (2) Subject to subsection (3), there shall be allocated to each shareholder a number of shares, being that proportion of the total shares that his or her share in the value of any land or other assets of the Maori incorporation bears to the total value of those assets, less liabilities (if any), as disclosed in the order.
 
-(3) In any case where the order incoporating the owners relates to 2 or more areas of land held under separate titles, the court may allocate the total shares in the incorporation in accordance with any agreement or understanding between the groups of owners of the several areas as to the basis of association of those groups otherwise than as specified in subsection (2), if it is satisfied that the agreement or understanding is, in all the circumstances, fair and equitable.
+(3) In any case where the order incorporating the owners relates to 2 or more areas of land held under separate titles, the court may allocate the total shares in the incorporation in accordance with any agreement or understanding between the groups of owners of the several areas as to the basis of association of those groups otherwise than as specified in subsection (2), if it is satisfied that the agreement or understanding is, in all the circumstances, fair and equitable.
 
 1967 No 124 s 32(2), (3)
+
+<details><summary>Amendment history</summary>
+
+- Section 249(3): amended, on 16 September 2011, by [section 12](../2011/76-te-ture-whenua-maori-amendment-act-2011.md#DLM4009817) of the Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
+
+</details>
 
 <a id="DLM292158"></a>
 
@@ -6395,11 +6463,11 @@ No shareholder in a Maori incorporation shall have any personal liability, wheth
 
 (2) Subject to subsection (3) and to [section 253A](#DLM292164), the constitution of every Maori incorporation shall be that prescribed by regulations made under this Act.
 
-(3) A Maori incorporation may, by special resolution of the shareholders, alter, add to, or replace its constitution in accordance with any provision of this Act or any regulations made under this Act.
+(3) A Maori incorporation may, by special resolution of the shareholders, alter, add to, or replace its constitution in any way that is not inconsistent with any provision of this Act or any regulations made under this Act.
 
 (4) Any alteration or addition so made to the constitution, and the provisions of any replacement constitution, shall, subject to the provisions of this Act and the regulations, be as valid as if originally contained in the constitution and be subject in like manner to alteration by special resolution.
 
-(5) Every Maori incorporation shall transmit to the Registrar of the Maori Land district who maintains, under [section 279](#DLM292527), the register of Maori incorporations in which particulars of that Maori incorporation are kept a copy of every special resolution made under subsection (3) of this section, together with—
+(5) Every Maori incorporation shall transmit to the Registrar of the Maori Land Court district who maintains, under [section 279](#DLM292527), the register of Maori incorporations in which particulars of that Maori incorporation are kept a copy of every special resolution made under subsection (3) of this section, together with—
 
 - (a) particulars of the date on which and the place at which the meeting of shareholders was held; and
 - (b) a copy of the constitution or alteration or addition to the constitution or other document to which the special resolution relates.
@@ -6413,6 +6481,8 @@ No shareholder in a Maori incorporation shall have any personal liability, wheth
 <details><summary>Amendment history</summary>
 
 - Section 268: substituted, on 1 July 1994, by [section 17](../1994/69-te-ture-whenua-maori-amendment-act-1994.md#DLM332856) of Te Ture Whenua Maori Amendment Act 1994 (1994 No 69).
+- Section 268(3): amended, on 16 September 2011, by [section 11](../2011/76-te-ture-whenua-maori-amendment-act-2011.md#DLM4009816) of the Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
+- Section 268(5): amended, on 16 September 2011, by [section 12](../2011/76-te-ture-whenua-maori-amendment-act-2011.md#DLM4009817) of the Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
 
 </details>
 
@@ -7091,13 +7161,19 @@ If, on the partition of any land, the share or interest of any person in the lan
 
 (1) When a partition order is made, the court may, in that order or in any subsequent order made on the application of any person interested, or of its own motion, apportion or adjust, as between the several parcels into which the land has been partitioned, all rights, obligations, or liabilities arising from any lease, licence, mortgage, or charge to which the land is subject at the date of the partition.
 
-(2) Every such order of apportionment or adjustment shall have effect according to its tenor in the same manner in all respects as if all necessary transfers, releases, convenants, and other dispositions or agreements had been duly made in that behalf by all persons concerned, and may be registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) accordingly.
+(2) Every such order of apportionment or adjustment shall have effect according to its tenor in the same manner in all respects as if all necessary transfers, releases, covenants, and other dispositions or agreements had been duly made in that behalf by all persons concerned, and may be registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) accordingly.
 
 (3) Subject to subsection (4), the court may exercise its powers of apportionment or adjustment under this section in such manner as it thinks equitable.
 
 (4) In the exercise of its powers under this section with respect to any mortgage or lease, the court shall not make any apportionment or adjustment of rights, obligations, or liabilities without the consent of the mortgagee or lessee.
 
 1953 No 94 s 179
+
+<details><summary>Amendment history</summary>
+
+- Section 295(2): amended, on 16 September 2011, by [section 12](../2011/76-te-ture-whenua-maori-amendment-act-2011.md#DLM4009817) of the Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
+
+</details>
 
 <a id="DLM292558"></a>
 
@@ -7491,11 +7567,17 @@ the court may not exercise the power conferred on the court by subsection (5) un
 
 #### 313 Effect of exchange order
 
-(1) An exchange order shall operate according to its tenor to transfer and vest the respective estates and interests expressed to be exchanged in the same manner as if all necessary instruments of assurance had been lawfully executed by and between all persons interested, and as if all those persons has been fully competent to execute the instruments.
+(1) An exchange order shall operate according to its tenor to transfer and vest the respective estates and interests expressed to be exchanged in the same manner as if all necessary instruments of assurance had been lawfully executed by and between all persons interested, and as if all those persons had been fully competent to execute the instruments.
 
 (2) When any General land becomes vested in any Maori or in a trustee for any Maori for an estate in fee simple, whether legal or equitable, in exchange for Maori freehold land in accordance with this Part, the General land so exchanged shall thereupon become Maori freehold land.
 
 1953 No 94 s 191; 1975 No 135 [s 16(1)](../1975/135-maori-purposes-act-1975.md#DLM437772)
+
+<details><summary>Amendment history</summary>
+
+- Section 313(1): amended, on 16 September 2011, by [section 12](../2011/76-te-ture-whenua-maori-amendment-act-2011.md#DLM4009817) of the Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
+
+</details>
 
 <a id="DLM292806"></a>
 
@@ -8890,7 +8972,7 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 ### 1 General
 
-This is a reprint of Te Ture Whenua Maori Act 1993. The reprint incorporates all the amendments to the Act as at 1 July 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of Te Ture Whenua Maori Act 1993. The reprint incorporates all the amendments to the Act as at 16 September 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -8930,6 +9012,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Te Ture Whenua Maori Amendment Act 2011](../2011/76-te-ture-whenua-maori-amendment-act-2011.md#DLM4009800) (2011 No 76)
 
 Legal Services Act 2011 (2011 No 4): [section 144](../2011/4-legal-services-act-2011.md#DLM3143015)
 
