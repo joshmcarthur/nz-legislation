@@ -9,9 +9,9 @@ assent: "2004-09-25"
 
 # Maori Fisheries Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/78-maori-fisheries-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/78-maori-fisheries-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/78-maori-fisheries-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/78/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/78-maori-fisheries-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/78-maori-fisheries-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/78-maori-fisheries-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/78/en/2011-09-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 July 2010
+**Version as at:** 16 September 2011
 
 **Assent:** 25 September 2004
 
@@ -625,6 +625,198 @@ Te Ohu Kai Moana Trustee Limited must, if requested, recognise an iwi governance
 
 (2) [Section 17(2) and (3)](#DLM312057) applies, with the necessary modifications, to changes proposed under this section for constitutional documents or required as a consequence of rules made or amended in accordance with [section 25](#DLM312072).
 
+### New mandated iwi organisation may replace existing mandated iwi organisation
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 16 September 2011, by [section 4](../2011/74-maori-fisheries-amendment-act-2011.md#DLM4009607) of the Maori Fisheries Amendment Act 2011 (2011 No 74).
+
+</details>
+
+<a id="DLM4038012"></a>
+
+#### 18A Interpretation
+
+In [sections 18A to 18G](#DLM4038012),—
+
+**existing organisation** has the meaning given by [section 18B(1)](#DLM4038018)
+
+**new organisation** has the meaning given by [section 18B(1)](#DLM4038018)
+
+**specified income shares** means the income shares received under this Act and held by an asset-holding company of the existing organisation
+
+**specified settlement assets** means the specified settlement quota and specified income shares of the existing organisation
+
+**specified settlement quota** means the settlement quota received under this Act and held by an asset-holding company of the existing organisation.
+
+<details><summary>Amendment history</summary>
+
+- Section 18A: inserted, on 16 September 2011, by [section 4](../2011/74-maori-fisheries-amendment-act-2011.md#DLM4009607) of the Maori Fisheries Amendment Act 2011 (2011 No 74).
+
+</details>
+
+<a id="DLM4038018"></a>
+
+#### 18B Requirements for recognition of new mandated iwi organisation
+
+(1) An organisation may be recognised as the mandated iwi organisation (**new organisation**) of an iwi in place of the existing mandated iwi organisation (**existing organisation**) if the requirements of this section, and [section 18C](#DLM4038033) (if applicable), are met.
+
+(2) The new organisation must—
+
+- (a) meet the criteria in [section 14](#DLM312054), and have 1 or more asset-holding companies (as required by [section 12(1)(d)](#DLM312052)); or
+- (b) have met the criteria in [section 15](#DLM312055) before the commencement of this Act.
+
+(3) The 1 or more asset-holding companies of the new organisation that are to receive the transfer of the specified settlement assets under [section 18E(3)](#DLM4038043) must comply with [section 17(1)](#DLM312057).
+
+(4) The existing organisation must—
+
+- (a) notify the proposal to have the new organisation recognised to the adult members of the iwi in accordance with subclause (4) of [kaupapa 4](#DLM1969426) of Schedule 7; and
+- (b) obtain approval for the proposal from not less than 75% of the adult members of the iwi who vote—
+  - (i) at a general meeting of the existing organisation called for the purpose; or
+  - (ii) by postal ballot.
+
+(5) A notice given under subsection (4)(a) must—
+
+- (a) specify the name of the new organisation; and
+- (b) state that, if the proposal is approved and Te Ohu Kai Moana Trustee Limited is satisfied that the requirements for recognition are met and authorises the transfer of the relevant settlement assets, the following things may happen:
+  - (i) the new organisation is recognised as the mandated iwi organisation for the iwi in place of the existing organisation; and
+  - (ii) the settlement quota and income shares received under this Act and held by an asset-holding company of the existing organisation are transferred to an asset-holding company of the new organisation.
+
+<details><summary>Amendment history</summary>
+
+- Section 18B: inserted, on 16 September 2011, by [section 4](../2011/74-maori-fisheries-amendment-act-2011.md#DLM4009607) of the Maori Fisheries Amendment Act 2011 (2011 No 74).
+
+</details>
+
+<a id="DLM4038033"></a>
+
+#### 18C Requirements relating to constitutional documents of new organisation
+
+(1) This section applies if the new organisation seeks recognition by meeting the criteria in [section 14](#DLM312054).
+
+(2) The existing organisation is responsible for ensuring that the constitutional documents of the new organisation comply with [section 17](#DLM312057) (as required by [section 14(b)](#DLM312054)).
+
+(3) The existing organisation must first have the constitutional documents approved by Te Ohu Kai Moana Trustee Limited for the purposes of [section 17(2)(a)(i)](#DLM312057).
+
+(4) The existing organisation must then have the constitutional documents ratified for the purposes of [section 17(2)(b)(i)](#DLM312057).
+
+(5) The constitutional documents must be ratified at the same general meeting, or by the same postal ballot, that approves the proposal to have the new organisation recognised.
+
+(6) Notice of the proposed ratification must be given together with notice of the proposal to have the new organisation recognised, in accordance with subclause (4) of [kaupapa 4](#DLM1969426) of Schedule 7 (and despite [section 17(3)](#DLM312057)).
+
+<details><summary>Amendment history</summary>
+
+- Section 18C: inserted, on 16 September 2011, by [section 4](../2011/74-maori-fisheries-amendment-act-2011.md#DLM4009607) of the Maori Fisheries Amendment Act 2011 (2011 No 74).
+
+</details>
+
+<a id="DLM4038039"></a>
+
+#### 18D Proposed transfer date if recognition requirements met
+
+(1) As soon as is reasonably practicable after Te Ohu Kai Moana Trustee Limited is satisfied that the requirements of [section 18B](#DLM4038018), and [section 18C](#DLM4038033) (if applicable), are met, it must give written notice of that fact to the existing organisation.
+
+(2) The existing organisation may, after receiving the written notice, give Te Ohu Kai Moana Trustee Limited at least 3 months' written notice of the date on which the specified settlement assets are proposed to be transferred under [section 18E(3)](#DLM4038043) (the **proposed transfer date**).
+
+(3) The proposed transfer date must be no later than 15 months after the date upon which the proposal to have the new organisation recognised was approved under [section 18B(4)](#DLM4038018).
+
+<details><summary>Amendment history</summary>
+
+- Section 18D: inserted, on 16 September 2011, by [section 4](../2011/74-maori-fisheries-amendment-act-2011.md#DLM4009607) of the Maori Fisheries Amendment Act 2011 (2011 No 74).
+
+</details>
+
+<a id="DLM4038043"></a>
+
+#### 18E Recognition of new mandated iwi organisation and transfer of specified settlement assets
+
+(1) This section applies only if—
+
+- (a) the existing organisation has given notice of a proposed transfer date under [section 18D(2)](#DLM4038039); and
+- (b) before the proposed transfer date, Te Ohu Kai Moana Trustee Limited—
+  - (i) has authorised (for the purposes of [section 158(1)(a)](#DLM313031)) the transfer of the specified settlement quota to 1 or more asset-holding companies of the new organisation; and
+  - (ii) has authorised the transfer of the specified income shares to 1 or more asset-holding companies of the new organisation.
+
+(2) Te Ohu Kai Moana Trustee Limited must, on the proposed transfer date,—
+
+- (a) do the following things under [section 13(1)](#DLM312053):
+  - (i) recognise the new organisation as the mandated iwi organisation for the iwi in place of the existing organisation; and
+  - (ii) record its recognition of the new organisation in the iwi register; and
+- (b) remove its recognition of the existing organisation from the iwi register.
+
+(3) The existing organisation must ensure that all the specified settlement assets are transferred to the 1 or more asset-holding companies of the new organisation on the proposed transfer date in accordance with the authorisations referred to in subsection (1)(b).
+
+(4) Te Ohu Kai Moana Trustee Limited must contribute its part of the joint application required by [section 158(2)](#DLM313031) to transfer the specified settlement quota.
+
+(5) The new organisation must, as soon as is reasonably practicable after the specified income shares have been transferred, give written notice of the transfer to Aotearoa Fisheries Limited.
+
+<details><summary>Amendment history</summary>
+
+- Section 18E: inserted, on 16 September 2011, by [section 4](../2011/74-maori-fisheries-amendment-act-2011.md#DLM4009607) of the Maori Fisheries Amendment Act 2011 (2011 No 74).
+
+</details>
+
+<a id="DLM4038057"></a>
+
+#### 18F Certain effects of recognition of new organisation
+
+(1) From the time that a new organisation is recognised in place of an existing organisation under [section 18E(2)](#DLM4038043),—
+
+- (a) the new organisation is the mandated iwi organisation of the relevant iwi for the purposes of this Act; and
+- (b) any registered coastline entitlement held by the existing organisation is to be treated as a registered coastline entitlement held by the new organisation; and
+- (c) any coastline claim, agreement, or written statement of the existing organisation under [Part 1](#DLM1969416) of Schedule 6 is to be treated as a coastline claim, agreement, or written statement of the new organisation.
+
+(2) However, to avoid doubt, [section 136(1)(b)](#DLM312773) does not require the specified settlement quota to be transferred to the new organisation under that provision.
+
+(3) [Subpart 2](#DLM312317) of Part 4 does not apply to, and [section 136(1)(a)](#DLM312773) does not prevent, the transfer of the specified settlement quota under [section 18E(3)](#DLM4038043).
+
+(4) [Sections 69 to 73](#DLM312339) do not apply to the transfer of the specified income shares under [section 18E(3)](#DLM4038043).
+
+<details><summary>Amendment history</summary>
+
+- Section 18F: inserted, on 16 September 2011, by [section 4](../2011/74-maori-fisheries-amendment-act-2011.md#DLM4009607) of the Maori Fisheries Amendment Act 2011 (2011 No 74).
+
+</details>
+
+<a id="DLM4038097"></a>
+
+#### 18G Remedy if specified settlement assets not transferred
+
+(1) This section applies if all the specified settlement assets are not transferred on the proposed transfer date as required by [section 18E(3)](#DLM4038043).
+
+(2) The Court may make orders as it thinks fit, including—
+
+- (a) an order to cancel a transaction or contract for the transfer of any specified settlement assets:
+- (b) an order to vest any specified settlement assets in an asset-holding company of the existing organisation or of the new organisation:
+- (c) an order to vest any consideration for the transaction or contract in the new organisation:
+- (d) an order directing Te Ohu Kai Moana Trustee Limited—
+  - (i) to recognise the new organisation as the mandated iwi organisation for the iwi in place of the existing organisation in accordance with [section 18E(2)(a) and (b)](#DLM4038043); or
+  - (ii) to reverse any such recognition so that the existing organisation is reinstated as the mandated iwi organisation for the iwi:
+- (e) any other order, if the new organisation has on-sold, or has granted any interest in or security over, any specified settlement assets:
+- (f) an order that the costs of the applicant be met by the parties to the transaction or contract.
+
+(3) Orders made under subsection (2) may be made—
+
+- (a) on the application of—
+  - (i) a party; or
+  - (ii) an adult member of an iwi whose mandated iwi organisation is a party; or
+  - (iii) a mandated iwi organisation; or
+  - (iv) Te Ohu Kai Moana Trustee Limited; and
+- (b) on the terms and conditions that the Court thinks fit, so long as the result is the following:
+  - (i) all specified settlement assets are vested in an asset-holding company of either the existing organisation or the new organisation; and
+  - (ii) that organisation is recognised as the mandated iwi organisation for the iwi.
+
+(4) If Te Ohu Kai Moana Trustee Limited reverses recognition of the new organisation in accordance with an order of the Court,—
+
+- (a) the recognition of the existing organisation is to be treated as having continued as if the new organisation had never been recognised; and
+- (b) the effects under [section 18F(1)](#DLM4038057) of recognising the new organisation are to be treated as if they had never occurred.
+
+<details><summary>Amendment history</summary>
+
+- Section 18G: inserted, on 16 September 2011, by [section 4](../2011/74-maori-fisheries-amendment-act-2011.md#DLM4009607) of the Maori Fisheries Amendment Act 2011 (2011 No 74).
+
+</details>
+
 ### Provisions allowing for reorganisation of specified mandated iwi organisations
 
 <a id="DLM312060"></a>
@@ -633,7 +825,7 @@ Te Ohu Kai Moana Trustee Limited must, if requested, recognise an iwi governance
 
 In this Act,—
 
-**joint mandated iwi organisation** means the first mandated iwi organisation recognised under [section 13(1)](#DLM312053) for—
+**joint mandated iwi organisation** means the first mandated iwi organisation recognised under [section 13(1)](#DLM312053), or a new organisation recognised in place of that organisation under [section 18E(2)](#DLM4038043), for—
 
 - (a) the iwi of Hauraki listed in note (1) to [Schedule 3](#DLM313653):
 - (b) the iwi of Te Arawa listed in note (2) to [Schedule 3](#DLM313653):
@@ -645,6 +837,12 @@ In this Act,—
 - (a) in the case of the iwi of Hauraki or the iwi of Te Arawa, any iwi that withdraws from the joint mandated iwi organisation in accordance with the constitutional documents of the joint mandated iwi organisation as provided for under [section 20](#DLM312065); and
 - (b) in the case of Ngapuhi, Ngati Hine if it withdraws from Ngapuhi in accordance with the constitutional documents of the joint mandated iwi organisation of Ngapuhi as provided for under [section 20](#DLM312065); and
 - (c) in the case of Ngati Kahungunu, Rongomaiwahine if it withdraws from Ngati Kahungunu in accordance with the constitutional documents of the joint mandated iwi organisation of Ngati Kahungunu as provided for under [section 20](#DLM312065).
+
+<details><summary>Amendment history</summary>
+
+- Section 19 **joint mandated iwi organisation**: amended, on 16 September 2011, by [section 5](../2011/74-maori-fisheries-amendment-act-2011.md#DLM4009629) of the Maori Fisheries Amendment Act 2011 (2011 No 74).
+
+</details>
 
 <a id="DLM312065"></a>
 
@@ -2739,7 +2937,7 @@ In [sections 132 to 134](#DLM312768),—
 
 #### 135 Discretion to allocate and transfer
 
-(1) If a mandated iwi organisation does not, 2 years or more after the date when it was recognised by Te Ohu Kai Moana Trustee Limited, hold the registered coastline entitlements required by [section 130(3)(b)](#DLM312761), Te Ohu Kai Moana Trustee Limited may allocate and transfer, in accordance with sections 130(1) and [151](#DLM313018), any or all of the following settlement assets to that mandated iwi organisation:
+(1) If a mandated iwi organisation does not, 2 years or more after the date when it, or the iwi's first mandated iwi organisation (for a mandated iwi organisation that replaced another organisation under [section 18E(2)](#DLM4038043)), was recognised by Te Ohu Kai Moana Trustee Limited, hold the registered coastline entitlements required by [section 130(3)(b)](#DLM312761), Te Ohu Kai Moana Trustee Limited may allocate and transfer, in accordance with sections 130(1) and [151](#DLM313018), any or all of the following settlement assets to that mandated iwi organisation:
 
 - (a) non-quota settlement assets:
 - (b) settlement quota for which the mandated iwi organisation holds a registered coastline entitlement:
@@ -2752,16 +2950,28 @@ In [sections 132 to 134](#DLM312768),—
 
 (3) Assets transferred under subsection (1)(a) or (b) must have been allocated to the iwi in accordance with [sections 137](#DLM312775) and [139 to 141](#DLM312778).
 
+<details><summary>Amendment history</summary>
+
+- Section 135(1): amended, on 16 September 2011, by [section 6](../2011/74-maori-fisheries-amendment-act-2011.md#DLM4009631) of the Maori Fisheries Amendment Act 2011 (2011 No 74).
+
+</details>
+
 <a id="DLM312773"></a>
 
 #### 136 Limitations applying if mandated iwi organisation receives settlement quota under section 135
 
-(1) If settlement quota is transferred to a mandated iwi organisation under [section 135(1)(c)](#DLM312772), the mandated iwi organisation must—
+(1) If settlement quota is transferred to a mandated iwi organisation under [section 135(1)(c)](#DLM312772), the mandated iwi organisation, or a new organisation recognised in place of that organisation under [section 18E(2)](#DLM4038043), must—
 
 - (a) not sell, exchange, or otherwise transfer that quota until it holds registered coastline entitlements for the relevant quota management stock; and
 - (b) where another mandated iwi organisation becomes entitled to any amount of that quota as a result of holding a registered coastline entitlement, transfer the relevant amount of that quota to that mandated iwi organisation without consideration or compensation before the start of the next fishing year.
 
 (2) This section applies in addition to, and does not limit, the provisions of [Part 4](#DLM313025).
+
+<details><summary>Amendment history</summary>
+
+- Section 136(1): amended, on 16 September 2011, by [section 7](../2011/74-maori-fisheries-amendment-act-2011.md#DLM4009632) of the Maori Fisheries Amendment Act 2011 (2011 No 74).
+
+</details>
 
 ### Settlement asset money
 
@@ -3285,7 +3495,7 @@ In this Part, **bundle of assets** means a bundle that contains 1 or more stocks
   - (ii) an entity within Te Ohu Kai Moana Group; or
 - (b) gift its settlement quota.
 
-(2) A mandated iwi organisation must not sell any settlement quota earlier than 2 years after the date of the first transfer of settlement quota by Te Ohu Kai Moana Trustee Limited to the mandated iwi organisation.
+(2) A mandated iwi organisation must not sell any settlement quota earlier than 2 years after the date of the first transfer of settlement quota by Te Ohu Kai Moana Trustee Limited to the mandated iwi organisation of the relevant iwi.
 
 (3) If an entity within Te Ohu Kai Moana Group or a mandated iwi organisation sells or relinquishes control over a subsidiary, subcompany, asset-holding company, or subsidiary of an asset-holding company that holds settlement quota, that quota must be treated as the property of Te Ohu Kai Moana Trustee Limited or of the mandated iwi organisation, as appropriate.
 
@@ -3293,6 +3503,12 @@ In this Part, **bundle of assets** means a bundle that contains 1 or more stocks
 
 - (a) this subpart; and
 - (b) any rules made by Te Ohu Kai Moana Trustee Limited under [section 176](#DLM313059).
+
+<details><summary>Amendment history</summary>
+
+- Section 161(2): amended, on 16 September 2011, by [section 8](../2011/74-maori-fisheries-amendment-act-2011.md#DLM4009633) of the Maori Fisheries Amendment Act 2011 (2011 No 74).
+
+</details>
 
 <a id="DLM313036"></a>
 
@@ -5382,6 +5598,7 @@ All adult members of an iwi—
 - (a) have voting rights—
   - (i) in elections for the appointment of directors, trustees, or other officeholders of the mandated iwi organisation; and
   - (ii) on amendments to the constitutional documents of the mandated iwi organisation; and
+  - (iia) on the recognition of a new mandated iwi organisation in place of the existing mandated iwi organisation; and
   - (iii) in relation to the disposal of income shares under [section 70](#DLM312340); and
   - (iv) in relation to the disposal of settlement quota under [sections 159](#DLM313032) and [162](#DLM313036); and
 - (b) may put forward proposals for constitutional change for the consideration of the directors, trustees, or other officeholders, as the case may be.
@@ -5410,17 +5627,26 @@ All adult members of an iwi—
   - (a) a public notice that gives—
     - (i) the information required under subclause (1); and
     - (ii) advice that a vote is to be taken to ratify the constitutional documents of the mandated iwi organisation; and
-- (b) a private notice, sent to every adult member on the register of iwi members, that gives—
-  - (i) the information required for the public notice; and
-  - (ii) a copy of the ballot paper for the vote to be taken at the meeting; and
-  - (iii) advice as to the address to which, and the date by which, the completed ballot paper must be returned.
+  - (b) a private notice, sent to every adult member on the register of iwi members, that gives—
+    - (i) the information required for the public notice; and
+    - (ii) a copy of the ballot paper for the vote to be taken at the meeting; and
+    - (iii) advice as to the address to which, and the date by which, the completed ballot paper must be returned.
 - (3) In the case of a general meeting of a mandated iwi organisation required by kaupapa 2 (which relates to elections), [section 18](#DLM312058) (which relates to changing a constitutional document), [section 70](#DLM312340) (which relates to the disposal of income shares), or by [sections 159](#DLM313032) or [162](#DLM313036) (which relate to the conversion and disposal of settlement quota), the mandated iwi organisation—
   - (a) must give a public notice that includes—
     - (i) the information required under subclause (1)(a); and
     - (ii) the matter or issues on which the vote is to be taken; and
-- (b) must give a private notice with the information required under subclause (2)(b) to any adult member of the iwi who,—
-  - (i) at the time of registering on the register of iwi members, made a written request to be sent a private notice and postal ballot papers for every meeting relating to 1 or more of the relevant provisions; or
-  - (ii) whether or not on the register, makes a written request for a private notice in respect of a particular meeting.
+  - (b) must give a private notice with the information required under subclause (2)(b) to any adult member of the iwi who,—
+    - (i) at the time of registering on the register of iwi members, made a written request to be sent a private notice and postal ballot papers for every meeting relating to 1 or more of the relevant provisions; or
+    - (ii) whether or not on the register, makes a written request for a private notice in respect of a particular meeting.
+- (4) However, in the case of a general meeting of a mandated iwi organisation required by [section 18B(4)](#DLM4038018) (which relates to recognition of a new organisation in place of the existing organisation), the meeting must be notified by both—
+  - (a) a public notice that includes—
+    - (i) the information required under subclause (1); and
+    - (ii) advice that a vote is to be taken to approve the proposal to have the new organisation recognised in place of the existing organisation; and
+    - (iii) if the new organisation seeks recognition by meeting the criteria in [section 14](#DLM312054), advice that a vote is to be taken to ratify the constitutional documents of the new organisation; and
+  - (b) a private notice, sent to every adult member on the register of iwi members, that includes—
+    - (i) the information required for the public notice; and
+    - (ii) a copy of the ballot paper for the vote or votes to be taken at the meeting; and
+    - (iii) advice as to the address to which, and the date by which, the completed ballot paper must be returned.
 
 <a id="DLM1969427"></a>
 
@@ -5535,6 +5761,13 @@ Every mandated iwi organisation must exercise strategic governance over—
   - (iii) any programme to—
     - (A) manage the sale of annual catch entitlements derived from the settlement quota held by asset-holding companies or their subsidiaries:
     - (B) reorganise the settlement quota held by asset-holding companies or their subsidiaries, as by buying and selling settlement quota in accordance with this Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 Kaupapa 2(a)(iia): inserted, on 16 September 2011, by [section 9(1)](../2011/74-maori-fisheries-amendment-act-2011.md#DLM4009634) of the Maori Fisheries Amendment Act 2011 (2011 No 74).
+- Schedule 7 Kaupapa 4(4): added, on 16 September 2011, by [section 9(2)](../2011/74-maori-fisheries-amendment-act-2011.md#DLM4009634) of the Maori Fisheries Amendment Act 2011 (2011 No 74).
+
+</details>
 
 <a id="DLM314213"></a>
 
@@ -5909,7 +6142,7 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 ### 1 General
 
-This is a reprint of the Maori Fisheries Act 2004. The reprint incorporates all the amendments to the Act as at 7 July 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Maori Fisheries Act 2004. The reprint incorporates all the amendments to the Act as at 16 September 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -5949,6 +6182,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Maori Fisheries Amendment Act 2011](../2011/74-maori-fisheries-amendment-act-2011.md#DLM4009600) (2011 No 74)
 
 New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74): [section 10](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043113)
 
