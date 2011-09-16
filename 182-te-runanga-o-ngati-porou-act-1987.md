@@ -9,9 +9,9 @@ assent: "1987-07-20"
 
 # Te Runanga o Ngati Porou Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/182-te-runanga-o-ngati-porou-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/182-te-runanga-o-ngati-porou-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/182-te-runanga-o-ngati-porou-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/182/en/1987-07-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/182-te-runanga-o-ngati-porou-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/182-te-runanga-o-ngati-porou-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/182-te-runanga-o-ngati-porou-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/182/en/2011-09-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 July 1987
+**Version as at:** 16 September 2011
 
 **Assent:** 20 July 1987
 
@@ -77,11 +77,13 @@ If, by regulations made under [section 56](../1955/37-maori-trust-boards-act-195
 
 #### 6 Annual hui
 
-(1) Te Runanga shall in every year hold a hui at which it shall report on its activities and its plans for the future to the beneficiaries.
+<details><summary>Amendment history</summary>
 
-(2) Not later than 3 months before the date of the proposed hui in any year, the Secretary of Te Runanga shall cause public notice to be given to the beneficiaries of Te Runanga of the date and place of the proposed hui.
+- Section 6: repealed, on 16 September 2011, by [section 8(1)(c)](../2011/75-maori-trust-boards-amendment-act-2011.md#DLM4009727) of the Maori Trust Boards Amendment Act 2011 (2011 No 75).
 
-(3) [Section 46(2)](../1955/37-maori-trust-boards-act-1955.md#DLM289589) of the Maori Trust Boards Act 1955 shall apply to every public notice required to be given under subsection (2).
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM124895"></a>
 
@@ -93,7 +95,7 @@ The bank account into which all money belonging to Te Runanga is required by [se
 
 ### 1 General
 
-This is a reprint of Te Runanga o Ngati Porou Act 1987. The reprint incorporates all the amendments to the Act as at 21 July 1987, as specified in the list of amendments at the end of these notes.
+This is a reprint of Te Runanga o Ngati Porou Act 1987. The reprint incorporates all the amendments to the Act as at 16 September 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -133,3 +135,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Maori Trust Boards Amendment Act 2011 (2011 No 75): [section 8(1)(c)](../2011/75-maori-trust-boards-amendment-act-2011.md#DLM4009727)
