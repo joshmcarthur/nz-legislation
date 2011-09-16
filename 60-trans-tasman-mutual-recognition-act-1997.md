@@ -9,9 +9,9 @@ assent: "1997-08-20"
 
 # Trans-Tasman Mutual Recognition Act 1997
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/60/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/60/en/2011-09-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 July 2010
+**Version as at:** 16 September 2011
 
 **Assent:** 20 August 1997
 
@@ -1613,7 +1613,7 @@ The laws specified or described below are excluded from the operation of this Ac
 
 [Plant Variety Rights Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/5-plant-variety-rights-act-1987.md)
 
-Trade Marks Act 1953
+[Trade Marks Act 2002](../2002/49-trade-marks-act-2002.md#DLM164239)
 
 Any other enactment, or any rule of law, that provides, directly or indirectly, for the protection of intellectual property rights
 
@@ -1652,6 +1652,7 @@ The laws specified or described below are excluded from the operation of this Ac
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 16 September 2011, by [section 29(2)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290135) of the Trade Marks Amendment Act 2011 (2011 No 71).
 - Schedule 1: amended, on 7 July 2010, by [section 4](../2010/91-trans-tasman-mutual-recognition-amendment-act-2010.md#DLM3044905) of the Trans-Tasman Mutual Recognition Amendment Act 2010 (2010 No 91).
 
 </details>
@@ -1747,7 +1748,7 @@ to the extent that it deals with any requirement described in [section 10(2)](#D
 
 ### 1 General
 
-This is a reprint of the Trans-Tasman Mutual Recognition Act 1997. The reprint incorporates all the amendments to the Act as at 7 July 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Trans-Tasman Mutual Recognition Act 1997. The reprint incorporates all the amendments to the Act as at 16 September 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1787,6 +1788,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Trade Marks Amendment Act 2011 (2011 No 71): [section 29](../2011/71-trade-marks-amendment-act-2011.md#DLM2290135)
 
 [Trans-Tasman Mutual Recognition Amendment Act 2010](../2010/91-trans-tasman-mutual-recognition-amendment-act-2010.md#DLM3044900) (2010 No 91)
 
