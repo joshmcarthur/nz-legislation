@@ -9,9 +9,9 @@ assent: "2008-04-11"
 
 # Copyright (New Technologies) Amendment Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/27-copyright-new-technologies-amendment-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/27-copyright-new-technologies-amendment-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/27-copyright-new-technologies-amendment-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/27/en/2008-10-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/27-copyright-new-technologies-amendment-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/27-copyright-new-technologies-amendment-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/27-copyright-new-technologies-amendment-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/27/en/2011-09-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 October 2008
+**Version as at:** 16 September 2011
 
 **Assent:** 11 April 2008
 
@@ -717,58 +717,13 @@ The following section is inserted after [section 81](../1994/143-copyright-act-1
 
 #### 48 New sections 87 to 87B substituted
 
-[Section 87](../1994/143-copyright-act-1994.md#DLM346233) is repealed and the following sections substituted:
+<details><summary>Amendment history</summary>
 
-> #### 87 Free public playing or showing of communication work
->
-> (1) The free public playing or showing of a communication work (other than a communication work to which section 87A applies or a communication work for which a subscription fee must be paid in order to receive it) does not infringe any copyright in—
->
-> - (a) the communication work; or
-> - (b) any sound recording or film included in the communication work.
->
-> (2) For the purposes of this section, the public playing or showing of a communication work is not free if—
->
-> - (a) the audience has paid for admission to—
->   - (i) the place where the communication work is shown or played (which in this section is called the **venue**); or
->   - (ii) any place of which the venue is a part; or
-> - (b) goods or services are supplied at the venue or a place of which it forms part at prices that—
->   - (i) are substantially attributable to the facilities afforded for hearing or seeing the communication work; or
->   - (ii) exceed those usually charged there and that are partly attributable to those facilities; or
-> - (c) the venue is a hotel, motel, camping ground, or any other place that admits persons for a fee for purposes of temporary accommodation, and the audience is made up of persons residing at that hotel, motel, camping ground, or other place.
->
-> (3) For the purposes of subsection (2)(a), the following persons must not be treated as having paid for admission to the venue:
->
-> - (a) a person admitted as a resident or an inmate of a place (other than a hotel, motel, camping ground, or any other place to which subsection (2)(c) applies):
-> - (b) a person admitted as a member of a club or society where the payment is only for membership of the club or society and the provision of facilities for hearing or seeing communication works is only incidental to the main purposes of the club or society.
->
-> #### 87A Free public playing or showing of communication work that is simultaneous with reception
->
-> (1) This section applies to the playing or showing of a communication work that—
->
-> - (a) is made for reception in the area in which it is played or shown; and
-> - (b) is not a communication work for which a subscription fee must be paid in order to receive it; and
-> - (c) is shown or played simultaneously upon reception of the communication work.
->
-> (2) The free public playing or showing of a communication work to which this section applies does not infringe any copyright in—
->
-> - (a) the communication work; or
-> - (b) any sound recording or film that is played or shown in public by reception of the communication work.
->
-> (3) For the purposes of this section, the public playing or showing of a communication work is not free if—
->
-> - (a) the audience has paid for admission to the place where the communication work is shown or played (which in this section is called the **venue**), including any place of which the venue is a part; or
-> - (b) goods or services are supplied at the venue or a place of which it forms part at prices that—
->   - (i) are substantially attributable to the facilities afforded for hearing or seeing the communication work; or
->   - (ii) exceed those usually charged there and that are partly attributable to those facilities.
->
-> (4) For the purposes of subsection (3)(a), the following persons must not be treated as having paid for admission to the venue:
->
-> - (a) a person admitted as a resident or an inmate of a place (including a person residing in a hotel, motel, camping ground, or any other place that admits persons for a fee for the purpose of temporary accommodation):
-> - (b) a person admitted as a member of a club or society where the payment is only for membership of the club or society and the provision of facilities for hearing or seeing communication works is only incidental to the main purposes of the club or society.
->
-> #### 87B Assessment of damages for infringement of copyright in sound recording or film
->
-> Where the making of a communication work is an infringement of copyright, the fact that the work was heard or seen in public by the reception of the communication work must be taken into account in assessing the damages for the infringement.
+- Section 48: repealed, on 16 September 2011, by [section 5(2)](../2011/72-copyright-amendment-act-2011.md#DLM3987414) of the Copyright Amendment Act 2011 (2011 No 72).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM1122637"></a>
 
@@ -1313,58 +1268,13 @@ The following section is inserted after [section 175](../1994/143-copyright-act-
 
 #### 85 New sections 188 to 188B substituted
 
-[Section 188](../1994/143-copyright-act-1994.md#DLM346846) is repealed and the following sections substituted:
+<details><summary>Amendment history</summary>
 
-> #### 188 Free public playing or showing of communication work
->
-> (1) The free public playing or showing of a communication work (other than a communication work to which section 188A applies or a communication work for which a subscription fee must be paid in order to receive it) does not infringe a right under this Part in relation to a performance or recording included in—
->
-> - (a) the communication work; or
-> - (b) any sound recording or film that is played or shown in public by reception of the communication work.
->
-> (2) For the purposes of this section, the public playing or showing of a communication work is not free if—
->
-> - (a) the audience has paid for admission to—
->   - (i) the place where the communication work is shown or played (which in this section is called the **venue**); or
->   - (ii) any place of which the venue is a part; or
-> - (b) goods or services are supplied at the venue or a place of which it forms part at prices that—
->   - (i) are substantially attributable to the facilities afforded for hearing or seeing the communication work; or
->   - (ii) exceed those usually charged there and that are partly attributable to those facilities; or
-> - (c) the venue is a hotel, motel, camping ground, or any other place that admits persons for a fee for the purposes of temporary accommodation, and the audience is made up of persons residing at that hotel, motel, camping ground, or other place.
->
-> (3) For the purposes of subsection (2)(a), the following persons must not be treated as having paid for admission to the venue:
->
-> - (a) a person admitted as a resident or an inmate of a place (other than a hotel, motel, camping ground, or any other place to which subsection (2)(c) applies):
-> - (b) a person admitted as a member of a club or society where the payment is only for membership of the club or society and the provision of facilities for hearing or seeing communication works is only incidental to the main purposes of the club or society.
->
-> #### 188A Free public playing or showing of communication work that is simultaneous with reception
->
-> (1) This section applies to the playing or showing of a communication work that—
->
-> - (a) is made for reception in the area in which it is played or shown; and
-> - (b) is not a communication work for which a subscription fee must be paid in order to receive it; and
-> - (c) is played or shown simultaneously upon reception of the communication work.
->
-> (2) The free public playing or showing of a communication work to which this section applies does not infringe a right under this Part in relation to a performance or recording included in—
->
-> - (a) the communication work; or
-> - (b) any sound recording or film that is played or shown in public by reception of the communication work.
->
-> (3) For the purposes of this section, the public playing or showing of a communication work is not free if—
->
-> - (a) the audience has paid for admission to the place where the communication work is played or shown (which in this section is called the **venue**), including any place of which the venue is a part; or
-> - (b) goods or services are supplied at the venue or a place of which it forms part at prices that—
->   - (i) are substantially attributable to the facilities afforded for hearing or seeing the communication work; or
->   - (ii) exceed those usually charged there and that are partly attributable to those facilities.
->
-> (4) For the purposes of subsection (3)(a), the following persons must not be treated as having paid for admission to the venue:
->
-> - (a) a person admitted as a resident or an inmate of a place (including a person residing in a hotel, motel, camping ground, or any other place that admits persons for a fee) for the purpose of temporary accommodation:
-> - (b) a person admitted as a member of a club or society where the payment is only for membership of the club or society and the provision of facilities for hearing or seeing communication works is only incidental to the main purposes of the club or society.
->
-> #### 188B Assessment of damages for infringement of rights under this Part in relation to performance or recording
->
-> Where the making of a communication work is an infringement of rights under this Part in relation to a performance or recording, the fact that the work was heard or seen in public by the reception of the communication work must be taken into account in assessing the damages for the infringement.
+- Section 85: repealed, on 16 September 2011, by [section 13(2)](../2011/72-copyright-amendment-act-2011.md#DLM3987496) of the Copyright Amendment Act 2011 (2011 No 72).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM1122715"></a>
 
@@ -1614,9 +1524,9 @@ The following section is inserted after [section 175](../1994/143-copyright-act-
 
 ### 1 General
 
-This is a reprint of the Copyright (New Technologies) Amendment Act 2008. The reprint incorporates all the amendments to the Act as at 31 October 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Copyright (New Technologies) Amendment Act 2008. The reprint incorporates all the amendments to the Act as at 16 September 2011, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -1626,7 +1536,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -1654,5 +1564,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Copyright Amendment Act 2011 (2011 No 72): [sections 5(2), 13(2)](../2011/72-copyright-amendment-act-2011.md#DLM3987414)
 
 [Copyright (New Technologies) Amendment Act 2008 Commencement Order (No 2) 2008](../../../secondary-legislation/pco-drafted/2008/411-copyright-new-technologies-amendment-act-2008-commencement-order-no-2-2008.md#DLM1689419) (SR 2008/411)
