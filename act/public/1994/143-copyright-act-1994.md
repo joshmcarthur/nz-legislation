@@ -9,9 +9,9 @@ assent: "1994-12-15"
 
 # Copyright Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/143-copyright-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/143-copyright-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/143-copyright-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/143/en/2011-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/143-copyright-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/143-copyright-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/143-copyright-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/143/en/2011-09-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2011
+**Version as at:** 16 September 2011
 
 **Assent:** 15 December 1994
 
@@ -2467,52 +2467,78 @@ B copies music from a streamed Internet audio service and keeps the copy as part
 
 <a id="DLM346233"></a>
 
-#### 87 Free public playing or showing of broadcast or cable programme
+#### 87 Free public playing or showing of communication work
 
-(1) The playing in public or showing in public of a broadcast (other than a broadcast to which subsections (4) to (7) apply) or cable programme to an audience who have not paid for admission to the place where the broadcast or cable programme is to be heard or seen does not infringe any copyright in—
+(1) The free public playing or showing of a communication work (other than a communication work to which [section 87A](#DLM4039102) applies) does not infringe any copyright in—
 
-- (a) the broadcast or cable programme; or
-- (b) any sound recording or film included in the broadcast or programme.
+- (a) the communication work; or
+- (b) any sound recording or film included in the communication work.
 
-(2) For the purposes of subsection (1), the audience shall be treated as having paid for admission to a place—
+(2) For the purposes of this section, the public playing or showing of a communication work is not free if—
 
-- (a) if they have paid for admission to a place of which that place forms part; or
-- (b) if goods or services are supplied at that place, or a place of which that place forms part,—
-  - (i) at prices that are substantially attributable to the facilities afforded for hearing or seeing the broadcast or cable programme; or
-  - (ii) at prices exceeding those usually charged there and that are partly attributable to those facilities; or
-- (c) if the place is a hotel, motel, camping ground, or any other place that admits persons for a fee for the purposes of obtaining accommodation of a temporary nature and they are persons residing at the hotel, motel, camping ground, or other place.
+- (a) the audience has paid for admission to—
+  - (i) the place where the communication work is played or shown (which in this section is called the **venue**); or
+  - (ii) any place of which the venue is a part; or
+- (b) goods or services are supplied at the venue or a place of which it forms part at prices that—
+  - (i) are substantially attributable to the facilities afforded for hearing or seeing the communication work; or
+  - (ii) exceed those usually charged there and that are partly attributable to those facilities; or
+- (c) the venue is a hotel, motel, camping ground, or any other place that admits persons for a fee for purposes of temporary accommodation, and the audience is made up of persons residing at that hotel, motel, camping ground, or other place.
 
-(3) For the purposes of subsection (1), the following persons shall not be treated as having paid for admission to a place:
+(3) For the purposes of subsection (2)(a), the following persons must not be treated as having paid for admission to the venue:
 
-- (a) persons admitted as residents or inmates of a place (other than a hotel, motel, camping ground, or other place to which subsection (2)(c) applies):
-- (b) persons admitted as members of a club or society where the payment is only for membership of the club or society and the provision of facilities for hearing or seeing broadcasts or cable programmes is only incidental to the main purposes of the club or society.
+- (a) a person admitted as a resident or an inmate of a place (other than a hotel, motel, camping ground, or any other place to which subsection (2)(c) applies):
+- (b) a person admitted as a member of a club or society where the payment is only for membership of the club or society and the provision of facilities for hearing or seeing communication works is only incidental to the main purposes of the club or society.
 
-(4) Subsections (5) to (7) apply in respect of the playing or showing of a broadcast—
+<details><summary>Amendment history</summary>
 
-- (a) that is made for reception in the area in which it is played or shown; and
-- (b) that is not a satellite transmission or an encrypted transmission; and
-- (c) that is shown or played simultaneously upon reception of the transmission of the broadcast.
+- Section 87: substituted, on 16 September 2011, by [section 5(1)](../2011/72-copyright-amendment-act-2011.md#DLM3987414) of the Copyright Amendment Act 2011 (2011 No 72).
 
-(5) The playing in public or showing in public of a broadcast to which subsection (4) applies to an audience who have not paid for admission to the place where the broadcast is to be heard or seen does not infringe any copyright in—
+</details>
 
-- (a) the broadcast; or
-- (b) any sound recording or film included in the broadcast.
+<a id="DLM4039102"></a>
 
-(6) For the purposes of subsection (5), the audience shall be treated as having paid for admission to a place—
+#### 87A Free public playing or showing of communication work that is simultaneous with reception
 
-- (a) if they have paid for admission to a place of which that place forms part; or
-- (b) if goods or services are supplied at that place, or a place of which that place forms part,—
-  - (i) at prices that are substantially attributable to the facilities afforded for hearing or seeing the broadcast; or
-  - (ii) at prices exceeding those usually charged there and that are partly attributable to those facilities.
+(1) This section applies to the playing or showing of a communication work that—
 
-(7) For the purposes of subsection (5), the following persons shall not be treated as having paid for admission to a place:
+- (a) is made for reception in the area in which it is played or shown; and
+- (b) is not a communication work for which a subscription fee must be paid in order to receive it; and
+- (c) is played or shown simultaneously upon reception of the communication work.
 
-- (a) persons admitted as residents or inmates of a place (including, without limitation, persons residing in a hotel, motel, camping ground, or any other place that admits persons for a fee for the purposes of obtaining accommodation of a temporary nature):
-- (b) persons admitted as members of a club or society where the payment is only for membership of the club or society and the provision of facilities for hearing or seeing broadcasts or cable programmes is only incidental to the main purposes of the club or society.
+(2) The free public playing or showing of a communication work to which this section applies does not infringe any copyright in—
 
-(8) Where the making of the broadcast or inclusion of the programme in a cable programme service was an infringement of the copyright in a sound recording or film, the fact that the broadcast or programme was heard or seen in public by the reception of the broadcast or cable programme shall be taken into account in assessing the damages for that infringement.
+- (a) the communication work; or
+- (b) any sound recording or film that is played or shown in public by reception of the communication work.
 
-Copyright, Designs and Patents Act 1988 s 72 (UK)
+(3) For the purposes of this section, the public playing or showing of a communication work is not free if—
+
+- (a) the audience has paid for admission to the place where the communication work is played or shown (which in this section is called the **venue**), including any place of which the venue is a part; or
+- (b) goods or services are supplied at the venue or a place of which it forms part at prices that—
+  - (i) are substantially attributable to the facilities afforded for hearing or seeing the communication work; or
+  - (ii) exceed those usually charged there and that are partly attributable to those facilities.
+
+(4) For the purposes of subsection (3)(a), the following persons must not be treated as having paid for admission to the venue:
+
+- (a) a person admitted as a resident or an inmate of a place (including a person residing in a hotel, motel, camping ground, or any other place that admits persons for a fee for the purpose of temporary accommodation):
+- (b) a person admitted as a member of a club or society where the payment is only for membership of the club or society and the provision of facilities for hearing or seeing communication works is only incidental to the main purposes of the club or society.
+
+<details><summary>Amendment history</summary>
+
+- Section 87A: inserted, on 16 September 2011, by [section 5(1)](../2011/72-copyright-amendment-act-2011.md#DLM3987414) of the Copyright Amendment Act 2011 (2011 No 72).
+
+</details>
+
+<a id="DLM4039104"></a>
+
+#### 87B Assessment of damages for infringement of copyright in sound recording or film
+
+Where the making of a communication work is an infringement of copyright, the fact that the work was heard or seen in public by the reception of the communication work must be taken into account in assessing the damages for the infringement.
+
+<details><summary>Amendment history</summary>
+
+- Section 87B: inserted, on 16 September 2011, by [section 5(1)](../2011/72-copyright-amendment-act-2011.md#DLM3987414) of the Copyright Amendment Act 2011 (2011 No 72).
+
+</details>
 
 <a id="DLM346234"></a>
 
@@ -4687,6 +4713,8 @@ and an order made under subsection (1) shall not take effect until the end of th
 
 In this Part, unless the context otherwise requires,—
 
+**accepted notice** means a notice given under [section 136(1)](#DLM346644) that has been accepted by the chief executive under section 136(3)
+
 **chief executive** has the meaning given to it by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996
 
 **claimant** means a person who gives a notice under [section 136(1)](#DLM346644)
@@ -4694,6 +4722,8 @@ In this Part, unless the context otherwise requires,—
 **control of the Customs** has the meaning given to it by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996
 
 **court** means the High Court
+
+**Customs** means the New Zealand Customs Service
 
 **Customs officer** has the meaning given to it in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996
 
@@ -4711,10 +4741,12 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Section 135 **accepted notice**: inserted, on 16 September 2011, by [section 7](../2011/72-copyright-amendment-act-2011.md#DLM3987470) of the Copyright Amendment Act 2011 (2011 No 72).
 - Section 135 **chief executive**: inserted, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
 - Section 135 **collector**: repealed, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
 - Section 135 **Comptroller**: repealed, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
 - Section 135 **control of the Customs**: substituted, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 135 **Customs**: inserted, on 16 September 2011, by [section 7](../2011/72-copyright-amendment-act-2011.md#DLM3987470) of the Copyright Amendment Act 2011 (2011 No 72).
 - Section 135 **Customs officer**: inserted, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
 - Section 135 **officer of Customs**: repealed, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
 - Section 135 **pirated copy** paragraph (c)(ia): inserted, on 19 May 1998, by [section 7](../1998/20-copyright-removal-of-prohibition-on-parallel-importing-amendment-act-1998.md#DLM426051) of the Copyright (Removal of Prohibition on Parallel Importing) Amendment Act 1998 (1998 No 20).
@@ -4745,14 +4777,88 @@ In this Part, unless the context otherwise requires,—
 
 and shall within a reasonable period of receiving the notice advise the claimant whether the notice has been accepted or declined.
 
-(4) A notice accepted under subsection (3)(a) remains in force for the period specified in the notice unless—
-
-- (a) it is revoked by the claimant by notice in writing; or
-- (b) the court orders, in proceedings under [section 141(1)](#DLM346654), that the notice be discharged.
+(4) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 136: substituted, on 1 October 1996, by section 2 of the Copyright Amendment Act 1996 (1996 No 28).
+- Section 136(4): repealed, on 16 September 2011, by [section 8](../2011/72-copyright-amendment-act-2011.md#DLM3987475) of the Copyright Amendment Act 2011 (2011 No 72).
+
+</details>
+
+<a id="DLM4039115"></a>
+
+#### 136A Chief executive may suspend accepted notice
+
+(1) The chief executive may suspend an accepted notice if the chief executive is satisfied that—
+
+- (a) the information held in respect of the accepted notice is not correct or is no longer current; or
+- (b) there has been a failure to comply with a requirement concerning the giving of security or indemnity or both; or
+- (c) there has been a failure to comply with an obligation under an indemnity given for an amount in respect of the accepted notice.
+
+(2) Before suspending an accepted notice, the chief executive must—
+
+- (a) give written advice of the chief executive’s intention to suspend the accepted notice to—
+  - (i) the person who gave the notice under [section 136](#DLM346644); or
+  - (ii) if the chief executive has received notification of an assignment or transmission of the copyright to which the notice relates, the person notified as the current owner of the copyright; and
+- (b) include in or with the advice a statement of the chief executive’s reasons; and
+- (c) give the person to whom the advice is given not less than 20 working days to respond; and
+- (d) consider any response made by that person to the chief executive within the time allowed.
+
+(3) The written advice under subsection (2) may be given—
+
+- (a) by delivering it to that person; or
+- (b) by posting it to the most recent address for that person that has been notified to the chief executive.
+
+<details><summary>Amendment history</summary>
+
+- Section 136A: inserted, on 16 September 2011, by [section 9](../2011/72-copyright-amendment-act-2011.md#DLM3987476) of the Copyright Amendment Act 2011 (2011 No 72).
+
+</details>
+
+<a id="DLM4039116"></a>
+
+#### 136B Notice of suspension
+
+(1) If the chief executive decides to suspend an accepted notice, the chief executive must give written notice of the suspension to the person referred to in [section 136A(2)(a)](#DLM4039115).
+
+(2) The notice of suspension may be given—
+
+- (a) by delivering it to that person; or
+- (b) by posting it to the most recent address for that person that has been notified to the chief executive.
+
+<details><summary>Amendment history</summary>
+
+- Section 136B: inserted, on 16 September 2011, by [section 9](../2011/72-copyright-amendment-act-2011.md#DLM3987476) of the Copyright Amendment Act 2011 (2011 No 72).
+
+</details>
+
+<a id="DLM4039117"></a>
+
+#### 136C Chief executive may reinstate accepted notice
+
+The chief executive may reinstate an accepted notice suspended under [section 136A](#DLM4039115) if the chief executive is satisfied that the grounds for the suspension no longer apply.
+
+<details><summary>Amendment history</summary>
+
+- Section 136C: inserted, on 16 September 2011, by [section 9](../2011/72-copyright-amendment-act-2011.md#DLM3987476) of the Copyright Amendment Act 2011 (2011 No 72).
+
+</details>
+
+<a id="DLM4039118"></a>
+
+#### 136D Duration of accepted notice
+
+(1) An accepted notice remains in force for the period specified in the notice unless—
+
+- (a) it is revoked by the claimant by notice in writing; or
+- (b) the court orders, in proceedings under [section 141(1)](#DLM346654), that the notice be discharged.
+
+(2) However, an accepted notice is not in force during the period of any suspension under [section 136A](#DLM4039115).
+
+<details><summary>Amendment history</summary>
+
+- Section 136D: inserted, on 16 September 2011, by [section 9](../2011/72-copyright-amendment-act-2011.md#DLM3987476) of the Copyright Amendment Act 2011 (2011 No 72).
 
 </details>
 
@@ -4954,6 +5060,14 @@ to inspect that item.
 </details>
 
 *\[Repealed\]*
+
+### Miscellaneous matters
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 16 September 2011, by [section 11](../2011/72-copyright-amendment-act-2011.md#DLM3987494) of the Copyright Amendment Act 2011 (2011 No 72).
+
+</details>
 
 <a id="DLM346666"></a>
 
@@ -5885,52 +5999,78 @@ Copyright, Designs and Patents Act 1988 Schedule 2 para 15 (UK)
 
 <a id="DLM346846"></a>
 
-#### 188 Free public playing or showing of broadcast or cable programme
+#### 188 Free public playing or showing of communication work
 
-(1) The playing in public or showing in public of a broadcast (other than a broadcast to which subsections (4) to (7) apply) or cable programme to an audience who have not paid for admission to the place where the broadcast or cable programme is to be heard or seen does not infringe any right conferred by this Part in relation to a performance or recording included in—
+(1) The free public playing or showing of a communication work (other than a communication work to which [section 188A](#DLM4039132) applies) does not infringe a right under this Part in relation to a performance or recording included in—
 
-- (a) the broadcast or cable programme; or
-- (b) any sound recording or film that is played in public or shown in public by reception of the broadcast or cable programme.
+- (a) the communication work; or
+- (b) any sound recording or film that is played or shown in public by reception of the communication work.
 
-(2) For the purposes of subsection (1), the audience shall be treated as having paid for admission to a place—
+(2) For the purposes of this section, the public playing or showing of a communication work is not free if—
 
-- (a) if they have paid for admission to a place of which that place forms part; or
-- (b) if goods or services are supplied at that place, or a place of which that place forms part,—
-  - (i) at prices that are substantially attributable to the facilities afforded for hearing or seeing the broadcast or cable programme; or
-  - (ii) at prices exceeding those usually charged there and that are partly attributable to those facilities; or
-- (c) if the place is a hotel, motel, camping ground, or any other place that admits persons for a fee for the purposes of obtaining accommodation of a temporary nature and they are persons residing at the hotel, motel, camping ground, or other place.
+- (a) the audience has paid for admission to—
+  - (i) the place where the communication work is played or shown (which in this section is called the **venue**); or
+  - (ii) any place of which the venue is a part; or
+- (b) goods or services are supplied at the venue or a place of which it forms part at prices that—
+  - (i) are substantially attributable to the facilities afforded for hearing or seeing the communication work; or
+  - (ii) exceed those usually charged there and that are partly attributable to those facilities; or
+- (c) the venue is a hotel, motel, camping ground, or any other place that admits persons for a fee for the purposes of temporary accommodation, and the audience is made up of persons residing at that hotel, motel, camping ground, or other place.
 
-(3) For the purposes of subsection (1), the following persons shall not be treated as having paid for admission to a place:
+(3) For the purposes of subsection (2)(a), the following persons must not be treated as having paid for admission to the venue:
 
-- (a) persons admitted as residents or inmates of a place (other than a hotel, motel, camping ground, or other place to which subsection (2)(c) applies):
-- (b) persons admitted as members of a club or society where the payment is only for membership of the club or society and the provision of facilities for hearing or seeing broadcasts or cable programmes is only incidental to the main purposes of the club or society.
+- (a) a person admitted as a resident or an inmate of a place (other than a hotel, motel, camping ground, or any other place to which subsection (2)(c) applies):
+- (b) a person admitted as a member of a club or society where the payment is only for membership of the club or society and the provision of facilities for hearing or seeing communication works is only incidental to the main purposes of the club or society.
 
-(4) Subsections (5) to (7) apply in respect of the playing or showing of a broadcast—
+<details><summary>Amendment history</summary>
 
-- (a) that is made for reception in the area in which it is played or shown; and
-- (b) that is not a satellite transmission or an encrypted transmission; and
-- (c) that is shown or played simultaneously upon reception of the transmission of the broadcast.
+- Section 188: substituted, on 16 September 2011, by [section 13(1)](../2011/72-copyright-amendment-act-2011.md#DLM3987496) of the Copyright Amendment Act 2011 (2011 No 72).
 
-(5) The playing in public or showing in public of a broadcast to which subsection (4) applies to an audience who have not paid for admission to the place where the broadcast is to be heard or seen does not infringe any right conferred by this Part in relation to a performance or recording included in—
+</details>
 
-- (a) the broadcast; or
-- (b) any sound recording or film included in the broadcast.
+<a id="DLM4039132"></a>
 
-(6) For the purposes of subsection (5), the audience shall be treated as having paid for admission to a place—
+#### 188A Free public playing or showing of communication work that is simultaneous with reception
 
-- (a) if they have paid for admission to a place of which that place forms part; or
-- (b) if goods or services are supplied at that place, or a place of which that place forms part,—
-  - (i) at prices that are substantially attributable to the facilities afforded for hearing or seeing the broadcast; or
-  - (ii) at prices exceeding those usually charged there and that are partly attributable to those facilities.
+(1) This section applies to the playing or showing of a communication work that—
 
-(7) For the purposes of subsection (5), the following persons shall not be treated as having paid for admission to a place:
+- (a) is made for reception in the area in which it is played or shown; and
+- (b) is not a communication work for which a subscription fee must be paid in order to receive it; and
+- (c) is played or shown simultaneously upon reception of the communication work.
 
-- (a) persons admitted as residents or inmates of a place (including, without limitation, persons residing in a hotel, motel, camping ground, or any other place that admits persons for a fee for the purposes of obtaining accommodation of a temporary nature):
-- (b) persons admitted as members of a club or society where the payment is only for membership of the club or society and the provision of facilities for hearing or seeing broadcasts or cable programmes is only incidental to the main purposes of the club or society.
+(2) The free public playing or showing of a communication work to which this section applies does not infringe a right under this Part in relation to a performance or recording included in—
 
-(8) Where the making of the broadcast or inclusion of the programme in a cable programme service was an infringement of the rights conferred by this Part in relation to a performance or recording, the fact that the broadcast or programme was heard or seen in public by the reception of the broadcast or cable programme shall be taken into account in assessing the damages for that infringement.
+- (a) the communication work; or
+- (b) any sound recording or film that is played or shown in public by reception of the communication work.
 
-Copyright, Designs and Patents Act 1988 Schedule 2 para 18 (UK)
+(3) For the purposes of this section, the public playing or showing of a communication work is not free if—
+
+- (a) the audience has paid for admission to the place where the communication work is played or shown (which in this section is called the **venue**), including any place of which the venue is a part; or
+- (b) goods or services are supplied at the venue or a place of which it forms part at prices that—
+  - (i) are substantially attributable to the facilities afforded for hearing or seeing the communication work; or
+  - (ii) exceed those usually charged there and that are partly attributable to those facilities.
+
+(4) For the purposes of subsection (3)(a), the following persons must not be treated as having paid for admission to the venue:
+
+- (a) a person admitted as a resident or an inmate of a place (including a person residing in a hotel, motel, camping ground, or any other place that admits persons for a fee) for the purpose of temporary accommodation:
+- (b) a person admitted as a member of a club or society where the payment is only for membership of the club or society and the provision of facilities for hearing or seeing communication works is only incidental to the main purposes of the club or society.
+
+<details><summary>Amendment history</summary>
+
+- Section 188A: inserted, on 16 September 2011, by [section 13(1)](../2011/72-copyright-amendment-act-2011.md#DLM3987496) of the Copyright Amendment Act 2011 (2011 No 72).
+
+</details>
+
+<a id="DLM4039134"></a>
+
+#### 188B Assessment of damages for infringement of rights under this Part in relation to performance or recording
+
+Where the making of a communication work is an infringement of rights under this Part in relation to a performance or recording, the fact that the work was heard or seen in public by the reception of the communication work must be taken into account in assessing the damages for the infringement.
+
+<details><summary>Amendment history</summary>
+
+- Section 188B: inserted, on 16 September 2011, by [section 13(1)](../2011/72-copyright-amendment-act-2011.md#DLM3987496) of the Copyright Amendment Act 2011 (2011 No 72).
+
+</details>
 
 <a id="DLM346847"></a>
 
@@ -7056,7 +7196,9 @@ The Governor-General may from time to time, by Order in Council, make regulation
 - (j) providing for exceptions to any requirement to give security or an indemnity imposed by any regulations made under paragraph (i):
 - (k) providing for the disposition of any security given under any regulations made under paragraph (i):
 - (l) providing for the forfeiture to the claimant, by consent, of an item detained under [section 140(1)](#DLM346652):
-- (m) prescribing a fee for the purposes of [section 144(2)(c)](#DLM346663):
+- (m) prescribing forms for the purposes of this Act; and those regulations may require—
+  - (i) the inclusion in, or attachment to, forms of specified information or documents:
+  - (ii) forms to be signed by specified persons:
 - (n) imposing requirements in respect of licensing bodies or any specified class or classes of licensing body or any specified licensing body, in relation to all or any of the following matters:
   - (i) the contents of the constitution or other form of rules of the licensing body or bodies:
   - (ii) the representation of copyright owners in the management of the licensing body or bodies:
@@ -7089,6 +7231,7 @@ The Governor-General may from time to time, by Order in Council, make regulation
 - Section 234(eg): inserted, on 1 September 2011, by [section 10](../2011/11-copyright-infringing-file-sharing-amendment-act-2011.md#DLM2764376) of the Copyright (Infringing File Sharing) Amendment Act 2011 (2011 No 11).
 - Section 234(eh): inserted, on 1 September 2011, by [section 10](../2011/11-copyright-infringing-file-sharing-amendment-act-2011.md#DLM2764376) of the Copyright (Infringing File Sharing) Amendment Act 2011 (2011 No 11).
 - Section 234(i): amended, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 234(m): substituted, on 16 September 2011, by [section 14](../2011/72-copyright-amendment-act-2011.md#DLM3987502) of the Copyright Amendment Act 2011 (2011 No 72).
 
 </details>
 
@@ -8003,7 +8146,7 @@ that are in force immediately before commencement shall continue to apply for th
 
 ### 1 General
 
-This is a reprint of the Copyright Act 1994. The reprint incorporates all the amendments to the Act as at 1 September 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Copyright Act 1994. The reprint incorporates all the amendments to the Act as at 16 September 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -8043,6 +8186,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Copyright Amendment Act 2011](../2011/72-copyright-amendment-act-2011.md#DLM3987402) (2011 No 72)
 
 Television New Zealand Amendment Act 2011 (2011 No 52): [section 14](../2011/52-television-new-zealand-amendment-act-2011.md#DLM2411909)
 
