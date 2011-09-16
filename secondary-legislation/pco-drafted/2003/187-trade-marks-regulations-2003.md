@@ -10,9 +10,9 @@ gazetted: "2003-08-07"
 
 # Trade Marks Regulations 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/187-trade-marks-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/187-trade-marks-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/187-trade-marks-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/187/en/2007-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/187-trade-marks-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/187-trade-marks-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/187-trade-marks-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/187/en/2011-09-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2007
+**Version as at:** 16 September 2011
 
 Silvia Cartwright, Governor-General
 
@@ -76,7 +76,7 @@ In these regulations, unless the context otherwise requires,—
 
 **hearing** has the meaning set out in [regulation 122](#DLM202385)
 
-**Nice Classification** means the ninth edition of the Nice Classification published on 1 January 2007 under the Nice Agreement Concerning the International Classification of Goods and Services for the Purposes of Registration of Marks
+**Nice Classification** has the meaning given to it in [section 5(1)](../../../act/public/2002/49-trade-marks-act-2002.md#DLM164249) of the Act
 
 **proceeding** includes an application, request, or hearing in accordance with these regulations
 
@@ -84,7 +84,7 @@ In these regulations, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Regulation 3 **Nice Classification**: amended, on 1 January 2007, by [regulation 4](../2006/360-trade-marks-amendment-regulations-2006.md#DLM418873) of the Trade Marks Amendment Regulations 2006 (SR 2006/360).
+- Regulation 3 **Nice Classification**: substituted, on 16 September 2011, by [section 28(2)](../../../act/public/2011/71-trade-marks-amendment-act-2011.md#DLM2290131) of the Trade Marks Amendment Act 2011 (2011 No 71).
 
 </details>
 
@@ -626,7 +626,7 @@ An applicant must supply the following information before the application can be
 
 - (a) the applicant's business or residential address, if this is different from the address for service; and
 - (b) whether the application is for a certification or a collective trade mark; and
-- (c) the class or classes of the Nice Classification in which registration is sought; and
+- (c) the class or classes of the edition of the Nice Classification in effect at the time of the application in which registration is sought; and
 - (d) in the case of a certification trade mark, the regulations governing the use of the trade mark approved by the Commissioner; and
 - (e) a transliteration of any foreign characters in the trade mark; and
 - (f) a translation of any foreign words in the trade mark; and
@@ -634,6 +634,12 @@ An applicant must supply the following information before the application can be
 - (h) if the trade mark is limited as to colour, a description acceptable to the Commissioner of the colour or colours in the trade mark; and
 - (i) if the applicant has made a claim for convention priority, the information specified in [regulation 47](#DLM201975); and
 - (j) a statement by the applicant that the trade mark is being used or is proposed to be used.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 44(c): substituted, on 16 September 2011, by [section 28(3)](../../../act/public/2011/71-trade-marks-amendment-act-2011.md#DLM2290131) of the Trade Marks Amendment Act 2011 (2011 No 71).
+
+</details>
 
 <a id="DLM201972"></a>
 
@@ -1752,18 +1758,24 @@ The following matters, additional to the matters specified in [section 182(a) to
 
 <a id="DLM202803"></a>
 
-#### 135 Request for alteration of owner's or licensee's name or address
+#### 135 Request for alteration of owner's name or address
 
-A request under [section 78(a)](../../../act/public/2002/49-trade-marks-act-2002.md#DLM164659) of the Act for the alteration of the name or address of the owner or licensee of a trade mark must—
+A request under [section 78(a)](../../../act/public/2002/49-trade-marks-act-2002.md#DLM164659) of the Act for the alteration of the name or address of the owner of a trade mark must—
 
 - (a) be in writing; and
-- (b) be signed by the owner or the licensee, as the case may be; and
+- (b) be signed by the owner; and
 - (c) contain the following information:
   - (i) the trade mark's registration number:
   - (ii) a representation or description of the trade mark:
-  - (iii) the owner's or licensee's name:
-  - (iv) if the owner or the licensee has an agent, the agent's name:
+  - (iii) the owner's name:
+  - (iv) if the owner has an agent, the agent's name:
   - (v) the new name or address to be entered on the register.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 135: substituted, on 16 September 2011, by [section 28(4)](../../../act/public/2011/71-trade-marks-amendment-act-2011.md#DLM2290131) of the Trade Marks Amendment Act 2011 (2011 No 71).
+
+</details>
 
 <a id="DLM202804"></a>
 
@@ -1783,9 +1795,9 @@ A request under [section 78(b)](../../../act/public/2002/49-trade-marks-act-2002
 
 <a id="DLM202805"></a>
 
-#### 137 Request for entry of memorandum on register
+#### 137 Request for entry, alteration, or removal of memorandum on register
 
-A request under [section 78(c)](../../../act/public/2002/49-trade-marks-act-2002.md#DLM164659) of the Act for the entry of a memorandum on the register must—
+A request under [section 78(c)](../../../act/public/2002/49-trade-marks-act-2002.md#DLM164659) of the Act for the entry, alteration, or removal of a memorandum on the register must—
 
 - (a) be in writing; and
 - (b) be signed by the owner; and
@@ -1794,7 +1806,15 @@ A request under [section 78(c)](../../../act/public/2002/49-trade-marks-act-2002
   - (ii) a representation or description of the trade mark:
   - (iii) the owner's name:
   - (iv) if the owner has an agent, the agent's name:
-  - (v) the memorandum to be entered on the register.
+  - (v) the memorandum to be entered, the alteration to be made to a memorandum, or the memorandum to be removed (as the case may be).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 137 heading: amended, on 16 September 2011, by [section 28(5)](../../../act/public/2011/71-trade-marks-amendment-act-2011.md#DLM2290131) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Regulation 137: amended, on 16 September 2011, by [section 28(6)](../../../act/public/2011/71-trade-marks-amendment-act-2011.md#DLM2290131) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Regulation 137(c)(v): substituted, on 16 September 2011, by [section 28(7)](../../../act/public/2011/71-trade-marks-amendment-act-2011.md#DLM2290131) of the Trade Marks Amendment Act 2011 (2011 No 71).
+
+</details>
 
 ### Voluntary disclaimer
 
@@ -1863,30 +1883,25 @@ An applicant for conversion may nominate registration in additional classes if g
 
 #### 143 Request for Commissioner's certificate
 
-A request for the issue of a certificate by the Commissioner under [section 81](../../../act/public/2002/49-trade-marks-act-2002.md#DLM164664) of the Act must—
+<details><summary>Amendment history</summary>
 
-- (a) be in writing; and
-- (b) contain the information specified in [regulation 144](#DLM202816); and
-- (c) be signed by the person making the request.
+- Regulation 143: revoked, on 16 September 2011, by [section 28(8)](../../../act/public/2011/71-trade-marks-amendment-act-2011.md#DLM2290131) of the Trade Marks Amendment Act 2011 (2011 No 71).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM202816"></a>
 
 #### 144 Information that must be contained in request for certificate
 
-(1) A request for the issue of a certificate by the Commissioner under [section 81](../../../act/public/2002/49-trade-marks-act-2002.md#DLM164664) of the Act must contain the following information:
+<details><summary>Amendment history</summary>
 
-- (a) the name and communication address of the person making the request:
-- (b) the name and communication address of the person (**Z**) to whom it is proposed to assign or transmit the application or trade mark:
-- (c) if Z has an agent, the agent's name:
-- (d) a description or representation of the trade mark to which the proposed assignment or transmission relates:
-- (e) whether the proposed assignment or transmission is full or partial:
-- (f) the class or classes that are proposed to be assigned or transmitted:
-- (g) the application or registration number of the trade mark:
-- (h) whether it is proposed that the registration of any licensees be cancelled or amended:
-- (i) a statement (which must be verified by statutory declaration, if the Commissioner requires it) setting out the circumstances of the proposed assignment or transmission:
-- (j) in the case of the proposed assignment or transmission of some only of the goods or services within a classification, a statement of the goods or services assigned or transmitted.
+- Regulation 144: revoked, on 16 September 2011, by [section 28(8)](../../../act/public/2011/71-trade-marks-amendment-act-2011.md#DLM2290131) of the Trade Marks Amendment Act 2011 (2011 No 71).
 
-(2) The Commissioner may require the person requesting a certificate to provide any additional information and documents that the Commissioner considers necessary.
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM202817"></a>
 
@@ -1924,118 +1939,143 @@ A request for the issue of a certificate by the Commissioner under [section 81](
 
 ## Part 17 Licensees
 
+<details><summary>Amendment history</summary>
+
+- Part 17: revoked, on 16 September 2011, by [section 28(8)](../../../act/public/2011/71-trade-marks-amendment-act-2011.md#DLM2290131) of the Trade Marks Amendment Act 2011 (2011 No 71).
+
+</details>
+
 ### Registration of licensees
+
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 16 September 2011, by [section 28(8)](../../../act/public/2011/71-trade-marks-amendment-act-2011.md#DLM2290131) of the Trade Marks Amendment Act 2011 (2011 No 71).
+
+</details>
 
 <a id="DLM202821"></a>
 
 #### 147 Application for registration of licensee
 
-An application for the registration of a licensee of a trade mark under [section 83](../../../act/public/2002/49-trade-marks-act-2002.md#DLM164667) of the Act must—
+<details><summary>Amendment history</summary>
 
-- (a) be in writing; and
-- (b) contain the information specified in [regulation 148](#DLM202822); and
-- (c) be accompanied by the statutory declaration referred to in [section 83(2)(b)](../../../act/public/2002/49-trade-marks-act-2002.md#DLM164667) of the Act; and
-- (d) be signed by the owner of the trade mark and the proposed licensee.
+- Regulation 147: revoked, on 16 September 2011, by [section 28(8)](../../../act/public/2011/71-trade-marks-amendment-act-2011.md#DLM2290131) of the Trade Marks Amendment Act 2011 (2011 No 71).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM202822"></a>
 
 #### 148 Information required for application for registration of licensee
 
-An application for the registration of a licensee of a trade mark must contain the following information:
+<details><summary>Amendment history</summary>
 
-- (a) the licensee's name, address for service, and business or residential address:
-- (b) if the licensee has an agent, the agent's name:
-- (c) the trade mark for which the licensee is to be registered:
-- (d) the registration number of the trade mark:
-- (e) the goods and services to which the licence relates:
-- (f) any conditions relating to the licence.
+- Regulation 148: revoked, on 16 September 2011, by [section 28(8)](../../../act/public/2011/71-trade-marks-amendment-act-2011.md#DLM2290131) of the Trade Marks Amendment Act 2011 (2011 No 71).
+
+</details>
+
+*\[Revoked\]*
 
 ### Alteration of registration of licensee
+
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 16 September 2011, by [section 28(8)](../../../act/public/2011/71-trade-marks-amendment-act-2011.md#DLM2290131) of the Trade Marks Amendment Act 2011 (2011 No 71).
+
+</details>
 
 <a id="DLM202824"></a>
 
 #### 149 Application for alteration of registration of licensee
 
-An application for the alteration of the registration of a licensee of a trade mark under [section 86](../../../act/public/2002/49-trade-marks-act-2002.md#DLM164671) of the Act must—
+<details><summary>Amendment history</summary>
 
-- (a) be in writing; and
-- (b) contain the information specified in [regulation 150](#DLM202825); and
-- (c) be signed by the owner of the trade mark.
+- Regulation 149: revoked, on 16 September 2011, by [section 28(8)](../../../act/public/2011/71-trade-marks-amendment-act-2011.md#DLM2290131) of the Trade Marks Amendment Act 2011 (2011 No 71).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM202825"></a>
 
 #### 150 Information required for application for alteration of registration of licensee
 
-An application for the alteration of the registration of a licensee of a trade mark must contain the following information:
+<details><summary>Amendment history</summary>
 
-- (a) the licensee's name:
-- (b) if the licensee has an agent, the agent's name:
-- (c) the trade mark for which the licensee is registered:
-- (d) the registration number of the trade mark:
-- (e) the goods and services for which the licence is to be cancelled:
-- (f) the goods and services for which the licence is to continue:
-- (g) any proposed alteration of the licence:
-- (h) a statement that the owner has notified the licensee of the application.
+- Regulation 150: revoked, on 16 September 2011, by [section 28(8)](../../../act/public/2011/71-trade-marks-amendment-act-2011.md#DLM2290131) of the Trade Marks Amendment Act 2011 (2011 No 71).
+
+</details>
+
+*\[Revoked\]*
 
 ### Cancellation of registration of licensee
+
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 16 September 2011, by [section 28(8)](../../../act/public/2011/71-trade-marks-amendment-act-2011.md#DLM2290131) of the Trade Marks Amendment Act 2011 (2011 No 71).
+
+</details>
 
 <a id="DLM202827"></a>
 
 #### 151 Application for cancellation of registration of licensee
 
-(1) An application for the cancellation of the registration of a licensee of a trade mark under [section 87](../../../act/public/2002/49-trade-marks-act-2002.md#DLM164672) of the Act must—
+<details><summary>Amendment history</summary>
 
-- (a) be in writing; and
-- (b) contain the information specified in [regulation 152](#DLM202828); and
-- (c) be signed by the applicant.
+- Regulation 151: revoked, on 16 September 2011, by [section 28(8)](../../../act/public/2011/71-trade-marks-amendment-act-2011.md#DLM2290131) of the Trade Marks Amendment Act 2011 (2011 No 71).
 
-(2) In the case of an application by a person who is not the owner or the licensee of the trade mark, the Commissioner must, as soon as practicable, notify the owner that the application has been filed.
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM202828"></a>
 
 #### 152 Information required for application for cancellation of registration of licensee
 
-An application for the cancellation of the registration of a licensee of a trade mark must contain the following information:
+<details><summary>Amendment history</summary>
 
-- (a) the licensee's name:
-- (b) if the licensee has an agent, the agent's name:
-- (c) the trade mark for which the licensee is registered:
-- (d) the registration number of the trade mark:
-- (e) if the applicant is not the owner or the licensee, the grounds for cancellation.
+- Regulation 152: revoked, on 16 September 2011, by [section 28(8)](../../../act/public/2011/71-trade-marks-amendment-act-2011.md#DLM2290131) of the Trade Marks Amendment Act 2011 (2011 No 71).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM202829"></a>
 
 #### 153 Owner must send licensee copy of application to cancel
 
-(1) In the case of an application by the owner (**O**) of the trade mark to cancel the registration of a licensee, O must as soon as practicable send a copy of the application to that licensee.
+<details><summary>Amendment history</summary>
 
-(2) In the case of an application by a person who is not the owner, O must notify the licensee of the application as soon as practicable after O has been notified by the Commissioner.
+- Regulation 153: revoked, on 16 September 2011, by [section 28(8)](../../../act/public/2011/71-trade-marks-amendment-act-2011.md#DLM2290131) of the Trade Marks Amendment Act 2011 (2011 No 71).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM202830"></a>
 
 #### 154 Intervention by owner or licensee
 
-(1) If an application has been made for cancellation or alteration of the registration of the licensee of a trade mark, the owner and the licensee may intervene in the proceeding.
+<details><summary>Amendment history</summary>
 
-(2) The owner or licensee must give written notice of intervention to the Commissioner,—
+- Regulation 154: revoked, on 16 September 2011, by [section 28(8)](../../../act/public/2011/71-trade-marks-amendment-act-2011.md#DLM2290131) of the Trade Marks Amendment Act 2011 (2011 No 71).
 
-- (a) in the case of the owner, within 1 month after the owner has been notified by the Commissioner of the application:
-- (b) in the case of the licensee, within 1 month after the licensee has been notified by the applicant.
+</details>
 
-(3) The notice of intervention must include a statement of the grounds for intervening.
-
-(4) The Commissioner must, as soon as practicable, send a copy of the notice of intervention to every other party to the proceeding.
+*\[Revoked\]*
 
 <a id="DLM202831"></a>
 
 #### 155 Commissioner's powers on application for cancellation or alteration of registration of licensee
 
-(1) On an application for the cancellation or alteration of the registration of a licensee, the Commissioner must—
+<details><summary>Amendment history</summary>
 
-- (a) allow each party to present evidence in support of that party's case; and
-- (b) if required by a party, hold a hearing on the application.
+- Regulation 155: revoked, on 16 September 2011, by [section 28(8)](../../../act/public/2011/71-trade-marks-amendment-act-2011.md#DLM2290131) of the Trade Marks Amendment Act 2011 (2011 No 71).
 
-(2) The Commissioner may refuse the application, or may cancel the registration subject to any conditions, amendments, modifications, or limitations that the Commissioner thinks appropriate.
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM202832"></a>
 
@@ -2078,9 +2118,15 @@ A person who has given a notice under [section 137](../../../act/public/2002/49-
 
 #### 160 Disposal of forfeited goods
 
-(1) Goods forfeited to the Crown under [section 151](../../../act/public/2002/49-trade-marks-act-2002.md#DLM165076) or [section 152](../../../act/public/2002/49-trade-marks-act-2002.md#DLM165078) of the Act must be sold, destroyed, or otherwise disposed of in the manner that the chief executive directs.
+(1) Goods forfeited to the Crown under [section 151](../../../act/public/2002/49-trade-marks-act-2002.md#DLM165076) or [section 154](../../../act/public/2002/49-trade-marks-act-2002.md#DLM165080) of the Act must be sold, destroyed, or otherwise disposed of in the manner that the chief executive directs.
 
 (2) However, the chief executive must not direct a step to be taken under subclause (1) without first having regard to the need to ensure that the step to be taken does not adversely affect the owner or the licensee of the trade mark.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 160(1): amended, on 16 September 2011, by [section 28(9)](../../../act/public/2011/71-trade-marks-amendment-act-2011.md#DLM2290131) of the Trade Marks Amendment Act 2011 (2011 No 71).
+
+</details>
 
 <a id="DLM202838"></a>
 
@@ -2241,50 +2287,13 @@ Issued under the authority of the [Acts and Regulations Publication Act 1989](ht
 
 Date of notification in *Gazette*: 7 August 2003.
 
-**Trade Marks Amendment Regulations 2006**
-
-Anand Satyanand, Governor-General
-
-**Order in Council**
-
-At Wellington this 27th day of November 2006
-
-Present:<br>His Excellency the Governor-General in Council
-
-Pursuant to section 199(a) of the Trade Marks Act 2002, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
-
-**Regulations**
-
-#### 1 Title
-
-These regulations are the [Trade Marks Amendment Regulations 2006](../2006/360-trade-marks-amendment-regulations-2006.md#DLM418864).
-
-#### 2 Commencement
-
-These regulations come into force on 1 January 2007.
-
-#### 5 Transitional provision for applications filed before 1 January 2007
-
-(1) This regulation applies to—
-
-- (a) an application for registration of a trade mark filed before 1 January 2007; and
-- (b) an action or other matter relating to an application referred to in paragraph (a), whether or not commenced before 1 January 2007.
-
-(2) For the purposes of clause (1)(b), an action or other matter includes, but is not limited to, an application under regulation 43 and the supply of information under regulation 44(c).
-
-(3) Every application, action, or other matter to which this regulation applies must be made, considered, and determined as if these regulations had not been made.
-
-Diane Morcom,<br> Clerk of the Executive Council.
-
-Date of notification in *Gazette*: 30 November 2006
-
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Trade Marks Regulations 2003. The reprint incorporates all the amendments to the regulations as at 1 January 2007, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Trade Marks Regulations 2003. The reprint incorporates all the amendments to the regulations as at 16 September 2011, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -2294,7 +2303,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -2323,4 +2332,4 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-[Trade Marks Amendment Regulations 2006](../2006/360-trade-marks-amendment-regulations-2006.md#DLM418864) (SR 2006/360)
+Trade Marks Amendment Act 2011 (2011 No 71): [section 28](../../../act/public/2011/71-trade-marks-amendment-act-2011.md#DLM2290131)
