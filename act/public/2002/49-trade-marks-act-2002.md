@@ -9,9 +9,9 @@ assent: "2002-12-04"
 
 # Trade Marks Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/49-trade-marks-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/49-trade-marks-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/49-trade-marks-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/49/en/2005-12-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/49-trade-marks-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/49-trade-marks-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/49-trade-marks-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/49/en/2011-09-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 December 2005
+**Version as at:** 16 September 2011
 
 **Assent:** 4 December 2002
 
@@ -87,7 +87,9 @@ In this Act,—
 **applicant**—
 
 - (a) means a person who has applied for the registration of a trade mark; and
-- (b) includes the assignee of an application, if the assignment has been effected under [section 82](#DLM164665)
+- (b) includes the assignee of an application, if the assignment has been effected under [section 82](#DLM164665); and
+- (c) in sections 134G, 134H, and 134K, means the applicant for a search warrant; and
+- (d) in section 134U means the applicant for the order referred to in that section
 
 **application**—
 
@@ -103,7 +105,10 @@ In this Act,—
   - (i) goods certified by any person in respect of origin, material, mode of manufacture, quality, accuracy, or other characteristic from goods not so certified; or
   - (ii) services certified by any person in respect of quality, accuracy, performance, or other characteristic from services not so certified
 
-**chief executive** has the meaning set out in [section 135](#DLM165046)
+**chief executive**,—
+
+- (a) in [subpart 3](#DLM165044) of Part 4 (border protection measures), has the meaning set out in [section 135](#DLM165046); and
+- (b) in the rest of this Act, means the chief executive of the Ministry
 
 **claimant** has the meaning set out in [section 135](#DLM165046)
 
@@ -138,7 +143,10 @@ In this Act,—
 - (a) terms of a treaty between 2 or more convention countries, equivalent to an application made in any one of those convention countries; or
 - (b) law of any convention country, equivalent to an application made in that convention country
 
-**court** means the High Court
+**court**—
+
+- (a) means the High Court; and
+- (b) for the purposes of [sections 126 to 134](#DLM165035), and 134T to 134V, includes a District Court or a Judge of that court
 
 **Customs officer** has the meaning set out in [section 135](#DLM165046)
 
@@ -151,6 +159,14 @@ In this Act,—
 
 - (a) in the case of a trade mark to which [section 36](#DLM164497) applies, the date of the application in the convention country (subject to any enactment relating to international arrangements):
 - (b) in any other case, the date of the application
+
+**document**, for the purposes of subpart 2A of Part 4 and sections 155B and 155D to 155F, means—
+
+- (a) any material, whether or not it is signed or otherwise authenticated, that bears symbols (including words and figures), images, or sounds or from which symbols, images, or sounds can be derived, and includes—
+  - (i) a label, marking, or other writing that identifies or describes a thing of which it forms a part, or to which it is attached:
+  - (ii) a book, map, plan, graph, or drawing:
+  - (iii) a photograph, film, or negative; and
+- (b) information electronically recorded or stored, and information derived from that information
 
 **geographical indication** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/125-geographical-indications-act-1994.md) of the Geographical Indications Act 1994
 
@@ -171,30 +187,35 @@ In this Act,—
 
 **infringing sign** has the meaning set out in [section 135](#DLM165046)
 
-**licensee**, in relation to a trade mark, means a person who is for the time being registered as a licensee of the trade mark in respect of any of the goods or services for which the trade mark is registered or who is a registered user of the trade mark under the Trade Marks Act 1953
+**International Bureau** means the International Bureau of the World Intellectual Property Organization
+
+**licensee**, in relation to a trade mark, means a person whose use of the trade mark is authorised by, and subject to the control of, the owner of the trade mark
+
+**Madrid Protocol** means the Protocol Relating to the Madrid Agreement Concerning the International Registration of Marks, adopted at Madrid on 27 June 1989, as amended from time to time
 
 **member**,—
 
 - (a) in relation to a collective association, means a member of the association; and
 - (b) in relation to a collective trade mark, means a member of the collective association that is the owner of the collective trade mark
 
+**Ministry** means the department of State that, with the authority of the Prime Minister, is responsible for the administration of this Act
+
+**Nice Agreement** means the Nice Agreement Concerning the International Classification of Goods and Services for the Purposes of the Registration of Marks adopted at Nice on 15 June 1957, as amended from time to time
+
+**Nice Classification** means the classification of goods and services for the registration of marks published from time to time under the Nice Agreement
+
 **owner**,—
 
 - (a) in relation to a registered trade mark that is not a certification trade mark or a collective trade mark, means the person in whose name the trade mark is registered; and
 - (b) in relation to a collective trade mark that is registered, means the collective association in whose name the trade mark is registered; and
 - (c) in relation to a certification trade mark that is registered, means the person who certifies the goods or services to which the certification trade mark relates; and
-- (d) in relation to a an unregistered trade mark, means the person who owns all of the rights in the mark
+- (d) in relation to an unregistered trade mark, means the person who owns all of the rights in the mark
 
 **Paris Convention** means the Convention for the Protection of Industrial Property signed at Paris on 20 March 1883, as revised or amended from time to time
 
-**permitted use** means use—
-
-- (a) of a trade mark by a licensee of the trade mark in relation to any goods or services—
-  - (i) with which the licensee is connected in the course of trade; and
-  - (ii) in respect of which the trade mark is registered; and
-- (b) that complies with any conditions to which the licensee's registration is subject
-
 **protected geographical indication** means a geographical indication that is entered on the Register of Protected Geographical Indications established under [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/125-geographical-indications-act-1994.md) of the Geographical Indications Act 1994
+
+**protected international trade mark (New Zealand)** means a trade mark that is entitled to protection in New Zealand under the Madrid Protocol
 
 **qualified person**, in relation to a deceased owner, means a person who satisfies the Commissioner—
 
@@ -208,13 +229,13 @@ In this Act,—
 
 **regulations** means, except in [sections 54 to 56](#DLM164622), [63](#DLM164636), [79](#DLM164661), and [80](#DLM164662), regulations in force under this Act
 
-**series of trade marks** means a number of trade marks for the same goods or description of goods or the same services or description of services (as the case may be) that—
+**series of trade marks**  means a number of trade marks for the same goods or description of goods or the same services or description of services (as the case may be) that—
 
 - (a) resemble each other in their material particulars; and
-- (b) differ only in respect of—
-  - (i) statements of the goods or services for which they are, or are proposed to be, used; or
-  - (ii) statements of number, price, quality, or names of places; or
-  - (iii) other matters of a non-distinctive character that do not substantially affect the identity of the trade mark; or
+- (b) differ only in respect of 1 or more of the following matters:
+  - (i) statements of the goods or services for which they are, or are proposed to be, used:
+  - (ii) statements of number, price, quality, or names of places:
+  - (iii) other matters of a non-distinctive character that do not substantially affect the identity of the trade marks:
   - (iv) colour
 
 **sign** includes—
@@ -232,8 +253,8 @@ In this Act,—
   - (i) being represented graphically; and
   - (ii) distinguishing the goods or services of one person from those of another person; and
 - (b) includes,—
-  - (i) except in [sections 83 to 87](#DLM164667), a certification trade mark; and
-  - (ii) except in [sections 83 to 87](#DLM164667), a collective trade mark
+  - (i) except in [section 85](#DLM164670), a certification trade mark; and
+  - (ii) except in [section 85](#DLM164670), a collective trade mark
 
 **transmission** means transmission by operation of law, devolution on the personal representative of a deceased person, and any other mode of transfer that is not assignment
 
@@ -260,6 +281,28 @@ In this Act,—
 (2) In the case of an entity that is a convention country but is not a State, part of a State, or a territory for whose international relations a State is responsible, a reference in this Act to an application for protection in a country must be read as a reference to an application for protection under the rules of the entity.
 
 1953 No 66 s 2(1), (4)
+
+<details><summary>Amendment history</summary>
+
+- Section 5(1) **applicant** paragraph (b): amended, on 16 September 2011, by [section 4(2)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290008) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Section 5(1) **applicant** paragraph (c): added, on 16 September 2011, by [section 4(3)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290008) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Section 5(1) **applicant** paragraph (d): added, on 16 September 2011, by [section 4(3)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290008) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Section 5(1) **chief executive**: substituted, on 16 September 2011, by [section 4(4)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290008) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Section 5(1) **court**: substituted, on 16 September 2011, by [section 4(5)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290008) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Section 5(1) **document**: inserted, on 16 September 2011, by [section 4(1)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290008) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Section 5(1) **International Bureau**: inserted, on 16 September 2011, by [section 4(1)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290008) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Section 5(1) **licensee**: substituted, on 16 September 2011, by [section 4(6)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290008) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Section 5(1) **Madrid Protocol**: inserted, on 16 September 2011, by [section 4(1)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290008) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Section 5(1) **Ministry**: inserted, on 16 September 2011, by [section 4(1)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290008) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Section 5(1) **Nice Agreement**: inserted, on 16 September 2011, by [section 4(1)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290008) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Section 5(1) **Nice Classification**: inserted, on 16 September 2011, by [section 4(1)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290008) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Section 5(1) **owner** paragraph (d): amended, on 16 September 2011, by [section 4(7)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290008) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Section 5(1) **permitted use**: repealed, on 16 September 2011, by [section 4(8)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290008) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Section 5(1) **protected international trade mark (New Zealand)**: inserted, on 16 September 2011, by [section 4(1)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290008) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Section 5(1) **series of trade marks**: substituted, on 16 September 2011, by [section 4(9)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290008) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Section 5(1) **trade mark** paragraph (b): substituted, on 16 September 2011, by [section 4(10)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290008) of the Trade Marks Amendment Act 2011 (2011 No 71).
+
+</details>
 
 <a id="DLM164440"></a>
 
@@ -631,11 +674,17 @@ Trade Marks Act 1998 s 58 (Singapore)
 
 #### 31 Classification of trade marks
 
-(1) Goods and services must be classified for the purposes of the registration of trade marks according to a prescribed system of classification.
+(1) Goods and services must be classified, for the purpose of registration of a trade mark, according to the edition of the Nice Classification in effect at the time of application for registration of the trade mark.
 
 (2) Any question arising as to the class within which any goods or services fall must be determined by the Commissioner, whose decision is final.
 
 Trade Marks Act 1998 s 6 (Singapore)
+
+<details><summary>Amendment history</summary>
+
+- Section 31(1): substituted, on 16 September 2011, by [section 5](../2011/71-trade-marks-amendment-act-2011.md#DLM2290037) of the Trade Marks Amendment Act 2011 (2011 No 71).
+
+</details>
 
 <a id="DLM164488"></a>
 
@@ -907,15 +956,18 @@ On the registration of a trade mark, the Commissioner must—
 
 <a id="DLM164620"></a>
 
-#### 53 Replacement certificate of registration
+#### 53 Reissuing certificate of registration
 
 The Commissioner may issue a further certificate of registration if—
 
 - (a) an application for a further certificate of registration has been made in the prescribed manner; and
-- (b) the prescribed fee, if any, has been paid; and
-- (c) the Commissioner is satisfied that a certificate of registration has been lost or destroyed or in any other case in which he or she thinks it expedient.
+- (b) the prescribed fee, if any, has been paid.
 
-1953 No 66 s 57
+<details><summary>Amendment history</summary>
+
+- Section 53: substituted, on 16 September 2011, by [section 6](../2011/71-trade-marks-amendment-act-2011.md#DLM2290038) of the Trade Marks Amendment Act 2011 (2011 No 71).
+
+</details>
 
 <a id="DLM164621"></a>
 
@@ -1077,8 +1129,8 @@ Trade Marks Act 1998 s 22(6) (Singapore)
 
 (1) The registration of a trade mark may be revoked on any of the following grounds:
 
-- (a) that, up to the date 1 month before the date of the application for the revocation of the registration of the trade mark, a continuous period of 3 years or more elapsed following the actual date of registration during which the trade mark was not put to genuine use in the course of trade in New Zealand, by any owner for the time being, in relation to the goods or services in respect of which it is registered:
-- (b) except as provided in subsection (3), that the use of the trade mark has been suspended for an uninterrupted period of 3 years:
+- (a) that at no time during a continuous period of 3 years or more was the trade mark put to genuine use in the course of trade in New Zealand, by the owner for the time being, in relation to goods or services in respect of which it is registered:
+- (b) *\[Repealed\]*
 - (c) that, in consequence of acts or inactivity of the owner, the trade mark has become a common name in general public use for a product or service in respect of which it is registered:
 - (d) that—
   - (i) the article or substance was formerly manufactured under a patent or the service was formerly a patented process; and
@@ -1086,26 +1138,39 @@ Trade Marks Act 1998 s 22(6) (Singapore)
   - (iii) the word is or the words are the only practicable name or description of the article, substance, or service:
 - (e) that, in consequence of the trade mark's use by the owner or with the owner's consent in relation to the goods or services in respect of which the trade mark is registered, the trade mark is likely to deceive or confuse the public, for instance as to the nature, quality, or geographical origin of those goods or services.
 
+(1A) For the purposes of subsection (1)(a), **continuous period** means a period that commences from a date after the actual date of registration and continues uninterrupted up to the date 1 month before the application for revocation.
+
 (2) However, despite subsection (1), a trade mark may not be revoked for its non-use if its non-use is due to special circumstances that are outside the control of the owner of the trade mark.
 
-(3) The registration of a trade mark must not be revoked on the grounds in subsection (1)(a) or (b) if that use is commenced or resumed after the expiry of the 3-year period and before the application for revocation is made.
+(3) The registration of a trade mark must not be revoked on the ground in subsection (1)(a) if that use is commenced or resumed after the expiry of the 3-year period and before the application for revocation is made.
 
 (4) Any commencement or resumption of use referred to in subsection (3) after the expiry of the 3-year period but within the period of 1 month before the making of the application for revocation must be disregarded unless preparation for the commencement or resumption began before the owner became aware that the application may be made.
 
 1953 No 66 s 35; Trade Marks Act 1998 s 22(1), (5) (Singapore)
 
+<details><summary>Amendment history</summary>
+
+- Section 66(1)(a): substituted, on 16 September 2011, by [section 7(1)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290040) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Section 66(1)(b): repealed, on 16 September 2011, by [section 7(1)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290040) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Section 66(1A): inserted, on 16 September 2011, by [section 7(2)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290040) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Section 66(3): amended, on 16 September 2011, by [section 7(3)(a)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290040) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Section 66(3): amended, on 16 September 2011, by [section 7(3)(b)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290040) of the Trade Marks Amendment Act 2011 (2011 No 71).
+
+</details>
+
 <a id="DLM164641"></a>
 
 #### 67 Onus of proof for revocation of registration of trade mark for non-use
 
-If an owner or a licensee intends to oppose an application for the revocation of the registration of a trade mark under [section 66(1)(a)](#DLM164640) or (b), the owner or the licensee must, within the period specified by the Commissioner or the court,—
+If an owner or a licensee intends to oppose an application for the revocation of the registration of a trade mark under [section 66(1)(a)](#DLM164640), the owner or the licensee must, within the period specified by the Commissioner or the court,—
 
-- (a) provide proof of the use of the trade mark if the grounds in [section 66(1)(a) or (b)](#DLM164640) form the basis for the application; or
+- (a) provide proof of the use of the trade mark if the ground in [section 66(1)(a)](#DLM164640) forms the basis for the application; or
 - (b) raise the special circumstances that justify the non-use of the trade mark if [section 66(2)](#DLM164640) applies.
 
 <details><summary>Amendment history</summary>
 
-- Section 67(a): amended, on 15 December 2005, by [section 9](../2005/116-trade-marks-amendment-act-2005.md#DLM362643) of the Trade Marks Amendment Act 2005 (2005 No 116).
+- Section 67: amended, on 16 September 2011, by [section 8(1)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290042) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Section 67(a): substituted, on 16 September 2011, by [section 8(2)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290042) of the Trade Marks Amendment Act 2011 (2011 No 71).
 
 </details>
 
@@ -1224,9 +1289,19 @@ The owner of a registered trade mark may not alter the registered trade mark aft
 
 After the actual date of registration of a trade mark, the Commissioner may,—
 
-- (a) at the request of the owner or licensee of the trade mark, as the case may be, allow the owner's or licensee's name or address to be altered on the register:
+- (a) at the request of the owner of the trade mark, allow the owner’s name or address to be altered on the register:
 - (b) at the request of the owner, strike out any goods or services, or classes of goods or services, from those in respect of which the trade mark is registered:
-- (c) at the request of the owner, enter a memorandum that relates to the trade mark that does not in any way extend the rights given by the existing registration of the trade mark.
+- (c) at the request of the owner,—
+  - (i) enter a memorandum that relates to the trade mark, provided that the memorandum does not in any way extend the rights given by the existing registration of the trade mark; or
+  - (ii) alter a memorandum, provided that the alteration does not in any way extend the rights given by the existing registration of the trade mark; or
+  - (iii) remove a memorandum, provided that the removal does not in any way extend the rights given by the existing registration of the trade mark.
+
+<details><summary>Amendment history</summary>
+
+- Section 78(a): substituted, on 16 September 2011, by [section 9(1)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290043) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Section 78(c): substituted, on 16 September 2011, by [section 9(2)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290043) of the Trade Marks Amendment Act 2011 (2011 No 71).
+
+</details>
 
 ### Alteration of certification trade mark regulations
 
@@ -1256,10 +1331,13 @@ After the actual date of registration of a trade mark, the Commissioner may,—
 
 #### 81 Commissioner's certificate that relates to certain assignments or transmissions
 
-The Commissioner may, if requested by—
+<details><summary>Amendment history</summary>
 
-- (a) an applicant, issue a certificate that states whether or not the proposed assignment or transmission of the applicant's application is likely to deceive or confuse; or
-- (b) the owner of a registered trade mark, issue a certificate that states whether or not the proposed assignment or transmission of the trade mark is likely to deceive or confuse.
+- Section 81: repealed, on 16 September 2011, by [section 10](../2011/71-trade-marks-amendment-act-2011.md#DLM2290044) of the Trade Marks Amendment Act 2011 (2011 No 71).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM164665"></a>
 
@@ -1284,38 +1362,35 @@ The Commissioner may, if requested by—
 
 ### Licensees
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 16 September 2011, by [section 12(1)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290046) of the Trade Marks Amendment Act 2011 (2011 No 71).
+
+</details>
+
 <a id="DLM164667"></a>
 
 #### 83 Application for registration of licensee
 
-(1) A person who is not the owner of a trade mark may, with or without conditions, be registered as licensee of the trade mark in respect of—
-
-- (a) any of the goods or services for which the trade mark is registered; or
-- (b) if the trade mark is not registered but an application has been made, any of the goods or services to which the application relates.
-
-(2) If a person proposes to be registered as a licensee of a trade mark,—
-
-- (a) the owner and the proposed licensee must apply to the Commissioner in the prescribed manner; and
-- (b) the owner, or some person authorised to act on the owner's behalf and approved by the Commissioner, must make a statutory declaration that the person proposing to be registered as a licensee of a trade mark is entitled to be registered as a licensee; and
-- (c) the owner must give the Commissioner the statutory declaration.
-
-(3) The Commissioner must file the statutory declaration for public record.
-
-1953 No 66 s 37(4)
-
 <details><summary>Amendment history</summary>
 
-- Section 83(1): substituted, on 15 December 2005, by [section 11](../2005/116-trade-marks-amendment-act-2005.md#DLM362645) of the Trade Marks Amendment Act 2005 (2005 No 116).
+- Section 83: repealed, on 16 September 2011, by [section 12(1)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290046) of the Trade Marks Amendment Act 2011 (2011 No 71).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM164669"></a>
 
 #### 84 Registration of licensee
 
-If the owner and the proposed licensee of a trade mark have complied with [section 83(2)](#DLM164667), the Commissioner must register the proposed licensee as licensee of the trade mark in respect of any goods or services to which the application under that subsection relates.
+<details><summary>Amendment history</summary>
 
-1953 No 66 s 37(5)
+- Section 84: repealed, on 16 September 2011, by [section 12(1)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290046) of the Trade Marks Amendment Act 2011 (2011 No 71).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM164670"></a>
 
@@ -1329,38 +1404,25 @@ Nothing in this Act prevents a licensee from assigning or transmitting the right
 
 #### 86 Alteration of registration of licensee
 
-The registration of a person as a licensee may be altered by the Commissioner as regards the goods or services in respect of which, or any conditions subject to which, it has effect, on the application in the prescribed manner of the owner of the trade mark to which the registration relates.
+<details><summary>Amendment history</summary>
 
-1953 No 66 s 37(8)(a)
+- Section 86: repealed, on 16 September 2011, by [section 12(1)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290046) of the Trade Marks Amendment Act 2011 (2011 No 71).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM164672"></a>
 
 #### 87 Cancellation of registration of licensee
 
-(1) The Commissioner must cancel the registration of a person as a licensee of a trade mark—
-
-- (a) in the case of registration as a licensee under [section 83(1)(a)](#DLM164667), if the trade mark is no longer registered; or
-- (b) in the case of registration as a licensee under [section 83(1)(b)](#DLM164667), if the application is withdrawn, abandoned, or rejected.
-
-(2) The registration of a person as a licensee of a trade mark may be cancelled by the Commissioner—
-
-- (a) if the Commissioner receives no advice within the time specified by the Commissioner that the relationship between the owner and the licensee of the trade mark described in [section 83(1)](#DLM164667) is current; or
-- (b) on the written application in the prescribed manner of the owner or the licensee of the trade mark; or
-- (c) on the written application of any person on any of the following grounds:
-  - (i) that the licensee has used the trade mark in a way that—
-    - (A) is not the permitted use; or
-    - (B) deceives or confuses; or
-    - (C) is likely to deceive or confuse:
-  - (ii) that the owner or the licensee misrepresented, or failed to disclose, some fact material to the application for the registration, or that the circumstances have materially changed since the date of the registration:
-  - (iii) that the registration should not have been effected having regard to rights vested in the applicant by virtue of a contract in the performance of which the applicant is interested.
-
-1953 No 66 s 37(8), (10)
-
 <details><summary>Amendment history</summary>
 
-- Section 87(1): substituted, on 15 December 2005, by [section 12](../2005/116-trade-marks-amendment-act-2005.md#DLM362646) of the Trade Marks Amendment Act 2005 (2005 No 116).
+- Section 87: repealed, on 16 September 2011, by [section 12(1)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290046) of the Trade Marks Amendment Act 2011 (2011 No 71).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM164674"></a>
 
@@ -1475,9 +1537,17 @@ A person does not infringe a registered trade mark if, in accordance with honest
 - (b) the name of the person's predecessor in business or the name of the person's predecessor's place of business; or
 - (c) a sign to indicate—
   - (i) the kind, quality, quantity, intended purpose, value, geographical origin, or other characteristic of goods or services; or
-  - (ii) the time of production of goods or of the rendering of services.
+  - (ii) the time of production of goods or of the rendering of services; or
+- (d) the trade mark where reasonably necessary to indicate the intended purpose of the goods (in particular as accessories or spare parts) or services.
 
 1953 No 66 s 12; Trade Marks Act 1998 s 28(1) (Singapore)
+
+<details><summary>Amendment history</summary>
+
+- Section 95(c)(ii): amended, on 16 September 2011, by [section 13(1)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290047) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Section 95(d): added, on 16 September 2011, by [section 13(2)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290047) of the Trade Marks Amendment Act 2011 (2011 No 71).
+
+</details>
 
 <a id="DLM164688"></a>
 
@@ -1486,9 +1556,10 @@ A person does not infringe a registered trade mark if, in accordance with honest
 (1) A registered trade mark (**trade mark A**) is not infringed by the use of an unregistered trade mark (**trade mark B**) if—
 
 - (a) trade mark B is identical with or similar to trade mark A and is used in relation to any goods or services that are identical with or similar to any goods or services in respect of which trade mark A is registered; and
-- (b) trade mark B has been continuously used by the owner or the owner's predecessor in title and used in relation to those goods or services in the course of trade before, whichever is the earlier of,—
+- (b) trade mark B was used in relation to those goods or services in the course of trade by the owner or a predecessor in title of the owner before whichever is the earlier of the following dates:
   - (i) the date of application in New Zealand for the registration of trade mark A; or
-  - (ii) the date that the owner first used trade mark A.
+  - (ii) the date that the owner, or a predecessor in title, first used trade mark A; and
+- (c) trade mark B has been used continuously in relation to those goods and services in the course of trade by the owner's predecessors in title (if any) and the owner since that date.
 
 (2) Nothing in this Act entitles the owner of a registered trade mark to—
 
@@ -1497,33 +1568,53 @@ A person does not infringe a registered trade mark if, in accordance with honest
 
 1953 No 66 s 11; Trade Marks Act 1998 s 28(2) (Singapore)
 
+<details><summary>Amendment history</summary>
+
+- Section 96(1)(b): substituted, on 16 September 2011, by [section 14](../2011/71-trade-marks-amendment-act-2011.md#DLM2353604) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Section 96(1)(c): added, on 16 September 2011, by [section 14](../2011/71-trade-marks-amendment-act-2011.md#DLM2353604) of the Trade Marks Amendment Act 2011 (2011 No 71).
+
+</details>
+
 <a id="DLM164691"></a>
 
-#### 97 No infringement where certain connection in course of trade
+#### 97 No infringement for use in relation to certain identical or similar goods
 
-A trade mark registered—
+A trade mark registered in respect of goods is not infringed by its use in relation to identical or similar goods connected in the course of trade with the owner or licensee if, as to those goods or a bulk of which they form part,—
 
-- (a) in respect of goods is not infringed by its use in relation to identical or similar goods connected in the course of trade with the owner or licensee if, as to those goods or a bulk of which they form part,—
-  - (i) the owner or licensee has applied the trade mark and has not later removed or obliterated it; or
-  - (ii) the owner or licensee has consented to the use of the trade mark; or
-- (b) in respect of goods is not infringed by its use in relation to identical or similar goods adapted to form part of, or to be an accessory to, or intended to be provided with or in connection with, other goods or services in relation to which the trade mark has been or can be used without infringement if—
-  - (i) the use of the trade mark is reasonably necessary in order to indicate that the goods are so adapted or intended; and
-  - (ii) the purpose or the effect of the use of the trade mark is to indicate only a connection in the course of trade between the owner and licensee and the goods; or
-- (c) in respect of services is not infringed by its use in relation to identical or similar services intended to be provided with or in connection with goods or other services in relation to which the trade mark has been or can be used without infringement if—
-  - (i) the use of the trade mark is reasonably necessary in order to indicate that the services are intended to be so provided; and
-  - (ii) the purpose or the effect of the use of the trade mark is to indicate only a connection in the course of trade between the owner and licensee and the services.
+- (a) the owner or licensee has applied the trade mark and has not later removed or obliterated it; or
+- (b) the owner or licensee has consented to the use of the trade mark.
 
-1953 No 66 ss 8(3), 46E
+<details><summary>Amendment history</summary>
+
+- Section 97: substituted, on 16 September 2011, by [section 15](../2011/71-trade-marks-amendment-act-2011.md#DLM2290048) of the Trade Marks Amendment Act 2011 (2011 No 71).
+
+</details>
 
 <a id="DLM164692"></a>
 
 #### 97A Exhaustion of rights conferred by registered trade mark
 
-A registered trade mark is not infringed by the use of the trade mark (including use for the purpose of advertising) in relation to goods that have been put on the market anywhere in the world under that trade mark by the owner or with his or her express or implied consent.
+(1) A registered trade mark is not infringed by the use of the trade mark (including use for the purpose of advertising) in relation to goods that have been put on the market anywhere in the world under that trade mark under any 1 or more of the following circumstances:
+
+- (a) by the owner:
+- (b) with the owner’s express or implied consent:
+- (c) by an associated person of the owner.
+
+(2) For the purposes of subsection (1)(c), a person is **an associated person of the owner** if—
+
+- (a) they are in the same group of companies; or
+- (b) they are both bodies corporate and they consist of substantially the same members or are directly or indirectly under the control of the same persons; or
+- (c) either of them has effective control of the other's use of the trade mark; or
+- (d) a third person has effective control of the use of the trade mark by each of them.
+
+(3) For the purposes of subsection (2),—
+
+- (a) **group of companies** includes a holding company and its subsidiaries within the meaning of [section 5](../1993/105-companies-act-1993.md#DLM319999) of the Companies Act 1993; and
+- (b) a person has **effective control** of the use of a trade mark if that person may authorise the use of the trade mark or has significant influence over how it is used, regardless of how that authorisation or influence arises (for example, whether directly or indirectly and whether by way of proprietary interest, contract, arrangement, understanding, a combination of those things, or otherwise).
 
 <details><summary>Amendment history</summary>
 
-- Section 97A: inserted, on 31 October 2003, by [section 5](../2003/111-copyright-parallel-importation-of-films-and-onus-of-proof-amendment-act-2003.md#DLM220360) of the Copyright (Parallel Importation of Films and Onus of Proof) Amendment Act 2003 (2003 No 111).
+- Section 97A: substituted, on 16 September 2011, by [section 16](../2011/71-trade-marks-amendment-act-2011.md#DLM2290050) of the Trade Marks Amendment Act 2011 (2011 No 71).
 
 </details>
 
@@ -1744,14 +1835,21 @@ If the court decides that no order should be made under [section 110](#DLM165011
 
 <a id="DLM165021"></a>
 
-#### 118 Application of Criminal Justice Act 1985
+#### 118 Application of Sentencing Act 2002
 
 If a person is convicted of an offence against any of [sections 120 to 124](#DLM165024) in circumstances where that offence involves the making of profit or gain,—
 
-- (a) that offence is deemed to have caused a loss of property for the purposes of [section 22(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985; and
+- (a) that offence is deemed to have caused a loss of property for the purposes of [section 32(1)(a) and (c)](9-sentencing-act-2002.md#DLM135596) of the Sentencing Act 2002; and
 - (b) the provisions of that Act that relate to the imposition of the sentence of reparation apply accordingly.
 
 1994 No 143 [s 131(6)](../1994/143-copyright-act-1994.md#DLM346602)
+
+<details><summary>Amendment history</summary>
+
+- Section 118 heading: amended, on 16 September 2011, by [section 17(1)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290054) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Section 118(a): amended, on 16 September 2011, by [section 17(2)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290054) of the Trade Marks Amendment Act 2011 (2011 No 71).
+
+</details>
 
 <a id="DLM165022"></a>
 
@@ -1961,11 +2059,15 @@ If the court decides that no order should be made under [section 128](#DLM165037
 
 In this subpart and [section 204](#DLM165260), unless the context otherwise requires,—
 
+**accepted notice** means a notice given under [section 137](#DLM165059) that has been accepted by the chief executive under [section 139](#DLM165061)
+
 **chief executive** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996
 
 **claimant** means a person who gives a notice under [section 137](#DLM165059)
 
 **control of the Customs** has the same meaning as in [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996
+
+**Customs** means the New Zealand Customs Service
 
 **Customs officer** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996
 
@@ -1975,15 +2077,26 @@ In this subpart and [section 204](#DLM165260), unless the context otherwise requ
 - (b) identical with such a trade mark and is used on or in physical relation to goods that are similar to goods in respect of which the trade mark is registered, if that use would be likely to deceive or confuse; or
 - (c) similar to such a trade mark and is used on or in physical relation to goods that are identical with or similar to goods in respect of which the trade mark is registered, if such use would be likely to deceive or confuse.
 
+<details><summary>Amendment history</summary>
+
+- Section 135 **accepted notice**: inserted, on 16 September 2011, by [section 19](../2011/71-trade-marks-amendment-act-2011.md#DLM2290099) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Section 135 **Customs**: inserted, on 16 September 2011, by [section 19](../2011/71-trade-marks-amendment-act-2011.md#DLM2290099) of the Trade Marks Amendment Act 2011 (2011 No 71).
+
+</details>
+
 ### Notice of infringing sign
 
 <a id="DLM165058"></a>
 
 #### 136 Application of sections 137 to 141
 
-Nothing in [sections 137 to 141](#DLM165059) applies in relation to any infringing sign that has been applied to goods in an overseas country by or with the licence of the owner of the registered trade mark to which the infringing sign relates.
+Nothing in [sections 137 to 141](#DLM165059) applies in relation to any infringing sign that has been applied to goods that are put on the market anywhere in the world under any 1 or more of the circumstances referred to in [section 97A(1)(a) to (c)](#DLM164692).
 
-1953 No 66 s 54B(5)
+<details><summary>Amendment history</summary>
+
+- Section 136: substituted, on 16 September 2011, by [section 20](../2011/71-trade-marks-amendment-act-2011.md#DLM2353611) of the Trade Marks Amendment Act 2011 (2011 No 71).
+
+</details>
 
 <a id="DLM165059"></a>
 
@@ -2025,16 +2138,82 @@ The chief executive must, in relation to any notice given under [section 137](#D
 
 1953 No 66 s 54B(3)
 
+<a id="DLM4025674"></a>
+
+#### 139A Chief executive may suspend accepted notice
+
+(1) The chief executive may suspend an accepted notice if the chief executive is satisfied that—
+
+- (a) the information held in respect of the accepted notice is not correct or is no longer current; or
+- (b) there has been a failure to comply with a requirement concerning the giving of security or indemnity or both; or
+- (c) there has been a failure to comply with an obligation under an indemnity given for an amount in respect of the accepted notice.
+
+(2) Before suspending an accepted notice, the chief executive must—
+
+- (a) give written advice of the chief executive’s intention to suspend the accepted notice to—
+  - (i) the person who gave the notice under [section 137](#DLM165059); or
+  - (ii) if the chief executive has received notification of an assignment or transmission of the trade mark to which the notice relates, the person notified as the current owner of the trade mark; and
+- (b) include in or with the advice a statement of the chief executive’s reasons; and
+- (c) give the person to whom the advice is given not less than 20 working days to respond; and
+- (d) consider any response made by that person to the chief executive within the time allowed.
+
+(3) The written advice under subsection (2) may be given—
+
+- (a) by delivering it to that person; or
+- (b) by posting it to the most recent address for that person that has been notified to the chief executive.
+
+<details><summary>Amendment history</summary>
+
+- Section 139A: inserted, on 16 September 2011, by [section 21](../2011/71-trade-marks-amendment-act-2011.md#DLM2290104) of the Trade Marks Amendment Act 2011 (2011 No 71).
+
+</details>
+
+<a id="DLM4025675"></a>
+
+#### 139B Notice of suspension
+
+(1) If the chief executive decides to suspend an accepted notice, the chief executive must give written notice of the suspension to the person referred to in [section 139A(2)(a)](#DLM4025674).
+
+(2) The notice of suspension may be given—
+
+- (a) by delivering it to that person; or
+- (b) by posting it to the most recent address for that person that has been notified to the chief executive.
+
+<details><summary>Amendment history</summary>
+
+- Section 139B: inserted, on 16 September 2011, by [section 21](../2011/71-trade-marks-amendment-act-2011.md#DLM2290104) of the Trade Marks Amendment Act 2011 (2011 No 71).
+
+</details>
+
+<a id="DLM4025676"></a>
+
+#### 139C Chief executive may reinstate accepted notice
+
+The chief executive may reinstate an accepted notice suspended under [section 139A](#DLM4025674) if the chief executive is satisfied that the grounds for the suspension no longer apply.
+
+<details><summary>Amendment history</summary>
+
+- Section 139C: inserted, on 16 September 2011, by [section 21](../2011/71-trade-marks-amendment-act-2011.md#DLM2290104) of the Trade Marks Amendment Act 2011 (2011 No 71).
+
+</details>
+
 <a id="DLM165062"></a>
 
 #### 140 Duration of accepted notice
 
-A notice accepted under [section 139](#DLM165061) remains in force for the period specified in the notice unless—
+(1) An accepted notice remains in force for the period specified in the notice unless—
 
 - (a) it is revoked by the claimant by notice in writing; or
-- (b) the court orders, in proceedings under [section 153](#DLM165079), that the notice be discharged.
+- (b) the court orders, in proceedings under [section 153](#DLM165079), that the notice be discharged; or
+- (c) registration of the trade mark to which the notice relates has been cancelled, revoked, declared invalid, or has expired.
 
-1953 No 66 s 54B(4)
+(2) However, an accepted notice is not in force during the period of any suspension under [section 139A](#DLM4025674).
+
+<details><summary>Amendment history</summary>
+
+- Section 140: substituted, on 16 September 2011, by [section 22](../2011/71-trade-marks-amendment-act-2011.md#DLM2290108) of the Trade Marks Amendment Act 2011 (2011 No 71).
+
+</details>
 
 <a id="DLM165063"></a>
 
@@ -2500,17 +2679,76 @@ The decision to which an appeal under this Act relates remains in full force pen
 
 #### 175 Commissioner and Assistant Commissioners of Trade Marks
 
-(1) There must be—
+(1) The chief executive of the Ministry must appoint, under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md),—
 
-- (a) a Commissioner of Trade Marks who must be appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md); and
-- (b) as many Assistant Commissioners of Trade Marks as may be necessary for the purposes of this Act, each of whom must be appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md); and
-- (c) other officers and employees that may be necessary for the purposes of this Act, each of whom must be appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md).
+- (a) the Commissioner of Trade Marks; and
+- (b) as many Assistant Commissioners of Trade Marks as may be necessary for the purposes of this Act.
 
-(2) Subject to the control of the Commissioner, an Assistant Commissioner has and may exercise the powers, duties, and functions of the Commissioner under this Act.
+(2) Those persons are employees of the Ministry, and those appointments may be made separately or in conjunction with any other office in the Ministry.
 
-(3) The fact that an Assistant Commissioner exercises those powers, duties, or functions is conclusive evidence of the authority to do so.
+<details><summary>Amendment history</summary>
 
-(4) The person holding office as Commissioner of Trade Marks under the Trade Marks Act 1953 and every person holding office as an Assistant Commissioner under that Act, immediately before the commencement of this Act, is deemed to have been appointed as Commissioner of Trade Marks or as an Assistant Commissioner of Trade Marks, as the case may be, in accordance with this section.
+- Section 175: substituted, on 16 September 2011, by [section 24](../2011/71-trade-marks-amendment-act-2011.md#DLM2353613) of the Trade Marks Amendment Act 2011 (2011 No 71).
+
+</details>
+
+<a id="DLM4025682"></a>
+
+#### 175A Functions of Commissioner
+
+The functions of the Commissioner are, in accordance with this Act and the regulations, to—
+
+- (a) examine applications for the registration of trade marks, consider applications for the alteration, renewal, assignment, revocation, declaration of invalidity, and cancellation of registered trade marks and make other decisions relating to the examination and registration of trade marks; and
+- (b) provide preliminary advice and search advice to persons who propose to apply for the registration of trade marks; and
+- (c) appoint and alter the advisory committee under [section 177](#DLM165215); and
+- (d) provide administrative support to the advisory committee; and
+- (e) maintain the register of trade marks and carry out other duties and responsibilities relating to the register of trade marks; and
+- (f) perform or exercise other functions, duties, and powers conferred on him or her by this Act and the regulations.
+
+<details><summary>Amendment history</summary>
+
+- Section 175A: inserted, on 16 September 2011, by [section 24](../2011/71-trade-marks-amendment-act-2011.md#DLM2353613) of the Trade Marks Amendment Act 2011 (2011 No 71).
+
+</details>
+
+<a id="DLM4025683"></a>
+
+#### 175B Powers of Assistant Commissioners
+
+(1) An Assistant Commissioner of Trade Marks has the functions, duties, and powers of the Commissioner under this Act, other than the power to delegate under [section 175C](#DLM4025684), but is subject to the control of the Commissioner.
+
+(2) The fact that an Assistant Commissioner performs or exercises those functions, duties, and powers is conclusive evidence of the authority to do so.
+
+<details><summary>Amendment history</summary>
+
+- Section 175B: inserted, on 16 September 2011, by [section 24](../2011/71-trade-marks-amendment-act-2011.md#DLM2353613) of the Trade Marks Amendment Act 2011 (2011 No 71).
+
+</details>
+
+<a id="DLM4025684"></a>
+
+#### 175C Power of Commissioner to delegate
+
+(1) The Commissioner may delegate to any person, either generally or particularly, any of the Commissioner's functions, duties, and powers (except this power of delegation).
+
+(2) A delegation—
+
+- (a) must be in writing; and
+- (b) may be subject to any restrictions and conditions that the Commissioner thinks fit; and
+- (c) is revocable at any time, in writing; and
+- (d) does not prevent the performance or exercise of a function, duty, or power by the Commissioner.
+
+(3) A person to whom any of the functions, duties, and powers are delegated may perform and exercise them in the same manner and with the same effect as if they had been conferred directly by this Act and not by delegation.
+
+(4) A person who appears to act under a delegation is presumed to be acting in accordance with its terms in the absence of evidence to the contrary.
+
+(5) Any reference in this Act or the regulations to the Commissioner includes a reference to the delegate in respect of anything delegated to that person.
+
+<details><summary>Amendment history</summary>
+
+- Section 175C: inserted, on 16 September 2011, by [section 24](../2011/71-trade-marks-amendment-act-2011.md#DLM2353613) of the Trade Marks Amendment Act 2011 (2011 No 71).
+
+</details>
 
 <a id="DLM165213"></a>
 
@@ -2584,7 +2822,7 @@ The register must contain the following:
 - (a) all registered trade marks with the names and addresses of their owners:
 - (b) the actual date of registration, the deemed date of registration, and the date of application in New Zealand:
 - (c) assignments and transmissions:
-- (d) the names and addresses of all licensees:
+- (d) memoranda referred to in [section 78(c)](#DLM164659):
 - (e) disclaimers:
 - (f) conditions:
 - (g) any other prescribed matters relating to registered trade marks.
@@ -2594,6 +2832,7 @@ The register must contain the following:
 <details><summary>Amendment history</summary>
 
 - Section 182(b): substituted, on 15 December 2005, by [section 15](../2005/116-trade-marks-amendment-act-2005.md#DLM362649) of the Trade Marks Amendment Act 2005 (2005 No 116).
+- Section 182(d): substituted, on 16 September 2011, by [section 25](../2011/71-trade-marks-amendment-act-2011.md#DLM2290126) of the Trade Marks Amendment Act 2011 (2011 No 71).
 
 </details>
 
@@ -2842,12 +3081,13 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 
 - (b) prescribing procedures, requirements, and other matters, not inconsistent with this Act, in respect of the registration, or renewal or alteration or cancellation, of trade marks under this Act, including—
   - (i) providing for the division of an application for the registration of a trade mark into several applications:
+  - (ia) providing for the division of a registration of a trade mark into several registrations:
   - (ii) providing for the merging of separate applications or registrations:
   - (iii) providing for the registration of a series of trade marks:
 
 **Licensees**
 
-- (c) prescribing procedures, requirements, and other matters, not inconsistent with this Act, in respect of the registration of licensees:
+- (c) *\[Repealed\]*
 
 **Agents**
 
@@ -2856,7 +3096,7 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 **Importation of infringing goods**
 
 - (e) prescribing procedures, requirements, and other matters, not inconsistent with this Act, in respect of the importation of infringing goods under this Act, including—
-  - (i) requiring a person to give security or an indemnity of an amount, subject to any conditions determined by the chief executive:
+  - (i) requiring a person to give security or an indemnity or both, subject to any conditions determined by the chief executive of the New Zealand Customs Service, for any costs incurred by the New Zealand Customs Service in relation to any 1 or more of the detention of goods, the disposal of goods, or the recovery of sums owed:
   - (ii) providing for exceptions to any requirement to give security or an indemnity imposed by any regulations made under subparagraph (i):
   - (iii) providing for the disposition of any security given under any regulations made under subparagraph (i):
   - (iv) prescribing how goods that are forfeited to the Crown under [section 151](#DLM165076) or [section 154](#DLM165080) are to be disposed of:
@@ -2883,7 +3123,9 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 
 **Forms**
 
-- (j) prescribing forms for the purposes of this Act:
+- (j) prescribing forms for the purposes of this Act; and those regulations may require—
+  - (i) the inclusion in, or attachment to, forms of specified information or documents:
+  - (ii) forms to be signed by specified persons:
 
 **Notices**
 
@@ -2896,6 +3138,40 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 **General**
 
 - (m) providing for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
+
+<details><summary>Amendment history</summary>
+
+- Section 199(b)(ia): inserted, on 16 September 2011, by [section 26(1)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290127) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Section 199(c) heading: repealed, on 16 September 2011, by [section 26(2)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290127) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Section 199(c): repealed, on 16 September 2011, by [section 26(2)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290127) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Section 199(e)(i): substituted, on 16 September 2011, by [section 26(3)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290127) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Section 199(j): substituted, on 16 September 2011, by [section 26(4)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290127) of the Trade Marks Amendment Act 2011 (2011 No 71).
+
+</details>
+
+<a id="DLM4025695"></a>
+
+#### 199A Regulations: Madrid Protocol
+
+The Governor-General may, by Order in Council, make regulations for the purpose of giving effect in New Zealand to the Madrid Protocol, including providing for any of the following:
+
+- (a) making applications for international registration by way of the Patent Office as office of origin:
+- (b) procedures to be followed where the basic New Zealand application for registration ceases to be in force:
+- (c) procedures to be followed where the Patent Office receives from the International Bureau, or any body specified in the regulations, a request for extension of protection to New Zealand:
+- (d) the effects of a successful request for extension of protection to New Zealand:
+- (e) transforming an application for an international registration, or an international registration, into a national application for registration:
+- (f) communicating information to the International Bureau:
+- (g) requiring fees to be paid in respect of applications for international registrations, extensions of protection, and renewals, and prescribing the amounts of those fees:
+- (h) the application of the following provisions to a protected international trade mark (New Zealand):
+  - (i) [section 105](#DLM165004) (unjustified proceedings):
+  - (ii) [subpart 2](#DLM165018) of Part 4 (criminal proceedings):
+  - (iii) [subpart 3](#DLM165044) of Part 4 (border protection measures).
+
+<details><summary>Amendment history</summary>
+
+- Section 199A: inserted, on 16 September 2011, by [section 27](../2011/71-trade-marks-amendment-act-2011.md#DLM2290128) of the Trade Marks Amendment Act 2011 (2011 No 71).
+
+</details>
 
 <a id="DLM165254"></a>
 
@@ -3116,9 +3392,9 @@ An Order in Council made under section 72 of the Trade Marks Act 1953 has effect
 
 ### 1 General
 
-This is a reprint of the Trade Marks Act 2002. The reprint incorporates all the amendments to the Act as at 15 December 2005, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Trade Marks Act 2002. The reprint incorporates all the amendments to the Act as at 16 September 2011, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -3128,7 +3404,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -3156,6 +3432,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Trade Marks Amendment Act 2011](../2011/71-trade-marks-amendment-act-2011.md#DLM2290000) (2011 No 71)
 
 [Trade Marks Amendment Act 2005](../2005/116-trade-marks-amendment-act-2005.md#DLM362630) (2005 No 116)
 
