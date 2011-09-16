@@ -10,9 +10,9 @@ gazetted: "1994-04-21"
 
 # Maori Incorporations Constitution Regulations 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/60-maori-incorporations-constitution-regulations-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1994/60-maori-incorporations-constitution-regulations-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1994/60-maori-incorporations-constitution-regulations-1994.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1994/60/en/1994-04-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/60-maori-incorporations-constitution-regulations-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1994/60-maori-incorporations-constitution-regulations-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1994/60-maori-incorporations-constitution-regulations-1994.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1994/60/en/2011-09-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 April 1994
+**Version as at:** 16 September 2011
 
 Thomas Eichelbaum, Administrator of the Government
 
@@ -44,7 +44,13 @@ Pursuant to [section 284](../../../act/public/1993/4-te-ture-whenua-maori-act-19
 
 #### 2 Constitution of incorporations
 
-Subject to [section 253A](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292164) of the Act, the constitution set out in [Schedule 1](#DLM189023) shall be the constitution of every incorporation.
+Subject to [sections 253A](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292164) and [268(3)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292197) of the Act, the constitution set out in [Schedule 1](#DLM189023) shall be the constitution of every incorporation.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 2: amended, on 16 September 2011, by [section 13(2)](../../../act/public/2011/76-te-ture-whenua-maori-amendment-act-2011.md#DLM4009818) of the Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
+
+</details>
 
 <a id="DLM189019"></a>
 
@@ -129,7 +135,7 @@ The Maori Incorporations Regulations 1969 (SR 1969/49)  and the Maori Incorporat
 - (e) the sale or gift of Maori freehold land under [section 254(1)(b)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292166) of the Act:
 - (f) declaring, under [section 258](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292180) of the Act, that the incorporation stands possessed of any part of its property or of any income derived from any specified part of its property on trust for the charitable purposes specified in the declaration:
 - (g) restricting or prohibiting the exercise by the committee of management of any of its rights, powers, or privileges:
-- (h) altering the constitution of the incorporation pursuant to [section 253A](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292164) of the Act:
+- (h) altering the constitution of the incorporation pursuant to [section 253A](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292164) or [268(3)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292197) of the Act:
 - (i) winding up the incorporation:
 - (j) supporting an application for a partition order or an amalgamation order or an aggregation order under [section 288(3)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292547) of the Act:
 - (k) matters specified in this constitution as matters to be dealt with by special resolution.
@@ -141,6 +147,12 @@ The Maori Incorporations Regulations 1969 (SR 1969/49)  and the Maori Incorporat
 (4) All special resolutions passed at a meeting of shareholders shall within 21 days after the date of the meeting be delivered, together with particulars of the date and place of the meeting, to the Registrar, who shall record the resolution in the register of Maori incorporations in accordance with [section 279](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292527) of the Act.
 
 (5) Subject to [section 254(3)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292166) of the Act, a special resolution authorising the sale or gift of Maori freehold land under section 254(1)(b) of the Act shall be voted for by shareholders holding not less than 75% of the total shares in the incorporation.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 rule 4(1)(h): amended, on 16 September 2011, by [section 13(3)](../../../act/public/2011/76-te-ture-whenua-maori-amendment-act-2011.md#DLM4009818) of the Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
+
+</details>
 
 <a id="DLM189039"></a>
 
@@ -759,16 +771,6 @@ Signature:<br>Secretary/Committee member
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-<a id="DLM189097"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 1 June 1994, are made under [Part 13](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292146) of Te Ture Whenua Maori Act 1993, which provides for Maori incorporations. The regulations prescribe a standard form of constitution that is to be the constitution of every Maori incorporation.
-
-The regulations replace the Maori Incorporations Regulations 1969.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 21 April 1994.
@@ -777,7 +779,7 @@ Date of notification in *Gazette*: 21 April 1994.
 
 ### 1 General
 
-This is a reprint of the Maori Incorporations Constitution Regulations 1994. The reprint incorporates all the amendments to the regulations as at 22 April 1994, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Maori Incorporations Constitution Regulations 1994. The reprint incorporates all the amendments to the regulations as at 16 September 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -817,3 +819,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Te Ture Whenua Maori Amendment Act 2011 (2011 No 76): [section 13](../../../act/public/2011/76-te-ture-whenua-maori-amendment-act-2011.md#DLM4009818)
