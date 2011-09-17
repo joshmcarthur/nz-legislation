@@ -10,9 +10,9 @@ gazetted: "2010-09-16"
 
 # Canterbury Earthquake (Building Act) Order 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/315-canterbury-earthquake-building-act-order-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/315-canterbury-earthquake-building-act-order-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/315-canterbury-earthquake-building-act-order-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/315/en/2010-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/315-canterbury-earthquake-building-act-order-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/315-canterbury-earthquake-building-act-order-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/315-canterbury-earthquake-building-act-order-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/315/en/2011-09-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2010
+**Version as at:** 17 September 2011
 
 Anand Satyanand, Governor-General
 
@@ -27,6 +27,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 This order is administered by the  Department of Building and Housing.
+
+<details><summary>Amendment history</summary>
+
+- Canterbury Earthquake (Building Act) Order 2010: expired, on 17 September 2011, by [clause 3](#DLM3240706).
+
+</details>
 
 Pursuant to [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/114-canterbury-earthquake-response-and-recovery-act-2010.md) of the Canterbury Earthquake Response and Recovery Act 2010, His Excellency the Governor-General makes the following order acting—
 
@@ -271,7 +277,7 @@ Date of notification in *Gazette*: 16 September 2010.
 
 ### 1 General
 
-This is a reprint of the Canterbury Earthquake (Building Act) Order 2010. The reprint incorporates all the amendments to the order as at 23 December 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Canterbury Earthquake (Building Act) Order 2010. The reprint incorporates all the amendments to the order as at 17 September 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -311,5 +317,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Canterbury Earthquake (Building Act) Order 2010 (SR 2010/315): [clause 3](#DLM3240706)
 
 [Canterbury Earthquake (Building Act) Amendment Order 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/466-canterbury-earthquake-building-act-amendment-order-2010.md) (SR 2010/466)
