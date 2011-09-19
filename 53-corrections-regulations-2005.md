@@ -10,9 +10,9 @@ gazetted: "2005-03-10"
 
 # Corrections Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/53/en/2010-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/53/en/2011-09-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 November 2010
+**Version as at:** 19 September 2011
 
 Silvia Cartwright, Governor-General
 
@@ -3183,39 +3183,25 @@ The provisions of this Part override the other provisions of these regulations.
 
 SR 2000/81 r 130
 
-### Mothers with babies
+### Mothers with young children
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 19 September 2011, by [section 7(2)](../../../act/public/2008/88-corrections-mothers-with-babies-amendment-act-2008.md#DLM1131612) of the Corrections (Mothers with Babies) Amendment Act 2008 (2008 No 88).
+
+</details>
 
 <a id="DLM317051"></a>
 
 #### 170 Approval for placement of baby with mother
 
-(1) A female prisoner who gives birth to a baby, or on reception to a prison has a baby less than 9 months old, may keep the baby with her until the day after the date on which the baby turns 9 months if—
-
-- (a) she requests the manager's approval to keep the baby; and
-- (b) the manager approves the request.
-
-(2) The manager of a prison may approve a request under subclause (1) if—
-
-- (a) the manager considers that placing the baby with the mother—
-  - (i) is in the best interests of the baby; and
-  - (ii) is not inconsistent with any court order relating to the baby; and
-  - (iii) is consistent with maintaining the security and good order of the prison; and
-- (b) the mother enters into a parenting agreement with the manager in relation to the baby's placement.
-
-(3) If the manager identifies any care and protection issues in relation to the baby's placement, the manager must consult the chief executive of the department responsible for administering the [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) before making a decision under subclause (2).
-
-(4) The manager may end the placement of the baby with the mother if the manager considers that—
-
-- (a) any of paragraphs (i) to (iii) of subclause (2)(a) are not being met; or
-- (b) the mother's responsibilities under the parenting agreement are not being met.
-
-SR 2000/81 r 131
-
 <details><summary>Amendment history</summary>
 
-- Regulation 170(1): amended, on 1 December 2008, by [regulation 8](../2008/371-corrections-amendment-regulations-2008.md#DLM1659011) of the Corrections Amendment Regulations 2008 (SR 2008/371).
+- Regulation 170: revoked, on 19 September 2011, by [section 7(3)](../../../act/public/2008/88-corrections-mothers-with-babies-amendment-act-2008.md#DLM1131612) of the Corrections (Mothers with Babies) Amendment Act 2008 (2008 No 88).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM317052"></a>
 
@@ -3233,83 +3219,133 @@ SR 2000/81 r 131
 
 #### 172 Accommodation of baby with mother
 
-(1) As far as practicable, female prisoners who have obtained approval to keep their babies with them in prison must be accommodated in suitable facilities approved for the purpose by the chief executive.
+<details><summary>Amendment history</summary>
 
-(2) The chief executive may approve for the use of female prisoners with babies, general facilities for female prisoners who do not have accompanying children.
+- Regulation 172: revoked, on 19 September 2011, by [section 7(3)](../../../act/public/2008/88-corrections-mothers-with-babies-amendment-act-2008.md#DLM1131612) of the Corrections (Mothers with Babies) Amendment Act 2008 (2008 No 88).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM317054"></a>
 
 #### 173 Parenting agreement for placement with mother
 
-A parenting agreement to which [regulation 170(2)(b)](#DLM317051) relates must—
+<details><summary>Amendment history</summary>
 
-- (a) include notice that the mother is responsible for the care of her baby while the baby is in prison; and
-- (b) identify an alternative caregiver who will care for the baby when the placement ends, (whether at the expiry of the period referred to in [regulation 170](#DLM317051), or [regulation 171](#DLM317052), or earlier) or in an emergency.
+- Regulation 173: revoked, on 19 September 2011, by [section 7(3)](../../../act/public/2008/88-corrections-mothers-with-babies-amendment-act-2008.md#DLM1131612) of the Corrections (Mothers with Babies) Amendment Act 2008 (2008 No 88).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM317055"></a>
 
-#### 174 Placement of baby does not affect legal rights
+#### 174 Placement of child does not affect legal rights
 
-The placement of a baby in prison does not affect any legal rights of guardianship or custody in respect of that baby.
+The placement of a child in prison does not affect any legal rights of guardianship or custody in respect of that child.
 
-### Daily visits from baby
+<details><summary>Amendment history</summary>
+
+- Regulation 174 heading: amended, on 19 September 2011, by [section 7(7)](../../../act/public/2008/88-corrections-mothers-with-babies-amendment-act-2008.md#DLM1131612) of the Corrections (Mothers with Babies) Amendment Act 2008 (2008 No 88).
+- Regulation 174: amended, on 19 September 2011, by [section 7(7)](../../../act/public/2008/88-corrections-mothers-with-babies-amendment-act-2008.md#DLM1131612) of the Corrections (Mothers with Babies) Amendment Act 2008 (2008 No 88).
+
+</details>
+
+### Daily visits from child
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 19 September 2011, by [section 7(5)](../../../act/public/2008/88-corrections-mothers-with-babies-amendment-act-2008.md#DLM1131612) of the Corrections (Mothers with Babies) Amendment Act 2008 (2008 No 88).
+
+</details>
 
 <a id="DLM317057"></a>
 
-#### 175 Approval for daily visits from baby
+#### 175 Approval for daily visits from child
 
 (1) This regulation applies to a female prisoner who—
 
-- (a) gives birth to a baby while in prison, or on reception to a prison is the mother of a baby less than 9 months old; and
-- (b) wishes to continue daily contact with her baby.
+- (a) gives birth to a child while in prison, or on reception to a prison is the mother of a child less than 9 months old; and
+- (b) wishes to continue daily contact with her child.
 
-(2) The baby of the female prisoner to whom this regulation applies and the baby's caregiver may visit the prison daily to enable the baby to feed and bond with his or her mother, until the day after the date on which the baby is 9 months old if—
+(2) The child of the female prisoner to whom this regulation applies and the child's caregiver may visit the prison daily to enable the child to feed and bond with his or her mother, until the day after the date on which the child is 9 months old if—
 
-- (a) the baby's mother has requested the manager for approval for daily visits from her baby; and
+- (a) the child’s mother has requested the manager for approval for daily visits from her child; and
 - (b) the manager approves the request.
 
 (3) The manager may approve a request made under subclause (2) if—
 
-- (a) the manager is satisfied that the continuation of daily contact between the mother and the baby—
-  - (i) is in the best interests of the baby; and
-  - (ii) is not inconsistent with any court order relating to the baby; and
+- (a) the manager is satisfied that the continuation of daily contact between the mother and the child—
+  - (i) is in the best interests of the child; and
+  - (ii) is not inconsistent with any court order relating to the child; and
   - (iii) is consistent with maintaining the security and good order of the prison; and
-- (b) the chief executive approves the baby's caregiver as a person entitled to visit the prisoner under [regulation 99(1)(a)](#DLM316254); and
-- (c) the baby's mother, the baby's caregiver, and the manager enter into a parenting agreement in relation to the baby's daily visits.
+- (b) the chief executive approves the child’s caregiver as a person entitled to visit the prisoner under [regulation 99(1)(a)](#DLM316254); and
+- (c) the child’s mother, the child’s caregiver, and the manager enter into a parenting agreement in relation to the child’s daily visits.
 
-(4) If the manager identifies any care and protection issues in relation to the baby's daily visits, the manager must consult the chief executive of the department responsible for administering the [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) before making a decision under subclause (3).
+(4) If the manager identifies any care and protection issues in relation to the child’s daily visits, the manager must consult the chief executive of the department responsible for administering the [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) before making a decision under subclause (3).
 
-(5) The manager may end the baby's daily visits to the prison if the manager considers that—
+(5) The manager may end the child’s daily visits to the prison if the manager considers that—
 
 - (a) any of subparagraphs (i) to (iii) of subclause (3)(a) are not being met; or
 - (b) the mother's responsibilities under the parenting agreement are not being met.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 175 heading: amended, on 19 September 2011, by [section 7(7)](../../../act/public/2008/88-corrections-mothers-with-babies-amendment-act-2008.md#DLM1131612) of the Corrections (Mothers with Babies) Amendment Act 2008 (2008 No 88).
+- Regulation 175(1)(a): amended, on 19 September 2011, by [section 7(7)](../../../act/public/2008/88-corrections-mothers-with-babies-amendment-act-2008.md#DLM1131612) of the Corrections (Mothers with Babies) Amendment Act 2008 (2008 No 88).
 - Regulation 175(1)(a): amended, on 1 December 2008, by [regulation 10(1)](../2008/371-corrections-amendment-regulations-2008.md#DLM1659013) of the Corrections Amendment Regulations 2008 (SR 2008/371).
+- Regulation 175(1)(b): amended, on 19 September 2011, by [section 7(7)](../../../act/public/2008/88-corrections-mothers-with-babies-amendment-act-2008.md#DLM1131612) of the Corrections (Mothers with Babies) Amendment Act 2008 (2008 No 88).
+- Regulation 175(2): amended, on 19 September 2011, by [section 7(4)](../../../act/public/2008/88-corrections-mothers-with-babies-amendment-act-2008.md#DLM1131612) of the Corrections (Mothers with Babies) Amendment Act 2008 (2008 No 88).
+- Regulation 175(2): amended, on 19 September 2011, by [section 7(7)](../../../act/public/2008/88-corrections-mothers-with-babies-amendment-act-2008.md#DLM1131612) of the Corrections (Mothers with Babies) Amendment Act 2008 (2008 No 88).
 - Regulation 175(2): amended, on 1 December 2008, by [regulation 10(2)](../2008/371-corrections-amendment-regulations-2008.md#DLM1659013) of the Corrections Amendment Regulations 2008 (SR 2008/371).
+- Regulation 175(2)(a): amended, on 19 September 2011, by [section 7(4)](../../../act/public/2008/88-corrections-mothers-with-babies-amendment-act-2008.md#DLM1131612) of the Corrections (Mothers with Babies) Amendment Act 2008 (2008 No 88).
+- Regulation 175(2)(a): amended, on 19 September 2011, by [section 7(7)](../../../act/public/2008/88-corrections-mothers-with-babies-amendment-act-2008.md#DLM1131612) of the Corrections (Mothers with Babies) Amendment Act 2008 (2008 No 88).
+- Regulation 175(3)(a): amended, on 19 September 2011, by [section 7(7)](../../../act/public/2008/88-corrections-mothers-with-babies-amendment-act-2008.md#DLM1131612) of the Corrections (Mothers with Babies) Amendment Act 2008 (2008 No 88).
+- Regulation 175(3)(a)(i): amended, on 19 September 2011, by [section 7(7)](../../../act/public/2008/88-corrections-mothers-with-babies-amendment-act-2008.md#DLM1131612) of the Corrections (Mothers with Babies) Amendment Act 2008 (2008 No 88).
+- Regulation 175(3)(a)(ii): amended, on 19 September 2011, by [section 7(7)](../../../act/public/2008/88-corrections-mothers-with-babies-amendment-act-2008.md#DLM1131612) of the Corrections (Mothers with Babies) Amendment Act 2008 (2008 No 88).
+- Regulation 175(3)(b): amended, on 19 September 2011, by [section 7(4)](../../../act/public/2008/88-corrections-mothers-with-babies-amendment-act-2008.md#DLM1131612) of the Corrections (Mothers with Babies) Amendment Act 2008 (2008 No 88).
+- Regulation 175(3)(c): amended, on 19 September 2011, by [section 7(4)](../../../act/public/2008/88-corrections-mothers-with-babies-amendment-act-2008.md#DLM1131612) of the Corrections (Mothers with Babies) Amendment Act 2008 (2008 No 88).
+- Regulation 175(4): amended, on 19 September 2011, by [section 7(4)](../../../act/public/2008/88-corrections-mothers-with-babies-amendment-act-2008.md#DLM1131612) of the Corrections (Mothers with Babies) Amendment Act 2008 (2008 No 88).
+- Regulation 175(5): amended, on 19 September 2011, by [section 7(4)](../../../act/public/2008/88-corrections-mothers-with-babies-amendment-act-2008.md#DLM1131612) of the Corrections (Mothers with Babies) Amendment Act 2008 (2008 No 88).
 
 </details>
 
 <a id="DLM317058"></a>
 
-#### 176 Parenting agreement for daily visits from baby
+#### 176 Parenting agreement for daily visits from child
 
 A parenting agreement to which [regulation 175(3)(c)](#DLM317057) relates—
 
-- (a) must include notice that the mother is responsible for the care of her baby while the baby is in the prison; and
+- (a) must include notice that the mother is responsible for the care of her child while the child is in the prison; and
 - (b) may outline the timing, frequency, and rules in respect of the daily visits.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 176 heading: amended, on 19 September 2011, by [section 7(7)](../../../act/public/2008/88-corrections-mothers-with-babies-amendment-act-2008.md#DLM1131612) of the Corrections (Mothers with Babies) Amendment Act 2008 (2008 No 88).
+- Regulation 176(a): amended, on 19 September 2011, by [section 7(7)](../../../act/public/2008/88-corrections-mothers-with-babies-amendment-act-2008.md#DLM1131612) of the Corrections (Mothers with Babies) Amendment Act 2008 (2008 No 88).
+
+</details>
 
 <a id="DLM317059"></a>
 
-#### 177 Facilities for feeding and bonding with baby
+#### 177 Facilities for feeding and bonding with child
 
-(1) As far as practicable, a baby's daily visits to the prison must take place in suitable facilities approved by the chief executive for the purpose of enabling the baby to feed and bond with his or her mother.
+(1) As far as practicable, a child’s daily visits to the prison must take place in suitable facilities approved by the chief executive for the purpose of enabling the child to feed and bond with his or her mother.
 
 (2) A facility approved by the chief executive in subclause (1)—
 
-- (a) must provide reasonable privacy for the mother and baby; and
+- (a) must provide reasonable privacy for the mother and child; and
 - (b) may include facilities that are used for other compatible purposes.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 177 heading: amended, on 19 September 2011, by [section 7(7)](../../../act/public/2008/88-corrections-mothers-with-babies-amendment-act-2008.md#DLM1131612) of the Corrections (Mothers with Babies) Amendment Act 2008 (2008 No 88).
+- Regulation 177(1): amended, on 19 September 2011, by [section 7(4)](../../../act/public/2008/88-corrections-mothers-with-babies-amendment-act-2008.md#DLM1131612) of the Corrections (Mothers with Babies) Amendment Act 2008 (2008 No 88).
+- Regulation 177(1): amended, on 19 September 2011, by [section 7(7)](../../../act/public/2008/88-corrections-mothers-with-babies-amendment-act-2008.md#DLM1131612) of the Corrections (Mothers with Babies) Amendment Act 2008 (2008 No 88).
+- Regulation 177(2)(a): amended, on 19 September 2011, by [section 7(7)](../../../act/public/2008/88-corrections-mothers-with-babies-amendment-act-2008.md#DLM1131612) of the Corrections (Mothers with Babies) Amendment Act 2008 (2008 No 88).
+
+</details>
 
 <a id="DLM317060"></a>
 
@@ -3427,7 +3463,15 @@ Prisoners who are detained under the [Immigration Act 2009](../../../act/public/
 
 (5) As far as practicable, 2 or more accused prisoners who are awaiting trial and committed in the same case must not be permitted to communicate with each other.
 
+(6) This regulation does not apply to female accused prisoners who are allowed to keep their children with them in prison under [section 81A](../../../act/public/2004/50-corrections-act-2004.md#DLM4040600) of the Act.
+
 SR 2000/81 r 134
+
+<details><summary>Amendment history</summary>
+
+- Regulation 186(6): added, on 19 September 2011, by [section 7(8)](../../../act/public/2008/88-corrections-mothers-with-babies-amendment-act-2008.md#DLM1131612) of the Corrections (Mothers with Babies) Amendment Act 2008 (2008 No 88).
+
+</details>
 
 <a id="DLM317071"></a>
 
@@ -5033,7 +5077,7 @@ Date of notification in *Gazette*: 10 March 2005.
 
 ### 1 General
 
-This is a reprint of the Corrections Regulations 2005. The reprint incorporates all the amendments to the regulations as at 29 November 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Corrections Regulations 2005. The reprint incorporates all the amendments to the regulations as at 19 September 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -5079,6 +5123,8 @@ Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59): [s
 [Corrections Amendment Regulations 2009](../2009/374-corrections-amendment-regulations-2009.md#DLM2577700) (SR 2009/374)
 
 Immigration Act 2009 (2009 No 51): [section 406(2)](../../../act/public/2009/51-immigration-act-2009.md#DLM1441347)
+
+Corrections (Mothers with Babies) Amendment Act 2008 (2008 No 88): [section 7](../../../act/public/2008/88-corrections-mothers-with-babies-amendment-act-2008.md#DLM1131612)
 
 [Corrections Amendment Regulations 2008](../2008/371-corrections-amendment-regulations-2008.md#DLM1659000) (SR 2008/371)
 
