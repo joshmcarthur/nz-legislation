@@ -1,0 +1,211 @@
+---
+title: "Local Government Borrowing Act 2011"
+work: "act/public/2011/77"
+number: "2011 No 77"
+assent: "2011-09-19"
+---
+
+<a id="DLM3620700"></a>
+
+# Local Government Borrowing Act 2011
+
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/77-local-government-borrowing-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/77-local-government-borrowing-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/77-local-government-borrowing-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/77/en/2011-09-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Assent:** 19 September 2011
+
+**Commencement:** see section 2
+
+The Parliament of New Zealand enacts as follows:
+
+<a id="DLM3989700"></a>
+
+#### 1 Title
+
+This Act is the Local Government Borrowing Act 2011.
+
+<a id="DLM3989701"></a>
+
+#### 2 Commencement
+
+(1) This Act comes into force on the day after the Funding Agency is registered under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569).
+
+(2) However, this Act is repealed on the day that is 12 months after the date on which it receives the Royal assent if the Funding Agency has not been registered by that date.
+
+2011-12-02
+
+[Local Government Borrowing Act 2011](#DLM3620700)
+
+This Act comes into force on the day after the Funding Agency is registered under the Companies Act 1993. However, this Act is repealed on the day that is 12 months after the date on which it receives the Royal assent if the Funding Agency has not been registered by that date. Update: (5/12/11): Michelle received email from Leeanne on 1/12/11 to say that it was registered on the 1 December 2011 and enclosed pdf of certificate of Incorporation, so came into force the day after 2 December 2011 (Doreen).
+
+### Preliminary provisions
+
+<a id="DLM3620711"></a>
+
+#### 3 Purpose
+
+(1) The purpose of this Act is to facilitate the operation of the New Zealand Local Government Funding Agency Limited.
+
+(2) To this end, this Act—
+
+- (a) exempts the Funding Agency from certain regulatory or taxation criteria that would otherwise apply to it; and
+- (b) applies certain regulatory or taxation criteria to the Funding Agency that would otherwise not apply to it; and
+- (c) authorises local authorities to deal with the Funding Agency in a manner in which they would otherwise not be authorised to do so; and
+- (d) authorises or requires local authorities, in certain situations, to act in a manner in which they would otherwise not be authorised or required to act.
+
+<a id="DLM3620712"></a>
+
+#### 4 Interpretation
+
+(1) In this Act, unless the context requires another meaning,—
+
+**Funding Agency** means the New Zealand Local Government Funding Agency Limited, a limited liability company registered under [Part 2](../1993/105-companies-act-1993.md#DLM320106) of the Companies Act 1993
+
+**Minister** has the meaning given by [section 2(1)](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989.
+
+(2) A term defined in the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872) that is used but not defined in this Act has the same meaning as in the Local Government Act 2002.
+
+<a id="DLM3620717"></a>
+
+#### 5 Application
+
+This Act applies to the Funding Agency only while the Funding Agency is a council-controlled organisation.
+
+<a id="DLM3620718"></a>
+
+#### 6 Act binds the Crown
+
+This Act binds the Crown.
+
+### Application of Reserve Bank of New Zealand Act 1989
+
+<a id="DLM3620720"></a>
+
+#### 7 Part 5D of Reserve Bank of New Zealand Act 1989 does not apply to Funding Agency
+
+[Part 5D](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607314) of the Reserve Bank of New Zealand Act 1989 does not apply to the Funding Agency.
+
+### Application of Securities Act 1978
+
+<a id="DLM3620722"></a>
+
+#### 8 Securities Act 1978 applies to Funding Agency as if it were local authority
+
+The [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) applies to the Funding Agency as if it were a local authority.
+
+### Application of Local Government Act 2002
+
+<a id="DLM3620724"></a>
+
+#### 9 Exemption from prohibitions and restrictions applying to council-controlled trading organisations
+
+(1) This section applies only if the Funding Agency is also a council-controlled trading organisation.
+
+(2) Despite section 62 of the Local Government Act 2002, a local authority may give a guarantee, an indemnity, or a security in respect of the performance of any obligation by the Funding Agency.
+
+(3) Despite [section 63](../2002/84-local-government-act-2002.md#DLM171886) of the Local Government Act 2002, a local authority may lend money, or provide any other financial accommodation, to the Funding Agency on terms and conditions that are more favourable to the Funding Agency than those that would apply if the local authority were (without charging any rate or rate revenue as security) borrowing the money or obtaining the financial accommodation.
+
+(4) Subsection (5) applies if a local authority gives a guarantee, an indemnity, or a security, or lends money or provides any other financial accommodation, under subsection (2) or (3) while the Funding Agency is a council-controlled trading organisation and, subsequently, the Funding Agency ceases to be a council-controlled trading organisation.
+
+(5) The guarantee, indemnity, security, loan, or other financial accommodation continues subject to its terms, and the obligations and rights of the local authority in respect of the guarantee, indemnity, security, loan, or other financial accommodation continue to apply, despite the Funding Agency no longer being a council-controlled trading organisation.
+
+<a id="DLM3620725"></a>
+
+#### 10 Additional requirements to be specified in local authority's financial strategy
+
+(1) This section applies to a local authority if it has adopted a financial strategy under [section 101A](../2002/84-local-government-act-2002.md#DLM3414327) of the Local Government Act 2002 and it gives a guarantee in relation to—
+
+- (a) any indebtedness of the Funding Agency:
+- (b) another local authority's indebtedness to the Funding Agency.
+
+(2) The local authority must specify in its financial strategy its policy on the giving of any securities that secure obligations under the guarantee.
+
+<a id="DLM3620726"></a>
+
+#### 11 Exemption from prohibition on borrowing in foreign currency
+
+[Section 113(1)](../2002/84-local-government-act-2002.md#DLM172393) of the Local Government Act 2002 does not apply in relation to a guarantee by a local authority of any indebtedness of the Funding Agency.
+
+<a id="DLM3620727"></a>
+
+#### 12 Certain arrangements and transactions to be treated as incidental arrangements and protected transactions under Local Government Act 2002
+
+(1) This section applies to the following arrangements:
+
+- (a) a guarantee by a local authority of any indebtedness owed by another local authority to the Funding Agency:
+- (b) a guarantee by a local authority of any indebtedness of the Funding Agency:
+- (c) a commitment by a local authority to contribute equity to the Funding Agency:
+- (d) a commitment by a local authority to lend money to the Funding Agency.
+
+(2) The arrangements are—
+
+- (a) incidental arrangements for the purposes of [sections 114](../2002/84-local-government-act-2002.md#DLM172395) and [115](../2002/84-local-government-act-2002.md#DLM172396) of the Local Government Act 2002; and
+- (b) protected transactions for the purposes of [sections 117 to 120](../2002/84-local-government-act-2002.md#DLM172900) of the Local Government Act 2002.
+
+### Amendments to Income Tax Act 2007
+
+<a id="DLM3620729"></a>
+
+#### 13 Principal Act amended
+
+[Section 14](#DLM3620730) amends the Income Tax Act 2007.
+
+2011-12-02
+
+[Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300)
+
+This Act comes into force on the day after the Funding Agency is registered under the Companies Act 1993. However, this Act is repealed on the day that is 12 months after the date on which it receives the Royal assent if the Funding Agency has not been registered by that date. Note: Certificate of Incorporation received from Leeanne to Michelle in email of 1/12/11. (Doreen)
+
+<a id="DLM3620730"></a>
+
+#### 14 Definitions
+
+(1) Paragraph (b) of the definition of **council-controlled organisation** in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) is amended by adding “or the New Zealand Local Government Funding Agency Limited”.
+
+(2) The definition of **local authority** in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) is amended by adding the following subparagraph:
+
+> - (ix) the New Zealand Local Government Funding Agency Limited while it is a council-controlled organisation within the meaning of section 6(1) of the Local Government Act 2002
+
+.
+
+### Crown relationship with Funding Agency
+
+<a id="DLM3620734"></a>
+
+#### 15 Crown may lend money to Funding Agency
+
+(1) The Minister, on behalf of the Crown, may lend money to the Funding Agency if—
+
+- (a) the Minister considers that—
+  - (i) it is necessary or expedient in the public interest to do so; and
+  - (ii) it is necessary to meet an exceptional and temporary liquidity shortfall affecting the Funding Agency; and
+- (b) the money is lent on commercial terms.
+
+(2) The Minister may lend money under subsection (1) without further appropriation than this section as long as the lending occurs not later than 10 years after the commencement of this Act.
+
+<a id="DLM3620735"></a>
+
+#### 16 No Crown guarantee for debts of Funding Agency
+
+(1) No debt of the Funding Agency is guaranteed by the Crown.
+
+(2) If the Funding Agency enters into any loan agreement or incidental arrangement, the agreement or arrangement must include a statement that the loan or liability under the agreement or arrangement is not guaranteed by the Crown.
+
+(3) In this section, **incidental arrangement** means an arrangement that would, if the Funding Agency were a local authority, come within the meaning of that term in [section 112](../2002/84-local-government-act-2002.md#DLM172378) of the Local Government Act 2002.
+
+**Legislative history**
+
+2011-04-06 Introduction (Bill 281–1)
+
+2011-05-17 First reading and referral to Local Government and Environment Committee
+
+2011-07-19 Reported from Local Government and Environment Committee (Bill 281–2)
+
+2011-09-06 Second reading
+
+2011-09-08 Divided from Local Government Borrowing Bill by committee of the whole House as Bill 281–3
+
+2011-09-14 Third reading
+
+2011-09-19 Royal assent
+
+This Act is administered by the Department of Internal Affairs.
