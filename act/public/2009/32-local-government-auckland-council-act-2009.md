@@ -9,9 +9,9 @@ assent: "2009-09-22"
 
 # Local Government (Auckland Council) Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/32-local-government-auckland-council-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/32-local-government-auckland-council-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/32-local-government-auckland-council-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/32/en/2011-05-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/32-local-government-auckland-council-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/32-local-government-auckland-council-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/32-local-government-auckland-council-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/32/en/2011-09-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 May 2011
+**Version as at:** 20 September 2011
 
 **Assent:** 22 September 2009
 
@@ -517,14 +517,6 @@ A local board must be established for each local board area for the purposes of�
 - Section 18(2): amended, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 18(2A): inserted, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 18(3): amended, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
-
-</details>
-
-### Local boards funding policy
-
-<details><summary>Amendment history</summary>
-
-- Heading: repealed, on 1 November 2010, by [section 19](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016054) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
 
 </details>
 
@@ -2708,6 +2700,26 @@ For the purposes of [section 6(1)(b)](../1988/91-port-companies-act-1988.md#DLM1
 
 </details>
 
+### Borrowing in foreign currency
+
+<details><summary>Amendment history</summary>
+
+- Heading: added, on 20 September 2011, by [section 4](../2011/78-local-government-auckland-council-amendment-act-2011.md#DLM3989907) of the Local Government (Auckland Council) Amendment Act 2011 (2011 No 78).
+
+</details>
+
+<a id="DLM4041709"></a>
+
+#### 107 Borrowing in foreign currency
+
+Despite [section 113](../2002/84-local-government-act-2002.md#DLM172393) of the Local Government Act 2002, the Auckland Council may borrow or enter into incidental arrangements, within or outside New Zealand, in currency other than New Zealand currency.
+
+<details><summary>Amendment history</summary>
+
+- Section 107: added, on 20 September 2011, by [section 4](../2011/78-local-government-auckland-council-amendment-act-2011.md#DLM3989907) of the Local Government (Auckland Council) Amendment Act 2011 (2011 No 78).
+
+</details>
+
 <a id="DLM2286710"></a>
 
 ## Schedule 1 Matters to be addressed by Local Government Commission when making determination in relation to southern boundary of Auckland
@@ -3309,7 +3321,7 @@ A delegation under [clause 28](#DLM3338736) may be revoked at will by—
 
 ### 1 General
 
-This is a reprint of the Local Government (Auckland Council) Act 2009. The reprint incorporates all the amendments to the Act as at 10 May 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Local Government (Auckland Council) Act 2009. The reprint incorporates all the amendments to the Act as at 20 September 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3349,6 +3361,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Local Government (Auckland Council) Amendment Act 2011](../2011/78-local-government-auckland-council-amendment-act-2011.md#DLM3989902) (2011 No 78)
 
 Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293)
 
