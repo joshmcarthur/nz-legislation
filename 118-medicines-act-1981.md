@@ -9,9 +9,9 @@ assent: "1981-10-23"
 
 # Medicines Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/118-medicines-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/118-medicines-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/118-medicines-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/118/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/118-medicines-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/118-medicines-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/118-medicines-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/118/en/2011-09-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2011
+**Version as at:** 22 September 2011
 
 **Assent:** 23 October 1981
 
@@ -3252,20 +3252,20 @@ No compensation is payable by the Crown to any person for any loss or damage ari
 
 #### 96J Expiry of Part
 
-(1) This Part expires on the close of 30 September 2011.
+(1) This Part expires on the close of 30 September 2016.
 
 (2) The Governor-General may, by Order in Council, before the date specified in subsection (1), on the recommendation of the Minister, specify a later date in substitution for that date.
 
 (3) An Order in Council made under this section is a regulation for the purposes of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md).
 
-2011-10-01
+2016-10-01
 
 [Part 7A of this Act](#DLM53789)
 
 <details><summary>Amendment history</summary>
 
 - Section 96J: inserted, on 28 May 2002, by section 6 of the Medicines (Restricted Biotechnical Procedures) Amendment Act 2002 (2002 No 14).
-- Section 96J(1): amended, on 16 October 2008, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/313-medicines-deferral-of-expiry-of-part-7a-order-2008.md) of the Medicines (Deferral of Expiry of Part 7A) Order 2008 (SR 2008/313).
+- Section 96J(1): amended, on 22 September 2011, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/283-medicines-deferral-of-expiry-of-part-7a-order-2011.md) of the Medicines (Deferral of Expiry of Part 7A) Order 2011 (SR 2011/283).
 - Section 96J(2): amended, on 24 May 2005, by [section 3(2)](../2005/73-medicines-specified-biotechnical-procedures-amendment-act-2005.md#DLM350817) of the Medicines (Specified Biotechnical Procedures) Amendment Act 2005 (2005 No 73).
 
 </details>
@@ -3866,7 +3866,7 @@ This Act is the [Human Assisted Reproductive Technology Act 2004](../2004/92-hum
 
 ### 1 General
 
-This is a reprint of the Medicines Act 1981. The reprint incorporates all the amendments to the Act as at 1 July 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Medicines Act 1981. The reprint incorporates all the amendments to the Act as at 22 September 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3907,11 +3907,11 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
+Medicines (Deferral of Expiry of Part 7A) Order 2011 (SR 2011/283): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/283-medicines-deferral-of-expiry-of-part-7a-order-2011.md)
+
 Environmental Protection Authority Act 2011 (2011 No 14): [section 53(1)](../2011/14-environmental-protection-authority-act-2011.md#DLM3366997)
 
 Policing Act 2008 (2008 No 72): [sections 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349), [130(1)](../2008/72-policing-act-2008.md#DLM1102383)
-
-[Medicines (Deferral of Expiry of Part 7A) Order 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/313-medicines-deferral-of-expiry-of-part-7a-order-2008.md) (SR 2008/313)
 
 Property Law Act 2007 (2007 No 91): [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644)
 
