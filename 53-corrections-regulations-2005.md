@@ -10,9 +10,9 @@ gazetted: "2005-03-10"
 
 # Corrections Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/53/en/2011-09-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/53/en/2011-09-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 September 2011
+**Version as at:** 22 September 2011
 
 Silvia Cartwright, Governor-General
 
@@ -74,13 +74,18 @@ In these regulations, unless the context otherwise requires,—
 
 **consular representative**, in relation to any country, means a consular representative of that country who is recognised by the Government of New Zealand as being entitled to exercise jurisdiction in New Zealand or any part of New Zealand
 
-**designated collection officer**, in relation to a prison, means an officer designated by the chief executive, Commissioner of Police, or contractor to undertake duties in respect of the taking of or dealing with urine samples
+**designated collection officer**, in relation to a prison, means an officer designated by the chief executive, Commissioner of Police, or contractor to undertake duties in respect of the taking of or dealing with urine samples and hair samples
 
 **exclusion**, in relation to a non-statutory visitor, means a refusal to permit the visitor to enter the prison or the removal of the visitor from the prison
 
 **existing cell** means a cell built before 1 July 1999
 
 **existing self-care unit** means a self-care unit built before 1 July 1999
+
+**hair sample** means a sample of hair that is—
+
+- (a) at least 20 mm long; and
+- (b) approximately 7 mm thick
 
 **health centre** means an area set aside under [regulation 71](#DLM316219)
 
@@ -128,7 +133,7 @@ In these regulations, unless the context otherwise requires,—
 
 **specified laboratory** means a facility that is—
 
-- (a) a laboratory registered under the [Testing Laboratory Registration Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/36-testing-laboratory-registration-act-1972.md) for the purposes of analysing urine for the detection and identification of drugs, alcohol, or both; or
+- (a) a laboratory registered under the [Testing Laboratory Registration Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/36-testing-laboratory-registration-act-1972.md) for the purposes of analysing urine or hair for the detection and identification of drugs, alcohol, or both; or
 - (b) a laboratory of the Institute of Environmental Science and Research Limited
 
 **support person** means a person other than a legal adviser who attends a disciplinary hearing to be a support person for a prisoner as provided in [Schedule 7](#DLM317576)
@@ -143,7 +148,10 @@ In these regulations, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Regulation 3 **designated collection officer**: amended, on 22 September 2011, by [regulation 4(2)](../2011/284-corrections-amendment-regulations-2011.md#DLM3952107) of the Corrections Amendment Regulations 2011 (SR 2011/284).
+- Regulation 3 **hair sample**: inserted, on 22 September 2011, by [regulation 4(1)](../2011/284-corrections-amendment-regulations-2011.md#DLM3952107) of the Corrections Amendment Regulations 2011 (SR 2011/284).
 - Regulation 3 **shared cell**: inserted, on 1 January 2010, by [regulation 4](../2009/374-corrections-amendment-regulations-2009.md#DLM2577707) of the Corrections Amendment Regulations 2009 (SR 2009/374).
+- Regulation 3 **specified laboratory** paragraph (a): amended, on 22 September 2011, by [regulation 4(3)](../2011/284-corrections-amendment-regulations-2011.md#DLM3952107) of the Corrections Amendment Regulations 2011 (SR 2011/284).
 
 </details>
 
@@ -162,6 +170,23 @@ In these regulations, unless the context otherwise requires,—
 - (c) [regulation 33](#DLM315831) and [Schedule 1](#DLM317086):
 - (d) [regulation 57](#DLM316200) and [Part A](#DLM317095) of Schedule 2:
 - (e) [regulation 168](#DLM317047).
+
+(4) In the case of a corrections prison that is a contract prison, any power, function, or duty of the chief executive described in [regulations 59(2) and (3)](#DLM316203), [60(2) and (3)](#DLM316204), [61(2) and (3)](#DLM316205), [157(2) and (3)](#DLM317032), [180(1) and (2)](#DLM317063), and [186(3)](#DLM317070)—
+
+- (a) may be exercised by an approved employee to the extent of the approval given by the chief executive; but
+- (b) must be exercised by the chief executive if there is no approved employee to exercise that power, function, or duty, or the approved employee is absent or unable to exercise that power, function, or duty.
+
+(5) In subclause (4), an **approved employee** means a person who—
+
+- (a) is employed by a contractor but not as a staff member of any prison; and
+- (b) has been given written approval by the chief executive to exercise any power, function, or duty of the chief executive in respect of 1 or more of the regulations referred to in subclause (4).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4(4): added, on 22 September 2011, by [regulation 5](../2011/284-corrections-amendment-regulations-2011.md#DLM3952112) of the Corrections Amendment Regulations 2011 (SR 2011/284).
+- Regulation 4(5): added, on 22 September 2011, by [regulation 5](../2011/284-corrections-amendment-regulations-2011.md#DLM3952112) of the Corrections Amendment Regulations 2011 (SR 2011/284).
+
+</details>
 
 <a id="DLM315491"></a>
 
@@ -514,7 +539,7 @@ SR 2000/81 r 41
 
 - (a) every prisoner (other than a service prisoner) sentenced to imprisonment for a term exceeding 24 months who has reached his or her parole eligibility date under [section 20](../../../act/public/2002/10-parole-act-2002.md#DLM138484) of the Parole Act 2002; and—
   - (i) who is assigned a security classification that reflects the lowest level of risk category; or
-  - (ii) who is assigned a security classification that reflects the second lowest level of risk category and who has been directed by the Parole Board to be released on parole under [section 28](../../../act/public/2002/10-parole-act-2002.md#DLM138496) of the Parole Act 2002:
+  - (ii) who is assigned a security classification that reflects the second or third lowest level of risk category and who has been directed by the Parole Board to be released on parole under [section 28](../../../act/public/2002/10-parole-act-2002.md#DLM138496) of the Parole Act 2002:
 - (b) every prisoner (other than a service prisoner) sentenced to imprisonment for a term of 24 months or less who is assigned a security classification that reflects the lowest level of risk category:
 - (c) every prisoner (other than a service prisoner) who, before 1 July 2002, was sentenced to imprisonment for a serious violent offence who—
   - (i) is not eligible for parole but whose final release date is within the next 12 months; and
@@ -523,6 +548,12 @@ SR 2000/81 r 41
 - (e) every prisoner whose release is required for the purpose specified in [regulation 27(v)](#DLM315823).
 
 (2) In this regulation **serious violent offence** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 26(1)(a)(ii): amended, on 22 September 2011, by [regulation 6](../2011/284-corrections-amendment-regulations-2011.md#DLM3952114) of the Corrections Amendment Regulations 2011 (SR 2011/284).
+
+</details>
 
 <a id="DLM315823"></a>
 
@@ -933,10 +964,17 @@ Any staff member conducting an assessment under [section 47(1)](../../../act/pub
 A security classification is assigned to a prisoner once all of the following steps have been completed:
 
 - (a) a risk assessment has been undertaken under [section 47(1)](../../../act/public/2004/50-corrections-act-2004.md#DLM295458) of the Act in accordance with [regulation 45](#DLM315846); and
-- (b) the staff member undertaking the risk assessment has notified the chief executive of the security classification that, in his or her opinion, ought to be assigned to the prisoner; and
-- (c) the chief executive has decided whether the security classification recommended under paragraph (b) is appropriate and either—
+- (b) the staff member undertaking the risk assessment has notified the chief executive or prison manager of the security classification that, in his or her opinion, ought to be assigned to the prisoner; and
+- (c) the chief executive or prison manager has decided whether the security classification recommended under paragraph (b) is appropriate and either—
   - (i) has approved that recommended classification as the security classification assigned to the prisoner; or
   - (ii) has assigned a different security classification to the prisoner.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 46(b): amended, on 22 September 2011, by [regulation 7](../2011/284-corrections-amendment-regulations-2011.md#DLM3952115) of the Corrections Amendment Regulations 2011 (SR 2011/284).
+- Regulation 46(c): amended, on 22 September 2011, by [regulation 7](../2011/284-corrections-amendment-regulations-2011.md#DLM3952115) of the Corrections Amendment Regulations 2011 (SR 2011/284).
+
+</details>
 
 <a id="DLM315848"></a>
 
@@ -966,10 +1004,17 @@ Any staff member conducting a review of a security classification under [section
 The review of a prisoner's security classification is completed once all of the following steps have been completed:
 
 - (a) a risk assessment has been undertaken under [section 47(1)](../../../act/public/2004/50-corrections-act-2004.md#DLM295458) of the Act taking into account the matters specified in [regulation 45](#DLM315846) and [regulation 48](#DLM315849); and
-- (b) the staff member undertaking the risk assessment has notified the chief executive that in his or her opinion, either the existing security classification ought to be retained or another security classification recommended by that staff member ought to be assigned; and
-- (c) the chief executive has decided whether the security classification recommended under paragraph (b) (whether the existing security classification or another) is appropriate and either—
+- (b) the staff member undertaking the risk assessment has notified the chief executive or prison manager that in his or her opinion, either the existing security classification ought to be retained or another security classification recommended by that staff member ought to be assigned; and
+- (c) the chief executive or prison manager has decided whether the security classification recommended under paragraph (b) (whether the existing security classification or another) is appropriate and either—
   - (i) has approved the recommended classification as the security classification assigned to the prisoner; or
   - (ii) has assigned a security classification to the prisoner that is different from the recommended classification.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 49(b): amended, on 22 September 2011, by [regulation 8](../2011/284-corrections-amendment-regulations-2011.md#DLM3952116) of the Corrections Amendment Regulations 2011 (SR 2011/284).
+- Regulation 49(c): amended, on 22 September 2011, by [regulation 8](../2011/284-corrections-amendment-regulations-2011.md#DLM3952116) of the Corrections Amendment Regulations 2011 (SR 2011/284).
+
+</details>
 
 <a id="DLM315851"></a>
 
@@ -1591,9 +1636,15 @@ SR 2000/81 r 57
 
 (3) The health centre must, at all times, be available for any medical emergency.
 
-(4) All medical examinations conducted within the prison must be conducted in the health centre or a place approved by the chief executive as suitable for conducting medical examinations, unless the condition of the prisoner requires that the prisoner be examined or treated elsewhere.
+(4) All medical examinations conducted within the prison must be conducted in the health centre or a place approved by the chief executive or prison manager as suitable for conducting medical examinations, unless the condition of the prisoner requires that the prisoner be examined or treated elsewhere.
 
 SR 2000/81 r 59
+
+<details><summary>Amendment history</summary>
+
+- Regulation 71(4): amended, on 22 September 2011, by [regulation 9](../2011/284-corrections-amendment-regulations-2011.md#DLM3952117) of the Corrections Amendment Regulations 2011 (SR 2011/284).
+
+</details>
 
 <a id="DLM316220"></a>
 
@@ -1632,11 +1683,22 @@ SR 2000/81 r 60
 - (d) advise the manager of the prison so that the provisions of the [Misuse of Drugs Act 1975](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436100) are observed:
 - (e) advise the chief executive of any health and safety issues affecting any prisoner, classes of prisoner, or all prisoners.
 
+(2A) Without limiting subclause (1), a medical officer of a contract prison must, if a contractor requires or the medical officer considers it necessary in the circumstances, advise the contractor of the equipment, supplies, facilities, and personnel required—
+
+- (a) to equip and operate the health centre adequately; and
+- (b) to provide for the health needs of prisoners adequately.
+
 (3) If 2 or more medical officers are appointed or engaged for a prison, each medical officer has the powers or functions conferred or imposed on him or her by or under the Act or these regulations.
 
 (4) This regulation does not limit any of the functions or powers conferred or imposed on medical officers by the Act.
 
 SR 2000/81 r 60
+
+<details><summary>Amendment history</summary>
+
+- Regulation 73(2A): inserted, on 22 September 2011, by [regulation 10](../2011/284-corrections-amendment-regulations-2011.md#DLM3952118) of the Corrections Amendment Regulations 2011 (SR 2011/284).
+
+</details>
 
 <a id="DLM316222"></a>
 
@@ -1696,7 +1758,7 @@ SR 2000/81 r 63
 
 (5) An accused prisoner who at the time of his or her reception to a prison is undergoing urgent treatment by a health service provider may be visited and treated by the provider if—
 
-- (a) the chief executive approves of the treatment; and
+- (a) the chief executive or manager approves of the treatment; and
 - (b) the accused prisoner pays for the cost, if any, of the treatment.
 
 (6) In this regulation, **treatment** includes assessment.
@@ -1708,6 +1770,7 @@ SR 2000/81 r 64
 - Regulation 77(1): amended, on 1 December 2008, by [regulation 7(1)](../2008/371-corrections-amendment-regulations-2008.md#DLM1659010) of the Corrections Amendment Regulations 2008 (SR 2008/371).
 - Regulation 77(2): amended, on 1 December 2008, by [regulation 7(2)](../2008/371-corrections-amendment-regulations-2008.md#DLM1659010) of the Corrections Amendment Regulations 2008 (SR 2008/371).
 - Regulation 77(3): amended, on 1 December 2008, by [regulation 7(3)](../2008/371-corrections-amendment-regulations-2008.md#DLM1659010) of the Corrections Amendment Regulations 2008 (SR 2008/371).
+- Regulation 77(5)(a): amended, on 22 September 2011, by [regulation 11](../2011/284-corrections-amendment-regulations-2011.md#DLM3952119) of the Corrections Amendment Regulations 2011 (SR 2011/284).
 
 </details>
 
@@ -2028,25 +2091,43 @@ SR 2000/81 r 80
 
 (1) A private visitor must not be allowed to visit a prisoner unless,—
 
-- (a) before the day of the visit, the chief executive has approved the private visitor as a person who is entitled to visit the prisoner (an **approved visitor**); or
+- (a) before the day of the visit, the chief executive or contractor, in the case of a contract prison has approved the private visitor as a person who is entitled to visit the prisoner (an **approved visitor**); or
 - (b) the manager of the prison concerned is satisfied that there are exceptional circumstances that justify the visit taking place.
 
-(2) A staff member supervising entry must deny entry to a prison to private visitors who do not have the prior approval of the chief executive, or the approval of the manager under subclause (1)(b).
+(2) A staff member supervising entry must deny entry to a prison to private visitors who do not have the prior approval of the chief executive or contractor, in the case of a contract prison, or the approval of the manager under subclause (1)(b).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 99(1)(a): amended, on 22 September 2011, by [regulation 12(1)](../2011/284-corrections-amendment-regulations-2011.md#DLM3952120) of the Corrections Amendment Regulations 2011 (SR 2011/284).
+- Regulation 99(2): amended, on 22 September 2011, by [regulation 12(2)](../2011/284-corrections-amendment-regulations-2011.md#DLM3952120) of the Corrections Amendment Regulations 2011 (SR 2011/284).
+
+</details>
 
 <a id="DLM316255"></a>
 
 #### 100 Prisons to have pre-approval system for private visitors
 
-The chief executive must ensure that each prison has in place a system by which private visitors may—
+(1) The chief executive must ensure that each prison has in place a system by which private visitors may—
 
 - (a) apply for the chief executive's approval as an approved visitor to a prisoner; and
 - (b) be allowed to visit the prisoner on obtaining the chief executive's approval before the day of the visit.
+
+(2) A contractor must ensure that each contract prison that he or she manages has in place a system by which private visitors may—
+
+- (a) apply for the contractor's approval as an approved visitor to a prisoner; and
+- (b) be allowed to visit the prisoner or obtain the contractor's approval before the day of the visit.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 100(2): added, on 22 September 2011, by [regulation 13](../2011/284-corrections-amendment-regulations-2011.md#DLM3952121) of the Corrections Amendment Regulations 2011 (SR 2011/284).
+
+</details>
 
 <a id="DLM316256"></a>
 
 #### 101 Private visitors may be asked to give information
 
-(1) A private visitor who is applying for the approval of the chief executive as an approved visitor, or for the approval of a manager under [regulation 99(1)(b)](#DLM316254) must, if requested, provide any or all of the following information:
+(1) A private visitor who is applying for the approval of the chief executive or a contractor as an approved visitor, or for the approval of a manager under [regulation 99(1)(b)](#DLM316254) must, if requested, provide any or all of the following information:
 
 - (a) the visitor's date of birth:
 - (b) the prisoner's name:
@@ -2068,6 +2149,12 @@ The chief executive must ensure that each prison has in place a system by which 
 (4) [Regulation 115](#DLM316273) applies to a private visitor to whom subclause (3) applies.
 
 SR 2000/81 r 90
+
+<details><summary>Amendment history</summary>
+
+- Regulation 101(1): amended, on 22 September 2011, by [regulation 14](../2011/284-corrections-amendment-regulations-2011.md#DLM3952122) of the Corrections Amendment Regulations 2011 (SR 2011/284).
+
+</details>
 
 <a id="DLM316257"></a>
 
@@ -2509,17 +2596,19 @@ SR 2000/81 r 145
 
 #### 125 Prescribed circumstances for use of handcuffs and waist restraints
 
-(1) Handcuffs may be applied on a prisoner—
+(1) Handcuffs or waist restraints used in conjunction with handcuffs may be applied on a prisoner—
 
 - (a) by an officer for the purpose of escorting a prisoner outside of a prison; and
-- (b) by an officer for the purpose of moving a prisoner within a prison only if the officer has reasonable grounds to believe that it is necessary in the circumstances.
+- (b) by an officer for the purpose of escorting a prisoner within a prison only if the officer has reasonable grounds to believe that it is necessary in the circumstances.
 
-(2) Waist restraints used in conjunction with handcuffs may be applied on a prisoner by an officer for the purpose of escorting a prisoner outside of a prison.
+(2) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
 - Regulation 125 heading: amended, on 9 August 2007, by [regulation 4(1)](../2007/192-corrections-amendment-regulations-no-2-2007.md#DLM442456) of the Corrections Amendment Regulations (No 2) 2007 (SR 2007/192).
-- Regulation 125(2): added, on 9 August 2007, by [regulation 4(2)](../2007/192-corrections-amendment-regulations-no-2-2007.md#DLM442456) of the Corrections Amendment Regulations (No 2) 2007 (SR 2007/192).
+- Regulation 125(1): amended, on 22 September 2011, by [regulation 15(1)](../2011/284-corrections-amendment-regulations-2011.md#DLM3952123) of the Corrections Amendment Regulations 2011 (SR 2011/284).
+- Regulation 125(1)(b): amended, on 22 September 2011, by [regulation 15(2)](../2011/284-corrections-amendment-regulations-2011.md#DLM3952123) of the Corrections Amendment Regulations 2011 (SR 2011/284).
+- Regulation 125(2): revoked, on 22 September 2011, by [regulation 15(3)](../2011/284-corrections-amendment-regulations-2011.md#DLM3952123) of the Corrections Amendment Regulations 2011 (SR 2011/284).
 
 </details>
 
@@ -2540,7 +2629,7 @@ SR 2000/81 r 145
 
 #### 127 Reporting use of mechanical restraint
 
-(1) A staff member who uses a mechanical restraint on a prisoner in any circumstances other than the use of handcuffs or a waist restraint used in conjunction with handcuffs while escorting a prisoner, must promptly report the use of the restraint to the manager.
+(1) A staff member who uses a mechanical restraint on a prisoner in any circumstances other than the use of handcuffs or a waist restraint used in conjunction with handcuffs while escorting a prisoner (whether inside or outside a prison), must promptly report the use of the restraint to the manager.
 
 (2) The manager to whom the report is made must—
 
@@ -2549,6 +2638,7 @@ SR 2000/81 r 145
 
 <details><summary>Amendment history</summary>
 
+- Regulation 127(1): amended, on 22 September 2011, by [regulation 16](../2011/284-corrections-amendment-regulations-2011.md#DLM3952124) of the Corrections Amendment Regulations 2011 (SR 2011/284).
 - Regulation 127(1): amended, on 9 August 2007, by [regulation 5](../2007/192-corrections-amendment-regulations-no-2-2007.md#DLM442457) of the Corrections Amendment Regulations (No 2) 2007 (SR 2007/192).
 
 </details>
@@ -2583,7 +2673,13 @@ All reports on the use of force, a non-lethal weapon, or a mechanical restraint 
 
 ## Part 10 Drug and alcohol testing
 
-### Procedure for drug and alcohol testing
+### Procedure for drug and alcohol testing: Urine samples
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 22 September 2011, by [regulation 17](../2011/284-corrections-amendment-regulations-2011.md#DLM3952125) of the Corrections Amendment Regulations 2011 (SR 2011/284).
+
+</details>
 
 <a id="DLM316299"></a>
 
@@ -2661,25 +2757,36 @@ SR 2000/81 r 163
 
 <a id="DLM317005"></a>
 
-#### 136 Collection kit
+#### 136 Urine sample collection kit
 
-(1) A designated collection officer who is required to collect a urine sample from a prisoner must ensure that he or she uses a collection kit provided by a specified laboratory.
+(1) A designated collection officer who is required to collect a urine sample from a prisoner must ensure that he or she uses a urine sample collection kit provided by a specified laboratory.
 
-(2) Only 1 collection kit may be in the area designated by the manager for the purpose of urine sample collection at any one time.
+(2) Only 1 urine sample collection kit may be in the area designated by the manager for the purpose of urine sample collection at any one time.
 
-(3) The designated collection officer must check that the collection kit contains the following items:
+(3) The designated collection officer must check that the urine sample collection kit contains the following items:
 
 - (a) a sterile collection container:
 - (b) 2 sterile sample bottles each marked with a specimen identification number:
 - (c) 2 sterile tamper-proof sample bottle security labels:
 - (d) a plastic specimen bag containing a liquid absorbing sheet:
-- (e) a collection kit shipping seal.
+- (e) a urine sample collection kit shipping seal.
 
-(4) If a collection kit does not contain all the items listed in subclause (3), it may not be used.
+(4) If a urine sample collection kit does not contain all the items listed in subclause (3), it may not be used.
 
 (5) A urine sample to which this Part applies must be collected in the container referred to in subclause (3)(a).
 
 SR 2000/81 r 164
+
+<details><summary>Amendment history</summary>
+
+- Regulation 136 heading: substituted, on 22 September 2011, by [regulation 18(1)](../2011/284-corrections-amendment-regulations-2011.md#DLM3952126) of the Corrections Amendment Regulations 2011 (SR 2011/284).
+- Regulation 136(1): amended, on 22 September 2011, by [regulation 18(2)](../2011/284-corrections-amendment-regulations-2011.md#DLM3952126) of the Corrections Amendment Regulations 2011 (SR 2011/284).
+- Regulation 136(2): amended, on 22 September 2011, by [regulation 18(2)](../2011/284-corrections-amendment-regulations-2011.md#DLM3952126) of the Corrections Amendment Regulations 2011 (SR 2011/284).
+- Regulation 136(3): amended, on 22 September 2011, by [regulation 18(2)](../2011/284-corrections-amendment-regulations-2011.md#DLM3952126) of the Corrections Amendment Regulations 2011 (SR 2011/284).
+- Regulation 136(3)(e): amended, on 22 September 2011, by [regulation 18(2)](../2011/284-corrections-amendment-regulations-2011.md#DLM3952126) of the Corrections Amendment Regulations 2011 (SR 2011/284).
+- Regulation 136(4): amended, on 22 September 2011, by [regulation 18(2)](../2011/284-corrections-amendment-regulations-2011.md#DLM3952126) of the Corrections Amendment Regulations 2011 (SR 2011/284).
+
+</details>
 
 <a id="DLM317006"></a>
 
@@ -2728,45 +2835,70 @@ SR 2000/81 r 166
 
 - (a) complete Part A of [form 2](#DLM317848) in Schedule 8, in the presence of the prisoner; and
 - (b) give the prisoner an opportunity to sign it; and
-- (c) place the laboratory copy of the form into the collection kit; and
+- (c) place the laboratory copy of the form into the urine sample collection kit; and
 - (d) give a copy of the form to the prisoner; and
 - (e) place the 2 sealed and labelled bottles into the specimen bag; and
-- (f) place the specimen bag in the collection kit; and
-- (g) seal the collection kit with the shipping seal provided in it; and
-- (h) place the collection kit in a locked refrigerator designated for storing urine samples.
+- (f) place the specimen bag in the urine sample collection kit; and
+- (g) seal the urine sample collection kit with the shipping seal provided in it; and
+- (h) place the urine sample collection kit in a locked refrigerator designated for storing urine samples.
 
-(4) A collection kit that is placed in a refrigerator under subclause (3)(h) must remain in that refrigerator until it is collected for transportation to a specified laboratory.
+(4) A urine sample collection kit that is placed in a refrigerator under subclause (3)(h) must remain in that refrigerator until it is collected for transportation to a specified laboratory.
 
 SR 2000/81 r 167
+
+<details><summary>Amendment history</summary>
+
+- Regulation 139(3)(c): amended, on 22 September 2011, by [regulation 19](../2011/284-corrections-amendment-regulations-2011.md#DLM3952127) of the Corrections Amendment Regulations 2011 (SR 2011/284).
+- Regulation 139(3)(f): amended, on 22 September 2011, by [regulation 19](../2011/284-corrections-amendment-regulations-2011.md#DLM3952127) of the Corrections Amendment Regulations 2011 (SR 2011/284).
+- Regulation 139(3)(g): amended, on 22 September 2011, by [regulation 19](../2011/284-corrections-amendment-regulations-2011.md#DLM3952127) of the Corrections Amendment Regulations 2011 (SR 2011/284).
+- Regulation 139(3)(h): amended, on 22 September 2011, by [regulation 19](../2011/284-corrections-amendment-regulations-2011.md#DLM3952127) of the Corrections Amendment Regulations 2011 (SR 2011/284).
+- Regulation 139(4): amended, on 22 September 2011, by [regulation 19](../2011/284-corrections-amendment-regulations-2011.md#DLM3952127) of the Corrections Amendment Regulations 2011 (SR 2011/284).
+
+</details>
 
 <a id="DLM317009"></a>
 
 #### 140 Chain of evidence for urine sample
 
-(1) The manager of a prison must ensure that a collection kit containing a urine sample is delivered to a specified laboratory reasonably promptly after the procedure set out in [regulation 139](#DLM317008) has been completed.
+(1) The manager of a prison must ensure that a urine sample collection kit containing a urine sample is delivered to a specified laboratory reasonably promptly after the procedure set out in [regulation 139](#DLM317008) has been completed.
 
-(2) An officer who removes a collection kit from the locked refrigerator and places the kit in a secure courier bag must sign [form 3](#DLM317851) of Schedule 8, and state on that form—
+(2) An officer who removes a urine sample collection kit from the locked refrigerator and places the kit in a secure courier bag must sign [form 3](#DLM317851) of Schedule 8, and state on that form—
 
-- (a) the number of the collection kit; and
+- (a) the number of the urine sample collection kit; and
 - (b) the date and time that the kit was removed from the refrigerator; and
 - (c) the time that the courier bag was locked.
 
 (3) If the officer locking the secure courier bag is not the officer referred to in subclause (2), the officer locking the bag must also sign the form.
 
-(4) A person who collects a collection kit from a prison for transportation to a specified laboratory must sign the form, and state—
+(4) A person who collects a urine sample collection kit from a prison for transportation to a specified laboratory must sign the form, and state—
 
 - (a) his or her name; and
 - (b) the date and time of collection of the kit.
 
 SR 2005/81 r 168
 
+<details><summary>Amendment history</summary>
+
+- Regulation 140(1): amended, on 22 September 2011, by [regulation 20](../2011/284-corrections-amendment-regulations-2011.md#DLM3952128) of the Corrections Amendment Regulations 2011 (SR 2011/284).
+- Regulation 140(2): amended, on 22 September 2011, by [regulation 20](../2011/284-corrections-amendment-regulations-2011.md#DLM3952128) of the Corrections Amendment Regulations 2011 (SR 2011/284).
+- Regulation 140(2)(a): amended, on 22 September 2011, by [regulation 20](../2011/284-corrections-amendment-regulations-2011.md#DLM3952128) of the Corrections Amendment Regulations 2011 (SR 2011/284).
+- Regulation 140(4): amended, on 22 September 2011, by [regulation 20](../2011/284-corrections-amendment-regulations-2011.md#DLM3952128) of the Corrections Amendment Regulations 2011 (SR 2011/284).
+
+</details>
+
 <a id="DLM317010"></a>
 
 #### 141 Certificate showing result of analysis
 
-After analysis of a urine sample delivered in a collection kit to a specified laboratory under [regulation 140](#DLM317009), an analyst from that laboratory must complete and send to the manager of the prison concerned a certificate showing the result of the analysis.
+After analysis of a urine sample delivered in a urine sample collection kit to a specified laboratory under [regulation 140](#DLM317009), an analyst from that laboratory must complete and send to the manager of the prison concerned a certificate showing the result of the analysis.
 
 SR 2000/81 r 169
+
+<details><summary>Amendment history</summary>
+
+- Regulation 141: amended, on 22 September 2011, by [regulation 21](../2011/284-corrections-amendment-regulations-2011.md#DLM3952129) of the Corrections Amendment Regulations 2011 (SR 2011/284).
+
+</details>
 
 <a id="DLM317011"></a>
 
@@ -2796,10 +2928,280 @@ The result of the analysis of a urine sample may only be used as evidence in any
   - (ii) given 48 hours to elect to have the sample independently analysed; and
 - (d) within that 48 hours the prisoner has elected—
   - (i) not to have the sample independently analysed; or
-  - (ii) to have the sample independently analysed, and the prisoner has been given 21 days after the close of the day on which the 48 hours expires to produce the result of an independent analysis; and
+  - (ii) to have the sample independently analysed and the prisoner has been given—
+    - (A) 14 days after the close of the day on which the 48 hours expires to pay for and dispatch the sample for independent analysis; and
+    - (B) 21 days after the close of the day on which the 48 hours expires to produce the result of the independent analysis; and
 - (e) a medical officer, or a staff member who is a nurse, has certified, in writing, that any drug found in the prisoner's sample was not, to the best of his or her knowledge, administered to the prisoner in accordance with instructions from a health service provider or a medical officer.
 
 SR 2000/81 r 171
+
+<details><summary>Amendment history</summary>
+
+- Regulation 143(d)(ii): substituted, on 22 September 2011, by [regulation 22](../2011/284-corrections-amendment-regulations-2011.md#DLM3952130) of the Corrections Amendment Regulations 2011 (SR 2011/284).
+
+</details>
+
+### Procedure for drug and alcohol testing: Hair samples
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 22 September 2011, by [regulation 23](../2011/284-corrections-amendment-regulations-2011.md#DLM3952131) of the Corrections Amendment Regulations 2011 (SR 2011/284).
+
+</details>
+
+<a id="DLM4054103"></a>
+
+#### 143A Hair samples may be required
+
+(1) The taking of hair samples is a procedure to which a prisoner may be required to submit, under [section 124](../../../act/public/2004/50-corrections-act-2004.md#DLM296097) of the Act, for the purpose of detecting whether the prisoner has used drugs, or consumed alcohol, or both.
+
+(2) [Regulations 143B to 143M](#DLM4054104) apply to the taking, collection, handling, analysis, and evidential use of hair samples required to be provided under [section 124](../../../act/public/2004/50-corrections-act-2004.md#DLM296097) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 143A: inserted, on 22 September 2011, by [regulation 23](../2011/284-corrections-amendment-regulations-2011.md#DLM3952131) of the Corrections Amendment Regulations 2011 (SR 2011/284).
+
+</details>
+
+<a id="DLM4054104"></a>
+
+#### 143B When hair samples may be taken
+
+An officer may require hair samples to be taken from a prisoner only if—
+
+- (a) the prisoner is required under [section 124](../../../act/public/2004/50-corrections-act-2004.md#DLM296097) of the Act to provide a urine sample and fails to provide the sample because of a reasonable excuse; or
+- (b) the prisoner is required under [section 124](../../../act/public/2004/50-corrections-act-2004.md#DLM296097) of the Act to provide a urine sample and the prison manager believes, on reasonable grounds, that the sample provided is dilute, tainted, or otherwise contaminated; or
+- (c) the prisoner is required under [section 124](../../../act/public/2004/50-corrections-act-2004.md#DLM296097) of the Act to provide a urine sample and the prison manager believes, on reasonable grounds, that the prisoner has committed an offence against [section 129(b)](../../../act/public/2004/50-corrections-act-2004.md#DLM296504) of the Act by refusing to provide the sample, or failing, without reasonable excuse, to provide the sample; or
+- (d) the prison manager believes, on reasonable grounds, that the prisoner has committed an offence against [section 129(c)](../../../act/public/2004/50-corrections-act-2004.md#DLM296504) of the Act by tampering with a urine sample required to be provided (whether by that prisoner or any other prisoner) under [section 124](../../../act/public/2004/50-corrections-act-2004.md#DLM296097) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 143B: inserted, on 22 September 2011, by [regulation 23](../2011/284-corrections-amendment-regulations-2011.md#DLM3952131) of the Corrections Amendment Regulations 2011 (SR 2011/284).
+
+</details>
+
+<a id="DLM4054105"></a>
+
+#### 143C Hair samples to be taken at reasonable time
+
+The taking of hair samples from a prisoner detained in any prison must be done only at a reasonable time unless the manager, or any other staff member authorised for the purpose by the manager, believes, on reasonable grounds, that the prisoner has committed an offence against [section 129](../../../act/public/2004/50-corrections-act-2004.md#DLM296504) or [130](../../../act/public/2004/50-corrections-act-2004.md#DLM296505) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 143C: inserted, on 22 September 2011, by [regulation 23](../2011/284-corrections-amendment-regulations-2011.md#DLM3952131) of the Corrections Amendment Regulations 2011 (SR 2011/284).
+
+</details>
+
+<a id="DLM4054106"></a>
+
+#### 143D Identifying prisoners
+
+A designated collection officer who is required to take hair samples from a prisoner must, after the prisoner is taken to the designated sample collection area,—
+
+- (a) positively identify the prisoner, either—
+  - (i) through personal knowledge of the prisoner; or
+  - (ii) by an identification photograph; and
+- (b) verify the prisoner's PRN or driver's licence number.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 143D: inserted, on 22 September 2011, by [regulation 23](../2011/284-corrections-amendment-regulations-2011.md#DLM3952131) of the Corrections Amendment Regulations 2011 (SR 2011/284).
+
+</details>
+
+<a id="DLM4054107"></a>
+
+#### 143E Information to be given to prisoner before hair samples taken
+
+Before taking hair samples from a prisoner, the designated collection officer who is required to take the samples must—
+
+- (a) inform the prisoner verbally of the information contained in [form 1A](#DLM4054904) of Schedule 8; and
+- (b) ask the prisoner to sign that form; and
+- (c) give a copy of that form to the prisoner.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 143E: inserted, on 22 September 2011, by [regulation 23](../2011/284-corrections-amendment-regulations-2011.md#DLM3952131) of the Corrections Amendment Regulations 2011 (SR 2011/284).
+
+</details>
+
+<a id="DLM4054108"></a>
+
+#### 143F Taking of hair samples
+
+(1) The designated collection officer must, subject to subclause (2), take 2 samples of hair from the prisoner's head.
+
+(2) If it is not possible to take 2 samples from the prisoner's head,—
+
+- (a) the designated collection officer must take 2 samples of hair from another part of the prisoner's body; and
+- (b) both samples must be taken from the same part of the prisoner's body.
+
+(3) The designated collection officer must take the hair samples by using the cutting instrument provided in the collection kit to cut the hair from the prisoner's head or, if the case requires, from another part of the prisoner's body.
+
+(4) The taking of hair samples from a prisoner detained at a prison must be done under the supervision, and in the direct view, of an officer or another designated collection officer.
+
+(5) If hair samples are not to be taken from the prisoner's head,—
+
+- (a) the samples must be taken by a designated collection officer of the same sex as the prisoner; and
+- (b) the officer or designated collection officer supervising the taking of the samples must be of the same sex as the prisoner; and
+- (c) the samples must be taken in a manner that affords the greatest degree of privacy and dignity consistent with the purpose of taking the samples.
+
+(6) The designated collection officer must take hair samples from the prisoner with decency and sensitivity.
+
+(7) Subclause (5) does not prevent the presence, when the hair samples are or are to be taken, of any number of additional officers (whether designated collection officers or not) if the manager of a prison believes, on reasonable grounds, that they are needed for the proper supervision and management of the prisoner.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 143F: inserted, on 22 September 2011, by [regulation 23](../2011/284-corrections-amendment-regulations-2011.md#DLM3952131) of the Corrections Amendment Regulations 2011 (SR 2011/284).
+
+</details>
+
+<a id="DLM4054109"></a>
+
+#### 143G Hair sample collection kit
+
+(1) A designated collection officer who is required to take hair samples from a prisoner must ensure that he or she uses a hair sample collection kit provided by a specified laboratory.
+
+(2) Only 1 hair sample collection kit may be in the area designated by the manager for the purpose of hair sample collection at any one time.
+
+(3) The designated collection officer must check that the collection kit contains the following items:
+
+- (a) 2 sample envelopes:
+- (b) 2 hair sample transport devices:
+- (c) 2 tamper-proof sample envelope security labels:
+- (d) a plastic specimen bag:
+- (e) a disposable cutting instrument for taking the hair samples:
+- (f) a collection kit shipping seal.
+
+(4) If a collection kit does not contain all the items listed in subclause (3), it may not be used.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 143G: inserted, on 22 September 2011, by [regulation 23](../2011/284-corrections-amendment-regulations-2011.md#DLM3952131) of the Corrections Amendment Regulations 2011 (SR 2011/284).
+
+</details>
+
+<a id="DLM4054110"></a>
+
+#### 143H Inspection of equipment by prisoner
+
+A designated collection officer who is required to take hair samples from a prisoner must, before taking the hair samples, show the hair sample collection kit to the prisoner in a manner that enables the prisoner to verify that the collection kit contains only the items listed in [regulation 143G(3)](#DLM4054109).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 143H: inserted, on 22 September 2011, by [regulation 23](../2011/284-corrections-amendment-regulations-2011.md#DLM3952131) of the Corrections Amendment Regulations 2011 (SR 2011/284).
+
+</details>
+
+<a id="DLM4054111"></a>
+
+#### 143I Procedure immediately after hair samples taken
+
+(1) Immediately after hair samples are taken from a prisoner, a designated collection officer must, in the presence of the prisoner,—
+
+- (a) secure each hair sample into a separate hair sample transport device; and
+- (b) place each hair sample transport device into a separate sample envelope; and
+- (c) seal each sample envelope; and
+- (d) write on each sample envelope the prisoner's PRN (or other identifying information as recorded on Part A of [form 2A](#DLM4054921) of Schedule 8) and the name of the designated collection officer who took the sample or the person who supervised that officer taking the sample; and
+- (e) allow each sample envelope to be initialled by the prisoner from whom the samples were taken (if the prisoner wishes to do so).
+
+(2) Immediately after the samples have been labelled, a designated collection officer must—
+
+- (a) complete Part A of [form 2A](#DLM4054921) of Schedule 8, in the presence of the prisoner; and
+- (b) give the prisoner an opportunity to sign it; and
+- (c) place the laboratory copy of the form into the specimen bag; and
+- (d) give a copy of the form to the prisoner; and
+- (e) place the 2 sealed and labelled envelopes into the specimen bag; and
+- (f) seal the specimen bag with the shipping seal provided in the hair sample collection kit; and
+- (g) place the specimen bag in secure storage designated for storing hair samples.
+
+(3) A specimen bag that is placed in secure storage under subclause (2)(g) must remain there until it is collected for transportation to a specified laboratory.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 143I: inserted, on 22 September 2011, by [regulation 23](../2011/284-corrections-amendment-regulations-2011.md#DLM3952131) of the Corrections Amendment Regulations 2011 (SR 2011/284).
+
+</details>
+
+<a id="DLM4054112"></a>
+
+#### 143J Chain of evidence for hair samples
+
+(1) The manager of a prison must ensure that a specimen bag containing hair samples is delivered to a specified laboratory reasonably promptly after the procedure set out in [regulation 143I](#DLM4054111) has been completed.
+
+(2) An officer who removes a specimen bag from secure storage and places it in a secure courier bag must sign [form 3](#DLM317851) of Schedule 8 and state on that form—
+
+- (a) the number of the specimen bag; and
+- (b) the date and time that the specimen bag was removed from secure storage; and
+- (c) the time that the courier bag was locked.
+
+(3) If the officer locking the secure courier bag is not the officer referred to in subclause (2), the officer locking the bag must also sign the form.
+
+(4) A person who collects a specimen bag from a prison for transportation to a specified laboratory must sign the form and state—
+
+- (a) his or her name; and
+- (b) the date and time of the collection of the specimen bag.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 143J: inserted, on 22 September 2011, by [regulation 23](../2011/284-corrections-amendment-regulations-2011.md#DLM3952131) of the Corrections Amendment Regulations 2011 (SR 2011/284).
+
+</details>
+
+<a id="DLM4054113"></a>
+
+#### 143K Certificate showing result of analysis
+
+After analysis of hair samples delivered in a specimen bag to a specified laboratory under [regulation 143J](#DLM4054112), an analyst from that laboratory must complete and send to the manager of the prison concerned a certificate showing the result of the analysis.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 143K: inserted, on 22 September 2011, by [regulation 23](../2011/284-corrections-amendment-regulations-2011.md#DLM3952131) of the Corrections Amendment Regulations 2011 (SR 2011/284).
+
+</details>
+
+<a id="DLM4054114"></a>
+
+#### 143L Copy of certificate containing result of sample analysis to be given to prisoner and others
+
+On receipt of the certificate referred to in [regulation 143K](#DLM4054113), the manager of a prison must ensure that—
+
+- (a) copies are given—
+  - (i) to the prisoner from whom the hair samples were taken; and
+  - (ii) if the result is positive, to a medical officer, or a staff member who is a nurse, for the purpose set out in [regulation 143M(e)](#DLM4054115); and
+- (b) a copy is placed on the prisoner's prison record.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 143L: inserted, on 22 September 2011, by [regulation 23](../2011/284-corrections-amendment-regulations-2011.md#DLM3952131) of the Corrections Amendment Regulations 2011 (SR 2011/284).
+
+</details>
+
+<a id="DLM4054115"></a>
+
+#### 143M Requirements before result of sample analysis can be used in proceedings
+
+The result of the analysis of a hair sample may only be used as evidence in any disciplinary hearing if—
+
+- (a) the appropriate chain of evidence forms have been completed; and
+- (b) an analyst from the specified laboratory that analysed the sample has certified in writing that—
+  - (i) the result was positive; or
+  - (ii) there is evidence that the sample has been tampered with or contaminated in any way; and
+- (c) after receiving a copy of the analyst's certificate and before the commencement of the hearing, the prisoner has been—
+  - (i) advised of the right to have the sample independently analysed at the prisoner's own expense; and
+  - (ii) given 48 hours to elect to have the sample independently analysed; and
+- (d) within that 48 hours the prisoner has elected—
+  - (i) not to have that sample independently analysed; or
+  - (ii) to have the sample independently analysed and the prisoner has been given—
+    - (A) 14 days after the close of the day on which the 48 hours expires to pay for and dispatch the sample for independent analysis; and
+    - (B) 21 days after the close of the day on which the 48 hours expires to produce the result of the independent analysis; and
+- (e) a medical officer, or a staff member who is a nurse, has certified, in writing, that any drug found in the prisoner's sample was not, to the best of his or her knowledge, administered to the prisoner in accordance with instructions from a health service provider or a medical officer.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 143M: inserted, on 22 September 2011, by [regulation 23](../2011/284-corrections-amendment-regulations-2011.md#DLM3952131) of the Corrections Amendment Regulations 2011 (SR 2011/284).
+
+</details>
 
 ### Random testing programmes
 
@@ -2876,9 +3278,15 @@ Each random testing programme must fulfil all of the following requirements:
   - (ii) no more than 20% of eligible prisoners may be selected in a random testing programme that applies to a class of prisoner referred to in [regulations 145](#DLM317015) and [146](#DLM317016):
 - (c) a prisoner selected for testing must undergo it, unless—
   - (i) the manager of a prison, or a staff member authorised for the purpose by the manager, certifies that the prisoner's selection was not in accordance with a methodology specified in [regulation 148](#DLM317018); or
-  - (ii) a medical officer certifies that there are medical or psychological reasons why the prisoner should not be required to provide a urine sample.
+  - (ii) a medical officer certifies that there are medical or psychological reasons why the prisoner should not be required to provide a urine sample or, if [regulation 143B](#DLM4054104) applies, hair samples.
 
 SR 2000/81 r 175
+
+<details><summary>Amendment history</summary>
+
+- Regulation 147(c)(ii): amended, on 22 September 2011, by [regulation 24](../2011/284-corrections-amendment-regulations-2011.md#DLM3952146) of the Corrections Amendment Regulations 2011 (SR 2011/284).
+
+</details>
 
 <a id="DLM317018"></a>
 
@@ -2900,12 +3308,18 @@ SR 2000/81 r 176
 
 (1) The manager of a prison, or any other staff member authorised for the purpose by the manager, must enter, in a record kept specially for the purpose, a note of—
 
-- (a) any direction under [section 124](../../../act/public/2004/50-corrections-act-2004.md#DLM296097) of the Act to a prisoner to provide a urine sample, and the result of the sample analysis; and
+- (a) any direction under [section 124](../../../act/public/2004/50-corrections-act-2004.md#DLM296097) of the Act to a prisoner to provide a urine sample or, if [regulation 143B](#DLM4054104) applies, hair samples, and the result of the sample analysis; and
 - (b) any random testing programme that is operating, including a summary of the results of that programme.
 
 (2) The manager must, on request, send a copy of, or an extract from, the record kept under this regulation to the chief executive.
 
 SR 2000/81 r 177
+
+<details><summary>Amendment history</summary>
+
+- Regulation 149(1)(a): amended, on 22 September 2011, by [regulation 25](../2011/284-corrections-amendment-regulations-2011.md#DLM3952147) of the Corrections Amendment Regulations 2011 (SR 2011/284).
+
+</details>
 
 <a id="DLM317021"></a>
 
@@ -3266,10 +3680,10 @@ The placement of a child in prison does not affect any legal rights of guardians
 
 (1) This regulation applies to a female prisoner who—
 
-- (a) gives birth to a child while in prison, or on reception to a prison is the mother of a child less than 9 months old; and
+- (a) gives birth to a child while in prison, or on reception to a prison is the mother of a child less than 24 months old; and
 - (b) wishes to continue daily contact with her child.
 
-(2) The child of the female prisoner to whom this regulation applies and the child's caregiver may visit the prison daily to enable the child to feed and bond with his or her mother, until the day after the date on which the child is 9 months old if—
+(2) The child of the female prisoner to whom this regulation applies and the child's caregiver may visit the prison daily to enable the child to feed and bond with his or her mother, until the day after the date on which the child is 24 months old if—
 
 - (a) the child’s mother has requested the manager for approval for daily visits from her child; and
 - (b) the manager approves the request.
@@ -3293,12 +3707,12 @@ The placement of a child in prison does not affect any legal rights of guardians
 <details><summary>Amendment history</summary>
 
 - Regulation 175 heading: amended, on 19 September 2011, by [section 7(7)](../../../act/public/2008/88-corrections-mothers-with-babies-amendment-act-2008.md#DLM1131612) of the Corrections (Mothers with Babies) Amendment Act 2008 (2008 No 88).
+- Regulation 175(1)(a): amended, on 22 September 2011, by [regulation 26](../2011/284-corrections-amendment-regulations-2011.md#DLM3952148) of the Corrections Amendment Regulations 2011 (SR 2011/284).
 - Regulation 175(1)(a): amended, on 19 September 2011, by [section 7(7)](../../../act/public/2008/88-corrections-mothers-with-babies-amendment-act-2008.md#DLM1131612) of the Corrections (Mothers with Babies) Amendment Act 2008 (2008 No 88).
-- Regulation 175(1)(a): amended, on 1 December 2008, by [regulation 10(1)](../2008/371-corrections-amendment-regulations-2008.md#DLM1659013) of the Corrections Amendment Regulations 2008 (SR 2008/371).
 - Regulation 175(1)(b): amended, on 19 September 2011, by [section 7(7)](../../../act/public/2008/88-corrections-mothers-with-babies-amendment-act-2008.md#DLM1131612) of the Corrections (Mothers with Babies) Amendment Act 2008 (2008 No 88).
+- Regulation 175(2): amended, on 22 September 2011, by [regulation 26](../2011/284-corrections-amendment-regulations-2011.md#DLM3952148) of the Corrections Amendment Regulations 2011 (SR 2011/284).
 - Regulation 175(2): amended, on 19 September 2011, by [section 7(4)](../../../act/public/2008/88-corrections-mothers-with-babies-amendment-act-2008.md#DLM1131612) of the Corrections (Mothers with Babies) Amendment Act 2008 (2008 No 88).
 - Regulation 175(2): amended, on 19 September 2011, by [section 7(7)](../../../act/public/2008/88-corrections-mothers-with-babies-amendment-act-2008.md#DLM1131612) of the Corrections (Mothers with Babies) Amendment Act 2008 (2008 No 88).
-- Regulation 175(2): amended, on 1 December 2008, by [regulation 10(2)](../2008/371-corrections-amendment-regulations-2008.md#DLM1659013) of the Corrections Amendment Regulations 2008 (SR 2008/371).
 - Regulation 175(2)(a): amended, on 19 September 2011, by [section 7(4)](../../../act/public/2008/88-corrections-mothers-with-babies-amendment-act-2008.md#DLM1131612) of the Corrections (Mothers with Babies) Amendment Act 2008 (2008 No 88).
 - Regulation 175(2)(a): amended, on 19 September 2011, by [section 7(7)](../../../act/public/2008/88-corrections-mothers-with-babies-amendment-act-2008.md#DLM1131612) of the Corrections (Mothers with Babies) Amendment Act 2008 (2008 No 88).
 - Regulation 175(3)(a): amended, on 19 September 2011, by [section 7(7)](../../../act/public/2008/88-corrections-mothers-with-babies-amendment-act-2008.md#DLM1131612) of the Corrections (Mothers with Babies) Amendment Act 2008 (2008 No 88).
@@ -3370,7 +3784,25 @@ A parenting agreement to which [regulation 175(3)(c)](#DLM317057) relates—
 - (a) when inside a prison, be kept apart from prisoners who are 18 years or older; and
 - (b) when outside a prison, be kept apart from prisoners who are 18 years or older, where practicable.
 
-(2) This regulation is subject to [regulation 180](#DLM317063).
+(2) This regulation is subject to [regulations 179A](#DLM4054154) and [180](#DLM317063).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 179(2): amended, on 22 September 2011, by [regulation 27](../2011/284-corrections-amendment-regulations-2011.md#DLM3952149) of the Corrections Amendment Regulations 2011 (SR 2011/284).
+
+</details>
+
+<a id="DLM4054154"></a>
+
+#### 179A Young and adult prisoners not to be transported in same vehicle compartment
+
+A prisoner, including any accused prisoner, under the age of 18 years must not be transported in a vehicle compartment in which there is a prisoner who is 18 years old or older.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 179A: inserted, on 22 September 2011, by [regulation 28](../2011/284-corrections-amendment-regulations-2011.md#DLM3952150) of the Corrections Amendment Regulations 2011 (SR 2011/284).
+
+</details>
 
 <a id="DLM317063"></a>
 
@@ -3383,7 +3815,15 @@ A parenting agreement to which [regulation 175(3)(c)](#DLM317057) relates—
 
 (2) The chief executive may not approve the mixing of accused prisoners with other prisoners under subclause (1) unless [regulation 186](#DLM317070) applies.
 
+(3) This regulation is subject to [regulation 179A](#DLM4054154).
+
 SR 2000/81 r 133
+
+<details><summary>Amendment history</summary>
+
+- Regulation 180(3): added, on 22 September 2011, by [regulation 29](../2011/284-corrections-amendment-regulations-2011.md#DLM3952152) of the Corrections Amendment Regulations 2011 (SR 2011/284).
+
+</details>
 
 <a id="DLM317064"></a>
 
@@ -4528,7 +4968,7 @@ The information referred to in [clause 7](#DLM317586) is a statement that,—
   - (i) the disciplinary hearing has not been adjourned, and the charge has not been heard within 14 days of being laid; or
   - (ii) the disciplinary hearing has been adjourned, and the charge has not been heard within 21 days of being laid; and
 - (c) the prisoner has no right to apply for the charge to be dismissed if it has been referred to a Visiting Justice; and
-- (d) if the alleged offence is an offence against [section 129](../../../act/public/2004/50-corrections-act-2004.md#DLM296504) of the Act and the disciplinary hearing has been adjourned to allow the prisoner to obtain an independent analysis of a urine sample, certain time limits apply before the prisoner may apply to have the charge dismissed; and
+- (d) if the alleged offence is an offence against [section 129](../../../act/public/2004/50-corrections-act-2004.md#DLM296504) of the Act and the disciplinary hearing has been adjourned to allow the prisoner to obtain an independent analysis of a urine sample or hair samples, certain time limits apply before the prisoner may apply to have the charge dismissed; and
 - (e) an inspector may dismiss a charge under [clause 10](#DLM317591) only if he or she is satisfied that the failure to lay the charge within the period specified in that clause was unreasonable in the circumstances; and
 - (f) an inspector may dismiss a charge under [clause 11](#DLM317592) only if he or she believes that the failure to hear the charge was unreasonable in the circumstances; and
 - (g) subject to [Schedule 4](#DLM317505) (which relates to prohibition orders), the prisoner may apply to the manager of the prison to have a person (other than another prisoner or a legal adviser) attend the hearing to be a support person for the prisoner; and
@@ -4536,6 +4976,12 @@ The information referred to in [clause 7](#DLM317586) is a statement that,—
 - (i) provides information on the procedure that will be followed at the disciplinary hearing; and
 - (j) explains the prisoner's right to seek legal assistance and legal representation at his or her own cost; and
 - (k) the hearing may be delayed if [clause 50](#DLM317838) applies.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 8(d): amended, on 22 September 2011, by [regulation 30(1)](../2011/284-corrections-amendment-regulations-2011.md#DLM3952153) of the Corrections Amendment Regulations 2011 (SR 2011/284).
+
+</details>
 
 <a id="DLM317588"></a>
 
@@ -4579,7 +5025,13 @@ A prisoner charged with a disciplinary offence may apply to an inspector for the
 [Clause 14](#DLM317595) applies if—
 
 - (a) a prisoner has been charged with a disciplinary offence against [section 129](../../../act/public/2004/50-corrections-act-2004.md#DLM296504) or [section 130(1)](../../../act/public/2004/50-corrections-act-2004.md#DLM296505) of the Act; and
-- (b) a disciplinary hearing has been adjourned to allow the prisoner to obtain an independent analysis of a urine sample.
+- (b) a disciplinary hearing has been adjourned to allow the prisoner to obtain an independent analysis of a urine sample or hair samples.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 13(b): amended, on 22 September 2011, by [regulation 30(2)](../2011/284-corrections-amendment-regulations-2011.md#DLM3952153) of the Corrections Amendment Regulations 2011 (SR 2011/284).
+
+</details>
 
 <a id="DLM317595"></a>
 
@@ -4808,7 +5260,13 @@ A person who is holding a disciplinary hearing must adjourn the disciplinary hea
 
 - (a) he or she is satisfied that the prisoner who is charged with the disciplinary offence has not had a proper opportunity to prepare his or her defence; or
 - (b) he or she is satisfied that a material witness is not available to give evidence at the disciplinary hearing; or
-- (c) the prisoner is charged with a disciplinary offence against [section 129](../../../act/public/2004/50-corrections-act-2004.md#DLM296504) or [section 130(1)](../../../act/public/2004/50-corrections-act-2004.md#DLM296505) of the Act and the prisoner wishes to obtain an independent analysis of a urine sample.
+- (c) the prisoner is charged with a disciplinary offence against [section 129](../../../act/public/2004/50-corrections-act-2004.md#DLM296504) or [section 130(1)](../../../act/public/2004/50-corrections-act-2004.md#DLM296505) of the Act and the prisoner wishes to obtain an independent analysis of a urine sample or hair samples.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 41(c): amended, on 22 September 2011, by [regulation 30(3)](../2011/284-corrections-amendment-regulations-2011.md#DLM3952153) of the Corrections Amendment Regulations 2011 (SR 2011/284).
+
+</details>
 
 <a id="DLM317828"></a>
 
@@ -4949,7 +5407,7 @@ A hearing adjudicator who makes a decision declining a prisoner's application fo
   |  |  |
   | --- | --- |
   | \*( ) | **Voluntary participant** |
-  | \*( ) | You are a voluntary participant in a programme, regime, or custodial arrangement, aimed at reducing drug and alcohol use to which [section 124(2)(c)](../../../act/public/2004/50-corrections-act-2004.md#DLM296097) of the Act applies. |
+  | \*( ) | You are a voluntary participant in a programme, regime, or custodial arrangement that has as one of its aims the reduction of drug and alcohol use to which [section 124(2)(c)](../../../act/public/2004/50-corrections-act-2004.md#DLM296097) of the Act applies. |
   | \*Tick if applicable. |  |
 
 - (2) The sample will be collected in the presence of 2 or more designated collection officers, or a combination of 1 or more designated collection officers and staff members who are medical officers or nurses.
@@ -4964,13 +5422,82 @@ A hearing adjudicator who makes a decision declining a prisoner's application fo
 - (11) The 2 samples will be sent to a laboratory where sample A will be tested.
 - (12) Sample A will first be subjected to a screening test. If the screening test shows a positive result the sample will be tested again using a different method to confirm the first result.
 - (13) You will be given a copy of the test result for sample A.
-- (14) You may be charged with an offence against discipline under [section 128](../../../act/public/2004/50-corrections-act-2004.md#DLM296503) or [section 129](../../../act/public/2004/50-corrections-act-2004.md#DLM296504) of the Act if your sample proves positive for drugs and/or alcohol unless it is found that you were authorised to use a drug or consume alcohol by a medical officer.
+- (14) You may be charged with an offence against discipline under [section 128](../../../act/public/2004/50-corrections-act-2004.md#DLM296503) or [section 129](../../../act/public/2004/50-corrections-act-2004.md#DLM296504) of the Act if your sample proves positive for drugs or alcohol unless it is found that you were authorised to use a drug or consume alcohol by a medical officer.
 - (15) Sample B will be retained by the laboratory in case you want to have an independent test done because you do not agree with the results of the test done on Sample A.
 - (16) You will have 48 hours after being advised of the results of the test done on sample A to elect to have sample B tested independently.
 - (17) You will have to pay in advance for sample B to be tested. You will only be reimbursed if the sample B test results do not uphold the sample A results.
+- (17A) You will have 14 days (after the close of the day on which the 48 hours expires) to arrange and pay for sample B to be tested independently.
 - (18) You will have 21 days (after the close of the day on which the 48 hours expires) to produce the result of the sample B tests.
 
 \_\_\_\_ <br> Prisoner to sign<br>  \_\_\_\_ <br> Date<br>  \_\_\_\_ <br> Prisoner copy<br>  \_\_\_\_ <br>CPO copy
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 form 1: amended, on 22 September 2011, by [regulation 31(1)](../2011/284-corrections-amendment-regulations-2011.md#DLM3952154) of the Corrections Amendment Regulations 2011 (SR 2011/284).
+- Schedule 8 form 1: amended, on 22 September 2011, by [regulation 31(2)](../2011/284-corrections-amendment-regulations-2011.md#DLM3952154) of the Corrections Amendment Regulations 2011 (SR 2011/284).
+- Schedule 8 form 1: amended, on 22 September 2011, by [regulation 31(3)](../2011/284-corrections-amendment-regulations-2011.md#DLM3952154) of the Corrections Amendment Regulations 2011 (SR 2011/284).
+
+</details>
+
+<a id="DLM4054904"></a>
+
+### Form 1A Information to prisoner supplying hair samples
+
+[r 143E](#DLM4054107)
+
+[Section 124](../../../act/public/2004/50-corrections-act-2004.md#DLM296097), Corrections Act 2004
+
+Name:
+
+PRN:
+
+Driver licence No:
+
+- (1) Hair samples are required to be taken from you under [section 124](../../../act/public/2004/50-corrections-act-2004.md#DLM296097) of the Act because—
+
+  |  |
+  | --- |
+  | - (\*(a) you were required under [section 124](../../../act/public/2004/50-corrections-act-2004.md#DLM296097) of the Act to provide a urine sample and failed to provide the sample because of a reasonable excuse; or<br>- (\*(b) you were required under [section 124](../../../act/public/2004/50-corrections-act-2004.md#DLM296097) of the Act to provide a urine sample, and the prison manager believes, on reasonable grounds, that the sample you provided is dilute, tainted, or otherwise contaminated; or<br>- (\*(c) you were required under [section 124](../../../act/public/2004/50-corrections-act-2004.md#DLM296097) of the Act to provide a urine sample and the prison manager believes, on reasonable grounds, that you have committed an offence against [section 129(b)](../../../act/public/2004/50-corrections-act-2004.md#DLM296504) of the Act by—<br>- refusing to provide the sample; or<br>- failing, without reasonable excuse, to provide the sample; or<br>- (\*(d) the prison manager believes, on reasonable grounds, that you have committed an offence against [section 129(c)](../../../act/public/2004/50-corrections-act-2004.md#DLM296504) of the Act by tampering with a urine sample required to be provided (whether by you or any other prisoner) under [section 124](../../../act/public/2004/50-corrections-act-2004.md#DLM296097) of the Act. |
+  |  |
+  |  |
+  |  |
+  |  |
+
+  |  |
+  | --- |
+  | \*Tick if applicable. |
+
+- (2) The samples will be taken by a designated collection officer in the presence of a designated collection officer or staff member.
+- (3) Two samples of hair will be taken from you, each around 7 mm thick and about the width of an HB pencil and at least 20 mm long.
+- (4) Both hair samples will be cut from your head where possible and as close to the scalp as possible.
+- (5) If sufficient hair samples cannot be taken from your head, both samples will be taken from another part of your body in accordance with the procedure set out in the regulations.
+- (6) You may also be required to submit to a search for the purpose of detecting any agent or substance that might be used to tamper with a sample (for example by adulteration or substitution of the sample).
+- (7) Any attempt to adulterate a sample or substitute another sample could result in a charge under [section 128](../../../act/public/2004/50-corrections-act-2004.md#DLM296503) or [129](../../../act/public/2004/50-corrections-act-2004.md#DLM296504) of the Act (disciplinary offence).
+- (8) Failing to allow an adequate sample to be taken from you could result in a charge under [section 128](../../../act/public/2004/50-corrections-act-2004.md#DLM296503) or [129](../../../act/public/2004/50-corrections-act-2004.md#DLM296504) of the Act of refusing or failing to submit to a test (disciplinary offence).
+- (9) The penalties for tampering with a sample or for failing or refusing to submit to a test are the same as the penalties for a positive test.
+- (10) The prisoner hair sample form ([form 2A](#DLM4054921)) will be completed in your presence. You will be asked to sign that form, and you will be given a copy.
+- (11) The 2 samples will be sent to a laboratory where sample A will be tested.
+- (12) You will be given a copy of the test result for sample A.
+- (13) You may be charged with an offence against discipline under [section 128](../../../act/public/2004/50-corrections-act-2004.md#DLM296503) or [129](../../../act/public/2004/50-corrections-act-2004.md#DLM296504) of the Act if your sample proves positive for drugs or alcohol unless it is found that you were authorised to use a drug or consume alcohol by a medical officer.
+- (14) Sample B will be retained by the laboratory in case you want to have an independent test done because you do not agree with the results of the test done on sample A.
+- (15) You will have 48 hours after being advised of the results of the test done on sample A to elect to have sample B tested independently.
+- (16) You will have to pay in advance for sample B to be tested. You will only be reimbursed if the sample B test results do not uphold the sample A results.
+- (17) You will have 14 days after the close of the day on which the 48 hours expires to pay for and dispatch sample B.
+- (18) You will have 21 days (after the close of the day on which the 48 hours expires) to produce the result of the sample B tests.
+
+Signature of prisoner:
+
+Date:
+
+Prisoner copy:
+
+CPO copy:
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 form 1A: inserted, on 22 September 2011, by [regulation 33](../2011/284-corrections-amendment-regulations-2011.md#DLM3951753) of the Corrections Amendment Regulations 2011 (SR 2011/284).
+
+</details>
 
 <a id="DLM317848"></a>
 
@@ -5001,7 +5528,7 @@ A hearing adjudicator who makes a decision declining a prisoner's application fo
 
 |  |  |
 | --- | --- |
-| **Acknowledgment by prisoner:** | I hereby acknowledge that the urine samples accompanying this form are my own |
+| **Acknowledgment by prisoner:** | I acknowledge that the urine samples accompanying this form are my own |
 | **Prisoner signature:**  \_\_\_\_ |  |
 
 |  |  |
@@ -5044,15 +5571,130 @@ A hearing adjudicator who makes a decision declining a prisoner's application fo
 | Upon prisoner's request, sample dispatched to  \_\_\_\_  \[*name of laboratory*\] for independent analysis |
 | Sample destroyed (after 6 months) by  \_\_\_\_  \[*name*\] on  \_\_\_\_  \[*date*\] |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 8 form 2: amended, on 22 September 2011, by [regulation 32](../2011/284-corrections-amendment-regulations-2011.md#DLM3952155) of the Corrections Amendment Regulations 2011 (SR 2011/284).
+
+</details>
+
+<a id="DLM4054921"></a>
+
+### Form 2A
+
+[r 143I](#DLM4054111)
+
+###### Prisoner hair sample form (Part A)
+
+Prisoner PRN No:
+
+Prison ID:
+
+Specimen identification No: \[*number allocated by laboratory to sample envelopes*\]
+
+###### Name of person taking hair samples
+
+Name:
+
+Signature:
+
+Designation:
+
+###### Name of person supervising taking of samples
+
+Name:
+
+Signature:
+
+Designation:
+
+###### Hair samples
+
+Date provided by prisoner:
+
+Time:
+
+Reason to test:
+
+###### Acknowledgement by prisoner
+
+I acknowledge that the hair samples accompanying this form are my own.
+
+Signature of prisoner:
+
+###### Specimen bag packed and checked by:
+
+Name:
+
+Signature:
+
+###### To laboratory: test requested
+
+Core drug screen: \[*name*\]
+
+Other: \[*specify*\]
+
+###### Specimen receipt at laboratory (Part B)
+
+**Laboratory reference No**:
+
+Specimen bag received/seal broken and contents checked by: \[*name*\]
+
+Date:
+
+Signature:
+
+###### Reject sample if any of the following apply:
+
+|  |  |
+| --- | --- |
+| \*( ) | Sample ID on form and envelopes do not match |
+| \*( ) | Sample unlabelled |
+| \*( ) | Signature of supervisor omitted from sample envelope, security labels, or this form |
+| \*( ) | Sample envelope security label broken or shows evidence of tampering |
+| \*( ) | Sample shows obvious adulteration |
+| \*( ) | Sample amount is insufficient |
+
+\**Tick if applicable*.
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **Reason sample handled** | **Released by:**<br>**signature—print name** | **Received by:** <br>**signature—print name** | **Date** |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+
+###### Sample A
+
+Analysis is completed by \[*name, date*\]
+
+Result forwarded to prison by \[*name, date*\]
+
+Residue of sample destroyed by \[*name, date*\]
+
+###### Sample B (to be completed for positive results)
+
+Sample stored on \[*date*\]
+
+Upon prisoner's request, sample dispatched to \[*name of laboratory*\] for independent analysis
+
+Residue of sample destroyed (after 6 months) by \[*name*\], \[*date*\]
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 form 2A: inserted, on 22 September 2011, by [regulation 34](../2011/284-corrections-amendment-regulations-2011.md#DLM3951755) of the Corrections Amendment Regulations 2011 (SR 2011/284).
+
+</details>
+
 <a id="DLM317851"></a>
 
 ### 3 Courier collection form
 
-[r 140](#DLM317009)
+[rr 140](#DLM317009), [143J(2)](#DLM4054112)
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Officer removing samples from fridge and placing in courier bag <br>(1) | Date removed from fridge <br>(2) | Time <br>(3) | Collection kit numbers <br>(4) | Time courier bag locked <br>(5) | Officer locking courier bag if different from (1)<br>(6) | Date courier bag collected <br>(7) | Time <br>(8) | Courier name print <br>(9) | Courier name sign <br>(10) |
+| Officer removing samples from secure storage and placing in courier bag <br>(1) | Date removed from secure storage <br>(2) | Time <br>(3) | Collection kit or specimen bag numbers <br>(4) | Time courier bag locked <br>(5) | Officer locking courier bag if different from (1)<br>(6) | Date courier bag collected <br>(7) | Time <br>(8) | Courier name print <br>(9) | Courier name sign <br>(10) |
 |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |  |  |
@@ -5064,8 +5706,14 @@ A hearing adjudicator who makes a decision declining a prisoner's application fo
 |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 form 3 heading: amended, on 22 September 2011, by [regulation 35(1)](../2011/284-corrections-amendment-regulations-2011.md#DLM3952156) of the Corrections Amendment Regulations 2011 (SR 2011/284).
+- Schedule 8 form 3: amended, on 22 September 2011, by [regulation 35(2)](../2011/284-corrections-amendment-regulations-2011.md#DLM3952156) of the Corrections Amendment Regulations 2011 (SR 2011/284).
+- Schedule 8 form 3: amended, on 22 September 2011, by [regulation 35(3)](../2011/284-corrections-amendment-regulations-2011.md#DLM3952156) of the Corrections Amendment Regulations 2011 (SR 2011/284).
+
+</details>
 
 Diane Morcom,<br>Clerk of the Executive Council.
 
@@ -5077,7 +5725,7 @@ Date of notification in *Gazette*: 10 March 2005.
 
 ### 1 General
 
-This is a reprint of the Corrections Regulations 2005. The reprint incorporates all the amendments to the regulations as at 19 September 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Corrections Regulations 2005. The reprint incorporates all the amendments to the regulations as at 22 September 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -5117,6 +5765,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Corrections Amendment Regulations 2011](../2011/284-corrections-amendment-regulations-2011.md#DLM3952100) (SR 2011/284)
 
 Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59): [section 8(2)](../../../act/public/2009/59-corrections-contract-management-of-prisons-amendment-act-2009.md#DLM1888329)
 
