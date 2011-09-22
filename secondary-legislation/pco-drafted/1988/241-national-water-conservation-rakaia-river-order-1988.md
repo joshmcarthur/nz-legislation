@@ -10,9 +10,9 @@ gazetted: "1988-10-13"
 
 # National Water Conservation (Rakaia River) Order 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1988/241-national-water-conservation-rakaia-river-order-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1988/241-national-water-conservation-rakaia-river-order-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1988/241-national-water-conservation-rakaia-river-order-1988.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1988/241/en/1988-10-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1988/241-national-water-conservation-rakaia-river-order-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1988/241-national-water-conservation-rakaia-river-order-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1988/241-national-water-conservation-rakaia-river-order-1988.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1988/241/en/2011-09-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 October 1988
+**Version as at:** 22 September 2011
 
 Ronald Davison, Administrator of the Government
 
@@ -180,7 +180,14 @@ and the new water right or renewed water right is made subject to similar terms 
 - (a) research into, and enhancement of, fisheries and wildlife habitats:
 - (b) the maintenance or protection of roads, bridges, pylons, and other necessary public utilities:
 - (c) soil conservation and related matters undertaken pursuant to the [Soil Conservation and Rivers Control Act 1941](../../../act/public/1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM230364):
-- (d) the diversion, taking, and discharging of water from and to the Rakaia River to enable the Ellesmere County Council to continue to provide for its rural water supply in accordance with, and on the same terms and conditions as, the water rights granted to it and in force on the date of commencement of this order.
+- (d) the diversion, taking, and discharging of water from and to the Rakaia River to enable the Ellesmere County Council to continue to provide for its rural water supply in accordance with, and on the same terms and conditions as, the water rights granted to it and in force on the date of commencement of this order:
+- (e) [clause 7](#DLM126957) shall not apply to any take of water up to 680 litres per second from the Rakaia River at map reference NZTopo50 BX22: 228 547 that is granted to the Ashburton District Council to provide for the continuation of its domestic and stock water supply.
+
+<details><summary>Amendment history</summary>
+
+- Clause 9(4)(e): added, on 22 September 2011, by clause 4 of the National Water Conservation (Rakaia River) Amendment Order 2011 (*Gazette* 2011, p 3823).
+
+</details>
 
 <a id="DLM126960"></a>
 
@@ -190,19 +197,6 @@ Nothing in this order shall be construed as limiting the effect of the second pr
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-<a id="DLM3812018"></a>
-
-## Explanatory note
-
-*This note is not part of the order, but is intended to indicate its general effect.*
-
-This order declares that the Rakaia River and its tributaries include and provide for—
-
-- (a) an outstanding natural characteristic in the form of a braided river:
-- (b) outstanding wildlife habitat above and below the Rakaia River Gorge, outstanding fisheries, and outstanding recreational, angling, and jet boating features.
-
-The order also includes various provisions to preserve and protect the Rakaia River and its tributaries.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 13 October 1988.
@@ -211,7 +205,7 @@ Date of notification in *Gazette*: 13 October 1988.
 
 ### 1 General
 
-This is a reprint of the National Water Conservation (Rakaia River) Order 1988. The reprint incorporates all the amendments to the order as at 14 October 1988, as specified in the list of amendments at the end of these notes.
+This is a reprint of the National Water Conservation (Rakaia River) Order 1988. The reprint incorporates all the amendments to the order as at 22 September 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -251,3 +245,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+National Water Conservation (Rakaia River) Amendment Order 2011 (*Gazette* 2011, p 3823)
