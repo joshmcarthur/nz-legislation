@@ -10,15 +10,21 @@ gazetted: "2007-01-25"
 
 # Pupu Springs Scenic Reserve Bylaws 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/10-pupu-springs-scenic-reserve-bylaws-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/10-pupu-springs-scenic-reserve-bylaws-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/10-pupu-springs-scenic-reserve-bylaws-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/10/en/2008-03-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/10-pupu-springs-scenic-reserve-bylaws-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/10-pupu-springs-scenic-reserve-bylaws-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/10-pupu-springs-scenic-reserve-bylaws-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/10/en/2011-09-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 March 2008
+**Version as at:** 22 September 2011
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-The Pupu Springs Scenic Reserve Bylaws 2007 are administered by the Department of Conservation.
+These bylaws are administered by the Department of Conservation.
+
+<details><summary>Amendment history</summary>
+
+- Pupu Springs Scenic Reserve Bylaws 2007: revoked, on 22 September 2011, by [bylaw 22](../2011/296-te-waikoropupu-springs-scenic-reserve-bylaws-2011.md#DLM3675355) of the Te Waikoropupū Springs Scenic Reserve Bylaws 2011 (SR 2011/296).
+
+</details>
 
 Pursuant to [section 106(3)](../../../act/public/1977/66-reserves-act-1977.md#DLM445028) of the Reserves Act 1977, the Minister of Conservation makes the following bylaws.
 
@@ -118,9 +124,9 @@ Date of notification in *Gazette*: 25 January 2007.
 
 ### 1 General
 
-This is a reprint of the Pupu Springs Scenic Reserve Bylaws 2007. The reprint incorporates all the amendments to the Pupu Springs Scenic Reserve Bylaws 2007 as at 17 March 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Pupu Springs Scenic Reserve Bylaws 2007. The reprint incorporates all the amendments to the bylaws as at 22 September 2011, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -130,7 +136,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations in Force, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -158,3 +164,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Te Waikoropupū Springs Scenic Reserve Bylaws 2011 (SR 2011/296): [bylaw 22](../2011/296-te-waikoropupu-springs-scenic-reserve-bylaws-2011.md#DLM3675355)
