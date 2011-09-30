@@ -10,7 +10,15 @@ gazetted: "2010-10-14"
 
 # Lake Taupo Navigation Safety Bylaw 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/363-lake-taupo-navigation-safety-bylaw-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/363-lake-taupo-navigation-safety-bylaw-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/363-lake-taupo-navigation-safety-bylaw-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/363/en/2010-10-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/363-lake-taupo-navigation-safety-bylaw-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/363-lake-taupo-navigation-safety-bylaw-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/363-lake-taupo-navigation-safety-bylaw-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/363/en/2011-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 30 September 2011
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This bylaw is administered by the Department of Internal Affairs.
 
 Pursuant to [sections 650I(2)(c)](../../../act/public/1974/66-local-government-act-1974.md#DLM423547) and [684B](../../../act/public/1974/66-local-government-act-1974.md#DLM423833) of the Local Government Act 1974, the Associate Minister of Local Government makes the following bylaw.
 
@@ -53,28 +61,65 @@ In this bylaw, unless the context otherwise requires,—
 
 **Act** means the [Local Government Act 1974](../../../act/public/1974/66-local-government-act-1974.md#DLM415531)
 
-**Director** means the Director of Maritime New Zealand appointed under [section 439](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM338836) of the Maritime Transport Act 1994
+**anchor** means to secure a vessel to the bed of a waterway by means of an anchor, a cable, or other device that is removed with the vessel when the vessel leaves the site or anchorage
 
-**Harbourmaster** means the person appointed as Harbourmaster under [section 650B](../../../act/public/1974/66-local-government-act-1974.md#DLM423531) or [650I(3)](../../../act/public/1974/66-local-government-act-1974.md#DLM423547) of the Act; and includes any deputy Harbourmaster
+**Director** means the person who is for the time being the Director of Maritime New Zealand under [section 439](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM338836) of the Maritime Transport Act 1994
+
+**enforcement officer** means a person who is appointed as an enforcement officer under [section 650B(1)](../../../act/public/1974/66-local-government-act-1974.md#DLM423531) of the Act
+
+**Harbourmaster** means the person who is appointed by the Secretary for Local Government under [section 650B](../../../act/public/1974/66-local-government-act-1974.md#DLM423531) or [650I(3)](../../../act/public/1974/66-local-government-act-1974.md#DLM423547) of the Act to exercise authority under this bylaw and all relevant associated legislation, and includes any deputy of that person
+
+**honorary enforcement officer** means a person who is appointed as an honorary enforcement officer under [section 650B(1)](../../../act/public/1974/66-local-government-act-1974.md#DLM423531) of the Act
 
 **infringement offence** means a breach of a navigation bylaw that is specified in regulations made under section [699A](../../../act/public/1974/66-local-government-act-1974.md#DLM424275) of the Act
 
 **Lake** means all the waters of Lake Taupo, the navigable rivers and streams flowing into that lake, the tailrace from the Tokaanu power station, and the waters of the Waikato River between Lake Taupo and the Huka Falls
 
-**personal flotation device** means any serviceable buoyancy aid that is designed to be worn on the body and that is certified by a recognised authority as meeting—
+**mooring** means any weight or article placed in or on the foreshore or the bed of a waterway for the purpose of securing a vessel, raft, aircraft, or floating structure, and—
 
-- (a) type 401, 402, 403, 404, 405 or 408 in NZ standard 5823:1989, or NZ Standard 5823:2001, or type 401, 402, 403, 404, 405, or 406 in NZ Standard 5823:2005; or
-- (b) a national or an international standard that the Director is satisfied substantially complies with type 401, 402, 403, 404, 405, or 408 in NZ Standard 5823:1989 or NZ Standard 5823:2001, or type 401, 402, 403, 404, 405, or 406 in NZ Standard 5823:2005
+- (a) includes any chain, wire, rope, buoy, or other device attached or connected to the weight; but
+- (b) excludes an anchor that is removed with the vessel, raft, aircraft, or floating structure when it leaves the site or anchorage
 
-**personal watercraft** means a power-driven vessel that has a fully enclosed hull, does not take on water when capsized, and is operated by a person sitting, kneeling, or standing astride it
+**mooring site** means the area designated by the Harbourmaster for use by a mooring permit holder, and includes the swing area around the mooring
+
+**NZS** means New Zealand Standard
+
+**personal flotation device** or **PFD** means any serviceable buoyancy aid that is designed to be worn on the body and that is certified by a recognised authority as meeting—
+
+- (a) type 401, 402, 403, 404, 405, or 406 in NZS 5823:2001, NZS 5823:2005, or any subsequent New Zealand Standard; or
+- (b) a national or international standard that the Director is satisfied substantially complies with types 401, 402, 403, 404, 405, or 406 in NZS 5823:1989, NZS 5823:2001, NZS 5823:2005, or any subsequent New Zealand Standard
+
+**personal watercraft** means a power-driven vessel that—
+
+- (a) has a fully enclosed hull; and
+- (b) does not take on water if capsized; and
+- (c) is designed to be operated by a person standing, sitting astride, or kneeling on it, but not seated within it
 
 **public mooring** means an orange mooring buoy marked with “Public Mooring” set out for the use of visitors to the Lake
 
-**reserved area** means an area of water marked out with black and white buoys and reserved for swimming mentioned in [Part 4](#DLM3281864) and [Schedule 3](#DLM3281895)
+**ramp**, in relation to the Lake, means a structure that—
 
-**restricted anchorage** means an area where vessels should not be anchored referred to in clause 2.6
+- (a) is used to—
+  - (i) launch a vessel onto the Lake; or
+  - (ii) remove a vessel from the Lake; and
+- (b) is owned by the Crown or administered by the Secretary for Local Government
+
+**ramp permit** means a permit to use a ramp issued under the [Lake Taupo (Crown Facilities, Permits and Fees) Regulations 2004](../2004/140-lake-taupo-crown-facilities-permits-and-fees-regulations-2004.md#DLM259090)
+
+**reserved area** means an area of water specified in [Schedule 3](#DLM3281895) as reserved for—
+
+- (a) a specified navigation safety purpose approved by the Harbourmaster in accordance with [clause 4.2](#DLM3281866):
+- (b) a specified area approved by the Harbourmaster in accordance with [clause 4.2](#DLM3281866)
+
+**restricted anchorage** means an area where vessels should not be anchored referred to in [clause 2.6](#DLM3281843)
+
+**seaplane** means a flying boat or any other aircraft designed to manoeuvre or operate as a vessel when it is on the surface of water
 
 **speed** means speed through the water
+
+**sunrise** has the same meaning as in the latest edition of the *New Zealand Nautical Almanac*
+
+**sunset** has the same meaning as in the latest edition of *New Zealand Nautical Almanac*
 
 **vessel**—
 
@@ -85,6 +130,27 @@ In this bylaw, unless the context otherwise requires,—
 |  |
 | --- |
 | Note: Ownership of the Lake lies with Tuwharetoa Maori Trust Board, while responsibility for administration of the bylaw is devolved upon the Department of Internal Affairs (Te Tari Taiwhenua). |
+
+<details><summary>Amendment history</summary>
+
+- Clause 1.3 **anchor**: inserted, on 30 September 2011, by [clause 4(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/298-lake-taupo-navigation-safety-amendment-bylaw-2011.md) of the Lake Taupo Navigation Safety Amendment Bylaw 2011 (SR 2011/298).
+- Clause 1.3 **Director**: substituted, on 30 September 2011, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/298-lake-taupo-navigation-safety-amendment-bylaw-2011.md) of the Lake Taupo Navigation Safety Amendment Bylaw 2011 (SR 2011/298).
+- Clause 1.3 **enforcement officer**: inserted, on 30 September 2011, by [clause 4(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/298-lake-taupo-navigation-safety-amendment-bylaw-2011.md) of the Lake Taupo Navigation Safety Amendment Bylaw 2011 (SR 2011/298).
+- Clause 1.3 **Harbourmaster**: substituted, on 30 September 2011, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/298-lake-taupo-navigation-safety-amendment-bylaw-2011.md) of the Lake Taupo Navigation Safety Amendment Bylaw 2011 (SR 2011/298).
+- Clause 1.3 **honorary enforcement officer**: inserted, on 30 September 2011, by [clause 4(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/298-lake-taupo-navigation-safety-amendment-bylaw-2011.md) of the Lake Taupo Navigation Safety Amendment Bylaw 2011 (SR 2011/298).
+- Clause 1.3 **mooring**: inserted, on 30 September 2011, by [clause 4(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/298-lake-taupo-navigation-safety-amendment-bylaw-2011.md) of the Lake Taupo Navigation Safety Amendment Bylaw 2011 (SR 2011/298).
+- Clause 1.3 **mooring site**: inserted, on 30 September 2011, by [clause 4(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/298-lake-taupo-navigation-safety-amendment-bylaw-2011.md) of the Lake Taupo Navigation Safety Amendment Bylaw 2011 (SR 2011/298).
+- Clause 1.3 **NZS**: inserted, on 30 September 2011, by [clause 4(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/298-lake-taupo-navigation-safety-amendment-bylaw-2011.md) of the Lake Taupo Navigation Safety Amendment Bylaw 2011 (SR 2011/298).
+- Clause 1.3 **personal flotation device** or **PFD**: substituted, on 30 September 2011, by [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/298-lake-taupo-navigation-safety-amendment-bylaw-2011.md) of the Lake Taupo Navigation Safety Amendment Bylaw 2011 (SR 2011/298).
+- Clause 1.3 **personal watercraft**: substituted, on 30 September 2011, by [clause 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/298-lake-taupo-navigation-safety-amendment-bylaw-2011.md) of the Lake Taupo Navigation Safety Amendment Bylaw 2011 (SR 2011/298).
+- Clause 1.3 **ramp**: inserted, on 30 September 2011, by [clause 4(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/298-lake-taupo-navigation-safety-amendment-bylaw-2011.md) of the Lake Taupo Navigation Safety Amendment Bylaw 2011 (SR 2011/298).
+- Clause 1.3 **ramp permit**: inserted, on 30 September 2011, by [clause 4(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/298-lake-taupo-navigation-safety-amendment-bylaw-2011.md) of the Lake Taupo Navigation Safety Amendment Bylaw 2011 (SR 2011/298).
+- Clause 1.3 **reserved area**: substituted, on 30 September 2011, by [clause 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/298-lake-taupo-navigation-safety-amendment-bylaw-2011.md) of the Lake Taupo Navigation Safety Amendment Bylaw 2011 (SR 2011/298).
+- Clause 1.3 **seaplane**: inserted, on 30 September 2011, by [clause 4(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/298-lake-taupo-navigation-safety-amendment-bylaw-2011.md) of the Lake Taupo Navigation Safety Amendment Bylaw 2011 (SR 2011/298).
+- Clause 1.3 **sunrise**: inserted, on 30 September 2011, by [clause 4(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/298-lake-taupo-navigation-safety-amendment-bylaw-2011.md) of the Lake Taupo Navigation Safety Amendment Bylaw 2011 (SR 2011/298).
+- Clause 1.3 **sunset**: inserted, on 30 September 2011, by [clause 4(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/298-lake-taupo-navigation-safety-amendment-bylaw-2011.md) of the Lake Taupo Navigation Safety Amendment Bylaw 2011 (SR 2011/298).
+
+</details>
 
 <a id="DLM3281837"></a>
 
@@ -112,7 +178,7 @@ Every person must observe the provisions relating to him or her set out in [Sche
 
 <a id="DLM3281841"></a>
 
-#### 2.4 Moorings
+#### 2.4 Moorings and ramps
 
 (2.4.1) No person may place or maintain a mooring in the Lake unless a current mooring permit has been obtained from the Harbourmaster.
 
@@ -123,6 +189,24 @@ Every person must observe the provisions relating to him or her set out in [Sche
 (2.4.4) No person may leave unattended overnight a vessel secured to a public mooring.
 
 (2.4.5) Mooring fees are listed in [Schedule 1](#DLM3281875).
+
+(2.4.6) No person may part with, assign to another person, or allow another person to use, a mooring site for which the person has been granted a mooring permit, except in the manner specified in writing by the Harbourmaster.
+
+(2.4.7) The Harbourmaster or the Secretary for Local Government may—
+
+- (a) issue any of the ramp permits set out in [Schedule 1](../2004/140-lake-taupo-crown-facilities-permits-and-fees-regulations-2004.md#DLM259537) of the Lake Taupo (Crown Facilities, Permits and Fees) Regulations 2004; and
+- (b) authorise any person to issue any of the ramp permits set out in [Schedule 1](../2004/140-lake-taupo-crown-facilities-permits-and-fees-regulations-2004.md#DLM259537) of the Lake Taupo (Crown Facilities, Permits and Fees) Regulations 2004.
+
+(2.4.8) A person may not use a ramp to launch a vessel onto the Lake or to remove a vessel from the Lake unless the person has a valid ramp permit for the vessel that is immediately available for inspection.
+
+<details><summary>Amendment history</summary>
+
+- Clause 2.4 heading: amended, on 30 September 2011, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/298-lake-taupo-navigation-safety-amendment-bylaw-2011.md) of the Lake Taupo Navigation Safety Amendment Bylaw 2011 (SR 2011/298).
+- Clause 2.4.6: added, on 30 September 2011, by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/298-lake-taupo-navigation-safety-amendment-bylaw-2011.md) of the Lake Taupo Navigation Safety Amendment Bylaw 2011 (SR 2011/298).
+- Clause 2.4.7: added, on 30 September 2011, by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/298-lake-taupo-navigation-safety-amendment-bylaw-2011.md) of the Lake Taupo Navigation Safety Amendment Bylaw 2011 (SR 2011/298).
+- Clause 2.4.8: added, on 30 September 2011, by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/298-lake-taupo-navigation-safety-amendment-bylaw-2011.md) of the Lake Taupo Navigation Safety Amendment Bylaw 2011 (SR 2011/298).
+
+</details>
 
 <a id="DLM3281842"></a>
 
@@ -189,9 +273,41 @@ Except where berthing or unberthing, no person may operate the propulsion system
 
 <a id="DLM3281853"></a>
 
-#### 2.10 Notification of accidents
+#### 2.10 Notification of accidents and incidents
 
-The owner or person in charge of any vessel involved in an accident must, as soon as practicable, report the accident to the Harbourmaster and, within 48 hours, complete the details on the form provided by the Harbourmaster and the Director for that purpose.
+(2.10.1) The owner or person in charge of any vessel involved in an accident or incident must, as soon as practicable,—
+
+- (a) verbally report the accident or incident to—
+  - (i) the Harbourmaster; and
+  - (ii) Maritime New Zealand's Rescue Coordination Centre New Zealand on free phone 0508 222 433; and
+- (b) complete—
+  - (i) the online maritime accident or incident form found at www.maritimenz.govt.nz; or
+  - (ii) the maritime accident or incident form provided by the Harbourmaster or the Director.
+
+(2.10.2) The skipper of a vessel must, as soon as practicable, make a report under, and in accordance with, clause 2.10.1 if the vessel—
+
+- (a) has been involved in a collision with any vessel, navigational aid, or structure, or has been sunk or grounded or become stranded in any waterway; or
+- (b) is in a condition, by reason of any accident, fire, defect, or otherwise, that affects its safe navigation or gives rise to danger to other vessels or property; or
+- (c) gives rise to an obstruction in any manner; or
+- (d) causes any damage to any navigational aid or structure or to anything on the structure.
+
+(2.10.3) A report made under clause 2.10.1 must include—
+
+- (a) a full description of any injury to persons and the names and addresses of any injured persons; and
+- (b) a full description of any damage to vessels or structures; and
+- (c) the full names and addresses of all persons in charge of the vessel.
+
+(2.10.4) If an accident or incident described in clause 2.10.1 or 2.10.2 involves damage to a vessel that affects or is likely to affect its seaworthiness, the vessel's skipper may not move the vessel except—
+
+- (a) to clear the main navigational channel; or
+- (b) to moor or anchor in safety; or
+- (c) in accordance with the directions of the Harbourmaster or an enforcement officer or the Police.
+
+<details><summary>Amendment history</summary>
+
+- Clause 2.10: substituted, on 30 September 2011, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/298-lake-taupo-navigation-safety-amendment-bylaw-2011.md) of the Lake Taupo Navigation Safety Amendment Bylaw 2011 (SR 2011/298).
+
+</details>
 
 <a id="DLM3281854"></a>
 
@@ -234,6 +350,71 @@ No person may dive from a vessel unless a diver’s flag—“Flag A” of the I
 #### 2.14 Wake
 
 Every person who navigates a vessel must ensure that the vessel's wake does not cause danger or risk of damage to other vessels or structures.
+
+<a id="DLM4061668"></a>
+
+#### 2.15 Registration of personal watercraft
+
+(2.15.1) Every personal watercraft used in or on the waters of the Lake must be registered with—
+
+- (a) the Harbourmaster; or
+- (b) a regional council that also registers personal watercraft.
+
+(2.15.2) The registration must be completed to the satisfaction of the Harbourmaster and include—
+
+- (a) at least the name and address of the owner; and
+- (b) the identification details of the personal watercraft.
+
+(2.15.3) If the ownership of a personal watercraft registered with the Harbourmaster changes, the new owner may not use the personal watercraft or allow it to be used on the Lake until notice of the change of ownership is given to the Harbourmaster or any agent authorised to accept changes of ownership on behalf of the Harbourmaster.
+
+<details><summary>Amendment history</summary>
+
+- Clause 2.15: inserted, on 30 September 2011, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/298-lake-taupo-navigation-safety-amendment-bylaw-2011.md) of the Lake Taupo Navigation Safety Amendment Bylaw 2011 (SR 2011/298).
+
+</details>
+
+<a id="DLM4061669"></a>
+
+#### 2.16 Vessels to be identified
+
+(2.16.1) The skipper and the owner of a vessel must ensure that the vessel is marked with its name or similar identifying marks (for example, radio call sign, coast guard membership number, or the vessel's trailer registration; non-standard identification, for example, symbols, or the vessel's brand, model, and make is unacceptable),—
+
+- (a) which must be displayed on both sides of the vessel above the water line; and
+- (b) which must be clearly legible; and
+- (c) whose characters must be at least 90 mm in height.
+
+(2.16.2) Clause 2.16.1 does not apply to a non-mechanically powered vessel that is less than 6 metres in length.
+
+(2.16.3) Clause 2.16.1 does not apply to a mechanically powered vessel that is less than 4 metres in length and cannot exceed 10 knots.
+
+(2.16.4) Any vessel that is less than 6 metres in length must be marked with emergency contact details or the owner’s name or contact details somewhere on or in the vessel that is clearly visible.
+
+|  |
+| --- |
+| Note: It is recommended that emergency contact details also be located on vessel trailers. This would assist the Harbourmaster, enforcement officers, honorary enforcement officers, and other persons to ascertain whether a trailer at a particular location is intended to be there at night or overnight, in case the vessel and skipper have come into difficulty and require assistance and cannot seek assistance. This will assist search and rescue personnel. |
+
+<details><summary>Amendment history</summary>
+
+- Clause 2.16: inserted, on 30 September 2011, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/298-lake-taupo-navigation-safety-amendment-bylaw-2011.md) of the Lake Taupo Navigation Safety Amendment Bylaw 2011 (SR 2011/298).
+
+</details>
+
+<a id="DLM4061671"></a>
+
+#### 2.17 Authority to issue infringement notices
+
+(2.17.1) Harbourmasters, Deputy Harbourmasters, enforcement officers, and honorary enforcement officers have the authority to issue an infringement notice for offences specified in [clause 7.1](#DLM3281873).
+
+(2.17.2) An infringement notice may be served—
+
+- (a) by delivering it, or a copy of it, personally to the person alleged to have committed the infringement offence; or
+- (b) by sending it, or a copy of it, by post, addressed to the person at his or her last known place of residence or business or postal address.
+
+<details><summary>Amendment history</summary>
+
+- Clause 2.17: inserted, on 30 September 2011, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/298-lake-taupo-navigation-safety-amendment-bylaw-2011.md) of the Lake Taupo Navigation Safety Amendment Bylaw 2011 (SR 2011/298).
+
+</details>
 
 <a id="DLM3281858"></a>
 
@@ -340,7 +521,13 @@ No person may jump, dive, swim, or undertake other related activities, from or w
 
 |  |
 | --- |
-| Note: Any profit-making or commercial event on the Lake must have a licence from Tuwharetoa Maori Trust Board. Contact: Topia Rameka, Taupo Waters Trust, Town Centre, PO Box 87, Turangi 3353. |
+| Note: Any profit-making or commercial event on the Lake must have a licence from Tuwharetoa Maori Trust Board. Contact: Taupo Waters Trust, Town Centre, PO Box 87, Turangi 3353. |
+
+<details><summary>Amendment history</summary>
+
+- Clause 6.1 note: amended, on 30 September 2011, by [clause 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/298-lake-taupo-navigation-safety-amendment-bylaw-2011.md) of the Lake Taupo Navigation Safety Amendment Bylaw 2011 (SR 2011/298).
+
+</details>
 
 <a id="DLM3281872"></a>
 
@@ -350,7 +537,11 @@ No person may jump, dive, swim, or undertake other related activities, from or w
 
 #### 7.1 Offence
 
-(7.1.1) A breach of this bylaw is an offence and breaches of certain provisions of this bylaw specified in regulations made under the Act are infringement offences in respect of which infringement notices may be issued under regulations made under the Act. In accordance with regulations under the Act, infringement offences in respect of which infringement notices may be issued under the regulations and the penalties that will apply.
+(7.1.1) Every person commits an offence against this bylaw who—
+
+- (a) fails, refuses, or neglects to comply with a lawful direction of the Harbourmaster or Deputy Harbourmaster or a person acting under the Harbourmaster's or Deputy Harbourmaster's authority; or
+- (b) obstructs, impedes, or interferes with the doing of anything enjoined, or authorised to be done, under this bylaw; or
+- (c) carries out an act in contravention of, or fails to comply with, a provision of this bylaw.
 
 (7.1.2) For any other breach of the bylaw, or where an infringement notice is not issued, a prosecution may be brought and a fine of up to $500 imposed by the District Court.
 
@@ -359,6 +550,12 @@ No person may jump, dive, swim, or undertake other related activities, from or w
 (7.1.4) Where a clause imposes a requirement on both the person in charge and the owner of a vessel, then, if that clause is not complied with, the person in charge and the owner are deemed severally to have committed an offence. If the requirement is complied with by either the person in charge or the owner, then compliance by one is compliance by the other.
 
 (7.1.5) Compliance with this bylaw does not remove the need to comply with other legislation or the requirements of other authorities or agencies that have jurisdiction over the Lake.
+
+<details><summary>Amendment history</summary>
+
+- Clause 7.1.1: substituted, on 30 September 2011, by [clause 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/298-lake-taupo-navigation-safety-amendment-bylaw-2011.md) of the Lake Taupo Navigation Safety Amendment Bylaw 2011 (SR 2011/298).
+
+</details>
 
 <a id="DLM3281874"></a>
 
@@ -378,6 +575,13 @@ No person may jump, dive, swim, or undertake other related activities, from or w
 | --- | --- |
 | Application fee | $90.00 |
 | Annual fee | Either $136.00 or an amount calculated at a rate of $10.70 per metre of the length of the vessel to be moored at the site, on the basis of the overall length of the vessel, including all permanent extrusions, whichever is the greater. |
+| Registration fee for personal watercraft | $35.00 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1: amended, on 30 September 2011, by [clause 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/298-lake-taupo-navigation-safety-amendment-bylaw-2011.md) of the Lake Taupo Navigation Safety Amendment Bylaw 2011 (SR 2011/298).
+
+</details>
 
 <a id="DLM3281877"></a>
 
@@ -485,8 +689,8 @@ All that area of water at Kawakawa Bay, Lake Taupo, bounded on the sides by para
 
 All that area of Three Mile Bay extending 200 metres from the shore and enclosed by lines drawn from—
 
-- (a) latitude 38°43.335'S, longitude 176°04.203'E and bearing 133° to shore; and
-- (b) latitude 38°43.357'S, longitude 176°04.175'E and bearing 125° to shore.
+- (a) latitude 38°43.335′S, longitude 176°04.203′E and bearing 133° to shore; and
+- (b) latitude 38°43.357′S, longitude 176°04.175′E and bearing 125° to shore.
 
 <a id="DLM3281895"></a>
 
@@ -502,7 +706,19 @@ The following areas are reserved for swimming:
 
 - (a) the area situated south-west of the Lake Taupo Landing Reserve within lines running 120° (true) from the public jetty and 33° (true) from the outer flashing green channel marker; and
 - (b) the area adjacent to the car park on State Highway 1 between Pataka Street and Taharepa Road, bounded by parallel lines extending from either end of those roads to a distance of 150 metres from the lake margin at normal lake level in a direction of 220° (true); and
-- (c) the area starting 50 metres west of the groyne that forms the western side of the entrance to the Kinloch Marina, running to the west along the beach to a line marked by the flagpole in the Holyoake Memorial, bounded by parallel lines extending from either end of this area to a distance of 150 metres from the lake margin at normal lake level in a direction of 210° (true).
+- (c) the area starting 50 metres west of the groyne that forms the western side of the entrance to the Kinloch Marina, running to the west along the beach to a line marked by the flagpole in the Holyoake Memorial, bounded by parallel lines extending from either end of this area to a distance of 150 metres from the lake margin at normal lake level in a direction of 210° (true); and
+- (d) the area adjacent to the car park and reserve on State Highway 1 between Pataka Road and south-east to the Sea Scout building, bounded by parallel lines extending from either end of those points to a distance of approximately 150 metres from the lake margin at normal lake level in a direction of 220° (true); and
+- (e) the second bay south of Te Ti Point starting at the south end of the Secombe Park carpark, bounded by buoys extending from either end of this area to a distance approximately 100 metres from the lake margin at normal lake level; and
+- (f) the area starting 50 metres west of the jetty at the Kuratau boat ramp extending for 125 metres west, bounded by parallel lines extending from either end of this area to a distance of approximately 100 metres from the lake margin at normal lake level in a direction of 160° (true).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 paragraph (c): amended, on 30 September 2011, by [clause 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/298-lake-taupo-navigation-safety-amendment-bylaw-2011.md) of the Lake Taupo Navigation Safety Amendment Bylaw 2011 (SR 2011/298).
+- Schedule 3 paragraph (d): added, on 30 September 2011, by [clause 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/298-lake-taupo-navigation-safety-amendment-bylaw-2011.md) of the Lake Taupo Navigation Safety Amendment Bylaw 2011 (SR 2011/298).
+- Schedule 3 paragraph (e): added, on 30 September 2011, by [clause 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/298-lake-taupo-navigation-safety-amendment-bylaw-2011.md) of the Lake Taupo Navigation Safety Amendment Bylaw 2011 (SR 2011/298).
+- Schedule 3 paragraph (f): added, on 30 September 2011, by [clause 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/298-lake-taupo-navigation-safety-amendment-bylaw-2011.md) of the Lake Taupo Navigation Safety Amendment Bylaw 2011 (SR 2011/298).
+
+</details>
 
 <a id="DLM3281897"></a>
 
@@ -536,9 +752,16 @@ In this rule, buoyancy aid means—
 
 Rule 91.4(1) and (6) does not apply in respect of any sporting event, training activity, ceremonial event, or other organised recreational activity if the regional council with jurisdiction for the applicable region has granted an exemption in writing. A regional council may grant an exemption for a specified period if the regional council is satisfied that adequate safety precautions are made for rescuing any person participating in the event or activity.
 
-Despite rule 91.4(4), no person in charge of a recreational craft may use that craft in circumstances where tides, river flows, visibility, rough seas, adverse weather, emergencies, or other situations cause danger or a risk to the safety of the person on board, unless every person on board is wearing a properly secured personal flotation device of an appropriate size for that person.
+Every person on board a vessel—
 
-No person in charge of a vessel may use it to tow any person and no person may cause himself or herself to be towed by any vessel, unless the person being towed wears a properly secured personal flotation device of an appropriate size for that person.
+- (a) that is less than 6 metres in length must wear a properly secured personal flotation device unless the skipper—
+  - (i) has expressly given permission for personal flotation devices not to be worn; and
+  - (i) considers that conditions are such that there is no significant increase in the risk to safety to any person through not wearing a personal flotation device:
+- (b) that is 6 metres or more in length must wear a properly secured personal flotation device if the skipper deems it necessary.
+
+No skipper may tow any person, and no person may cause himself or herself to be towed by any vessel, unless the person being towed wears a properly secured personal flotation device of an appropriate size for that person.
+
+Every person on board a personal watercraft must wear a properly secured personal flotation device that is a New Zealand Standard approved buoyancy aid.
 
 Rule 91.4(7) does not apply to—
 
@@ -562,21 +785,65 @@ In the case of a paddle craft, a serviceable buoyancy aid not certified by a rec
 |  |
 | --- |
 | Note: NZS 5823:1989 and NZS 5823:2001 and NZS 5823:2005 define a buoyancy aid as any device designed to assist a person to remain afloat in water until rescue is effected. Any type of buoyancy aid categorised in the Standard meets the requirements of this rule. |
+|  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4: amended, on 30 September 2011, by [clause 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/298-lake-taupo-navigation-safety-amendment-bylaw-2011.md) of the Lake Taupo Navigation Safety Amendment Bylaw 2011 (SR 2011/298).
+
+</details>
 
 Dated at Wellington this 6th day of October 2010.
 
 Hon John Carter,<br>Associate Minister of Local Government.
 
-<a id="DLM3281901"></a>
-
-## Explanatory note
-
-*This note is not part of the bylaw, but is intended to indicate its general effect.*
-
-This bylaw, which comes into force on 15 November 2010, regulates conduct in relation to the Lake for the purpose of enhancing navigation safety in relation to the Lake.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 14 October 2010.
 
-This bylaw is administered by the Department of Internal Affairs.
+**Notes**
+
+### 1 General
+
+This is a reprint of the Lake Taupo Navigation Safety Bylaw 2010. The reprint incorporates all the amendments to the bylaw as at 30 September 2011, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Lake Taupo Navigation Safety Amendment Bylaw 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/298-lake-taupo-navigation-safety-amendment-bylaw-2011.md) (SR 2011/298)
