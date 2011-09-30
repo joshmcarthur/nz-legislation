@@ -10,9 +10,9 @@ gazetted: "1986-09-19"
 
 # Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Notice 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/267-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/267-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/267-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/267/en/2010-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/267-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/267-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/267-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/267/en/2011-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 September 2010
+**Version as at:** 30 September 2011
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
@@ -108,22 +108,22 @@ The total allowable catch for each quota management area in respect of each spec
 |  |  | J | Kermadec |  | 10 | 0 |
 | Blue cod (*Parapercis colias*) |  | A | Auckland (East) and Auckland (West) combined |  | 1, 9 | 30 |
 |  |  | B | Central (East) |  | 2 | 10 |
-|  |  | C | Central (Egmont) |  | 8 | 60 |
+|  |  | C | Central (Egmont) |  | 8 |  |
 |  |  | D | Challenger/Central (Plateau) |  | 7 | 70 |
 |  |  | E | South-East (Coast) |  | 3 | 120 |
 |  |  | F | South-East (Chatham Rise) |  | 4 | 600 |
-|  |  | G | Southland and Sub-Antarctic combined |  | 5, 6 | 1 190 |
+|  |  | G | Southland and Sub-Antarctic combined |  | 5, 6 |  |
 |  |  | H | Kermadec |  | 10 | 10 |
 | Blue moki (*Latridopsis ciliaris*) |  | A | Auckland (East), Auckland (West), Central (East), Central (Egmont), and Challenger/Central (Plateau) combined |  | 1, 2, 7, 8, 9 | 400 |
 |  |  | B | South-East (Coast) |  | 3 | 120 |
 |  |  | C | South-East (Chatham Rise) |  | 4 | 20 |
 |  |  | D | Southland and Sub-Antarctic combined |  | 5, 6 | 40 |
 |  |  | E | Kermadec |  | 10 | 10 |
-| Bluenose (*Hyperoglyphe antarctica*) |  | A | Auckland (East) and Auckland (West) combined |  | 1, 9 | 786 |
-|  |  | B | Central (East) |  | 2 | 902 |
-|  |  | C | Central (Egmont) |  | 8 | 43 |
-|  |  | D | Challenger/Central (Plateau) |  | 7 | 89 |
-|  |  | E | South-East (Coast), South-East (Chatham Rise), Southland, and Sub-Antarctic combined |  | 3, 4, 5, 6 | 505 |
+| Bluenose (*Hyperoglyphe antarctica*) |  | A | Auckland (East) and Auckland (West) combined |  | 1, 9 |  |
+|  |  | B | Central (East) |  | 2 |  |
+|  |  | C | Central (Egmont) |  | 8 |  |
+|  |  | D | Challenger/Central (Plateau) |  | 7 |  |
+|  |  | E | South-East (Coast), South-East (Chatham Rise), Southland, and Sub-Antarctic combined |  | 3, 4, 5, 6 |  |
 |  |  | F | Kermadec |  | 10 | 10 |
 | Blue warehou (*Seriolella brama*) |  | A | Auckland (East) and Auckland (West) combined |  | 1, 9 | 30 |
 |  |  | B | Central (East) |  | 2 | 480 |
@@ -215,9 +215,9 @@ The total allowable catch for each quota management area in respect of each spec
 |  |  | G | Sub-Antarctic |  | 6 | 8 505 |
 |  |  | H | Kermadec |  | 10 | 10 |
 | Orange roughy (*Hoplostethus atlanticus*) |  | A | Auckland (East), Auckland (West), and Central (Egmont) combined |  | 1, 8, 9 | 870 |
-|  |  | B | Central (Gisborne) |  | 2A | 1 100 |
-|  |  | C | Central (Wairarapa) |  | 2B | 185 |
-|  |  | D | Central/Challenger/South-East (Cook Strait/Kaikoura) |  | 3A | 415 |
+|  |  | B | Central (Gisborne) |  | 2A |  |
+|  |  | C | Central (Wairarapa) |  | 2B |  |
+|  |  | D | Central/Challenger/South-East (Cook Strait/Kaikoura) |  | 3A |  |
 |  |  | E | Challenger (South) |  | 7B | 1 |
 |  |  | F | Challenger (North) |  | 7A |  |
 |  |  | G | South-East (Strathallan), South-East (Chatham Rise), South-East (Otago)/Southland, and Sub-Antarctic combined |  | 3B, 4, 5A, 6 |  |
@@ -250,10 +250,10 @@ The total allowable catch for each quota management area in respect of each spec
 |  |  | F | Sub-Antarctic |  | 6 | 231 |
 |  |  | G | Challenger/Central (Plateau) |  | 7 | 330 |
 |  |  | H | Central (Egmont) |  | 8 | 1 |
-|  |  | I | Auckland (West) |  | 9 | 2 |
+|  |  | I | Auckland (West) |  | 9 |  |
 |  |  | J | Kermadec |  | 10 | 0 |
 | Rig (*Mustelus lenticulatus*) |  | A | Auckland (East) and Auckland (West) combined |  | 1, 9 | 692 |
-|  | B | Central (East) |  | 2 | 86 |  |
+|  | B | Central (East) |  | 2 |  |  |
 |  |  | C | Central (Egmont) |  | 8 | 310 |
 |  |  | D | Challenger/Central (Plateau) |  | 7 | 221 |
 |  |  | E | South-East (Coast), South-East (Chatham Rise), Southland, and Sub-Antarctic combined |  | 3, 4, 5, 6 | 600 |
@@ -355,6 +355,18 @@ The total allowable catch for each quota management area in respect of each spec
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 30 September 2011 (applying on and from 1 October 2011), by [clause 5(a)(i)](../2011/335-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM4025231) of the Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice 2011 (SR 2011/335).
+- Schedule 1: amended, on 30 September 2011 (applying on and from 1 October 2011), by [clause 5(a)(ii)](../2011/335-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM4025231) of the Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice 2011 (SR 2011/335).
+- Schedule 1: amended, on 30 September 2011 (applying on and from 1 October 2011), by [clause 5(b)(i)](../2011/335-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM4025231) of the Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice 2011 (SR 2011/335).
+- Schedule 1: amended, on 30 September 2011 (applying on and from 1 October 2011), by [clause 5(b)(ii)](../2011/335-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM4025231) of the Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice 2011 (SR 2011/335).
+- Schedule 1: amended, on 30 September 2011 (applying on and from 1 October 2011), by [clause 5(b)(iii)](../2011/335-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM4025231) of the Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice 2011 (SR 2011/335).
+- Schedule 1: amended, on 30 September 2011 (applying on and from 1 October 2011), by [clause 5(b)(iv)](../2011/335-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM4025231) of the Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice 2011 (SR 2011/335).
+- Schedule 1: amended, on 30 September 2011 (applying on and from 1 October 2011), by [clause 5(b)(v)](../2011/335-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM4025231) of the Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice 2011 (SR 2011/335).
+- Schedule 1: amended, on 30 September 2011 (applying on and from 1 October 2011), by [clause 5(c)](../2011/335-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM4025231) of the Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice 2011 (SR 2011/335).
+- Schedule 1: amended, on 30 September 2011 (applying on and from 1 October 2011), by [clause 5(d)](../2011/335-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM4025231) of the Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice 2011 (SR 2011/335).
+- Schedule 1: amended, on 30 September 2011 (applying on and from 1 October 2011), by [clause 5(e)(i)](../2011/335-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM4025231) of the Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice 2011 (SR 2011/335).
+- Schedule 1: amended, on 30 September 2011 (applying on and from 1 October 2011), by [clause 5(e)(ii)](../2011/335-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM4025231) of the Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice 2011 (SR 2011/335).
+- Schedule 1: amended, on 30 September 2011 (applying on and from 1 October 2011), by [clause 5(e)(iii)](../2011/335-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM4025231) of the Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice 2011 (SR 2011/335).
 - Schedule 1: amended, on 30 September 2010 (applying on and from 1 October 2010), by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/344-fisheries-total-allowable-commercial-catch-amendment-notice-2010.md) of the Fisheries (Total Allowable Commercial Catch) Amendment Notice 2010 (SR 2010/344).
 - Schedule 1: amended, on 30 September 2010 (applying on and from 1 October 2010), by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/344-fisheries-total-allowable-commercial-catch-amendment-notice-2010.md) of the Fisheries (Total Allowable Commercial Catch) Amendment Notice 2010 (SR 2010/344).
 - Schedule 1: amended, on 30 September 2010 (applying on and from 1 October 2010), by [clause 6(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/344-fisheries-total-allowable-commercial-catch-amendment-notice-2010.md) of the Fisheries (Total Allowable Commercial Catch) Amendment Notice 2010 (SR 2010/344).
@@ -370,9 +382,6 @@ The total allowable catch for each quota management area in respect of each spec
 - Schedule 1: amended, on 30 September 2009 (applying on and from 1 October 2009), by [clause 5(7)](../2009/274-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM2379220) of the Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice (No 2) 2009 (SR 2009/274).
 - Schedule 1: amended, on 30 September 2009 (applying on and from 1 October 2009), by [clause 5(8)](../2009/274-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM2379220) of the Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice (No 2) 2009 (SR 2009/274).
 - Schedule 1: amended, on 31 March 2009 (applying on and from the fishing year commencing on 1 April 2009), by [clause 5](../2009/56-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM1915908) of the Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice 2009 (SR 2009/56).
-- Schedule 1: amended, on 30 September 2008 (applying on and from the fishing year commencing on 1 October 2008), by [clause 5(a)](../2008/341-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM1641908) of the Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice (No 3) 2008 (SR 2008/341).
-- Schedule 1: amended, on 30 September 2008 (applying on and from the fishing year commencing on 1 October 2008), by [clause 5(b)](../2008/341-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM1641908) of the Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice (No 3) 2008 (SR 2008/341).
-- Schedule 1: amended, on 30 September 2008 (applying on and from the fishing year commencing on 1 October 2008), by [clause 5(c)](../2008/341-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM1641908) of the Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice (No 3) 2008 (SR 2008/341).
 - Schedule 1: amended, on 30 September 2008, by [clause 5(d)](../2008/341-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM1641908) of the Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice (No 3) 2008 (SR 2008/341).
 - Schedule 1: amended, on 30 September 2008 (applying on and from the fishing year commencing on 1 October 2008), by [clause 5(e)](../2008/341-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM1641908) of the Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice (No 3) 2008 (SR 2008/341).
 - Schedule 1: amended, on 30 September 2007, by[clause 4(a)](../2007/281-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM973186) of the Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice 2007 (SR 2007/281).
@@ -498,7 +507,7 @@ Date of notification in *Gazette*: 19 September 1986.
 
 ### 1 General
 
-This is a reprint of the Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Notice 1986. The reprint incorporates all the amendments to the notice as at 30 September 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Notice 1986. The reprint incorporates all the amendments to the notice as at 30 September 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -538,6 +547,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice 2011](../2011/335-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM4025223) (SR 2011/335)
 
 Fisheries (Total Allowable Commercial Catch) Amendment Notice 2010 (SR 2010/344): [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/344-fisheries-total-allowable-commercial-catch-amendment-notice-2010.md)
 
