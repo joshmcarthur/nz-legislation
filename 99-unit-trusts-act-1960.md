@@ -9,17 +9,19 @@ assent: "1960-10-25"
 
 # Unit Trusts Act 1960
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1960/99-unit-trusts-act-1960.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1960/99-unit-trusts-act-1960.md) · [Official version](https://www.legislation.govt.nz/act/public/1960/99/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1960/99-unit-trusts-act-1960.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1960/99-unit-trusts-act-1960.md) · [Official version](https://www.legislation.govt.nz/act/public/1960/99/en/2011-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2011
+**Version as at:** 1 October 2011
 
 **Assent:** 25 October 1960
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+**Commencement:** see section 1(2)
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
-This Act is administered in the Ministry of Commerce.
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Ministry of Economic Development.
 
 An Act to provide for regulating the operations of unit trusts
 
@@ -37,21 +39,9 @@ An Act to provide for regulating the operations of unit trusts
 
 (1) In this Act, unless the context otherwise requires,—
 
-**Bank** means a person carrying on in New Zealand the business of banking
+**bank** means a person carrying on in New Zealand the business of banking
 
-<details><summary>Amendment history</summary>
-
-- Bank: the reference to the “Banking Act 1982” was substituted, as from 16 December 1982, for a reference to the “Banking Act 1908” pursuant to section 15 Banking Act 1982 (1982 No 144). The Banking Act 1982 was repealed, as from 30 June 1995, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/32-banking-act-repeal-act-1995.md) Banking Act Repeal Act 1995 (1995 No 32).
-
-</details>
-
-**Company** means a company within the meaning of the Companies Act 1955 or the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), as the case may be
-
-<details><summary>Amendment history</summary>
-
-- Company: this definition was substituted, as from 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
-
-</details>
+**company** means a company within the meaning of the Companies Act 1955 or the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), as the case may be
 
 **District Registrar**, in relation to any unit trust, means the District Registrar of Companies in the district where the company that is the manager of the unit trust is registered
 
@@ -63,37 +53,11 @@ An Act to provide for regulating the operations of unit trusts
 
 **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
-<details><summary>Amendment history</summary>
-
-- Minister: this definition was substituted, as from 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) Department of Justice (Restructuring) Act 1995 (1995 No 39).
-
-</details>
-
-**nominated company**
-
-<details><summary>Amendment history</summary>
-
-- Nominated company: this definition was repealed, as from 3 June 1998, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/64-unit-trusts-amendment-act-1998.md) Unit Trusts Amendment Act 1998 (1998 No 64).
-
-</details>
-
 **nominated person**, in relation to any trustee, means a person nominated by that trustee under [section 6](#DLM325434)
-
-<details><summary>Amendment history</summary>
-
-- Nominated person: this definition was inserted, as from 3 June 1998, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/64-unit-trusts-amendment-act-1998.md) Unit Trusts Amendment Act 1998 (1998 No 64).
-
-</details>
 
 **nominee**, in relation to any nominated person, means a person appointed by that nominated person under [section 6B](#DLM325439)
 
-<details><summary>Amendment history</summary>
-
-- Nominee: this definition was inserted, as from 3 June 1998, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/64-unit-trusts-amendment-act-1998.md) Unit Trusts Amendment Act 1998 (1998 No 64).
-
-</details>
-
-**portfolio investment entity** means a portfolio investment entity within the meaning of the Income Tax Act 2004
+**portfolio investment entity** means a portfolio investment entity within the meaning of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300)
 
 **Registrar** means the Registrar of Companies; and includes the Deputy Registrar of Companies
 
@@ -107,45 +71,45 @@ An Act to provide for regulating the operations of unit trusts
 - (b) if any money, investments, and other property that are for the time being subject to the trusts governing the unit trust are vested in a nominated person, the trustee that appointed the nominated person; or
 - (c) if any money, investments, and other property that are for the time being subject to the trusts governing the unit trust are vested in a nominee of a nominated person, the trustee that appointed the nominated person
 
-<details><summary>Amendment history</summary>
-
-- Trustee: this definition was substituted, as from 3 June 1998, by [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/64-unit-trusts-amendment-act-1998.md) Unit Trusts Amendment Act 1998 (1998 No 64).
-
-</details>
-
 **unit holder**, in relation to any unit trust, means any person (other than the manager) who is the lawful holder of a certificate evidencing that he has an interest in the unit trust; and includes a purchaser of or a subscriber for such an interest who is entitled to have a certificate issued to him in accordance with [section 13](#DLM325460)
 
 **unit trust** means any scheme or arrangement, whether made before or after the commencement of this Act, that is established under New Zealand law and that is made for the purpose or has the effect of providing facilities for the participation, as beneficiaries under a trust, by subscribers or purchasers as members of the public and not as an association, in income and gains (whether in the nature of capital or income) arising from the money, investments, and other property that are for the time being subject to the trust; but does not include—
 
 - (a) a trust for the benefit of debenture holders; or
 - (b) the Common Fund of Public Trust; or
-- (c) the Common Fund of the Maori Trustee; or
+- (c) the Common Fund of the Māori Trustee; or
 - (d) any Group Investment Fund established under the Trustee Companies Act 1960; or
 - (da) any group investment fund established under the Public Trust Office Act 1957 or the [Public Trust Act 2001](../2001/100-public-trust-act-2001.md#DLM122998); or
 - (e) any friendly society or credit union registered or deemed to be registered under the [Friendly Societies and Credit Unions Act 1982](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59731); or
 - (f) any superannuation scheme which is registered under the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md); or
-- (g) a share purchase scheme as defined in section YA 1 of the Income Tax Act 2007; or
+- (g) a share purchase scheme as defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007; or
 - (h) any trust fund or global asset trust or GAT subsidiary or pool within the meaning of the [National Provident Fund Restructuring Act 1990](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM225563).
 
 (2) Section 63 of the Companies Act 1955 shall apply to interests in a unit trust as if they were shares.
 
 <details><summary>Amendment history</summary>
 
+- Section 2(1) **bank**: amended, on 30 June 1995, pursuant to [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/32-banking-act-repeal-act-1995.md) of the Banking Act Repeal Act 1995 (1995 No 32).
+- Section 2(1) **company**: replaced, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 - Section 2(1) **FMA**: inserted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 2(1) **Minister**: replaced, on 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- Section 2(1) **nominated company**: repealed, on 3 June 1998, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/64-unit-trusts-amendment-act-1998.md) of the Unit Trusts Amendment Act 1998 (1998 No 64).
+- Section 2(1) **nominated person**: inserted, on 3 June 1998, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/64-unit-trusts-amendment-act-1998.md) of the Unit Trusts Amendment Act 1998 (1998 No 64).
+- Section 2(1) **nominee**: inserted, on 3 June 1998, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/64-unit-trusts-amendment-act-1998.md) of the Unit Trusts Amendment Act 1998 (1998 No 64).
 - Section 2(1) **portfolio investment entity**: inserted, on 1 October 2007, by [section 246](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401918) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Unit trust: this definition was amended, as from 1 January 1974, by section 56(1) Syndicates Act 1973 (1973 No 17) by inserting the words “and not as an association”.
-- Unit trust: this definition was amended, as from 1 December 2002, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/43-securities-amendment-act-2002.md) Securities Amendment Act 2002 (2002 No 43), by inserting the words “that is established under New Zealand law and” after the words “whether made before or after the commencement of this Act,”.
-- Unit trust: paragraph (b) was amended, as from 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100) by substituting the words “Public Trust” for the words “the Public Trustee”. *See* [clause 2](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109325) Public Trust Act Commencement Order 2002 (SR 2002/11).
-- Unit trust: paragraph (da) was inserted, as from 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100). *See* [clause 2](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109325) Public Trust Act Commencement Order 2002 (SR 2002/11).
-- Unit trust: paragraph (e) was substituted, as from 1 April 1983, by [section 161(1)](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM61310) Friendly Societies and Credit Unions Act 1982 (1982 No 118).
-- Unit trust: paragraph (f) was amended, as from 2 August 1974, by section 2(1) Unit Trusts Amendment Act 1974 (1974 No 34) by substituting the words “Land and Income Tax Act 1954; or” for the words “Land and Income Tax Act 1954”.
-- Unit trust: paragraph (f) was substituted, as from 22 March 1989, by [section 31(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) Superannuation Schemes Act 1989 (1989 No 10).
-- Unit trust: paragraph (f) was amended, as from 1 April 1990, by [section 32(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) Superannuation Schemes Act 1989 (1989 No 10) by omitting the words “is approved under the Superannuation Schemes Act 1976 or”.
-- Unit trust: paragraph (g) was inserted, as from 2 August 1974, by section 2(2) Unit Trusts Amendment Act 1974 (1974 No 34).
-- Unit trust: paragraph (g), section 166 of the Income Tax Act 1976 was substituted for section 129CH of the repealed Land and Income Tax Act 1954.
-- Unit trust: paragraph (g) was substituted, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35).
-- Section 2(1) **unit trust** paragraph (g): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Unit trust: paragraph (h) was inserted, as from 1 April 1991, by [section 77](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM226612) National Provident Fund Restructuring Act 1990 (1990 No 126).
+- Section 2(1) **portfolio investment entity**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), pursuant to [section ZA 1(1)](../2007/97-income-tax-act-2007.md#DLM1523174) of the Income Tax Act 2007 (2007 No 97).
+- Section 2(1) **trustee**: replaced, on 3 June 1998, by [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/64-unit-trusts-amendment-act-1998.md) of the Unit Trusts Amendment Act 1998 (1998 No 64).
+- Section 2(1) **unit trust**: amended, on 1 December 2002, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/43-securities-amendment-act-2002.md) of the Securities Amendment Act 2002 (2002 No 43).
+- Section 2(1) **unit trust**: amended, on 1 January 1974, by section 56(1) of the Syndicates Act 1973 (1973 No 17).
+- Section 2(1) **unit trust** paragraph (b): amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
+- Section 2(1) **unit trust** paragraph (c): amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 2(1) **unit trust** paragraph (da): inserted, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
+- Section 2(1) **unit trust** paragraph (e): replaced, on 1 April 1983, by [section 161(1)](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM61310) of the Friendly Societies and Credit Unions Act 1982 (1982 No 118).
+- Section 2(1) **unit trust** paragraph (f): replaced, on 22 March 1989, by [section 31(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Superannuation Schemes Act 1989 (1989 No 10).
+- Section 2(1) **unit trust** paragraph (f): amended, on 1 April 1990, by [section 32(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Superannuation Schemes Act 1989 (1989 No 10).
+- Section 2(1) **unit trust** paragraph (g): replaced, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 2(1) **unit trust** paragraph (g): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 2(1) **unit trust** paragraph (h): inserted, on 1 April 1991, by [section 77](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM226612) of the National Provident Fund Restructuring Act 1990 (1990 No 126).
 
 </details>
 
@@ -167,8 +131,8 @@ An Act to provide for regulating the operations of unit trusts
 
 <details><summary>Amendment history</summary>
 
-- Subsection (3) was substituted, as from 3 June 1998, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/64-unit-trusts-amendment-act-1998.md) Unit Trusts Amendment Act 1998 (1998 No 64).
-- Section 3(4): substituted, on 1 April 2010, by [section 861](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401902) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 3(3): replaced, on 3 June 1998, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/64-unit-trusts-amendment-act-1998.md) of the Unit Trusts Amendment Act 1998 (1998 No 64).
+- Section 3(4): replaced, on 1 April 2010, by [section 861](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401902) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -185,22 +149,22 @@ An Act to provide for regulating the operations of unit trusts
 
 (1A) Notwithstanding anything in the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md), a manager of a unit trust that is an exempt company within the meaning of that Act and that complies with the requirements of that Act relating to reporting entities shall not be required to comply with the requirements of that Act relating to exempt companies.
 
-(2) No company shall act as manager of a unit trust unless a person approved by the FMA has given a bond to Her Majesty the Queen in the sum of $40,000 conditioned to secure the due discharge by the manager of its obligations.
+(2) No company shall act as manager of a unit trust unless a person approved by the FMA has given a bond to Her Majesty the Queen in the sum of 20,000 pounds conditioned to secure the due discharge by the manager of its obligations.
 
-(3) The sum of $40,000 named in a bond given under this section shall not be deemed to be a penalty, but shall be liquidated damages, and shall accordingly be recoverable in full as a debt due by the surety to Her Majesty the Queen unless the surety proves performance of every condition upon which the bond is defeasible.
+(3) The sum of 20,000 pounds named in a bond given under this section shall not be deemed to be a penalty, but shall be liquidated damages, and shall accordingly be recoverable in full as a debt due by the surety to Her Majesty the Queen unless the surety proves performance of every condition upon which the bond is defeasible.
 
-(4) Every sum so recovered shall be paid into the Public Account to the credit of the Consolidated Account, and the residue, after the deduction of costs and other expenses, shall, without further appropriation than this section, be paid to the trustee and applied by it towards the discharge of the obligations of the manager; and any balance not required for that purpose shall be refunded to the surety.
+(4) Every sum so recovered shall be paid into a Crown Bank Account to the credit of a Crown Bank Account, and the residue, after the deduction of costs and other expenses, shall, without further appropriation than this section, be paid to the trustee and applied by it towards the discharge of the obligations of the manager; and any balance not required for that purpose shall be refunded to the surety.
 
 (5) A bond given under subsection (2) must be released if the unit trust has been wound up and the trustee and manager of the unit trust have given notice in writing of the winding up to the FMA.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was substituted, and subsection (1A) was inserted, as from 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 4(1): replaced, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 4(1A): inserted, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 - Section 4(2): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Subsection (4) was amended, as from 1 April 1964, by section 4 Public Revenues Amendment Act 1963 (1963 No 46) by substituting the words “Consolidated Revenue Account” for the words “Consolidated Fund”.
-- Subsection (4) was further amended, as from 1 April 1978, by section 114(6) Public Finance Act 1977 (1977 No 65) by substituting the words “Consolidated Account” for the words “Consolidated Revenue Account”.
+- Section 4(4): amended, on 25 January 2005, pursuant to [section 83(7)](../1989/44-public-finance-act-1989.md#DLM163167) of the Public Finance Act 1989 (1989 No 44).
+- Section 4(5): inserted, on 15 April 2004, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/34-unit-trusts-amendment-act-2004.md) of the Unit Trusts Amendment Act 2004 (2004 No 34).
 - Section 4(5): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Subsection (5) was inserted, as from 15 April 2004, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/34-unit-trusts-amendment-act-2004.md) Unit Trusts Amendment Act 2004 (2004 No 34).
 
 </details>
 
@@ -208,10 +172,13 @@ An Act to provide for regulating the operations of unit trusts
 
 #### 5 Restrictions as to trustee
 
-Every trustee of a unit trust shall be—
+<details><summary>Amendment history</summary>
 
-- (a) a trustee corporation within the meaning of the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md); or
-- (b) a company or bank approved for that purpose by the Minister either generally or in respect of a particular unit trust.
+- Section 5: repealed, on 1 October 2011, by [section 78](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651325) of the Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM325434"></a>
 
@@ -223,7 +190,7 @@ Every trustee of a unit trust shall be—
 
 <details><summary>Amendment history</summary>
 
-- Section 6 was substituted as from 3 June 1998, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/64-unit-trusts-amendment-act-1998.md) Unit Trusts Amendment Act 1998 (1998 No 64).
+- Section 6: replaced, on 3 June 1998, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/64-unit-trusts-amendment-act-1998.md) of the Unit Trusts Amendment Act 1998 (1998 No 64).
 
 </details>
 
@@ -234,13 +201,12 @@ Every trustee of a unit trust shall be—
 A person must not be nominated by a trustee under [section 6](#DLM325434) if—
 
 - (a) the person is the manager or proposed manager of the unit trust in respect of which the nomination relates; or
-- (b) the persons who are deemed by section YC 1 of the Income Tax Act 2007 to control the manager or proposed manager and the persons who are deemed by that section to control the proposed nominated person are the same persons.
+- (b) the persons who are deemed by [section YC 1](../2007/97-income-tax-act-2007.md#DLM1523056) of the Income Tax Act 2007 to control the manager or proposed manager and the persons who are deemed by that section to control the proposed nominated person are the same persons.
 
 <details><summary>Amendment history</summary>
 
-- Sections 6A to 6C were inserted, as from 3 June 1998, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/64-unit-trusts-amendment-act-1998.md) Unit Trusts Amendment Act 1998 (1998 No 64).
-- Section 6A was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
-- Section 6A(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 6A: inserted, on 3 June 1998, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/64-unit-trusts-amendment-act-1998.md) of the Unit Trusts Amendment Act 1998 (1998 No 64).
+- Section 6A(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -254,7 +220,7 @@ A person must not be nominated by a trustee under [section 6](#DLM325434) if—
 
 <details><summary>Amendment history</summary>
 
-- Sections 6A to 6C were inserted, as from 3 June 1998, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/64-unit-trusts-amendment-act-1998.md) Unit Trusts Amendment Act 1998 (1998 No 64).
+- Section 6B: inserted, on 3 June 1998, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/64-unit-trusts-amendment-act-1998.md) of the Unit Trusts Amendment Act 1998 (1998 No 64).
 
 </details>
 
@@ -265,13 +231,13 @@ A person must not be nominated by a trustee under [section 6](#DLM325434) if—
 A person must not be appointed nominee by a nominated person under [section 6B](#DLM325439) if—
 
 - (a) the person is the manager or proposed manager of the unit trust in respect of which the appointment relates; or
-- (b) the persons who are deemed by section YC 1 of the Income Tax Act 2007 to control the manager or proposed manager and the persons who are deemed by that section to control the proposed nominee are the same persons.
+- (b) the persons who are deemed by [section YC 1](../2007/97-income-tax-act-2007.md#DLM1523056) of the Income Tax Act 2007 to control the manager or proposed manager and the persons who are deemed by that section to control the proposed nominee are the same persons.
 
 <details><summary>Amendment history</summary>
 
-- Sections 6A to 6C were inserted, as from 3 June 1998, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/64-unit-trusts-amendment-act-1998.md) Unit Trusts Amendment Act 1998 (1998 No 64).
-- Section 6C was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
-- Section 6C(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 6C: inserted, on 3 June 1998, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/64-unit-trusts-amendment-act-1998.md) of the Unit Trusts Amendment Act 1998 (1998 No 64).
+-
+- Section 6C(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -283,9 +249,7 @@ The [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/gu
 
 <details><summary>Amendment history</summary>
 
-- Subsections (1) and (2) of the original section 7 were amended, as from 20 October 1972, by section 2(1) Unit Trusts Amendment Act 1972 (1972 No 110) by substituting the expression “6” for the word “thirteen”. *See* section 2(2) of that Act.
-- Subsection (3) was repealed, as from 6 December 1983, by section 26(b) Companies Amendment Act 1983 (1983 No 53).
-- Section 7 was substituted, as from 1 October 1997, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/101-unit-trusts-amendment-act-1996.md) Unit Trusts Amendment Act 1996 (1996 No 101).
+- Section 7: replaced, on 1 October 1997, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/101-unit-trusts-amendment-act-1996.md) of the Unit Trusts Amendment Act 1996 (1996 No 101).
 
 </details>
 
@@ -296,12 +260,13 @@ The [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/gu
 No manager of a unit trust, and no person as agent of such a manager, shall issue or offer to the public for subscription or purchase any interest in a unit trust, or invite the public to subscribe for or purchase such an interest, unless—
 
 - (a) provision has been made in a deed for the appointment of a trustee of the unit trust and for such other matters as are prescribed by this Act and by any regulations made thereunder; and
-- (b) a trustee eligible in accordance with [section 5](#DLM325433) has accepted appointment as trustee of the unit trust and has executed the trust deed; and
+- (b) a trustee who holds a licence under the [Securities Trustees and Statutory Supervisors Act 2011](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651100) that covers the unit trust has accepted appointment as trustee of the unit trust and has executed the trust deed; and
 - (c) the trust deed has been approved for the purposes of this Act by the Registrar or the District Registrar and an authenticated copy thereof has been lodged with the District Registrar as required by [section 9](#DLM325450).
 
 <details><summary>Amendment history</summary>
 
-- Paragraph (c) was amended, as from 10 July 1987, by section 2 Unit Trusts Amendment Act 1987 (1987 No 158) by inserting the words “or the District Registrar”.
+- Section 8(b): amended, on 1 October 2011, by [section 79](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651326) of the Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10).
+- Section 8(c): amended, on 10 July 1987, by section 2 of the Unit Trusts Amendment Act 1987 (1987 No 158).
 
 </details>
 
@@ -309,7 +274,7 @@ No manager of a unit trust, and no person as agent of such a manager, shall issu
 
 #### 9 Copy of deed to be lodged with District Registrar
 
-(1) Notwithstanding anything to the contrary in section 125 of the Companies Act 1955, or [section 92](../1993/105-companies-act-1993.md#DLM320453) of the Companies Act 1993, as the case may be, the manager of each unit trust shall lodge an authenticated copy of the trust deed in respect thereof and of every amendment of that deed with the District Registrar.
+(1) Notwithstanding anything to the contrary in section 125 of the Companies Act 1955 or [section 92](../1993/105-companies-act-1993.md#DLM320453) of the Companies Act 1993, as the case may be, the manager of each unit trust shall lodge an authenticated copy of the trust deed in respect thereof and of every amendment of that deed with the District Registrar.
 
 (2) Every such copy shall be authenticated by a director or responsible officer of the company that is trustee of the unit trust.
 
@@ -317,22 +282,29 @@ No manager of a unit trust, and no person as agent of such a manager, shall issu
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16) by inserting the words “or section 92 of the Companies Act 1993, as the case may be,”.
+- Section 9(1): amended, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 
 </details>
 
 <a id="DLM325452"></a>
 
-#### 10 Removal of trustee
+#### 10 Removal of trustees
 
-(1) Notwithstanding any rule of law or anything to the contrary in the trust deed governing any unit trust, the manager of the unit trust shall not have power to remove the trustee thereof; but may apply to the Court for an order providing for the removal of that trustee.
+(1) A trustee may not resign as trustee of a unit trust unless—
 
-(2) The Minister shall have power—
+- (a) all functions and duties of the position have been performed; or
+- (b) the manager has appointed another person who holds a licence under the [Securities Trustees and Statutory Supervisors Act 2011](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651100) that covers the unit trust to the position, and the new trustee has accepted the appointment; or
+- (c) the High Court consents.
 
-- (a) to remove the trustee of any unit trust in any case where the trustee was approved by the Minister under paragraph (b) of [section 5](#DLM325433); or
-- (b) to apply to the Court for the removal of the trustee of any unit trust.
+(2) Despite anything to the contrary in the trust deed, a manager may not discharge or remove a trustee except with the approval of the High Court.
 
-(3) Notwithstanding anything to the contrary in the trust deed governing the unit trust, no trustee of a unit trust shall, except as provided in subsection (2), be discharged or retire from that trust until another trustee has been appointed to and assumed that office in accordance with the provisions of the trust deed or the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md).
+(3) Subsection (2) does not apply to the removal of a trustee by the manager under [Part 2](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651165) of the Securities Trustees and Statutory Supervisors Act 2011.
+
+<details><summary>Amendment history</summary>
+
+- Section 10: replaced, on 1 October 2011, by [section 80](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651327) of the Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10).
+
+</details>
 
 <a id="DLM325453"></a>
 
@@ -349,8 +321,7 @@ in respect of the trust, together with a summary of any amendments of the trust 
 
 <details><summary>Amendment history</summary>
 
-- Section 11 was substituted, as from 1 July 1994, by [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) Financial Reporting Act 1993 (1993 No 106).
-- Section 11 was substituted, as from 1 October 1997, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/101-unit-trusts-amendment-act-1996.md) Unit Trusts Amendment Act 1996 (1996 No 101).
+- Section 11: replaced, on 1 October 1997, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/101-unit-trusts-amendment-act-1996.md) of the Unit Trusts Amendment Act 1996 (1996 No 101).
 
 </details>
 
@@ -369,12 +340,20 @@ in respect of the trust, together with a summary of any amendments of the trust 
   - (i) on request in writing of the trustee, or of either one-tenth in number of the unit holders, or of a unit holder or unit holders holding (at the date of the receipt by the manager of the request) not less than one-tenth of the value of the interests in the unit trust then held by unit holders, summon a meeting of unit holders to be held in accordance with [section 18](#DLM325468), by sending by post a notice specifying the time and place of the meeting to every unit holder at his last known address not later than 14 days before the date of the proposed meeting:
   - (ii) lay before the meeting copies of the last statements and summaries filed with the District Registrar in accordance with paragraph (b) of subsection (1) of [section 20](#DLM325471) and subsection (2) of that section.
 
-(2) Every provision implied in the trust deed relating to any unit trust in accordance with this section shall be enforceable by the trustee or any unit holder of the unit trust.
+(1A) A provision implied in a trust deed by regulations made under [section 28(2)(e)](#DLM325493)—
+
+- (a) does not apply to the extent that it is inconsistent with provisions implied in the trust deed by [section 12(1)](#DLM325456); but
+- (b) applies despite anything else to the contrary in the trust deed.
+
+(2) Every provision implied in the trust deed relating to any unit trust in accordance with this section shall be enforceable by the trustee, the manager, or any unit holder of the unit trust.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(b)(i) and (ii) were amended, as from 3 June 1998, by [section 5(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/64-unit-trusts-amendment-act-1998.md) Unit Trusts Amendment Act 1998 (1998 No 64) by omitting the words “or to its nominated company”.
-- Subsection (1)(b)(ii) was amended, as from 3 June 1998, by [section 5(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/64-unit-trusts-amendment-act-1998.md) Unit Trusts Amendment Act 1998 (1998 No 64) by omitting the words “or nominated company”.
+- Section 12(1)(b)(i): amended, on 3 June 1998, by [section 5(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/64-unit-trusts-amendment-act-1998.md) of the Unit Trusts Amendment Act 1998 (1998 No 64).
+- Section 12(1)(b)(ii): amended, on 3 June 1998, by [section 5(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/64-unit-trusts-amendment-act-1998.md) of the Unit Trusts Amendment Act 1998 (1998 No 64).
+- Section 12(1)(b)(ii): amended, on 3 June 1998, by [section 5(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/64-unit-trusts-amendment-act-1998.md) of the Unit Trusts Amendment Act 1998 (1998 No 64).
+- Section 12(1A): inserted, on 1 October 2011, by [section 81(1)](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651329) of the Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10).
+- Section 12(2): amended, on 1 October 2011, by [section 81(2)](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651329) of the Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10).
 
 </details>
 
@@ -384,7 +363,7 @@ in respect of the trust, together with a summary of any amendments of the trust 
 
 (1) The provision in subsection (2) shall be implied in every trust deed relating to a unit trust for which the trustee is a portfolio investment entity, notwithstanding anything to the contrary in the deed.
 
-(2) Where any money, investments or other property of the unit trust is employed in an activity carried on as a portfolio investment entity, the manager may adjust the interests in the unit trust of the beneficiaries in the way required by section HL 7 of the Income Tax Act 2004.
+(2) Where any money, investments or other property of the unit trust is employed in an activity carried on as a portfolio investment entity, the manager may adjust the interests in the unit trust of the beneficiaries in the way required by [section HL 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004.
 
 <details><summary>Amendment history</summary>
 
@@ -398,7 +377,7 @@ in respect of the trust, together with a summary of any amendments of the trust 
 
 <details><summary>Amendment history</summary>
 
-- Section 13 was repealed, as from 1 October 1997, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/101-unit-trusts-amendment-act-1996.md) Unit Trusts Amendment Act 1996 (1996 No 101).
+- Section 13: repealed, on 1 October 1997, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/101-unit-trusts-amendment-act-1996.md) of the Unit Trusts Amendment Act 1996 (1996 No 101).
 
 </details>
 
@@ -414,19 +393,19 @@ in respect of the trust, together with a summary of any amendments of the trust 
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was amended, as from 3 June 1998, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/64-unit-trusts-amendment-act-1998.md) Unit Trusts Amendment Act 1998 (1998 No 64) by substituting the words “a nominated person of the trustee or a nominee of a nominated person of the trustee” for the words “its nominated company”.
+- Section 14(2): amended, on 3 June 1998, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/64-unit-trusts-amendment-act-1998.md) of the Unit Trusts Amendment Act 1998 (1998 No 64).
 
 </details>
 
 <a id="DLM325464"></a>
 
-#### 15 Subscriptions, etc to become subject to trusts
+#### 15 Subscriptions, etc, to become subject to trusts
 
 All money required to be paid to the trustee or a nominated person of the trustee or a nominee of a nominated person of the trustee in accordance with subsection (2) of [section 14](#DLM325462) shall, upon receipt by the manager or any agent of the manager, become subject to the trusts declared in the trust deed governing the unit trust.
 
 <details><summary>Amendment history</summary>
 
-- Section 15 was amended, as from 3 June 1998, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/64-unit-trusts-amendment-act-1998.md) Unit Trusts Amendment Act 1998 (1998 No 64) by substituting the words “a nominated person of the trustee or a nominee of a nominated person of the trustee” for the words “its nominated company”.
+- Section 15: amended, on 3 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/64-unit-trusts-amendment-act-1998.md) of the Unit Trusts Amendment Act 1998 (1998 No 64).
 
 </details>
 
@@ -450,21 +429,23 @@ All money required to be paid to the trustee or a nominated person of the truste
 
 #### 18 Meeting of unit holders
 
-(1) Where a meeting of the unit holders of any unit trust is held in accordance with subparagraph (i) of paragraph (d) of subsection (1) of [section 12](#DLM325456), the meeting shall be under the chairmanship of a nominee of the trustee, and shall be conducted in accordance with any provisions in that connection in the trust deed and otherwise as directed by the Chairman of the meeting.
+(1) Where a meeting of the unit holders of any unit trust is held in accordance with subparagraph (i) of paragraph (d) of subsection (1) of [section 12](#DLM325456), the meeting shall be under the chairmanship of a nominee of the trustee, and shall be conducted in accordance with any provisions in that connection in the trust deed and otherwise as directed by the chairman of the meeting.
 
-(2) A unit holder or unit holders holding not less than three-quarters of the value of the interests in the unit trust held by the unit holders who are present in person or by proxy at any such meeting and vote, and who hold not less than one-quarter of the value of all the interests in the unit trust held by unit holders, shall have the power by resolution to give such directions to the trustee of the unit trust as they think proper concerning the unit trust, being directions that are consistent with the provisions of the trust deed and this Act.
+(2) A unit holder or unit holders holding not less than three-quarters of the value of the interests in the unit trust held by the unit holders who are present in person or by proxy at any such meeting and vote, and who hold not less than one-quarter of the value of all the interests in the unit trust held by unit holders, shall have the power by resolution to give such directions to the trustee of the unit trust as they think proper concerning the unit trust, being directions that are consistent with the provisions of the trust deed and this Act and any directions given by the Financial Markets Authority under the [Securities Trustees and Statutory Supervisors Act 2011](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651100).
 
 (3) Where any direction is so given to the trustee of a unit trust, the trustee may comply with the direction, and shall not be liable for anything done or omitted by it by reason of its following that advice or direction.
 
-(4) In any case where the trustee of a unit trust is of opinion that any direction so given conflicts with the trusts or any rule of law or is otherwise objectionable, the trustee may apply to the High Court for directions in the matter, and the decision and order therein shall be final:
+(4) In any case where the trustee of a unit trust is of opinion that any direction so given conflicts with the trusts, a direction of the Financial Markets Authority, any rule of law, or is otherwise objectionable, the trustee may apply to the High Court for directions in the matter, and the decision and order therein shall be final:
 
-Provided that nothing in this subsection shall make it necessary to apply to the Court for directions.
+provided that nothing in this subsection shall make it necessary to apply to the court for directions.
 
 (5) Where a unit holder is a company or other corporation its properly appointed representative may be its proxy.
 
 <details><summary>Amendment history</summary>
 
-- The words “the High Court” were substituted for the words “the Supreme Court”, as from 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
+- Section 18(2): amended, on 1 October 2011, by [section 82(1)](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651330) of the Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10).
+- Section 18(4): amended, on 1 October 2011, by [section 82(2)](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651330) of the Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10).
+- Section 18(4): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 
 </details>
 
@@ -472,18 +453,56 @@ Provided that nothing in this subsection shall make it necessary to apply to the
 
 #### 19 Removal of manager
 
-(1) The Court may, on the application of the trustee of a unit trust, or any unit holder, or of the FMA, order that the manager be removed from that office.
+(1) The court may, on the application of the trustee of a unit trust, or any unit holder, or of the FMA, order that the manager be removed from that office.
 
 (2) The manager of any unit trust shall cease to hold that office if—
 
 - (a) the trustee certifies that it is in the interest of the unit holders that the manager should do so; or
 - (b) the unit holders, at a meeting held pursuant to [section 18](#DLM325468), so direct.
 
-(3) If the Court orders the removal of the manager of any unit trust, or if any manager of a unit trust ceases to hold office under subsection (2), that manager shall immediately desist from all activities related to the unit trust.
+(3) If the court orders the removal of the manager of any unit trust, or if any manager of a unit trust ceases to hold office under subsection (2), that manager shall immediately desist from all activities related to the unit trust.
 
 <details><summary>Amendment history</summary>
 
 - Section 19(1): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+
+</details>
+
+<a id="DLM4093818"></a>
+
+#### 19A Trustee may apply to High Court for orders relating to unit trust
+
+(1) This section applies if a trustee is satisfied that—
+
+- (a) there is a significant risk that the interests of unit holders will be materially prejudiced; or
+- (b) the provisions of the trust deed are no longer adequate to give proper protection to unit holders.
+
+(2) The trustee may apply to the High Court for an order under this section.
+
+(3) The court may direct that an application be served on any person that the court thinks fit.
+
+(4) On an application, the court may, after giving the manager and any other persons that the court thinks fit the opportunity to be heard, by order—
+
+- (a) amend the provisions of the trust deed:
+- (b) impose restrictions on the activities of the trustee or the manager (including, in the case of the manager, restrictions on advertising) that the court thinks are necessary for the protection of the interests of unit holders:
+- (c) direct the manager or trustee to convene a meeting of unit holders for the purpose of—
+  - (i) having placed before them by the trustee any information relating to their interests, and any proposals for the protection of their interests, that the court or the trustee considers necessary or appropriate; and
+  - (ii) obtaining their opinions or directions in relation to the information and proposals referred to in subparagraph (i):
+- (d) give directions in relation to the conduct of any meeting convened in accordance with paragraph (c):
+- (e) stay all civil proceedings before any court by or against the trustee or the manager:
+- (f) restrain the payment of money by the trustee or the manager to unit holders or a class of unit holders:
+- (g) remove a person as manager and appoint another person as manager (with any powers that the court orders):
+- (h) give any other directions that the court considers necessary to protect the interests of unit holders, or the public.
+
+(5) The court may vary or cancel an order made under this section.
+
+(6) In exercising its powers under this section, the court must have regard to the interests of all creditors in respect of the unit trust.
+
+1978 No 103 [s 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 19A: inserted, on 1 October 2011, by [section 83](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651331) of the Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10).
 
 </details>
 
@@ -505,11 +524,11 @@ Provided that nothing in this subsection shall make it necessary to apply to the
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was repealed, as from 15 April 2004, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/34-unit-trusts-amendment-act-2004.md) Unit Trusts Amendment Act 2004 (2004 No 34).
-- Subsection (2) was amended, as from 1 July 1994, by [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) Financial Reporting Act 1993 (1993 No 106) by inserting the words “, not being an issuer within the meaning of section 4 of the Financial Reporting Act 1993”.
-- Subsection (2) was amended, as from 3 May 2001, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/27-unit-trusts-amendment-act-2001.md) Unit Trusts Amendment Act 2001 (2001 No 27) by substituting the words “, in relation to each unit trust, that is not” for the words “of each unit trust, not being”.
-- Subsection (2A) was inserted, as from 1 July 1994, by [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) Financial Reporting Act 1993 (1993 No 106).
-- Subsection (2A) was amended, as from 3 May 2001, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/27-unit-trusts-amendment-act-2001.md) Unit Trusts Amendment Act 2001 (2001 No 27) by substituting the words “, in relation to each unit trust,” for the words “of each unit trust”.
+- Section 20(1): repealed, on 15 April 2004, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/34-unit-trusts-amendment-act-2004.md) of the Unit Trusts Amendment Act 2004 (2004 No 34).
+- Section 20(2): amended, on 3 May 2001, by [section 3(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/27-unit-trusts-amendment-act-2001.md)of the Unit Trusts Amendment Act 2001 (2001 No 27).
+- Section 20(2): amended, on 1 July 1994, by [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 (1993 No 106).
+- Section 20(2A): inserted, on 1 July 1994, by [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 (1993 No 106).
+- Section 20(2A): amended, on 3 May 2001, by [section 3(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/27-unit-trusts-amendment-act-2001.md) of the Unit Trusts Amendment Act 2001 (2001 No 27).
 
 </details>
 
@@ -522,18 +541,19 @@ Provided that nothing in this subsection shall make it necessary to apply to the
 - (a) *\[Repealed\]*
 - (b) the High Court on application made either by one-tenth in number of the unit holders of the unit trust or by a unit holder or unit holders holding at the date of the application not less than one-tenth of the value of the interests in the unit trust then held by unit holders.
 
-(2) Every such inspector shall have in relation to the unit trust and its manager and affairs all the powers conferred on an inspector in relation to a company and its affairs by section 171 of the Companies Act 1955 (except subsection (3) of that section); and those provisions, so far as they are applicable and with the necessary modifications, shall apply accordingly. The report of every such inspector who is appointed by the High Court shall be made to that Court.
+(2) Every such inspector shall have in relation to the unit trust and its manager and affairs all the powers conferred on an inspector in relation to a company and its affairs by section 171 of the Companies Act 1955 (except subsection (3) of that section); and those provisions, so far as they are applicable and with the necessary modifications, shall apply accordingly. The report of every such inspector who is appointed by the High Court shall be made to that court.
 
-(3) If any officer or agent of a company that is manager of a unit trust in respect of which an inspector has been appointed under this section refuses to produce to the inspector any book or paper which it is his duty under this section so to produce, or refuses to answer any question which is put to him by the inspector with respect to the affairs of the company or unit trust, that officer or agent commits an offence and is liable on summary conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $200.
+(3) If any officer or agent of a company that is manager of a unit trust in respect of which an inspector has been appointed under this section refuses to produce to the inspector any book or paper which it is his duty under this section so to produce, or refuses to answer any question which is put to him by the inspector with respect to the affairs of the company or unit trust, that officer or agent commits an offence and is liable on summary conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding 100 pounds.
 
 (4) No such officer or agent shall be excused from answering any question put to him by an inspector with respect to the affairs of the company or unit trust on the ground that the answer may incriminate or tend to incriminate him, but no statement made by him in answer to any such question shall be admissible against him in criminal proceedings, except proceedings under the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) for making a false statement upon oath.
 
 <details><summary>Amendment history</summary>
 
-- The words “the High Court” were substituted for the words “the Supreme Court”, as from 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
 - Section 21(1)(a): repealed, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 21(1)(b): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 - Section 21(2): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
-- In subsection (4) “the Crimes Act 1961” has been substituted, being the corresponding enactment in force, for the repealed “Crimes Act 1908”.
+- Section 21(2): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 21(4): amended, on 1 January 1962, pursuant to [section 412(2)](../1961/43-crimes-act-1961.md#DLM332403) of the Crimes Act 1961 (1961 No 43).
 
 </details>
 
@@ -541,9 +561,15 @@ Provided that nothing in this subsection shall make it necessary to apply to the
 
 #### 22 Court may confer additional powers of management
 
-(1) Subject to any contrary intention expressed in the trust deed in respect of any unit trust, where in the opinion of the High Court any sale or other disposition, or any purchase, investment, acquisition, retention, expenditure, or other transaction is expedient in the management or administration of any money, investments, or other property for the time being subject to the trusts governing a unit trust or would be in the best interests of the unit holders of the unit trust, but it is inexpedient or difficult or impracticable to effect the same without the assistance of the Court, or the same cannot be effected by reason of the absence of any power for that purpose vested in the trustee or manager of the unit trust by the trust deed or by law, the High Court may by order confer upon the trustee or manager, either generally or in any particular instance, the necessary power for the purpose, on such terms and subject to such provisions and conditions (if any) as that Court may think fit, and may give such directions as it thinks fit to the trustee or manager in respect of the exercise of any power conferred by the order.
+(1) Subject to any contrary intention expressed in the trust deed in respect of any unit trust, where in the opinion of the High Court any sale or other disposition, or any purchase, investment, acquisition, retention, expenditure, or other transaction is expedient in the management or administration of any money, investments, or other property for the time being subject to the trusts governing a unit trust or would be in the best interests of the unit holders of the unit trust, but it is inexpedient or difficult or impracticable to effect the same without the assistance of the court, or the same cannot be effected by reason of the absence of any power for that purpose vested in the trustee or manager of the unit trust by the trust deed or by law, the High Court may by order confer upon the trustee or manager, either generally or in any particular instance, the necessary power for the purpose, on such terms and subject to such provisions and conditions (if any) as that court may think fit, and may give such directions as it thinks fit to the trustee or manager in respect of the exercise of any power conferred by the order.
 
-(2) An application to the Court under this section may be made by either the manager or the trustee or any unit holder.
+(2) An application to the court under this section may be made by either the manager or the trustee or any unit holder.
+
+<details><summary>Amendment history</summary>
+
+- Section 22(1): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
+
+</details>
 
 <a id="DLM325481"></a>
 
@@ -579,13 +605,13 @@ Provided that nothing in this subsection shall make it necessary to apply to the
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 15 April 2004, by [section 5(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/34-unit-trusts-amendment-act-2004.md) Unit Trusts Amendment Act 2004 (2004 No 34) by substituting the expression “$1,000,000” for the expression “$1,000”.
-- Subsection (1)(b) was amended, as from 15 April 2004, by [section 5(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/34-unit-trusts-amendment-act-2004.md) Unit Trusts Amendment Act 2004 (2004 No 34) by omitting the words “issues any form of application for an interest in a unit trust in contravention of subsection (2) of section 7 of this Act, or”.
-- Subsection (2) was amended, as from 15 April 2004, by [section 5(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/34-unit-trusts-amendment-act-2004.md) Unit Trusts Amendment Act 2004 (2004 No 34) by substituting the expression “$10,000” for the expression “$200”.
-- Subsection (2) was amended, as from 15 April 2004, by [section 5(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/34-unit-trusts-amendment-act-2004.md) Unit Trusts Amendment Act 2004 (2004 No 34) by omitting the expression “13,”.
+- Section 25(1): amended, on 15 April 2004, by [section 5(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/34-unit-trusts-amendment-act-2004.md) of the Unit Trusts Amendment Act 2004 (2004 No 34).
+- Section 25(1)(b): amended, on 15 April 2004, by [section 5(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/34-unit-trusts-amendment-act-2004.md) of the Unit Trusts Amendment Act 2004 (2004 No 34).
+- Section 25(2): amended, on 15 April 2004, by [section 5(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/34-unit-trusts-amendment-act-2004.md) of the Unit Trusts Amendment Act 2004 (2004 No 34).
+- Section 25(2): amended, on 15 April 2004, by [section 5(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/34-unit-trusts-amendment-act-2004.md) of the Unit Trusts Amendment Act 2004 (2004 No 34).
 - Section 25(3): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Subsection (3) was amended, as from 15 April 2004, by [section 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/34-unit-trusts-amendment-act-2004.md) Unit Trusts Amendment Act 2004 (2004 No 34) by substituting the expression “$200,000” for the expression “$200”.
-- In subsection (3) the Crimes Act 1961 was substituted, as from 1 January 1962, for the repealed Crimes Act 1908.
+- Section 25(3): amended, on 15 April 2004, by [section 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/34-unit-trusts-amendment-act-2004.md) of the Unit Trusts Amendment Act 2004 (2004 No 34).
+- Section 25(3): amended, on 1 January 1962, pursuant to [section 412(2)](../1961/43-crimes-act-1961.md#DLM332403) of the Crimes Act 1961 (1961 No 43).
 
 </details>
 
@@ -595,15 +621,15 @@ Provided that nothing in this subsection shall make it necessary to apply to the
 
 (1) Every person who is a director or officer of a company that is the manager of a unit trust, or of a trustee corporation or company or bank that is the trustee of a unit trust, shall be a trustee for the benefit of the unit holders of any personal profit or benefit which he gains by availing himself of his position, whether by buying or selling or joining in buying or selling investments or securities or otherwise:
 
-Provided that nothing in this subsection shall affect the right of any such director or officer to receive and retain remuneration from the trustee corporation or company or bank of which he is a director or officer.
+provided that nothing in this subsection shall affect the right of any such director or officer to receive and retain remuneration from the trustee corporation or company or bank of which he is a director or officer.
 
 (2) Any such personal profit shall be transferred to the trustee of the unit trust, and may be recovered by that trustee from the person who gained it.
 
 <a id="DLM325491"></a>
 
-#### 27 Power of Court to assess damages against delinquent directors of manager
+#### 27 Power of court to assess damages against delinquent directors of manager
 
-(1) If, in the course of winding up any company that is the manager of a unit trust, it appears that the company has misapplied or retained or become liable or accountable for any money or property of the unit trust, or committed any misfeasance or breach of trust in relation to the unit trust, the Court may, on the application of the Official Assignee or of the liquidator or of the trustee or of any unit holder, examine into the conduct of any past or present director, manager, or liquidator, or any officer of the company who has been a party to or knowingly permitted the misapplication, retention, misfeasance, or breach of trust, and compel him to repay or restore the money or property or any part thereof respectively with interest at such rate as the Court thinks just or to contribute such sum to the assets of the trust by way of compensation in respect of the misapplication, retention, misfeasance, or breach of trust as the Court thinks just.
+(1) If, in the course of winding up any company that is the manager of a unit trust, it appears that the company has misapplied or retained or become liable or accountable for any money or property of the unit trust, or committed any misfeasance or breach of trust in relation to the unit trust, the court may, on the application of the Official Assignee or of the liquidator or of the trustee or of any unit holder, examine into the conduct of any past or present director, manager, or liquidator, or any officer of the company who has been a party to or knowingly permitted the misapplication, retention, misfeasance, or breach of trust, and compel him to repay or restore the money or property or any part thereof respectively with interest at such rate as the court thinks just or to contribute such sum to the assets of the trust by way of compensation in respect of the misapplication, retention, misfeasance, or breach of trust as the court thinks just.
 
 (2) The provisions of this section shall have effect notwithstanding that the act is one for which the offender may be criminally liable.
 
@@ -612,7 +638,6 @@ Provided that nothing in this subsection shall affect the right of any such dire
 <details><summary>Amendment history</summary>
 
 - Section 27(3): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
-- In subsection (3) the reference to section 19(1)(d) of the Insolvency Act 1967, being the corresponding enactment in force, has been substituted for the repealed section 26(f) of the Bankruptcy Act 1908.
 
 </details>
 
@@ -626,13 +651,21 @@ Provided that nothing in this subsection shall affect the right of any such dire
 
 - (a) prescribing the maximum commission that may be charged, and the maximum charge for administration and other expenses that may be made, by the manager or trustee of any unit trust:
 - (b) prescribing the fees to be paid on the lodging or filing of any documents in respect of a unit trust with the Registrar or District Registrar, and on the inspection of any such documents:
-- (c) prescribing the manner in which the accounts of the unit trust are to be kept.
+- (c) prescribing the manner in which the accounts of the unit trust are to be kept:
+- (d) prescribing information and other matters that must be included in a trust deed:
+- (e) subject to subsection (3), prescribing provisions to be implied into a trust deed.
 
-(3) *\[Repealed\]*
+(3) A provision prescribed for the purposes of subsection (2)(e) may, without limitation, do any of the following:
+
+- (a) specify the duties and powers of the trustee:
+- (b) specify the duties of the manager:
+- (c) provide for the trustee to have the power, exercisable with the consent of the manager (but without requiring the consent of unit holders), to make amendments to the trust deed that do not adversely affect the interests of unit holders.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (3) was repealed, as from 19 December 1989, by section 11 of the Regulations (Disallowance) Act 1989.
+- Section 28(2)(d): inserted, on 1 October 2011, by [section 84(1)](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651333) of the Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10).
+- Section 28(2)(e): inserted, on 1 October 2011, by [section 84(1)](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651333) of the Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10).
+- Section 28(3): replaced, on 1 October 2011, by [section 84(2)](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651333) of the Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10).
 
 </details>
 
@@ -642,7 +675,7 @@ Provided that nothing in this subsection shall affect the right of any such dire
 
 <details><summary>Amendment history</summary>
 
-- Section 29 was repealed, as from 26 October 1967, by [section 48](../1967/35-trustee-companies-act-1967.md#DLM381749) Trustee Companies Act 1967 (1967 No 35).
+- Section 29: repealed, on 26 October 1967, by [section 48](../1967/35-trustee-companies-act-1967.md#DLM381749) of the Trustee Companies Act 1967 (1967 No 35).
 
 </details>
 
@@ -691,7 +724,7 @@ see section 2
 
 #### 1 Title
 
-This Act is the Financial Markets Authority Act 2011.
+This Act is the [Financial Markets Authority Act 2011](../2011/5-financial-markets-authority-act-2011.md#DLM3231004).
 
 <a id="DLM3751719"></a>
 
@@ -699,11 +732,22 @@ This Act is the Financial Markets Authority Act 2011.
 
 This Act comes into force on 1 May 2011.
 
+## Part 1 Preliminary provisions
+
+<a id="DLM4318839"></a>
+
+#### 3 Purpose of this Act
+
+The purpose of this Act is to—
+
+- (a) establish the Financial Markets Authority as an independent Crown entity for the purposes of section 7 of the Crown Entities Act 2004; and
+- (b) state the Financial Markets Authority's main objective and its functions; and
+- (c) provide for the Financial Markets Authority to have certain general information-gathering and enforcement powers; and
+- (d) provide for the disestablishment of the Securities Commission and of the office of the Government Actuary.
+
 ## Part 4 Miscellaneous provisions
 
-### Subpart 2 Transitional provisions
-
-### Miscellaneous provisions
+### Subpart 3 Amendments to other enactments
 
 <a id="DLM3752600"></a>
 
@@ -724,22 +768,97 @@ This Act comes into force on 1 May 2011.
 
 ### 1 General
 
-This is an eprint of the Unit Trusts Act 1960. The eprint incorporates all the amendments to the Act as at 1 May 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is a reprint of the Unit Trusts Act 1960. The reprint incorporates all the amendments to the Act as at 1 October 2011, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
-### 2 About this eprint
+### 2 Status of reprints
 
-This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10): [sections 78–84](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651325)
 
 Financial Markets Authority Act 2011 (2011 No 5): [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793)
 
 Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34): [section 861](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401902)
 
-Income Tax Act 2007 (2007 No 97): section ZA 2(1)
+Māori Trustee Amendment Act 2009 (2009 No 12): [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888)
+
+Income Tax Act 2007 (2007 No 97): [sections ZA 1(1)](../2007/97-income-tax-act-2007.md#DLM1523174), [ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176)
 
 Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81): [sections 246](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401918), [247](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401921)
 
 Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
+
+Income Tax Act 2004 (2004 No 35): [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+[Unit Trusts Amendment Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/34-unit-trusts-amendment-act-2004.md) (2004 No 34)
+
+Securities Amendment Act 2002 (2002 No 43): [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/43-securities-amendment-act-2002.md)
+
+Public Trust Act 2001 (2001 No 100): [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529)
+
+[Unit Trusts Amendment Act 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/27-unit-trusts-amendment-act-2001.md) (2001 No 27)
+
+[Unit Trusts Amendment Act 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/64-unit-trusts-amendment-act-1998.md) (1998 No 64)
+
+[Unit Trusts Amendment Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/101-unit-trusts-amendment-act-1996.md) (1996 No 101)
+
+Department of Justice (Restructuring) Act 1995 (1995 No 39): [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md)
+
+Banking Act Repeal Act 1995 (1995 No 32): [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/32-banking-act-repeal-act-1995.md)
+
+Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16): [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md)
+
+Financial Reporting Act 1993 (1993 No 106): [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md)
+
+National Provident Fund Restructuring Act 1990 (1990 No 126): [section 77](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM226612)
+
+Public Finance Act 1989 (1989 No 44): [section 83(7)](../1989/44-public-finance-act-1989.md#DLM163167)
+
+Superannuation Schemes Act 1989 (1989 No 10): [sections 31(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md), [32(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md)
+
+Unit Trusts Amendment Act 1987 (1987 No 158)
+
+Friendly Societies and Credit Unions Act 1982 (1982 No 118): [section 161(1)](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM61310)
+
+Judicature Amendment Act 1979 (1979 No 124): [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md)
+
+Syndicates Act 1973 (1973 No 17): section 56(1)
+
+Trustee Companies Act 1967 (1967 No 35): [section 48](../1967/35-trustee-companies-act-1967.md#DLM381749)
+
+Crimes Act 1961 (1961 No 43): [section 412(2)](../1961/43-crimes-act-1961.md#DLM332403)
