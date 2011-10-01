@@ -10,9 +10,9 @@ gazetted: "1998-09-24"
 
 # Student Allowances Regulations 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/277/en/2011-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/277/en/2011-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2011
+**Version as at:** 1 October 2011
 
 Michael Hardie Boys, Governor-General
 
@@ -52,6 +52,8 @@ Pursuant to [sections 303](https://github.com/joshmcarthur/nz-legislation/blob/g
 
 **appeal** means an appeal under [section 305](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act
 
+**applicant** means an applicant for a student allowance or, if the context requires, a recipient of a student allowance
+
 **Authority** means the Student Allowance Appeal Authority established by [section 304](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act
 
 **basic grant** means a basic grant continued by [regulation 3(a)](#DLM259987)
@@ -75,6 +77,12 @@ Pursuant to [sections 303](https://github.com/joshmcarthur/nz-legislation/blob/g
 - (d) in respect of whom an orphan's benefit is not paid; and
 - (e) in respect of whom an unsupported child's benefit is not paid; and
 - (f) who receives financial support from that parent
+
+**family scheme income** has the meaning given to it by the definition of that term in [section MA 8](../../../act/public/2007/97-income-tax-act-2007.md#DLM1518423) of the Income Tax Act 2007 except that the calculation of the amount referred to in that definition must not include—
+
+- (a) any income described as exempt income in [section CW 32](../../../act/public/2007/97-income-tax-act-2007.md#DLM1513238) of that Act; or
+- (b) to the extent that it would otherwise be included in family scheme income under that Act, any income of the kind referred to in [section MB 11(1)](../../../act/public/2007/97-income-tax-act-2007.md#DLM3661995) of that Act derived by any dependent child (within the meaning of [section YA 1](../../../act/public/2007/97-income-tax-act-2007.md#DLM1520575) of that Act); or
+- (c) any income of the kind referred to in [section MB 12](../../../act/public/2007/97-income-tax-act-2007.md#DLM3661997) of that Act
 
 **foreign-sourced amount** has the same meaning as in [section YA 1](../../../act/public/2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
@@ -101,12 +109,12 @@ Pursuant to [sections 303](https://github.com/joshmcarthur/nz-legislation/blob/g
 
 **parental income** means, in relation to any person who is a parent in any tax year nominated by the chief executive as a relevant tax year for the purpose of assessment,—
 
-- (a) if the person is or was resident in New Zealand throughout the year, the person's taxable income for the year; and
+- (a) if the person is or was resident in New Zealand throughout the year, the person's family scheme income for the year; and
 - (b) if at any time during the year the person is or was not resident in New Zealand, the sum of—
-  - (i) the person's taxable income for the year; and
+  - (i) the person's family scheme income for the year; and
   - (ii) every foreign-sourced amount derived by the person in the year (each being an amount on which tax, whether a form of income tax or some other form of tax, that is or was payable in the State in which the amount was derived, the State in which the person was resident when the amount was derived, or both States)
 
-**partner**, in relation to an applicant or recipient of an allowance, means a person who is the civil union partner or de facto partner (as defined in [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) of the Interpretation Act 1999) of that applicant or recipient if—
+**partner**, in relation to an applicant, means a person who is the civil union partner or de facto partner (as defined in [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) of the Interpretation Act 1999) of that applicant if—
 
 - (a) both of them are of or over 24; or
 - (b) one or both of them are younger than 24 and at least 1 of them has a supported child
@@ -201,7 +209,7 @@ Pursuant to [sections 303](https://github.com/joshmcarthur/nz-legislation/blob/g
 - (d) does not include any amount received by way of family tax credit under the [Income Tax Act 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/164-income-tax-act-1994.md); and
 - (e) does not include income from work that is a pre-requisite to a course
 
-**spouse**, in relation to an applicant for or the recipient of an allowance, means a person who is legally married to that applicant or recipient if—
+**spouse**, in relation to an applicant, means a person who is legally married to that applicant if—
 
 - (a) both of them are of or over 24; or
 - (b) one or both of them are younger than 24 and at least 1 of them has a supported child
@@ -237,16 +245,22 @@ SR 1991/295 r 2
 <details><summary>Amendment history</summary>
 
 - Regulation 2(1) **A-Bursary**: revoked, on 15 December 2006 (applying in respect of allowances payable on and after 1 January 2007), by [regulation 6(1)](../2006/356-student-allowances-amendment-regulations-no-3-2006.md#DLM418344) of the Student Allowances Amendment Regulations (No 3) 2006 (SR 2006/356).
+- Regulation 2(1) **applicant**: inserted, on 1 October 2011 (applying to allowances for courses of study that commence on or after 1 January 2012 (whether the allowance was first payable to students before, on, or after that date)), by [regulation 5(6)](../2011/288-student-allowances-amendment-regulations-no-2-2011.md#DLM3946724)of the Student Allowances Amendment Regulations (No 2) 2011 (SR 2011/288).
 - Regulation 2(1) **B-Bursary**: revoked, on 15 December 2006 (applying in respect of allowances payable on and after 1 January 2007), by [regulation 6(1)](../2006/356-student-allowances-amendment-regulations-no-3-2006.md#DLM418344) of the Student Allowances Amendment Regulations (No 3) 2006 (SR 2006/356).
 - Regulation 2(1) **combined income** paragraph (b): amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Regulation 2(1) **dependent student** paragraph (b): amended, on 1 January 2009, by [regulation 4(1)](../2008/282-student-allowances-amendment-regulations-no-2-2008.md#DLM1486407) of the Student Allowances Amendment Regulations (No 2) 2008 (SR 2008/282).
+- Regulation 2(1) **family scheme income**: inserted, on 1 October 2011 (applying to allowances for courses of study that commence on or after 1 January 2012 (whether the allowance was first payable to students before, on, or after that date)), by [regulation 5(6)](../2011/288-student-allowances-amendment-regulations-no-2-2011.md#DLM3946724)of the Student Allowances Amendment Regulations (No 2) 2011 (SR 2011/288).
 - Regulation 2(1) **foreign-sourced amount**: amended, on 1 April 2008 (effective only for 2008–09 income year and later), by [section ZA 2(1)](../../../act/public/2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Regulation 2(1) **income limit**: revoked, on 1 September 2005, by [regulation 4(a)](../2005/254-student-allowances-amendment-regulations-no-3-2005.md#DLM347848) of the Student Allowances Amendment Regulations (No 3) 2005 (SR 2005/254).
 - Regulation 2(1) **income year**: revoked, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Regulation 2(1) **married**: substituted, on 7 October 2004, by [regulation 3(2)](../2004/299-student-allowances-amendment-regulations-no-2-2004.md#DLM286420) of the Student Allowances Amendment Regulations (No 2) 2004 (SR 2004/299).
 - Regulation 2(1) **parental home**: amended, on 1 September 2007, by [regulation 11](../2006/356-student-allowances-amendment-regulations-no-3-2006.md#DLM418358) of the Student Allowances Amendment Regulations (No 3) 2006 (SR 2006/356).
+- Regulation 2(1) **parental income** paragraph (a): amended, on 1 October 2011 (applying to allowances for courses of study that commence on or after 1 January 2012 (whether the allowance was first payable to students before, on, or after that date)), by [regulation 5(1)](../2011/288-student-allowances-amendment-regulations-no-2-2011.md#DLM3946724)of the Student Allowances Amendment Regulations (No 2) 2011 (SR 2011/288).
+- Regulation 2(1) **parental income** paragraph (b)(i): amended, on 1 October 2011 (applying to allowances for courses of study that commence on or after 1 January 2012 (whether the allowance was first payable to students before, on, or after that date)), by [regulation 5(1)](../2011/288-student-allowances-amendment-regulations-no-2-2011.md#DLM3946724)of the Student Allowances Amendment Regulations (No 2) 2011 (SR 2011/288).
 - Regulation 2(1) **parental income**: amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Regulation 2(1) **partner**: substituted, on 1 April 2007 (applying in respect of allowances payable on and after 1 April 2007), by [regulation 9](../2006/356-student-allowances-amendment-regulations-no-3-2006.md#DLM418349) of the Student Allowances Amendment Regulations (No 3) 2006 (SR 2006/356).
+- Regulation 2(1) **partner**: amended, on 1 October 2011 (applying to allowances for courses of study that commence on or after 1 January 2012 (whether the allowance was first payable to students before, on, or after that date)), by [regulation 5(2)](../2011/288-student-allowances-amendment-regulations-no-2-2011.md#DLM3946724)of the Student Allowances Amendment Regulations (No 2) 2011 (SR 2011/288).
+- Regulation 2(1) **partner**: amended, on 1 October 2011 (applying to allowances for courses of study that commence on or after 1 January 2012 (whether the allowance was first payable to students before, on, or after that date)), by [regulation 5(3)](../2011/288-student-allowances-amendment-regulations-no-2-2011.md#DLM3946724)of the Student Allowances Amendment Regulations (No 2) 2011 (SR 2011/288).
 - Regulation 2(1) **partner** paragraph (a): amended, on 1 January 2009, by [regulation 4(2)](../2008/282-student-allowances-amendment-regulations-no-2-2008.md#DLM1486407) of the Student Allowances Amendment Regulations (No 2) 2008 (SR 2008/282).
 - Regulation 2(1) **partner** paragraph (b): amended, on 1 January 2009, by [regulation 4(2)](../2008/282-student-allowances-amendment-regulations-no-2-2008.md#DLM1486407) of the Student Allowances Amendment Regulations (No 2) 2008 (SR 2008/282).
 - Regulation 2(1) **partnered**: substituted, on 1 April 2007, by [regulation 9](../2006/356-student-allowances-amendment-regulations-no-3-2006.md#DLM418349) of the Student Allowances Amendment Regulations (No 3) 2006 (SR 2006/356).
@@ -280,6 +294,8 @@ SR 1991/295 r 2
 - Regulation 2(1) **spousal or partner's income** paragraph (c)(v): amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Regulation 2(1) **spousal or partner's income** paragraph (d): amended (with effect on 1 April 2007), on 19 December 2007, by [section 305](../../../act/public/2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172353) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Regulation 2(1) **spouse**: substituted, on 1 April 2007, by [regulation 9](../2006/356-student-allowances-amendment-regulations-no-3-2006.md#DLM418349) of the Student Allowances Amendment Regulations (No 3) 2006 (SR 2006/356).
+- Regulation 2(1) **spouse**: amended, on 1 October 2011 (applying to allowances for courses of study that commence on or after 1 January 2012 (whether the allowance was first payable to students before, on, or after that date)), by [regulation 5(4)](../2011/288-student-allowances-amendment-regulations-no-2-2011.md#DLM3946724)of the Student Allowances Amendment Regulations (No 2) 2011 (SR 2011/288).
+- Regulation 2(1) **spouse**: amended, on 1 October 2011 (applying to allowances for courses of study that commence on or after 1 January 2012 (whether the allowance was first payable to students before, on, or after that date)), by [regulation 5(5)](../2011/288-student-allowances-amendment-regulations-no-2-2011.md#DLM3946724)of the Student Allowances Amendment Regulations (No 2) 2011 (SR 2011/288).
 - Regulation 2(1) **spouse** paragraph (a): amended, on 1 January 2009, by [regulation 4(4)](../2008/282-student-allowances-amendment-regulations-no-2-2008.md#DLM1486407) of the Student Allowances Amendment Regulations (No 2) 2008 (SR 2008/282).
 - Regulation 2(1) **spouse** paragraph (b): amended, on 1 January 2009, by [regulation 4(4)](../2008/282-student-allowances-amendment-regulations-no-2-2008.md#DLM1486407) of the Student Allowances Amendment Regulations (No 2) 2008 (SR 2008/282).
 - Regulation 2(1) **standard tax**: revoked, on 1 September 2005, by [regulation 4(c)](../2005/254-student-allowances-amendment-regulations-no-3-2005.md#DLM347848) of the Student Allowances Amendment Regulations (No 3) 2005 (SR 2005/254).
@@ -562,7 +578,7 @@ SR 1991/295 rr 34, 36
   - (ii) satisfies the chief executive that he or she is ordinarily resident in New Zealand, has lived in New Zealand for at least 2 years, and has been entitled under the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300) to reside indefinitely in New Zealand for at least 2 years; or
   - (iii) satisfies the chief executive that he or she is a refugee or a protected person and is entitled under the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300) to reside indefinitely in New Zealand; or
   - (iv) satisfies the chief executive that he or she is entitled under the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300) to reside indefinitely in New Zealand and was sponsored into New Zealand by a family member who, at the time of the student's entry into New Zealand,—
-    - (A) was recognised under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) or the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300) as a refugee; and
+    - (A) was recognised under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) or the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300) as a refugee or protected person; and
     - (B) held a residence permit issued under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) or a residence class visa issued under the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300); and
 - (b) makes an application for an allowance in accordance with [Part 7](#DLM260393); and
 - (c) either—
@@ -596,6 +612,7 @@ SR 1991/295 rr 9, 22(3)
 - Regulation 12(1)(a): substituted, at 2 am on 29 November 2010, by [section 406(2)](../../../act/public/2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 - Regulation 12(1)(a)(iii): amended, immediately after 2 am on 29 November 2010, by [regulation 5(1)](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184408) of the Student Allowances Amendment Regulations (No 2) 2010 (SR 2010/291).
 - Regulation 12(1)(a)(iv): added, immediately after 2 am on 29 November 2010, by [regulation 5(2)](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184408) of the Student Allowances Amendment Regulations (No 2) 2010 (SR 2010/291).
+- Regulation 12(1)(a)(iv)(A): amended, on 1 October 2011 (applying to allowances for courses of study that commence on or after 1 January 2012 (whether the allowance was first payable to students before, on, or after that date)), by [regulation 6](../2011/288-student-allowances-amendment-regulations-no-2-2011.md#DLM3946728) of the Student Allowances Amendment Regulations (No 2) 2011 (SR 2011/288).
 - Regulation 12(1A): inserted, on 1 October 2010, by [regulation 4(3)](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184407) of the Student Allowances Amendment Regulations (No 2) 2010 (SR 2010/291).
 - Regulation 12(1A): amended, immediately after 2 am on 29 November 2010, by [regulation 5(3)](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184408) of the Student Allowances Amendment Regulations (No 2) 2010 (SR 2010/291).
 - Regulation 12(3)(a)(ii): amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
@@ -1218,13 +1235,27 @@ Where the personal income or combined income of a person for a week is required 
 
 #### 44 Deprivation of income
 
-Despite any thing to the contrary in these regulations, the chief executive may, in any particular case, in respect of any allowance continued by [regulation 3(a) to (c)](#DLM259987),—
+(1) Despite any thing to the contrary in these regulations, the chief executive may, in any particular case, in respect of any allowance continued by [regulation 3(a) to (c)](#DLM259987),—
 
 - (a) terminate the allowance; or
 - (b) reduce the allowance; or
 - (c) grant the allowance at a reduced rate—
 
-if the chief executive is satisfied that the applicant has directly or indirectly deprived himself or herself of any income resulting in his or her becoming eligible for that allowance or payment of that allowance at an increased rate.
+if the chief executive is satisfied that the applicant or any parent, spouse, or partner of the applicant has directly or indirectly deprived himself or herself of any income resulting in the applicant becoming eligible for that allowance or payment of that allowance at an increased rate.
+
+(2) In this regulation, **income** means,—
+
+- (a) in the case of an applicant, personal income:
+- (b) in the case of the spouse or partner of an applicant, spousal or partner's income:
+- (c) in the case of a parent of an applicant, parental income.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 44(1): amended, on 1 October 2011 (applying to allowances for courses of study that commence on or after 1 January 2012 (whether the allowance was first payable to students before, on, or after that date)), by [regulation 7(1)](../2011/288-student-allowances-amendment-regulations-no-2-2011.md#DLM3946733) of the Student Allowances Amendment Regulations (No 2) 2011 (SR 2011/288).
+- Regulation 44(1): amended, on 1 October 2011 (applying to allowances for courses of study that commence on or after 1 January 2012 (whether the allowance was first payable to students before, on, or after that date)), by [regulation 7(2)](../2011/288-student-allowances-amendment-regulations-no-2-2011.md#DLM3946733) of the Student Allowances Amendment Regulations (No 2) 2011 (SR 2011/288).
+- Regulation 44(2): added, on 1 October 2011 (applying to allowances for courses of study that commence on or after 1 January 2012 (whether the allowance was first payable to students before, on, or after that date)), by [regulation 7(3)](../2011/288-student-allowances-amendment-regulations-no-2-2011.md#DLM3946733) of the Student Allowances Amendment Regulations (No 2) 2011 (SR 2011/288).
+
+</details>
 
 <a id="DLM260808"></a>
 
@@ -1668,7 +1699,7 @@ Date of notification in *Gazette*: 28 August 2008.
 
 ### 1 General
 
-This is a reprint of the Student Allowances Regulations 1998. The reprint incorporates all the amendments to the regulations as at 1 April 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Student Allowances Regulations 1998. The reprint incorporates all the amendments to the regulations as at 1 October 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1708,6 +1739,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Student Allowances Amendment Regulations (No 2) 2011](../2011/288-student-allowances-amendment-regulations-no-2-2011.md#DLM3946737) (SR 2011/288)
 
 [Student Allowances Amendment Regulations 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/18-student-allowances-amendment-regulations-2011.md) (SR 2011/18)
 
