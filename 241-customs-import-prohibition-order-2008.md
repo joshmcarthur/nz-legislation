@@ -10,9 +10,9 @@ gazetted: "2008-08-07"
 
 # Customs Import Prohibition Order 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/241-customs-import-prohibition-order-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/241-customs-import-prohibition-order-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/241-customs-import-prohibition-order-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/241/en/2009-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/241-customs-import-prohibition-order-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/241-customs-import-prohibition-order-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/241-customs-import-prohibition-order-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/241/en/2011-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 December 2009
+**Version as at:** 1 October 2011
 
 Anand Satyanand, Governor-General
 
@@ -27,6 +27,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 This order is administered by the New Zealand Customs Service.
+
+<details><summary>Amendment history</summary>
+
+- Customs Import Prohibition Order 2008: revoked, on 1 October 2011, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/236-customs-import-prohibition-order-2011.md) of the Customs Import Prohibition Order 2011 (SR 2011/236).
+
+</details>
 
 Pursuant to [section 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and being of the opinion that the prohibitions effected by this order are necessary in the public interest, makes the following order.
 
@@ -142,9 +148,9 @@ Date of notification in *Gazette*: 7 August 2008.
 
 ### 1 General
 
-This is a reprint of the Customs Import Prohibition Order 2008. The reprint incorporates all the amendments to the order as at 18 December 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Customs Import Prohibition Order 2008. The reprint incorporates all the amendments to the order as at 1 October 2011, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -183,4 +189,6 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-Subordinate Legislation (Confirmation and Validation) Act 2009 (2009 No 67) [section 9(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/67-subordinate-legislation-confirmation-and-validation-act-2009.md)
+Customs Import Prohibition Order 2011 (SR 2011/236): [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/236-customs-import-prohibition-order-2011.md)
+
+Subordinate Legislation (Confirmation and Validation) Act 2009 (2009 No 67): [section 9(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/67-subordinate-legislation-confirmation-and-validation-act-2009.md)
