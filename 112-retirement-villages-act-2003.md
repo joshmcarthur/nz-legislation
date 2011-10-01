@@ -9,9 +9,9 @@ assent: "2003-10-30"
 
 # Retirement Villages Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/112-retirement-villages-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/112-retirement-villages-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/112-retirement-villages-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/112/en/2011-06-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/112-retirement-villages-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/112-retirement-villages-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/112-retirement-villages-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/112/en/2011-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 June 2011
+**Version as at:** 1 October 2011
 
 **Assent:** 30 October 2003
 
@@ -804,29 +804,32 @@ The operators of a retirement village must ensure that, at the commencement of t
 
 #### 37 Registrar must approve statutory supervisor
 
-(1) Subject to subsection (2), a person must not be appointed a statutory supervisor unless first approved by the Registrar for that purpose.
+<details><summary>Amendment history</summary>
 
-(2) Every person who was, immediately before the commencement of this section, approved under [section 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978 to act as the statutory supervisor of retirement village schemes is, subject to subsection (4), approved as a statutory supervisor for the purposes of this Act.
+- Section 37: repealed, on 1 October 2011, by [section 64](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM3307543) of the Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10).
 
-(3) The Registrar may approve a person as a statutory supervisor for—
+</details>
 
-- (a) a specific retirement village; or
-- (b) all retirement villages; or
-- (c) retirement villages of a class defined by the Registrar.
-
-(4) The Registrar may revoke or amend the approval of a person under this section.
+*\[Repealed\]*
 
 <a id="DLM220884"></a>
 
 #### 38 Operator must appoint statutory supervisor
 
-(1) The operator of a retirement village must appoint a statutory supervisor for the village, unless the operator has obtained an exemption under [section 41](#DLM220887).
+(1) The operator of a retirement village must appoint a statutory supervisor who holds a licence under the [Securities Trustees and Statutory Supervisors Act 2011](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651100) that covers the village, unless the operator has obtained an exemption under [section 41](#DLM220887).
 
 (2) The statutory supervisor must be appointed under a deed of supervision between the operator and the statutory supervisor, on the terms and conditions set out in that document.
 
 (3) A deed of supervision must contain all information and other matters or provisions that are required to be included in it by regulations made under this Act.
 
-(4) Subject to [section 37(3)](#DLM220883), the same person may be a statutory supervisor for more than 1 retirement village, whether or not owned by the same operator.
+(4) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 38(1): amended, on 1 October 2011, by [section 65(1)](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651299) of the Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10).
+- Section 38(4): repealed, on 1 October 2011, by [section 65(2)](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651299) of the Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10).
+
+</details>
 
 <a id="DLM220885"></a>
 
@@ -838,6 +841,14 @@ The operators of a retirement village must ensure that, at the commencement of t
 - (b) elects not to renew the appointment.
 
 (2) In the case of termination or election not to renew by the statutory supervisor, the Registrar's consent is not necessary if the statutory supervisor has given the operator 1 year's notice.
+
+(3) This section does not apply to the termination of the appointment of a statutory supervisor by the operator under [section 23](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651195) or [38](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651244) of the Securities Trustees and Statutory Supervisors Act 2011.
+
+<details><summary>Amendment history</summary>
+
+- Section 39(3): added, on 1 October 2011, by [section 66](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651300) of the Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10).
+
+</details>
 
 <a id="DLM220886"></a>
 
@@ -2501,7 +2512,7 @@ The matters that must be addressed in the code of practice are requirements in r
 
 ### 1 General
 
-This is a reprint of the Retirement Villages Act 2003. The reprint incorporates all the amendments to the Act as at 20 June 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Retirement Villages Act 2003. The reprint incorporates all the amendments to the Act as at 1 October 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2541,6 +2552,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10): [sections 64–66](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM3307543)
 
 Unit Titles Act 2010 (2010 No 22): [section 233(1)](../2010/22-unit-titles-act-2010.md#DLM1160866)
 
