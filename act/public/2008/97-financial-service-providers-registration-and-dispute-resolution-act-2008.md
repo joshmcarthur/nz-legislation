@@ -9,9 +9,9 @@ assent: "2008-09-29"
 
 # Financial Service Providers (Registration and Dispute Resolution) Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/97/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/97/en/2011-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2011
+**Version as at:** 1 October 2011
 
 **Assent:** 29 September 2008
 
@@ -243,6 +243,7 @@ In this Act, **financial service** means any of the following financial services
   - (ii) as a promoter:
 - (ia) acting in any of the following capacities (within the meaning of those terms under [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978) in respect of securities offered to the public:
   - (i) as a trustee:
+  - (ia) as a statutory supervisor:
   - (ii) as a unit trustee:
   - (iii) as a superannuation trustee:
   - (iv) as a manager:
@@ -257,6 +258,7 @@ In this Act, **financial service** means any of the following financial services
 - Section 5(ab): inserted, on 1 July 2010, by [section 8(1)](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053639) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 - Section 5(i): substituted, on 1 July 2010, by [section 8(2)](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053639) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 - Section 5(ia): inserted, on 1 July 2010, by [section 8(2)](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053639) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 5(ia)(ia): inserted, on 1 October 2011, by [section 61(2)](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651293) of the Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10).
 - Section 5(m): substituted, on 1 July 2010, by [section 8(3)](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053639) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 
 </details>
@@ -1890,9 +1892,11 @@ This schedule identifies—
 | **Licensing authority** | **Licensed provider** | **Enactment** |
 | Financial Markets Authority | Authorised financial advisers and qualifying financial entities | [Financial Advisers Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) |
 | Reserve Bank of New Zealand | Registered banks | [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363) |
+| Financial Markets Authority | Licensed trustees in respect of debt securities, licensed statutory supervisors in respect of participatory securities, and licensed unit trustees | [Securities Trustees and Statutory Supervisors Act 2011](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651100) |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2: amended, on 1 October 2011, by [section 61(3)](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651293) of the Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10).
 - Schedule 2: amended, on 1 May 2011, by [section 84(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Schedule 2: amended, on 1 July 2010, by [section 37](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053694) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 
@@ -1902,7 +1906,7 @@ This schedule identifies—
 
 ### 1 General
 
-This is a reprint of the Financial Service Providers (Registration and Dispute Resolution) Act 2008. The reprint incorporates all the amendments to the Act as at 1 May 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Financial Service Providers (Registration and Dispute Resolution) Act 2008. The reprint incorporates all the amendments to the Act as at 1 October 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1942,6 +1946,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10): [section 61](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651293)
 
 Financial Markets Authority Act 2011 (2011 No 5): [sections 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793), [84(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794)
 
