@@ -9,23 +9,25 @@ assent: "1978-10-20"
 
 # Securities Act 1978
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/103-securities-act-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1978/103-securities-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/103/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/103-securities-act-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1978/103-securities-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/103/en/2011-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2011
+**Version as at:** 1 October 2011
 
 **Assent:** 20 October 1978
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+**Commencement:** see section 1(2)
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
-This Act is administered by the Ministry of Commerce.
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Ministry of Economic Development.
 
 An Act to consolidate and amend the law relating to the offering of securities to the public, and to extend the application thereof
 
 <details><summary>Amendment history</summary>
 
-- Long Title: amended, on 1 May 2011, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
+- Title: amended, on 1 May 2011, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
 
 </details>
 
@@ -35,7 +37,14 @@ An Act to consolidate and amend the law relating to the offering of securities t
 
 (1) This Act may be cited as the Securities Act 1978.
 
-(2) The provisions of this Act shall come into force on a date to be fixed by the Governor-General by Order in Council. For the purposes of this subsection, one or more Orders in Council may be made bringing different provisions of this Act into force on different dates.
+(2) The provisions of this Act shall come into force on a date to be fixed by the Governor-General by Order in Council. For the purposes of this subsection, 1 or more Orders in Council may be made bringing different provisions of this Act into force on different dates.
+
+<details><summary>Amendment history</summary>
+
+- Section 1(2): sections 1, 2, 5(5), Part 1, sections 48(3), (4), 70, 72, and 76 brought into force, on 1 May 1979, by the [Securities Act Commencement Order 1979](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1979/94-securities-act-commencement-order-1979.md) (SR 1979/94).
+- Section 1(2): the provisions of this Act not already in force on 4 July 1983, including, in particular, sections 3, 4, 5(1)–(4), 6–8, 33–47, 48(1), (2), (5), 49–69, 71, and 73–75, and the schedules brought into force, on 1 September 1983, by the [Securities Act Commencement Order 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/119-securities-act-commencement-order-1983.md) (SR 1983/119).
+
+</details>
 
 <a id="DLM26805"></a>
 
@@ -43,7 +52,7 @@ An Act to consolidate and amend the law relating to the offering of securities t
 
 (1) In this Act, unless the context otherwise requires,—
 
-**advertisement** has the meaning set out in [section 2A](#DLM27259) of this Act
+**advertisement** has the meaning set out in [section 2A](#DLM27259)
 
 **allot** includes sell, issue, assign, and convey; and **allotment** has a corresponding meaning
 
@@ -52,10 +61,10 @@ An Act to consolidate and amend the law relating to the offering of securities t
 - (a) persons who are relatives within the meaning of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300); or
 - (b) persons who are partners to whom the [Partnership Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/139-partnership-act-1908.md) applies; or
 - (c) bodies corporate that consist substantially of the same members or shareholders or that are under the control of the same persons; or
-- (d) a body corporate and a person who has the power, directly or indirectly, to exercise, or control the exercise of, the rights to vote attached to 25 percent or more of the voting securities of the body corporate; or
+- (d) a body corporate and a person who has the power, directly or indirectly, to exercise, or control the exercise of, the rights to vote attached to 25% or more of the voting securities of the body corporate; or
 - (e) a body corporate and a person who is a director of the body corporate
 
-**authorised advertisement** has the meaning assigned to it by [section 38](#DLM28390) or [section 38AA](#DLM28396) of this Act
+**authorised advertisement** has the meaning assigned to it by [section 38](#DLM28390) or [section 38AA](#DLM28396)
 
 **bonus bond** means a unit in an approved unit trust within the meaning of [section 3(1)](../1990/73-finance-act-no-2-1990.md#DLM214131) of the Finance Act (No 2) 1990
 
@@ -69,10 +78,10 @@ An Act to consolidate and amend the law relating to the offering of securities t
 
 **contributory mortgage** means a mortgage of land that—
 
-- (a) secures money owing to 2 or more persons or to a nominee on behalf of 2 or more persons, whether or not the mortgage originally secured money owing to only one person; or
+- (a) secures money owing to 2 or more persons or to a nominee on behalf of 2 or more persons, whether or not the mortgage originally secured money owing to only 1 person; or
 - (b) has the same priority in respect of the land as another mortgage or mortgages of that land;—
 
-and, for the purposes of this definition, money owing to not more than 5 persons as joint tenants shall be deemed to be owed to one person
+and, for the purposes of this definition, money owing to not more than 5 persons as joint tenants shall be deemed to be owed to 1 person
 
 **contributory mortgage broker** means a person (not being a mortgagor under the mortgage or any other person to whom or for whose benefit any money is lent in consideration for the mortgage given by the mortgagor) who—
 
@@ -95,9 +104,9 @@ but does not include such a scheme or arrangement if the number of investors the
 - (c) a company registered as a co-operative freezing company under the Co-operative Freezing Companies Act 1960; or
 - (d) a company registered as a co-operative forestry company under the Co-operative Forestry Companies Act 1978
 
-**court** means, in relation to any matter, the court before which the matter is to be determined.
+**court** means, in relation to any matter, the court before which the matter is to be determined
 
-**the Crown** includes a Government department
+**the Crown** includes a government department
 
 **date of a prospectus** means the date specified on a prospectus pursuant to [section 39(1)(a)](#DLM28821)
 
@@ -109,12 +118,12 @@ but does not include such a scheme or arrangement if the number of investors the
 
 - (a) a debenture, debenture stock, bond, note, certificate of deposit, and convertible note; and
 - (b) an interest or right that is declared by regulations to be a debt security for the purposes of this Act; and
-- (c) a renewal or variation of the terms or conditions of any such interest or right or of a security referred to in paragraph (a) or paragraph (b) of this definition;—
+- (c) a renewal or variation of the terms or conditions of any such interest or right or of a security referred to in paragraph (a) or paragraph (b);—
 
 but does not include—
 
 - (d) an interest in a contributory mortgage where the interest is offered by a contributory mortgage broker; or
-- (e) any such interest or right or a security referred to in paragraph (a) or paragraph (c) of this definition that is declared by regulations not to be a debt security for the purposes of this Act
+- (e) any such interest or right or a security referred to in paragraph (a) or paragraph (c) that is declared by regulations not to be a debt security for the purposes of this Act
 
 **delayed allotment order** means an order made by the FMA under [section 44A(2) or (3)](#DLM28858) that delays the date of allotment of a security that is offered in a simplified disclosure prospectus
 
@@ -160,9 +169,9 @@ but does not include—
 
 - (a) a preference share, and company stock; and
 - (b) a security that is declared by regulations to be an equity security for the purposes of this Act; and
-- (c) a renewal or variation of the terms or conditions of any such interest or right or a security referred to in paragraph (a) or paragraph (b) of this definition;—
+- (c) a renewal or variation of the terms or conditions of any such interest or right or a security referred to in paragraph (a) or paragraph (b);—
 
-but does not include any such interest or right or a security referred to in paragraph (a) or paragraph (c) of this definition that is declared by regulations not to be an equity security for the purposes of this Act
+but does not include any such interest or right or a security referred to in paragraph (a) or paragraph (c) that is declared by regulations not to be an equity security for the purposes of this Act
 
 **expert** means any person who holds himself or herself out to be of a profession or calling that gives authority to a statement made by him or her; but does not include a person acting in his or her capacity as an auditor or as a director or officer of a body
 
@@ -170,7 +179,7 @@ but does not include any such interest or right or a security referred to in par
 
 **government department** includes—
 
-- (a) the Maori Trustee; and
+- (a) the Māori Trustee; and
 - (b) Public Trust, but in relation only to money constituted in the common fund of Public Trust that is entitled to the protection against deficiency afforded by [section 52](../2001/100-public-trust-act-2001.md#DLM123766) of the Public Trust Act 2001
 
 **greenhouse gas** has the meaning set out in [section 31](../2002/40-climate-change-response-act-2002.md#DLM159573) of the Climate Change Response Act 2002
@@ -178,11 +187,11 @@ but does not include any such interest or right or a security referred to in par
 **interest in a superannuation scheme** means an interest or right to participate in any capital, assets, earnings, or other property of a superannuation scheme; and includes—
 
 - (a) any interest or right that is declared by regulations to be an interest in a superannuation scheme for the purposes of this Act; and
-- (b) any renewal or variation of the terms or conditions of any such interest or right or a security referred to in paragraph (a) of this definition;—
+- (b) any renewal or variation of the terms or conditions of any such interest or right or a security referred to in paragraph (a);—
 
-but does not include any such interest or right, or a security referred to in paragraph (b) of this definition, that is declared by regulations not to be an interest in a superannuation scheme for the purposes of this Act
+but does not include any such interest or right, or a security referred to in paragraph (b), that is declared by regulations not to be an interest in a superannuation scheme for the purposes of this Act
 
-**investment statement** has the meaning set out in [section 38C](#DLM28807) of this Act
+**investment statement** has the meaning set out in [section 38C](#DLM28807)
 
 **issuer** means,—
 
@@ -203,9 +212,9 @@ but does not include any such interest or right, or a security referred to in pa
 **life insurance policy** means a policy of life or endowment insurance, or a policy securing an annuity; and includes—
 
 - (a) a policy of insurance that is declared by regulations to be a life insurance policy for the purposes of this Act; and
-- (b) a renewal or variation of the terms or conditions of any such policy or a security referred to in paragraph (a) of this definition;—
+- (b) a renewal or variation of the terms or conditions of any such policy or a security referred to in paragraph (a);—
 
-but does not include any such policy, or a security referred to in paragraph (b) of this definition, or a term life insurance policy (within the meaning of regulations) that is declared by regulations not to be a life insurance policy for the purposes of this Act
+but does not include any such policy, or a security referred to in paragraph (b), or a term life insurance policy (within the meaning of regulations) that is declared by regulations not to be a life insurance policy for the purposes of this Act
 
 **local authority** has the meaning set out in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002
 
@@ -217,7 +226,7 @@ but does not include any such policy, or a security referred to in paragraph (b)
     - (B) with a substantial obligation to security holders to act in the continuing administration or management of the scheme to which the security relates; or
     - (C) to whom both subsubparagraphs (A) and (B) apply; but
   - (ii) does not include a person who is a participatory security trustee in relation to the security if the person acts in the continuing administration or management of the scheme to which the security relates solely in the person's capacity as a participatory security trustee; and
-- (b) in relation to a unit in a unit trust, has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md) of the Unit Trusts Act 1960; and
+- (b) in relation to a unit in a unit trust, has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md) of the Unit Trusts Act 1960:
 - (c) in relation to an interest in a KiwiSaver scheme other than a restricted KiwiSaver scheme, has the same meaning as in [section 4(1)](../2006/40-kiwisaver-act-2006.md#DLM378380) of the KiwiSaver Act 2006
 
 **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
@@ -241,7 +250,7 @@ but does not include any such policy, or a security referred to in paragraph (b)
 
 **participatory security trustee** means a person appointed as a trustee in respect of participatory securities
 
-**person** includes a corporation sole, a company or other body corporate (whether incorporated in New Zealand or elsewhere), an unincorporated body of persons, a public body, and a Government department
+**person** includes a corporation sole, a company or other body corporate (whether incorporated in New Zealand or elsewhere), an unincorporated body of persons, a public body, and a government department
 
 **portfolio investment entity** means a portfolio investment entity within the meaning of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -255,7 +264,7 @@ but does not include any such policy, or a security referred to in paragraph (b)
 - (b) a person in accordance with whose directions or instructions any or all of the directors of the body are accustomed to act; or
 - (c) in relation to any particular requirement of this Act, any person whose function it is, or who has undertaken, to ensure that that requirement is complied with by the body:
 
-  provided that for the purposes of this Act, a person shall not be regarded as a person in accordance with whose directions or instructions any or all of the directors of a body are accustomed to act by reason only that the directors act on advice given by him or her solely in a professional capacity
+provided that for the purposes of this Act, a person shall not be regarded as a person in accordance with whose directions or instructions any or all of the directors of a body are accustomed to act by reason only that the directors act on advice given by him or her solely in a professional capacity
 
 **prohibition order** means an order made by the FMA under [section 44AE(1)](#DLM2245925) that prohibits a person from using a simplified disclosure prospectus
 
@@ -267,9 +276,9 @@ but does not include any such policy, or a security referred to in paragraph (b)
 
 **prospective investor**, in relation to a security, means any person who, under the terms of issue of the security, is eligible to subscribe for the security
 
-**prospectus** means a document that contains an offer of securities to the public for subscription, and that is intended to be, or has been, delivered to the Registrar for registration under [section 42](#DLM28829) of this Act
+**prospectus** means a document that contains an offer of securities to the public for subscription, and that is intended to be, or has been, delivered to the Registrar for registration under [section 42](#DLM28829)
 
-**qualified auditor** has the meaning given to it by [section 2C](#DLM27265) of this Act
+**qualified auditor** has the meaning given to it by [section 2C](#DLM27265)
 
 **receive**, in relation to a document, information, or other matter, includes receive by any form of electronic or other means of communication in a manner that enables the recipient to readily store the document, information, or other matter in a permanent form and, with or without the aid of any equipment, to retrieve and read it
 
@@ -286,7 +295,7 @@ but does not include any such policy, or a security referred to in paragraph (b)
 
 **Registrar** means the Registrar of Financial Service Providers under the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400)
 
-**regulations** means regulations made under [section 70](#DLM30129) of this Act
+**regulations** means regulations made under [section 70](#DLM30129)
 
 **relative** has the same meaning as in the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300)
 
@@ -298,12 +307,12 @@ but does not include any such policy, or a security referred to in paragraph (b)
 - (b) in relation to an interest in a superannuation scheme, that superannuation scheme; and
 - (c) in relation to a unit in a unit trust, that unit trust
 
-**security** has the meaning set out in [section 2D](#DLM27268) of this Act
+**security** has the meaning set out in [section 2D](#DLM27268)
 
 **security holder**, in relation to a security offered to the public, means—
 
-- (a) in the case of a bearer security or a security to which [section 51](#DLM29104) of this Act does not apply, the holder of that security; or
-- (b) in the case of any other security, the person who is registered as the holder of the security in a register kept pursuant to [section 51](#DLM29104) of this Act
+- (a) in the case of a bearer security or a security to which [section 51](#DLM29104) does not apply, the holder of that security; or
+- (b) in the case of any other security, the person who is registered as the holder of the security in a register kept pursuant to [section 51](#DLM29104)
 
 **send**, in relation to a document, information, or other matter, includes send by electronic or other means that enables the recipient to readily store the matter in a permanent and legible form
 
@@ -318,31 +327,31 @@ but does not include any such policy, or a security referred to in paragraph (b)
 
 **superannuation scheme** means a registered superannuation scheme within the meaning of section 2(1) of the Superannuation Schemes Act 1989
 
-**superannuation trustee** has the same meaning as the term **trustees** has in the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md)
+**superannuation trustee** has the same meaning as the term trustees has in the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md)
 
-**trust deed** means a trust deed required by [section 33(2)(a)](#DLM28187) of this Act
+**trust deed** means a trust deed required by [section 33(2)(a)](#DLM28187)
 
 **trustee** means a person appointed as a trustee in respect of debt securities for the purposes of, and in accordance with, this Act
 
-**trustee corporation** means Public Trust or the Maori Trustee or any corporation authorised by any Act of the Parliament of New Zealand to administer the estates of deceased persons and other trust estates
+**trustee corporation** means Public Trust or the Māori Trustee or any corporation authorised by any Act of the Parliament of New Zealand to administer the estates of deceased persons and other trust estates
 
 **unit** means an interest or right to participate in any capital, assets, earnings, or other property of a unit trust; and includes—
 
 - (a) any interest or right that is declared by regulations to be a unit for the purposes of this Act; and
 - (b) any renewal or variation of the terms or conditions of any such interest or right;—
 
-but does not include any such interest or right or a security referred to in paragraph (b) of this definition that is declared by regulations not to be a unit for the purposes of this Act
+but does not include any such interest or right or a security referred to in paragraph (b) that is declared by regulations not to be a unit for the purposes of this Act
 
 **unit trust** has the same meaning as in section 2(1) of the Unit Trusts Act 1960
 
-**unit trustee** has the same meaning as the term **trustee** has in section 2(1) of the Unit Trusts Act 1960
+**unit trustee** has the same meaning as the term trustee has in section 2(1) of the Unit Trusts Act 1960
 
 **working day** means a day of the week other than—
 
-- (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, the Sovereign's Birthday, Labour Day, and Waitangi Day; and
-- (b) a day in the period commencing with the 25th day of December in any year and ending with the 2nd day of January in the following year; and
-- (c) if the 1st day of January in any year falls on a Friday, the following Monday; and
-- (d) if the 1st day of January in any year falls on a Saturday or a Sunday, the following Monday and Tuesday
+- (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, Labour Day, and Waitangi Day; and
+- (b) a day in the period commencing with 25 December in any year and ending with 2 January in the following year; and
+- (c) if 1 January in any year falls on a Friday, the following Monday; and
+- (d) if 1 January in any year falls on a Saturday or a Sunday, the following Monday and Tuesday
 
 **writing** includes—
 
@@ -358,32 +367,28 @@ and **written** has a corresponding meaning.
 - Section 2(1) **advertisement**: substituted, on 1 October 1997, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 2(1) **approved superannuation scheme**: repealed, on 22 March 1989, by [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Superannuation Schemes Act 1989 (1989 No 10).
 - Section 2(1) **associated persons** or **persons associated with each other**: substituted, on 1 October 1997, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
-- Section 2(1) **associated persons** or **persons associated with each other** paragraph (a): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 2(1) **associated persons** or **persons associated with each other**: amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 2(1) **associated persons** or **persons associated with each other** paragraph (a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 2(1) **authorised advertisement**: amended, on 1 October 1997, by [section 3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 2(1) **authorised life insurance company**: repealed, on 1 October 1997, by [section 3(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 2(1) **bonus bond**: inserted, on 1 October 1997, by [section 3(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
-- Section 2(1) **books and papers or books or papers**: repealed, on 1 October 1997, by [section 3(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 2(1) **books and papers** or **books or papers**: repealed, on 1 October 1997, by [section 3(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 2(1) **chattel**: substituted, on 15 April 2004, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) of the Securities Amendment Act 2004 (2004 No 31).
 - Section 2(1) **chattel**: amended, on 24 November 2009, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/56-securities-amendment-act-2009.md) of the Securities Amendment Act 2009 (2009 No 56).
 - Section 2(1) **civil liability event**: inserted, on 25 October 2006, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
 - Section 2(1) **Commission**: repealed, on 1 May 2011, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 2(1) **company**: substituted, on 15 April 2004, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) of the Securities Amendment Act 2004 (2004 No 31).
 - Section 2(1) **contributory mortgage broker**: inserted, on 16 December 1982, by section 2(2) of the Securities Amendment Act 1982 (1982 No 147).
-- Section 2(1) **convertible note**: amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 2(1) **convertible note**: amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 2(1) **convertible note**: amended, on 15 April 2004, by [section 3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) of the Securities Amendment Act 2004 (2004 No 31).
-- Section 2(1) **convertible note**: amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 2(1) **convertible note**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 2(1) **co-operative company** paragraph (a): substituted, on 1 September 1996, by [section 51](../1996/24-co-operative-companies-act-1996.md#DLM377310) of the Co-operative Companies Act 1996 (1996 No 24).
 - Section 2(1) **co-operative company** paragraph (b): substituted, on 1 September 1996, by [section 51](../1996/24-co-operative-companies-act-1996.md#DLM377310) of the Co-operative Companies Act 1996 (1996 No 24).
 - Section 2(1) **co-operative company** paragraph (c): substituted, on 16 December 1982, by section 2(3) of the Securities Amendment Act 1982 (1982 No 147).
 - Section 2(1) **co-operative company** paragraph (d): added, on 16 December 1982, by section 2(3) of the Securities Amendment Act 1982 (1982 No 147).
-- Section 2(1) **Court**: substituted, on 1 December 2002, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/43-securities-amendment-act-2002.md) of the Securities Amendment Act 2002 (2002 No 43).
-- Section 2(1) **date of a balance sheet or date of an interim balance sheet**: repealed, on 1 October 1997, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/16-securities-amendment-act-1997.md) of the Securities Amendment Act 1997 (1997 No 16).
+- Section 2(1) **court**: substituted, on 1 December 2002, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/43-securities-amendment-act-2002.md) of the Securities Amendment Act 2002 (2002 No 43).
+- Section 2(1) **date of a balance sheet** or **date of an interim balance sheet**: repealed, on 1 October 1997, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/16-securities-amendment-act-1997.md) of the Securities Amendment Act 1997 (1997 No 16).
 - Section 2(1) **date of a prospectus**: amended, on 15 April 2004, by [section 3(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) of the Securities Amendment Act 2004 (2004 No 31).
 - Section 2(1) **date of a registered prospectus**: inserted, on 16 December 1982, by section 2(5) of the Securities Amendment Act 1982 (1982 No 147).
 - Section 2(1) **date of a registered prospectus**: amended, on 15 April 2004, by [section 3(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) of the Securities Amendment Act 2004 (2004 No 31).
-- Section 2(1) **date of a statement of financial position or date of an interim statement of financial position**: inserted, on 1 October 1997, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/16-securities-amendment-act-1997.md) of the Securities Amendment Act 1997 (1997 No 16).
+- Section 2(1) **date of a statement of financial position** or **date of an interim statement of financial position**: inserted, on 1 October 1997, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/16-securities-amendment-act-1997.md) of the Securities Amendment Act 1997 (1997 No 16).
 - Section 2(1) **debt security**: substituted, on 1 October 1997, by [section 3(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 2(1) **delayed allotment order**: inserted, on 28 July 2009, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/23-securities-disclosure-amendment-act-2009.md) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
 - Section 2(1) **delayed allotment order**: amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
@@ -397,24 +402,26 @@ and **written** has a corresponding meaning.
 - Section 2(1) **emissions units**: inserted, on 24 November 2009, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/56-securities-amendment-act-2009.md) of the Securities Amendment Act 2009 (2009 No 56).
 - Section 2(1) **equity security**: substituted, on 1 October 1997, by [section 3(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 2(1) **expert**: amended, on 15 April 2004, by [section 3(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) of the Securities Amendment Act 2004 (2004 No 31).
-- Section 2(1) **expert**: amended, on 3 May 2001, pursuant to [section 5(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
-- Section 2(1) **expert**: amended, on 3 May 2001, pursuant to [section 5(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
-- Section 2(1) **expert**: amended, on 3 May 2001, pursuant to [section 5(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 2(1) **expert**: amended, on 3 May 2001, by [section 5(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 2(1) **expert**: amended, on 3 May 2001, by [section 5(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 2(1) **expert**: amended, on 3 May 2001, by [section 5(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
 - Section 2(1) **FMA**: inserted, on 1 May 2011, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 2(1) **government department**: substituted, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
+- Section 2(1) **government department** paragraph (a): amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 2(1) **greenhouse gas**: inserted, on 24 November 2009, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/56-securities-amendment-act-2009.md) of the Securities Amendment Act 2009 (2009 No 56).
-- Section 2(1) **interest in a superannuation scheme**: inserted by [section 3(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
-- Section 2(1) **investment statement**: inserted by [section 3(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 2(1) **interest in a superannuation scheme**: inserted, on 1 October 1997, by [section 3(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 2(1) **investment statement**: inserted, on 1 October 1997, by [section 3(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 2(1) **issuer**: substituted, on 1 October 1997, by [section 3(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 2(1) **issuer** paragraph (f): amended, on 1 May 2011, by [section 56](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638451) of the KiwiSaver Amendment Act 2011 (2011 No 8).
 - Section 2(1) **issuer** paragraph (g): added, on 1 May 2011, by [section 56](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638451) of the KiwiSaver Amendment Act 2011 (2011 No 8).
 - Section 2(1) **KiwiSaver scheme**: inserted, on 1 May 2011, by [section 56](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638451) of the KiwiSaver Amendment Act 2011 (2011 No 8).
 - Section 2(1) **KiwiSaver trustee**: inserted, on 1 May 2011, by [section 56](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638451) of the KiwiSaver Amendment Act 2011 (2011 No 8).
 - Section 2(1) **labour share**: repealed, on 15 April 2004, by [section 3(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) of the Securities Amendment Act 2004 (2004 No 31).
-- Section 2(1) **life insurance company**: inserted, on 1 July 1989, by [section 42(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) Securities Amendment Act 1988 (1988 No 234).
-- Section 2(1) **life insurance policy**: substituted, on 1 October 1997, by [section 3(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) Securities Amendment Act 1996 (1996 No 100).
+- Section 2(1) **life insurance company**: inserted, on 1 July 1989, by [section 42(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988 (1988 No 234).
+- Section 2(1) **life insurance policy**: substituted, on 1 October 1997, by [section 3(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 2(1) **local authority**: substituted, on 9 April 2008, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/23-securities-local-authority-exemption-amendment-act-2008.md) of the Securities (Local Authority Exemption) Amendment Act 2008 (2008 No 23).
-- Section 2(1) **manager**: substituted, on 15 April 2004, by [section 3(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) of the Securities Amendment Act 2004 (2004 No 31).
+- Section 2(1) **manager**: substituted, on 1 October 1997, by [section 3(12)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 2(1) **manager** paragraph (a): substituted, on 15 April 2004, by [section 3(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) of the Securities Amendment Act 2004 (2004 No 31).
 - Section 2(1) **manager** paragraph (c): added, on 1 May 2011, by [section 56](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638451) of the KiwiSaver Amendment Act 2011 (2011 No 8).
 - Section 2(1) **Minister**: substituted, on 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 - Section 2(1) **offered in a simplified disclosure prospectus**: inserted, on 28 July 2009, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/23-securities-disclosure-amendment-act-2009.md) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
@@ -423,39 +430,38 @@ and **written** has a corresponding meaning.
 - Section 2(1) **participatory security trustee**: inserted, on 15 April 2004, by [section 3(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) of the Securities Amendment Act 2004 (2004 No 31).
 - Section 2(1) **portfolio investment entity**: inserted, on 1 October 2007, by [section 232](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401684) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 2(1) **portfolio investment interest**: inserted, on 1 October 2007, by [section 232](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401684) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Section 2(1) **principal officer**: amended, on 3 May 2001, pursuant to [section 5(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 2(1) **principal officer** proviso: amended, on 3 May 2001, by [section 5(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
 - Section 2(1) **prohibition order**: inserted, on 28 July 2009, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/23-securities-disclosure-amendment-act-2009.md) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
 - Section 2(1) **prohibition order**: amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 2(1) **promoter**: substituted, on 16 December 1982, by section 2(9) of the Securities Amendment Act 1982 (1982 No 147).
-- Section 2(1) **promoter**: amended, on 3 May 2001, pursuant to [section 5(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
-- Section 2(1) **prospective investor**: inserted by [section 3(14)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 2(1) **promoter** paragraph (c): amended, on 3 May 2001, by [section 5(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 2(1) **prospective investor**: inserted, on 1 October 1997, by [section 3(14)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 2(1) **prospectus**: substituted, on 16 December 1982, by section 2(10) of the Securities Amendment Act 1982 (1982 No 147).
 - Section 2(1) **qualified auditor**: substituted, on 1 October 1997, by [section 3(15)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 2(1) **receive**: inserted, on 1 October 1997, by [section 3(15)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 2(1) **registered bank**: inserted, on 24 March 1995, by section 13(2) of the Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5).
 - Section 2(1) **registered prospectus**: substituted, on 1 May 2011, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 2(1) **Registrar**: substituted, on 1 May 2011, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
-- Section 2(1) **regulations**: inserted by [section 3(16)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
-- Section 2(1) **relative**: amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 2(1) **relative**: amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 2(1) **relative**: amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 2(1) **regulations**: inserted, on 1 October 1997, by [section 3(16)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 2(1) **relative**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 2(1) **restricted KiwiSaver scheme** and **restricted scheme**: inserted, on 1 May 2011, by [section 56](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638451) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Section 2(1) **scheme**: inserted by [section 3(17)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
-- Section 2(1) **security**: substituted by [section 3(18)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
-- Section 2(1) **send**: inserted by [section 3(19)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 2(1) **scheme**: inserted, on 1 October 1997, by [section 3(17)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 2(1) **security**: substituted, on 1 October 1997, by [section 3(18)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 2(1) **send**: inserted, on 1 October 1997, by [section 3(19)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 2(1) **simplified disclosure prospectus**: inserted, on 28 July 2009, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/23-securities-disclosure-amendment-act-2009.md) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
-- Section 2(1) **superannuation scheme**: inserted by [section 3(20)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
-- Section 2(1) **superannuation trustee**: inserted by [section 3(20)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 2(1) **superannuation scheme**: inserted, on 1 October 1997, by [section 3(20)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 2(1) **superannuation trustee**: inserted, on 1 October 1997, by [section 3(20)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 2(1) **Takeovers Panel**: repealed, on 1 May 2011, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
-- Section 2(1) **trust deed**: inserted by [section 3(20)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 2(1) **trust deed**: inserted, on 1 October 1997, by [section 3(20)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 2(1) **trustee corporation**: amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 2(1) **trustee corporation**: amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
 - Section 2(1) **trustee corporation**: amended, on 1 January 1987, pursuant to [section 29(2)](../1986/114-constitution-act-1986.md#DLM94263) of the Constitution Act 1986 (1986 No 114).
-- Section 2(1) **unit**: inserted by [section 3(21)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
-- Section 2(1) **unit trust**: inserted by [section 3(21)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
-- Section 2(1) **unit trustee**: inserted by [section 3(21)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
-- Section 2(1) **working day**: inserted by [section 3(21)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
-- Section 2(1) **writing**: inserted by [section 3(21)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
-- Section 2(2): repealed by [section 3(22)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 2(1) **unit**: added, on 1 October 1997, by [section 3(21)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 2(1) **unit trust**: added, on 1 October 1997, by [section 3(21)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 2(1) **unit trustee**: added, on 1 October 1997, by [section 3(21)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 2(1) **working day**: added, on 1 October 1997, by [section 3(21)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 2(1) **writing**: added, on 1 October 1997, by [section 3(21)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 2(2): repealed, on 1 October 1997, by [section 3(22)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
 
 </details>
 
@@ -481,12 +487,12 @@ and **written** has a corresponding meaning.
 
 - (a) a registered prospectus:
 - (b) *\[Repealed\]*
-- (c) a statement or report made in accordance with [section 3(7)](#DLM27271) of this Act:
+- (c) a statement or report made in accordance with [section 3(7)](#DLM27271):
 - (d) a disclosure statement published by a registered bank under [section 81](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM200387) of the Reserve Bank of New Zealand Act 1989.
 
 (4) A communication is an advertisement whether or not consideration is to be, or has been, paid for the distribution of the communication.
 
-(5) The definition of the term advertisement in this section does not apply to the term advertisement in [section 3(1)(c)](#DLM27271) of this Act.
+(5) The definition of the term advertisement in this section does not apply to the term advertisement in [section 3(1)(c)](#DLM27271).
 
 (6) Where—
 
@@ -517,7 +523,7 @@ those advertisements are deemed to be a single advertisement within the meaning 
   - (ii) does not state or indicate that further information, advice, or investigation is or may be required; and
 - (c) he or she has no reason to believe that the information or advice is or may be incorrect.
 
-(2) Nothing in subsection (1) of this section limits the ways in which a person may make due enquiry about a matter.
+(2) Nothing in subsection (1) limits the ways in which a person may make due enquiry about a matter.
 
 <details><summary>Amendment history</summary>
 
@@ -535,18 +541,18 @@ those advertisements are deemed to be a single advertisement within the meaning 
 - (b) the person is an auditor appointed by the Auditor-General under [section 32](../2001/10-public-audit-act-2001.md#DLM88919) of the Public Audit Act 2001; or
 - (c) the person is a member, fellow, or associate of an association of accountants constituted outside New Zealand where—
   - (i) the association is, by notice in the *Gazette*, approved for the time being for the purposes of this Act by the Registrar; and
-  - (ii) the person is entitled to act as an auditor in the country, state, or territory in which the association is constituted; or
-- (d) the person, not being a person referred to in paragraph (c) of this subsection, is—
-  - (i) entitled to act as an auditor in a country, state, or territory outside New Zealand; and
+  - (ii) the person is entitled to act as an auditor in the country, State, or territory in which the association is constituted; or
+- (d) the person, not being a person referred to in paragraph (c), is—
+  - (i) entitled to act as an auditor in a country, State, or territory outside New Zealand; and
   - (ii) approved for the time being for the purposes of this Act by the Registrar by notice in the *Gazette*.
 
 (2) None of the following persons is qualified for appointment as an auditor of the accounting or other records of an issuer of securities:
 
 - (a) the issuer, or a principal officer, officer, or employee of the issuer:
-- (b) a person who is a partner of or in the employment of a person specified in paragraph (a) of this subsection:
+- (b) a person who is a partner of or in the employment of a person specified in paragraph (a):
 - (c) a body corporate.
 
-(3) A person is not qualified for appointment as auditor of an issuer of securities if the person is, by virtue of subsection (2) of this section, disqualified for appointment as auditor of a person that is the issuer's subsidiary or holding company or a subsidiary of the issuer's holding company, or would be so disqualified if that person were a company.
+(3) A person is not qualified for appointment as auditor of an issuer of securities if the person is, by virtue of subsection (2), disqualified for appointment as auditor of a person that is the issuer's subsidiary or holding company or a subsidiary of the issuer's holding company, or would be so disqualified if that person were a company.
 
 <details><summary>Amendment history</summary>
 
@@ -570,7 +576,7 @@ those advertisements are deemed to be a single advertisement within the meaning 
 - (f) any interest or right that is declared by regulations to be a security for the purposes of this Act; and
 - (g) any renewal or variation of the terms or conditions of any such interest or right;—
 
-but does not include any such interest or right (other than a security referred to in paragraph (f) of this subsection) that is declared by regulations not to be a security for the purposes of this Act.
+but does not include any such interest or right (other than a security referred to in paragraph (f)) that is declared by regulations not to be a security for the purposes of this Act.
 
 (2) Where the terms of a security require or allow the subscriber to pay separate amounts of money at different times, each such payment shall, for the purposes of this Act, be treated as payment for the same security as each other payment.
 
@@ -584,7 +590,7 @@ but does not include any such interest or right (other than a security referred 
 
 #### 3 Construction of references to offering securities to the public
 
-(1) Any reference in this Act to **an offer of securities to the public** shall be construed as including—
+(1) Any reference in this Act to an **offer of securities to the public** shall be construed as including—
 
 - (a) a reference to offering the securities to any section of the public, however selected; and
 - (b) a reference to offering the securities to individual members of the public selected at random; and
@@ -602,14 +608,15 @@ whether or not any such offer is calculated to result in the securities becoming
     - (A) the offer of the securities is made by the issuer of the initial securities; and
     - (B) the offer of the securities is made within 18 months of the date of the first allotment of the initial securities:
   - (iii) any other person who in all the circumstances can properly be regarded as having been selected otherwise than as a member of the public:
-- (b) an invitation to a person to enter into a bona fide underwriting or sub-underwriting agreement with respect to an offer of securities:
+- (b) an invitation to a person to enter into a bona fide underwriting or sub-underwriting agreement with respect to an offer of securities.
 - (c) *\[Repealed\]*
+- (d) *\[Repealed\]*
 
 (3) A person shall not be precluded from being regarded as a member of the public in regard to any offer of securities by reason only that he or she is a purchaser of goods from, or an employee or client of, or a holder of securities previously issued by, the issuer or any promoter of the securities.
 
-(4) Any reference in this Act to **an offer of securities to the public** shall be construed as including a reference to distributing an advertisement, a prospectus, a registered prospectus, or an application form for the subscription of securities.
+(4) Any reference in this Act to an **offer of securities to the public** shall be construed as including a reference to distributing an advertisement, a prospectus, a registered prospectus, or an application form for the subscription of securities.
 
-(5) Proof of an offer of securities to one person selected as a member of the public shall be prima facie evidence of an offer of securities to the public.
+(5) Proof of an offer of securities to 1 person selected as a member of the public shall be prima facie evidence of an offer of securities to the public.
 
 (6) *\[Repealed\]*
 
@@ -630,13 +637,14 @@ shall not constitute an offer of securities to the public.
 - Section 3(2)(a)(iia): inserted, on 15 April 2004, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) of the Securities Amendment Act 2004 (2004 No 31).
 - Section 3(2)(a)(iib): inserted, on 28 July 2009, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/23-securities-disclosure-amendment-act-2009.md) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
 - Section 3(2)(c): repealed, on 1 July 2001, by [section 12(2)](../2001/30-takeovers-amendment-act-2001.md#DLM91747) of the Takeovers Amendment Act 2001 (2001 No 30).
-- Section 3(3): amended, on 3 May 2001, pursuant to [section 5(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 3(2)(d): repealed, on 1 July 2001, by [section 12(2)](../2001/30-takeovers-amendment-act-2001.md#DLM91747) of the Takeovers Amendment Act 2001 (2001 No 30).
+- Section 3(3): amended, on 3 May 2001, by [section 5(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
 - Section 3(4): substituted, on 1 September 1983, by section 3(1) of the Securities Amendment Act 1982 (1982 No 147).
 - Section 3(6): repealed, on 15 April 2004, by [section 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) of the Securities Amendment Act 2004 (2004 No 31).
-- Section 3(7): inserted, on 1 September 1983, by section 3(2) of the Securities Amendment Act 1982 (1982 No 147).
-- Section 3(8): inserted, on 15 April 2004, by [section 5(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) of the Securities Amendment Act 2004 (2004 No 31).
+- Section 3(7): added, on 1 September 1983, by section 3(2) of the Securities Amendment Act 1982 (1982 No 147).
+- Section 3(8): added, on 15 April 2004, by [section 5(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) of the Securities Amendment Act 2004 (2004 No 31).
 - Section 3(8): amended, on 28 July 2009, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/23-securities-disclosure-amendment-act-2009.md) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
-- Section 3(9): inserted, on 15 April 2004, by [section 5(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) of the Securities Amendment Act 2004 (2004 No 31).
+- Section 3(9): added, on 15 April 2004, by [section 5(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) of the Securities Amendment Act 2004 (2004 No 31).
 - Section 3(9): amended, on 28 July 2009, by [section 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/23-securities-disclosure-amendment-act-2009.md) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
 
 </details>
@@ -672,12 +680,11 @@ shall not constitute an offer of securities to the public.
 <details><summary>Amendment history</summary>
 
 - Section 4(1): amended, on 1 September 1983, by section 4(a) of the Securities Amendment Act 1982 (1982 No 147).
-- Section 4(2): amended, on 3 May 2001, pursuant to [section 5(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 4(2): amended, on 3 May 2001, by [section 5(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
 - Section 4(2): amended, on 1 September 1983, by section 4(b) of the Securities Amendment Act 1982 (1982 No 147).
 - Section 4(3): amended, on 1 October 1997, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
-- Section 4(4): inserted, on 1 October 1997, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
-- Section 4(5): inserted, on 15 April 2004, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) of the Securities Amendment Act 2004 (2004 No 31).
-- Section 4(7): inserted, on 1 September 1983, by section 3(2) of the Securities Amendment Act 1982 (1982 No 147).
+- Section 4(4): added, on 1 October 1997, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 4(5): added, on 15 April 2004, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) of the Securities Amendment Act 2004 (2004 No 31).
 
 </details>
 
@@ -685,7 +692,7 @@ shall not constitute an offer of securities to the public.
 
 #### 5 Exemptions from this Act
 
-(1) Nothing in [Part 2](#DLM28186) of this Act shall apply in respect of—
+(1) Nothing in [Part 2](#DLM28186) shall apply in respect of—
 
 - (a) *\[Repealed\]*
 - (b) any estate or interest in land for which a separate certificate of title can be issued under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or the [Unit Titles Act 2010](../2010/22-unit-titles-act-2010.md#DLM1160400), other than any such estate or interest that—
@@ -693,7 +700,7 @@ shall not constitute an offer of securities to the public.
   - (ii) does not entitle the holder to a right in respect of a specified part of the land for which a separate certificate of title can be so issued; or
 - (c) any proprietary right to chattels (other than any such right that forms part of a contributory scheme); or
 - (d) any share in the share capital of a flat or office owning company (as defined in [section 121A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952); or
-- (e) any interest or right to participate in the capital, assets, earnings, royalties, or other property of any company, partnership, or other person whose sole undertaking is the practice, conduct, or operation of any one or more of the professions, occupations, or businesses that may in law be practised, conducted, or operated only by persons having or possessing qualifications specified in [Schedule 2](#DLM30446) to this Act; or
+- (e) any interest or right to participate in the capital, assets, earnings, royalties, or other property of any company, partnership, or other person whose sole undertaking is the practice, conduct, or operation of any 1 or more of the professions, occupations, or businesses that may in law be practised, conducted, or operated only by persons having or possessing qualifications specified in [Schedule 2](#DLM30446); or
 - (f) a mortgage of land other than a contributory mortgage; or
 - (g) *\[Repealed\]*
 - (h) a share purchased or subscribed for by an employee of a company under a share purchase scheme as defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007; or
@@ -710,7 +717,7 @@ shall not constitute an offer of securities to the public.
 
 (2B) *\[Repealed\]*
 
-(2C) Nothing in [sections 33(2)](#DLM28187), [37](#DLM28302), [37A(1)(c) and (d)](#DLM28351), [39 to 43B](#DLM28821), [45 to 52](#DLM28886), [54](#DLM29133), and [54B(3)](#DLM29140) of this Act shall apply in respect of any debt security the issuer of which is a registered bank.
+(2C) Nothing in [sections 33(2)](#DLM28187), [37](#DLM28302), [37A(1)(c) and (d)](#DLM28351), [39 to 43B](#DLM28821), [45 to 52](#DLM28886), [54](#DLM29133), and [54B(3)](#DLM29140) shall apply in respect of any debt security the issuer of which is a registered bank.
 
 (2CA) Nothing in [Part 2](#DLM28186) (except [sections 38B](#DLM28802) and [58](#DLM29406)) or the regulations applies to an advertisement made by or on behalf of an issuer that—
 
@@ -776,7 +783,7 @@ shall not constitute an offer of securities to the public.
 
 (2CF) For the purposes of subsection (2CE),—
 
-**financial service provider** means a person whose principal business consists of 1 or more of the following
+**financial service provider** means a person whose principal business consists of 1 or more of the following:
 
 - (a) the giving of investment advice:
 - (b) the receiving of investment money:
@@ -794,7 +801,7 @@ shall not constitute an offer of securities to the public.
 - (b) prescribing how net assets referred to in subsection (2CD) are to be determined and valued, either generally or in specified circumstances:
 - (c) prescribing how gross income referred to in subsection (2CD) is to be calculated, either generally or in specified circumstances.
 
-(2D) Nothing in [sections 37A(1)(a)](#DLM28351) and [38C to 38E](#DLM28807) and [43F](#DLM3724900) of this Act shall apply in respect of—
+(2D) Nothing in [sections 37A(1)(a)](#DLM28351) and [38C to 38E](#DLM28807) and [43F](#DLM3724900) shall apply in respect of—
 
 - (a) an interest in a call debt security as defined in regulations made under this Act; or
 - (b) an interest in a call building society share as defined in regulations made under this Act; or
@@ -804,12 +811,12 @@ shall not constitute an offer of securities to the public.
 
 (2F) *\[Repealed\]*
 
-(3) Nothing in [sections 33(2)](#DLM28187), 33(3), [34 to 37](#DLM28190), [37A(1)(c) and (d) and (2)](#DLM28351), [39 to 43B](#DLM28821), [44B to 54](#DLM28863), and [57A to 65F](#DLM29188) of this Act shall apply in respect of any security the issuer of which is—
+(3) Nothing in [sections 33(2)](#DLM28187), 33(3), [34 to 37](#DLM28190), [37A(1)(c) and (d) and (2)](#DLM28351), [39 to 43B](#DLM28821), [44B to 54](#DLM28863), and [57A to 65F](#DLM29188) shall apply in respect of any security the issuer of which is—
 
-- (a) The Crown; or
+- (a) the Crown; or
 - (b) *\[Repealed\]*
-- (c) The National Provident Fund Board established by the National Provident Fund Act 1950; or
-- (d) The Reserve Bank of New Zealand constituted under the Reserve Bank of New Zealand Act 1964; or
+- (c) the National Provident Fund Board established by the National Provident Fund Act 1950; or
+- (d) the Reserve Bank of New Zealand constituted under the Reserve Bank of New Zealand Act 1964; or
 - (e) Housing New Zealand Corporation established by the [Housing Corporation Act 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md); or
 - (f) *\[Repealed\]*
 
@@ -826,9 +833,9 @@ shall not constitute an offer of securities to the public.
 
 (3D) The financial statements referred to in subsection (3B)(a) and (b) must, for the purposes of this Act, be treated as forming part of the investment statement relating to the debt securities.
 
-(4) Nothing in [sections 6](#DLM27561), [33(3)](#DLM28187), [37](#DLM28302), [37A](#DLM28351), [38C to 38E](#DLM28807), [39 to 43B](#DLM28821), and [45 to 53](#DLM28886) of this Act shall apply in respect of an interest in a contributory mortgage that is offered to the public for subscription by a contributory mortgage broker.
+(4) Nothing in [sections 6](#DLM27561), [33(3)](#DLM28187), [37](#DLM28302), [37A](#DLM28351), [38C to 38E](#DLM28807), [39 to 43B](#DLM28821), and [45 to 53](#DLM28886) shall apply in respect of an interest in a contributory mortgage that is offered to the public for subscription by a contributory mortgage broker.
 
-(4A) Nothing in [sections 33](#DLM28187), [37](#DLM28302), and [37A(1)(a)](#DLM28351) of this Act shall apply in respect of an adjustment under [section HL 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 of the portfolio investor interest of an investor by a portfolio investment entity.
+(4A) Nothing in [sections 33](#DLM28187), [37](#DLM28302), and [37A(1)(a)](#DLM28351) shall apply in respect of an adjustment under [section HL 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 of the portfolio investor interest of an investor by a portfolio investment entity.
 
 (4B) The exemption in subsection (4A) does not apply if the portfolio investment entity has under [section HL 7(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 offered the investor a choice of the method of adjustment.
 
@@ -842,7 +849,7 @@ shall not constitute an offer of securities to the public.
 
 <details><summary>Amendment history</summary>
 
-- Section 5(1)(a): repealed, on 21 December 1988, by [section 43(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Amendment Act 1988 (1988 No 234).
+- Section 5(1)(a): repealed, on 1 July 1989, by [section 43(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988 (1988 No 234).
 - Section 5(1)(b): amended, on 20 June 2011, by [section 233(1)](../2010/22-unit-titles-act-2010.md#DLM1160866) of the Unit Titles Act 2010 (2010 No 22).
 - Section 5(1)(d): substituted, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 - Section 5(1)(d): amended, on 28 July 2009, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/23-securities-disclosure-amendment-act-2009.md) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
@@ -850,12 +857,11 @@ shall not constitute an offer of securities to the public.
 - Section 5(1)(h): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 5(1)(h): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 5(1)(h): amended, on 15 April 2004, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) of the Securities Amendment Act 2004 (2004 No 31).
-- Section 5(1)(h): amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
 - Section 5(1)(j): repealed, on 1 September 1983, by section 5(1) of the Securities Amendment Act 1982 (1982 No 147).
-- Section 5(1)(k): inserted, on 1 May 2007, by [section 110](../2003/112-retirement-villages-act-2003.md#DLM220981) of the Retirement Villages Act 2003 (2003 No 112).
-- Section 5(2): inserted, on 1 May 2011, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
+- Section 5(1)(k): added, on 1 May 2007, by [section 110](../2003/112-retirement-villages-act-2003.md#DLM220981) of the Retirement Villages Act 2003 (2003 No 112).
+- Section 5(2): substituted, on 1 May 2011, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 5(2A): repealed, on 1 October 1997, by [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
-- Section 5(2B): repealed, on 1 October 1997, [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 5(2B): repealed, on 1 October 1997, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 5(2C): substituted, on 1 October 1997, by [section 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 5(2C): amended, on 1 May 2011, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 5(2CA): inserted, on 15 April 2004, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) of the Securities Amendment Act 2004 (2004 No 31).
@@ -877,21 +883,21 @@ shall not constitute an offer of securities to the public.
 - Section 5(2D): amended, on 1 May 2011, by [section 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 5(2E): repealed, on 15 April 2004, by [section 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) of the Securities Amendment Act 2004 (2004 No 31).
 - Section 5(2F): repealed, on 15 April 2004, by [section 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) of the Securities Amendment Act 2004 (2004 No 31).
-- Section 5(3): amended, on 1 May 2011, by [section 7(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 5(3): amended, on 1 May 2011, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
+- Section 5(3): amended, on 1 May 2011, by [section 7(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 5(3): amended, on 1 October 1997, by [section 6(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 5(3): amended, on 1 September 1983, by section 5(4) of the Securities Amendment Act 1982 (1982 No 147).
 - Section 5(3)(b): repealed, on 1 July 1998, by [section 13(1)](../1996/83-local-government-amendment-act-no-3-1996.md#DLM394147) of the Local Government Amendment Act (No 3) 1996 (1996 No 83).
 - Section 5(3)(e): amended, on 1 July 2001, by [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
-- Section 5(3)(f): repealed, on 9 October 1989, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/81-rural-banking-and-finance-corporation-of-new-zealand-act-1989.md) of the Rural Banking and Finance Corporation of New Zealand Act 1989 (1989 No 81).
+- Section 5(3)(f): repealed, on 1 May 1990, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/81-rural-banking-and-finance-corporation-of-new-zealand-act-1989.md) of the Rural Banking and Finance Corporation of New Zealand Act 1989 (1989 No 81).
 - Section 5(3A): inserted, on 9 April 2008, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/23-securities-local-authority-exemption-amendment-act-2008.md) of the Securities (Local Authority Exemption) Amendment Act 2008 (2008 No 23).
 - Section 5(3A): amended, on 1 May 2011, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 5(3B): inserted, on 9 April 2008, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/23-securities-local-authority-exemption-amendment-act-2008.md) of the Securities (Local Authority Exemption) Amendment Act 2008 (2008 No 23).
 - Section 5(3C): inserted, on 9 April 2008, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/23-securities-local-authority-exemption-amendment-act-2008.md) of the Securities (Local Authority Exemption) Amendment Act 2008 (2008 No 23).
 - Section 5(3D): inserted, on 9 April 2008, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/23-securities-local-authority-exemption-amendment-act-2008.md) of the Securities (Local Authority Exemption) Amendment Act 2008 (2008 No 23).
 - Section 5(4): substituted, on 1 September 1983, by section 5(5) of the Securities Amendment Act 1982 (1982 No 147).
-- Section 5(4): amended, on 1 May 2011, by [section 7(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 5(4): amended, on 1 May 2011, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
+- Section 5(4): amended, on 1 May 2011, by [section 7(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 5(4): amended, on 1 October 1997, by [section 6(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 5(4A): inserted, on 1 October 2007, by [section 233](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401689) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 5(4B): inserted, on 1 October 2007, by [section 233](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401689) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
@@ -966,7 +972,7 @@ The exemption in [section 5A](#DLM27537) is subject to the conditions that—
 
 **spouse** has the same meaning as in the [Property (Relationships) Act 1976](../1976/166-matrimonial-property-act-1976.md#DLM440944).
 
-(2) For the purposes of the definition of **employer superannuation scheme**, the costs of administering a scheme do not include costs that are directly attributable to the management of the investments of the scheme.
+(2) For the purposes of the definition of employer superannuation scheme, the costs of administering a scheme do not include costs that are directly attributable to the management of the investments of the scheme.
 
 <details><summary>Amendment history</summary>
 
@@ -981,7 +987,7 @@ The exemption in [section 5A](#DLM27537) is subject to the conditions that—
 
 #### 6 Previously allotted securities
 
-(1) Subject to this section, nothing in [sections 33](#DLM28187), [34](#DLM28190), [37 to 38A](#DLM28302), [38C to 43B](#DLM28807), and [44B to 59](#DLM28863) of this Act shall apply in respect of a security that has previously been allotted.
+(1) Subject to this section, nothing in [sections 33](#DLM28187), [34](#DLM28190), [37 to 38A](#DLM28302), [38C to 43B](#DLM28807), and [44B to 59](#DLM28863) shall apply in respect of a security that has previously been allotted.
 
 (2) All the provisions of this Act shall apply in respect of a security that has previously been allotted (whether in New Zealand or elsewhere) if the security was originally allotted with a view to its being offered for sale to the public in New Zealand and the security has not previously been offered for sale to the public in New Zealand or to the public outside New Zealand under an application regime under [Part 5](#DLM30166).
 
@@ -995,7 +1001,7 @@ The exemption in [section 5A](#DLM27537) is subject to the conditions that—
 
 (3) All the provisions of this Act shall apply in respect of an equity security or a security convertible into an equity security if the holder or offeror, not being the original allotter, offers the security for sale to the public and the original allotter advises, encourages, or knowingly assists the holder or offeror in connection with the offer or sale of the security.
 
-(4) Nothing in subsection (3) of this section applies in respect of—
+(4) Nothing in subsection (3) applies in respect of—
 
 - (a) an offer by the holder of a security, being an offer of the security to the public, that is made only to persons who, at the time of the offer, are holders of securities of the original allotter under terms of the articles of association or the constitution of the original allotter that require the offer to be made to those persons; or
 - (b) an offer by the holder of a security, being an offer of the security to the public, where the aggregate amount received by the holder, or persons associated with the holder, pursuant to offers of such securities to the public for subscription does not exceed $200,000 in any period of 12 months; or
@@ -1003,14 +1009,14 @@ The exemption in [section 5A](#DLM27537) is subject to the conditions that—
   - (i) to not more than 6 members of the public; or
   - (ii) if the offer is made to more than 6 members of the public, the offer is made with a view to its being accepted by not more than 6 members of the public.
 
-(5) For the purposes of subsections (2) and (2AA) of this section, unless the contrary is proved, a security shall be deemed to have been allotted with a view to its being offered for sale to the public if it is shown—
+(5) For the purposes of subsections (2) and (2AA), unless the contrary is proved, a security shall be deemed to have been allotted with a view to its being offered for sale to the public if it is shown—
 
 - (a) that an offer of the security for sale to the public was made within 6 months after the allotment; or
 - (b) that, at the date when the offer was made, the consideration to be received by the allotter in respect of the security had not been received.
 
-(6) For the purposes of subsection (4)(c) of this section, unless the contrary is proved, an offer shall be deemed to have been made with a view to its being accepted by more than 6 members of the public if, within the period of 12 months immediately following the making of the offer, more than 6 persons acquire an interest, whether direct or indirect, in securities of the same class offered to the public for subscription by the holder.
+(6) For the purposes of subsection (4)(c), unless the contrary is proved, an offer shall be deemed to have been made with a view to its being accepted by more than 6 members of the public if, within the period of 12 months immediately following the making of the offer, more than 6 persons acquire an interest, whether direct or indirect, in securities of the same class offered to the public for subscription by the holder.
 
-(7) Notwithstanding anything in [section 2](#DLM26805) of this Act, in this Act, unless the context otherwise requires, in relation to a security to which subsection (2) or subsection (2AA) or subsection (2A) or subsection (3) of this section applies, the term **issuer** means the original allotter of the security, and, except for the purposes of [sections 51 to 54](#DLM29104) of this Act, also includes the offeror of the security.
+(7) Notwithstanding anything in [section 2](#DLM26805), in this Act, unless the context otherwise requires, in relation to a security to which subsection (2) or subsection (2AA) or subsection (2A) or subsection (3) applies, the term **issuer** means the original allotter of the security, and, except for the purposes of [sections 51 to 54](#DLM29104), also includes the offeror of the security.
 
 <details><summary>Amendment history</summary>
 
@@ -1033,13 +1039,13 @@ The exemption in [section 5A](#DLM27537) is subject to the conditions that—
 
 (1) This section applies to a security—
 
-- (a) that is exempted from the application of [sections 33](#DLM28187), [34](#DLM28190), [37 to 38A](#DLM28302), [38C to 43B](#DLM28807), and [44B to 59](#DLM28863) of this Act by virtue of [section 6(1)](#DLM27561) of this Act; and
-- (b) that is not a security to which any of subsections (2), (2AA), (2A), or (3) of [section 6](#DLM27561)of this Act applies; and
+- (a) that is exempted from the application of [sections 33](#DLM28187), [34](#DLM28190), [37 to 38A](#DLM28302), [38C to 43B](#DLM28807), and [44B to 59](#DLM28863) by virtue of [section 6(1)](#DLM27561); and
+- (b) that is not a security to which any of subsections (2), (2AA), (2A), or (3) of [section 6](#DLM27561) applies; and
 - (c) that is offered to the public.
 
-(2) Subject to subsection (3) of this section, it is an implied term of every offer of a security to which this section applies, that, except to the extent disclosed for the purposes of the offer of the security, the offeror has no information in relation to the original allotter that is not publicly available and that would, or would be likely to, affect materially the price of the security if it were so disclosed.
+(2) Subject to subsection (3), it is an implied term of every offer of a security to which this section applies, that, except to the extent disclosed for the purposes of the offer of the security, the offeror has no information in relation to the original allotter that is not publicly available and that would, or would be likely to, affect materially the price of the security if it were so disclosed.
 
-(3) For the purposes of subsection (2) of this section, an offeror is not to be taken to have information in relation to the original allotter if—
+(3) For the purposes of subsection (2), an offeror is not to be taken to have information in relation to the original allotter if—
 
 - (a) arrangements existed to ensure that no individual who took part in the decision to offer the securities to the public received, or had access to, that information or was influenced, in relation to that decision, by an individual who had that information; and
 - (b) no individual who took part in the decision to offer the securities to the public received, or had access to, that information or was influenced, in relation to that decision, by an individual who had that information.
@@ -1089,7 +1095,7 @@ The exemption in [section 5A](#DLM27537) is subject to the conditions that—
 
 <details><summary>Amendment history</summary>
 
-- Section 7A: repealed, on 1 October 1997, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 7A: expired, on 14 September 2001, by section 7A(2).
 
 </details>
 
@@ -1161,7 +1167,7 @@ This Act shall bind the Crown.
 
 <a id="DLM27813"></a>
 
-#### 12 Appointment of member to exercise powers of Chairperson
+#### 12 Appointment of member to exercise powers of chairperson
 
 <details><summary>Amendment history</summary>
 
@@ -1389,7 +1395,7 @@ This Act shall bind the Crown.
 
 <a id="DLM27898"></a>
 
-#### 23 Application of certain acts to members and staff of Commission
+#### 23 Application of certain Acts to members and staff of Commission
 
 <details><summary>Amendment history</summary>
 
@@ -1607,21 +1613,24 @@ This Act shall bind the Crown.
 
 (2) No debt security shall be offered to the public for subscription, by or on behalf of an issuer, unless—
 
-- (a) the issuer of the security has appointed a person as a trustee in respect of the security and both the issuer and that person have signed a trust deed relating to the security; and
+- (a) the issuer of the security has appointed a person who holds a licence under the [Securities Trustees and Statutory Supervisors Act 2011](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651100) that covers the security as a trustee in respect of the security and both the issuer and that person have signed a trust deed relating to the security; and
 - (ab) the trust deed complies with this Act and the regulations; and
-- (b) a copy of the trust deed has been registered by the Registrar pursuant to [section 46](#DLM28887) of this Act; and
-- (c) where the provisions of the trust deed have been amended, a copy of the instrument amending the deed has been registered by the Registrar pursuant to [section 47](#DLM28890) of this Act.
+- (b) a copy of the trust deed has been registered by the Registrar pursuant to [section 46](#DLM28887); and
+- (c) where the provisions of the trust deed have been amended, a copy of the instrument amending the deed has been registered by the Registrar pursuant to [section 47](#DLM28890).
 
 (3) No participatory security shall be offered to the public for subscription, by or on behalf of an issuer, unless—
 
-- (a) the issuer of the security has appointed a person as a statutory supervisor in respect of the security and both the issuer and that person have signed a deed of participation relating to the security; and
+- (a) the issuer of the security has appointed a person who holds a licence under the [Securities Trustees and Statutory Supervisors Act 2011](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651100) that covers the security as a statutory supervisor in respect of the security and both the issuer and that person have signed a deed of participation relating to the security; and
 - (ab) the deed of participation complies with this Act and the regulations; and
-- (b) a copy of the deed of participation has been registered by the Registrar pursuant to [section 46](#DLM28887) of this Act; and
-- (c) where the provisions of the deed of participation have been amended, a copy of the instrument amending the deed has been registered by the Registrar pursuant to [section 47](#DLM28890) of this Act.
+- (b) a copy of the deed of participation has been registered by the Registrar pursuant to [section 46](#DLM28887); and
+- (c) where the provisions of the deed of participation have been amended, a copy of the instrument amending the deed has been registered by the Registrar pursuant to [section 47](#DLM28890).
 
 <details><summary>Amendment history</summary>
 
+- Section 33(1): substituted, on 1 October 1997, by [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 33(2)(a): amended, on 1 October 2011, by [section 68(1)](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651303) of the Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10).
 - Section 33(2)(ab): inserted, on 1 May 2011, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
+- Section 33(3)(a): amended, on 1 October 2011, by [section 68(2)](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651303) of the Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10).
 - Section 33(3)(ab): inserted, on 1 May 2011, by [section 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
 
 </details>
@@ -1647,7 +1656,7 @@ This Act shall bind the Crown.
 - Section 34: substituted, on 1 September 1983, by section 14 of the Securities Amendment Act 1982 (1982 No 147).
 - Section 34(1)(a): substituted, on 28 July 1997, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/54-securities-amendment-act-no-2-1997.md) of the Securities Amendment Act (No 2) 1997 (1997 No 54).
 - Section 34(1)(a): amended, on 1 May 2011, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
-- Section 34(2): inserted, on 1 October 1997, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 34(2): added, on 1 October 1997, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 34(3): added, on 28 July 2009, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/23-securities-disclosure-amendment-act-2009.md) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
 
 </details>
@@ -1705,7 +1714,7 @@ An issuer must ensure that subscriptions for securities offered to the public ar
 
 (1B) No allotment of a security offered to the public for subscription may be made in contravention of [section 43D(1)](#DLM3723295), [43I(4)](#DLM3724904), or [43K(5)(b)](#DLM3724906).
 
-(2) No allotment shall be made of an equity security or a participatory security or a unit in an unit trust offered to the public for subscription unless the amount stated in the registered prospectus relating thereto as the minimum amount which, in the opinion of the directors of the issuer, must be raised by the issue of the securities in order to provide for the matters specified in regulations made under this Act, is subscribed, and that amount is paid to, and received by, the issuer within 4 months after the date of the registered prospectus; and, for the purposes of this subsection—
+(2) No allotment shall be made of an equity security or a participatory security or a unit in a unit trust offered to the public for subscription unless the amount stated in the registered prospectus relating thereto as the minimum amount which, in the opinion of the directors of the issuer, must be raised by the issue of the securities in order to provide for the matters specified in regulations made under this Act, is subscribed, and that amount is paid to, and received by, the issuer within 4 months after the date of the registered prospectus; and, for the purposes of this subsection—
 
 - (a) a sum shall be deemed to have been paid to, and received by, the issuer if a cheque for that sum is received in good faith by the issuer and the directors of the issuer have no reason to suspect that the cheque will not be paid:
 - (b) the amount so stated in the registered prospectus shall be reckoned exclusively of any amount payable otherwise than in cash.
@@ -1724,7 +1733,7 @@ An issuer must ensure that subscriptions for securities offered to the public ar
 - (a) *\[Repealed\]*
 - (b) the subscriptions, together with such interest (if any) as has been earned thereon, are repaid to the subscribers as soon as reasonably practicable.
 
-(6) If any subscriptions to which this section applies are not so repaid within 2 months after the date on which the subscriptions were received by or on behalf of the issuer (or, in any case to which subsection (2) of this section applies, within 5 months after the date of the registered prospectus), the issuer and all the directors thereof shall be jointly and severally liable to repay the subscriptions, together with interest at a rate prescribed from time to time by regulations made under this Act from the date on which the subscriptions were received by or on behalf of the issuer:
+(6) If any subscriptions to which this section applies are not so repaid within 2 months after the date on which the subscriptions were received by or on behalf of the issuer (or, in any case to which subsection (2) applies, within 5 months after the date of the registered prospectus), the issuer and all the directors thereof shall be jointly and severally liable to repay the subscriptions, together with interest at a rate prescribed from time to time by regulations made under this Act from the date on which the subscriptions were received by or on behalf of the issuer:
 
 provided that a director shall not be so liable if he or she proves that the default in the repayment of the subscriptions was not due to any misconduct or negligence on his or her part.
 
@@ -1739,11 +1748,10 @@ provided that a director shall not be so liable if he or she proves that the def
 - Section 37(2): amended, on 1 October 1997, by [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 37(2A): inserted, on 15 April 2004, by [section 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) of the Securities Amendment Act 2004 (2004 No 31).
 - Section 37(3): substituted, on 15 April 2004, by [section 11(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) of the Securities Amendment Act 2004 (2004 No 31).
-- Section 37(3): amended, on 1 October 1997, by [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 37(5)(a): repealed, on 15 April 2004, by [section 11(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) of the Securities Amendment Act 2004 (2004 No 31).
-- Section 37(6): amended, on 3 May 2001, pursuant to [section 5(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
-- Section 37(6): amended, on 3 May 2001, pursuant to [section 5(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
 - Section 37(6): amended, on 1 October 1997, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/16-securities-amendment-act-1997.md) of the Securities Amendment Act 1997 (1997 No 16).
+- Section 37(6) proviso: amended, on 3 May 2001, by [section 5(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 37(6) proviso: amended, on 3 May 2001, by [section 5(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
 - Section 37(7): repealed, on 1 January 2011, by [section 58](../2010/110-limitation-act-2010.md#DLM2033287) of the Limitation Act 2010 (2010 No 110).
 
 </details>
@@ -1760,13 +1768,13 @@ provided that a director shall not be so liable if he or she proves that the def
 
 #### 37AA Applications for relief orders in respect of section 37
 
-(1) An application to the Court for a relief order in respect of the application of [section 37](#DLM28302) to the allotment of a security may be made—
+(1) An application to the court for a relief order in respect of the application of [section 37](#DLM28302) to the allotment of a security may be made—
 
 - (a) in respect of a contravention of [section 37](#DLM28302); and
 - (b) regardless of whether the contravention occurred before or after this section comes into force; and
 - (c) in connection with 1 or more subscribers.
 
-(2) However, an application to the Court for a relief order in respect of the application of [section 37](#DLM28302) to the allotment of a security may not be made if the subscription for the security has been repaid to the subscriber under section 37(5) or (6).
+(2) However, an application to the court for a relief order in respect of the application of [section 37](#DLM28302) to the allotment of a security may not be made if the subscription for the security has been repaid to the subscriber under section 37(5) or (6).
 
 (3) In this section and [sections 37AB to 37AL](#DLM28319), unless the context otherwise requires,—
 
@@ -1803,7 +1811,7 @@ provided that a director shall not be so liable if he or she proves that the def
 
 #### 37AC Court must make relief order in certain circumstances
 
-(1) The Court must make a relief order in respect of the application of [section 37](#DLM28302) to the allotment of the security if the application for that order is made by—
+(1) The court must make a relief order in respect of the application of [section 37](#DLM28302) to the allotment of the security if the application for that order is made by—
 
 - (a) the subscriber; or
 - (b) the security holder; or
@@ -1812,7 +1820,7 @@ provided that a director shall not be so liable if he or she proves that the def
 - (e) the issuer, if—
   - (i) the contravention of [section 37](#DLM28302) was caused by a failure to comply with a condition of an exemption granted under [section 5(5)](#DLM27289) (as in force before its repeal) or under [section 70B](#DLM3727623) or of an exemption provided under section 5(3A) or [5A](#DLM27537); and
   - (ii) the issuer has given notice of that contravention to the subscriber in accordance with [sections 37AE](#DLM28327) and [37AF](#DLM28329); and
-  - (iii) the subscriber has not objected to the Court making a relief order by—
+  - (iii) the subscriber has not objected to the court making a relief order by—
     - (A) notifying the issuer in writing within 30 working days after the day on which the notice is given that the subscriber objects to the making of the relief order; and
     - (B) including in the subscriber's objection a description as to how the contravention has materially prejudiced the interests of the subscriber.
 
@@ -1856,7 +1864,6 @@ provided that a director shall not be so liable if he or she proves that the def
 
 - Section 37AD: inserted, on 15 April 2004, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) of the Securities Amendment Act 2004 (2004 No 31).
 - Section 37AD(1)(b)(iii): amended, on 1 May 2011, by [section 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
-- Section 37AD(1)(b)(iii): amended, on 9 April 2008, by [section 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/23-securities-local-authority-exemption-amendment-act-2008.md) of the Securities (Local Authority Exemption) Amendment Act 2008 (2008 No 23).
 - Section 37AD(1)(b)(iv): amended, on 1 May 2011, by [section 16(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 37AD(1)(b)(vii): added, on 28 July 2009, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/23-securities-disclosure-amendment-act-2009.md) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
 - Section 37AD(1A): inserted, on 28 July 2009, by [section 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/23-securities-disclosure-amendment-act-2009.md) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
@@ -1876,11 +1883,11 @@ provided that a director shall not be so liable if he or she proves that the def
 - (b) a description of the manner in which the issuer has contravened [section 37](#DLM28302); and
 - (c) a summary of the effect of [section 37(4) and (6)](#DLM28302) if a relief order is not made; and
 - (d) a summary, if appropriate, of the effect of [section 37(5)](#DLM28302) if a relief order is not made; and
-- (e) that the Court has the power to make an order that grants relief from the application of [section 37(4) to (6)](#DLM28302); and
+- (e) that the court has the power to make an order that grants relief from the application of [section 37(4) to (6)](#DLM28302); and
 - (f) that the issuer is seeking, or may seek, a relief order; and
 - (g) that the subscriber may object to the making of a relief order by notifying the issuer in writing within 30 working days after the day on which the notice is given that the subscriber objects to the making of the relief order; and
-- (h) that, if the subscriber objects to the making of the relief order, then the subscriber must include in the subscriber's objection a description as to how the contravention has materially prejudiced the interests of the subscriber; and—
-- (i) that the Court must make a relief order if the subscriber does not object to the making of the relief order in the manner referred to in paragraphs (g) and (h); and
+- (h) that, if the subscriber objects to the making of the relief order, then the subscriber must include in the subscriber's objection a description as to how the contravention has materially prejudiced the interests of the subscriber; and
+- (i) that the court must make a relief order if the subscriber does not object to the making of the relief order in the manner referred to in paragraphs (g) and (h); and
 - (j) the address of the issuer to which objections must be sent; and
 - (k) that the notice affects the subscriber's legal rights and that, if there is anything about the subscriber's legal rights that the subscriber does not understand, then the subscriber should seek legal advice immediately; and
 - (l) a summary of the effect of [section 37AF(1)(d)](#DLM28329) and the names and addresses of the persons to whom the notice will be sent under section 37AF(1)(d); and
@@ -1888,9 +1895,9 @@ provided that a director shall not be so liable if he or she proves that the def
 
 (3) The notice may contain statements and information in connection with 1 or more subscribers.
 
-(4) The form of the notice must be approved by the Court before the notice is given to any subscriber.
+(4) The form of the notice must be approved by the court before the notice is given to any subscriber.
 
-(5) The Court may—
+(5) The court may—
 
 - (a) grant its approval subject to any terms and conditions concerning the form and content of the notice that it thinks fit; and
 - (b) require the notice to contain any information concerning the security or the issuer that it considers may assist the subscriber to decide whether or not to object to the making of the relief order.
@@ -1926,7 +1933,7 @@ provided that a director shall not be so liable if he or she proves that the def
 - (a) on which subsection (1)(a) to (d) was complied with by the issuer; or
 - (b) on which subsection (1)(b) to (d) was complied with by the issuer if subsection (3) applies.
 
-(5) The form of the notice that is published under subsection (1)(b) and (c) must not contain any personal information (within the meaning of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)) unless the Court orders otherwise.
+(5) The form of the notice that is published under subsection (1)(b) and (c) must not contain any personal information (within the meaning of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)) unless the court orders otherwise.
 
 <details><summary>Amendment history</summary>
 
@@ -1940,20 +1947,20 @@ provided that a director shall not be so liable if he or she proves that the def
 
 #### 37AG Court may make order for compensation
 
-(1) The Court may, on the application of a subscriber, order an issuer to pay compensation to the subscriber for any loss or damage suffered by the subscriber that is caused by a contravention of [section 37](#DLM28302).
+(1) The court may, on the application of a subscriber, order an issuer to pay compensation to the subscriber for any loss or damage suffered by the subscriber that is caused by a contravention of [section 37](#DLM28302).
 
 (2) An application may be made under subsection (1) only if—
 
-- (a) an application has been made to the Court for a relief order under [section 37AC](#DLM28323); or
-- (b) the Court has made a relief order under [section 37AC](#DLM28323).
+- (a) an application has been made to the court for a relief order under [section 37AC](#DLM28323); or
+- (b) the court has made a relief order under [section 37AC](#DLM28323).
 
-(3) An application under subsection (1) may not be made 1 year or more after the date on which the Court makes a relief order under [section 37AC](#DLM28323) (if the Court has made an order).
+(3) An application under subsection (1) may not be made 1 year or more after the date on which the court makes a relief order under [section 37AC](#DLM28323) (if the court has made an order).
 
 (4) Subsection (1) applies regardless of whether the contravention of [section 37](#DLM28302) occurred before or after this section comes into force.
 
 <details><summary>Amendment history</summary>
 
-- Section 37AH: inserted, on 15 April 2004, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) of the Securities Amendment Act 2004 (2004 No 31).
+- Section 37AG: inserted, on 15 April 2004, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) of the Securities Amendment Act 2004 (2004 No 31).
 
 </details>
 
@@ -1967,19 +1974,19 @@ provided that a director shall not be so liable if he or she proves that the def
 
 <a id="DLM28335"></a>
 
-#### 37AH When Court may make relief order in respect of section 37
+#### 37AH When court may make relief order in respect of section 37
 
-(1) The Court may in the course of any proceedings, or on the application of the issuer under this section, make a relief order in respect of the application of [section 37](#DLM28302) to the allotment of a security if the Court considers that it is just and equitable to do so.
+(1) The court may in the course of any proceedings, or on the application of the issuer under this section, make a relief order in respect of the application of [section 37](#DLM28302) to the allotment of a security if the court considers that it is just and equitable to do so.
 
 (2) An order may be made under this section regardless of whether the contravention of [section 37](#DLM28302) occurred before or after this section comes into force.
 
-(3) In determining whether to make a relief order under this section, the Court must have regard to—
+(3) In determining whether to make a relief order under this section, the court must have regard to—
 
 - (a) all of the circumstances relating to the allotment of the security; and
 - (b) the nature and seriousness of the contravention of [section 37](#DLM28302); and
 - (c) whether the contravention has materially prejudiced the interests of the subscriber; and
 - (d) whether the subscriber has disposed of the security to any other person; and
-- (e) any other matters that the Court thinks fit.
+- (e) any other matters that the court thinks fit.
 
 (4) An application under this section may be made in conjunction with an application under [section 37AC](#DLM28323) or [section 37AI](#DLM28339).
 
@@ -2009,12 +2016,12 @@ provided that a director shall not be so liable if he or she proves that the def
 - (d) the condition in clause 5 of the Securities Act (Australian Registered Managed Investment Schemes) Exemption Notice 1999 (SR 1999/119); or
 - (e) the condition in clause 6 of the Securities Act (Great Britain Collective Investment Schemes) Exemption Notice 1999 (SR 1999/420).
 
-(2) The Court must, on the application of the issuer, make a relief order in respect of the application of [section 37](#DLM28302) to the allotment of the security if the contravention has not materially prejudiced the interests of the subscriber.
+(2) The court must, on the application of the issuer, make a relief order in respect of the application of [section 37](#DLM28302) to the allotment of the security if the contravention has not materially prejudiced the interests of the subscriber.
 
-(3) If the contravention has materially prejudiced the interests of the subscriber, the Court may make a relief order in respect of the application of [section 37](#DLM28302) to the allotment of the security if the Court considers that it is just and equitable to do so having regard to—
+(3) If the contravention has materially prejudiced the interests of the subscriber, the court may make a relief order in respect of the application of [section 37](#DLM28302) to the allotment of the security if the court considers that it is just and equitable to do so having regard to—
 
 - (a) whether the subscriber has disposed of the security to any other person; and
-- (b) any other matters that the Court thinks fit.
+- (b) any other matters that the court thinks fit.
 
 (4) An application under this section may be made in conjunction with an application under [section 37AC](#DLM28323) or [section 37AH](#DLM28335).
 
@@ -2034,16 +2041,16 @@ provided that a director shall not be so liable if he or she proves that the def
 
 <a id="DLM28343"></a>
 
-#### 37AJ Other orders that Court may make in relation to relief orders under section 37AH or section 37AI
+#### 37AJ Other orders that court may make in relation to relief orders under section 37AH or section 37AI
 
-If the Court makes a relief order under [section 37AH](#DLM28335) or [section 37AI](#DLM28339), the Court may—
+If the court makes a relief order under [section 37AH](#DLM28335) or [section 37AI](#DLM28339), the court may—
 
 - (a) make the relief order subject to any terms and conditions that it thinks fit if the contravention of [section 37](#DLM28302) has materially prejudiced the interests of the subscriber; and
 - (b) in respect of a security, order the issuer to pay compensation to—
   - (i) the subscriber for any loss or damage suffered by the subscriber that is caused by the contravention of [section 37](#DLM28302); and
   - (ii) any person who has, at any time, been a security holder in relation to the security for any loss or damage suffered by the person that is caused by the contravention of [section 37](#DLM28302); and
-- (c) grant any mandatory, restrictive, or prohibitory injunction that the Court thinks fit; and
-- (d) make an order for any consequential relief that the Court thinks fit, unless the Court makes the relief order under [section 37AI](#DLM28339).
+- (c) grant any mandatory, restrictive, or prohibitory injunction that the court thinks fit; and
+- (d) make an order for any consequential relief that the court thinks fit, unless the court makes the relief order under [section 37AI](#DLM28339).
 
 <details><summary>Amendment history</summary>
 
@@ -2066,44 +2073,44 @@ If the Court makes a relief order under [section 37AH](#DLM28335) or [section 37
 (1) If an application for an order is made under [section 37AC(1)(a) or (b)](#DLM28323) in connection with a security, the applicant must, as soon as practicable, serve notice of the application on the following persons:
 
 - (a) the issuer:
-- (b) any other person that the Court orders must be served with notice of the application.
+- (b) any other person that the court orders must be served with notice of the application.
 
 (2) If an application for an order is made under [section 37AC(1)(c) or (d)](#DLM28323) in connection with a security, the applicant must, as soon as practicable, serve notice of the application on the following persons:
 
 - (a) the subscriber:
 - (b) the security holder:
 - (c) the FMA:
-- (d) any other person that the Court orders must be served with notice of the application.
+- (d) any other person that the court orders must be served with notice of the application.
 
 (3) If an application for an order is made under any of the provisions of [sections 37AG to 37AI](#DLM28331) in connection with a security, the applicant must, as soon as practicable, serve notice of the application on the following persons (unless the person is the applicant):
 
 - (a) the issuer:
-- (b) the subscriber or a representative defendant appointed by the Court:
-- (c) the security holder or a representative defendant appointed by the Court:
+- (b) the subscriber or a representative defendant appointed by the court:
+- (c) the security holder or a representative defendant appointed by the court:
 - (d) the FMA:
 - (e) in the case of a participatory security, the statutory supervisor (if any):
 - (f) in the case of a debt security, the trustee (if any):
 - (fa) in the case of an interest in a KiwiSaver scheme other than a restricted scheme, the KiwiSaver trustee:
 - (g) in the case of a unit in a unit trust, the unit trustee (if any):
-- (h) any other person that the Court orders must be served with notice of the application.
+- (h) any other person that the court orders must be served with notice of the application.
 
 (4) For the purposes of subsection (3)(b), a notice of an application does not have to be served on a subscriber if, in connection with the security, the issuer has given the subscriber a notice in accordance with [sections 37AE](#DLM28327) and [37AF](#DLM28329) and the subscriber has not objected to the making of a relief order in the manner referred to in section 37AE(2)(g) and (h).
 
-(5) If an issuer applies, in connection with a security, to the Court for the Court's approval for the purposes of [section 37AE(4)](#DLM28327), the issuer must, as soon as practicable, serve notice of that application on the following persons:
+(5) If an issuer applies, in connection with a security, to the court for the court's approval for the purposes of [section 37AE(4)](#DLM28327), the issuer must, as soon as practicable, serve notice of that application on the following persons:
 
 - (a) the FMA:
 - (b) in the case of a participatory security, the statutory supervisor (if any):
 - (c) in the case of a debt security, the trustee (if any):
 - (ca) in the case of an interest in a KiwiSaver scheme other than a restricted scheme, the KiwiSaver trustee:
 - (d) in the case of a unit in a unit trust, the unit trustee (if any):
-- (e) any other person that the Court orders must be served with notice of the application.
+- (e) any other person that the court orders must be served with notice of the application.
 
-(6) Despite subsections (1) to (5), the Court may, if it thinks fit, order that notice of an application does not have to be served on a person or a class of persons.
+(6) Despite subsections (1) to (5), the court may, if it thinks fit, order that notice of an application does not have to be served on a person or a class of persons.
 
 (7) If a person has been served, or should have been served, with notice of an application—
 
-- (a) in accordance with subsections (1) to (3), the person may appear and be heard on the application and on any related matter, in person or by a barrister or solicitor, in the Court:
-- (b) in accordance with subsection (5), the person may appear and be heard in relation to the matters referred to in [section 37AE(5)](#DLM28327), in person or by a barrister or solicitor, in the Court.
+- (a) in accordance with subsections (1) to (3), the person may appear and be heard on the application and on any related matter, in person or by a barrister or solicitor, in the court:
+- (b) in accordance with subsection (5), the person may appear and be heard in relation to the matters referred to in [section 37AE(5)](#DLM28327), in person or by a barrister or solicitor, in the court.
 
 (8) A person has the right to adduce evidence and the right to cross-examine witnesses if the person appears under this section, unless the proceedings are by way of appeal.
 
@@ -2129,9 +2136,9 @@ If the Court makes a relief order under [section 37AH](#DLM28335) or [section 37
 (1) This section applies—
 
 - (a) to all proceedings commenced after this section comes into force that relate to an allotment of a security made in contravention of [section 37](#DLM28302); and
-- (b) to all proceedings that have not been finally disposed of by the Court of first instance before this section comes into force that relate to an allotment of a security made in contravention of [section 37](#DLM28302).
+- (b) to all proceedings that have not been finally disposed of by the court of first instance before this section comes into force that relate to an allotment of a security made in contravention of [section 37](#DLM28302).
 
-(2) The Court must not, in respect of an allotment of a security made in contravention of [section 37](#DLM28302), make any order or declaration, including an order or declaration in respect of moneys payable, relief, validation, restitution, compensation, variation of a contract, or relief of a contract in whole or part or for any particular purpose, other than any of the following orders:
+(2) The court must not, in respect of an allotment of a security made in contravention of [section 37](#DLM28302), make any order or declaration, including an order or declaration in respect of moneys payable, relief, validation, restitution, compensation, variation of a contract, or relief of a contract in whole or part or for any particular purpose, other than any of the following orders:
 
 - (a) any order in accordance with any of the provisions of [sections 37AA to 37AK](#DLM28316), this section, and [sections 37B to 37G](#DLM28368):
 - (b) any order or direction in relation to a matter of procedure:
@@ -2153,10 +2160,10 @@ If the Court makes a relief order under [section 37AH](#DLM28335) or [section 37
   - (ii) [section 37AH](#DLM28335):
   - (iii) [section 37AI](#DLM28339).
 
-(5) The Court must, on the application of the issuer, order that the proceedings to require the repayment of subscriptions or interest under [section 37(5) or (6)](#DLM28302) be stayed until after the determination of the application, or applications, for a relief order unless the application, or applications, for a relief order—
+(5) The court must, on the application of the issuer, order that the proceedings to require the repayment of subscriptions or interest under [section 37(5) or (6)](#DLM28302) be stayed until after the determination of the application, or applications, for a relief order unless the application, or applications, for a relief order—
 
 - (a) is, or are, frivolous or vexatious; or
-- (b) is, or are, an abuse of the process of the Court.
+- (b) is, or are, an abuse of the process of the court.
 
 (6) Nothing in this section applies to an appeal against a final judgment given or made before this section comes into force.
 
@@ -2180,40 +2187,40 @@ If the Court makes a relief order under [section 37AH](#DLM28335) or [section 37
   - (ii) the FMA made a delayed allotment order in relation to that simplified disclosure prospectus and the subscriber subscribed for the security before the delayed allotment order was made; or
 - (b) at the time of allotment, the investment statement or registered prospectus relating to the security is known by the issuer of the security, or any director of the issuer, to be false or misleading in a material particular by reason of failing to refer, or give proper emphasis, to adverse circumstances (whether or not the investment statement or registered prospectus became so false or misleading as a result of a change of circumstances occurring after the date of the investment statement or registered prospectus); or
 - (c) the date of allotment would be more than,—
-  - (i) where the registered prospectus relating to the security contains or refers to a statement of financial position or interim statement of financial position in accordance with regulations and no certificate has been registered in relation to that prospectus under subsection (1A) of this section, 9 months after the date of that statement of financial position or interim statement of financial position (whichever is the later); or
-  - (ii) where the registered prospectus relating to the security contains or refers to a statement of financial position (but not an interim statement of financial position) in accordance with regulations and a certificate has been registered in relation to that prospectus under subsection (1A) of this section, 9 months after the date of that certificate; or
+  - (i) where the registered prospectus relating to the security contains or refers to a statement of financial position or interim statement of financial position in accordance with regulations and no certificate has been registered in relation to that prospectus under subsection (1A), 9 months after the date of that statement of financial position or interim statement of financial position (whichever is the later); or
+  - (ii) where the registered prospectus relating to the security contains or refers to a statement of financial position (but not an interim statement of financial position) in accordance with regulations and a certificate has been registered in relation to that prospectus under subsection (1A), 9 months after the date of that certificate; or
   - (iii) in any other case, 6 months after the date of the registered prospectus; or
 - (d) in the case of an equity security, debt security, or participatory security, after the allotment, the total amount of securities allotted under the registered prospectus relating to the security would (after deducting, in the case of an allotment of debt securities, the total amount of debt securities of the issuer redeemed since the date of the registered prospectus) exceed the amount specified in the registered prospectus as the maximum amount that will be so allotted.
 
 (1AA) However, subsection (1)(a) does not apply to securities that are offered in a simplified disclosure prospectus.
 
-(1A) For the purposes of subsection (1)(c) of this section, if no interim statement of financial position is contained or referred to in a registered prospectus, an issuer may deliver to the Registrar for registration under this Act, and the Registrar shall register, a certificate that relates to the registered prospectus and that—
+(1A) For the purposes of subsection (1)(c), if no interim statement of financial position is contained or referred to in a registered prospectus, an issuer may deliver to the Registrar for registration under this Act, and the Registrar shall register, a certificate that relates to the registered prospectus and that—
 
 - (a) is signed on behalf of all the directors by at least 2 directors of the issuer (or, where the issuer has only 1 director, by that director); and
 - (b) is dated no later than 9 months after the date of the statement of financial position contained or referred to in the registered prospectus; and
 - (c) states that, in the opinion of all directors of the issuer after due enquiry by them,—
-  - (i) the financial position shown in the statement of financial position referred to in paragraph (b) of this subsection has not materially and adversely changed during the period from the date of that statement of financial position to the date of the certificate; and
+  - (i) the financial position shown in the statement of financial position referred to in paragraph (b) has not materially and adversely changed during the period from the date of that statement of financial position to the date of the certificate; and
   - (ii) the registered prospectus is not, at the date of the certificate, false or misleading in a material particular by reason of failing to refer, or give proper emphasis, to adverse circumstances; and
 - (d) where the registered prospectus relates to equity securities, debt securities, or participatory securities, is accompanied by financial statements—
-  - (i) for the 6-month period from the date of the statement of financial position referred to in paragraph (b) of this subsection; and
+  - (i) for the 6-month period from the date of the statement of financial position referred to in paragraph (b); and
   - (ii) prepared in accordance with regulations as if they were required to be contained or referred to in a registered prospectus for those securities, except that they need not be audited.
 
 (2) *\[Repealed\]*
 
 (3) An allotment made in contravention of this section is (whether or not the issuer is in liquidation) voidable at the instance of the subscriber by notice in writing to the issuer at any time within the prescribed period.
 
-(4) For the purpose of subsection (3) of this section, **prescribed period** means—
+(4) For the purpose of subsection (3), **prescribed period** means—
 
-- (a) a period of one year after the security or a certificate of the security has been sent to the subscriber; or
+- (a) a period of 1 year after the security or a certificate of the security has been sent to the subscriber; or
 - (b) a period of 6 months after the subscriber knows, or ought reasonably to know, that the allotment was made in contravention of the provisions of this section—
 
 whichever is the lesser.
 
-(5) Without limiting any enactment or rule of law, an allotment made in contravention of this section shall be valid unless notice avoiding the allotment is given by the subscriber in accordance with subsection (3) of this section.
+(5) Without limiting any enactment or rule of law, an allotment made in contravention of this section shall be valid unless notice avoiding the allotment is given by the subscriber in accordance with subsection (3).
 
-(6) Where an allotment made in contravention of this section is avoided by the subscriber under subsection (3) of this section, the issuer shall forthwith upon receiving notice under that subsection, repay the subscriptions to the subscriber.
+(6) Where an allotment made in contravention of this section is avoided by the subscriber under subsection (3), the issuer shall forthwith upon receiving notice under that subsection, repay the subscriptions to the subscriber.
 
-(7) If such subscriptions are not so repaid within one month after the date of the receipt by the issuer of notice under subsection (3) of this section, the issuer and all the directors thereof shall be jointly and severally liable to repay the subscriptions with interest at a rate prescribed from time to time by regulations made under this Act from the date on which such notice was received:
+(7) If such subscriptions are not so repaid within 1 month after the date of the receipt by the issuer of notice under subsection (3), the issuer and all the directors thereof shall be jointly and severally liable to repay the subscriptions with interest at a rate prescribed from time to time by regulations made under this Act from the date on which such notice was received:
 
 provided that a director shall not be so liable if he or she proves that the default in the repayment of the subscriptions was not due to any misconduct or negligence on his or her part.
 
@@ -2228,17 +2235,19 @@ provided that a director shall not be so liable if he or she proves that the def
 - Section 37A(1)(ab)(i)(B): substituted, on 1 May 2011, by [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 37A(1)(ab)(ii): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 37A(1)(b): amended, on 1 October 1997, by [section 4(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/16-securities-amendment-act-1997.md) of the Securities Amendment Act 1997 (1997 No 16).
-- Section 37A(1)(c)(i): amended, on 1 October 1997, by [section 4(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/16-securities-amendment-act-1997.md) of the Securities Amendment Act 1997 (1997 No 16).
-- Section 37A(1)(c)(ii): amended, on 1 October 1997, by [section 4(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/16-securities-amendment-act-1997.md) of the Securities Amendment Act 1997 (1997 No 16).
+- Section 37A(1)(c)(i): amended, on 1 October 1997, by [section 4(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/16-securities-amendment-act-1997.md) of the Securities Amendment Act 1997 (1997 No 16).
+- Section 37A(1)(c)(ii): amended, on 1 October 1997, by [section 4(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/16-securities-amendment-act-1997.md) of the Securities Amendment Act 1997 (1997 No 16).
 - Section 37A(1AA): inserted, on 28 July 2009, by [section 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/23-securities-disclosure-amendment-act-2009.md) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
 - Section 37A(1A): inserted, on 1 October 1997, by [section 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 37A(1A): amended, on 1 October 1997, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/16-securities-amendment-act-1997.md) of the Securities Amendment Act 1997 (1997 No 16).
+- Section 37A(1A)(b): amended, on 1 October 1997, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/16-securities-amendment-act-1997.md) of the Securities Amendment Act 1997 (1997 No 16).
+- Section 37A(1A)(c)(i): amended, on 1 October 1997, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/16-securities-amendment-act-1997.md) of the Securities Amendment Act 1997 (1997 No 16).
+- Section 37A(1A)(d)(i): amended, on 1 October 1997, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/16-securities-amendment-act-1997.md) of the Securities Amendment Act 1997 (1997 No 16).
 - Section 37A(2): repealed, on 15 April 2004, by [section 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) of the Securities Amendment Act 2004 (2004 No 31).
 - Section 37A(3): amended, on 28 July 2009, by [section 11(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/23-securities-disclosure-amendment-act-2009.md) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
-- Section 37A(3): amended, on 1 October 1997, by [section 15(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 37A(7): amended, on 1 October 1997, by [section 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/16-securities-amendment-act-1997.md) of the Securities Amendment Act 1997 (1997 No 16).
-- Section 37A(7) proviso: amended, on 3 May 2001, pursuant to [section 5(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
-- Section 37A(7) proviso: amended, on 3 May 2001, pursuant to [section 5(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 37A(7) proviso: amended, on 3 May 2001, by [section 5(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 37A(7) proviso: amended, on 3 May 2001, by [section 5(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
 - Section 37A(8): repealed, on 1 January 2011, by [section 58](../2010/110-limitation-act-2010.md#DLM2033287) of the Limitation Act 2010 (2010 No 110).
 
 </details>
@@ -2255,16 +2264,16 @@ provided that a director shall not be so liable if he or she proves that the def
 
 #### 37B Relief orders in respect of section 37A
 
-(1) The issuer of a security may make an application to the Court for a relief order under [section 37C](#DLM28372) or [section 37D](#DLM28376) in respect of the application of [section 37A](#DLM28351) to the allotment of a security if the subscriber has given notice to the issuer under section 37A(3).
+(1) The issuer of a security may make an application to the court for a relief order under [section 37C](#DLM28372) or [section 37D](#DLM28376) in respect of the application of [section 37A](#DLM28351) to the allotment of a security if the subscriber has given notice to the issuer under section 37A(3).
 
-(2) However, an application to the Court for a relief order in respect of the application of [section 37A](#DLM28351) to the allotment of a security may not be made if the subscription for the security has been repaid to the subscriber under section 37A(6) or (7).
+(2) However, an application to the court for a relief order in respect of the application of [section 37A](#DLM28351) to the allotment of a security may not be made if the subscription for the security has been repaid to the subscriber under section 37A(6) or (7).
 
 (3) If a relief order in respect of the application of [section 37A](#DLM28351) to the allotment of a security is made,—
 
 - (a) the notice given under [section 37A(3)](#DLM28351) does not affect the validity of the allotment of the security; and
 - (b) [section 37A(6) and (7)](#DLM28351) does not apply to the allotment of the security.
 
-(4) An application to the Court may be made in connection with 1 or more subscribers.
+(4) An application to the court may be made in connection with 1 or more subscribers.
 
 <details><summary>Amendment history</summary>
 
@@ -2282,25 +2291,25 @@ provided that a director shall not be so liable if he or she proves that the def
 
 <a id="DLM28372"></a>
 
-#### 37C When Court may make relief order in respect of section 37A
+#### 37C When court may make relief order in respect of section 37A
 
-(1) The Court may in the course of any proceedings, or on the application of the issuer under this section, make a relief order in respect of the application of [section 37A](#DLM28351) to the allotment of a security if the Court considers that it is just and equitable to do so.
+(1) The court may in the course of any proceedings, or on the application of the issuer under this section, make a relief order in respect of the application of [section 37A](#DLM28351) to the allotment of a security if the court considers that it is just and equitable to do so.
 
 (2) An order may be made under this section regardless of whether the contravention of [section 37A](#DLM28351) occurred before or after this section comes into force.
 
-(3) In determining whether to make a relief order under this section, the Court must have regard to—
+(3) In determining whether to make a relief order under this section, the court must have regard to—
 
 - (a) all of the circumstances relating to the allotment of the security; and
 - (b) the nature and seriousness of the contravention of [section 37A](#DLM28351); and
 - (c) whether the contravention has materially prejudiced the interests of the subscriber; and
 - (d) whether the subscriber has disposed of the security to any other person; and
-- (e) any other matters that the Court thinks fit.
+- (e) any other matters that the court thinks fit.
 
 (4) An application under this section may be made in conjunction with an application under [section 37D](#DLM28376).
 
 <details><summary>Amendment history</summary>
 
-- Section 37B: inserted, on 15 April 2004, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) of the Securities Amendment Act 2004 (2004 No 31).
+- Section 37C: inserted, on 15 April 2004, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) of the Securities Amendment Act 2004 (2004 No 31).
 
 </details>
 
@@ -2318,12 +2327,12 @@ provided that a director shall not be so liable if he or she proves that the def
 
 (1) This section applies to a contravention of [section 37A](#DLM28351) in connection with the allotment of a security if that contravention is caused solely by a failure to comply, before this section comes into force, with the condition in clause 6 of the Securities Act (Great Britain Collective Investment Schemes) Exemption Notice 1999 (SR 1999/420).
 
-(2) The Court must, on the application of the issuer, make a relief order in respect of the application of [section 37A](#DLM28351) to the allotment of the security if the contravention has not materially prejudiced the interests of the subscriber.
+(2) The court must, on the application of the issuer, make a relief order in respect of the application of [section 37A](#DLM28351) to the allotment of the security if the contravention has not materially prejudiced the interests of the subscriber.
 
-(3) If the contravention has materially prejudiced the interests of the subscriber, the Court may make a relief order in respect of the application of [section 37A](#DLM28351) to the allotment of the security if the Court considers that it is just and equitable to do so having regard to—
+(3) If the contravention has materially prejudiced the interests of the subscriber, the court may make a relief order in respect of the application of [section 37A](#DLM28351) to the allotment of the security if the court considers that it is just and equitable to do so having regard to—
 
 - (a) whether the subscriber has disposed of the security to any other person; and
-- (b) any other matters that the Court thinks fit.
+- (b) any other matters that the court thinks fit.
 
 (4) An application under this section may be made in conjunction with an application under [section 37C](#DLM28372).
 
@@ -2343,16 +2352,16 @@ provided that a director shall not be so liable if he or she proves that the def
 
 <a id="DLM28380"></a>
 
-#### 37E Other orders that Court may make in relation to relief orders under section 37C or section 37D
+#### 37E Other orders that court may make in relation to relief orders under section 37C or section 37D
 
-If the Court makes a relief order under [section 37C](#DLM28372) or [section 37D](#DLM28376), the Court may—
+If the court makes a relief order under [section 37C](#DLM28372) or [section 37D](#DLM28376), the court may—
 
 - (a) make the relief order subject to any terms and conditions that it thinks fit if the contravention of [section 37A](#DLM28351) has materially prejudiced the interests of the subscriber; and
 - (b) in respect of a security, order the issuer to pay compensation to—
   - (i) the subscriber for any loss or damage suffered by the subscriber that is caused by the contravention of [section 37A](#DLM28351); and
   - (ii) any person who has, at any time, been a security holder in relation to the security for any loss or damage suffered by the person that is caused by the contravention of [section 37A](#DLM28351); and
-- (c) grant any mandatory, restrictive, or prohibitory injunction that the Court thinks fit; and
-- (d) make an order for any consequential relief that the Court thinks fit, unless the Court makes the relief order under [section 37D](#DLM28376).
+- (c) grant any mandatory, restrictive, or prohibitory injunction that the court thinks fit; and
+- (d) make an order for any consequential relief that the court thinks fit, unless the court makes the relief order under [section 37D](#DLM28376).
 
 <details><summary>Amendment history</summary>
 
@@ -2364,7 +2373,7 @@ If the Court makes a relief order under [section 37C](#DLM28372) or [section 37D
 
 <details><summary>Amendment history</summary>
 
-- Heading: amended, on 15 April 2004, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) of the Securities Amendment Act 2004 (2004 No 31).
+- Heading: inserted, on 15 April 2004, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) of the Securities Amendment Act 2004 (2004 No 31).
 
 </details>
 
@@ -2374,18 +2383,18 @@ If the Court makes a relief order under [section 37C](#DLM28372) or [section 37D
 
 (1) If an application for an order is made under [section 37C](#DLM28372) or [section 37D](#DLM28376) in connection with a security, the applicant must, as soon as practicable, serve notice of the application on the following persons:
 
-- (a) the subscriber or a representative defendant appointed by the Court:
-- (b) the security holder (being the person who would be the current security holder but for the application of [section 37A(3)](#DLM28351)) or a representative defendant appointed by the Court:
+- (a) the subscriber or a representative defendant appointed by the court:
+- (b) the security holder (being the person who would be the current security holder but for the application of [section 37A(3)](#DLM28351)) or a representative defendant appointed by the court:
 - (c) the FMA:
 - (d) in the case of a participatory security, the statutory supervisor (if any):
 - (e) in the case of a debt security, the trustee (if any):
 - (ea) in the case of an interest in a KiwiSaver scheme other than a restricted scheme, the KiwiSaver trustee:
 - (f) in the case of a unit in a unit trust, the unit trustee (if any):
-- (g) any other person that the Court orders must be served with notice of the application.
+- (g) any other person that the court orders must be served with notice of the application.
 
-(2) Despite subsection (1), the Court may, if it thinks fit, order that notice of an application does not have to be served on a person or a class of persons.
+(2) Despite subsection (1), the court may, if it thinks fit, order that notice of an application does not have to be served on a person or a class of persons.
 
-(3) If a person has been served, or should have been served, with notice of an application, the person may appear and be heard on the application and on any related matter, in person or by a barrister or solicitor, in the Court.
+(3) If a person has been served, or should have been served, with notice of an application, the person may appear and be heard on the application and on any related matter, in person or by a barrister or solicitor, in the court.
 
 (4) A person has the right to adduce evidence and the right to cross-examine witnesses if the person appears under this section, unless the proceedings are by way of appeal.
 
@@ -2408,9 +2417,9 @@ If the Court makes a relief order under [section 37C](#DLM28372) or [section 37D
 (1) This section applies—
 
 - (a) to all proceedings commenced after this section comes into force that relate to an allotment of a security made in contravention of [section 37A](#DLM28351); and
-- (b) to all proceedings that have not been finally disposed of by the Court of first instance before this section comes into force that relate to an allotment of a security made in contravention of [section 37A](#DLM28351).
+- (b) to all proceedings that have not been finally disposed of by the court of first instance before this section comes into force that relate to an allotment of a security made in contravention of [section 37A](#DLM28351).
 
-(2) The Court must not, in respect of an allotment of a security made in contravention of [section 37A](#DLM28351), make any order or declaration, including an order or declaration in respect of moneys payable, relief, validation, restitution, compensation, variation of a contract, or relief of a contract in whole or part or for any particular purpose, other than any of the following orders :
+(2) The court must not, in respect of an allotment of a security made in contravention of [section 37A](#DLM28351), make any order or declaration, including an order or declaration in respect of moneys payable, relief, validation, restitution, compensation, variation of a contract, or relief of a contract in whole or part or for any particular purpose, other than any of the following orders:
 
 - (a) any order in accordance with any of the provisions of [sections 37AA to 37AL](#DLM28316), [sections 37B to 37F](#DLM28368), and this section:
 - (b) any order or direction in relation to a matter of procedure:
@@ -2429,10 +2438,10 @@ If the Court makes a relief order under [section 37C](#DLM28372) or [section 37D
 - (a) proceedings have been commenced to require the repayment of subscriptions or interest under [section 37A(6) or (7)](#DLM28351) in relation to the allotment of a security; and
 - (b) an application has been made for a relief order under [section 37C](#DLM28372) or [section 37D](#DLM28376) (or both of them) in relation to the security.
 
-(5) The Court must, on the application of the issuer, order that the proceedings to require the repayment of subscriptions or interest under [section 37A(6) or (7)](#DLM28351) be stayed until after the determination of the application, or applications, for a relief order unless the application, or applications, for a relief order—
+(5) The court must, on the application of the issuer, order that the proceedings to require the repayment of subscriptions or interest under [section 37A(6) or (7)](#DLM28351) be stayed until after the determination of the application, or applications, for a relief order unless the application, or applications, for a relief order—
 
 - (a) is, or are, frivolous or vexatious; or
-- (b) is, or are, an abuse of the process of the Court.
+- (b) is, or are, an abuse of the process of the court.
 
 (6) Nothing in this section applies to an appeal against a final judgment given or made before this section comes into force.
 
@@ -2446,7 +2455,7 @@ If the Court makes a relief order under [section 37C](#DLM28372) or [section 37D
 
 <details><summary>Amendment history</summary>
 
-- Heading: amended, on 1 October 1997, by [section 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
+- Heading: substituted, on 1 October 1997, by [section 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
 
 </details>
 
@@ -2498,7 +2507,7 @@ No advertisement shall contain a statement purporting to be made by an expert un
 <details><summary>Amendment history</summary>
 
 - Section 38A: inserted, on 1 September 1983, by section 18 of the Securities Amendment Act 1982 (1982 No 147).
-- Section 38A: amended, on 3 May 2001, pursuant to [section 5(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 38A(a): amended, on 3 May 2001, by [section 5(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
 
 </details>
 
@@ -2514,7 +2523,7 @@ No advertisement shall contain a statement purporting to be made by an expert un
 
 the FMA may make an order prohibiting the distribution of that advertisement or any advertisement which relates to the offer of securities.
 
-(2) Without limiting subsection (1) of this section, where, at any time, the FMA is of the opinion that an advertisement that contains or refers to an offer of debt securities the issuer of which is a registered bank is inconsistent with the most recent disclosure statement published by the registered bank under [section 81](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM200387) of the Reserve Bank of New Zealand Act 1989, the FMA may make an order prohibiting the distribution of that advertisement or any advertisement which relates to the offer of securities.
+(2) Without limiting subsection (1), where, at any time, the FMA is of the opinion that an advertisement that contains or refers to an offer of debt securities the issuer of which is a registered bank is inconsistent with the most recent disclosure statement published by the registered bank under [section 81](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM200387) of the Reserve Bank of New Zealand Act 1989, the FMA may make an order prohibiting the distribution of that advertisement or any advertisement which relates to the offer of securities.
 
 (3) An order may be made on such terms and conditions as the FMA thinks fit.
 
@@ -2525,7 +2534,7 @@ the FMA may make an order prohibiting the distribution of that advertisement or 
 
 (5) Every person who contravenes an order made under this section commits an offence and is liable on summary conviction to a fine not exceeding $5,000.
 
-(6) It is a defence to a charge under subsection (5) of this section if the defendant proves that the advertisement was distributed—
+(6) It is a defence to a charge under subsection (5) if the defendant proves that the advertisement was distributed—
 
 - (a) without the defendant's knowledge; or
 - (b) without the defendant's knowledge of the order.
@@ -2540,7 +2549,6 @@ the FMA may make an order prohibiting the distribution of that advertisement or 
 
 - Section 38B: inserted, on 1 October 1997, by [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 38B(1): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 38B(1) proviso: amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 38B(2): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 38B(3): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 38B(4): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
@@ -2563,7 +2571,7 @@ the FMA may make an order prohibiting the distribution of that advertisement or 
 
 In this Act, the term **investment statement** means a written document that—
 
-- (a) contains or refers to one or more offers of securities to the public for subscription; and
+- (a) contains or refers to 1 or more offers of securities to the public for subscription; and
 - (b) states that it is an investment statement for the purposes of this Act.
 
 <details><summary>Amendment history</summary>
@@ -2600,8 +2608,8 @@ The purpose of an investment statement is to—
 
 (2) An investment statement may relate to any or all of the following:
 
-- (a) one or more kinds of securities:
-- (b) one or more offers of or subscriptions for securities of a particular kind.
+- (a) 1 or more kinds of securities:
+- (b) 1 or more offers of or subscriptions for securities of a particular kind.
 
 (3) Unless this Act or regulations provide otherwise, nothing in this Act or in regulations limits the information, statements, or other matters that may be contained in an investment statement.
 
@@ -2633,7 +2641,7 @@ The purpose of an investment statement is to—
 (1) Every prospectus and registered prospectus shall—
 
 - (a) be in writing and be dated; and
-- (b) specify any documents required by [section 41](#DLM28827) of this Act to be endorsed on or attached to the prospectus or registered prospectus for the purposes of that section; and
+- (b) specify any documents required by [section 41](#DLM28827) to be endorsed on or attached to the prospectus or registered prospectus for the purposes of that section; and
 - (c) contain all information, statements, certificates, and other matters that it is required to contain by regulations made under this Act.
 
 (2) A prospectus or registered prospectus may form part of, or be combined with, any annual report or other document that is required by any enactment; and, in any such case, the provisions of this Act and of all regulations made under this Act shall apply to that annual report or other document.
@@ -2654,13 +2662,13 @@ The purpose of an investment statement is to—
 
 (1) No prospectus delivered to the Registrar for registration under this Act, and no registered prospectus, shall contain a statement purporting to be made by an expert unless—
 
-- (a) the expert has given and has not, before delivery of a copy of the prospectus for registration in accordance with [section 41](#DLM28827) of this Act, withdrawn his or her written consent to the distribution of the prospectus with the statement included in the form and context in which it is included; and
+- (a) the expert has given and has not, before delivery of a copy of the prospectus for registration in accordance with [section 41](#DLM28827), withdrawn his or her written consent to the distribution of the prospectus with the statement included in the form and context in which it is included; and
 - (b) a statement that the expert has given and has not withdrawn his or her consent as aforesaid appears in the prospectus or registered prospectus; and
 - (c) a statement of the expert's qualifications appears in the prospectus or registered prospectus; and
 - (d) a statement which appears in the prospectus or registered prospectus states whether or not the expert is or is intended to be a director, officer, or employee of, or professional adviser to, the issuer of the prospectus; and
-- (e) if the statement by the expert was made more than 4 months before the date of delivery of the prospectus for registration in accordance with [section 41](#DLM28827) of this Act, a supplementary statement on the same matter made by the same or another expert less than 4 months before that date appears in the prospectus and registered prospectus.
+- (e) if the statement by the expert was made more than 4 months before the date of delivery of the prospectus for registration in accordance with [section 41](#DLM28827), a supplementary statement on the same matter made by the same or another expert less than 4 months before that date appears in the prospectus and registered prospectus.
 
-(2) Where under subsection (1)(e) of this section, a supplementary statement by an expert is required to appear in a prospectus or registered prospectus—
+(2) Where under subsection (1)(e), a supplementary statement by an expert is required to appear in a prospectus or registered prospectus—
 
 - (a) the supplementary statement shall specifically affirm, deny, or qualify all assertions of fact contained in the original statement; and
 - (b) if in the opinion of the expert making the supplementary statement, any opinions expressed in the original statement require further comment because of any such denial or qualification of any assertions of fact, or for any other reason, the supplementary statement shall contain such comments.
@@ -2668,18 +2676,19 @@ The purpose of an investment statement is to—
 <details><summary>Amendment history</summary>
 
 - Section 40: substituted, on 1 September 1983, by section 20 of the Securities Amendment Act 1982 (1982 No 147).
-- Section 40(1)(a): amended, on 3 May 2001, pursuant to [section 5(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 40(1)(a): amended, on 3 May 2001, by [section 5(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 40(1)(b): amended, on 3 May 2001, by [section 5(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
 
 </details>
 
 <a id="DLM28827"></a>
 
-#### 41 Requirements relating to prospectuses delivered to registrar for Registration
+#### 41 Requirements relating to prospectuses delivered to Registrar for registration
 
 (1) Every prospectus delivered to the Registrar for registration under this Act shall—
 
 - (a) have endorsed thereon or attached thereto—
-  - (i) any consent to the issue thereof required by [section 40](#DLM28824) of this Act from any person as an expert; and
+  - (i) any consent to the issue thereof required by [section 40](#DLM28824) from any person as an expert; and
   - (ii) all documents, information, certificates, and other matters required to be endorsed thereon or attached thereto for the purposes of this section by regulations made under this Act; and
 - (b) be signed by—
   - (i) the issuer of the prospectus (if an individual) and every person who is a director of the issuer at the time the prospectus is delivered to the Registrar, or by its or his or her agent authorised in writing; and
@@ -2689,7 +2698,8 @@ The purpose of an investment statement is to—
 
 <details><summary>Amendment history</summary>
 
-- Section 41(1)(b): amended, on 3 May 2001, pursuant to [section 5(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 41(1)(b)(i): amended, on 3 May 2001, by [section 5(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 41(1)(b)(ii): amended, on 3 May 2001, by [section 5(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
 - Section 41(2): added, on 1 May 2011, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
 
 </details>
@@ -2792,7 +2802,7 @@ It is not the function of the Registrar, when acting under [section 42](#DLM2882
 
 <details><summary>Amendment history</summary>
 
-- Section 43C heading: inserted, on 1 May 2011, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
+- Heading: inserted, on 1 May 2011, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
 
 </details>
 
@@ -2854,7 +2864,7 @@ It is not the function of the Registrar, when acting under [section 42](#DLM2882
 
 (4) The later date specified under subsection (1)(b)(ii) must be no more than 10 working days after the prospectus is registered.
 
-(5) If a person contravenes subsection (1), [section 37(1B)](#DLM28302) and (4) to (7) apply (which provide that an allotment of a security in contravention of subsection (1) is invalid and of no effect).
+(5) If a person contravenes subsection (1), [section 37(1B) and (4) to (7)](#DLM28302) apply (which provide that an allotment of a security in contravention of subsection (1) is invalid and of no effect).
 
 <details><summary>Amendment history</summary>
 
@@ -2911,7 +2921,7 @@ It is not the function of the Registrar, when acting under [section 42](#DLM2882
 
 <details><summary>Amendment history</summary>
 
-- Section 43F heading: inserted, on 1 May 2011, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
+- Heading: inserted, on 1 May 2011, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
 
 </details>
 
@@ -3009,7 +3019,7 @@ It is not the function of the Registrar, when acting under [section 42](#DLM2882
 - (a) to which an investment statement relates in contravention of the terms or conditions of an order under [section 43F](#DLM3724900) or of the revocation of an order made under that section; or
 - (b) that is offered under a prospectus to which an order under [section 43G](#DLM3724901) has been made in contravention of the terms or conditions of the order or of the revocation of the order.
 
-(5) If a person contravenes subsection (4), [section 37(1B)](#DLM28302) and (4) to (7) apply (which provide that an allotment of a security in contravention of that subsection is invalid and of no effect).
+(5) If a person contravenes subsection (4), [section 37(1B) and (4) to (7)](#DLM28302) apply (which provide that an allotment of a security in contravention of that subsection is invalid and of no effect).
 
 <details><summary>Amendment history</summary>
 
@@ -3264,7 +3274,7 @@ If the FMA thinks it necessary or desirable in the public interest for a delayed
 
 (2) If a person contravenes subsection (1), [section 37(1A)(b) and (4) to (7)](#DLM28351) apply (which provide that an allotment of a security that is offered in a simplified disclosure prospectus in contravention of subsection (1) is invalid and of no effect).
 
-(3) If the FMA makes a delayed allotment order and a subscriber has subscribed for a security that is offered in a simplified disclosure prospectus to which that delayed allotment order applies before the FMA made the delayed allotment order, [section 37A(1)(ab)(ii)](#DLM28351) and (3) to (8) apply (which provide that an allotment of a security in those circumstances is voidable at the instance of the subscriber by notice in writing).
+(3) If the FMA makes a delayed allotment order and a subscriber has subscribed for a security that is offered in a simplified disclosure prospectus to which that delayed allotment order applies before the FMA made the delayed allotment order, [section 37A(1)(ab)(ii) and (3) to (8)](#DLM28351) apply (which provide that an allotment of a security in those circumstances is voidable at the instance of the subscriber by notice in writing).
 
 **Example**
 
@@ -3374,7 +3384,7 @@ If the FMA makes a prohibition order,—
   - (i) make an offer of securities to the public in, or accompanied by, a simplified disclosure prospectus; or
   - (ii) distribute a simplified disclosure prospectus that relates to a security; or
   - (iii) allot securities offered in a simplified disclosure prospectus; and
-- (b) [section 37(1A)(a)](#DLM28351) and (4) to (7) apply (which provide that an allotment of a security that is offered in a simplified disclosure prospectus by a person who is subject to a prohibition order while that order is in force is invalid and of no effect).
+- (b) [section 37(1A)(a) and (4) to (7)](#DLM28351) apply (which provide that an allotment of a security that is offered in a simplified disclosure prospectus by a person who is subject to a prohibition order while that order is in force is invalid and of no effect).
 
 <details><summary>Amendment history</summary>
 
@@ -3421,12 +3431,12 @@ If the FMA makes a prohibition order,—
 - (a) in the case of subsection (2)(b) or (c), the contributory mortgage broker:
 - (b) in the case of subsection (2)(d), the contributory mortgage broker and every director of the broker's nominee company.
 
-(3) Where the FMA makes an order under subsection (2) of this section—
+(3) Where the FMA makes an order under subsection (2)—
 
 - (a) it shall forthwith notify the broker of the order and the reasons therefor; and
 - (b) it may notify any other person or persons of the order and the reasons therefor.
 
-(4) Any such order made by the FMA under subsection (2) of this section may be made upon such terms and conditions as the FMA sees fit and shall have effect according to its tenor.
+(4) Any such order made by the FMA under subsection (2) may be made upon such terms and conditions as the FMA sees fit and shall have effect according to its tenor.
 
 <details><summary>Amendment history</summary>
 
@@ -3446,7 +3456,7 @@ If the FMA makes a prohibition order,—
 
 #### 44C Powers and duties of persons appointed to act as broker
 
-(1) Where a person (in this section called the **appointee**) has been appointed by the FMA to act as a contributory mortgage broker in respect of contributory mortgages under [section 44B(2)(c)](#DLM28863) of this Act, the appointee shall have and may exercise all the powers of the contributory mortgage broker he or she is appointed to replace (in this section called the **defaulting broker**), including, but without limitation, the following powers—
+(1) Where a person (in this section called the **appointee**) has been appointed by the FMA to act as a contributory mortgage broker in respect of contributory mortgages under [section 44B(2)(c)](#DLM28863), the appointee shall have and may exercise all the powers of the contributory mortgage broker he or she is appointed to replace (in this section called the **defaulting broker**), including, but without limitation, the following powers—
 
 - (a) to take and to retain possession of all property, whatsoever and wheresoever situated, of the defaulting broker and his or her nominee company relating to the contributory mortgages which were being managed by the defaulting broker (in this section called the **mortgages**) and to hold and administer that property for the benefit of the contributors to the mortgages in their respective rights and interests:
 - (b) to demand and receive all money payable to the defaulting broker on account of the mortgages:
@@ -3457,48 +3467,52 @@ If the FMA makes a prohibition order,—
 - (g) to consult and employ counsel, solicitors, accountants, and other persons for the purpose of performing his or her duties hereunder:
 - (h) to do all acts and to execute, in the name of the defaulting broker all deeds, receipts, and other documents, and for that purpose to use, when necessary, the seal of the defaulting broker (if any).
 
-(2) The appointee may, at any time, in his or her discretion apply to the Court ex parte for directions with respect to the exercise of his or her powers, and the Court may, on any such application, make such order as the Court thinks fit.
+(2) The appointee may, at any time, in his or her discretion apply to the court *ex parte* for directions with respect to the exercise of his or her powers, and the court may, on any such application, make such order as the court thinks fit.
 
-(3) The Court may, on application of the appointee, enlarge the powers of the appointee in such manner as it thinks fit.
+(3) The court may, on application of the appointee, enlarge the powers of the appointee in such manner as it thinks fit.
 
 (4) It shall be the duty of all persons having possession or control of any documents or other property, whatsoever and wheresoever situated, belonging to the defaulting broker and relating to the mortgages, forthwith after the appointment of the appointee to yield up the same to the appointee.
 
-(5) The appointee shall not be liable for any acts or omissions by him or her in good faith in the exercise of his or her powers under this section, and no action or proceeding shall be commenced against the appointee except by leave of the Court and subject to such terms and conditions as the Court may impose.
+(5) The appointee shall not be liable for any acts or omissions by him or her in good faith in the exercise of his or her powers under this section, and no action or proceeding shall be commenced against the appointee except by leave of the court and subject to such terms and conditions as the court may impose.
 
 (6) All costs, charges, and expenses properly incurred by the appointee in the exercise of his or her duties under this section (including such remuneration as may be approved by the FMA) shall be payable out of the property administered by him or her in priority to all other claims.
 
-(7) In any case where, either before or after the appointment of the appointee, any property has been acquired by any person in circumstances which cause it to be just and equitable that he or she should hold the property in trust for all or any of the contributors to all or any of the mortgages, or any property so acquired has been unjustly disposed of, the Court, if it thinks fit, may, on the application of the appointee, order that the property be delivered to the appointee, or may order that any person who acquired or received the property or his or her administrator, pay to the appointee a sum not exceeding the value of the property; and for the purpose of giving effect to any such order the Court may make such further order as it thinks fit:
+(7) In any case where, either before or after the appointment of the appointee, any property has been acquired by any person in circumstances which cause it to be just and equitable that he or she should hold the property in trust for all or any of the contributors to all or any of the mortgages, or any property so acquired has been unjustly disposed of, the court, if it thinks fit, may, on the application of the appointee, order that the property be delivered to the appointee, or may order that any person who acquired or received the property or his or her administrator, pay to the appointee a sum not exceeding the value of the property; and for the purpose of giving effect to any such order the court may make such further order as it thinks fit:
 
 provided that no such order shall deprive any other person of any estate or interest in the property if the estate or interest was acquired in good faith and for valuable consideration.
 
-(8) The appointee may, at any time, apply to the Court to be relieved of his or her appointment and the Court may make any order with respect thereto as it thinks fit including, without limitation, an order appointing another person to act as appointee.
+(8) The appointee may, at any time, apply to the court to be relieved of his or her appointment and the court may make any order with respect thereto as it thinks fit including, without limitation, an order appointing another person to act as appointee.
 
 <details><summary>Amendment history</summary>
 
 - Section 44C: inserted, on 1 September 1983, by section 24 of the Securities Amendment Act 1982 (1982 No 147).
 - Section 44C(1): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 44C(1): amended, on 3 May 2001, pursuant to [section 5(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
-- Section 44C(1): amended, on 3 May 2001, pursuant to [section 5(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
-- Section 44C(2): amended, on 3 May 2001, pursuant to [section 5(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 44C(1): amended, on 3 May 2001, by [section 5(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 44C(1)(a): amended, on 3 May 2001, by [section 5(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 44C(1)(d): amended, on 3 May 2001, by [section 5(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 44C(1)(d): amended, on 3 May 2001, by [section 5(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 44C(1)(d): amended, on 3 May 2001, by [section 5(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 44C(1)(g): amended, on 3 May 2001, by [section 5(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 44C(2): amended, on 3 May 2001, by [section 5(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
 - Section 44C(4): amended, on 1 October 1997, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
-- Section 44C(5): amended, on 3 May 2001, pursuant to [section 5(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
-- Section 44C(5): amended, on 3 May 2001, pursuant to [section 5(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 44C(5): amended, on 3 May 2001, by [section 5(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 44C(5): amended, on 3 May 2001, by [section 5(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
 - Section 44C(6): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 44C(6): amended, on 3 May 2001, pursuant to [section 5(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
-- Section 44C(6): amended, on 3 May 2001, pursuant to [section 5(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
-- Section 44C(7): amended, on 3 May 2001, pursuant to [section 5(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
-- Section 44C(7): amended, on 3 May 2001, pursuant to [section 5(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
-- Section 44C(8): amended, on 3 May 2001, pursuant to [section 5(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 44C(6): amended, on 3 May 2001, by [section 5(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 44C(6): amended, on 3 May 2001, by [section 5(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 44C(7): amended, on 3 May 2001, by [section 5(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 44C(7): amended, on 3 May 2001, by [section 5(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 44C(8): amended, on 3 May 2001, by [section 5(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
 
 </details>
 
 <a id="DLM28880"></a>
 
-#### 44D Powers and duties of person appointed to act as director or secretary of Nominee Company
+#### 44D Powers and duties of person appointed to act as director or secretary of nominee company
 
-(1) Any person appointed by the FMA pursuant to [section 44B(2)(d)](#DLM28863) of this Act—
+(1) Any person appointed by the FMA pursuant to [section 44B(2)(d)](#DLM28863)—
 
-- (a) shall not be liable for any acts or omissions by him or her in good faith in the exercise of his or her powers as a director or secretary, and no action or proceeding shall be commenced against that person except by leave of the Court and subject to such terms and conditions as the Court may impose:
+- (a) shall not be liable for any acts or omissions by him or her in good faith in the exercise of his or her powers as a director or secretary, and no action or proceeding shall be commenced against that person except by leave of the court and subject to such terms and conditions as the court may impose:
 - (b) shall be entitled to be paid out of the property held in the name of the nominee company, in priority to all other claims, all costs, charges, and expenses properly incurred by him or her in the exercise of his or her powers and functions (including such remuneration as may be approved by the FMA) as a director or secretary.
 
 (2) It shall be the duty of all persons having possession or control of any documents, whatsoever and wheresoever situated, relating to the contributory mortgage broker in respect of whose nominee company the order has been made, to deliver to any person appointed pursuant to [section 44B(2)(d)](#DLM28863), such documents as that person may require for the purpose of exercising his or her powers and functions as a director or secretary.
@@ -3507,11 +3521,12 @@ provided that no such order shall deprive any other person of any estate or inte
 
 - Section 44D: inserted, on 1 September 1983, by section 24 of the Securities Amendment Act 1982 (1982 No 147).
 - Section 44D(1): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 44D(1)(a): amended, on 3 May 2001, pursuant to [section 5(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
-- Section 44D(1)(a): amended, on 3 May 2001, pursuant to [section 5(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 44D(1)(a): amended, on 3 May 2001, by [section 5(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 44D(1)(a): amended, on 3 May 2001, by [section 5(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
 - Section 44D(1)(b): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 44D(1)(b): amended, on 3 May 2001, pursuant to [section 5(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
-- Section 44D(2): amended, on 3 May 2001, pursuant to [section 5(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 44D(1)(b): amended, on 3 May 2001, by [section 5(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 44D(1)(b): amended, on 3 May 2001, by [section 5(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 44D(2): amended, on 3 May 2001, by [section 5(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
 - Section 44D(2): amended, on 1 October 1997, by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
 
 </details>
@@ -3590,59 +3605,56 @@ It is not the function of the Registrar, when acting under [section 46](#DLM2888
 
 <a id="DLM28895"></a>
 
-#### 48 Persons who may act as trustees and statutory supervisors
+#### 48 Removal of trustees and statutory supervisors
 
-(1) No person other than a trustee corporation or a person approved for the purpose by the FMA in accordance with this section, shall accept appointment or act as a trustee or statutory supervisor.
+(1) A trustee or statutory supervisor (**T**) in respect of a security may not resign, be discharged, or be removed as trustee or statutory supervisor unless—
 
-(2) No trustee or statutory supervisor shall, without the consent of the Court, be discharged or retire from that position until—
+- (a) all functions and duties of the position have been performed; or
+- (b) the issuer has appointed another person who holds a licence under the [Securities Trustees and Statutory Supervisors Act 2011](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651100) that covers the security to the position in place of T and the other person has accepted the appointment; or
+- (c) the court consents.
 
-- (a) all functions and duties of that position have been fulfilled and performed; or
-- (b) the issuer of the securities has appointed another person as a trustee or statutory supervisor, as the case may be, in its place, and that person has accepted appointment as such.
-
-(3) The FMA may from time to time, by notice in the Gazette, approve any person or persons, or class or classes of persons, to act as a trustee or statutory supervisor for the purposes of this Act. Any such approval may be in respect of specified securities, or a specified class or classes of securities only, or in respect of all securities; and may be on such terms and conditions as the FMA thinks fit.
-
-(4) The FMA may at any time, by notice in the Gazette, revoke any approval of a person, or class of persons, given by it under this section:
-
-provided that no such revocation shall affect any appointment of that person or a person of that class made before the date of the revocation, or the powers, duties, or obligations of the person under or by virtue of any such appointment.
-
-(5) A person may act as trustee or statutory supervisor in respect of all or any securities offered to the public by the same issuer:
-
-provided that nothing in this subsection shall derogate from subsection (1) of this section.
+(2) This section does not apply to the removal of a trustee or statutory supervisor by the FMA under [Part 2](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651165) of the Securities Trustees and Statutory Supervisors Act 2011.
 
 <details><summary>Amendment history</summary>
 
-- Section 48(1): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 48(3): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 48(4): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 48: substituted, on 1 October 2011, by [section 69](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651305) of the Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10).
 
 </details>
 
 <a id="DLM28896"></a>
 
-#### 49 Trustees and statutory supervisors may apply to Court for orders relating to securities
+#### 49 Trustees and statutory supervisors may apply to court for orders relating to securities
 
 (1) Where at any time after due inquiry, a trustee or statutory supervisor of securities is of the opinion that—
 
-- (a) the issuer and any guarantor of the securities are unlikely to be able to pay all money owing in respect of the securities when it becomes due; or
+- (a) there is a significant risk that the interests of the security holders will be materially prejudiced; or
 - (b) the provisions of any deed relating to the securities are no longer adequate to give proper protection to the security holders—
 
-the trustee or statutory supervisor may, in its absolute discretion, apply to the Court for an order or orders under this section.
+the trustee or statutory supervisor may, in its absolute discretion, apply to the court for an order or orders under this section.
 
-(2) An application to the Court under this section shall be served on such persons as the Court may direct.
+(2) An application to the court under this section shall be served on such persons as the court may direct.
 
-(3) On an application by a trustee or statutory supervisor under this section, the Court may, after giving the issuer and such other persons as it thinks fit an opportunity of being heard, by order—
+(3) On an application by a trustee or statutory supervisor under this section, the court may, after giving the issuer and such other persons as it thinks fit an opportunity of being heard, by order—
 
 - (a) amend the provisions of any deed relating to the securities:
-- (b) impose such restrictions on the activities of the issuer, including restrictions on advertising, as the Court thinks necessary for the protection of the interests of the security holders:
-- (c) direct the issuer or the trustee or statutory supervisor to convene a meeting of the security holders for the purpose of having placed before them by the trustee or statutory supervisor such information relating to their interests, and such proposals for the protection of their interests, as the Court or the trustee or statutory supervisor considers necessary or appropriate, and for the purpose of obtaining their opinions or directions in relation thereto; and the Court may give such directions in relation to the conduct of the meeting as the Court thinks fit:
-- (d) stay all civil actions or civil proceedings before any Court by or against the issuer or any guarantor of the securities:
+- (b) impose such restrictions on the activities of the issuer, including restrictions on advertising, as the court thinks necessary for the protection of the interests of the security holders:
+- (c) direct the issuer or the trustee or statutory supervisor to convene a meeting of the security holders for the purpose of having placed before them by the trustee or statutory supervisor such information relating to their interests, and such proposals for the protection of their interests, as the court or the trustee or statutory supervisor considers necessary or appropriate, and for the purpose of obtaining their opinions or directions in relation thereto; and the court may give such directions in relation to the conduct of the meeting as the court thinks fit:
+- (d) stay all civil actions or civil proceedings before any court by or against the issuer or any guarantor of the securities:
 - (e) restrain the payment of any money by the issuer or any guarantor of the securities to the security holders or any class of such holders:
 - (f) appoint a receiver or manager of such of the property as constitutes the security (if any) for the securities:
-- (g) give such other directions as the Court considers necessary to protect the interests of the security holders, other holders of securities of the issuer, any guarantor of the securities, or the public.
+- (fa) remove a person as manager and appoint another person as manager (with any powers that the court orders):
+- (g) give such other directions as the court considers necessary to protect the interests of the security holders, other holders of securities of the issuer, any guarantor of the securities, or the public.
 
-In making any such order the Court shall have regard to the interests of all creditors of the issuer.
+In making any such order the court shall have regard to the interests of all creditors of the issuer.
 
-(4) The Court may at any time vary or rescind any order made under this section.
+(4) The court may at any time vary or rescind any order made under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 49(1)(a): substituted, on 1 October 2011, by [section 70(1)](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651308) of the Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10).
+- Section 49(3)(fa): inserted, on 1 October 2011, by [section 70(2)](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651308) of the Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10).
+
+</details>
 
 ### Duties of auditors
 
@@ -3721,6 +3733,33 @@ In making any such order the Court shall have regard to the interests of all cre
 
 </details>
 
+<a id="DLM4095302"></a>
+
+#### 50C Protection for auditors
+
+(1) No civil, criminal, or disciplinary proceedings may be brought against an auditor in respect of a protected disclosure.
+
+(2) No person may terminate the appointment of an auditor by reason of a protected disclosure.
+
+(3) No tribunal, body, or authority that has jurisdiction in respect of the professional conduct of an auditor may make an order against, or do any act in relation to, an auditor in respect of a protected disclosure.
+
+(4) In this section, **protected disclosure**, in relation to an auditor, means a disclosure of information in good faith by the auditor under any of the following provisions:
+
+- (a) [section 50(2)](#DLM28899):
+- (b) [section 50(3)](#DLM28899):
+- (c) [section 50A(2)](#DLM29101):
+- (d) [section 50A(3)](#DLM29101):
+- (e) [section 50B(3)](#DLM3707254):
+- (f) [section 50B(4)](#DLM3707254).
+
+1989 No 157 [s 157ZH](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607388)
+
+<details><summary>Amendment history</summary>
+
+- Section 50C: inserted, on 1 October 2011, by [section 71](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651309) of the Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10).
+
+</details>
+
 ### Obligations of issuers
 
 <details><summary>Amendment history</summary>
@@ -3753,15 +3792,15 @@ of which it is the issuer.
 - (e) the due date of the security (if any); and
 - (f) such other particulars as are required to be entered in the register by regulations.
 
-(3) Nothing in paragraphs (a) and (b) of subsection (2) of this section applies to bearer securities.
+(3) Nothing in paragraphs (a) and (b) of subsection (2) applies to bearer securities.
 
-(4) No notice of any trust, expressed, implied, or constructive, shall be entered on a register kept under any of paragraphs (a) to (c), and (f) of subsection (1) of this section.
+(4) No notice of any trust, expressed, implied, or constructive, shall be entered on a register kept under any of paragraphs (a) to (c), and (f) of subsection (1).
 
 (5) Every register kept under this section is prima facie evidence of the matters required by this Act to be entered in it.
 
 (6) Every issuer of securities offered to the public (other than securities that have been redeemed) shall ensure that every register kept by it under this section is audited at least once a year by a qualified auditor.
 
-(7) Nothing in subsection (6) of this section applies to a superannuation scheme if, by virtue of [section 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Superannuation Schemes Act 1989, the annual accounts of the scheme need not be audited.
+(7) Nothing in subsection (6) applies to a superannuation scheme if, by virtue of [section 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Superannuation Schemes Act 1989, the annual accounts of the scheme need not be audited.
 
 (8) If the auditor considers at any time that this section is not being complied with, the auditor shall forthwith advise the issuer and,—
 
@@ -3773,7 +3812,7 @@ of which it is the issuer.
 
 (9) Every issuer shall send a notice to the Registrar of the place where its registers are kept and of any change in that place.
 
-(10) Subsection (9) of this section does not apply to an issuer that is a company if the registers of the company are kept at its registered office.
+(10) Subsection (9) does not apply to an issuer that is a company if the registers of the company are kept at its registered office.
 
 (11) Nothing in this section derogates from the [Life Insurance Act 1908](../1908/105-life-insurance-act-1908.md#DLM169542) or the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569).
 
@@ -3789,13 +3828,13 @@ of which it is the issuer.
 
 #### 52 Rights of inspection of registers of securities and to copies of registers and deeds
 
-(1) The registers kept under paragraphs (a) to (d) of [section 51(1)](#DLM29104) of this Act shall, except when duly closed (but subject to such reasonable restrictions as the issuer may impose, so that not less than 2 hours in each day shall be allowed for inspection), be open to the inspection of any holder of the securities without fee, and of any other person on payment of the prescribed fee.
+(1) The registers kept under paragraphs (a) to (d) of [section 51(1)](#DLM29104) shall, except when duly closed (but subject to such reasonable restrictions as the issuer may impose, so that not less than 2 hours in each day shall be allowed for inspection), be open to the inspection of any holder of the securities without fee, and of any other person on payment of the prescribed fee.
 
-(2) The registers kept under paragraphs (e) and (f) of [section 51(1)](#DLM29104) of this Act shall, except when duly closed (but subject to such reasonable restrictions as the issuer may impose, so that not less than 2 hours in each day shall be allowed for inspection), be open to the inspection of a holder of securities in respect of the securities of that holder without fee.
+(2) The registers kept under paragraphs (e) and (f) of [section 51(1)](#DLM29104) shall, except when duly closed (but subject to such reasonable restrictions as the issuer may impose, so that not less than 2 hours in each day shall be allowed for inspection), be open to the inspection of a holder of securities in respect of the securities of that holder without fee.
 
-(3) Any person may require a copy of a register kept under paragraphs (a) to (d) of [section 51(1)](#DLM29104) of this Act, or any part of the register, on payment of the prescribed fee.
+(3) Any person may require a copy of a register kept under paragraphs (a) to (d) of [section 51(1)](#DLM29104), or any part of the register, on payment of the prescribed fee.
 
-(4) A holder of securities may require a copy of that part of a register kept under paragraph (e) or paragraph (f) of [section 51(1)](#DLM29104) of this Act that relates to the securities of that holder on payment of the prescribed fee.
+(4) A holder of securities may require a copy of that part of a register kept under paragraph (e) or paragraph (f) of [section 51(1)](#DLM29104) that relates to the securities of that holder on payment of the prescribed fee.
 
 (5) For the purposes of this section, a register shall be deemed to be duly closed if closed in accordance with provisions contained in the rules of the issuer or in the securities or any trust deed or deed of participation relating to the securities, during a period or periods not exceeding in aggregate 30 days in any year.
 
@@ -3821,9 +3860,9 @@ of which it is the issuer.
 - (c) will enable the issuer to ensure that the financial statements of the issuer or scheme, as the case may be, comply with the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) and any applicable regulations made under this Act; and
 - (d) will enable the financial statements of the issuer or scheme, as the case may be, to be readily and properly audited.
 
-(2) The accounting records referred to in subsection (1) of this section must be kept in a manner that will enable the financial statements of the issuer or scheme, as the case may be, to be readily and properly audited.
+(2) The accounting records referred to in subsection (1) must be kept in a manner that will enable the financial statements of the issuer or scheme, as the case may be, to be readily and properly audited.
 
-(3) Without limiting subsection (1) of this section, accounting records kept under that subsection shall contain, in respect of the issuer or scheme concerned,—
+(3) Without limiting subsection (1), accounting records kept under that subsection shall contain, in respect of the issuer or scheme concerned,—
 
 - (a) entries of money received and spent each day and the matters to which those entries relate:
 - (b) a record of the assets and liabilities of the issuer or scheme:
@@ -3842,7 +3881,7 @@ of which it is the issuer.
 
 #### 53A Place where accounting records to be kept
 
-(1) Subject to subsection (2) of this section, accounting records required by [section 53](#DLM29112) of this Act shall be kept at the registered office of the issuer, if any, or at such other place as the directors of the issuer think fit.
+(1) Subject to subsection (2), accounting records required by [section 53](#DLM29112) shall be kept at the registered office of the issuer, if any, or at such other place as the directors of the issuer think fit.
 
 (2) The accounting records may be kept at a place outside New Zealand only if there is sent to, and kept at a place in, New Zealand such documents in respect of the business dealt with in those accounting records as will disclose with reasonable accuracy the financial position of that business at intervals not exceeding 6 months and will enable to be prepared the financial statements of the issuer or scheme, and any document annexed to any of those documents giving information that is required by any enactment.
 
@@ -3856,7 +3895,7 @@ of which it is the issuer.
 
 #### 53B Accounting records to be in English
 
-Accounting records required by [section 53](#DLM29112) of this Act and the documents in respect of the business dealt with in those accounting records referred to in [section 53A](#DLM29118) of this Act shall be kept either in written form in the English language or so as to enable the accounting records to be readily accessible and readily convertible into written form in the English language.
+Accounting records required by [section 53](#DLM29112) and the documents in respect of the business dealt with in those accounting records referred to in [section 53A](#DLM29118) shall be kept either in written form in the English language or so as to enable the accounting records to be readily accessible and readily convertible into written form in the English language.
 
 <details><summary>Amendment history</summary>
 
@@ -3868,9 +3907,9 @@ Accounting records required by [section 53](#DLM29112) of this Act and the docum
 
 #### 53C Period for which accounting records to be kept
 
-(1) Accounting records kept under [section 53A](#DLM29118) of this Act, or copies of them, shall be retained by the issuer for a period of at least 7 years after the date they are made or the date of completion of the transaction to which they relate, whichever is the later.
+(1) Accounting records kept under [section 53A](#DLM29118), or copies of them, shall be retained by the issuer for a period of at least 7 years after the date they are made or the date of completion of the transaction to which they relate, whichever is the later.
 
-(2) Nothing in subsection (1) of this section derogates from any other requirement to keep accounting records for a particular time.
+(2) Nothing in subsection (1) derogates from any other requirement to keep accounting records for a particular time.
 
 <details><summary>Amendment history</summary>
 
@@ -3882,7 +3921,7 @@ Accounting records required by [section 53](#DLM29112) of this Act and the docum
 
 #### 53D Inspection of accounting records
 
-Every issuer shall make the accounting records required to be kept under [section 53](#DLM29112) of this Act and the documents in respect of the business dealt with in those accounting records referred to in [section 53A](#DLM29118) of this Act available in written form in English at all reasonable times for inspection without charge by the directors of the issuer and by any trustee, statutory supervisor, KiwiSaver trustee, or unit trustee and by other persons authorised or permitted to inspect the accounting records of the issuer or scheme.
+Every issuer shall make the accounting records required to be kept under [section 53](#DLM29112) and the documents in respect of the business dealt with in those accounting records referred to in [section 53A](#DLM29118) available in written form in English at all reasonable times for inspection without charge by the directors of the issuer and by any trustee, statutory supervisor, KiwiSaver trustee, or unit trustee and by other persons authorised or permitted to inspect the accounting records of the issuer or scheme.
 
 <details><summary>Amendment history</summary>
 
@@ -3901,7 +3940,7 @@ Every issuer shall make the accounting records required to be kept under [sectio
 
 (3) Every issuer of participatory securities, units in a unit trust, or interests in a superannuation scheme offered to the public must ensure that the financial statements for the scheme to which the securities relate are audited at least once a year by a qualified auditor.
 
-(4) Nothing in subsection (3) of this section applies to a superannuation scheme if, by virtue of [section 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Superannuation Schemes Act 1989, the annual accounts of the scheme need not be audited.
+(4) Nothing in subsection (3) applies to a superannuation scheme if, by virtue of [section 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Superannuation Schemes Act 1989, the annual accounts of the scheme need not be audited.
 
 <details><summary>Amendment history</summary>
 
@@ -3915,7 +3954,7 @@ Every issuer shall make the accounting records required to be kept under [sectio
 
 #### 53F Application of other Acts not affected
 
-Nothing in [sections 53 to 53E](#DLM29112) of this Act derogates from the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) or any other enactment.
+Nothing in [sections 53 to 53E](#DLM29112) derogates from the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) or any other enactment.
 
 <details><summary>Amendment history</summary>
 
@@ -3928,7 +3967,7 @@ Nothing in [sections 53 to 53E](#DLM29112) of this Act derogates from the [Compa
 
 #### 54 Issuers to issue certificates evidencing securities
 
-(1) Every issuer of an equity security, a debt security, a unit, or a participatory security offered to the public shall send, or cause to be sent, to the security holder either the security or a certificate of the security within one month of the allotment, or receipt by or on behalf of the issuer of a registrable transfer, of the security.
+(1) Every issuer of an equity security, a debt security, a unit, or a participatory security offered to the public shall send, or cause to be sent, to the security holder either the security or a certificate of the security within 1 month of the allotment, or receipt by or on behalf of the issuer of a registrable transfer, of the security.
 
 (2) Every security or certificate sent to a security holder pursuant to this section shall be executed by or on behalf of the issuer of the security:
 
@@ -3979,7 +4018,7 @@ Every issuer of securities offered to the public for subscription shall send, or
 - (b) a copy of any financial statements of the issuer or scheme concerned that have been registered under the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) and that are referred to in the registered prospectus; and
 - (c) a copy of any documents registered under this Act for the purpose of extending the period during which allotments may be made under the registered prospectus.
 
-(4) The documents referred to in subsection (3) of this section must be sent to the security holder or prospective investor as soon as practicable but, in any event, within 5 working days of the issuer receiving the request.
+(4) The documents referred to in subsection (3) must be sent to the security holder or prospective investor as soon as practicable but, in any event, within 5 working days of the issuer receiving the request.
 
 <details><summary>Amendment history</summary>
 
@@ -4074,7 +4113,7 @@ For the purposes of this Act,—
   - (i) contained in the advertisement or registered prospectus; or
   - (ii) appears on the face of the advertisement or registered prospectus; or
   - (iii) contained in any financial statements, report, memorandum, or document that accompany, or are incorporated by reference or referred to in, or distributed with, the advertisement or registered prospectus:
-- (c) a certificate registered under [section 37A(1A)](#DLM28351) of this Act, and any financial statements that accompany that certificate, shall be deemed to be included in the registered prospectus to which the certificate relates.
+- (c) a certificate registered under [section 37A(1A)](#DLM28351), and any financial statements that accompany that certificate, shall be deemed to be included in the registered prospectus to which the certificate relates.
 
 <details><summary>Amendment history</summary>
 
@@ -4094,7 +4133,7 @@ For the purposes of this Act,—
 
 #### 55A Overview of civil liability
 
-(1) The following civil remedies are available from the Court under this Act if there is a civil liability event:
+(1) The following civil remedies are available from the court under this Act if there is a civil liability event:
 
 - (a) a pecuniary penalty order and declaration of civil liability (on application by the FMA only) under [section 55C](#DLM29153):
 - (b) compensation under [section 55G](#DLM29161).
@@ -4127,13 +4166,13 @@ In this Part, a **civil liability event** is—
 
 <a id="DLM29153"></a>
 
-#### 55C When Court may make pecuniary penalty orders and declarations of civil liability
+#### 55C When court may make pecuniary penalty orders and declarations of civil liability
 
-If the FMA applies for a pecuniary penalty order against a person under this Act, the Court—
+If the FMA applies for a pecuniary penalty order against a person under this Act, the court—
 
 - (a) must determine whether there has been a civil liability event and whether the person is liable for a pecuniary penalty order for that civil liability event under [sections 56 to 57A](#DLM29164); and
 - (b) must make a declaration of civil liability if satisfied of those matters (*see* [sections 55D](#DLM29155) and [55E](#DLM29157)); and
-- (c) may order the person to pay to the Crown a pecuniary penalty that the Court considers appropriate (*see* [section 55F](#DLM29159)) if satisfied of those matters and that the civil liability event—
+- (c) may order the person to pay to the Crown a pecuniary penalty that the court considers appropriate (*see* [section 55F](#DLM29159)) if satisfied of those matters and that the civil liability event—
   - (i) materially prejudices the interests of subscribers for the securities involved; or
   - (ii) is likely to materially damage the integrity or reputation of any of New Zealand's securities markets; or
   - (iii) is otherwise serious.
@@ -4182,13 +4221,13 @@ A declaration of civil liability must state the following:
 
 (1) The maximum amount of a pecuniary penalty under this Act is $500,000 for an individual and $5,000,000 for a body corporate, for each civil liability event.
 
-(2) In determining an appropriate pecuniary penalty, the Court must have regard to all relevant matters, including—
+(2) In determining an appropriate pecuniary penalty, the court must have regard to all relevant matters, including—
 
 - (a) the nature and extent of the civil liability event; and
 - (b) the likelihood, nature, and extent of any damage to the integrity or reputation of New Zealand's securities markets because of the civil liability event; and
 - (c) the nature and extent of any loss or damage suffered by subscribers because of the civil liability event; and
 - (d) the circumstances in which the civil liability event occurred; and
-- (e) whether or not the person has previously been found by the Court in proceedings under this Act to have engaged in any similar conduct.
+- (e) whether or not the person has previously been found by the court in proceedings under this Act to have engaged in any similar conduct.
 
 <details><summary>Amendment history</summary>
 
@@ -4200,15 +4239,15 @@ A declaration of civil liability must state the following:
 
 #### 55G Compensation orders
 
-(1) The Court may, on the application of the FMA or a subscriber, order a liable person to pay compensation to all or any of the persons who subscribed for any securities on the faith of an advertisement or registered prospectus that includes an untrue statement, for the loss or damage that the persons have sustained by reason of the untrue statement.
+(1) The court may, on the application of the FMA or a subscriber, order a liable person to pay compensation to all or any of the persons who subscribed for any securities on the faith of an advertisement or registered prospectus that includes an untrue statement, for the loss or damage that the persons have sustained by reason of the untrue statement.
 
-(2) The Court may, on the application of the FMA or a subscriber for an interest in a contributory mortgage, order a liable person to pay compensation to all or any of the persons who subscribe for an interest in a contributory mortgage or who hold an interest in a contributory mortgage, for the loss or damage they have sustained by reason of any breach of regulations made under this Act relating to the offer, sale, or management of interests in contributory mortgages.
+(2) The court may, on the application of the FMA or a subscriber for an interest in a contributory mortgage, order a liable person to pay compensation to all or any of the persons who subscribe for an interest in a contributory mortgage or who hold an interest in a contributory mortgage, for the loss or damage they have sustained by reason of any breach of regulations made under this Act relating to the offer, sale, or management of interests in contributory mortgages.
 
 (3) A **liable person** is a person who is liable for compensation for the relevant civil liability event under any of [sections 56 to 57A](#DLM29164).
 
 (4) The liable person must pay any compensation ordered under the compensation order.
 
-(5) The Court may, if the proceedings were brought or conducted (in whole or in part) by the FMA, direct that the FMA's costs in conducting the proceedings be paid from any amounts recovered under a compensation order.
+(5) The court may, if the proceedings were brought or conducted (in whole or in part) by the FMA, direct that the FMA's costs in conducting the proceedings be paid from any amounts recovered under a compensation order.
 
 (6) Subsection (5) does not limit [section 65B](#DLM29702).
 
@@ -4237,9 +4276,9 @@ A declaration of civil liability must state the following:
   - (ii) has authorised himself or herself to be named and is named in the prospectus as a director of the issuer or has agreed to become a director either immediately or after an interval of time:
 - (d) the person is a promoter of the securities referred to in the advertisement or registered prospectus.
 
-(2) No person shall be liable under subsection (1)(c) of this section in respect of any untrue statement included in a registered prospectus if he or she proves that, having consented to become a director of the issuer, he or she withdrew his or her consent before the distribution of the registered prospectus, and that he or she gave written notice of his or her withdrawal and the reason therefor to the FMA, and that the registered prospectus was distributed without his or her authority or consent.
+(2) No person shall be liable under subsection (1)(c) in respect of any untrue statement included in a registered prospectus if he or she proves that, having consented to become a director of the issuer, he or she withdrew his or her consent before the distribution of the registered prospectus, and that he or she gave written notice of his or her withdrawal and the reason therefor to the FMA, and that the registered prospectus was distributed without his or her authority or consent.
 
-(3) No person shall be liable under subsection (1) of this section in respect of any untrue statement included in an advertisement or registered prospectus, as the case may be, if he or she proves that—
+(3) No person shall be liable under subsection (1) in respect of any untrue statement included in an advertisement or registered prospectus, as the case may be, if he or she proves that—
 
 - (a) the advertisement was distributed or the prospectus was registered, as the case may be, without his or her knowledge or consent, and on becoming aware of its distribution or registration he or she promptly gave notice to the trustee, statutory supervisor, KiwiSaver trustee, unit trustee, or superannuation trustee (if any) and the FMA that it was distributed or registered without his or her knowledge or consent; or
 - (b) after the distribution of the advertisement or the registration of the prospectus, as the case may be, and before the securities were subscribed for, he or she, on becoming aware of any untrue statement in the advertisement or the prospectus, withdrew his or her consent to the distribution or the registration and promptly gave notice to the trustee, statutory supervisor, KiwiSaver trustee, unit trustee, or superannuation trustee (if any) and the FMA of the withdrawal and of the reason for the withdrawal; or
@@ -4248,17 +4287,19 @@ A declaration of civil liability must state the following:
 - (d) as regards every untrue statement purporting to be a statement by an expert or contained in what purports to be a copy of or extract from a report or valuation of an expert,—
   - (i) it fairly represented the statement, or was a correct and fair copy of or extract from the report or valuation; and
   - (ii) he or she had reasonable grounds to believe and did, up to the time of the distribution of the advertisement or the registration of the prospectus, as the case may be, believe that the person making the statement was competent to make it; and
-  - (iii) that person had given the consent required by [section 38A](#DLM28399) and [section 40](#DLM28824) of this Act to the distribution of the advertisement or the registration of the prospectus, as the case may be, and had not withdrawn that consent before distribution of the advertisement, or delivery of the prospectus for registration or, to the defendant's knowledge, before the securities were subscribed for; or
+  - (iii) that person had given the consent required by [section 38A](#DLM28399) and [section 40](#DLM28824) to the distribution of the advertisement or the registration of the prospectus, as the case may be, and had not withdrawn that consent before distribution of the advertisement, or delivery of the prospectus for registration or, to the defendant's knowledge, before the securities were subscribed for; or
 - (e) as regards every untrue statement purporting to be a statement made by an official person or contained in what purports to be a copy of or extract from a public official document, it was a correct and fair representation of the statement or copy of or extract from the document.
 
 (4) Where—
 
 - (a) an advertisement or a registered prospectus contains the name of a person as a director of the issuer, or as having agreed to become a director thereof, and he or she has not consented to become a director, or has withdrawn his or her consent before the distribution of the advertisement or registration of the prospectus, and has not authorised or consented to the distribution of the advertisement or registration of the prospectus; or
-- (b) the consent of a person is required under [section 38A](#DLM28399) or [section 40](#DLM28824) of this Act to the distribution of an advertisement or registered prospectus and he or she either, has not given that consent, or has withdrawn it before the distribution of the advertisement, or delivery of the prospectus for registration—
+- (b) the consent of a person is required under [section 38A](#DLM28399) or [section 40](#DLM28824) to the distribution of an advertisement or registered prospectus and he or she either, has not given that consent, or has withdrawn it before the distribution of the advertisement, or delivery of the prospectus for registration—
 
 the directors of the issuer, except any without whose knowledge or consent the advertisement was distributed or the prospectus was registered, shall be liable to indemnify the person named as aforesaid or whose consent was required as aforesaid, as the case may be, against all damages, costs, and expenses to which he or she may be made liable by reason of his or her name having been inserted in the advertisement or registered prospectus or of the inclusion therein of a statement purporting to be made by him or her as an expert, as the case may be, or in defending himself or herself against any action or legal proceedings brought against him or her in respect thereof.
 
 (5) Where any person acting in good faith, believing a statement in an advertisement or prospectus to be untrue, withdraws his or her consent to the distribution of the advertisement or registration of the prospectus, he or she shall not be liable in respect of the withdrawal to the issuer or any other person, whether or not the statement is untrue.
+
+1978 No 103 s 57
 
 <details><summary>Amendment history</summary>
 
@@ -4266,22 +4307,26 @@ the directors of the issuer, except any without whose knowledge or consent the a
 - Section 56 heading: substituted, on 25 October 2006, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
 - Section 56(1): substituted, on 25 October 2006, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
 - Section 56(2): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 56(2): amended, on 3 May 2001, pursuant to [section 5(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
-- Section 56(2): amended, on 3 May 2001, pursuant to [section 5(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
-- Section 56(3): amended, on 3 May 2001, pursuant to [section 5(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
-- Section 56(3): amended, on 3 May 2001, pursuant to [section 5(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 56(2): amended, on 3 May 2001, by [section 5(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 56(2): amended, on 3 May 2001, by [section 5(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 56(3): amended, on 3 May 2001, by [section 5(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
 - Section 56(3)(a): substituted, on 1 May 2011, by [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
-- Section 56(3)(a): amended, on 1 May 2011, by [section 56](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638451) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 56(3)(a): amended, on 1 May 2011, pursuant to [section 56](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638451) of the KiwiSaver Amendment Act 2011 (2011 No 8).
 - Section 56(3)(b): substituted, on 1 May 2011, by [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
-- Section 56(3)(b): amended, on 1 May 2011, by [section 56](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638451) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 56(3)(b): amended, on 1 May 2011, pursuant to [section 56](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638451) of the KiwiSaver Amendment Act 2011 (2011 No 8).
 - Section 56(3)(ba): inserted, on 25 October 2006, by [section 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
 - Section 56(3)(c): amended, on 25 October 2006, by [section 7(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
-- Section 56(4): amended, on 3 May 2001, pursuant to [section 5(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
-- Section 56(4): amended, on 3 May 2001, pursuant to [section 5(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
-- Section 56(4): amended, on 3 May 2001, pursuant to [section 5(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
-- Section 56(4): amended, on 3 May 2001, pursuant to [section 5(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
-- Section 56(5): amended, on 3 May 2001, pursuant to [section 5(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
-- Section 56(5): amended, on 3 May 2001, pursuant to [section 5(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 56(3)(c): amended, on 3 May 2001, by [section 5(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 56(3)(d)(ii): amended, on 3 May 2001, by [section 5(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 56(4): amended, on 3 May 2001, by [section 5(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 56(4): amended, on 3 May 2001, by [section 5(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 56(4): amended, on 3 May 2001, by [section 5(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 56(4): amended, on 3 May 2001, by [section 5(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 56(4)(a): amended, on 3 May 2001, by [section 5(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 56(4)(a): amended, on 3 May 2001, by [section 5(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 56(4)(b): amended, on 3 May 2001, by [section 5(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 56(5): amended, on 3 May 2001, by [section 5(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 56(5): amended, on 3 May 2001, by [section 5(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
 
 </details>
 
@@ -4294,7 +4339,7 @@ the directors of the issuer, except any without whose knowledge or consent the a
 - (a) the person gave consent to the distribution of the advertisement or registered prospectus under [section 38A](#DLM28399) or [section 40](#DLM28824) or under regulations made under this Act; and
 - (b) the untrue statement purports to be made by him or her as an expert.
 
-(2) No person shall be liable under subsection (1) of this section if he or she proves that—
+(2) No person shall be liable under subsection (1) if he or she proves that—
 
 - (a) having given his or her consent to the distribution of the advertisement or registered prospectus, he or she withdrew it in writing before distribution of the advertisement or registered prospectus; or
 - (b) after distribution of the advertisement or registered prospectus and before the securities were subscribed for, he or she, on becoming aware of the untrue statement or omission, withdrew his or her consent in writing and gave notice to the trustee, statutory supervisor, KiwiSaver trustee, unit trustee, or superannuation trustee (if any) and the FMA of the withdrawal and of the reason for the withdrawal; or
@@ -4307,16 +4352,17 @@ the directors of the issuer, except any without whose knowledge or consent the a
 
 - Section 57: substituted, on 1 September 1983, by section 28 of the Securities Amendment Act 1982 (1982 No 147).
 - Section 57 heading: substituted, on 25 October 2006, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
-- Section 57(1): amended, on 3 May 2001, pursuant to [section 5(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
 - Section 57(1): substituted, on 25 October 2006, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
-- Section 57(2): amended, on 3 May 2001, pursuant to [section 5(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
-- Section 57(2): amended, on 3 May 2001, pursuant to [section 5(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 57(2): amended, on 3 May 2001, by [section 5(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 57(2)(a): amended, on 3 May 2001, by [section 5(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 57(2)(a): amended, on 3 May 2001, by [section 5(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
 - Section 57(2)(b): substituted, on 1 May 2011, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
-- Section 57(2)(b): amended, on 1 May 2011, by [section 56](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638451) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 57(2)(b): amended, on 1 May 2011, pursuant to [section 56](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638451) of the KiwiSaver Amendment Act 2011 (2011 No 8).
 - Section 57(2)(ba): inserted, on 25 October 2006, by [section 8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
 - Section 57(2)(c): amended, on 25 October 2006, by [section 8(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
-- Section 57(3): amended, on 3 May 2001, pursuant to [section 5(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
-- Section 57(3): amended, on 3 May 2001, pursuant to [section 5(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 57(2)(c): amended, on 3 May 2001, by [section 5(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 57(3): amended, on 3 May 2001, by [section 5(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 57(3): amended, on 3 May 2001, by [section 5(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
 
 </details>
 
@@ -4331,7 +4377,7 @@ the directors of the issuer, except any without whose knowledge or consent the a
   - (i) the contributory mortgage broker; or
   - (ii) a director of the contributory mortgage broker that is acting, or is charged with acting, as the contributory mortgage broker for the contributory mortgage at the time that the breach occurred.
 
-(2) No person who is a director of a contributory mortgage broker shall be liable under subsection (1)(b) of this section if he or she proves that—
+(2) No person who is a director of a contributory mortgage broker shall be liable under subsection (1)(b) if he or she proves that—
 
 - (a) the breach occurred without his or her knowledge or consent; and
 - (b) he or she had reasonable grounds to believe and did, up to the time that he or she learned of the breach, believe that the contributory mortgage broker had complied with the regulations made under this Act; and
@@ -4342,9 +4388,11 @@ the directors of the issuer, except any without whose knowledge or consent the a
 - Section 57A: inserted, on 1 September 1983, by section 29 of the Securities Amendment Act 1982 (1982 No 147).
 - Section 57A heading: substituted, on 25 October 2006, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
 - Section 57A(1): substituted, on 25 October 2006, by [section 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
-- Section 57A(2): amended, on 3 May 2001, pursuant to [section 5(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
-- Section 57A(2)(a): amended, on 3 May 2001, pursuant to [section 5(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 57A(2): amended, on 3 May 2001, by [section 5(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 57A(2)(a): amended, on 3 May 2001, by [section 5(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 57A(2)(b): amended, on 3 May 2001, by [section 5(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
 - Section 57A(2)(c): amended, on 20 September 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/79-securities-amendment-act-2007.md) of the Securities Amendment Act 2007 (2007 No 79).
+- Section 57A(2)(c): amended, on 3 May 2001, by [section 5(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
 
 </details>
 
@@ -4370,7 +4418,7 @@ A person may be liable for both a pecuniary penalty order and compensation for t
 
 <a id="DLM29198"></a>
 
-#### 57C Only one pecuniary penalty order may be made for same conduct
+#### 57C Only 1 pecuniary penalty order may be made for same conduct
 
 If conduct by a person constitutes 2 or more civil liability events, proceedings may be brought against that person for any 1 or more of the civil liability events, but no person is liable to more than 1 pecuniary penalty order for the same conduct.
 
@@ -4384,7 +4432,7 @@ If conduct by a person constitutes 2 or more civil liability events, proceedings
 
 #### 57D Standard of proof for civil remedies
 
-The proceedings under [sections 55A to 57A](#DLM29148) are civil proceedings and the usual rules of the Court and rules of evidence and procedure for civil proceedings apply (including the standard of proof).
+The proceedings under [sections 55A to 57A](#DLM29148) are civil proceedings and the usual rules of the court and rules of evidence and procedure for civil proceedings apply (including the standard of proof).
 
 <details><summary>Amendment history</summary>
 
@@ -4421,18 +4469,18 @@ The proceedings under [sections 55A to 57A](#DLM29148) are civil proceedings and
 
 #### 58 Criminal liability for misstatement in advertisement or registered prospectus
 
-(1) Subject to subsection (2) of this section, where an advertisement that includes any untrue statement is distributed,—
+(1) Subject to subsection (2), where an advertisement that includes any untrue statement is distributed,—
 
 - (a) the issuer of the securities referred to in the advertisement, if an individual; or
 - (b) if the issuer of the securities is a body, every director thereof at the time the advertisement is distributed—
 
 commits an offence.
 
-(2) No person shall be convicted of an offence under subsection (1) of this section if the person proves either that the statement was immaterial or that he or she had reasonable grounds to believe, and did, up to the time of the distribution of the advertisement, believe that the statement was true.
+(2) No person shall be convicted of an offence under subsection (1) if the person proves either that the statement was immaterial or that he or she had reasonable grounds to believe, and did, up to the time of the distribution of the advertisement, believe that the statement was true.
 
-(3) Subject to subsection (4) of this section, where a registered prospectus that includes an untrue statement is distributed, every person who signed the prospectus, or on whose behalf the registered prospectus was signed for the purposes of [section 41(1)(b)](#DLM28827) of this Act, commits an offence.
+(3) Subject to subsection (4), where a registered prospectus that includes an untrue statement is distributed, every person who signed the prospectus, or on whose behalf the registered prospectus was signed for the purposes of [section 41(1)(b)](#DLM28827), commits an offence.
 
-(4) No person shall be convicted of an offence under subsection (3) of this section if the person proves either that the statement was immaterial or that he or she had reasonable grounds to believe, and did, up to the time of the distribution of the prospectus, believe that the statement was true.
+(4) No person shall be convicted of an offence under subsection (3) if the person proves either that the statement was immaterial or that he or she had reasonable grounds to believe, and did, up to the time of the distribution of the prospectus, believe that the statement was true.
 
 (5) Every person who commits an offence against this section is liable—
 
@@ -4453,9 +4501,9 @@ commits an offence.
 
 <a id="DLM29410"></a>
 
-#### 59 Criminal liability for offering, distributing, or allotting in contravention of this act
+#### 59 Criminal liability for offering, distributing, or allotting in contravention of this Act
 
-(1) Subject to subsection (2) of this section, if an offer of a security is made to the public, or a registered prospectus relating to a security is distributed, or a security is allotted, in contravention of this Act, (or, in the case of an interest in a contributory mortgage, in contravention of regulations made under this Act),—
+(1) Subject to subsection (2), if an offer of a security is made to the public, or a registered prospectus relating to a security is distributed, or a security is allotted, in contravention of this Act, (or, in the case of an interest in a contributory mortgage, in contravention of regulations made under this Act),—
 
 - (a) the issuer of the security; and
 - (b) every person who is a principal officer of the issuer at the time of the contravention; and
@@ -4464,18 +4512,18 @@ commits an offence.
 
 each commits an offence, and is liable on summary conviction to a fine not exceeding $300,000 and, if the offence is a continuing one, to a further fine not exceeding $10,000 for every day or part of a day during which the offence is continued.
 
-(2) No person shall be convicted under subsection (1) of this section for any such contravention if—
+(2) No person shall be convicted under subsection (1) for any such contravention if—
 
-- (a) the contravention was in respect of matters which in the opinion of the Court dealing with the case were immaterial, or was otherwise such as, in the opinion of the Court having regard to all the circumstances of the case, ought reasonably to be excused; or
-- (b) in the case of a person other than the issuer, in the opinion of the Court dealing with the case, the contravention did not take place with his or her knowledge and consent.
+- (a) the contravention was in respect of matters which in the opinion of the court dealing with the case were immaterial, or was otherwise such as, in the opinion of the court having regard to all the circumstances of the case, ought reasonably to be excused; or
+- (b) in the case of a person other than the issuer, in the opinion of the court dealing with the case, the contravention did not take place with his or her knowledge and consent.
 
 <details><summary>Amendment history</summary>
 
+- Section 59(1): amended, on 1 December 2002, by [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/43-securities-amendment-act-2002.md) of the Securities Amendment Act 2002 (2002 No 43).
 - Section 59(1): amended, on 1 September 1983, by section 31(1) of the Securities Amendment Act 1982 (1982 No 147).
-- Section 59(1)(d): amended, on 1 December 2002, by [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/43-securities-amendment-act-2002.md) of the Securities Amendment Act 2002 (2002 No 43).
-- Section 59(1)(d): amended, on 3 May 2001, pursuant to [section 5(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 59(1)(d): amended, on 3 May 2001, by [section 5(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
 - Section 59(1)(d): amended, on 1 September 1983, by section 31(2) of the Securities Amendment Act 1982 (1982 No 147).
-- Section 59(2)(b): amended, on 3 May 2001, pursuant to [section 5(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 59(2)(b): amended, on 3 May 2001, by [section 5(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
 
 </details>
 
@@ -4512,16 +4560,16 @@ each commits an offence, and is liable on summary conviction to a fine not excee
 - (a) *\[Repealed\]*
 - (b) *\[Repealed\]*
 - (c) *\[Repealed\]*
-- (d) without reasonable excuse, acts in contravention of, or fails to comply in any respect with, any provision of [sections 35](#DLM28194), [43B(1)](#DLM3723292), [47](#DLM28890), [50](#DLM28899), [51](#DLM29104), [52](#DLM29108), and [54](#DLM29133) of this Act or any requirement imposed pursuant to any of those sections—
+- (d) without reasonable excuse, acts in contravention of, or fails to comply in any respect with, any provision of [sections 35](#DLM28194), [43B(1)](#DLM3723292), [47](#DLM28890), [50](#DLM28899), [51](#DLM29104), [52](#DLM29108), and [54](#DLM29133) or any requirement imposed pursuant to any of those sections—
 
 commits an offence and is liable on summary conviction to a fine not exceeding $5,000.
 
-(2) If a person contravenes or fails to comply in any respect with any provision of [sections 7](#DLM27579), [37(4)](#DLM28302), [43D(1)](#DLM3723295), [48](#DLM28895), [53 to 53E](#DLM29112), and [54A to 54C](#DLM29138) of this Act, or any requirement imposed pursuant to any of those sections, the person, and every principal officer thereof, commits an offence, and is liable on summary conviction to a fine not exceeding $300,000 and, if the offence is a continuing one, to a further fine not exceeding $10,000 for every day or part of a day during which the offence is continued:
+(2) If a person contravenes or fails to comply in any respect with any provision of [sections 7](#DLM27579), [37(4)](#DLM28302), [43D(1)](#DLM3723295), [48](#DLM28895), [53 to 53E](#DLM29112), and [54A to 54C](#DLM29138), or any requirement imposed pursuant to any of those sections, the person, and every principal officer thereof, commits an offence, and is liable on summary conviction to a fine not exceeding $300,000 and, if the offence is a continuing one, to a further fine not exceeding $10,000 for every day or part of a day during which the offence is continued:
 
 provided that—
 
-- (a) no person shall be convicted under this subsection in respect of any such contravention or failure to comply if the contravention or failure was in respect of matters which in the opinion of the Court dealing with the case were immaterial, or was otherwise such as, in the opinion of the Court having regard to all the circumstances of the case, ought reasonably to be excused:
-- (b) no principal officer shall be convicted under this subsection in respect of any such contravention or failure to comply if, in the opinion of the Court dealing with the case, the contravention or failure did not take place with his or her knowledge and consent.
+- (a) no person shall be convicted under this subsection in respect of any such contravention or failure to comply if the contravention or failure was in respect of matters which in the opinion of the court dealing with the case were immaterial, or was otherwise such as, in the opinion of the court having regard to all the circumstances of the case, ought reasonably to be excused:
+- (b) no principal officer shall be convicted under this subsection in respect of any such contravention or failure to comply if, in the opinion of the court dealing with the case, the contravention or failure did not take place with his or her knowledge and consent.
 
 <details><summary>Amendment history</summary>
 
@@ -4534,8 +4582,9 @@ provided that—
 - Section 60(2): amended, on 1 May 2011, by [section 34(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 60(2): amended, on 1 May 2011, by [section 34(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 60(2): amended, on 1 December 2002, by [section 19(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/43-securities-amendment-act-2002.md) of the Securities Amendment Act 2002 (2002 No 43).
-- Section 60(2): amended, on 3 May 2001, pursuant to [section 5(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
 - Section 60(2): amended, on 1 October 1997, by [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 60(2): amended, on 1 September 1983, by section 32 of the Securities Amendment Act 1982 (1982 No 147).
+- Section 60(2)(b): amended, on 3 May 2001, by [section 5(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
 
 </details>
 
@@ -4549,16 +4598,16 @@ provided that—
 
 <a id="DLM29434"></a>
 
-#### 60A When Court may make management banning orders
+#### 60A When court may make management banning orders
 
-(1) The Court may, on application by an entitled person, make a management banning order against a person (**A**) if—
+(1) The court may, on application by an entitled person, make a management banning order against a person (**A**) if—
 
 - (a) A has been convicted of an offence against [section 58](../2011/5-financial-markets-authority-act-2011.md#DLM3637802) or [59](../2011/5-financial-markets-authority-act-2011.md#DLM3565224) or a pecuniary penalty order has been made against A under this Act; or
 - (ab) A has been convicted of an offence against [section 51](../2011/5-financial-markets-authority-act-2011.md#DLM3565221) or [61](../2011/5-financial-markets-authority-act-2011.md#DLM3231753) of the Financial Markets Authority Act 2011; or
 - (b) A has, while a director of an incorporated or unincorporated body,—
-  - (i) persistently contravened this Act, the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), the [Takeovers Act 1993](../1993/107-takeovers-act-1993.md#DLM325508), or the takeovers code in force under that Act; or
+  - (i) persistently contravened this Act, the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), the [Securities Trustees and Statutory Supervisors Act 2011](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651100), the [Takeovers Act 1993](../1993/107-takeovers-act-1993.md#DLM325508), or the takeovers code in force under that Act; or
   - (ii) if the incorporated or unincorporated body has so contravened, persistently failed to take all reasonable steps to obtain compliance with those Acts or the code; or
-- (c) A has been prohibited in an overseas jurisdiction from carrying on activities that the Court is satisfied are substantially similar to any of the activities referred to in [section 60B](#DLM29438) in connection with a contravention of any law relating to the offering of securities.
+- (c) A has been prohibited in an overseas jurisdiction from carrying on activities that the court is satisfied are substantially similar to any of the activities referred to in [section 60B](#DLM29438) in connection with a contravention of any law relating to the offering of securities.
 
 (2) An **entitled person** is—
 
@@ -4575,6 +4624,7 @@ provided that—
 - Section 60A: inserted, on 25 October 2006, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
 - Section 60A(1)(a): amended, on 1 May 2011, by [section 35(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 60A(1)(ab): inserted, on 1 May 2011, by [section 35(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
+- Section 60A(1)(b)(i): amended, on 1 October 2011, by [section 72](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651312) of the Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10).
 - Section 60A(2)(a): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
@@ -4583,7 +4633,7 @@ provided that—
 
 #### 60B Terms of management banning orders
 
-A management banning order may, for a period stated in the order of 10 years or less, prohibit or restrict the person (without the leave of the Court) from being a director or promoter of, or in any way (whether directly or indirectly) being concerned or taking part in the management of, an incorporated or unincorporated body (other than an overseas company, or an incorporated or unincorporated body, that does not carry on business in New Zealand).
+A management banning order may, for a period stated in the order of 10 years or less, prohibit or restrict the person (without the leave of the court) from being a director or promoter of, or in any way (whether directly or indirectly) being concerned or taking part in the management of, an incorporated or unincorporated body (other than an overseas company, or an incorporated or unincorporated body, that does not carry on business in New Zealand).
 
 <details><summary>Amendment history</summary>
 
@@ -4605,7 +4655,7 @@ An individual who acts in contravention of a management banning order under [sec
 
 <a id="DLM29442"></a>
 
-#### 60D Only one management banning order may be made for same conduct
+#### 60D Only 1 management banning order may be made for same conduct
 
 If conduct by a person constitutes grounds for making an order under any 1 or more of [section 60A](#DLM29434) of this Act, [section 43F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988, [section 44F](../1993/107-takeovers-act-1993.md#DLM326702) of the Takeovers Act 1993, and [section 383](../1993/105-companies-act-1993.md#DLM323252) of the Companies Act 1993, proceedings may be brought against that person under any 1 or more of those provisions, but no person is liable to more than 1 order under those provisions for the same conduct.
 
@@ -4624,9 +4674,9 @@ If conduct by a person constitutes grounds for making an order under any 1 or mo
 - (a) the person has been convicted of an offence against [section 58](#DLM29406) of this Act or [section 51](../2011/5-financial-markets-authority-act-2011.md#DLM3565221) or [61](../2011/5-financial-markets-authority-act-2011.md#DLM3231753) of the Financial Markets Authority Act 2011; or
 - (b) a pecuniary penalty order has been made against the person under this Act.
 
-(2) The person must not, for the period of 5 years after the conviction or making of the order (without the leave of the Court) be a director or promoter of, or in any way (whether directly or indirectly) be concerned or take part in the management of, an incorporated or unincorporated body (other than an overseas company, or an incorporated or unincorporated body, that does not carry on business in New Zealand).
+(2) The person must not, for the period of 5 years after the conviction or making of the order (without the leave of the court) be a director or promoter of, or in any way (whether directly or indirectly) be concerned or take part in the management of, an incorporated or unincorporated body (other than an overseas company, or an incorporated or unincorporated body, that does not carry on business in New Zealand).
 
-(2A) The Court may give leave for the purposes of subsection (2)—
+(2A) The court may give leave for the purposes of subsection (2)—
 
 - (a) at the time of conviction or making of the order, or at any other time on the application of the relevant person:
 - (b) in respect of a particular incorporated or unincorporated body, a class of incorporated or unincorporated bodies, or incorporated or unincorporated bodies generally.
@@ -4645,14 +4695,14 @@ If conduct by a person constitutes grounds for making an order under any 1 or mo
 
 #### 60F General provisions for bans and banning orders
 
-(1) The Registrar of the Court must, as soon as practicable after the making of a management banning order by a Court under [section 60A](#DLM29434),—
+(1) The Registrar of the court must, as soon as practicable after the making of a management banning order by a court under [section 60A](#DLM29434),—
 
 - (a) give notice to the Registrar of Companies and the FMA that the order has been made; and
 - (b) give notice in the *Gazette* of the name of the person against whom the order is made and the period or dates for which the ban applies.
 
-(2) A person intending to apply for the leave of the Court under [section 60B](#DLM29438) or [section 60E](#DLM29444) must give to the FMA not less than 10 working days' written notice of that person's intention to apply.
+(2) A person intending to apply for the leave of the court under [section 60B](#DLM29438) or [section 60E](#DLM29444) must give to the FMA not less than 10 working days' written notice of that person's intention to apply.
 
-(3) The FMA, and any other persons that the Court thinks fit, may attend and be heard at the hearing of the application.
+(3) The FMA, and any other persons that the court thinks fit, may attend and be heard at the hearing of the application.
 
 <details><summary>Amendment history</summary>
 
@@ -4673,7 +4723,7 @@ If conduct by a person constitutes grounds for making an order under any 1 or mo
 
 <a id="DLM29450"></a>
 
-#### 60G When Court may prohibit payment or transfer of money, securities, or other property
+#### 60G When court may prohibit payment or transfer of money, securities, or other property
 
 (1) This section applies if—
 
@@ -4689,7 +4739,7 @@ If conduct by a person constitutes grounds for making an order under any 1 or mo
   - (ii) any other financial markets legislation in connection with an offer of securities to the public or securities offered to the public; or
 - (d) civil proceedings have begun against a person, being proceedings that, in connection with an offer of securities to the public or securities offered to the public, seek damages or other relief for fraud, negligence, default, breach of duty, or other misconduct.
 
-(2) The Court may, on application by the FMA or by an aggrieved person, make 1 or more of the orders listed in [section 60H](#DLM29458) if the Court considers it necessary or desirable to do so for the purpose of protecting the interests of an aggrieved person.
+(2) The court may, on application by the FMA or by an aggrieved person, make 1 or more of the orders listed in [section 60H](#DLM29458) if the court considers it necessary or desirable to do so for the purpose of protecting the interests of an aggrieved person.
 
 (3) In this section and [section 60H](#DLM29458),—
 
@@ -4703,7 +4753,7 @@ If conduct by a person constitutes grounds for making an order under any 1 or mo
 
 **relevant person** means a person referred to in subsection (1).
 
-Section 1323(1), Corporations Act 2001 (Aust.)
+Corporations Act 2001 s 1323(1) (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -4728,13 +4778,13 @@ Section 1323(1), Corporations Act 2001 (Aust.)
 - (e) an order prohibiting the taking, sending, or transfer by a person of securities or other property of the relevant person, or of an associated person of the relevant person from a place in New Zealand to a place outside New Zealand (including the transfer of securities from a register in New Zealand to a register outside New Zealand):
 - (f) an order requiring the relevant person, or any person holding money, securities, or other property on behalf of the relevant person or an associated person of the relevant person, to pay or transfer money, securities, or other property to a specified person to be held on trust pending determination of the investigation, prosecution, or civil proceeding:
 - (g) an order appointing,—
-  - (i) if the relevant person is a natural person, a receiver or trustee, having any powers that the Court orders, of the property or of part of the property of that person; or
-  - (ii) if the relevant person is a body corporate, a receiver or receiver and manager, having any powers that the Court orders, of the property or of part of the property of that person:
+  - (i) if the relevant person is a natural person, a receiver or trustee, having any powers that the court orders, of the property or of part of the property of that person; or
+  - (ii) if the relevant person is a body corporate, a receiver or receiver and manager, having any powers that the court orders, of the property or of part of the property of that person:
 - (ga) an order—
   - (i) removing a person from being a manager of a scheme to which the investigation, prosecution, or proceedings referred to in [section 60G(1)](#DLM29450) relates; and
   - (ii) appointing another person as the manager of the scheme (with any powers that the court orders):
-- (h) if the relevant person is a natural person, an order requiring that person to deliver up to the Court his or her passport and any other documents that the Court thinks fit:
-- (i) if the relevant person is a natural person, an order prohibiting that person from leaving New Zealand, without the consent of the Court.
+- (h) if the relevant person is a natural person, an order requiring that person to deliver up to the court his or her passport and any other documents that the court thinks fit:
+- (i) if the relevant person is a natural person, an order prohibiting that person from leaving New Zealand, without the consent of the court.
 
 (2) A reference in subsection (1)(e) or (g) to property of a person includes a reference to property that the person holds otherwise than as sole beneficial owner, for example,—
 
@@ -4743,7 +4793,7 @@ Section 1323(1), Corporations Act 2001 (Aust.)
 
 (3) An order may be expressed to operate for a specified period or until the order is discharged by a further order under this section.
 
-Section 1323(1), (2A), (6), Corporations Act 2001 (Aust.)
+Corporations Act 2001 s 1323(1), (2A), (6) (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -4756,11 +4806,11 @@ Section 1323(1), (2A), (6), Corporations Act 2001 (Aust.)
 
 #### 60I Interim orders
 
-(1) If an application is made to the Court for an order under [section 60G](#DLM29450), the Court may, if in the opinion of the Court it is desirable to do so, before considering the application, grant an interim order, being an order of the kind applied for that is expressed to have effect pending the determination of the application.
+(1) If an application is made to the court for an order under [section 60G](#DLM29450), the court may, if in the opinion of the court it is desirable to do so, before considering the application, grant an interim order, being an order of the kind applied for that is expressed to have effect pending the determination of the application.
 
-(2) The Court must not require the applicant or any other person, as a condition of granting an interim order under this section, to give an undertaking as to damages.
+(2) The court must not require the applicant or any other person, as a condition of granting an interim order under this section, to give an undertaking as to damages.
 
-Section 1323(3), (4), Corporations Act 2001 (Aust.)
+Corporations Act 2001 s 1323(3), (4) (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -4772,11 +4822,11 @@ Section 1323(3), (4), Corporations Act 2001 (Aust.)
 
 #### 60J Relationship with other law
 
-(1) Nothing in [sections 60G to 60I](#DLM29450) affects the powers that the Court has apart from those sections.
+(1) Nothing in [sections 60G to 60I](#DLM29450) affects the powers that the court has apart from those sections.
 
 (2) This section has effect subject to the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md).
 
-Section 1323(7), (8) Corporations Act 2001 (Aust.)
+Corporations Act 2001 s 1323(7), (8) (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -4788,12 +4838,12 @@ Section 1323(7), (8) Corporations Act 2001 (Aust.)
 
 #### 60K Offence
 
-A person commits an offence who contravenes an order by the Court under [section 60H](#DLM29458) or [section 60I](#DLM29460) that is applicable to the person and is liable on conviction on indictment,—
+A person commits an offence who contravenes an order by the court under [section 60H](#DLM29458) or [section 60I](#DLM29460) that is applicable to the person and is liable on conviction on indictment,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 3 years or to a fine not exceeding $100,000, or both:
 - (b) in the case of a body corporate, to a fine not exceeding $300,000.
 
-Section 1323(9), (10), Corporations Act 2001 (Aust.).
+Corporations Act 2001 s 1323(9), (10) (Aust).
 
 <details><summary>Amendment history</summary>
 
@@ -4827,7 +4877,7 @@ Section 1323(9), (10), Corporations Act 2001 (Aust.).
 - (a) any costs incurred by him or her in defending or settling a proceeding that relates to liability of a kind referred to in [section 61(1)(a)](#DLM29466) if—
   - (i) judgment is given in his or her favour or if he or she is acquitted; or
   - (ii) the proceeding is discontinued; or
-- (b) any costs incurred by him or her in connection with an application under [section 63](#DLM29489) in which he or she is relieved from liability by the Court.
+- (b) any costs incurred by him or her in connection with an application under [section 63](#DLM29489) in which he or she is relieved from liability by the court.
 
 (2) This section does not limit [section 162](../1993/105-companies-act-1993.md#DLM320806) of the Companies Act 1993.
 
@@ -4892,29 +4942,29 @@ In [sections 61 to 61B](#DLM29466),—
 
 (1) Subject to the following provisions of this section, any provision of a deed or contract relating to debt securities or participatory securities shall be void in so far as it would have the effect of exempting a trustee or statutory supervisor thereof from or indemnifying him or her against liability for breach of trust where he or she fails to show the degree of care and diligence required of him or her as trustee or statutory supervisor having regard to the provisions of any deed conferring on him or her any powers, authorities, or discretions.
 
-(2) Subsection (1) of this section shall not invalidate—
+(2) Subsection (1) shall not invalidate—
 
 - (a) any release otherwise validly given in respect of anything done or omitted to be done by a trustee or statutory supervisor before the giving of the release; or
 - (b) any provision enabling such a release to be given—
   - (i) on the agreement thereto of a majority comprising not less than three-fourths in value of the security holders voting in person or, where proxies are permitted, by proxy at a meeting summoned for the purpose; and
   - (ii) either with respect to specific acts or omissions or on the trustee or statutory supervisor being wound up or ceasing to act.
 
-(3) Subsection (1) of this section shall not operate—
+(3) Subsection (1) shall not operate—
 
-- (a) to invalidate any provision in force at the commencement of this Part of this Act; or
+- (a) to invalidate any provision in force at the commencement of this Part; or
 - (b) to deprive any person of any exemption or right to be indemnified in respect of anything done or omitted to be done by him or her while any such provision was in force.
 
 <details><summary>Amendment history</summary>
 
-- Section 62(1): amended, on 3 May 2001, pursuant to [section 5(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
-- Section 62(1): amended, on 3 May 2001, pursuant to [section 5(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
-- Section 62(3)(b): amended, on 3 May 2001, pursuant to [section 5(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 62(1): amended, on 3 May 2001, by [section 5(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 62(1): amended, on 3 May 2001, by [section 5(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 62(3)(b): amended, on 3 May 2001, by [section 5(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
 
 </details>
 
 <a id="DLM29489"></a>
 
-#### 63 Power of Court to grant relief in certain cases
+#### 63 Power of court to grant relief in certain cases
 
 (1) If in any proceedings against any person for negligence, default, breach of duty, or breach of trust in connection with—
 
@@ -4923,20 +4973,24 @@ In [sections 61 to 61B](#DLM29466),—
 - (c) the management of securities offered to the public; or
 - (d) any matter related thereto—
 
-it appears to the Court hearing the case that the person is or may be liable in respect of the negligence, default, breach of duty, or breach of trust, but that he or she has acted honestly and reasonably, and that having regard to all the circumstances of the case, including those connected with his or her appointment, he or she ought fairly to be excused for the negligence, default, breach of duty, or breach of trust, the Court may relieve him or her either wholly or partly from his or her liability, on such terms as the Court may think fit.
+it appears to the court hearing the case that the person is or may be liable in respect of the negligence, default, breach of duty, or breach of trust, but that he or she has acted honestly and reasonably, and that having regard to all the circumstances of the case, including those connected with his or her appointment, he or she ought fairly to be excused for the negligence, default, breach of duty, or breach of trust, the court may relieve him or her either wholly or partly from his or her liability, on such terms as the court may think fit.
 
-(2) Where any such person has reason to apprehend that any claim will or might be made against him or her in respect of any such negligence, default, breach of duty, or breach of trust, he or she may apply to the Court for relief, and the Court on any such application shall have the same power to relieve him or her as under this section it would have had if it had been a Court before which proceedings against that person for negligence, default, breach of duty, or breach of trust had been brought.
+(2) Where any such person has reason to apprehend that any claim will or might be made against him or her in respect of any such negligence, default, breach of duty, or breach of trust, he or she may apply to the court for relief, and the court on any such application shall have the same power to relieve him or her as under this section it would have had if it had been a court before which proceedings against that person for negligence, default, breach of duty, or breach of trust had been brought.
 
-(3) Where any case to which subsection (1) of this section applies is being tried by a Judge with a jury, the Judge may, after hearing the evidence, if he or she is satisfied that the defendant ought in pursuance of that subsection to be relieved wholly or partly from the liability sought to be enforced against him or her, withdraw the case wholly or partly from the jury and forthwith direct judgment to be entered for the defendant on such terms as to costs or otherwise as the Judge may think proper.
+(3) Where any case to which subsection (1) applies is being tried by a Judge with a jury, the Judge may, after hearing the evidence, if he or she is satisfied that the defendant ought in pursuance of that subsection to be relieved wholly or partly from the liability sought to be enforced against him or her, withdraw the case wholly or partly from the jury and forthwith direct judgment to be entered for the defendant on such terms as to costs or otherwise as the Judge may think proper.
 
 <details><summary>Amendment history</summary>
 
-- Section 63: amended, on 3 May 2001, pursuant to [section 5(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
-- Section 63: amended, on 3 May 2001, pursuant to [section 5(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
-- Section 63(1): amended, on 3 May 2001, pursuant to [section 5(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 63(1): amended, on 3 May 2001, by [section 5(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 63(1): amended, on 3 May 2001, by [section 5(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 63(1): amended, on 3 May 2001, by [section 5(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
 - Section 63(1)(a): amended, on 28 July 2009, by [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/23-securities-disclosure-amendment-act-2009.md) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
-- Section 63(1)(b): amended, on 28 July 2009, by [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/23-securities-disclosure-amendment-act-2009.md) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
 - Section 63(1)(b): substituted, on 1 September 1983, by section 33 of the Securities Amendment Act 1982 (1982 No 147).
+- Section 63(1)(b): amended, on 28 July 2009, by [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/23-securities-disclosure-amendment-act-2009.md) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
+- Section 63(2): amended, on 3 May 2001, by [section 5(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 63(2): amended, on 3 May 2001, by [section 5(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 63(3): amended, on 3 May 2001, by [section 5(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 63(3): amended, on 3 May 2001, by [section 5(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
 
 </details>
 
@@ -4948,7 +5002,7 @@ A court hearing a proceeding brought against a person under the [Fair Trading Ac
 
 <details><summary>Amendment history</summary>
 
-- Section 63A: inserted, on 25 October 2006, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) Securities Amendment Act 2006 (2006 No 46).
+- Section 63A: inserted, on 25 October 2006, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
 
 </details>
 
@@ -4974,7 +5028,7 @@ Nothing in this Act shall limit or diminish any liability that any person may in
 
 <a id="DLM29700"></a>
 
-#### 65A Jurisdiction of Courts in New Zealand
+#### 65A Jurisdiction of courts in New Zealand
 
 The High Court has exclusive jurisdiction to hear and determine proceedings in New Zealand under this Act, other than proceedings for offences against [Part 2](#DLM28186).
 
@@ -4988,7 +5042,7 @@ The High Court has exclusive jurisdiction to hear and determine proceedings in N
 
 #### 65B Court may order payment of FMA's costs
 
-If the FMA brings or conducts proceedings under this Act and the Court makes any order against a person under this Act, the Court may also order that person to pay the FMA's costs and expenses in conducting the proceedings.
+If the FMA brings or conducts proceedings under this Act and the court makes any order against a person under this Act, the court may also order that person to pay the FMA's costs and expenses in conducting the proceedings.
 
 <details><summary>Amendment history</summary>
 
@@ -5003,7 +5057,7 @@ If the FMA brings or conducts proceedings under this Act and the Court makes any
 
 #### 65C Orders to secure compliance
 
-The Court may, for the purpose of securing compliance with any other order it makes under this Act, direct a person to do or refrain from doing a specified act.
+The court may, for the purpose of securing compliance with any other order it makes under this Act, direct a person to do or refrain from doing a specified act.
 
 <details><summary>Amendment history</summary>
 
@@ -5013,12 +5067,12 @@ The Court may, for the purpose of securing compliance with any other order it ma
 
 <a id="DLM29706"></a>
 
-#### 65D Giving notice of application for Court orders
+#### 65D Giving notice of application for court orders
 
-Before making an order under this Act, the Court may direct the person making the application for the order to—
+Before making an order under this Act, the court may direct the person making the application for the order to—
 
-- (a) give notice of the application to those persons the Court thinks fit:
-- (b) publish notice of the application in the manner the Court thinks fit.
+- (a) give notice of the application to those persons the court thinks fit:
+- (b) publish notice of the application in the manner the court thinks fit.
 
 <details><summary>Amendment history</summary>
 
@@ -5028,11 +5082,11 @@ Before making an order under this Act, the Court may direct the person making th
 
 <a id="DLM29708"></a>
 
-#### 65E General provisions as to Court's orders
+#### 65E General provisions as to court's orders
 
-(1) An order under this Act may be made on the terms and conditions the Court thinks fit.
+(1) An order under this Act may be made on the terms and conditions the court thinks fit.
 
-(2) The Court may revoke, vary, or suspend an order made under this Act on the terms and conditions the Court thinks fit.
+(2) The court may revoke, vary, or suspend an order made under this Act on the terms and conditions the court thinks fit.
 
 <details><summary>Amendment history</summary>
 
@@ -5104,10 +5158,10 @@ A person that considers that a decision of the FMA under any of the following pr
 
 <details><summary>Amendment history</summary>
 
-- Section 66(1): amended, on 3 May 2001, pursuant to [section 5(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 66(1): amended, on 3 May 2001, by [section 5(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 66(2): substituted, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 - Section 66(2): amended, on 15 April 2004, by [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) of the Securities Amendment Act 2004 (2004 No 31).
 - Section 66(2): amended, on 15 April 2004, by [section 24(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) of the Securities Amendment Act 2004 (2004 No 31).
-- Section 66(2): substituted, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 
 </details>
 
@@ -5587,7 +5641,7 @@ A person that considers that a decision of the FMA under any of the following pr
 
 <a id="DLM30118"></a>
 
-#### 69S Witnesses and counsel to have privileges of witnesses and counsel in Court
+#### 69S Witnesses and counsel to have privileges of witnesses and counsel in court
 
 <details><summary>Amendment history</summary>
 
@@ -5658,20 +5712,26 @@ A person that considers that a decision of the FMA under any of the following pr
 
   and different matters may be prescribed, prohibited, restricted, specified, or required in respect of advertisements, investment statements, prospectuses, or registered prospectuses relating to different kinds of securities or different classes of issuers or offerees:
 
-- (c) providing that statements included in, or relating to an advertisement, investment statement, or registered prospectus or to securities to which an advertisement, investment statement, or registered prospectus relates, made for the purposes of regulations under this Act shall be deemed to be statements made in the advertisement, investment statement, or registered prospectus for the purposes of [sections 55 to 65](#DLM29143) of this Act:
+- (c) providing that statements included in, or relating to an advertisement, investment statement, or registered prospectus or to securities to which an advertisement, investment statement, or registered prospectus relates, made for the purposes of regulations under this Act shall be deemed to be statements made in the advertisement, investment statement, or registered prospectus for the purposes of [sections 55 to 65](#DLM29143):
 - (ca) prescribing, in respect of securities offered to the public, the kinds of information that must be sent to security holders periodically or on request; and different kinds of information may be prescribed in respect of different kinds of securities:
 - (cb) prescribing, in respect of securities offered to the public, the documents, information, and other matters that must be made publicly available under [section 54C](#DLM3726526), the times or events referred to in that section, and the manner of making the documents, information, and other matters publicly available (including prescribing the manner in which the documents, information, or matters are to be presented, calculated, or prepared); and different matters and requirements may be prescribed in respect of different kinds of securities or different classes of issuers or offerees:
 - (d) specifying obligations that are disclosure obligations for the purposes of this Act:
 - (e) *\[Repealed\]*
 - (f) *\[Repealed\]*
-- (g) prescribing the information and other matters that shall be included in trust deeds and deeds of participation for the purposes of this Act, and the clauses that shall be deemed to be contained in, or may be adopted by, such deeds; and different matters and clauses may be prescribed in respect of deeds relating to different kinds of securities and different classes of issuers; and, without limiting the generality of the foregoing, clauses specifying the duties and powers of trustees or statutory supervisors, as the case may be, and the obligations of issuers may be prescribed as clauses that are deemed to be contained in such deeds:
+- (g) prescribing the information and other matters that shall be included in trust deeds and deeds of participation for the purposes of this Act, and the clauses that shall be deemed to be contained in, or may be adopted by, such deeds; and different matters and clauses may be prescribed in respect of deeds relating to different kinds of securities and different classes of issuers:
 - (h) regulating the offer to the public of interests in contributory mortgages; and prescribing requirements relating to the management of such interests, including requirements relating to the auditing thereof:
 - (i) prescribing the places at which documents shall be delivered, and the number of copies of such documents required, for the purposes of this Act:
 - (j) prescribing transitional and savings provisions relating to the coming into force of this Act; and without limiting the generality of the foregoing, any such regulation may provide that, subject to such terms and conditions as are specified in the regulation, specified provisions of this Act shall not apply during a specified transitional period, or specified provisions of Acts repealed by this Act shall continue to apply, in respect of any specified person or class of persons:
 - (k) prescribing offences in respect of the contravention of or non-compliance with any regulations made under this Act; and prescribing the fines, not exceeding $5,000, that may be imposed in respect of any such offence:
 - (l) providing for such other matters, not inconsistent with this Act, as are contemplated by or necessary for giving full effect to the provisions of this Act and for its due administration.
 
-(2) The Governor-General may from time to time, by Order in Council, on the recommendation of the Minister in accordance with subsection (3), add to [Schedule 2](#DLM30446) to this Act any qualification. Any reference in this Act to Schedule 2 shall be construed as a reference to that Schedule with any additions made by any Order in Council for the time being in force under this subsection.
+(1A) Regulations made for the purposes of subsection (1)(g) may, without limitation, do all or any of the following:
+
+- (a) specify the duties and powers of the trustee or statutory supervisor:
+- (b) specify the duties of the issuer:
+- (c) provide for the trustee or statutory supervisor to have the power, exercisable with the consent of the issuer (but without the consent of security holders having to be obtained), to make amendments to the trust deed or deed of participation that do not adversely affect the interests of security holders.
+
+(2) The Governor-General may from time to time, by Order in Council, on the recommendation of the Minister in accordance with subsection (3), add to [Schedule 2](#DLM30446) any qualification. Any reference in this Act to Schedule 2 shall be construed as a reference to that schedule with any additions made by any Order in Council for the time being in force under this subsection.
 
 (3) The Minister must consult with the FMA before making a recommendation under subsection (1) or subsection (2).
 
@@ -5684,7 +5744,9 @@ A person that considers that a decision of the FMA under any of the following pr
 - Section 70(1): amended, on 12 March 2009, by [section 25(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/43-securities-amendment-act-2002.md) of the Securities Amendment Act 2002 (2002 No 43).
 - Section 70(1)(b): substituted, on 16 December 1982, by section 35 of the Securities Amendment Act 1982 (1982 No 147).
 - Section 70(1)(b): amended, on 2 September 1996, by [section 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
-- Section 70(1)(b)(ii): amended, on 2 September 1996, by [section 37(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 70(1)(b)(i): amended, on 2 September 1996, by [section 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 70(1)(b)(ii): amended, on 2 September 1996, by [section 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 70(1)(b)(iii): amended, on 2 September 1996, by [section 37(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 70(1)(c): substituted, on 16 December 1982, by section 35 of the Securities Amendment Act 1982 (1982 No 147).
 - Section 70(1)(c): amended, on 2 September 1996, by [section 37(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 70(1)(ca): inserted, on 2 September 1996, by [section 37(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
@@ -5692,11 +5754,13 @@ A person that considers that a decision of the FMA under any of the following pr
 - Section 70(1)(d): substituted, on 28 July 2009, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/23-securities-disclosure-amendment-act-2009.md) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
 - Section 70(1)(e): repealed, on 16 December 1982, by section 35 of the Securities Amendment Act 1982 (1982 No 147).
 - Section 70(1)(f): repealed, on 16 December 1982, by section 35 of the Securities Amendment Act 1982 (1982 No 147).
+- Section 70(1)(g): amended, on 1 October 2011, by [section 73(1)](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651315) of the Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10).
+- Section 70(1A): inserted, on 1 October 2011, by [section 73(2)](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651315) of the Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10).
 - Section 70(2): amended, on 12 March 2009, by [section 25(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/43-securities-amendment-act-2002.md) of the Securities Amendment Act 2002 (2002 No 43).
 - Section 70(3): substituted, on 12 March 2009, by [section 25(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/43-securities-amendment-act-2002.md) of the Securities Amendment Act 2002 (2002 No 43).
 - Section 70(3): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 70(3A): repealed, on 21 December 1988, by [section 51(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Amendment Act 1988 (1988 No 234).
-- Section 70(4): repealed, on 21 December 1988, by [section 51(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Amendment Act 1988 (1988 No 234).
+- Section 70(3A): repealed, on 21 December 1988, by [section 51(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988 (1988 No 234).
+- Section 70(4): repealed, on 21 December 1988, by [section 51(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988 (1988 No 234).
 
 </details>
 
@@ -5848,8 +5912,8 @@ The [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/
 
 (1) The Governor-General may from time to time, by Order in Council, make regulations—
 
-- (a) prescribing the amount to be paid on the registration of a prospectus under [section 42](#DLM28829) of this Act and different amounts may be prescribed in respect of different amounts of securities being offered; and
-- (b) prescribing the amount to be paid on the registration of an instrument that amends a registered prospectus under [section 43](#DLM28836) of this Act and in the case of amendments increasing the amount of the securities being offered different amounts may be prescribed in respect of increases of different amounts; and
+- (a) prescribing the amount to be paid on the registration of a prospectus under [section 42](#DLM28829) and different amounts may be prescribed in respect of different amounts of securities being offered; and
+- (b) prescribing the amount to be paid on the registration of an instrument that amends a registered prospectus under [section 43](#DLM28836) and in the case of amendments increasing the amount of the securities being offered different amounts may be prescribed in respect of increases of different amounts; and
 - (c) prescribing the amount to be paid on the registration of any other information or document under this Act and different amounts may be prescribed in respect of different amounts of securities being offered, different kinds of securities, or different classes of issuers or offerees:
 - (d) requiring the Registrar to provide to the FMA a portion of any amounts paid on the registration of a prospectus, trust deed, deed of participation, or an instrument that amends any of those kinds of documents.
 
@@ -5857,7 +5921,7 @@ The [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/
 
 (2) The Governor-General may from time to time, by Order in Council, make regulations prescribing fees and charges to be paid for the purposes of this Act.
 
-(3) Without limiting subsection (2) of this section, regulations may be made under that subsection—
+(3) Without limiting subsection (2), regulations may be made under that subsection—
 
 - (a) prescribing fees and charges which the FMA may require to be paid to it—
   - (i) in connection with the exercise by the FMA of any power or function conferred on it by this Act:
@@ -5866,11 +5930,11 @@ The [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/
 
 <details><summary>Amendment history</summary>
 
-- Section 70A: inserted, on 21 December 1988, by [section 52](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Amendment Act 1988 (No 234).
+- Section 70A: inserted, on 21 December 1988, by [section 52](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988 (1988 No 234).
 - Section 70A(1)(b): amended, on 1 May 2011, by [section 45(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 70A(1)(b): amended, on 1 May 2011, by [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
-- Section 70A(1)(c): inserted, on 1 May 2011, by [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
-- Section 70A(1)(d): inserted, on 1 May 2011, by [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
+- Section 70A(1)(c): added, on 1 May 2011, by [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
+- Section 70A(1)(d): added, on 1 May 2011, by [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 70A(1A): inserted, on 1 May 2011, by [section 45(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 70A(3)(a): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 70A(3)(a)(i): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
@@ -5989,7 +6053,7 @@ The purpose of this Part is to enable recognition and application regimes to be 
 
 #### 72 Definition of country in this Part
 
-In this Part, country includes a state, a territory, a country, or a group of countries in respect of which a single securities law, or set of laws, is in force.
+In this Part, **country** includes a State, a territory, a country, or a group of countries in respect of which a single securities law, or set of laws, is in force.
 
 <details><summary>Amendment history</summary>
 
@@ -6092,8 +6156,8 @@ In this Part, country includes a state, a territory, a country, or a group of co
 
 (3) No person may be convicted under subsection (1) for a contravention if—
 
-- (a) the contravention was for matters that, in the opinion of the Court, were immaterial, or that otherwise, in the opinion of the Court, having regard to all the circumstances of the case, ought reasonably to be excused; or
-- (b) in the case of a person other than the issuer, in the opinion of the Court dealing with the case, the contravention did not take place with the person's knowledge and consent.
+- (a) the contravention was for matters that, in the opinion of the court, were immaterial, or that otherwise, in the opinion of the court, having regard to all the circumstances of the case, ought reasonably to be excused; or
+- (b) in the case of a person other than the issuer, in the opinion of the court dealing with the case, the contravention did not take place with the person's knowledge and consent.
 
 <details><summary>Amendment history</summary>
 
@@ -6176,7 +6240,7 @@ A provision of [Part 2](#DLM28186) or the Regulations applies to a security that
 
 <details><summary>Amendment history</summary>
 
-- Subpart 4 heading: inserted, on 1 December 2002, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/43-securities-amendment-act-2002.md) of the Securities Amendment Act 2002 (2002 No 43).
+- Subpart 4 heading: added, on 1 December 2002, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/43-securities-amendment-act-2002.md) of the Securities Amendment Act 2002 (2002 No 43).
 
 </details>
 
@@ -6296,7 +6360,7 @@ A registered judgment is capable of being enforced in or by the High Court only 
   - (ii) the application be prosecuted in an expeditious manner; and
 - (b) may be made subject to other conditions, including as to the giving of security, that the High Court thinks fit.
 
-(3) For the purposes of subsection (2)(a)(i), an appropriate application for relief is an application to set aside, vary, or appeal against the registered judgment that is made to a court or tribunal that has jurisdiction under the law in force in the place of rendition to grant the application.
+(3) For the purposes of subsection (2)(a)(i), an **appropriate application for relief** is an application to set aside, vary, or appeal against the registered judgment that is made to a court or tribunal that has jurisdiction under the law in force in the place of rendition to grant the application.
 
 <details><summary>Amendment history</summary>
 
@@ -6380,161 +6444,42 @@ The Governor-General may, by Order in Council made on the recommendation of the 
 
 </details>
 
-<a id="DLM30446"></a>
+<a id="DLM4149513"></a>
 
 ## Schedule 2 Qualifications
 
 [s 5(1)(e)](#DLM27289)
 
-<a id="DLM30447"></a>
-
-#### 1
-
-A practising certificate under the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md).
-
-<details><summary>Amendment history</summary>
-
-- The reference to the Law Practitioners Act 1982 was substituted for the repealed Law Practitioners Act 1955.
-
-</details>
-
-<a id="DLM30449"></a>
-
-#### 2
-
-Registration (including interim or temporary registration) as a medical practitioner under the [Health Practitioners Competence Assurance Act 2003](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203311).
+- (1) A practising certificate under the [Lawyers and Conveyancers Act 2006](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938).
+- (2) Registration (including interim or temporary registration) as a medical practitioner under the [Health Practitioners Competence Assurance Act 2003](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203311).
+- (3) *\[Repealed\]*
+- (4) *\[Repealed\]*
+- (5) A qualification entitling the holder to practise the profession of accountancy in New Zealand (which qualification may consist of membership of the New Zealand Institute of Chartered Accountants and require the holder to comply with the applicable rules of the Institute).
+- (6) A qualification entitling the holder to practise the profession of engineering in New Zealand (which qualification may consist of membership of the Institution of Professional Engineers of New Zealand Incorporated and require the holder to comply with the applicable rules of the Institution).
+- (7) Registration as a valuer under the [Valuers Act 1948](../1948/63-valuers-act-1948.md#DLM249941).
+- (8) A practising certificate under the [Veterinarians Act 2005](../2005/126-veterinarians-act-2005.md#DLM363858).
+- (9) Registration as a surveyor within the meaning of the Survey Act 1986.
+- (10) Registration as an optometrist or dispensing optician under the [Health Practitioners Competence Assurance Act 2003](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203311).
+- (11) Registration as a registered architect under the [Registered Architects Act 2005](../2005/38-registered-architects-act-2005.md#DLM343165).
+- (12) Registration as a dentist under the [Health Practitioners Competence Assurance Act 2003](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203311).
+- (13) Registration as a patent attorney under the [Patents Act 1953](../2005/38-registered-architects-act-2005.md#DLM343165).
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 clause 2: substituted, on 1 July 1996, by section 143(1) of the Medical Practitioners Act 1995 (1995 No 95).
-- Schedule 2 clause 2: amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-
-</details>
-
-<a id="DLM30452"></a>
-
-#### 3
-
-<details><summary>Amendment history</summary>
-
-- Schedule 2 clause 3: repealed, on 1 July 1996, by section 143(1) of the Medical Practitioners Act 1995 (1995 No 95).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM30454"></a>
-
-#### 4
-
-<details><summary>Amendment history</summary>
-
-- Schedule 2 clause 4: repealed, on 1 July 1996, by section 143(1) of the Medical Practitioners Act 1995 (1995 No 95).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM30456"></a>
-
-#### 5
-
-A qualification entitling the holder to practise the profession of accountancy in New Zealand (which qualification may consist of membership of the New Zealand Institute of Chartered Accountants and require the holder to comply with the applicable rules of the Institute).
-
-<details><summary>Amendment history</summary>
-
-- Schedule 2 clause 5: substituted, on 1 October 1996, by [section 23](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391427) of the Institute of Chartered Accountants of New Zealand Act 1996 (1996 No 39).
-- Schedule 2 clause 5: amended, on 7 July 2010, by [section 10](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043113) of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
-
-</details>
-
-<a id="DLM30458"></a>
-
-#### 6
-
-A qualification entitling the holder to practise the profession of engineering in New Zealand (which qualification may consist of membership of the Institution of Professional Engineers of New Zealand Incorporated and require the holder to comply with the applicable rules of the Institution).
-
-<details><summary>Amendment history</summary>
-
-- Schedule 2 clause 6: substituted, on 1 January 2004, by [section 76](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM145126) of the Chartered Professional Engineers of New Zealand Act 2002 (2002 No 17).
-
-</details>
-
-<a id="DLM30460"></a>
-
-#### 7
-
-Registration as a valuer under the [Valuers Act 1948](../1948/63-valuers-act-1948.md#DLM249941).
-
-<a id="DLM30461"></a>
-
-#### 8
-
-A practising certificate under the [Veterinarians Act 2005](../2005/126-veterinarians-act-2005.md#DLM363858)
-
-<details><summary>Amendment history</summary>
-
-- Schedule 2 clause 8: substituted, on 22 December 2005, by [section 105](../2005/126-veterinarians-act-2005.md#DLM364675) of the Veterinarians Act 2005 (2005 No 126).
-
-</details>
-
-<a id="DLM30464"></a>
-
-#### 9
-
-Registration as a surveyor within the meaning of the Survey Act 1986.
-
-<details><summary>Amendment history</summary>
-
-- The reference to the Survey Act 1986 was substituted for the repealed Surveyors Act 1966.
-
-</details>
-
-<a id="DLM30466"></a>
-
-#### 10
-
-Registration as an optometrist or dispensing optician under the [Health Practitioners Competence Assurance Act 2003](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203311).
-
-<details><summary>Amendment history</summary>
-
-- Schedule 2 clause 10: amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-
-</details>
-
-<a id="DLM30468"></a>
-
-#### 11
-
-Registration as a registered architect under the [Registered Architects Act 2005](../2005/38-registered-architects-act-2005.md#DLM343165).
-
-<details><summary>Amendment history</summary>
-
-- Schedule 2 clause 11: substituted, on 1 July 2006, by [section 87](../2005/38-registered-architects-act-2005.md#DLM344303) of the Registered Architects Act 2005 (2005 No 38).
-
-</details>
-
-<a id="DLM30470"></a>
-
-#### 12
-
-Registration as a dentist under the [Health Practitioners Competence Assurance Act 2003](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203311).
-
-<details><summary>Amendment history</summary>
-
-- Schedule 2 clause 12: amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-
-</details>
-
-<a id="DLM30473"></a>
-
-#### 13
-
-Registration as a patent attorney under the [Patents Act 1953](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md).
-
-<details><summary>Amendment history</summary>
-
-- Schedule 2 clause 13: inserted by section 36 of the Securities Amendment Act 1982 (1982 No 147).
+- Schedule 2 item 1: amended, on 1 August 2008, pursuant to [section 349](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367851) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Schedule 2 item 2: substituted, on 1 July 1996, by section 143(1) of the Medical Practitioners Act 1995 (1995 No 95).
+- Schedule 2 item 2: amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Schedule 2 item 3: repealed, on 1 July 1996, by section 143(1) of the Medical Practitioners Act 1995 (1995 No 95).
+- Schedule 2 item 4: repealed, on 1 July 1996, by section 143(1) of the Medical Practitioners Act 1995 (1995 No 95).
+- Schedule 2 item 5: substituted, on 1 October 1996, by section 23 of the Institute of Chartered Accountants of New Zealand Act 1996 (1996 No 39).
+- Schedule 2 item 5: amended, on 7 July 2010, by [section 10](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043113) of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
+- Schedule 2 item 6: substituted, on 1 January 2004, by [section 76](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM145126) of the Chartered Professional Engineers of New Zealand Act 2002 (2002 No 17).
+- Schedule 2 item 8: substituted, on 22 December 2005, by [section 105](../2005/126-veterinarians-act-2005.md#DLM364675) of the Veterinarians Act 2005 (2005 No 126).
+- Schedule 2 item 9: amended, on 1 April 1987, pursuant to section 81(3) of the Survey Act 1986 (1986 No 123).
+- Schedule 2 item 10: amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Schedule 2 item 11: substituted, on 1 July 2006, by [section 87](../2005/38-registered-architects-act-2005.md#DLM344303) of the Registered Architects Act 2005 (2005 No 38).
+- Schedule 2 item 12: amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Schedule 2 item 13: added, on 1 September 1983, by section 36 of the Securities Amendment Act 1982 (1982 No 147).
 
 </details>
 
@@ -6560,7 +6505,17 @@ This Act is the [Securities Amendment Act 2006](https://github.com/joshmcarthur/
 
 (3) For the purposes of subsection (2), 1 or more orders may be made bringing different provisions into force on different dates.
 
-## Part Transitional provisions
+<details><summary>Amendment history</summary>
+
+- Section 2(2): brought into force, on 29 February 2008, by the [Securities Amendment Act 2006 Commencement Order 2007](../../../secondary-legislation/pco-drafted/2007/369-securities-amendment-act-2006-commencement-order-2007.md#DLM1061132) (SR 2007/369).
+
+</details>
+
+#### 3 Principal Act amended
+
+This Act amends the Securities Act 1978.
+
+### Transitional provisions
 
 #### 24 Transitional provision for existing offences and contraventions
 
@@ -6592,6 +6547,45 @@ This Act is the [Securities Amendment Act 2011](https://github.com/joshmcarthur/
 (2) Sections 5(3), 16(3), 22, 40, 43(2), and 49(3) to (6) come into force on a date appointed by the Governor-General by Order in Council; and 1 or more orders may be made bringing different provisions into force on different dates.
 
 (3) To the extent that the provisions referred to in subsection (2) are not previously brought into force under that subsection, those provisions come into force on 1 July 2013.
+
+#### 3 Principal Act amended
+
+This Act amends the Securities Act 1978.
+
+<a id="DLM4165200"></a>
+
+#### 31 Time limit for applying for civil remedies
+
+(1) *Amendment(s) incorporated in the Act(s).*
+
+(2) Nothing in subsection (1)—
+
+- (a) enables an application for a pecuniary penalty order to be made that was barred before the commencement of this section; or
+- (b) affects any proceedings commenced before the commencement of this section.
+
+<a id="DLM4165202"></a>
+
+#### 37 When Court may prohibit payment or transfer of money, securities, or other property
+
+(1) *Amendment(s) incorporated in the Act(s).*
+
+(2) *Amendment(s) incorporated in the Act(s).*
+
+(3) Section 60G(1) of the principal Act (as substituted by this section) applies in respect of—
+
+- (a) a contravention, fraud, negligence, default, breach of duty, or other misconduct regardless of whether it was committed before or after the commencement of this section; and
+- (b) a prosecution or proceeding regardless of whether it begins before or after the commencement of this section.
+
+<a id="DLM4165210"></a>
+
+#### 38 What orders may be made
+
+(1) *Amendment(s) incorporated in the Act(s).*
+
+(2) Section 60H(1)(ga) of the principal Act (as inserted by this section) applies in respect of—
+
+- (a) a contravention, fraud, negligence, default, breach of duty, or other misconduct regardless of whether it was committed before or after the commencement of this section; and
+- (b) a prosecution or proceeding regardless of whether it begins before or after the commencement of this section.
 
 ### Transitional provisions
 
@@ -6674,17 +6668,50 @@ If a trust deed or deed of participation was registered under the principal Act 
 
 ### 1 General
 
-This is an eprint of the Securities Act 1978. The eprint incorporates all the amendments to the Act as at 1 July 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is a reprint of the Securities Act 1978. The reprint incorporates all the amendments to the Act as at 1 October 2011, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
-### 2 About this eprint
+### 2 Status of reprints
 
-This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
 
 Financial Reporting Amendment Act 2011 (2011 No 22): [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759)
+
+Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10): [sections 68–73](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651303)
 
 KiwiSaver Amendment Act 2011 (2011 No 8): [section 56](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638451)
 
@@ -6694,19 +6721,17 @@ Financial Markets Authority Act 2011 (2011 No 5): [section 84(3), (5)](../2011/5
 
 Limitation Act 2010 (2010 No 110): [section 58](../2010/110-limitation-act-2010.md#DLM2033287)
 
-[Securities Amendment Act 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/83-securities-amendment-act-2010.md) (2010 No 83)
-
 New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74): [section 10](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043113)
 
 Unit Titles Act 2010 (2010 No 22): [section 233(1)](../2010/22-unit-titles-act-2010.md#DLM1160866)
 
 [Securities Amendment Act 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/56-securities-amendment-act-2009.md) (2009 No 56)
 
-Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53): [sections 9–11](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474121)
+Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53): [section 10](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM2166004)
 
 [Securities (Disclosure) Amendment Act 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/23-securities-disclosure-amendment-act-2009.md) (2009 No 23)
 
-Financial Advisers Act 2008 (2008 No 91): [section 163](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)
+Māori Trustee Amendment Act 2009 (2009 No 12): [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888)
 
 [Securities (Local Authority Exemption) Amendment Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/23-securities-local-authority-exemption-amendment-act-2008.md) (2008 No 23)
 
@@ -6721,6 +6746,8 @@ Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81)
 Securities Markets Amendment Act 2006 (2006 No 47): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md)
 
 [Securities Amendment Act 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) (2006 No 46)
+
+Lawyers and Conveyancers Act 2006 (2006 No 1): [section 349](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367851)
 
 Veterinarians Act 2005 (2005 No 126): [section 105](../2005/126-veterinarians-act-2005.md#DLM364675)
 
@@ -6738,17 +6765,15 @@ Retirement Villages Act 2003 (2003 No 112): [section 110](../2003/112-retirement
 
 Health Practitioners Competence Assurance Act 2003 (2003 No 48): [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009)
 
-Local Government Act 2002 (2002 No 84): [section 262](../2002/84-local-government-act-2002.md#DLM174088)
-
 [Securities Amendment Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/43-securities-amendment-act-2002.md) (2002 No 43)
 
 Chartered Professional Engineers of New Zealand Act 2002 (2002 No 17): [section 76](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM145126)
 
+Public Trust Act 2001 (2001 No 100): [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529)
+
 Housing Corporation Amendment Act 2001 (2001 No 37): [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md)
 
 Takeovers Amendment Act 2001 (2001 No 30): [section 12(2)](../2001/30-takeovers-amendment-act-2001.md#DLM91747)
-
-[Securities Amendment Act (No 2) 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/29-securities-amendment-act-no-2-2001.md) (2001 No 29)
 
 [Securities Amendment Act 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) (2001 No 25)
 
@@ -6772,38 +6797,28 @@ Department of Justice (Restructuring) Act 1995 (1995 No 39): [section 10(3)](htt
 
 Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5): section 13(2)
 
-Income Tax Act 1994 (1994 No 164): section YB 1
-
 [Securities Amendment Act (No 2) 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/158-securities-amendment-act-no-2-1994.md) (1994 No 158)
 
 Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16): [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md)
 
 Securities Amendment Act 1994 (1994 No 15)
 
-Financial Reporting Act 1993 (1993 No 106): [section 47(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md)
-
-Privacy Act 1993 (1993 No 28): [section 129(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)
-
-Defamation Act 1992 (1992 No 105: [section 56](../1992/105-defamation-act-1992.md#DLM281277)
-
-National Provident Fund Restructuring Act 1990 (No 126): [section 80](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM226616)
-
-Reserve Bank of New Zealand Act 1989 (1989 No 157): [section 181(1)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202430)
+Securities Amendment Act 1993 (1993 No 120)
 
 Rural Banking and Finance Corporation of New Zealand Act 1989 (1989 No 81): [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/81-rural-banking-and-finance-corporation-of-new-zealand-act-1989.md)
 
 Superannuation Schemes Act 1989 (1989 No 10): [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md)
 
-[Securities Amendment Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) (1988 No 234)
+[Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) (1988 No 234)
 
-Official Information Amendment Act 1987 (1987 No 8): [section 25(1)](../1987/8-official-information-amendment-act-1987.md#DLM101353)
+Survey Act 1986 (1986 No 123): section 81(3)
 
 Constitution Act 1986 (1986 No 114): [section 29(2)](../1986/114-constitution-act-1986.md#DLM94263)
 
-[Securities Amendment Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/109-securities-amendment-act-1986.md) (1986 No 109)
-
-Official Information Act 1982 (1982 No 156): [section 50](../1982/156-official-information-act-1982.md#DLM65915)
+[Securities Act Commencement Order 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/119-securities-act-commencement-order-1983.md) (SR 1983/119)
 
 Securities Amendment Act 1982 (1982 No 147)
 
-Securities Amendment Act 1979 (No 109)
+[Securities Act Commencement Order 1979](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1979/94-securities-act-commencement-order-1979.md) (SR 1979/94)
+
+Securities Act 1978 (1978 No 103): [section 7A(2)](#DLM27585)
