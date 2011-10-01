@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Resource Management Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2011-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2011
+**Version as at:** 1 October 2011
 
 **Assent:** 22 July 1991
 
@@ -97,16 +97,12 @@ An Act to restate and reform the law relating to the use of land, air, and water
 
 **aquaculture activities**—
 
-- (a) means the breeding, hatching, cultivating, rearing, or ongrowing of fish, aquatic life, or seaweed for harvest if the breeding, hatching, cultivating, rearing, or ongrowing involves the occupation of a coastal marine area; and
+- (a) means any activity described in [section 12](#DLM231949) done for the purpose of the breeding, hatching, cultivating, rearing, or ongrowing of fish, aquatic life, or seaweed for harvest if the breeding, hatching, cultivating, rearing, or ongrowing involves the occupation of a coastal marine area; and
 - (b) includes the taking of harvestable spat if the taking involves the occupation of a coastal marine area; but
 - (c) does not include an activity specified in paragraph (a) if the fish, aquatic life, or seaweed—
   - (i) are not in the exclusive and continuous possession or control of the person undertaking the activity; or
-  - (ii) cannot be distinguished or kept separate from naturally occurring fish, aquatic life, or seaweed
-
-**aquaculture management area**—
-
-- (a) means an area established as an aquaculture management area in accordance with [section 165AB](#DLM1649224); and
-- (b) includes part of an aquaculture management area
+  - (ii) cannot be distinguished or kept separate from naturally occurring fish, aquatic life, or seaweed; and
+- (d) does not include an activity specified in paragraph (a) or (b) if the activity is carried out solely for the purpose of monitoring the environment
 
 **aquatic life** has the same meaning as in [section 2(1)](../1996/88-fisheries-act-1996.md#DLM394199) of the Fisheries Act 1996
 
@@ -390,6 +386,10 @@ but does not include any production land
 
 **Minister** means the Minister for the Environment
 
+**Minister of Aquaculture** means the Minister who, under the authority of any warrant or under the authority of the Prime Minister, has overall responsibility for aquaculture
+
+**Minister of Fisheries** has the same meaning as Minister in the [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191)
+
 **mouth**, for the purpose of defining the landward boundary of the coastal marine area, means the mouth of the river either—
 
 - (a) as agreed and set between the Minister of Conservation, the regional council, and the appropriate territorial authority in the period between consultation on, and notification of, the proposed regional coastal plan; or
@@ -653,7 +653,10 @@ and **production** has a corresponding meaning
 - Section 2(1) **amendment**: repealed, on 1 October 2009, by [section 4(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 2(1) **applicant**: substituted, on 1 October 2009, by [section 4(4)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 2(1) **aquaculture activities**: substituted, on 1 January 2005, by [section 4(2)](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323789) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
-- Section 2(1) **aquaculture management area**: substituted, on 28 September 2008, by [section 4](../2008/95-resource-management-amendment-act-2008.md#DLM1629416) of the Resource Management Amendment Act 2008 (2008 No 95).
+- Section 2(1) **aquaculture activities** paragraph (a): amended, on 1 October 2011, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/70-fisheries-rock-lobster-total-allowable-commercial-catches-amendment-notice-2011.md) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 2(1) **aquaculture activities** paragraph (c): amended, on 1 October 2011, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/70-fisheries-rock-lobster-total-allowable-commercial-catches-amendment-notice-2011.md) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 2(1) **aquaculture activities** paragraph (d): added, on 1 October 2011, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/70-fisheries-rock-lobster-total-allowable-commercial-catches-amendment-notice-2011.md) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 2(1) **aquaculture management area**: repealed, on 1 October 2011, by [section 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/70-fisheries-rock-lobster-total-allowable-commercial-catches-amendment-notice-2011.md) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 - Section 2(1) **aquatic life**: inserted, on 1 January 2005, by [section 4(3)](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323789) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
 - Section 2(1) **bed**: substituted, on 7 July 1993, by [section 2(3)](../1993/65-resource-management-amendment-act-1993.md#DLM302699) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 2(1) **benefits and costs**: inserted, on 7 July 1993, by [section 2(3)](../1993/65-resource-management-amendment-act-1993.md#DLM302699) of the Resource Management Amendment Act 1993 (1993 No 65).
@@ -724,6 +727,8 @@ and **production** has a corresponding meaning
 - Section 2(1) **master**: inserted, on 1 February 1995, by [section 2(2)](../1994/105-resource-management-amendment-act-1994.md#DLM341401) of the Resource Management Amendment Act 1994 (1994 No 105).
 - Section 2(1) **mineral**: substituted, on 7 July 1993, by [section 2(13)](../1993/65-resource-management-amendment-act-1993.md#DLM302699) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 2(1) **mining**: inserted, on 26 November 1997, by [section 4(2)](../1997/91-crown-minerals-amendment-act-no-2-1997.md#DLM417074) of the Crown Minerals Amendment Act (No 2) 1997 (1997 No 91).
+- Section 2(1) **Minister of Aquaculture**: inserted, on 1 October 2011, by [section 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/70-fisheries-rock-lobster-total-allowable-commercial-catches-amendment-notice-2011.md) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 2(1) **Minister of Fisheries**: inserted, on 1 October 2011, by [section 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/70-fisheries-rock-lobster-total-allowable-commercial-catches-amendment-notice-2011.md) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 - Section 2(1) **mouth**: amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 2(1) **national environmental standard**: inserted, on 10 August 2005, by [section 4(1)](../2005/87-resource-management-amendment-act-2005.md#DLM359908) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 2(1) **non-complying activity**: substituted, on 1 August 2003, by [section 3(8)](../2003/23-resource-management-amendment-act-2003.md#DLM195904) of the Resource Management Amendment Act 2003 (2003 No 23).
@@ -1286,41 +1291,25 @@ in a manner that contravenes a national environmental standard, a rule in a regi
 
 #### 12A Restrictions on aquaculture activities in coastal marine area and on other activities in aquaculture management areas
 
-(1) No person may occupy a coastal marine area for the purpose of an aquaculture activity—
-
-- (a) except in an aquaculture management area provided for in a regional coastal plan; or
-- (b) if that part of the coastal marine area is in the common marine and coastal area, unless expressly authorised by a coastal permit.
-
-(1A) No person may apply for a coastal permit to occupy a coastal marine area for the purpose of an aquaculture activity except in an aquaculture management area in a regional coastal plan.
-
-(2) In an aquaculture management area, any other activity requiring occupation may be undertaken only as—
-
-- (a) a restricted discretionary activity; or
-- (b) a discretionary activity; or
-- (c) a non-complying activity.
-
-(3) *\[Repealed\]*
-
 <details><summary>Amendment history</summary>
 
-- Section 12A: inserted, on 1 January 2005, by [section 6](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323917) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
-- Section 12A(1): substituted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
-- Section 12A(1A): inserted, on 28 September 2008, by [section 5(1)](../2008/95-resource-management-amendment-act-2008.md#DLM1629420) of the Resource Management Amendment Act 2008 (2008 No 95).
-- Section 12A(3): repealed, on 28 September 2008, by [section 5(2)](../2008/95-resource-management-amendment-act-2008.md#DLM1629420) of the Resource Management Amendment Act 2008 (2008 No 95).
+- Section 12A: repealed, on 1 October 2011, by [section 5](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959726) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM231967"></a>
 
 #### 12B Continuation of coastal permit for aquaculture activities if aquaculture management area ceases to exist
 
-To avoid doubt, a coastal permit for aquaculture activities does not expire because the area or part of the area that the permit relates to subsequently ceases to be in an aquaculture management area.
-
 <details><summary>Amendment history</summary>
 
-- Section 12B: inserted, on 1 January 2005, by [section 6](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323917) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
+- Section 12B: repealed, on 1 October 2011, by [section 6](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959727) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 ### River and lake beds
 
@@ -1891,15 +1880,18 @@ The Minister of Conservation shall have the following functions under this Act:
 - (a) the preparation and recommendation of New Zealand coastal policy statements under [section 57](#DLM233379):
 - (b) the approval of regional coastal plans in accordance with [Schedule 1](#DLM240686):
 - (c) *\[Repealed\]*
-- (d) the monitoring of the effect and implementation of New Zealand coastal policy statements and coastal permits for restricted coastal activities.
+- (d) the monitoring of the effect and implementation of New Zealand coastal policy statements and coastal permits for restricted coastal activities:
 - (e) *\[Repealed\]*
+- (f) any other functions specified in this Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 28(c): repealed, on 1 October 2009, by [section 25(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218509) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 28(d): substituted, on 7 July 1993, by [section 19(1)](../1993/65-resource-management-amendment-act-1993.md#DLM303322) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 28(d): amended, on 1 October 2009, by [section 25(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218509) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+-
 - Section 28(e): repealed, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 28(f): added, on 1 October 2011, by [section 7](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959728) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
@@ -1926,6 +1918,22 @@ The Minister of Conservation shall have the following functions under this Act:
 
 - Section 28A: substituted, on 1 October 2009, by [section 26](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285926) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 28A(1)(c): amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+
+</details>
+
+<a id="DLM4119010"></a>
+
+#### 28B Functions of Minister of Aquaculture
+
+The Minister of Aquaculture has the following functions under this Act:
+
+- (a) suspending the receipt of applications for coastal permits authorising aquaculture activities to be undertaken in the coastal marine area under [section 165ZD](#DLM236088):
+- (b) making a direction to process and hear together applications for coastal permits authorising aquaculture activities to be undertaken in the coastal marine area under [section 165ZFA](#DLM4119120):
+- (c) recommending the making of regulations under s[ections 360A to 360C](#DLM4119186) that amend regional coastal plans in relation to aquaculture activities in the coastal marine area.
+
+<details><summary>Amendment history</summary>
+
+- Section 28B: inserted, on 1 October 2011, by [section 8](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959729) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
@@ -2063,12 +2071,9 @@ The Minister may not give a direction under [section 103](../2004/115-crown-enti
 - (gb) the strategic integration of infrastructure with land use through objectives, policies, and methods:
 - (h) any other functions specified in this Act.
 
-(2) A regional council and the Minister of Conservation may perform the functions specified in subsection (1)(d) to control the harvesting or enhancement of aquatic organisms to avoid, remedy, or mitigate—
+(2) A regional council and the Minister of Conservation must not perform the functions specified in subsection (1)(d)(i), (ii), and (vii) to control the taking, allocation or enhancement of fisheries resources for the purpose of managing fishing or fisheries resources controlled under the [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191).
 
-- (a) the effects on fishing and fisheries resources of occupying a coastal marine area for the purpose of aquaculture activities:
-- (b) the effects on fishing and fisheries resources of aquaculture activities.
-
-(3) However, a regional council and the Minister of Conservation must not perform the functions specified in subsection (1)(d)(i), (ii), or (vii) to control the harvesting or enhancement of aquatic organisms for the purpose of conserving, using, enhancing, or developing any fisheries resources controlled under the [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191).
+(3) However, a regional council and the Minister of Conservation may perform the functions specified in subsection (1)(d) to control aquaculture activities for the purpose of avoiding, remedying, or mitigating the effects of aquaculture activities on fishing and fisheries resources.
 
 (4) A rule to allocate a natural resource established by a regional council in a plan under subsection (1)(fa) or (fb) may allocate the resource in any way, subject to the following:
 
@@ -2092,8 +2097,8 @@ The Minister may not give a direction under [section 103](../2004/115-crown-enti
 - Section 30(1)(fb): inserted, on 10 August 2005, by [section 11(2)](../2005/87-resource-management-amendment-act-2005.md#DLM359935) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 30(1)(ga): inserted, on 1 August 2003, by [section 9(2)](../2003/23-resource-management-amendment-act-2003.md#DLM195940) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 30(1)(gb): inserted, on 10 August 2005, by [section 11(3)](../2005/87-resource-management-amendment-act-2005.md#DLM359935) of the Resource Management Amendment Act 2005 (2005 No 87).
-- Section 30(2): substituted, on 1 January 2005, by [section 7](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323920) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
-- Section 30(3): added, on 1 January 2005, by [section 7](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323920) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
+- Section 30(2): substituted, on 1 October 2011, by [section 9](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959731) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 30(3): substituted, on 1 October 2011, by [section 9](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959731) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 - Section 30(4): added, on 10 August 2005, by [section 11(4)](../2005/87-resource-management-amendment-act-2005.md#DLM359935) of the Resource Management Amendment Act 2005 (2005 No 87).
 
 </details>
@@ -2157,6 +2162,7 @@ The Minister may not give a direction under [section 103](../2004/115-crown-enti
 
 - (a) the Minister, for a national environmental standard or a national policy statement; or
 - (b) the Minister of Conservation, for the New Zealand coastal policy statement; or
+- (ba) the Minister of Aquaculture, for regulations made under [section 360A](#DLM4119186); or
 - (c) the local authority, for a policy statement or a plan (except for plan changes that have been requested and the request accepted under [clause 25(2)(b)](#DLM241526) of Schedule 1); or
 - (d) the person who made the request, for plan changes that have been requested and the request accepted under [clause 25(2)(b)](#DLM241526) of Schedule 1.
 
@@ -2185,6 +2191,7 @@ The Minister may not give a direction under [section 103](../2004/115-crown-enti
 
 - Section 32: substituted, on 1 August 2003, by [section 11](../2003/23-resource-management-amendment-act-2003.md#DLM195942) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 32(1)(a): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 32(1)(ba): inserted, on 1 October 2011, by [section 10](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959732) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 - Section 32(1)(c): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 32(1)(d): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 32(3A): inserted, on 10 August 2005, by [section 13(2)](../2005/87-resource-management-amendment-act-2005.md#DLM359937) of the Resource Management Amendment Act 2005 (2005 No 87).
@@ -2216,7 +2223,7 @@ The Minister may not give a direction under [section 103](../2004/115-crown-enti
 
 - (a) a local authority; and
 - (b) an iwi authority; and
-- (c) *\[Blank\]*
+- (c) *\[Repealed\]*
 - (d) a government department; and
 - (e) a statutory authority; and
 - (f) a joint committee set up for the purposes of section 80; and
@@ -2247,7 +2254,7 @@ The Minister may not give a direction under [section 103](../2004/115-crown-enti
 
 - Section 33(1): substituted, on 1 August 2003, by [section 12(1)](../2003/23-resource-management-amendment-act-2003.md#DLM195945) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 33(2): substituted, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
-- Section 33(2)(c): amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 33(2)(c): repealed, on 1 October 2011, by [section 11](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959733) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 - Section 33(3): repealed, on 1 August 2003, by [section 12(2)](../2003/23-resource-management-amendment-act-2003.md#DLM195945) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 33(4)(a): substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 33(5): repealed, on 1 August 2003, by [section 12(2)](../2003/23-resource-management-amendment-act-2003.md#DLM195945) of the Resource Management Amendment Act 2003 (2003 No 23).
@@ -2527,9 +2534,14 @@ and the local authority may fix different charges for different costs it incurs 
 
 #### 36AA Local authority policy on discounting administrative charges
 
-(1) A local authority may provide a discount on an administrative charge imposed under [section 36](#DLM233023) in accordance with regulations made under [section 360(1)(hj)](#DLM239372).
+(1) A local authority must provide a discount on an administrative charge imposed under section 36 as follows:
+
+- (a) a local authority that has not adopted a policy under subsection (3) must provide a discount if regulations under [section 360(1)(hj)](#DLM239372) require the local authority to provide a discount:
+- (b) a local authority that has adopted a policy under subsection (3) must provide a discount under whichever of the policy and regulations under [section 360(1)(hj)](#DLM239372) is more generous in the circumstances of the particular case.
 
 (2) The Minister must recommend to the Governor-General within 9 months of the commencement of [section 32](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218514) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 that regulations be made under [section 360(1)(hj)](#DLM239372) and the Minister must, before making the recommendation, consult with local authorities about the proposed regulations.
+
+(2A) The Minister must ensure that regulations made under [section 360(1)(hj)](#DLM239372) remain in force, but this subsection does not prevent regulations made under section 360(1)(hj) (including the regulations made in compliance with subsection (2)) from being amended or from being revoked and replaced by another set of regulations made under section 360(1)(hj).
 
 (3) A local authority may adopt, in accordance with the special consultative procedure set out in [section 83](../2002/84-local-government-act-2002.md#DLM172328) of the Local Government Act 2002, a policy in respect of discounting administrative charges imposed under [section 36](#DLM233023) of this Act in the circumstances where—
 
@@ -2541,11 +2553,14 @@ and the local authority may fix different charges for different costs it incurs 
 - (a) the discount, or the method for determining the discount, that would be given for any application fees or charges paid or owing; and
 - (b) the procedure an applicant must follow to obtain the discount.
 
-(5) If a discount in a policy adopted under subsection (3) is more generous than that provided for in the regulations the local authority may comply with the policy instead of the regulations.
+(5) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 36AA: inserted, on 1 October 2009, by [section 32](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218514) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 36AA(1): substituted, on 1 October 2011, by [section 12(1)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959734) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 36AA(2A): inserted, on 1 October 2011, by [section 12(2)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959734) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 36AA(5): repealed, on 1 October 2011, by [section 12(3)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959734) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
@@ -2660,6 +2675,8 @@ Any party to a joint management agreement may terminate that agreement by giving
 - (a) extend a time period specified in this Act or in regulations, whether or not the time period has expired; or
 - (b) waive a failure to comply with a requirement under this Act, regulations, or a plan for the time or method of service of documents.
 
+(1A) However, a consent authority must not, under subsection (1), waive or extend a time period for the purpose of providing more time for a pre-request aquaculture agreement to be negotiated under [section 186ZM](../1996/88-fisheries-act-1996.md#DLM4075831) of the Fisheries Act 1996.
+
 (2) If a person is required to provide information under this Act, regulations, or a plan and the information is inaccurate or omitted, or a procedural requirement is omitted, the consent authority or local authority may—
 
 - (a) waive compliance with the requirement; or
@@ -2668,6 +2685,7 @@ Any party to a joint management agreement may terminate that agreement by giving
 <details><summary>Amendment history</summary>
 
 - Section 37: substituted, on 1 August 2003, by [section 17](../2003/23-resource-management-amendment-act-2003.md#DLM195951) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 37(1A): inserted, on 1 October 2011, by [section 13](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959735) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
@@ -4108,19 +4126,19 @@ The purpose of a regional policy statement is to achieve the purpose of the Act 
 
 #### 64 Preparation and change of regional coastal plans
 
-(1) There shall at all times be, for all the coastal marine area of a region, 1 or more regional coastal plans prepared in the manner set out in [Schedule 1](#DLM240686) and [Schedule 1A](#DLM241574).
+(1) There shall at all times be, for all the coastal marine area of a region, 1 or more regional coastal plans prepared in the manner set out in [Schedule 1](#DLM240686).
 
 (2) A regional coastal plan may form part of a regional plan where it is considered appropriate in order to promote the integrated management of a coastal marine area and any related part of the coastal environment.
 
 (3) Where a regional coastal plan forms part of a regional plan, the Minister of Conservation shall approve only that part which relates to the coastal marine area.
 
-(4) A regional coastal plan may be changed in the manner set out in [Schedule 1](#DLM240686) and [Schedule 1A](#DLM241574).
+(4) A regional coastal plan may be changed in the manner set out in [Schedule 1](#DLM240686).
 
 <details><summary>Amendment history</summary>
 
 - Section 64(1): substituted, on 7 July 1993, by [section 35](../1993/65-resource-management-amendment-act-1993.md#DLM303345) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 64(1): amended, on 1 January 2005, by [section 9(1)](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323922) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
-- Section 64(4): amended, on 1 January 2005, by [section 9(2)](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323922) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
+- Section 64(1): amended, on 1 October 2011, by [section 15](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959738) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 64(4): amended, on 1 October 2011, by [section 15](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959738) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
@@ -4293,7 +4311,7 @@ whether or not a coastal occupation charging regime applying to persons who occu
 
 - (a) a water conservation order; or
 - (b) any other regional plan for the region; or
-- (c) a determination or reservation of the chief executive of the Ministry of Fisheries made under [section 186E](../1996/88-fisheries-act-1996.md#DLM397995) of the Fisheries Act 1996.
+- (c) *\[Repealed\]*
 
 (5) A regional plan must record how a regional council has allocated a natural resource under [section 30(1)(fa) or (fb) and (4)](#DLM232560), if the council has done so.
 
@@ -4302,6 +4320,7 @@ whether or not a coastal occupation charging regime applying to persons who occu
 <details><summary>Amendment history</summary>
 
 - Section 67: substituted, on 10 August 2005, by [section 41](../2005/87-resource-management-amendment-act-2005.md#DLM359991) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 67(4)(c): repealed, on 1 October 2011, by [section 16](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959739) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
@@ -4386,17 +4405,22 @@ include rules in a regional plan.
 
 </details>
 
-<a id="DLM233649"></a>
+<a id="DLM4119023"></a>
 
-#### 68A Aquaculture activities
+#### 68A Regional coastal plan not to authorise aquaculture activities in coastal marine area as permitted activities
+
+(1) Despite [section 68](#DLM233635), after the commencement of [section 17](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959740) of the Resource Management Amendment Act (No 2) 2011 no rule may be included in a regional coastal plan which authorises as a permitted activity any aquaculture activity in the coastal marine area.
+
+(2) If, immediately before the commencement of [section 17](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959740) of the Resource Management Amendment Act (No 2) 2011, a regional coastal plan contains a rule that authorises as a permitted activity any part of an aquaculture activity in the coastal marine area—
+
+- (a) any person may act, or continue to act, in accordance with the rule until any alteration of the rule has legal effect; but
+- (b) a regional council must, as soon as is reasonably practicable and not later than 2 years after the commencement of [section 17](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959740) of the Resource Management Amendment Act (No 2) 2011, initiate a review of the rule under [section 79](#DLM233814) and propose to alter any provisions necessary to ensure compliance with subsection (1), in the manner set out in [Part 1](#DLM240690) of Schedule 1 and this Part.
 
 <details><summary>Amendment history</summary>
 
-- Section 68A: repealed, on 1 January 2005, by [section 11(1)](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323924) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
+- Section 68A: substituted, on 1 October 2011, by [section 17](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959740) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
-
-*\[Repealed\]*
 
 <a id="DLM233653"></a>
 
@@ -5153,7 +5177,7 @@ A plan or proposed plan must not include a rule that describes an activity as a 
 - (b) protects areas of significant indigenous vegetation; or
 - (c) protects areas of significant habitats of indigenous fauna; or
 - (d) protects historic heritage; or
-- (e) provides for or relates to an aquaculture management area.
+- (e) provides for or relates to aquaculture activities.
 
 (4) For the purposes of subsection (2)(c), a decision is **rescinded** if—
 
@@ -5162,11 +5186,13 @@ A plan or proposed plan must not include a rule that describes an activity as a 
 
 (5) For the purposes of subsection (3), **immediate legal effect** means legal effect on and from the date on which the proposed plan containing the rule is publicly notified under [clause 5](#DLM241213) of Schedule 1.
 
-(6) A rule in a change to a plan proposed by a person under [Part 2](#DLM241513) of Schedule 1 that provides for or relates to an aquaculture management area and that has been accepted by the local authority under [clause 25(2)(b)](#DLM241526) of Schedule 1 has legal effect on and from the date the change is publicly notified under [clause 26(b)](#DLM241530) of that schedule.
+(6) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 86B: inserted, on 1 October 2009, by [section 68](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218596) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 86B(3)(e): substituted, on 1 October 2011, by [section 18(1)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959742) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 86B(6): repealed, on 1 October 2011, by [section 18(2)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959742) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
@@ -5328,15 +5354,19 @@ In this Act, the term **resource consent** means any of the following:
 - (a) decline the consent; or
 - (b) grant the consent, with or without conditions, but only if the consent authority is satisfied that the requirements of [section 104D](#DLM234370) are met and the activity must comply with the requirements, conditions, and permissions, if any, specified in the Act, regulations, plan, or proposed plan.
 
-(6) If an activity is described in this Act, regulations (including a national environmental standard), a plan, or a proposed plan as a prohibited activity,—
+(6) If an activity is described in this Act, regulations (including a national environmental standard), or a plan as a prohibited activity,—
 
 - (a) no application for a resource consent may be made for the activity; and
 - (b) the consent authority must not grant a consent for it.
+
+(7) However, subsection (6) does not apply to a concurrent application lodged under [subpart 4](#DLM4119149) of Part 7A.
 
 <details><summary>Amendment history</summary>
 
 - Section 87A: inserted, on 1 October 2009, by [section 69](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218601) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 87A(2)(a): substituted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 87A(6): amended, on 1 October 2011, by [section 19(1)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959743) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 87A(7): added, on 1 October 2011, by [section 19(2)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959743) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
@@ -5498,9 +5528,12 @@ In this Act, the term **resource consent** means any of the following:
 - (a) it were a consent authority and the application were an application for resource consent for a discretionary activity; and
 - (b) every reference to a resource consent and to the effects of the activity were, respectively, a reference to the change or cancellation of a condition and the effects of the change or cancellation.
 
+(8) However, in the case of an application for a coastal permit for aquaculture activities, for the purposes of [section 107F(3)(b) or (c)](#DLM4119037), the consent authority must obtain from the Environment Court any additional information, reports, or submissions not previously forwarded or sent under that section and forward or send the information, report, and submissions to the chief executive of the Ministry of Fisheries.
+
 <details><summary>Amendment history</summary>
 
 - Section 87G: inserted, on 1 October 2009, by [section 69](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218601) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 87G(8): added, on 1 October 2011, by [section 20](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3958902) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
@@ -5549,6 +5582,8 @@ The consent authority that would have determined the application had the Environ
 - (a) be made in the prescribed form and manner; and
 - (b) include, in accordance with [Schedule 4](#DLM242008), an assessment of environmental effects in such detail as corresponds with the scale and significance of the effects that the activity may have on the environment.
 
+(2A) An application for a coastal permit to undertake an aquaculture activity must include a copy for the Ministry of Fisheries.
+
 (3) If an application does not include an adequate assessment of environmental effects or the information required by regulations, a consent authority may, within 5 working days after the application was first lodged, determine that the application is incomplete and return the application, with written reasons for the determination, to the applicant.
 
 (4) If, after an application has been returned as incomplete, that application is lodged again with the consent authority, that application is to be treated as a new application.
@@ -5559,6 +5594,7 @@ The consent authority that would have determined the application had the Environ
 
 - Section 88: substituted, on 1 August 2003, by [section 37](../2003/23-resource-management-amendment-act-2003.md#DLM196300) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 88(1): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 88(2A): inserted, on 1 October 2011, by [section 21](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959744) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 - Section 88(3): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 88(4): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 88(5): amended, on 10 August 2005, by [section 50](../2005/87-resource-management-amendment-act-2005.md#DLM360103) of the Resource Management Amendment Act 2005 (2005 No 87).
@@ -5776,6 +5812,29 @@ The consent authority that would have determined the application had the Environ
 <details><summary>Amendment history</summary>
 
 - Section 88E: inserted, on 1 October 2009, by [section 71](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218614) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+
+</details>
+
+<a id="DLM4119031"></a>
+
+#### 88F Excluded time relating to pre-request aquaculture agreements
+
+(1) Subsection (2) applies when—
+
+- (a) an application has been made for a coastal permit to undertake aquaculture activities in the coastal marine area; and
+- (b) the applicant requests the consent authority to defer determining the application so that the applicant can negotiate a pre-request aquaculture agreement under [section 186ZM](../1996/88-fisheries-act-1996.md#DLM4075831) of the Fisheries Act 1996; and
+- (c) it is the first request made by the applicant for that purpose.
+
+(2) The period that must be excluded from every applicable provision listed in [section 88B(2)](#DLM233869) is the period—
+
+- (a) starting with the date on which the request is made; and
+- (b) ending with the earlier of the following:
+  - (i) the 80th working day after the date on which the request is made:
+  - (ii) the date on which the applicant notifies the consent authority that the applicant wishes the consent authority to continue determining the application that the request related to.
+
+<details><summary>Amendment history</summary>
+
+- Section 88F: inserted, on 1 October 2011, by [section 22](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959745) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
@@ -6536,7 +6595,7 @@ and any consent shall be issued by the relevant consent authority accordingly.
 
 (2) When forming an opinion for the purposes of subsection (1)(a), a consent authority may disregard an adverse effect of the activity on the environment if a national environmental standard or the plan permits an activity with that effect.
 
-(2A) When considering an application affected by [section 124](#DLM235206), the consent authority must have regard to the value of the investment of the existing consent holder.
+(2A) When considering an application affected by [section 124](#DLM235206) or [165ZH(1)(c)](#DLM236097), the consent authority must have regard to the value of the investment of the existing consent holder.
 
 (2B) When considering a resource consent application for an activity in an area within the scope of a planning document, a consent authority must have regard to any resource management matters set out in that planning document.
 
@@ -6549,7 +6608,7 @@ and any consent shall be issued by the relevant consent authority accordingly.
   - (ii) any effect on a person who has given written approval to the application:
 - (b) *\[Repealed\]*
 - (c) grant a resource consent contrary to—
-  - (i) [section 107](#DLM234392), [107A](#DLM234801), [107E](#DLM1649220), or [217](#DLM236782):
+  - (i) [section 107](#DLM234392), [107A](#DLM234801), or [217](#DLM236782):
   - (ii) an Order in Council in force under [section 152](#DLM235468):
   - (iii) any regulations:
   - (iv) wāhi tapu conditions included in a customary marine title order or agreement:
@@ -6570,6 +6629,7 @@ and any consent shall be issued by the relevant consent authority accordingly.
 - Section 104(1)(b): substituted, on 1 October 2009, by [section 83(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218654) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 104(2): amended, on 1 October 2009, by [section 83(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218654) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 104(2A): inserted, on 10 August 2005, by [section 59](../2005/87-resource-management-amendment-act-2005.md#DLM360118) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 104(2A): amended, on 1 October 2011, by [section 23(1)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959747) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 - Section 104(2B): inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the  Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 104(2C): inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the  Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 104(3): amended, on 1 October 2009, by [section 83(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218654) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
@@ -6577,6 +6637,7 @@ and any consent shall be issued by the relevant consent authority accordingly.
 - Section 104(3)(b): repealed, on 1 October 2009, by [section 83(4)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218654) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 104(3)(c): substituted, on 17 January 2005, by [section 24](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320771) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
 - Section 104(3)(c)(i): substituted, on 28 September 2008, by [section 6](../2008/95-resource-management-amendment-act-2008.md#DLM1629421) of the Resource Management Amendment Act 2008 (2008 No 95).
+- Section 104(3)(c)(i): amended, on 1 October 2011, by [section 23(2)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959747) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 - Section 104(3)(c)(iv): substituted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 104(3)(c)(v): added, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 104(3)(d): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
@@ -6838,7 +6899,7 @@ and that it is consistent with the purpose of this Act to do so.
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 28 September 2008, by [section 7](../2008/95-resource-management-amendment-act-2008.md#DLM1629422) of the Resource Management Amendment Act 2008 (2008 No 95).
+- Heading: repealed, on 1 October 2011, by [section 24](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959748) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
@@ -6846,13 +6907,39 @@ and that it is consistent with the purpose of this Act to do so.
 
 #### 107E Decision on application to undertake non-aquaculture activity in aquaculture management area
 
-(1) This section applies when a person applies for a coastal permit to undertake an activity in an aquaculture management area and the activity is not an aquaculture activity.
+<details><summary>Amendment history</summary>
 
-(2) The consent authority may grant the permit only to the extent to which the activity is compatible with the aquaculture activities that may be undertaken in the aquaculture management area.
+- Section 107E: repealed, on 1 October 2011, by [section 25](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959749) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM4119037"></a>
+
+#### 107F Applications to undertake aquaculture activities
+
+(1) This section applies to an application for a coastal permit authorising aquaculture activities to be undertaken in the coastal marine area, other than an application referred to in subsection (2), including an application under [subpart 4](#DLM4119149) of Part 7A.
+
+(2) This section does not apply to an application that relates to—
+
+- (a) an area—
+  - (i) that is or was subject to a lease, licence, marine farming permit, or spat catching permit that was deemed under [section 10](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM324760), [20](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM324773), or [21](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM324774) of the Aquaculture Reform (Repeals and Transitional Provisions) Act 2004 to be a coastal permit granted under this Act; and
+  - (ii) where, since the date on which the lease, licence, marine farming permit, or spat catching permit was deemed to be a coastal permit, aquaculture activities have been continuously authorised under that permit or another permit granted under this Act; or
+- (b) an area that is or was subject to the coastal permit referred to in section 20A of the Aquaculture Reform (Repeals and Transitional Provisions) Act 2004 and where, since the date the coastal permit was deemed to be granted, aquaculture activities have been continuously authorised under that permit or another permit granted under this Act; or
+- (c) an area in a gazetted aquaculture area within the meaning of [section 35](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM324791) of the Aquaculture Reform (Repeals and Transitional Provisions) Act 2004.
+
+(3) The consent authority must take the following actions:
+
+- (a) unless the application is returned under [section 88(3)](#DLM233829), forward a copy of the application as soon as is reasonably practicable to the chief executive of the Ministry of Fisheries:
+- (b) if information or a report is obtained in relation to the application under [section 41C](#DLM233086), [42A](#DLM233096), [92](#DLM233884), or [149](#DLM235417), forward that information or report as soon as is reasonably practicable to the chief executive:
+- (c) if the application is notified, as soon as is reasonably practicable after the closing date for submissions, send to the chief executive a copy of the submissions received.
+
+(4) For the purposes of subsection (3)(c), in the case of a concurrent application made under [subpart 4](#DLM4119149) of Part 7A that is lodged with the EPA, the copy of submissions required to be sent by the EPA to the chief executive is a copy of only those submissions that relate to the concurrent application and not those that relate to its plan change request.
 
 <details><summary>Amendment history</summary>
 
-- Section 107E: inserted, on 28 September 2008, by [section 7](../2008/95-resource-management-amendment-act-2008.md#DLM1629422) of the Resource Management Amendment Act 2008 (2008 No 95).
+- Section 107F: inserted, on 1 October 2011, by [section 26](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959750) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
@@ -7123,9 +7210,35 @@ there shall be implied a condition that the holder shall at all times throughout
 - (b) include with the notice a statement of the places where a copy of the decision is available; and
 - (c) send or provide, on request, a copy of the decision within 3 working days after the request is received.
 
+(4) If the decision is to grant an application that [section 107F](#DLM4119037) applies to, the consent authority must—
+
+- (a) send a copy of the decision, and any notice served under subsection (2), to the chief executive of the Ministry of Fisheries:
+- (b) advise the applicant that—
+  - (i) the decision is still subject to an aquaculture decision by the chief executive of the Ministry of Fisheries under the [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191) (which will be made following the determination of all appeals against the decision, if any); and
+  - (ii) the consent may commence only in accordance with [section 116A](#DLM4119044):
+- (c) if there is no appeal relating to the decision, or following completion of any such appeal,—
+  - (i) send a copy of the final decision to the chief executive of the Ministry of Fisheries; and
+  - (ii) request an aquaculture decision from the chief executive under the [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191).
+
+(5) If a consent authority forwards, at the same time, 2 or more decisions to the chief executive of the Ministry of Fisheries under subsection (4)(c), the consent authority must indicate to the chief executive the order in which the applications to which the decisions relate were received.
+
+(6) Subsection (4) does not apply if the decision relates to an application for a change or cancellation of the conditions of a consent under [section 127](#DLM235220), a review of the conditions of a consent initiated under [section 132](#DLM235254), or an application referred to in [section 165ZH](#DLM236097), if—
+
+- (a) that consent had conditions specified under [section 186H(3)](../1996/88-fisheries-act-1996.md#DLM398301) of the Fisheries Act 1996; and
+- (b) the conditions are contained in the consent the decision relates to, and continue to be specified as not being able to be changed or cancelled until the chief executive of the Ministry of Fisheries makes a further aquaculture decision.
+
+(7) For the purpose of subsection (4), in the case of a concurrent application made under [subpart 4](#DLM4119149) of Part 7A that is lodged with the EPA, the functions in—
+
+- (a) paragraphs (a) and (b) of that subsection are to be performed by the EPA; and
+- (b) paragraph (c) of that subsection are to be performed by the consent authority.
+
 <details><summary>Amendment history</summary>
 
 - Section 114: substituted, on 1 August 2003, by [section 48](../2003/23-resource-management-amendment-act-2003.md#DLM196329) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 114(4): added, on 1 October 2011, by [section 27](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959752) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 114(5): added, on 1 October 2011, by [section 27](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959752) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 114(6): added, on 1 October 2011, by [section 27](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959752) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 114(7): added, on 1 October 2011, by [section 27](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959752) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
@@ -7153,7 +7266,7 @@ there shall be implied a condition that the holder shall at all times throughout
 
 #### 116 When a resource consent commences
 
-(1) Except as provided in subsections (1A), (2), (4), and (5), every resource consent that has been granted commences—
+(1) Except as provided in subsections (1A), (2), (4), and (5), or [section 116A](#DLM4119044), every resource consent that has been granted commences—
 
 - (a) when the time for lodging appeals against the grant of the consent expires and no appeals have been lodged; or
 - (b) when the Environment Court determines the appeals or all appellants withdraw their appeals—
@@ -7186,6 +7299,7 @@ commences on the date on which the decision on the application is notified under
 
 <details><summary>Amendment history</summary>
 
+- Section 116(1): amended, on 1 October 2011, by [section 28](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959753) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 - Section 116(1): amended, on 1 October 2009, by [section 88(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285966) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 116(1): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 116(1): amended, on 7 July 1993, by [section 64(1)(a)](../1993/65-resource-management-amendment-act-1993.md#DLM303384) of the Resource Management Amendment Act 1993 (1993 No 65).
@@ -7201,6 +7315,57 @@ commences on the date on which the decision on the application is notified under
 - Section 116(4): added, on 1 October 2009, by [section 88(4)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285966) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 116(5): added, on 1 October 2009, by [section 88(4)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285966) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 116(6): added, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+
+</details>
+
+<a id="DLM4119044"></a>
+
+#### 116A When coastal permit for aquaculture activities may commence
+
+(1) A coastal permit to undertake aquaculture activities in the coastal marine area cannot commence other than in accordance with this section.
+
+(2) If the chief executive of the Ministry of Fisheries makes a determination in relation to the permit, and has notified the consent authority of that decision in accordance with [section 186H](../1996/88-fisheries-act-1996.md#DLM398301) of the Fisheries Act 1996, the consent authority must, as soon as is reasonably practicable,—
+
+- (a) amend the permit, if necessary, to note any conditions specified under [section 186H(3)](../1996/88-fisheries-act-1996.md#DLM398301) of the Fisheries Act 1996 that may not be changed or cancelled until the chief executive of the Ministry of Fisheries makes a further aquaculture decision:
+- (b) notify the applicant that the permit commences in respect of the area that is the subject of the determination, on the date of notification under this paragraph, or, if the permit specifies a later commencement date, on that date.
+
+(3) If the chief executive makes a reservation in relation to recreational fishing or customary fishing or commercial fishing in relation to stocks or species not subject to the quota management system and has notified the consent authority of that decision, in accordance with [section 186H](../1996/88-fisheries-act-1996.md#DLM398301) of the Fisheries Act 1996, the consent authority must, as soon as reasonably practicable,—
+
+- (a) amend the permit to remove the areas affected by the reservation:
+- (b) provide the applicant with a copy of the amended permit:
+- (c) cancel the permit to the extent that it applies to the removed areas by written notice served on the applicant.
+
+(4) If the chief executive makes a reservation in relation to commercial fishing in relation to stocks or species subject to the quota management system and has notified the consent authority of that decision, in accordance with [section 186H](../1996/88-fisheries-act-1996.md#DLM398301) of the Fisheries Act 1996, the consent authority must, as soon as is reasonably practicable,—
+
+- (a) amend the permit to show the areas affected by the reservation:
+- (b) provide the applicant with a copy of the amended permit:
+- (c) notify the applicant that the permit will not commence in the area affected by the reservation, unless—
+  - (i) an aquaculture agreement is registered in accordance with [section 186ZH](../1996/88-fisheries-act-1996.md#DLM398360) of the Fisheries Act 1996; or
+  - (ii) a compensation declaration has been registered under [section 186ZHA](../1996/88-fisheries-act-1996.md#DLM4077203) of the Fisheries Act 1996.
+
+(5) If subsection (4) applies and the chief executive has notified the consent authority that an aquaculture agreement or compensation declaration has been registered for those stocks under [section 186ZH](../1996/88-fisheries-act-1996.md#DLM398360) or [186ZHA](../1996/88-fisheries-act-1996.md#DLM4077203) of the Fisheries Act 1996 (as the case may require), the consent authority must, as soon as reasonably practicable,—
+
+- (a) amend the permit so that it no longer shows the areas affected by the reservation:
+- (b) provide the applicant with a copy of the amended permit:
+- (c) notify the applicant that the permit (as amended) commences in respect of the area previously shown subject to the reservation on the date of notification under this paragraph, unless the permit states a later date.
+
+(6) If subsection (5) applies, then for the purposes of [section 125(1)(b)](#DLM235211) the entire permit, as amended, is to be treated as having commenced on the commencement date notified under subsection (5)(c), unless the permit states a later date.
+
+(7) If subsection (4) applies and the chief executive has notified the consent authority under [section 186ZK](../1996/88-fisheries-act-1996.md#DLM398366) of the Fisheries Act 1996 that no aquaculture agreement or compensation declaration has been registered, the consent authority must, as soon is as reasonably practicable,—
+
+- (a) amend the permit to remove the areas affected by the reservation:
+- (b) provide the applicant with a copy of the amended permit:
+- (c) cancel the permit to the extent that it applies to the removed areas by written notice served on the applicant.
+
+(8) If the chief executive makes a reservation to which subsection (3) applies, for the entire permit area, the consent authority must cancel the permit by written notice served on the applicant.
+
+(9) Subsections (3) and (7) apply even if the permit was granted under [section 104A](#DLM234363).
+
+(10) In the case of a concurrent application made under [subpart 4](#DLM4119149) of Part 7A that is lodged with and granted by the EPA, the references in this section to the consent authority are to be read as references to the consent authority that otherwise could have granted the application.
+
+<details><summary>Amendment history</summary>
+
+- Section 116A: inserted, on 1 October 2011, by [section 29](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959754) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
@@ -7376,12 +7541,39 @@ no coastal permit shall be regarded as an authority for the holder to remove san
 
 #### 123 Duration of consent
 
-Except as provided in [section 125](#DLM235211),—
+Except as provided in [section 123A](#DLM4119047) or [125](#DLM235211),—
 
 - (a) the period for which a coastal permit for a reclamation, or a land use consent in respect of a reclamation that would otherwise contravene [section 13](#DLM231970), is granted is unlimited, unless otherwise specified in the consent:
 - (b) subject to paragraph (c), the period for which any other land use consent, or a subdivision consent, is granted is unlimited, unless otherwise specified in the consent:
 - (c) the period for which any other coastal permit, or any other land use consent to do something that would otherwise contravene [section 13](#DLM231970), is granted is such period, not exceeding 35 years, as is specified in the consent and if no such period is specified, is 5 years from the date of commencement of the consent under [section 116](#DLM234865):
 - (d) the period for which any other resource consent is granted is the period (not exceeding 35 years from the date of granting) specified in the consent and, if no such period is specified, is 5 years from the date of commencement of the consent under [section 116](#DLM234865).
+
+<details><summary>Amendment history</summary>
+
+- Section 123: amended, on 1 October 2011, by [section 30](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959758) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+
+</details>
+
+<a id="DLM4119047"></a>
+
+#### 123A Duration of consent for aquaculture activities
+
+(1) A coastal permit authorising aquaculture activities to be undertaken in the coastal marine area must specify the period for which it is granted.
+
+(2) The period specified under subsection (1) must be not less than 20 years from the date of commencement of the consent under section 116A unless—
+
+- (a) the applicant has requested a shorter period; or
+- (b) a shorter period is required to ensure that adverse effects on the environment are adequately managed.
+
+(3) The period specified under subsection (1) must be not more than 35 years from the date of commencement of the consent under [section 116A](#DLM4119044).
+
+(4) This section applies subject to[section 125](#DLM235211).
+
+<details><summary>Amendment history</summary>
+
+- Section 123A: inserted, on 1 October 2011, by [section 31](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959759) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+
+</details>
 
 <a id="DLM235206"></a>
 
@@ -7409,9 +7601,12 @@ Except as provided in [section 125](#DLM235211),—
 - (a) a new consent is granted and all appeals are determined; or
 - (b) a new consent is declined and all appeals are determined.
 
+(4) This section does not apply to an application to which [section 165ZH](#DLM236097) applies.
+
 <details><summary>Amendment history</summary>
 
 - Section 124: substituted, on 10 August 2005, by [section 66](../2005/87-resource-management-amendment-act-2005.md#DLM360125) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 124(4): added, on 1 October 2011, by [section 32](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3958903) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
@@ -7505,7 +7700,12 @@ Except as provided in [section 125](#DLM235211),—
 
 #### 125 Lapsing of consents
 
-(1) A resource consent lapses on the date specified in the consent or, if no date is specified, 5 years after the date of commencement of the consent unless, before the consent lapses,—
+(1) A resource consent lapses on the date specified in the consent or, if no date is specified,—
+
+- (a) 5 years after the date of commencement of the consent, if the consent does not authorise aquaculture activities to be undertaken in the coastal marine area; or
+- (b) 3 years after the date of commencement if the consent does authorise aquaculture activities to be undertaken in the coastal marine area.
+
+(1A) However, a consent does not lapse under subsection (1) if, before the consent lapses,—
 
 - (a) the consent is given effect to; or
 - (b) an application is made to the consent authority to extend the period after which the consent lapses, and the consent authority decides to grant an extension after taking into account—
@@ -7513,7 +7713,7 @@ Except as provided in [section 125](#DLM235211),—
   - (ii) whether the applicant has obtained approval from persons who may be adversely affected by the granting of an extension; and
   - (iii) the effect of the extension on the policies and objectives of any plan or proposed plan.
 
-(1A) [Sections 357A](#DLM239356) and [357C](#DLM239360) to [358](#DLM239364) apply to subsection (1)(b).
+(1B) [Sections 357A](#DLM239356) and [357C to 358](#DLM239360) apply to subsection (1A)(b).
 
 (2) For the purposes of this section, a subdivision consent is given effect to when a survey plan in respect of the subdivision has been submitted to the territorial authority under [section 223](#DLM237213), but shall thereafter lapse if the survey plan is not deposited in accordance with [section 224](#DLM237221).
 
@@ -7522,9 +7722,9 @@ Except as provided in [section 125](#DLM235211),—
 <details><summary>Amendment history</summary>
 
 - Section 125 heading: amended, on 7 July 1993, by [section 71](../1993/65-resource-management-amendment-act-1993.md#DLM303391) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 125(1): substituted, on 1 August 2003, by [section 51](../2003/23-resource-management-amendment-act-2003.md#DLM196334) of the Resource Management Amendment Act 2003 (2003 No 23).
-- Section 125(1A): inserted, on 1 August 2003, by [section 51](../2003/23-resource-management-amendment-act-2003.md#DLM196334) of the Resource Management Amendment Act 2003 (2003 No 23).
-- Section 125(1A): amended, on 10 August 2005, by [section 68](../2005/87-resource-management-amendment-act-2005.md#DLM360131) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 125(1): substituted, on 1 October 2011, by [section 33](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959761) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 125(1A): substituted, on 1 October 2011, by [section 33](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959761) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 125(1B): inserted, on 1 October 2011, by [section 33](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959761) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 - Section 125(2): added, on 7 July 1993, by [section 71](../1993/65-resource-management-amendment-act-1993.md#DLM303391) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 125(3): added, on 19 March 2004, by [section 4](../2004/5-resource-management-aquaculture-moratorium-extension-amendment-act-2004.md#DLM238650) of the Resource Management (Aquaculture Moratorium Extension) Amendment Act 2004 (2004 No 5).
 
@@ -7568,6 +7768,8 @@ Except as provided in [section 125](#DLM235211),—
 - (a) the application were an application for a resource consent for a discretionary activity; and
 - (b) the references to a resource consent and to the activity were references only to the change or cancellation of a condition and the effects of the change or cancellation respectively.
 
+(3A) If the resource consent is a coastal permit authorising aquaculture activities to be undertaken in the coastal marine area, no aquaculture decision is required in respect of the application if the application is for a change or cancellation of a condition of the consent and does not relate to a condition that has been specified under [section 186H(3)](../1996/88-fisheries-act-1996.md#DLM398301) of the Fisheries Act 1996 as a condition that may not be changed or cancelled until the chief executive of the Ministry of Fisheries makes a further aquaculture decision.
+
 (4) For the purposes of determining who is adversely affected by the change or cancellation, the consent authority must consider, in particular, every person who—
 
 - (a) made a submission on the original application; and
@@ -7578,6 +7780,7 @@ Except as provided in [section 125](#DLM235211),—
 - Section 127(1): substituted, on 10 August 2005, by [section 70](../2005/87-resource-management-amendment-act-2005.md#DLM360133) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 127(2): repealed, on 10 August 2005, by [section 70](../2005/87-resource-management-amendment-act-2005.md#DLM360133) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 127(3): substituted, on 1 August 2003, by [section 53(2)](../2003/23-resource-management-amendment-act-2003.md#DLM196337) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 127(3A): inserted, on 1 October 2011, by [section 34](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959762) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 - Section 127(4): substituted, on 1 August 2003, by [section 53(2)](../2003/23-resource-management-amendment-act-2003.md#DLM196337) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 127(4): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
@@ -7601,6 +7804,8 @@ Except as provided in [section 125](#DLM235211),—
 
 (2) A consent authority must, in accordance with [section 129](#DLM235238), serve notice on a consent holder of its intention to review the conditions of a resource consent if required by an order made under [section 339(5)(b)](#DLM239042).
 
+(3) A regional council must notify the chief executive of the Ministry of Fisheries as soon as is reasonably practicable if it intends to review a condition of a coastal permit authorising an aquaculture activity to be undertaken in the coastal marine area and the condition has been specified under [section 186H(1A)](../1996/88-fisheries-act-1996.md#DLM398301) of the Fisheries Act 1996 as a condition that may not be changed or cancelled until the chief executive of the Ministry of Fisheries makes a further aquaculture decision.
+
 <details><summary>Amendment history</summary>
 
 - Section 128(1)(a): amended, on 7 July 1993, by [section 73(1)(a)](../1993/65-resource-management-amendment-act-1993.md#DLM303393) of the Resource Management Amendment Act 1993 (1993 No 65).
@@ -7612,6 +7817,7 @@ Except as provided in [section 125](#DLM235211),—
 - Section 128(1)(ba): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 128(1)(ba): amended, on 10 August 2005, by [section 71(1)](../2005/87-resource-management-amendment-act-2005.md#DLM360134) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 128(2): substituted, on 1 October 2009, by [section 94](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218666) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 128(3): added, on 1 October 2011, by [section 35](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959763) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
@@ -7726,6 +7932,8 @@ that including that condition is the most efficient and effective means of remov
 
 (1) A consent authority may change the conditions of a resource consent (other than any condition as to the duration of the consent) on a review under [section 128](#DLM235230) if, and only if, 1 or more of the circumstances specified in that section applies.
 
+(1A) [Sections 114(4)](#DLM234859) and [116A](#DLM4119044) apply with all necessary modifications if a regional council decides to do a review and as a result of the review intends to change a condition of a coastal permit and it is required by [section 128(3)](#DLM235230) to give notice of the intended review to the chief executive of the Ministry of Fisheries.
+
 (2) [Sections 106 to 116](#DLM234389) (which relate to conditions, decisions, and notification) and [sections 120](#DLM234891) and [121](#DLM234897) (which relate to appeals) apply, with all necessary modifications, to a review under [section 128](#DLM235230) as if—
 
 - (a) the review were an application for a resource consent; and
@@ -7746,6 +7954,7 @@ that including that condition is the most efficient and effective means of remov
 
 - Section 132(1): amended, on 7 July 1993, by [section 76(1)(a)](../1993/65-resource-management-amendment-act-1993.md#DLM303396) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 132(1): amended, on 7 July 1993, by [section 76(1)(b)](../1993/65-resource-management-amendment-act-1993.md#DLM303396) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 132(1A): inserted, on 1 October 2011, by [section 36](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959764) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 - Section 132(2): amended, on 1 October 2009, by [section 98(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218669) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 132(3): substituted, on 1 October 2009, by [section 98(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218669) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 132(4): substituted, on 1 October 2009, by [section 98(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218669) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
@@ -8340,6 +8549,8 @@ The Minister must not call in a matter (by making a direction under [section 142
 - (b) a request for the preparation of a regional plan (other than a regional coastal plan):
 - (c) a request for a change to a plan.
 
+(1A) A person must not lodge with the EPA a plan change request made under [subpart 4](#DLM4119149) of Part 7A unless the person also lodges with it a concurrent application under that subpart.
+
 (2) The holder of a resource consent may lodge an application for a change to or cancellation of the conditions of the resource consent with the EPA.
 
 (3) A requiring authority may lodge a notice of requirement for a designation or to alter a designation with the EPA.
@@ -8365,6 +8576,8 @@ The Minister must not call in a matter (by making a direction under [section 142
 
 (9) If the matter is a request for a change to a plan or the preparation of a regional plan, [clause 22](#DLM241518) of Schedule 1 applies, except that every reference in that clause to a local authority must be read as a reference to the EPA.
 
+(9A) If the matter is a concurrent application lodged with a plan change request made under [subpart 4](#DLM4119149) of Part 7A, [section 107F(3)](#DLM4119037) applies except that the reference to the consent authority in that subsection must be read as a reference to the EPA.
+
 (10) A person who lodges a matter with the EPA under subsections (1) to (4) must serve the local authority with notice of the matter and of its lodging with the EPA under this section.
 
 (11) A matter may not be lodged with the EPA under this section if—
@@ -8375,6 +8588,8 @@ The Minister must not call in a matter (by making a direction under [section 142
 <details><summary>Amendment history</summary>
 
 - Section 145: substituted, on 1 October 2009, by [section 100](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2349300) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 145(1A): inserted, on 1 October 2011, by [section 37(1)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3958904) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 145(9A): inserted, on 1 October 2011, by [section 37(2)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3958904) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
@@ -8399,9 +8614,17 @@ The Minister must not call in a matter (by making a direction under [section 142
 
 (4) The 20-working day time frame specified in subsection (1) applies subject to [section 149(5) and (6)](#DLM235417).
 
+(5) This section applies to plan change requests and concurrent applications made under [subpart 4](#DLM4119149) of Part 7A subject to the following:
+
+- (a) the 20 working days referred to in subsection (1) begins on the later of the following days:
+  - (i) the day on which the EPA determines that, for the purposes of [section 88(3)](#DLM233858), the concurrent application is complete:
+  - (ii) the day on which the EPA receives all the information and reports required under section 149:
+- (b) any recommendation made by the EPA under this section must relate to both the plan change request and its concurrent application.
+
 <details><summary>Amendment history</summary>
 
 - Section 146: substituted, on 1 October 2009, by [section 100](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2349300) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 146(5): added, on 1 October 2011, by [section 38](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3958905) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
@@ -8432,9 +8655,12 @@ The Minister must not call in a matter (by making a direction under [section 142
 
 (6) To avoid doubt, the Minister may make a direction under subsection (1) that differs from the direction recommended by the EPA under [section 146(1)](#DLM235411).
 
+(7) For the purposes of a plan change request made, and a concurrent application lodged, under [subpart 4](#DLM4119149) of Part 7A, a direction given under this section must relate to both.
+
 <details><summary>Amendment history</summary>
 
 - Section 147: substituted, on 1 October 2009, by [section 100](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2349300) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 147(7): added, on 1 October 2011, by [section 39](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3958906) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
@@ -8572,7 +8798,8 @@ As soon as practicable after the Minister makes a direction under [section 142(2
   - (iii) has made a decision to adopt the request, but has not yet notified the proposed plan or change under [clause 5](#DLM241213) of Schedule 1; or
 - (b) the matter is a request for the preparation of a regional plan, or a request for a change to a plan, lodged with the EPA under [section 145](#DLM235409); or
 - (c) the Minister instructs that the giving of public notice be delayed under [section 149D](#DLM2417770); or
-- (d) the Minister decides under [section 149ZC](#DLM2418404) that the application or notice to which the direction relates is not to be publicly notified.
+- (d) the Minister decides under [section 149ZC](#DLM2418404) that the application or notice to which the direction relates is not to be publicly notified; or
+- (e) the matter is a concurrent application made under [subpart 4](#DLM4119149) of Part 7A.
 
 (3) A notice under subsection (1) must—
 
@@ -8592,6 +8819,8 @@ As soon as practicable after the Minister makes a direction under [section 142(2
 <details><summary>Amendment history</summary>
 
 - Section 149C: inserted, on 1 October 2009, by [section 100](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2349300) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 149C(2)(d): amended, on 1 October 2011, by [section 40(1)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3958907) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 149C(2)(e): added, on 1 October 2011, by [section 40(2)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3958907) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
@@ -8688,7 +8917,10 @@ As soon as practicable after the Minister makes a direction under [section 142(2
 - (b) any person that has an interest in the request, change, or variation greater than the interest that the general public has; and
 - (c) the local authority.
 
-(4) However, a further submission may be only in support of or in opposition to the submissions made on a matter under [section 149E](#DLM2417771).
+(4) However, a further submission—
+
+- (a) may only be in support of or in opposition to a submission made on a matter under [section 149E](#DLM2417771):
+- (b) may not be made on a concurrent application made under [subpart 4](#DLM4119149) of Part 7A.
 
 (5) A further submission must be in the prescribed form.
 
@@ -8699,9 +8931,13 @@ As soon as practicable after the Minister makes a direction under [section 142(2
 
 (7) The further submission must be served no later than 5 working days after the day on which the person provides the EPA with the further submission.
 
+(8) In subsection (1), **request for a change to a plan**, in relation to a plan change request made under [subpart 4](#DLM4119149) of Part 7A, includes the concurrent application that relates to the plan change request.
+
 <details><summary>Amendment history</summary>
 
 - Section 149F: inserted, on 1 October 2009, by [section 100](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2349300) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 149F(4): substituted, on 1 October 2011, by [section 41(1)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3958908) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 149F(8): added, on 1 October 2011, by [section 41(2)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3958908) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
@@ -8759,9 +8995,12 @@ If the Minister makes a direction under [section 142(2)](#DLM235402) or [147(1)(
 
 (2) An applicant may withdraw the applicant's request for a proposed regional plan, or request for a change to a plan, for which the Minister has made a direction under [section 142(2)](#DLM235402) or [147(1)(a) or (b)](#DLM235413) no later than 5 working days after the close of the last day on which further submissions may be made under [section 149F](#DLM2417772).
 
+(3) If the applicant withdraws a request for a change to the plan that is a plan change request made under [subpart 4](#DLM4119149) of Part 7A, the concurrent application that relates to the plan change request is to be treated as having been withdrawn.
+
 <details><summary>Amendment history</summary>
 
 - Section 149I: inserted, on 1 October 2009, by [section 100](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2349300) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 149I(3): added, on 1 October 2011, by [section 42](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3958910) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
@@ -8887,11 +9126,17 @@ If the Minister makes a direction under [section 142(2)](#DLM235402) or [147(1)(
   - (iii) produce a draft report on the proposed plan or change under [section 149Q](#DLM2417785); and
   - (iv) produce a final report on the proposed plan or change under [section 149R](#DLM2417786).
 
+(4A) For the purposes of subsection (4)(c), in the case of a plan change request made under [subpart 4](#DLM4119149) of Part 7A, the concurrent application—
+
+- (a) must be included in the public notice and invitation to make submissions; but
+- (b) must not be included in the invitation to make further submissions.
+
 (5) If the board rejects the request, the board must serve notice of its decision on the applicant and the local authority.
 
 <details><summary>Amendment history</summary>
 
 - Section 149M: inserted, on 1 October 2009, by [section 100](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2349300) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 149M(4A): inserted, on 1 October 2011, by [section 43](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3958911) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
@@ -8911,7 +9156,7 @@ If the Minister makes a direction under [section 142(2)](#DLM235402) or [147(1)(
 - (a) if the circumstances in subsection (1)(a) apply, no later than 4 months after the local authority was served with notice of the board's decision under [section 149M(4)](#DLM2417781):
 - (b) if the circumstances in subsection (1)(b) apply, no later than 4 months after the local authority was served with the Minister's direction under [section 149A](#DLM235419).
 
-(4) The local authority must also give notice to the EPA of any rules in the proposed plan or change that will have legal effect under subsection (9) on and from the date on which the EPA gives public notice of the proposed plan or change under [section 149O](#DLM2417783).
+(4) The local authority must also give notice to the EPA of any rules in the proposed plan or change that will have legal effect under subsection (8)(b) on and from the date on which the EPA gives public notice of the proposed plan or change under [section 149O](#DLM2417783).
 
 (5) Subsections (6) to (8) apply if a local authority has adopted a request for the preparation of a regional plan, or a request for a change to a plan, under [clause 25(2)(a)](#DLM241526) of Schedule 1 but, at the time the Minister made the direction under [section 142(2)](#DLM235402) in relation to the request, the local authority had not yet notified the proposed plan or change under [clause 5](#DLM241213) of Schedule 1.
 
@@ -8922,19 +9167,23 @@ If the Minister makes a direction under [section 142(2)](#DLM235402) or [147(1)(
 
 (7) A rule in a proposed plan or change served on the EPA under subsection (6) has legal effect only once a decision is made by the board of inquiry or court.
 
-(8) However, a rule has legal effect on and from the date on which the EPA gives public notice of the proposed plan or change under [section 149O](#DLM2417783) if the rule—
+(8) However, a rule has legal effect on and from the date on which the EPA gives public notice of—
 
-- (a) protects or relates to water, air, or soil (for soil conservation); or
-- (b) protects areas of significant indigenous vegetation; or
-- (c) protects areas of significant habitats of indigenous fauna; or
-- (d) protects historic heritage; or
-- (e) provides for or relates to an aquaculture management area.
+- (a) the proposed plan or change under [section 149O](#DLM2417783) if the rule—
+  - (i) protects or relates to water, air, or soil (for soil conservation); or
+  - (ii) protects areas of significant indigenous vegetation; or
+  - (iii) protects areas of significant habitats of indigenous fauna; or
+  - (iv) protects historic heritage:
+- (b) the proposed plan under [section 149O](#DLM2417783) if the rule provides for or relates to aquaculture activities.
 
-(9) A rule included in a proposed plan or change served on the EPA under subsection (3) that provides for or relates to an aquaculture management area has legal effect on and from the date that public notice of the proposed plan or change is given under [section 149O](#DLM2417783).
+(9) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 149N: inserted, on 1 October 2009, by [section 100](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2349300) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 149N(4): amended, on 1 October 2011, by [section 45(1)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959765) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 149N(8): substituted, on 1 October 2011, by [section 45(2)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959765) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 149N(9): repealed, on 1 October 2011, by [section 45(2)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959765) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
@@ -8953,7 +9202,10 @@ If the Minister makes a direction under [section 142(2)](#DLM235402) or [147(1)(
 - (e) the closing date for receiving submissions; and
 - (f) the address for service of the EPA and the applicant.
 
-(3) Any person may make a submission on a proposed plan or change for which public notice is given under subsection (2) and, for that purpose, [section 149E(3), (4), and (8)](#DLM2417771) apply.
+(3) Any person may make a submission on—
+
+- (a) a proposed plan or change for which public notice is given under subsection (2), and, for that purpose, [section 149E(3), (4), and (8)](#DLM2417771) apply:
+- (b) a concurrent application for which public notice is given under subsection (2), and, for that purpose, [section 149E(5)](#DLM2417771) applies.
 
 (4) However, the closing date for making a submission under subsection (3) is 20 working days after the day on which public notice of the proposed plan or change is given under subsection (2).
 
@@ -8967,6 +9219,7 @@ If the Minister makes a direction under [section 142(2)](#DLM235402) or [147(1)(
 <details><summary>Amendment history</summary>
 
 - Section 149O: inserted, on 1 October 2009, by [section 100](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2349300) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 149O(3): substituted, on 1 October 2011, by [section 46](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3958913) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
@@ -8978,7 +9231,7 @@ If the Minister makes a direction under [section 142(2)](#DLM235402) or [147(1)(
 
 - (a) have regard to the Minister's reasons for making a direction in relation to the matter; and
 - (b) consider any information provided to it by the EPA under [section 149G](#DLM2417773); and
-- (c) act in accordance with subsection (2), (3), (4), (5), (6), or (7), as the case may be.
+- (c) act in accordance with subsection (2), (3), (4), (5), (6), (7), (8), or (9) as the case may be.
 
 (2) A board of inquiry considering a matter that is an application for a resource consent must apply [sections 104 to 112](#DLM234355) and [138A](#DLM235273) as if it were a consent authority.
 
@@ -9016,9 +9269,22 @@ If the Minister makes a direction under [section 142(2)](#DLM235402) or [147(1)(
 - (b) may exercise the powers under [section 293](#DLM238246) as if it were the Environment Court; and
 - (c) must apply [sections 74 to 77D](#DLM233671) as if it were a territorial authority.
 
+(8) A board of inquiry considering a plan change request and its concurrent application made under [subpart 4](#DLM4119149) of Part 7A must—
+
+- (a) firstly, determine matters in relation to the plan change request; and
+- (b) secondly, determine matters in relation to the concurrent application, based on its determination of matters in relation to the plan change request.
+
+(9) For the purposes of subsection (8)(b), a board of inquiry must process, consider, and determine the concurrent application as if it were a regional council acting under [section 165ZW](#DLM4119175) and that section applies accordingly with all necessary modifications.
+
+(10) A board of inquiry must decline a concurrent application if, as a result of the board's determination on the plan change request, the aquaculture activity that the concurrent application relates to remains a prohibited activity.
+
 <details><summary>Amendment history</summary>
 
 - Section 149P: inserted, on 1 October 2009, by [section 100](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2349300) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 149P(1)(c): amended, on 1 October 2011, by [section 47(1)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3958914) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 149P(8): added, on 1 October 2011, by [section 47(2)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3958914) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 149P(9): added, on 1 October 2011, by [section 47(2)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3958914) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 149P(10): added, on 1 October 2011, by [section 47(2)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3958914) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
@@ -9102,9 +9368,12 @@ If the Minister makes a direction under [section 142(2)](#DLM235402) or [147(1)(
 
 (6) Nothing in [section 37(1)](#DLM233046) applies to the time periods or the requirements in this section that apply to a board.
 
+(7) The EPA's functions under this section are in addition to the EPA's functions under [section 114(7)(a)](#DLM234859).
+
 <details><summary>Amendment history</summary>
 
 - Section 149R: inserted, on 1 October 2009, by [section 100](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2349300) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 149R(7): added, on 1 October 2011, by [section 44](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3958912) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
@@ -10048,84 +10317,67 @@ the authorisation shall not lapse until the time for lodging an appeal in respec
 
 <a id="DLM236003"></a>
 
-## Part 7A Occupation of coastal marine area
+## Part 7A Occupation of common marine and coastal area
 
 <details><summary>Amendment history</summary>
 
 - Part 7A: inserted, on 1 January 2005, by [section 20](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323934) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
+- Part 7A heading: amended, on 1 October 2011, by [section 48](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959766) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
-<a id="DLM236005"></a>
+<a id="DLM4117430"></a>
 
-### Subpart 1 Aquaculture management areas and authorisations
+#### 165A Overview
+
+(1) This section provides a general indication of the contents of this subpart and does not affect the interpretation or application of this subpart.
+
+(2) [Subpart 1](#DLM236005) contains provisions about managing occupation of the common marine and coastal area, in particular,—
+
+- (a) a power to refuse to receive an application for a coastal permit to occupy the common marine and coastal area if made within 1 year after refusing a similar application:
+- (b) provisions about the contents of a regional coastal plan:
+- (c) requirements for a regional council (before including a rule in a regional coastal plan or proposed regional coastal plan about the allocation of space in the common marine and coastal area) to have regard to, and be satisfied about, certain matters:
+- (d) a power by Order in Council to direct a regional council not to proceed with the allocation of authorisations or to proceed as specified in the order:
+- (e) a power of the Minister of Conservation to approve a method of allocating authorisations:
+- (f) general provisions about authorisations:
+- (g) a power of the Minister of Aquaculture, on request from a regional council, to suspend receipt of applications for coastal permits to occupy space in the common marine and coastal area for aquaculture activities or to direct a regional council to process and hear applications together.
+
+(3) [Subpart 2](#DLM236071) has been repealed.
+
+(4) [Subpart 3](#DLM236094) relates to applications (made on or after 23 August 2004) for coastal permits to occupy space for aquaculture activities where the relevant space is already subject to a coastal permit or deemed coastal permit and the relevant plan does not provide for a method of allocating authorisations for occupation of the space for aquaculture activities. The provisions of this subpart provide priority for the processing of applications from existing permit holders ahead of other applications.
+
+(5) [Subpart 4](#DLM4119149) provides for plan change requests and concurrent coastal permit applications in relation to a rule in a regional coastal plan that,—
+
+- (a) as at 1 October 2011, specifies an aquaculture activity as a prohibited activity; and
+- (b) is operative when a concurrent application is lodged.
 
 <details><summary>Amendment history</summary>
 
-- Subpart 1: inserted, on 1 January 2005, by [section 20](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323934) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
+- Section 165A: substituted, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
-<a id="DLM236006"></a>
-
-#### 165A Interpretation
-
-In this subpart and subpart 2, unless the context otherwise requires,—
-
-**aquaculture agreement** has the same meaning as in [section 186ZD](../1996/88-fisheries-act-1996.md#DLM398349) of the Fisheries Act 1996
-
-**authorisation** means the right to apply for a coastal permit to occupy space in a coastal marine area
-
-**available space**, in relation to an aquaculture management area,—
-
-- (a) means space vested in the Crown or a regional council that is not the subject of—
-  - (i) a coastal permit to occupy space in a coastal marine area for aquaculture activities; or
-  - (ii) an authorisation; or
-  - (iii) a deemed coastal permit under the [Aquaculture Reform (Repeals and Transitional Provisions) Act 2004](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM324737) that authorises occupation of the space; or
-  - (iv) an application for a coastal permit to occupy space in a coastal marine area for aquaculture activities; or
-  - (v) a lease or licence under the Marine Farming Act 1971 until the lease or licence becomes a deemed coastal permit under [section 10](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM324760) of the Aquaculture Reform (Repeals and Transitional Provisions) Act 2004; or
-  - (vi) a coastal permit to occupy space in an aquaculture management area for activities that are not aquaculture activities if the activities authorised by the coastal permit are not compatible with aquaculture activities; and
-- (b) does not include an actual space (as defined in [section 53(12)](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM325323) of the Aquaculture Reform (Repeals and Transitional Provisions) Act 2004)
-
-**chief executive** means the chief executive of the Ministry of Fisheries
-
-**Minister** means the Minister of Conservation
-
-**public notice** has the same meaning as in [section 151](#DLM235459)
-
-**trustee** has the same meaning as in [section 4](../2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md#DLM324356) of the Maori Commercial Aquaculture Claims Settlement Act 2004.
-
-<details><summary>Amendment history</summary>
-
-- Section 165A: inserted, on 1 January 2005, by [section 20](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323934) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
-- Section 165A **available space** paragraph (a)(vi): substituted, on 28 September 2008, by [section 8](../2008/95-resource-management-amendment-act-2008.md#DLM1629425) of the Resource Management Amendment Act 2008 (2008 No 95).
-
-</details>
-
-<a id="DLM1649224"></a>
+<a id="DLM4117465"></a>
 
 #### 165AB Establishment of aquaculture management areas
 
-An area may be established as an aquaculture management area only in the following ways:
-
-- (a) by being included in a regional coastal plan or proposed regional coastal plan in accordance with [section 165C](#DLM236025):
-- (b) by becoming an aquaculture management area under [section 44](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM325310) or [45](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM325312) of the Aquaculture Reform (Repeals and Transitional Provisions) Act 2004.
-
 <details><summary>Amendment history</summary>
 
-- Section 165AB: inserted, on 28 September 2008, by [section 9](../2008/95-resource-management-amendment-act-2008.md#DLM1629426) of the Resource Management Amendment Act 2008 (2008 No 95).
+- Section 165AB: repealed, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
-<a id="DLM236022"></a>
+*\[Repealed\]*
 
-#### 165B Power of consent authorities to refuse to receive applications for coastal permits
+<a id="DLM4117459"></a>
 
-For the purposes of this subpart, a consent authority may refuse to receive an application for a coastal permit for activities within 1 year after a consent authority has refused to grant an application for a permit for an activity of the same or a similar type in respect of the same space or in respect of space in close proximity to the space concerned.
+#### 165B Relationship of Part with rest of Act
+
+The provisions of this Act that relate to applications for, and the granting of, resource consents apply to applications for, and the granting of, coastal permits to occupy space in the common marine and coastal area subject to the provisions of this Part.
 
 <details><summary>Amendment history</summary>
 
-- Section 165B: inserted, on 1 January 2005, by [section 20](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323934) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
+- Section 165B: substituted, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
@@ -10133,394 +10385,595 @@ For the purposes of this subpart, a consent authority may refuse to receive an a
 
 #### 165BB Some applications for coastal permits must be cancelled
 
-A consent authority must cancel an application for a coastal permit for the occupation of space in the coastal marine area for the purpose of aquaculture activities if the application—
-
-- (a) is made after 9 May 2006 but before the commencement of the [Resource Management Amendment Act 2008](../2008/95-resource-management-amendment-act-2008.md#DLM1629437); and
-- (b) does not relate to an aquaculture management area in a regional coastal plan as at the commencement of the [Resource Management Amendment Act 2008](../2008/95-resource-management-amendment-act-2008.md#DLM1629437).
-
 <details><summary>Amendment history</summary>
 
-- Section 165BB: inserted, on 28 September 2008, by [section 10](../2008/95-resource-management-amendment-act-2008.md#DLM1629428) of the Resource Management Amendment Act 2008 (2008 No 95).
+- Section 165BB: repealed, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1649230"></a>
 
 #### 165BC Certain applications not to be processed or determined until aquaculture management area established in regional coastal plan
 
-(1) This section applies to applications for coastal permits for the occupation of space in the coastal marine area for the purpose of aquaculture activities made on or after 1 January 2005 but before 10 May 2006, being applications that (at the time of being made) did not relate to an aquaculture management area in a regional coastal plan.
-
-(2) A consent authority must not process or determine an application until such time as the area to which the application relates becomes an aquaculture management area in a regional coastal plan.
-
-(3) An application referred to in subsection (2) must be processed and determined under the rules in the regional coastal plan and any proposed regional coastal plan at the time the consent authority resumes processing the application.
-
-(4) However, a consent authority must not grant a coastal permit to occupy space for aquaculture activities in an aquaculture management area that is subject to a reservation relating to commercial fishing, except to a person specified in a notice given by the chief executive under [section 186ZK](../1996/88-fisheries-act-1996.md#DLM398366) of the Fisheries Act 1996 as the holder of an aquaculture agreement under that Act.
-
-(5) An application is deemed to be cancelled on and from the date on which a proposed regional coastal plan is notified under [clause 5](#DLM241213) of Schedule 1 after the commencement of the [Resource Management Amendment Act 2008](../2008/95-resource-management-amendment-act-2008.md#DLM1629437) and to the extent that the application relates to an area covered by the plan and the plan provides for an aquaculture management area, but it does not include the area that the application relates to.
-
-(6) An application is deemed to be cancelled on and from the day that is 10 years after the commencement of the [Resource Management Amendment Act 2008](../2008/95-resource-management-amendment-act-2008.md#DLM1629437) to the extent that, by that date,—
-
-- (a) no proposed regional coastal plan covering the area that the application relates to has been notified under [clause 5](#DLM241213) of Schedule 1; or
-- (b) a proposed regional coastal plan covering the area that the application relates to has been notified under [clause 5](#DLM241213) of Schedule 1, but the plan contains no aquaculture management areas.
-
-(7) This section—
-
-- (a) prevails over [Part 7A](#DLM236003); but
-- (b) applies subject to the [Maori Commercial Aquaculture Claims Settlement Act 2004](../2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md#DLM324348).
-
 <details><summary>Amendment history</summary>
 
-- Section 165BC: inserted, on 28 September 2008, by [section 10](../2008/95-resource-management-amendment-act-2008.md#DLM1629428) of the Resource Management Amendment Act 2008 (2008 No 95).
+- Section 165BC: repealed, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
-### Aquaculture management areas and occupation of coastal marine area
+*\[Repealed\]*
+
+<a id="DLM236005"></a>
+
+### Subpart 1 Managing occupation in common marine and coastal area
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 1 January 2005, by [section 20](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323934) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
+- Subpart 1: substituted, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
 <a id="DLM236025"></a>
 
-#### 165C Provisions about aquaculture management areas
+#### 165C Interpretation
 
-(1) A regional coastal plan or proposed regional coastal plan—
+In this subpart, unless the context otherwise requires,—
 
-- (a) may provide for 1 or more aquaculture management areas in a coastal marine area; and
-- (b) may provide for 1 or more aquaculture management areas in a coastal marine area for the express purpose of providing for the allocation of space to the trustee under [section 9](../2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md#DLM324399) of the Maori Commercial Aquaculture Claims Settlement Act 2004; and
-- (c) in relation to an aquaculture management area, may—
-  - (i) specify the aquaculture activities that may be undertaken; and
-  - (ii) specify other activities involving occupation that may be undertaken; and
-  - (iii) specify that no application (other than under an authorisation) can be made for a coastal permit to occupy space in an aquaculture management area before a date to be specified in a public notice; and
-  - (iv) provide that the consent authority may process and hear together applications for coastal permits for the occupation of—
-    - (A) the same space in a coastal marine area; or
-    - (B) different spaces in a coastal marine area that are in close proximity to each other; and
-  - (v) specify limits on—
-    - (A) the character, intensity, or scale of activities associated with occupation of space or the aquaculture management area generally; and
-    - (B) the size of space that may be the subject of a coastal permit granted for the purposes of [section 12(2)](#DLM231949) and the proportion of an aquaculture management area that may be occupied for the purpose of specified activities; and
-  - (vi) provide for the management of competition for the occupation of space vested in the Crown or a regional council in an aquaculture management area.
+**authorisation** means the right to apply for a coastal permit to occupy space in a common marine and coastal area
 
-(2) A regional coastal plan or proposed regional coastal plan that provides for an aquaculture management area must include provisions to ensure that an aquaculture management area is principally for aquaculture activities.
+**Minister** means the Minister of Conservation
 
-(3) A regional coastal plan or proposed regional coastal plan that provides for an aquaculture management area under subsection (1)(b) must provide that authorisations are to be allocated to the trustee only when and to the extent required by [section 9](../2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md#DLM324399) of the Maori Commercial Aquaculture Claims Settlement Act 2004.
+**public notice** has the same meaning as in [section 151](#DLM235459)
 
-(4) A regional coastal plan or proposed regional coastal plan that provides for aquaculture management areas must be prepared in the manner set out in [Schedule 1A](#DLM241574).
+**tender** means any form of tender (whether public or otherwise)
 
-(5) *\[Repealed\]*
+**trustee** has the same meaning as in [section 4](../2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md#DLM324356) of the Maori Commercial Aquaculture Claims Settlement Act 2004.
+
+1991 No 69 s 165A
 
 <details><summary>Amendment history</summary>
 
-- Section 165C: inserted, on 1 January 2005, by [section 20](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323934) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
-- Section 165C(5): repealed, on 28 September 2008, by [section 11](../2008/95-resource-management-amendment-act-2008.md#DLM1629431) of the Resource Management Amendment Act 2008 (2008 No 95).
+- Section 165C: substituted, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
 <a id="DLM236027"></a>
 
-#### 165D Provisions about occupation of coastal marine area
+#### 165D Power of consent authorities to refuse to receive applications for coastal permits
 
-(1) This section applies only in relation to areas in a coastal marine area that are not aquaculture management areas.
+For the purposes of this subpart, a consent authority may refuse to receive an application for a coastal permit to occupy space in the common marine and coastal area for the purpose of an activity if, within 1 year before the application is made, the consent authority has refused to grant an application for a permit for an activity of the same or a similar type in respect of the same space or in respect of space in close proximity to the space concerned.
 
-(2) A regional coastal plan or proposed regional coastal plan may include provisions to address the effects of occupation of a coastal marine area and to manage competition for the occupation of space, including rules specifying—
-
-- (a) that no application can be made for a coastal permit to occupy space before a date to be specified in a public notice:
-- (b) that the consent authority may process and hear together applications for coastal permits for the occupation of—
-  - (i) the same space in a coastal marine area; or
-  - (ii) different spaces in a coastal marine area that are in close proximity to each other:
-- (c) limits on—
-  - (i) the character, intensity, or scale of activities associated with the occupation of space:
-  - (ii) the size of space that may be the subject of a coastal permit and the proportion of any space that may be occupied for the purpose of specified activities.
-
-(3) However, a rule made for the purposes of subsection (2)(a) does not apply to an application made for a coastal permit under an authorisation.
+1991 No 69 s 165B
 
 <details><summary>Amendment history</summary>
 
-- Section 165D: inserted, on 1 January 2005, by [section 20](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323934) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
-
-</details>
-
-### Allocation of space in coastal marine area
-
-<details><summary>Amendment history</summary>
-
-- Heading: inserted, on 1 January 2005, by [section 20](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323934) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
+- Section 165D: substituted, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
 <a id="DLM236030"></a>
 
-#### 165E Offer of authorisations for available space in aquaculture management area
+#### 165E Applications in relation to aquaculture settlement areas
 
-(1) If a regional coastal plan provides for an aquaculture management area, the regional council may, by public notice, offer authorisations for available space in the area for 1 or more aquaculture activities for which the area may be occupied—
+(1) No person may apply for a coastal permit authorising occupation of space in an aquaculture settlement area (within the meaning of the [Maori Commercial Aquaculture Claims Settlement Act 2004](../2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md#DLM324348)), for the purpose of aquaculture activities, unless the person is a holder of an authorisation that—
 
-- (a) by public tender, if paragraph (b) does not apply; or
-- (b) by another method, if the plan provides for allocation by another method.
+- (a) relates to that space and activity; and
+- (b) was provided to the trustee under [section 13](../2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md#DLM324507) of that Act.
 
-(2) Subsection (1) applies subject to [section 165O](#DLM236051).
+(2) A consent authority may grant a coastal permit authorising any other activity in an aquaculture settlement area, but only—
 
-(3) A regional council must not offer authorisations for available space in an aquaculture management area (for activities that are not aquaculture activities) by public tender or another method unless the regional coastal plan provides for the allocation of authorisations for available space by public tender or the other method.
+- (a) to the extent that that activity is compatible with aquaculture activities; and
+- (b) after consultation with the trustee and iwi in the region.
+
+(3) Subsection (1) does not affect any application received by a consent authority—
+
+- (a) after 1 January 2005; but
+- (b) before the space became an aquaculture settlement area.
+
+(4) In subsection (2)(b), **iwi** has the same meaning as in the [Maori Fisheries Act 2004](../2004/78-maori-fisheries-act-2004.md#DLM311463).
 
 <details><summary>Amendment history</summary>
 
-- Section 165E: inserted, on 1 January 2005, by [section 20](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323934) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
+- Section 165E: substituted, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+
+</details>
+
+### Regional coastal plan provisions relating to occupation of common marine and coastal area
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
 <a id="DLM236032"></a>
 
-#### 165F Offer of authorisations for activities other than aquaculture activities
+#### 165F Provisions about occupation of common marine and coastal area
 
-A regional council may, by public notice and in accordance with its regional coastal plan, offer authorisations for coastal permits for the occupation of space in the coastal marine area for activities other than aquaculture activities.
+(1) A regional coastal plan or proposed regional coastal plan may include provisions to address the effects of occupation of a common marine and coastal area and to manage competition for the occupation of space, including rules specifying—
+
+- (a) that no application can be made for a coastal permit to occupy space before a date to be specified in a public notice:
+- (b) that the consent authority may process and hear together applications for coastal permits for the occupation of—
+  - (i) the same space in a common marine and coastal area; or
+  - (ii) different spaces in a common marine and coastal area that are in close proximity to each other:
+- (c) that the consent authority may process and hear together with the applications referred to in paragraph (b) any applications for coastal permits related to the coastal permits referred to in paragraph (b):
+- (d) limits on—
+  - (i) the character, intensity, or scale of activities associated with the occupation of space:
+  - (ii) the size of space that may be the subject of a coastal permit and the proportion of any space that may be occupied for the purpose of specified activities.
+
+(2) However, a rule made for the purposes of subsection (1)(a) does not apply to an application made for a coastal permit under an authorisation.
+
+(3) For the purposes of subsection (1), a provision in a regional coastal plan or proposed regional coastal plan may relate to an activity, 1 or more classes of activities, or all activities.
+
+1991 No 69 s 165D
 
 <details><summary>Amendment history</summary>
 
-- Section 165F: inserted, on 1 January 2005, by [section 20](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323934) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
+- Section 165F: substituted, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
 <a id="DLM236034"></a>
 
-#### 165G Chief executive to be notified of proposed allocation
+#### 165G Plan may specify allocation methods
 
-(1) This section applies only in relation to space that is the subject of a reservation relating to commercial fishing.
+A regional coastal plan or proposed regional coastal plan may provide for a rule in relation to a method of allocating space in the common marine and coastal area for the purposes of an activity, including a rule in relation to the public tender of authorisations or any other method of allocating authorisations.
 
-(2) A regional council must give the chief executive not less than 6 months' notice of—
-
-- (a) an offer of authorisations under [section 165E](#DLM236030):
-- (b) the date on and from which applications for coastal permits for the occupation of space for aquaculture activities may be made in accordance with the regional coastal plan or this Act:
-- (c) the operative date of the regional coastal plan or a change to a regional coastal plan that provides for an aquaculture management area.
-
-(3) A regional council must also give not less than 6 months' public notice of the matters referred to in subsection (2)(a) to (c).
+1991 No 69 s 165H
 
 <details><summary>Amendment history</summary>
 
-- Section 165G: inserted, on 1 January 2005, by [section 20](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323934) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
+- Section 165G: substituted, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
 <a id="DLM236036"></a>
 
-#### 165H Plan may specify allocation methods
+#### 165H Regional council to have regard to and be satisfied about certain matters before including allocation rule in regional coastal plan or proposed regional coastal plan
 
-A regional coastal plan or proposed regional coastal plan may provide for a rule in relation to a method of allocating space in the common marine and coastal area.
+(1) Before including a rule in a regional coastal plan or proposed regional coastal plan in relation to the allocation of space in a common marine and coastal area for the purposes of an activity, a regional council must—
+
+- (a) have regard to—
+  - (i) the reasons for and against including the proposed rule; and
+  - (ii) if the proposed rule provides for a method of allocation of space other than by a method of allocating authorisations,—
+    - (A) the reasons why allocation other than by a method of allocating authorisations is justified; and
+    - (B) how this may affect the preferential rights provided for in [section 165W](#DLM4118215); and
+  - (iii) if the proposed rule provides for a method of allocating authorisations other than by public tender,—
+    - (A) the reasons why allocation other than by public tender is justified; and
+    - (B) how this may affect the preferential rights provided for in section 165W; and
+- (b) be satisfied that—
+  - (i) a rule in relation to the allocation of space is necessary or desirable in the circumstances of the region; and
+  - (ii) if the proposed method of allocating space is not allocation of authorisations, or the proposed allocation of authorisations is not by public tender, the proposed method is the most appropriate for allocation of space in the circumstances of the region, having regard to its efficiency and effectiveness compared to other methods of allocating space.
+
+(2) [Section 32(1) to (3)](#DLM232582) do not apply to the inclusion of a rule in accordance with subsection (1).
+
+(3) Subsection (1) applies subject to an Order in Council made under [section 165K](#DLM236043).
+
+(4) A challenge to a rule on the ground that this section has not been complied with may be made only in a submission under [Schedule 1](#DLM240686).
+
+(5) Subsection (4) does not preclude a person who is hearing a submission or an appeal on a proposed regional coastal plan from taking into account the matters stated in subsection (1).
+
+1991 No 69 s 165I
 
 <details><summary>Amendment history</summary>
 
-- Section 165H: inserted, on 1 January 2005, by [section 20](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323934) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
-- Section 165H: amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
-- Section 165H: amended, on 10 August 2005, by [section 85](../2005/87-resource-management-amendment-act-2005.md#DLM360172) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 165H: substituted, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
 <a id="DLM236039"></a>
 
-#### 165I Duty to adopt most efficient and effective allocation mechanism
+#### 165I Offer of authorisations for activities in common marine and coastal area in accordance with plan
 
-(1) Before adopting a rule in relation to the method of allocation of space in a coastal marine area, other than as provided for in this Act, a regional council must—
+(1) If a regional coastal plan includes a rule that provides for public tendering or another method of allocating authorisations, the regional council must, by public notice and in accordance with the rule, offer authorisations for coastal permits for the occupation of space in the common marine and coastal area.
 
-- (a) have regard to—
-  - (i) the reasons for and against adopting the proposed method; and
-  - (ii) the principal alternative means available; and
-- (b) be satisfied that the adoption of the proposed method is—
-  - (i) necessary in the circumstances of the region; and
-  - (ii) the most appropriate for allocation in the circumstances of the region, having regard to its efficiency and effectiveness compared with other methods.
+(2) Subsection (1) applies subject to—
 
-(2) [Section 32(1) to (3)](#DLM232582) does not apply to the adoption of a rule in accordance with subsection (1).
+- (a) subsection (3); and
+- (b) any Order in Council made under section 165K.
 
-(3) Subsection (1) applies subject to an Order in Council made under [section 165O](#DLM236051).
+(3) A regional council must give the Minister not less than 4 months' notice before making an offer of authorisations under subsection (1).
+
+1991 No 69 s 165F
 
 <details><summary>Amendment history</summary>
 
-- Section 165I: inserted, on 1 January 2005, by [section 20](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323934) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
+- Section 165I: substituted, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
 <a id="DLM236041"></a>
 
-#### 165J Allocation of space in aquaculture management area for aquaculture activities subject to reservation relating to commercial fishing
+#### 165J When applications not to be made unless applicant holds authorisation in accordance with plan
 
-(1) This section applies to an aquaculture management area to the extent that the area is subject to a reservation relating to commercial fishing.
+(1) Subsection (2) applies to space in the common marine and coastal area if a regional coastal plan or a rule in a proposed regional coastal plan that has legal effect provides for public tendering or another method of allocating authorisations in relation to an activity in the space.
 
-(2) A regional council must not allocate authorisations relating to aquaculture activities in an area subject to a reservation, except to a person specified in a notice given by the chief executive under [section 186ZK](../1996/88-fisheries-act-1996.md#DLM398366) of the Fisheries Act 1996 as the holder of an aquaculture agreement under that Act relating to the area.
+(2) A person must not apply for a coastal permit authorising occupation of the space for the activity unless the person is the holder of—
 
-(3) No person may apply for or be granted a coastal permit to occupy space for aquaculture activities in an aquaculture management area that is subject to a reservation in relation to commercial fishing, except a person specified in a notice given by the chief executive under [section 186ZK](../1996/88-fisheries-act-1996.md#DLM398366) of the Fisheries Act 1996 as the holder of an aquaculture agreement under that Act.
+- (a) an authorisation that relates to the space and activity; or
+- (b) a coastal permit granted under an authorisation that related to the occupation of that space and the application is for an activity that was within the scope of the authorisation.
 
-(4) Before allocating an authorisation referred to in subsection (2), the regional council must have received advice from the chief executive that—
+(3) Subsection (2) does not affect any applications received by the regional council before the regional coastal plan became operative or the rule in a proposed regional coastal plan had legal effect.
 
-- (a) the time for registering aquaculture agreements has expired; and
-- (b) at least 1 aquaculture agreement has been registered.
+(4) Subsection (2) does not affect any application referred to in [section 165ZH](#DLM236097) that is received by the regional council—
 
-(5) If a coastal permit is granted for the area that is subject to the reservation, the regional council must delete from the regional coastal plan the reservation in relation to the area to which the coastal permit relates.
+- (a) after a rule in a proposed regional coastal plan has legal effect; but
+- (b) before the rule becomes operative.
 
-(6) If the chief executive advises the regional council that no aquaculture agreement has been registered in respect of the area or part of the area, the regional council must amend its regional coastal plan by deleting the area or part of the area from the aquaculture management area.
-
-(7) If an authorisation lapses under [section 165N](#DLM236049) and the holder of the authorisation does not hold a coastal permit granted under it, the regional council must amend its regional coastal plan by deleting the area from the aquaculture management area.
-
-(8) [Schedule 1](#DLM240686) and [Schedule 1A](#DLM241574) do not apply to an amendment made under any of subsections (5), (6), or (7).
-
-(9) This section applies subject to [section 14](../2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md#DLM324508) of the Maori Commercial Aquaculture Claims Settlement Act 2004.
+1991 No 69 s 165K
 
 <details><summary>Amendment history</summary>
 
-- Section 165J: inserted, on 1 January 2005, by [section 20](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323934) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
+- Section 165J: substituted, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
 <a id="DLM236043"></a>
 
-#### 165K When applications not to be made or granted unless applicant holds authorisation
+#### 165K Power to give directions relating to allocation of authorisations for space provided for in plan
 
-(1) Subsection (2) applies to space in the coastal marine area if—
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, direct a regional council whose regional coastal plan or any proposed regional coastal plan provides for a rule in relation to a method of allocating authorisations for space in a common marine and coastal area—
 
-- (a) the space is available space and a regional coastal plan does not provide for the allocation of the space by an alternative to an offer of authorisations; or
-- (b) the space has been identified by a regional council as space for allocation to the trustee under [section 9(1)](../2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md#DLM324399) of the Maori Commercial Aquaculture Claims Settlement Act 2004.
+- (a) not to proceed with a proposed allocation of authorisations for space in a common marine and coastal area; or
+- (b) in proceeding with a proposed allocation of authorisations for space in a common marine and coastal area, to give effect to the matters specified in the Order in Council.
 
-(2) A person must not apply for, and a consent authority must not grant, a coastal permit authorising occupation of the space or identified space (as the case may be) for aquaculture activities unless the person is the holder of an authorisation for the space.
+(2) The Minister may make a recommendation under subsection (1) only for 1 or more of the following purposes:
 
-(3) Subsection (4) applies to space in a coastal marine area and the regional coastal plan provides for the allocation of authorisations of space by public tender or another method.
+- (a) to give effect to Government policy in the common marine and coastal area:
+- (b) to preserve the ability of the Crown to give effect to any of its obligations under any agreement in principle or deed of settlement between the Crown and any group of Māori claimants or representative of any group of Māori claimants in relation to a claim arising from, or relating to, any act or omission by or on behalf of the Crown or by or under any enactment before 21 September 1992:
+- (c) to facilitate compliance with section 165W:
+- (d) to assist the Crown to comply with its obligations under the Maori Commercial Aquaculture Claims Settlement Act 2004.
 
-(4) A person must not apply for, and a regional council must not grant, a coastal permit authorising occupation of the space for activities that are not aquaculture activities unless the person is a holder of an authorisation for the space.
+(3) The matters referred to in subsection (1)(b) include—
+
+- (a) the allocation method to be used:
+- (b) subject to [sections 123](#DLM235205) and [123A](#DLM4119047), the maximum term of a coastal permit to which the authorisations available for allocation relate:
+- (c) the allocation, at no cost, of authorisations relating to specific spaces within a common marine and coastal area to the Crown:
+- (d) the allocation, at no cost, of authorisations relating to specific spaces in a common marine and coastal area, or a certain proportion of the authorisations proposed to be allocated, to the trustee that is representative of the entire space for which authorisations are to be offered under the proposed allocation.
+
+(4) If an Order in Council contains a direction under subsection (3)(a), the order must be made before—
+
+- (a) the relevant proposed plan is notified under [clause 5](#DLM241213) or [26](#DLM241530) of Schedule 1; or
+- (b) the Minister approves the relevant regional coastal plan under [clause 19](#DLM241501) of Schedule 1.
+
+(5) If an Order in Council contains a direction under subsection (3)(b), (c), or (d), the order must be made before the regional council publicly notifies the offer under [section 165I](#DLM236039).
+
+(6) Subject to subsection (4), the Minister may make a recommendation under subsection (1) only if the Minister makes the recommendation within 3 months after receiving a notice under [section 165I(3)](#DLM236039).
+
+(7) An Order in Council does not affect the following if made before the Order in Council comes into force:
+
+- (a) a publicly notified offer of authorisations:
+- (b) an application for a coastal permit.
+
+(8) An authorisation allocated in accordance with subsection (3)(d) is a settlement asset for the purposes of the [Maori Commercial Aquaculture Claims Settlement Act 2004](../2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md#DLM324348).
+
+1991 No 69 s 165O
 
 <details><summary>Amendment history</summary>
 
-- Section 165K: substituted, on 28 September 2008, by [section 12](../2008/95-resource-management-amendment-act-2008.md#DLM1629432) of the Resource Management Amendment Act 2008 (2008 No 95).
+- Section 165K: substituted, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+
+</details>
+
+### Ministerial approval of use of method of allocating authorisations
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
 <a id="DLM236045"></a>
 
-#### 165L Authorisation not to confer right to coastal permit
+#### 165L Regional council may request use of allocation method
 
-(1) The granting of an authorisation does not confer any right to the grant of a coastal permit in respect of the space that the authorisation relates to.
+(1) This section applies if—
 
-(2) However, if a coastal permit is granted to the holder of an authorisation, the permit must not be granted for a period greater than the period specified in the authorisation.
+- (a) in a regional council’s opinion it is desirable due to actual or anticipated high demand or competing demands for coastal permits for occupation of space in the common marine and coastal area for the purpose of 1 or more activities, that a method be used to allocate authorisations for the space; and
+- (b) either—
+  - (i) a regional coastal plan does not provide for a rule in relation to a method of allocating authorisations for the space for the purpose of the activities; or
+  - (ii) a regional coastal plan does provide for a rule referred to in subparagraph (i), but the regional council considers that it will not enable it to manage effectively the high demand or the competing demands for coastal permits for the occupation of space for the purpose of the activities.
+
+(2) The regional council may request the Minister to approve allocation by public tender of authorisations or another method of allocating authorisations for the space in the common marine and coastal area.
+
+(3) A request under subsection (2) must—
+
+- (a) specify,—
+  - (i) if it does not relate to a public tender, the proposed method for allocation of authorisations; and
+  - (ii) the activities it is proposed the public tender or other allocation method will apply to; and
+  - (iii) the space in the common marine and coastal area it is proposed the public tender or other allocation method will apply to; and
+  - (iv) how and when the public tender or other method for allocating authorisations is proposed to be implemented in the space, including any staging of the allocation; and
+  - (v) the reasons for the council’s opinion that it is desirable that an allocation method be used in relation to the space; and
+- (b) if the proposed allocation method is not public tender, give reasons why the council proposes to use the alternative allocation method; and
+- (c) be accompanied by information about the actual or anticipated high demand or competing demands for coastal permits for occupation of the space for the purposes of the activity or activities covered by the request.
+
+(4) A request under subsection (2) may relate to a single use of the proposed allocation method or its use on more than 1 occasion.
+
+(5) On the day a request is made under subsection (2), or as soon as practicable afterwards, a regional council must—
+
+- (a) give public notice of the request; and
+- (b) give notice of the request to the Environmental Protection Authority.
+
+(6) A public notice under subsection (5) must include—
+
+- (a) the matters in subsection (3)(a)(i) to (iii); and
+- (b) a statement to the effect of [section 165M(2) and (3)](#DLM236047).
 
 <details><summary>Amendment history</summary>
 
-- Section 165L: inserted, on 1 January 2005, by [section 20](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323934) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
+- Section 165L: substituted, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
 <a id="DLM236047"></a>
 
-#### 165M Authorisation transferable
+#### 165M Stay on applications following request under section 165L
 
-An authorisation or any part of it may be transferred by its holder to any other person, but the transfer does not take effect until written notice of it has been received by the regional council concerned.
+(1) Subsection (2) applies if a regional council has made a request under [section 165L(2)](#DLM236045).
+
+(2) A person must not apply for a coastal permit to occupy any space that is the subject of the request for the purpose of an activity in the request during the period commencing on the day on which public notice of the request is given under [section 165L(5)(a)](#DLM236045), and ending on the earlier of—
+
+- (a) the day on which the regional council publicly notifies under [section 165N(8)](#DLM236049) that the request has been declined; or
+- (b) the day on which the approval of an allocation method is notified in the *Gazette* under [section 165N(1)(c)(i)](#DLM236049).
+
+(3) If the request is approved, [section 165Q](#DLM236056) applies to applications from the date the approval applies.
+
+(4) Neither this section nor [section 165Q](#DLM236056) affects any application received by the regional council before the request was made under [section 165L(2)](#DLM236045) or any application referred to in [section 165ZH](#DLM236097).
 
 <details><summary>Amendment history</summary>
 
-- Section 165M: inserted, on 1 January 2005, by [section 20](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323934) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
+- Section 165M: substituted, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
 <a id="DLM236049"></a>
 
-#### 165N Authorisation lapses in certain circumstances
+#### 165N Minister may approve use of allocation method
 
-(1) An authorisation lapses at the close of 2 years after the day on which it is granted unless subsection (3) applies.
+(1) If the Minister receives a request under [section 165L(2)](#DLM236045), the Minister—
 
-(2) Subsection (3) applies if,—
+- (a) must consult with relevant Ministers, including the Minister of Aquaculture (if the request relates to aquaculture activities); and
+- (b) may—
+  - (i) consult any other person whom the Minister considers it appropriate to consult; and
+  - (ii) request any further information from the regional council that made the request; and
+- (c) must, within 25 working days after the date of receipt of the request,—
+  - (i) by notice in the *Gazette*, approve the request—
+    - (A) on the terms specified by the regional council in the request; or
+    - (B) on terms that in the Minister’s opinion will better manage the actual or anticipated high demand or competing demands in the space; or
+  - (ii) decline the request.
 
-- (a) before the second anniversary of the date on which an authorisation is granted, its holder has applied for a coastal permit in respect of the activity that the authorisation relates to; and
-- (b) on the second anniversary date—
-  - (i) no decision has been made by the consent authority on the application; or
-  - (ii) the consent authority has made a decision, but the time for lodging appeals to the Environment Court has not expired, or an appeal has been lodged but no decision has been made by the court on the appeal.
+(2) A failure to comply with the time limit in subsection (1)(c) does not prevent the Minister from making a decision on the request.
+
+(3) Any period of consultation under subsection (1)(b)(i) is excluded from the period specified in subsection (1)(c).
+
+(4) The Minister must not approve the request unless he or she considers that—
+
+- (a) there is actual or anticipated high demand or competing demands for coastal permits for occupation of the space for the purpose of the activity or activities that the request applies to; and
+- (b) the method and terms of allocation specified in the request, or any modified terms determined by the Minister will—
+  - (i) effectively manage the actual or anticipated high demand or competing demands identified under paragraph (a); and
+  - (ii) be implemented within a time frame that is, in the Minister’s opinion, reasonable.
+
+(5) In considering whether to approve a request, the Minister must have regard to—
+
+- (a) Government policy in relation to the common marine and coastal area:
+- (b) the ability of the Crown to give effect to any of its obligations under any agreement in principle or deed of settlement between the Crown and any group of Māori claimants or representative of any group of Māori claimants in relation to a claim arising from, or relating to, any act or omission by or on behalf of the Crown or by or under any enactment before 21 September 1992:
+- (c) the need to facilitate compliance with section 165W:
+- (d) the ability of the Crown to give effect to its obligations under the [Maori Commercial Aquaculture Claims Settlement Act 2004](../2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md#DLM324348).
+
+(6) As soon as practicable after deciding whether to approve a request, the Minister must notify the Environmental Protection Authority of his or her decision.
+
+(7) A *Gazette* notice under subsection (1)(c)(i)—
+
+- (a) must specify,—
+  - (i) if the approval does not relate to a public tender, the other allocation method that is approved; and
+  - (ii) the space and activities that the public tender or other allocation method will apply to; and
+  - (iii) how and within what period the public tender or other allocation method must be implemented, including any staging of the allocation; and
+- (b) may also specify 1 or more of the following:
+  - (i) whether the approval is for a single public tender, or a single use of the allocation method or is to be used on more than 1 occasion; and
+  - (ii) an expiry date for the approval; and
+  - (iii) a date by which authorisations allocated in accordance with the public tender or other allocation method will lapse, being a date that is not more than 2 years after the date on which an authorisation is granted; and
+  - (iv) any restrictions on transferring authorisations allocated under the public tender or other allocation method; and
+  - (v) that applications received in respect of authorisations allocated under the public tender or other allocation method (together with any other applications for coastal permits related to the activities to which the authorisation relates) must be processed and heard together; and
+  - (vi) subject to [sections 123](#DLM235205) and [123A](#DLM4119047), the maximum term of a coastal permit to which the authorisations available for allocation relate; and
+  - (vii) that authorisations relating to specific spaces within a common marine and coastal area must be allocated to the Crown at no cost; and
+  - (viii) that authorisations relating to specific spaces, or a certain proportion of the authorisations that are representative of the entire space for which authorisations are to be offered in accordance with the public tender or other allocation method, must be allocated to the trustee at no cost.
+
+(8) If the Minister declines a request made under section 165L(2),—
+
+- (a) the Minister must notify the regional council of the decision to decline the request; and
+- (b) the regional council must as soon as practicable after receiving notice under paragraph (a) publicly notify that—
+  - (i) the request was declined; and
+  - (ii) applications may be made for coastal permits to occupy any space for any activity that was the subject of the request.
+
+(9) A provision in a regional coastal plan that relates to the allocation of space to which a *Gazette* notice under this section relates does not apply during the period of the approval to the extent that it is inconsistent with the terms of the *Gazette* notice.
+
+(10) An authorisation allocated in accordance with subsection (7)(b)(viii) is a settlement asset for the purposes of the [Maori Commercial Aquaculture Claims Settlement Act 2004](../2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md#DLM324348).
+
+<details><summary>Amendment history</summary>
+
+- Section 165N: substituted, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+
+</details>
+
+<a id="DLM236051"></a>
+
+#### 165O Period of approval
+
+(1) An approval to use a public tender or other method to allocate authorisations applies on and from the date on which the relevant *Gazette* notice is published until the earliest of the following dates:
+
+- (a) the date on which it is expressed in the relevant *Gazette* notice to expire or any date substituted under subsection (3); or
+- (b) the date it lapses under [section 165P(2)](#DLM236054); or
+- (c) the date it is revoked by a further notice in the *Gazette* under subsection (2).
+
+(2) The Minister may, by notice in the *Gazette*, revoke an approval to use a public tender or other allocation method to allocate authorisations if the Minister—
+
+- (a) is requested to do so by the regional council; and
+- (b) considers that—
+  - (i) there are no longer actual or likely high demand or competing demands for coastal permits to occupy the space for the relevant activity or activities; or
+  - (ii) the regional council has in place other methods that will satisfactorily manage actual or likely high demand or competing demands for coastal permits to occupy the space for the relevant activity or activities.
+
+(3) The Minister may, by notice in the *Gazette*, substitute another date in the relevant *Gazette* notice for the date on which the relevant *Gazette* notice is to expire if—
+
+- (a) the Minister receives a request from the regional council to do so; and
+- (b) the Minister considers that—
+  - (i) there remains actual or likely high demand or competing demands for coastal permits to occupy the space for the relevant activity or activities; and
+  - (ii) the regional council does not have in place other methods that will satisfactorily manage the high demand or competing demands.
+
+<details><summary>Amendment history</summary>
+
+- Section 165O: substituted, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+
+</details>
+
+<a id="DLM236054"></a>
+
+#### 165P Offer of authorisations where approved by Minister
+
+(1) If the Minister approves the use of a public tender or other method for allocating authorisations under [section 165N(1)(c)](#DLM236049), the regional council must by public notice offer authorisations for coastal permits for the occupation of space in the common marine and coastal area in accordance with the terms of that approval.
+
+(2) A *Gazette* notice under [section 165N(1)(c)](#DLM236049) lapses if the regional council does not carry out the public tender or implement the other approved allocation method within the period specified in the notice (or any extension of time specified by the Minister in a further notice under subsection (3)).
+
+(3) The Minister may by notice in the *Gazette* approve an extension of time for carrying out a public tender or implementing the other approved allocation method, but only if the Minister is satisfied that—
+
+- (a) the regional council has taken all reasonable steps to carry out the public tender or implement the other approved allocation method; and
+- (b) the regional council requires further time to carry out the public tender or implement the other approved allocation method.
+
+<details><summary>Amendment history</summary>
+
+- Section 165P: substituted, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+
+</details>
+
+<a id="DLM236056"></a>
+
+#### 165Q When applications not to be made or granted unless applicant holds authorisation in accordance with *Gazette* notice
+
+(1) Subsection (2) applies to space in the common marine and coastal area if the Minister has approved public tendering or another method for allocating authorisations in relation to any activity in that space by a *Gazette* notice under [section 165N(1)(c)(i)](#DLM236049).
+
+(2) During the period that the approval to use public tendering or another allocation method applies, no person may apply for a coastal permit authorising occupation of the space for an activity covered by the approval unless the person is the holder of an authorisation that relates to that space and activity.
+
+<details><summary>Amendment history</summary>
+
+- Section 165Q: substituted, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+
+</details>
+
+### Authorisations
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+
+</details>
+
+<a id="DLM236058"></a>
+
+#### 165R Authorisation not to confer right to coastal permit
+
+(1) The granting of an authorisation does not confer any right to the grant of a coastal permit in respect of the space that the authorisation relates to.
+
+(2) However, if a coastal permit is granted to the holder of an authorisation, the permit must be within the terms of the authorisation, including not being granted for a period greater than the period specified in the authorisation.
+
+1991 No 69 s 165L
+
+<details><summary>Amendment history</summary>
+
+- Section 165R: substituted, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+
+</details>
+
+<a id="DLM236063"></a>
+
+#### 165S Authorisation transferable
+
+(1) An authorisation or any part of it may be transferred by its holder to any other person, but the transfer does not take effect until written notice of it has been received by the regional council concerned.
+
+(2) This section applies subject to any restrictions on the transfer of authorisations specified in—
+
+- (a) the *Gazette* notice under [section 165N](#DLM236049) under which the authorisations were allocated; and
+- (b) the relevant regional coastal plan under which the authorisations were allocated.
+
+1991 No 69 s 165M
+
+<details><summary>Amendment history</summary>
+
+- Section 165S: substituted, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+
+</details>
+
+<a id="DLM236065"></a>
+
+#### 165T Authorisation lapses in certain circumstances
+
+(1) An authorisation lapses at the close of 2 years after the day on which it is granted (or any earlier day that may be specified in the authorisation) unless subsection (3) applies.
+
+(2) Subsection (3) applies,—
+
+- (a) for an authorisation for which no earlier date is specified, if,—
+  - (i) before the second anniversary of the date on which an authorisation is granted, its holder has applied for a coastal permit to occupy space in respect of the activity that the authorisation relates to; and
+  - (ii) on the second anniversary date,—
+    - (A) no decision has been made by the consent authority whether to grant or decline the application; or
+    - (B) the consent authority has made a decision, but the time for lodging appeals to the Environment Court has not expired, or an appeal has been lodged but no decision has been made by the court on the appeal; or
+- (b) for an authorisation specified to lapse on a date earlier than 2 years after the day on which it is granted, if,—
+  - (i) before the date specified in the authorisation, its holder has applied for a coastal permit to occupy space in respect of the activity that the authorisation relates to; and
+  - (ii) on the date specified in the authorisation,—
+    - (A) no decision has been made by the consent authority whether to grant or decline the application; or
+    - (B) the consent authority has made a decision, but the time for lodging appeals to the Environment Court has not expired, or an appeal has been lodged but no decision has been made by the court on the appeal.
 
 (3) The authorisation does not lapse until—
 
 - (a) the time for lodging an appeal in respect of the decision has expired and no appeal has been lodged; or
 - (b) an appeal has been lodged and the court has given its decision on the appeal.
 
-<details><summary>Amendment history</summary>
-
-- Section 165N: inserted, on 1 January 2005, by [section 20](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323934) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
-
-</details>
-
-<a id="DLM236051"></a>
-
-#### 165O Power of Minister of Conservation to give directions relating to allocation of space
-
-(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, direct a regional council—
-
-- (a) not to proceed with a proposed allocation of space in a coastal marine area; or
-- (b) in proceeding with a proposed allocation of space in a coastal marine area, to give effect to the matters specified in the Order in Council.
-
-(2) The Minister may make a recommendation under subsection (1) only for either or both of the following purposes:
-
-- (a) to give effect to government policy in the coastal marine area:
-- (b) to preserve the ability of the Crown to give effect to any of its obligations under any agreement in principle or deed of settlement between the Crown and any group of Maori claimants or representative of any group of Maori claimants in relation to a claim arising from, or relating to, any act or omission by or on behalf of the Crown or by or under any enactment before 21 September 1992.
-
-(3) The matters referred to in subsection (1)(b) include—
-
-- (a) the allocation method to be used:
-- (b) the maximum term of a coastal permit available for allocation:
-- (c) the allocation of authorisations relating to specific spaces within a coastal marine area to the Crown.
-
-(4) If an Order in Council contains a direction under subsection (3)(a), the Order must be made before—
-
-- (a) the relevant proposed plan is notified under [clause 5](#DLM241213) or [clause 26](#DLM241530) of Schedule 1; or
-- (b) the Minister approves the relevant regional coastal plan under [clause 19](#DLM241501) of Schedule 1.
-
-(5) If an Order in Council contains a direction under subsection (3)(b) or (c), the Order must be made before the regional council publicly notifies the offer under [section 165E(1)](#DLM236030) or [section 165F](#DLM236032).
-
-(6) A regional council must give the Minister of Conservation not less than 4 months' notice of an offer of authorisations under [section 165E](#DLM236030) or [section 165F](#DLM236032).
-
-(7) The Minister must not make a recommendation except within 3 months after receiving notification from the regional council under subsection (6).
-
-(8) The Order in Council does not affect any allocation of authorisations advertised or a plan approved under [clause 19](#DLM241501) of Schedule 1 or an application for a coastal permit made before the Order in Council comes into force.
+1991 No 69 s 165N
 
 <details><summary>Amendment history</summary>
 
-- Section 165O: inserted, on 1 January 2005, by [section 20](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323934) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
+- Section 165T: substituted, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
-### Allocation by offer of authorisations
+<a id="DLM236067"></a>
 
-<details><summary>Amendment history</summary>
+#### 165U Public notice of offer of authorisations by regional council
 
-- Heading: inserted, on 1 January 2005, by [section 20](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323934) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
+(1) A notice given under [section 165I](#DLM236039) or [165P(1)](#DLM236054) must—
 
-</details>
+- (a) specify the activities that the authorisation will apply to after it is issued; and
+- (b) describe the space in the common marine and coastal area that offers for authorisations are invited for, including the size and location of the space; and
+- (c) subject to [sections 123](#DLM235205) and [123A](#DLM4119047), specify the maximum term of the coastal permit; and
+- (d) specify the closing date for offers; and
+- (e) specify the criteria that the regional council will apply in selecting successful offers for authorisations; and
+- (f) include details of any direction given under [section 165K](#DLM236043) in relation to the offer of authorisations by the regional council; and
+- (g) specify the manner in which offers for authorisations must be submitted; and
+- (h) specify any charge payable under [section 36(1)(ca)](#DLM233023); and
+- (i) specify any other matter that the regional council considers appropriate in the circumstances.
 
-<a id="DLM236054"></a>
+(2) A notice may specify conditions on which the authorisation will be granted, including—
 
-#### 165P Public notice of offer of authorisations
+- (a) a date earlier than 2 years from the date of its granting on which the authorisation will lapse; and
+- (b) restrictions on the transfer of authorisations.
 
-(1) A notice given under [section 165E(1)](#DLM236030) or [section 165F](#DLM236032) must—
-
-- (a) specify the range of activities that the authorisation will apply to after it is issued; and
-- (b) describe the space in the coastal marine area that the authorisation will apply to after it is issued, including the size, shape, and location of the space; and
-- (c) specify the maximum term of the coastal permit; and
-- (d) note whether or not the space is subject to a reservation relating to commercial fishing and, if so, the details of the reservation; and
-- (e) if the space is subject to a reservation relating to commercial fishing, note that only a person who holds a registered aquaculture agreement as specified in a notice given by the chief executive under [section 186ZK](../1996/88-fisheries-act-1996.md#DLM398366) of the Fisheries Act 1996 may be granted the authorisation; and
-- (f) specify the closing date for offers; and
-- (g) specify the criteria that the regional council will apply in selecting the successful offer; and
-- (h) include details of any direction given under [section 165O](#DLM236051) in relation to the offer; and
-- (i) specify the manner in which offers must be submitted; and
-- (j) specify any charge payable under [section 36(1)(ca)](#DLM233023); and
-- (k) specify any other matter that the regional council considers appropriate in the circumstances.
-
-(2) If an offer of authorisations is to be by tender, the notice must also—
+(3) If an offer of authorisations is to be by tender, the notice must also—
 
 - (a) specify the form of remuneration required, whether all by advance payment, or by deposit and annual rental payments; and
 - (b) specify whether or not there is a reserve price.
 
-(3) This section applies subject to an Order in Council made under [section 165O](#DLM236051).
+(4) This section applies subject to an Order in Council made under [section 165K](#DLM236043).
+
+1991 No 69 s 165P
 
 <details><summary>Amendment history</summary>
 
-- Section 165P: inserted, on 1 January 2005, by [section 20](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323934) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
-- Section 165P(1)(j): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 165U: substituted, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
-<a id="DLM236056"></a>
+<a id="DLM236069"></a>
 
-#### 165Q Requirements for offers
+#### 165V Requirements for offers for authorisations
 
 (1) An offer for an authorisation must specify—
 
@@ -10539,18 +10992,19 @@ An authorisation or any part of it may be transferred by its holder to any other
 
 (4) An offer or a tender must be accompanied by any charge payable under [section 36(1)(ca)](#DLM233023).
 
-(5) If a tender is accepted under [section 165S](#DLM236063), the amount of any annual rental component of the remuneration payable under subsection (2) must be reduced by the amount of any coastal occupation charges payable under [section 64A](#DLM233610) for the occupation of the area concerned.
+(5) If a tender is accepted under [section 165X](#DLM4118218), the amount of any annual rental component of the remuneration payable under subsection (2) must be reduced by the amount of any coastal occupation charges payable under section 64A for the occupation of the area concerned.
+
+1991 No 69 s 165Q
 
 <details><summary>Amendment history</summary>
 
-- Section 165Q: inserted, on 1 January 2005, by [section 20](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323934) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
-- Section 165Q(4): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 165V: substituted, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
-<a id="DLM236058"></a>
+<a id="DLM4118215"></a>
 
-#### 165R Preferential rights of iwi
+#### 165W Preferential rights of iwi
 
 (1) In conducting a tender of authorisations under this Part, a regional council must give effect to any preferential right to purchase a proportion of the authorisations.
 
@@ -10563,85 +11017,484 @@ An authorisation or any part of it may be transferred by its holder to any other
 - (e) [section 118](../2005/28-ngati-awa-claims-settlement-act-2005.md#DLM340063) of the Ngāti Awa Claims Settlement Act 2005:
 - (f) [section 92](../2006/61-ngati-mutunga-claims-settlement-act-2006.md#DLM392111) of the Ngāti Mutunga Claims Settlement Act 2006.
 
-(3) For the purposes of subsection (1), provisions in the Acts referred to in subsection (2) relating to a preferential right that contain references to the Minister of Conservation apply as if the references were to the regional council.
+(3) For the purposes of subsection (1), provisions in the Acts referred to in subsection (2) relating to a preferential right that contain references to the Minister of Conservation or [Part 7](#DLM235456) of this Act apply as if the references were to the regional council and relevant provisions of this Part.
 
-(4) This section applies subject to [section 165J](#DLM236041).
+1991 No 69 s 165R
 
 <details><summary>Amendment history</summary>
 
-- Section 165R: inserted, on 1 January 2005, by [section 20](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323934) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
-- Section 165R(2)(d): added, on 28 June 2005, by [section 112](../2005/84-ngaa-rauru-kiitahi-claims-settlement-act-2005.md#DLM359747) of the Ngaa Rauru Kiitahi Claims Settlement Act 2005 (2005 No 84).
-- Section 165R(2)(e): added, on 10 August 2005, by [section 86](../2005/87-resource-management-amendment-act-2005.md#DLM360173) of the Resource Management Amendment Act 2005 (2005 No 87).
-- Section 165R(2)(f): added, on 22 November 2006, by [section 98](../2006/61-ngati-mutunga-claims-settlement-act-2006.md#DLM392118) of the Ngāti Mutunga Claims Settlement Act 2006 (2006 No 61).
+- Section 165W: substituted, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
-<a id="DLM236063"></a>
+<a id="DLM4118218"></a>
 
-#### 165S Acceptance of offer
+#### 165X Acceptance of offer for authorisations
 
-(1) After considering the offers in accordance with the criteria specified under [section 165P](#DLM236054), the regional council may—
+(1) After considering the offers for authorisations in accordance with the criteria specified under [section 165U](#DLM236067), the regional council may—
 
 - (a) accept any offer; or
 - (b) reject all offers; or
 - (c) reject all offers and call for new offers; or
 - (d) negotiate with any person who made an offer with a view to reaching an agreement.
 
-(2) If the offer is a tender, the regional council may accept any tender or negotiate with any tenderer, whether or not the tender was the highest received.
+(2) If the offer of authorisations is a tender, the regional council may accept any tender or negotiate with any tenderer, whether or not the tender was the highest received.
 
-(3) As soon as practicable after deciding to accept an offer or to reject all offers or after reaching an agreement, the regional council must give written notice of the decision and the reasons for it to every person who made an offer.
+(3) As soon as practicable after deciding to accept an offer for an authorisation or to reject all offers or after reaching an agreement, the regional council must give written notice of the decision and the reasons for it to every person who made an offer.
 
 (4) If an offer is accepted or an agreement is reached, the notice under subsection (3) must include details of the name of the person who made the offer and the nature of the activity that the offer or agreement relates to.
 
-<details><summary>Amendment history</summary>
-
-- Section 165S: inserted, on 1 January 2005, by [section 20](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323934) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
-- Section 165S(4): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-
-</details>
-
-<a id="DLM236065"></a>
-
-#### 165T Grant of authorisation
-
-If the regional council accepts an offer or reaches an agreement with a person who made an offer under [section 165S](#DLM236063), the regional council must grant an authorisation to the person concerned.
+1991 No 69 s 165S
 
 <details><summary>Amendment history</summary>
 
-- Section 165T: inserted, on 1 January 2005, by [section 20](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323934) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
+- Section 165X: substituted, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
-<a id="DLM236067"></a>
+<a id="DLM4118220"></a>
 
-#### 165U Tender money
+#### 165Y Grant of authorisation
+
+If the regional council accepts an offer or reaches an agreement with a person who made an offer under [section 165X](#DLM4118218), the regional council must grant an authorisation to the person concerned.
+
+1991 No 69 s 165T
+
+<details><summary>Amendment history</summary>
+
+- Section 165Y: substituted, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+
+</details>
+
+<a id="DLM4118222"></a>
+
+#### 165Z Tender money
 
 (1) If the holder of an authorisation obtains a coastal permit authorising the holder to undertake an activity in respect of which the authorisation was granted, the regional council must forward to the Minister 50% of the remuneration received under the tender.
 
 (2) The Minister must cause the money to be paid into a Crown Bank Account in accordance with the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808).
 
-(3) If an authorisation granted to a successful tenderer has lapsed under [section 165N](#DLM236049), the regional council must, as soon as possible, refund the remuneration to the tenderer.
+(3) If an authorisation granted to a successful tenderer has lapsed under [section 165T](#DLM236065), the regional council must, as soon as possible, refund the remuneration to the tenderer.
 
-(4) If a tenderer who has failed to obtain an authorisation forwarded a payment to the regional council under [section 165Q(3)](#DLM236056), the regional council must, as soon as possible, refund the payment to the tenderer.
+(4) If a tenderer who has failed to obtain an authorisation forwarded a payment to the regional council under [section 165V(3)](#DLM4118220), the regional council must, as soon as possible, refund the payment to the tenderer.
 
-(5) This section applies subject to [section 26](../2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md#DLM324525) of the Maori Commercial Aquaculture Claims Settlement Act 2004.
+1991 No 69 s 165U
 
 <details><summary>Amendment history</summary>
 
-- Section 165U: inserted, on 1 January 2005, by [section 20](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323934) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
-- Section 165U(2): amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the  Public Finance Act 1989 (1989 No 44).
+- Section 165Z: substituted, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
-<a id="DLM236069"></a>
+<a id="DLM4118225"></a>
 
-#### 165V Use of tender money
+#### 165ZA Use of tender money
 
 The regional council must apply its share of the remuneration to achieving the purpose of this Act in the coastal marine area in its region.
 
+1991 No 69 s 165V
+
 <details><summary>Amendment history</summary>
 
-- Section 165V: inserted, on 1 January 2005, by [section 20](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323934) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
+- Section 165ZA: substituted, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+
+</details>
+
+### Ministerial powers in relation to applications for coastal permits to undertake aquaculture activities in common marine and coastal area
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+
+</details>
+
+<a id="DLM4118228"></a>
+
+#### 165ZB Regional council may request suspension of applications to occupy common marine and coastal area for purposes of aquaculture activities
+
+(1) This section applies if—
+
+- (a) a regional council has identified actual or anticipated high demand or competing demands for coastal permits for occupation of space in a common marine and coastal area for the purpose of aquaculture activities; and
+- (b) in the regional council's opinion—
+  - (i) the provisions of a regional coastal plan will not enable it to manage effectively the identified demands; and
+  - (ii) it is desirable that applications for coastal permits for occupation of space in a common marine and coastal area for the purpose of aquaculture activities be suspended to enable the regional council to amend its regional coastal plan or to use other measures available under this subpart to deal with the identified demands.
+
+(2) The regional council may request the Minister of Aquaculture to suspend the receipt of applications for coastal permits to occupy the space for the purpose of aquaculture activities.
+
+(3) A request under subsection (2) must—
+
+- (a) specify—
+  - (i) the space in the common marine and coastal area it is proposed the suspension will apply to; and
+  - (ii) the aquaculture activities that it is proposed the suspension will apply to; and
+  - (iii) the planning or other measure that the council proposes to implement to deal with the identified demand; and
+  - (iv) the proposed duration of the suspension, which must be not more than 12 months; and
+- (b) be accompanied by information about the actual or anticipated high demand or competing demands for coastal permits for occupation of the space for the purposes of the aquaculture activities covered by the request.
+
+(4) A regional council must—
+
+- (a) give public notice of a request under subsection (2) on the day the request is made or as soon as practicable after the request is made; and
+- (b) give notice of the request to the Environmental Protection Authority.
+
+(5) A public notice under subsection (4) must include—
+
+- (a) the matters specified in subsection (3)(a); and
+- (b) a statement to the effect of [section 165ZC(2) and (3)](#DLM4118230).
+
+(6) To avoid doubt, this section may apply in relation to an aquaculture activity, 1 or more classes of aquaculture activities, or all aquaculture activities.
+
+<details><summary>Amendment history</summary>
+
+- Section 165ZB: substituted, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+
+</details>
+
+<a id="DLM4118230"></a>
+
+#### 165ZC Effect on applications of request under section 165ZB
+
+(1) Subsection (2) applies if a regional council has made a request under [section 165ZB(2)](#DLM4118228).
+
+(2) A person must not apply for a coastal permit to occupy any space that is the subject of the request for the purpose of an aquaculture activity in the request during the period commencing on the day on which public notice of the request is given under [section 165ZB(4)(a)](#DLM4118228), and ending on,—
+
+- (a) if the request is declined, the day on which the regional council publicly notifies under [section 165ZD(6)](#DLM236088) that the request has been declined; or
+- (b) if the request is granted, the date on which the *Gazette* notice issued by the Minister of Aquaculture under [section 165ZD](#DLM236088) in response to the request expires.
+
+(3) Neither this section nor [section 165ZD](#DLM236088) affects—
+
+- (a) any application received by the regional council before the request was made under [section 165ZB(2)](#DLM4118228):
+- (b) any application to which [section 165ZH](#DLM236097) applies:
+- (c) any application made in accordance with an authorisation.
+
+<details><summary>Amendment history</summary>
+
+- Section 165ZC: substituted, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+
+</details>
+
+<a id="DLM236088"></a>
+
+#### 165ZD Minister of Aquaculture may suspend applications to occupy the common marine and coastal area for the purposes of aquaculture activities
+
+(1) If the Minister of Aquaculture receives a request under [section 165ZB(2)](#DLM4118228), the Minister—
+
+- (a) must consult the Minister of Conservation; and
+- (b) may—
+  - (i) consult any other person whom the Minister considers it appropriate to consult; and
+  - (ii) request any further information from the regional council that made the request; and
+- (c) must, within 25 working days after receiving the request,—
+  - (i) approve the request by notice in the *Gazette*—
+    - (A) on the terms specified by the regional council in the request; or
+    - (B) on terms that in the Minister’s opinion will better manage the actual or anticipated high demand or competing demands in the space; or
+  - (ii) decline the request.
+
+(2) A failure to comply with the time limit in subsection (1)(c) does not prevent the Minister from making a decision on the request.
+
+(3) Any period of consultation under subsection (1)(b)(i) is excluded from the period specified in subsection (1)(c).
+
+(4) The Minister must not approve the request unless he or she considers that—
+
+- (a) there is actual or likely high demand or competing demands for coastal permits for occupation of the space for the purpose of the aquaculture activities that the request applies to; and
+- (b) the planning or other measure that the council proposes to implement, or any modified terms determined by the Minister will—
+  - (i) effectively manage the high demand or competing demands identified under paragraph (a); and
+  - (ii) be implemented within a time frame that is, in the Minister’s opinion, reasonable.
+
+(5) A *Gazette* notice under subsection (1)(c)(i) must specify—
+
+- (a) the space and aquaculture activities that the suspension on applications will apply to; and
+- (b) the date the notice expires, which must not be more than 12 months after the date of the *Gazette* notice.
+
+(6) If the Minister declines a request made under section 165ZB(2),—
+
+- (a) the Minister must notify the regional council of the decision to decline the request; and
+- (b) the regional council must, as soon as practicable after receiving notice under paragraph (a), publicly notify that—
+  - (i) the request was declined; and
+  - (ii) applications may be made for coastal permits to occupy any space for any aquaculture activity that was the subject of the request.
+
+(7) The Minister must notify the Minister of Conservation and the Environmental Protection Authority of a decision to issue a *Gazette* notice, or to decline a request for a suspension on receipt of applications.
+
+<details><summary>Amendment history</summary>
+
+- Section 165ZD: substituted, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+
+</details>
+
+<a id="DLM4118234"></a>
+
+#### 165ZE Subsequent requests for direction in relation to suspension of receipt of applications
+
+(1) The Minister of Aquaculture may issue a further *Gazette* notice under section 165ZD before the expiry of a notice issued under that section if—
+
+- (a) a request for a further suspension on the receipt of applications is made by a regional council under [section 165ZB](#DLM4118228); and
+- (b) the Minister considers that—
+  - (i) there remains actual or likely high demand or competing demands for coastal permits to occupy the space for the relevant activity or activities; and
+  - (ii) the regional council does not have in place planning or other measures that will satisfactorily manage the high demand or competing demands; and
+  - (iii) the Minister is satisfied that more time is needed to put in place plan provisions to deal with the demand.
+
+(2) [Sections 165ZB to 165ZD](#DLM4118228) apply with any necessary modifications to a request for a further suspension of receipt of applications.
+
+<details><summary>Amendment history</summary>
+
+- Section 165ZE: substituted, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+
+</details>
+
+### Ministerial power to direct applications for coastal permits to undertake aquaculture activities in common marine and coastal area to be processed and heard together
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+
+</details>
+
+<a id="DLM4118236"></a>
+
+#### 165ZF Regional council may request direction to process and hear together applications for permits to occupy common marine and coastal area for purpose of aquaculture activities
+
+(1) This section applies if, in a regional council’s opinion,—
+
+- (a) processing and hearing together applications for coastal permits to occupy space in a common marine and coastal area for the purpose of aquaculture activities would be more efficient and would enable better assessment and management of cumulative effects of the permits; and
+- (b) a regional coastal plan or proposed regional council plan does not provide adequately for efficient processing and assessment and management of the cumulative effects of permits to occupy the common marine and coastal area for the purpose of the aquaculture activities.
+
+(2) The regional council may request the Minister of Aquaculture to direct the regional council to process and hear together applications for coastal permits to occupy the space for the purpose of aquaculture activities.
+
+(3) A request under subsection (2) must—
+
+- (a) specify—
+  - (i) the space in the common marine and coastal area it is proposed the direction will apply to; and
+  - (ii) the aquaculture activities that it is proposed the direction will apply to; and
+  - (iii) the applications or classes of applications it is proposed that the direction will apply to; and
+- (b) be accompanied by information about why it would be more efficient and would enable better assessment and management of the cumulative effects of coastal permits to occupy the common marine and coastal area for the purposes of aquaculture activities if the direction were made.
+
+<details><summary>Amendment history</summary>
+
+- Section 165ZF: substituted, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+
+</details>
+
+<a id="DLM4119120"></a>
+
+#### 165ZFA Ministerial power to direct applications to be processed and heard together
+
+(1) If the Minister receives a request under [section 165ZF(2)](#DLM4118236), the Minister—
+
+- (a) must consult the Minister of Conservation: and
+- (b) may—
+  - (i) consult any other person whom the Minister considers it appropriate to consult; and
+  - (ii) request any further information from the regional council that made the request; and
+- (c) must, within 25 working days after receiving the request,—
+  - (i) by notice in the *Gazette*, direct the regional council to process and hear together applications for coastal permits to occupy the common marine and coastal area for the purposes of aquaculture activities (together with any other applications for coastal permits related to the aquaculture activities)—
+    - (A) on the terms specified by the regional council in the request; or
+    - (B) on terms that in the Minister’s opinion will facilitate efficient processing and better assessment and management of the cumulative effects of the applications that are the subject of the notice; or
+  - (ii) decline the request.
+
+(2) A failure to comply with the time limit in subsection (1)(c) does not prevent the Minister from giving a direction or declining a request.
+
+(3) Any period of consultation under subsection (1)(b)(i) is excluded from the period specified in subsection (1)(c).
+
+(4) The Minister must not give a direction under subsection (1)(c)(i) unless he or she considers that the direction will facilitate efficient processing and better assessment and management of the cumulative effects of the applications that are the subject of the direction.
+
+(5) The *Gazette* notice by which a direction is given under subsection (1)(c)(i) must specify—
+
+- (a) the space in the common marine and coastal area that the direction applies to; and
+- (b) the aquaculture activities that the direction applies to; and
+- (c) the applications or classes of applications the direction applies to, which,—
+  - (i) subject to subparagraph (ii), may (without limitation) include—
+    - (A) applications made on or after the date of the *Gazette* notice; or
+    - (B) applications made but not determined before the date of the *Gazette* notice; or
+    - (C) applications defined by reference to their contents (for example, by the size of the space they relate to); but
+  - (ii) may not include applications—
+    - (A) in respect of which the regional council has determined, before the date of the *Gazette* notice, to hold a hearing and the hearing has commenced or been completed; or
+    - (B) in respect of which the regional council has determined, before the date of the *Gazette* notice, that no hearing is required; or
+    - (C) to which [section 165ZH](#DLM236097) applies; or
+    - (D) made more than 12 months after the date of the *Gazette* notice; or
+    - (E) in respect of which a notice of motion has been lodged with the Environment Court under [section 87G](#DLM2414718) before the date of the *Gazette* notice; or
+    - (F) called in by the Minister of Conservation under [section 142](#DLM235402) before the date of the *Gazette* notice; or
+    - (G) for which a call-in request has been made by the regional council or the applicant under [section 142(1)(b)](#DLM235402) before the date of the *Gazette* notice, unless the request is declined; or
+    - (H) lodged with the Environmental Protection Authority before the date of the *Gazette* notice, unless the application is referred to the local authority under [section 147(1)(c)](#DLM235413).
+
+(6) The *Gazette* notice by which a direction is given under subsection (1)(c)(i) may also specify that an application made after the notice, and that the notice does not relate to but would otherwise come within the scope of the notice, is not to be processed and heard until decisions have been made and notified on all of the applications to which the *Gazette* notice relates.
+
+(7) The regional council must comply with a provision specified in the *Gazette* notice under subsection (6).
+
+(8) The Minister must notify the decision to give a direction or to decline a request for a direction to the regional council, Minister of Conservation, and the Environmental Protection Authority.
+
+(9) On and from the date of a *Gazette* notice under this section, the regional council concerned must process and hear together applications to which the direction in the *Gazette* notice applies.
+
+<details><summary>Amendment history</summary>
+
+- Section 165ZFA: inserted, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+
+</details>
+
+### Processing and hearing together of applications for coastal permits
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+
+</details>
+
+<a id="DLM4119122"></a>
+
+#### 165ZFB Application of sections 165ZFC to 165ZFH
+
+[Sections 165ZFC to 165ZFH](#DLM4119124) apply if a regional council is required to process and hear together any applications or class of applications for coastal permits to occupy space in the common marine and coastal area under—
+
+- (a) a rule included in a regional coastal plan or a proposed regional coastal plan under [section 165F](#DLM236032); or
+- (b) a *Gazette* notice under [section 165N](#DLM236049); or
+- (c) a *Gazette* notice under [section 165ZFA](#DLM4119120).
+
+<details><summary>Amendment history</summary>
+
+- Section 165ZFB: inserted, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+
+</details>
+
+<a id="DLM4119124"></a>
+
+#### 165ZFC Interpretation
+
+In this section and [sections 165ZFD to 165ZFH](#DLM4119126),—
+
+**affected application**, in relation to a PHT requirement,—
+
+- (a) means an application for a coastal permit to occupy space in the common marine and coastal area for the purpose of 1 or more activities that is required to be processed and heard together with another application or applications under the PHT requirement; and
+- (b) includes any other applications for coastal permits that are related to the application referred to in paragraph (a) and that are subject to the PHT requirement
+
+**comes into force** means, in relation to a rule in a proposed regional coastal plan, that the rule has legal effect
+
+**PHT requirement** means a requirement that an application be processed and heard together with another application or applications as provided in a rule or *Gazette* notice referred to in [section 165ZFB](#DLM4119122).
+
+<details><summary>Amendment history</summary>
+
+- Section 165ZFC: inserted, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+
+</details>
+
+<a id="DLM4119126"></a>
+
+#### 165ZFD Effect of requirement that applications be processed and heard together on direct referral to Environment Court under sections 87D to 87I
+
+(1) On and from the date on which a PHT requirement comes into force, no person may request that an affected application be determined by the Environment Court under [section 87D](#DLM2414715).
+
+(2) Despite [sections 87E to 87G](#DLM2414716), if at the date the PHT requirement comes into force,—
+
+- (a) the regional council is considering a request by an applicant under section 87D in respect of an affected application, the council must not make a decision on the request, but must return the request to the applicant with a notice stating that the application is one to which a PHT requirement relates and [section 165ZFE](#DLM4119128) applies:
+- (b) the regional council has granted a request by an applicant under [section 87D](#DLM2414715) in respect of an affected application, but the applicant had not yet lodged a notice of motion under [section 87G(2)(a)](#DLM2414718) in respect of the application,—
+  - (i) the regional council must continue to process the application in accordance with [sections 165ZFE](#DLM4119128) and [165ZFF](#DLM4119130) and is not required to comply with [section 87F(3) to (5)](#DLM2414717); and
+  - (ii) the applicant may not lodge a notice of motion under [section 87G(2)(a)](#DLM2414718).
+
+<details><summary>Amendment history</summary>
+
+- Section 165ZFD: inserted, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+
+</details>
+
+<a id="DLM4119128"></a>
+
+#### 165ZFE Processing of affected applications
+
+(1) [Sections 88 to 98](#DLM233858) apply in respect of each affected application that is subject to a PHT requirement.
+
+(2) The regional council must, as soon as practicable after the latest date on which the period for submissions closes on an affected application to which the PHT requirement relates, advise each of the applicants—
+
+- (a) of the names and contact details of the other affected applicants; and
+- (b) that if the applicant wants the affected applications to be determined by the Environment Court, the applicant has 10 working days from the date of the notice to make such a request.
+
+(3) The applicant must make the request under subsection (2) electronically or in writing on the form prescribed for a request under [section 87D](#DLM2414715).
+
+(4) If the regional council receives requests under subsection (2) from all the applicants in respect of affected applications within the required period, the regional council must decide whether to grant or decline the applicants’ requests that all the affected applications be determined by the Environment Court.
+
+(5) If subsection (4) applies and the regional council declines the requests, or if the regional council does not receive requests under subsection (2) from all applicants in respect of affected applications within the required period, the regional council must continue to process and hear together the affected applications in accordance with this section and [section 165ZFF](#DLM4119130).
+
+(6) If subsection (4) applies and the regional council grants the requests, the regional council must prepare a report on each of the affected applications within the period that ends 20 working days after the date on which the regional council decided to grant the requests.
+
+(7) [Section 87F(4) and (5)](#DLM2414717) apply to a report prepared under subsection (6) on an affected application.
+
+(8) Each applicant in respect of an affected application must advise the regional council within 5 working days after receipt of a report prepared under subsection (6), whether the applicant continues to want the affected application to be determined by the Environment Court instead of by the regional council.
+
+(9) If the regional council—
+
+- (a) receives advice from all the applicants in respect of affected applications that the applicants continue to want the affected applications to be determined by the Environment Court, the regional council must give notice to each applicant that—
+  - (i) the applicant’s affected application is to be determined by the Environment Court; and
+  - (ii) the applicant must lodge a notice of motion with the Environment Court that complies with [section 87G(2)(a)](#DLM2414718) within 10 working days after the date of the regional council’s notice or the applicant’s affected application may be cancelled in accordance with subsection (11); or
+- (b) does not receive advice from all the applicants in respect of affected applications that the applicants continue to want the affected applications to be determined by the Environment Court, the regional council must—
+  - (i) give notice to each applicant that the applicant’s affected application is to be determined by the regional council; and
+  - (ii) continue to process and hear together the affected applications in accordance with this section and [section 165ZFF](#DLM4119130).
+
+(10) [Section 87G(2)(b) and (c), (3), and (4)](#DLM2414718) apply in relation to the notice of motion referred to in subsection (9)(a)(ii) with any necessary modifications.
+
+(11) If an applicant does not lodge a notice of motion with the Environment Court within 10 working days after the date of the notice under subsection (9)(a), the regional council must—
+
+- (a) give notice to the relevant applicant that unless the applicant lodges the notice of motion within 5 working days of the date of the notice, the applicant’s affected application will be cancelled; and
+- (b) if, within the period notified, or such greater period as the regional council may think reasonable in the circumstances, the applicant does not lodge the notice of motion the regional council must cancel the applicant’s affected application.
+
+(12) [Sections 87G(5) to (7) and 87H](#DLM2414718) apply in respect of the affected applications.
+
+(13) [Sections 99](#DLM234338) and [100](#DLM234343) apply in respect of any affected application that the regional council is required to process and hear together with other affected applications.
+
+<details><summary>Amendment history</summary>
+
+- Section 165ZFE: inserted, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+
+</details>
+
+<a id="DLM4119130"></a>
+
+#### 165ZFF Hearing of affected applications
+
+The provisions of this Act that relate to the hearing and making of decisions on a coastal permit apply to the affected applications with the following modifications:
+
+- (a) if a hearing is to be held in respect of any affected application,—
+  - (i) a hearing must be held in respect of all affected applications; and
+  - (ii) all affected applications must be heard together; and
+- (b) if an applicant or person who made a submission on an affected application makes a request under [section 100A(2)](#DLM2416444), the regional council is not required to comply with section 100A(4) but must instead consider whether to delegate under [section 34A(1)](#DLM233006) its functions, powers, and duties required to hear and decide all the affected applications, to 1 or more hearings commissioners who are not members of the local authority; and
+- (c) for the purposes of [section 101(2)](#DLM234345), the date for the commencement of the hearing must be—
+  - (i) within 25 working days after the latest closing date for submissions on an affected application to which the PHT requirement relates, if no request is received under [section 165ZFE(2)](#DLM4119128); or
+  - (ii) within 25 working days after the date on which the council becomes subject to a requirement to continue to process and hear together affected applications under [section 165ZFE(5) or (9)](#DLM4119128); and
+- (d) despite section 115,—
+  - (i) decisions on the affected applications are, subject to [section 88(4)](#DLM233858), to be made in the order in which the applications were lodged; and
+  - (ii) notice of the decision on each affected application must be given within 30 working days after the end of the hearing or, if no hearing is held, within the period within which a hearing would have been required to be held under paragraph (c)(i) or (ii); and
+- (e) paragraph (d)(i) is subject to [sections 124B](#DLM235209) and [124C](#DLM235210).
+
+<details><summary>Amendment history</summary>
+
+- Section 165ZFF: inserted, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+
+</details>
+
+<a id="DLM4119132"></a>
+
+#### 165ZFG Effect of requirement that applications be processed and heard together on power of Minister to call in applications under section 142
+
+(1) Despite [sections 142](#DLM235402) and [144](#DLM235407),—
+
+- (a) the Minister must not make a decision as to whether to call in an affected application until all affected applications to which the relevant PHT requirement relates have been identified; and
+- (b) if the Minister decides to call in an affected application by making a direction under [section 142(2)](#DLM235402), the Minister must, whether or not the Minister considers any other affected application is a proposal or part of a proposal of national significance, call in all the other affected applications under the same direction; and
+- (c) in deciding whether to make the direction referred to in paragraph (b), the Minister—
+  - (i) may, in addition to the matters specified in [section 142(3)](#DLM235402), consider the impact that the call-in direction would have on the other affected applications, including the impact on the costs the applicants might face; and
+  - (ii) must have regard to the capacity of the local authority to process the affected applications and the views of—
+    - (A) the applicants for all the affected applications; and
+    - (B) the regional council; and
+    - (C) if the PHT requirement was made by *Gazette* notice under [section 165ZFA](#DLM4119120), the Minister of Aquaculture.
+
+(2) [Section 165ZFF(a), (d), and (e)](#DLM4119130) apply if the affected applications are heard by the Environment Court or a board of inquiry and, for that purpose, the provisions of [Part 6AA](#DLM2418625) apply in respect of the hearing and determination of the affected applications with any necessary modifications.
+
+<details><summary>Amendment history</summary>
+
+- Section 165ZFG: inserted, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+
+</details>
+
+<a id="DLM4119134"></a>
+
+#### 165ZFH Effect of requirement that applications be processed and heard together on lodgement of applications with EPA
+
+On and from the date on which the relevant PHT requirement comes into force, no affected application may be lodged with the Environmental Protection Authority under [section 145](#DLM235409).
+
+<details><summary>Amendment history</summary>
+
+- Section 165ZFH: inserted, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
@@ -10651,180 +11504,7 @@ The regional council must apply its share of the remuneration to achieving the p
 
 <details><summary>Amendment history</summary>
 
-- Subpart 2: inserted, on 1 January 2005, by [section 20](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323934) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
-
-</details>
-
-<a id="DLM236072"></a>
-
-#### 165W Excluded areas
-
-(1) A regional council may, by public notice, identify areas in the coastal marine area in its region as excluded areas.
-
-(2) Before identifying an excluded area, the regional council must comply with the consultative requirements in [clauses 3 to 3B](#DLM240695) of Schedule 1, and those clauses apply, with all necessary modifications, as if a proposal to identify an excluded area were a proposed plan.
-
-(3) To avoid doubt, any consultation under subsection (2) does not constitute a request for an aquaculture decision under [section 186D](../1996/88-fisheries-act-1996.md#DLM397993) of the Fisheries Act 1996.
-
-<details><summary>Amendment history</summary>
-
-- Section 165W: inserted, on 1 January 2005, by [section 20](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323934) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
-- Section 165W(2): amended, on 10 August 2005, by [section 87](../2005/87-resource-management-amendment-act-2005.md#DLM360174) of the Resource Management Amendment Act 2005 (2005 No 87).
-
-</details>
-
-<a id="DLM236075"></a>
-
-#### 165X Aquaculture management areas may not be established in excluded areas as result of requests for changes
-
-A regional council must not seek nor accept, under this subpart, a request for a change to a regional coastal plan or proposed regional coastal plan from a person wishing to undertake aquaculture activities in any part of the coastal marine area that is an excluded area.
-
-<details><summary>Amendment history</summary>
-
-- Section 165X: inserted, on 1 January 2005, by [section 20](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323934) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
-
-</details>
-
-<a id="DLM236077"></a>
-
-#### 165Y Request for change may be made only in response to regional council seeking requests
-
-A person may not make a request for change under this subpart except in response to a regional council seeking requests under [section 165Z](#DLM236079).
-
-<details><summary>Amendment history</summary>
-
-- Section 165Y: inserted, on 1 January 2005, by [section 20](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323934) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
-
-</details>
-
-<a id="DLM236079"></a>
-
-#### 165Z Invitation to request change to regional coastal plan or proposed regional coastal plan
-
-(1) A regional council may, by public notice, invite any person to request a change to a regional coastal plan or a proposed regional coastal plan to establish an aquaculture management area.
-
-(1A) A regional council may give an invitation under subsection (1) only if all the following apply:
-
-- (a) the council has complied under [section 165W](#DLM236072) with the consultation requirements of [clauses 3 to 3B](#DLM240695) of Schedule 1; and
-- (b) the council has decided whether or not 1 or more excluded areas should be identified in the part of the coastal marine area covered by the invitation; and
-- (c) if the council has decided that 1 or more excluded areas should be identified, it has identified the areas.
-
-(2) [Part 2](#DLM241513) of Schedule 1 and [Schedule 1A](#DLM241574) apply to a request made in response to an invitation under subsection (1) except to the extent modified by [sections 165ZA to 165ZF](#DLM236082).
-
-(3) If the request relates to a proposed regional coastal plan, then [Part 2](#DLM241513) of Schedule 1 and [Schedule 1A](#DLM241574) apply as if references to a plan were references to a proposed plan.
-
-(4) For the purpose of carrying out its functions under subsection (1) and [clause 25(1)](#DLM241526) of Schedule 1, the regional council must establish a process that is fair and reasonable in the circumstances.
-
-<details><summary>Amendment history</summary>
-
-- Section 165Z: inserted, on 1 January 2005, by [section 20](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323934) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
-- Section 165Z(1A): inserted, on 10 August 2005, by [section 88](../2005/87-resource-management-amendment-act-2005.md#DLM360175) of the Resource Management Amendment Act 2005 (2005 No 87).
-
-</details>
-
-<a id="DLM236082"></a>
-
-#### 165ZA Adoption of request or part of request for change, and combining requests
-
-(1) When considering a request under [clause 25](#DLM241526) of Schedule 1, the regional council may adopt a request or part of a request under [clause 25(2)(a)](#DLM241526) of Schedule 1 and combine it with any other request or part of a request for a change to a plan or proposed plan to establish an aquaculture management area if, in the council's opinion, combining requests is likely to assist the council—
-
-- (a) in allocating space of an economic size to the trustee under [section 9](../2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md#DLM324399) of the Maori Commercial Aquaculture Claims Settlement Act 2004; or
-- (b) to address more effectively the cumulative effects of aquaculture activities in the areas the requests relate to; or
-- (c) in planning more effectively for aquaculture activities.
-
-(2) A regional council may amend a request adopted under subsection (1) by increasing the amount of available space provided for in the part of the region the request relates to.
-
-(3) If the regional council adopts a request and combines it with any other request or amends the request under subsection (2),—
-
-- (a) the council must specify that part of the available space in the aquaculture management area out of which a person who requested a change is to receive an authorisation under [section 165ZF](#DLM236092), being 80% of the available space requested by the person; and
-- (b) the council may fix a charge under [section 36(1)(a)](#DLM233023) payable by each person who requested a change recognising the proportion of the available space to which the person's request relates.
-
-<details><summary>Amendment history</summary>
-
-- Section 165ZA: inserted, on 1 January 2005, by [section 20](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323934) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
-- Section 165ZA(3)(b): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-
-</details>
-
-<a id="DLM236084"></a>
-
-#### 165ZB Acceptance of request or part of request for change
-
-(1) If the regional council accepts the request under [clause 25(2)(b)](#DLM241526) of Schedule 1, the council must specify that the person or persons who requested the change are to receive an authorisation under [section 165ZF](#DLM236092) for 80% of the available space in the aquaculture management area.
-
-(2) [Schedule 1A](#DLM241574) applies to a request adopted and combined with another request under [section 165ZA](#DLM236082) and [clause 25(2)(a)](#DLM241526) of Schedule 1 or accepted under [clause 25(2)(b)](#DLM241526) as if the reference to the regional council in [clause 2](#DLM241577) of Schedule 1A were a reference to the person who requested the change.
-
-(3) [Sections 186D](../1996/88-fisheries-act-1996.md#DLM397993) and [186E](../1996/88-fisheries-act-1996.md#DLM397995) of the Fisheries Act 1996 apply to a request adopted and combined with another request under [section 165ZA](#DLM236082) and [clause 25(2)(a)](#DLM241526) of Schedule 1 or accepted under [clause 25(2)(b)](#DLM241526) of Schedule 1 as if the reference to the regional council were a reference to the person who requested the change.
-
-<details><summary>Amendment history</summary>
-
-- Section 165ZB: inserted, on 1 January 2005, by [section 20](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323934) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
-
-</details>
-
-<a id="DLM236086"></a>
-
-#### 165ZC Regional council to notify chief executive of acceptance or adoption of request
-
-As soon as practicable after accepting or adopting a request under [clause 25](#DLM241526) of Schedule 1, the regional council must notify the chief executive of—
-
-- (a) the name of the person who requested the change; and
-- (b) a description of the space that the request relates to.
-
-<details><summary>Amendment history</summary>
-
-- Section 165ZC: inserted, on 1 January 2005, by [section 20](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323934) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
-
-</details>
-
-<a id="DLM236088"></a>
-
-#### 165ZD Notification of change
-
-When a change is notified under [clause 5](#DLM241213) or [clause 26](#DLM241530) of Schedule 1, the regional council must also include in the notice—
-
-- (a) the name of the person who requested the change; and
-- (b) a description of the space in the aquaculture management area out of which the person who requested the change is to receive an authorisation under [section 165ZF](#DLM236092), being 80% of the available space requested by the person.
-
-<details><summary>Amendment history</summary>
-
-- Section 165ZD: inserted, on 1 January 2005, by [section 20](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323934) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
-
-</details>
-
-<a id="DLM236090"></a>
-
-#### 165ZE Rejection of request for change
-
-The regional council may reject a request for a change if—
-
-- (a) [clause 25(4)(a), (b), (c), or (d)](#DLM241526) of Schedule 1 applies; or
-- (b) the regional council is preparing a change to establish an aquaculture management area in the same area of its region; or
-- (c) more than 1 person has requested a change to establish an aquaculture management area in the same area of the region and the council has adopted another request.
-
-<details><summary>Amendment history</summary>
-
-- Section 165ZE: inserted, on 1 January 2005, by [section 20](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323934) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
-
-</details>
-
-<a id="DLM236092"></a>
-
-#### 165ZF Allocation of authorisations from privately initiated changes
-
-(1) This section applies if an aquaculture management area has been included in a regional coastal plan or proposed regional coastal plan as a result of a request for a change made in response to an invitation under [section 165Z(1)](#DLM236079).
-
-(2) The regional council must comply with [section 9](../2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md#DLM324399) of the Maori Commercial Aquaculture Claims Settlement Act 2004 before allocating any other authorisations in the aquaculture management area.
-
-(3) As soon as practicable after complying with subsection (2), the regional council must—
-
-- (a) allocate authorisations for the remaining space to the person who requested the change in response to an invitation under [section 165Z(1)](#DLM236079); and
-- (b) publicly notify the allocation.
-
-(4) To avoid doubt, [section 165J(1), (3), and (5) to (9)](#DLM236041) and [sections 165K to 165O](#DLM236043) apply to available space in an aquaculture management area established as a result of a request made in response to an invitation under [section 165Z(1)](#DLM236079).
-
-<details><summary>Amendment history</summary>
-
-- Section 165ZF: inserted, on 1 January 2005, by [section 20](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323934) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
+- Subpart 2: repealed, on 1 October 2011, by [section 50](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959928) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
@@ -10844,14 +11524,16 @@ The regional council may reject a request for a change if—
 
 (1) This subpart applies—
 
-- (a) only to applications and coastal permits for aquaculture activities, that relate to an aquaculture management area; and
+- (a) only to applications for coastal permits to occupy space in the common marine and coastal area for aquaculture activities; and
 - (b) in relation to such applications made on or after 23 August 2004.
 
-(2) However, this subpart does not apply to an application if the relevant plan provides for a method of allocating space used for aquaculture activities at the time of an application for resource consent for aquaculture activities.
+(2) However, this subpart does not apply to an application for a coastal permit to occupy space in the common marine and coastal area for an aquaculture activity if, at the time the application is made, a regional coastal plan provides for a method of allocating authorisations in respect of the space and activity.
 
 <details><summary>Amendment history</summary>
 
 - Section 165ZG: inserted, on 1 January 2005, by [section 20](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323934) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
+- Section 165ZG(1)(a): substituted, on 1 October 2011, by [section 51(1)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959929) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 165ZG(2): substituted, on 1 October 2011, by [section 51(2)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959929) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
@@ -10862,20 +11544,32 @@ The regional council may reject a request for a change if—
 (1) This section applies if—
 
 - (a) a person holds—
-  - (i) a deemed coastal permit under [section 10](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM324760) or [20](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM324773) or [21](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM324774) of the Aquaculture Reform (Repeals and Transitional Provisions) Act 2004; or
-  - (ii) a coastal permit to occupy space for the purpose of aquaculture activities, granted after the commencement of this Part; and
-- (b) the permit referred to in paragraph (a)(i) or paragraph (a)(ii)—
-  - (i) is in force at the time of any application under subsection (2); and
-  - (ii) applies in relation to an area located in an aquaculture management area.
+  - (i) a deemed coastal permit under [section 10](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM324760), [20](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM324773), 20A, or [21](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM324774) of the Aquaculture Reform (Repeals and Transitional Provisions) Act 2004; or
+  - (ii) a coastal permit to occupy space in the common marine and coastal area for aquaculture activities, granted after the commencement of this Part; and
+- (b) the permit referred to in paragraph (a)(i) or (ii) (**existing coastal permit**)—
+  - (i) is in force at the time of any application under paragraph (c); and
+  - (ii) applies in relation to space in the common marine and coastal area in which aquaculture is not a prohibited activity; and
+- (c) the holder of the existing coastal permit (**existing permit holder**) makes an application for a new coastal permit that is—
+  - (i) for occupation of some or all of the same space; and
+  - (ii) for the same or another aquaculture activity; and
+  - (iii) accompanied by any other applications for coastal permits related to the carrying out of the aquaculture activity; and
+- (d) the application and any related applications are—
+  - (i) made to the appropriate consent authority; and
+  - (ii) made—
+    - (A) at least 6 months before the expiry of the existing coastal permit; or
+    - (B) in the period that begins 6 months before the expiry of the existing coastal permit and ends 3 months before the expiry of the existing coastal permit, and the authority, in its discretion, allows the holder to continue to operate.
 
-(2) If the holder of a permit (**existing permit holder**) makes an application for a coastal permit and complies with [section 124](#DLM235206), then—
+(2) If this section applies, then—
 
-- (a) the application must be processed and determined before any other application for a coastal permit for the space that the permit applies to; and
-- (b) no other application may be accepted for the space that the application relates to before the determination of the application.
+- (a) the applications, must be processed and determined before any other application for a coastal permit to occupy the space that the permit applies to; and
+- (b) no other application to occupy the space that the application relates to may be accepted before the determination of the application; and
+- (c) the holder may continue to operate under the existing coastal permit until—
+  - (i) a new coastal permit is granted and all appeals are determined; or
+  - (ii) a new coastal permit is declined and all appeals are determined.
 
 <details><summary>Amendment history</summary>
 
-- Section 165ZH: inserted, on 1 January 2005, by [section 20](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323934) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
+- Section 165ZH: substituted, on 1 October 2011, by [section 52](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3931501) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
@@ -10883,31 +11577,37 @@ The regional council may reject a request for a change if—
 
 #### 165ZI Applications for space already used for aquaculture activities
 
-(1) This section applies to an application for a coastal permit to carry out aquaculture activities if—
+(1) This section applies to an application for a coastal permit to occupy space in the common marine and coastal area for aquaculture activities if—
 
 - (a) the application relates to space that is subject to a permit referred to in [section 165ZH](#DLM236097); and
 - (b) the application is made by a person who is not the existing permit holder.
 
 (2) The application must be held by the consent authority without processing until 3 months before the expiry of the permit.
 
-(3) While the application is being held under subsection (2), the consent authority must not accept any other applications by persons other than the existing permit holder for that space until after the application being held under subsection (2) is determined or has lapsed.
+(3) While the application is being held under subsection (2), the consent authority must not accept any other applications by persons other than the existing permit holder to occupy that space until after the application being held under subsection (2) is determined or has lapsed.
 
 (4) After receiving an application referred to in subsection (1), the council must notify the existing permit holder—
 
 - (a) of the application; and
-- (b) that the holder can make an application in accordance with [section 124](#DLM235206).
+- (b) that the holder can make an application in accordance with [section 165ZH(1)(c)](#DLM236097).
 
-(5) If an application to which [section 165ZH(2)](#DLM236097) applies is made in accordance with [section 124](#DLM235206), then the application referred to in subsection (1) remains on hold until that application is determined.
+(5) If an application to which [section 165ZH(1)(c)](#DLM236097) applies is made, then the application referred to in subsection (1) remains on hold until that application is determined.
 
 (6) If the application to which [section 165ZH(2)](#DLM236097) applies is granted, then the application referred to in subsection (1) lapses.
 
 (7) If no application to which [section 165ZH(2)](#DLM236097) applies is made prior to the date 3 months before expiry of the relevant permit, then the application being held under subsection (2) must be processed and determined in accordance with this Act.
 
-(8) However, the application may be processed and determined before the expiry of the 3-month period referred to in subsection (7) if the existing permit holder notifies the consent authority in writing that the holder does not propose to make an application under [section 124](#DLM235206).
+(8) However, the application may be processed and determined before the expiry of the 3-month period referred to in subsection (7) if the existing permit holder notifies the consent authority in writing that the holder does not propose to make an application under [section 165ZH(1)(c)](#DLM236097).
 
 <details><summary>Amendment history</summary>
 
 - Section 165ZI: inserted, on 1 January 2005, by [section 20](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323934) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
+- Section 165ZI(1): amended, on 1 October 2011, by [section 53(1)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959931) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 165ZI(3): amended, on 1 October 2011, by [section 53(2)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959931) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 165ZI(4)(b): amended, on 1 October 2011, by [section 53(3)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959931) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 165ZI(5): amended, on 1 October 2011, by [section 53(4)(a)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959931) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 165ZI(5): amended, on 1 October 2011, by [section 53(4)(b)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959931) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 165ZI(8): amended, on 1 October 2011, by [section 53(5)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959931) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
@@ -10915,11 +11615,13 @@ The regional council may reject a request for a change if—
 
 #### 165ZJ Additional criteria for considering applications for permits for space already used for aquaculture activities
 
-(1) When considering an application to which [section 165ZH(2)](#DLM236097) or [section 165ZI(7) or (8)](#DLM236200) applies, a consent authority must not only consider the relevant matters under this Act, but also consider the applicant's conduct in relation to—
+(1AA) When considering an application under [section 165ZH](#DLM236097) that relates to the same aquaculture activity, a consent authority must consider all relevant information available in relation to the existing coastal permit, including any available monitoring data.
+
+(1) When considering an application to which [section 165ZH](#DLM236097) or [section 165ZI(7) or (8)](#DLM236200) applies, a consent authority must not only consider the relevant matters under this Act, but also consider the applicant's conduct in relation to—
 
 - (a) compliance with the relevant regional coastal plan; and
 - (b) compliance with resource consent conditions for current or previous aquaculture activities undertaken by the applicant; and
-- (c) the use of current industry good practice for any current aquaculture activities.
+- (c) *\[Repealed\]*
 
 (2) In making an assessment under subsection (1)(a) and (b), the council must, in relation to any successful enforcement action under [Part 12](#DLM238504), consider—
 
@@ -10931,6 +11633,307 @@ The regional council may reject a request for a change if—
 <details><summary>Amendment history</summary>
 
 - Section 165ZJ: inserted, on 1 January 2005, by [section 20](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323934) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
+- Section 165ZJ(1AA): inserted, on 1 October 2011, by [section 54(1)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959932) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 165ZJ(1): amended, on 1 October 2011, by [section 54(2)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959932) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 165ZJ(1)(c): repealed, on 1 October 2011, by [section 54(3)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959932) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+
+</details>
+
+<a id="DLM4119149"></a>
+
+### Subpart 4 Plan change requests and concurrent applications for coastal permits in relation to aquaculture activities
+
+<details><summary>Amendment history</summary>
+
+- Subpart 4: inserted, on 1 October 2011, by [section 55](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3958922) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+
+</details>
+
+<a id="DLM4119151"></a>
+
+#### 165ZK Application
+
+This subpart applies only in relation to a rule in a regional coastal plan that,—
+
+- (a) at the commencement of [section 55](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3958922) of the Resource Management Amendment Act (No 2) 2011, provided that an aquaculture activity is a prohibited activity, whether in all or part, of the common marine and coastal area that the plan applies to; and
+- (b) is still operative when a plan change request is made.
+
+<details><summary>Amendment history</summary>
+
+- Section 165ZK: inserted, on 1 October 2011, by [section 55](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3958922) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+
+</details>
+
+<a id="DLM4119153"></a>
+
+#### 165ZL Interpretation
+
+In this subpart, unless the context otherwise requires,—
+
+**concurrent application** means an application made under section 165ZN that is made in conjunction with a plan change request
+
+**plan change request** means a plan change request—
+
+- (a) made under [clause 21](#DLM241515) of Schedule 1, in relation to a rule referred to in [section 165ZK](#DLM4119151),—
+  - (i) to provide for aquaculture activities; and
+  - (ii) to make any related changes; and
+- (b) made in conjunction with, or in contemplation of, a concurrent application.
+
+<details><summary>Amendment history</summary>
+
+- Section 165ZL: inserted, on 1 October 2011, by [section 55](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3958922) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+
+</details>
+
+<a id="DLM4119155"></a>
+
+#### 165ZM Other provisions of Act apply subject to this subpart
+
+(1) The provisions of this Act relating to consent applications and plan change requests apply to concurrent applications and plan change requests under this subpart subject to the provisions of this subpart.
+
+(2) Subsections (3) to (4) do not limit subsection (1).
+
+(3) Section 36AA and any regulations made under [section 360(1)(hj)](#DLM239372) do not apply in relation to a concurrent application.
+
+(4) The following provisions of [Part 6](#DLM233845) do not apply to a concurrent application: [sections 88A to 88E](#DLM233863), [95 to 95G](#DLM234326), [96(7)](#DLM234329), [97](#DLM234332), [99 to 103A](#DLM234338), [115](#DLM234861), and [121(1)(c)](#DLM234897).
+
+<details><summary>Amendment history</summary>
+
+- Section 165ZM: inserted, on 1 October 2011, by [section 55](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3958922) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+
+</details>
+
+<a id="DLM4119157"></a>
+
+#### 165ZN Application for coastal permit to undertake aquaculture activities
+
+(1) An application for a coastal permit to undertake an aquaculture activity in the common marine and coastal area that otherwise could not be made because of [section 87A(6)](#DLM2414711) may be made if—
+
+- (a) the person making the application also makes a plan change request under [clause 21](#DLM241515) of Schedule 1; and
+- (b) the application for the coastal permit is made—
+  - (i) at the same time as the plan change request is made; or
+  - (ii) if the plan change request is lodged with a regional council, within 20 working days after receiving the regional council's notification of its decision under [clause 25(5)](#DLM241526) of Schedule 1; and
+- (c) the plan change request is to change—
+  - (i) the regional coastal plan to make the aquaculture activity in the common marine and coastal area a controlled activity, a restricted discretionary activity, a discretionary activity, or a non-complying activity; and
+  - (ii) related matters (if any) in the regional coastal plan; and
+- (d) the application for the coastal permit would be consistent with the plan change if the plan change request were accepted and made.
+
+(2) For the purposes of subsection (1)(d), [section 165ZW(1)](#DLM4119175) is to be disregarded.
+
+<details><summary>Amendment history</summary>
+
+- Section 165ZN: inserted, on 1 October 2011, by [section 55](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3958922) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+
+</details>
+
+<a id="DLM4119159"></a>
+
+#### 165ZO Identifying plan change requests and concurrent applications
+
+(1) A concurrent application must identify the plan change request it relates to.
+
+(2) A plan change request must—
+
+- (a) identify the concurrent application it relates to, if the plan change request and concurrent application are made at the same time; or
+- (b) specify that it is intended to lodge a concurrent application subsequently, if the plan change request is accepted.
+
+<details><summary>Amendment history</summary>
+
+- Section 165ZO: inserted, on 1 October 2011, by [section 55](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3958922) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+
+</details>
+
+<a id="DLM4119161"></a>
+
+#### 165ZP Incomplete concurrent application
+
+(1) This section applies if a concurrent application is returned, under [section 88(3)](#DLM233858), as incomplete.
+
+(2) The regional council is not required to take any further action on the plan change request unless the application is lodged again within the time specified in subsection (3).
+
+(3) If the application is not lodged again within 20 working days after the date on which the applicant receives the returned application, the application and the plan change request lapse.
+
+<details><summary>Amendment history</summary>
+
+- Section 165ZP: inserted, on 1 October 2011, by [section 55](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3958922) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+
+</details>
+
+<a id="DLM4119163"></a>
+
+#### 165ZQ Additional consents
+
+(1) If the regional council makes a determination under [section 91(1)](#DLM233881), it must do so within 20 working days after—
+
+- (a) the expiry of the 5 working days specified in [section 88(3)](#DLM233858), if the application is not returned as incomplete:
+- (b) the day after the application is lodged again under [section 165ZP(3)](#DLM4119161), if the application was returned as incomplete under [section 88(3)](#DLM233858).
+
+(2) If the regional council determines that 1 or more further consents will be required, the regional council is not required to take any further action on the plan change request until the applications for the further consents have been lodged and accepted as complete under [section 88(3)](#DLM233858).
+
+<details><summary>Amendment history</summary>
+
+- Section 165ZQ: inserted, on 1 October 2011, by [section 55](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3958922) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+
+</details>
+
+<a id="DLM4119165"></a>
+
+#### 165ZR Concurrent application to be declined or treated as withdrawn if plan change request declined or withdrawn
+
+(1) If, under [clause 25(4)](#DLM241526) of Schedule 1, a regional council rejects a plan change request, then the concurrent application lapses.
+
+(2) If, under [clause 25(2)(b)](#DLM241526) of Schedule 1, a regional council accepts a plan change request in part so that the aquaculture activity that the concurrent application relates to remains a prohibited activity, then the regional council must decline the concurrent application as a result of the decision made under clause 25(4) of Schedule 1.
+
+(3) If a plan change request is withdrawn or deemed to be withdrawn under [clause 28](#DLM241540) of Schedule 1, the concurrent application that relates to the plan change request is to be treated as having been withdrawn.
+
+<details><summary>Amendment history</summary>
+
+- Section 165ZR: inserted, on 1 October 2011, by [section 55](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3958922) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+
+</details>
+
+<a id="DLM4119167"></a>
+
+#### 165ZS Consideration of plan change request
+
+(1) The regional council—
+
+- (a) may not adopt a plan change request under [clause 25(2)(a)](#DLM241526) of Schedule 1; but
+- (b) may accept a plan change request under [clause 25(2)(b)](#DLM241526) of Schedule 1.
+
+(2) If the regional council accepts a plan change request, the person making the plan change request may, within 20 working days after being notified of the council's decision under [clause 25(5)](#DLM241526) of Schedule 1,—
+
+- (a) if a concurrent application has been lodged with the plan change request and the plan change request has been modified under [clause 24](#DLM241524) of Schedule 1,—
+  - (i) amend the concurrent application; or
+  - (ii) withdraw the concurrent application and lodge a replacement concurrent application:
+- (b) if a concurrent application has not been lodged with the plan change request, lodge a concurrent application.
+
+<details><summary>Amendment history</summary>
+
+- Section 165ZS: inserted, on 1 October 2011, by [section 55](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3958922) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+
+</details>
+
+<a id="DLM4119169"></a>
+
+#### 165ZT Notification of accepted plan change request
+
+(1) For the purposes of publicly notifying an accepted plan change request and its concurrent application under [clause 26(b)(i)](#DLM241530) of Schedule 1, the period of 4 months specified in that subparagraph begins on the day as determined in accordance with subsection (2), (3), or (4), as the case may require.
+
+(2) If a concurrent application has been lodged, the period begins on the day on which the regional council receives written confirmation from the applicant that the applications will not be amended or withdrawn.
+
+(3) If a concurrent application has been lodged but has been amended, or withdrawn and a replacement application lodged, the period begins on the day on which the regional council confirms to the applicant that the application as amended or the replacement application is complete and that no other resource consents are required.
+
+(4) If a concurrent application has not been lodged but is lodged after the plan change request is accepted by the regional council, the period begins on the day on which the regional council confirms to the applicant that the application is complete and that no other resource consents are required.
+
+(5) Notification of a plan change request under subsection (1) must also include notification of the concurrent application.
+
+(6) For the purposes of subsection (5), [clause 5](#DLM241213) of Schedule 1 applies with all necessary modifications and as if references to a plan or regional coastal plan were references to a plan change request and its related concurrent application and as if the reference to a proposed change in clause 5(3)(b) of that schedule included a reference to its concurrent application.
+
+<details><summary>Amendment history</summary>
+
+- Section 165ZT: inserted, on 1 October 2011, by [section 55](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3958922) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+
+</details>
+
+<a id="DLM4119171"></a>
+
+#### 165ZU Submissions on plan change request and concurrent application
+
+(1) The regional council must, in addition to preparing a summary of submissions on the plan change request, prepare a summary of submissions on the concurrent application.
+
+(2) [Clause 7](#DLM241223) of Schedule 1 accordingly applies also to the summary of submissions on the concurrent application.
+
+(3) However, no person may make further submissions under [clause 8](#DLM241225) of Schedule 1 on a concurrent application.
+
+<details><summary>Amendment history</summary>
+
+- Section 165ZU: inserted, on 1 October 2011, by [section 55](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3958922) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+
+</details>
+
+<a id="DLM4119173"></a>
+
+#### 165ZV Hearing of submissions
+
+(1) The regional council must hear, under [clause 8B](#DLM241231) of Schedule 1, any submissions on a plan change request and its concurrent application together.
+
+(2) For the purposes of [clause 8C](#DLM241233) of Schedule 1, a hearing is not required if, in addition, no person indicates they wish to be heard, or the request to be heard is withdrawn, in relation to the concurrent application.
+
+<details><summary>Amendment history</summary>
+
+- Section 165ZV: inserted, on 1 October 2011, by [section 55](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3958922) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+
+</details>
+
+<a id="DLM4119175"></a>
+
+#### 165ZW Type of activity in relation to concurrent activities
+
+(1) After a plan change request has been accepted and publicly notified, the regional council must process the concurrent application that the plan change request relates to on the basis that the activities for which the application is made are non-complying activities.
+
+(2) The concurrent application must be considered and determined on the basis that the activities for which the application is made are controlled activities, restricted discretionary activities, discretionary activities, or non-complying activities in accordance with the regional council's decision on the plan change request that the concurrent application relates to.
+
+<details><summary>Amendment history</summary>
+
+- Section 165ZW: inserted, on 1 October 2011, by [section 55](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3958922) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+
+</details>
+
+<a id="DLM4119177"></a>
+
+#### 165ZX Consideration of plan change request and concurrent application
+
+(1) A regional council considering a plan change request and its concurrent application made under [subpart 4](#DLM4119149) of Part 7A must,—
+
+- (a) firstly, determine matters in relation to the plan change request; and
+- (b) secondly, determine matters in relation to the concurrent application, based on its determination of matters in relation to the plan change request.
+
+(2) A regional council must decline a concurrent application if, as a result of the council's determination on the plan change request, the aquaculture activity that the concurrent application relates to remains a prohibited activity.
+
+<details><summary>Amendment history</summary>
+
+- Section 165ZX: inserted, on 1 October 2011, by [section 55](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3958922) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+
+</details>
+
+<a id="DLM4119179"></a>
+
+#### 165ZY Regional council's decision on concurrent application
+
+The regional council must make and publicly notify its decision on the concurrent application not later than the close of the 20th working day after publicly notifying its decision on the plan change request in accordance with [clause 10(4)](#DLM241242) of Schedule 1.
+
+<details><summary>Amendment history</summary>
+
+- Section 165ZY: inserted, on 1 October 2011, by [section 55](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3958922) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+
+</details>
+
+<a id="DLM4119181"></a>
+
+#### 165ZZ Appeals
+
+(1) An appeal against a decision relating to the plan change request or the concurrent application or both must be lodged within 20 working days after the day on which the regional council publicly notifies its decision on the concurrent application.
+
+(2) If appeals are lodged against both the decision on the plan change request and the concurrent application, the appeals must be heard together.
+
+<details><summary>Amendment history</summary>
+
+- Section 165ZZ: inserted, on 1 October 2011, by [section 55](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3958922) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+
+</details>
+
+<a id="DLM4119183"></a>
+
+#### 165ZZA Grant of coastal permit
+
+(1) If the regional council grants a concurrent application and issues a coastal permit, the commencement of the coastal permit under [section 116A](#DLM4119044) is subject to the Minister of Conservation approving the plan change.
+
+(2) If the Minister of Conservation declines to approve the plan change, the regional council must cancel the coastal permit.
+
+<details><summary>Amendment history</summary>
+
+- Section 165ZZA: inserted, on 1 October 2011, by [section 55](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3958922) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
@@ -17317,7 +18320,7 @@ any of those persons may apply to the Environment Court for an order authorising
 
 - (a) in respect of a decision of that authority, for any person who has made an application under—
   - (i) [section 124(2)](#DLM235206) (which relates to the exercise of a resource consent while applying for a new resource consent):
-  - (ii) [section 125(1)(b)](#DLM235211) (which relates to the lapsing of consents):
+  - (ii) [section 125(1A)(b)](#DLM235211) (which relates to the lapsing of consents):
   - (iii) [section 126(2)(b)](#DLM235217) (which relates to the cancellation of consents):
   - (iv) [section 139](#DLM235278) (which relates to certificates of compliance):
   - (v) [section 139A](#DLM235284) (which relates to existing use certificates):
@@ -17341,6 +18344,7 @@ any of those persons may apply to the Environment Court for an order authorising
 <details><summary>Amendment history</summary>
 
 - Section 357A: inserted, on 10 August 2005, by [section 124](../2005/87-resource-management-amendment-act-2005.md#DLM360624) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 357A(1)(a)(ii): amended, on 1 October 2011, by [section 56](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959933) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 - Section 357A(1)(b): repealed, on 1 October 2009, by [section 143(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218787) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 357A(1)(c): repealed, on 1 October 2009, by [section 143(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218787) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 357A(1)(e): substituted, on 1 October 2009, by [section 143(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218787) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
@@ -17553,6 +18557,88 @@ All rents, royalties, and other sums of money which the holders of resource cons
 - Section 360(2C): inserted, on 17 December 1997, by [section 60(3)](../1997/104-resource-management-amendment-act-1997.md#DLM421771) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 360(2D): inserted, on 17 December 1997, by [section 60(3)](../1997/104-resource-management-amendment-act-1997.md#DLM421771) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 360(4): added, on 1 October 2009, by [section 147(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218789) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+
+</details>
+
+<a id="DLM4119186"></a>
+
+#### 360A Regulations amending regional coastal plans in relation to aquaculture activities
+
+(1) The Governor-General may, by Order in Council, amend provisions in a regional coastal plan that relate to the management of aquaculture activities in the coastal marine area.
+
+(2) An amendment made under subsection (1)—
+
+- (a) becomes part of the operative plan as if it had been notified under [clause 20](#DLM241504) of Schedule 1; and
+- (b) must not be inconsistent with, and is subject to, the other provisions of this Act (for example, [subpart 1](#DLM236005) of Part 7A); and
+- (c) may be amended—
+  - (i) under this section; or
+  - (ii) in accordance with [Schedule 1](#DLM240686); or
+  - (iii) under any other provision of this Act.
+
+(3) In this section and [sections 360B](#DLM4119188) and [360C](#DLM4119190), **amend provisions** includes—
+
+- (a) omitting provisions (whether other provisions are substituted or not):
+- (b) adding provisions.
+
+<details><summary>Amendment history</summary>
+
+- Section 360A: inserted, on 1 October 2011, by [section 57](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959934) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+
+</details>
+
+<a id="DLM4119188"></a>
+
+#### 360B Conditions to be satisfied before regulations made under section 360A
+
+(1) Regulations must not be made under [section 360A(1)](#DLM4119186) except on the recommendation of the Minister of Aquaculture.
+
+(2) The Minister of Aquaculture must not make a recommendation unless the Minister—
+
+- (a) has first had regard to the provisions of the regional coastal plan that will be affected by the proposed regulations; and
+- (b) has consulted—
+  - (i) the Minister of Conservation; and
+  - (ii) other Ministers that the Minister of Aquaculture considers relevant to the proposed regulations; and
+  - (iii) any regional council that will be affected by the proposed regulations; and
+  - (iv) the public and iwi authorities in accordance with subsection (3); and
+- (c) is satisfied that—
+  - (i) the proposed regulations are necessary or desirable for the management of aquaculture activities in accordance with the Government's policy for aquaculture in the coastal marine area; and
+  - (ii) the matters to be addressed by the proposed regulations are of regional or national significance; and
+  - (iii) the regional coastal plan to be amended by the proposed regulations will continue to give effect to—
+    - (A) any national policy statement; and
+    - (B) any New Zealand coastal policy statement; and
+    - (C) any regional policy statement; and
+  - (iv) the regional coastal plan as amended by the proposed regulations will not duplicate or conflict with any national environmental standard.
+
+(3) For the purposes of subsection (2)(b)(iv), the Minister of Aquaculture must—
+
+- (a) notify the public and iwi authorities of the proposed regulations; and
+- (b) establish a process that—
+  - (i) the Minister of Aquaculture considers gives the public and iwi authorities adequate time and opportunity to comment on the proposed regulations; and
+  - (ii) requires a report and recommendation to be made to the Minister on those comments and the proposed regulations; and
+- (c) publicly notify the report and recommendation.
+
+(4) For the purposes of subsection (2)(b)(iv), the Minister is not required to consult on matters that have already been the subject of consultation if the Minister is satisfied that the previous consultation related to subject matter that is in substance the same as that proposed in the regulations.
+
+<details><summary>Amendment history</summary>
+
+- Section 360B: inserted, on 1 October 2011, by [section 57](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959934) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+
+</details>
+
+<a id="DLM4119190"></a>
+
+#### 360C Regional council's obligations
+
+As soon as practicable after regulations are made under [section 360A(1)](#DLM4119186), the regional council whose regional coastal plan is or will be amended by the regulations must—
+
+- (a) give public notice that the regulations have been made, of the date on which the regulations come into force, and that provides a general description of the nature and effect of the regulations; and
+- (b) amend the plan in accordance with the regulations—
+  - (i) without using the process in [Schedule 1](#DLM240686); and
+  - (ii) by any date specified in the regulations for that purpose or, if no date is specified, as soon as practicable after the regulations come into force.
+
+<details><summary>Amendment history</summary>
+
+- Section 360C: inserted, on 1 October 2011, by [section 57](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959934) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
@@ -17772,11 +18858,14 @@ provided that, if the regional council considers special circumstances exist, it
 - (a) the Minister of Conservation:
 - (b) the territorial authority for any district that is within or adjoins the relevant region.
 
+(5) However, subsection (4) does not apply to a plan change request made under [subpart 4](#DLM4119149) of Part 7A.
+
 <details><summary>Amendment history</summary>
 
 - Section 370(2)(d): added, on 7 July 1993, by [section 167(1)](../1993/65-resource-management-amendment-act-1993.md#DLM303597) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 370(3): amended, on 7 July 1993, by [section 167(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303597) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 370(4): substituted, on 7 July 1993, by [section 167(3)](../1993/65-resource-management-amendment-act-1993.md#DLM303597) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 370(5): added, on 1 October 2011, by [section 58](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3958945) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
@@ -18761,17 +19850,20 @@ Where the conditions of any permission that is deemed to be a resource consent b
 
 (2) Any money received by the regional council under subsection (1) may be used only for the purpose of promoting the sustainable management of the coastal marine area.
 
-(3) Where a regional council prepares or changes a regional coastal plan or proposed regional coastal plan in the period from the commencement of this section until 1 July 2007, that plan is not required to comply with [section 64A](#DLM233610).
+(3) Where a regional council prepares or changes a regional coastal plan or proposed regional coastal plan in the period from the commencement of this section until the expiry date, that plan is not required to comply with [section 64A](#DLM233610).
 
-(4) Where no provision for coastal occupation charges has been made in a regional coastal plan or proposed regional coastal plan by 1 July 2007, the regional council must, in the first proposed regional coastal plan or change to a regional coastal plan notified after 30 June 2007, include a statement or regime on coastal occupation charges in accordance with [section 64A](#DLM233610).
+(4) Where no provision for coastal occupation charges has been made in a regional coastal plan or proposed regional coastal plan by the expiry date, the regional council must, in the first proposed regional coastal plan or change to a regional coastal plan notified on or after the expiry date, include a statement or regime on coastal occupation charges in accordance with [section 64A](#DLM233610).
+
+(5) In this section, **expiry date** means the date that is 3 years after the commencement of [section 59](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959939) of the Resource Management Amendment Act (No 2) 2011.
 
 <details><summary>Amendment history</summary>
 
 - Section 401A: inserted, on 17 December 1997, by [section 62](../1997/104-resource-management-amendment-act-1997.md#DLM421774) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 401A(1): amended, on 1 January 2005, by [section 28(1)](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM324100) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
-- Section 401A(3): amended, on 1 January 2005, by [section 28(2)](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM324100) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
-- Section 401A(4): amended, on 1 January 2005, by [section 28(3)(a)](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM324100) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
-- Section 401A(4): amended, on 1 January 2005, by [section 28(3)(b)](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM324100) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
+- Section 401A(3): amended, on 1 October 2011, by [section 59(1)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959939) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 401A(4): amended, on 1 October 2011, by [section 59(2)(a)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959939) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 401A(4): amended, on 1 October 2011, by [section 59(2)(b)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959939) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 401A(5): added, on 1 October 2011, by [section 59(3)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959939) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
@@ -20695,7 +21787,9 @@ whichever is the latest, decide under which of subclauses (2), (3), and (4), or 
 (4) The local authority may reject the request in whole or in part, but only on the grounds that—
 
 - (a) the request or part of the request is frivolous or vexatious; or
-- (b) the substance of the request or part of the request has been considered and given effect to or rejected by the local authority or Environment Court within the last 2 years; or
+- (b) within the last 2 years, the substance of the request or part of the request—
+  - (i) has been considered and given effect to, or rejected by, the local authority or the Environment Court; or
+  - (ii) has been given effect to by regulations made under [section 360A](#DLM4119186); or
 - (c) the request or part of the request is not in accordance with sound resource management practice; or
 - (d) the request or part of the request would make the policy statement or plan inconsistent with [Part 5](#DLM233301); or
 - (e) in the case of a proposed change to a policy statement or plan, the policy statement or plan has been operative for less than 2 years.
@@ -20708,7 +21802,7 @@ whichever is the latest, decide under which of subclauses (2), (3), and (4), or 
 - Schedule 1 clause 25(2): substituted, on 17 December 1997, by [section 72](../1997/104-resource-management-amendment-act-1997.md#DLM421787) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Schedule 1 clause 25(2)(a)(iii): amended, on 1 October 2009, by [section 149(16)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218792) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Schedule 1 clause 25(2A): inserted, on 1 October 2009, by [section 149(17)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218792) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Schedule 1 clause 25(4)(b): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Schedule 1 clause 25(4)(b): substituted, on 1 October 2011, by [section 60](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959941) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
@@ -21085,161 +22179,7 @@ Material incorporated by reference in a plan or proposed plan that expires or th
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1A: inserted, on 1 January 2005, by [section 33](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM324105) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
-
-</details>
-
-<a id="DLM241576"></a>
-
-#### 1 Preparation and change of regional coastal plans providing for aquaculture activities
-
-(1AA) This schedule applies to the preparation of, and changes to, a regional coastal plan to the extent that the plan provides for aquaculture activities.
-
-(1) [Schedule 1](#DLM240686) applies, subject to this schedule, to the preparation of, and changes to, a regional coastal plan to the extent that the plan provides for aquaculture activities.
-
-(2) The provisions of this schedule apply, with all necessary modifications, to a variation to a proposed plan or proposed change of a plan as if it were a change.
-
-<details><summary>Amendment history</summary>
-
-- Schedule 1A clause 1: inserted, on 1 January 2005, by [section 33](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM324105) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
-- Schedule 1A clause 1(1AA): inserted, on 28 September 2008, by [section 13(1)](../2008/95-resource-management-amendment-act-2008.md#DLM1629434) of the Resource Management Amendment Act 2008 (2008 No 95).
-
-</details>
-
-<a id="DLM1649801"></a>
-
-#### 1A Proposed regional coastal plan or proposed change to regional coastal plan must not describe certain areas as aquaculture management areas
-
-(1) A proposed regional coastal plan or a proposed change to a regional coastal plan must not describe an area as an aquaculture management area if the area comprises or includes space—
-
-- (a) that is subject to an application—
-  - (i) to which [section 25(3)](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM324778) of the Aquaculture Reform (Repeals and Transitional Provisions) Act 2004 applies; and
-  - (ii) made by a person to whom [section 25(2)](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM324778) of that Act applies; and
-  - (iii) which has not been determined or withdrawn; or
-- (b) that is, or may be, subject to an application—
-  - (i) referred to in [section 26(1)(b)](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM324779) of that Act; and
-  - (ii) made by a person referred to in [section 26(1)(a)](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM324779) of that Act; and
-  - (iii) where an application has been made, it has not been determined or withdrawn; or
-- (c) that is subject to an application to which [section 50(2)](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM325319) of that Act applies and the application has not been determined or withdrawn; or
-- (d) that was subject to an application to which [section 50(2)](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM325319) of that Act applied and—
-  - (i) the coastal permit applied for has been granted; and
-  - (ii) the coastal permit has not lapsed or been cancelled or surrendered; but
-  - (iii) the application for a marine farming permit or spat catching permit referred to in [section 50(3)](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM325319) of that Act has not been made or has been made but has not been determined or withdrawn.
-
-(2) To avoid doubt, subclause (1) does not prevent a proposed regional coastal plan or a proposed change to a regional coastal plan describing as an aquaculture management area an area to which a deemed coastal permit under the [Aquaculture Reform (Repeals and Transitional Provisions) Act 2004](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM324737) relates.
-
-(3) Subclause (1) does not apply to a proposed regional coastal plan or a proposed change to a regional coastal plan if the proposed plan or proposed change has been notified under [clause 5](#DLM241213) or [26](#DLM241530) of Schedule 1 before the commencement of the [Resource Management Amendment Act 2008](../2008/95-resource-management-amendment-act-2008.md#DLM1629437).
-
-(4) If a proposed regional coastal plan or a proposed change to a regional coastal plan describes an area as an aquaculture management area in breach of subclause (1), then (to avoid doubt)—
-
-- (a) the area is not, and is not to be treated as, an aquaculture management area; and
-- (b) the breach does not invalidate the rest of the plan to the extent that the rest of the plan is not inconsistent with the area not being an aquaculture management area.
-
-<details><summary>Amendment history</summary>
-
-- Schedule 1A clause 1A: inserted, on 28 September 2008, by [section 13(2)](../2008/95-resource-management-amendment-act-2008.md#DLM1629434) of the Resource Management Amendment Act 2008 (2008 No 95).
-
-</details>
-
-<a id="DLM241577"></a>
-
-#### 2 Assessment of undue adverse effects on fishing
-
-(1) The regional council must not notify a proposed regional coastal plan or a proposed change to a regional coastal plan under [clause 5](#DLM241213) or [26](#DLM241530) of Schedule 1 until—
-
-- (a) the chief executive of the Ministry of Fisheries has made an aquaculture decision under [section 186E](../1996/88-fisheries-act-1996.md#DLM397995) of the Fisheries Act 1996 in relation to any area described in the plan as an aquaculture management area; and
-- (b) the regional council has complied with [clause 3](#DLM241578) of this schedule.
-
-(2) However, subclause (1) does not apply in relation to an area that is—
-
-- (a) subject to a deemed coastal permit under [section 10](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM324760), [20](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM324773), or [21](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM324774) of the Aquaculture Reform (Repeals and Transitional Provisions) Act 2004; or
-- (b) an aquaculture management area in relation to which a determination has already been made under [section 186E](../1996/88-fisheries-act-1996.md#DLM397995) of the Fisheries Act 1996 or [section 38](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM325304) of the Aquaculture Reform (Repeals and Transitional Provisions) Act 2004.
-
-(3) Subclause (2)(b) does not include a determination to which [section 186H(1)(d)(ii)](../1996/88-fisheries-act-1996.md#DLM398301) of the Fisheries Act 1996 or [section 41(1)(d)(ii)](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM325307) of the Aquaculture Reform (Repeals and Transitional Provisions) Act 2004 applies, if the proposed regional coastal plan or proposed change to a regional coastal plan proposes to revoke or amend the rule on which the determination was based.
-
-<details><summary>Amendment history</summary>
-
-- Schedule 1A clause 2: substituted, on 28 September 2008, by [section 13(3)](../2008/95-resource-management-amendment-act-2008.md#DLM1629434) of the Resource Management Amendment Act 2008 (2008 No 95).
-
-</details>
-
-<a id="DLM241578"></a>
-
-#### 3 Effect of assessment
-
-(1) If the chief executive of the Ministry of Fisheries makes a reservation about customary or recreational fishing in relation to an aquaculture management area, the regional council must—
-
-- (a) note the details on the plan; and
-- (b) delete from the aquaculture management area, any areas that the reservation relates to.
-
-(2) If the chief executive of the Ministry of Fisheries makes a reservation (about commercial fishing) or a determination in relation to an aquaculture management area, the regional council must note the details of the reservation or determination on the plan.
-
-(3) If the chief executive of the Ministry of Fisheries makes a reservation about commercial fishing relating to fish, aquatic life, or seaweed that is not subject to the quota management system under the [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191) and that is not listed in [Schedule 4C](../1996/88-fisheries-act-1996.md#DLM401704) or [Schedule 4D](../1996/88-fisheries-act-1996.md#DLM401719) of that Act, the regional council must exclude the area that the reservation relates to from the plan.
-
-(4) If the chief executive of the Ministry of Fisheries makes a reservation relating to commercial fishing, the regional council must note the details of the reservation on the plan, specifying any stocks subject to the quota management system, any stocks or species specified in [Schedules 4C](../1996/88-fisheries-act-1996.md#DLM401704) or [4D](../1996/88-fisheries-act-1996.md#DLM401719) of the Fisheries Act 1996.
-
-(5) A determination or reservation does not form part of the plan.
-
-<details><summary>Amendment history</summary>
-
-- Schedule 1A clause 3: inserted, on 1 January 2005, by [section 33](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM324105) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
-- Schedule 1A clause 3(4): amended, on 28 September 2008, by [section 13(4)](../2008/95-resource-management-amendment-act-2008.md#DLM1629434) of the Resource Management Amendment Act 2008 (2008 No 95).
-
-</details>
-
-<a id="DLM241579"></a>
-
-#### 4 Effect of direction under section 165O
-
-(1) If an Order in Council is made under [section 165O](#DLM236051) in relation to a proposed regional coastal plan to be notified under [clause 5](#DLM241213) or [clause 26](#DLM241530) of Schedule 1, the regional council must amend its proposed regional coastal plan in accordance with the direction and record the details of the direction on the plan.
-
-(2) [Schedule 1](#DLM240686) does not apply to an amendment under this clause.
-
-(3) A direction does not form part of the plan.
-
-<details><summary>Amendment history</summary>
-
-- Schedule 1A clause 4: inserted, on 1 January 2005, by [section 33](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM324105) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
-
-</details>
-
-<a id="DLM241580"></a>
-
-#### 5 Notification of proposed plan
-
-The regional council must not notify its proposed regional coastal plan in accordance with [clause 5](#DLM241213) or [clause 26](#DLM241530) of Schedule 1 until the period provided for in [section 186J](../1996/88-fisheries-act-1996.md#DLM398305) of the Fisheries Act 1996 has expired.
-
-<details><summary>Amendment history</summary>
-
-- Schedule 1A clause 5: inserted, on 1 January 2005, by [section 33](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM324105) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
-
-</details>
-
-<a id="DLM241581"></a>
-
-#### 6 Provision of proposed regional coastal plan to chief executive
-
-A regional council must provide 1 copy of its proposed regional coastal plan, without charge, to the chief executive of the Ministry of Fisheries.
-
-<details><summary>Amendment history</summary>
-
-- Schedule 1A clause 6: inserted, on 1 January 2005, by [section 33](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM324105) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
-
-</details>
-
-<a id="DLM241582"></a>
-
-#### 7 Restriction on decisions affecting aquaculture management areas
-
-A decision under any of [clauses 10](#DLM241242), [16](#DLM241278), [19](#DLM241501), or [29(4)](#DLM241542) of Schedule 1 must not—
-
-- (a) include an aquaculture management area in a coastal marine area that was not in the proposed regional coastal plan as notified under [clause 5](#DLM241213) or [clause 26](#DLM241530) of Schedule 1; or
-- (b) alter the boundaries of an aquaculture management area except to reduce the size of the aquaculture management area within those boundaries; or
-- (c) amend the rules applicable to the aquaculture management area in a way that changes the character or increases the intensity or scale or the occupation of the aquaculture management area by aquaculture activities in a manner contrary to the determination.
-
-<details><summary>Amendment history</summary>
-
-- Schedule 1A clause 7: inserted, on 1 January 2005, by [section 33](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM324105) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
+- Schedule 1A: repealed, on 1 October 2011, by [section 61](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959942) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
@@ -22598,6 +23538,20 @@ see section 2
 
 This Act comes into force on the day after the date on which it receives the Royal assent.
 
+<a id="DLM4380900"></a>
+
+#### 3 Purpose
+
+The purpose of this Act is to amend the principal Act—
+
+- (a) to make explicit provision for all persons exercising functions and powers under the principal Act to have particular regard to—
+  - (i) the efficiency of the end use of energy; and
+  - (ii) the effects of climate change; and
+  - (iii) the benefits to be derived from the use and development of renewable energy; and
+- (b) to require local authorities—
+  - (i) to plan for the effects of climate change; but
+  - (ii) not to consider the effects on climate change of discharges into air of greenhouse gases.
+
 ## Part 2 Amendments to principal Act and transitional provisions
 
 <a id="DLM2612904"></a>
@@ -23480,7 +24434,7 @@ This Act is the Local Government (Auckland Transitional Provisions) Act 2010.
 
 ### 1 General
 
-This is a reprint of the Resource Management Act 1991. The reprint incorporates all the amendments to the Act as at 1 July 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Resource Management Act 1991. The reprint incorporates all the amendments to the Act as at 1 October 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -23520,6 +24474,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Resource Management Amendment Act (No 2) 2011](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959714) (2011 No 70)
 
 [Resource Management Amendment Act 2011](../2011/19-resource-management-amendment-act-2011.md#DLM3719702) (2011 No 19)
 
