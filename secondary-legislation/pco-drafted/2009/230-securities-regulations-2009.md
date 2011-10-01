@@ -10,9 +10,9 @@ gazetted: "2009-08-27"
 
 # Securities Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/230/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/230/en/2011-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2011
+**Version as at:** 1 October 2011
 
 Anand Satyanand, Governor-General
 
@@ -59,11 +59,19 @@ These regulations come into force on 1 October 2009.
 (5) [Part 5](#DLM2284222) relates to the content of—
 
 - (a) trust deeds, which relate to debt securities offered to the public (*see* [section 33(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act); and
-- (b) deeds of participation, which relate to participatory securities offered to the public (*see* [section 33(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act).
+- (b) deeds of participation, which relate to participatory securities offered to the public (*see* [section 33(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act); and
+- (c) trust deeds for unit trusts and KiwiSaver schemes.
 
 (6) [Part 6](#DLM2284226) contains miscellaneous provisions, including a provision that prescribes documents and information that may be requested by a security holder from an issuer, a provision prescribing the rate of interest on subscriptions to be repaid, a provision revoking the [Securities Regulations 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) on 30 June 2010, and transitional and application provisions (that provide for these regulations to apply to an offer of securities unless the [Securities Regulations 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) apply in certain circumstances).
 
 (7) Subclauses (1) to (6) are only a guide to the general scheme and effect of these regulations.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3(5)(b): amended, on 1 October 2011, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/281-securities-amendment-regulations-no-2-2011.md) of the Securities Amendment Regulations (No 2) 2011 (SR 2011/281).
+- Regulation 3(5)(c): added, on 1 October 2011, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/281-securities-amendment-regulations-no-2-2011.md) of the Securities Amendment Regulations (No 2) 2011 (SR 2011/281).
+
+</details>
 
 <a id="DLM2291149"></a>
 
@@ -786,13 +794,27 @@ SR 1983/121 [r 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 ### Trust deeds
 
+<a id="DLM4097012"></a>
+
+#### 39A Contents of trust deeds
+
+(1) Every trust deed required for the purposes of the [Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) and relating to debt securities must include provisions specifying the matters set out in [Schedule 14A](#DLM4097032).
+
+(2) Subclause (1) does not limit the provisions that may be contained in a trust deed required for the purposes of the [Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) and relating to debt securities.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 39A: inserted, on 1 October 2011, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/281-securities-amendment-regulations-no-2-2011.md) of the Securities Amendment Regulations (No 2) 2011 (SR 2011/281).
+
+</details>
+
 <a id="DLM2285695"></a>
 
 #### 40 Clauses deemed to be contained in trust deeds
 
-(1) [Clauses 1 to 3](#DLM2285669) of Schedule 15 are deemed to be contained in every trust deed required for the purposes of the Act and relating to debt securities.
+(1) [Clauses 1 to 3E](#DLM2285669) of Schedule 15 are deemed to be contained in every trust deed required for the purposes of the Act and relating to debt securities.
 
-(2) In addition, [clauses 4 to 11](#DLM2285671) of Schedule 15 are deemed to be contained in every trust deed referred to in subclause (1) for an issuer that,—
+(2) In addition, [clauses 4 to 10](#DLM2285671) of Schedule 15 are deemed to be contained in every trust deed referred to in subclause (1) for an issuer that,—
 
 - (a) in the ordinary course of business, continuously offers debt securities to the public for subscription; and
 - (b) carries on the business of lending money or providing financial services; and
@@ -803,18 +825,13 @@ SR 1983/121 [r 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (3) Subclause (4) applies if—
 
-- (a) [clauses 4 to 11](#DLM2285671) of Schedule 15 (or [clauses 4 to 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) of Schedule 5 of the Securities Regulations 1983) have, at any time, been deemed to be contained in a trust deed; and
+- (a) [clauses 4 to 10](#DLM2285671) of Schedule 15 (or [clauses 4 to 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) of Schedule 5 of the Securities Regulations 1983) have, at any time, been deemed to be contained in a trust deed; and
 - (b) after that time, the issuer ceases to be a person that meets the requirements in subclause (2)(a) or (b) (or both); and
 - (c) the issuer is not in receivership or liquidation or subject to statutory management.
 
-(4) [Clauses 4 to 11](#DLM2285671) of Schedule 15 are, and continue to be, deemed to be contained in the trust deed (subject to subclause (5)).
+(4) [Clauses 4 to 10](#DLM2291149) of Schedule 15 are, and continue to be, deemed to be contained in the trust deed.
 
-(5) For the purposes of subclause (4), the rights, obligations, and requirements set out in [clauses 4 to 11](#DLM2285671) of Schedule 15 apply on and from 1 October 2009, except to the extent that their application is delayed by the following:
-
-- (a) the duty set out in [clause 4(2)](#DLM2285671) first applies to information with respect to October 2009:
-- (b) the duty set out in [clause 6](#DLM2285682) first applies to an issuer on the first half-yearly balance date following 1 October 2009:
-- (c) the duty set out in [clause 8(1)](#DLM2285684) applies with respect to an auditor who is appointed or reappointed after 1 October 2009:
-- (d) the requirement to include the terms set out in [clause 9(2)](#DLM2285686) in the terms of appointment of an auditor applies with respect to an auditor who is appointed after 1 October 2009.
+(5) *\[Revoked\]*
 
 (6) *See* also the clauses in [Schedule 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/395-securities-moratorium-regulations-2009.md) of the Securities (Moratorium) Regulations 2009, which are also deemed to be contained in every trust deed required for the purposes of the Act relating to debt securities (whether or not the trust deed was registered before the date of commencement of those regulations), where those regulations apply.
 
@@ -822,6 +839,11 @@ SR 1983/121 [r 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 <details><summary>Amendment history</summary>
 
+- Regulation 40(1): amended, on 1 October 2011, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/281-securities-amendment-regulations-no-2-2011.md) of the Securities Amendment Regulations (No 2) 2011 (SR 2011/281).
+- Regulation 40(2): amended, on 1 October 2011, by [regulation 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/281-securities-amendment-regulations-no-2-2011.md) of the Securities Amendment Regulations (No 2) 2011 (SR 2011/281).
+- Regulation 40(3)(a): amended, on 1 October 2011, by [regulation 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/281-securities-amendment-regulations-no-2-2011.md) of the Securities Amendment Regulations (No 2) 2011 (SR 2011/281).
+- Regulation 40(4): substituted, on 1 October 2011, by [regulation 6(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/281-securities-amendment-regulations-no-2-2011.md) of the Securities Amendment Regulations (No 2) 2011 (SR 2011/281).
+- Regulation 40(5): revoked, on 1 October 2011, by [regulation 6(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/281-securities-amendment-regulations-no-2-2011.md) of the Securities Amendment Regulations (No 2) 2011 (SR 2011/281).
 - Regulation 40(6): added, on 31 January 2010, by [regulation 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/395-securities-moratorium-regulations-2009.md) of the Securities (Moratorium) Regulations 2009 (SR 2009/395).
 
 </details>
@@ -846,13 +868,95 @@ The clauses set out in [Schedule 17](#DLM2285692) are deemed to be contained in 
 
 SR 1983/121 [r 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md)
 
-### Provisions apply regardless of when deed is registered
+### Application of provisions
+
+<details><summary>Amendment history</summary>
+
+- Heading: substituted, on 1 October 2011, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/281-securities-amendment-regulations-no-2-2011.md) of the Securities Amendment Regulations (No 2) 2011 (SR 2011/281).
+
+</details>
+
+<a id="DLM4097727"></a>
+
+#### 42A Application of regulation 39A
+
+(1) [Regulation 39A](#DLM4097012) applies whether or not the trust deed was registered before 1 October 2011.
+
+(2) However, if a trust deed is registered before 1 October 2011, [regulation 39A](#DLM4097012) only applies to the trust deed on and after 1 October 2012.
+
+(3) Subclause (2) does not prevent a trust deed from specifying the matters set out in [Schedule 14A](#DLM4097032) before 1 October 2012.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 42A: inserted, on 1 October 2011, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/281-securities-amendment-regulations-no-2-2011.md) of the Securities Amendment Regulations (No 2) 2011 (SR 2011/281).
+
+</details>
 
 <a id="DLM2291565"></a>
 
-#### 43 Provisions apply regardless of when deed is registered
+#### 43 Regulations 40 to 42 apply regardless of when deed is registered
 
 [Regulations 40 to 42](#DLM2285695) apply whether or not the trust deed or deed of participation was registered before the date on which this regulation comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 43 heading: amended, on 1 October 2011, by [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/281-securities-amendment-regulations-no-2-2011.md) of the Securities Amendment Regulations (No 2) 2011 (SR 2011/281).
+
+</details>
+
+### Trust deeds for unit trusts and KiwiSaver schemes
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 October 2011, by [regulation 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/281-securities-amendment-regulations-no-2-2011.md) of the Securities Amendment Regulations (No 2) 2011 (SR 2011/281).
+
+</details>
+
+<a id="DLM4097018"></a>
+
+#### 43A Clauses deemed to be contained in trust deeds for unit trusts
+
+(1) This regulation applies to every unit trust in which units have been allotted, whether before or after the commencement of this regulation, pursuant to an offer of securities to the public.
+
+(2) The following clauses are deemed to be contained in the trust deed for a unit trust to which this regulation applies:
+
+> - (1) The unit trustee must exercise reasonable diligence to ascertain whether or not any breach of the terms of the deed or of the terms of the offer of the units in the unit trust has occurred.
+> - (2) The unit trustee must do all the things that it is empowered to do to cause any breach of the terms referred to in clause 1 to be remedied (except if it is satisfied that the breach will not materially prejudice the interests of the holders of the units).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 43A: inserted, on 1 October 2011, by [regulation 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/281-securities-amendment-regulations-no-2-2011.md) of the Securities Amendment Regulations (No 2) 2011 (SR 2011/281).
+
+</details>
+
+<a id="DLM4097020"></a>
+
+#### 43B Clauses deemed to be contained in trust deeds for KiwiSaver schemes (other than restricted KiwiSaver schemes)
+
+(1) This regulation applies to every KiwiSaver scheme other than a restricted KiwiSaver scheme.
+
+(2) The following clauses are deemed to be contained in the trust deed for a KiwiSaver scheme to which this regulation applies:
+
+> - (1) The KiwiSaver trustee must exercise reasonable diligence to ascertain whether or not any breach of the terms of the deed or of the terms of the offer of the interests in the KiwiSaver scheme has occurred.
+> - (2) The KiwiSaver trustee must do all the things that it is empowered to do to cause any breach of the terms referred to in clause 1 to be remedied (except if it is satisfied that the breach will not materially prejudice the interests of the holders of the interests in the KiwiSaver scheme).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 43B: inserted, on 1 October 2011, by [regulation 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/281-securities-amendment-regulations-no-2-2011.md) of the Securities Amendment Regulations (No 2) 2011 (SR 2011/281).
+
+</details>
+
+<a id="DLM4097734"></a>
+
+#### 43C Provisions apply regardless of when deed is entered into
+
+[Regulations 43A](#DLM4097018) and [43B](#DLM4097020) apply whether or not the trust deed for a unit trust or KiwiSaver scheme was entered into before the date on which this regulation comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 43C: inserted, on 1 October 2011, by [regulation 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/281-securities-amendment-regulations-no-2-2011.md) of the Securities Amendment Regulations (No 2) 2011 (SR 2011/281).
+
+</details>
 
 <a id="DLM2284226"></a>
 
@@ -4771,6 +4875,52 @@ Signature of director/authorised signatory\*:
 
 \[*The description must be sufficient to enable the advertisement to be identified.*\]
 
+<a id="DLM4097032"></a>
+
+## Schedule 14A Matters to be specified in trust deeds
+
+[r 39A](#DLM4097012)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 14A: inserted, on 1 October 2011, by [regulation 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/281-securities-amendment-regulations-no-2-2011.md) of the Securities Amendment Regulations (No 2) 2011 (SR 2011/281).
+
+</details>
+
+<a id="DLM4097025"></a>
+
+#### 1 Corporate or other form
+
+(1) If the issuer is a body corporate, the statute or other authority by or under which the issuer is incorporated or registered.
+
+(2) If the issuer is not a body corporate, the form of the issuer (for example, friendly society or credit union).
+
+<a id="DLM4097026"></a>
+
+#### 2 Governance
+
+The governance requirements that the issuer must comply with (if any).
+
+<a id="DLM4097027"></a>
+
+#### 3 Periodic reporting
+
+The frequency with which the issuer must provide periodic reports to the trustee and the contents of those reports.
+
+<a id="DLM4097028"></a>
+
+#### 4 Meetings
+
+The frequency of, the procedure for convening and holding, the business to be conducted at, and the voting rights at meetings of holders of debt securities.
+
+<a id="DLM4097029"></a>
+
+#### 5 Trustee
+
+(1) The terms relating to the appointment and removal from office of the trustee.
+
+(2) The powers and duties of the trustee.
+
 <a id="DLM2291747"></a>
 
 ## Schedule 15 Clauses deemed to be contained in trust deeds
@@ -4819,6 +4969,99 @@ Signature of director/authorised signatory\*:
 
 (3) The chairperson of a meeting summoned under subclause (1) must be a person nominated by the trustee or any other person that may be appointed in that behalf by the holders of the securities present at the meeting.
 
+<a id="DLM4097737"></a>
+
+#### 3A Issuer must provide reports to trustee
+
+(1) The issuer must provide any reports that the trustee, by written notice, requires the issuer to provide.
+
+(2) Reports required under subclause (1) may—
+
+- (a) be about any matter relevant to the performance of the trustee's duties:
+- (b) include forward-looking reports.
+
+(3) Reports required under subclause (1) must be—
+
+- (a) provided within the time (which must be reasonable in the circumstances) specified by the trustee; and
+- (b) signed by at least 2 directors on behalf of the board of the issuer or, if the issuer has only 1 director, by that director.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 15 clause 3A: inserted, on 1 October 2011, by [regulation 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/281-securities-amendment-regulations-no-2-2011.md) of the Securities Amendment Regulations (No 2) 2011 (SR 2011/281).
+
+</details>
+
+<a id="DLM4097739"></a>
+
+#### 3B Issuer must report breach or possible breach of terms of deed or of offer
+
+If an issuer has reasonable grounds to believe that it has breached, or may have breached, any of the terms of the deed or of the terms of the offer of the debt securities, the issuer must, as soon as practicable, notify the trustee in writing of—
+
+- (a) the breach or possible breach; and
+- (b) the steps (if any) that the issuer has taken or intends to take in light of the breach or possible breach and the date by which the steps were taken or are to be taken.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 15 clause 3B: inserted, on 1 October 2011, by [regulation 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/281-securities-amendment-regulations-no-2-2011.md) of the Securities Amendment Regulations (No 2) 2011 (SR 2011/281).
+
+</details>
+
+<a id="DLM4097741"></a>
+
+#### 3C Right of trustee to engage expert
+
+(1) The trustee is entitled to engage an expert (for example, an auditor, investigating accountant, valuer, or actuary) if the trustee considers, on reasonable grounds, that it requires the assistance of the expert to assist the trustee to—
+
+- (a) determine the financial position of the issuer; or
+- (b) review the business, operation, or management systems, or the governance, of the issuer.
+
+(2) If the trustee engages an expert under this clause,—
+
+- (a) the issuer must provide reasonable assistance to the expert to allow the expert to provide the assistance; and
+- (b) the fees and expenses of the expert, which must be reasonable in the circumstances, must be paid by the issuer.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 15 clause 3C: inserted, on 1 October 2011, by [regulation 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/281-securities-amendment-regulations-no-2-2011.md) of the Securities Amendment Regulations (No 2) 2011 (SR 2011/281).
+
+</details>
+
+<a id="DLM4097743"></a>
+
+#### 3D Power of trustee to amend trust deed in certain circumstances
+
+(1) The trustee may, with the written consent of the issuer, execute a deed to make amendments to the trust deed that do not adversely affect the interests of the holders of the debt securities.
+
+(2) The trustee may act under subclause (1) without obtaining the consent of the holders of the debt securities.
+
+(3) The issuer must, within 10 working days after a deed is executed under subclause (1), send a notice that contains a description of the amendment to every holder of the debt securities at the holder's last known address.
+
+(4) However, subclause (3) does not apply if the trustee notifies the issuer that subclause (3) does not need to be complied with (if, for example, the trustee considers that notification is not required or that it would be appropriate to give notice of the amendment in some other manner).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 15 clause 3D: inserted, on 1 October 2011, by [regulation 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/281-securities-amendment-regulations-no-2-2011.md) of the Securities Amendment Regulations (No 2) 2011 (SR 2011/281).
+
+</details>
+
+<a id="DLM4097745"></a>
+
+#### 3E Matters held on trust
+
+The following are held in trust by the trustee for the benefit of the holders of the debt securities:
+
+- (a) the right to enforce the issuer's duty to repay; and
+- (b) any charge or security for repayment; and
+- (c) the right to enforce any other duties that the issuer and any guarantor have under—
+  - (i) the terms of the debt securities; or
+  - (ii) the provisions of the deed.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 15 clause 3E: inserted, on 1 October 2011, by [regulation 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/281-securities-amendment-regulations-no-2-2011.md) of the Securities Amendment Regulations (No 2) 2011 (SR 2011/281).
+
+</details>
+
 ### Clauses deemed to be contained in trust deeds for certain issuers that continuously offer debt securities to public
 
 <a id="DLM2285671"></a>
@@ -4853,9 +5096,16 @@ Signature of director/authorised signatory\*:
 
 (2) The issuer must notify the trustee, in advance, of any major transaction (as defined in the [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md#DLM319569)), or any related series of transactions that have the effect of a major transaction, entered into by the issuer.
 
-(3) The issuer must provide any other reports that the trustee, by written notice, requires the issuer to provide, within the time (which must be reasonable in the circumstances) specified by the trustee.
+(3) *\[Revoked\]*
 
-(4) Reports required under subclause (3) may be about any of the matters referred to in [clause 4](#DLM2285671) or this clause, or any other matter relevant to the performance of the trustee's duties, and may include forward-looking reports.
+(4) *\[Revoked\]*
+
+<details><summary>Amendment history</summary>
+
+- Schedule 15 clause 5(3): revoked, on 1 October 2011, by [regulation 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/281-securities-amendment-regulations-no-2-2011.md) of the Securities Amendment Regulations (No 2) 2011 (SR 2011/281).
+- Schedule 15 clause 5(4): revoked, on 1 October 2011, by [regulation 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/281-securities-amendment-regulations-no-2-2011.md) of the Securities Amendment Regulations (No 2) 2011 (SR 2011/281).
+
+</details>
 
 <a id="DLM2285682"></a>
 
@@ -4925,9 +5175,13 @@ Signature of director/authorised signatory\*:
 
 #### 11 Right of trustee to engage expert
 
-(1) The trustee is entitled to engage an expert (for example, an auditor, investigating accountant, valuer, or actuary) to assist the trustee to determine the financial position of the issuer if the trustee considers, on reasonable grounds, that it requires the assistance of the expert.
+<details><summary>Amendment history</summary>
 
-(2) If the trustee engages an expert under this clause, the fees and expenses of the expert, which must be reasonable in the circumstances, must be paid by the issuer.
+- Schedule 15 clause 11: revoked, on 1 October 2011, by [regulation 11(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/281-securities-amendment-regulations-no-2-2011.md) of the Securities Amendment Regulations (No 2) 2011 (SR 2011/281).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM2285689"></a>
 
@@ -5200,11 +5454,47 @@ Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
 Date of notification in *Gazette*: 30 June 2011.
 
+**Securities Amendment Regulations (No 2) 2011**
+
+Anand Satyanand, Governor-General
+
+**Order in Council**
+
+At Wellington this 22nd day of August 2011
+
+Present:<br>His Excellency the Governor-General in Council
+
+Pursuant to section 70 of the Securities Act 1978, section 28 of the Unit Trusts Act 1960, and section 228 of the KiwiSaver Act 2006, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and on the recommendation of the Minister of Commerce in accordance with section 70(3) of the Securities Act 1978, makes the following regulations.
+
+**Regulations**
+
+<a id="DLM4097711"></a>
+
+#### 1 Title
+
+These regulations are the [Securities Amendment Regulations (No 2) 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/281-securities-amendment-regulations-no-2-2011.md).
+
+<a id="DLM4097712"></a>
+
+#### 2 Commencement
+
+These regulations come into force on 1 October 2011.
+
+<a id="DLM4097714"></a>
+
+#### 12 Transitional provision
+
+The amendments made by regulations 6 and 11 apply to a trust deed whether or not the trust deed was registered before 1 October 2011.
+
+Rebecca Kitteridge,<br>Clerk of the Executive Council.
+
+Date of notification in *Gazette*: 25 August 2011.
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Securities Regulations 2009. The reprint incorporates all the amendments to the regulations as at 1 July 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Securities Regulations 2009. The reprint incorporates all the amendments to the regulations as at 1 October 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -5244,6 +5534,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Securities Amendment Regulations (No 2) 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/281-securities-amendment-regulations-no-2-2011.md) (SR 2011/281)
 
 [Securities Amendment Regulations 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/226-securities-amendment-regulations-2011.md) (SR 2011/226)
 
