@@ -9,19 +9,19 @@ assent: "1968-11-25"
 
 # Estate and Gift Duties Act 1968
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1968/35-estate-and-gift-duties-act-1968.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1968/35-estate-and-gift-duties-act-1968.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1968/35-estate-and-gift-duties-act-1968.md) · [Official version](https://www.legislation.govt.nz/act/public/1968/35/en/2011-05-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1968/35-estate-and-gift-duties-act-1968.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1968/35-estate-and-gift-duties-act-1968.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1968/35-estate-and-gift-duties-act-1968.md) · [Official version](https://www.legislation.govt.nz/act/public/1968/35/en/2011-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 May 2011
+**Version as at:** 1 October 2011
 
 **Assent:** 25 November 1968
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
-This Act is administered in the Inland Revenue Department.
+This Act is administered by the Inland Revenue Department.
 
 An Act to consolidate and amend the law relating to estate duty and gift duty
 
@@ -31,13 +31,13 @@ An Act to consolidate and amend the law relating to estate duty and gift duty
 
 (1) This Act may be cited as the Estate and Gift Duties Act 1968.
 
-(2) This Act shall come into force on the 1st day of January 1969.
+(2) This Act shall come into force on 1 January 1969.
 
 (3) This Act is hereby declared to be one of the Inland Revenue Acts within the meaning of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342).
 
 <details><summary>Amendment history</summary>
 
-- Section 1(3): substituted, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 1(3): replaced, on 1 April 1995 (applying with respect to the tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
 
 </details>
 
@@ -47,9 +47,9 @@ An Act to consolidate and amend the law relating to estate duty and gift duty
 
 (1) In this Act, unless the context otherwise requires,—
 
-**administration** means any probate, letters of administration, rule or order of any Court, or any other document whereby any person becomes entitled at law to administer the estate of a deceased person or any part of his estate; and includes all probates or letters of administration granted out of New Zealand and all exemplifications thereof, if those probates, letters of administration, or exemplifications have been resealed in New Zealand under the [Administration Act 1969](../1969/52-administration-act-1969.md#DLM392629). For the purposes of this Act, any probate or letters of administration granted out of New Zealand shall be deemed to have been granted when the probate or letters of administration or an exemplification thereof are resealed in New Zealand
+**administration** means any probate, letters of administration, rule or order of any court, or any other document whereby any person becomes entitled at law to administer the estate of a deceased person or any part of his or her estate; and includes all probates or letters of administration granted out of New Zealand and all exemplifications thereof, if those probates, letters of administration, or exemplifications have been resealed in New Zealand under the [Administration Act 1969](../1969/52-administration-act-1969.md#DLM392629). For the purposes of this Act, any probate or letters of administration granted out of New Zealand shall be deemed to have been granted when the probate or letters of administration or an exemplification thereof are resealed in New Zealand
 
-**administrator** means any person to whom administration has been granted, or who is entitled in consequence of any other administration to administer the estate of a deceased person or any part of his estate
+**administrator** means any person to whom administration has been granted, or who is entitled in consequence of any other administration to administer the estate of a deceased person or any part of his or her estate
 
 **Commissioner** means the Commissioner of Inland Revenue as defined in the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342)
 
@@ -59,14 +59,14 @@ An Act to consolidate and amend the law relating to estate duty and gift duty
 
 **group superannuation scheme** means—
 
-- (a) any fund, plan, or scheme, under the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) or the National Provident Fund Act 1950:
+- (a) any fund, plan, or scheme under the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) or the National Provident Fund Act 1950:
 - (b) any fund, plan, or scheme established for the purpose of providing superannuation benefits, or death benefits, or superannuation and death benefits, in respect of the employees of an employer or any class or classes of those employees:
-- (c) any superannuation fund established for the benefit of contributors thereto otherwise than as employees of any employer, and approved or registered under the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md):
+- (c) any superannuation fund established for the benefit of contributors thereto otherwise than as employees of any employer, and  registered under the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md):
 - (d) *\[Repealed\]*
 
-**interest on gift duty** means interest payable in accordance with [Part 7](../1994/166-tax-administration-act-1994.md#DLM354985) of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) on unpaid or overpaid gift duty
+**interest on gift duty** means interest payable in accordance with [Part 7](../1994/166-tax-administration-act-1994.md#DLM354985) of the Tax Administration Act 1994 on unpaid or overpaid gift duty
 
-**penalty on gift duty** means a late payment penalty computed and payable in respect of unpaid gift duty in accordance with [section 139B](../1994/166-tax-administration-act-1994.md#DLM356138) of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342)
+**penalty on gift duty** means a late payment penalty computed and payable in respect of unpaid gift duty in accordance with [section 139B](../1994/166-tax-administration-act-1994.md#DLM356138) of the Tax Administration Act 1994
 
 **pension** includes any annuity or other periodical payment, by whatever name it is called
 
@@ -87,7 +87,7 @@ An Act to consolidate and amend the law relating to estate duty and gift duty
 - (c) the grant or creation of any lease, mortgage, charge, servitude, licence, power, or other right, estate, or interest in or over any property:
 - (d) the release, discharge, surrender, forfeiture, or abandonment of any debt, contract, or thing in action, or of any right, power, estate, or interest in or over any property; and for this purpose a debt, or any other right, estate, or interest, shall be deemed to have been released or surrendered when it has become irrecoverable or unenforceable by action through the lapse of time:
 - (e) the exercise of a general power of appointment in favour of any person other than the holder of the power:
-- (f) any transaction or series of related or connected transactions entered into by any person with intent thereby to diminish, directly or indirectly, the value of his own estate and to increase the value of the estate of any other person; and for this purpose the passing by a company of a resolution which, by the extinguishment or alteration of the rights attaching to any shares or debentures of the company, results, directly or indirectly, in the estate of any shareholder or debenture holder of the company being increased in value at the expense of the estate of any other shareholder or debenture holder shall be deemed to be a transaction entered into by that other shareholder or debenture holder if he could have prevented the passing of the resolution by voting against it or otherwise;—
+- (f) any transaction or series of related or connected transactions entered into by any person with intent thereby to diminish, directly or indirectly, the value of his or her own estate and to increase the value of the estate of any other person; and for this purpose the passing by a company of a resolution which, by the extinguishment or alteration of the rights attaching to any shares or debentures of the company, results, directly or indirectly, in the estate of any shareholder or debenture holder of the company being increased in value at the expense of the estate of any other shareholder or debenture holder shall be deemed to be a transaction entered into by that other shareholder or debenture holder if he or she could have prevented the passing of the resolution by voting against it or otherwise;—
 
 but does not include a disclaimer of an interest under a disposition made *inter vivos* or by will or of an interest under an intestacy
 
@@ -101,9 +101,22 @@ and includes a body corporate and, unless the context otherwise requires, the ad
 
 **donor** means the maker of a gift; and includes a body corporate and, unless the context otherwise requires, the administrator of a deceased donor
 
-**dutiable gift** means a dutiable gift within the meaning of [section 63](#DLM386776) of this Act
+**dutiable gift** means a dutiable gift within the meaning of [section 63](#DLM386776)
 
-**gift** means any disposition of property, wherever and howsoever made, otherwise than by will, without fully adequate consideration in money or money's worth passing to the person making the disposition:
+**general power of appointment** includes—
+
+- (a) any power or authority created on or before 31 March 1967 that—
+  - (i) is conferred by the will of any person dying on or before that date, or is conferred by any settlement *inter vivos* executed on or before that date, or is created in any other manner on or before that date; and
+  - (ii) enables, or would enable if the holder were of full capacity, the holder of the power or authority to appoint or dispose of any property, or to charge any sum of money upon any property, as the holder thinks fit for the holder's own benefit; and
+  - (iii) is exercisable by instrument *inter vivos* or by will; and
+  - (iv) is not a power or authority exercisable by a person in a fiduciary capacity under a disposition not made by the person, or exercisable by a mortgagee:
+- (b) any power or authority created on or after 1 April 1967 that—
+  - (i) is conferred by the will of any person dying on or after that date, or is conferred by any settlement *inter vivos* executed on or after that date, or is created in any other manner on or after that date; and
+  - (ii) enables, or would enable if the holder were of full capacity, the holder of the power or authority to obtain or appoint or dispose of any property, or to charge any sum of money upon any property, as the holder thinks fit for the holder's own benefit; and
+  - (iii) is exercisable orally or by instrument *inter vivos* or by will or otherwise; and
+  - (iv) is not a power or authority exercisable by a person in a fiduciary capacity under a disposition not made by the person, or exercisable by a mortgagee
+
+**gift** means any disposition of property before 1 October 2011, wherever and howsoever made, otherwise than by will, without fully adequate consideration in money or money's worth passing to the person making the disposition:
 
 provided that where the consideration in money or money's worth is inadequate, the disposition shall be deemed to be a gift to the extent of that inadequacy only
 
@@ -118,50 +131,49 @@ provided that where the consideration in money or money's worth is inadequate, t
 - (c) persons are connected by adoption if one has been adopted as the child of the other or as the child of a person who is within the third degree of relationship to the other:
 - (d) illegitimate relationship shall be equivalent to legitimate relationship.
 
-1955 No 105 ss 2, 16(1)(a)-(d), (g), (h), (2), 19(1), 22, 41, 42, 43(1); 1957 No 31 s 2(1); 1960 No 43 s 16(2)(a), (b); 1964 No 74 ss 5(1), (7), 6; 1966 No 29 s 3; 1966 No 30 s 2(1)
+1955 No 105 ss 2, 16(1)(a)–(d), (g), (h), (2), 19(1), 22, 41, 42, 43(1); 1957 No 31 s 2(1); 1960 No 43 s 16(2)(a), (b); 1964 No 74 ss 5(1), (7), 6; 1966 No 29 s 3; 1966 No 30 s 2(1)
 
 <details><summary>Amendment history</summary>
 
-- Section 2(1) **administration**: amended on 1 January 1971, by section 84(1) of the Administration Act 1969 (1969 No 52).
-- Section 2(1) **Commissioner**: amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
-- Section 2(1) **Commonwealth**: repealed, on 24 May 1999, by [section 4](../1999/64-estate-duty-repeal-act-1999.md#DLM30079) of the Estate Duty Repeal Act 1999 (1999 No 64).
-- Section 2(1) **deceased person** or **the deceased**: repealed, on 24 May 1999, by [section 4](../1999/64-estate-duty-repeal-act-1999.md#DLM30079) of the Estate Duty Repeal Act 1999 (1999 No 64).
-- Section 2(1) **deceased serviceman**: repealed, on 24 May 1999, by [section 4](../1999/64-estate-duty-repeal-act-1999.md#DLM30079) of the Estate Duty Repeal Act 1999 (1999 No 64).
-- Section 2(1) **emergency force**: repealed, on 24 May 1999, by [section 4](../1999/64-estate-duty-repeal-act-1999.md#DLM30079) of the Estate Duty Repeal Act 1999 (1999 No 64).
-- Section 2(1) **foreign assets**: repealed, on 24 May 1999, by [section 4](../1999/64-estate-duty-repeal-act-1999.md#DLM30079) of the Estate Duty Repeal Act 1999 (1999 No 64).
-- Section 2(1) **general power of appointment**: repealed, on 24 May 1999, by [section 4](../1999/64-estate-duty-repeal-act-1999.md#DLM30079) of the Estate Duty Repeal Act 1999 (1999 No 64).
-- Section 2(1) **group superannuation scheme**: amended, on 1 November 1976 pursuant to section 3(3) of the Government Superannuation Fund Amendment Act 1976 (1976 No 30).
-- Section 2(1) **group superannuation scheme**: the National Provident Fund Act 1950 was repealed by [section 81(1)](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM226617) of the National Provident Fund Restructuring Act 1990 (1990 No 126).
-- Section 2(1) **group superannuation scheme** paragraph (c): amended, on 1 April 1990, by [section 32(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Superannuation Schemes Act 1989 (1989 No 10).
-- Section 2(1) **group superannuation scheme** paragraph (c): amended, on 1 April 1990, by [section 31(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Superannuation Schemes Act 1989 (1989 No 10).
-- **group superannuation scheme** paragraph (d): inserted, on 26 August 1974, by section 97(1) of the New Zealand Superannuation Act 1974 (1974 No 41).
-- Section 2(1) **group superannuation scheme** paragraph (d):repealed, on 6 August 1976, by section 11(3) of the Superannuation Schemes Act 1976 (1976 No 3).
-- Section 2(1) **infant child of the deceased**: repealed, on 24 May 1999, by [section 4](../1999/64-estate-duty-repeal-act-1999.md#DLM30079) of the Estate Duty Repeal Act 1999 (1999 No 64).
-- Section 2(1) **interest on gift duty**: inserted by [section 2(1)](../1996/62-estate-and-gift-duties-amendment-act-1996.md#DLM393714) of the Estate and Gift Duties Amendment Act 1996 (1996 No 62).
-- Section 2(1) **Minister**: repealed, on 24 May 1999, by [section 4](../1999/64-estate-duty-repeal-act-1999.md#DLM30079) of the Estate Duty Repeal Act 1999 (1999 No 64).
-- Section 2(1) **orphan infant child**: repealed, on 21 June 1979, by [section 2(1)](../1979/24-estate-and-gift-duties-amendment-act-1979.md#DLM32028) of the Estate and Gift Duties Amendment Act 1979 (1979 No 24).
-- Section 2(1) **penalty on gift duty**: inserted by [section 2(2)](../1996/62-estate-and-gift-duties-amendment-act-1996.md#DLM393714) of the Estate and Gift Duties Amendment Act 1996 (1996 No 62).
-- Section 2(1) **prescribed**: amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 2(1) **administration**: amended, on 1 January 1971, pursuant to [section 84(1)](../1969/52-administration-act-1969.md#DLM393346) of the Administration Act 1969 (1969 No 52).
+- Section 2(1) **Commissioner**: amended, on 1 April 1995 (applying with respect to the tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 2(1) **Commonwealth**: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by [section 4](../1999/64-estate-duty-repeal-act-1999.md#DLM30079) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 2(1) **deceased person** or **the deceased**: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by [section 4](../1999/64-estate-duty-repeal-act-1999.md#DLM30079) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 2(1) **deceased serviceman**: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by [section 4](../1999/64-estate-duty-repeal-act-1999.md#DLM30079) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 2(1) **emergency force**: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by [section 4](../1999/64-estate-duty-repeal-act-1999.md#DLM30079) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 2(1) **foreign assets**: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by [section 4](../1999/64-estate-duty-repeal-act-1999.md#DLM30079) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 2(1) **general power of appointment**: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by [section 4](../1999/64-estate-duty-repeal-act-1999.md#DLM30079) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 2(1) **group superannuation scheme** paragraph (a): amended, on 1 November 1976, pursuant to [section 3(3)](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439001) of the Government Superannuation Fund Amendment Act 1976 (1976 No 30).
+- Section 2(1) **group superannuation scheme** paragraph (c): amended, on 1 April 1990, by section 32(3) of the Superannuation Schemes Act 1989 (1989 No 10).
+- Section 2(1) **group superannuation scheme** paragraph (c): amended, on 22 March 1989, by [section 31(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Superannuation Schemes Act 1989 (1989 No 10).
+- Section 2(1) **group superannuation scheme** paragraph (d): repealed, on 6 August 1976, by section 11(3) of the Superannuation Schemes Act 1976 (1976 No 3).
+- Section 2(1) **infant child of the deceased**: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by [section 4](../1999/64-estate-duty-repeal-act-1999.md#DLM30079) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 2(1) **interest on gift duty**: inserted, on 26 July 1996, by [section 2(1)](../1996/62-estate-and-gift-duties-amendment-act-1996.md#DLM393714) of the Estate and Gift Duties Amendment Act 1996 (1996 No 62).
+- Section 2(1) **Minister**: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by [section 4](../1999/64-estate-duty-repeal-act-1999.md#DLM30079) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 2(1) **orphan infant child**: repealed (with effect on 21 June 1979 and applying to the estates of all persons dying on or after that date), on 19 October 1979, by [section 2(1)](../1979/24-estate-and-gift-duties-amendment-act-1979.md#DLM32028) of the Estate and Gift Duties Amendment Act 1979 (1979 No 24).
+- Section 2(1) **penalty on gift duty**: inserted, on 26 July 1996, by [section 2(2)](../1996/62-estate-and-gift-duties-amendment-act-1996.md#DLM393714) of the Estate and Gift Duties Amendment Act 1996 (1996 No 62).
+- Section 2(1) **prescribed**: amended, on 1 April 1995 (applying with respect to the tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
 - Section 2(1) **Taxation Review Authority**, or **Authority**: inserted, on 28 September 1993, by [section 2](../1993/132-estate-and-gift-duties-amendment-act-1993.md#DLM328338) of the Estate and Gift Duties Amendment Act 1993 (1993 No 132).
--
-- Section 2(2) **allowable debt**: repealed, on 24 May 1999, by [section 4](../1999/64-estate-duty-repeal-act-1999.md#DLM30079) of the Estate Duty Repeal Act 1999 (1999 No 64).
-- Section 2(2) **charitable allowance**: repealed, on 24 May 1999, by [section 4](../1999/64-estate-duty-repeal-act-1999.md#DLM30079) of the Estate Duty Repeal Act 1999 (1999 No 64).
-- Section 2(2) **charitable succession**: repealed, on 24 May 1999, by [section 4](../1999/64-estate-duty-repeal-act-1999.md#DLM30079) of the Estate Duty Repeal Act 1999 (1999 No 64).
-- Section 2(2) **charitable successor**: repealed, on 24 May 1999, by [section 4](../1999/64-estate-duty-repeal-act-1999.md#DLM30079) of the Estate Duty Repeal Act 1999 (1999 No 64).
-- Section 2(2) **deceased successor**: repealed, on 24 May 1999, by [section 4](../1999/64-estate-duty-repeal-act-1999.md#DLM30079) of the Estate Duty Repeal Act 1999 (1999 No 64).
-- Section 2(2)(a) **disposition of property**: amended, on 1 July 1994, by section 2 of the Estate and Gift Duties Amendment Act 1994 (1994 No 78).
-- Section 2(2) **donee**: substituted, on 22 June 1972, by section 3 of the Estate Duty Repeal Act 1999 (1972 No 25).
-- Section 2(2) **dutiable estate**: repealed, on 24 May 1999, by [section 4](../1999/64-estate-duty-repeal-act-1999.md#DLM30079) of the Estate Duty Repeal Act 1999 (1999 No 64).
-- Section 2(2) **final balance**: repealed, on 24 May 1999, by [section 4](../1999/64-estate-duty-repeal-act-1999.md#DLM30079) of the Estate Duty Repeal Act 1999 (1999 No 64).
-- Section 2(2) **matrimonial home allowance**: repealed, on 24 May 1999, by [section 4](../1999/64-estate-duty-repeal-act-1999.md#DLM30079) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 2(1) **Taxation Review Authority**, or **Authority**: amended, on 1 April 1995 (applying with respect to the tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 2(2) **allowable debt**: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by [section 4](../1999/64-estate-duty-repeal-act-1999.md#DLM30079) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 2(2) **charitable allowance**: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by [section 4](../1999/64-estate-duty-repeal-act-1999.md#DLM30079) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 2(2) **charitable succession**: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by [section 4](../1999/64-estate-duty-repeal-act-1999.md#DLM30079) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 2(2) **charitable successor**: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by [section 4](../1999/64-estate-duty-repeal-act-1999.md#DLM30079) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 2(2) **deceased successor**: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by [section 4](../1999/64-estate-duty-repeal-act-1999.md#DLM30079) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 2(2) **disposition of property** paragraph (a): amended (with effect on 1 July 1994), on 14 September 1994, by section 2 of the Estate and Gift Duties Amendment Act 1994 (1994 No 78).
+- Section 2(2) **donee**: replaced (with effect on 22 June 1972 and applying to the estates of all persons dying on or after that date), on 13 October 1972, by section 3 of the Estate and Gift Duties Amendment Act 1972 (1972 No 25).
+- Section 2(2) **dutiable estate**: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by [section 4](../1999/64-estate-duty-repeal-act-1999.md#DLM30079) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 2(2) **final balance**: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by [section 4](../1999/64-estate-duty-repeal-act-1999.md#DLM30079) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 2(2) **general power of appointment**: inserted, on 6 October 2009, by [section 857](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2179050) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 2(2) **gift**: amended, on 1 October 2011, by [section 245(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389086) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 2(2) **matrimonial home allowance**: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by [section 4](../1999/64-estate-duty-repeal-act-1999.md#DLM30079) of the Estate Duty Repeal Act 1999 (1999 No 64).
 - Section 2(2) **matrimonial property**: repealed, on 1 August 2001, by [section 64(2)](../2001/5-property-relationships-amendment-act-2001.md#DLM87570) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
-- Section 2(2) **personal chattels**: repealed, on 24 May 1999, by [section 4](../1999/64-estate-duty-repeal-act-1999.md#DLM30079) of the Estate Duty Repeal Act 1999 (1999 No 64).
-- Section 2(2) **predecessor**: repealed, on 24 May 1999, by [section 4](../1999/64-estate-duty-repeal-act-1999.md#DLM30079) of the Estate Duty Repeal Act 1999 (1999 No 64).
-- Section 2(2) **succession**: repealed, on 24 May 1999, by [section 4](../1999/64-estate-duty-repeal-act-1999.md#DLM30079) of the Estate Duty Repeal Act 1999 (1999 No 64).
-- Section 2(2) **successor**: repealed, on 24 May 1999, by [section 4](../1999/64-estate-duty-repeal-act-1999.md#DLM30079) of the Estate Duty Repeal Act 1999 (1999 No 64).
-- Section (3)(b): amended, on 26 April 2005, by [section 3(1)](../2005/8-estate-and-gift-duties-amendment-act-2005.md#DLM335083) of the Estate and Gift Duties Amendment Act 2005 (2005 No 8).
-- Section (3)(b): amended, on 26 April 2005, by [section 3(1)](../2005/8-estate-and-gift-duties-amendment-act-2005.md#DLM335083) of the Estate and Gift Duties Amendment Act 2005 (2005 No 8).
-- Section (3)(b): amended, on 1 April 2007, by [section 3(2)](../2005/8-estate-and-gift-duties-amendment-act-2005.md#DLM335083) of the Estate and Gift Duties Amendment Act 2005 (2005 No 8).
+- Section 2(2) **personal chattels**: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by [section 4](../1999/64-estate-duty-repeal-act-1999.md#DLM30079) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 2(2) **predecessor**: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by [section 4](../1999/64-estate-duty-repeal-act-1999.md#DLM30079) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 2(2) **succession**: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by [section 4](../1999/64-estate-duty-repeal-act-1999.md#DLM30079) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 2(2) **successor**: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by [section 4](../1999/64-estate-duty-repeal-act-1999.md#DLM30079) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 2(3)(b): amended, on 1 April 2007, by [section 3(2)](../2005/8-estate-and-gift-duties-amendment-act-2005.md#DLM335083) of the Estate and Gift Duties Amendment Act 2005 (2005 No 8).
+- Section 2(3)(b): amended, on 26 April 2005, by [section 3(1)](../2005/8-estate-and-gift-duties-amendment-act-2005.md#DLM335083) of the Estate and Gift Duties Amendment Act 2005 (2005 No 8).
 
 </details>
 
@@ -171,7 +183,7 @@ provided that where the consideration in money or money's worth is inadequate, t
 
 <details><summary>Amendment history</summary>
 
-- Part 1: repealed, on 24 May 1999, by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Part 1: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
 
 </details>
 
@@ -189,7 +201,7 @@ provided that where the consideration in money or money's worth is inadequate, t
 
 <details><summary>Amendment history</summary>
 
-- Section 3: repealed,, on 24 May 1999, by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 3: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
 
 </details>
 
@@ -201,7 +213,7 @@ provided that where the consideration in money or money's worth is inadequate, t
 
 <details><summary>Amendment history</summary>
 
-- Section 4: repealed, on 24 May 1999, by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 4: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
 
 </details>
 
@@ -213,7 +225,7 @@ provided that where the consideration in money or money's worth is inadequate, t
 
 <details><summary>Amendment history</summary>
 
-- Section 5: repealed, on 24 May 1999, by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 5: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
 
 </details>
 
@@ -233,7 +245,7 @@ provided that where the consideration in money or money's worth is inadequate, t
 
 <details><summary>Amendment history</summary>
 
-- Section 6: repealed, on 24 May 1999, by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 6: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
 
 </details>
 
@@ -245,7 +257,7 @@ provided that where the consideration in money or money's worth is inadequate, t
 
 <details><summary>Amendment history</summary>
 
-- Section 7: repealed, on 24 May 1999, by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 7: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
 
 </details>
 
@@ -257,7 +269,7 @@ provided that where the consideration in money or money's worth is inadequate, t
 
 <details><summary>Amendment history</summary>
 
-- Section 8: repealed, on 24 May 1999, by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 8: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
 
 </details>
 
@@ -269,7 +281,7 @@ provided that where the consideration in money or money's worth is inadequate, t
 
 <details><summary>Amendment history</summary>
 
-- Section 9: repealed, on 24 May 1999, by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 9: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
 
 </details>
 
@@ -281,7 +293,7 @@ provided that where the consideration in money or money's worth is inadequate, t
 
 <details><summary>Amendment history</summary>
 
-- Section 10: repealed, on 24 May 1999, by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 10: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
 
 </details>
 
@@ -293,7 +305,7 @@ provided that where the consideration in money or money's worth is inadequate, t
 
 <details><summary>Amendment history</summary>
 
-- Section 11: repealed, on 24 May 1999, by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 11: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
 
 </details>
 
@@ -305,7 +317,7 @@ provided that where the consideration in money or money's worth is inadequate, t
 
 <details><summary>Amendment history</summary>
 
-- Section 12: repealed, on 24 May 1999, by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 12: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
 
 </details>
 
@@ -317,7 +329,7 @@ provided that where the consideration in money or money's worth is inadequate, t
 
 <details><summary>Amendment history</summary>
 
-- Section 13: repealed, on 24 May 1999, by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 13: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
 
 </details>
 
@@ -329,7 +341,7 @@ provided that where the consideration in money or money's worth is inadequate, t
 
 <details><summary>Amendment history</summary>
 
-- Section 14: repealed, on 24 May 1999, by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 14: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
 
 </details>
 
@@ -341,7 +353,7 @@ provided that where the consideration in money or money's worth is inadequate, t
 
 <details><summary>Amendment history</summary>
 
-- Section 15: repealed, on 24 May 1999, by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 15: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
 
 </details>
 
@@ -353,7 +365,7 @@ provided that where the consideration in money or money's worth is inadequate, t
 
 <details><summary>Amendment history</summary>
 
-- Section 16: repealed, on 24 May 1999, by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 16: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
 
 </details>
 
@@ -373,7 +385,7 @@ provided that where the consideration in money or money's worth is inadequate, t
 
 <details><summary>Amendment history</summary>
 
-- Section 17: repealed, on 24 May 1999, by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 17: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
 
 </details>
 
@@ -393,7 +405,7 @@ provided that where the consideration in money or money's worth is inadequate, t
 
 <details><summary>Amendment history</summary>
 
-- Section 17A: repealed, on 24 May 1999, by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 17A: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
 
 </details>
 
@@ -413,7 +425,7 @@ provided that where the consideration in money or money's worth is inadequate, t
 
 <details><summary>Amendment history</summary>
 
-- Section 18: repealed, on 24 May 1999, by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 18: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
 
 </details>
 
@@ -425,7 +437,7 @@ provided that where the consideration in money or money's worth is inadequate, t
 
 <details><summary>Amendment history</summary>
 
-- Section 19: repealed, on 24 May 1999, by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 19: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
 
 </details>
 
@@ -437,7 +449,7 @@ provided that where the consideration in money or money's worth is inadequate, t
 
 <details><summary>Amendment history</summary>
 
-- Section 20: repealed, on 24 May 1999, by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 20: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
 
 </details>
 
@@ -449,7 +461,7 @@ provided that where the consideration in money or money's worth is inadequate, t
 
 <details><summary>Amendment history</summary>
 
-- Section 21: repealed, on 24 May 1999, by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 21: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
 
 </details>
 
@@ -461,7 +473,7 @@ provided that where the consideration in money or money's worth is inadequate, t
 
 <details><summary>Amendment history</summary>
 
-- Section 22: repealed, on 24 May 1999, by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 22: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
 
 </details>
 
@@ -473,7 +485,7 @@ provided that where the consideration in money or money's worth is inadequate, t
 
 <details><summary>Amendment history</summary>
 
-- Section 23: repealed, on 24 May 1999, by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 23: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
 
 </details>
 
@@ -485,7 +497,7 @@ provided that where the consideration in money or money's worth is inadequate, t
 
 <details><summary>Amendment history</summary>
 
-- Section 24: repealed, on 24 May 1999, by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 24: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
 
 </details>
 
@@ -497,7 +509,7 @@ provided that where the consideration in money or money's worth is inadequate, t
 
 <details><summary>Amendment history</summary>
 
-- Section 25: repealed, on 24 May 1999, by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 25: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
 
 </details>
 
@@ -509,7 +521,7 @@ provided that where the consideration in money or money's worth is inadequate, t
 
 <details><summary>Amendment history</summary>
 
-- Section 26: repealed, on 24 May 1999, by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 26: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
 
 </details>
 
@@ -529,7 +541,7 @@ provided that where the consideration in money or money's worth is inadequate, t
 
 <details><summary>Amendment history</summary>
 
-- Section 27: repealed, on 24 May 1999, by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 27: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
 
 </details>
 
@@ -541,7 +553,7 @@ provided that where the consideration in money or money's worth is inadequate, t
 
 <details><summary>Amendment history</summary>
 
-- Section 28: repealed, on 24 May 1999, by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 28: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
 
 </details>
 
@@ -553,7 +565,7 @@ provided that where the consideration in money or money's worth is inadequate, t
 
 <details><summary>Amendment history</summary>
 
-- Section 29: repealed, on 24 May 1999, by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 29: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
 
 </details>
 
@@ -565,7 +577,7 @@ provided that where the consideration in money or money's worth is inadequate, t
 
 <details><summary>Amendment history</summary>
 
-- Section 30: repealed, on 24 May 1999, by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 30: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
 
 </details>
 
@@ -577,7 +589,7 @@ provided that where the consideration in money or money's worth is inadequate, t
 
 <details><summary>Amendment history</summary>
 
-- Part 2: repealed, on 24 May 1999, by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Part 2: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
 
 </details>
 
@@ -591,11 +603,11 @@ provided that where the consideration in money or money's worth is inadequate, t
 
 <a id="DLM386628"></a>
 
-#### 31 Exemption for property included under section [33](../../imperial/1837/26-wills-act-1837-uk.md#DLM11818) of the [Wills Act 1837](../../imperial/1837/26-wills-act-1837-uk.md#DLM11561) (UK)
+#### 31 Exemption for property included under section 33 of the Wills Act 1837 (UK)
 
 <details><summary>Amendment history</summary>
 
-- Section 31: repealed, on 24 May 1999, by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 31: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
 
 </details>
 
@@ -603,11 +615,11 @@ provided that where the consideration in money or money's worth is inadequate, t
 
 <a id="DLM386630"></a>
 
-#### 31A Exemption for property comprised in order under [Matrimonial Property Act 1976](../1976/166-matrimonial-property-act-1976.md#DLM440944)
+#### 31A Exemption for property comprised in order under Matrimonial Property Act 1976
 
 <details><summary>Amendment history</summary>
 
-- Section 31A: repealed, on 24 May 1999, by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 31A: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
 
 </details>
 
@@ -619,7 +631,7 @@ provided that where the consideration in money or money's worth is inadequate, t
 
 <details><summary>Amendment history</summary>
 
-- Section 32: repealed, on 24 May 1999, by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 32: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
 
 </details>
 
@@ -631,7 +643,7 @@ provided that where the consideration in money or money's worth is inadequate, t
 
 <details><summary>Amendment history</summary>
 
-- Section 33: repealed, on 24 May 1999, by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 33: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
 
 </details>
 
@@ -643,7 +655,7 @@ provided that where the consideration in money or money's worth is inadequate, t
 
 <details><summary>Amendment history</summary>
 
-- Section 34: repealed, on 24 May 1999, by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 34: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
 
 </details>
 
@@ -655,7 +667,7 @@ provided that where the consideration in money or money's worth is inadequate, t
 
 <details><summary>Amendment history</summary>
 
-- Section 35: repealed, on 24 May 1999, by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 35: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
 
 </details>
 
@@ -667,7 +679,7 @@ provided that where the consideration in money or money's worth is inadequate, t
 
 <details><summary>Amendment history</summary>
 
-- Section 35A: repealed, on 24 May 1999, by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 35A: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
 
 </details>
 
@@ -679,7 +691,7 @@ provided that where the consideration in money or money's worth is inadequate, t
 
 <details><summary>Amendment history</summary>
 
-- Section 35B: repealed, on 24 May 1999, by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 35B: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
 
 </details>
 
@@ -691,7 +703,7 @@ provided that where the consideration in money or money's worth is inadequate, t
 
 <details><summary>Amendment history</summary>
 
-- Section 35BA: repealed, on 24 May 1999, by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 35BA: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
 
 </details>
 
@@ -711,7 +723,7 @@ provided that where the consideration in money or money's worth is inadequate, t
 
 <details><summary>Amendment history</summary>
 
-- Section 35C: repealed, on 24 May 1999, by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 35C: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
 
 </details>
 
@@ -723,7 +735,7 @@ provided that where the consideration in money or money's worth is inadequate, t
 
 <details><summary>Amendment history</summary>
 
-- Section 36: repealed, on 24 May 1999, by [section 5(1)(a)](../1979/24-estate-and-gift-duties-amendment-act-1979.md#DLM32032) of the Estate and Gift Duties Amendment Act 1979 (1979 No 24).
+- Section 36: repealed (with effect on 21 June 1979 and applying to the estates of all persons dying on or after that date), on 19 October 1979, by [section 5(1)(a)](../1979/24-estate-and-gift-duties-amendment-act-1979.md#DLM32032) of the Estate and Gift Duties Amendment Act 1979 (1979 No 24).
 
 </details>
 
@@ -735,7 +747,7 @@ provided that where the consideration in money or money's worth is inadequate, t
 
 <details><summary>Amendment history</summary>
 
-- Section 37: repealed, on 21 June 1979, by [section 5(1)(b)](../1979/24-estate-and-gift-duties-amendment-act-1979.md#DLM32032) of the Estate and Gift Duties Amendment Act 1979 (1979 No 24).
+- Section 37: repealed (with effect on 21 June 1979 and applying to the estates of all persons dying on or after that date), on 19 October 1979, by [section 5(1)(b)](../1979/24-estate-and-gift-duties-amendment-act-1979.md#DLM32032) of the Estate and Gift Duties Amendment Act 1979 (1979 No 24).
 
 </details>
 
@@ -747,7 +759,7 @@ provided that where the consideration in money or money's worth is inadequate, t
 
 <details><summary>Amendment history</summary>
 
-- Section 38: repealed, on 21 June 1979, by [section 5(1)(c)](../1979/24-estate-and-gift-duties-amendment-act-1979.md#DLM32032) of the Estate and Gift Duties Amendment Act 1979 (1979 No 24).
+- Section 38: repealed (with effect on 21 June 1979 and applying to the estates of all persons dying on or after that date), on 19 October 1979, by [section 5(1)(c)](../1979/24-estate-and-gift-duties-amendment-act-1979.md#DLM32032) of the Estate and Gift Duties Amendment Act 1979 (1979 No 24).
 
 </details>
 
@@ -759,7 +771,7 @@ provided that where the consideration in money or money's worth is inadequate, t
 
 <details><summary>Amendment history</summary>
 
-- Section 38A: repealed, on 21 June 1979, by [section 2(2)](../1979/24-estate-and-gift-duties-amendment-act-1979.md#DLM32028) of the Estate and Gift Duties Amendment Act 1979 (1979 No 24).
+- Section 38A: repealed (with effect on 21 June 1979 and applying to the estates of all persons dying on or after that date), on 19 October 1979, by [section 2(2)](../1979/24-estate-and-gift-duties-amendment-act-1979.md#DLM32028) of the Estate and Gift Duties Amendment Act 1979 (1979 No 24).
 
 </details>
 
@@ -771,7 +783,7 @@ provided that where the consideration in money or money's worth is inadequate, t
 
 <details><summary>Amendment history</summary>
 
-- Section 39: repealed, on 21 June 1979, by section 5(1)(d) of the Estate and Gift Duties Amendment Act 1979 (1979 No 24).
+- Section 39: repealed (with effect on 21 June 1979 and applying to the estates of all persons dying on or after that date), on 19 October 1979, by [section 5(1)(d)](../1979/24-estate-and-gift-duties-amendment-act-1979.md#DLM32032) of the Estate and Gift Duties Amendment Act 1979 (1979 No 24).
 
 </details>
 
@@ -783,7 +795,7 @@ provided that where the consideration in money or money's worth is inadequate, t
 
 <details><summary>Amendment history</summary>
 
-- Section 39A: repealed, on 21 June 1979, by [section 3(4)](../1979/24-estate-and-gift-duties-amendment-act-1979.md#DLM32029) of the Estate and Gift Duties Amendment Act 1979 (1979 No 24).
+- Section 39A: repealed (with effect on 21 June 1979 and applying to the estates of all persons dying on or after that date), on 19 October 1979, by [section 3(4)](../1979/24-estate-and-gift-duties-amendment-act-1979.md#DLM32029) of the Estate and Gift Duties Amendment Act 1979 (1979 No 24).
 
 </details>
 
@@ -795,7 +807,7 @@ provided that where the consideration in money or money's worth is inadequate, t
 
 <details><summary>Amendment history</summary>
 
-- Section 40: repealed, on 24 May 1999, by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 40: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
 
 </details>
 
@@ -807,7 +819,7 @@ provided that where the consideration in money or money's worth is inadequate, t
 
 <details><summary>Amendment history</summary>
 
-- Section 41: repealed, on 24 May 1999, by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 41: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
 
 </details>
 
@@ -819,7 +831,7 @@ provided that where the consideration in money or money's worth is inadequate, t
 
 <details><summary>Amendment history</summary>
 
-- Section 42: repealed, on 24 May 1999, by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 42: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
 
 </details>
 
@@ -831,7 +843,7 @@ provided that where the consideration in money or money's worth is inadequate, t
 
 <details><summary>Amendment history</summary>
 
-- Part 3: repealed, on 24 May 1999, by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Part 3: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
 
 </details>
 
@@ -841,7 +853,7 @@ provided that where the consideration in money or money's worth is inadequate, t
 
 <details><summary>Amendment history</summary>
 
-- Section 43: repealed, on 24 May 1999, by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 43: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
 
 </details>
 
@@ -853,7 +865,7 @@ provided that where the consideration in money or money's worth is inadequate, t
 
 <details><summary>Amendment history</summary>
 
-- Section 43A: repealed, on 24 May 1999, by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 43A: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
 
 </details>
 
@@ -865,7 +877,7 @@ provided that where the consideration in money or money's worth is inadequate, t
 
 <details><summary>Amendment history</summary>
 
-- Section 44: repealed, on 24 May 1999, by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 44: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
 
 </details>
 
@@ -877,7 +889,7 @@ provided that where the consideration in money or money's worth is inadequate, t
 
 <details><summary>Amendment history</summary>
 
-- Section 45: repealed, on 24 May 1999, by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 45: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
 
 </details>
 
@@ -889,7 +901,7 @@ provided that where the consideration in money or money's worth is inadequate, t
 
 <details><summary>Amendment history</summary>
 
-- Section 46: repealed, on 24 May 1999, by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 46: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
 
 </details>
 
@@ -901,7 +913,7 @@ provided that where the consideration in money or money's worth is inadequate, t
 
 <details><summary>Amendment history</summary>
 
-- Section 47: repealed, on 24 May 1999, by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 47: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
 
 </details>
 
@@ -913,7 +925,7 @@ provided that where the consideration in money or money's worth is inadequate, t
 
 <details><summary>Amendment history</summary>
 
-- Section 48: repealed, on 24 May 1999, by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 48: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
 
 </details>
 
@@ -925,7 +937,7 @@ provided that where the consideration in money or money's worth is inadequate, t
 
 <details><summary>Amendment history</summary>
 
-- Section 49: repealed, on 24 May 1999, by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 49: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
 
 </details>
 
@@ -937,7 +949,7 @@ provided that where the consideration in money or money's worth is inadequate, t
 
 <details><summary>Amendment history</summary>
 
-- Section 50: repealed, on 24 May 1999, by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 50: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
 
 </details>
 
@@ -949,7 +961,7 @@ provided that where the consideration in money or money's worth is inadequate, t
 
 <details><summary>Amendment history</summary>
 
-- Section 51: repealed, on 24 May 1999, by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 51: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
 
 </details>
 
@@ -961,7 +973,7 @@ provided that where the consideration in money or money's worth is inadequate, t
 
 <details><summary>Amendment history</summary>
 
-- Section 52: repealed, on 24 May 1999, by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 52: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
 
 </details>
 
@@ -973,7 +985,7 @@ provided that where the consideration in money or money's worth is inadequate, t
 
 <details><summary>Amendment history</summary>
 
-- Section 53: repealed, on 24 May 1999, by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 53: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
 
 </details>
 
@@ -985,7 +997,7 @@ provided that where the consideration in money or money's worth is inadequate, t
 
 <details><summary>Amendment history</summary>
 
-- Section 54: repealed, on 24 May 1999, by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 54: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
 
 </details>
 
@@ -997,7 +1009,7 @@ provided that where the consideration in money or money's worth is inadequate, t
 
 <details><summary>Amendment history</summary>
 
-- Section 55: repealed, on 24 May 1999, by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 55: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
 
 </details>
 
@@ -1009,7 +1021,7 @@ provided that where the consideration in money or money's worth is inadequate, t
 
 <details><summary>Amendment history</summary>
 
-- Section 56: repealed, on 24 May 1999, by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 56: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
 
 </details>
 
@@ -1021,7 +1033,7 @@ provided that where the consideration in money or money's worth is inadequate, t
 
 <details><summary>Amendment history</summary>
 
-- Section 57: repealed, on 24 May 1999, by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 57: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
 
 </details>
 
@@ -1033,7 +1045,7 @@ provided that where the consideration in money or money's worth is inadequate, t
 
 <details><summary>Amendment history</summary>
 
-- Section 58: repealed, on 24 May 1999, by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 58: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
 
 </details>
 
@@ -1045,7 +1057,7 @@ provided that where the consideration in money or money's worth is inadequate, t
 
 <details><summary>Amendment history</summary>
 
-- Section 59: repealed, on 24 May 1999, by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 59: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
 
 </details>
 
@@ -1057,7 +1069,7 @@ provided that where the consideration in money or money's worth is inadequate, t
 
 <details><summary>Amendment history</summary>
 
-- Section 60: repealed, on 24 May 1999, by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 60: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by [section 5](../1999/64-estate-duty-repeal-act-1999.md#DLM30080) of the Estate Duty Repeal Act 1999 (1999 No 64).
 
 </details>
 
@@ -1073,9 +1085,15 @@ provided that where the consideration in money or money's worth is inadequate, t
 
 #### 61 Gift duty imposed
 
-Subject to this Act, a duty (in this Act referred to as **gift duty**) shall be payable to the Crown in respect of every dutiable gift which is made after the commencement of this Act.
+Subject to this Act, a duty (in this Act referred to as gift duty) shall be payable to the Crown in respect of every dutiable gift which is made after the commencement of this Act and before 1 October 2011.
 
 1955 No 105 s 40
+
+<details><summary>Amendment history</summary>
+
+- Section 61: amended, on 1 October 2011, by [section 245(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389086) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+
+</details>
 
 <a id="DLM386771"></a>
 
@@ -1090,9 +1108,11 @@ Gift duty shall be charged and assessed on each dutiable gift in accordance with
 
 where—
 
-- (a) is the value of the dutiable gift; and
-- (b) is the value of the dutiable gift together with any other dutiable gifts made at the same time or within 12 months subsequently or previously (whether before or after the commencement of this Act) by the same donor to the same or any other donee; and
-- (c) is the amount of gift duty payable on item “b” at the rate set out in [Schedule 3](#DLM387482) to this Act.
+*a* is the value of the dutiable gift; and
+
+*b* is the value of the dutiable gift together with any other dutiable gifts made at the same time or within 12 months subsequently or previously (whether before or after the commencement of this Act) by the same donor to the same or any other donee; and
+
+*c* is the amount of gift duty payable on item b at the rate set out in [Schedule 3](#DLM387482).
 
 1955 No 105 s 50(1), (2); 1961 No 28 s 4(2)
 
@@ -1128,7 +1148,7 @@ where—
 
 <details><summary>Amendment history</summary>
 
-- Section 63(2): substituted, on 24 May 1999, by [section 6](../1999/64-estate-duty-repeal-act-1999.md#DLM30081) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 63(2): replaced, on 24 May 1999, by [section 6](../1999/64-estate-duty-repeal-act-1999.md#DLM30081) of the Estate Duty Repeal Act 1999 (1999 No 64).
 
 </details>
 
@@ -1159,9 +1179,7 @@ provided that the payment by that controlled company of the gift duty, penalty o
 
 <details><summary>Amendment history</summary>
 
-- Section 65(2)(a): amended, on 26 April 2005, by [section 3(1)](../2005/8-estate-and-gift-duties-amendment-act-2005.md#DLM335083) of the Estate and Gift Duties Amendment Act 2005 (2005 No 8).
 - Section 65(2)(a): amended, on 1 April 2007, by [section 3(2)](../2005/8-estate-and-gift-duties-amendment-act-2005.md#DLM335083) of the Estate and Gift Duties Amendment Act 2005 (2005 No 8).
-- Section 65(2)(b): amended, on 26 April 2005, by [section 3(1)](../2005/8-estate-and-gift-duties-amendment-act-2005.md#DLM335083) of the Estate and Gift Duties Amendment Act 2005 (2005 No 8).
 - Section 65(2)(b): amended, on 1 April 2007, by [section 3(2)](../2005/8-estate-and-gift-duties-amendment-act-2005.md#DLM335083) of the Estate and Gift Duties Amendment Act 2005 (2005 No 8).
 
 </details>
@@ -1180,7 +1198,7 @@ For gift duty purposes, every dutiable gift shall be valued as at the date of th
 
 #### 67 Valuation of property
 
-For gift duty purposes, and subject to [sections 68 to 70](#DLM386788) of this Act, the value of any property shall be ascertained by the Commissioner in such manner as he thinks fit.
+For gift duty purposes, and subject to [sections 68 to 70](#DLM386788), the value of any property shall be ascertained by the Commissioner in such manner as he or she thinks fit.
 
 1955 No 105 s 76; 1960 No 43 s 17(2)
 
@@ -1295,16 +1313,14 @@ For gift duty purposes, and subject to [sections 68 to 70](#DLM386788) of this A
   - (i) a person who meets paragraph (a); or
   - (ii) a controlled company.
 
-(4) For the purpose of gift duty, the value of the debt is determined without taking into taking into account that all or part of the debt may not be payable on or before the date of its valuation.
+(4) For the purpose of gift duty, the value of the debt is determined without taking into account that all or part of the debt may not be payable on or before the date of its valuation.
 
 (5) This section does not apply to a debt if the Commissioner is satisfied that the donor or the controlled company and the debtor were at all times dealing with each other in such a manner and on such terms as would be expected if the debtor were not the person, controlled company or trustee referred to in subsection (3).
 
 <details><summary>Amendment history</summary>
 
 - Section 68D: inserted, on 24 May 1999, by [section 8](../1999/64-estate-duty-repeal-act-1999.md#DLM30083) of the Estate Duty Repeal Act 1999 (1999 No 64).
-- Section 68D(1)(b): amended, on 26 April 2005, by [section 3(1)](../2005/8-estate-and-gift-duties-amendment-act-2005.md#DLM335083) of the Estate and Gift Duties Amendment Act 2005 (2005 No 8).
 - Section 68D(1)(b): amended, on 1 April 2007, by [section 3(2)](../2005/8-estate-and-gift-duties-amendment-act-2005.md#DLM335083) of the Estate and Gift Duties Amendment Act 2005 (2005 No 8).
-- Section 68D(3)(a): amended, on 26 April 2005, by [section 3(1)](../2005/8-estate-and-gift-duties-amendment-act-2005.md#DLM335083) of the Estate and Gift Duties Amendment Act 2005 (2005 No 8).
 - Section 68D(3)(a): amended, on 1 April 2007, by [section 3(2)](../2005/8-estate-and-gift-duties-amendment-act-2005.md#DLM335083) of the Estate and Gift Duties Amendment Act 2005 (2005 No 8).
 
 </details>
@@ -1332,12 +1348,12 @@ For gift duty purposes, and subject to [sections 68 to 70](#DLM386788) of this A
 
 (1) For the purpose of gift duty—
 
-- (a) the life expectation of a person is treated as the period specified in Table A or Table B of [Schedule 2](#DLM387476), appropriate to the sex and age of the person; and
-- (b) the expectation of widowhood of a widow is treated as the period specified in Table C of [Schedule 2](#DLM387476), appropriate to the age of the widow.
+- (a) the life expectation of a person is treated as the period specified in table A or table B of [Schedule 2](#DLM387476), appropriate to the sex and age of the person; and
+- (b) the expectation of widowhood of a widow is treated as the period specified in table C of [Schedule 2](#DLM387476), appropriate to the age of the widow.
 
 (2) Despite subsection (1), the Commissioner must determine the life expectation or widowhood of a person suffering from a mortal illness in such manner as the Commissioner thinks fit.
 
-(3) For the purpose of gift duty, the value of an annuity or other interest for the life of a person or for any other period, or the value of an interest expectant on death of a person or on any other event, is calculated on the basis of compound interest at the rate of 5% per annum with annual rests, and Tables A, B, C and D of [Schedule 2](#DLM387476) are to be used as far as they are applicable.
+(3) For the purpose of gift duty, the value of an annuity or other interest for the life of a person or for any other period, or the value of an interest expectant on death of a person or on any other event, is calculated on the basis of compound interest at the rate of 5% per annum with annual rests, and tables A, B, C and D of [Schedule 2](#DLM387476) are to be used as far as they are applicable.
 
 <details><summary>Amendment history</summary>
 
@@ -1356,7 +1372,7 @@ For gift duty purposes, and subject to [sections 68 to 70](#DLM386788) of this A
 (3) If an interest in or the value of property will be affected by a widow's remarriage, that possibility—
 
 - (a) is not treated as a contingency under this section; but
-- (b) is taken into account in valuing the interest in accordance with Table C of [Schedule 2](#DLM387476).
+- (b) is taken into account in valuing the interest in accordance with table C of [Schedule 2](#DLM387476).
 
 <details><summary>Amendment history</summary>
 
@@ -1368,7 +1384,7 @@ For gift duty purposes, and subject to [sections 68 to 70](#DLM386788) of this A
 
 #### 69 Valuation of property subject to encumbrances
 
-In valuing property for gift duty purposes, no deduction shall be allowed in respect of any mortgage, charge, encumbrance, or liability, in each case affecting or incident to the property if and so far as any person acquiring any beneficial interest in the property is entitled as against any other person or property to any available right of contribution or indemnity in respect of that mortgage, charge, encumbrance, or liability.
+In valuing property for gift duty purposes, no deduction shall be allowed in respect of any mortgage, charge, encumbrance, or liability, in each case affecting or incident to the property, if and so far as any person acquiring any beneficial interest in the property is entitled as against any other person or property to any available right of contribution or indemnity in respect of that mortgage, charge, encumbrance, or liability.
 
 1955 No 105 s 53; 1960 No 43 s 15
 
@@ -1380,7 +1396,7 @@ In valuing property for gift duty purposes, no deduction shall be allowed in res
 
 **ascertainable** means ascertainable as at the date of the disposition to the satisfaction of the Commissioner
 
-**benefit or advantage** means any benefit or advantage whether charged upon or otherwise affecting the property comprised in the disposition or not, and whether—
+**benefit or advantage** means any benefit or advantage, whether charged upon or otherwise affecting the property comprised in the disposition or not, and whether—
 
 - (a) by way of any estate or interest in the same or any other property; or
 - (b) by way of mortgage or charge; or
@@ -1402,13 +1418,13 @@ but does not include any annuity or other payment, whether periodical or not, if
 
 (2) Where any disposition of property is, in whole or in part, a dutiable gift, and is made in consideration of, or with the reservation of, any benefit or advantage to or in favour of the person making the disposition, no deduction or allowance shall be made in respect of that benefit or advantage in calculating the value of the dutiable gift.
 
-(3) Notwithstanding anything in [section 78](#DLM387366) of this Act, the Commissioner may permit the cancellation or alteration of any instrument creating or evidencing a disposition of property to which this section applies, if application in writing is made by the parties to the instrument within 6 months after the date of the instrument, or within such extended time as the Commissioner thinks fit to allow in the special circumstances of the case. On evidence to his satisfaction being produced of any such cancellation or alteration, the disposition shall not constitute a dutiable gift except to the extent to which the transaction as altered constitutes a dutiable gift.
+(3) Notwithstanding anything in [section 78](#DLM387366), the Commissioner may permit the cancellation or alteration of any instrument creating or evidencing a disposition of property to which this section applies, if application in writing is made by the parties to the instrument within 6 months after the date of the instrument, or within such extended time as the Commissioner thinks fit to allow in the special circumstances of the case. On evidence to his or her satisfaction being produced of any such cancellation or alteration, the disposition shall not constitute a dutiable gift except to the extent to which the transaction as altered constitutes a dutiable gift.
 
 1955 No 105 s 54
 
 <a id="DLM387119"></a>
 
-## Part 5 Exemptions and relief from gift duty
+## Part 5 Exemptions and reliefs from gift duty
 
 ### Exemptions
 
@@ -1422,7 +1438,8 @@ Where the Commissioner is satisfied that a gift, together with all other gifts m
 
 <details><summary>Amendment history</summary>
 
-- Section 71: amended, on 1 April 1984, by [section 6(1)](../1983/3-estate-and-gift-duties-amendment-act-1983.md#DLM66552)of the Estate and Gift Duties Amendment Act 1983 (1983 No 3).
+- Section 71 heading: amended, on 1 April 1984 (applying to all gifts made on or after that day), by [section 6(1)](../1983/3-estate-and-gift-duties-amendment-act-1983.md#DLM66552) of the Estate and Gift Duties Amendment Act 1983 (1983 No 3).
+- Section 71: amended, on 1 April 1984 (applying to all gifts made on or after that day), by [section 6(1)](../1983/3-estate-and-gift-duties-amendment-act-1983.md#DLM66552) of the Estate and Gift Duties Amendment Act 1983 (1983 No 3).
 
 </details>
 
@@ -1436,8 +1453,8 @@ Where the Commissioner is satisfied that any gift is made for or towards the mai
 
 <details><summary>Amendment history</summary>
 
-- Section 72: amended, on 26 April 2005, by [section 3(1)](../2005/8-estate-and-gift-duties-amendment-act-2005.md#DLM335083) of the Estate and Gift Duties Amendment Act 2005 (2005 No 8).
 - Section 72: amended, on 1 April 2007, by [section 3(2)](../2005/8-estate-and-gift-duties-amendment-act-2005.md#DLM335083) of the Estate and Gift Duties Amendment Act 2005 (2005 No 8).
+- Section 72: amended, on 26 April 2005, by [section 3(1)](../2005/8-estate-and-gift-duties-amendment-act-2005.md#DLM335083) of the Estate and Gift Duties Amendment Act 2005 (2005 No 8).
 
 </details>
 
@@ -1445,24 +1462,24 @@ Where the Commissioner is satisfied that any gift is made for or towards the mai
 
 #### 73 Exemption for gifts to charities and certain bodies
 
-(1) Any gift creating a charitable trust, or establishing any society or institution exclusively for charitable purposes, or any gift in aid of any such trust, society, or institution, shall not constitute a dutiable gift if, at the time that the gift is made, the society, institution, or trustees of the trust is or are a **tax charity**, as that term is defined under section CW 41(5) of the Income Tax Act 2007.
+(1) Any gift creating a charitable trust, or establishing any society or institution exclusively for charitable purposes, or any gift in aid of any such trust, society, or institution, shall not constitute a dutiable gift if, at the time that the gift is made, the society, institution, or trustees of the trust is or are a tax charity, as that term is defined under section CW 41(5) of the Income Tax Act 2007.
 
-(2) Without limiting the provisions of subsection (1) of this section, the following classes of gifts shall not constitute dutiable gifts:
+(2) Without limiting the provisions of subsection (1), the following classes of gifts shall not constitute dutiable gifts:
 
 - (aa) any gift required by an order of a court under the [Law Reform (Testamentary Promises) Act 1949](../1949/33-law-reform-testamentary-promises-act-1949.md#DLM258703) or the [Family Protection Act 1955](../1955/88-family-protection-act-1955.md#DLM291745):
 - (a) any gift to the New Zealand Historic Places Trust for the purposes of the [Historic Places Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md):
 - (b) any gift of a protected New Zealand object, as defined in the [Protected Objects Act 1975](../1975/41-antiquities-act-1975.md#DLM432115), to the Minister of Internal Affairs on behalf of the Crown, or to any library, museum, or other public institution for the benefit of the public:
 - (ba) any gift to the Museum of New Zealand Te Papa Tongarewa Board for the purposes of the [Museum of New Zealand Te Papa Tongarewa Act 1992](../1992/19-museum-of-new-zealand-te-papa-tongarewa-act-1992.md#DLM260203):
-- (c) any gift to the Queen Elizabeth the Second Arts Council of New Zealand for the purposes of the Queen Elizabeth the Second Arts Council of New Zealand Act 1974:
+- (c) any gift to the Arts Council of New Zealand Toi Aotearoa for the purposes of the [Arts Council of New Zealand Toi Aotearoa Act 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/19-arts-council-of-new-zealand-toi-aotearoa-act-1994.md):
 - (d) any gift to the Health Research Council of New Zealand for the purposes of health research:
 - (da) any gift to Sport and Recreation New Zealand for the purposes of the [Sport and Recreation New Zealand Act 2002](../2002/38-sport-and-recreation-new-zealand-act-2002.md#DLM157116):
-- (e) any gift to the New Zealand Patriotic Fund Board, the Canteen Fund Board, or any Provincial Patriotic Council for any patriotic purpose, or under the provisions of section [10C](../1947/63-patriotic-and-canteen-funds-act-1947.md#DLM246946) of the Patriotic and Canteen Funds Act 1947 (as substituted by [section 3](../1987/4-patriotic-and-canteen-funds-amendment-act-1987.md#DLM100572) of the Patriotic and Canteen Funds Amendment Act 1987):
+- (e) any gift to the New Zealand Patriotic Fund Board, the Canteen Fund Board, or any Provincial Patriotic Council for any patriotic purpose, or under the provisions of [section 10C](../1947/63-patriotic-and-canteen-funds-act-1947.md#DLM246946) of the Patriotic and Canteen Funds Act 1947 (as substituted by [section 3](../1987/4-patriotic-and-canteen-funds-amendment-act-1987.md#DLM100572) of the Patriotic and Canteen Funds Amendment Act 1987):
 - (f) any gift to the Vocational Training Council for the purposes of the Vocational Training Council Act 1968:
 - (g) *\[Repealed\]*
 - (h) any gift to the New Zealand Council for Educational Research for the purposes of the [New Zealand Council for Educational Research Act 1972](../1972/35-new-zealand-council-for-educational-research-act-1972.md#DLM407019):
 - (i) *\[Repealed\]*
 - (j) any gift to the Queen Elizabeth the Second National Trust for the purposes of the [Queen Elizabeth the Second National Trust Act 1977](../1977/102-queen-elizabeth-the-second-national-trust-act-1977.md#DLM8800):
-- (jb) any gift to a Board of Trustees that is constituted under [Part 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 and is not carried on for the private pecuniary profit of any individual:
+- (jb) any gift to a board of trustees that is constituted under [Part 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 and is not carried on for the private pecuniary profit of any individual:
 - (jc) any gift to a tertiary education institution that is established under [Part 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 and is not carried on for the private pecuniary profit of any individual:
 - (jd) any gift to an organisation that is—
   - (i) part of the State Services as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988; and
@@ -1475,9 +1492,9 @@ Where the Commissioner is satisfied that any gift is made for or towards the mai
   - (i) the proceeds of the sale of shares or equity securities referred to in that section; or
   - (ii) any income derived from or capital gain arising on such proceeds, if that income or gain is paid to that community trust before a date set by the Governor-General by Order in Council for the purposes of this subparagraph either in relation to that community trust or to community trusts generally:
 - (kb) any gift to an organisation that is a local authority, or a council-controlled organisation as defined in [section 6](../2002/84-local-government-act-2002.md#DLM171482) of the Local Government Act 2002, or a subsidiary of such a council-controlled organisation and is not carried on for the private pecuniary profit of any individual:
-- (l) any gift to the New Zealand Antarctic Institute for the purposes of the [New Zealand Antarctic Institute Act 1996:](../1996/38-new-zealand-antarctic-institute-act-1996.md#DLM390267)
-- (m) any gift to the trustee of the Tokelau International Trust Fund, as defined in section YA 1 of the Income Tax Act 2007, for the purposes of that trust:
-- (n) any gift to the trustee of the Niue International Trust Fund, as defined in section YA 1 of the Income Tax Act 2007, for the purposes of that trust:
+- (l) any gift to the New Zealand Antarctic Institute for the purposes of the [New Zealand Antarctic Institute Act 1996](../1996/38-new-zealand-antarctic-institute-act-1996.md#DLM390267):
+- (m) any gift to the trustee of the Tokelau International Trust Fund, as defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007, for the purposes of that trust:
+- (n) any gift to the trustee of the Niue International Trust Fund, as defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007, for the purposes of that trust:
 - (o) any gift to an organisation that is a donee organisation as defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007.
 
 1947 No 63 [ss 10B(6)](../1947/63-patriotic-and-canteen-funds-act-1947.md#DLM246940), [45(2)](../1947/63-patriotic-and-canteen-funds-act-1947.md#DLM247294); 1949 No 20 [s 3(1)](../1949/20-patriotic-and-canteen-funds-amendment-act-1949.md#DLM257447); 1950 No 20 s 20(3); 1954 No 14 s 22(2); 1955 No 105 s 47(a); 1962 No 37 s 13; 1963 No 54 s 25(2)
@@ -1487,37 +1504,33 @@ Where the Commissioner is satisfied that any gift is made for or towards the mai
 - Section 73(1): amended, on 1 July 2008, by [section 57(2)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328111) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section 73(1): amended, on 1 July 2008, by [section 72](../2005/39-charities-act-2005.md#DLM345515) of the  Charities Act 2005 (2005 No 39).
 - Section 73(2)(aa): inserted (with effect on 24 May 1999), on 7 September 2010, by [section 195(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546451) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section 73(2)(b): amended, on 1 April 1976, by [section 23(a)](../1975/41-antiquities-act-1975.md#DLM432533) of the Antiquities Act 1975 (1975 No 41) .
-- Section 73(2)(b): amended, on 1 April 1976, by [section 23(b)](../1975/41-antiquities-act-1975.md#DLM432533) of the Antiquities Act 1975 (1975 No 41).
-- Section 73(2)(b): amended, on 1 April 1976, by [section 23(a)](../1975/41-antiquities-act-1975.md#DLM432533) and [(b)](../1975/41-antiquities-act-1975.md#DLM432533) of the Antiquities Act 1975 (1975 No 41).
+- Section 73(2)(a): amended, on 1 July 1993, pursuant to [section 118(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Historic Places Act 1993 (1993 No 38).
 - Section 73(2)(b): amended, on 1 November 2006, by [section 35](../2006/37-protected-objects-amendment-act-2006.md#DLM376605) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 73(2)(b): amended, on 1 November 2006, by [section 35](../2006/37-protected-objects-amendment-act-2006.md#DLM376605) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 73(2)(b): amended, on 1 April 1976, by [section 23(b)](../1975/41-antiquities-act-1975.md#DLM432533) of the Protected Objects Act 1975 (1975 No 41).
 - Section 73(2)(ba): inserted, on 1 July 1992, by [section 31](../1992/19-museum-of-new-zealand-te-papa-tongarewa-act-1992.md#DLM260276) of the Museum of New Zealand Te Papa Tongarewa Act 1992 (1992 No 19).
-- Section 73(2)(c): substituted, on 1 April 1975, pursuant to section 46(1)(a) of the Queen Elizabeth the Second Arts Council of New Zealand Act 1974 (1974 No 67).
-- Section 73(2)(d): substituted, on 1 October 1990, by [section 54](../1990/68-health-research-council-act-1990.md#DLM213342) of the Health Research Council Act 1990 (1990 No 68).
-- Section 73(2)(da): inserted, on 1 April 1987, by [section 35(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/13-recreation-and-sport-act-1987.md) of the Sport, Fitness, and Leisure Act 1987 (1987 No 13).
-- Section 73(2)(da): amended, on 1 July 1992, by [section 4(4)](../1992/18-sport-fitness-and-leisure-amendment-act-1992.md#DLM259696) of the Sport, Fitness, and Leisure Amendment Act 1992 (1992 No 18).
-- Section 73(2)(e): amended on 1 October 1987, pursuant to [section 5](../1987/4-patriotic-and-canteen-funds-amendment-act-1987.md#DLM100574) of the Patriotic and Canteen Funds Amendment Act 1987 (1987 No 4).
-- Section 73(2)(f): inserted, on 1 January 1969, by section 5(1) of the Estate and Gift Duties Amendment Act 1969 (1969 No 26).
+- Section 73(2)(c): amended, on 1 July 1994, pursuant to [section 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/19-arts-council-of-new-zealand-toi-aotearoa-act-1994.md) of the Arts Council of New Zealand Toi Aotearoa Act 1994 (1994 No 19).
+- Section 73(2)(c): amended, on 1 July 1994, pursuant to [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/19-arts-council-of-new-zealand-toi-aotearoa-act-1994.md) of the Arts Council of New Zealand Toi Aotearoa Act 1994 (1994 No 19).
+- Section 73(2)(d): replaced, on 1 October 1990, by [section 54](../1990/68-health-research-council-act-1990.md#DLM213342) of the Health Research Council Act 1990 (1990 No 68).
+- Section 73(2)(da): replaced, on 1 January 2003, by [section 62](../2002/38-sport-and-recreation-new-zealand-act-2002.md#DLM157684) of the Sport and Recreation New Zealand Act 2002 (2002 No 38).
+- Section 73(2)(e): amended, on 1 October 1987, pursuant to [section 3](../1987/4-patriotic-and-canteen-funds-amendment-act-1987.md#DLM100572) of the Patriotic and Canteen Funds Amendment Act 1987 (1987 No 4).
+- Section 73(2)(f): inserted (with effect on 1 January 1969), on 11 September 1969, by section 5(1) of the Estate and Gift Duties Amendment Act 1969 (1969 No 26).
 - Section 73(2)(g): repealed, on 1 April 1976, by [section 93(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) of the Fire Service Act 1975 (1975 No 42).
-- Section 73(2)(h): inserted, on 1 January 1973, by [section 34(3)](../1972/35-new-zealand-council-for-educational-research-act-1972.md#DLM407085) of the New Zealand Council for Education Research Act 1972 (1972 No 35).
+- Section 73(2)(h): inserted, on 1 January 1973, by [section 34(3)](../1972/35-new-zealand-council-for-educational-research-act-1972.md#DLM407085) of the New Zealand Council for Educational Research Act 1972 (1972 No 35).
 - Section 73(2)(i): repealed, on 1 April 1987, by [section 40(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/13-recreation-and-sport-act-1987.md) of the Sport, Fitness, and Leisure Act 1987 (1987 No 13).
 - Section 73(2)(j): inserted, on 21 December 1977, by [section 30(4)](../1977/102-queen-elizabeth-the-second-national-trust-act-1977.md#DLM9027) of the Queen Elizabeth the Second National Trust Act 1977 (1977 No 102).
 - Section 73(2)(jb): inserted, on 1 July 2008, by [section 57(3)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328111) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section 73(2)(jc): inserted, on 1 July 2008, by [section 57(3)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328111) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section 73(2)(jd): inserted, on 7 September 2010, by [section 195(3)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546451) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section 73(2)(k): inserted, on 10 April 1995, by section 2 of the Estate and Gift Duties Amendment Act 1995 (1995 No 23).
+- Section 73(2)(k): inserted, on 10 April 1995 (applying with respect to gifts made on or after that date), by section 2(1) of the Estate and Gift Duties Amendment Act 1995 (1995 No 23).
 - Section 73(2)(ka): inserted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 73(2)(kb): inserted (with effect on 1 July 2008), on 7 September 2010, by [section 195(4)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546451) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 73(2)(l): inserted, on 1 July 1996, by [section 18](../1996/38-new-zealand-antarctic-institute-act-1996.md#DLM391307) of the New Zealand Antarctic Institute Act 1996 (1996 No 38).
-- Section 73(2)(l): amended (with effect from 1 April 1999), on 19 December 2007, by [section 269(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172266) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 73(2)(m): substituted, on 1 April 2008, by [section 269(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172266) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 73(2)(m): added (with effect from 1 April 1999), on 19 December 2007, by [section 269(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172266) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 73(2)(m): amended (with effect from 1 April 2003), on 19 December 2007, by [section 269(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172266) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 73(2)(n): substituted, on 1 April 2008, by [section 269(4)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172266) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 73(2)(n): added (with effect from 1 April 2003), on 19 December 2007, by [section 269(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172266) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 73(2)(l): amended (with effect on 1 April 1999), on 19 December 2007, by [section 269(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172266) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 73(2)(m): replaced, on 1 April 2008, by [section 269(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172266) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 73(2)(m): amended (with effect on 1 April 2003), on 19 December 2007, by [section 269(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172266) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 73(2)(n): replaced, on 1 April 2008, by [section 269(4)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172266) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 73(2)(n): amended (with effect on 1 April 2008), on 7 September 2010, by [section 195(5)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546451) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section 73(2)(o): added (with effect on 1 April 2008), on 7 September 2010, by [section 195(5)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546451) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 73(2)(o): inserted (with effect on 1 April 2008), on 7 September 2010, by [section 195(5)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546451) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 </details>
 
@@ -1550,12 +1563,9 @@ the election shall not constitute a dutiable gift.
 
 <details><summary>Amendment history</summary>
 
-- Section 74: amended, on 1 January 1972, by [section 100](../1971/51-stamp-and-cheque-duties-act-1971.md#DLM401039) of the Stamp and Cheque Duties Act 1971 (1971 No 51).
-- Section 74: amended, on 16 September 1977, by section 5 of the Estate and Gift Duties Amendment Act 1977 (1977 No 58).
-- Section 74: substituted, on 13 March 1992, by section 2(1) of the Estate and Gift Duties Amendment Act 1992 (1992 No 3).
-- Section 74(a): amended, on 26 April 2005, by [section 3(1)](../2005/8-estate-and-gift-duties-amendment-act-2005.md#DLM335083) of the Estate and Gift Duties Amendment Act 2005 (2005 No 8).
+- Section 74: replaced, on 13 March 1992, by section 2(1) of the Estate and Gift Duties Amendment Act 1992 (1992 No 3).
 - Section 74(a): amended, on 1 April 2007, by [section 3(2)](../2005/8-estate-and-gift-duties-amendment-act-2005.md#DLM335083) of the Estate and Gift Duties Amendment Act 2005 (2005 No 8) .
-- Section 74(b): amended, on 26 April 2005, by [section 3(1)](../2005/8-estate-and-gift-duties-amendment-act-2005.md#DLM335083) of the Estate and Gift Duties Amendment Act 2005 (2005 No 8).
+- Section 74(a): amended, on 26 April 2005, by [section 3(1)](../2005/8-estate-and-gift-duties-amendment-act-2005.md#DLM335083) of the Estate and Gift Duties Amendment Act 2005 (2005 No 8).
 - Section 74(b): amended, on 1 April 2007, by [section 3(2)](../2005/8-estate-and-gift-duties-amendment-act-2005.md#DLM335083) of the Estate and Gift Duties Amendment Act 2005 (2005 No 8).
 
 </details>
@@ -1564,14 +1574,13 @@ the election shall not constitute a dutiable gift.
 
 #### 74A Exemption for gifts between members of consolidated group
 
-No gift shall constitute a dutiable gift where the donor and the donee are at the time the gift is made members of the same consolidated group within the meaning of the consolidation rules of the Income Tax Act 2007.
+No gift shall constitute a dutiable gift where the donor and the donee are at the time the gift is made members of the same consolidated group within the meaning of the consolidation rules of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300).
 
 <details><summary>Amendment history</summary>
 
-- Section 74A: inserted, on 14 December 1992, by section 2 of the Estate and Gift Duties Amendment (No 2) Act 1992 (1992 No 117).
-- Section 74A: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 74A: amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164) .
-- Section 74A: amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35) .
+- Section 74A: inserted, on 14 December 1992, by section 2 of the Estate and Gift Duties Amendment Act (No 2) 1992 (1992 No 117).
+- Section 74A: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 74A: amended, on 1 April 1995 (applying with respect to the tax on income derived in the 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
 
 </details>
 
@@ -1579,20 +1588,12 @@ No gift shall constitute a dutiable gift where the donor and the donee are at th
 
 #### 74B Exemption for dividends
 
-No **payment**, **distribution**, or **transaction** (whether in money or money's worth) made by a donor being a **company**, **unit trust**, or **group investment fund** (as each of those terms are defined in the Income Tax Act 2007) to or with a donee being a **company**, **unit trust**, or **group investment fund** (as so defined) shall constitute a dutiable gift by the donor to the donee to the extent that the payment, distribution, or transaction constitutes a dividend derived by the donee for the purposes of the that Act, or would constitute such a dividend but for the application of section CD 27 of that Act.
-
-Error “the that Act” recorded in Queries database (SH)
+No payment, distribution, or transaction (whether in money or money's worth) made by a donor being a company, unit trust, or group investment fund (as each of those terms are defined in the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300)) to or with a donee being a company, unit trust, or group investment fund (as so defined) shall constitute a dutiable gift by the donor to the donee to the extent that the payment, distribution, or transaction constitutes a dividend derived by the donee for the purposes of that Act, or would constitute such a dividend but for the application of [section CD 27](../2007/97-income-tax-act-2007.md#DLM1512632) of that Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 74B: inserted, on 14 December 1992, by section 2 of the Estate and Gift Duties Amendment (No 2) Act 1992 (1992 No 117).
-- Section 74B: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 74B: amended, on 1 April 1993, by section 88(1) of the Income Tax Amendment Act (No 2) 1993 (1993 No 17).
-- Section 74B: amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
-- Section 74B: amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
-- Section 74B: amended, on 1 April 1995, by section 73(1) of the Income Tax Amendment Act (No 4) 1995 (1995 No 73).
-- Section 74B: amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 74B: amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 74B: inserted, on 14 December 1992, by section 2 of the Estate and Gift Duties Amendment Act (No 2) 1992 (1992 No 117).
+- Section 74B: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -1600,16 +1601,14 @@ Error “the that Act” recorded in Queries database (SH)
 
 #### 74C Exemption for gifts in respect of amalgamating companies
 
-(1) No gift shall constitute a dutiable gift where the donor is an **amalgamating company** (as defined in section YA 1 of the Income Tax Act 2007), the donee is the **amalgamated company** (as so defined), and the gift occurs as part of the **amalgamation** (as so defined).
+(1) No gift shall constitute a dutiable gift where the donor is an amalgamating company (as defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007), the donee is the amalgamated company (as so defined), and the gift occurs as part of the amalgamation (as so defined).
 
 (2) No gift shall constitute a dutiable gift where the donor is a shareholder in an amalgamating company, the donee is the amalgamated company or a company which directly or indirectly wholly owns the amalgamated company, the gift occurs as part of the amalgamation, and the amalgamation occurs under [section 222](../1993/105-companies-act-1993.md#DLM321146) of the Companies Act 1993 or section 209D of the Companies Act 1955.
 
 <details><summary>Amendment history</summary>
 
-- Section 74C: inserted, on 1 July 1994, by section 5 of the Estate and Gift Duties Amendment Act 1994 (1994 No 78).
-- Section 74C: amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
-- Section 74C(1): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 74C(1): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 74C: inserted (with effect on 1 July 1994), on 14 September 1994, by section 5 of the Estate and Gift Duties Amendment Act 1994 (1994 No 78).
+- Section 74C(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -1617,12 +1616,12 @@ Error “the that Act” recorded in Queries database (SH)
 
 #### 74D Exemption for gifts in respect of distribution by co-operative company or company owned by co-operative company
 
-No gift shall constitute a dutiable gift if the donor is a co-operative company or a company owned by a co-operative company, the donee is a member of the co-operative company, and the gift is an amount of a distribution that is excluded from being a dividend by section CD 34 of the Income Tax Act 2007.
+No gift shall constitute a dutiable gift if the donor is a co-operative company or a company owned by a co-operative company, the donee is a member of the co-operative company, and the gift is an amount of a distribution that is excluded from being a dividend by [section CD 34](../2007/97-income-tax-act-2007.md#DLM1512650) of the Income Tax Act 2007.
 
 <details><summary>Amendment history</summary>
 
-- Section 74D: inserted, on 3 April 2006, by [section 299](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370747) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 74D: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 74D: inserted, on 3 April 2006 (applying for gifts made after 1 October 2005), by [section 299](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370747) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 74D: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -1632,57 +1631,49 @@ No gift shall constitute a dutiable gift if the donor is a co-operative company 
 
 (1) The following classes of payments, to the extent that they are gifts, shall not constitute dutiable gifts:
 
-- (a) contributions to a group superannuation scheme by an employer in respect of his employees or any class or classes of his employees:
+- (a) contributions to a group superannuation scheme by an employer in respect of his or her employees or any class or classes of his or her employees:
 - (b) payments made by an employer to an employee in consequence of the retirement of that employee from the service of the employer, and any gratuity or bonus paid by an employer to an employee during the continuance of the employment in recognition of special or faithful services rendered, if—
   - (i) the employer is a body corporate other than an incorporated company; or
-  - (ii) the employer is an incorporated company and the Commissioner is satisfied that more than 50 percent of the issued shares (measured by reference to their available subscribed capital (as defined in section YA 1 of the Income Tax Act 2007) per share ) in the employer company, or in a company which controls the voting power of the employer company, is held for the benefit of a person or persons other than the employee, the spouse, civil union partner or de facto partner of the employee, and relatives of the employee of or within the second degree of relationship; or
+  - (ii) the employer is an incorporated company and the Commissioner is satisfied that more than 50% of the issued shares (measured by reference to their available subscribed capital (as defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007) per share) in the employer company, or in a company which controls the voting power of the employer company, is held for the benefit of a person or persons other than the employee, the spouse, civil union partner or de facto partner of the employee, and relatives of the employee of or within the second degree of relationship; or
   - (iii) the employer is an unincorporated firm or an individual, and the Commissioner is satisfied that the employee is not a relative of or within the second degree of relationship or a spouse, civil union partner or de facto partner of the employer or any of the employers:
 - (c) payments made by an employer to the widow or the widower or the surviving civil union partner or de facto partner of a deceased employee or to any infant child of that employee, if—
   - (i) the employer is a body corporate other than an incorporated company; or
-  - (ii) the employer is an incorporated company and the Commissioner is satisfied that more than 50 percent of the issued shares (measured by reference to their available subscribed capital (as defined in section YA 1 of the Income Tax Act 2007) per share) in the employer company, or in a company which controls the voting power of the employer company, is held for the benefit of a person or persons other than the widow or the widower or the surviving civil union partner or de facto partner and the relatives of or within the second degree of relationship of the widow, or widower or the surviving civil union partner or de facto partner or of her or his deceased spouse or civil union partner or de facto partner; or
+  - (ii) the employer is an incorporated company and the Commissioner is satisfied that more than 50% of the issued shares (measured by reference to their available subscribed capital (as defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007) per share) in the employer company, or in a company which controls the voting power of the employer company, is held for the benefit of a person or persons other than the widow or the widower or the surviving civil union partner or de facto partner and the relatives of or within the second degree of relationship of the widow, or widower or the surviving civil union partner or de facto partner or of her or his deceased spouse or civil union partner or de facto partner; or
   - (iii) the employer is an unincorporated firm or an individual, and the Commissioner is satisfied that the widow or widower or surviving civil union partner or de facto partner is not, and her or his deceased spouse or civil union partner or de facto partner was not, a relative of or within the second degree of relationship of the employer or any of the employers:
 - (d) *\[Repealed\]*
-- (e) any payment made by an employer to the extent to which it is allowed as a deduction under section DC 1 of the Income Tax Act 2007.
+- (e) any payment made by an employer to the extent to which it is allowed as a deduction under [section DC 1](../2007/97-income-tax-act-2007.md#DLM1513758) of the Income Tax Act 2007.
 
-(2) Any issue or sale of shares under a share purchase scheme as defined in section YA 1 of the Income Tax Act 2007 made by a company or by the trustee of the scheme to any employee, to the extent that it is a gift, shall not constitute a dutiable gift.
+(2) Any issue or sale of shares under a share purchase scheme as defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007 made by a company or by the trustee of the scheme to any employee, to the extent that it is a gift, shall not constitute a dutiable gift.
 
 1954 No 67 s 129(6); 1955 No 105 s 47(b), (c), (d); 1960 No 43 s 14; 1963 No 50 s 3
 
 <details><summary>Amendment history</summary>
 
-- Section 75: amended, on 2 August 1974, by section 2(1) of the Estate and Gift Duties Amendment Act (No 2) 1974 (1974 No 33).
-- Section 75(1)(b)(ii): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 75(1)(b)(ii): amended, on 1 July 1994, by section 6 of the Estate and Gift Duties Amendment Act 1994 (1994 No 78).
-- Section 75(1)(b)(ii):amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
-- Section 75(1)(b)(ii): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 75(1)(b)(ii): amended, on 26 April 2005, by [section 3(1)](../2005/8-estate-and-gift-duties-amendment-act-2005.md#DLM335083) of the Estate and Gift Duties Amendment Act 2005 (2005 No 8).
+- Section 75(1): amended, on 2 August 1974, by section 2(1) of the Estate and Gift Duties Amendment Act (No 2) 1974 (1974 No 33).
+- Section 75(1)(b)(ii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 75(1)(b)(ii): amended, on 1 April 2007, by [section 3(2)](../2005/8-estate-and-gift-duties-amendment-act-2005.md#DLM335083) of the Estate and Gift Duties Amendment Act 2005 (2005 No 8).
-- Section 75(1)(b)(iii): amended, on 26 April 2005, by [section 3(1)](../2005/8-estate-and-gift-duties-amendment-act-2005.md#DLM335083) of the Estate and Gift Duties Amendment Act 2005 (2005 No 8).
+- Section 75(1)(b)(ii): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 75(1)(b)(ii): amended (with effect on 1 July 1994), on 14 September 1994, by section 6 of the Estate and Gift Duties Amendment Act 1994 (1994 No 78).
 - Section 75(1)(b)(iii): amended, on 1 April 2007, by [section 3(2)](../2005/8-estate-and-gift-duties-amendment-act-2005.md#DLM335083) of the Estate and Gift Duties Amendment Act 2005 (2005 No 8).
-- Section 75(1)(c): amended, on 16 September 1977, by section 6(a) of the Estate and Gift Duties Amendment Act 1977 (1977 No 58).
-- Section 75(1)(c): amended, on 26 April 2005, by [section 3(1)](../2005/8-estate-and-gift-duties-amendment-act-2005.md#DLM335083) of the Estate and Gift Duties Amendment Act 2005 (2005 No 8).
 - Section 75(1)(c): amended, on 1 April 2007, by [section 3(2)](../2005/8-estate-and-gift-duties-amendment-act-2005.md#DLM335083) of the Estate and Gift Duties Amendment Act 2005 (2005 No 8).
-- Section 75(1)(c)(ii): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 75(1)(c)(ii): amended, on 16 September 1977, by section 6(b) of the Estate and Gift Duties Amendment Act 1977 (1977 No 58).
-- Section 75(1)(c)(ii): amended, on 1 July 1994, by section 6 of the Estate and Gift Duties Amendment Act 1994 (1994 No 78).
-- Section 75(1)(c)(ii): amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
-- Section 75(1)(c)(ii): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 75(1)(c)(ii): amended, on 26 April 2005, by [section 3(1)](../2005/8-estate-and-gift-duties-amendment-act-2005.md#DLM335083) of the Estate and Gift Duties Amendment Act 2005 (2005 No 8).
-- Section 75(1)(c)(ii): amended, on 26 April 2005, by [section 3(1)](../2005/8-estate-and-gift-duties-amendment-act-2005.md#DLM335083) of the Estate and Gift Duties Amendment Act 2005 (2005 No 8).
+- Section 75(1)(c): amended, on 26 April 2005, by [section 3(1)](../2005/8-estate-and-gift-duties-amendment-act-2005.md#DLM335083) of the Estate and Gift Duties Amendment Act 2005 (2005 No 8).
+- Section 75(1)(c): amended (with effect on 16 September 1977 and applying to the estates of all persons dying on or after that date and to all gifts made on or after that date), on 25 November 1977, by section 6(a) of the Estate and Gift Duties Amendment Act 1977 (1977 No 58).
+- Section 75(1)(c)(ii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 75(1)(c)(ii): amended, on 1 April 2007, by [section 3(2)](../2005/8-estate-and-gift-duties-amendment-act-2005.md#DLM335083) of the Estate and Gift Duties Amendment Act 2005 (2005 No 8).
-- Section 75(1)(c)(iii): amended, on 16 September 1977, by section 6(c) of the Estate and Gift Duties Amendment Act 1977 (1977 No 58).
-- Section 75(1)(c)(iii): amended, on 26 April 2005, by [section 3(1)](../2005/8-estate-and-gift-duties-amendment-act-2005.md#DLM335083) of the Estate and Gift Duties Amendment Act 2005 (2005 No 8).
-- Section 75(1)(c)(iii): amended, on 26 April 2005, by [section 3(1)](../2005/8-estate-and-gift-duties-amendment-act-2005.md#DLM335083) of the Estate and Gift Duties Amendment Act 2005 (2005 No 8).
+- Section 75(1)(c)(ii): amended, on 26 April 2005, by [section 3(1)](../2005/8-estate-and-gift-duties-amendment-act-2005.md#DLM335083) of the Estate and Gift Duties Amendment Act 2005 (2005 No 8).
+- Section 75(1)(c)(ii): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 75(1)(c)(ii): amended (with effect on 1 July 1994), on 14 September 1994, by section 6 of the Estate and Gift Duties Amendment Act 1994 (1994 No 78).
+- Section 75(1)(c)(ii): amended (with effect on 16 September 1977 and applying to the estates of all persons dying on or after that date and to all gifts made on or after that date), on 25 November 1977, by section 6(b) of the Estate and Gift Duties Amendment Act 1977 (1977 No 58).
 - Section 75(1)(c)(iii): amended, on 1 April 2007, by [section 3(2)](../2005/8-estate-and-gift-duties-amendment-act-2005.md#DLM335083) of the Estate and Gift Duties Amendment Act 2005 (2005 No 8).
-- Section 75(1)(d): repealed, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 75(1)(e): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 75(1)(e): amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
-- Section 75(1)(e): amended by section 484 of the Taxation (Core Provisions) Act 1996 (1996 No 67).
-- Section 75(1)(e): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 75(2):inserted, on2 August 1974, by section 2(1) of the Estate and Gift Duties Amendment Act (No 2) 1974 (1974 No 33).
-- Section 75(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 75(2):amended, on1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
-- Section 75(2): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 75(1)(c)(iii): amended, on 26 April 2005, by [section 3(1)](../2005/8-estate-and-gift-duties-amendment-act-2005.md#DLM335083) of the Estate and Gift Duties Amendment Act 2005 (2005 No 8).
+- Section 75(1)(c)(iii): amended (with effect on 16 September 1977 and applying to the estates of all persons dying on or after that date and to all gifts made on or after that date), on 25 November 1977, by section 6(c) of the Estate and Gift Duties Amendment Act 1977 (1977 No 58).
+- Section 75(1)(d): repealed, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 75(1)(e): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 75(1)(e): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 75(1)(e): amended, on 26 July 1996 (applying to the 1997–98 and subsequent income years), by section 484 of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 75(2): inserted, on 2 August 1974, by section 2(1) of the Estate and Gift Duties Amendment Act (No 2) 1974 (1974 No 33).
+- Section 75(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 75(2): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 
 </details>
 
@@ -1715,7 +1706,7 @@ No gift shall constitute a dutiable gift if the donor is a co-operative company 
 - (a) if the disposition is made within 3 months after the date of execution of the agreement, the date of execution:
 - (b) if the disposition is made later than 3 months after the date of execution, the date of disposition.
 
-(5) Any disposition of property by or under an order of the Court under [section 25](../1976/166-matrimonial-property-act-1976.md#DLM441455) of the Property (Relationships) Act 1976 does not constitute a gift to the extent that the disposition is to a spouse, civil union partner or de facto partner or former spouse, civil union partner or de facto partner or is solely for the benefit of minor or dependent children of the marriage or, as the case requires, minor or dependent children of the civil union or de facto relationship.
+(5) Any disposition of property by or under an order of the court under [section 25](../1976/166-matrimonial-property-act-1976.md#DLM441455) of the Property (Relationships) Act 1976 does not constitute a gift to the extent that the disposition is to a spouse, civil union partner or de facto partner or former spouse, civil union partner or de facto partner or is solely for the benefit of minor or dependent children of the marriage or, as the case requires, minor or dependent children of the civil union or de facto relationship.
 
 (6) If any disposition of relationship property is made by or under an agreement, a copy of that agreement must be delivered to the Commissioner within 3 months after the date of disposition of that property and, for this purpose, even though no gift may have been made exceeding $12,000 in value, the provisions of [sections 79](#DLM387369), [80](#DLM387371), and [95](#DLM387445) apply, with any necessary modifications, as if—
 
@@ -1730,10 +1721,10 @@ No gift shall constitute a dutiable gift if the donor is a co-operative company 
 
 <details><summary>Amendment history</summary>
 
-- Section 75A: substituted, on 1 August 2001, by [section 64(2)](../2001/5-property-relationships-amendment-act-2001.md#DLM87570) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 75A: replaced, on 1 August 2001, by [section 64(2)](../2001/5-property-relationships-amendment-act-2001.md#DLM87570) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 75A(1) **child of the civil union**: inserted, on 26 April 2005, by [section 3(1)](../2005/8-estate-and-gift-duties-amendment-act-2005.md#DLM335083) of the Estate and Gift Duties Amendment Act 2005 (2005 No 8).
 - Section 75A(5): amended, on 26 April 2005, by [section 3(1)](../2005/8-estate-and-gift-duties-amendment-act-2005.md#DLM335083) of the Estate and Gift Duties Amendment Act 2005 (2005 No 8).
-- Section 75A(6): amended by [section 108(1)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149779) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 75A(6): amended, on 17 October 2002 (applying on and after 1 August 2001), by [section 108(1)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149779) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 
 </details>
 
@@ -1743,11 +1734,9 @@ No gift shall constitute a dutiable gift if the donor is a co-operative company 
 
 (1) For the purposes of this section,—
 
-- (a) **financial arrangements rules** is defined in section YA 1 of the Income Tax Act 2007:
+- (a) **financial arrangements rules** is defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007:
 - (b) **dividend** means a dividend derived by a person from the release of an obligation to repay an amount lent:
-- (c) **financial arrangement** is defined in section EW 3(3)(a) or (b) of the that Act.
-
-Error “the that Act” noted in Queries Database.
+- (c) **financial arrangement** is defined in [section EW 3(3)(a) or (b)](../2007/97-income-tax-act-2007.md#DLM1515237) of that Act.
 
 (2) The forgiveness or remission of a liability, in whole or in part, under a financial arrangement is not a gift under this Act if and to the extent that the forgiveness or remission must be taken into account under the financial arrangements rules when a person calculates their income because it—
 
@@ -1758,13 +1747,15 @@ Error “the that Act” noted in Queries Database.
 
 <details><summary>Amendment history</summary>
 
-- Section 75B: substituted by [section 118(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM29342) of the Taxation Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Section 75B heading: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 75B(1): substituted, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 75B(1)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 75B(1)(c): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 75B(2): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 75B(2)(a): substituted, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 75B: replaced, on 20 May 1999 (applying to financial arrangements entered on and after that date), by [section 118(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM29342) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 75B heading: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 75B heading: amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 75B(1): replaced, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 75B(1)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 75B(1)(c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 75B(2): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 75B(2)(a): replaced, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 75B(2)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 
 </details>
 
@@ -1774,7 +1765,7 @@ Error “the that Act” noted in Queries Database.
 
 <details><summary>Amendment history</summary>
 
-- Section 75BA: repealed, by [section 243(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116847) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 75BA: repealed, on 24 October 2001 (applying on 20 May 1999, but not applying to a financial arrangement that is transferred by way of gift between 10 October 2000 and 2 April 2001), by [section 243(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116847) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 
 </details>
 
@@ -1786,7 +1777,7 @@ Error “the that Act” noted in Queries Database.
 
 <details><summary>Amendment history</summary>
 
-- Section 75BB: repealed, by [section 244(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116848) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 75BB: repealed, on 24 October 2001 (applying on the implementation date (as defined in section EZ 45 of the Income Tax Act 2004), but not applying to a financial arrangement that is transferred by way of gift between 10 October 2000 and 2 April 2001), by [section 244(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116848) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 
 </details>
 
@@ -1798,7 +1789,7 @@ Error “the that Act” noted in Queries Database.
 
 <details><summary>Amendment history</summary>
 
-- Section 75BC: repealed by [section 245(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116850) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 75BC: repealed, on 24 October 2001 (applying on the implementation date (as defined in section 64B of the Income Tax Act 1976)), by [section 245(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116850) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 
 </details>
 
@@ -1808,7 +1799,7 @@ Error “the that Act” noted in Queries Database.
 
 #### 75C Exemption for certain dispositions of property under Waikato Electricity Authority Act 1988
 
-Any disposition of property made on or after the 1st day of April 1989—
+Any disposition of property made on or after 1 April 1989—
 
 - (a) pursuant to section 23 or section 24 of the Waikato Electricity Authority Act 1988; or
 - (b) to Waikato Electricity Limited pursuant to section 21 of that Act—
@@ -1818,7 +1809,7 @@ shall not constitute a dutiable gift.
 <details><summary>Amendment history</summary>
 
 - Section 75C: inserted, on 28 March 1990, by section 3 of the Estate and Gift Duties Amendment Act 1990 (1990 No 25).
-- Section 75C(b): substituted, on 28 June 1990, by section 6 of the Waikato Electricity Authority Amendment Act 1990 (1990 No 5 (Local)).
+- Section 75C(b): replaced, on 28 June 1990, by section 6 of the Waikato Electricity Authority Amendment Act 1990 (1990 No 5 (L)).
 
 </details>
 
@@ -1828,15 +1819,15 @@ shall not constitute a dutiable gift.
 
 (1) This section applies upon the making of regulations to dissolve the New Zealand Raspberry Marketing Council, the Raspberry Marketing Export Authority and the District Raspberry Marketing Committees established under the Raspberry Marketing Regulations 1979.
 
-(2) In this section, **current grower**, **District Committee** and **grower** have the meaning set out in the [Raspberry Marketing Authorities (Dissolution) Regulations 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/223-raspberry-marketing-authorities-dissolution-regulations-1999.md).
+(2) In this section, **current grower**, **district committee** and **grower** have the meaning set out in the [Raspberry Marketing Authorities (Dissolution) Regulations 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/223-raspberry-marketing-authorities-dissolution-regulations-1999.md).
 
-(3) When the [Raspberry Marketing Authorities (Dissolution) Regulations 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/223-raspberry-marketing-authorities-dissolution-regulations-1999.md) are made, the making and coming into force does not constitute a dutiable gift to District Committees, growers or current growers.
+(3) When the [Raspberry Marketing Authorities (Dissolution) Regulations 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/223-raspberry-marketing-authorities-dissolution-regulations-1999.md) are made, the making and coming into force does not constitute a dutiable gift to district committees, growers or current growers.
 
 (4) When the Cold Storage Nelson Limited shares owned by the Nelson Raspberry Marketing Committee vest in Rubus Investments Nelson Limited, the vesting does not constitute a dutiable gift to Rubus Investments Nelson Limited.
 
 <details><summary>Amendment history</summary>
 
-- Section 75D: inserted on 12 July 1999 by [section 82(1)](../1999/98-taxation-remedial-matters-act-1999.md#DLM39206) of the Taxation (Remedial Matters) Act 1999 (1999 No 98).
+- Section 75D: inserted, on 8 September 1999 (applying on and after 12 July 1999), by [section 82(1)](../1999/98-taxation-remedial-matters-act-1999.md#DLM39206) of the Taxation (Remedial Matters) Act 1999 (1999 No 98).
 
 </details>
 
@@ -1846,7 +1837,7 @@ shall not constitute a dutiable gift.
 
 #### 76 Relief for subsequent gift of reserved benefit
 
-When the donor of a dutiable gift to which [section 70](#DLM387114) of this Act applies (in this section referred to as the original gift) subsequently makes a dutiable gift of the whole or any part of the benefit or advantage (as defined in that section) created or reserved on the making of the original gift, there shall be deducted from the gift duty otherwise payable in respect of that subsequent gift (so far as that gift duty extends) an amount calculated in accordance with the following formula:
+When the donor of a dutiable gift to which [section 70](#DLM387114) applies (in this section referred to as the original gift) subsequently makes a dutiable gift of the whole or any part of the benefit or advantage (as defined in that section) created or reserved on the making of the original gift, there shall be deducted from the gift duty otherwise payable in respect of that subsequent gift (so far as that gift duty extends) an amount calculated in accordance with the following formula:
 
 |  |  |
 | --- | --- |
@@ -1855,9 +1846,11 @@ When the donor of a dutiable gift to which [section 70](#DLM387114) of this Act 
 
 where—
 
-- (a) is the value of that benefit or advantage comprised in that subsequent gift, either at the date of the gift, or at the date of the original gift, whichever is the less; and
-- (b) is the value of the original gift; and
-- (c) is the amount of gift duty paid on the original gift.
+*a* is the value of that benefit or advantage comprised in that subsequent gift, either at the date of the gift, or at the date of the original gift, whichever is the less; and
+
+*b* is the value of the original gift; and
+
+*c* is the amount of gift duty paid on the original gift.
 
 1955 No 105 s 55
 
@@ -1867,7 +1860,7 @@ where—
 
 (1) Where any dutiable gift is subject to gift duty under the law of any country outside New Zealand, and the Commissioner is satisfied that the law of that country makes provision for a rebate of gift duty similar to the provision contained in this section, the Commissioner shall, in respect of that dutiable gift, allow a rebate of one-half of the gift duty otherwise payable under this Act or under the law of that country, whichever is the less.
 
-(2) In any case to which subsection (1) of this section applies, any penalty on gift duty and interest on gift duty payable in respect of the dutiable gift shall be calculated as if the amount of gift duty allowed as a rebate had been paid on the date on which gift duty first became payable in respect of the gift.
+(2) In any case to which subsection (1) applies, any penalty on gift duty and interest on gift duty payable in respect of the dutiable gift shall be calculated as if the amount of gift duty allowed as a rebate had been paid on the date on which gift duty first became payable in respect of the gift.
 
 1955 No 105 s 67
 
@@ -1879,7 +1872,7 @@ where—
 
 #### 78 Instrument presented for stamping may be impounded
 
-If an instrument is presented to the Commissioner, and he is of the opinion that the instrument creates or evidences or may create or evidence a dutiable gift, the Commissioner may impound the instrument until the liability for gift duty has been determined and any gift duty due has been paid.
+If an instrument is presented to the Commissioner, and he or she is of the opinion that the instrument creates or evidences or may create or evidence a dutiable gift, the Commissioner may impound the instrument until the liability for gift duty has been determined and any gift duty due has been paid.
 
 1955 No 105 s 60
 
@@ -1893,7 +1886,7 @@ If an instrument is presented to the Commissioner, and he is of the opinion that
 
 #### 79 Gift statement to be delivered to Commissioner by donor
 
-(1) Every donor shall deliver to the Commissioner, within 3 months after the making of any gift the value of which exceeds $12,000, or the value of which when aggregated with the value of all gifts made by the donor within 12 months previously exceeds $12,000, a statement in the prescribed form (in this Act referred to as the **gift statement**).
+(1) Every donor shall deliver to the Commissioner, within 3 months after the making of any gift the value of which exceeds $12,000, or the value of which when aggregated with the value of all gifts made by the donor within 12 months previously exceeds $12,000, a statement in the prescribed form (in this Act referred to as the gift statement).
 
 (2) If the gift has been created or is evidenced by any written instrument, the donor shall deliver to the Commissioner, together with the gift statement, the said instrument or a copy thereof verified to the satisfaction of the Commissioner as a true copy.
 
@@ -1901,7 +1894,7 @@ If an instrument is presented to the Commissioner, and he is of the opinion that
 
 <details><summary>Amendment history</summary>
 
-- Section 79(1): amended, on 1 April 1984, by [section 8(1)](../1983/3-estate-and-gift-duties-amendment-act-1983.md#DLM66554) of the Estate and Gift Duties Amendment Act 1983 (1983 No 3).
+- Section 79(1): amended, on 1 April 1984 (applying in respect of all gifts made on or after that day), by [section 8(1)](../1983/3-estate-and-gift-duties-amendment-act-1983.md#DLM66554) of the Estate and Gift Duties Amendment Act 1983 (1983 No 3).
 
 </details>
 
@@ -1909,15 +1902,15 @@ If an instrument is presented to the Commissioner, and he is of the opinion that
 
 #### 80 Donee to deliver gift statement in default of donor
 
-(1) If the donor of any gift the value of which exceeds $12,000 fails to deliver the gift statement to the Commissioner within the time limited by subsection (1) of [section 79](#DLM387369) of this Act, every donee and the trustees (if any) of any donee shall, without excluding the liability of the donor under [section 79](#DLM387369) of this Act, deliver to the Commissioner within one month after the time so limited the gift statement, together with the instrument of gift (if any) or a copy thereof verified to the satisfaction of the Commissioner as a true copy.
+(1) If the donor of any gift the value of which exceeds $12,000 fails to deliver the gift statement to the Commissioner within the time limited by subsection (1) of [section 79](#DLM387369), every donee and the trustees (if any) of any donee shall, without excluding the liability of the donor under section 79, deliver to the Commissioner within 1 month after the time so limited the gift statement, together with the instrument of gift (if any) or a copy thereof verified to the satisfaction of the Commissioner as a true copy.
 
-(2) Where any donee, or any trustee of any donee, delivers the gift statement and the donor does not avail himself of his rights of objection under [Part 7](#DLM387400) of this Act, those rights may be exercised by the donee or the trustee of the donee.
+(2) Where any donee, or any trustee of any donee, delivers the gift statement and the donor does not avail himself or herself of his or her rights of objection under [Part 7](#DLM387400), those rights may be exercised by the donee or the trustee of the donee.
 
 1955 No 105 s 61; 1964 No 74 s 7(2)
 
 <details><summary>Amendment history</summary>
 
-- Section 80(1): amended, on 1 April 1984, by [section 8(2)](../1983/3-estate-and-gift-duties-amendment-act-1983.md#DLM66554) of the Estate and Gift Duties Amendment Act 1983 (1983 No 3).
+- Section 80(1): amended, on 1 April 1984 (applying in respect of all gifts made on or after that day), by [section 8(2)](../1983/3-estate-and-gift-duties-amendment-act-1983.md#DLM66554) of the Estate and Gift Duties Amendment Act 1983 (1983 No 3).
 
 </details>
 
@@ -1925,13 +1918,13 @@ If an instrument is presented to the Commissioner, and he is of the opinion that
 
 #### 81 High Court may order gift statement to be delivered
 
-[Section 47](#DLM386724) of this Act shall, with all necessary modifications, apply for gift duty purposes with respect to the failure to deliver gift statements in the same manner as it applies for estate duty purposes with respect to the failure to deliver administrators' statements and corrective administrators' statements.
+[Section 47](#DLM386724) shall, with all necessary modifications, apply for gift duty purposes with respect to the failure to deliver gift statements in the same manner as it applies for estate duty purposes with respect to the failure to deliver administrators' statements and corrective administrators' statements.
 
 1955 No 105 s 71
 
 <details><summary>Amendment history</summary>
 
-- Section 81: heading amended  on 1 April 1980 by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 81 heading: amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 
 </details>
 
@@ -1941,13 +1934,13 @@ If an instrument is presented to the Commissioner, and he is of the opinion that
 
 (1) On the delivery of the gift statement, the Commissioner shall assess the gift duty payable.
 
-(2) If the donor fails to deliver the gift statement within the time limited by subsection (1) of [section 79](#DLM387369) of this Act, the Commissioner may assess the gift duty payable, and recover payment of the duty so assessed, in the same manner, with all necessary modifications, as if the gift statement had been delivered.
+(2) If the donor fails to deliver the gift statement within the time limited by subsection (1) of [section 79](#DLM387369), the Commissioner may assess the gift duty payable, and recover payment of the duty so assessed, in the same manner, with all necessary modifications, as if the gift statement had been delivered.
 
 (3) Notwithstanding any assessment or payment of gift duty, or any notice by the Commissioner that no gift duty is payable, the Commissioner may at any time and from time to time thereafter, if for any reason whatever the gift duty has not been correctly assessed, make an assessment or amend the assessment of gift duty.
 
-(4) As soon as conveniently may be after an assessment or amended assessment has been made, the Commissioner shall give notice of his assessment or amended assessment to the person who delivered the gift statement, or, in the case of an assessment under subsection (2) of this section or any amendment to such an assessment, to the appropriate person.
+(4) As soon as conveniently may be after an assessment or amended assessment has been made, the Commissioner shall give notice of his or her assessment or amended assessment to the person who delivered the gift statement, or, in the case of an assessment under subsection (2) or any amendment to such an assessment, to the appropriate person.
 
-(5) If the Commissioner is of the opinion that no gift duty is payable, he shall give notice accordingly to the person to whom an assessment would be required to be given under subsection (4) of this section.
+(5) If the Commissioner is of the opinion that no gift duty is payable, he or she shall give notice accordingly to the person to whom an assessment would be required to be given under subsection (4).
 
 (6) The Commissioner may assess by way of composition the gift duty the Commissioner considers is proper in the circumstances if it is difficult, impracticable or would cause undue delay or expense to determine the exact amount of gift duty payable because of complex or uncertain facts, or any other cause.
 
@@ -1958,16 +1951,16 @@ If an instrument is presented to the Commissioner, and he is of the opinion that
 (7) Except as provided by [Part 8A](../1994/166-tax-administration-act-1994.md#DLM355922) of the Tax Administration Act 1994 (which applies in relation to challenges to assessments of tax)—
 
 - (a) no assessment or amended assessment of gift duty, penalty on gift duty, or interest on gift duty shall be disputed in any court or in any proceedings (including proceedings before a Taxation Review Authority); and
-- (b) every assessment or amended assessment referred to in paragraph (a) of this subsection shall be final and conclusive in favour of the Crown.
+- (b) every assessment or amended assessment referred to in paragraph (a) shall be final and conclusive in favour of the Crown.
 
 1955 No 105 ss 59(1), 65, 73, 78(1)
 
 <details><summary>Amendment history</summary>
 
-- Section 82(6): substituted, on 24 May 1999, by [section 9](../1999/64-estate-duty-repeal-act-1999.md#DLM30096) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 82(6): replaced, on 24 May 1999, by [section 9](../1999/64-estate-duty-repeal-act-1999.md#DLM30096) of the Estate Duty Repeal Act 1999 (1999 No 64).
 - Section 82(6A): inserted, on 24 May 1999, by [section 9](../1999/64-estate-duty-repeal-act-1999.md#DLM30096) of the Estate Duty Repeal Act 1999 (1999 No 64).
 - Section 82(6B): inserted, on 24 May 1999, by [section 9](../1999/64-estate-duty-repeal-act-1999.md#DLM30096) of the Estate Duty Repeal Act 1999 (1999 No 64).
-- Section 82(7): substituted, on 1 October 1996, by [section 3](../1996/62-estate-and-gift-duties-amendment-act-1996.md#DLM393715) of the Estate and Gift Duties Amendment Act 1996 (1996 No 62).
+- Section 82(7): replaced, on 1 October 1996, by [section 3](../1996/62-estate-and-gift-duties-amendment-act-1996.md#DLM393715) of the Estate and Gift Duties Amendment Act 1996 (1996 No 62).
 
 </details>
 
@@ -1977,13 +1970,13 @@ If an instrument is presented to the Commissioner, and he is of the opinion that
 
 (1) A penalty on gift duty is payable in respect of any gift duty that is not paid within 6 months after the making of the dutiable gift.
 
-(2) For the purposes of [sections 78](#DLM387366), [86](#DLM387384), and [87](#DLM387385) of this Act, every penalty on gift duty shall be deemed to be gift duty.
+(2) For the purposes of [sections 78](#DLM387366), [86](#DLM387384), and [87](#DLM387385), every penalty on gift duty shall be deemed to be gift duty.
 
 1955 No 105 s 64
 
 <details><summary>Amendment history</summary>
 
-- Section 83(1): substituted, on 26 July 1996, by [section 4](../1996/62-estate-and-gift-duties-amendment-act-1996.md#DLM393716) of the Estate and Gift Duties Amendment Act 1996 (1996 No 62).
+- Section 83(1): replaced, on 26 July 1996, by [section 4](../1996/62-estate-and-gift-duties-amendment-act-1996.md#DLM393716) of the Estate and Gift Duties Amendment Act 1996 (1996 No 62).
 
 </details>
 
@@ -1995,12 +1988,12 @@ If an instrument is presented to the Commissioner, and he is of the opinion that
 
 (2) *\[Repealed\]*
 
-(3) For the purposes of [sections 78](#DLM387366), [86](#DLM387384), and [87](#DLM387385) of this Act, all interest on gift duty shall be deemed to be gift duty.
+(3) For the purposes of [sections 78](#DLM387366), [86](#DLM387384), and [87](#DLM387385), all interest on gift duty shall be deemed to be gift duty.
 
 <details><summary>Amendment history</summary>
 
-- Section 84(1): repealed on 26 July 1996, by [section 5](../1996/62-estate-and-gift-duties-amendment-act-1996.md#DLM393717) of the Estate and Gift Duties Amendment Act 1996 (1996 No 62).
-- Section 84(2): repealed on 26 July 1996, by [section 5](../1996/62-estate-and-gift-duties-amendment-act-1996.md#DLM393717) of the Estate and Gift Duties Amendment Act 1996 (1996 No 62).
+- Section 84(1): repealed, on 26 July 1996, by [section 5](../1996/62-estate-and-gift-duties-amendment-act-1996.md#DLM393717) of the Estate and Gift Duties Amendment Act 1996 (1996 No 62).
+- Section 84(2): repealed, on 26 July 1996, by [section 5](../1996/62-estate-and-gift-duties-amendment-act-1996.md#DLM393717) of the Estate and Gift Duties Amendment Act 1996 (1996 No 62).
 
 </details>
 
@@ -2010,15 +2003,15 @@ If an instrument is presented to the Commissioner, and he is of the opinion that
 
 (1) Gift duty shall be payable on the making of a dutiable gift, notwithstanding that the interests of the donees or any of them may be future interests.
 
-(2) Where a dutiable gift first becomes liable to gift duty by reason of the making of a subsequent dutiable gift, the gift duty on the first dutiable gift shall be payable immediately upon the making of the subsequent gift, and all references in this Part of the Act to the date of the making of the dutiable gift shall, so far as may be necessary in their application to any dutiable gift so becoming liable to gift duty, be construed as references to the date on which the dutiable gift has become liable to gift duty.
+(2) Where a dutiable gift first becomes liable to gift duty by reason of the making of a subsequent dutiable gift, the gift duty on the first dutiable gift shall be payable immediately upon the making of the subsequent gift, and all references in this Part to the date of the making of the dutiable gift shall, so far as may be necessary in their application to any dutiable gift so becoming liable to gift duty, be construed as references to the date on which the dutiable gift has become liable to gift duty.
 
-(3) Where a dutiable gift subject to gift duty subsequently becomes liable to a greater amount of gift duty by reason of the making of a subsequent dutiable gift, the additional gift duty on the first dutiable gift shall be payable immediately upon the making of the subsequent dutiable gift, and all references in this Part of the Act to the date of the making of the dutiable gift shall, so far as may be necessary in their application to the payment of the additional gift duty, be construed as references to the date on which the dutiable gift has become liable to a greater amount of gift duty.
+(3) Where a dutiable gift subject to gift duty subsequently becomes liable to a greater amount of gift duty by reason of the making of a subsequent dutiable gift, the additional gift duty on the first dutiable gift shall be payable immediately upon the making of the subsequent dutiable gift, and all references in this Part to the date of the making of the dutiable gift shall, so far as may be necessary in their application to the payment of the additional gift duty, be construed as references to the date on which the dutiable gift has become liable to a greater amount of gift duty.
 
-1955 No 105 s 50(4)-(7)
+1955 No 105 s 50(4)–(7)
 
 <details><summary>Amendment history</summary>
 
-- Section 85(1): amended, on 1 January 1969, by section 7 of the Estate and Gift Duties Amendment Act 1971 (1971 No 26).
+- Section 85(1): amended (with effect on 1 January 1969), on 16 October 1971, by section 7 of the Estate and Gift Duties Amendment Act 1971 (1971 No 26).
 
 </details>
 
@@ -2028,11 +2021,11 @@ If an instrument is presented to the Commissioner, and he is of the opinion that
 
 (1) Gift duty shall constitute a debt due and payable to the Crown by the donor.
 
-(2) Without excluding the liability of the donor, gift duty shall also constitute a debt due and payable to the Crown by the donee, or, where there is more than one donee under the same dutiable gift, by each of the donees in proportion to the value of his interest in the dutiable gift:
+(2) Without excluding the liability of the donor, gift duty shall also constitute a debt due and payable to the Crown by the donee, or, where there is more than 1 donee under the same dutiable gift, by each of the donees in proportion to the value of his or her interest in the dutiable gift:
 
-Provided that where the interest of a donee is a future interest he shall not become personally liable until it becomes an interest in possession.
+provided that where the interest of a donee is a future interest he or she shall not become personally liable until it becomes an interest in possession.
 
-(3) Where a gift has been made by way of trust for any donee, the gift duty shall, without excluding the liability of the donor or the donee, also constitute a debt due and payable to the Crown by the trustee in his capacity as trustee.
+(3) Where a gift has been made by way of trust for any donee, the gift duty shall, without excluding the liability of the donor or the donee, also constitute a debt due and payable to the Crown by the trustee in his or her capacity as trustee.
 
 (4) Unless it is otherwise provided by the terms of the gift, the donee and trustee shall each be entitled to be indemnified by the donor against all liability under this section.
 
@@ -2050,7 +2043,7 @@ Provided that where the interest of a donee is a future interest he shall not be
 
 (4) *\[Repealed\]*
 
-1955 No 105 ss 56(2)-(4), 82, 83
+1955 No 105 ss 56(2)–(4), 82, 83
 
 <details><summary>Amendment history</summary>
 
@@ -2064,7 +2057,7 @@ Provided that where the interest of a donee is a future interest he shall not be
 
 (1) If gift duty constitutes a charge on land or an interest in land that is subject to the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134) or a mining privilege, lease or licence under the Mining Act 1971, the Commissioner may register the charge by depositing a certificate under the Commissioner's hand setting out the description of the land, interest in land, mining privilege, lease or licence so charged, including a reference to any relevant certificate of title, with—
 
-- (a) in the case of land subject to the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or a mining privilege, lease or licence that has been registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) in accordance with the [Mining Tenures Registration Act 1962](../1962/48-mining-tenures-registration-act-1962.md#DLM339688), the District Land Registrar for the land registration district in which the land is situated:
+- (a) in the case of land subject to the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or a mining privilege, lease or licence that has been registered under the Land Transfer Act 1952 in accordance with the [Mining Tenures Registration Act 1962](../1962/48-mining-tenures-registration-act-1962.md#DLM339688), the District Land Registrar for the land registration district in which the land is situated:
 - (b) in the case of any other mining privilege, lease or licence, the Mining Registrar in whose office the mining privilege, lease or licence is registered:
 - (c) in the case of land subject to the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134), the Registrar of Deeds for the district in which the land is situated.
 
@@ -2076,7 +2069,7 @@ Provided that where the interest of a donee is a future interest he shall not be
 
 <details><summary>Amendment history</summary>
 
-- Sections 87A: inserted, on 24 May 1999, by [section 11](../1999/64-estate-duty-repeal-act-1999.md#DLM30098) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 87A: inserted, on 24 May 1999, by [section 11](../1999/64-estate-duty-repeal-act-1999.md#DLM30098) of the Estate Duty Repeal Act 1999 (1999 No 64).
 
 </details>
 
@@ -2118,11 +2111,11 @@ Provided that where the interest of a donee is a future interest he shall not be
 
 #### 89 Refund of gift duty, penalty, and interest paid in excess
 
-(1) Subject to subsection (2) of this section, where, at any time within 8 years after the date of payment, or if application for the refund is made in writing within that period, the Commissioner is satisfied that gift duty, penalty on gift duty, or interest on gift duty has been paid in excess, whether as a result of any remission under [Part 11](../1994/166-tax-administration-act-1994.md#DLM358317) of the Tax Administration Act 1994 or otherwise howsoever, he may refund the excess to the person entitled.
+(1) Subject to subsection (2), where, at any time within 8 years after the date of payment, or if application for the refund is made in writing within that period, the Commissioner is satisfied that gift duty, penalty on gift duty, or interest on gift duty has been paid in excess, whether as a result of any remission under [Part 11](../1994/166-tax-administration-act-1994.md#DLM358317) of the Tax Administration Act 1994 or otherwise howsoever, he or she may refund the excess to the person entitled.
 
 (2) Where gift duty has been reassessed under [section 68G](#DLM387111), the Commissioner shall refund to the person entitled thereto any gift duty, penalty on gift duty, or interest on gift duty paid in excess, together with interest computed and payable in accordance with [Part 7](../1994/166-tax-administration-act-1994.md#DLM354985) of the Tax Administration Act 1994.
 
-(3) All money payable under this Act by way of refund of gift duty, penalty on gift duty, or interest on gift duty shall be paid out of the Crown Bank Account without further appropriation than this Act.
+(3) All money payable under this Act by way of refund of gift duty, penalty on gift duty, or interest on gift duty shall be paid out of a Crown Bank Account without further appropriation than this Act.
 
 (4) A refund made under this section must be made in accordance with the requirements of [section 184A](../1994/166-tax-administration-act-1994.md#DLM358789) of the Tax Administration Act 1994.
 
@@ -2130,10 +2123,11 @@ Provided that where the interest of a donee is a future interest he shall not be
 
 <details><summary>Amendment history</summary>
 
-- Section 89(1): amended by [section 7(a)](../1996/62-estate-and-gift-duties-amendment-act-1996.md#DLM393719) of the Estate and Gift Duties Amendment Act 1996 (1996 No 62).
-- Section 89(2): amended by [section 7(b)](../1996/62-estate-and-gift-duties-amendment-act-1996.md#DLM393719) of the Estate and Gift Duties Amendment Act 1996 (1996 No 62) .
-- Section 89(3): amended, on 25 January 2005, pursuant to section 65R(3) of the Public Finance Act 2004 (2004 No 113).
-- Section 89(4): inserted, on 1 April 2000 by [section 77](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM433070) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 89(1): amended, on 26 July 1996, by [section 7(a)](../1996/62-estate-and-gift-duties-amendment-act-1996.md#DLM393719) of the Estate and Gift Duties Amendment Act 1996 (1996 No 62).
+- Section 89(2): amended, on 24 May 1999, by [section 12](../1999/64-estate-duty-repeal-act-1999.md#DLM30501) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 89(2): amended, on 26 July 1996, by [section 7(b)](../1996/62-estate-and-gift-duties-amendment-act-1996.md#DLM393719) of the Estate and Gift Duties Amendment Act 1996 (1996 No 62).
+- Section 89(3): amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
+- Section 89(4): inserted, on 7 October 1998 (applying to refunds of gift duty, penalty, and interest paid in excess arising on and after 1 April 2000), by [section 77(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM433070) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 
 </details>
 
@@ -2163,14 +2157,15 @@ Provided that where the interest of a donee is a future interest he shall not be
 
 #### 90A Application of Parts 4A and 8A of Tax Administration Act 1994
 
-(1) [Parts 4A](../1994/166-tax-administration-act-1994.md#DLM353135) and [8A](../1994/166-tax-administration-act-1994.md#DLM355922) of the Tax Administration Act 1994 apply with respect to every notice of assessment or amended assessment issued by the Commissioner under this Act on or after the 1st day of October 1996.
+(1) [Parts 4A](../1994/166-tax-administration-act-1994.md#DLM353135) and [8A](../1994/166-tax-administration-act-1994.md#DLM355922) of the Tax Administration Act 1994 apply with respect to every notice of assessment or amended assessment issued by the Commissioner under this Act on or after 1 October 1996.
 
-(2) Subsection (1) of this section does not apply to any notice of amended assessment issued by the Commissioner under this Act on or after the 1st day of October 1996, if, before that date, the person who has been assessed has made a competent objection to a notice of assessment that precedes the notice of amended assessment.
+(2) Subsection (1) does not apply to any notice of amended assessment issued by the Commissioner under this Act on or after 1 October 1996, if, before that date, the person who has been assessed has made a competent objection to a notice of assessment that precedes the notice of amended assessment.
 
 <details><summary>Amendment history</summary>
 
 - Section 90A: inserted, on 1 October 1996, by [section 9](../1996/62-estate-and-gift-duties-amendment-act-1996.md#DLM393721) of the Estate and Gift Duties Amendment Act 1996 (1996 No 62).
-- Section 90A: amended by [section 246(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116851) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 90A(1): amended, on 24 October 2001 (applying to the 2002–03 and subsequent income years) by [section 246(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116851) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 90A(2): amended, on 24 October 2001 (applying to the 2002–03 and subsequent income years) by [section 246(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116851) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 
 </details>
 
@@ -2204,7 +2199,7 @@ Provided that where the interest of a donee is a future interest he shall not be
 
 <details><summary>Amendment history</summary>
 
-- Section 92: repealed, on 1 October 1996, by [section 8(1)](../1996/62-estate-and-gift-duties-amendment-act-1996.md#DLM393720) of the Estate and Gift Duties Amendment Act 1996 (1996 No 62).
+- Section 92A: repealed, on 1 October 1996, by [section 8(1)](../1996/62-estate-and-gift-duties-amendment-act-1996.md#DLM393720) of the Estate and Gift Duties Amendment Act 1996 (1996 No 62).
 
 </details>
 
@@ -2242,12 +2237,12 @@ Provided that where the interest of a donee is a future interest he shall not be
 
 #### 95 Application of Part 9 of Tax Administration Act 1994
 
-[Part 9](../1994/166-tax-administration-act-1994.md#DLM356110) of the Tax Administration Act 1994 applies with respect to offences committed in relation to this Act on or after the 1st day of April 1997.
+[Part 9](../1994/166-tax-administration-act-1994.md#DLM356110) of the Tax Administration Act 1994 applies with respect to offences committed in relation to this Act on or after 1 April 1997.
 
 <details><summary>Amendment history</summary>
 
-- Section 95: substituted, on 26 July 1996 by [section 10](../1996/62-estate-and-gift-duties-amendment-act-1996.md#DLM393722) of the Estate and Gift Duties Amendment Act 1996 (1996 No 62).
-- Section 95: amended, on 31 March 1997, by [section 119(2)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412966) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 95: replaced, on 26 July 1996, by [section 10](../1996/62-estate-and-gift-duties-amendment-act-1996.md#DLM393722) of the Estate and Gift Duties Amendment Act 1996 (1996 No 62).
+- Section 95: amended (with effect on 31 March 1997), on 23 September 1997, by [section 119(2)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412966) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 
 </details>
 
@@ -2279,12 +2274,13 @@ Provided that where the interest of a donee is a future interest he shall not be
 
 #### 98 Commissioner may destroy records after 15 years
 
-At any time after the expiration of 15 years from the date of death of any person or from the date of the making of any gift, the Commissioner may, at his discretion, destroy any statement or other document or record delivered to him or kept by him under this Act or any former Act in connection with that death or that gift.
+At any time after the expiration of 15 years from the date of death of any person or from the date of the making of any gift, the Commissioner may, at his or her discretion, destroy any statement or other document or record delivered to him or her or kept by him or her under this Act or any former Act in connection with that death or that gift.
 
 1955 No 105 s 85
 
 <details><summary>Amendment history</summary>
 
+- Section 98 heading: amended, on 19 December 1989, by section 2 of the Estate and Gift Duties Amendment Act (No 2) 1989 (1989 No 153).
 - Section 98: amended, on 19 December 1989, by section 2 of the Estate and Gift Duties Amendment Act (No 2) 1989 (1989 No 153).
 
 </details>
@@ -2293,24 +2289,24 @@ At any time after the expiration of 15 years from the date of death of any perso
 
 #### 99 Consequential amendments
 
-The enactments specified in [Schedule 4](#DLM387486) to this Act are hereby amended in the manner indicated in that Schedule.
+The enactments specified in [Schedule 4](#DLM387486) are hereby amended in the manner indicated in that schedule.
 
 <a id="DLM387465"></a>
 
 #### 100 Repeals, revocations, and savings
 
-(1) The enactments specified in [Schedule 5](#DLM387494) to this Act are hereby repealed.
+(1) The enactments specified in [Schedule 5](#DLM387494) are hereby repealed.
 
 (2) The following regulations are hereby revoked:
 
-- (a) regulations under the Death Duties Act 1921 made by Order in Council on the 28th day of April 1926 and published in the *Gazette* of the 6th day of May 1926 at page 1195:
+- (a) regulations under the Death Duties Act 1921 made by Order in Council on 28 April 1926 and published in the *Gazette* of 6 May 1926 at page 1195:
 - (b) the Death Duties Amending Regulations 1954.
 
 (3) The provisions hereby repealed or revoked, so far as they relate to estate duty, shall continue to apply to the estates of all persons who have died before the commencement of this Act, and so far as they relate to gift duty shall continue to apply to all gifts made before the commencement of this Act.
 
 (4) Notwithstanding the repeal by this Act of the Estate and Gift Duties Amendment Act 1961, subsection (3) of section 6 of the last-mentioned Act shall continue to apply, as if it had continued in force, with respect to payments to which it applied immediately before the commencement of this Act.
 
-(5) In ascertaining the rate of gift duty in respect of a gift made before the 19th day of July 1968 (being the date of the commencement of the Estate and Gift Duties Amendment Act 1968), the value of any gift or gifts made after that date shall not be taken into account unless the value of the gift made before that date together with the value of all aggregated gifts (including the gift or gifts made after that date) exceeds $4000.
+(5) In ascertaining the rate of gift duty in respect of a gift made before 19 July 1968 (being the date of the commencement of the Estate and Gift Duties Amendment Act 1968), the value of any gift or gifts made after that date shall not be taken into account unless the value of the gift made before that date together with the value of all aggregated gifts (including the gift or gifts made after that date) exceeds $4,000.
 
 (6) All references in any enactment or in any deed, agreement, instrument, notice, or other document whatever to death duty or to death duties shall, in relation to the estate of a person dying after the commencement of this Act and unless the context otherwise requires, be deemed to be references to estate duty under this Act.
 
@@ -2318,16 +2314,16 @@ The enactments specified in [Schedule 4](#DLM387486) to this Act are hereby amen
 
 #### 101 Transitional provisions
 
-(1) [Section 10](#DLM386357) of this Act shall not apply on the death of the donor to any dutiable gift made before the commencement of this Act to the extent that the property comprised in the dutiable gift was real property, leaseholds, or other chattel interests in land in each case situated outside New Zealand.
+(1) [Section 10](#DLM386357) shall not apply on the death of the donor to any dutiable gift made before the commencement of this Act to the extent that the property comprised in the dutiable gift was real property, leaseholds, or other chattel interests in land in each case situated outside New Zealand.
 
-(2) Notwithstanding the provisions of paragraph (a) of subsection (1) of [section 42](#DLM386703) of this Act, where—
+(2) Notwithstanding the provisions of paragraph (a) of subsection (1) of [section 42](#DLM386703), where—
 
 - (a) the dutiable gift in respect of which the gift duty was paid was made before the commencement of this Act; and
-- (b) the property comprised in the dutiable gift is included in the dutiable estate of the deceased under [section 10](#DLM386357) of this Act,—
+- (b) the property comprised in the dutiable gift is included in the dutiable estate of the deceased under [section 10](#DLM386357),—
 
 the gift duty refunded under that paragraph shall not be included in the dutiable estate of the donor.
 
-(3) Notwithstanding anything in [section 14](#DLM386365) of this Act, where any beneficial interest in any policy of assurance was disposed of by the deceased before the commencement of this Act, the amount of the gross benefits to be included in the dutiable estate under that section shall not exceed the amount that would have been included under paragraph (f) of subsection (1) of section 5 of the Estate and Gift Duties Act 1955 if that paragraph had still been in force.
+(3) Notwithstanding anything in [section 14](#DLM386365), where any beneficial interest in any policy of assurance was disposed of by the deceased before the commencement of this Act, the amount of the gross benefits to be included in the dutiable estate under that section shall not exceed the amount that would have been included under paragraph (f) of subsection (1) of section 5 of the Estate and Gift Duties Act 1955 if that paragraph had still been in force.
 
 <a id="DLM387467"></a>
 
@@ -2337,7 +2333,7 @@ the gift duty refunded under that paragraph shall not be included in the dutiabl
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1: repealed, on 24 May 1999, by [section 13](../1999/64-estate-duty-repeal-act-1999.md#DLM30502) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Schedule 1: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by [section 13](../1999/64-estate-duty-repeal-act-1999.md#DLM30502) of the Estate Duty Repeal Act 1999 (1999 No 64).
 
 </details>
 
@@ -2345,13 +2341,11 @@ the gift duty refunded under that paragraph shall not be included in the dutiabl
 
 ## Schedule 2
 
-[ss 25(1)](#DLM386609), [26](#DLM386612)
-
 <a id="DLM3153316"></a>
 
 ### Table A Present value of annuity or other interest for life of male or expectant on death of male
 
-| Years of age | Expectation of life of male<br>Years | Present value of $1 per annum for life<br>$ | Present value of $1 payable on death<br>$ | Present value of income on capital of $1 for life<br>$ |
+| **Years of age**<br>**(Years)** | **Expectation of life of male**<br>**($)** | **Present value of $1 per annum for life**<br>**($)** | **Present value of $1 payable on death**<br>**($)** | **Present value of income on capital of $1 for life** |
 | --- | --- | --- | --- | --- |
 | 0 | 68.29 | 19.28531 | 0.03573 | 0.96427 |
 | 1 | 69.03 | 19.31080 | 0.03446 | 0.96554 |
@@ -2468,7 +2462,7 @@ the gift duty refunded under that paragraph shall not be included in the dutiabl
 
 ### Table B Present value of annuity or other interest for life of female or expectant on death of female
 
-| Years of age | Expectation of life of female<br>Years | Present value of $1 per annum for life<br>$ | Present value of $1 payable on death<br>$ | Present value of income on capital of $1 for life<br>$ |
+| **Years of age**<br>**(Years)** | **Expectation of life of female**<br>**($)** | **Present value of $1 per annum for life**<br>**($)** | **Present value of $1 payable on death**<br>**($)** | **Present value of income on capital of $1 for life** |
 | --- | --- | --- | --- | --- |
 | 0 | 72.43 | 19.41600 | 0.02920 | 0.97080 |
 | 1 | 72.90 | 19.42934 | 0.02853 | 0.97147 |
@@ -2487,7 +2481,7 @@ the gift duty refunded under that paragraph shall not be included in the dutiabl
 | 13 | 61.42 | 19.00067 | 0.04997 | 0.95003 |
 | 14 | 60.44 | 18.95172 | 0.05241 | 0.94759 |
 | 15 | 59.47 | 18.90092 | 0.05495 | 0.94505 |
-| 16 | 58.50 | 18.84765 | 0.05762 | 0.9 4238 |
+| 16 | 58.50 | 18.84765 | 0.05762 | 0.94238 |
 | 17 | 57.53 | 18.79180 | 0.06041 | 0.93959 |
 | 18 | 56.56 | 18.73325 | 0.06334 | 0.93666 |
 | 19 | 55.60 | 18.67252 | 0.06637 | 0.93363 |
@@ -2513,7 +2507,7 @@ the gift duty refunded under that paragraph shall not be included in the dutiabl
 | 37 | 38.44 | 16.93352 | 0.15332 | 0.84668 |
 | 38 | 37.50 | 16.78959 | 0.16052 | 0.83948 |
 | 39 | 36.57 | 16.64058 | 0.16797 | 0.83203 |
-| 40 | 35.64 | 16.48470 | 0.1757 | 0.82424 |
+| 40 | 35.64 | 16.48470 | 0.17576 | 0.82424 |
 |  |  |  |  |  |
 | 41 | 34.71 | 16.32162 | 0.18392 | 0.81608 |
 | 42 | 33.79 | 16.15293 | 0.19235 | 0.80765 |
@@ -2583,7 +2577,7 @@ the gift duty refunded under that paragraph shall not be included in the dutiabl
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2, table B: 45 years of age: amended, on 22 June 1972, by section 7 of the Estate and Gift Duties Amendment Act 1972 (1972 No 25).
+- Schedule 2 table B: amended (with effect on 22 June 1972 and applying to the estates of all persons dying on or after that date), on 13 October 1972, by section 7 of the Estate and Gift Duties Amendment Act 1972 (1972 No 25).
 
 </details>
 
@@ -2591,7 +2585,7 @@ the gift duty refunded under that paragraph shall not be included in the dutiabl
 
 ### Table C Present value of annuity or other interest for widowhood or expectant on termination of widowhood
 
-| Years of age | Expectation of widowhood<br>Years | Present value of $1 per annum for widowhood<br>$ | Present value of $1 payable on termination of widowhood<br>$ | Present value of income on capital of $1 for widowhood<br>$ |
+| **Years of age**<br>**(Years)** | **Expectation of widowhood**<br>**($)** | **Present value of $1 per annum for widowhood**<br>**($)** | **Present value of $1 payable on termination of widowhood**<br>**($)** | **Present value of income on capital of $1 for widowhood** |
 | --- | --- | --- | --- | --- |
 | Up to 20 | 7.5 | 6.12479 | 0.69376 | 0.30624 |
 | 21 | 8.2 | 6.59213 | 0.67039 | 0.32961 |
@@ -2604,8 +2598,8 @@ the gift duty refunded under that paragraph shall not be included in the dutiabl
 | 28 | 13.3 | 9.54509 | 0.52275 | 0.47725 |
 | 29 | 13.7 | 9.74712 | 0.51264 | 0.48736 |
 | 30 | 14.1 | 9.94674 | 0.50266 | 0.49734 |
-| 31 | 14.4 | 10.09104 | 0.49545 | 0.50455 |
 |  |  |  |  |  |
+| 31 | 14.4 | 10.09104 | 0.49545 | 0.50455 |
 | 32 | 14.9 | 10.33156 | 0.48342 | 0.51658 |
 | 33 | 15.3 | 10.51709 | 0.47415 | 0.52585 |
 | 34 | 15.8 | 10.74614 | 0.46269 | 0.53731 |
@@ -2644,19 +2638,19 @@ the gift duty refunded under that paragraph shall not be included in the dutiabl
 | 64 | 15.4 | 10.56290 | 0.47186 | 0.52814 |
 | 65 | 14.6 | 10.18725 | 0.49064 | 0.50936 |
 |  |  |  |  |  |
-| For widows 66 years of age or over, the expectations of life and widowhood are deemed to be identical, and Table B applies for both purposes. |  |  |  |  |
+| For widows 66 years of age or over, the expectations of life and widowhood are deemed to be identical, and table B applies for both purposes. |  |  |  |  |
 
 <a id="DLM3153319"></a>
 
 ### Table D Present value of annuity or other interest for period other than life or expectant on event other than death
 
-| Years | Present value of $1 per annum for period<br>$ | Present value of $1 per annum after period<br>$ | Present value of income on capital of $1 for period<br>$ |
+| **Years**<br>**($)** | **Present value of $1 per annum for period**<br>**($)** | **Present value of $1 per annum after period**<br>**($)** | **Present value of income on capital of $1 for period** |
 | --- | --- | --- | --- |
 | 1 | 0.95238 | 0.95238 | 0.04762 |
 | 2 | 1.85941 | 0.90703 | 0.09297 |
 | 3 | 2.72325 | 0.86384 | 0.13616 |
 | 4 | 3.54595 | 0.82270 | 0.17730 |
-| 5 | 5.07569 | 0.74622 | 0.25378 |
+| 5 | 4.32948 | 0.78353 | 0.21647 |
 | 6 | 5.07569 | 0.74622 | 0.25378 |
 | 7 | 5.78637 | 0.71068 | 0.28932 |
 | 8 | 6.46321 | 0.67684 | 0.32316 |
@@ -2704,7 +2698,7 @@ the gift duty refunded under that paragraph shall not be included in the dutiabl
 | 46 | 17.88007 | 0.10600 | 0.89400 |
 | 47 | 17.98101 | 0.10095 | 0.89905 |
 | 48 | 18.07716 | 0.09614 | 0.90386 |
-| 49 | 18.16872 | 0.09156 | 0.09156 |
+| 49 | 18.16872 | 0.09156 | 0.90844 |
 | 50 | 18.25592 | 0.08720 | 0.91280 |
 |  |  |  |  |
 | 51 | 18.33898 | 0.08305 | 0.91695 |
@@ -2770,18 +2764,18 @@ the gift duty refunded under that paragraph shall not be included in the dutiabl
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3: substituted, on 1 April 1984, by [section 5(1)](../1983/3-estate-and-gift-duties-amendment-act-1983.md#DLM66551) of the Estate and Gift Duties Amendment Act 1983 (1983 No 3).
+- Schedule 3: replaced, on 1 April 1984 (rates of gift duty applying to all dutiable gifts made on or after that day), by [section 5(1)](../1983/3-estate-and-gift-duties-amendment-act-1983.md#DLM66551) of the Estate and Gift Duties Amendment Act 1983 (1983 No 3).
 
 </details>
 
-| Value of item b in section 62 |  | Rate<br>Note: **Excess** means excess of the value in complete dollars |
+| **Value of item b in section 62** |  | Rate<br>Note: **Excess** means excess of the value in complete dollars |
 | --- | --- | --- |
-| Not exceeding $27,000 |  | Nil. |
+| Not exceeding $27,000 |  | Nil |
 | Exceeding | Not exceeding |  |
-| $27,000 – | $36,000 | 5% on excess over $27,000. |
-| $36,000 – | $54,000 | $450 plus 10% of excess over $36,000. |
-| $54,000 – | $72,000 | $2,250 plus 20% of excess over $54,000. |
-| Exceeding $72,000 |  | $5,850 plus 25% of excess over $72,000. |
+| $27,000 – | $36,000 | 5% on excess over $27,000 |
+| $36,000 – | $54,000 | $450 plus 10% of excess over $36,000 |
+| $54,000 – | $72,000 | $2,250 plus 20% of excess over $54,000 |
+| Exceeding $72,000 |  | $5,850 plus 25% of excess over $72,000 |
 
 <a id="DLM387486"></a>
 
@@ -2791,56 +2785,39 @@ the gift duty refunded under that paragraph shall not be included in the dutiabl
 
 <a id="DLM3153320"></a>
 
-#### Administration Act 1952 (1952 No 56)
+#### Administration Act 1952 (1952 No 56) (1957 Reprint, Vol 1, p 58)
 
-**(1957 Reprint, Vol 1, p 58)**
-
-*Item repealed.*
+*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM3153321"></a>
 
 #### Forestry Encouragement Amendment Act 1965 (1965 No 118)
 
-*Item repealed.*
+*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM3153322"></a>
 
 #### Joint Family Homes Act 1964 (1964 No 45)
 
-*Item repealed.*
+*Amendment(s) incorporated in the [Act(s)](../1964/45-joint-family-homes-act-1964.md#DLM352254).*
 
 <a id="DLM3153323"></a>
 
-#### Land and Income Tax Act 1954 (1954 No 67)
+#### Land and Income Tax Act 1954 (1954 No 67) (Reprinted 1967, Vol 3, p 1878)
 
-**(Reprinted 1967, Vol 3, p 1878)**
-
-*Item repealed.*
+*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM3153324"></a>
 
 #### Maori Affairs Amendment Act 1967 (1967 No 124)
 
-*Item repealed.*
+*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM3153325"></a>
 
-#### Patriotic and Canteen Funds Act 1947 (1947 No 63)
+#### Patriotic and Canteen Funds Act 1947 (1947 No 63) (1957 Reprint, Vol 11, p 619)
 
-**(1957 Reprint, Vol 11, p 619)**
-
-*Item repealed.*
-
-<details><summary>Amendment history</summary>
-
-- Schedule 4 **Administration Act 1952**: item repealed, on 1 January 1971, by section 84(1) of the Administration Act 1969 (1969 No 52).
-- Schedule 4 **Forestry Encouragement Amendment Act 1965**: item repealed, on 1 April 1977, pursuant to section 436(1) of the Income Tax Act 1976 (1976 No 65).
-- Schedule 4 **Joint Family Homes Act 1964**: item repealed, on 8 November 1974, by section 13(1)(b) of the Family Homes Amendment Act 1974 (1974 No 148).
-- Schedule 4 **Land and Income Tax Act 1954**: item repealed, on 1 April 1977, by section 436(1) of the Income Tax Act 1976 (1976 No 65).
-- Schedule 4 **Maori Affairs Amendment Act 1967**: item repealed, on 1 July 1993, by section 362(1) of the Te Ture Whenua Maori Act 1993 (1993 No 4).
-- Schedule 4 **Patriotic and Canteen Funds Act 1947**: item repealed, on 1 January 1972, by section 101(1) of the Stamp and Cheque Duties Act 1971 (1971 No 51).
-
-</details>
+*Amendment(s) incorporated in the [Act(s)](../1947/63-patriotic-and-canteen-funds-act-1947.md#DLM246644).*
 
 <a id="DLM387494"></a>
 
@@ -2850,65 +2827,47 @@ the gift duty refunded under that paragraph shall not be included in the dutiabl
 
 <a id="DLM3153332"></a>
 
-#### Administration Act 1952 (1952 No 56)
+#### Administration Act 1952 (1952 No 56) (1957 Reprint, Vol 1, p 57)
 
-**(1957 Reprint, Vol 1, p 57)**
-
-*Repealed.*
+*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM3153333"></a>
 
 #### Decimal Currency Amendment Act 1965 (1965 No 124)
 
-*Amendments incorporated in the principal Act, reprinted as at 1 February 1997 (RS Vol 37, p 23).*
+*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM3153334"></a>
 
-#### Estate and Gift Duties Act 1955 (1955 No 105)
-
-**(Reprinted 1964, Vol 3, p 1371)**
+#### Estate and Gift Duties Act 1955 (1955 No 105) (Reprinted 1964, Vol 3, p 1371)
 
 <a id="DLM3153335"></a>
 
-#### Estate and Gift Duties Amendment Act 1957 (1957, No 31)
-
-**(Reprinted 1964, Vol 3, p 1434)**
+#### Estate and Gift Duties Amendment Act 1957 (1957 No 31) (Reprinted 1964, Vol 3, p 1434)
 
 <a id="DLM3153336"></a>
 
-#### Estate and Gift Duties Amendment Act 1959 (1959 No 43)
-
-**(Reprinted 1964, Vol 3, p 1434)**
+#### Estate and Gift Duties Amendment Act 1959 (1959 No 43) (Reprinted 1964, Vol 3, p 1434)
 
 <a id="DLM3153337"></a>
 
-#### Estate and Gift Duties Amendment Act 1960 (1960 No 43)
-
-**(Reprinted 1964, Vol 3, p 1435)**
+#### Estate and Gift Duties Amendment Act 1960 (1960 No 43) (Reprinted 1964, Vol 3, p 1435)
 
 <a id="DLM3153338"></a>
 
-#### Estate and Gift Duties Amendment Act 1961 (1961 No 28)
-
-**(Reprinted 1964, Vol 3, p 1437)**
+#### Estate and Gift Duties Amendment Act 1961 (1961 No 28) (Reprinted 1964, Vol 3, p 1437)
 
 <a id="DLM3153339"></a>
 
-#### Estate and Gift Duties Amendment Act 1962 (1962 No 25)
-
-**(Reprinted 1964, Vol 3, p 1439)**
+#### Estate and Gift Duties Amendment Act 1962 (1962 No 25) (Reprinted 1964, Vol 3, p 1439)
 
 <a id="DLM3153340"></a>
 
-#### Estate and Gift Duties Amendment Act 1963 (1963 No 50)
-
-**(Reprinted 1964, Vol 3, p 1440)**
+#### Estate and Gift Duties Amendment Act 1963 (1963 No 50) (Reprinted 1964, Vol 3, p 1440)
 
 <a id="DLM3153341"></a>
 
-#### Estate and Gift Duties Amendment Act 1964 (1964 No 74)
-
-**(Reprinted 1964, Vol 3, p 1440)**
+#### Estate and Gift Duties Amendment Act 1964 (1964 No 74) (Reprinted 1964, Vol 3, p 1440)
 
 <a id="DLM3153342"></a>
 
@@ -2924,107 +2883,91 @@ the gift duty refunded under that paragraph shall not be included in the dutiabl
 
 <a id="DLM3153345"></a>
 
-#### [Family Protection Act 1955](../1955/88-family-protection-act-1955.md#DLM291745) (1955 No 88)
+#### Family Protection Act 1955 (1955 No 88) (1957 Reprint, Vol 4, p 848)
 
-*Amendment incorporated in the principal Act, reprinted as at 26 October 2004.*
+*Amendment(s) incorporated in the [Act(s)](../1955/88-family-protection-act-1955.md#DLM291745).*
 
 <a id="DLM3153346"></a>
 
 #### Historic Articles Act 1962 (1962 No 37)
 
-*Repealed.*
+*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM3153347"></a>
 
-#### Historic Places Act 1954 (1954 No 14)
+#### Historic Places Act 1954 (1954 No 14) (1957 Reprint, Vol 6, p 113)
 
-**(1957 Reprint, Vol 6, p 113)**
-
-*Repealed.*
+*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM3153348"></a>
 
-#### Historic Places Amendment Act 1957 (1957 No 54)
-
-**(1957 Reprint, Vol 6, p 117)**
+#### Historic Places Amendment Act 1957 (1957 No 54) (1957 Reprint, Vol 6, p 117)
 
 <a id="DLM3153349"></a>
 
 #### Inland Revenue Department Amendment Act 1966 (1966 No 29)
 
-*Repealed.*
+*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM3153350"></a>
 
-#### Land and Income Tax Act 1954 (1954 No 67)
+#### Land and Income Tax Act 1954 (1954 No 67) (Reprinted 1967, Vol 3, p 1972)
 
-**(Reprinted 1967, Vol 3, p 1972)**
-
-*Repealed.*
+*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM3153351"></a>
 
-#### [Law Reform (Testamentary Promises) Act 1949](../1949/33-law-reform-testamentary-promises-act-1949.md#DLM258703) (1949 No 33)
+#### Law Reform (Testamentary Promises) Act 1949 (1949 No 33) (1957 Reprint, Vol 7, p 825)
 
-*Amendments incorporated in the principal Act, reprinted as at 1 October 1997 (RS Vol 37, p 427).*
+*Amendment(s) incorporated in the [Act(s)](../1949/33-law-reform-testamentary-promises-act-1949.md#DLM258703).*
 
 <a id="DLM3153352"></a>
 
 #### Maori Affairs Amendment Act 1967 (1967 No 124)
 
-*Amendments incorporated in the principal Act, reprinted as at 1 November 1981 (RS Vol 8, p 13).*
+*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM3153353"></a>
 
-#### [Maori Purposes Act 1955](../1955/106-maori-purposes-act-1955.md#DLM293837)(1955, No 106)
+#### Maori Purposes Act 1955 (1955 No 106) (Reprinted 1964, Vol 3, p 2185)
 
-*Amendments incorporated in the principal Act, reprinted as at 1 November 1981 (RS Vol 8, p 13).*
+*Amendment(s) incorporated in the [Act(s)](../1955/106-maori-purposes-act-1955.md#DLM293837).*
 
 <a id="DLM3153354"></a>
 
-#### Medical Research Council Act 1950 (1950, No 20)
+#### Medical Research Council Act 1950 (1950 No 20) (1957 Reprint, Vol 9, p 591)
 
-**(1957 Reprint, Vol 9, p 591)**
-
-*Repealed.*
+*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM3153355"></a>
 
-#### [Patriotic and Canteen Funds Act 1947](../1947/63-patriotic-and-canteen-funds-act-1947.md#DLM246644) (1947, No 63)
+#### Patriotic and Canteen Funds Act 1947 (1947 No 63) (1957 Reprint, Vol 11, p 637)
 
-*Amendment incorporated in the principal Act, reprinted as at 1 December 1997 (RS Vol 37, p 755).*
+*Amendment(s) incorporated in the [Act(s)](../1947/63-patriotic-and-canteen-funds-act-1947.md#DLM246644).*
 
 <a id="DLM3153356"></a>
 
 #### Queen Elizabeth the Second Arts Council of New Zealand Act 1963 (1963 No 54)
 
-*Repealed.*
+*Amendment(s) incorporated in the Act(s).*
 
-<details><summary>Amendment history</summary>
-
-- Schedule 5 **Administration Act 1952**: repealed, on 1 January 1971 , by section 84(1) of the Administration Act 1969 (1969 No 52).
-- Schedule 5 **Historic Articles Act 1962**: repealed, on 1 April 1976, by section 24(b) of the Protected Objects Act 1975 (1975 No 41).
-- Schedule 5 **Historic Places Act 1954**: repealed, on 1 February 1981, by section 61 of the Historic Places Act 1980 (1980 No 16).
-- Schedule 5 **Inland Revenue Department Amendment Act 1966**: repealed, on 1 January 1975, by section 49(1) of the Inland Revenue Department Act 1974 (1974 No 133).
-- Schedule 5 **Land and Income Tax Act 1954**: repealed, on 1 April 1977, by section 436(1) of the Income Tax Act 1976 (1976 No 65).
-- Schedule 5 **Medical Research Council Act 1950**: repealed, on 1 October 1990, by section 59 of the Health Research Council Act 1990 (1990 No 68).
-- Schedule 5 **Queen Elizabeth the Second Arts Council of New Zealand Act 1963**: repealed, on 1 April 1975, by section 46(a) of the Queen Elizabeth the Second Arts Council of New Zealand Act 1974 (1974 No 67).
-
-</details>
-
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is an eprint of the Estate and Gift Duties Act 1968. It incorporates all the amendments to the Act as at 24 May 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is a reprint of the Estate and Gift Duties Act 1968 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+### 2 Legal status
 
-### 2 About this eprint
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+### 3 Editorial and format changes
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63): [section 245](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389086)
 
 Taxation (Canterbury Earthquake Measures) Act 2011 (2011 No 24): [section 13](../2011/24-taxation-canterbury-earthquake-measures-act-2011.md#DLM3691736)
 
@@ -3036,6 +2979,108 @@ Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 
 
 Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109): [section 269](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172266)
 
-Income Tax Act 2007 (2007 No 97): section ZA 2(1)
+Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176)
+
+Protected Objects Amendment Act 2006 (2006 No 37): [section 35](../2006/37-protected-objects-amendment-act-2006.md#DLM376605)
+
+Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3): [section 299](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370747)
 
 Charities Act 2005 (2005 No 39): [section 72](../2005/39-charities-act-2005.md#DLM345515)
+
+[Estate and Gift Duties Amendment Act 2005](../2005/8-estate-and-gift-duties-amendment-act-2005.md#DLM335077) (2005 No 8)
+
+Income Tax Act 2004 (2004 No 35): [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+Local Government Act 2002 (2002 No 84): [section 262](../2002/84-local-government-act-2002.md#DLM174088)
+
+Sport and Recreation New Zealand Act 2002 (2002 No 38): [section 62](../2002/38-sport-and-recreation-new-zealand-act-2002.md#DLM157684)
+
+Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32): [section 108](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149779)
+
+Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85): [sections 243–246](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116847)
+
+Property (Relationships) Amendment Act 2001 (2001 No 5): [sections 64(2)](../2001/5-property-relationships-amendment-act-2001.md#DLM87570), [65](../2001/5-property-relationships-amendment-act-2001.md#DLM87571)
+
+Taxation (Remedial Matters) Act 1999 (1999 No 98): [section 82](../1999/98-taxation-remedial-matters-act-1999.md#DLM39206)
+
+Estate Duty Repeal Act 1999 (1999 No 64): [Part 1](../1999/64-estate-duty-repeal-act-1999.md#DLM30077)
+
+Stamp Duty Abolition Act 1999 (1999 No 61): [section 7](../1999/61-stamp-duty-abolition-act-1999.md#DLM29377)
+
+Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59): [section 118](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM29342)
+
+Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101): [section 77](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM433070)
+
+Taxation (Remedial Provisions) Act 1997 (1997 No 74): [section 119](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412966)
+
+Taxation (Core Provisions) Act 1996 (1996 No 67): section 484
+
+[Estate and Gift Duties Amendment Act 1996](../1996/62-estate-and-gift-duties-amendment-act-1996.md#DLM393706) (1996 No 62)
+
+New Zealand Antarctic Institute Act 1996 (1996 No 38): [section 18](../1996/38-new-zealand-antarctic-institute-act-1996.md#DLM391307)
+
+Estate and Gift Duties Amendment Act 1995 (1995 No 23)
+
+Income Tax Act 1994 (1994 No 164): section YB 1
+
+Estate and Gift Duties Amendment Act 1994 (1994 No 78)
+
+Arts Council of New Zealand Toi Aotearoa Act 1994 (1994 No 19): [sections 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/19-arts-council-of-new-zealand-toi-aotearoa-act-1994.md), [35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/19-arts-council-of-new-zealand-toi-aotearoa-act-1994.md)
+
+[Estate and Gift Duties Amendment Act 1993](../1993/132-estate-and-gift-duties-amendment-act-1993.md#DLM328332) (1993 No 132)
+
+Historic Places Act 1993 (1993 No 38): [section 118(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md)
+
+Estate and Gift Duties Amendment Act (No 2) 1992 (1992 No 117)
+
+Museum of New Zealand Te Papa Tongarewa Act 1992 (1992 No 19): [section 31](../1992/19-museum-of-new-zealand-te-papa-tongarewa-act-1992.md#DLM260276)
+
+Estate and Gift Duties Amendment Act 1992 (1992 No 3)
+
+Health Research Council Act 1990 (1990 No 68): [section 54](../1990/68-health-research-council-act-1990.md#DLM213342)
+
+Estate and Gift Duties Amendment Act 1990 (1990 No 25)
+
+Waikato Electricity Authority Amendment Act 1990 (1990 No 5 (L)): section 6
+
+Estate and Gift Duties Amendment Act (No 2) 1989 (1989 No 153)
+
+Public Finance Act 1989 (1989 No 44): [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942)
+
+Superannuation Schemes Act 1989 (1989 No 10): [sections 31(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md), [32(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md)
+
+Sport, Fitness, and Leisure Act 1987 (1987 No 13): [section 40(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/13-recreation-and-sport-act-1987.md)
+
+Patriotic and Canteen Funds Amendment Act 1987 (1987 No 4): [section 3](../1987/4-patriotic-and-canteen-funds-amendment-act-1987.md#DLM100572)
+
+[Estate and Gift Duties Amendment Act 1983](../1983/3-estate-and-gift-duties-amendment-act-1983.md#DLM66541) (1983 No 3)
+
+Inland Revenue Department Amendment Act 1980 (1980 No 32): section 8(2)
+
+Judicature Amendment Act 1979 (1979 No 124): [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md)
+
+[Estate and Gift Duties Amendment Act 1979](../1979/24-estate-and-gift-duties-amendment-act-1979.md#DLM32022) (1979 No 24)
+
+Queen Elizabeth the Second National Trust Act 1977 (1977 No 102): [section 30(4)](../1977/102-queen-elizabeth-the-second-national-trust-act-1977.md#DLM9027)
+
+Estate and Gift Duties Amendment Act 1977 (1977 No 58)
+
+Government Superannuation Fund Amendment Act 1976 (1976 No 30): [section 3(3)](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439001)
+
+Superannuation Schemes Act 1976 (1976 No 3): section 11(3)
+
+Fire Service Act 1975 (1975 No 42): [section 93(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md)
+
+Protected Objects Act 1975 (1975 No 41): [section 23(b)](../1975/41-antiquities-act-1975.md#DLM432533)
+
+Estate and Gift Duties Amendment Act (No 2) 1974 (1974 No 33)
+
+New Zealand Council for Educational Research Act 1972 (1972 No 35): [section 34(3)](../1972/35-new-zealand-council-for-educational-research-act-1972.md#DLM407085)
+
+Estate and Gift Duties Amendment Act 1972 (1972 No 25)
+
+Estate and Gift Duties Amendment Act 1971 (1971 No 26)
+
+Administration Act 1969 (1969 No 52): [section 84(1)](../1969/52-administration-act-1969.md#DLM393346)
+
+Estate and Gift Duties Amendment Act 1969 (1969 No 26)
