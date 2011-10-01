@@ -10,9 +10,9 @@ gazetted: "1986-09-04"
 
 # Fisheries (Auckland and Kermadec Areas Amateur Fishing) Regulations 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/222-fisheries-auckland-and-kermadec-areas-amateur-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/222-fisheries-auckland-and-kermadec-areas-amateur-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/222-fisheries-auckland-and-kermadec-areas-amateur-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/222/en/2009-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/222-fisheries-auckland-and-kermadec-areas-amateur-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/222-fisheries-auckland-and-kermadec-areas-amateur-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/222-fisheries-auckland-and-kermadec-areas-amateur-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/222/en/2011-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 June 2009
+**Version as at:** 1 October 2011
 
 Paul Reeves, Governor-General
 
@@ -428,7 +428,13 @@ Despite [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide
 
 #### 6 Restrictions on taking fish and seaweed in the vicinity of Tawharanui Peninsula
 
-No person shall take any fish or seaweed from that area of New Zealand fisheries waters lying on the northern side of Tawharanui Peninsula inside a line drawn from a point 36°21.8′S and 174°49.3′E; then in a northerly direction to a point 36°21.4′S and 174°49.6′E; then in a generally easterly direction by a line every point of which is half a nautical mile from the mean high-water mark to a point 36°21.3′S and 174°51.7′E; then by a straight line due south to a point 36°21.8′S and 174°51.7′E.
+<details><summary>Amendment history</summary>
+
+- Regulation 6: revoked, on 1 October 2011, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/289-fisheries-auckland-and-kermadec-areas-amateur-fishing-amendment-regulations-2011.md) of the Fisheries (Auckland and Kermadec Areas Amateur Fishing) Amendment Regulations 2011 (SR 2011/289).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM114616"></a>
 
@@ -679,7 +685,7 @@ Date of notification in *Gazette*: 4 September 1986.
 
 ### 1 General
 
-This is a reprint of the Fisheries (Auckland and Kermadec Areas Amateur Fishing) Regulations 1986. The reprint incorporates all the amendments to the regulations as at 1 June 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Fisheries (Auckland and Kermadec Areas Amateur Fishing) Regulations 1986. The reprint incorporates all the amendments to the regulations as at 1 October 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -719,6 +725,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Fisheries (Auckland and Kermadec Areas Amateur Fishing) Amendment Regulations 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/289-fisheries-auckland-and-kermadec-areas-amateur-fishing-amendment-regulations-2011.md) (SR 2011/289)
 
 [Fisheries (Auckland and Kermadec Areas Amateur Fishing) Amendment Regulations 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/97-fisheries-auckland-and-kermadec-areas-amateur-fishing-amendment-regulations-2009.md) (SR 2009/97)
 
