@@ -9,9 +9,9 @@ assent: "2006-09-06"
 
 # KiwiSaver Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2011-08-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2011-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 August 2011
+**Version as at:** 1 October 2011
 
 **Assent:** 6 September 2006
 
@@ -3105,7 +3105,7 @@ In this Part, unless the context otherwise requires, any term or expression that
 
 (1) A KiwiSaver scheme other than a restricted scheme must not have more than 1 trustee.
 
-(2) The trustee must be a body corporate that is incorporated in New Zealand.
+(2) The trustee must hold a licence under the [Securities Trustees and Statutory Supervisors Act 2011](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651100) that covers interests in the scheme.
 
 (3) The trustee must supervise the manager's performance of—
 
@@ -3117,6 +3117,7 @@ In this Part, unless the context otherwise requires, any term or expression that
 <details><summary>Amendment history</summary>
 
 - Section 116D: inserted, on 1 May 2011, by [section 12](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638156) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 116D(2): substituted, on 1 October 2011, by [section 62(2)](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM3639908) of the Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10).
 
 </details>
 
@@ -3127,15 +3128,21 @@ In this Part, unless the context otherwise requires, any term or expression that
 (1) The trustee of a KiwiSaver scheme other than a restricted scheme must not resign as trustee of the scheme unless—
 
 - (a) all functions and duties of the position have been performed; or
+- (ab) another person has been appointed to the position who holds a licence under the [Securities Trustees and Statutory Supervisors Act 2011](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651100) that covers interests in the scheme, and that person has accepted the appointment; or
 - (b) the High Court consents.
 
-(2) Despite anything to the contrary in the trust deed, a manager must not discharge or remove a trustee unless the manager does so with the approval of the High Court.
+(2) Despite anything to the contrary in the trust deed, a manager must not discharge or remove a trustee unless the manager does so—
+
+- (a) under [section 23](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651195) or [38](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651244) of the Securities Trustees and Statutory Supervisors Act 2011; or
+- (b) with the approval of the High Court.
 
 1960 No 99 [s 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 116E: inserted, on 1 May 2011, by [section 12](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638156) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 116E(1)(ab): inserted, on 1 October 2011, by [section 62(3)](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM3639908) of the Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10).
+- Section 116E(2): substituted, on 1 October 2011, by [section 62(4)](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM3639908) of the Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10).
 
 </details>
 
@@ -6993,7 +7000,7 @@ Unless the context otherwise requires, a reference (express or implied) to the d
 
 ### 1 General
 
-This is a reprint of the KiwiSaver Act 2006. The reprint incorporates all the amendments to the Act as at 29 August 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the KiwiSaver Act 2006. The reprint incorporates all the amendments to the Act as at 1 October 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -7037,6 +7044,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63): [sections 210](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819777), [211](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389054)
 
 Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23): [section 15](../2011/23-taxation-annual-rates-and-budget-measures-act-2011.md#DLM3758002)
+
+Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10): [section 62](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM3639908)
 
 [KiwiSaver Amendment Act 2011](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638116) (2011 No 8)
 
