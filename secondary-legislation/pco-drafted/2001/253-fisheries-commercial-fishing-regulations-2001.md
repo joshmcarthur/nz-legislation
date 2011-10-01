@@ -10,9 +10,9 @@ gazetted: "2001-09-20"
 
 # Fisheries (Commercial Fishing) Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/253/en/2011-05-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/253/en/2011-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 May 2011
+**Version as at:** 1 October 2011
 
 Silvia Cartwright, Governor-General
 
@@ -2145,6 +2145,30 @@ A fee of $571.65 (excluding GST) per observer, per day or part of a day, is paya
 
 </details>
 
+<a id="DLM4102201"></a>
+
+#### 18A Aquaculture matters
+
+(1) The fee payable in relation to the following matters is $2,008.20:
+
+- (a) obtaining and analysing information for the purpose of making an aquaculture decision from the time of receipt of the application for a coastal permit to occupy space in the coastal marine area for an aquaculture activity:
+- (b) an aquaculture decision:
+- (c) preparing for, and making aquaculture decisions in relation to, changes to the conditions of coastal permits (whether the changes are initiated by the holder of the coastal permit or the consent authority that issued it).
+
+(2) The fee payable in relation to the following matters is $276 plus $24.15 for each additional stock involved:
+
+- (a) a decision whether to register a pre-request aquaculture agreement:
+- (b) registering a pre-request aquaculture agreement:
+- (c) a decision whether to register an aquaculture agreement or a compensation declaration:
+- (d) registering an aquaculture agreement or a compensation declaration:
+- (e) any administration associated with registering an aquaculture agreement, a compensation declaration, or a pre-request aquaculture agreement.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 4 clause 18A: inserted, on 1 October 2011, by [section 27(1)](../../../act/public/2011/68-fisheries-amendment-act-2011.md#DLM3960773) of the Fisheries Amendment Act 2011 (2011 No 68).
+
+</details>
+
 <a id="DLM78632"></a>
 
 #### 19 Freshwater fish farming licences
@@ -2161,13 +2185,14 @@ A fee of $571.65 (excluding GST) per observer, per day or part of a day, is paya
 
 #### 20 Remission of fees and additional fees
 
-If the cost of processing an application or a matter (in respect of which a fee is prescribed in [clauses 17](#DLM78624) or [18](#DLM78629) of this Part or in the [Schedule](../1983/278-freshwater-fish-farming-regulations-1983.md#DLM94169) of the Freshwater Fish Farming Regulations 1983) at the rate of $133.88 per hour or part of an hour—
+If the cost of processing an application or a matter (in respect of which a fee is prescribed in [clause 17](#DLM78624), [18](#DLM78629), or [18A(1)](#DLM4102201) of this Part or in the [Schedule](../1983/278-freshwater-fish-farming-regulations-1983.md#DLM94169) of the Freshwater Fish Farming Regulations 1983) at the rate of $133.88 per hour or part of an hour—
 
 - (a) is less than the prescribed fee, the chief executive must remit the balance of the prescribed fee; or
 - (b) is more than the prescribed fee, the applicant must pay the additional amount.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 Part 4 clause 20: amended, on 1 October 2011, by [section 27(1)](../../../act/public/2011/68-fisheries-amendment-act-2011.md#DLM3960773) of the Fisheries Amendment Act 2011 (2011 No 68).
 - Schedule 2 Part 4 clause 20: amended, on 2 December 2004, by [regulation 3(h)](../2004/381-fisheries-commercial-fishing-amendment-regulations-no-4-2004.md#DLM296434) of the Fisheries (Commercial Fishing) Amendment Regulations (No 4) 2004 (SR 2004/381).
 - Schedule 2 Part 4 clause 20: amended, on 2 December 2004, by [regulation 3(i)](../2004/381-fisheries-commercial-fishing-amendment-regulations-no-4-2004.md#DLM296434) of the Fisheries (Commercial Fishing) Amendment Regulations (No 4) 2004 (SR 2004/381).
 
@@ -2437,7 +2462,7 @@ Date of notification in *Gazette*: 20 September 2001.
 
 ### 1 General
 
-This is a reprint of the Fisheries (Commercial Fishing) Regulations 2001. The reprint incorporates all the amendments to the regulations as at 12 May 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Fisheries (Commercial Fishing) Regulations 2001. The reprint incorporates all the amendments to the regulations as at 1 October 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2477,6 +2502,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Fisheries Amendment Act 2011 (2011 No 68): [section 27(1)](../../../act/public/2011/68-fisheries-amendment-act-2011.md#DLM3960773)
 
 Fisheries Regulations Revocation Order 2011 (SR 2011/96): [clause 3](../2011/96-fisheries-regulations-revocation-order-2011.md#DLM3643203)
 
