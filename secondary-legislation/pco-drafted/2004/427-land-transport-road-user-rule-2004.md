@@ -10,9 +10,9 @@ gazetted: "2004-12-16"
 
 # Land Transport (Road User) Rule 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/427/en/2011-05-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/427/en/2011-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 May 2011
+**Version as at:** 1 October 2011
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
@@ -315,10 +315,10 @@ In this rule, unless the context otherwise requires,—
 
 **parking** means,—
 
-- (a) in relation to a portion of a road where parking is for the time being governed by the location of parking meters or vending machines placed under the authority of a bylaw of a local authority, the stopping or standing of a vehicle on that portion of the road for any period exceeding 5 minutes:
+- (a) in relation to a portion of a road where parking is for the time being governed by the location of parking machines placed under the authority of a bylaw of a local authority, the stopping or standing of a vehicle on that portion of the road for any period exceeding 5 minutes:
 - (b) in relation to any other portion of a road, the stopping or standing of a vehicle (other than a vehicle picking up or setting down passengers in a loading zone or reserved parking area, and entitled to do so) on that portion of the road
 
-**parking warden** means a parking warden appointed under section 128D of the Land Transport Act 1998
+**parking warden** means a parking warden appointed under [section 128D](../../../act/public/1998/110-land-transport-act-1998.md#DLM3816751) of the Land Transport Act 1998
 
 **passenger service vehicle** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Act
 
@@ -397,10 +397,16 @@ In this rule, unless the context otherwise requires,—
 
 **scene lamp** means a work lamp designed to provide a fixed or movable beam of light to illuminate the area around a vehicle or the vehicle itself
 
-**school bus** means a bus that is used, whether or not for hire or reward,—
+**school bus**—
 
-- (a) for transporting (in addition to the driver) school children to and from school with or without their teachers; or
-- (b) principally for transporting school children to or from a school function
+- (a) means a bus that is being used, whether or not for hire or reward,—
+  - (i) for transporting school children to or from school with or without their teachers; or
+  - (ii) principally for transporting school children to or from a school function; but
+- (b) does not include a bus that—
+  - (i) is being used principally for transporting school children to or from a school function; and
+  - (ii) is carrying no more passengers than the seated capacity specified in the bus's certificate of loading
+
+**school bus sign** means a sign required by clause 4.4(14) of Land Transport Rule: Traffic Control Devices 2004
 
 **school crossing point** means a school crossing point established in accordance with clause 8.4 of Land Transport Rule 54002: Traffic Control Devices 2004
 
@@ -415,6 +421,8 @@ In this rule, unless the context otherwise requires,—
 **special signal for pedestrians** means a signal to pedestrians, riders of mobility devices, and riders of wheeled recreational devices
 
 **special vehicle lane** means a lane defined by signs or markings as restricted to a specified class or classes of vehicle; and includes a bus lane, a transit lane, a cycle lane, and a light rail vehicle lane
+
+**specified school bus sign** means the sign specified as W17–1.3 in Schedule 1 of Land Transport Rule: Traffic Control Devices 2004 (symbolic children plus flashing lights)
 
 **static roll threshold** has the same meaning as the term **Static Roll Threshold (SRT)** in Part 2 of Land Transport Rule 41001: Vehicle Dimensions and Mass 2002
 
@@ -513,13 +521,17 @@ In this rule, unless the context otherwise requires,—
 - Clause 1.6 **motor vehicle**: substituted, on 1 November 2009, by [clause 6(3)](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255745) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
 - Clause 1.6 **motorcycle** paragraph (b): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Clause 1.6 **motorway**: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 1.6 **parking**: amended, on 1 October 2011, by [clause 6(1)](../2011/307-land-transport-road-user-amendment-rule-2011.md#DLM3972754) of the Land Transport (Road User) Amendment Rule 2011 (SR 2011/307).
 - Clause 1.6 **parking warden**: amended, on 10 May 2011, by [section 100(3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Clause 1.6 **passenger service vehicle**: amended, on 22 June 2005, by [section 95(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Clause 1.6 **power-assisted cycle**: amended, on 22 June 2005, by [section 95(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Clause 1.6 **safety chain**: inserted, on 1 November 2009, by [clause 6(1)](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255745) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
+- Clause 1.6 **school bus**: substituted, on 1 October 2011, by [clause 6(2)](../2011/307-land-transport-road-user-amendment-rule-2011.md#DLM3972754) of the Land Transport (Road User) Amendment Rule 2011 (SR 2011/307).
+- Clause 1.6 **school bus sign**: inserted, on 1 October 2011, by [clause 6(3)](../2011/307-land-transport-road-user-amendment-rule-2011.md#DLM3972754) of the Land Transport (Road User) Amendment Rule 2011 (SR 2011/307).
 - Clause 1.6 **service brake**: inserted, on 1 October 2007, by [clause 6(1)](../2007/240-land-transport-road-user-amendment-rule-2007.md#DLM971932) of the Land Transport (Road User) Amendment Rule 2007 (SR 2007/240).
 - Clause 1.6 **small passenger service vehicle**: inserted, on 1 November 2009, by [clause 6(1)](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255745) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
 - Clause 1.6 **special signal for pedestrians**: inserted, on 1 November 2009, by [clause 6(1)](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255745) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
+- Clause 1.6 **specified school bus sign**: inserted, on 1 October 2011, by [clause 6(3)](../2011/307-land-transport-road-user-amendment-rule-2011.md#DLM3972754) of the Land Transport (Road User) Amendment Rule 2011 (SR 2011/307).
 - Clause 1.6 **stop lamp**: substituted, on 1 October 2007, by [clause 6(2)](../2007/240-land-transport-road-user-amendment-rule-2007.md#DLM971932) of the Land Transport (Road User) Amendment Rule 2007 (SR 2007/240).
 - Clause 1.6 **territorial authority**: inserted, on 17 January 2008, by [clause 6](../2008/2-land-transport-road-user-amendment-rule-no-2-2007.md#DLM1063609) of the Land Transport (Road User) Amendment Rule (No 2) 2007 (SR 2008/2).
 - Clause 1.6 **towing connection**: inserted, on 1 November 2009, by [clause 6(1)](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255745) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
@@ -973,7 +985,15 @@ SR 1976/227 [r 18(5)(h), (i)](../1976/227-traffic-regulations-1976.md#DLM50879)
 - (a) proceed beyond any limit line associated with the traffic signal; or
 - (b) in the absence of a limit line, enter the intersection at or near which the traffic signal is installed.
 
+(5) If the rider of a cycle, moped, or motorcycle is lawfully using a bus lane, this clause applies to the rider in the same way that it applies to the driver of a bus.
+
 SR 1976/227 [r 18(5)(k)–(m)](../1976/227-traffic-regulations-1976.md#DLM50879)
+
+<details><summary>Amendment history</summary>
+
+- Clause 3.6(5): added, on 1 October 2011, by [clause 8](../2011/307-land-transport-road-user-amendment-rule-2011.md#DLM3972763) of the Land Transport (Road User) Amendment Rule 2011 (SR 2011/307).
+
+</details>
 
 <a id="DLM303067"></a>
 
@@ -1047,7 +1067,7 @@ SR 1976/227 [r 13](../1976/227-traffic-regulations-1976.md#DLM50865)
 
 (6) A driver who intends to leave a roundabout must, if practicable, make any left-turn signal immediately before the intended exit and after any intervening exit from a roundabout.
 
-(6A) It is not a breach of subclause (5) or (6) for the rider of a cycle not to signal if is it impracticable for him or her to make an arm signal.
+(6A) It is not a breach of subclause (5) or (6) for the rider of a cycle not to signal if it is impracticable for him or her to make an arm signal.
 
 (7) It is not a breach of this clause if—
 
@@ -1059,6 +1079,7 @@ SR 1976/227 [r 15](../1976/227-traffic-regulations-1976.md#DLM50870)
 <details><summary>Amendment history</summary>
 
 - Clause 3.10(6A): inserted, on 1 November 2009, by [clause 12(1)](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255774) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
+- Clause 3.10(6A): amended, on 1 October 2011, by [clause 9](../2011/307-land-transport-road-user-amendment-rule-2011.md#DLM3972764) of the Land Transport (Road User) Amendment Rule 2011 (SR 2011/307).
 - Clause 3.10(7)(a): amended, on 1 November 2009, by [clause 12(2)](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255774) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
 
 </details>
@@ -1294,14 +1315,26 @@ SR 1974/218 [r 9(1), (5)](../1974/218-heavy-motor-vehicle-regulations-1974.md#DL
 
 #### 5.6 Speed limits relating to school buses
 
-(1) A driver, when meeting or overtaking any stationary school bus stopped for the purpose of discharging or embarking school children, must—
+(1) A driver must comply with subclause (1A) when meeting or overtaking a stopped school bus—
+
+- (a) that is displaying a school bus sign and is stopped for the purpose of picking up or dropping off school children; or
+- (b) that is displaying a specified school bus sign on which the lights are flashing.
+
+(1A) The driver must—
 
 - (a) drive with due care for the safety of the children; and
-- (b) while passing any part of the school bus, not drive at a speed exceeding 20 km per hour.
+- (b) drive at a speed not exceeding 20 km per hour while passing any part of the school bus.
 
 (2) A driver must not drive on a road at a speed exceeding 80 km per hour any school bus that has a gross vehicle mass exceeding 2 000 kg.
 
 SR 1976/227 [r 21(6), (7)](../1976/227-traffic-regulations-1976.md#DLM50898)
+
+<details><summary>Amendment history</summary>
+
+- Clause 5.6(1): substituted, on 1 October 2011, by [clause 12](../2011/307-land-transport-road-user-amendment-rule-2011.md#DLM3972771) of the Land Transport (Road User) Amendment Rule 2011 (SR 2011/307).
+- Clause 5.6(1A): added, on 1 October 2011, by [clause 12](../2011/307-land-transport-road-user-amendment-rule-2011.md#DLM3972771) of the Land Transport (Road User) Amendment Rule 2011 (SR 2011/307).
+
+</details>
 
 <a id="DLM303089"></a>
 
@@ -1414,7 +1447,7 @@ SR 1976/227 [r 35(2)(a), (d)](../1976/227-traffic-regulations-1976.md#DLM51084)
 - (a) the driver or any passenger is disabled; and
 - (b) an approved disabled person’s parking permit is prominently displayed in the vehicle.
 
-(2) A sign that imposes a parking restriction and incorporates the letter “P” on the top of the sign, or relates to a loading zone, applies between the hours of 8 am and 6 pm on days other than public holidays, unless otherwise specified on the sign or on a supplementary sign. All other signs apply at all hours of the day and night, unless a time period is specified on the sign.
+(2) A sign that imposes a parking restriction and incorporates the symbol “P” or “P$” on the top of the sign, or relates to a loading zone, applies between the hours of 8 am and 6 pm on days other than public holidays, unless otherwise specified on the sign or on a supplementary sign. All other signs apply at all hours of the day and night, unless a time period is specified on the sign.
 
 (3) The words “other times”, or any words of similar effect, on a parking sign mean that any restriction on the sign applies while the sign applies under subclause (2), but does not apply during the times specified by an immediately adjacent sign that notifies a different restriction.
 
@@ -1426,6 +1459,7 @@ SR 1976/227 [rr 35(2)(d), (e)](../1976/227-traffic-regulations-1976.md#DLM51084)
 
 - Clause 6.4(1): substituted, on 1 November 2009, by [clause 20](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255786) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
 - Clause 6.4(1A): inserted, on 17 January 2008, by [clause 8](../2008/2-land-transport-road-user-amendment-rule-no-2-2007.md#DLM1063615) of the Land Transport (Road User) Amendment Rule (No 2) 2007 (SR 2008/2).
+- Clause 6.4(2): amended, on 1 October 2011, by [clause 13](../2011/307-land-transport-road-user-amendment-rule-2011.md#DLM3972772) of the Land Transport (Road User) Amendment Rule 2011 (SR 2011/307).
 
 </details>
 
@@ -1494,9 +1528,15 @@ SR 1976/227 [r 35(2)(bb)](../1976/227-traffic-regulations-1976.md#DLM51084)
 
 (2) For the purposes of this clause, a vehicle parked alongside any part of a kerb crossing provided for a driveway or within 1 m of the prolongation of the side of a driveway must be regarded as obstructing entry or exit.
 
-(3) Nothing in subclause (1) or subclause (2) applies to a bus that has stopped at an authorised bus stop, or a light rail vehicle that has stopped at a light rail vehicle stop, for the purpose of discharging or embarking passengers.
+(3) Nothing in subclause (1) or subclause (2) applies to a bus that has stopped at an authorised bus stop, or a light rail vehicle that has stopped at a light rail vehicle stop, for the purpose of picking up or dropping off passengers.
 
 SR 1976/227 [r 35(2)(f)](../1976/227-traffic-regulations-1976.md#DLM51084)
+
+<details><summary>Amendment history</summary>
+
+- Clause 6.9(3): amended, on 1 October 2011, by [clause 14](../2011/307-land-transport-road-user-amendment-rule-2011.md#DLM3972773) of the Land Transport (Road User) Amendment Rule 2011 (SR 2011/307).
+
+</details>
 
 <a id="DLM303606"></a>
 
@@ -1637,7 +1677,7 @@ SR 1976/227 [r 35(4)](../1976/227-traffic-regulations-1976.md#DLM51084)
   - (i) that alternative access for the purpose of loading or unloading the vehicle was unavailable; or
   - (ii) if alternative access was available, that the circumstances existing at the time were such that it was unreasonable to require the alternative access to be used.
 
-(3) A driver of any taxi is not in breach of [clause 6.11](#DLM303607) if the driver proves that—
+(3) A driver of any small passenger service vehicle is not in breach of [clause 6.11](#DLM303607) if the driver proves that—
 
 - (a) the act or omission complained of took place during the picking up or setting down of passengers in connection with their carriage for hire or reward and took place with due consideration for the safety and convenience of other road users; and
 - (b) either—
@@ -1645,6 +1685,12 @@ SR 1976/227 [r 35(4)](../1976/227-traffic-regulations-1976.md#DLM51084)
   - (ii) if alternative access was available, that the circumstances existing at the time were such that it was unreasonable to require such access to be used.
 
 SR 1976/227 [r 36(2), (3)](../1976/227-traffic-regulations-1976.md#DLM51091)
+
+<details><summary>Amendment history</summary>
+
+- Clause 6.20(3): amended, on 1 October 2011, by [clause 15](../2011/307-land-transport-road-user-amendment-rule-2011.md#DLM3972774) of the Land Transport (Road User) Amendment Rule 2011 (SR 2011/307).
+
+</details>
 
 <a id="DLM303618"></a>
 
@@ -1878,7 +1924,12 @@ SR 1976/227 [r 30A](../1976/227-traffic-regulations-1976.md#DLM51057)
 
 (1) The requirements of [clauses 7.7 to 7.10](#DLM303625) do not apply to a driver (whether imposed in respect of himself or herself or any child), or to a passenger in any motor vehicle, if the driver or passenger produces to an enforcement officer, whenever required to do so by that officer, a certificate from a registered medical practitioner certifying that the restraining of the person who would otherwise be required by those provisions to be restrained by a child restraint or seat belt is impracticable or undesirable for medical reasons.
 
-(2) A driver or passenger who seeks to rely on subclause (1) must, if so required by an enforcement officer, produce the certificate to an enforcement officer within 7 days after having been so required.
+(2) A driver or passenger who is required to produce a certificate to an enforcement officer under subclause (1) has 7 days, after the day on which the requirement is imposed, to do so.
+
+(2A) If the certificate produced to the enforcement officer was issued on or after 1 October 2011,—
+
+- (a) the certificate must specify the date on which it was issued and its expiry date; and
+- (b) the expiry date must be on or after the day on which the certificate was required to be produced.
 
 (3) The requirements of [clauses 7.7 to 7.10](#DLM303625) do not apply to a driver (whether imposed in respect of himself or herself or any child), or to a passenger in any vehicle, if the person who would otherwise be required by those provisions to be restrained by a child restraint or seat belt—
 
@@ -1897,7 +1948,7 @@ SR 1976/227 [r 30A](../1976/227-traffic-regulations-1976.md#DLM51057)
   - (ii) for that purpose is required to alight from and re-enter the vehicle at frequent intervals, so long as the vehicle is travelling at a speed not exceeding 50 km per hour; or
 - (e) is an enforcement officer or prison officer travelling with another person who is not an enforcement officer or prison officer in circumstances in which it is impracticable or undesirable to wear a seat belt.
 
-(4) [Clauses 7.7](#DLM303625), [7.8](#DLM303626), and [7.10](#DLM303628) do not apply to the driver of a bus.
+(4) [Clauses 7.6](#DLM303624), [7.7](#DLM303625), [7.8](#DLM303626), and [7.10](#DLM303628) do not apply to the driver of a bus.
 
 (5) The requirements of [clause 7.6](#DLM303624) do not apply to a driver (whether imposed in respect of himself or herself or any child), or to a passenger in any vehicle, if the driver—
 
@@ -1911,7 +1962,10 @@ SR 1976/227 [r 30C](../1976/227-traffic-regulations-1976.md#DLM51063)
 
 <details><summary>Amendment history</summary>
 
+- Clause 7.11(2): substituted, on 1 October 2011, by [clause 16(1)](../2011/307-land-transport-road-user-amendment-rule-2011.md#DLM3972775) of the Land Transport (Road User) Amendment Rule 2011 (SR 2011/307).
+- Clause 7.11(2A): inserted, on 1 October 2011, by [clause 16(1)](../2011/307-land-transport-road-user-amendment-rule-2011.md#DLM3972775) of the Land Transport (Road User) Amendment Rule 2011 (SR 2011/307).
 - Clause 7.11(4): substituted, on 1 November 2009, by [clause 26](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255796) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
+- Clause 7.11(4): amended, on 1 October 2011, by [clause 16(2)](../2011/307-land-transport-road-user-amendment-rule-2011.md#DLM3972775) of the Land Transport (Road User) Amendment Rule 2011 (SR 2011/307).
 
 </details>
 
@@ -2192,6 +2246,17 @@ SR 1976/227 [r 37(2), (6), (8), (10)](../1976/227-traffic-regulations-1976.md#DL
 - (a) when the vehicle to which it is fitted is stationary or travelling slowly; and
 - (b) to illuminate a work area or scene.
 
+(3) The driver of a school bus displaying a specified school bus sign may operate the flashing lights on the sign only—
+
+- (a) while the school bus is stopped for the purpose of picking up or dropping off school children; and
+- (b) within 20 seconds before, and within 20 seconds after, the period for which the bus is stopped.
+
+<details><summary>Amendment history</summary>
+
+- Clause 8.4(3): added, on 1 October 2011, by [clause 17](../2011/307-land-transport-road-user-amendment-rule-2011.md#DLM3972776) of the Land Transport (Road User) Amendment Rule 2011 (SR 2011/307).
+
+</details>
+
 <a id="DLM303649"></a>
 
 #### 8.5 Use of beacons
@@ -2234,10 +2299,16 @@ The direction-indicator lamps on a motor vehicle may be flashed simultaneously a
 
 - (a) stationary or, if the driver complies with [clause 3.10(3) to (6)](#DLM303071), slow moving, and only to indicate a temporary hazard to traffic; or
 - (b) a goods vehicle that is double-parked for trade purposes, to load or unload goods, and alternative access is not available, or it is unreasonable to require alternative access to be used; or
-- (c) a taxi whose driver is in distress; or
+- (c) a small passenger service vehicle whose driver is in distress; or
 - (d) a vehicle normally propelled by mechanical power while it is being towed without the use of its own power.
 
 SR 1976/227 [r 66](../1976/227-traffic-regulations-1976.md#DLM51564)
+
+<details><summary>Amendment history</summary>
+
+- Clause 8.6(c): amended, on 1 October 2011, by [clause 18](../2011/307-land-transport-road-user-amendment-rule-2011.md#DLM3972777) of the Land Transport (Road User) Amendment Rule 2011 (SR 2011/307).
+
+</details>
 
 <a id="DLM303651"></a>
 
@@ -2401,7 +2472,7 @@ SR 1976/227 [r 11(3), (3A)](../1976/227-traffic-regulations-1976.md#DLM50853)
 
 - (a) give way to pedestrians, and to riders of wheeled recreational devices or mobility devices,—
   - (i) on the pedestrian crossing; or
-  - (ii) obviously waiting to cross it; and
+  - (ii) obviously waiting to cross it and who are not behind a school patrol sign; and
 - (b) if necessary, slow down and stop the driver's vehicle for that purpose.
 
 (2) A driver approaching a pedestrian crossing must not enter the crossing if the driver's intended passage is blocked by stationary traffic.
@@ -2415,6 +2486,7 @@ SR 1976/227 [r 12(1), (3)](../1976/227-traffic-regulations-1976.md#DLM50859)
 <details><summary>Amendment history</summary>
 
 - Clause 10.1(1)(a): substituted, on 1 November 2009, by [clause 34](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2257005) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
+- Clause 10.1(1)(a)(ii): amended, on 1 October 2011, by [clause 19](../2011/307-land-transport-road-user-amendment-rule-2011.md#DLM3972778) of the Land Transport (Road User) Amendment Rule 2011 (SR 2011/307).
 
 </details>
 
@@ -2832,7 +2904,7 @@ Date of notification in *Gazette*: 16 December 2004.
 
 ### 1 General
 
-This is a reprint of the Land Transport (Road User) Rule 2004. The reprint incorporates all the amendments to the rule as at 10 May 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Land Transport (Road User) Rule 2004. The reprint incorporates all the amendments to the rule as at 1 October 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2872,6 +2944,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Land Transport (Road User) Amendment Rule 2011](../2011/307-land-transport-road-user-amendment-rule-2011.md#DLM3972747) (SR 2011/307)
 
 Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): [section 100(3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293)
 
