@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Takeovers Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/107-takeovers-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/107-takeovers-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/107-takeovers-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/107/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/107-takeovers-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/107-takeovers-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/107-takeovers-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/107/en/2011-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2011
+**Version as at:** 1 October 2011
 
 **Assent:** 28 September 1993
 
@@ -2280,13 +2280,14 @@ The court may, on application by any person referred to in [section 35(1)(a) to 
 
 - (a) A has been convicted of an offence against either [section 44](#DLM326383) or [section 44C](#DLM326392) or a pecuniary penalty order has been made against A under this Act for a contravention of the takeovers code; or
 - (b) A has, while a director of an incorporated or unincorporated body,—
-  - (i) persistently contravened this Act, the [Companies Act 1993](105-companies-act-1993.md#DLM319569), the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), or the takeovers code; or
+  - (i) persistently contravened this Act, the [Companies Act 1993](105-companies-act-1993.md#DLM319569), the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), the [Securities Trustees and Statutory Supervisors Act 2011](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651100), or the takeovers code; or
   - (ii) if the incorporated or unincorporated body has so contravened, persistently failed to take all reasonable steps to obtain compliance with those Acts or the code; or
 - (c) A has been prohibited in an overseas jurisdiction from carrying on activities that the court is satisfied are substantially similar to any of the activities referred to in [section 44G](#DLM326704) in connection with a contravention of any law relating to takeovers.
 
 <details><summary>Amendment history</summary>
 
 - Section 44F: inserted, on 25 October 2006, by [section 24](../2006/48-takeovers-amendment-act-2006.md#DLM384586) of the Takeovers Amendment Act 2006 (2006 No 48).
+- Section 44F(b)(i): amended, on 1 October 2011, by [section 75](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651320) of the Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10).
 
 </details>
 
@@ -2965,7 +2966,7 @@ No amendment made by this Act requires a person to comply with the principal Act
 
 ### 1 General
 
-This is a reprint of the Takeovers Act 1993. The reprint incorporates all the amendments to the Act as at 1 July 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Takeovers Act 1993. The reprint incorporates all the amendments to the Act as at 1 October 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3005,6 +3006,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10): [section 75](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651320)
 
 Financial Markets Authority Act 2011 (2011 No 5): [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793)
 
