@@ -10,7 +10,9 @@ gazetted: "2010-12-16"
 
 # Insurance (Prudential Supervision) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/454-insurance-prudential-supervision-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/454-insurance-prudential-supervision-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/454-insurance-prudential-supervision-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/454/en/2010-12-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/454-insurance-prudential-supervision-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/454-insurance-prudential-supervision-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/454-insurance-prudential-supervision-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/454/en/2011-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2011
 
 Anand Satyanand, Governor-General
 
@@ -19,6 +21,12 @@ Anand Satyanand, Governor-General
 At Wellington this 13th day of December 2010
 
 Present:<br>His Excellency the Governor-General in Council
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+These regulations are administered by the Reserve Bank of New Zealand.
 
 Pursuant to [sections 237](../../../act/public/2010/111-insurance-prudential-supervision-act-2010.md#DLM2478608) and [238](../../../act/public/2010/111-insurance-prudential-supervision-act-2010.md#DLM3005141) of the Insurance (Prudential Supervision) Act 2010, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and on the advice of the Minister of Finance given in accordance with a recommendation of the Reserve Bank of New Zealand, makes the following regulations.
 
@@ -242,38 +250,103 @@ ABC Limited's gross premium income in its 2013/2014 accounting period has increa
 
 ABC Limited will not be entitled to an exemption in respect of the 2014/2015 accounting period or any subsequent accounting period (even if its gross premium income falls below $1.5 million in a future accounting period).
 
+### Class of contracts declared not to be life policies
+
+<details><summary>Amendment history</summary>
+
+- Heading: added, on 1 October 2011, by [regulation 4](../2011/278-insurance-prudential-supervision-amendment-regulations-2011.md#DLM3937871) of the Insurance (Prudential Supervision) Amendment Regulations 2011 (SR 2011/278).
+
+</details>
+
+<a id="DLM4095214"></a>
+
+#### 14 Certain consumer credit insurance contracts are not life policies
+
+(1) For the purposes of [section 84(4)](../../../act/public/2010/111-insurance-prudential-supervision-act-2010.md#DLM2478381) of the Act, specified consumer credit insurance contracts are declared to be a class of contracts that are not life policies.
+
+(2) A contract is a **specified consumer credit insurance contract** if—
+
+- (a) the contract is entered into in connection with a loan; and
+- (b) by the terms of the contract, all of the following apply:
+  - (i) the duration of the contract is not more than 5 years:
+  - (ii) a lump sum is payable in either or both of the following situations:
+    - (A) in the event of the death of an insured person:
+    - (B) in the event of the disablement of an insured person as a result of accident or sickness:
+  - (iii) the sum insured in respect of the benefit referred to in subparagraph (ii) is limited to the unpaid balance under the loan at the time of the event referred to in that subparagraph:
+  - (iv) regular payments are payable in either or both of the following situations:
+    - (A) in the event of the disablement of an insured person as a result of accident or sickness:
+    - (B) in the event of the redundancy of an insured person:
+  - (v) the liability of the insurer to make the regular payments referred to in subparagraph (iv) is to be determined by reference to the liability of the insured under the loan:
+  - (vi) the maximum period for which the regular payments referred to in subparagraph (iv) may be made does not exceed the remaining term of the loan; and
+- (c) the contract does not provide for any benefits other than those referred to in paragraph (b); and
+- (d) the insurer is a non-life insurer.
+
+(3) In subclause (2),—
+
+**loan**—
+
+- (a) means a consumer credit contract within the meaning of [section 11](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM212749) of the Credit Contracts and Consumer Finance Act 2003; but
+- (b) does not include a credit contract entered into primarily for the purpose of providing finance to enable, or facilitate, the purchase of real property
+
+**non-life insurer** means an insurer that, if contracts that satisfy the requirements referred to in subclause (2)(a) to (c) are disregarded, is not liable under any life policy
+
+**unpaid balance** means the amount owing under a loan at a particular time, being the difference between all amounts credited and all amounts debited to the debtor under the loan at that time.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14: added, on 1 October 2011, by [regulation 4](../2011/278-insurance-prudential-supervision-amendment-regulations-2011.md#DLM3937871) of the Insurance (Prudential Supervision) Amendment Regulations 2011 (SR 2011/278).
+
+</details>
+
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
-
-<a id="DLM3424842"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations prescribe various matters for the purposes of the Insurance (Prudential Supervision) Act 2010 (the **Act**). The regulations (apart from *[regulations 7](#DLM3424827) and [8](#DLM3424828)*) come into force on 1 February 2011. *Regulations 7 and 8* come into force on 7 March 2012.
-
-*[Regulation 5](#DLM3424823)* prescribes the Commonwealth of Australia and the United Kingdom as prescribed jurisdictions for the purposes of [sections 19(4)](../../../act/public/2010/111-insurance-prudential-supervision-act-2010.md#DLM2478283), [38(3)](../../../act/public/2010/111-insurance-prudential-supervision-act-2010.md#DLM2478314), and [119(3)](../../../act/public/2010/111-insurance-prudential-supervision-act-2010.md#DLM2478454) of the Act. This means that certain requirements are treated as being satisfied in relation to insurers that are incorporated in those jurisdictions. These requirements relate to—
-
-- the granting of a licence to an overseas insurer ([section 19(4)](../../../act/public/2010/111-insurance-prudential-supervision-act-2010.md#DLM2478283)):
-- the granting of an exemption to an overseas insurer from the requirement to provide a fit and proper certificate for its directors ([section 38(3)](../../../act/public/2010/111-insurance-prudential-supervision-act-2010.md#DLM2478314)):
-- the granting of an exemption to an overseas insurer from the statutory fund requirements ([section 119(3)](../../../act/public/2010/111-insurance-prudential-supervision-act-2010.md#DLM2478454)).
-
-*[Regulation 6](#DLM3424825)* requires an insurer's fit and proper policy to provide for fit and proper reassessments (for its directors and relevant officers) at least once every 3 years.
-
-*[Regulations 7](#DLM3424827) and [8](#DLM3424828)* prescribe certain matters relating to the disclosure of an overseas policyholder preference of an overseas insurer. An overseas policyholder preference is a law or regulatory requirement of the overseas insurer's home jurisdiction that—
-
-- relates to the recognition and priorities of claims of creditors in the event of the insurer's insolvency; and
-- has the effect of giving a material preference to policyholders in the insurer's home jurisdiction as compared to other policyholders or otherwise being materially disadvantageous to New Zealand policyholders as compared to policyholders in the insurer's home jurisdiction.
-
-*[Regulations 9 to 13](#DLM3424830)* provide, for the purposes of [section 238](../../../act/public/2010/111-insurance-prudential-supervision-act-2010.md#DLM3005141) of the Act, for exemptions for insurers that have an annual gross premium income of less than $1.5 million. The exemptions are from the following requirements:
-
-- requirements for obtaining a licence in connection with statutory funds and the applicant's ability to maintain a minimum amount of capital ([section 19(1)(d) or (f)](../../../act/public/2010/111-insurance-prudential-supervision-act-2010.md#DLM2478283)):
-- the requirement to have a current financial strength rating ([section 60](../../../act/public/2010/111-insurance-prudential-supervision-act-2010.md#DLM1794839)):
-- certain requirements relating to financial statements ([section 81](../../../act/public/2010/111-insurance-prudential-supervision-act-2010.md#DLM2478376)) and being treated as an issuer under [section 4(1)(da)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993:
-- the statutory fund requirements ([subpart 3 of Part 2](../../../act/public/2010/111-insurance-prudential-supervision-act-2010.md#DLM2478377)).
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 16 December 2010.
 
-These regulations are administered by the Reserve Bank of New Zealand.
+**Notes**
+
+### 1 General
+
+This is a reprint of the Insurance (Prudential Supervision) Amendment Regulations 2011. The reprint incorporates all the amendments to the regulations as at 1 October 2011, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Insurance (Prudential Supervision) Amendment Regulations 2011](../2011/278-insurance-prudential-supervision-amendment-regulations-2011.md#DLM3937864) (SR 2011/278)
