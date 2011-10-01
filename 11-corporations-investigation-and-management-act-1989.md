@@ -9,9 +9,9 @@ assent: "1989-03-22"
 
 # Corporations (Investigation and Management) Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/11/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/11/en/2011-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2011
+**Version as at:** 1 October 2011
 
 **Assent:** 22 March 1989
 
@@ -222,21 +222,22 @@ The Registrar may, by notice in writing to a corporation or an associated person
 
 <a id="DLM144909"></a>
 
-#### 11 Disclosure of information to Registrar by trustees or statutory supervisors
+#### 11 Disclosure of information to Registrar by statutory supervisor of retirement village
 
-Every person who holds, or at any time has held, office under the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) or the [Retirement Villages Act 2003](../2003/112-retirement-villages-act-2003.md#DLM220364) as a trustee or statutory supervisor for the holders of any securities issued by a corporation shall disclose to the Registrar information relating to the affairs of that corporation obtained in the course of holding that office if, in the opinion of that person,—
+(1) This section applies if a statutory supervisor (under the [Retirement Villages Act 2003](../2003/112-retirement-villages-act-2003.md#DLM220364)) of a retirement village operated by a corporation becomes aware, in the course of or in connection with the performance of the statutory supervisor's functions, of information on the basis of which the statutory supervisor could reasonably form the opinion that—
 
-- (a) the corporation is insolvent or is likely to become insolvent or is in serious financial difficulties; or
-- (b) the corporation has breached, or is likely to breach, in a significant respect,—
-  - (i) the terms of the trust deed or deed of participation; or
-  - (ii) the terms of the offer of the securities; or
-- (c) the disclosure of the information is likely to assist, or be relevant to, the exercise of powers under this Act.
+- (a) the corporation is unable to pay the corporation's debts as they become due in the normal course of business; or
+- (b) the value of the corporation's assets is less than the value of the corporation's liabilities, including contingent liabilities; or
+- (c) it is likely that—
+  - (i) the corporation will be unable to pay the corporation's debts as they become due in the normal course of business; or
+  - (ii) the value of the corporation's assets will be less than the value of the corporation's liabilities, including contingent liabilities; or
+- (d) the corporation has breached, or is likely to breach, in a material respect, the terms of the deed of supervision relating to the retirement village.
 
-1964 No 134 s 38M(3); 1986 No 131 s 10
+(2) The statutory supervisor must, as soon as practicable, disclose to the Registrar all information relevant to the matter referred to in subsection (1) that is in the possession or control of the statutory supervisor and was obtained in the course of, or in connection with, the performance of functions as statutory supervisor.
 
 <details><summary>Amendment history</summary>
 
-- Section 11: amended, on 1 May 2007, by [section 108](../2003/112-retirement-villages-act-2003.md#DLM220979) of the Retirement Villages Act 2003 (2003 No 112).
+- Section 11: substituted, on 1 October 2011, by [section 58](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM3639905) of the Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10).
 
 </details>
 
@@ -244,9 +245,13 @@ Every person who holds, or at any time has held, office under the [Securities Ac
 
 #### 12 Trustee or statutory supervisor to inform corporation of intention to disclose
 
-Every trustee or statutory supervisor shall, before disclosing any information to the Registrar under [section 11](#DLM144909), take reasonable steps to inform the corporation of the intention to disclose information and the nature of that information.
+<details><summary>Amendment history</summary>
 
-1964 No 134 s 38M(5); 1986 No 131 s 10
+- Section 12: repealed, on 1 October 2011, by [section 59](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651291) of the Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM144912"></a>
 
@@ -1525,7 +1530,7 @@ The Acts specified in the [Schedule](#DLM145344) are hereby consequentially repe
 
 ### 1 General
 
-This is a reprint of the Corporations (Investigation and Management) Act 1989. The reprint incorporates all the amendments to the Act as at 1 May 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Corporations (Investigation and Management) Act 1989. The reprint incorporates all the amendments to the Act as at 1 October 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1537,7 +1542,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -1566,6 +1571,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
+Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10): [sections 58](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM3639905), [59](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651291)
+
 Financial Markets Authority Act 2011 (2011 No 5): [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793)
 
 Insurance (Prudential Supervision) Act 2010 (2010 No 111): [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612)
@@ -1587,8 +1594,6 @@ Companies Amendment Act (No 2) 2006 (2006 No 62): [section 17](../2006/62-compan
 Companies Amendment Act 2006 (2006 No 56): [section 41](../2006/56-companies-amendment-act-2006.md#DLM389298)
 
 Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
-
-Retirement Villages Act 2003 (2003 No 112): [section 108](../2003/112-retirement-villages-act-2003.md#DLM220979)
 
 Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46): [section 48(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202699)
 
