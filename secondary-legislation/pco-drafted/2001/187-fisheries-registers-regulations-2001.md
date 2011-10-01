@@ -10,9 +10,9 @@ gazetted: "2001-07-26"
 
 # Fisheries (Registers) Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/187-fisheries-registers-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/187-fisheries-registers-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/187-fisheries-registers-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/187/en/2010-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/187-fisheries-registers-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/187-fisheries-registers-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/187-fisheries-registers-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/187/en/2011-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 December 2010
+**Version as at:** 1 October 2011
 
 Silvia Cartwright, Governor-General
 
@@ -225,18 +225,58 @@ The High Seas Permit Register must contain the following particulars:
 
 The chief executive must enter the following information in the aquaculture agreement register:
 
-- (a) the name and address of the regional council in whose region the aquaculture management area is situated that the agreement relates to:
-- (b) a description of the aquaculture management area and sites that the aquaculture agreement relates to:
-- (c) the name, address, email address (if any), and client number of each person whose aquaculture agreement has been registered:
-- (d) the stock or species that the aquaculture agreement relates to:
-- (e) a statement that the aquaculture agreement contains the consents required by [section 186ZF](../../../act/public/1996/88-fisheries-act-1996.md#DLM398355) of the Act:
-- (f) details of any consent given by the High Court under [section 186ZG](../../../act/public/1996/88-fisheries-act-1996.md#DLM398358) of the Act:
-- (g) the date on which an aquaculture agreement was lodged with the chief executive for registration, including the date on which any extension of time was granted under [section 186ZI](../../../act/public/1996/88-fisheries-act-1996.md#DLM398362) of the Act:
-- (h) the date on which a regional council is notified of a matter under [section 186ZK](../../../act/public/1996/88-fisheries-act-1996.md#DLM398366) of the Act.
+- (a) the name and address of the regional council in whose region the area is situated that the agreement relates to:
+- (b) a description of the space in the coastal marine area that the aquaculture agreement relates to:
+- (c) the name, address, email address (if any), and client number of each person who has requested the registration of the aquaculture agreement; and the name and client number of, and stocks held by, each quota owner who has consented:
+- (d) the stocks that the aquaculture agreement relates to:
+- (e) details of any consents given by the High Court under [section 186ZG](../../../act/public/1996/88-fisheries-act-1996.md#DLM398358) of the Act:
+- (f) the date on which the aquaculture agreement was registered:
+- (g) the coastal permit number or coastal permit application number which the aquaculture agreement relates to:
+- (h) the expiry date of the coastal permit that the aquaculture agreement relates to.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 10: added, on 1 January 2006, by [regulation 3](../2005/319-fisheries-registers-amendment-regulations-no-2-2005.md#DLM360088) of the Fisheries (Registers) Amendment Regulations (No 2) 2005 (SR 2005/319).
+- Regulation 10: substituted, on 1 October 2011, by [section 27(2)](../../../act/public/2011/68-fisheries-amendment-act-2011.md#DLM3960773) of the Fisheries Amendment Act 2011 (2011 No 68).
+
+</details>
+
+<a id="DLM4103100"></a>
+
+#### 11 Information to be entered in compensation declarations register
+
+The chief executive must enter the following information in the compensation declarations register:
+
+- (a) the name and address of the regional council in whose region the area is situated that the compensation declaration relates to:
+- (b) a description of the space in the coastal marine area that the compensation declaration relates to:
+- (c) the name, address, email address (if any), and client number of the person who has requested the registration of the compensation declaration; and the name and client number of, and stocks held by, each quota owner who has been provided with compensation:
+- (d) the stocks that the compensation declaration relates to:
+- (e) the date on which the compensation declaration was registered:
+- (f) the coastal permit number or coastal permit application number which the compensation declaration relates to:
+- (g) the expiry date of the coastal permit that the compensation declaration relates to.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11: added, on 1 October 2011, by [section 27(2)](../../../act/public/2011/68-fisheries-amendment-act-2011.md#DLM3960773) of the Fisheries Amendment Act 2011 (2011 No 68).
+
+</details>
+
+<a id="DLM4103101"></a>
+
+#### 12 Information to be entered in pre-request aquaculture agreement register
+
+The chief executive must enter the following information in the pre-request aquaculture agreement register:
+
+- (a) the name and address of the regional council in whose region the area is situated that the agreement relates to:
+- (b) a description of the space in the coastal marine area that the pre-request aquaculture agreement relates to:
+- (c) the name, address, email address (if any), and client number of each person who has requested the registration of the pre-request aquaculture agreement; and the name and client number of, and stocks held by, each quota owner who has consented:
+- (d) the stocks that the pre-request aquaculture agreement relates to:
+- (e) the date on which the pre-request aquaculture agreement was registered:
+- (f) the coastal permit number or coastal permit application number that the pre-request aquaculture agreement relates to:
+- (g) the expiry date of the coastal permit that the pre-request aquaculture agreement relates to.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 12: added, on 1 October 2011, by [section 27(2)](../../../act/public/2011/68-fisheries-amendment-act-2011.md#DLM3960773) of the Fisheries Amendment Act 2011 (2011 No 68).
 
 </details>
 
@@ -250,7 +290,7 @@ Date of notification in *Gazette*: 26 July 2001.
 
 ### 1 General
 
-This is a reprint of the Fisheries (Registers) Regulations 2001. The reprint incorporates all the amendments to the regulations as at 16 December 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Fisheries (Registers) Regulations 2001. The reprint incorporates all the amendments to the regulations as at 1 October 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -290,6 +330,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Fisheries Amendment Act 2011 (2011 No 68): [section 27(2)](../../../act/public/2011/68-fisheries-amendment-act-2011.md#DLM3960773)
 
 [Fisheries (Registers) Amendment Regulations 2010](../2010/405-fisheries-registers-amendment-regulations-2010.md#DLM3346505) (SR 2010/405)
 
