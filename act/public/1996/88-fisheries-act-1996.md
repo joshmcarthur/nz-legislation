@@ -9,9 +9,9 @@ assent: "1996-08-13"
 
 # Fisheries Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2011-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2011-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2011
+**Version as at:** 1 October 2011
 
 **Assent:** 13 August 1996
 
@@ -88,8 +88,6 @@ An Act—
 **aquaculture activities** has the same meaning as in the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)
 
 **aquaculture decision** has the meaning given to it by [section 186C](#DLM397982)
-
-**aquaculture management area** has the same meaning as in the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)
 
 **aquatic ecosystem** means any system of interacting aquatic life within its natural and physical environment
 
@@ -460,6 +458,11 @@ regardless of the scale, intensity, duration, or frequency of the effect; and al
 
 **record** includes any document, whether or not it has been completed
 
+**regional council**—
+
+- (a) has the same meaning as in [section 5](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002; and
+- (b) includes a unitary authority within the meaning of that Act
+
 **regional plan** has the meaning given to it by section 2(1) of the Resource Management Act 1991
 
 **registered fish carrier** means any fish carrier registered under [section 105](#DLM396982)
@@ -613,7 +616,7 @@ regardless of the scale, intensity, duration, or frequency of the effect; and al
 - Section 2(1) **approved service delivery organisation**: inserted, on 9 September 1999, by [section 2(2)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39255) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 2(1) **aquaculture activities**: inserted, on 1 January 2005, by [section 4(4)](../2004/104-fisheries-amendment-act-no-3-2004.md#DLM324125) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
 - Section 2(1) **aquaculture decision**: inserted, on 1 January 2005, by [section 4(4)](../2004/104-fisheries-amendment-act-no-3-2004.md#DLM324125) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
-- Section 2(1) **aquaculture management area**: inserted, on 1 January 2005, by [section 4(4)](../2004/104-fisheries-amendment-act-no-3-2004.md#DLM324125) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 2(1) **aquaculture management area**: repealed, on 1 October 2011, by [section 4(1)](../2011/68-fisheries-amendment-act-2011.md#DLM3960726) of the Fisheries Amendment Act 2011 (2011 No 68).
 - Section 2(1) **asset-holding company**: inserted, on 29 November 2004, by [section 214](../2004/78-maori-fisheries-act-2004.md#DLM313622) of the Maori Fisheries Act 2004 (2004 No 78).
 - Section 2(1) **authorised stock**: repealed, on 1 October 2004, by [section 3(1)](../2004/76-fisheries-amendment-act-no-3-2004.md#DLM310551) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 2(1) **beach cast seaweed**: inserted, on 9 September 1999, by [section 2(2)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39255) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
@@ -673,6 +676,7 @@ regardless of the scale, intensity, duration, or frequency of the effect; and al
 - Section 2(1) **protected customary rights order** and **agreement**: inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2(1) **publicly notify**: amended, on 9 September 1999, pursuant to [section 90(2)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM41015) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 2(1) **quota weight equivalent**: amended, on 1 April 1998, by [section 3(2)](../1998/6-fisheries-foveaux-strait-dredge-oyster-fishery-amendment-act-1998.md#DLM424416) of the Fisheries (Fouveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
+- Section 2(1) **regional council**: inserted, on 1 October 2011, by [section 4(2)](../2011/68-fisheries-amendment-act-2011.md#DLM3960726) of the Fisheries Amendment Act 2011 (2011 No 68).
 - Section 2(1) **Registrar**: repealed, on 9 September 1999, by [section 2(6)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39255) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 2(1) **relevant Ministers**: inserted, on 25 August 2005, by [section 75](../2005/82-overseas-investment-act-2005.md#DLM358540) of the Overseas Investment Act 2005 (2005 No 82).
 - Section 2(1) **reservation**: inserted, on 1 January 2005, by [section 4(4)](../2004/104-fisheries-amendment-act-no-3-2004.md#DLM324125) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
@@ -754,9 +758,8 @@ This Act shall be interpreted, and all persons exercising or performing function
 
 (2) Subsection (1) does not—
 
-- (a) prevent a regional council from taking into account the effects of aquaculture activities on fishing or fisheries resources in establishing an aquaculture management area under [section 165C](../1991/69-resource-management-act-1991.md#DLM236025) of the Resource Management Act 1991; or
-- (b) apply to a regional coastal plan to the extent that it establishes an aquaculture management area; or
-- (c) prevent any regional plan or coastal permit authorising the erection in the coastal marine area of a fish farm structure or other structure.
+- (a) prevent a regional council from taking into account the effects of aquaculture activities on fishing or fisheries resources when carrying out its functions under [section 30(1)(d)](../1991/69-resource-management-act-1991.md#DLM232560) of the Resource Management Act 1991; or
+- (b) prevent any coastal permit authorising aquaculture activities from being granted.
 
 (3) In this section—
 
@@ -765,7 +768,7 @@ This Act shall be interpreted, and all persons exercising or performing function
 - (a) commercial fishers:
 - (b) recreational fishers:
 - (c) Maori non-commercial customary fishers:
-- (d) fish farmers:
+- (d) *\[Repealed\]*
 - (e) other fishers authorised under this Act to take fish, aquatic life, or seaweed
 
 **occupy** has the same meaning as in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991.
@@ -774,7 +777,8 @@ This Act shall be interpreted, and all persons exercising or performing function
 
 <details><summary>Amendment history</summary>
 
-- Section 6(2): substituted, on 1 January 2005, by [section 5(1)](../2004/104-fisheries-amendment-act-no-3-2004.md#DLM324148) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 6(2): substituted, on 1 October 2011, by [section 5(1)](../2011/68-fisheries-amendment-act-2011.md#DLM3960730) of the Fisheries Amendment Act 2011 (2011 No 68).
+- Section 6(3) **fishing sector** paragraph (d): repealed, on 1 October 2011, by [section 5(2)](../2011/68-fisheries-amendment-act-2011.md#DLM3960730) of the Fisheries Amendment Act 2011 (2011 No 68).
 - Section 6(3) **occupy**: amended, on 1 January 2005, by [section 5(2)](../2004/104-fisheries-amendment-act-no-3-2004.md#DLM324148) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
 - Section 6(4): repealed, on 1 January 2005, by [section 5(3)](../2004/104-fisheries-amendment-act-no-3-2004.md#DLM324148) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
 
@@ -7545,42 +7549,70 @@ In this Part,—
 
 **adverse effect**, in relation to fishing, means to restrict access for fishing or to displace fishing
 
+**application for a coastal permit**—
+
+- (a) means an application for a coastal permit under [section 88](../1991/69-resource-management-act-1991.md#DLM233858) of the Resource Management Act 1991; and
+- (b) includes—
+  - (i) an application for a change or cancellation of condition of a coastal permit under [section 127](../1991/69-resource-management-act-1991.md#DLM235220) of that Act; and
+  - (ii) a notice of intention to review conditions under [section 128](../1991/69-resource-management-act-1991.md#DLM235230) of that Act
+
 **aquaculture decision** means a determination or a reservation
 
-**determination**, in relation to an aquaculture management area, means a decision by the chief executive that he or she is satisfied that the aquaculture management area will not have an undue adverse effect on fishing
+**coastal permit** means a coastal permit granted under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) that authorises aquaculture activities to be undertaken in the coastal marine area
 
-**reservation**, in relation to an aquaculture management area, means a decision by the chief executive that he or she is not satisfied that the aquaculture management area will not have an undue adverse effect on fishing.
+**determination**, in relation to a coastal permit, means a decision by the chief executive that he or she is satisfied that the aquaculture activities authorised by the coastal permit will not have an undue adverse effect on fishing
+
+**regional council** means a regional council acting as a consent authority under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)
+
+**reservation**, in relation to a coastal permit, means a decision by the chief executive that he or she is not satisfied that the aquaculture activities authorised by the coastal permit will not have an undue adverse effect on fishing.
 
 <details><summary>Amendment history</summary>
 
 - Section 186C: inserted, on 1 January 2005, by [section 8](../2004/104-fisheries-amendment-act-no-3-2004.md#DLM324153) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 186C **application for a coastal permit**: inserted, on 1 October 2011, by [section 7(2)](../2011/68-fisheries-amendment-act-2011.md#DLM3960733) of the Fisheries Amendment Act 2011 (2011 No 68).
+- Section 186C **coastal permit**: inserted, on 1 October 2011, by [section 7(2)](../2011/68-fisheries-amendment-act-2011.md#DLM3960733) of the Fisheries Amendment Act 2011 (2011 No 68).
+- Section 186C **determination**: substituted, on 1 October 2011, by [section 7(2)](../2011/68-fisheries-amendment-act-2011.md#DLM3960733) of the Fisheries Amendment Act 2011 (2011 No 68).
+- Section 186C **regional council**: inserted, on 1 October 2011, by [section 7(2)](../2011/68-fisheries-amendment-act-2011.md#DLM3960733) of the Fisheries Amendment Act 2011 (2011 No 68).
+- Section 186C **reservation**: substituted, on 1 October 2011, by [section 7(2)](../2011/68-fisheries-amendment-act-2011.md#DLM3960733) of the Fisheries Amendment Act 2011 (2011 No 68).
 
 </details>
 
 <a id="DLM397992"></a>
 
-### Subpart 1 Aquaculture decisions in relation to aquaculture management areas
+### Subpart 1 Aquaculture decisions in relation to coastal permits
 
 <details><summary>Amendment history</summary>
 
 - Subpart 1: inserted, on 1 January 2005, by [section 8](../2004/104-fisheries-amendment-act-no-3-2004.md#DLM324153) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Subpart 1 heading: amended, on 1 October 2011, by [section 6](../2011/68-fisheries-amendment-act-2011.md#DLM3960732) of the Fisheries Amendment Act 2011 (2011 No 68).
 
 </details>
 
 <a id="DLM397993"></a>
 
-#### 186D Request for aquaculture decision
+#### 186D Chief executive may seek information or consult certain persons for purposes of making aquaculture decision
 
-(1) A regional council may request the chief executive to make—
+(1) After receiving a copy of an application for a coastal permit forwarded by a regional council to the chief executive under section 107F of the Resource Management Act 1991, the chief executive may, for the purpose of making an aquaculture decision that may be requested under that Act seek information relevant to the application from—
 
-- (a) an aquaculture decision in relation to an area to be included as an aquaculture management area in a proposed regional coastal plan:
-- (b) a further aquaculture decision for the purposes of [section 186H(1)(d)(ii)](#DLM397993) of this Act or [section 41(1)(d)(ii)](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM324744) of the Aquaculture Reform (Repeals and Transitional Provisions) Act 2004.
+- (a) the applicant for or the holder of the coastal permit:
+- (b) any fisher whose interests may be affected:
+- (c) persons and organisations that the chief executive considers represent the classes of persons who have customary, commercial, or recreational fishing interests that may be affected by the granting of the coastal permit or change to, or cancellation of, the conditions of the coastal permit.
 
-(2) However, the regional council must not make a request under subsection (1)(a) if the area is an area in relation to which [section 186F](#DLM397997) precludes the chief executive from making an aquaculture decision.
+(2) For the purposes of subsection (1), the chief executive—
+
+- (a) may set a date by which information must be provided and may grant 1 or more extensions of that date if he or she considers it necessary to do so; and
+- (b) is not required to consider or take into account any information received after that date or extended date (as the case may be).
+
+(3) Before making an aquaculture decision under [section 186E](#DLM397995), the chief executive may consult any of the persons or organisations specified in subsection (1).
+
+(4) For the purposes of subsection (3), the chief executive—
+
+- (a) may set a date by which the consultation is to be completed and may grant 1 or more extensions of that date if he or she considers it necessary to do so; and
+- (b) is not required to consider or take into account any submissions made for the purposes of the consultation received after that date or extended date (as the case may be).
 
 <details><summary>Amendment history</summary>
 
-- Section 186D: substituted, on 28 September 2008, by [section 4](../2008/93-fisheries-amendment-act-no-2-2008.md#DLM1629374) of the Fisheries Amendment Act (No 2) 2008 (2008 No 93).
+- Section 186D: substituted, on 1 October 2011, by [section 8](../2011/68-fisheries-amendment-act-2011.md#DLM3960744) of the Fisheries Amendment Act 2011 (2011 No 68).
 
 </details>
 
@@ -7588,60 +7620,103 @@ In this Part,—
 
 #### 186E Chief executive to make aquaculture decision
 
-(1) Within 6 months after accepting a request for an aquaculture decision, the chief executive must—
+(1) Within 20 working days after receiving a request for an aquaculture decision from a regional council under [section 114](../1991/69-resource-management-act-1991.md#DLM234859) of the Resource Management Act 1991, the chief executive must—
 
 - (a) make a determination; or
 - (b) make a reservation; or
-- (c) make 1 or more determinations or reservations or both in relation to different parts of the area.
+- (c) make 1 or more determinations or reservations or both in relation to different parts of the area to which the request relates.
 
-(2) The chief executive may request the regional council that requested the aquaculture decision and any fisher whose interests may be affected to provide him or her with further information about the effects that the aquaculture management area would have on access to or displacement of fishing.
+(2) One or both of the following periods are excluded from the period of 20 working days specified in subsection (1) to the extent that the periods could otherwise fall within the period of 20 working days:
 
-(3) For the purposes of subsection (1), the period beginning on the day when a request for further information is made and ending on the day when the information is provided is excluded from the 6-month period referred to in subsection (1).
+- (a) a period during which the chief executive is undertaking consultation under [section 186D(3)](#DLM397993):
+- (b) a period during which the chief executive is, in compliance with [section 186F(1)](#DLM397997), making an aquaculture decision in relation to a prior request.
 
-(4) Before making an aquaculture decision, the chief executive must—
+(3) In making an aquaculture decision, the chief executive must have regard to—
 
-- (a) consult the persons and organisations that the chief executive considers represent the classes of persons who have customary, commercial, or recreational fishing interests that may be affected by the aquaculture management area; and
-- (b) consider any submissions made by those persons and organisations.
+- (a) information held by the Ministry of Fisheries; and
+- (b) information supplied, or submissions made, to the chief executive under [section 186D(1) or (3)](#DLM397993); and
+- (c) information that is forwarded by the regional council; and
+- (d) any other information that the chief executive has requested and obtained.
+
+(4) For the purposes of this section, the chief executive is not required to consider or take into account any information received after receiving the request for an aquaculture decision.
+
+(5) Subsection (4) applies subject to [section 186D(2) and (4)](#DLM397993).
 
 <details><summary>Amendment history</summary>
 
-- Section 186E: inserted, on 1 January 2005, by [section 8](../2004/104-fisheries-amendment-act-no-3-2004.md#DLM324153) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 186E: substituted, on 1 October 2011, by [section 8](../2011/68-fisheries-amendment-act-2011.md#DLM3960744) of the Fisheries Amendment Act 2011 (2011 No 68).
 
 </details>
 
 <a id="DLM397997"></a>
 
-#### 186F Aquaculture decisions must not be made in relation to certain areas
+#### 186F Order in which requests for aquaculture decisions to be processed
 
-(1) The chief executive must not make an aquaculture decision if the decision would apply to an area—
+(1) The chief executive must make aquaculture decisions in the same order in which the requests for the decisions are received.
 
-- (a) that is subject to a deemed coastal permit under [section 10](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM324760), [20](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM324773), or [21](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM324774) of the Aquaculture Reform (Repeals and Transitional Provisions) Act 2004; or
-- (b) that is an aquaculture management area in relation to which a determination has already been made under [section 186E](#DLM397995) of this Act or [section 38](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM325304) of the Aquaculture Reform (Repeals and Transitional Provisions) Act 2004.
+(2) For the purposes of subsection (1), the order in which aquaculture decisions must be made in relation to requests for aquaculture decisions received on the same day is determined according to the time when the requests are received.
 
-(2) However, subsection (1) does not prevent the chief executive making a further aquaculture decision for the purposes of [section 186H(1)(d)(ii)](#DLM398301) of this Act or [section 41(1)(d)(ii)](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM324744) of the Aquaculture Reform (Repeals and Transitional Provisions) Act 2004.
+(3) If 2 or more requests for aquaculture decisions are received at the same time from the same regional council, the chief executive must make aquaculture decisions in the order specified by the regional council under [section 114(5)](../1991/69-resource-management-act-1991.md#DLM234859) of the Resource Management Act 1991.
+
+(4) For the purposes of subsections (1) to (3), the chief executive's aquaculture decision is not to be treated as made until any judicial review of the decision is finally disposed of.
+
+(5) The chief executive may make aquaculture decisions in a different order from that required by subsections (1) to (3), but the chief executive may do so only if satisfied that in making an aquaculture decision out of order it will not have an adverse effect on any other aquaculture decision that the chief executive has been requested to make.
 
 <details><summary>Amendment history</summary>
 
-- Section 186F: substituted, on 28 September 2008, by [section 5](../2008/93-fisheries-amendment-act-no-2-2008.md#DLM1629376) of the Fisheries Amendment Act (No 2) 2008 (2008 No 93).
+- Section 186F: substituted, on 1 October 2011, by [section 8](../2011/68-fisheries-amendment-act-2011.md#DLM3960744) of the Fisheries Amendment Act 2011 (2011 No 68).
 
 </details>
 
 <a id="DLM397999"></a>
 
-#### 186G Matters to be considered before aquaculture decision made
+#### 186G Provision of fisheries information relating to stock
 
-In considering, for the purposes of making an aquaculture decision, whether an aquaculture management area will have an undue adverse effect on fishing, the chief executive must have regard only to the following matters:
-
-- (a) the location of the aquaculture management area in relation to areas in which fishing is carried out:
-- (b) the effect of the aquaculture management area on fishing of any fishery, including the proportion of any fishery likely to become affected:
-- (c) the degree to which aquaculture activities within the aquaculture management area will lead to the exclusion of fishing:
-- (d) the extent to which fishing for a species in the aquaculture management area can be carried out in other areas:
-- (e) the extent to which the aquaculture management area will increase the cost of fishing:
-- (f) the cumulative effect on fishing of any previous aquaculture activities.
+For the purposes of this subpart and subpart 4, the chief executive may, by notice in the *Gazette*, specify the manner and form in which fisheries information relating to stocks is to be made publicly available by the Ministry of Fisheries.
 
 <details><summary>Amendment history</summary>
 
-- Section 186G: inserted, on 1 January 2005, by [section 8](../2004/104-fisheries-amendment-act-no-3-2004.md#DLM324153) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 186G: substituted, on 1 October 2011, by [section 8](../2011/68-fisheries-amendment-act-2011.md#DLM3960744) of the Fisheries Amendment Act 2011 (2011 No 68).
+
+</details>
+
+<a id="DLM4077201"></a>
+
+#### 186GA Aquaculture decisions must not be made in relation to certain areas
+
+The chief executive must not make an aquaculture decision in relation to—
+
+- (a) an area—
+  - (i) that is or was subject to a lease, licence, marine farming permit, or spat catching permit that was deemed under [section 10](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM324760), [20](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM324773), or [21](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM324774) of the Aquaculture Reform (Repeals and Transitional Provisions) Act 2004 to be a coastal permit granted under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); and
+  - (ii) where, since the date on which the lease, licence, marine farming permit, or spat catching permit was deemed to be a coastal permit, aquaculture activities have been continuously authorised under that permit or another permit granted under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); or
+- (b) an area that is or was subject to the coastal permit referred to in section 20A of the Aquaculture Reform (Repeals and Transitional Provisions) Act 2004 and where, since the date the coastal permit was deemed to be granted, aquaculture activities have been continuously authorised under the permit or another permit granted under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); or
+- (c) an area that is in a gazetted aquaculture area within the meaning of [section 35](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM324791) of the Aquaculture Reform (Repeals and Transitional Provisions) Act 2004; or
+- (d) an area that is subject to a coastal permit to which [section 114(6)](../1991/69-resource-management-act-1991.md#DLM234859) of the Resource Management Act 1991 applies.
+
+<details><summary>Amendment history</summary>
+
+- Section 186GA: inserted, on 1 October 2011, by [section 8](../2011/68-fisheries-amendment-act-2011.md#DLM3960744) of the Fisheries Amendment Act 2011 (2011 No 68).
+
+</details>
+
+<a id="DLM4077202"></a>
+
+#### 186GB Matters to be considered before aquaculture decision made
+
+(1) In making an aquaculture decision, the chief executive must have regard only to the following matters:
+
+- (a) the location of the area that the coastal permit relates to in relation to areas in which fishing is carried out:
+- (b) the likely effect of the aquaculture activities in the area that the coastal permit relates to on fishing of any fishery, including the proportion of any fishery likely to become affected:
+- (c) the degree to which the aquaculture activities in the area that the coastal permit relates to will lead to the exclusion of fishing:
+- (d) the extent to which fishing for a species in the area that the coastal permit relates to can be carried out in other areas:
+- (e) the extent to which the occupation of the coastal marine area authorised by the coastal permit will increase the cost of fishing:
+- (f) the cumulative effect on fishing of any authorised aquaculture activities, including any structures authorised before the introduction of any relevant stock to the quota management system.
+
+(2) If a pre-request aquaculture agreement has been registered under [section 186ZH](#DLM398360) in relation to the area that the coastal permit relates to, the chief executive must not have regard to the undue adverse effects on commercial fishing in respect of any stocks covered by the pre-request aquaculture agreement when having regard to the matters specified in subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 186GB: inserted, on 1 October 2011, by [section 8](../2011/68-fisheries-amendment-act-2011.md#DLM3960744) of the Fisheries Amendment Act 2011 (2011 No 68).
 
 </details>
 
@@ -7654,27 +7729,36 @@ In considering, for the purposes of making an aquaculture decision, whether an a
 - (a) be in writing; and
 - (b) define the areas that are subject to the decision; and
 - (c) provide reasons for the decision; and
-- (d) if the decision is a determination based on a rule in a regional coastal plan or proposed regional coastal plan that relates to the character, intensity, or scale of the occupation of the aquaculture management area for aquaculture activities,—
-  - (i) specify the rule; and
-  - (ii) state that the rule may not be revoked or amended until the chief executive makes a further aquaculture decision in relation to the area affected by the revocation or amendment; and
-- (e) be notified to the regional council.
+- (d) be notified to—
+  - (i) the regional council that requested the decision; and
+  - (ii) the holder of the coastal permit that the decision relates to; and
+  - (iii) the persons and organisations who supplied information to the chief executive under [section 186D(1)](#DLM397993); and
+  - (iv) the persons and organisations consulted by the chief executive under [section 186D(3)](#DLM397993).
 
-(2) If the chief executive makes a reservation, the reservation must also include—
+(2) The fact that an aquaculture decision has been made and where a copy can be obtained must be—
 
-- (a) whether the reservation relates to customary, recreational, or commercial fishing or a combination of them; and
-- (b) if the reservation relates only to commercial fishing, the stocks and areas concerned, specifying any stocks subject to the quota management system, any stocks or species specified in [Schedules 4C](#DLM401704) and [4D](#DLM401719), and any other stocks or species not subject to the quota management system; and
+- (a) notified in the *Gazette*; and
+- (b) made accessible via the Internet.
+
+(3) If the chief executive makes a determination, the determination may—
+
+- (a) specify any condition of the coastal permit that is material to the decision and that relates to the character, intensity, or scale of the aquaculture activities; and
+- (b) state that the condition may not be changed or cancelled until the chief executive makes a further aquaculture decision in relation to the area affected by the change or cancellation.
+
+(4) If the chief executive makes a reservation, the reservation must also include—
+
+- (a) whether the reservation relates to customary, recreational, or commercial fishing, or a combination of them; and
+- (b) if the reservation relates to commercial fishing, the stocks and areas concerned, specifying any stocks subject to the quota management system and any other stock not subject to the quota management system; and
 - (c) any other matters required by regulations to be included.
 
-(3) The chief executive must—
+(5) The chief executive must include, in the notification under subsection (1)(d),—
 
-- (a) publicly notify the fact that he or she has made a determination or reservation; and
-- (b) in the notice published for that purpose, include—
-  - (i) the information specified in subsections (1) and (2); and
-  - (ii) information about where a copy of the determination or reservation can be obtained.
+- (a) the information specified in subsections (1)(b) and (c), (3), and (4), as appropriate; and
+- (b) information about where a copy of the determination or reservation can be obtained.
 
 <details><summary>Amendment history</summary>
 
-- Section 186H: inserted, on 1 January 2005, by [section 8](../2004/104-fisheries-amendment-act-no-3-2004.md#DLM324153) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 186H: substituted, on 1 October 2011, by [section 9](../2011/68-fisheries-amendment-act-2011.md#DLM3960313) of the Fisheries Amendment Act 2011 (2011 No 68).
 
 </details>
 
@@ -7682,31 +7766,30 @@ In considering, for the purposes of making an aquaculture decision, whether an a
 
 #### 186I Appeal against aquaculture decision
 
-(1) The following persons may appeal to the High Court against an aquaculture decision:
-
-- (a) the person who requested the aquaculture decision, being the regional council or the person specified in a notice given under [section 165ZC](../1991/69-resource-management-act-1991.md#DLM236086) of the Resource Management Act 1991:
-- (b) any person consulted or who ought to have been consulted under [section 186E(4)](#DLM397995):
-- (c) any person who has an interest in the decision greater than the public generally.
-
-(2) An appeal must be filed within 3 months after public notification of the aquaculture decision.
-
-(3) The High Court may confirm or modify the aquaculture decision appealed against or substitute a different aquaculture decision.
-
 <details><summary>Amendment history</summary>
 
-- Section 186I: inserted, on 1 January 2005, by [section 8](../2004/104-fisheries-amendment-act-no-3-2004.md#DLM324153) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 186I: repealed, on 1 October 2011, by [section 10](../2011/68-fisheries-amendment-act-2011.md#DLM3960752) of the Fisheries Amendment Act 2011 (2011 No 68).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM398305"></a>
 
 #### 186J Judicial review of aquaculture decision
 
-Any person wishing to seek, under [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the Judicature Amendment Act 1972, judicial review of an aquaculture decision must do so within 3 months after the public notification of the decision.
+(1) Any person wishing to seek, under [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the Judicature Amendment Act 1972, judicial review of an aquaculture decision must do so within 30 working days after the notification of the decision under section 186H(2)(a).
+
+(2) The chief executive must notify the relevant regional council of—
+
+- (a) any proceedings brought to seek judicial review of an aquaculture decision; and
+- (b) the result of those proceedings, including any appeals.
 
 <details><summary>Amendment history</summary>
 
 - Section 186J: inserted, on 1 January 2005, by [section 8](../2004/104-fisheries-amendment-act-no-3-2004.md#DLM324153) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 186J(1): amended, on 1 October 2011, by [section 11(1)](../2011/68-fisheries-amendment-act-2011.md#DLM3960753) of the Fisheries Amendment Act 2011 (2011 No 68).
+- Section 186J(2): added, on 1 October 2011, by [section 11(2)](../2011/68-fisheries-amendment-act-2011.md#DLM3960753) of the Fisheries Amendment Act 2011 (2011 No 68).
 
 </details>
 
@@ -8108,11 +8191,12 @@ This subpart does not apply to fish farming undertaken in accordance with a prot
 
 <a id="DLM398348"></a>
 
-### Subpart 4 Aquaculture agreements
+### Subpart 4 Aquaculture agreements and compensation declarations
 
 <details><summary>Amendment history</summary>
 
 - Subpart 4: inserted, on 1 January 2005, by [section 8](../2004/104-fisheries-amendment-act-no-3-2004.md#DLM324153) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Subpart 4 heading: amended, on 1 October 2011, by [section 12](../2011/68-fisheries-amendment-act-2011.md#DLM3960315) of the Fisheries Amendment Act 2011 (2011 No 68).
 
 </details>
 
@@ -8120,59 +8204,59 @@ This subpart does not apply to fish farming undertaken in accordance with a prot
 
 #### 186ZD Interpretation
 
-In this subpart, unless the context otherwise requires, **aquaculture agreement** means 1 or more documents, in the approved form, containing the consents required under [section 186ZF](#DLM398355).
+In this subpart, unless the context otherwise requires,—
+
+**aquaculture agreement** means 1 or more documents, in the approved form, containing the consents required under [section 186ZF](#DLM398355)
+
+**compensation declaration** means a statutory declaration to the effect that compensation has been provided, in accordance with [sections 186ZN](#DLM4075833) and [186ZQ](#DLM4075837), to all affected quota owners
+
+**pre-request aquaculture agreement** means 1 or more documents, in the approved form, containing the consents required under [section 186ZM](#DLM4075831).
 
 <details><summary>Amendment history</summary>
 
-- Section 186ZD: inserted, on 1 January 2005, by [section 8](../2004/104-fisheries-amendment-act-no-3-2004.md#DLM324153) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 186ZD: substituted, on 1 October 2011, by [section 13](../2011/68-fisheries-amendment-act-2011.md#DLM3960754) of the Fisheries Amendment Act 2011 (2011 No 68).
 
 </details>
 
 <a id="DLM398353"></a>
 
-#### 186ZE Register of aquaculture agreements
+#### 186ZE Registers of aquaculture agreements, pre-request aquaculture agreements, and compensation declarations
 
-(1) The chief executive must keep a register of aquaculture agreements.
+(1) The chief executive must keep—
 
-(2) [Sections 186K(2) to (6)](#DLM398308), [186L](#DLM398310), and [186M](#DLM398312) apply, with all necessary modifications, to the aquaculture agreement register.
+- (a) a register of aquaculture agreements; and
+- (b) a register of pre-request aquaculture agreements; and
+- (c) a register of compensation declarations.
+
+(2) [Sections 186K(2) to (6)](#DLM398308), [186L](#DLM398310), and [186M](#DLM398312) apply, with all necessary modifications, to each register.
 
 <details><summary>Amendment history</summary>
 
-- Section 186ZE: inserted, on 1 January 2005, by [section 8](../2004/104-fisheries-amendment-act-no-3-2004.md#DLM324153) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 186ZE: substituted, on 1 October 2011, by [section 14](../2011/68-fisheries-amendment-act-2011.md#DLM3960318) of the Fisheries Amendment Act 2011 (2011 No 68).
 
 </details>
 
 <a id="DLM398355"></a>
 
-#### 186ZF Fishers whose consent is necessary for aquaculture agreement
+#### 186ZF Quota owners whose consent is necessary for aquaculture agreement
 
-(1) An aquaculture agreement lodged with the chief executive for registration must contain the consents required under subsection (2) to aquaculture activities being undertaken in the area concerned.
+(1) An aquaculture agreement lodged with the chief executive for registration must—
 
-(2) The consents required are,—
+- (a) contain the consents required under subsection (2) to the aquaculture activities being undertaken in the area concerned; and
+- (b) be accompanied by information showing that each registered quota owner has had a reasonable opportunity to consider whether to consent.
 
-- (a) in the case of a stock specified in a reservation that is subject to the quota management system,—
-  - (i) the consents of the registered quota owners of the stock holding not less than 90% of the quota shares for the stock; and
-  - (ii) to the extent that the consents referred to in subparagraph (i) are given by persons holding 90% or more but less than 100% of the quota shares for the stock, the consent of the High Court in relation to the persons who did not consent:
-- (b) in the case of a stock or species that is specified in a reservation that is not subject to the quota management system but listed in [Schedule 4C](#DLM401704),—
-  - (i) the consents of not less than 90% of the permit holders for the stock or species; and
-  - (ii) to the extent that the consents referred to in subparagraph (i) are given by 90% or more but less than 100% of the permit holders, the consent of the High Court in relation to the persons who did not consent:
-- (c) in the case of a species that is specified in a reservation that is not subject to the quota management system but listed in [Schedule 4D](#DLM401719),—
-  - (i) the consents of not less than 90% of the persons who hold permits and would hold provisional catch history, as provided for in [section 29A(2)](#DLM395591), for the stock if the stock or species were to become subject to the quota management system; and
-  - (ii) to the extent that the consents referred to in subparagraph (i) are given by 90% or more but less than 100% of the persons holding that catch history, the consent of the High Court in relation to the persons who did not consent.
+(2) The consents required are, for each stock specified in a reservation in relation to commercial fishing for stocks subject to the quota management system,—
 
-(3) For the purposes of subsection (2)(b) and (c), **permit holders** includes any mandated iwi organisations that would be entitled to receive quota shares for the relevant quota management system stock under the [Maori Fisheries Act 2004](../2004/78-maori-fisheries-act-2004.md#DLM311463) if the stocks or species were to become subject to the quota management system.
+- (a) the consents of the registered quota owners of the stock holding not less than 75% of the quota shares for the stock; and
+- (b) to the extent that the consents referred to in paragraph (a) are given by persons holding 75% or more but less than 100% of the quota shares for the stock, the consent of the High Court in relation to the persons who did not consent.
 
-(4) After an aquaculture agreement is lodged with the chief executive, no person whose consent is contained in the agreement may revoke the consent.
+(3) After an aquaculture agreement is registered, no person whose consent is contained in the agreement may revoke the consent, but the consent and the aquaculture agreement itself come to an end when the coastal permit to which they relate comes to an end, unless the coastal permit is replaced by a new permit in accordance with [section 165ZH](../1991/69-resource-management-act-1991.md#DLM236097) of the Resource Management Act 1991.
 
-(5) Where the regional council proposes to make an offer of authorisations for available space in an aquaculture management area under [section 165E](../1991/69-resource-management-act-1991.md#DLM236030) of the Resource Management Act 1991, subsection (2) applies to the persons specified in that subsection as at 5 pm on the date on which notice is given under [section 165G(2)(a)](../1991/69-resource-management-act-1991.md#DLM236034) of the Resource Management Act 1991.
-
-(6) Where space in the coastal marine area is subject to applications to which  [section 165BC](../1991/69-resource-management-act-1991.md#DLM1649230) of the Resource Management Act 1991 applies, subsection (2) applies to the persons specified in that subsection as at 5 pm on the date on which notice is given under [section 165G(2)(c)](../1991/69-resource-management-act-1991.md#DLM236034) of that Act.
+(4) For the purposes of this section, subsection (2) applies to the persons specified in that subsection as at 5 pm on the date on which the chief executive gives notice of a reservation under [section 186H(2)(a)](#DLM398301) in relation to the coastal permit concerned.
 
 <details><summary>Amendment history</summary>
 
-- Section 186ZF: inserted, on 1 January 2005, by [section 8](../2004/104-fisheries-amendment-act-no-3-2004.md#DLM324153) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
-- Section 186ZF(5): substituted, on 28 September 2008, by [section 6](../2008/93-fisheries-amendment-act-no-2-2008.md#DLM1629378) of the Fisheries Amendment Act (No 2) 2008 (2008 No 93).
-- Section 186ZF(6): added, on 28 September 2008, by [section 6](../2008/93-fisheries-amendment-act-no-2-2008.md#DLM1629378) of the Fisheries Amendment Act (No 2) 2008 (2008 No 93).
+- Section 186ZF: substituted, on 1 October 2011, by [section 15](../2011/68-fisheries-amendment-act-2011.md#DLM3960761) of the Fisheries Amendment Act 2011 (2011 No 68).
 
 </details>
 
@@ -8180,12 +8264,12 @@ In this subpart, unless the context otherwise requires, **aquaculture agreement*
 
 #### 186ZG High Court may consent to aquaculture agreement on behalf of non-consenting persons
 
-(1) A person wishing to lodge an aquaculture agreement with the chief executive may, for the purposes of [section 186ZF(2)(a), (b), or (c)](#DLM398355), apply to the High Court for its consent to the lodging of the agreement.
+(1) A person wishing to lodge an aquaculture agreement with the chief executive may, for the purposes of [section 186ZF(2)](#DLM398355), apply to the High Court for its consent to the lodging of the agreement.
 
 (2) The High Court must not give its consent unless it is satisfied that the applicant has offered sufficient compensation to each person who has not consented to the lodging of the aquaculture agreement,—
 
 - (a) in the case of persons holding quota shares, for the effect on their rights, as holders of the quota shares, of the proposed aquaculture activity:
-- (b) in the case of permit holders, for the effect on their rights, of the proposed aquaculture activity, if the stocks or species concerned were to become subject to the quota management system and they held quota shares.
+- (b) *\[Repealed\]*
 
 (3) If the High Court gives its consent under subsection (2), the High Court may (with the agreement of the applicant) make such ancillary orders or give such directions as it thinks fit relating to the payment of compensation.
 
@@ -8200,6 +8284,8 @@ In this subpart, unless the context otherwise requires, **aquaculture agreement*
 <details><summary>Amendment history</summary>
 
 - Section 186ZG: inserted, on 1 January 2005, by [section 8](../2004/104-fisheries-amendment-act-no-3-2004.md#DLM324153) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 186ZG(1): amended, on 1 October 2011, by [section 16(1)](../2011/68-fisheries-amendment-act-2011.md#DLM3960763) of the Fisheries Amendment Act 2011 (2011 No 68).
+- Section 186ZG(2) paragraph (b): repealed, on 1 October 2011, by [section 16(2)](../2011/68-fisheries-amendment-act-2011.md#DLM3960763) of the Fisheries Amendment Act 2011 (2011 No 68).
 
 </details>
 
@@ -8219,12 +8305,36 @@ In this subpart, unless the context otherwise requires, **aquaculture agreement*
 
 (3) In deciding whether to register an aquaculture agreement, the chief executive—
 
-- (a) is entitled to rely on the information in the agreement as sufficient evidence that a fisher has consented under [section 186ZF](#DLM398355), unless the chief executive has notice of evidence to the contrary; and
-- (b) is not required to verify the identity of a fisher appearing to consent in the agreement.
+- (a) is entitled to rely on the information in the agreement as sufficient evidence that a quota owner has consented under [section 186ZF](#DLM398355), unless the chief executive has notice of evidence to the contrary; and
+- (b) is not required to verify the identity of a quota owner appearing to consent in the agreement.
 
 <details><summary>Amendment history</summary>
 
 - Section 186ZH: inserted, on 1 January 2005, by [section 8](../2004/104-fisheries-amendment-act-no-3-2004.md#DLM324153) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 186ZH(3)(a): amended, on 1 October 2011, by [section 17](../2011/68-fisheries-amendment-act-2011.md#DLM3960764) of the Fisheries Amendment Act 2011 (2011 No 68).
+- Section 186ZH(3)(b): amended, on 1 October 2011, by [section 17](../2011/68-fisheries-amendment-act-2011.md#DLM3960764) of the Fisheries Amendment Act 2011 (2011 No 68).
+
+</details>
+
+<a id="DLM4077203"></a>
+
+#### 186ZHA Lodging compensation declarations with chief executive for registration
+
+(1) If a compensation declaration lodged with the chief executive for registration does not comply with this subpart, the chief executive must—
+
+- (a) return the declaration to the person who lodged it or another person whom the chief executive considers is entitled to receive it; and
+- (b) provide reasons to the person to whom the declaration is returned as to why the declaration has not been registered.
+
+(2) If a compensation declaration lodged with the chief executive for registration complies with this subpart, the chief executive must—
+
+- (a) register the declaration in the register of compensation declarations kept by the chief executive; and
+- (b) notify the person who lodged it, or another person whom the chief executive considers is entitled to receive notification, that the declaration has been registered.
+
+(3) In deciding whether to register a compensation declaration, the chief executive is entitled to rely on the information in the declaration as sufficient evidence that compensation has been provided to quota owners in accordance with [sections 186ZN](#DLM4075833) and [186ZQ](#DLM4075837), unless the chief executive has notice of evidence to the contrary.
+
+<details><summary>Amendment history</summary>
+
+- Section 186ZHA: inserted, on 1 October 2011, by [section 18](../2011/68-fisheries-amendment-act-2011.md#DLM3960320) of the Fisheries Amendment Act 2011 (2011 No 68).
 
 </details>
 
@@ -8234,15 +8344,12 @@ In this subpart, unless the context otherwise requires, **aquaculture agreement*
 
 (1) An aquaculture agreement must be lodged with the chief executive for registration—
 
-- (a) on the approved form; and
-- (b) within 6 months after,—
-  - (i) where an offer of authorisations is to be made under [section 165E](../1991/69-resource-management-act-1991.md#DLM236030) of the Resource Management Act 1991, the date referred to in [section 186ZF(5)](#DLM398355); or
-  - (ii) where space in the coastal marine area is subject to applications to which [section 165BC](../1991/69-resource-management-act-1991.md#DLM1649230) of the Resource Management Act 1991 applies, the date referred to in [section 186ZF(6)](#DLM398355); or
-  - (iii) the date on which a notice of receipt is given under [section 15(3)](../2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md#DLM324509) of the Maori Commercial Aquaculture Claims Settlement Act 2004.
+- (a) on the approved form and be accompanied by the prescribed fee; and
+- (b) within 6 months after the notification of the reservation under [section 186H(2)(a)](#DLM398301) in relation to the coastal permit concerned.
 
 (2) However, the chief executive may give a person a further 3 months to lodge an aquaculture agreement if the chief executive is satisfied that—
 
-- (a) the person has taken reasonable steps to obtain the consent of all the fishers whose consent is required; and
+- (a) the person has taken reasonable steps to obtain the consents required; and
 - (b) the person requires further time to obtain all the consents.
 
 (3) An extension of time may be granted under subsection (2) only—
@@ -8253,14 +8360,49 @@ In this subpart, unless the context otherwise requires, **aquaculture agreement*
 (4) The period of 6 months referred to in subsection (1)(b) does not include—
 
 - (a) any extension of the time granted under subsection (2); and
-- (b) the period beginning with the day on which an application to the High Court is made under [section 186ZG(1)](#DLM398358) and ending on the day on which the High Court gives its decision.
+- (b) the period beginning with the day on which an application to the High Court is made under [section 186ZG(1)](#DLM398358) and ending on the day on which the High Court gives its decision; and
+- (c) the period beginning with the day on which proceedings are brought seeking judicial review of the chief executive's aquaculture decision and ending on the day on which the proceedings are finally disposed of.
 
-(5) This section applies subject to [section 15](../2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md#DLM324509) of the Maori Commercial Aquaculture Claims Settlement Act 2004.
+(5) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
-- Section 186ZI: inserted, on 1 January 2005, by [section 8](../2004/104-fisheries-amendment-act-no-3-2004.md#DLM324153) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
-- Section 186ZI(1)(b): substituted, on 28 September 2008, by [section 7](../2008/93-fisheries-amendment-act-no-2-2008.md#DLM1629379) of the Fisheries Amendment Act (No 2) 2008 (2008 No 93).
+- Section 186ZI(1)(a): amended, on 1 October 2011, by [section 19(1)](../2011/68-fisheries-amendment-act-2011.md#DLM3960765) of the Fisheries Amendment Act 2011 (2011 No 68).
+- Section 186ZI(1)(b): substituted, on 1 October 2011, by [section 19(2)](../2011/68-fisheries-amendment-act-2011.md#DLM3960765) of the Fisheries Amendment Act 2011 (2011 No 68).
+- Section 186ZI(2)(a): amended, on 1 October 2011, by [section 19(3)](../2011/68-fisheries-amendment-act-2011.md#DLM3960765) of the Fisheries Amendment Act 2011 (2011 No 68).
+- Section 186ZI(4)(c): added, on 1 October 2011, by [section 19(4)](../2011/68-fisheries-amendment-act-2011.md#DLM3960765) of the Fisheries Amendment Act 2011 (2011 No 68).
+- Section 186ZI(5): repealed, on 1 October 2011, by [section 19(5)](../2011/68-fisheries-amendment-act-2011.md#DLM3960765) of the Fisheries Amendment Act 2011 (2011 No 68).
+
+</details>
+
+<a id="DLM4077204"></a>
+
+#### 186ZIA Period within which compensation declaration must be lodged for registration
+
+(1) A compensation declaration must be lodged with the chief executive for registration—
+
+- (a) on the approved form and be accompanied by the prescribed fees; and
+- (b) within 6 months after the date of the notification of the reservation under [section 186H(2)(a)](#DLM398301) in relation to the coastal permit concerned.
+
+(2) However, the chief executive may give a person a further 3 months to lodge a compensation declaration if the chief executive is satisfied that—
+
+- (a) the person has taken reasonable steps to provide compensation to quota owners in accordance with [sections 186ZN](#DLM4075833) and [186ZQ](#DLM4075837); and
+- (b) the person requires further time to provide the compensation.
+
+(3) An extension of time may be granted under subsection (2) only—
+
+- (a) once to a person in respect of aquaculture activities in the same area; and
+- (b) if the person concerned applies in writing to the chief executive not later than 1 month before the expiry of the 6-month period specified in subsection (1)(b).
+
+(4) The period of 6 months referred to in subsection (1)(b) does not include—
+
+- (a) any extension of time granted under subsection (2); and
+- (b) the period beginning on the day on which arbitration proceedings are commenced and ending on the day on which the arbitrator makes a determination under [section 186ZP(5)](#DLM4075836) or, if the arbitrator does not make a determination under that provision, the day on which the arbitrator makes a determination or decision under [section 186ZP(6)(a) or (b)](#DLM4075836); and
+- (c) the period beginning with the day on which proceedings are brought seeking judicial review of the chief executive's aquaculture decision and ending on the day on which the proceedings are finally disposed of.
+
+<details><summary>Amendment history</summary>
+
+- Section 186ZIA: inserted, on 1 October 2011, by [section 20](../2011/68-fisheries-amendment-act-2011.md#DLM3960710) of the Fisheries Amendment Act 2011 (2011 No 68).
 
 </details>
 
@@ -8268,13 +8410,14 @@ In this subpart, unless the context otherwise requires, **aquaculture agreement*
 
 #### 186ZJ No proceedings to be taken against chief executive
 
-(1) No civil or criminal proceedings are to be brought against the chief executive in respect of any decision of the chief executive under [section 186ZH](#DLM398360) or [section 186ZI](#DLM398362).
+(1) No civil or criminal proceedings are to be brought against the chief executive in respect of any decision of the chief executive under [section 186ZH](#DLM398360), [186ZHA](#DLM4077203), [186ZI](#DLM398362), [186ZIA](#DLM4077204), or [186ZM](#DLM4075831).
 
 (2) However, subsection (1) does not apply in relation to proceedings seeking, under [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the Judicature Amendment Act 1972, judicial review of a decision by the chief executive.
 
 <details><summary>Amendment history</summary>
 
 - Section 186ZJ: inserted, on 1 January 2005, by [section 8](../2004/104-fisheries-amendment-act-no-3-2004.md#DLM324153) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 186ZJ(1): amended, on 1 October 2011, by [section 21](../2011/68-fisheries-amendment-act-2011.md#DLM3960766) of the Fisheries Amendment Act 2011 (2011 No 68).
 
 </details>
 
@@ -8288,14 +8431,21 @@ In this subpart, unless the context otherwise requires, **aquaculture agreement*
 
 - (a) the name of the holder of an aquaculture agreement registered by the chief executive and the area that the agreement relates to:
 - (b) an application made under [section 186ZG](#DLM398358):
-- (c) an extension of time given under [section 186ZI](#DLM398362):
-- (d) when the period for lodging aquaculture agreements has expired, including any period extended under [section 186ZI](#DLM398362):
-- (e) that no aquaculture agreements have been lodged at the expiry of the period for lodging them, if that is the case:
-- (f) any application for judicial review of a decision of the chief executive in relation to aquaculture agreements.
+- (c) an extension of time given under [section 186ZI](#DLM398362) or [section 186ZIA](#DLM4077204):
+- (d) when the period for lodging aquaculture agreements or compensation declarations has expired, including any period extended under [section 186ZI](#DLM398362) or [section 186ZIA](#DLM4077204), as the case may be:
+- (e) that no aquaculture agreements or compensation declarations have been lodged at the expiry of the period for lodging them, if that is the case:
+- (f) any application for judicial review of a decision of the chief executive in relation to aquaculture agreements or compensation declarations:
+- (g) the name of the person who made a compensation declaration registered by the chief executive and the area the declaration relates to.
 
 <details><summary>Amendment history</summary>
 
 - Section 186ZK: inserted, on 1 January 2005, by [section 8](../2004/104-fisheries-amendment-act-no-3-2004.md#DLM324153) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 186ZK(2)(c): amended, on 1 October 2011, by [section 22(1)](../2011/68-fisheries-amendment-act-2011.md#DLM3960712) of the Fisheries Amendment Act 2011 (2011 No 68).
+- Section 186ZK(2)(d): amended, on 1 October 2011, by [section 22(2)](../2011/68-fisheries-amendment-act-2011.md#DLM3960712) of the Fisheries Amendment Act 2011 (2011 No 68).
+- Section 186ZK(2)(d): amended, on 1 October 2011, by [section 22(3)](../2011/68-fisheries-amendment-act-2011.md#DLM3960712) of the Fisheries Amendment Act 2011 (2011 No 68).
+- Section 186ZK(2)(e): amended, on 1 October 2011, by [section 22(4)](../2011/68-fisheries-amendment-act-2011.md#DLM3960712) of the Fisheries Amendment Act 2011 (2011 No 68).
+- Section 186ZK(2)(f): amended, on 1 October 2011, by [section 22(5)](../2011/68-fisheries-amendment-act-2011.md#DLM3960712) of the Fisheries Amendment Act 2011 (2011 No 68).
+- Section 186ZK(2)(g): added, on 1 October 2011, by [section 22(6)](../2011/68-fisheries-amendment-act-2011.md#DLM3960712) of the Fisheries Amendment Act 2011 (2011 No 68).
 
 </details>
 
@@ -8303,31 +8453,200 @@ In this subpart, unless the context otherwise requires, **aquaculture agreement*
 
 #### 186ZL Memorials
 
-(1) Subsection (2) applies if—
+(1) Subsection (2) applies if the chief executive makes a reservation in relation to commercial fishing for stocks subject to the quota management system under [section 186E](#DLM397995) or [section 38](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM325304) of the Aquaculture Reform (Repeals and Transitional Provisions) Act 2004.
 
-- (a) a regional council gives notice under—
-  - (i) [section 165G(2)(a)](../1991/69-resource-management-act-1991.md#DLM236034) of the Resource Management Act 1991 in relation to available space in an aquaculture management area; or
-  - (ii) [section 165G(2)(c)](../1991/69-resource-management-act-1991.md#DLM236034) of the Resource Management Act 1991 in relation to space in the coastal marine area that is subject to an application to which [section 165BC](../1991/69-resource-management-act-1991.md#DLM1649230) of that Act applies; and
-- (b) the space is subject to a reservation in relation to commercial fishing.
-
-(2) The chief executive must ensure that a memorial is recorded in the appropriate register against all quota for the stocks specified in a notice given by the chief executive under [section 186H](#DLM398301) or [section 41](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM325307) of the Aquaculture Reform (Repeals and Transitional Provisions) Act 2004 in relation to the reservation.
+(2) The chief executive must ensure that a memorial is recorded in the appropriate register against all quota for the stocks specified in a notice given by the chief executive under [section 186H](#DLM398301) or [section 41](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM325307) of the Aquaculture Reform (Repeals and Transitional Provisions) Act 2004 in relation to the reservation on the date of the notification under section 186H(2)(a).
 
 (3) A memorial must be to the effect that—
 
-- (a) the chief executive has made a reservation under [section 186E](#DLM397995) or [section 38](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM325304) of the Aquaculture Reform (Repeals and Transitional Provisions) Act 2004; and
-- (b) as a result, an aquaculture agreement can be registered under this Part; and
-- (c) if an agreement is registered, fishing may be affected by the allocation of space in the area subject to the reservation for aquaculture activities.
+- (a) the chief executive has made a reservation in relation to commercial fishing for stocks subject to the quota management system under [section 186E](#DLM397995) or [section 38](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM325304) of the Aquaculture Reform (Repeals and Transitional Provisions) Act 2004; and
+- (b) as a result, an aquaculture agreement, or compensation declaration, can be registered under this Part; and
+- (c) if an agreement or a declaration is registered, fishing may be affected by aquaculture activities being undertaken in the area subject to the reservation.
 
-(4) A memorial recorded in a register under subsection (2) that relates to a notice referred to in—
+(4) A memorial recorded in a register under subsection (2) must be cancelled on the expiry of the period specified in [section 186ZI(1)(b)](#DLM398362) or [186ZIA(1)(b)](#DLM4077204) or any extension of those periods under section 186ZI(4) or 186ZIA(4).
 
-- (a) subsection (1)(a)(i) must be cancelled on the expiry of the period specified in [section 186ZI(1)(b)(i)](#DLM398362):
-- (b) subsection (1)(a)(ii) must be cancelled on the expiry of the period specified in [section 186ZI(1)(b)(ii)](#DLM398362).
-
-(5) If a memorial recorded in a register under subsection (2) applies to space that is the subject of an authorisation allocated to the trustee under [section 9](../2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md#DLM324399) of the Maori Commercial Aquaculture Claims Settlement Act 2004, the memorial does not expire until the end of the period specified in [section 186ZI(1)(b)(iii)](#DLM398362).
+(5) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 186ZL: substituted, on 28 September 2008, by [section 8](../2008/93-fisheries-amendment-act-no-2-2008.md#DLM1629380) of the Fisheries Amendment Act (No 2) 2008 (2008 No 93).
+- Section 186ZL(1): substituted, on 1 October 2011, by [section 23(1)](../2011/68-fisheries-amendment-act-2011.md#DLM3960767) of the Fisheries Amendment Act 2011 (2011 No 68).
+- Section 186ZL(2): amended, on 1 October 2011, by [section 23(2)](../2011/68-fisheries-amendment-act-2011.md#DLM3960767) of the Fisheries Amendment Act 2011 (2011 No 68).
+- Section 186ZL(3)(a): amended, on 1 October 2011, by [section 23(3)](../2011/68-fisheries-amendment-act-2011.md#DLM3960767) of the Fisheries Amendment Act 2011 (2011 No 68).
+- Section 186ZL(3)(b): amended, on 1 October 2011, by [section 23(4)](../2011/68-fisheries-amendment-act-2011.md#DLM3960767) of the Fisheries Amendment Act 2011 (2011 No 68).
+- Section 186ZL(3)(c): amended, on 1 October 2011, by [section 23(5)](../2011/68-fisheries-amendment-act-2011.md#DLM3960767) of the Fisheries Amendment Act 2011 (2011 No 68).
+- Section 186ZL(3)(c): amended, on 1 October 2011, by [section 23(6)](../2011/68-fisheries-amendment-act-2011.md#DLM3960767) of the Fisheries Amendment Act 2011 (2011 No 68).
+- Section 186ZL(4): substituted, on 1 October 2011, by [section 23(7)](../2011/68-fisheries-amendment-act-2011.md#DLM3960767) of the Fisheries Amendment Act 2011 (2011 No 68).
+- Section 186ZL(5): repealed, on 1 October 2011, by [section 23(8)](../2011/68-fisheries-amendment-act-2011.md#DLM3960767) of the Fisheries Amendment Act 2011 (2011 No 68).
+
+</details>
+
+### Pre-request aquaculture agreements
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 October 2011, by [section 24](../2011/68-fisheries-amendment-act-2011.md#DLM3960768) of the Fisheries Amendment Act 2011 (2011 No 68).
+
+</details>
+
+<a id="DLM4075831"></a>
+
+#### 186ZM Pre-request aquaculture agreements
+
+(1) A person who has applied for a coastal permit to undertake aquaculture activities in the coastal marine area may, before a regional council makes a request under [section 114](../1991/69-resource-management-act-1991.md#DLM234859) of the Resource Management Act 1991 for an aquaculture decision in relation to the coastal permit, lodge a pre-request aquaculture agreement in relation to the area covered by the application with the chief executive for registration.
+
+(2) The pre-request aquaculture agreement must be in the approved form, be accompanied by the prescribed fee, and—
+
+- (a) relate to 1 or more stocks subject to the quota management system; and
+- (b) contain the consents required under subsection (3) to the exclusion of the stock from consideration by the chief executive when making an aquaculture decision in relation to the area covered by the application if the coastal permit is granted; and
+- (c) be accompanied by information showing that each registered quota owner had a reasonable opportunity to consider whether to consent.
+
+(3) A pre-request aquaculture agreement must contain, as at 5 pm on the day before the date on which the agreement is lodged for registration, the consent, for each stock included in the agreement, of the registered quota owners of the stock holding not less than 75% of the quota shares for the stock.
+
+(4) A person who wishes to lodge a pre-request aquaculture agreement with the chief executive for registration must, at least 20 working days before lodging the agreement, give notice of the person’s intention to lodge the agreement—
+
+- (a) to each quota owner of stock that is included in the agreement; and
+- (b) by a notice published in a newspaper circulating in the locality of the proposed coastal permit the agreement relates to.
+
+(5) After a pre-request aquaculture agreement is registered, no person whose consent is contained in the agreement may revoke the consent, but the consent and the aquaculture agreement itself come to an end—
+
+- (a) if the application for the coastal permit they relate to is declined or withdrawn; or
+- (b) if the application is granted, when the coastal permit to which they relate comes to an end, unless the coastal permit is replaced by a new permit in accordance with [section 165ZH](../1991/69-resource-management-act-1991.md#DLM236097) of the Resource Management Act 1991.
+
+(6) [Sections 186ZH](#DLM398360) and [186ZK](#DLM398366) apply with any necessary modifications as if references to an aquaculture agreement were references to a pre-request aquaculture agreement and references to [section 186ZF](#DLM398355) were references to [section 186ZM](#DLM4075831).
+
+(7) A quota holder for a stock, which is the subject of a registered pre-request aquaculture agreement, who did not consent to the agreement is entitled to receive from the applicant in proportion to the quota holder's shareholding of the stock equivalent entitlements and benefits (whether financial or otherwise), to those that were agreed between the applicant and the persons who consented to the agreement.
+
+(8) The High Court may make such orders or give such directions as it thinks fit for the purposes of subsection (7).
+
+(9) An order or direction under subsection (8) must not prevent or delay the chief executive making an aquaculture decision.
+
+<details><summary>Amendment history</summary>
+
+- Section 186ZM: inserted, on 1 October 2011, by [section 24](../2011/68-fisheries-amendment-act-2011.md#DLM3960768) of the Fisheries Amendment Act 2011 (2011 No 68).
+
+</details>
+
+### Compensation
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 October 2011, by [section 24](../2011/68-fisheries-amendment-act-2011.md#DLM3960768) of the Fisheries Amendment Act 2011 (2011 No 68).
+
+</details>
+
+<a id="DLM4075833"></a>
+
+#### 186ZN Compensation to be provided by coastal permit holder to affected quota owners if aquaculture agreement not lodged
+
+(1) This section applies if—
+
+- (a) the chief executive has, in relation to a coastal permit, made a reservation in relation to commercial fishing of quota management stock; and
+- (b) the holder of the coastal permit has not lodged an aquaculture agreement in respect of the stock before the expiry of the period specified in [section 186ZI(1)(b)](#DLM398362) or any extension of that period under section 186ZI(2), subject in either case to section 186ZI(4).
+
+(2) If the holder of the permit wishes to undertake aquaculture activities authorised by the permit, the holder must provide to each affected quota owner compensation for the loss of value of the owner's affected quota as determined by an arbitrator appointed in accordance with [section 186ZO](#DLM4075835).
+
+(3) In subsection (2), **quota owner** means a person who is a registered quota owner as at 5 pm on the date on which the relevant reservation is notified in the *Gazette* under [section 186H(2)(a)](#DLM398360).
+
+<details><summary>Amendment history</summary>
+
+- Section 186ZN: inserted, on 1 October 2011, by [section 24](../2011/68-fisheries-amendment-act-2011.md#DLM3960768) of the Fisheries Amendment Act 2011 (2011 No 68).
+
+</details>
+
+<a id="DLM4075835"></a>
+
+#### 186ZO Submission to arbitration
+
+(1) The holder of a coastal permit may submit to an arbitrator a request to determine the amount of compensation to be provided under [section 186ZN](#DLM4075833) and the provisions of the [Arbitration Act 1996](99-arbitration-act-1996.md#DLM403276) (other than those relating to the appointment of an arbitrator) apply as if this section were an arbitration agreement.
+
+(2) For the purposes of the arbitration, an arbitrator is to be appointed—
+
+- (a) by agreement between the holder of the coastal permit and all the quota owners; but
+- (b) if they cannot agree, then by the President of the Arbitrators and Mediators Institute of New Zealand Incorporated or a person authorised by the President.
+
+<details><summary>Amendment history</summary>
+
+- Section 186ZO: inserted, on 1 October 2011, by [section 24](../2011/68-fisheries-amendment-act-2011.md#DLM3960768) of the Fisheries Amendment Act 2011 (2011 No 68).
+
+</details>
+
+<a id="DLM4075836"></a>
+
+#### 186ZP Arbitrator to determine preliminary question about economic value of proposed aquaculture activities
+
+(1) Before determining the compensation to be provided to quota owners or a class of quota owners, an arbitrator must first determine the question in subsection (2).
+
+(2) The question is: which of the following is of materially greater economic value to New Zealand:
+
+- (a) the proposed aquaculture activities; or
+- (b) the fishing in relation to which the chief executive has made a reservation.
+
+(3) The arbitrator must determine the question on the basis of data and analysis provided by—
+
+- (a) the holder of the coastal permit; and
+- (b) the quota owners concerned.
+
+(4) In determining the question, the arbitrator must follow the methodology specified in any regulations made under [section 186ZR(1)(a)](#DLM4075838).
+
+(5) The arbitrator must determine the compensation payable to quota owners if the arbitrator determines the question in favour of the proposed aquaculture activities.
+
+(6) The arbitrator must not determine the compensation payable to quota owners if the arbitrator—
+
+- (a) determines the question in favour of the fishing in relation to which the chief executive has made a reservation; or
+- (b) decides that the question cannot be determined one way or the other.
+
+<details><summary>Amendment history</summary>
+
+- Section 186ZP: inserted, on 1 October 2011, by [section 24](../2011/68-fisheries-amendment-act-2011.md#DLM3960768) of the Fisheries Amendment Act 2011 (2011 No 68).
+
+</details>
+
+<a id="DLM4075837"></a>
+
+#### 186ZQ Determination of compensation
+
+(1) In determining the compensation to be awarded to quota owners, an arbitrator must follow the methodology specified in any regulations made under [section 186ZR(1)(b)](#DLM4075838).
+
+(2) For the purposes of [section 186ZR(3)(a)(ii)](#DLM4075838), the holder of the coastal permit and quota owners may submit proposals to the arbitrator that set out the maximum extent to which complementary use may be made of the site concerned for particular quota stocks and aquaculture activities.
+
+(3) The level of compensation provided under subsection (1) must be the same for each quota share for each quota stock.
+
+(4) The compensation awarded under subsection (1) must—
+
+- (a) be provided to the persons holding quota for the fish stock subject to the reservation; and
+- (b) be provided only to quota owners as defined in [section 186ZN(3)](#DLM4075833).
+
+(5) If, after the arbitrator has made an award, the holder of the coastal permit decides not to proceed with the aquaculture activities, then the holder of the permit must pay the quota owners' reasonable costs and expenses, as determined by the arbitrator, for participating in the arbitration.
+
+<details><summary>Amendment history</summary>
+
+- Section 186ZQ: inserted, on 1 October 2011, by [section 24](../2011/68-fisheries-amendment-act-2011.md#DLM3960768) of the Fisheries Amendment Act 2011 (2011 No 68).
+
+</details>
+
+<a id="DLM4075838"></a>
+
+#### 186ZR Regulations relating to compensation
+
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations prescribing—
+
+- (a) a methodology for determining the question in [section 186ZP(2)](#DLM4075836); and
+- (b) for the purposes of [section 186ZQ](#DLM4075837), a methodology for calculating the loss in value of affected quota due to the aquaculture activities authorised by a coastal permit.
+
+(2) The methodology prescribed under subsection (1)(a) must set out the type of data and analysis required for determining whether the proposed aquaculture activities or the fishing in respect of which the chief executive has made a reservation is of greater economic value to New Zealand.
+
+(3) The methodology prescribed under subsection (1)(b) must—
+
+- (a) provide for compensation to be calculated in proportion to the impact on fishing, including—
+  - (i) increased fishing costs and any consequential disruption costs as a result of the proposed aquaculture activities, including a sum by way of solatium to fishing interests for any adjustments required as a result of the impact of the aquaculture activities; and
+  - (ii) any complementary uses that might exist for the site in accordance with any submissions made under section 186ZQ(2); and
+  - (iii) the loss in value of affected quota, but only in relation to that part of the relevant average annual catch that is estimated would be reduced if the proposed aquaculture activities were to proceed; and
+- (b) provide for the calculation of compensation to be based on the size of the affected quota holding and the corresponding loss of quota value, including by reference to any recent transfers of the quota or associated annual catch entitlement.
+
+<details><summary>Amendment history</summary>
+
+- Section 186ZR: inserted, on 1 October 2011, by [section 24](../2011/68-fisheries-amendment-act-2011.md#DLM3960768) of the Fisheries Amendment Act 2011 (2011 No 68).
 
 </details>
 
@@ -11905,6 +12224,7 @@ An auditor must, before disclosing information to the Minister under [section 29
   - (ii) the amounts of the fees or charges, or the method or rates (including hourly rates) by which they are to be assessed, which may differ depending on whether or not an application is processed on an urgent basis:
   - (iii) the persons liable to pay the fees or charges:
   - (iv) the circumstances in which the Minister or the chief executive may remit or waive payment of the whole or any part of the fees or charges:
+- (ma) without limiting paragraph (m), prescribing fees and charges payable under this Act in respect of the functions of the chief executive in relation to aquaculture activities or proposed aquaculture activities in the coastal marine area:
 - (n) creating offences in respect of the contravention of, or non-compliance with, any regulations made under this Act; and providing for the imposition of fines not exceeding $100,000, including the imposition of different fines in respect of a first offence, a second offence, and subsequent offences:
 - (na) prescribing infringement offences against this Act (which offences may not be offences of taking or possession of fish by a commercial fisher):
 - (nb) prescribing the form of infringement notices and infringement offence reminder notices:
@@ -11944,6 +12264,7 @@ An auditor must, before disclosing information to the Minister under [section 29
 - Section 297(1)(hb): inserted, on 1 October 2004, by [section 55(2)](../2004/76-fisheries-amendment-act-no-3-2004.md#DLM310934) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 297(1)(i)(iii): substituted, on 9 September 1999, by [section 66(2)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM40366) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 297(1)(m): substituted, on 9 September 1999, by [section 66(3)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM40366) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 297(1)(ma): inserted, on 1 October 2011, by [section 25](../2011/68-fisheries-amendment-act-2011.md#DLM3960771) of the Fisheries Amendment Act 2011 (2011 No 68).
 - Section 297(1)(na): inserted, on 9 September 1999, by [section 66(4)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM40366) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 297(1)(nb): inserted, on 9 September 1999, by [section 66(4)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM40366) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 297(1)(nb): amended, on 1 October 2004, by [section 55(3)](../2004/76-fisheries-amendment-act-no-3-2004.md#DLM310934) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
@@ -12190,12 +12511,13 @@ Notwithstanding anything in the [Commodity Levies Act 1990](../1990/127-commodit
 
 (2) The chief executive may, but does not have to, accept an application or request if it does not comply with subsection (1).
 
-(3) The lodging of an aquaculture agreement for registration under [section 186ZH](#DLM398360) is to be treated as a request for the purposes of this section.
+(3) The lodging of an aquaculture agreement for registration under [section 186ZH](#DLM398360) or a pre-request aquaculture agreement for registration under [section 186ZM](#DLM4075831) is to be treated as a request for the purposes of this section.
 
 <details><summary>Amendment history</summary>
 
 - Section 305B: inserted, on 9 September 1999, by [section 70](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM40370) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 305B(3): added, on 1 January 2005, by [section 19](../2004/104-fisheries-amendment-act-no-3-2004.md#DLM324319) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 305B(3): amended, on 1 October 2011, by [section 26](../2011/68-fisheries-amendment-act-2011.md#DLM3960772) of the Fisheries Amendment Act 2011 (2011 No 68).
 
 </details>
 
@@ -15769,17 +16091,6 @@ White warehou (*Seriolella caerulea*)
 - OYS7
 - OYU5
 - PHC1
-- PAU1
-- PAU2
-- PAU3
-- PAU4
-- PAU5A
-- PAU5B
-- PAU5D
-- PAU6
-- PAU6A
-- PAU7
-- PAU10
 - PPI1A
 - QSC3
 - SCA1
@@ -15787,9 +16098,12 @@ White warehou (*Seriolella caerulea*)
 - SCA7
 - SCACS
 - SFE17
+- STN1
 
 <details><summary>Amendment history</summary>
 
+- Schedule 5A: amended, on 1 October 2011, by [clause 3](../../../secondary-legislation/pco-drafted/2011/293-fisheries-schedule-5a-order-2011.md#DLM3941111) of the Fisheries (Schedule 5A) Order 2011 (SR 2011/293).
+- Schedule 5A: amended, on 1 October 2011, by [clause 4](../../../secondary-legislation/pco-drafted/2010/297-fisheries-schedules-5-5a-and-6-order-2010.md#DLM3188919) of the Fisheries (Schedules 5, 5A, and 6) Order 2010 (SR 2010/297).
 - Schedule 5A: amended, on 1 October 2004, by [clause 4](../../../secondary-legislation/pco-drafted/2004/278-fisheries-schedules-3-5a-and-6-order-2004.md#DLM284602) of the Fisheries (Schedules 3, 5A, and 6) Order 2004 (SR 2004/278).
 - Schedule 5A: amended, on 1 October 2003, by [clause 3(a)](../../../secondary-legislation/pco-drafted/2003/231-fisheries-schedules-5a-and-6-order-2003.md#DLM210137) of the Fisheries (Schedules 5A and 6) Order 2003 (SR 2003/231).
 - Schedule 5A: amended, on 1 October 2003, by [clause 3(b)](../../../secondary-legislation/pco-drafted/2003/231-fisheries-schedules-5a-and-6-order-2003.md#DLM210137) of the Fisheries (Schedules 5A and 6) Order 2003 (SR 2003/231).
@@ -18088,7 +18402,7 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 ### 1 General
 
-This is a reprint of the Fisheries Act 1996. The reprint incorporates all the amendments to the Act as at 1 April 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Fisheries Act 1996. The reprint incorporates all the amendments to the Act as at 1 October 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -18128,6 +18442,10 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Fisheries Amendment Act 2011](../2011/68-fisheries-amendment-act-2011.md#DLM3960721) (2011 No 68)
+
+[Fisheries (Schedule 5A) Order 2011](../../../secondary-legislation/pco-drafted/2011/293-fisheries-schedule-5a-order-2011.md#DLM3941105) (SR 2011/293)
 
 Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3): [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476)
 
