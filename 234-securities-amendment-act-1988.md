@@ -9,9 +9,9 @@ assent: "1988-12-21"
 
 # Securities Markets Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/234-securities-amendment-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/234-securities-amendment-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/234/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/234-securities-amendment-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/234-securities-amendment-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/234/en/2011-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2011
+**Version as at:** 1 October 2011
 
 **Former title:** Securities Amendment Act 1988
 
@@ -1916,7 +1916,7 @@ The purpose of this subpart is to promote an informed market, and to deter insid
 
 (4) The percentage of securities that a person has in a class, for the purposes of this subpart, is calculated as follows:
 
-![Section 21(4) formula](234-securities-amendment-act-1988/securitiess21%284%29.jpg) number held total
+![Image](234-securities-amendment-act-1988/securitiess21%284%29.jpg)
 
 if—
 
@@ -5688,7 +5688,7 @@ The proceedings under this subpart are civil proceedings and the usual rules of 
 
 - (a) A has been convicted of an offence against [Part 1](#DLM139997) (dealing misconduct) or a pecuniary penalty order has been made against A for a contravention of that Part; or
 - (b) A has, while a director of an incorporated or unincorporated body,—
-  - (i) persistently contravened this Act, the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), the [Takeovers Act 1993](../1993/107-takeovers-act-1993.md#DLM325508), or the takeovers code; or
+  - (i) persistently contravened this Act, the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), the Securities Trustees and Statutory Supervisors Act 2011, the [Takeovers Act 1993](../1993/107-takeovers-act-1993.md#DLM325508), or the [takeovers code](../../../secondary-legislation/pco-drafted/2000/210-takeovers-code-approval-order-2000.md#DLM10106); or
   - (ii) if the incorporated or unincorporated body has so contravened, persistently failed to take all reasonable steps to obtain compliance with those Acts or the code; or
 - (c) A has been prohibited in an overseas jurisdiction from carrying on activities that the court is satisfied are substantially similar to any of the activities referred to in [section 43G](#DLM141878) in connection with a contravention of any law relating to the trading of securities.
 
@@ -5705,6 +5705,7 @@ The proceedings under this subpart are civil proceedings and the usual rules of 
 <details><summary>Amendment history</summary>
 
 - Section 43F: inserted, on 29 February 2008, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Section 43F(1)(b)(i): amended, on 1 October 2011, by [section 74(2)](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651318) of the Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10).
 - Section 43F(2)(a): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
@@ -6842,7 +6843,7 @@ This Act amends the Securities Markets Act 1988.
 
 ### 1 General
 
-This is a reprint of the Securities Markets Act 1988. The reprint incorporates all the amendments to the Act as at 1 July 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Securities Markets Act 1988. The reprint incorporates all the amendments to the Act as at 1 October 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -6882,6 +6883,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10): [section 74(2)](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651318)
 
 [Securities Markets Amendment Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/7-securities-markets-amendment-act-2011.md) (2011 No 7)
 
