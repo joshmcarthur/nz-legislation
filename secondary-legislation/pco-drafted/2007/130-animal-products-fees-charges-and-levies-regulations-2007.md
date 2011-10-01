@@ -10,9 +10,9 @@ gazetted: "2007-05-31"
 
 # Animal Products (Fees, Charges, and Levies) Regulations 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/130-animal-products-fees-charges-and-levies-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/130-animal-products-fees-charges-and-levies-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/130-animal-products-fees-charges-and-levies-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/130/en/2010-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/130-animal-products-fees-charges-and-levies-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/130-animal-products-fees-charges-and-levies-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/130-animal-products-fees-charges-and-levies-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/130/en/2011-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2010
+**Version as at:** 1 October 2011
 
 Anand Satyanand, Governor-General
 
@@ -117,7 +117,13 @@ The Director-General may grant an exemption from, or waive or refund, any fee, c
 
 #### 10 GST
 
-The fees, charges, and levies in [Schedules 1](#DLM437410) and [2](#DLM437461) determined on an hourly basis or on the basis of the number of animals involved in a relevant activity are inclusive of goods and services tax, unless those schedules specifically provide otherwise.
+The fees, charges, and levies in [Schedules 1](#DLM437410) and [2](#DLM437461) are inclusive of goods and services tax, unless the schedules specifically provide otherwise.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10: substituted, on 1 October 2011, by [regulation 4](../2011/270-animal-products-fees-charges-and-levies-amendment-regulations-2011.md#DLM3921220) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2011 (SR 2011/270).
+
+</details>
 
 <a id="DLM437409"></a>
 
@@ -301,7 +307,7 @@ The charges set out in this Part apply where any verification function under the
 
 #### 2
 
-The charges set out in this Part that are determined on an hourly basis are exclusive of goods and services tax, and goods and services tax on these charges will be added to the total invoice.
+The charges set out in this Part are exclusive of goods and services tax, and goods and services tax on these charges will be added to the total invoice.
 
 <a id="DLM1409005"></a>
 
@@ -413,6 +419,7 @@ In this Part,—
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Part 7 note 2: amended, on 1 October 2011, by [regulation 5(1)](../2011/270-animal-products-fees-charges-and-levies-amendment-regulations-2011.md#DLM3921208) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2011 (SR 2011/270).
 - Schedule 1 Part 7 note 3 **circuit charge**: substituted, on 1 July 2009, by [regulation 4(2)](../2009/167-animal-products-fees-charges-and-levies-amendment-regulations-2009.md#DLM2124907) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2009 (SR 2009/167).
 - Schedule 1 Part 7 note 3 **establishment charge**: substituted, on 1 July 2009, by [regulation 4(2)](../2009/167-animal-products-fees-charges-and-levies-amendment-regulations-2009.md#DLM2124907) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2009 (SR 2009/167).
 - Schedule 1 Part 7 table item 1A: amended, on 1 July 2010, by [regulation 4(6)](../2010/172-animal-products-fees-charges-and-levies-amendment-regulations-2010.md#DLM3035331) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2010 (SR 2010/172).
@@ -421,33 +428,54 @@ In this Part,—
 
 <a id="DLM437459"></a>
 
-### Part 8 Unit charges and hourly rates in respect of export of live animals and animal germplasm
+### Part 8 Unit charges, hourly rates, and callout charges in respect of export of live animals and animal germplasm
 
-|  | **Type of unit** |  | **Charge**<br>**($)** |
-| --- | --- | --- | --- |
-| 1 | *Unit charges payable for each relevant unit to be exported* |  |  |
-|  | Cats and dogs (including semen) (per animal or straw) |  | 25.00 |
-|  | Livestock (only bovine, caprine, cervine, ovine, and porcine) (per head of livestock) |  | 1.75 |
-|  | Cattle over and above a consignment size of 4 000 cattle per exporter (per additional head of cattle) |  | 1.00 |
-|  | Sheep over and above a consignment size of 5 000 sheep per exporter (per additional sheep) |  | 1.00 |
-|  | Bloodstock (only equine) (per horse) |  | 3.45 |
-|  | Semen (only equine, bovine, caprine, cervine, and ovine) (per straw) |  | 0.08 |
-|  | Embryos and ova (only equine, bovine, caprine, cervine, and ovine) (per embryo or ovum) |  | 4.00 |
-|  | Day old chicks and hatching eggs (only poultry and ducklings) (per chick or egg) |  | 0.0013 |
-|  | Ferrets (per ferret) |  | 2.10 |
-|  | Queen bees and bumble bees (per bee), and other honey bees (per kilogram) |  | 0.75 |
-|  | Other animals and animal germplasm not specified above (per animal, egg, or straw) |  | 4.95 |
-|  |  |  |  |
-| 2 | *Hourly charges* |  |  |
-| (1) | Hourly rate for recognised persons who are employees of the Ministry undertaking specialist functions and activities necessary for the export of live animals or germplasm: |  |  |
-|  | (a) | for each hour (excluding final part-hour) | 96.10 |
-|  | (b) | for each 15-minute block in final part-hour | 24.05 |
-| (2) | Hourly rate for services undertaken by an employee of the Ministry, on behalf of an exporter, to negotiate with the importing country alternative measures for meeting access requirements for overseas markets: |  |  |
-|  | (a) | for each hour (excluding final part-hour) | 132.00 |
-|  | (b) | for each 15-minute block in final part-hour | 33.00 |
-| (3) | Hourly rate for services undertaken by an employee of the Ministry, on behalf of an exporter, to negotiate new access requirements for overseas markets (except for exporters of cats and dogs): |  |  |
-|  | (a) | for each hour (excluding final part-hour) | 132.00 |
-|  | (b) | for each 15-minute block in final part-hour | 33.00 |
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 8: substituted, on 1 October 2011, by [regulation 5(2)](../2011/270-animal-products-fees-charges-and-levies-amendment-regulations-2011.md#DLM3921208) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2011 (SR 2011/270).
+
+</details>
+
+| **Unit charges payable for each relevant unit to be exported** | **Charge**<br>**($)** |
+| --- | --- |
+| If an animal is a zoo animal and comes within the description of another animal, only the unit charge for the animal as a zoo animal is payable. |  |
+| Cats and dogs (including semen) (per animal or straw) | 38.33 |
+| Equine animals (per animal) | 38.33 |
+| Equine semen (per straw) | 1.74 |
+| Livestock (only bovine, caprine, cervine, ovine, and porcine) (per animal) | 4.24 |
+| Bovine semen (per straw) | 0.07 |
+| Caprine and ovine semen (per straw) | 0.42 |
+| Cervine semen (per straw) | 3.40 |
+| Embryos and ova (only equine, bovine, caprine, cervine, and ovine) (per embryo or ovum) | 3.40 |
+| Day-old chicks and hatching eggs (only poultry and ducklings) (per chick or egg) | 0.0027 |
+| Bees packages (excluding queen and bumble bees) (per kilogram) | 0.40 |
+| Queen bees and bumble bees (other than packages) (per bee) | 0.26 |
+| Ferrets (per animal) | 2.15 |
+| Lamoids (per animal) | 33.51 |
+| Birds (other than wild caught finches and wild caught rosellas) (per bird) | 27.45 |
+| Finches (wild caught) and rosellas (wild caught) (per bird) | 0.30 |
+| Zoo animals (per animal) | 38.33 |
+| Other animals and animal germplasm not specified above (per animal, egg, or straw) | 10.12 |
+
+| **Hourly rates** |  | **Charge**<br>**($)** |
+| --- | --- | --- |
+| - (1) Hourly rate for recognised persons who are employees of the Ministry undertaking specialist functions and activities necessary for the export of live animals or germplasm: |  |  |
+|  | - (a) for each complete hour | 102.20 |
+|  | - (b) for each 15-minute block in a part-hour | 25.55 |
+| - (2) Hourly rate for services undertaken by an employee of the Ministry, on behalf of an exporter, to negotiate with the importing country alternative measures for meeting access requirements for overseas markets: |  |  |
+|  | - (a) for each complete hour | 140.28 |
+|  | - (b) for each 15-minute block in a part-hour | 35.07 |
+| - (3) Hourly rate for services undertaken by an employee of the Ministry, on behalf of an exporter, to negotiate new access requirements for overseas markets (except for exporters of cats and dogs): |  |  |
+|  | - (a) for each complete hour | 140.28 |
+|  | - (b) for each 15-minute block in a part-hour | 35.07 |
+
+| **Callout charges** |  |
+| --- | --- |
+| Callout charges for recognised persons who are employees of the Ministry undertaking specialist functions and activities at any place or premises outside normal agreed hours of work and necessary for the export of live animals or germplasm: |  |
+| - (a) where an employee is entitled, by his or her contract of employment, to time and a half rates | 129.86 per hour or part of an hour |
+| - (b) where an employee is entitled, by his or her contract of employment, to double time rates | 157.51 per hour or part of an hour |
+| - (c) where an employee works on a public holiday within the meaning of the [Holidays Act 2003](../../../act/public/2003/129-holidays-act-2003.md#DLM236386) | 442.31 per day or part of a day, plus |
+|  | 157.51 for each hour or part of an hour worked |
 
 <a id="DLM437461"></a>
 
@@ -553,7 +581,7 @@ Date of notification in *Gazette*: 31 May 2007.
 
 ### 1 General
 
-This is a reprint of the Animal Products (Fees, Charges, and Levies) Regulations 2007. The reprint incorporates all the amendments to the regulations as at 1 July 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Animal Products (Fees, Charges, and Levies) Regulations 2007. The reprint incorporates all the amendments to the regulations as at 1 October 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -593,6 +621,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Animal Products (Fees, Charges, and Levies) Amendment Regulations 2011](../2011/270-animal-products-fees-charges-and-levies-amendment-regulations-2011.md#DLM3921213) (SR 2011/270)
 
 [Animal Products (Fees, Charges, and Levies) Amendment Regulations 2010](../2010/172-animal-products-fees-charges-and-levies-amendment-regulations-2010.md#DLM3035344) (SR 2010/172)
 
