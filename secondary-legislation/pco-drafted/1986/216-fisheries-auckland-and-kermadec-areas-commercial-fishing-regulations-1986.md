@@ -10,9 +10,9 @@ gazetted: "1986-09-04"
 
 # Fisheries (Auckland and Kermadec Areas Commercial Fishing) Regulations 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/216-fisheries-auckland-and-kermadec-areas-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/216-fisheries-auckland-and-kermadec-areas-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/216-fisheries-auckland-and-kermadec-areas-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/216/en/2011-05-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/216-fisheries-auckland-and-kermadec-areas-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/216-fisheries-auckland-and-kermadec-areas-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/216-fisheries-auckland-and-kermadec-areas-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/216/en/2011-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 May 2011
+**Version as at:** 1 October 2011
 
 Paul Reeves, Governor-General
 
@@ -1437,10 +1437,7 @@ No commercial fisher may take any kina from the waters of SUR1A, SUR1B, or SUR9,
 
 (1) No commercial fisher may take fish or seaweed by any fishing method, or be in possession of fish or seaweed taken, from the following waters:
 
-- (a) Tawharanui Peninsula: the waters lying on the northern side of Tawharanui Peninsula inside an area enclosed by—
-  - (i) a straight line drawn from a point 36°21.8′S and 174°49.3′E in a northerly direction to a point 36°21.4′S and 174°49.6′E; then
-  - (ii) in a generally easterly direction, a line every point of which is one-half nautical mile from the mean high-water mark to a point 36°21.3′S and 174°51.7′E; then
-  - (iii) a straight line due south to the point of commencement:
+- (a) *\[Revoked\]*
 - (b) Mimiwhangata Peninsula: as described in [Schedule 3](#DLM106532):
 - (c) Tauranga Harbour: the waters of Tauranga Harbour, which lie south of the Tauranga–Taneatua railway bridge (at 37°41.33′S and 176°10.23′E to 37°41.22′S and 176°10.5′E).
 
@@ -1452,6 +1449,7 @@ No commercial fisher may take any kina from the waters of SUR1A, SUR1B, or SUR9,
 <details><summary>Amendment history</summary>
 
 - Regulation 23: substituted, on 13 January 2005, by [regulation 4](../2004/455-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM307680) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations 2004 (SR 2004/455).
+- Regulation 23(1)(a): revoked, on 1 October 2011, by [regulation 4](../2011/290-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM3942414) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations 2011 (SR 2011/290).
 
 </details>
 
@@ -1596,7 +1594,7 @@ Date of notification in *Gazette*: 4 September 1986.
 
 ### 1 General
 
-This is a reprint of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Regulations 1986. The reprint incorporates all the amendments to the regulations as at 12 May 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Regulations 1986. The reprint incorporates all the amendments to the regulations as at 1 Octobery 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1636,6 +1634,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations 2011](../2011/290-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM3942407) (SR 2011/290)
 
 Fisheries Regulations Revocation Order 2011 (SR 2011/96): [clause 3](../2011/96-fisheries-regulations-revocation-order-2011.md#DLM3643203)
 
