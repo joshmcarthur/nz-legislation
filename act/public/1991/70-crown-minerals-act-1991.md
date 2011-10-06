@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Crown Minerals Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/70-crown-minerals-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/70-crown-minerals-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/70-crown-minerals-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/70/en/2011-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/70-crown-minerals-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/70-crown-minerals-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/70-crown-minerals-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/70/en/2011-10-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2011
+**Version as at:** 6 October 2011
 
 **Assent:** 22 July 1991
 
@@ -2813,10 +2813,38 @@ Nothing in this Act shall affect the rights of any party to any proceedings comm
 - (3) Every part of a reserve or conservation area set apart or declared as a wilderness area under [section 47](../1977/66-reserves-act-1977.md#DLM444695) of the Reserves Act 1977 or [section 18](../1987/65-conservation-act-1987.md#DLM104682) of the Conservation Act 1987:
 - (4) All land within any conservation area declared as a sanctuary area under [section 18](../1987/65-conservation-act-1987.md#DLM104682) of the Conservation Act 1987:
 - (5) Every wildlife sanctuary declared under [section 9](../1953/31-wildlife-act-1953.md#DLM277212) of the Wildlife Act 1953:
-- (6) Every marine reserve declared under [section 4](../1971/15-marine-reserves-act-1971.md#DLM398107) of the Marine Reserves Act 1977:
-- (7) Any land within a wetland approved by the Minister of Foreign Affairs and notified to the Bureau of the Convention on Wetlands of International Importance done at Ramsar on 2 February 1971:
-- (8) The Otahu Ecological Area as described on page 654 of the *Gazette* 1976:
-- (9) The Parakowhai Quarry Ecological Area as described on page 2408 of the *Gazette* 1976:
+- (6) Every marine reserve declared under [section 4](../1971/15-marine-reserves-act-1971.md#DLM398107) of the Marine Reserves Act 1971:
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 6: amended, on 6 October 2011, by [clause 3](../../../secondary-legislation/pco-drafted/2011/310-crown-minerals-act-schedule-4-order-2011.md#DLM3327029) of the Crown Minerals Act (Schedule 4) Order 2011 (SR 2011/310).
+
+</details>
+
+- (7) Any land within a wetland approved by the Minister of Conservation (or any Minister previously responsible for such approval) and notified to the Bureau of the Convention on Wetlands of International Importance done at Ramsar on 2 February 1971:
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 7: amended, on 6 October 2011, by [clause 3](../../../secondary-legislation/pco-drafted/2011/310-crown-minerals-act-schedule-4-order-2011.md#DLM3327029) of the Crown Minerals Act (Schedule 4) Order 2011 (SR 2011/310).
+
+</details>
+
+- (8) The area described in the Otahu Dedicated Area Notice 1976 (*Gazette* 25 March 1976, p 654):
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 8: substituted, on 6 October 2011, by [clause 3](../../../secondary-legislation/pco-drafted/2011/310-crown-minerals-act-schedule-4-order-2011.md#DLM3327029) of the Crown Minerals Act (Schedule 4) Order 2011 (SR 2011/310).
+
+</details>
+
+- (9) The area described in the Parakawai Geological Area Notice 1980 (*Gazette* 14 August 1980, p 2408):
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 9: substituted, on 6 October 2011, by [clause 3](../../../secondary-legislation/pco-drafted/2011/310-crown-minerals-act-schedule-4-order-2011.md#DLM3327029) of the Crown Minerals Act (Schedule 4) Order 2011 (SR 2011/310).
+
+</details>
+
 - (10) All land that is—
   - (a) held, managed, or administered under the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) or under any enactment set out in [Schedule 1](../1987/65-conservation-act-1987.md#DLM107200) of that Act at the commencement of this Act; and
   - (b) situated on any island in the area bounded by latitude 35°50΄ and latitude 37°10΄, and longitude 177° and longitude 174°35΄—
@@ -2835,25 +2863,37 @@ Nothing in this Act shall affect the rights of any party to any proceedings comm
 - where those lands or areas were so held, managed, administered, classified, declared, notified, or gazetted at the date of commencement of this Act.
 - (13) The following marine reserves established under the Marine Reserves Act 1971:
   - (a) Auckland Islands—Motu Maha Marine Reserve (SR 2003/389):
+  - (ab) Horoirangi Marine Reserve (SR 2005/323):
   - (b) Kapiti Marine Reserve (SR 1992/71):
   - (c) Long Bay-Okura Marine Reserve (SR 1995/215):
   - (d) Long Island—Kokomohua Marine Reserve (SR 1993/72):
   - (e) Motu Manawa-Pollen Island Marine Reserve (SR 1995/216):
+  - (ea) Parininihi Marine Reserve (SR 2006/282):
   - (f) Piopiotahi (Milford Sound) Marine Reserve (SR 1993/315):
   - (g) Pohatu Marine Reserve (SR 1999/162):
+  - (ga) Tapuae Marine Reserve (SR 2008/96):
+  - (gb) Taputeranga Marine Reserve (SR 2008/226):
   - (h) Te Angiangi Marine Reserve (SR 1997/130):
   - (i) Te Awaatu Channel (The Gut) Marine Reserve (SR 1993/316):
   - (j) Te Matuku Marine Reserve (SR 2005/205):
+  - (ja) Te Paepae o Aotea (Volkner Rocks) Marine Reserve (SR 2006/281):
   - (k) Te Tapuwae o Rongokako Marine Reserve (SR 1999/351):
   - (l) Tonga Island Marine Reserve (SR 1993/338):
   - (m) Tuhua (Mayor Island) Marine Reserve (SR 1992/386):
   - (n) Ulva Island—Te Wharawhara Marine Reserve (SR 2004/398):
   - (o) Westhaven (Te Tai Tapu) Marine Reserve (SR 1994/56):
-  - (p) Whanganui A Hei (Cathedral Cove) Marine Reserve (SR 1992/387).
+  - (p) Whanganui A Hei (Cathedral Cove) Marine Reserve (SR 1992/387):
+  - (q) Whangarei Harbour Marine Reserve (SR 2006/283).
 
 <details><summary>Amendment history</summary>
 
 - Schedule 4 clause 13: added, on 6 November 2008, by [clause 3](../../../secondary-legislation/pco-drafted/2008/378-crown-minerals-act-schedule-4-order-2008.md#DLM1631806) of the Crown Minerals Act (Schedule 4) Order 2008 (SR 2008/378).
+- Schedule 4 clause 13(ab): inserted, on 6 October 2011, by [clause 3](../../../secondary-legislation/pco-drafted/2011/310-crown-minerals-act-schedule-4-order-2011.md#DLM3327029) of the Crown Minerals Act (Schedule 4) Order 2011 (SR 2011/310).
+- Schedule 4 clause 13(ea): inserted, on 6 October 2011, by [clause 3](../../../secondary-legislation/pco-drafted/2011/310-crown-minerals-act-schedule-4-order-2011.md#DLM3327029) of the Crown Minerals Act (Schedule 4) Order 2011 (SR 2011/310).
+- Schedule 4 clause 13(ga): inserted, on 6 October 2011, by [clause 3](../../../secondary-legislation/pco-drafted/2011/310-crown-minerals-act-schedule-4-order-2011.md#DLM3327029) of the Crown Minerals Act (Schedule 4) Order 2011 (SR 2011/310).
+- Schedule 4 clause 13(gb): inserted, on 6 October 2011, by [clause 3](../../../secondary-legislation/pco-drafted/2011/310-crown-minerals-act-schedule-4-order-2011.md#DLM3327029) of the Crown Minerals Act (Schedule 4) Order 2011 (SR 2011/310).
+- Schedule 4 clause 13(ja): inserted, on 6 October 2011, by [clause 3](../../../secondary-legislation/pco-drafted/2011/310-crown-minerals-act-schedule-4-order-2011.md#DLM3327029) of the Crown Minerals Act (Schedule 4) Order 2011 (SR 2011/310).
+- Schedule 4 clause 13(q): added, on 6 October 2011, by [clause 3](../../../secondary-legislation/pco-drafted/2011/310-crown-minerals-act-schedule-4-order-2011.md#DLM3327029) of the Crown Minerals Act (Schedule 4) Order 2011 (SR 2011/310).
 
 </details>
 
@@ -2874,11 +2914,14 @@ Nothing in this Act shall affect the rights of any party to any proceedings comm
 </details>
 
 - (15) The following national parks or parts of national parks constituted under the National Parks Act 1980:
+  - (aa) Abel Tasman National Park additions (*Gazette* 21 February 2008, p 722):
   - (a) Arthur's Pass National Park additions (*Gazette* 7 July 1994, p 2227):
+  - (ab) Egmont National Park additions (*Gazette* 1 June 2000, p 1297):
   - (b) Fiordland National Park addition in relation to Waitutu Forest (*Gazette* 23 September 1999, p 3211):
   - (c) Kahurangi National Park (*Gazette* 4 April 1996, p 977):
   - (d) Kahurangi National Park addition (*Gazette* 28 March 2002, p 807):
   - (e) Paparoa National Park eastern additions (*Gazette* 28 March 2002, p 807, excluding Area “B” shown on SO 302281 (formerly part Section 1, SO 15152)):
+  - (ea) Paparoa National Park northwestern addition (*Gazette* 28 March 2002, p 807, Area “B” shown on SO 302281 (formerly part Section 1, SO 15152)):
   - (f) Paparoa National Park western additions (*Gazette* 25 July 2002, p 2317):
   - (g) Rakiura National Park (SR 2002/6):
   - (h) Westland National Park additions (*Gazette* 28 March 2002, p 808).
@@ -2886,6 +2929,9 @@ Nothing in this Act shall affect the rights of any party to any proceedings comm
 <details><summary>Amendment history</summary>
 
 - Schedule 4 clause 15: added, on 6 November 2008, by [clause 3](../../../secondary-legislation/pco-drafted/2008/378-crown-minerals-act-schedule-4-order-2008.md#DLM1631806) of the Crown Minerals Act (Schedule 4) Order 2008 (SR 2008/378).
+- Schedule 4 clause 15(aa): inserted, on 6 October 2011, by [clause 3](../../../secondary-legislation/pco-drafted/2011/310-crown-minerals-act-schedule-4-order-2011.md#DLM3327029) of the Crown Minerals Act (Schedule 4) Order 2011 (SR 2011/310).
+- Schedule 4 clause 15(ab): inserted, on 6 October 2011, by [clause 3](../../../secondary-legislation/pco-drafted/2011/310-crown-minerals-act-schedule-4-order-2011.md#DLM3327029) of the Crown Minerals Act (Schedule 4) Order 2011 (SR 2011/310).
+- Schedule 4 clause 15(ea): inserted, on 6 October 2011, by [clause 3](../../../secondary-legislation/pco-drafted/2011/310-crown-minerals-act-schedule-4-order-2011.md#DLM3327029) of the Crown Minerals Act (Schedule 4) Order 2011 (SR 2011/310).
 
 </details>
 
@@ -2900,13 +2946,23 @@ Nothing in this Act shall affect the rights of any party to any proceedings comm
 </details>
 
 - (17) The following reserves under the Reserves Act 1977:
+  - (aa) the scientific reserve at Burwood in the Southland District (*Gazette* 20 March 1997, p 650):
+  - (aab) the nature reserve in Dunedin City (*Gazette* 16 August 2007, p 2401):
+  - (aac) Ianthe Scientific Reserve (*Gazette* 28 March 2002, p 808):
+  - (aad) the scenic reserve at Kaikoura Island in Auckland City (*Gazette* 11 November 2004, p 3688):
   - (a) a scientific reserve in the Mackenzie District (*Gazette* 29 August 1996, p 2465):
+  - (ab) Rakitu Island Scenic Reserve (*Gazette* 2 November 1995, p 4265):
   - (b) Tuku Nature Reserve (Chatham Islands) (*Gazette* 15 August 1996, p 2269):
   - (c) Whatipu Scientific Reserve (*Gazette* 26 September 2002, p 3776).
 
 <details><summary>Amendment history</summary>
 
 - Schedule 4 clause 17: added, on 6 November 2008, by [clause 3](../../../secondary-legislation/pco-drafted/2008/378-crown-minerals-act-schedule-4-order-2008.md#DLM1631806) of the Crown Minerals Act (Schedule 4) Order 2008 (SR 2008/378).
+- Schedule 4 clause 17(aa): inserted, on 6 October 2011, by [clause 3](../../../secondary-legislation/pco-drafted/2011/310-crown-minerals-act-schedule-4-order-2011.md#DLM3327029) of the Crown Minerals Act (Schedule 4) Order 2011 (SR 2011/310).
+- Schedule 4 clause 17(aab): inserted, on 6 October 2011, by [clause 3](../../../secondary-legislation/pco-drafted/2011/310-crown-minerals-act-schedule-4-order-2011.md#DLM3327029) of the Crown Minerals Act (Schedule 4) Order 2011 (SR 2011/310).
+- Schedule 4 clause 17(aac): inserted, on 6 October 2011, by [clause 3](../../../secondary-legislation/pco-drafted/2011/310-crown-minerals-act-schedule-4-order-2011.md#DLM3327029) of the Crown Minerals Act (Schedule 4) Order 2011 (SR 2011/310).
+- Schedule 4 clause 17(aad): inserted, on 6 October 2011, by [clause 3](../../../secondary-legislation/pco-drafted/2011/310-crown-minerals-act-schedule-4-order-2011.md#DLM3327029) of the Crown Minerals Act (Schedule 4) Order 2011 (SR 2011/310).
+- Schedule 4 clause 17(ab): inserted, on 6 October 2011, by [clause 3](../../../secondary-legislation/pco-drafted/2011/310-crown-minerals-act-schedule-4-order-2011.md#DLM3327029) of the Crown Minerals Act (Schedule 4) Order 2011 (SR 2011/310).
 
 </details>
 
@@ -2914,7 +2970,7 @@ Nothing in this Act shall affect the rights of any party to any proceedings comm
 
 ### 1 General
 
-This is a reprint of the Crown Minerals Act 1991. The reprint incorporates all the amendments to the Act as at 1 April 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Crown Minerals Act 1991. The reprint incorporates all the amendments to the Act as at 6 October 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2926,7 +2982,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -2954,6 +3010,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Crown Minerals Act (Schedule 4) Order 2011](../../../secondary-legislation/pco-drafted/2011/310-crown-minerals-act-schedule-4-order-2011.md#DLM3327034) (SR 2011/310)
 
 Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3): [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476)
 
