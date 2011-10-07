@@ -10,9 +10,9 @@ gazetted: "1999-04-01"
 
 # Land Transport (Driver Licensing) Rule 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/100/en/2011-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/100/en/2011-10-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2011
+**Version as at:** 7 October 2011
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
@@ -609,13 +609,12 @@ A person is entitled to be issued with a learner licence of the class specified 
   - (ii) must not drive between the hours of 10 pm and 5 am; and
   - (iii) must not carry another person on the moped or in a sidecar attached to the moped:
 - (d) in the case of a Class 6L licence, where the holder is riding a motorcycle, the holder—
-  - (i) must—
-    - (A) ride an approved motorcycle; and
-    - (B) display on the vehicle an “L” plate as specified in [clause 66](#DLM281586); and
+  - (i) must display on the vehicle an “L” plate as specified in [clause 66](#DLM281586); and—
   - (ii) must not—
     - (A) ride between the hours of 10 pm and 5 am; or
-    - (B) use the motorcycle to tow another vehicle; or
-    - (C) carry another person on the motorcycle or in a sidecar attached to the motorcycle.
+    - (B) ride a motorcycle that has a total piston displacement exceeding 250 cm<sup>3</sup>; or
+    - (C) use the motorcycle to tow another vehicle; or
+    - (D) carry another person on the motorcycle or in a sidecar attached to the motorcycle.
 
 (2) The conditions imposed under this clause are in addition to any conditions imposed on the licence holder under [Part 9](#DLM281563).
 
@@ -626,8 +625,7 @@ A person is entitled to be issued with a learner licence of the class specified 
 - Clause 16(1)(c): substituted, on 1 June 2006, by [clause 9](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM375694) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
 - Clause 16(1)(c)(ii): amended, on 16 June 2008, by [clause 7(1)](../2008/119-land-transport-driver-licensing-amendment-rule-2008.md#DLM1317910) of the Land Transport (Driver Licensing) Amendment Rule 2008 (SR 2008/119).
 - Clause 16(1)(c)(iii): added, on 16 June 2008, by [clause 7(2)](../2008/119-land-transport-driver-licensing-amendment-rule-2008.md#DLM1317910) of the Land Transport (Driver Licensing) Amendment Rule 2008 (SR 2008/119).
-- Clause 16(1)(d): substituted, on 1 October 2011, by clause 10(2) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
-- Clause 16(1)(d)(i)(A): not yet in force.
+- Clause 16(1)(d): substituted, on 7 October 2011, by [clause 5(1)](../2011/346-land-transport-driver-licensing-amendment-rule-no-2-2011.md#DLM4064302) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2011 (SR 2011/346).
 
 </details>
 
@@ -664,12 +662,11 @@ A person is entitled to be issued with a restricted licence of the class specifi
 - (a) in the case of a Class 1R licence, the holder—
   - (i) must not carry any passenger, other than the holder's spouse, partner, parent, guardian, or dependant, unless the holder is accompanied by a person described in subclause (2); and
   - (ii) must not drive between the hours of 10 pm and 5 am unless the holder is accompanied by a person described in subclause (2); and
-- (b) in the case of a Class 6R licence, where the holder is riding a motorcycle, the holder—
-  - (i) must ride an approved motorcycle; and
-  - (ii) must not—
-    - (A) ride between the hours of 10 pm and 5 am; or
-    - (B) use the motorcycle to tow another vehicle; or
-    - (C) carry another person on the motorcycle or in a sidecar attached to the motorcycle; and
+- (b) in the case of a Class 6R licence, where the holder is riding a motorcycle, the holder must not—
+  - (i) ride between the hours of 10 pm and 5 am; or
+  - (ii) ride a motorcycle that has a total piston displacement exceeding 250 cm<sup>3</sup>; or
+  - (iii) use the motorcycle to tow another vehicle; or
+  - (iv) carry another person on the motorcycle or in a sidecar attached to the motorcycle.
 - (c) in the case of a Class 6R licence, where the holder is riding a moped, the holder must not—
   - (i) ride between the hours of 10 pm and 5 am; or
   - (ii) carry another person on the moped or in a sidecar attached to the moped.
@@ -687,8 +684,7 @@ A person is entitled to be issued with a restricted licence of the class specifi
 <details><summary>Amendment history</summary>
 
 - Clause 18(1)(a)(i): amended, on 1 October 2011, by [clause 12(1)](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956507) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
-- Clause 18(1)(b): substituted, on 1 October 2011, by [clause 12(2)](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956507) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
-- Clause 18(1)(b)(i): not yet in force.
+- Clause 18(1)(b): substituted, on 7 October 2011, by [clause 6(1)](../2011/346-land-transport-driver-licensing-amendment-rule-no-2-2011.md#DLM4064304) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2011 (SR 2011/346).
 - Clause 18(1)(c): added, on 1 October 2011, by [clause 12(2)](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956507) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
 - Clause 18(2): substituted, on 1 October 2011, by [clause 12(3)](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956507) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
 
@@ -3502,7 +3498,7 @@ Date of notification in *Gazette*: 1 September 2011.
 
 ### 1 General
 
-This is a reprint of the Land Transport (Driver Licensing) Rule 1999. The reprint incorporates all the amendments to the rule as at 1 October 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Land Transport (Driver Licensing) Rule 1999. The reprint incorporates all the amendments to the rule as at 7 October 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3542,6 +3538,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Land Transport (Driver Licensing) Amendment Rule (No 2) 2011](../2011/346-land-transport-driver-licensing-amendment-rule-no-2-2011.md#DLM4067006) (SR 2011/346)
 
 [Land Transport (Driver Licensing) Amendment Rule 2011](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956573) (SR 2011/306)
 
