@@ -10,7 +10,15 @@ gazetted: "2011-09-01"
 
 # Land Transport (Driver Licensing) Amendment Rule 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/306-land-transport-driver-licensing-amendment-rule-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/306-land-transport-driver-licensing-amendment-rule-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/306-land-transport-driver-licensing-amendment-rule-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/306/en/2011-08-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/306-land-transport-driver-licensing-amendment-rule-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/306-land-transport-driver-licensing-amendment-rule-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/306-land-transport-driver-licensing-amendment-rule-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/306/en/2011-10-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 7 October 2011
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This rule is administered by the Ministry of Transport.
 
 Pursuant to the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612), the Minister of Transport makes the following ordinary rule.
 
@@ -29,9 +37,9 @@ This rule is the Land Transport (Driver Licensing) Amendment Rule 2011.
 (1) The following clauses come into force on 1 October 2012:
 
 - (a) [clause 6(3)](#DLM3956501) as far as it relates to the definition of approved motorcycle:
-- (b) [clause 10(2)](#DLM3956503) as far as it relates to [clause 16(1)(d)(i)(A)](../1999/100-land-transport-driver-licensing-rule-1999.md#DLM281347) of the principal rule (as amended by this rule):
+- (b) *\[Revoked\]*
 - (c) [clause 11](#DLM3956505):
-- (d) [clause 12(2)](#DLM3956507) as far as it relates to [clause 18(1)(b)(i)](../1999/100-land-transport-driver-licensing-rule-1999.md#DLM281353) of the principal rule (as amended by this rule):
+- (d) *\[Revoked\]*
 - (e) [clause 13](#DLM3956509):
 - (f) [clause 14](#DLM3956511):
 - (g) [clause 16](#DLM3956513):
@@ -42,6 +50,13 @@ This rule is the Land Transport (Driver Licensing) Amendment Rule 2011.
 (2) [Clause 44](#DLM3956523) comes into force on 1 April 2012.
 
 (3) The rest of this rule comes into force on 1 October 2011.
+
+<details><summary>Amendment history</summary>
+
+- Clause 2(1)(b): revoked, on 7 October 2011, by [clause 7](346-land-transport-driver-licensing-amendment-rule-no-2-2011.md#DLM4067013) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2011 (SR 2011/346).
+- Clause 2(1)(d): revoked, on 7 October 2011, by [clause 7](346-land-transport-driver-licensing-amendment-rule-no-2-2011.md#DLM4067013) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2011 (SR 2011/346).
+
+</details>
 
 <a id="DLM3956579"></a>
 
@@ -166,16 +181,13 @@ A statement on the extent of the consultation carried out under [section 161(2)]
 
 .
 
-(2) [Clause 16(1)](../1999/100-land-transport-driver-licensing-rule-1999.md#DLM281347) is amended by revoking paragraph (d) and substituting the following paragraph:
+(2) *\[Revoked\]*
 
-> - (d) in the case of a Class 6L licence, where the holder is riding a motorcycle, the holder—
->   - (i) must—
->     - (A) ride an approved motorcycle; and
->     - (B) display on the vehicle an “L” plate as specified in clause 66; and
->   - (ii) must not—
->     - (A) ride between the hours of 10 pm and 5 am; or
->     - (B) use the motorcycle to tow another vehicle; or
->     - (C) carry another person on the motorcycle or in a sidecar attached to the motorcycle.
+<details><summary>Amendment history</summary>
+
+- Clause 10(2): revoked, on 7 October 2011, by [clause 7](346-land-transport-driver-licensing-amendment-rule-no-2-2011.md#DLM4067013) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2011 (SR 2011/346).
+
+</details>
 
 <a id="DLM3956505"></a>
 
@@ -197,17 +209,7 @@ A statement on the extent of the consultation carried out under [section 161(2)]
 
 (1) [Clause 18(1)(a)(i)](../1999/100-land-transport-driver-licensing-rule-1999.md#DLM281353) is amended by omitting “spouse or partner or a dependant” and substituting “spouse, partner, parent, guardian, or dependant”.
 
-(2) [Clause 18(1)](../1999/100-land-transport-driver-licensing-rule-1999.md#DLM281353) is amended by revoking paragraph (b) and substituting the following paragraphs:
-
-> - (b) in the case of a Class 6R licence, where the holder is riding a motorcycle, the holder—
->   - (i) must ride an approved motorcycle; and
->   - (ii) must not—
->     - (A) ride between the hours of 10 pm and 5 am; or
->     - (B) use the motorcycle to tow another vehicle; or
->     - (C) carry another person on the motorcycle or in a sidecar attached to the motorcycle; and
-> - (c) in the case of a Class 6R licence, where the holder is riding a moped, the holder must not—
->   - (i) ride between the hours of 10 pm and 5 am; or
->   - (ii) carry another person on the moped or in a sidecar attached to the moped.
+(2) *\[Revoked\]*
 
 (3) [Clause 18](../1999/100-land-transport-driver-licensing-rule-1999.md#DLM281353) is amended by revoking subclause (2) and substituting the following subclause:
 
@@ -218,6 +220,12 @@ A statement on the extent of the consultation carried out under [section 161(2)]
 >   - (ii) holds a full New Zealand photographic driver licence that authorises that person to drive that vehicle and that is not subject to a condition imposed under clause 67, 67A, 86, or 89, and has held for at least 2 years the equivalent of a full New Zealand photographic driver licence issued in a licensing jurisdiction other than New Zealand; and
 > - (b) is in charge of the vehicle; and
 > - (c) is seated in the front passenger seat or, if there is no front passenger seat available, is seated as close as is practicable to the driver.
+
+<details><summary>Amendment history</summary>
+
+- Clause 12(2): revoked, on 7 October 2011, by [clause 7](346-land-transport-driver-licensing-amendment-rule-no-2-2011.md#DLM4067013) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2011 (SR 2011/346).
+
+</details>
 
 <a id="DLM3956509"></a>
 
@@ -928,29 +936,55 @@ Dated at Wellington this 26th day of August 2011.
 
 Steven Joyce,<br>Minister of Transport.
 
-<a id="DLM3956759"></a>
-
-## Explanatory note
-
-*This note is not part of the rule, but is intended to indicate its general effect.*
-
-This rule amends the [Land Transport (Driver Licensing) Rule 1999](../1999/100-land-transport-driver-licensing-rule-1999.md#DLM280561). Most of the amendments made by this rule come into force on 1 October 2011. However, some amendments have a later commencement as follows:
-
-- *new Schedule 3* comes into force on 1 April 2012; and
-- the following amendments come into force on 1 October 2012:
-  - amendments relating to approved motorcycles:
-  - amendments allowing approved courses for Class 1 licence holders to be undertaken during the learner licence phase:
-  - amendments introducing the accelerated licensing process (*new Part 4A*):
-  - amendments standardising the requirements for new applications and renewals of a dangerous goods endorsement:
-  - amendments relating to the period of validity of a driver licence.
-  - amendments allowing the New Zealand Transport Agency to approve courses that teach, as well as assess, the riding competency of Class 6L and 6R licence holders (*new clause 93(d) and (e)*).
-
-The rule is an ordinary rule made under the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612).
-
-The objective of the rule is set out in *[Schedule 1](#DLM3956529)*. A statement of the consultation undertaken in relation to the rule is set out in *[Schedule 2](#DLM3956532)*.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 1 September 2011.
 
 This rule is administered by the Ministry of Transport.
+
+**Notes**
+
+### 1 General
+
+This is a reprint of the Land Transport (Driver Licensing) Amendment Rule 2011. The reprint incorporates all the amendments to the rule as at 7 October 2011, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Land Transport (Driver Licensing) Amendment Rule (No 2) 2011](346-land-transport-driver-licensing-amendment-rule-no-2-2011.md#DLM4067006) (SR 2011/346)
