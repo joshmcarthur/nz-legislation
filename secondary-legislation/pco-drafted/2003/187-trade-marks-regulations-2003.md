@@ -10,9 +10,9 @@ gazetted: "2003-08-07"
 
 # Trade Marks Regulations 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/187-trade-marks-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/187-trade-marks-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/187-trade-marks-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/187/en/2011-09-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/187-trade-marks-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/187-trade-marks-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/187-trade-marks-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/187/en/2011-10-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 September 2011
+**Version as at:** 7 October 2011
 
 Silvia Cartwright, Governor-General
 
@@ -1935,6 +1935,52 @@ An applicant for conversion may nominate registration in additional classes if g
 
 (2) The Commissioner may require an applicant under [section 82(2)](../../../act/public/2002/49-trade-marks-act-2002.md#DLM164665) of the Act to provide any additional information and documents that the Commissioner considers necessary.
 
+<a id="DLM4131697"></a>
+
+## Part 16A Enforcement officers
+
+<details><summary>Amendment history</summary>
+
+- Part 16A: inserted, on 7 October 2011, by [regulation 4](../2011/342-trade-marks-amendment-regulations-2011.md#DLM4046324) of the Trade Marks Amendment Regulations 2011 (SR 2011/342).
+
+</details>
+
+<a id="DLM4131610"></a>
+
+#### 146A Form of warrant of appointment of enforcement officer
+
+A warrant of appointment issued to an enforcement officer under [section 134B](../../../act/public/2002/49-trade-marks-act-2002.md#DLM4125615) of the Act must be in [form 1](#DLM4129911) of Schedule 1A.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 146A: inserted, on 7 October 2011, by [regulation 4](../2011/342-trade-marks-amendment-regulations-2011.md#DLM4046324) of the Trade Marks Amendment Regulations 2011 (SR 2011/342).
+
+</details>
+
+<a id="DLM4131616"></a>
+
+#### 146B Form of warrant to search place or thing
+
+A search warrant issued under [section 134F](../../../act/public/2002/49-trade-marks-act-2002.md#DLM4124386) of the Act must be in [form 2](#DLM4129912) of Schedule 1A.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 146B: inserted, on 7 October 2011, by [regulation 4](../2011/342-trade-marks-amendment-regulations-2011.md#DLM4046324) of the Trade Marks Amendment Regulations 2011 (SR 2011/342).
+
+</details>
+
+<a id="DLM4131627"></a>
+
+#### 146C Form of order to produce documents under section 134Y of Act
+
+An order to produce documents under [section 134Y](../../../act/public/2002/49-trade-marks-act-2002.md#DLM4124372) of the Act must be in [form 3](#DLM4129913) of Schedule 1A.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 146C: inserted, on 7 October 2011, by [regulation 4](../2011/342-trade-marks-amendment-regulations-2011.md#DLM4046324) of the Trade Marks Amendment Regulations 2011 (SR 2011/342).
+
+</details>
+
 <a id="DLM202819"></a>
 
 ## Part 17 Licensees
@@ -2128,6 +2174,78 @@ A person who has given a notice under [section 137](../../../act/public/2002/49-
 
 </details>
 
+<a id="DLM4131641"></a>
+
+#### 160A Form of notice to produce documents concerning goods in control of Customs
+
+A notice under [section 155B](../../../act/public/2002/49-trade-marks-act-2002.md#DLM4124762) of the Act requiring a person to produce documents concerning goods in the control of Customs must be in [form 1](#DLM4129914) of Schedule 3.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 160A: inserted, on 7 October 2011, by [regulation 5](../2011/342-trade-marks-amendment-regulations-2011.md#DLM4046329) of the Trade Marks Amendment Regulations 2011 (SR 2011/342).
+
+</details>
+
+<a id="DLM4131645"></a>
+
+#### 160B Form of notice to appear and answer questions concerning goods in control of Customs
+
+A notice under [section 155C](../../../act/public/2002/49-trade-marks-act-2002.md#DLM4124764) of the Act requiring a person to appear and answer questions concerning goods in the control of Customs must be in [form 1](#DLM4129914) of Schedule 3.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 160B: inserted, on 7 October 2011, by [regulation 5](../2011/342-trade-marks-amendment-regulations-2011.md#DLM4046329) of the Trade Marks Amendment Regulations 2011 (SR 2011/342).
+
+</details>
+
+<a id="DLM4131661"></a>
+
+#### 160C Form of application by Customs officer for order to produce documents
+
+An application by a Customs officer under section 155D of the Act for an order to produce documents under [section 155E](../../../act/public/2002/49-trade-marks-act-2002.md#DLM4124756) of the Act must be in [form 2](#DLM4129915) of Schedule 3.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 160C: inserted, on 7 October 2011, by [regulation 5](../2011/342-trade-marks-amendment-regulations-2011.md#DLM4046329) of the Trade Marks Amendment Regulations 2011 (SR 2011/342).
+
+</details>
+
+<a id="DLM4131673"></a>
+
+#### 160D Form of order to produce documents under section 155E of Act
+
+An order to produce documents under section 155E of the Act must be in form 3 of Schedule 3.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 160D: inserted, on 7 October 2011, by [regulation 5](../2011/342-trade-marks-amendment-regulations-2011.md#DLM4046329) of the Trade Marks Amendment Regulations 2011 (SR 2011/342).
+
+</details>
+
+<a id="DLM4131675"></a>
+
+#### 160E Form of application by Customs officer for search warrant
+
+An application by a Customs officer under [section 155G](../../../act/public/2002/49-trade-marks-act-2002.md#DLM4124779) of the Act for a search warrant to be issued under that section must be in [form 4](#DLM4129917) of Schedule 3.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 160E: inserted, on 7 October 2011, by [regulation 5](../2011/342-trade-marks-amendment-regulations-2011.md#DLM4046329) of the Trade Marks Amendment Regulations 2011 (SR 2011/342).
+
+</details>
+
+<a id="DLM4131677"></a>
+
+#### 160F Form of warrant to Customs officer to search place or thing
+
+A search warrant issued to a Customs officer under [section 155G](../../../act/public/2002/49-trade-marks-act-2002.md#DLM4124779) of the Act must be in [form 5](#DLM4129918) of Schedule 3.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 160F: inserted, on 7 October 2011, by [regulation 5](../2011/342-trade-marks-amendment-regulations-2011.md#DLM4046329) of the Trade Marks Amendment Regulations 2011 (SR 2011/342).
+
+</details>
+
 <a id="DLM202838"></a>
 
 ## Part 19 Miscellaneous
@@ -2243,6 +2361,183 @@ All fees must be paid in New Zealand currency.
 | Photocopying — per page (self-service) | 0.18 |
 | Application for declaration of invalidity of registration | 300.00 |
 
+<a id="DLM4131908"></a>
+
+## Schedule 1A Forms relating to enforcement officers
+
+[rr 146A–146C](#DLM4131610)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A: inserted, on 7 October 2011, by [regulation 6](../2011/342-trade-marks-amendment-regulations-2011.md#DLM4046309) of the Trade Marks Amendment Regulations 2011 (SR 2011/342).
+
+</details>
+
+<a id="DLM4129911"></a>
+
+### 1 Warrant of appointment of enforcement officer
+
+[r 146A](#DLM4131610)
+
+[Section 134B](../../../act/public/2002/49-trade-marks-act-2002.md#DLM4125615), Trade Marks Act 2002
+
+###### (Front of warrant)
+
+###### **Enforcement officer** *Warrant of appointment*
+
+Full name:
+
+Identification number:
+
+\[*Photo of warrant holder*\]
+
+Signature:
+
+###### (Back of warrant)
+
+###### Warrant of appointment issued under section 134B of the Trade Marks Act 2002
+
+This is to certify that the person whose name, photograph, and signature appear on this warrant—
+
+- is an enforcement officer appointed under [section 134A](../../../act/public/2002/49-trade-marks-act-2002.md#DLM4125613) of the Trade Marks Act 2002; and
+- may enter and examine a place described in [section 134D](../../../act/public/2002/49-trade-marks-act-2002.md#DLM4124321) of that Act without a search warrant; and
+- may exercise the other powers conferred on enforcement officers by that Act.
+
+Date:
+
+Signature:
+
+Chief executive, Ministry of Economic Development
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A form 1: inserted, on 7 October 2011, by [regulation 6](../2011/342-trade-marks-amendment-regulations-2011.md#DLM4046309) of the Trade Marks Amendment Regulations 2011 (SR 2011/342).
+
+</details>
+
+<a id="DLM4129912"></a>
+
+### 2 Search warrant to enter and search place or thing
+
+[r 146B](#DLM4131616)
+
+[Section 134F](../../../act/public/2002/49-trade-marks-act-2002.md#DLM4124386), Trade Marks Act 2002
+
+**To** every enforcement officer appointed under [section 134A](../../../act/public/2002/49-trade-marks-act-2002.md#DLM4125613) of the Trade Marks Act 2002 and every member of the Police
+
+- (1) I am satisfied, on an application made in accordance with [sections 134G](../../../act/public/2002/49-trade-marks-act-2002.md#DLM4124327) and [134H](../../../act/public/2002/49-trade-marks-act-2002.md#DLM4125625) of the Trade Marks Act 2002 by \[*full name of applicant*\], that, in relation to \[*specify address or description of place or thing that may be entered and searched*\], there are reasonable grounds for believing that—
+  - (\*(a) an offence against the [Trade Marks Act 2002](../../../act/public/2002/49-trade-marks-act-2002.md#DLM164239), namely \[*specify offence provision*\], has been, or is being, committed at that place/committed involving that thing\*:
+  - (\*(b) there is at, in, on, over, or under that place/that thing\* some thing that is evidence of an offence against \[*specify offence provision*\] of the [Trade Marks Act 2002](../../../act/public/2002/49-trade-marks-act-2002.md#DLM164239):
+  - (\*(c) there is at, in, on, over, or under that place/that thing\* some thing that is intended to be used for the purposes of committing an offence against \[*specify offence provision*\] of the [Trade Marks Act 2002](../../../act/public/2002/49-trade-marks-act-2002.md#DLM164239).
+
+  |  |
+  | --- |
+  | \*Select those that apply. |
+
+- (2) This warrant authorises you, pursuant to [section 134F](../../../act/public/2002/49-trade-marks-act-2002.md#DLM4124386) of the Trade Marks Act 2002, to—
+  - (a) enter and search \[*address or description of place or thing*\] at any time that is reasonable in the circumstances; and
+  - (b) use any assistance that is reasonable in the circumstances; and
+  - (c) use any force that is reasonable in the circumstances to enter or break open or access any place being searched, or any area within that place, or any thing being searched or thing found; and
+  - (d) seize \[*describe, in reasonable detail, what may be seized*\]; and
+  - (e) bring and use in or on the place/thing\* searched any equipment, to use any equipment found on the place/thing\*, and to extract any electricity from the place/thing\* to operate the equipment that is reasonable to use in the circumstances, for the purpose of carrying out the entry and search; and
+  - (f) copy any document, or part of any document, that may lawfully be seized; and
+  - (g) take photographs or sound or video recordings of the place/thing\* and of any thing found in that place if you have reasonable grounds to believe that the photographs or sound recordings may be relevant in any proceedings related to the entry and search; and
+  - (h) do the following in a manner and for a duration that is reasonable for the purposes of carrying out the search:
+    - (i) secure the place/thing\* searched, any area within that place/thing\*, or any thing found within that place/thing\*:
+    - (ii) exclude any person from that place/thing\*, or from any area within the place/thing\*, or give any other reasonable direction to that person if you have reasonable grounds to believe that the person will obstruct or hinder the exercise of your powers under this warrant.
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+- (3) A person assisting you (other than a member of the Police) is subject to your control and has the power to do any of the following:
+  - (a) enter the place/thing\* to be searched:
+  - (b) while in your company and under your direction, use reasonable force in respect of any property for the purposes of carrying out the entry and search:
+  - (c) search areas within the place/thing\* that you determine may lawfully be searched:
+  - (d) seize any thing that you determine may lawfully be seized:
+  - (e) take photographs and sound and video recordings of the place/thing\* and things found in the place/thing\* if you determine that those things may lawfully be done:
+  - (f) bring in or on to the place/thing\* and use any equipment, make use of equipment found on the place/thing\*, or extract electricity from the place/thing\* for the purposes of operating the equipment that you determine may lawfully be used:
+  - (g) copy any document, or part of a document, that you determine may lawfully be copied.
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+- (4) This warrant may be executed \[*specify period in accordance with [section 134I(4)(g)](../../../act/public/2002/49-trade-marks-act-2002.md#DLM4124331) of the Trade Marks Act 2002*\] from the date of issue of the warrant.
+- (5) This warrant is subject to the following conditions: \[*specify any conditions*\].
+- (6) This warrant may be executed on 1 occasion/\[*specify number*\] occasions\*.
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+Date:
+
+Signature:
+
+Name of issuing officer:
+
+(District Court Judge/Justice of the Peace/Community Magistrate/Registrar of a District Court\*)
+
+|  |
+| --- |
+| \*Select one. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A form 2: inserted, on 7 October 2011, by [regulation 6](../2011/342-trade-marks-amendment-regulations-2011.md#DLM4046309) of the Trade Marks Amendment Regulations 2011 (SR 2011/342).
+
+</details>
+
+<a id="DLM4129913"></a>
+
+### 3 Order to produce documents
+
+[r 146C](#DLM4131627)
+
+[Section 134Y](../../../act/public/2002/49-trade-marks-act-2002.md#DLM4124372), Trade Marks Act 2002
+
+**To** \[*name (full name if known) of person required to produce document(s)*\]
+
+- (1) An application under [section 134X](../../../act/public/2002/49-trade-marks-act-2002.md#DLM4124369) of the Trade Marks Act 2002 for an order requiring you to produce documents under [section 134Y](../../../act/public/2002/49-trade-marks-act-2002.md#DLM4124372) of that Act was made to me by \[*full name of applicant*\], enforcement officer, on \[*date*\].
+- (2) I am satisfied that there are reasonable grounds for believing that you \[*name (full name if known)*\] have possession, custody, or control of a document that is/documents that are\* evidence of, or may be of significant relevance to the investigation of, an offence against section(s) \[*specify relevant section(s) between [120](../../../act/public/2002/49-trade-marks-act-2002.md#DLM165024) and [124](../../../act/public/2002/49-trade-marks-act-2002.md#DLM165032)*\] of the Trade Marks Act 2002.
+- (3) You are required by this order to produce to the enforcement officer named in paragraph 4 the following document that is/documents that are\* in your possession, custody, or control: \[*specify the document or documents to be produced*\].
+- (4) The document/documents\* must be produced to \[*full name*\], enforcement officer, at \[*time*\] on \[*day, date*\] at \[*place*\].
+- (5) This order is subject to the following conditions: \[*specify any conditions*\].
+- (6) This order to produce documents is made under [section 134Y](../../../act/public/2002/49-trade-marks-act-2002.md#DLM4124372) of the Trade Marks Act 2002.
+
+|  |
+| --- |
+| \*Select one. |
+
+Date:
+
+Signature:
+
+(District Court Judge)
+
+###### Note
+
+- (1) Under [section 5(1)](../../../act/public/2002/49-trade-marks-act-2002.md#DLM164249) of the Trade Marks Act 2002, a **document** means—
+  - (a) any material, whether or not it is signed or otherwise authenticated, that bears symbols (including words and figures), images, or sounds, or from which symbols, images, or sounds can be derived, and includes—
+    - (i) a label, marking, or other writing that identifies or describes a thing of which it forms a part, or to which it is attached:
+    - (ii) a book, map, plan, graph, or drawing:
+    - (iii) a photograph, film, or negative; and
+  - (b) information electronically recorded or stored, and information derived from that information.
+- (2) The enforcement officer to whom you produce any document for inspection under this order may, under [section 134Z](../../../act/public/2002/49-trade-marks-act-2002.md#DLM4125654) of the Trade Marks Act 2002, do 1 or more of the following:
+  - (a) inspect the document:
+  - (b) take extracts from the document:
+  - (c) make copies of the document.
+- (3) It is an offence against [section 134ZA](../../../act/public/2002/49-trade-marks-act-2002.md#DLM4125656) of the Trade Marks Act 2002 to fail, without reasonable excuse, to comply with an order to produce documents made under [section 134Y](../../../act/public/2002/49-trade-marks-act-2002.md#DLM4124372) of that Act.
+- An individual who commits an offence against [section 134ZA](../../../act/public/2002/49-trade-marks-act-2002.md#DLM4125656) of the Trade Marks Act 2002 is liable on summary conviction to imprisonment for a term not exceeding 6 months or to a fine not exceeding $10,000.
+- A body corporate that commits an offence against [section 134ZA](../../../act/public/2002/49-trade-marks-act-2002.md#DLM4125656) of the Trade Marks Act 2002 is liable to a fine not exceeding $50,000.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A form 3: inserted, on 7 October 2011, by [regulation 6](../2011/342-trade-marks-amendment-regulations-2011.md#DLM4046309) of the Trade Marks Amendment Regulations 2011 (SR 2011/342).
+
+</details>
+
 <a id="DLM202854"></a>
 
 ## Schedule 2 Form of notice under section 137 of Trade Marks Act 2002
@@ -2281,6 +2576,269 @@ Dated this  \_\_\_\_  day of  \_\_\_\_  20 \_\_\_\_
 
 \[*signature*\]
 
+<a id="DLM4131913"></a>
+
+## Schedule 3 Forms relating to Customs officers
+
+[rr 160A–160F](#DLM4131641)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3: added, on 7 October 2011, by [regulation 7](../2011/342-trade-marks-amendment-regulations-2011.md#DLM4046311) of the Trade Marks Amendment Regulations 2011 (SR 2011/342).
+
+</details>
+
+<a id="DLM4129914"></a>
+
+### 1 Notice to produce documents/to appear and answer questions/to produce documents and appear and answer questions\* concerning goods in control of Customs
+
+[rr 160A](#DLM4131641), [160B](#DLM4131645)
+
+[Section 155B](../../../act/public/2002/49-trade-marks-act-2002.md#DLM4124762)/[Section 155C](../../../act/public/2002/49-trade-marks-act-2002.md#DLM4124764)/Sections 155B and 155C\*, Trade Marks Act 2002
+
+|  |
+| --- |
+| \*Select one. |
+
+**To** \[*name (full name if known) of person required to produce documents/appear and answer questions*\]
+
+- (1) A Customs officer believes on reasonable grounds that—
+  - (a) the goods in the control of Customs specified in paragraph 2 have been imported in breach of [section 124(a)](../../../act/public/2002/49-trade-marks-act-2002.md#DLM165032) of the Trade Marks Act 2002; and
+  - (b) you imported the specified goods or acted as agent of the person who imported those goods.
+- (2) The goods in the control of Customs are: \[*set out particulars of the goods to which this notice relates*\].
+- (3) You are required, at \[*time*\] on \[*day, date*\] at \[*place*\],—
+  - (\*(a) to produce to \[*full name of Customs officer*\], Customs officer, the following document that is/documents that are\* in your possession or control that the Customs officer considers relevant to determining whether the goods should be seized under [section 155A](../../../act/public/2002/49-trade-marks-act-2002.md#DLM4124749) of the Trade Marks Act 2002 or released: \[*specify and, if more than 1, number (a), (b) etc, the document(s) to be produced*\]:
+  - (\*(b) to appear and answer questions that \[*full name of Customs officer*\], Customs officer, considers relevant to determining whether the goods should be seized under [section 155A](../../../act/public/2002/49-trade-marks-act-2002.md#DLM4124749) of the Trade Marks Act 2002 or released.
+
+  |  |
+  | --- |
+  | \*Select those that apply. |
+
+- (4) This notice is given under [section 155B](../../../act/public/2002/49-trade-marks-act-2002.md#DLM4124762)/[section 155C](../../../act/public/2002/49-trade-marks-act-2002.md#DLM4124764)/sections 155B and 155C\* of the Trade Marks Act 2002.
+
+|  |
+| --- |
+| \*Select one. |
+
+Date:
+
+Signature:
+
+Chief executive, New Zealand Customs Service
+
+###### Note
+
+- (\*1) Under [section 5(1)](../../../act/public/2002/49-trade-marks-act-2002.md#DLM164249) of the Trade Marks Act 2002, a **document** means—
+  - (a) any material, whether or not it is signed or otherwise authenticated, that bears symbols (including words and figures), images, or sounds, or from which symbols, images, or sounds can be derived, and includes—
+    - (i) a label, marking, or other writing that identifies or describes a thing of which it forms a part, or to which it is attached:
+    - (ii) a book, map, plan, graph, or drawing:
+    - (iii) a photograph, film, or negative; and
+  - (b) information electronically recorded or stored, and information derived from that information.
+
+  |  |
+  | --- |
+  | \*Delete if not applicable. |
+
+- (\*2) The Customs officer to whom you produce any document for inspection under this notice may, under [section 155F](../../../act/public/2002/49-trade-marks-act-2002.md#DLM4125676) of the Trade Marks Act 2002, do 1 or more of the following:
+  - (a) inspect the document:
+  - (b) take extracts from the document:
+  - (c) copy the document.
+
+  |  |
+  | --- |
+  | \* Delete if not applicable. |
+
+- (3) It is an offence against [section 155J(4)](../../../act/public/2002/49-trade-marks-act-2002.md#DLM4125683) of the Trade Marks Act 2002—
+  - (a) to refuse or fail, without reasonable excuse, to comply with a notice to produce documents given under [section 155B](../../../act/public/2002/49-trade-marks-act-2002.md#DLM4124762) of that Act; or
+  - (b) for a person who is required by a notice given under [section 155C](../../../act/public/2002/49-trade-marks-act-2002.md#DLM4124764) of that Act to appear before a Customs officer and to answer questions—
+    - (i) to refuse or fail, without reasonable excuse, to appear before a Customs officer in accordance with the notice; or
+    - (ii) to refuse, without reasonable excuse, to answer any question.
+- An individual who commits an offence against [section 155J(4)](../../../act/public/2002/49-trade-marks-act-2002.md#DLM4125683) of the Trade Marks Act 2002 is liable on summary conviction to imprisonment for a term not exceeding 6 months or to a fine not exceeding $10,000.
+- A body corporate that commits an offence against [section 155J(4)](../../../act/public/2002/49-trade-marks-act-2002.md#DLM4125683) of the Trade Marks Act 2002 is liable to a fine not exceeding $50,000.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 form 1: added, on 7 October 2011, by [regulation 7](../2011/342-trade-marks-amendment-regulations-2011.md#DLM4046311) of the Trade Marks Amendment Regulations 2011 (SR 2011/342).
+
+</details>
+
+<a id="DLM4129915"></a>
+
+### 2 Application by Customs officer for order to produce documents
+
+[r 160C](#DLM4131661)
+
+[Section 155D](../../../act/public/2002/49-trade-marks-act-2002.md#DLM4124753), Trade Marks Act 2002
+
+**To** a District Court Judge
+
+- (1) I, \[*full name of applicant*\], Customs officer, by this document apply on oath for an order under [section 155E](../../../act/public/2002/49-trade-marks-act-2002.md#DLM4124756) of the Trade Marks Act 2002 that \[*name (full name if known)*\] be required to produce for inspection by a Customs officer in accordance with paragraph 2 the following document that is/documents that are\* in that person's possession, custody, or control: \[*specify and, if more than 1, number (a), (b), etc, the document(s) sought*\].
+- (2) The document is/documents are\* to be produced to \[*full name of Customs officer*\], Customs officer, at \[*time*\] on \[*day, date*\] at \[*place*\].
+- (3) The ground on which the order is sought is that I have reasonable grounds to believe that \[*name (full name if known)*\] has possession, custody, or control of a document that is/documents that are\* evidence of, or may be of significant relevance to the investigation of, an offence against section(s) \[*specify relevant section(s) between [120](../../../act/public/2002/49-trade-marks-act-2002.md#DLM165024) and [124](../../../act/public/2002/49-trade-marks-act-2002.md#DLM165032)*\] of the Trade Marks Act 2002 in respect of imported goods.
+- (4) The evidence relied on for the purpose of this application is as follows: \[*set out in reasonable detail, in numbered paragraphs, all relevant information in support of the ground stated in paragraph 3*\].
+
+|  |
+| --- |
+| \*Select one. |
+
+Sworn/Affirmed\* at \[*place, date*\]
+
+Before me: \[*full name, signature*\]
+
+(a solicitor of the High Court of New Zealand *or* Registrar/Deputy Registrar\* of a District/the High\* Court *or* Justice of the Peace\*)
+
+|  |
+| --- |
+| \*Select one. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 form 2: added, on 7 October 2011, by [regulation 7](../2011/342-trade-marks-amendment-regulations-2011.md#DLM4046311) of the Trade Marks Amendment Regulations 2011 (SR 2011/342).
+
+</details>
+
+<a id="DLM4129916"></a>
+
+### 3 Order to produce documents
+
+[r 160D](#DLM4131673)
+
+[Section 155E](../../../act/public/2002/49-trade-marks-act-2002.md#DLM4124756), Trade Marks Act 2002
+
+**To** \[*name (full name if known) of person required to produce document(s)*\]
+
+- (1) An application under [section 155D](../../../act/public/2002/49-trade-marks-act-2002.md#DLM4124753) of the Trade Marks Act 2002 for an order requiring you to produce documents under [section 155E](../../../act/public/2002/49-trade-marks-act-2002.md#DLM4124756) of that Act was made to me by \[*full name of applicant*\], Customs officer, on \[*date*\].
+- (2) I am satisfied that there are reasonable grounds for believing that you \[*name (full name if known)*\] have possession, custody, or control of a document that is/documents that are\* evidence of, or may be of significant relevance to the investigation of, an offence against section(s) \[*specify relevant section(s) between [120](../../../act/public/2002/49-trade-marks-act-2002.md#DLM165024) and [124](../../../act/public/2002/49-trade-marks-act-2002.md#DLM165032)*\] of the Trade Marks Act 2002 in respect of imported goods.
+- (3) You are required by this order to produce to the Customs officer named in paragraph 4 the following document that is/documents that are\* in your possession, custody, or control: \[*specify the document or documents to be produced*\].
+- (4) The document/documents\* must be produced for inspection to \[*full name of Customs officer*\], Customs officer, at \[*time*\] on \[*day, date*\] at \[*place*\].
+- (5) This order is subject to the following conditions: \[*specify any conditions*\].
+- (6) This order to produce documents is made under [section 155E](../../../act/public/2002/49-trade-marks-act-2002.md#DLM4124756) of the Trade Marks Act 2002.
+
+|  |
+| --- |
+| \*Select one. |
+
+Date:
+
+Signature:
+
+(District Court Judge)
+
+###### Note
+
+- (1) Under [section 5(1)](../../../act/public/2002/49-trade-marks-act-2002.md#DLM164249) of the Trade Marks Act 2002, a **document** means—
+  - (a) any material, whether or not it is signed or otherwise authenticated, that bears symbols (including words and figures), images, or sounds, or from which symbols, images, or sounds can be derived, and includes—
+    - (i) a label, marking, or other writing that identifies or describes a thing of which it forms a part, or to which it is attached:
+    - (ii) a book, map, plan, graph, or drawing:
+    - (iii) a photograph, film, or negative; and
+  - (b) information electronically recorded or stored, and information derived from that information.
+- (2) The Customs officer to whom you produce any document for inspection under this order may, under [section 155F](../../../act/public/2002/49-trade-marks-act-2002.md#DLM4125676) of the Trade Marks Act 2002, do 1 or more of the following:
+  - (a) inspect the document:
+  - (b) take extracts from the document:
+  - (c) make copies of the document.
+- (3) It is an offence against [section 155J(4)](../../../act/public/2002/49-trade-marks-act-2002.md#DLM4125683) of the Trade Marks Act 2002 to fail, without reasonable excuse, to comply with an order to produce documents made under [section 155E](../../../act/public/2002/49-trade-marks-act-2002.md#DLM4124756) of that Act.
+- An individual who commits an offence against [section 155J(4)](../../../act/public/2002/49-trade-marks-act-2002.md#DLM4125683) of the Trade Marks Act 2002 is liable on summary conviction to imprisonment for a term not exceeding 6 months or to a fine not exceeding $10,000.
+- A body corporate that commits an offence against [section 155J(4)](../../../act/public/2002/49-trade-marks-act-2002.md#DLM4125683) of the Trade Marks Act 2002 is liable to a fine not exceeding $50,000.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 form 3: added, on 7 October 2011, by [regulation 7](../2011/342-trade-marks-amendment-regulations-2011.md#DLM4046311) of the Trade Marks Amendment Regulations 2011 (SR 2011/342).
+
+</details>
+
+<a id="DLM4129917"></a>
+
+### 4 Application by Customs officer for search warrant
+
+[r 160E](#DLM4131675)
+
+[Section 155G](../../../act/public/2002/49-trade-marks-act-2002.md#DLM4124779), Trade Marks Act 2002
+
+- (1) I \[*full name of applicant*\], Customs officer, apply under [section 155G](../../../act/public/2002/49-trade-marks-act-2002.md#DLM4124779) of the Trade Marks Act 2002 for a search warrant to be issued authorising every Customs officer to enter and search \[*specify address or description of place or thing*\] at any time that is reasonable in the circumstances.
+- (2) The ground on which the application is made is that there are reasonable grounds for believing that there is/there are\* in, on, over, or under that place/that thing\* a thing that is/things that are\* evidence of, or of significant relevance to the investigation of, an offence against \[*specify relevant section(s) between [120](../../../act/public/2002/49-trade-marks-act-2002.md#DLM165024) and [124](../../../act/public/2002/49-trade-marks-act-2002.md#DLM165032) of the Trade Marks Act 2002*\] in respect of imported goods, namely \[*describe as specifically as possible the item or items believed to be in, on, over, or under the place or thing*\].
+- (3) I rely on the following in support of this application: \[*set out in reasonable detail all relevant information in support of the ground referred to in paragraph 2*\].
+- (4) The period of time, in accordance with [section 134I(4)(g)](../../../act/public/2002/49-trade-marks-act-2002.md#DLM165043) of the Trade Marks Act 2002, for which the warrant is sought is: \[*specify*\].
+- (5) The number of occasions on which the warrant is sought to be exercised is 1/\[*specify number*\]\*.
+- (6) *Omit this paragraph if it does not apply*
+- The grounds on which the execution of the warrant on more than 1 occasion is believed to be necessary are: \[*set out in reasonable detail all relevant information concerning the grounds on which execution of the warrant more than once is believed to be necessary*\].
+- (7) Within the 3 months immediately preceding this application, in respect of \[*address or description of place or thing to be searched*\], the following application(s) for a search warrant has/have\* been made: \[*set out the details of any other relevant application(s) for a search warrant, including the result of that application/those applications*\].
+
+  *or*
+
+- Having made reasonable inquiries within the agency in which I am employed/engaged\*, I am not aware of any other application for a search warrant in respect of \[*address or description of place or thing to be searched*\] being made within the 3 months immediately preceding this application.\*
+
+|  |
+| --- |
+| \*Select one. |
+
+Date:
+
+Signature:
+
+(Customs officer)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 form 4: added, on 7 October 2011, by [regulation 7](../2011/342-trade-marks-amendment-regulations-2011.md#DLM4046311) of the Trade Marks Amendment Regulations 2011 (SR 2011/342).
+
+</details>
+
+<a id="DLM4129918"></a>
+
+### 5 Search warrant to enter and search place or thing
+
+[r 160F](#DLM4131677)
+
+[Section 155G](../../../act/public/2002/49-trade-marks-act-2002.md#DLM4124779), Trade Marks Act 2002
+
+**To** every Customs officer
+
+- (1) I am satisfied on an application made in accordance with [section 155G](../../../act/public/2002/49-trade-marks-act-2002.md#DLM4124779) of the Trade Marks Act 2002 by \[*full name of applicant*\], Customs Officer, that, in relation to \[*specify address or description of place or thing that may be entered or searched*\], there are reasonable grounds to believe that there is in, on, over, or under that place/that thing\* some thing that is evidence of, or of significant relevance to the investigation of, an offence against \[*specify relevant section(s) between [120](../../../act/public/2002/49-trade-marks-act-2002.md#DLM165024) and [124](../../../act/public/2002/49-trade-marks-act-2002.md#DLM165032) of the Trade Marks Act 2002*\] in respect of imported goods.
+- (2) This warrant authorises you, pursuant to [section 155G](../../../act/public/2002/49-trade-marks-act-2002.md#DLM4124779) of the Trade Marks Act 2002, to—
+  - (a) enter and search \[*address or description of place or thing*\] at any time that is reasonable in the circumstances; and
+  - (b) use any assistance that is reasonable in the circumstances; and
+  - (c) use any force that is reasonable in the circumstances to enter or break open or access any place being searched, or any area within that place, or any thing being searched or thing found; and
+  - (d) seize \[*describe, in reasonable detail, what may be seized*\]; and
+  - (e) bring and use in or on the place/thing\* searched any equipment, to use any equipment found on the place/thing\*, and to extract any electricity from the place/thing\* to operate the equipment that is reasonable to use in the circumstances, for the purpose of carrying out the entry and search; and
+  - (f) copy any document, or part of any document, that may lawfully be seized; and
+  - (g) take photographs or sound or video recordings of the place/thing\* and of any thing found in that place if you have reasonable grounds to believe that the photographs or sound or video recordings may be relevant in any proceedings related to the entry and search; and
+  - (h) do the following in a manner and for a duration that is reasonable for the purposes of carrying out the search:
+    - (i) secure the place/thing\* searched, or any area within that place/thing\*, or any thing found within that place/thing\*:
+    - (ii) exclude any person from that place/thing\*, or from any area within the place/thing\*, or give any other reasonable direction to that person if you have reasonable grounds to believe that the person will obstruct or hinder the exercise of your powers under this warrant.
+- (3) A person assisting you is subject to your control and has the power to do any of the following:
+  - (a) enter the place/thing\* to be searched:
+  - (b) while in your company and under your direction, use reasonable force in respect of any property for the purposes of carrying out the entry and search:
+  - (c) search areas within the place/thing\* that you determine may lawfully be searched:
+  - (d) seize any thing that you determine may lawfully be seized:
+  - (e) take photographs and sound and video recordings of the place/thing\* and things found in the place/thing\* if you determine that those things may lawfully be done:
+  - (f) bring in or on to the place/thing\* and use any equipment, make use of equipment found on the place/thing\*, or extract electricity from the place/thing\* for the purposes of operating the equipment that you determine may lawfully be used:
+  - (g) copy any document, or part of a document, that you determine may lawfully be copied.
+- (4) This warrant may be executed \[*specify period in accordance with [section 134I(4)(g)](../../../act/public/2002/49-trade-marks-act-2002.md#DLM4124331) of the Trade Marks Act 2002*\] from the date of issue of the warrant.
+- (5) This warrant is subject to the following conditions: \[*specify any conditions*\].
+- (6) This warrant may be executed on 1 occasion/\[*specify number*\] occasions\*.
+
+|  |
+| --- |
+| \*Select one. |
+
+Date:
+
+Signature:
+
+Name of issuing officer:
+
+(District Court Judge/Justice of the Peace/Community Magistrate/Registrar of a District Court\*)
+
+|  |
+| --- |
+| \*Select one. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 form 5: added, on 7 October 2011, by [regulation 7](../2011/342-trade-marks-amendment-regulations-2011.md#DLM4046311) of the Trade Marks Amendment Regulations 2011 (SR 2011/342).
+
+</details>
+
 Marie Shroff,<br>Clerk of the Executive Council.
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
@@ -2291,7 +2849,7 @@ Date of notification in *Gazette*: 7 August 2003.
 
 ### 1 General
 
-This is a reprint of the Trade Marks Regulations 2003. The reprint incorporates all the amendments to the regulations as at 16 September 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Trade Marks Regulations 2003. The reprint incorporates all the amendments to the regulations as at 7 October 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2331,5 +2889,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Trade Marks Amendment Regulations 2011](../2011/342-trade-marks-amendment-regulations-2011.md#DLM4046317) (SR 2011/342)
 
 Trade Marks Amendment Act 2011 (2011 No 71): [section 28](../../../act/public/2011/71-trade-marks-amendment-act-2011.md#DLM2290131)
