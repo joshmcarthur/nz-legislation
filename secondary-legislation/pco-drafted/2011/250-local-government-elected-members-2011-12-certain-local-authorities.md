@@ -10,7 +10,13 @@ gazetted: "2011-07-14"
 
 # Local Government Elected Members (2011/12) (Certain Local Authorities) Determination 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/250-local-government-elected-members-2011-12-certain-local-authorities.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/250-local-government-elected-members-2011-12-certain-local-authorities.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/250-local-government-elected-members-2011-12-certain-local-authorities.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/250/en/2011-07-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/250-local-government-elected-members-2011-12-certain-local-authorities.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/250-local-government-elected-members-2011-12-certain-local-authorities.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/250-local-government-elected-members-2011-12-certain-local-authorities.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/250/en/2011-10-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 7 October 2011
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 Pursuant to [clause 6](../../../act/public/2002/84-local-government-act-2002.md#DLM175653) of Schedule 7 of the Local Government Act 2002 and to the [Remuneration Authority Act 1977](../../../act/public/1977/110-higher-salaries-commission-act-1977.md#DLM15636), the Remuneration Authority makes the following determination (to which is appended an explanatory memorandum).
 
@@ -423,8 +429,8 @@ In this determination, unless the context requires another meaning,—
 |  |  |
 | --- | --- |
 | **Meeting fees** | **Conditions** |
-| $125 per day (general council business) | Total maximum amount payable for all councillors for period beginning 1 July 2011 and ending 30 June 2012 must not exceed $73,375. |
-| $150 per day (RMA Schedule 1 hearings) |  |
+| $125 per day (general council business) | Total maximum amount payable for all councillors for period beginning 1 July 2011 and ending 30 June 2012 must not exceed $94,424. |
+| $150 per day (RMA hearings) |  |
 
 |  |
 | --- |
@@ -472,6 +478,12 @@ In this determination, unless the context requires another meaning,—
 | --- |
 | **Chair car** |
 | N/A |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 **Waikato Regional Council**: amended (with effect on 1 July 2011), on 7 October 2011, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/357-local-government-elected-members-2011-12-certain-local-authorities.md) of the Local Government Elected Members (2011/12) (Certain Local Authorities) Determination 2011 Amendment Determination 2011 (SR 2011/357).
+
+</details>
 
 <a id="DLM3872734"></a>
 
@@ -819,7 +831,7 @@ In this determination, unless the context requires another meaning,—
 
 | **Office** | **Annual salary ($)** |
 | --- | --- |
-| Mayor | 107,727 |
+| Mayor | 107,061 |
 | Deputy Mayor | 47,067 |
 | Standing Committee Chair (3) | 41,320 |
 | Hearings Committee Chair | 41,320 |
@@ -1161,7 +1173,7 @@ In this determination, unless the context requires another meaning,—
 
 | **Office** | **Annual salary ($)** |
 | --- | --- |
-| Mayor | 84,404 |
+| Mayor | 81,740 |
 | Deputy Mayor | 24,392 |
 | Committee Chair | 24,392 |
 | Councillor | 21,212 |
@@ -1394,7 +1406,7 @@ In this determination, unless the context requires another meaning,—
 
 | **Office** | **Annual salary ($)** |
 | --- | --- |
-| Mayor | 110,600 |
+| Mayor | 106,361 |
 | Deputy Mayor | 42,390 |
 | Committee Chair (3) | 42,390 |
 | Deputy Committee Chair (3) | 38,476 |
@@ -1409,7 +1421,7 @@ In this determination, unless the context requires another meaning,—
 |  |
 | --- |
 | **Mayoral car** |
-| Mayoral use |
+| Full private use |
 
 |  |
 | --- |
@@ -1695,7 +1707,7 @@ In this determination, unless the context requires another meaning,—
 |  |  |
 | --- | --- |
 | **Meeting fees** | **Conditions** |
-| $170 per day | Total maximum amount payable for all councillors for period beginning 1 July 2011 and ending 30 June 2012 must not exceed $77,037. |
+| $190 per day | Total maximum amount payable for all councillors for period beginning 1 July 2011 and ending 30 June 2012 must not exceed $77,037. |
 
 |  |
 | --- |
@@ -2158,6 +2170,16 @@ In this determination, unless the context requires another meaning,—
 | **Mayoral car** |
 | N/A |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 **Hastings District Council**: amended (with effect on 14 July 2011), on 7 October 2011, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/357-local-government-elected-members-2011-12-certain-local-authorities.md) of the Local Government Elected Members (2011/12) (Certain Local Authorities) Determination 2011 Amendment Determination 2011 (SR 2011/357).
+- Schedule 2 **Matamata–Piako District Council**: amended (with effect on 1 July 2011), on 7 October 2011, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/357-local-government-elected-members-2011-12-certain-local-authorities.md) of the Local Government Elected Members (2011/12) (Certain Local Authorities) Determination 2011 Amendment Determination 2011 (SR 2011/357).
+- Schedule 2 **Rotorua District Council**: amended (with effect on 21 July 2011), on 7 October 2011, by [clause 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/357-local-government-elected-members-2011-12-certain-local-authorities.md) of the Local Government Elected Members (2011/12) (Certain Local Authorities) Determination 2011 Amendment Determination 2011 (SR 2011/357).
+- Schedule 2 **Rotorua District Council**: amended (with effect on 21 July 2011), on 7 October 2011, by [clause 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/357-local-government-elected-members-2011-12-certain-local-authorities.md) of the Local Government Elected Members (2011/12) (Certain Local Authorities) Determination 2011 Amendment Determination 2011 (SR 2011/357).
+- Schedule 2 **Tararua District Council**: amended (with effect on 1 July 2011), on 7 October 2011, by [clause 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/357-local-government-elected-members-2011-12-certain-local-authorities.md) of the Local Government Elected Members (2011/12) (Certain Local Authorities) Determination 2011 Amendment Determination 2011 (SR 2011/357).
+
+</details>
+
 Dated at Wellington this 12th day of July 2011.
 
 A Foulkes,<br>Deputy Chairman.
@@ -2167,6 +2189,10 @@ D Morcom,<br>Member.
 <a id="DLM3872702"></a>
 
 ## Explanatory memorandum
+
+**Note: the following explanatory memorandum should be read in conjunction with the explanatory memorandum(s) appended to:**
+
+- **[Local Government Elected Members (2011/12) (Certain Local Authorities) Determination 2011 Amendment Determination 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/357-local-government-elected-members-2011-12-certain-local-authorities.md)**
 
 *This memorandum is not part of the determination, but is intended to indicate its general effect.*
 
@@ -2182,6 +2208,57 @@ The determination also includes the full-year allowance payable to members who u
 
 Finally, the determination provides an increase to the maximum hourly rates payable to members sitting on resource consent hearings. These rates were last reviewed in 2006, and the Authority has increased the maximum hourly rate to $100 for those chairing a hearing and $80 for those sitting on a hearing.
 
+**Note: The preceding explanatory memorandum should be read in conjunction with the explanatory memorandum(s) appended to the:**
+
+- **[Local Government Elected Members (2011/12) (Certain Local Authorities) Determination 2011 Amendment Determination 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/357-local-government-elected-members-2011-12-certain-local-authorities.md)**
+
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 14 July 2011.
+
+**Notes**
+
+### 1 General
+
+This is a reprint of the Local Government Elected Members (2011/12) (Certain Local Authorities) Determination 2011. The reprint incorporates all the amendments to the determination as at 7 October 2011, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Local Government Elected Members (2011/12) (Certain Local Authorities) Determination 2011 Amendment Determination 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/357-local-government-elected-members-2011-12-certain-local-authorities.md) (SR 2011/357)
