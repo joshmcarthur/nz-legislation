@@ -10,9 +10,9 @@ gazetted: "2010-09-14"
 
 # Tax Administration (Emergency Event—Canterbury Earthquake) Order 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/307-tax-administration-emergency-eventcanterbury-earthquake-order-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/307-tax-administration-emergency-eventcanterbury-earthquake-order-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/307-tax-administration-emergency-eventcanterbury-earthquake-order-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/307/en/2011-03-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/307-tax-administration-emergency-eventcanterbury-earthquake-order-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/307-tax-administration-emergency-eventcanterbury-earthquake-order-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/307-tax-administration-emergency-eventcanterbury-earthquake-order-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/307/en/2011-10-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 March 2011
+**Version as at:** 14 October 2011
 
 Anand Satyanand, Governor-General
 
@@ -48,17 +48,17 @@ This order comes into force on its notification in the *Gazette*.
 
 #### 3 Expiry
 
-This order expires on the close of 30 September 2011.
+This order expires on the close of 30 September 2012.
 
-2011-10-01
+2012-10-01
 
 [Tax Administration (Emergency Event—Canterbury Earthquake) Order 2010](#DLM3225401)
 
-Note: this regulation was due to expire on 1 April 2011, but because of recent events of another earthquake on 22 February, it has now been extended to 1 October 2011, hence the new date.
+Note: this regulation was due to expire on 1 April 2011, but because of recent events of another earthquake on 22 February, it has now been extended to 1 October 2011, hence the new date. It has now been further extended to 1 October 2012.
 
 <details><summary>Amendment history</summary>
 
-- Clause 3: amended, on 4 March 2011, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/29-tax-administration-emergency-eventcanterbury-earthquake-amendment-order-2011.md) of the Tax Administration (Emergency Event—Canterbury Earthquake) Amendment Order 2011 (SR 2011/29).
+- Clause 3: amended, on 14 October 2011, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/376-tax-administration-emergency-eventcanterbury-earthquake-amendment-order-no-2.md) of the Tax Administration (Emergency Event—Canterbury Earthquake) Amendment Order (No 2) 2011 (SR 2011/376).
 
 </details>
 
@@ -90,7 +90,7 @@ Date of notification in *Gazette*: 14 September 2010.
 
 ### 1 General
 
-This is a reprint of the Tax Administration (Emergency Event—Canterbury Earthquake) Order 2010. The reprint incorporates all the amendments to the order as at 4 March 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Tax Administration (Emergency Event—Canterbury Earthquake) Order 2010. The reprint incorporates all the amendments to the order as at 14 October 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -131,4 +131,4 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-[Tax Administration (Emergency Event—Canterbury Earthquake) Amendment Order 2011](#DLM3225401) (SR 2011/29)
+[Tax Administration (Emergency Event—Canterbury Earthquake) Amendment Order (No 2) 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/376-tax-administration-emergency-eventcanterbury-earthquake-amendment-order-no-2.md) (SR 2011/376)
