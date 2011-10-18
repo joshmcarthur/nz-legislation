@@ -10,9 +10,9 @@ gazetted: "2011-03-31"
 
 # Land Transport (Motor Vehicle Registration and Licensing) Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/79/en/2011-08-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/79/en/2011-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 August 2011
+**Version as at:** 18 October 2011
 
 Anand Satyanand, Governor-General
 
@@ -43,6 +43,12 @@ These regulations are the Land Transport (Motor Vehicle Registration and Licensi
 #### 2 Commencement
 
 These regulations come into force on 1 May 2011.
+
+<details><summary>Amendment history</summary>
+
+- Regulations: confirmed, on 18 October 2011, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/96-subordinate-legislation-confirmation-and-validation-act-2011.md) of the Subordinate Legislation (Confirmation and Validation) Act 2011 (2011 No 96).
+
+</details>
 
 <a id="DLM2938306"></a>
 
@@ -1800,7 +1806,7 @@ Date of notification in *Gazette*: 31 March 2011.
 
 ### 1 General
 
-This is a reprint of the Land Transport (Motor Vehicle Registration and Licensing) Regulations 2011. The reprint incorporates all the amendments to the regulations as at 2 August 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Land Transport (Motor Vehicle Registration and Licensing) Regulations 2011. The reprint incorporates all the amendments to the regulations as at 18 October 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1840,5 +1846,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Subordinate Legislation (Confirmation and Validation) Act 2011 (2011 No 96): [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/96-subordinate-legislation-confirmation-and-validation-act-2011.md)
 
 Land Transport (Motor Vehicle Registration and Licensing) Regulations 2011 (SR 2011/79): [regulation 99](#DLM3612738)
