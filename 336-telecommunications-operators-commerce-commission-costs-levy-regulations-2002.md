@@ -10,9 +10,9 @@ gazetted: "2002-10-10"
 
 # Telecommunications Operators (Commerce Commission Costs) Levy Regulations 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/336-telecommunications-operators-commerce-commission-costs-levy-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/336-telecommunications-operators-commerce-commission-costs-levy-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/336-telecommunications-operators-commerce-commission-costs-levy-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/336/en/2006-12-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/336-telecommunications-operators-commerce-commission-costs-levy-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/336-telecommunications-operators-commerce-commission-costs-levy-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/336-telecommunications-operators-commerce-commission-costs-levy-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/336/en/2011-10-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 December 2006
+**Version as at:** 20 October 2011
 
 Silvia Cartwright, Governor-General
 
@@ -27,6 +27,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 These regulations are administered by the Ministry of Economic Development.
+
+<details><summary>Amendment history</summary>
+
+- Telecommunications Operators (Commerce Commission Costs) Levy Regulations 2002: revoked, on 20 October 2011, by [regulation 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/325-telecommunications-operators-commerce-commission-costs-levy-regulations-2011.md) of the Telecommunications Operators (Commerce Commission Costs) Levy Regulations 2011 (SR 2011/325).
+
+</details>
 
 Pursuant to [sections 11](../../../act/public/2001/103-telecommunications-act-2001.md#DLM125757) and [12](../../../act/public/2001/103-telecommunications-act-2001.md#DLM125758) of the Telecommunications Act 2001, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and in accordance with the recommendation of the Minister of Communications made after consultation in accordance with [section 13](../../../act/public/2001/103-telecommunications-act-2001.md#DLM125759) of that Act, makes the following regulations.
 
@@ -192,7 +198,7 @@ Date of notification in *Gazette*: 10 October 2002.
 
 ### 1 General
 
-This is a reprint of the Telecommunications Operators (Commerce Commission Costs) Levy Regulations 2002. The reprint incorporates all the amendments to the regulations as at 22 December 2006, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Telecommunications Operators (Commerce Commission Costs) Levy Regulations 2002. The reprint incorporates all the amendments to the regulations as at 20 October 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -204,7 +210,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -232,5 +238,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Telecommunications Operators (Commerce Commission Costs) Levy Regulations 2011 (SR 2011/325): [regulation 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/325-telecommunications-operators-commerce-commission-costs-levy-regulations-2011.md)
 
 Telecommunication Amendment Act (No 2) 2006 (2006 No 83): [section 61](../../../act/public/2006/83-telecommunications-amendment-act-no-2-2006.md#DLM403339)
