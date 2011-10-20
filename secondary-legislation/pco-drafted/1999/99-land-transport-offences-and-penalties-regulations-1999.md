@@ -10,9 +10,9 @@ gazetted: "1999-04-01"
 
 # Land Transport (Offences and Penalties) Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/99/en/2011-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/99/en/2011-10-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2011
+**Version as at:** 20 October 2011
 
 Michael Hardie Boys, Governor-General
 
@@ -515,9 +515,9 @@ For the purpose of  [section 167(1)(i)](../../../act/public/1998/110-land-transp
 | [3.3(3)(b)](../2004/427-land-transport-road-user-rule-2004.md#DLM303063) | Pedestrian, rider of mobility device, or rider of wheeled recreational device enters roadway when red arrow signal displayed unless special signal displayed | 10 | — | — | — |
 | [3.5(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303065) | Pedestrian, rider of mobility device, or rider of wheeled recreational device enters roadway when red human figure displayed | 10 | — | — | — |
 | [3.6(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303066) | Driver of light rail vehicle enters controlled area when yellow T signal displayed | 1,000 | — | 150 | — |
-| [3.6(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303066) | Driver of bus enters controlled area when yellow B signal displayed | 1,000 | — | 150 | — |
+| [3.6(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303066) | Driver of bus or rider of cycle, moped, or motorcycle enters controlled area when yellow B signal displayed | 1,000 | — | 150 | — |
 | [3.6(4)](../2004/427-land-transport-road-user-rule-2004.md#DLM303066) | Driver of light rail vehicle enters controlled area when red T signal displayed | 1,000 | — | 150 | — |
-| [3.6(4)](../2004/427-land-transport-road-user-rule-2004.md#DLM303066) | Driver of bus enters controlled area when red B signal displayed | 1,000 | — | 150 | — |
+| [3.6(4)](../2004/427-land-transport-road-user-rule-2004.md#DLM303066) | Driver of bus or rider of cycle, moped, or motorcycle enters controlled area when red B signal displayed | 1,000 | — | 150 | — |
 | [3.7(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303067) | Cyclist fails to stop outside controlled area when yellow cycle signal displayed | 1,000 | — | 150 | — |
 | [3.7(3)](../2004/427-land-transport-road-user-rule-2004.md#DLM303067) | Cyclist enters controlled area when red cycle signal displayed | 1,000 | — | 150 | — |
 | [3.8(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303068) | Fail to comply with hand-held stop sign | 1,000 | — | 150 | — |
@@ -554,8 +554,8 @@ For the purpose of  [section 167(1)(i)](../../../act/public/1998/110-land-transp
 | [5.4(5)](../2004/427-land-transport-road-user-rule-2004.md#DLM303086) | Driver of cycle, moped, motorcycle, or all terrain vehicle exceeds 40 km/h when towing trailer | 1,000 | — | as per scale set out in [Schedule 1B](#DLM280197) | — |
 | [5.5(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303087) | Driver of heavy motor vehicle exceeds 90 km/h | 1,000 | — | as per scale set out in [Schedule 1B](#DLM280197) | — |
 | [5.5(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303087) | Driver of heavy motor vehicle without springs exceeds 45 km/h | 1,000 | — | as per scale set out in [Schedule 1B](#DLM280197) | — |
-| [5.6(1)(a)](../2004/427-land-transport-road-user-rule-2004.md#DLM303088) | Driver of motor vehicle meeting, etc, stationary school bus fails to drive with due care | 1,000 | — | 150 | — |
-| [5.6(1)(b)](../2004/427-land-transport-road-user-rule-2004.md#DLM303088) | Driver of motor vehicle overtaking school bus exceeds 20 km/h | 1,000 | — | as per scale set out in [Schedule 1B](#DLM280197) | — |
+| [5.6(1A)(a)](../2004/427-land-transport-road-user-rule-2004.md#DLM303088) | Driver of motor vehicle meeting, etc, stationary school bus fails to drive with due care | 1,000 | — | 150 | — |
+| [5.6(1A)(b)](../2004/427-land-transport-road-user-rule-2004.md#DLM303088) | Driver of motor vehicle overtaking school bus exceeds 20 km/h | 1,000 | — | as per scale set out in [Schedule 1B](#DLM280197) | — |
 | [5.6(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303088) | Driver of school bus exceeding 2 000 kg exceeds 80 km/h | 1,000 | — | as per scale set out in [Schedule 1B](#DLM280197) | — |
 | [5.7(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303089) | Exceed 10 km/h driving light rail vehicle in shared zone | 1,000 | — | as per scale set out in Schedule [1B](#DLM280197) | — |
 | [5.7(3)](../2004/427-land-transport-road-user-rule-2004.md#DLM303089) | Driver of light rail vehicle exceeds maximum speed specified in safety system | 1,000 | — | as per scale set out in [Schedule 1B](#DLM280197) | — |
@@ -641,6 +641,7 @@ For the purpose of  [section 167(1)(i)](../../../act/public/1998/110-land-transp
 | [8.4(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303648) | Inappropriate use of fog lamp | 1,000 | — | 150 | — |
 | [8.4(2)(a)](../2004/427-land-transport-road-user-rule-2004.md#DLM303648) | Use work lamp on vehicle when not stationary or moving slowly | 1,000 | — | 150 | — |
 | [8.4(2)(b)](../2004/427-land-transport-road-user-rule-2004.md#DLM303648) | Use work lamp on vehicle other than to illuminate a scene | 1,000 | — | 150 | — |
+| [8.4(3)](../2004/427-land-transport-road-user-rule-2004.md#DLM303648) | Unauthorised use of flashing lights on school bus sign | 500 | — | 150 | — |
 | [8.5(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303649) | Unauthorised use of beacon | 1,000 | — | 150 | — |
 | [8.5(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303649) | Unauthorised use of alternate flashing headlamps | 1,000 | — | 150 | — |
 | [8.6](../2004/427-land-transport-road-user-rule-2004.md#DLM303650) | Unauthorised use of hazard lamps | 1,000 | — | 150 | — |
@@ -995,6 +996,11 @@ For the purpose of  [section 167(1)(i)](../../../act/public/1998/110-land-transp
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 20 October 2011, by [regulation 4(2)](../2011/324-land-transport-offences-and-penalties-amendment-regulations-no-2-2011.md#DLM4001155) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2011 (SR 2011/324).
+- Schedule 1: amended, on 20 October 2011, by [regulation 4(3)](../2011/324-land-transport-offences-and-penalties-amendment-regulations-no-2-2011.md#DLM4001155) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2011 (SR 2011/324).
+- Schedule 1: amended, on 20 October 2011, by [regulation 4(4)](../2011/324-land-transport-offences-and-penalties-amendment-regulations-no-2-2011.md#DLM4001155) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2011 (SR 2011/324).
+- Schedule 1: amended, on 20 October 2011, by [regulation 4(5)](../2011/324-land-transport-offences-and-penalties-amendment-regulations-no-2-2011.md#DLM4001155) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2011 (SR 2011/324).
+- Schedule 1: amended, on 20 October 2011, by [regulation 4(6)](../2011/324-land-transport-offences-and-penalties-amendment-regulations-no-2-2011.md#DLM4001155) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2011 (SR 2011/324).
 - Schedule 1: amended, on 7 August 2011, by [section 100(1)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Schedule 1: amended, on 1 August 2011, by [regulation 7](../2011/233-land-transport-offences-and-penalties-amendment-regulations-2011.md#DLM3825811) of the Land Transport (Offences and Penalties) Amendment Regulations 2011 (SR 2011/233).
 - Schedule 1: amended, on 10 May 2011, by [section 100(3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
@@ -2164,7 +2170,7 @@ Date of notification in *Gazette*: 1 April 1999.
 
 ### 1 General
 
-This is a reprint of the Land Transport (Offences and Penalties) Regulations 1999. The reprint incorporates all the amendments to the regulations as at 7 August 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Land Transport (Offences and Penalties) Regulations 1999. The reprint incorporates all the amendments to the regulations as at 20 October 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2204,6 +2210,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2011](../2011/324-land-transport-offences-and-penalties-amendment-regulations-no-2-2011.md#DLM4001165) (SR 2011/324)
 
 [Land Transport (Offences and Penalties) Amendment Regulations 2011](../2011/233-land-transport-offences-and-penalties-amendment-regulations-2011.md#DLM3825817) (SR 2011/233)
 
