@@ -10,9 +10,9 @@ gazetted: "2011-05-26"
 
 # Legal Services (Quality Assurance) Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/145-legal-services-quality-assurance-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/145-legal-services-quality-assurance-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/145-legal-services-quality-assurance-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/145/en/2011-09-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/145-legal-services-quality-assurance-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/145-legal-services-quality-assurance-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/145-legal-services-quality-assurance-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/145/en/2011-10-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 September 2011
+**Version as at:** 20 October 2011
 
 Anand Satyanand, Governor-General
 
@@ -101,7 +101,7 @@ These regulations come into force on 1 July 2011.
 (2) In deciding whether the applicant meets the criteria in subclause (1), the Secretary must—
 
 - (a) apply the relevant experience and competence requirements set out in the [Schedule](#DLM3744314); and
-- (b) take into account the applicant's experience as a lawyer in the private sector or as a provider; and
+- (b) take into account the applicant's experience as a lawyer; and
 - (c) be satisfied that the applicant has the appropriate level of knowledge and skill to provide legal aid services or specified legal services in each area of law to which the application relates.
 
 (3) For the purposes of subclause (2)(c), the Secretary may take into account any course that the applicant has successfully completed and that the Secretary considers relevant to an area of law to which the application relates.
@@ -119,6 +119,7 @@ These regulations come into force on 1 July 2011.
 <details><summary>Amendment history</summary>
 
 - Regulation 6(1): amended, on 8 September 2011, by [regulation 4(1)](269-legal-services-quality-assurance-amendment-regulations-2011.md#DLM3920918) of the Legal Services (Quality Assurance) Amendment Regulations 2011 (SR 2011/269).
+- Regulation 6(2)(b): amended, on 20 October 2011, by [regulation 4](319-legal-services-quality-assurance-amendment-regulations-no-2-2011.md#DLM3996107) of the Legal Services (Quality Assurance) Amendment Regulations (No 2) 2011 (SR 2011/319).
 - Regulation 6(2)(c): amended, on 8 September 2011, by [regulation 4(2)](269-legal-services-quality-assurance-amendment-regulations-2011.md#DLM3920918) of the Legal Services (Quality Assurance) Amendment Regulations 2011 (SR 2011/269).
 - Regulation 6(3): amended, on 8 September 2011, by [regulation 4(3)](269-legal-services-quality-assurance-amendment-regulations-2011.md#DLM3920918) of the Legal Services (Quality Assurance) Amendment Regulations 2011 (SR 2011/269).
 - Regulation 6(4): amended, on 8 September 2011, by [regulation 4(4)](269-legal-services-quality-assurance-amendment-regulations-2011.md#DLM3920918) of the Legal Services (Quality Assurance) Amendment Regulations 2011 (SR 2011/269).
@@ -473,9 +474,16 @@ For category 3 criminal proceedings, the applicant must have—
 (1) For category 4 criminal proceedings, the applicant must have—
 
 - (a) at least 24 months' recent experience working on category 3 criminal proceedings; and
-- (b) appeared as counsel for the defence with substantial and active involvement in at least 4 category 3 or 4 criminal proceedings.
+- (b) appeared as counsel with substantial and active involvement in at least 4 category 3 or 4 criminal proceedings where at least 1 of those proceedings is a category 4 criminal proceeding.
 
-(2) The experience referred to in subclause (1) must be gained in relation to trials on indictment before a jury or before a Judge alone (including the committal hearing), where any charge carries a maximum penalty of life imprisonment or where the defendant, if convicted, is liable to a sentence of preventive detention.
+(2) *\[Revoked\]*
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 5(1)(b): substituted, on 20 October 2011, by [regulation 5(1)](319-legal-services-quality-assurance-amendment-regulations-no-2-2011.md#DLM3996108) of the Legal Services (Quality Assurance) Amendment Regulations (No 2) 2011 (SR 2011/319).
+- Schedule clause 5(2): revoked, on 20 October 2011, by [regulation 5(2)](319-legal-services-quality-assurance-amendment-regulations-no-2-2011.md#DLM3996108) of the Legal Services (Quality Assurance) Amendment Regulations (No 2) 2011 (SR 2011/319).
+
+</details>
 
 <a id="DLM3744394"></a>
 
@@ -567,7 +575,7 @@ Date of notification in *Gazette*: 26 May 2011.
 
 ### 1 General
 
-This is a reprint of the Legal Services (Quality Assurance) Regulations 2011. The reprint incorporates all the amendments to the regulations as at 8 September 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Legal Services (Quality Assurance) Regulations 2011. The reprint incorporates all the amendments to the regulations as at 20 October 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -607,5 +615,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Legal Services (Quality Assurance) Amendment Regulations (No 2) 2011](319-legal-services-quality-assurance-amendment-regulations-no-2-2011.md#DLM3996100) (SR 2011/319)
 
 [Legal Services (Quality Assurance) Amendment Regulations 2011](269-legal-services-quality-assurance-amendment-regulations-2011.md#DLM3920911) (SR 2011/269)
