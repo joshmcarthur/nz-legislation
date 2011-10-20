@@ -9,9 +9,9 @@ assent: "2009-11-16"
 
 # Immigration Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/51-immigration-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/51-immigration-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/51-immigration-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/51/en/2010-12-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/51-immigration-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/51-immigration-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/51-immigration-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/51/en/2011-10-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 December 2010
+**Version as at:** 20 October 2011
 
 **Assent:** 16 November 2009
 
@@ -45,10 +45,11 @@ This Act is the Immigration Act 2009.
 
 <details><summary>Amendment history</summary>
 
-- Section 2(2): sections 30, 31, and 149(1)(e) brought into force, on 20 December 2010, by [clause 2](../../../secondary-legislation/pco-drafted/2010/410-immigration-act-2009-commencement-order-no-2-2010.md#DLM3345705) of the Immigration Act 2009 Commencement Order (No 2) 2010 (SR 2010/410).
 - Section 2(1): remaining sections not in force immediately before 2 am on 29 November 2010 (except sections 30, 31, 60, 100, 104, 111, 120, 149(1)(e), 278, 283–291, 312, and 400(l)) brought into force, at 2 am on 29 November 2010, by [clause 2(2)](../../../secondary-legislation/pco-drafted/2010/185-immigration-act-2009-commencement-order-2010.md#DLM3052005) of the Immigration Act 2009 Commencement Order 2010 (SR 2010/185).
-- Section 2(3): section 477 brought into force, on 2 August 2010, by [clause 2(1)](../../../secondary-legislation/pco-drafted/2010/185-immigration-act-2009-commencement-order-2010.md#DLM3052005) of the Immigration Act 2009 Commencement Order 2010 (SR 2010/185).
 - Section 2(1): amended, on 9 April 2010, by [section 4(1)](../2010/10-immigration-act-2009-amendment-act-2010.md#DLM2847308) of the Immigration Act 2009 Amendment Act 2010 (2010 No 10).
+- Section 2(2): sections 30, 31, and 149(1)(e) brought into force, on 20 December 2010, by [clause 2](../../../secondary-legislation/pco-drafted/2010/410-immigration-act-2009-commencement-order-no-2-2010.md#DLM3345705) of the Immigration Act 2009 Commencement Order (No 2) 2010 (SR 2010/410).
+- Section 2(2): sections 60, 111, 120, and 288–291 brought into force, on 20 October 2011, by [clause 2](../../../secondary-legislation/pco-drafted/2011/316-immigration-act-2009-commencement-order-2011.md#DLM3985600) of the Immigration Act 2009 Commencement Order 2011 (SR 2011/316).
+- Section 2(3): section 477 brought into force, on 2 August 2010, by [clause 2(1)](../../../secondary-legislation/pco-drafted/2010/185-immigration-act-2009-commencement-order-2010.md#DLM3052005) of the Immigration Act 2009 Commencement Order 2010 (SR 2010/185).
 - Section 2(5): added, on 9 April 2010, by [section 4(2)](../2010/10-immigration-act-2009-amendment-act-2010.md#DLM2847308) of the Immigration Act 2009 Amendment Act 2010 (2010 No 10).
 
 </details>
@@ -2278,6 +2279,12 @@ An immigration officer may cancel a transit visa at any time but, if he or she c
 - (b) a foreign passport containing an endorsement of a type described in [section 384](#DLM1441203); or
 - (c) a foreign passport containing a returning resident's visa (within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the former Act).
 
+<details><summary>Amendment history</summary>
+
+- Section 100: not yet in force.
+
+</details>
+
 ### Obligations in relation to craft coming to New Zealand
 
 <a id="DLM1440734"></a>
@@ -2408,6 +2415,12 @@ An immigration officer may cancel a transit visa at any time but, if he or she c
 - (b) is subject to any prescribed exemptions made in accordance with [section 402(l)](#DLM1441235).
 
 (7) However, the obligation in subsection (2) does not apply if the person, before arriving in New Zealand, has already allowed himself or herself to be photographed in accordance with [section 99](#DLM2386209).
+
+<details><summary>Amendment history</summary>
+
+- Section 104: not yet in force.
+
+</details>
 
 <a id="DLM1440740"></a>
 
@@ -5619,6 +5632,12 @@ The persons and bodies who may be required by certificate under [section 274](#D
 
 1987 No 74[s 138](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 278: not yet in force.
+
+</details>
+
 ### Power to require production of documents, etc
 
 <a id="DLM1441021"></a>
@@ -5710,6 +5729,12 @@ An immigration officer may, at any time of day or night, without a warrant or an
 
 (4) An immigration officer may retain any documents found in a search carried out under this section if retaining the documents is necessary for the purposes of administering this Act.
 
+<details><summary>Amendment history</summary>
+
+- Section 283: not yet in force.
+
+</details>
+
 <a id="DLM1441027"></a>
 
 #### 284 Power of entry and search of craft
@@ -5729,6 +5754,12 @@ An immigration officer may, at any time of day or night, without a warrant or an
 
 - (a) by an immigration officer who is exercising or has exercised powers referred to in subsection (2); or
 - (b) on board a craft permitted or required to enter New Zealand by an immigration officer who is exercising or has exercised powers referred to in subsection (2).
+
+<details><summary>Amendment history</summary>
+
+- Section 284: not yet in force.
+
+</details>
 
 <a id="DLM1441028"></a>
 
@@ -5751,6 +5782,12 @@ An immigration officer may, at any time of day or night, without a warrant or an
 - (c) any land or premises in a port, including a containerbase, immigration control area, wharf, or transit building:
 - (d) a pier or other structure attached to and extending from any shore or bank described in paragraph (b).
 
+<details><summary>Amendment history</summary>
+
+- Section 285: not yet in force.
+
+</details>
+
 ### Powers relating to deportation and turnaround
 
 <a id="DLM1441031"></a>
@@ -5764,6 +5801,12 @@ For the purpose of serving any deportation liability notice or executing a depor
 
 1987 No 74 [s 137(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 286: not yet in force.
+
+</details>
+
 <a id="DLM1441032"></a>
 
 #### 287 Special powers pending deportation or turnaround
@@ -5774,6 +5817,12 @@ Where any person is liable for deportation or turnaround, an immigration officer
 - (b) the power to take the person’s fingerprints, palm-prints, or footprints, or a scan of the person's irises.
 
 1987 No 74 [s 141](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 287: not yet in force.
+
+</details>
 
 <a id="DLM1441033"></a>
 
@@ -6646,6 +6695,12 @@ A person liable to arrest and detention under this Part may be detained by an im
 - (e) the elapsing of 4 hours since the detention commenced.
 
 2004 No 50 [s 103](../2004/50-corrections-act-2004.md#DLM296044)
+
+<details><summary>Amendment history</summary>
+
+- Section 312: not yet in force.
+
+</details>
 
 <a id="DLM1441104"></a>
 
@@ -8481,6 +8536,12 @@ The Governor-General may, by Order in Council, make regulations for 1 or more of
 - (k) providing for transitional and related matters, as provided in [section 472](#DLM1441429):
 - (l) exempting classes of persons from the requirement to allow biometric data to be collected from them:
 - (m) providing for such other matters as are contemplated by or necessary for giving effect to the provisions of this Act and for its due administration.
+
+<details><summary>Amendment history</summary>
+
+- Section 400(l): not yet in force.
+
+</details>
 
 <a id="DLM1441234"></a>
 
@@ -11658,7 +11719,7 @@ Clause 3(a) of Schedule 1: revoke and substitute:
 
 ### 1 General
 
-This is a reprint of the Immigration Act 2009. The reprint incorporates all the amendments to the Act as at 20 December 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Immigration Act 2009. The reprint incorporates all the amendments to the Act as at 20 October 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -11698,6 +11759,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Immigration Act 2009 Commencement Order 2011](../../../secondary-legislation/pco-drafted/2011/316-immigration-act-2009-commencement-order-2011.md#DLM3985495) (SR 2011/316)
 
 [Immigration Act 2009 Commencement Order (No 2) 2010](../../../secondary-legislation/pco-drafted/2010/410-immigration-act-2009-commencement-order-no-2-2010.md#DLM3345700) (SR 2010/410)
 
