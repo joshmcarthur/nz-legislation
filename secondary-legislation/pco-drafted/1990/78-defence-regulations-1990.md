@@ -10,9 +10,9 @@ gazetted: "1990-04-05"
 
 # Defence Regulations 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/78-defence-regulations-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1990/78-defence-regulations-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1990/78-defence-regulations-1990.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1990/78/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/78-defence-regulations-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1990/78-defence-regulations-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1990/78-defence-regulations-1990.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1990/78/en/2011-10-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 20 October 2011
 
 Paul Reeves, Governor-General
 
@@ -181,16 +181,7 @@ Where a territorial member dies and his or her death is attributable to service 
 
 (2) A member of the Armed Forces who suffers any loss of or damage to the member's personal effects may be paid such amount as the Chief of Defence Force thinks fit in compensation for the loss or damage.
 
-(3) No compensation shall be awarded under this regulation in respect of the following:
-
-- (a) loss or damage that is not attributable to the ordinary risks of service, except as provided in paragraph (b):
-- (b) loss of or damage to any article while the member is on leave, unless the article is lost or damaged while held in the custody of the Defence Force, or in the opinion of the Chief of Defence Force special circumstances exist:
-- (c) loss of money, or loss of any article (including money) by theft, unless the money is lost or the article is stolen while held in the custody of the Defence Force:
-- (d) loss of or damage to any article that is transported in any vehicle, ship, or aircraft, otherwise than for Service reasons:
-- (e) loss or damage that is covered by an insurance policy for which the premiums are payable or refundable to the member at public expense:
-- (f) loss of or damage to any personal effects if the member could have insured against the loss or damage at ordinary commercial rates without incurring additional premiums by reason of the nature of the member's duty in the Armed Forces:
-- (g) loss or damage that is attributable to the member's own neglect:
-- (h) loss or damage to any personal effects (other than personal effects held in the custody of the Defence Force) that are, in the opinion of the Chief of Defence Force, not personal effects that a member may be reasonably expected to have in his or her possession while on duty.
+(3) *\[Revoked\]*
 
 (4) Where, under this regulation, a member of the Armed Forces has had any part of the member's service kit replaced or has been reimbursed for the cost of replacement, or has received compensation for damage to any part of the member's service kit or loss of or damage to any of the member's personal effects, and the article that has been replaced or in respect of which the member has been reimbursed or has received compensation is subsequently recovered, the member shall—
 
@@ -207,6 +198,12 @@ as the case may be; but if the article so recovered is in a damaged condition, t
 but the total amount that the member may be required to pay under this subclause shall not exceed the value of the article issued to the member by way of replacement or, as the case may be, the amount that the member has received under this regulation by way of reimbursement or compensation.
 
 (6) Any money payable by a member of the Armed Forces to the Crown under subclause (4) or subclause (5) shall, without prejudice to any other mode of recovery, be recoverable as a debt due to the Crown.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8(3): revoked, on 20 October 2011, by [regulation 4](../2011/322-defence-amendment-regulations-2011.md#DLM3921014) of the Defence Amendment Regulations 2011 (SR 2011/322).
+
+</details>
 
 <a id="DLM137423"></a>
 
@@ -811,7 +808,7 @@ Date of notification in *Gazette*: 5 April 1990.
 
 ### 1 General
 
-This is a reprint of the Defence Regulations 1990. The reprint incorporates all the amendments to the regulations as at 1 October 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Defence Regulations 1990. The reprint incorporates all the amendments to the regulations as at 20 October 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -851,6 +848,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Defence Amendment Regulations 2011](../2011/322-defence-amendment-regulations-2011.md#DLM3921007) (SR 2011/322)
 
 Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349)
 
