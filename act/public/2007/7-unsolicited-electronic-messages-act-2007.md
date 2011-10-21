@@ -9,9 +9,9 @@ assent: "2007-03-05"
 
 # Unsolicited Electronic Messages Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/7-unsolicited-electronic-messages-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/7-unsolicited-electronic-messages-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/7-unsolicited-electronic-messages-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/7/en/2007-03-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/7-unsolicited-electronic-messages-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/7-unsolicited-electronic-messages-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/7-unsolicited-electronic-messages-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/7/en/2011-10-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 March 2007
+**Version as at:** 21 October 2011
 
 **Assent:** 5 March 2007
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-The Unsolicited Electronic Messages Act 2007 is administered by the Ministry of Economic Development.
+This Act is administered by the Ministry of Economic Development.
 
 <a id="DLM405137"></a>
 
@@ -1089,8 +1089,14 @@ The following messages are not electronic messages for the purposes of this Act:
 
 - (a) voice calls made using—
   - (i) a standard telephone service; or
-  - (ii) voice-over internet protocol (IP):
-- (b) facsimiles.
+  - (ii) voice-over Internet protocol (IP).
+- (b) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 1(b): repealed, on 21 October 2011, by [clause 3](../../../secondary-legislation/pco-drafted/2011/326-unsolicited-electronic-messages-order-2011.md#DLM3996506) of the Unsolicited Electronic Messages Order 2011 (SR 2011/326).
+
+</details>
 
 <a id="DLM405276"></a>
 
@@ -1106,9 +1112,9 @@ In this Schedule, **voice call** means, whether or not a recipient responds by w
 
 ### 1 General
 
-This is a reprint of the Unsolicited Electronic Messages Act 2007. The reprint incorporates all the amendments to the Unsolicited Electronic Messages Act 2007 as at 6 March 2007, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Unsolicited Electronic Messages Act 2007. The reprint incorporates all the amendments to the Act as at 21 October 2011, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -1118,7 +1124,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -1146,3 +1152,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Unsolicited Electronic Messages Order 2011](../../../secondary-legislation/pco-drafted/2011/326-unsolicited-electronic-messages-order-2011.md#DLM3996500) (SR 2011/326)
