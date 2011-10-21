@@ -10,9 +10,9 @@ gazetted: "2006-06-29"
 
 # Civil Aviation (Offences) Regulations 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/168-civil-aviation-offences-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/168-civil-aviation-offences-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/168-civil-aviation-offences-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/168/en/2010-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/168-civil-aviation-offences-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/168-civil-aviation-offences-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/168-civil-aviation-offences-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/168/en/2011-10-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2010
+**Version as at:** 21 October 2011
 
 Dame Sian Elias, Administrator of the Government
 
@@ -1037,12 +1037,12 @@ The Civil Aviation (Offences) Regulations 1997 (SR 1997/56) are revoked.
 | Rule 125.57(a) | Holder of air operator certificate must ensure appropriate information is available to pilot-in-command. | 2,500 | 15,000 | 1,000 | 6,000 |
 | Rule 125.57(b) | Responsibilities of air operator certificate holder to ensure appropriate flight plan is prepared and pilot-in-command informed before intended operation. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 125.57(d) | Holder of air operator certificate must ensure flight plan is submitted to ATS unit prior to air operation. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 125.58 | Holder of air operator certificate must ensure search and rescue information is carried on-board aeroplane. | 2,500 | 15,000 | 1,000 | 6,000 |
 | Rule 125.59(a) | Holder of air operator certificate must have information regarding emergency and survival equipment carried on each aeroplane. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 125.61(a) | Holder of air operator certificate must establish fuel policy. | 2,500 | 15,000 | 1,000 | 6,000 |
 | Rule 125.61(c) | Holder of air operator certificate must ensure calculation of usable fuel takes into account prescribed factors. | 2,500 | 15,000 | 1,000 | 6,000 |
-| Rule 125.63(a) | Holder of air operator certificate must ensure cockpit checklist covering procedures is available to flight crew members. | 2,500 | 15,000 | 1,000 | 6,000 |
-| Rule 125.63(b) | Person performing air operation must use cockpit checklist in accordance with aeroplane flight manual. | 2,500 | 15,000 | 1,000 | 6,000 |
-| Rule 125.63(c) | Responsibilities of air operator certificate holder to ensure prescribed check after replacement of flight critical item on SEIFR passenger operation. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 125.63(a) | Holder of air operator certificate must establish prescribed flight check system for each aeroplane. | 2,500 | 15,000 | 1,000 | 6,000 |
+| Rule 125.63(d) | Flight crew member performing air operation must use cockpit checklist in accordance with flight check system. | 2,500 |  | 1,000 |  |
 | Rule 125.65 | Person performing air operation must ensure passenger safety. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 125.67(a) | Person performing air operation must ensure only authorised persons are admitted to or carried in flight compartment. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 125.67(b) | Person performing air operation must ensure persons in flight compartment are familiarised with safety procedures. | 2,500 | 15,000 | 1,000 | 6,000 |
@@ -1057,7 +1057,8 @@ The Civil Aviation (Offences) Regulations 1997 (SR 1997/56) are revoked.
 | Rule 125.79(a) | Responsibilities of air operator certificate holder: conduct of SEIFR passenger operations. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 125.81 | No person may perform commercial transport operation carrying passengers with single engine aeroplane under IFR. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 125.83 | Holder of air operator certificate must restrict or suspend operations in hazardous conditions. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 125.87 | Responsibilities of person performing air operation over water. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 125.87 | Holder of air operator certificate must ensure aeroplane is not operated on extended over-water operation unless prescribed requirements are met. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 125.89 | Pilot-in-command must perform air operation at night under IFR except as prescribed. | 5,000 |  | 2,000 |  |
 | Rule 125.91(a) | Holder of air operator certificate must ensure action plans are developed to deal with in-air and on-ground emergencies and to minimise risk. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 125.91(d) | Holder of air operator certificate must ensure appropriate staff are trained to deal with emergencies. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 125.93(a) | Holder of air operator certificate must not operate prescribed aeroplane on SEIFR passenger operation if non-normal AEDRS or engine indication occurs. | 5,000 | 30,000 | 2,000 | 12,000 |
@@ -1065,11 +1066,11 @@ The Civil Aviation (Offences) Regulations 1997 (SR 1997/56) are revoked.
 | Rule 125.93(c) | Responsibility of pilot-in-command to record time and date of every AEDRS failure in technical log. | 2,500 | 15,000 | 1,000 | 6,000 |
 | Rule 125.95 | Holder of air operator certificate must ensure aeroplane conducting SEIFR passenger operation has prescribed area navigation system. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 125.153(a) | Person performing air operation must use meteorological information provided by authorised organisation. | 2,500 | 15,000 | 1,000 | 6,000 |
-| Rule 125.155(a) | Person performing air operation must ensure VFR flight does not begin unless current meteorological reports indicate prescribed VFR minima can be complied with. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 125.155(b) | Pilot-in-command performing VFR air operation outside controlled airspace may not fly unless prescribed meteorological conditions are met. | 5,000 |  | 2,000 |  |
-| Rule 125.155(c) | Responsibilities of pilot-in-command performing VFR air operation outside controlled airspace regarding cloud. | 5,000 |  | 2,000 |  |
-| Rule 125.155(d) | Pilot-in-command may not carry out air operation under VFR in aeroplane above more than scattered cloud unless prescribed requirements met. | 5,000 |  | 2,000 |  |
-| Rule 125.157 | Pilot-in-command performing air operation must not commence IFR flight unless current meteorological reports indicate conditions will meet prescribed requirements. | 5,000 |  | 2,000 |  |
+| Rule 125.155(a) | Pilot-in-command must not commence flight under VFR unless current meteorological reports indicate prescribed VFR minima can be complied with. | 5,000 |  | 2,000 |  |
+| Rule 125.155(b) | Pilot-in-command performing air operation under VFR outside controlled airspace must comply with prescribed requirements. | 5,000 |  | 2,000 |  |
+| Rule 125.155(c) | Pilot-in-command must not perform air operation under VFR above more than scattered cloud unless prescribed requirements are met. | 5,000 |  | 2,000 |  |
+| Rule 125.157(a) | Pilot-in-command must not commence air operation under IFR unless current meteorological reports indicate the matters prescribed. | 5,000 |  | 2,000 |  |
+| Rule 125.157(b) | Pilot-in-command must not commence air operation under IFR unless flight plan complies with prescribed alternate aerodrome requirements. | 2,500 |  | 1,000 |  |
 | Rule 125.159(a) | Pilot-in-command may not continue instrument approach if current meteorological information indicates visibility is less than prescribed minima. | 5,000 |  | 2,000 |  |
 | Rule 125.161 | Person performing air transport operation: IFR departure limitations. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 125.163(a) | Holder of air operator certificate must ensure operation conducted in accordance with exposition if multi-engined aeroplane used at lower than prescribed take-off minima. | 5,000 | 30,000 | 2,000 | 6,000 |
@@ -1680,6 +1681,7 @@ The Civil Aviation (Offences) Regulations 1997 (SR 1997/56) are revoked.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 21 October 2011, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/323-civil-aviation-offences-amendment-regulations-2011.md) of the Civil Aviation (Offences) Amendment Regulations 2011 (SR 2011/323).
 - Schedule 1: amended, on 1 October 2010, by [regulation 4(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
 - Schedule 1: amended, on 1 October 2010, by [regulation 4(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
 - Schedule 1: amended, on 1 October 2010, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
@@ -2057,7 +2059,7 @@ Date of notification in *Gazette*: 29 June 2006.
 
 ### 1 General
 
-This is a reprint of the Civil Aviation (Offences) Regulations 2006. The reprint incorporates all the amendments to the regulations as at 1 October 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Civil Aviation (Offences) Regulations 2006. The reprint incorporates all the amendments to the regulations as at 21 October 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2097,6 +2099,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Civil Aviation (Offences) Amendment Regulations 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/323-civil-aviation-offences-amendment-regulations-2011.md) (SR 2011/323)
 
 [Civil Aviation (Offences) Amendment Regulations 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) (SR 2010/263)
 
