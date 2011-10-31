@@ -9,11 +9,19 @@ assent: "2010-11-22"
 
 # Rugby World Cup 2011 (Empowering) Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/123-rugby-world-cup-2011-empowering-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/123-rugby-world-cup-2011-empowering-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/123-rugby-world-cup-2011-empowering-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/123/en/2010-11-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/123-rugby-world-cup-2011-empowering-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/123-rugby-world-cup-2011-empowering-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/123-rugby-world-cup-2011-empowering-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/123/en/2011-10-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 31 October 2011
 
 **Assent:** 22 November 2010
 
 **Commencement:** see section 2
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Ministry of Economic Development.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -1050,936 +1058,809 @@ An approval, a declaration, a test approval or declaration, or a change to the c
 
 ## Part 4 Procedures available in circumstances of urgency
 
+<details><summary>Amendment history</summary>
+
+- Part 4: expired, on 31 October 2011, by [section 9(1)](#DLM2902227).
+
+</details>
+
 ### Purpose
+
+<details><summary>Amendment history</summary>
+
+- Heading: expired, on 31 October 2011, by [section 9(1)](#DLM2902227).
+
+</details>
 
 <a id="DLM3027803"></a>
 
 #### 49 Purpose of this Part
 
-(1) The purpose of this Part is to make provision for special procedures to apply in circumstances of urgency that, for good reason, were not foreseen.
+<details><summary>Amendment history</summary>
 
-(2) The powers conferred by this Part may be exercised only in relation to an activity, facility, or a class of activity or facility—
+- Section 49: expired, on 31 October 2011, by [section 9(1)](#DLM2902227).
 
-- (a) that is necessary for the proper conduct of the Rugby World Cup 2011; and
-- (b) for which an approval could not be granted, in the time available, under any other enactment.
+</details>
+
+*\[Expired\]*
 
 <a id="DLM3027804"></a>
 
 ### Subpart 1 Declarations of status as Rugby World Cup permitted activity and grant of urgent approvals
 
+<details><summary>Amendment history</summary>
+
+- Subpart 1: expired, on 31 October 2011, by [section 9(1)](#DLM2902227).
+
+</details>
+
 ### Applications
+
+<details><summary>Amendment history</summary>
+
+- Heading: expired, on 31 October 2011, by [section 9(1)](#DLM2902227).
+
+</details>
 
 <a id="DLM3027806"></a>
 
 #### 50 Applications for recommendation of Authority
 
-(1) Applications may be made to the Authority by a statutory person or body for a recommendation to the Minister, in respect of a specified activity, facility, or class of activity or facility, that an Order in Council be made under [section 52](#DLM3003500) declaring the activity, facility, or class of activity or facility to be a Rugby World Cup permitted activity.
+<details><summary>Amendment history</summary>
 
-(2) Applications may also be made to the Authority by any person for a recommendation under [section 54](#DLM3027812) that the Minister grant an urgent approval for an activity or a facility that is necessary for the proper conduct of the Rugby World Cup 2011.
+- Section 50: expired, on 31 October 2011, by [section 9(1)](#DLM2902227).
 
-(3) Applications must—
+</details>
 
-- (a) be in writing, in the form and manner prescribed by regulations or as approved by the Minister; and
-- (b) be lodged directly with the Authority; and
-- (c) include, as far as is relevant, the information required by [section 22](#DLM3189200) (which relates to the information to be supplied with applications for approvals and declarations); and
-- (d) in relation to an application made under subsection (1), give particulars relevant to the determination of the Authority under [section 51](#DLM3027809); and
-- (e) in relation to an application under subsection (2), give information relevant to the determination of the Authority under [section 54](#DLM3027812).
+*\[Expired\]*
 
 ### Declaration of status as Rugby World Cup permitted activity
+
+<details><summary>Amendment history</summary>
+
+- Heading: expired, on 31 October 2011, by [section 9(1)](#DLM2902227).
+
+</details>
 
 <a id="DLM3027809"></a>
 
 #### 51 Matters relevant to determination of application
 
-(1) Before the Authority makes a recommendation to the Minister on an application under [section 50(1)](#DLM3027806), the Authority must be satisfied that it is reasonable to do so, having regard to—
+<details><summary>Amendment history</summary>
 
-- (a) the circumstance of urgency that has arisen; and
-- (b) the nature and significance of the activity or facility to which the regulations, if made, would apply; and
-- (c) the location or area where the regulations, if made, would apply; and
-- (d) the extent (if any) to which the proposed Rugby World Cup permitted activity would be inconsistent with the requirements of—
-  - (i) the enactment or statutory planning instrument that would, but for this Part, apply in relation to that activity; and
-  - (ii) any relevant rule of law; and
-- (e) the likely impacts on persons or property of the proposed Rugby World Cup permitted activity being undertaken; and
-- (f) any matters relevant to securing public safety; and
-- (g) the extent and intensity of those impacts and whether they are, or are likely to be,—
-  - (i) no more than temporary; or
-  - (ii) able to be remedied or mitigated; and
-- (h) whether the proposed regulations are necessary—
-  - (i) to permit the proper conduct of the Rugby World Cup 2011:
-  - (ii) to provide appropriately for hospitality in relation to the Rugby World Cup 2011:
-  - (iii) to provide support for the appropriate delivery of services by Rugby New Zealand 2011 Limited; and
-- (i) the likely impact on the proper conduct of the Rugby World Cup 2011 if the regulations are not made; and
-- (j) the matters set out in section 11(2); and
-- (k) any other matter that the Authority considers relevant.
+- Section 51: expired, on 31 October 2011, by [section 9(1)](#DLM2902227).
 
-(2) In determining an application, the Authority must state, with reasons,—
+</details>
 
-- (a) whether it recommends that the declaration sought should be granted; and
-- (b) if so, any terms and conditions that it recommends, including—
-  - (i) conditions that apply to any of the activities, facilities, or classes of activity or facility to which the declaration relates; and
-  - (ii) a condition for a bond to be paid to the administrative secretariat to secure the performance of the conditions of a declaration or test declaration.
+*\[Expired\]*
 
 <a id="DLM3003500"></a>
 
 #### 52 Power to declare Rugby World Cup permitted activities
 
-(1) The Governor-General may, on the advice of the Minister given after considering the recommendation of the Authority received under [section 51](#DLM3027809), by Order in Council, make regulations to declare as a Rugby World Cup permitted activity—
+<details><summary>Amendment history</summary>
 
-- (a) a specified activity or facility:
-- (b) a specified class of activity or facility.
+- Section 52: expired, on 31 October 2011, by [section 9(1)](#DLM2902227).
 
-(2) However, before the Minister may give advice to the Governor-General under subsection (1), the Minister must, in relation to the recommendation of the Authority, consult—
+</details>
 
-- (a) the Minister for Economic Development; and
-- (b) each Minister of the Crown who would, but for this subpart, be responsible for the enactment that would otherwise apply to the proposed activity or facility or class of activity or facility.
+*\[Expired\]*
 
 <a id="DLM3027810"></a>
 
 #### 53 Contents of regulations
 
-(1) Regulations made under [section 52(1)](#DLM3003500) must—
+<details><summary>Amendment history</summary>
 
-- (a) describe the activity, facility, or class of activity or facility to which they apply; and
-- (b) describe the location or area where they apply; and
-- (c) state the date on which the regulations commence, which must not be earlier than 1 August 2011; and
-- (d) state the date on which the regulations expire, which must not be later than 31 October 2011; and
-- (e) prescribe any conditions that are appropriate, having regard to—
-  - (i) the recommendation of the Authority given under section 51; and
-  - (ii) any advice received by the Minister under [section 52(2)](#DLM3003500); and
-  - (iii) the need, as far as practicable, to—
-    - (A) secure public safety; and
-    - (B) avoid, control, or mitigate any adverse impacts of a Rugby World Cup permitted activity on the environment.
+- Section 53: expired, on 31 October 2011, by [section 9(1)](#DLM2902227).
 
-(2) Regulations may include requirements for, or relating to, matters such as the cessation of an activity or the dismantling or removal of a facility—
+</details>
 
-- (a) during the tournament; or
-- (b) after its conclusion.
+*\[Expired\]*
 
 ### Grant of urgent approvals
+
+<details><summary>Amendment history</summary>
+
+- Heading: expired, on 31 October 2011, by [section 9(1)](#DLM2902227).
+
+</details>
 
 <a id="DLM3027812"></a>
 
 #### 54 Recommendation of Authority
 
-(1) Before determining an application made under [section 50(2)](#DLM3027806), the Authority must be satisfied that—
+<details><summary>Amendment history</summary>
 
-- (a) it is reasonable to do so, having regard to the matters set out in [sections 11(2)](#DLM2902307) and [51(1)](#DLM3027809); and
-- (b) the approval is necessary—
-  - (i) to secure public safety; or
-  - (ii) to avoid seriously compromising the proper conduct of the Rugby World Cup 2011; or
-  - (iii) to provide support for the appropriate delivery of services by or through Rugby New Zealand 2011 Limited.
+- Section 54: expired, on 31 October 2011, by [section 9(1)](#DLM2902227).
 
-(2) In determining an application under this section, the Authority must state, with reasons,—
+</details>
 
-- (a) whether it recommends that the urgent approval should be granted; and
-- (b) if so, any terms and conditions that it recommends, including a condition for a bond to be paid to the administrative secretariat to secure the performance of the conditions of an urgent approval.
+*\[Expired\]*
 
 <a id="DLM3003501"></a>
 
 #### 55 Granting of urgent approvals
 
-(1) Before determining whether or not to grant an urgent approval, the Minister must, in relation to the recommendation of the Authority received under [section 54(2)](#DLM3027812), consult—
+<details><summary>Amendment history</summary>
 
-- (a) the Minister for Economic Development; and
-- (b) each Minister of the Crown who would, but for this subpart, be responsible for the enactment that would otherwise apply to the proposed activity or facility or class of activity or facility.
+- Section 55: expired, on 31 October 2011, by [section 9(1)](#DLM2902227).
 
-(2) The Minister may grant an application for an urgent approval in full or in part, or decline the application.
+</details>
 
-(3) In granting an application, the Minister must—
-
-- (a) specify the date on which the approval commences, which must not be earlier than 1 September 2011; and
-- (b) specify the date on which the approval expires, which must not be later than 31 October 2011; and
-- (c) prescribe any conditions that are appropriate, having regard to—
-  - (i) the recommendation of the Authority given under [section 54](#DLM3027812); and
-  - (ii) any advice received by the Minister under subsection (1); and
-  - (iii) the need, as far as practicable, to—
-    - (A) secure public safety; and
-    - (B) avoid, control, or mitigate any adverse impacts of a Rugby World Cup permitted activity on the environment.
-
-(4) The conditions imposed under this section may include conditions as to the cessation of an activity or the dismantling or removal of a facility—
-
-- (a) during the tournament; or
-- (b) after its conclusion.
-
-(5) A decision of the Minister under this section is final.
+*\[Expired\]*
 
 <a id="DLM3027813"></a>
 
 ### Subpart 2 Miscellaneous provisions
 
+<details><summary>Amendment history</summary>
+
+- Subpart 2: expired, on 31 October 2011, by [section 9(1)](#DLM2902227).
+
+</details>
+
 ### Effect of regulations
+
+<details><summary>Amendment history</summary>
+
+- Heading: expired, on 31 October 2011, by [section 9(1)](#DLM2902227).
+
+</details>
 
 <a id="DLM3027815"></a>
 
 #### 56 Effect of declaration made by Order in Council
 
-(1) Regulations made under [section 52](#DLM3003500) have full force and effect, for their duration and according to their terms and conditions, despite any restriction, prohibition, or limitation on the relevant activity or facility, or class of activity or facility, under any rule of law, enactment, or statutory planning instrument that would, but for this Part, apply.
+<details><summary>Amendment history</summary>
 
-(2) To avoid doubt, an activity undertaken or a facility constructed in reliance on regulations made under this Part does not give rise to, or create, any right to use land after the expiry of the regulations.
+- Section 56: expired, on 31 October 2011, by [section 9(1)](#DLM2902227).
+
+</details>
+
+*\[Expired\]*
 
 ### Effect of urgent approval
+
+<details><summary>Amendment history</summary>
+
+- Heading: expired, on 31 October 2011, by [section 9(1)](#DLM2902227).
+
+</details>
 
 <a id="DLM3003502"></a>
 
 #### 57 Effect of urgent approval granted by Minister
 
-(1) An urgent approval granted under [section 55](#DLM3003501) has full force and effect, for its duration and according to its terms and conditions, despite any restriction, prohibition, or limitation on the activity or facility under any rule of law, enactment, or statutory planning instrument that would, but for this Part, apply.
+<details><summary>Amendment history</summary>
 
-(2) To avoid doubt, an activity undertaken or a facility constructed in reliance on an urgent approval does not give rise to, or create, any right based on the use of land after the expiry of the approval.
+- Section 57: expired, on 31 October 2011, by [section 9(1)](#DLM2902227).
+
+</details>
+
+*\[Expired\]*
 
 ### Monitoring, enforcement, and appeal rights
+
+<details><summary>Amendment history</summary>
+
+- Heading: expired, on 31 October 2011, by [section 9(1)](#DLM2902227).
+
+</details>
 
 <a id="DLM3027818"></a>
 
 #### 58 Monitoring, enforcement, and appeals
 
-(1) The provisions of [subpart 5 of Part 3](#DLM2902351) (which relate to monitoring, enforcement, and offences and penalties) apply to an activity or a facility permitted under this Part as if—
+<details><summary>Amendment history</summary>
 
-- (a) a reference to a declaration made under [Part 3](#DLM2902315) were a reference to a Rugby World Cup permitted activity declared by Order in Council in regulations made under this Part; and
-- (b) a reference to an approval granted under that Part were a reference to an urgent approval granted under this Part.
+- Section 58: expired, on 31 October 2011, by [section 9(1)](#DLM2902227).
 
-(2) There is a right of appeal to the High Court, but only on a question of law, against a determination of the Authority on an application for a recommendation to the Minister—
+</details>
 
-- (a) made under [section 50(1)](#DLM3027806), by the statutory person or body that made the application:
-- (b) made under [section 50(2)](#DLM3027806), by the person who made the application.
-
-(3) An appeal under this section—
-
-- (a) must be made in accordance with the High Court Rules, except to the extent that those rules are inconsistent with [Schedule 2](#DLM2902472); and
-- (b) is not an appeal to which [Rule 20.10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the High Court Rules applies.
+*\[Expired\]*
 
 ### Offences and penalties
+
+<details><summary>Amendment history</summary>
+
+- Heading: expired, on 31 October 2011, by [section 9(1)](#DLM2902227).
+
+</details>
 
 <a id="DLM3027820"></a>
 
 #### 59 Offences and penalties
 
-(1) The provisions of [section 47](#DLM2902359) apply as if a breach of a regulation made under this Part were a breach of a declaration made, or an approval granted, under [Part 3](#DLM2902315).
+<details><summary>Amendment history</summary>
 
-(2) The penalties prescribed for offences under [Part 3](#DLM2902315) apply to offences under this Part.
+- Section 59: expired, on 31 October 2011, by [section 9(1)](#DLM2902227).
+
+</details>
+
+*\[Expired\]*
 
 <a id="DLM2902380"></a>
 
 ## Part 5 Rugby World Cup liquor licences
 
+<details><summary>Amendment history</summary>
+
+- Part 5: expired, on 31 October 2011, by [section 9(1)](#DLM2902227).
+
+</details>
+
 <a id="DLM2902381"></a>
 
 ### Subpart 1 Preliminary matters
+
+<details><summary>Amendment history</summary>
+
+- Subpart 1: expired, on 31 October 2011, by [section 9(1)](#DLM2902227).
+
+</details>
 
 <a id="DLM2902382"></a>
 
 #### 60 Purpose
 
-(1) The purpose of this Part is to establish a temporary process for licensing the sale and supply of liquor to the public during the period of the Rugby World Cup 2011, as an alternative to the process under the [Sale of Liquor Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md), whilst having regard to—
+<details><summary>Amendment history</summary>
 
-- (a) the significance of the Rugby World Cup 2011 (or any particular part of it), the scale of the hospitality that is needed, and any relevant circumstances, such as the times at which games are scheduled; and
-- (b) the need to ensure that priority is given to—
-  - (i) matters of public health and safety; and
-  - (ii) the minimisation of harm to persons and property.
+- Section 60: expired, on 31 October 2011, by [section 9(1)](#DLM2902227).
 
-(2) To that end, this Part provides for the Authority—
+</details>
 
-- (a) to consider and determine applications for Rugby World Cup liquor licences; and
-- (b) to grant licences subject to terms and conditions that—
-  - (i) are appropriate, having regard to the particular circumstances applying during the period of the Rugby World Cup 2011; and
-  - (ii) ensure that public health and safety are protected as far as is reasonably practicable during the period of the Rugby World Cup 2011.
-
-(3) The [Sale of Liquor Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) does not apply to, or in relation to, licences issued under this Part, except to the extent that the Sale of Liquor Act 1989 is applied by this Part.
+*\[Expired\]*
 
 <a id="DLM2902383"></a>
 
 #### 61 Interpretation
 
-In this Part, unless the context otherwise requires,—
+<details><summary>Amendment history</summary>
 
-**application** includes a group of applications for a Rugby World Cup liquor licence that relate to a specified geographical location
+- Section 61: expired, on 31 October 2011, by [section 9(1)](#DLM2902227).
 
-**area** means an area consisting of more than 1 premises or a defined outdoor area that is subject to a Rugby World Cup liquor licence
+</details>
 
-**inspector** means an inspector appointed under the [Sale of Liquor Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md)
-
-**licensee** means the person to whom a Rugby World Cup liquor licence is granted
-
-**liquor** has the meaning given in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Sale of Liquor Act 1989
-
-**manager** has the meaning given in [section 80(1)](#DLM2902426)
-
-**permanent club charter** means a charter—
-
-- (a) granted under section 260(3) of the Licensing Act 1908 or any former Licensing Act; and
-- (b) in force immediately before the commencement of this Part
-
-**premises** means premises subject to a Rugby World Cup liquor licence, and includes temporary premises and ships
-
-**restricted area**, in relation to premises or an area subject to a Rugby World Cup liquor licence, means any part of the premises or area so designated by the Authority where a person under the age of 18 years must not be admitted
-
-**Rugby World Cup liquor licence** and **licence** mean a licence issued under this Part and having the purpose and scope set out in [section 62](#DLM2902408)
-
-**ship** means a large passenger ship, wherever it is registered, that is—
-
-- (a) in New Zealand waters at any time between 9 September and 31 October 2011; and
-- (b) being used primarily for the purpose of providing passenger accommodation to persons attending the tournament, whether the passengers—
-  - (i) are international passengers or domestic passengers; or
-  - (ii) have travelled to New Zealand on that ship or boarded the ship for the first time in New Zealand waters
-
-**supervised area**, in relation to premises or an area subject to a Rugby World Cup liquor licence, means any part of the premises or area so designated by the Authority where a person under the age of 18 years must not be admitted unless accompanied by the person's parents or guardian
-
-**territorial authority** has the meaning given in [section 5](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002.
+*\[Expired\]*
 
 <a id="DLM2902407"></a>
 
 ### Subpart 2 Rugby World Cup liquor licensing scheme
 
+<details><summary>Amendment history</summary>
+
+- Subpart 2: expired, on 31 October 2011, by [section 9(1)](#DLM2902227).
+
+</details>
+
 ### Purpose and scope
+
+<details><summary>Amendment history</summary>
+
+- Heading: expired, on 31 October 2011, by [section 9(1)](#DLM2902227).
+
+</details>
 
 <a id="DLM2902408"></a>
 
 #### 62 Purpose and scope of Rugby World Cup liquor licence
 
-(1) A Rugby World Cup liquor licence authorises the licensee—
+<details><summary>Amendment history</summary>
 
-- (a) to sell and supply liquor to any person present on premises, or in an area described in a licence, for consumption on those premises or in that area; and
-- (b) to allow the consumption of liquor in accordance with paragraph (a).
+- Section 62: expired, on 31 October 2011, by [section 9(1)](#DLM2902227).
 
-(2) Subsection (1) does not permit the sale or supply of liquor to, or consumption of liquor by, a person under the age of 18 years or a person who is intoxicated.
+</details>
 
-(3) A Rugby World Cup liquor licence—
-
-- (a) comes into force on 9 September 2011 and expires on 31 October 2011, unless the licence specifies a shorter period; and
-- (b) authorises the sale and supply of liquor on the days and during the hours that are specified by the licence; and
-- (c) applies to or in respect of premises or an area defined in the licence as the premises or area where the licence applies.
-
-(4) The premises or area described in a licence may be 1 or more of the following:
-
-- (a) single premises:
-- (b) a specified outdoor area, with or without premises, the part or whole of which is defined as an area where a licence applies.
+*\[Expired\]*
 
 ### Applications for Rugby World Cup liquor licences
+
+<details><summary>Amendment history</summary>
+
+- Heading: expired, on 31 October 2011, by [section 9(1)](#DLM2902227).
+
+</details>
 
 <a id="DLM2902409"></a>
 
 #### 63 Who may apply for and hold Rugby World Cup liquor licence
 
-(1) Application may be made for a Rugby World Cup liquor licence by—
+<details><summary>Amendment history</summary>
 
-- (a) a person who holds, or is eligible to hold, an on-licence under the Sale of Liquor Act 1989; or
-- (b) a club that holds, or is deemed to hold, a club licence under that Act; or
-- (c) a chartered club that holds a permanent club charter.
+- Section 63: expired, on 31 October 2011, by [section 9(1)](#DLM2902227).
 
-(2) Unless a Rugby World Cup liquor licence is held in respect of a tournament venue, no person may sell or supply liquor at a Rugby World Cup 2011 game or ancillary event at that venue, whether or not a licence is held under the [Sale of Liquor Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) for that venue.
+</details>
 
-(3) A Rugby World Cup liquor licence granted under this Part in respect of 1 or more premises or areas applies, for the period for which it is granted, instead of the licence or permanent club charter that would, but for this Part, apply to the relevant premises or area.
-
-(4) To avoid doubt, any licence held under the [Sale of Liquor Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) and any permanent club charter that would apply, but for subsection (3), is suspended—
-
-- (a) to the extent that the licence applies to the premises or area for which the Rugby World Cup liquor licence applies; and
-- (b) for the period for which the Rugby World Cup liquor licence is granted.
+*\[Expired\]*
 
 <a id="DLM2902410"></a>
 
 #### 64 Applications for Rugby World Cup liquor licences
 
-(1) Applications may be made at any time in accordance with this section for a Rugby World Cup liquor licence to be issued by the Authority.
+<details><summary>Amendment history</summary>
 
-(2) Applications made under this section must—
+- Section 64: expired, on 31 October 2011, by [section 9(1)](#DLM2902227).
 
-- (a) be made in writing, in the form and manner prescribed by regulations or as approved by the Authority; and
-- (b) be made by, and in the name of, the person who will hold the licence, if the application is granted; and
-- (c) include an address for service of the applicant; and
-- (d) be lodged for registration with the administrative secretariat; and
-- (e) be accompanied by the deposit that the administrative secretariat may require under [section 18](#DLM3257330).
+</details>
 
-(3) Applications must include—
-
-- (a) information relevant to the matters set out in [section 69](#DLM3257346); and
-- (b) any conditions sought by the applicant; and
-- (c) information as to why the application is made under this Act; and
-- (d) information as to how the premises or area to which the application relates is to be used for the Rugby World Cup 2011; and
-- (e) information on how entry to and exit from the premises or area are to be controlled; and
-- (f) if the application relates to premises, a certificate from the local authority that the proposed use of the premises meets any requirements of—
-  - (i) the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); and
-  - (ii) the building code made under the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035).
-
-(4) Applications must be forwarded to the Authority by the administrative secretariat on the first working day after being lodged, if the administrative secretariat is satisfied that an application contains the information required by subsection (3).
-
-(5) If an application does not contain the necessary information, it must be returned to the applicant who, upon payment of any further deposit required by the administrative secretariat, may lodge another application.
-
-(6) At the same time as the administrative secretariat forwards an application to the Authority, the administrative secretariat must provide a copy of each application to—
-
-- (a) the constable in charge of the Police station nearest to the premises or area in respect of which the licence is sought; and
-- (b) the Medical Officer of Health of the district within which those premises or that area is situated; and
-- (c) an inspector; and
-- (d) the chief executive of the New Zealand Fire Service.
+*\[Expired\]*
 
 <a id="DLM3257343"></a>
 
 #### 65 Applications under this Part and Part 3 for same activity or approval
 
-(1) This section applies if an application made under this Part relates to the same activity or facility for which an approval or declaration is also sought under [Part 3](#DLM2902315).
+<details><summary>Amendment history</summary>
 
-(2) The applications may be lodged and processed concurrently and considered by the Authority together.
+- Section 65: expired, on 31 October 2011, by [section 9(1)](#DLM2902227).
 
-(3) [Section 64](#DLM2902410) applies to an application for a licence lodged concurrently with an application under [Part 3](#DLM2902315), except that the certificate required by section 64(3)(f) is replaced by the approval or declaration, if granted or made, under Part 3.
+</details>
+
+*\[Expired\]*
 
 <a id="DLM2902411"></a>
 
 #### 66 Applications relating to specified geographic locations
 
-(1) The Authority may, in its discretion, publish notices—
+<details><summary>Amendment history</summary>
 
-- (a) inviting applications for Rugby World Cup liquor licences in relation to—
-  - (i) premises or areas in a specified geographical location; or
-  - (ii) ships; and
-- (b) specifying the date by which all applications in relation to the specified geographical location must be received by the Authority.
+- Section 66: expired, on 31 October 2011, by [section 9(1)](#DLM2902227).
 
-(2) This section does not limit [section 64(1)](#DLM2902410).
+</details>
+
+*\[Expired\]*
 
 <a id="DLM2902412"></a>
 
 #### 67 Reports to Authority
 
-(1) When the persons referred to in [section 64(6)](#DLM2902410) receive an application from the administrative secretariat, each must—
+<details><summary>Amendment history</summary>
 
-- (a) inquire into the application; and
-- (b) report to the Authority in the form and manner prescribed by regulations or as approved by the Authority, stating—
-  - (i) whether there is any matter on which he or she opposes the application:
-  - (ii) any conditions that he or she considers should be imposed on the licence.
+- Section 67: expired, on 31 October 2011, by [section 9(1)](#DLM2902227).
 
-(2) The Authority may request a further report, if that is necessary in its opinion, on any matter relevant to that person's report on the application.
+</details>
 
-(3) Reports must be returned to the Authority as soon as practicable and not later than 15 working days after the date that the application was forwarded by the administrative secretariat under [section 64(6)](#DLM2902410).
-
-(4) The Authority must—
-
-- (a) provide a copy of each report to the applicant; and
-- (b) make a copy of each report, including any further report, available for inspection at the place specified in the notice given under [section 68(1)](#DLM2902413).
+*\[Expired\]*
 
 ### Notice
+
+<details><summary>Amendment history</summary>
+
+- Heading: expired, on 31 October 2011, by [section 9(1)](#DLM2902227).
+
+</details>
 
 <a id="DLM2902413"></a>
 
 #### 68 Public notice of applications
 
-(1) Unless provided otherwise in this Part, the Authority must—
+<details><summary>Amendment history</summary>
 
-- (a) give public notice of an application not later than 5 days after the application is lodged with the administrative secretariat; and
-- (b) advise where copies of an application may be inspected.
+- Section 68: expired, on 31 October 2011, by [section 9(1)](#DLM2902227).
 
-(2) However, before notifying an application, the Authority must be satisfied that—
+</details>
 
-- (a) the application relates to premises or an area that is to be used for the Rugby World Cup 2011; and
-- (b) granting the licence would promote the purpose of this Part.
-
-(3) The Authority may notify and determine applications—
-
-- (a) singly and in the order that they are lodged with the administrative secretariat; or
-- (b) together as a group, in the case of applications that relate to a specified geographical location; or
-- (c) in relation to 1 or more ships.
-
-(4) If the Authority determines to process a group of applications together,—
-
-- (a) it must advise the relevant applicants of that intention and give public notice of the applications, at the time and in the manner prescribed by regulations or as the Authority thinks appropriate; and
-- (b) each applicant must comply with subsection (5) in respect of that applicant's application.
-
-(5) The applicant (and in the case of a group of applications, each applicant) must ensure that notice of an application is attached, in the form and manner prescribed by regulations or as approved by the Authority, to a conspicuous place on or adjacent to the premises or area to which the application relates, unless the Authority agrees, in writing, that it is impracticable or unreasonable to do so.
+*\[Expired\]*
 
 ### Matters relevant to determining applications
+
+<details><summary>Amendment history</summary>
+
+- Heading: expired, on 31 October 2011, by [section 9(1)](#DLM2902227).
+
+</details>
 
 <a id="DLM3257346"></a>
 
 #### 69 Matters relevant to objections and determinations
 
-(1) The matters relevant for the purposes of [sections 70](#DLM2902414), [71](#DLM2902415), and [75](#DLM3257349) are—
+<details><summary>Amendment history</summary>
 
-- (a) the days on which liquor may be sold or supplied for consumption on the premises or in the area to which the Rugby World Cup liquor licence applies, which must not be outside the period prescribed in [section 62(3)(a)](#DLM2902408); and
-- (b) the hours during which liquor may be sold or supplied for consumption on the premises or within the area to which the licence applies; and
-- (c) the nature and location of the premises or area in respect of which the licence is sought; and
-- (d) the applicant's proposals for how the premises or area will be managed during the period for which any licence is granted, including the control of entry to, or exit from, the premises or area; and
-- (e) any parts of the premises or area in respect of which a licence is sought that the applicant proposes should be designated as restricted areas or supervised areas; and
-- (f) the steps that the applicant will take to ensure that the conditions of any licence are observed; and
-- (g) the applicant's proposal to engage in—
-  - (i) the sale or supply of goods other than liquor or food; or
-  - (ii) the provision of services other than those directly related to the sale or supply of liquor and food; and
-- (h) any matters raised in the reports received by the Authority under [section 67](#DLM2902412).
+- Section 69: expired, on 31 October 2011, by [section 9(1)](#DLM2902227).
 
-(2) The Authority must not take into account any prejudicial effect that the grant of a Rugby World Cup liquor licence may have on the business conducted under any other licence granted under this Part or under the [Sale of Liquor Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md).
+</details>
+
+*\[Expired\]*
 
 ### Who may object
+
+<details><summary>Amendment history</summary>
+
+- Heading: expired, on 31 October 2011, by [section 9(1)](#DLM2902227).
+
+</details>
 
 <a id="DLM2902414"></a>
 
 #### 70 Objections
 
-(1) A person who has an interest greater than that of the general public may object to an application for a Rugby World Cup liquor licence.
+<details><summary>Amendment history</summary>
 
-(2) Objections must be made in writing to the Authority, in the form and manner prescribed by regulations or as approved by the Authority, not later than 5 working days after the public notice given under [section 68(1)](#DLM2902413).
+- Section 70: expired, on 31 October 2011, by [section 9(1)](#DLM2902227).
 
-(3) Objections may relate only to—
-
-- (a) the suitability of the applicant:
-- (b) the premises or area for which a licence is sought, whether the application relates to—
-  - (i) single premises; or
-  - (ii) more than 1 premises in a specified area; or
-  - (iii) an area:
-- (c) the matters set out in [section 69(1)](#DLM3257346).
-
-(4) In the case of an applicant who holds or is deemed to hold a current licence under the [Sale of Liquor Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) or a permanent club charter, any objection may relate only to—
-
-- (a) any extension of the premises to which that licence or permanent club charter relates:
-- (b) the matters set out in [section 69(1)](#DLM3257346).
+</details>
 
 ### Decisions on applications
+
+<details><summary>Amendment history</summary>
+
+- Heading: expired, on 31 October 2011, by [section 9(1)](#DLM2902227).
+
+</details>
 
 <a id="DLM2902415"></a>
 
 #### 71 Grant of unopposed applications without hearing
 
-(1) The chairperson of the Authority must, without delay, appoint a panel to determine, without a hearing, an application for a Rugby World Cup liquor licence unless—
+<details><summary>Amendment history</summary>
 
-- (a) the reports received under [section 67](#DLM2902412) contain matters in opposition to the grant of a Rugby World Cup liquor licence; or
-- (b) an objection is received under [section 70](#DLM2902414).
+- Section 71: expired, on 31 October 2011, by [section 9(1)](#DLM2902227).
 
-(2) In making a determination on whether to grant the application, the Authority must have regard to the matters set out in [section 69(1)](#DLM3257346).
+</details>
 
-(3) The Authority must notify a determination under subsection (2) not later than 5 working days after the expiry of the period for objections under [section 70(2)](#DLM2902414).
+*\[Expired\]*
 
 <a id="DLM2902417"></a>
 
 #### 72 Hearing in case of opposed licence
 
-(1) This section applies if, in relation to an application,—
+<details><summary>Amendment history</summary>
 
-- (a) a report is received under [section 67](#DLM2902412) that includes any matter in opposition to the application; or
-- (b) an objection is received under [section 70](#DLM2902414).
+- Section 72: expired, on 31 October 2011, by [section 9(1)](#DLM2902227).
 
-(2) The Authority must convene a hearing unless—
+</details>
 
-- (a) an application or all the applications in a group of applications are withdrawn; or
-- (b) having considered the application and the reports received under [section 67](#DLM2902412), the Authority believes the objection is vexatious or based on grounds outside the scope of this Part; or
-- (c) all persons who have a right to be heard waive that right and it is satisfied that a hearing is not necessary.
-
-(3) A hearing (if any) must be convened not later than 15 working days after the closing date for objections under section 70.
-
-(4) The Authority must give not less than 10 working days' written notice of the hearing, advising the date, time, and place of the hearing, to—
-
-- (a) the applicant or group of applicants; and
-- (b) each objector; and
-- (c) the persons that provided reports under [section 67](#DLM2902412).
-
-(5) The persons notified under subsection (4)(a) and (b) are entitled to make written submissions.
-
-(6) Submissions must be lodged with the Authority, in the form and manner prescribed by regulations or as approved by the Authority.
+*\[Expired\]*
 
 <a id="DLM2902418"></a>
 
 #### 73 Right to appear and be heard
 
-The following persons have a right to appear and be heard in any public hearing convened by the Authority under this Part:
+<details><summary>Amendment history</summary>
 
-- (a) the persons who are entitled to make a written submission under [section 72(5)](#DLM2902417) and who did so; and
-- (b) the persons notified under [section 72(4)(c)](#DLM2902417); and
-- (c) a member of the New Zealand Fire Service established under the [Fire Service Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) authorised to undertake fire safety inspections or person authorised by the relevant local authority to do so; and
-- (d) any other person who satisfies the Authority that he or she has a particular interest greater than that of the public generally in the application that is the subject of the hearing.
+- Section 73: expired, on 31 October 2011, by [section 9(1)](#DLM2902227).
+
+</details>
+
+*\[Expired\]*
 
 <a id="DLM2902419"></a>
 
 #### 74 Decision on papers
 
-(1) If the Authority does not hold a hearing, it must determine the matters on the papers, after considering—
+<details><summary>Amendment history</summary>
 
-- (a) any reports and objections received in relation to it; and
-- (b) the matters set out in [section 69](#DLM3257346).
+- Section 74: expired, on 31 October 2011, by [section 9(1)](#DLM2902227).
 
-(2) The Authority must—
+</details>
 
-- (a) notify its decision within 5 working days of notifying the applicant that there would be no hearing; and
-- (b) if a licence is granted, issue that licence.
+*\[Expired\]*
 
 <a id="DLM3257349"></a>
 
 #### 75 Decision if hearing held
 
-(1) The Authority must determine the application, after having regard to the matters before it, including those set out in [section 69](#DLM3257346).
+<details><summary>Amendment history</summary>
 
-(2) The Authority must, not later than 5 working days after the conclusion of any hearing under [section 72](#DLM2902417), notify its decision in writing, with reasons, to—
+- Section 75: expired, on 31 October 2011, by [section 9(1)](#DLM2902227).
 
-- (a) the applicant, and in the case of a decision on a group of applications, each applicant; and
-- (b) each person who made a submission and was heard at the hearing; and
-- (c) each person or body that exercised the right, or was permitted by the Authority, to appear under [section 73](#DLM2902418).
+</details>
+
+*\[Expired\]*
 
 ### Licences issued
+
+<details><summary>Amendment history</summary>
+
+- Heading: expired, on 31 October 2011, by [section 9(1)](#DLM2902227).
+
+</details>
 
 <a id="DLM2902421"></a>
 
 #### 76 Issue of licence
 
-(1) In the case of a successful application, the chairperson must ensure that a Rugby World Cup liquor licence is issued—
+<details><summary>Amendment history</summary>
 
-- (a) in the form prescribed by regulations made under this Act; and
-- (b) subject to any requirements imposed as a prior condition of the licence being met.
+- Section 76: expired, on 31 October 2011, by [section 9(1)](#DLM2902227).
 
-(2) The premises or area that is the subject of an application for a licence is not subject to a Rugby World Cup liquor licence until a licence is issued.
+</details>
 
-(3) If the Authority considers an application under this Part concurrently with an application under [Part 3](#DLM2902315) in respect of the same premises or area, it must not issue a Rugby World Cup liquor licence in respect of the premises or area until all the necessary approvals have been granted.
+*\[Expired\]*
 
 <a id="DLM2902422"></a>
 
 ### Subpart 3 Conditions of Rugby World Cup liquor licences
 
+<details><summary>Amendment history</summary>
+
+- Subpart 3: expired, on 31 October 2011, by [section 9(1)](#DLM2902227).
+
+</details>
+
 <a id="DLM2902423"></a>
 
 #### 77 Conditions applying to all licences
 
-(1) A licence granted under this Part is, unless expressly stated otherwise, subject to the following conditions:
+<details><summary>Amendment history</summary>
 
-- (a) the licensee must ensure that at all times there is displayed,—
-  - (i) on the exterior of the premises or within the area subject to the licence, a sign that is easily read by persons immediately outside the principal entrance of the premises or within the area; and
-  - (ii) inside the premises or at a suitable site within the area subject to the licence, so as to be easily read by persons entering the premises or within the area, a copy of the licence and its conditions; and
-- (b) the licensee has available, for consumption on the premises or in the area,—
-  - (i) a reasonable range of non-alcoholic refreshments for sale or supply; and
-  - (ii) drinking water free of charge; and
-- (c) the licensee is not obliged to sell or supply liquor at any time or to any person.
+- Section 77: expired, on 31 October 2011, by [section 9(1)](#DLM2902227).
 
-(2) The sign required by subsection (1)(a)(i) must state that a Rugby World Cup liquor licence is held in respect of the premises or area and the days and hours of opening that apply under that licence.
+</details>
 
-(3) Subsection (1)(c) applies subject to the Human Rights Act 1993.
-
-(4) If the licensee is the holder of a licence by virtue of the [Sale of Liquor Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md), the Rugby World Cup liquor licence must be displayed beside the other licence.
-
-(5) Subsection (4) does not limit [section 63(3)](#DLM2902409).
+*\[Expired\]*
 
 <a id="DLM2902424"></a>
 
 #### 78 Other conditions of licences
 
-(1) In granting any licence under this Part, the Authority must impose conditions relating to the following matters:
+<details><summary>Amendment history</summary>
 
-- (a) the days on which liquor may be sold or supplied, which may only be within the period prescribed in [section 62(3)(a)](#DLM2902408); and
-- (b) the hours during which liquor may be sold or supplied; and
-- (c) the sale and supply of low-alcohol beverages; and
-- (d) the provision of food for consumption on the premises or in the area to which the licence applies; and
-- (e) actions that are prohibited in order to discourage the excessive consumption of liquor by persons on the premises or in the area; and
-- (f) the maximum number of patrons permitted on the premises or in the area at any one time; and
-- (g) the provision of information about, or assistance with, alternative forms of transport from the premises or area.
+- Section 78: expired, on 31 October 2011, by [section 9(1)](#DLM2902227).
 
-(2) Different conditions may be imposed under subsection (1)(a) and (b) in respect of different parts of the premises or area.
+</details>
 
-(3) In granting a licence under this Part, the Authority may impose conditions relating to—
-
-- (a) the designation of the whole or a specified part or parts of the premises or area to which the licence applies as a restricted area or supervised area:
-- (b) any limits on when liquor may be served, and what quantity or kind of liquor may be served:
-- (c) the types and sizes of vessels in which drinks must be served:
-- (d) information that the licensee must provide to patrons as a means to promote responsible consumption of liquor:
-- (e) the number of security staff that must be in attendance at any time and the means to control access to the premises or area, including an emergency evacuation plan:
-- (f) any other security measures that are required:
-- (g) the payment of a bond to the administrative secretariat to secure compliance with any conditions relating to the mitigation or remedying of any adverse effects to public property arising from a Rugby World Cup liquor licence:
-- (h) other conditions that the Authority considers necessary or desirable to minimise harm to persons or property.
-
-(4) In the case of a Rugby World Cup liquor licence granted under this Part to a club or a chartered club, the Authority may also impose a condition restricting or otherwise defining the class of persons who may purchase or be served with liquor.
-
-(5) In determining the conditions to be imposed in respect of any licence, the Authority must have regard to—
-
-- (a) the purpose of this Part and of this Act; and
-- (b) the days and times when persons are likely to be attending the tournament; and
-- (c) the site of the premises or area in relation to the neighbouring land use.
+*\[Expired\]*
 
 <a id="DLM3257351"></a>
 
 #### 79 Licences under this Part not to affect limitations under Gambling Act 2003
 
-(1) No class 4 gambling must take place on or in premises or an area subject to a Rugby World Cup liquor licence unless, at the time of the granting of that licence, the premises or area was subject to—
+<details><summary>Amendment history</summary>
 
-- (a) a licence under the [Sale of Liquor Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) or a permanent club charter; and
-- (b) a class 4 venue licence.
+- Section 79: expired, on 31 October 2011, by [section 9(1)](#DLM2902227).
 
-(2) If a Rugby World Cup liquor licence extends the hours or days when liquor may be sold or supplied for consumption on or in premises or an area that was, at the time of the granting of that licence, subject to a licence granted under the [Sale of Liquor Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md), no class 4 gambling may take place during those extended hours.
+</details>
 
-(3) Subsections (1) and (2) apply despite anything in—
-
-- (a) the [Gambling Act 2003](../2003/51-gambling-act-2003.md#DLM207496); or
-- (b) a class 4 venue licence.
-
-(4) **Class 4 gambling** and **class 4 gambling venue licence** have the meanings given in [section 4(1)](../2003/51-gambling-act-2003.md#DLM207804) of the Gambling Act 2003.
+*\[Expired\]*
 
 <a id="DLM2902425"></a>
 
 ### Subpart 4 Management
 
+<details><summary>Amendment history</summary>
+
+- Subpart 4: expired, on 31 October 2011, by [section 9(1)](#DLM2902227).
+
+</details>
+
 <a id="DLM2902426"></a>
 
 #### 80 Responsibility for management and compliance
 
-(1) In this Part, **manager** has the meaning given in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Sale of Liquor Act 1989, and the provisions of that Act apply, in relation to a person who is, or may be appointed as, a manager under this Part, as if a reference to—
+<details><summary>Amendment history</summary>
 
-- (a) licensed premises were a reference to premises or an area subject to a Rugby World Cup liquor licence; and
-- (b) a licence were a reference to a Rugby World Cup liquor licence.
+- Section 80: expired, on 31 October 2011, by [section 9(1)](#DLM2902227).
 
-(2) The licensee is responsible for ensuring that the management of the premises or area is appropriately carried out in accordance with—
+</details>
 
-- (a) the conditions of the licence to which the premises or area is subject; and
-- (b) the provisions of this Part.
-
-(3) At all times when liquor is sold or supplied to the public on premises or in an area subject to a Rugby World Cup liquor licence,—
-
-- (a) a manager must be on duty; and
-- (b) the manager is responsible for compliance with—
-  - (i) the provisions of this Part; and
-  - (ii) the conditions of the Rugby World Cup liquor licence; and
-- (c) the name of the manager must be displayed inside the premises, or within the area, subject to a Rugby World Cup liquor licence and, for the purposes of this Part, the named person is to be treated as the manager of the premises or area at that time; and
-- (d) the licensee must take all reasonable steps to enable the manager to comply with his or her obligations under this Part.
+*\[Expired\]*
 
 <a id="DLM2902428"></a>
 
 #### 81 Further application of Sale of Liquor Act 1989
 
-(1) The following provisions of the [Sale of Liquor Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) apply under this Part:
+<details><summary>Amendment history</summary>
 
-- (a) [section 223](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) (which relates to service on licensees and managers); and
-- (b) [sections 225 to 225B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) (which relate to the notification of changes to companies that hold licences); and
-- (c) [section 226](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) (which permits duplicate licences to be issued in certain circumstances); and
-- (d) [section 227](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) (which relates to the voluntary surrender of a licence); and
-- (e) [section 228](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) (which enables a temporary alternative licence to be issued in certain circumstances).
+- Section 81: expired, on 31 October 2011, by [section 9(1)](#DLM2902227).
 
-(2) Those provisions apply as if a reference to—
+</details>
 
-- (a) a licensee or manager under the [Sale of Liquor Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) were a reference under this Part:
-- (b) the District Licensing Agency, the Licensing Authority, or the Secretary of the District Licensing Agency or Licensing Authority were a reference to the Authority under this Part:
-- (c) licensed premises were a reference to premises or an area subject to a Rugby World Cup liquor licence under this Part.
+*\[Expired\]*
 
 <a id="DLM2902429"></a>
 
 ### Subpart 5 Enforcement, offences, penalties, and appeal rights
 
+<details><summary>Amendment history</summary>
+
+- Subpart 5: expired, on 31 October 2011, by [section 9(1)](#DLM2902227).
+
+</details>
+
 ### Enforcement
+
+<details><summary>Amendment history</summary>
+
+- Heading: expired, on 31 October 2011, by [section 9(1)](#DLM2902227).
+
+</details>
 
 <a id="DLM2902431"></a>
 
 #### 82 Powers of inspectors and constables in relation to licensed premises or areas
 
-(1) The provisions of [section 131(1) to (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Sale of Liquor Act 1989 apply to the powers of inspectors to enter premises or an area subject to a Rugby World Club liquor licence.
+<details><summary>Amendment history</summary>
 
-(2) The following provisions of the [Sale of Liquor Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) apply to the powers of constables in relation to premises or an area subject to a Rugby World Cup liquor licence:
+- Section 82: expired, on 31 October 2011, by [section 9(1)](#DLM2902227).
 
-- (a) [sections 173(1) and (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) and [174(1) to (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) (which confer powers for the closure of premises in the case of rioting or fighting); and
-- (b) [sections 175(1) to (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) and [176(1) to (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) (which confer powers for constables to enter licensed premises without warrant and to demand information); and
-- (c) [sections 177](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) and [177A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) (which relate to the execution of a search warrant and confer power to seize samples).
+</details>
 
-(3) The provisions of the [Sale of Liquor Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) referred to in subsections (1) and (2) apply under this section as if a reference in those sections to—
-
-- (a) a licence were a reference to a Rugby World Cup liquor licence; and
-- (b) licensed premises were a reference to premises or an area subject to a Rugby World Cup liquor licence; and
-- (c) a licensee or a manager were a reference to a licensee or a manager under this Part; and
-- (d) a provision of the [Sale of Liquor Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) were a reference to that Act as applied by this Part.
-
-(4) An order made under [section 173(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) or [174(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Sale of Liquor Act 1989 (which relate to the closure of licensed premises) may have effect from the time it is made until the time that the premises or area would otherwise close within the 24-hour period of the order being made, as provided for by the terms of the Rugby World Cup liquor licence.
+*\[Expired\]*
 
 <a id="DLM2902432"></a>
 
 #### 83 Variation, suspension, or cancellation of licence
 
-(1) An inspector or constable may, at any time, apply to the Authority for an order to—
+<details><summary>Amendment history</summary>
 
-- (a) vary or revoke a condition of a Rugby World Cup liquor licence; or
-- (b) impose any new condition relating to a matter specified in section 69(1); or
-- (c) suspend or cancel a licence.
+- Section 83: expired, on 31 October 2011, by [section 9(1)](#DLM2902227).
 
-(2) The grounds on which an order may be sought are that—
+</details>
 
-- (a) the provisions of this Part or the conditions of a licence have been breached:
-- (b) the licensee has used the licence, or permitted the licence to be used, in an improper way:
-- (c) the conduct of the licensee shows that the person is not suitable to hold a licence:
-- (d) the premises or area subject to the licence are being used in a disorderly manner so as to be obnoxious to neighbouring residents or to the public.
-
-(3) The Authority must, without delay, serve an application lodged under subsection (1) on the licensee of the relevant premises or area.
-
-(4) The Authority must ensure that—
-
-- (a) an application is considered and determined within 24 hours of being lodged; and
-- (b) an opportunity to be heard and to call, examine, and cross-examine witnesses is given to—
-  - (i) the inspector or constable, as the case may be; and
-  - (ii) the licensee.
-
-(5) If the Authority is satisfied that any ground in subsection (2) is established and that it is desirable to make an order, it must make the appropriate order, as permitted under subsection (1).
-
-(6) The Authority must, without delay, notify a decision under this section to—
-
-- (a) the licensee; and
-- (b) the inspector or constable who applied for an order; and
-- (c) each person or body who has responsibility for enforcing the conditions of the Rugby World Cup liquor licence.
+*\[Expired\]*
 
 <a id="DLM3257352"></a>
 
 #### 84 Suspension or cancellation of licence without notice
 
-(1) If the Authority is of the opinion, in relation to an application made under [section 83(1)](#DLM2902432), that the application discloses evidence of a serious breach of one of the grounds under section 83(2), the Authority may, despite section 83(4), and without notice to the licensee, make an order to—
+<details><summary>Amendment history</summary>
 
-- (a) suspend the licence for any period that the Authority considers appropriate in the circumstances; or
-- (b) cancel the licence.
+- Section 84: expired, on 31 October 2011, by [section 9(1)](#DLM2902227).
 
-(2) An order made under subsection (1) comes into effect as soon as notice is served on the licensee.
+</details>
 
-(3) Notice of the order must also be given in accordance with [section 83(6)(b) and (c)](#DLM2902432).
-
-(4) A licensee may apply to the Authority to set aside an order given under [section 83(1)](#DLM2902432) not later than 5 working days after receiving notice of the order under subsection (2) of this section.
-
-(5) [Section 83(4)](#DLM2902432) applies to an application made under subsection (4) of this section as if it were an application under section 83(1).
+*\[Expired\]*
 
 <a id="DLM2902434"></a>
 
 #### 85 Suspension of licence for public health or fire precaution requirements
 
-(1) This section applies if a Medical Officer of Health (within the meaning of [section 2(1)](../1956/65-health-act-1956.md#DLM305845) of the Health Act 1956) or a member of the New Zealand Fire Service (established under the [Fire Service Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md)) has reason to believe that persons using premises or an area are likely to be injured or their safety is likely to be endangered because of the failure of the licensee of the premises or area subject to a Rugby World Cup liquor licence to comply with any requirements (other than requirements under the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035)) relating to—
+<details><summary>Amendment history</summary>
 
-- (a) public health; or
-- (b) the escape of people in the event of fire.
+- Section 85: expired, on 31 October 2011, by [section 9(1)](#DLM2902227).
 
-(2) The Medical Officer of Health or the member of the New Zealand Fire Service may apply to the Authority for—
+</details>
 
-- (a) immediate suspension or cancellation of the licence; or
-- (b) immediate variation of the conditions of the licence.
-
-(3) As a matter of urgency, the Authority—
-
-- (a) must summon the licensee to appear not later than 24 hours after the summons is served, to establish good reasons why the licence should not be suspended, cancelled, or its conditions varied; or
-- (b) may, if the Authority is satisfied, on the evidence of the applicant, that the health and safety of persons using the premises or area are in danger,—
-  - (i) suspend the licence until it is satisfied that everything necessary or desirable to remedy the default has been done and there is no further likelihood of danger; or
-  - (ii) order the closure of the premises or of the area and cancel the licence; or
-  - (iii) vary the conditions of the licence to ensure that the health and safety of persons are not endangered.
-
-(4) Despite subsection (3), if the Authority is of the opinion that an application under subsection (2) discloses evidence of an immediate and serious risk to the health and safety of any person, the Authority may, without hearing from the licensee, make an order of the kind specified in [section 84(1)](#DLM3257352).
-
-(5) [Section 84(2) to (5)](#DLM3257352) apply, with any necessary modifications, to an order made under subsection (4) as if the application were an application made under [section 83](#DLM2902432).
+*\[Expired\]*
 
 ### Enforcement of manager's certificate
+
+<details><summary>Amendment history</summary>
+
+- Heading: expired, on 31 October 2011, by [section 9(1)](#DLM2902227).
+
+</details>
 
 <a id="DLM3257354"></a>
 
 #### 86 Suspension or cancellation of manager's certificate
 
-(1) An inspector or constable may, at any time, apply to the Authority for an order to suspend or cancel a manager's certificate.
+<details><summary>Amendment history</summary>
 
-(2) The grounds on which an order may be sought are that—
+- Section 86: expired, on 31 October 2011, by [section 9(1)](#DLM2902227).
 
-- (a) the manager has failed to manage the premises or area subject to a Rugby World Cup liquor licence in a proper manner in accordance with the provisions of this Part and the conditions of the licence:
-- (b) the conduct of the manager shows that the manager is not suitable to hold the certificate.
+</details>
 
-(3) The Authority must, without delay, serve an application made under subsection (1) on the manager and on the licensee of the relevant premises or area.
-
-(4) The Authority must ensure that—
-
-- (a) an application is considered and determined within 24 hours of being made; and
-- (b) an opportunity to be heard and to call, examine, and cross-examine witnesses is given to—
-  - (i) the inspector or constable; and
-  - (ii) the manager; and
-  - (iii) if appropriate, the licensee.
-
-(5) If the Authority is satisfied that any ground in subsection (2) is established and that it is desirable to make an order, it must make the appropriate order.
+*\[Expired\]*
 
 ### Offences and penalties
+
+<details><summary>Amendment history</summary>
+
+- Heading: expired, on 31 October 2011, by [section 9(1)](#DLM2902227).
+
+</details>
 
 <a id="DLM2902436"></a>
 
 #### 87 Offence of licensee in respect of manager
 
-(1) A licensee commits an offence and is liable to a fine not exceeding $5,000 who fails, without reasonable excuse,—
+<details><summary>Amendment history</summary>
 
-- (a) to appoint a manager for the purposes of [section 80](#DLM2902426); or
-- (b) to ensure compliance with that section.
+- Section 87: expired, on 31 October 2011, by [section 9(1)](#DLM2902227).
 
-(2) However, the licensee is not responsible for an offence against this Part by a manager except if the licensee was a party to the offence.
+</details>
+
+*\[Expired\]*
 
 <a id="DLM2902437"></a>
 
 #### 88 Offences by licensee or manager
 
-(1) The offences under [sections 131(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md), [154A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md), [155(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md), [161](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md), [164](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md), [165](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md), [166(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md), [167](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md), [168](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md), [169](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md), [171](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md), [173(4) and (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md), [174(6) and (7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md), and [175(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Sale of Liquor Act 1989 (offences by a licensee or manager against that Act) are to be treated as if they were offences by a licensee or manager against this Part.
+<details><summary>Amendment history</summary>
 
-(2) The penalties prescribed under the sections of the [Sale of Liquor Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) referred to in subsection (1) apply under this section as if they were prescribed under this Part.
+- Section 88: expired, on 31 October 2011, by [section 9(1)](#DLM2902227).
 
-(3) The provisions referred to in subsection (1) apply as if a reference to—
+</details>
 
-- (a) a licence were a reference to a Rugby World Cup liquor licence under this Part; and
-- (b) a licensee or manager were a reference to a licensee or manager under this Part; and
-- (c) licensed premises or premises were a reference to premises or an area subject to a Rugby World Cup liquor licence under this Part; and
-- (d) the conditions of a licence were a reference to the conditions of a Rugby World Cup liquor licence; and
-- (e) a provision of the [Sale of Liquor Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) were a reference to that provision of that Act as applied by this Part.
+*\[Expired\]*
 
 <a id="DLM2902438"></a>
 
 #### 89 Offences by persons other than licensee or manager
 
-(1) The offences in [sections 131(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md), [151](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md), [152](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md), [153](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md), [154](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md), [155(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md), [160](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md), [162](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md), [163](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md), [166(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md), [170](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md), [172](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md), [175(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md), and [176(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Sale of Liquor Act 1989 (offences against that Act by persons other than a licensee or manager) are offences against this Part.
+<details><summary>Amendment history</summary>
 
-(2) The penalties prescribed in the sections of the [Sale of Liquor Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) referred to in subsection (1) apply under this section as if they were prescribed under this Part.
+- Section 89: expired, on 31 October 2011, by [section 9(1)](#DLM2902227).
 
-(3) The provisions referred to in subsection (1) apply as if a reference to—
+</details>
 
-- (a) a licence were a reference to a Rugby World Cup liquor licence; and
-- (b) a licensee or manager were a reference to a licensee or manager under this Part; and
-- (c) unlicensed premises were a reference to premises or an area that is not subject to a Rugby World Cup liquor licence; and
-- (d) the conditions of a licence were a reference to the conditions of a Rugby World Cup liquor licence; and
-- (e) a provision of the [Sale of Liquor Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) were a reference to that provision of that Act as applied by this Part.
+*\[Expired\]*
 
 <a id="DLM2902439"></a>
 
 #### 90 Matters of evidence
 
-[Sections 178 to 180](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Sale of Liquor Act 1989 (which relate to matters of evidence) apply, with the necessary modifications, as if the proceedings in relation to offences against the provisions of this Part were offences against the provisions of that Act.
+<details><summary>Amendment history</summary>
+
+- Section 90: expired, on 31 October 2011, by [section 9(1)](#DLM2902227).
+
+</details>
+
+*\[Expired\]*
 
 <a id="DLM2902440"></a>
 
 #### 91 Other provisions applying to offences and penalties under this Part
 
-(1) Offences against this Part are punishable on summary conviction.
+<details><summary>Amendment history</summary>
 
-(2) On the conviction of a person for an offence against this Part, the Court may declare liquor found in the possession of the offender or on the premises where the offence occurred, together with the containers and packages, to be forfeited to the Crown.
+- Section 91: expired, on 31 October 2011, by [section 9(1)](#DLM2902227).
 
-(3) The exemption under [section 157](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Sale of Liquor Act 1989 applies, with the necessary modification, to the supply of liquor on premises or in an area subject to a Rugby World Cup liquor licence.
+</details>
 
-(4) [Section 184](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Sale of Liquor Act 1989 (which relates to the notification of any prosecution or conviction) applies as if the offence against provisions of this Part were an offence against the provisions of that Act.
-
-(5) The Registrar of the court that entered the conviction must also send a notice of a conviction under this Part to the Authority.
+*\[Expired\]*
 
 ### Amendment to Sale of Liquor Act 1989
+
+<details><summary>Amendment history</summary>
+
+- Heading: expired, on 31 October 2011, by [section 9(1)](#DLM2902227).
+
+</details>
 
 <a id="DLM2902442"></a>
 
 #### 92 Amendment to Sale of Liquor Act 1989
 
-(1) This section amends the [Sale of Liquor Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md).
+<details><summary>Amendment history</summary>
 
-(2) The following section is inserted above the [Part 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) heading:
+- Section 92: expired, on 31 October 2011, by [section 9(1)](#DLM2902227).
 
-> #### 136A Offences under Part 5 of Rugby World Cup 2011 (Empowering) Act 2010
->
-> To avoid doubt, an offence committed under Part 5 of the Rugby World Cup 2011 (Empowering) Act 2010 may be taken into account, if and to the extent that it is relevant, for the purposes of applying the provisions of this Act.
+</details>
 
-2010-12-20
-
-[Sale of Liquor Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md)
+*\[Expired\]*
 
 ### Infringement offences
+
+<details><summary>Amendment history</summary>
+
+- Heading: expired, on 31 October 2011, by [section 9(1)](#DLM2902227).
+
+</details>
 
 <a id="DLM2902446"></a>
 
 #### 93 Infringement offences under this Part
 
-[Sections 162A to 162D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Sale of Liquor Act 1989 apply, with any necessary modifications, in relation to the relevant offences under [section 89](#DLM2902438) as they do to offences under [sections 162](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) and [163](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of that Act.
+<details><summary>Amendment history</summary>
+
+- Section 93: expired, on 31 October 2011, by [section 9(1)](#DLM2902227).
+
+</details>
+
+*\[Expired\]*
 
 ### Right of appeal on questions of law only
+
+<details><summary>Amendment history</summary>
+
+- Heading: expired, on 31 October 2011, by [section 9(1)](#DLM2902227).
+
+</details>
 
 <a id="DLM2902448"></a>
 
 #### 94 Appeal
 
-(1) A person or body that applied for a Rugby World Cup liquor licence under this Part may appeal to the High Court, but only on a question of law, if that person or body is dissatisfied with—
+<details><summary>Amendment history</summary>
 
-- (a) a decision of the Authority under [section 74 or 75](#DLM2902419) (which relate to the decision to grant or decline a licence); or
-- (b) a decision of the Authority under [sections 83 to 85](#DLM2902432) (which relate to the suspension or cancellation of a licence or the variation of its conditions); or
-- (c) a decision of the Authority under [section 86](#DLM3257354) (which relates to the suspension or cancellation of a manager's certificate); or
-- (d) the conditions imposed on a licence under [section 78](#DLM2902424) (which relates to the imposition of conditions).
+- Section 94: expired, on 31 October 2011, by [section 9(1)](#DLM2902227).
 
-(2) An appeal under this section must be made in accordance with the High Court Rules, except to the extent that those rules are inconsistent with [Schedule 2](#DLM2902472).
+</details>
+
+*\[Expired\]*
 
 <a id="DLM2902449"></a>
 
@@ -2326,22 +2207,49 @@ The Registrar of the High Court must set the appeal down for hearing as soon as 
 - (a) an application for leave for the purposes of subclause (2) must be filed no later than 10 working days after the determination of the High Court; and
 - (b) the Supreme Court or the Court of Appeal, as the case may be, must determine an application for leave or an appeal under this section as a matter of priority and urgency.
 
-**Legislative history**
+**Notes**
 
-2010-06-10 Introduction (Bill 135–1)
+### 1 General
 
-2010-06-22 First reading and referral to Government Administration Committee
+This is a reprint of the Rugby World Cup 2011 (Empowering) Act 2010. The reprint incorporates all the amendments to the Act as at 31 October 2011, as specified in the list of amendments at the end of these notes.
 
-2010-09-27 Reported from Government Administration Committee (Bill 135–2)
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
-2010-10-19 Second reading
+### 2 Status of reprints
 
-26, 27 October 2010 Committee of the whole House
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
 
-2010-11-09 Reported from Committee of the whole House (Bill 135–3)
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
 
-2010-11-16 Third reading
+### 3 How reprints are prepared
 
-2010-11-22 Royal assent
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
-This Act is administered by the Ministry of Economic Development.
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Rugby World Cup 2011 (Empowering) Act 2010 (2010 No 123): [section 9(1)](#DLM2902227)
