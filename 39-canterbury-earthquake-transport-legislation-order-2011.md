@@ -10,9 +10,9 @@ gazetted: "2011-03-10"
 
 # Canterbury Earthquake (Transport Legislation) Order 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/39-canterbury-earthquake-transport-legislation-order-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/39-canterbury-earthquake-transport-legislation-order-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/39-canterbury-earthquake-transport-legislation-order-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/39/en/2011-05-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/39-canterbury-earthquake-transport-legislation-order-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/39-canterbury-earthquake-transport-legislation-order-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/39-canterbury-earthquake-transport-legislation-order-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/39/en/2011-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 May 2011
+**Version as at:** 1 November 2011
 
 Anand Satyanand, Governor-General
 
@@ -27,6 +27,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 This order is administered by the Ministry of Transport.
+
+<details><summary>Amendment history</summary>
+
+- Canterbury Earthquake (Transport Legislation) Order 2011: expired, on 1 November 2011, by [clause 3](#DLM3588506).
+
+</details>
 
 Pursuant to [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/114-canterbury-earthquake-response-and-recovery-act-2010.md) of the Canterbury Earthquake Response and Recovery Act 2010, His Excellency the Governor-General makes the following order acting—
 
@@ -236,7 +242,7 @@ Date of notification in *Gazette*: 10 March 2011.
 
 ### 1 General
 
-This is a reprint of the Canterbury Earthquake (Transport Legislation) Order 2011. The reprint incorporates all the amendments to the order as at 27 May 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Canterbury Earthquake (Transport Legislation) Order 2011. The reprint incorporates all the amendments to the order as at 1 November 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -278,3 +284,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 [Canterbury Earthquake (Transport Legislation) Amendment Order 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/152-canterbury-earthquake-transport-legislation-amendment-order-2011.md) (SR 2011/152)
+
+Canterbury Earthquake (Transport Legislation) Order 2011 (SR 2011/39): [clause 3](#DLM3588506)
