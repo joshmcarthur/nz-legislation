@@ -10,9 +10,9 @@ gazetted: "2001-05-31"
 
 # Agricultural Compounds and Veterinary Medicines Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/101-agricultural-compounds-and-veterinary-medicines-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/101-agricultural-compounds-and-veterinary-medicines-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/101-agricultural-compounds-and-veterinary-medicines-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/101/en/2011-08-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/101-agricultural-compounds-and-veterinary-medicines-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/101-agricultural-compounds-and-veterinary-medicines-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/101-agricultural-compounds-and-veterinary-medicines-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/101/en/2011-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 August 2011
+**Version as at:** 1 November 2011
 
 Silvia Cartwright, Governor-General
 
@@ -27,6 +27,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 These regulations are administered by the New Zealand Food Safety Authority.
+
+<details><summary>Amendment history</summary>
+
+- Agricultural Compounds and Veterinary Medicines Regulations 2001: revoked, on 1 November 2011, by [regulation 16](../2011/327-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md#DLM3983204) of the Agricultural Compounds and Veterinary Medicines (Exemptions and Prohibited Substances) Regulations 2011 (SR 2011/327).
+
+</details>
 
 Pursuant to [section 75](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415171) of the Agricultural Compounds and Veterinary Medicines Act 1997, Her Excellency the Governor-General, acting on the recommendation of the Minister of Agriculture and on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -1064,7 +1070,7 @@ Date of notification in *Gazette*: 31 May 2001.
 
 ### 1 General
 
-This is a reprint of the Agricultural Compounds and Veterinary Medicines Regulations 2001. The reprint incorporates all the amendments to the regulations as at 18 August 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Agricultural Compounds and Veterinary Medicines Regulations 2001. The reprint incorporates all the amendments to the regulations as at 1 November 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1104,6 +1110,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Agricultural Compounds and Veterinary Medicines (Exemptions and Prohibited Substances) Regulations 2011 (SR 2011/327): [regulation 16](../2011/327-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md#DLM3983204)
 
 [Agricultural Compounds and Veterinary Medicines Amendment Regulations 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/256-agricultural-compounds-and-veterinary-medicines-amendment-regulations-2011.md) (SR 2011/256)
 
