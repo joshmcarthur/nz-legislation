@@ -10,15 +10,21 @@ gazetted: "2006-10-12"
 
 # Securities Act (Belgrave First Management Limited and Covenant Trustee Company Limited) Exemption Notice 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/314-securities-act-belgrave-first-management-limited-and-covenant-trustee-company.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/314-securities-act-belgrave-first-management-limited-and-covenant-trustee-company.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/314-securities-act-belgrave-first-management-limited-and-covenant-trustee-company.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/314/en/2007-07-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/314-securities-act-belgrave-first-management-limited-and-covenant-trustee-company.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/314-securities-act-belgrave-first-management-limited-and-covenant-trustee-company.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/314-securities-act-belgrave-first-management-limited-and-covenant-trustee-company.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/314/en/2011-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 July 2007
+**Version as at:** 1 November 2011
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-The Securities Act (Belgrave First Management Limited and Covenant Trustee Company Limited) Exemption Notice 2006 is administered by the Securities Commission.
+This notice is administered by the Securities Commission.
+
+<details><summary>Amendment history</summary>
+
+- Securities Act (Belgrave First Management Limited and Covenant Trustee Company Limited) Exemption Notice 2006: expired, on 1 November 2011, by [clause 3](#DLM412194).
+
+</details>
 
 Pursuant to the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), the Securities Commission gives the following notice (to which is appended a statement of reasons of the Securities Commission).
 
@@ -189,7 +195,7 @@ Date of notification in *Gazette*: 12 October 2006.
 
 ### 1 General
 
-This is a reprint of the Securities Act (Belgrave First Management Limited and Covenant Trustee Company Limited) Exemption Notice 2006. The reprint incorporates all the amendments to the Securities Act (Belgrave First Management Limited and Covenant Trustee Company Limited) Exemption Notice 2006 as at 27 July 2007, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Securities Act (Belgrave First Management Limited and Covenant Trustee Company Limited) Exemption Notice 2006. The reprint incorporates all the amendments to the notice as at 1 November 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -231,3 +237,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 Securities Act (Belgrave First Management Limited and Covenant Trustee Company Limited) Exemption Amendment Notice 2007 (SR 2007/200)
+
+Securities Act (Belgrave First Management Limited and Covenant Trustee Company Limited) Exemption Notice 2006 (SR 2006/314): [clause 3](#DLM412194)
