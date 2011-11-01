@@ -10,9 +10,21 @@ gazetted: "2007-07-26"
 
 # Securities Act (Belgrave First Management Limited and Covenant Trustee Company Limited) Exemption Amendment Notice 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/200-securities-act-belgrave-first-management-limited-and-covenant-trustee-company.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/200-securities-act-belgrave-first-management-limited-and-covenant-trustee-company.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/200-securities-act-belgrave-first-management-limited-and-covenant-trustee-company.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/200/en/2007-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/200-securities-act-belgrave-first-management-limited-and-covenant-trustee-company.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/200-securities-act-belgrave-first-management-limited-and-covenant-trustee-company.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/200-securities-act-belgrave-first-management-limited-and-covenant-trustee-company.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/200/en/2011-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 November 2011
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This notice is administered by the Securities Commission.
+
+<details><summary>Amendment history</summary>
+
+- Securities Act (Belgrave First Management Limited and Covenant Trustee Company Limited) Exemption Amendment Notice 2007: expired, on 1 November 2011, pursuant to [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/314-securities-act-belgrave-first-management-limited-and-covenant-trustee-company.md) of the Securities Act (Belgrave First Management Limited and Covenant Trustee Company Limited) Exemption Notice 2006 (SR 2006/314).
+
+</details>
 
 Pursuant to the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), the Securities Commission gives the following notice (to which is appended a statement of reasons of the Securities Commission).
 
@@ -61,3 +73,19 @@ The Securities Commission considers that it is appropriate to amend the principa
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 26 July 2007.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Securities Act (Belgrave First Management Limited and Covenant Trustee Company Limited) Exemption Amendment Notice 2007. The eprint incorporates all the amendments to the notice as at 1 November 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Securities Act (Belgrave First Management Limited and Covenant Trustee Company Limited) Exemption Notice 2006 (SR 2006/314): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/314-securities-act-belgrave-first-management-limited-and-covenant-trustee-company.md)
