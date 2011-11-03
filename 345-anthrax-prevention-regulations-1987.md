@@ -10,9 +10,9 @@ gazetted: "1987-11-12"
 
 # Anthrax Prevention Regulations 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1987/345-anthrax-prevention-regulations-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1987/345-anthrax-prevention-regulations-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1987/345-anthrax-prevention-regulations-1987.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1987/345/en/1996-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1987/345-anthrax-prevention-regulations-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1987/345-anthrax-prevention-regulations-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1987/345-anthrax-prevention-regulations-1987.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1987/345/en/2011-11-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 1996
+**Version as at:** 3 November 2011
 
 Paul Reeves, Governor-General
 
@@ -27,6 +27,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 These regulations are administered by the Ministry of Health.
+
+<details><summary>Amendment history</summary>
+
+- Anthrax Prevention Regulations 1987: revoked, on 3 November 2011, by [clause 3](../2011/343-anthrax-prevention-regulations-revocation-order-2011.md#DLM4022711) of the Anthrax Prevention Regulations Revocation Order 2011 (SR 2011/343).
+
+</details>
 
 Pursuant to [Part 6](../../../act/public/1956/65-health-act-1956.md#DLM307993) of the Health Act 1956, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
@@ -279,7 +285,7 @@ Date of notification in *Gazette*: 12 November 1987.
 
 ### 1 General
 
-This is a reprint of the Anthrax Prevention Regulations 1987. The reprint incorporates all the amendments to the regulations as at 1 October 1996, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Anthrax Prevention Regulations 1987. The reprint incorporates all the amendments to the regulations as at 3 November 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -319,5 +325,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Anthrax Prevention Regulations Revocation Order 2011](../2011/343-anthrax-prevention-regulations-revocation-order-2011.md#DLM4022705) (SR 2011/343)
 
 Customs and Excise Act 1996 (1996 No 27): [section 289(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
