@@ -10,9 +10,9 @@ gazetted: "2001-06-29"
 
 # Takeovers Code (Class Exemptions) Notice (No 2) 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/170-takeovers-code-class-exemptions-notice-no-2-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/170-takeovers-code-class-exemptions-notice-no-2-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/170-takeovers-code-class-exemptions-notice-no-2-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/170/en/2011-08-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/170-takeovers-code-class-exemptions-notice-no-2-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/170-takeovers-code-class-exemptions-notice-no-2-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/170-takeovers-code-class-exemptions-notice-no-2-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/170/en/2011-11-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 August 2011
+**Version as at:** 4 November 2011
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
@@ -703,9 +703,16 @@ The notice of meeting containing the proposed resolution to approve the specifie
   - (i) in the case of a rights issue, person P takes up all of its rights and no other person takes up their rights:
   - (ii) in the case of the conversion of convertible securities, person P converts all of its securities and no other holder of convertible securities converts theirs:
   - (iii) in the case of an underwriting arrangement, person P is allotted the approved maximum number of securities under the arrangement:
-- (d) that, in relation to [clause 2(c)(iv)](#DLM3463371), person P and each of person P's associates are allotted the maximum number of voting securities under the specified transaction in the manner described in paragraph (c)(i) to (iii) (which must be read as if the references to person P were references to person P together with all person P's associates):
-- (e) that, in relation to [clause 2(c)(v)](#DLM3463371), person P and each of person P's associates who is not an exempt associate are allotted the maximum number of voting securities under the specified transaction in the manner described in paragaph (c)(i) to (iii) (which must be read as if the references to person P were references to person P together with each of person P's associates who is not an exempt associate):
+- (d) that, in relation to [clause 2(c)(iv)](#DLM3463371), person P and each of person P’s associates who is not an exempt associate are allotted the maximum number of voting securities under the specified transaction in the manner described in paragraph (c)(i) to (iii) (which must be read as if the references to person P were references to person P together with each of person P’s associates who is not an exempt associate):
+- (e) that, in relation to [clause 2(c)(v)](#DLM3463371), person P and each of person P’s associates are allotted the maximum number of voting securities under the specified transaction in the manner described in paragraph (c)(i) to (iii) (which must be read as if the references to person P were references to person P together with all person P’s associates):
 - (f) any other assumptions that are reasonably necessary to ensure that shareholders are provided with the material information required for them to be able to determine whether to approve the resolution.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 3(2)(d): substituted, on 4 November 2011, by [clause 4](../2011/406-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-no-2-2011.md#DLM4115814) of the Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice (No 2) 2011 (SR 2011/406).
+- Schedule 2 clause 3(2)(e): substituted, on 4 November 2011, by [clause 4](../2011/406-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-no-2-2011.md#DLM4115814) of the Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice (No 2) 2011 (SR 2011/406).
+
+</details>
 
 <a id="DLM3463374"></a>
 
@@ -881,9 +888,10 @@ J C King,<br>Chairperson.
 
 **Note: The following statement of reasons should be read in conjunction with the statement(s) of reasons appended to the:**
 
-- [**Takeovers Code (Class Exemptions—Partial Offers) Amendment Notice 2011**](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/271-takeovers-code-class-exemptionspartial-offers-amendment-notice-2011.md)
-- [**Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2011**](../2011/262-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-2011.md#DLM3893617)
-- **[Takeovers Code (Class Exemptions—Buybacks and Rule 16(b)) Amendment Notice 2010](../2010/451-takeovers-code-class-exemptionsbuybacks-and-rule-16-b-amendment-notice-2010.md#DLM3384900)**
+- [Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice (No 2) 2011](../2011/406-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-no-2-2011.md#DLM4115807)
+- [Takeovers Code (Class Exemptions—Partial Offers) Amendment Notice 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/271-takeovers-code-class-exemptionspartial-offers-amendment-notice-2011.md)
+- [Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2011](../2011/262-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-2011.md#DLM3893617)
+- [Takeovers Code (Class Exemptions—Buybacks and Rule 16(b)) Amendment Notice 2010](../2010/451-takeovers-code-class-exemptionsbuybacks-and-rule-16-b-amendment-notice-2010.md#DLM3384900)
 
 The Takeovers Panel has granted exemptions for certain classes of persons, transactions, and offers from compliance with [rule 6(1)](../2000/210-takeovers-code-approval-order-2000.md#DLM10310) of the Takeovers Code. These exemptions, which are set out in this notice, come into force on 1 July 2001. The terms and conditions of the exemptions are designed to ensure that the underlying purpose and intent of the Code is fulfilled.
 
@@ -935,9 +943,10 @@ The exemption in *[clause 26](#DLM59538)* is appropriate and is consistent with 
 
 **Note: The preceding statement of reasons should be read in conjunction with the statement(s) of reasons appended to the:**
 
-- [**Takeovers Code (Class Exemptions—Partial Offers) Amendment Notice 2011**](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/271-takeovers-code-class-exemptionspartial-offers-amendment-notice-2011.md)
-- [**Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2011**](../2011/262-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-2011.md#DLM3893617)
-- **[Takeovers Code (Class Exemptions—Buybacks and Rule 16(b)) Amendment Notice 2010](../2010/451-takeovers-code-class-exemptionsbuybacks-and-rule-16-b-amendment-notice-2010.md#DLM3384900)**
+- [Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice (No 2) 2011](../2011/406-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-no-2-2011.md#DLM4115807)
+- [Takeovers Code (Class Exemptions—Partial Offers) Amendment Notice 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/271-takeovers-code-class-exemptionspartial-offers-amendment-notice-2011.md)
+- [Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2011](../2011/262-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-2011.md#DLM3893617)
+- [Takeovers Code (Class Exemptions—Buybacks and Rule 16(b)) Amendment Notice 2010](../2010/451-takeovers-code-class-exemptionsbuybacks-and-rule-16-b-amendment-notice-2010.md#DLM3384900)
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
@@ -977,7 +986,7 @@ Date of notification in *Gazette*: 21 June 2007.
 
 ### 1 General
 
-This is a reprint of the Takeovers Code (Class Exemptions) Notice (No 2) 2001. The reprint incorporates all the amendments to the notice as at 12 August 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Takeovers Code (Class Exemptions) Notice (No 2) 2001. The reprint incorporates all the amendments to the notice as at 4 November 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1017,6 +1026,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice (No 2) 2011](../2011/406-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-no-2-2011.md#DLM4115807) (SR 2011/406)
 
 [Takeovers Code (Class Exemptions—Partial Offers) Amendment Notice 2011](#DLM58763) (SR 2011/271)
 
