@@ -9,9 +9,9 @@ assent: "1998-12-08"
 
 # Land Transport Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2011-08-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2011-11-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 9 August 2011
+**Version as at:** 5 November 2011
 
 **Assent:** 8 December 1998
 
@@ -107,7 +107,14 @@ An Act—
 
 **blood specimen** means a specimen of venous blood taken in accordance with normal medical procedures
 
+**blood specimen collecting instrument** means—
+
+- (a) a needle and syringe; or
+- (b) an instrument of a kind designed for the taking of blood specimens approved by the Minister of Police (after consulting the Science Minister and the Minister of Transport) by notice in the *Gazette*
+
 **blood specimen collecting kit** means a package having endorsed on it or affixed to it or included in it a label indicating that it is a blood specimen collecting kit and that it has been supplied by or on behalf of a laboratory for the time being approved by the Science Minister, by notice in the *Gazette*, for the purpose of supplying or causing to be supplied blood specimen collecting kits
+
+**blood specimen collecting procedure** means the taking of a blood specimen by a blood specimen collecting instrument in a manner prescribed by the Minister of Police by notice in the *Gazette*
 
 **blood test** means the analysis of a blood specimen
 
@@ -723,6 +730,8 @@ used on a road for the purpose of traffic control
 - Section 2(1) **approved taxi organisation**: inserted, on 1 October 2007, by [section 4(3)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) **approved taxi organisation**: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) **Authority**: repealed, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 2(1) **blood specimen collecting instrument**: inserted, on 5 November 2011, by [section 4(18)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 2(1) **blood specimen collecting procedure**: inserted, on 5 November 2011, by [section 4(18)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) **blood test**: amended, on 1 November 2009, by [section 5(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2014910) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 2(1) **blood test fee**: amended, on 1 November 2009, by [section 5(2)](../2009/17-land-transport-amendment-act-2009.md#DLM2014910) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 2(1) **Board** and **Transfund**: repealed, on 1 December 2004, by [section 3(1)](../2004/96-land-transport-amendment-act-2004.md#DLM321259) of the Land Transport Amendment Act 2004 (2004 No 96).
@@ -736,7 +745,7 @@ used on a road for the purpose of traffic control
 - Section 2(1) **cumulative work day**: inserted, on 1 October 2007, by [section 4(3)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) **cumulative work period**: inserted, on 1 October 2007, by [section 4(3)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) **Director**: repealed, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 2(1) **doctor's surgery**: amended, on 18 September 2004, by section [175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 2(1) **doctor's surgery**: amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) **enforcement authority**: substituted, on 28 June 2006, by [section 4(1)](../2006/30-land-transport-amendment-act-no-2-2006.md#DLM374384) of the Land Transport Amendment Act (No 2) 2006 (2006 No 30).
 - Section 2(1) **enforcement authority**: amended, on 1 May 2011, by [section 35(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 2(1) **enforcement authority** paragraph (b): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
@@ -2090,7 +2099,7 @@ Despite [section 28(1)(g) and (4)](#DLM434559), the date of issue of a driver li
 
 <details><summary>Amendment history</summary>
 
-- Subpart 1 heading: inserted, on 1 October 2007, by [section 18](../2005/77-land-transport-amendment-act-2005.md#DLM352389) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Subpart 1: inserted, on 1 October 2007, by [section 18](../2005/77-land-transport-amendment-act-2005.md#DLM352389) of the Land Transport Amendment Act 2005 (2005 No 77).
 
 </details>
 
@@ -2141,7 +2150,7 @@ The holder of a transport service licence under which a taxi is operated and the
 
 <details><summary>Amendment history</summary>
 
-- Subpart 2 heading: inserted, on 1 October 2007, by [section 18](../2005/77-land-transport-amendment-act-2005.md#DLM352389) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Subpart 2: inserted, on 1 October 2007, by [section 18](../2005/77-land-transport-amendment-act-2005.md#DLM352389) of the Land Transport Amendment Act 2005 (2005 No 77).
 
 </details>
 
@@ -2328,7 +2337,7 @@ If the Agency proposes to take into account any information that is or may be pr
 
 <details><summary>Amendment history</summary>
 
-- Subpart 3 heading: inserted, on 1 October 2007, by [section 18](../2005/77-land-transport-amendment-act-2005.md#DLM352389) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Subpart 3: inserted, on 1 October 2007, by [section 18](../2005/77-land-transport-amendment-act-2005.md#DLM352389) of the Land Transport Amendment Act 2005 (2005 No 77).
 
 </details>
 
@@ -2551,7 +2560,7 @@ Despite [section 30L(1) and (2)](#DLM434604), the Agency may grant the licence o
 
 <details><summary>Amendment history</summary>
 
-- Subpart 4 heading: inserted, on 1 October 2007, by [section 18](../2005/77-land-transport-amendment-act-2005.md#DLM352389) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Subpart 4: inserted, on 1 October 2007, by [section 18](../2005/77-land-transport-amendment-act-2005.md#DLM352389) of the Land Transport Amendment Act 2005 (2005 No 77).
 
 </details>
 
@@ -2622,7 +2631,7 @@ If the proposed revocation of a licence under this section is on the ground that
 
 <details><summary>Amendment history</summary>
 
-- Subpart 5 heading: inserted, on 1 October 2007, by [section 18](../2005/77-land-transport-amendment-act-2005.md#DLM352389) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Subpart 5: inserted, on 1 October 2007, by [section 18](../2005/77-land-transport-amendment-act-2005.md#DLM352389) of the Land Transport Amendment Act 2005 (2005 No 77).
 
 </details>
 
@@ -2808,7 +2817,7 @@ Nothing in this Part applies in respect of any rail service vehicle.
 
 <details><summary>Amendment history</summary>
 
-- Subpart 1 heading: inserted, on 1 October 2007, by [section 19](../2005/77-land-transport-amendment-act-2005.md#DLM352532) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Subpart 1: inserted, on 1 October 2007, by [section 19](../2005/77-land-transport-amendment-act-2005.md#DLM352532) of the Land Transport Amendment Act 2005 (2005 No 77).
 
 </details>
 
@@ -2898,7 +2907,7 @@ Nothing in this Part applies in respect of any rail service vehicle.
 
 <details><summary>Amendment history</summary>
 
-- Subpart 2 heading: inserted, on 1 October 2007, by [section 19](../2005/77-land-transport-amendment-act-2005.md#DLM352532) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Subpart 2: inserted, on 1 October 2007, by [section 19](../2005/77-land-transport-amendment-act-2005.md#DLM352532) of the Land Transport Amendment Act 2005 (2005 No 77).
 
 </details>
 
@@ -3004,7 +3013,7 @@ The Agency may, in accordance with the rules, approve or revoke an alternative m
 
 <details><summary>Amendment history</summary>
 
-- Subpart 3 heading: inserted, on 1 October 2007, by [section 19](../2005/77-land-transport-amendment-act-2005.md#DLM352532) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Subpart 3: inserted, on 1 October 2007, by [section 19](../2005/77-land-transport-amendment-act-2005.md#DLM352532) of the Land Transport Amendment Act 2005 (2005 No 77).
 
 </details>
 
@@ -4251,9 +4260,9 @@ an enforcement officer may require the person to undergo without delay at that p
 
 (3) If it is not practicable for a blood specimen to be taken from a person by a medical practitioner or medical officer at a place where the person has been required under this section to permit the taking of a blood specimen, the person must accompany an enforcement officer to any other place where it is likely that a blood specimen can be taken from the person by a medical practitioner or medical officer if the officer requires the person to do so.
 
-(4) If a blood specimen taken under this section is insufficient to be divided into 2 parts in accordance with [section 74(1)](#DLM434841),—
+(4) If a blood specimen taken under this section is insufficient for the purposes of the relevant blood specimen collecting procedure,—
 
-- (a) the person from whom the specimen was taken must permit a medical practitioner or medical officer to take a further blood specimen immediately after being requested to so by the medical practitioner or medical officer; and
+- (a) the person from whom the specimen was taken must permit a medical practitioner or medical officer to take a further blood specimen immediately after being requested to do so by the medical practitioner or medical officer; and
 - (b) a further blood specimen so taken is to be treated as part of the original blood specimen taken from the person.
 
 (5) An enforcement officer may arrest a person without warrant if the person—
@@ -4276,6 +4285,8 @@ an enforcement officer may require the person to undergo without delay at that p
 - Section 72(1C): inserted, on 1 November 2009, by [section 16(2)](../2009/17-land-transport-amendment-act-2009.md#DLM2014938) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 72(2): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 72(3): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 72(4): amended, on 5 November 2011, by [section 33(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231198) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 72(4)(a): amended, on 5 November 2011, by [section 33(2)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231198) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 72(4)(a): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 72(5)(b): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 
@@ -4297,14 +4308,14 @@ an enforcement officer may require the person to undergo without delay at that p
 
 (3) The medical practitioner who is in immediate charge of the examination, care, or treatment of the person in a hospital or doctor's surgery—
 
-- (a) may cause a blood specimen to be taken by another medical practitioner or a medical officer; and
+- (a) may take a blood specimen or cause a blood specimen to be taken by another medical practitioner or a medical officer; and
 - (b) must either take a blood specimen or cause a blood specimen to be taken by another medical practitioner or a medical officer, if an enforcement officer requests him or her to do so,—
 
 whether or not the person has consented to the taking of the specimen and whether or not the person is capable of giving consent.
 
-(4) If the specimen originally taken is insufficient to be divided into 2 parts in accordance with [section 74(1)](#DLM434841), the medical practitioner who is in immediate charge of the examination, care, or treatment of the person may take or cause to be taken by another medical practitioner or a medical officer a further blood specimen (which further specimen is for the purposes of this Act to be treated as a part of the original blood specimen taken from the person), whether or not the person has consented to the taking of the specimen and whether or not the person is capable of giving consent.
+(4) If the specimen originally taken is insufficient for the purposes of the relevant blood specimen collecting procedure, the medical practitioner who is in immediate charge of the examination, care, or treatment of the person may take or cause to be taken by another medical practitioner or a medical officer a further blood specimen (which further specimen is for the purposes of this Act to be treated as a part of the original blood specimen taken from the person), whether or not the person has consented to the taking of the specimen and whether or not the person is capable of giving consent.
 
-(5) Despite subsection (3)(b), a blood specimen may be taken under any provision of this section only if the medical practitioner—
+(5) Despite subsection (3), a blood specimen may be taken under any provision of this section only if the medical practitioner—
 
 - (a) has reasonable grounds to suspect that the person is in the hospital or doctor's surgery as a result of—
   - (i) an accident or incident involving a motor vehicle:
@@ -4314,7 +4325,7 @@ whether or not the person has consented to the taking of the specimen and whethe
 
 (6) If a blood specimen is taken under this section from a person who is unconscious, the medical practitioner or medical officer who took the specimen must notify the person in writing as soon as practicable that the specimen was taken under this section for evidential purposes.
 
-(7) No civil or criminal proceedings may be taken against the Crown, a district health board, or any other person in respect of the taking of a blood specimen under this section, or in respect of the sending of a blood specimen to an approved analyst, on the ground of lack of consent of a person whose consent to the taking of the blood specimen would have been otherwise required by law if this section had not been enacted.
+(7) No civil or criminal proceedings may be taken against the Crown, a district health board, or any other person in respect of the taking of a blood specimen under this section, or in respect of the sending of a blood specimen to an approved laboratory, on the ground of lack of consent of a person whose consent to the taking of the blood specimen would have been otherwise required by law if this section had not been enacted.
 
 (8) Nothing in subsection (7) applies to any proceeding on the ground of any negligent act or omission in the taking of a blood specimen.
 
@@ -4327,13 +4338,17 @@ whether or not the person has consented to the taking of the specimen and whethe
 - Section 73(2)(a): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 73(2)(b): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 73(3): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 73(3)(a): amended, on 5 November 2011, by [section 34(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231199) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 73(3)(a): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 73(3)(b): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 73(4): amended, on 5 November 2011, by [section 34(2)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231199) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 73(4): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 73(5): amended, on 5 November 2011, by [section 34(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231199) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 73(5): amended, on 22 June 2005, by [section 37(a)](../2005/77-land-transport-amendment-act-2005.md#DLM352571) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 73(5): amended, on 22 June 2005, by [section 37(b)](../2005/77-land-transport-amendment-act-2005.md#DLM352571) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 73(5): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 73(5)(a): substituted, on 1 November 2009, by [section 17](../2009/17-land-transport-amendment-act-2009.md#DLM2014939) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 73(7): amended, on 5 November 2011, by [section 34(4)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231199) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 73(7): amended, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 
 </details>
@@ -4354,30 +4369,27 @@ Evidence of a controlled drug in a blood sample taken under [section 72](#DLM434
 
 #### 74 Procedure for dealing with blood specimens
 
-(1) A blood specimen taken under [section 72](#DLM434833) or [section 73](#DLM434836) must be divided into 2 parts, and—
+(1) A blood specimen taken under [section 72](#DLM434833) or [73](#DLM434836) must be dealt with in accordance with the relevant blood specimen collecting procedure.
 
-- (a) each part must be placed in a separate bottle and the bottle must then be sealed; and
-- (b) each part is a blood specimen for the purposes of this Act.
+(2) *\[Repealed\]*
 
-(2) One or more preservative substances and anti-coagulant substances may be added to a blood specimen by placing them in the bottle, whether before or after the specimen is taken and placed in the bottle.
-
-(3) In the case of a blood specimen taken under [section 72](#DLM434833), an enforcement officer must, within 7 days after the date on which the specimen was taken, deliver or cause to be delivered (whether by courier or otherwise), or post by registered post or cause to be posted by registered post, both parts of the blood specimen to an approved analyst for the analysis of one of those parts and the custody of the other.
+(3) In the case of a blood specimen taken under [section 72](#DLM434833), an enforcement officer must, within 7 days after the date on which the specimen was taken, deliver or cause to be delivered (whether by courier or otherwise), or post by registered post or cause to be posted by registered post, the blood specimen to an approved laboratory for its analysis and custody in accordance with the relevant blood specimen collecting procedure.
 
 (4) In the case of a blood specimen taken under [section 73](#DLM434836), the medical practitioner or medical officer by whom the specimen was taken must,—
 
-- (a) within 7 days after the date on which the specimen was taken, deliver or cause to be delivered (whether by courier or otherwise), or post or cause to be posted by registered post, both parts of the blood specimen to an approved analyst for the analysis of one of those parts and the custody of the other; and
-- (b) give the Commissioner a written notification—
-  - (i) identifying the approved analyst to whom the parts of the blood specimen were (or are being) delivered or posted; and
+- (a) within 7 days after the date on which the specimen was taken, deliver or cause to be delivered (whether by courier or otherwise), or post or cause to be posted by registered post, the blood specimen to an approved laboratory for its analysis and custody in accordance with the relevant blood specimen collecting procedure; and
+- (b) if, at the time the blood specimen is taken, there is more than 1 approved laboratory, give the Commissioner a written notification—
+  - (i) identifying the approved laboratory to whom the blood specimen was (or is being) delivered or posted; and
   - (ii) naming the person from whom the blood specimen was taken.
 
 (5) If a person from whom a blood specimen was taken wishes to have the specimen analysed by a private analyst,—
 
 - (a) the person (or the person's solicitor or counsel) may apply to the Commissioner in accordance with subsection (7); and
 - (b) if the application complies with subsection (7),—
-  - (i) the Commissioner, or a person authorised for the purpose by the Commissioner, must forward a copy of the application to the approved analyst to whom the blood specimen taken from the person was delivered or posted under subsection (3) or subsection (4); and
-  - (ii) that analyst must send by registered post, personal delivery, or delivery by courier 1 part of that blood specimen to the private analyst specified in the application.
+  - (i) the Commissioner, or a person authorised for the purpose by the Commissioner, must forward a copy of the application to the approved laboratory to whom the blood specimen taken from the person was delivered or posted under subsection (3) or subsection (4); and
+  - (ii) that laboratory must send by registered post, personal delivery, or delivery by courier the blood specimen, held for the purpose, to the private analyst specified in the application.
 
-(6) If an application under subsection (5) does not comply with subsection (7), the Commissioner or authorised person may refuse to forward a copy of the application to the approved analyst.
+(6) If an application under subsection (5) does not comply with subsection (7), the Commissioner or authorised person may refuse to forward a copy of the application to the approved laboratory.
 
 (7) An application under subsection (5)(a) must—
 
@@ -4388,14 +4400,24 @@ Evidence of a controlled drug in a blood sample taken under [section 72](#DLM434
 - (b) state the full name and address and the occupation of the person and the date of the alleged offence; and
 - (c) identify the private analyst to whom the part of the blood specimen is to be sent and the address of the private analyst.
 
-(8) A blood specimen sent to an approved analyst under subsection (3) or subsection (4) may be destroyed at any time later than 1 year after the date the specimen was so sent.
+(8) A blood specimen sent to an approved laboratory under subsection (3) or subsection (4) may be destroyed at any time later than 1 year after the date the specimen was so sent.
 
 1962 No 135 [s 58F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
 <details><summary>Amendment history</summary>
 
+- Section 74(1): substituted, on 5 November 2011, by [section 35(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231200) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 74(2): repealed, on 5 November 2011, by [section 35(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231200) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 74(3): amended, on 5 November 2011, by [section 35(2)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231200) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 74(4): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 74(4)(a): amended, on 5 November 2011, by [section 35(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231200) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 74(4)(b): amended, on 5 November 2011, by [section 35(4)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231200) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 74(4)(b)(i): substituted, on 5 November 2011, by [section 35(5)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231200) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 74(5)(b)(i): amended, on 5 November 2011, by [section 35(6)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231200) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 74(5)(b)(ii): substituted, on 5 November 2011, by [section 35(7)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231200) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 74(6): amended, on 5 November 2011, by [section 35(8)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231200) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 74(7)(a)(ii): amended, on 29 June 2009, by [section 18](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Section 74(8): amended, on 5 November 2011, by [section 35(9)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231200) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 
 </details>
 
@@ -4409,17 +4431,21 @@ Evidence of a controlled drug in a blood sample taken under [section 72](#DLM434
 
 (2) This section applies to a certificate purporting to be signed by a medical practitioner or medical officer and certifying that—
 
-- (a) a specimen of venous blood was taken by the practitioner or medical officer in accordance with normal medical procedures from a person named in the certificate; and
-- (b) the specimen was divided by the practitioner or medical officer into 2 parts, or the specimen was insufficient for division and the practitioner or medical officer took a further specimen; and
-- (c) the practitioner or medical officer placed and sealed in a separate bottle each part or specimen (as the case may be); and
-- (d) each such separate bottle was received by the practitioner or medical officer in a sealed blood specimen collecting kit; and
-- (e) the practitioner or medical officer handed each such separate bottle to an enforcement officer named in the certificate.
+- (a) a specimen of venous blood was taken by the practitioner or medical officer in accordance with the blood specimen collecting procedure specified in the certificate from a person named in the certificate; and
+- (b) for the purposes of the specified blood specimen collecting procedure,—
+  - (i) the specimen was sufficient; or
+  - (ii) the specimen was insufficient and the practitioner or medical officer took a further specimen; and
+- (c) in accordance with the specified blood specimen collecting procedure, the practitioner or medical officer kept the specimen in the appropriate container or containers (as applicable); and
+- (d) each such container was received by the practitioner or medical officer in a sealed blood specimen collecting kit; and
+- (e) the practitioner or medical officer handed each such container to an enforcement officer named in the certificate.
 
 (3) This section also applies to a certificate purporting to be signed by a medical practitioner and certifying that—
 
 - (a) the person named in the certificate was in a hospital or doctor's surgery; and
 - (b) the practitioner, being a medical practitioner in immediate charge of the examination, care, or treatment of that person, took a blood specimen or caused a blood specimen to be taken by any other medical practitioner or any medical officer from the person under [section 73](#DLM434836); and
-- (c) at the time the blood specimen was taken from the person, the practitioner had reasonable grounds to suspect that the person was in the hospital or doctor's surgery as a result of an accident involving a motor vehicle; and
+- (c) the practitioner has reasonable grounds to suspect that the person is in the hospital or doctor’s surgery as a result of—
+  - (i) an accident or incident involving a motor vehicle:
+  - (ii) an injury or a medical condition arising subsequent to an accident or incident involving a motor vehicle; and
 - (d) before taking the blood specimen or causing the blood specimen to be taken from the person, the practitioner examined the person and was satisfied that the taking of the blood specimen would not be prejudicial to the person's proper care or treatment; and
 - (e) the practitioner either—
   - (i) told the person that the blood specimen was being or had been taken under [section 73](#DLM434836) for evidential purposes; or
@@ -4428,16 +4454,16 @@ Evidence of a controlled drug in a blood sample taken under [section 72](#DLM434
 (4) This section also applies to a certificate purporting to be signed by a medical practitioner or medical officer and certifying—
 
 - (a) all the matters referred to in paragraphs (a) to (d) of subsection (2); and
-- (b) that the practitioner or medical officer sent or caused to be sent by registered post, personal delivery, or delivery by courier, on a specified date, both parts of the specimen (or both specimens) to a specified approved analyst in accordance with [section 74](#DLM434841); and
-- (c) that the practitioner or medical officer notified the Commissioner in writing of the approved analyst to whom the parts of the specimen (or the specimens) were delivered or posted.
+- (b) that the practitioner or medical officer sent or caused to be sent by registered post, personal delivery, or delivery by courier, on a specified date, the specimen to a specified approved laboratory in accordance with [section 74](#DLM434841); and
+- (c) that, if at the time the blood specimen was taken more than 1 approved laboratory exists, the practitioner or medical officer has notified the Commissioner in writing of the approved laboratory to which the specimen was delivered or posted.
 
 (5) This section also applies to a certificate purporting to be signed by an approved analyst and certifying that—
 
-- (a) a blood specimen in a sealed bottle was, on a specified date, delivered to an approved analyst (or a person employed by an approved laboratory and approved for the purpose by an approved analyst) for analysis, and was delivered by registered post or personal delivery or delivery by courier; and
+- (a) a blood specimen in a sealed container was, on a specified date, delivered to an approved analyst (or a person employed by an approved laboratory and approved for the purpose by an approved analyst) for analysis, and was delivered by registered post or personal delivery or delivery by courier; and
 - (b) on analysis of the blood specimen by an analyst specified in the certificate, the presence or a specified proportion of alcohol or of a drug, or both (as the case may be), was found in the specimen; and
 - (c) no such deterioration or congealing was found as would prevent a proper analysis.
 
-(6) This section also applies to a certificate purporting to be signed by an approved analyst and certifying that, following an application under [section 74](#DLM434841), a part of a blood specimen was posted to a specified private analyst by registered post, personal delivery, or delivery by courier, and addressed to the private analyst at the address given in the application.
+(6) This section also applies to a certificate purporting to be signed by an approved analyst and certifying that, following an application under [section 74](#DLM434841),  a blood specimen was posted to a specified private analyst by registered post, personal delivery, or delivery by courier, and addressed to the private analyst at the address given in the application.
 
 (7) For the purposes of this section, it is not necessary for the person making a certificate to specify his or her entitlement to give the certificate if the certificate indicates that the person belongs to the general category of persons who may make such a certificate.
 
@@ -4445,12 +4471,17 @@ Evidence of a controlled drug in a blood sample taken under [section 72](#DLM434
 
 <details><summary>Amendment history</summary>
 
-- Section 75(2): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 75(2): substituted, on 5 November 2011, by [section 36(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231201) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 75(3): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 75(3)(b): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 75(3)(c): substituted, on 5 November 2011, by [section 36(2)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231201) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 75(4): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 75(4)(b): amended, on 5 November 2011, by [section 36(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231201) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 75(4)(b): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 75(4)(c): substituted, on 5 November 2011, by [section 36(4)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231201) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 75(5)(a): amended, on 5 November 2011, by [section 36(5)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231201) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 75(5)(b): amended, on 1 November 2009, by [section 19](../2009/17-land-transport-amendment-act-2009.md#DLM2014942) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 75(6): amended, on 5 November 2011, by [section 36(6)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231201) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 
 </details>
 
@@ -4492,7 +4523,7 @@ Evidence of a controlled drug in a blood sample taken under [section 72](#DLM434
 
 - (a) if a certificate referred to in [section 75](#DLM434844) names a person having the same name, address, and occupation as the defendant as the person from whom the specimen of blood was taken, the specimen was taken from the defendant:
 - (b) every approved analyst who signed a certificate referred to in section 75(5) was duly authorised to sign it:
-- (c) if the bottle in which a blood specimen (or part of a blood specimen) was placed was received by a medical practitioner or medical officer in a sealed blood specimen collecting kit, the bottle contained a substance (whether or not a combination or mixture of 2 or more substances) and that substance was a preservative and anti-coagulant.
+- (c) if the container in which a blood specimen (or part of a blood specimen) was placed was received by a medical practitioner or medical officer in a sealed blood specimen collecting kit, the container contained a substance (whether or not a combination or mixture of 2 or more substances) and that substance was a preservative and anti-coagulant.
 
 (2) On the request of a person from whom a blood specimen has been taken under [section 72](#DLM434833) or [section 73](#DLM434836), or of the person's solicitor or counsel, copies of any certificates referred to in subsection (1) that relate to that blood specimen must be supplied by the prosecutor to the person making the request.
 
@@ -4500,6 +4531,7 @@ Evidence of a controlled drug in a blood sample taken under [section 72](#DLM434
 
 <details><summary>Amendment history</summary>
 
+- Section 76(1)(c): amended, on 5 November 2011, by [section 37](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231202) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 76(1)(c): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 
 </details>
@@ -4554,15 +4586,15 @@ If a certificate referred to in [section 143](#DLM435162) is produced in proceed
 
 (2) No certificate referred to in [section 75(5)](#DLM434844) (which certificate is given by an approved analyst and relates to the presence or proportion of alcohol, a drug, or both, found to be in a blood specimen) is admissible in evidence in proceedings for an offence against this Act if—
 
-- (a) application has been made in accordance with [section 74](#DLM434841) for 1 part of the blood specimen to be sent to a private analyst; and
-- (b) that part of the specimen has not been sent to the private analyst in compliance with the application;—
+- (a) application has been made in accordance with [section 74](#DLM434841) for  the blood specimen to be sent to a private analyst; and
+- (b) the specimen has not been sent to the private analyst in compliance with the application;—
 
 but this subsection does not apply in respect of a specimen destroyed under the authority of [section 74(8)](#DLM434841) before the date of the application.
 
-(3) No certificate referred to in subsection (5) or subsection (6) of [section 75](#DLM434844) (which certificate is given by an approved analyst and relates to the presence or proportion of alcohol, a drug, or both, in a blood specimen, or to the sending of 1 part of a specimen to a private analyst) is admissible in evidence in proceedings for an offence against this Act if the court, on application made by the defendant not less than 14 days before the hearing, orders that,—
+(3) No certificate referred to in subsection (5) or subsection (6) of [section 75](#DLM434844) (which certificate is given by an approved analyst and relates to the presence or proportion of alcohol, a drug, or both, in a blood specimen, or to the sending of  a specimen to a private analyst) is admissible in evidence in proceedings for an offence against this Act if the court, on application made by the defendant not less than 14 days before the hearing, orders that,—
 
 - (a) in the case of a certificate referred to in that subsection (5), the person who made the analysis or the approved analyst who gave the certificate ought to appear as a witness at the hearing; or
-- (b) in the case of a certificate referred to in that subsection (6), the person who posted or delivered the part of the specimen, or the person who gave the part of the specimen to the courier, or the approved analyst who gave the certificate ought to appear as a witness at the hearing.
+- (b) in the case of a certificate referred to in that subsection (6), the person who posted or delivered the specimen, or the person who gave the specimen to the courier, or the approved analyst who gave the certificate ought to appear as a witness at the hearing.
 
 (4) The court may not make an order under subsection (3) unless the application made by the defendant under that subsection is accompanied by an affidavit, sworn by the private analyst who is specified in the defendant's application under [section 74](#DLM434841), to the effect that,—
 
@@ -4572,7 +4604,7 @@ but this subsection does not apply in respect of a specimen destroyed under the 
   - (ii) was suitable for analysis but, for specified reasons, that analysis was not carried out; or
   - (iii) was suitable for analysis and that analysis was carried out but, for specified reasons, the results of the analysis are not available; or
 - (c) the blood specimen received by the private analyst relating to the defendant has been analysed and found to contain,—
-  - (i) in the case of a defendant who was younger than 20 at the time of the commission of the offence, not more than 30 milligrams of alcohol per 100 millilitres of blood; or
+  - (i) in the case of a defendant who (at the time of the commission of the offence) was younger than 20 or held an alcohol interlock licence or a zero alcohol licence, no alcohol; or
   - (ii) in any other case, not more than 80 milligrams of alcohol per 100 millilitres of blood; or
 - (d) the blood specimen received by the private analyst relating to the defendant has been analysed and found to contain 20 milligrams or more of alcohol per 100 millilitres of blood more or less than the proportion of alcohol per 100 millilitres of blood specified in the certificate referred to in [section 75(5)](#DLM434844); or
 - (e) if a certificate certifies that there is evidence of a qualifying drug, the defendant’s blood specimen has been received and analysed by the private analyst and found to contain no evidence of a qualifying drug.
@@ -4585,7 +4617,12 @@ but this subsection does not apply in respect of a specimen destroyed under the 
 
 - Section 79(1): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 79(2): amended, on 1 November 2009, by [section 20(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2014943) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 79(2)(a): amended, on 5 November 2011, by [section 39(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231204) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 79(2)(b): amended, on 5 November 2011, by [section 39(2)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231204) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 79(3): amended, on 5 November 2011, by [section 39(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231204) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 79(3): amended, on 1 November 2009, by [section 20(2)](../2009/17-land-transport-amendment-act-2009.md#DLM2014943) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 79(3)(b): amended, on 5 November 2011, by [section 39(4)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231204) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 79(4)(c)(i): substituted, on 5 November 2011, by [section 39(5)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231204) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 79(4)(d): amended, on 1 November 2009, by [section 20(3)](../2009/17-land-transport-amendment-act-2009.md#DLM2014943) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 79(4)(e): added, on 1 November 2009, by [section 20(3)](../2009/17-land-transport-amendment-act-2009.md#DLM2014943) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 79(4)(e): amended, on 1 November 2009, by [section 16](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2475707) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
@@ -4854,7 +4891,7 @@ The court may require a transport service licence holder to sit, or re-sit, the 
 
 <details><summary>Amendment history</summary>
 
-- Subpart 1 heading: inserted, on 1 October 2007, by [section 39](../2005/77-land-transport-amendment-act-2005.md#DLM352589) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Subpart 1: inserted, on 1 October 2007, by [section 39](../2005/77-land-transport-amendment-act-2005.md#DLM352589) of the Land Transport Amendment Act 2005 (2005 No 77).
 
 </details>
 
@@ -4970,7 +5007,7 @@ In determining the penalty to be imposed for an offence against [section 79O](#D
 
 <details><summary>Amendment history</summary>
 
-- Subpart 2 heading: inserted, on 1 October 2007, by [section 39](../2005/77-land-transport-amendment-act-2005.md#DLM352589) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Subpart 2: inserted, on 1 October 2007, by [section 39](../2005/77-land-transport-amendment-act-2005.md#DLM352589) of the Land Transport Amendment Act 2005 (2005 No 77).
 
 </details>
 
@@ -11552,7 +11589,7 @@ In the period commencing on the commencement of this section and ending immediat
 
 ### 1 General
 
-This is a reprint of the Land Transport Act 1998. The reprint incorporates all the amendments to the Act as at 9 August 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Land Transport Act 1998. The reprint incorporates all the amendments to the Act as at 5 November 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
