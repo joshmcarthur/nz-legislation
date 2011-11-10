@@ -10,9 +10,9 @@ gazetted: "1996-08-15"
 
 # Dog Control (Prescribed Forms) Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/223-dog-control-prescribed-forms-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/223-dog-control-prescribed-forms-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/223-dog-control-prescribed-forms-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/223/en/2006-10-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/223-dog-control-prescribed-forms-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/223-dog-control-prescribed-forms-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/223-dog-control-prescribed-forms-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/223/en/2011-11-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 October 2006
+**Version as at:** 10 November 2011
 
 Michael Hardie Boys, Governor-General
 
@@ -267,6 +267,117 @@ There is a further right of appeal to a District Court if you are dissatisfied w
 <details><summary>Amendment history</summary>
 
 - Schedule form 3: substituted, on 1 November 2004, by [regulation 3](../2004/354-dog-control-prescribed-forms-amendment-regulations-2004.md#DLM292950) of the Dog Control (Prescribed Forms) Amendment Regulations 2004 (SR 2004/354).
+
+</details>
+
+<a id="DLM4168402"></a>
+
+### 3A Exempting statutory declaration by or on behalf of importer of dog
+
+[Section 30A](../../../act/public/1996/13-dog-control-act-1996.md#DLM374879), Dog Control Act 1996
+
+[Section 30A(1)](../../../act/public/1996/13-dog-control-act-1996.md#DLM374879) of the Dog Control Act 1996 (the **Act**) prohibits the importation into New Zealand of any dog that belongs wholly or predominantly to 1 or more of the breeds or type of dog listed in [Schedule 4](../../../act/public/1996/13-dog-control-act-1996.md#DLM375498) of the Act.
+
+[Section 30A(2)](../../../act/public/1996/13-dog-control-act-1996.md#DLM374879) of the Act provides that no person may import a dog into New Zealand unless the dog is accompanied by—
+
+- evidence of registration in New Zealand; or
+- an exempting statutory declaration made in New Zealand by or on behalf of the importer of the dog (or the importer's agent) to the effect that, to the best of the knowledge and belief of the importer (or the importer's agent), the dog does not belong wholly or predominantly to 1 or more of the breeds or type of dog listed in [Schedule 4](../../../act/public/1996/13-dog-control-act-1996.md#DLM375498) of the Act.
+
+The breeds and type of dog subject to the ban on importation into New Zealand listed in [Schedule 4](../../../act/public/1996/13-dog-control-act-1996.md#DLM375498) of the Act are—
+
+###### Breeds:
+
+Brazilian Fila
+
+Dogo Argentino
+
+Japanese Tosa
+
+Perro de Presa Canario
+
+###### Type:
+
+American Pit Bull Terrier
+
+###### Exempting statutory declaration
+
+###### Particulars of importer or importer’s agent
+
+Full name:
+
+Date of birth:
+
+Home address:
+
+Home telephone number:
+
+Mobile telephone number:
+
+###### Particulars of dog
+
+Name:
+
+Age:
+
+Breed:
+
+###### Statutory declaration
+
+I, \[*name*\], solemnly and sincerely declare that to the best of my knowledge the dog to which this declaration relates does not belong wholly or predominantly to 1 or more of the prohibited breeds or type of dog listed in [Schedule 4](../../../act/public/1996/13-dog-control-act-1996.md#DLM375498) of the Dog Control Act 1996.
+
+I make this declaration believing it to be true and correct by virtue of the [Oaths and Declarations Act 1957](../../../act/public/1957/88-oaths-and-declarations-act-1957.md#DLM314552).
+
+Date:
+
+Signature of person making declaration:
+
+Declared at: \[*place*\]
+
+Date:
+
+Signature of witness:
+
+Title/occupation\* of witness:
+
+|  |
+| --- |
+| \*Select one. |
+
+###### Notes
+
+###### When exempting statutory declaration is not required
+
+This exempting statutory declaration is not required for a dog that has previously been registered in New Zealand. Proof that the dog has previously been registered in New Zealand could include council registration records.
+
+###### Making statutory declaration
+
+A statutory declaration is a written statement declaring something to be true in the presence of an authorised witness. It is an offence to give any altered, false, incomplete, or misleading information or to make a false statement or declaration.
+
+###### Who can be an authorised witness for a statutory declaration?
+
+A statutory declaration can be witnessed by any of the following persons:
+
+- a member of Parliament
+- a lawyer
+- a Justice of the Peace
+- a registered legal executive or Fellow of the New Zealand Institute of Legal Executives
+- a government officer authorised to take a statutory declaration.
+
+An authorised witness will be available at the port of entry or quarantine facility.
+
+###### Supporting documentation required to accompany exempting statutory declaration
+
+This exempting statutory declaration must be accompanied by a veterinary certificate that is to the effect that to the best of the veterinarian’s knowledge and belief, the dog is not a dog listed in [Schedule 4](../../../act/public/1996/13-dog-control-act-1996.md#DLM375498) of the Act.
+
+The veterinary certificate must be issued in the country from which the dog is imported, by a veterinarian registered in that country and before the arrival of the dog in New Zealand.
+
+###### Offence relating to import of prohibited breed or type of dog
+
+You will commit an offence and be liable on summary conviction to a fine not exceeding $3,000 if you import a dog into New Zealand that belongs wholly or predominantly to any 1 or more of the breeds or type listed in [Schedule 4](../../../act/public/1996/13-dog-control-act-1996.md#DLM375498) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule form 3A: inserted, on 10 November 2011, by [regulation 4](../2011/372-dog-control-prescribed-forms-amendment-regulations-2011.md#DLM4066507) of the Dog Control (Prescribed Forms) Amendment Regulations 2011 (SR 2011/372).
 
 </details>
 
@@ -915,7 +1026,7 @@ Date of notification in *Gazette*: 15 August 1996.
 
 ### 1 General
 
-This is a reprint of the Dog Control (Prescribed Forms) Regulations 1996. The reprint incorporates all the amendments to the regulations as at 10 October 2006, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Dog Control (Prescribed Forms) Regulations 1996. The reprint incorporates all the amendments to the regulations as at 10 November 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -955,6 +1066,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Dog Control (Prescribed Forms) Amendment Regulations 2011](../2011/372-dog-control-prescribed-forms-amendment-regulations-2011.md#DLM4066500) (SR 2011/372)
 
 [Dog Control (Prescribed Forms) Amendment Regulations 2006](../2006/251-dog-control-prescribed-forms-amendment-regulations-2006.md#DLM405487) (SR 2006/251)
 
