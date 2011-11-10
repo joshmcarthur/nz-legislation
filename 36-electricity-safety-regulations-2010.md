@@ -10,7 +10,9 @@ gazetted: "2010-03-04"
 
 # Electricity (Safety) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/36/en/2010-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/36/en/2011-11-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 10 November 2011
 
 Anand Satyanand, Governor-General
 
@@ -19,6 +21,12 @@ Anand Satyanand, Governor-General
 At Wellington this 1st day of March 2010
 
 Present:<br>His Excellency the Governor-General in Council
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+These regulations are administered by the Ministry of Economic Development.
 
 Pursuant to [sections 169](../../../act/public/1992/122-electricity-act-1992.md#DLM283361), [169A](../../../act/public/1992/122-electricity-act-1992.md#DLM283367), and [169B](../../../act/public/1992/122-electricity-act-1992.md#DLM283370) of the Electricity Act 1992, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -67,11 +75,12 @@ SR 1997/60 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 
 **AC** means alternating current
 
-**accredited auditor** means an auditor accredited by any of the following:
+**accredited auditor** means any of the following bodies:
 
-- (a) a body accredited by the Joint Accreditation System of Australia and New Zealand:
-- (b) a body accredited by a signatory to the International Accreditation Forum multilateral recognition arrangement for management systems:
-- (c) a body approved, by or under an international agreement between New Zealand and another country that does not have a national accreditation body that is a signatory to the International Accreditation Forum multilateral recognition arrangement for management systems, to assess an organisation's compliance with these regulations or safety management systems generally
+- (a) a body accredited by either of the following to assess an organisation's compliance with these regulations and safety management systems generally:
+  - (i) the Joint Accreditation System of Australia and New Zealand:
+  - (ii) a signatory to the International Accreditation Forum multilateral recognition arrangement for management systems:
+- (b) a body approved, by or under an international agreement between New Zealand and another country that does not have a national accreditation body that is a signatory to the International Accreditation Forum multilateral recognition arrangement for management systems, to assess an organisation's compliance with these regulations and safety management systems generally
 
 **Act** means the [Electricity Act 1992](../../../act/public/1992/122-electricity-act-1992.md#DLM281857)
 
@@ -102,7 +111,7 @@ SR 1997/60 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 **declaration of conformity** means, depending on the context,—
 
 - (a) a declaration of conformity relating to the design of a low voltage installation (*see* [regulation 58](#DLM2763689)); or
-- (b) a declaration of conformity for a revenue meter; or
+- (b) a declaration of conformity relating to a revenue meter (*see* [regulation 58(3)](#DLM2763689)); or
 - (c) a supplier declaration of conformity made by the supplier of a medium risk article (*see* [regulation 83](#DLM2763722))
 
 **earthed** means effectively connected to the general mass of earth
@@ -148,7 +157,7 @@ SR 1997/60 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 **main earthing system** means an earthing system of an installation that—
 
 - (a) operates at standard low voltage; and
-- (b) incorporates both an earth electrode and an earthing conductor that is connected at that earth electrode and at a MEN switchboard
+- (b) incorporates an earth electrode, an earthing conductor that is connected at that earth electrode, and a removable link within a MEN switchboard
 
 **main switchboard**, in relation to an installation, means the switchboard that is used by the consumer to provide the greatest degree of control of the supply of electricity to that installation
 
@@ -159,7 +168,15 @@ SR 1997/60 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 - (a) are used or intended for use by any person in, or in connection with, the generation of electricity for that person's use; and
 - (b) are capable of supplying electricity to fittings that, at the same time, are supplied with electricity from other systems of electrical supply
 
-**mains work** means work on mains, MEN switchboards closest to the point of supply, or main earthing systems, other than work on fittings that are used or intended for use by any person in, or in connection with, the generation of electricity for that person's use and not for supply to any other person
+**mains work**—
+
+- (a) means any of the following:
+  - (i) work on mains (including connecting the conductors of mains at a MEN switchboard):
+  - (ii) work on main earthing systems (including connecting the conductors of main earthing systems at a MEN switchboard):
+  - (iii) work on the connection between earth and neutral made by the removable link within the MEN switchboard closest to the point of supply; but
+- (b) does not include—
+  - (i) work on fittings that are used or intended for use by any person in, or in connection with, the generation of electricity for that person's use and not for supply to any other person; or
+  - (ii) work that is limited to removing or replacing the removable link within a MEN switchboard for the purposes of testing
 
 **medical location** means a patient treatment area or other place labelled or specifically set aside to be used to undertake patient treatment
 
@@ -205,7 +222,9 @@ SR 1997/60 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 
 **substation** means all or part of a building, structure, or enclosure that incorporates fittings that are used principally for the purposes of the control of the distribution of electricity
 
-**supplier declaration of conformity** means a declaration, relating to a low voltage fitting or appliance, that complies with [regulation 83(3)](#DLM2763722)
+**supplier declaration of conformity** means a declaration, relating to a low voltage or extra-low voltage fitting or appliance, that complies with [regulation 83(3)](#DLM2763722)
+
+**SWER system** means a single wire earth return system
 
 **telecommunications network voltage**, in relation to telecommunications lines or equipment, means a voltage that is not greater than the limits specified in AS/NZS 60950.
 
@@ -220,17 +239,35 @@ SR 1997/60 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 
 SR 1997/60 [r 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 4(1)  **accredited auditor**: substituted, on 10 November 2011, by [regulation 4(1)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070400) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Regulation 4(1)  **declaration of conformity** paragraph (b): substituted, on 10 November 2011, by [regulation 4(2)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070400) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Regulation 4(1)  **main earthing system** paragraph (b): substituted, on 10 November 2011, by [regulation 4(3)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070400) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Regulation 4(1)  **mains work**: substituted, on 10 November 2011, by [regulation 4(4)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070400) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Regulation 4(1)  **supplier declaration of conformity**: amended, on 10 November 2011, by [regulation 4(5)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070400) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Regulation 4(1)  **SWER system**: inserted, on 10 November 2011, by [regulation 4(6)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070400) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+
+</details>
+
 <a id="DLM2763615"></a>
 
 #### 5 Meanings of electrically safe and electrically unsafe
 
 In these regulations, unless the context otherwise requires—
 
-**electrically safe** means, in relation to works, installations, fittings, appliances, and associated equipment, that there is no significant risk that a person or property will be injured or damaged by dangers arising from the use of, or passage of electricity through, the works, installations, fittings, appliances, or associated equipment
+**electrically safe** means, in relation to works, installations, fittings, appliances, and associated equipment, that there is no significant risk that a person or property will be injured or damaged by dangers arising, directly or indirectly, from the use of, or passage of electricity through, the works, installations, fittings, appliances, or associated equipment
 
-**electrically unsafe** means, in relation to works, installations, fittings, appliances, and associated equipment, that there is a significant risk that a person may suffer serious harm, or that property may suffer significant damage, as a result of dangers arising from the use of, or passage of electricity through, the works, installations, fittings, appliances, or associated equipment.
+**electrically unsafe** means, in relation to works, installations, fittings, appliances, and associated equipment, that there is a significant risk that a person may suffer serious harm, or that property may suffer significant damage, as a result of dangers arising, directly or indirectly, from the use of, or passage of electricity through, the works, installations, fittings, appliances, or associated equipment.
 
 SR 1997/60 [r 69(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5  **electrically safe**: amended, on 10 November 2011, by [regulation 5(1)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070419) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Regulation 5  **electrically unsafe**: amended, on 10 November 2011, by [regulation 5(2)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070419) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+
+</details>
 
 <a id="DLM2763620"></a>
 
@@ -248,25 +285,22 @@ For the purpose of the definition of connectable installation in [section 2(1)](
 
 #### 8 IEC shock current standards
 
-The following standards apply with respect to works not covered by audited safety management systems, to low voltage installations, and to high voltage installations:
+(1) Works not covered by audited safety management systems are deemed to be electrically unsafe if the magnitude and duration of electric shock currents resulting from the step, touch, and transferred voltages created by an earth fault exceed curve c2 of Fig 20 of IEC/TS 60479-1.
 
-**Works not covered by audited safety management systems**
+(2) A low voltage installation is deemed to be electrically unsafe if the magnitude and duration of electric shock currents resulting from direct or indirect contact with the live parts of the installation exceed—
 
-- (a) the magnitude and duration of electric shock currents resulting from the step, touch, and transferred voltages created by an earth fault are deemed to be unsafe if they exceed curve c2 (Zone AC-4.1) of Fig 20 of IEC/TS 60479-1:
+- (a) curve b of Fig 20 of IEC/TS 60479-1; or
+- (b) curve b of Fig 22 of IEC/TS 60479-1.
 
-**Low voltage installations**
+(3) A high voltage installation that is not provided with protection from supplying works is deemed to be electrically unsafe if the magnitude and duration of electric shock currents resulting from step, touch, and transferred voltages created by an earth fault exceed curve c1 of Fig 20 of IEC/TS 60479-1.
 
-- (b) the magnitude and duration of electric shock currents resulting from direct and indirect contact are deemed to be unsafe if they exceed—
-  - (i) curve b (Zone AC-2) of Fig 20 of IEC/TS 60479-1; or
-  - (ii) curve b (Zone DC-2) of Fig 22 of IEC/TS 60479-1:
+(4) A high voltage installation that is provided with protection from supplying works is deemed to be electrically unsafe if the magnitude and duration of electric shock currents resulting from step, touch, and transferred voltages created by an earth fault exceed curve c2 of Fig 20 of IEC/TS 60479-1.
 
-**High voltage installations not provided with protection from supplying works**
+<details><summary>Amendment history</summary>
 
-- (c) the magnitude and duration of electric shock currents resulting from step, touch, and transferred voltages created by an earth fault are deemed to be unsafe if they exceed curve c1 (Zone AC-3) of Fig 20 of IEC/TS 60479-1:
+- Regulation 8: substituted, on 10 November 2011, by [regulation 6](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070422) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
 
-**High voltage installations provided with protection from supplying works**
-
-- (d) the magnitude and duration of electric shock currents resulting from the step, touch and transferred voltages created by an earth fault are deemed to be unsafe if they exceed curve c2 (Zone AC-4.1) of Fig 20 of IEC/TS 60479-1.
+</details>
 
 ### Ambient temperature
 
@@ -417,19 +451,37 @@ SR 1997/60 [r 94(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 #### 17 Maintaining safe distances
 
-(1) A person who carries out any construction, building, excavation, or other work on or near an electric line must maintain safe distances in accordance with ECP 34.
+(1) A person who carries out any construction, building, excavation, or other work on or near an electric line must maintain safe distances—
 
-(2) A person commits a Grade A offence if he or she fails to comply with ECP 34 and is a person—
+- (a) in accordance with ECP 34; or
+- (b) in relation to work on or near overhead rail electrification lines, in accordance with either—
+  - (i) ECP 34; or
+  - (ii) IEC 62128-1 and sections 5 and 9 of ECP 34.
 
-- (a) to whom ECP 34 applies; or
-- (b) who owns or controls any line, works, fittings, building, structures, equipment, or machinery to which ECP 34 applies; or
-- (c) who controls any work referred to in subclause (1).
+(2) However,—
 
-(3) However, in relation to work on or near overhead rail electrification lines, subclauses (1) and (2) apply as if the reference to ECP 34 were a reference to IEC 62128-1.
+- (a) the minimum distances required by table 7 and clause 6.4 of ECP 34, to the extent that they apply to a telecommunication line near electricity conductors, do not apply if—
+  - (i) the telecommunication line is an all-dielectric self-supporting fibre optic cable (a **fibre optic cable**); and
+  - (ii) the fibre optic cable is designed, manufactured, and tested to IEEE 1222; and
+  - (iii) the fibre optic cable and the electricity conductors have shared supports or shared spans; and
+  - (iv) in the case of a fibre optic cable erected on poles or other supports, the design and installation of the fibre optic cable is in accordance with AS/NZS 7000; and
+- (b) a person who carries out work upgrading or altering an electric line that was in existence immediately before 1 April 2010 must comply with ECP 34 only in relation to those parts of the line that are being upgraded or altered.
+
+(3) Each of the following persons commits a grade A offence if safe distances are not maintained as required by subclause (1):
+
+- (a) a person who carries out the work described in subclause (1):
+- (b) a person who controls the work described in subclause (1):
+- (c) a person who owns or controls any line, works, fittings, building, structures, equipment, or machinery that is the subject of, or involved in, the work described in subclause (1).
 
 (4) A person commits a grade A offence if the person places thermal insulating material on or around fittings in an installation in such a way that the safety of the installation is compromised.
 
 SR 1997/60 [r 93](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 17: substituted, on 10 November 2011, by [regulation 7](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070424) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+
+</details>
 
 <a id="DLM2763641"></a>
 
@@ -472,7 +524,7 @@ SR 1997/60 [r 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 (1) Works and installations are deemed to be electrically unsafe if there are not measures in place that do at least 1 of the following:
 
 - (a) prevent accidental direct or indirect contact with exposed fittings or exposed conductive parts of the works or installations:
-- (b) provide for the automatic disconnection of the power supply to the works or installations on the occurrence of a fault that would cause injury or damage to any person or property:
+- (b) provide for the automatic interruption of the power supply to the works or installations on the occurrence of a fault that would cause injury or damage to any person or property:
 - (c) prevent an electric current passing through the body of a person on contact with any part of the works or installations, or limit that current so that the magnitude and duration of the shock current cannot exceed the IEC shock current standards.
 
 (2) Works and installations are also deemed to be electrically unsafe if—
@@ -491,13 +543,23 @@ SR 1997/60 [r 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 SR 1997/60 [r 94(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 20(1)(b): amended, on 10 November 2011, by [regulation 8](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070427) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+
+</details>
+
 <a id="DLM2763645"></a>
 
 #### 21 Electrically safe single-wire earth return systems
 
-A single-wire earth return system that complies with ECP 41 is deemed to be electrically safe.
+<details><summary>Amendment history</summary>
 
-SR 1997/60 [r 58(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
+- Regulation 21: revoked, on 10 November 2011, by [regulation 9](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070428) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM2763646"></a>
 
@@ -519,13 +581,21 @@ SR 1997/60 [r 76A](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (a) the voltage at which it operates safely is not appropriately and adequately marked on the appliance; or
 - (b) it is not constructed so as to be safe under both normal and abnormal conditions; or
 - (c) the accessible unearthed conductive parts of the appliance are separated from live parts by no more than basic insulation; or
-- (d) the appliance is fitted with a flat 3-pin plug with the dimensions specified in AS/NZS 3112, but the appliance is not designed to operate safely at standard low voltage.
+- (d) the appliance is fitted with a flat 3-pin plug with the dimensions specified in AS/NZS 3112, but the appliance is not designed to operate safely at standard low voltage; or
+- (e) the appliance is a single phase domestic or similar appliance (other than an appliance intended for permanent connection to an installation) fitted with a plug that does not comply with whichever official standard listed in [Schedule 4](#DLM2763790) applies to the appliance.
 
 (2) Fittings and appliances that are designed and used for patient treatment are not electrically unsafe merely because that treatment may cause injury to the patient.
 
 (3) Fittings and appliances that are designed and used for animal stunning, meat conditioning, or fishing are not electrically unsafe merely because they may injure animals or fish, as the case may be.
 
 SR 1997/60 [r 76A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 23(1)(d): amended, on 10 November 2011, by [regulation 10](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070429) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Regulation 23(1)(e): added, on 10 November 2011, by [regulation 10](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070429) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+
+</details>
 
 <a id="DLM2763648"></a>
 
@@ -540,31 +610,49 @@ SR 1997/60 [r 76A](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (3) An RCD used to protect against electric shock, and that is either installed as part of an installation or is a portable RCD, is deemed to be electrically unsafe if it has a rated residual current exceeding 30 milliamperes and—
 
-- (a) it does not disconnect all live conductors within—
+- (a) it does not interrupt the current in all live conductors within—
   - (i) 300 milliseconds when passing its rated residual current; or
   - (ii) 40 milliseconds when passing 5 times its rated residual current; or
-- (b) it disconnects all live conductors when passing leakage current at or below half its rated residual current; or
+- (b) it interrupts the current in all live conductors when passing leakage current at or below half its rated residual current; or
 - (c) it does not meet the limits specified in AS/NZS 3190.
 
-(4) An RCD installed as part of an installation for the protection of property is deemed to be electrically unsafe if it has a maximum operating time of more than 0.5 seconds at its rated residual current, or 0.15 seconds at 5 times its rated residual current.
+(4) An RCD installed as part of an installation for the protection of property is deemed to be electrically unsafe if—
+
+- (a) it has a maximum operating time of—
+  - (i) more than 0.5 seconds at its rated residual current; or
+  - (ii) more than 0.15 seconds at 5 times its rated residual current; or
+- (b) it has a rated residual current exceeding 300 milliamperes.
 
 (5) An RCD installed as part of an installation to protect against electric shock to patients during patient treatment is deemed to be electrically unsafe if—
 
 - (a) it has a rated residual current exceeding 10 milliamperes; or
 - (b) it has a rated residual current of 10 milliamperes or less but—
-  - (i) it does not disconnect all live conductors within 40 milliseconds when passing its rated residual current and when passing 5 times its rated residual current; or
-  - (ii) it disconnects all live conductors when passing leakage current at or below 45% of its rated residual current.
+  - (i) it does not interrupt the current in all live conductors within 40 milliseconds when passing its rated residual current and when passing 5 times its rated residual current; or
+  - (ii) it interrupts the current in all live conductors when passing leakage current at or below 45% of its rated residual current.
 
-(6) Where an RCD is required by AS/NZS 3000 to be installed to protect children, the RCD is deemed to be electrically unsafe if—
+(6) Where an RCD is required by AS/NZS 3000 to be installed to protect children from the risk of electric shock from direct contact, the RCD is deemed to be electrically unsafe if—
 
 - (a) it has a rated residual current exceeding 10 milliamperes; or
 - (b) it has a rated residual current of 10 milliamperes or less but—
-  - (i) it does not disconnect all live conductors within—
+  - (i) it does not interrupt the current in all live conductors within—
     - (A) 300 milliseconds when passing its rated residual current; or
     - (B) 40 milliseconds when passing 5 times its rated residual current; or
-  - (ii) it disconnects all live conductors when passing leakage current at or below half its rated residual current.
+  - (ii) it interrupts the current in all live conductors when passing leakage current at or below half its rated residual current.
 
 SR 1997/60 [r 64](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 24(3)(a): amended, on 10 November 2011, by [regulation 11(1)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070430) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Regulation 24(3)(b): amended, on 10 November 2011, by [regulation 11(2)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070430) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Regulation 24(4): substituted, on 10 November 2011, by [regulation 11(3)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070430) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Regulation 24(5)(b)(i): amended, on 10 November 2011, by [regulation 11(4)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070430) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Regulation 24(5)(b)(ii): amended, on 10 November 2011, by [regulation 11(5)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070430) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Regulation 24(6): amended, on 10 November 2011, by [regulation 11(6)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070430) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Regulation 24(6)(b)(i): amended, on 10 November 2011, by [regulation 11(7)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070430) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Regulation 24(6)(b)(ii): amended, on 10 November 2011, by [regulation 11(8)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070430) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+
+</details>
 
 <a id="DLM2763649"></a>
 
@@ -572,7 +660,7 @@ SR 1997/60 [r 64](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 Despite anything in these regulations, the following installations, fittings, and appliances are deemed to be electrically safe if they comply with the standards indicated and are used in accordance with those standards:
 
-- (a) installations, fittings, and appliances in medical locations: all of AS/NZS 2500, AS/NZS 3003, AS/NZS 3551, NZS 3003.1, and NZS 6115:
+- (a) installations, fittings, and appliances in medical locations: all of AS/NZS 2500, AS/NZS 3003, AS/NZS 3551,  and NZS 6115:
 - (b) electric fences: AS/NZS 3014:
 - (c) electric security fences: AS/NZS 3016:
 - (d) construction sites: AS/NZS 3012:
@@ -580,25 +668,36 @@ Despite anything in these regulations, the following installations, fittings, an
 
 SR 1997/60 [r 69B(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md), (d), (e)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 25(a): amended, on 10 November 2011, by [regulation 12](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070431) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+
+</details>
+
 <a id="DLM2763650"></a>
 
 #### 26 When fittings and appliances in use deemed to be electrically safe
 
-(1) This regulation applies to a fitting or appliance that is in use, or available for use,—
+(1) This regulation applies to a fitting or appliance, other than an electrical medical device, that is in use, or available for use,—
 
 - (a) by an employee or contractor of the owner of the fitting or appliance; or
-- (b) under a hire or lease agreement with the owner of the fitting or appliance; or
+- (b) by a hirer or lessee under a hire or lease agreement with the owner of the fitting or appliance; or
 - (c) by the occupier of premises that are rented or leased from the owner of the fitting or appliance.
 
-(2) A fitting or appliance to which this regulation applies is deemed to be electrically safe if, at the time when it is first made available for use,—
+(2) A fitting or appliance described in subclause (1)(a) is deemed to be electrically safe if it has a current tag issued in accordance with AS/NZS 3760.
 
-- (a) it has a current tag issued in accordance with AS/NZS 3760; or
-- (b) it is supplied with electricity through a portable RCD that—
-  - (i) provides protection from electric shock; and
-  - (ii) has a current tag issued in accordance with AS/NZS 3760; or
-- (c) it is supplied with electricity through a circuit protected by an electrically safe RCD that provides protection from electric shock.
+(3) A fitting or appliance described in subclause (1)(b) or (c) is deemed to be electrically safe—
+
+- (a) if it has a current tag issued in accordance with AS/NZS 3760; or
+- (b) if, at the time it is first made available for use by the hirer, lessee, or occupier, it is supplied with electricity through a portable RCD, or through a circuit protected by an electrically safe RCD, that provides protection from electric shock.
 
 SR 1997/60 [r 76](../../../act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md#DLM411366)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 26: substituted, on 10 November 2011, by [regulation 13](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070432) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+
+</details>
 
 <a id="DLM2763651"></a>
 
@@ -647,11 +746,17 @@ SR 1997/60 [rr 53(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 
 (1) The frequency of electricity supplied by a person must be maintained within 1.5% of 50 hertz, except for momentary fluctuations.
 
-(2) The requirement in subclause (1) may be varied for electrical installations operating at other than standard low voltage if the electricity retailer and the person receiving the supply agree.
+(2) The requirement in subclause (1) may be varied for supplies at other than standard low voltage if the supplier and the person receiving the supply agree.
 
 (3) A person who supplies electricity commits a grade A offence if he or she supplies it otherwise than in accordance with this regulation.
 
 SR 1997/60 [rr 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md), [67(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 29(2): substituted, on 10 November 2011, by [regulation 14](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070434) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+
+</details>
 
 <a id="DLM2763655"></a>
 
@@ -688,9 +793,18 @@ SR 1997/60 [r 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (b) IEC/TS 61000–3–5:
 - (c) IEC 61000–3–11.
 
-(4) A person commits a grade B offence if he or she uses a fitting or appliance that breaches, or results in the breach of, subclause (1).
+(4) A person commits a grade B offence if the person, knowingly or recklessly,—
+
+- (a) uses a fitting or appliance that breaches, or results in the breach of, subclause (1); or
+- (b) sells or offers to sell a fitting or appliance that breaches, or results in the breach of, subclause (1).
 
 SR 1997/60 [r 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 31(4): substituted, on 10 November 2011, by [regulation 15](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070435) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+
+</details>
 
 <a id="DLM2763657"></a>
 
@@ -730,7 +844,7 @@ SR 1997/60 [rr 62(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
   - (ii) 650 volts AC, for fault durations not exceeding 0.5 seconds; or
 - (b) in respect of a fault on a DC system of supply of electricity, or in respect of a fault on an electrified railway operating on a DC system of supply of electricity, induced voltages do not exceed 1 000 volts peak.
 
-(5) Any single-wire earth return system complying with ECP 41 is deemed to comply with this regulation in respect of induced voltages.
+(5) *\[Revoked\]*
 
 (6) In this regulation, **telecommunications equipment**  means any telecommunications line (as defined in the Act), structure, device, or thing designed or intended for use for telecommunications purposes.
 
@@ -740,6 +854,54 @@ SR 1997/60 [rr 62(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 - (b) constructs works or installations in the vicinity of telecommunications equipment and fails to comply with subclause (2).
 
 SR 1997/60 [r 58](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 33(5): revoked, on 10 November 2011, by [regulation 16](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070436) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+
+</details>
+
+<a id="DLM4162084"></a>
+
+#### 33A Limits of operation of SWER systems in relation to telecommunications
+
+(1) This regulation applies to an AC SWER system, other than an AC electrified railway traction system, that has high voltage operational voltage to earth.
+
+(2) During normal operation, the SWER system must not impress on a telecommunication line—
+
+- (a) a transverse noise voltage, measured at the user's end of the telecommunication line, greater than 0.5mV; or
+- (b) an induced voltage greater than 35 V<sub>r m s</sub>.
+
+(3) During any normal or fault-related operation, the SWER system must not cause earth potential rises coupled to the neutral conductor of a MEN system, or voltages impressed on a telecommunication line, that exceed the maximum voltages in the voltage limit tables of the ITU-T Directives Vol VI:2008.
+
+(4) In this regulation,—
+
+**ITU-T Directives Vol VI:2008** means the ITU-T Directives concerning the protection of telecommunication lines against harmful effects from electric power and electrified railway lines—Vol VI: Danger, damage and disturbance, published in 2008 by the International Telecommunication Union
+
+**ITU-T Recommendation K68** means the ITU-T Recommendation K68: Operator responsibilities in the management of electromagnetic interference by power systems on telecommunication systems, published in 2008 by the International Telecommunication Union
+
+**psophometric frequency weighted value** means the calculated value of an induced voltage resulting from the application to the measured value of the voltage of a factor that recognises that the human ear responds to sounds within the speech frequency range in accordance with weighting factors defined by the psophometric weighting factor table in Appendix 1 of ITU-T Recommendation K68. The psophometrically weighted value of a voltage comprising fundamental and harmonic components is given by the following expression:
+
+|  |  |  |
+| --- | --- | --- |
+| W<sub>p</sub>= |  | √(∑(X<sub>f</sub>.P<sub>f</sub>)<sup>2</sup>) |
+|  | P<sub>800</sub> |  |
+
+where—
+
+*X<sub>f</sub>* is the measured value of the voltage component at frequency f
+
+*P<sub>f</sub>* is the psophometric weighting factor at frequency f
+
+*P<sub>800</sub>* is the psophometric weighting factor at frequency 800 Hz
+
+**transverse noise voltage** means the psophometrically weighted value of the voltage in a telecommunication circuit, measured across a 600-ohm resistor terminating the line when the other end of the line is terminated on a standard telephone line termination, that results when a voltage is impressed on the telecommunication circuit by an electric line.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 33A: inserted, on 10 November 2011, by [regulation 17](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070437) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+
+</details>
 
 <a id="DLM2763660"></a>
 
@@ -793,6 +955,25 @@ SR 1997/60 [r 89](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 If works are constructed that comply with the requirements of a low voltage installation (as set out in [Part 5](#DLM2763687)) then, without affecting the application of any other regulations in this Part to those works, [regulation 38](#DLM2763666) does not apply to the works.
 
+<a id="DLM4162085"></a>
+
+#### 37A Trolley bus supply systems must be treated as works
+
+(1) A trolley bus supply system that complies, or is intended to comply, with this Part (which is about works) must be treated for all purposes as if it were works to which this Part applies.
+
+(2) Subclause (1) applies whether or not the trolley bus supply system is an installation to which [Part 5](#DLM2763687) (which is about installations) would otherwise apply.
+
+(3) In this regulation, **trolley bus supply system** means a system for the supply of electricity to trolley buses that comprises—
+
+- (a) a contact line system (as defined in BS EN 50119); and
+- (b) fittings that have the sole purpose of supplying electricity to trolley buses.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 37A: inserted, on 10 November 2011, by [regulation 18](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070449) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+
+</details>
+
 <a id="DLM2763666"></a>
 
 #### 38 Testing works before connecting to supply
@@ -826,12 +1007,14 @@ SR 1997/60 [r 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 #### 40 Safety checks of works
 
-(1) Every owner of works must establish and implement a safety checking system that complies with subclause (2) for regularly checking the safety of the works.
+(1) Every owner of works must establish and implement a safety checking system that complies with subclause (2) for regularly checking the electrical safety of the works.
 
 (2) The safety checking system must—
 
 - (a) require that the works are checked for compliance with all the requirements of [regulations 41](#DLM2763670) to 46; and
-- (b) provide for periodic checking of the works at reasonable intervals; and
+- (b) provide for periodic checking of the works—
+  - (i) at reasonable intervals; and
+  - (ii) by a person who is suitably qualified and has the necessary competencies and experience to carry out the check; and
 - (c) require records to be kept of the results of every periodic check.
 
 (3) A person who owns works commits a grade A offence if he or she—
@@ -842,6 +1025,13 @@ SR 1997/60 [r 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 (4) A person who operates works commits a grade A offence if the works have not been checked as required by a system established for the purposes of this regulation, and the person knows that the works have not been checked, or is reckless as to whether the works have been checked.
 
 SR 1997/60 [rr 60(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md), [66(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md), [67(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md), (j)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 40(1): amended, on 10 November 2011, by [regulation 19(1)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070452) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Regulation 40(2)(b): substituted, on 10 November 2011, by [regulation 19(2)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070452) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+
+</details>
 
 <a id="DLM2763670"></a>
 
@@ -893,11 +1083,17 @@ SR 1997/60 [rr 60(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 
 (1) The owner of works must ensure that the works are capable of being isolated from its supply of electricity, whether that capability is provided from within the works or by the supplying works.
 
-(2) If the works comprise separate parts, the owner must also ensure that each part has an isolation fitting to disconnect that part from its supply of electricity.
+(2) If the works comprise separate parts, the owner must also ensure that each part has an isolation fitting to isolate that part from its supply of electricity.
 
 (3) A person who owns works commits a grade A offence if he or she fails to comply with subclause (1) or (2).
 
 SR 1997/60 [r 65](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 43(2): amended, on 10 November 2011, by [regulation 20](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070453) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+
+</details>
 
 <a id="DLM2763673"></a>
 
@@ -1019,9 +1215,15 @@ Every safety management system must provide for the following:
 (1) An accredited auditor must cancel an audit certificate if—
 
 - (a) the auditor, having conducted an audit, is not satisfied about 1 or more of the matters in [regulation 51(1)(a)](#DLM2763681) to (c); or
-- (b) the Secretary requires the accredited auditor to cancel the certificate on the grounds that the Secretary is satisfied that the audit safety management system is not being implemented.
+- (b) the Secretary requires the accredited auditor to cancel the certificate on the grounds that the Secretary is satisfied that the audited safety management system is not being implemented.
 
 (2) On cancelling an audit certificate, the accredited auditor must issue a notice of cancellation to the safety management system operator and give a copy of the notice of cancellation to the Secretary.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 54(1)(b): amended, on 10 November 2011, by [regulation 21](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070454) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+
+</details>
 
 <a id="DLM2763685"></a>
 
@@ -1038,11 +1240,17 @@ Every safety management system must provide for the following:
 
 #### 56 Offences by accredited auditors
 
-An accredited auditor commits a grade A offence if he or she—
+An accredited auditor commits a grade A offence if that auditor—
 
 - (a) issues an audit certificate under [regulation 52](#DLM2763682) without being satisfied of the matters in [regulation 51(1)(a)](#DLM2763681) to (c); or
 - (b) fails to cancel an audit certificate in the circumstances in [regulation 54(1)](#DLM2763684); or
 - (c) fails to issue a notice of cancellation, or give a copy of the notice, as required by [regulation 54(2)](#DLM2763684).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 56: amended, on 10 November 2011, by [regulation 22](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070455) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+
+</details>
 
 <a id="DLM2763687"></a>
 
@@ -1060,27 +1268,55 @@ An accredited auditor commits a grade A offence if he or she—
 - (b) ensure that the installation complies with the relevant Part of AS/NZS 3000 identified in the declaration of conformity; and
 - (c) in the case of an installation designed under Part 1 of AS/NZS 3000, ensure that the installation is installed in accordance with the design identified in the declaration of conformity.
 
-(3) The installer must retain a copy of the declaration of conformity for an installation for at least 3 years, and make a copy of it available to the Secretary on request.
+(3) The installer must retain a copy of each declaration of conformity for an installation for at least 3 years, and make a copy of it available to the Secretary on request.
 
 (4) A person who installs a low voltage installation commits a grade A offence if he or she fails to comply with subclause (2) or (3).
 
 SR 1997/60 [r 69A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 57(3): amended, on 10 November 2011, by [regulation 23](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070456) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+
+</details>
+
 <a id="DLM2763689"></a>
 
-#### 58 Declarations of conformity
+#### 58 Declarations of conformity for low voltage installations
 
-(1) Every declaration of conformity for a low voltage installation must—
+(1) A declaration of conformity for a low voltage installation must—
 
 - (a) identify the design; and
-- (b) in the case of an installation under Part 1 of AS/NZS 3000, confirm that the design complies with [regulation 63](#DLM2763694); and
+- (b) confirm, in the case of an installation under Part 1 of AS/NZS 3000, that the design complies with [regulation 59](#DLM2763690); and
 - (c) identify the supply system with which the installation is compatible; and
 - (d) be signed by the designer of the installation (who may be the installer); and
 - (e) comply with ISO/IEC 17050-1.
 
-(2) A declaration of conformity signed by a person other than the installer may be treated by the installer as evidence that the design complies with Part 1 or Part 2 (as appropriate) of AS/NZS 3000.
+(2) Despite subclause (1), a declaration of conformity for a revenue meter may be made under subclause (3), instead of subclause (1), if the installation of the revenue meter involves work that—
 
-(3) A person commits a grade A offence if he or she signs a declaration of conformity that is wrong in a material respect.
+- (a) does not affect the integrity of the neutral; and
+- (b) cannot result in a transposition involving the neutral.
+
+(3) A declaration of conformity for a revenue meter, if made under this subclause, must—
+
+- (a) identify the method of installation to be used; and
+- (b) confirm that the method complies with Part 1 of AS/NZS 3000; and
+- (c) identify the supply system with which the installation is compatible; and
+- (d) be signed by the designer of the method (who may be the installer); and
+- (e) comply with ISO/IEC 17050-1; and
+- (f) confirm that the work of installing the revenue meter—
+  - (i) does not affect the integrity of the neutral; and
+  - (ii) cannot result in a transposition involving the neutral.
+
+(4) A declaration of conformity signed by a person other than the installer may be treated by the installer as evidence that the design complies with Part 1 or 2 (as appropriate) of AS/NZS 3000.
+
+(5) A person commits a grade A offence if he or she signs a declaration of conformity that is wrong in a material respect.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 58: substituted, on 10 November 2011, by [regulation 24](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070457) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+
+</details>
 
 <a id="DLM2763690"></a>
 
@@ -1164,13 +1400,19 @@ Without limiting the application of this Part to high voltage installations, [re
 
 #### 63 Signs when carrying out work on installations
 
-(1) While a person is carrying out prescribed electrical work on an installation, the person must, if there is a reasonable risk associated with the work of injury or damage to any person or property, erect or affix the sign referred to in subclause (2) at each access point to the premises at which the installation is located.
+(1) While a person is carrying out prescribed electrical work on an installation, the person must, if there is a reasonable risk associated with the work of injury to any person from electric shock, erect or affix the sign referred to in subclause (2) at each access point to the area in which the work is carried out.
 
 (2) The Secretary must give notice in the *Gazette* of the sign that is required for the purposes of subclause (1).
 
 (3) A person who carries out prescribed electrical work on an installation commits a grade B offence if he or she fails to comply with subclause (1).
 
 SR 1997/60 [r 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 63(1): substituted, on 10 November 2011, by [regulation 25](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070459) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+
+</details>
 
 <a id="DLM2763695"></a>
 
@@ -1217,7 +1459,7 @@ SR 1997/60 [rr 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 66 Certification following prescribed electrical work
 
-(1) This regulation applies to a low voltage installation if prescribed electrical work has been done on any part of it and—
+(1) This regulation applies to any low voltage or high voltage installation if prescribed electrical work has been done on any part of it and—
 
 - (a) the prescribed electrical work involved placing, replacing, or repositioning conductors or fittings attached to conductors; and
 - (b) the work was not any of the work described in subclause (3).
@@ -1230,15 +1472,20 @@ SR 1997/60 [rr 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (b) the repair or replacement of a faulty or damaged conductor:
 - (c) the replacement of a fuse carrier with a circuit breaker appropriate to the rating of the electrical circuit in which the replacement is being made:
 - (d) the replacement of any fitting with a fitting of an appropriate size, type, and rating for the electrical circuit:
-- (e) the installation of a revenue meter, provided that—
-  - (i) the work does not involve alterations to mains or a main switchboard; and
-  - (ii) there is a declaration of conformity for the revenue meter, signed by the installer.
+- (e) the installation or relocation of a revenue meter for which there is a declaration of conformity that complies with [regulation 58(3)](#DLM2763689).
 
 (4) Animal stunning appliances and meat conditioning appliances must be treated as if they were installations for the purposes of this regulation.
 
 (5) A person commits a grade B offence if he or she fails to comply with subclause (2).
 
 SR 1997/60 [r 39(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 66(1): amended, on 10 November 2011, by [regulation 26(1)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070460) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Regulation 66(3)(e): substituted, on 10 November 2011, by [regulation 26(2)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070460) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+
+</details>
 
 <a id="DLM2763699"></a>
 
@@ -1266,7 +1513,7 @@ SR 1997/60 [r 39(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 - (a) in the case of completed work, as soon as practicable after it is completed, but in any case no later than 3 working days after completion; and
 - (b) in any other case, no later than the end of the day after the day on which the contract for the work terminates.
 
-(5) For the purpose of certification, a supplier declaration of conformity for a fitting is sufficient evidence that the fitting is safe to connect to a power supply.
+(5) For the purpose of certification, a supplier declaration of conformity for a fitting is sufficient evidence that the fitting is electrically safe.
 
 (6) A person commits a grade B offence if he or she—
 
@@ -1274,6 +1521,12 @@ SR 1997/60 [r 39(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 - (b) falsely confirms any matter referred to in subclause (2); or
 - (c) signs a certificate of compliance in relation to particular work when not authorised to certify that work; or
 - (d) fails to certify work within the time specified in subclause (4).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 67(5): amended, on 10 November 2011, by [regulation 27](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070461) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+
+</details>
 
 <a id="DLM2763700"></a>
 
@@ -1341,7 +1594,7 @@ SR 1997/60 [r 41(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 (1) An inspection of prescribed electrical work is for the purpose of ensuring that—
 
-- (a) the thing on which the work has been done is, and will be when connected to a power supply, electrically safe; and
+- (a) the thing on which the work has been done is, and will be when enlivened, electrically safe; and
 - (b) the work has been done in accordance with the Act and these regulations.
 
 (2) If the person who inspects the work is satisfied on reasonable grounds of the matters in subclause (1)(a) and (b), and has carried out the inspection in accordance with the requirements of these regulations, the person may record those facts on the certificate of compliance for the work and sign the certificate.
@@ -1361,6 +1614,12 @@ SR 1997/60 [r 41(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 - (c) fails to comply with subclause (4).
 
 SR 1997/60 [r 41(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md), (5), (6)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 71(1)(a): amended, on 10 November 2011, by [regulation 28](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070462) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+
+</details>
 
 <a id="DLM2763705"></a>
 
@@ -1388,12 +1647,12 @@ SR 1997/60 [r 41(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 #### 73 Verifying safety before connecting installations
 
-(1) This regulation applies when an installation, or any part of it, is being connected to a power supply and the installation is not—
+(1) This regulation applies when a person intends to connect an installation, or any part of it, to a power supply and the installation is not—
 
 - (a) a connectable installation; or
 - (b) a low voltage installation to which [regulation 74](#DLM2763708) applies.
 
-(2) Before connecting a low voltage installation to a power supply, the person doing the connection must—
+(2) Before a person connects a low voltage installation to a power supply, the person must—
 
 - (a) do all of the following:
   - (i) ensure that the polarity and phase rotation of the supply are correct:
@@ -1401,50 +1660,69 @@ SR 1997/60 [r 41(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
   - (iii) ensure that the installation is compatible with the supply system:
   - (iv) if the supply is from a MEN system, verify that there is a main earthing system:
   - (v) if there is a revenue meter,—
-    - (A) confirm there is a declaration of conformity for it, signed by the installer; or
+    - (A) confirm there is a declaration of conformity for it that complies with [regulation 58](#DLM2763689); or
     - (B) verify its electrical safety by checking and testing it; and
 - (b) if prescribed electrical work has been done on the installation, either certify it or sight a certificate of compliance given by another person that—
   - (i) certifies the matters listed in [regulation 67(1)](#DLM2763699) as well as all the matters listed in regulation 67(2); and
-  - (ii) is dated not earlier than 6 months before the proposed connection; and
+  - (ii) is dated not earlier than 6 months before the installation is connected; and
 - (c) if prescribed electrical work that is required, by [regulation 70](#DLM2763703), to be inspected has been done on the installation, either give or sight a signed certificate of compliance that—
   - (i) is evidence that the installation has been inspected as required; and
-  - (ii) is dated not earlier than 6 months before the proposed connection.
+  - (ii) is dated not earlier than 6 months before the installation is connected.
 
-(3) Before connecting an extra-low voltage installation to a power supply, the person doing the connection must test the installation for operational safety and be satisfied that the installation is safe to connect.
+(3) Before a person connects an extra-low voltage installation to a power supply, the person must test the installation for operational safety and be satisfied that the installation is not electrically unsafe.
 
-(4) Before connecting a high voltage installation to a power supply, the person doing the connection must comply with the requirements of [regulation 38](#DLM2763666) as if—
+(4) Before a person connects a high voltage installation to a power supply, the person must comply with the requirements of [regulation 38](#DLM2763666) as if—
 
 - (a) references in that regulation to works were references to the installation; and
 - (b) references to documentation were references to a certificate of compliance.
 
-(5) If the person who connects an installation has not done the testing personally, the person must sight documentation, signed by the person who did the tests, that sets out what tests were carried out and what the results were.
+(5) If the person who connects an installation has not done the testing referred to in subclause (2)(a) or (3) personally, the person must sight documentation, signed by the person who did the tests, that sets out what tests were carried out and what the results were.
 
 (6) A person who connects an installation to a power supply commits a grade A offence if he or she fails to comply with any of subclauses (2) to (5).
 
 SR 1997/60 [r 43A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 73(1): amended, on 10 November 2011, by [regulation 29(1)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070463) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Regulation 73(2): amended, on 10 November 2011, by [regulation 29(2)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070463) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Regulation 73(2)(a)(v)(A): amended, on 10 November 2011, by [regulation 29(3)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070463) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Regulation 73(2)(b)(ii): amended, on 10 November 2011, by [regulation 29(4)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070463) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Regulation 73(2)(c)(ii): amended, on 10 November 2011, by [regulation 29(5)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070463) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Regulation 73(3): substituted, on 10 November 2011, by [regulation 29(6)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070463) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Regulation 73(4): amended, on 10 November 2011, by [regulation 29(7)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070463) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Regulation 73(5): amended, on 10 November 2011, by [regulation 29(8)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070463) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+
+</details>
+
 <a id="DLM2763708"></a>
 
-#### 74 Reconnecting low voltage installations on which no prescribed electrical work done
+#### 74 Reconnecting or restoring supply to certain low voltage installations
 
 (1) This regulation applies to a low voltage installation—
 
-- (a) that is disconnected from a power supply; and
-- (b) on which no prescribed electrical work has been done since the installation was last disconnected.
+- (a) that has been disconnected or isolated from a power supply; and
+- (b) on which no prescribed electrical work has been done since the last disconnection or isolation.
 
-(2) If the period since the last disconnection is 6 months or less, [regulation 73](#DLM2763707) does not apply and a person may reconnect the installation without doing the things referred to in that regulation.
+(2) If the period since the last disconnection or isolation is 6 months or less, [regulation 73](#DLM2763707) does not apply and a person may reconnect or restore supply to the installation without doing the things referred to in regulation 73(2) or (5).
 
-(3) If the period since the last disconnection is more than 6 months, [regulation 73](#DLM2763707) does not apply, but the person doing the reconnection must, before reconnecting the installation, give or sight a certificate issued in accordance with AS/NZS 3019 that—
+(3) If the period since the last disconnection or isolation is more than 6 months, [regulation 73](#DLM2763707) does not apply, but the person proposing to reconnect or restore supply must, before doing so, give or sight a certificate issued in accordance with section 3 of AS/NZS 3019 that—
 
-- (a) was issued no earlier than 6 months before the date of reconnection; and
+- (a) was issued no earlier than 6 months before the date of reconnection or restoration of supply; and
 - (b) certifies that the installation is suitable for continued use; and
 - (c) is given by a person authorised to certify mains work.
 
-(4) For the purposes of subclause (1)(b), a person doing a reconnection is entitled (if acting in good faith) to rely on a written confirmation by the owner of the installation that no prescribed electrical work has been done on the installation since it was last disconnected.
+(4) For the purposes of subclause (1)(b), a person doing a reconnection or restoration of supply is entitled (if acting in good faith) to rely on a written confirmation by the owner of the installation that no prescribed electrical work has been done on the installation since it was last disconnected or isolated.
 
-(5) A person who connects an installation to which this regulation applies commits a grade A offence if he or she fails to comply with subclause (3).
+(5) A person who reconnects or restores supply to an installation to which this regulation applies commits a grade A offence if he or she fails to comply with subclause (3).
 
 SR 1997/60 [r 43A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 74: substituted, on 10 November 2011, by [regulation 30](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070464) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+
+</details>
 
 ### Periodic assessments
 
@@ -1458,10 +1736,10 @@ SR 1997/60 [r 43A](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (b) low voltage installations in boat marinas: in accordance with AS/NZS 3004.1, at intervals not exceeding 5 years:
 - (c) low voltage installations at demolition and constructions sites: in accordance with AS/NZS 3012:
 - (d) low voltage installations at carnivals and fair grounds: in accordance with AS/NZS 3002, at intervals not exceeding 1 year:
-- (e) low voltage installations in hazardous areas: in accordance with AS/NZS 60079.17:
+- (e) low voltage installations, other than domestic installations, in hazardous areas: in accordance with AS/NZS 60079.17:
 - (f) low voltage and extra-low voltage installations intended for use with electrical medical devices situated—
   - (i) in mobile medical facilities: in accordance with NZS 6115:
-  - (ii) in any other medical location: NZS 3003.1.
+  - (ii) in any other medical location: AS/NZS 3003.
 
 (2) Inspections referred to in subclause (1)(a) to (c) may be undertaken only by a person who is authorised to inspect prescribed electrical work on the relevant kind of installation in the relevant location.
 
@@ -1484,6 +1762,13 @@ SR 1997/60 [r 43A](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 (7) A person commits a grade A offence if he or she uses an installation that is required by this regulation to be periodically inspected knowing that subclause (6) applies to the person who did the inspection.
 
 SR 1997/60 [r 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 75(1)(e): amended, on 10 November 2011, by [regulation 31(1)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070466) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Regulation 75(1)(f)(ii): amended, on 10 November 2011, by [regulation 31(2)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070466) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+
+</details>
 
 ### Connectable installations
 
@@ -1520,7 +1805,8 @@ SR 1997/60 [r 97(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 (2) Every warrant of electrical fitness for a connectable installation must be issued in accordance with AS/NZS 3001, except that a warrant of electrical fitness for a connectable installation—
 
 - (a) in a pleasure vessel must be issued in accordance with AS/NZS 3004.2; and
-- (b) in a mobile medical facility must be issued in accordance with NZS 6115.
+- (b) in a mobile medical facility must be issued in accordance with NZS 6115; and
+- (c) that has been imported must be issued in accordance with AS/NZS 3001, but only after an assessment for compliance with Part 1 of AS/NZS 3000.
 
 (3) A person who issues a warrant of electrical fitness must—
 
@@ -1548,6 +1834,13 @@ SR 1997/60 [r 97(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 - (c) is not authorised to issue a warrant of electrical fitness.
 
 SR 1997/60 [r 97(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md), (5)–(7)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 78(2)(b): amended, on 10 November 2011, by [regulation 32](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070467) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Regulation 78(2)(c): added, on 10 November 2011, by [regulation 32](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070467) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+
+</details>
 
 <a id="DLM2763715"></a>
 
@@ -1590,7 +1883,7 @@ SR 1997/60 [r 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 #### 81 Evidence of compliance with standards
 
-(1) A test report or certificate of conformity that shows how that a low voltage fitting or appliance complies with AS/NZS 3820 or any standard listed in [Schedule 4](#DLM2763790) is conclusive evidence, in the absence of proof to the contrary, of compliance with [regulation 80](#DLM2763717).
+(1) A test report or certificate of conformity that shows that a low voltage or extra-low voltage fitting or appliance complies with AS/NZS 3820 or any standard listed in [Schedule 4](#DLM2763790) is conclusive evidence, in the absence of proof to the contrary, of compliance with [regulation 80](#DLM2763717).
 
 (2) For the purposes of this regulation, a **test report** is an original or a certified copy of a report issued—
 
@@ -1604,6 +1897,12 @@ SR 1997/60 [r 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 - (a) a body accredited by the Joint Accreditation System of Australia and New Zealand for product certification; or
 - (b) a body accredited by a signatory to the International Accreditation Forum multilateral recognition arrangement for product certification.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 81(1): amended, on 10 November 2011, by [regulation 33](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070468) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+
+</details>
 
 <a id="DLM2763721"></a>
 
@@ -1622,7 +1921,7 @@ SR 1997/60 [r 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 #### 83 Supplier declaration of conformity required before sale of declared medium risk articles
 
-(1) The Secretary may, by notice in the *Gazette*, declare that particular low voltage fittings or appliances, or particular types or classes of low voltage fittings or appliances, are medium risk fittings or appliances (in this regulation called **declared medium risk articles**).
+(1) The Secretary may, by notice in the *Gazette*, declare that particular low voltage or extra-low voltage fittings or appliances, or particular types or classes of low voltage or extra-low voltage fittings or appliances, are medium risk fittings or appliances (in this regulation called **declared medium risk articles**).
 
 (2) A declared medium risk article may not be sold or offered for sale unless the supplier (being the New Zealand manufacturer or importer) has made a supplier declaration of conformity in respect of the article.
 
@@ -1633,21 +1932,30 @@ SR 1997/60 [r 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
   - (i) the appropriate standard listed in [Schedule 4](#DLM2763790); or
   - (ii) AS/NZS 3820; or
   - (iii) the Conformity Cooperation Agreement; and
-- (c) if paragraph (b)(i) or (ii) applies, include a statement of how to obtain a copy of the test report or other document that shows how the article complies with the relevant standard (and that report or other document must be available as described); and
+- (c) *\[Revoked\]*
 - (d) be in the form that is prescribed by the Secretary or, if no form is prescribed, comply with ISO/IEC 17050–1.
 
-(4) A person who sells or offers for sale a declared medium risk article commits a grade A offence if, at the time of the sale or offer to sell,—
+(4) A person who sells or offers for sale a declared medium risk article commits a grade A offence—
 
-- (a) a supplier declaration of conformity for the article has not been made; or
-- (b) the person cannot provide a copy of a supplier declaration of conformity, along with the associated test report or other document, within 10 working days after being asked to do so by the Secretary or a purchaser or other consumer.
+- (a) if, at the time of sale or offer to sell, a supplier declaration of conformity for the article has not been made; or
+- (b) if, within 10 days after being asked by the Secretary to provide a test report or other document that shows how the article complies with the relevant standard, the person fails to provide a copy of that report or document; or
+- (c) if, within 10 days after being asked by the Secretary or a purchaser or potential purchaser to provide a copy of the supplier declaration, the person fails to provide a copy of the declaration.
 
 SR 1997/60 [r 101A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 83(1): amended, on 10 November 2011, by [regulation 34(1)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070469) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Regulation 83(3)(c): revoked, on 10 November 2011, by [regulation 34(2)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070469) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Regulation 83(4): substituted, on 10 November 2011, by [regulation 34(3)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070469) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+
+</details>
 
 <a id="DLM2763724"></a>
 
 #### 84 Declared high risk articles not to be sold unless approved
 
-(1) The Secretary may, by notice in the *Gazette*, declare that particular low voltage fittings or appliances, or particular types or classes of low voltage fittings or appliances, are high risk fittings or appliances (in this regulation and [regulations 85](#DLM2763726) and [86](#DLM2763727) called **declared high risk articles**).
+(1) The Secretary may, by notice in the *Gazette*, declare that particular low voltage or extra-low voltage fittings or appliances, or particular types or classes of low voltage or extra-low voltage fittings or appliances, are high risk fittings or appliances (in this regulation and [regulations 85](#DLM2763726) and [86](#DLM2763727) called **declared high risk articles**).
 
 (2) A declared high risk article may not be sold or offered for sale unless—
 
@@ -1660,6 +1968,12 @@ SR 1997/60 [r 101A](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - (b) the article is approved for sale under [regulation 85](#DLM2763726), or deemed to be approved under [regulation 86](#DLM2763727), but all relevant terms and conditions of the approval or deemed approval are not complied with.
 
 SR 1997/60 [r 101(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md), (9)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 84(1): amended, on 10 November 2011, by [regulation 35](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070470) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+
+</details>
 
 <a id="DLM2763726"></a>
 
@@ -1755,15 +2069,27 @@ SR 1997/60 [rr 77(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 
 - (a) fixed-wired and connected through a continuous flexible cord to a supply of electricity from a source isolated from earth with a voltage between conductors not exceeding 250 AC volts; or
 - (b) supplied with electricity from a safety extra-low voltage source; or
-- (c) supplied with electricity from a monitored earth circuit where the supply to the appliance is automatically disconnected if the earth to the appliance is broken or disconnected; or
+- (c) supplied with electricity from a monitored earth circuit where the supply to the appliance is automatically interrupted if the earth to the appliance is broken or detached; or
 - (d) supplied with electricity from a source connected to earth so that the voltage to earth will not be greater than 55 AC volts; or
 - (e) supplied with electricity through an RCD that provides protection against electric shock; or
 - (f) supplied with electricity from a source isolated from earth with a voltage between conductors not exceeding 250 AC volts; or
 - (g) double-insulated.
 
-(3) A person commits a grade A offence if he or she uses a hand-held appliance in breach of subclause (1) or (2).
+(3) A person commits a grade A offence if the person—
+
+- (a) uses a hand-held appliance in breach of subclause (1) or (2); or
+- (b) allows another person to use a hand-held appliance in a manner that breaches subclause (1) or (2); or
+- (c) supervises the use of a hand-held appliance and that use breaches the requirements of subclause (1) or (2).
 
 SR 1997/60 [r 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md), (4)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 89(2)(c): amended, on 10 November 2011, by [regulation 36(1)(a)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070471) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Regulation 89(2)(c): amended, on 10 November 2011, by [regulation 36(1)(b)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070471) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Regulation 89(3): substituted, on 10 November 2011, by [regulation 36(2)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070471) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+
+</details>
 
 ### Testing appliances
 
@@ -1778,7 +2104,7 @@ SR 1997/60 [r 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 (2) The person must test the appliance and either—
 
-- (a) confirm that it is safe in accordance with the following:
+- (a) confirm that it is electrically safe in accordance with the following:
   - (i) in the case of prescribed electrical work done in reliance on [section 80](../../../act/public/1992/122-electricity-act-1992.md#DLM282873) of the Act (exemption for maintenance of domestic appliances): ECP 50:
   - (ii) in the case of low or extra-low voltage electrical medical devices: AS/NZS 3551:
   - (iii) in the case of all other low or extra-low voltage appliances: AS/NZS 5762; or
@@ -1789,6 +2115,12 @@ SR 1997/60 [r 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 (4) A person who fails to comply with subclause (2) commits a grade A offence.
 
 SR 1997/60 [r 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 90(2)(a): amended, on 10 November 2011, by [regulation 37](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070472) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+
+</details>
 
 ### Periodic inspection of electrical medical devices
 
@@ -1879,17 +2211,21 @@ SR 1997/60 [r 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 #### 96 Approved persons
 
-(1) For the purposes of [section 116(3)](../../../act/public/1992/122-electricity-act-1992.md#DLM283118) of the Act, the class of persons designated as approved persons is the class of persons whose names appear on a list, maintained by the Board, of people who—
+(1) For the purposes of [section 116(3)](../../../act/public/1992/122-electricity-act-1992.md#DLM283118) of the Act, the class of persons designated as approved persons is the class of persons whose names appear on a list, maintained by the Board, of persons who—
 
-- (a) hold an audit qualification issued by—
-  - (i) a body accredited by the Joint Accreditation System of Australia and New Zealand; or
-  - (ii) a body accredited by a signatory to the International Accreditation Forum multilateral recognition arrangement; or
-  - (iii) a body approved by or under an international agreement between New Zealand and another country that is not a member of the International Accreditation Forum multilateral recognition arrangement; and
+- (a) are accredited auditors; and
 - (b) satisfy the Board that they are capable of certifying whether a system of operation complies with [section 115(1)(a)](../../../act/public/1992/122-electricity-act-1992.md#DLM283117) and (b) of the Act.
 
 (2) The Board may remove from the list the name of any person who the Board is satisfied does not meet the requirements of subclause (1) and must give written notice to the person concerned.
 
 (3) Until the date that is 6 months after the date on which this regulation comes into force, the list must include the name of every person who applies (whether before or after this regulation comes into force) to have his or her name on the list and who satisfies paragraph (a) of subclause (1); but after that date, the list may contain only the names of people who satisfy both paragraph (a) and paragraph (b) of subclause (1).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 96(1): amended, on 10 November 2011, by [regulation 38(1)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070473) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Regulation 96(1)(a): substituted, on 10 November 2011, by [regulation 38(2)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070473) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+
+</details>
 
 ### Board provisions
 
@@ -1994,25 +2330,33 @@ SR 1997/60 [r 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 <a id="DLM2763753"></a>
 
-#### 104 Work on disconnected high voltage fittings
+#### 104 Work on isolated high voltage fittings
 
-(1) This regulation applies while a person is working on high voltage fittings that are disconnected from a supply of electricity.
+(1) This regulation applies while a person is working on high voltage fittings that are—
 
-(2) The person doing work must ensure that the fittings are earthed before the work is commenced and remain earthed until the work is completed.
+- (a) isolated from a supply of electricity; or
+- (b) disconnected from a supply of electricity, if there is a significant risk that the person may suffer serious harm from an electric shock in the event of the fittings becoming live other than by way of reconnection of the supply of electricity.
+
+(2) The person doing the work must ensure that the fittings are earthed before the work is commenced and that they remain earthed until the work is completed.
 
 (3) The person doing the work need not comply with subclause (2) if—
 
-- (a) the high voltage fitting is isolated but not earthed; and
-- (b) the person carries out the work using the procedures approved by the employer (if any); and
-- (c) the person uses appropriate associated equipment.
+- (a) the person carries out the work using the procedures approved by the person's employer (if any); and
+- (b) the person uses appropriate associated equipment.
 
 (4) The fittings must be sufficiently earthed to protect any person working on them from exposure to a significant risk of electric shock or other injury.
 
-(5) A temporary earthing connection of a fitting must be adequate to carry any short circuit current that may flow.
+(5) A temporary earthing device applied to a fitting must be adequate to carry any short circuit current that may flow.
 
-(6) A person may remove an earthing connection to test a fitting, but must take all practicable steps to ensure his or her own safety, and the safety of others in the vicinity.
+(6) A person may remove an earthing device to test a fitting, but must take all practicable steps to ensure his or her own safety and the safety of others in the vicinity.
 
 SR 1997/60 [r 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 104: substituted, on 10 November 2011, by [regulation 39](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070474) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+
+</details>
 
 <a id="DLM2763754"></a>
 
@@ -2027,19 +2371,31 @@ SR 1997/60 [r 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
   - (i) they remain earthed until the work is completed; and
   - (ii) the appropriate associated equipment referred to in [regulation 101(2)(b)](#DLM2763750) is used while carrying out the work.
 
-(3) No person may be on any cross-arm of poles or supports carrying conductors while additional conductors are being pulled up and tensioned, unless the poles or supports are on a tower or similar structure.
+(3) No person may be on any cross-arm, pole, or other support that carries conductors, other than a tower or similar structure, while additional conductors are being pulled up and tensioned.
 
 SR 1997/60 [r 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 105(3): substituted, on 10 November 2011, by [regulation 40](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070476) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+
+</details>
 
 <a id="DLM2763755"></a>
 
 #### 106 Notices when working on works and installations
 
-(1) A person carrying out work on works or installations that are isolated from a power supply must, if there is a risk of unintentional connection to, or restoration of, power supply, ensure that suitable notices, warning against connection, are fixed at the point where the power supply may be connected or restored.
+(1) A person carrying out work on works or installations that are isolated from a power supply must, if there is a risk of unintentional enlivening of the works or installations, ensure that suitable notices warning against enlivening are fixed at a point where the power supply may be connected or restored.
 
-(2) If works or installations have a locking facility for isolating them from the power supply, then any person disconnecting the works or installations from their power supply must use that facility to lock the isolation, if there is a risk of unintended connection to, or restoration of, power supply.
+(2) If works or installations have a locking facility for isolating them from the power supply, then any person isolating the works or installations must use that facility to lock the isolation.
 
-SR 1997/60 [r 34(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md), (2)
+SR 1997/60 [r 34(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 106: substituted, on 10 November 2011, by [regulation 41](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070477) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+
+</details>
 
 <a id="DLM2763756"></a>
 
@@ -2078,7 +2434,7 @@ SR 1997/60 [r 51(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 (2) An application for exemption must—
 
 - (a) specify the precise exemption sought and the reason; and
-- (b) demonstrate how safety will be ensured if the exemption is granted; and
+- (b) demonstrate how safety, including electrical safety, will be ensured if the exemption is granted; and
 - (c) be made on a form prescribed by the Secretary; and
 - (d) be accompanied by the fee prescribed in [Schedule 5](#DLM2763792).
 
@@ -2100,6 +2456,12 @@ SR 1997/60 [r 51(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 - (b) if the exemption, amendment, or revocation will affect a wider range of people than just the applicant, by notice in the *Gazette*.
 
 SR 1997/60 [r 103](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 109(2)(b): amended, on 10 November 2011, by [regulation 42](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070479) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+
+</details>
 
 <a id="DLM2763761"></a>
 
@@ -2160,25 +2522,30 @@ The Secretary must ensure that a copy of every notice that is published or given
 
 #### 113 Existing and in-process works, installations, fittings, and appliances
 
-(1) This regulation applies, for a period of 2 years from the date on which these regulations come into force, to works, installations, fittings, and appliances that are, on that date,—
+(1) This regulation applies to works, installations, fittings, and appliances that, on 1 April 2010, were—
 
 - (a) installed, for sale, or in use in New Zealand; or
 - (b) under construction or being installed in New Zealand; or
 - (c) in transit to New Zealand; or
 - (d) the subject of an irrevocable purchasing order by a person in New Zealand.
 
-(2) Notwithstanding anything in these regulations, works, installations, fittings, and appliances to which this regulation applies may continue to be constructed, installed, sold, or used, provided that they—
+(2) Despite anything to the contrary in these regulations, the works, installations, fittings, and appliances—
 
-- (a) are not electrically unsafe; and
-- (b) complied with the requirements of the [Electricity Regulations 1997](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md) immediately before the date on which these regulations come into force; and
-- (c) continue to comply, as a minimum, with paragraph (b).
-
-(3) However, any works, installation, fitting, or appliance to which this regulation applies may be tested, certified, or inspected under either—
-
-- (a) the [Electricity Regulations 1997](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md) as they are immediately before the date on which these regulations come into force; or
-- (b) these regulations.
+- (a) may continue to be constructed, installed, sold, or used provided that—
+  - (i) they are not electrically unsafe; and
+  - (ii) they complied immediately before 1 April 2010 with the requirements of the [Electricity Regulations 1997](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md); and
+  - (iii) they continue to comply, as a minimum, with the requirements of the [Electricity Regulations 1997](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md) as in force immediately before their revocation by these regulations; and
+- (b) may, until 1 April 2012, be tested, certified, or inspected in accordance with—
+  - (i) the [Electricity Regulations 1997](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md) as in force immediately before 1 April 2010; or
+  - (ii) these regulations.
 
 SR 1997/60 [r 68](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 113: substituted, on 10 November 2011, by [regulation 43](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070480) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+
+</details>
 
 <a id="DLM2763767"></a>
 
@@ -2215,6 +2582,56 @@ A warrant of electrical fitness issued under the [Electricity Regulations 1997](
 #### 118 Certificates of compliance
 
 The revocation of the [Electricity Regulations 1997](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md) does not affect the validity of any certificate of compliance issued under those regulations.
+
+### Transitional provision relating to 2011 amendments
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 10 November 2011, by [regulation 44](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070482) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+
+</details>
+
+<a id="DLM4162020"></a>
+
+#### 118A Transitional provision relating to Electricity (Safety) Amendment Regulations 2011
+
+(1) In this regulation, **amendment date** means 10 November 2011 (which is the date on which the Electricity (Safety) Amendment Regulations 2011 come into force).
+
+**Existing works, installations, fittings, and appliances**
+
+(2) Subclause (3) applies to works, installations, fittings, and appliances that, immediately before the amendment date, are—
+
+- (a) installed, for sale, or in use in New Zealand; or
+- (b) under construction or being installed in New Zealand; or
+- (c) in transit to New Zealand; or
+- (d) the subject of an irrevocable purchasing order by a person in New Zealand.
+
+(3) Despite anything to the contrary in these regulations, the works, installations, fittings, and appliances may continue to be constructed, installed, sold, or used provided that—
+
+- (a) they are not electrically unsafe; and
+- (b) they complied immediately before the amendment date, and continue to comply, with the requirements of these regulations as in force immediately before the amendment date.
+
+**Existing declarations of conformity**
+
+(4) Subclause (5) applies to a declaration of conformity that—
+
+- (a) is made before the amendment date; and
+- (b) complies with regulation 83 as in force immediately before the amendment date.
+
+(5) The declaration of conformity must be treated as if it complies with regulation 83 as amended by the Electricity (Safety) Amendment Regulations 2011.
+
+**Six-month transition period for compliance with Amendment A of AS/NZS 3000**
+
+(6) Despite regulation 4(4), until the close of the date that is 6 months after the amendment date, any reference in these regulations to AS/NZS 3000 must be treated as if it is a reference to—
+
+- (a) AS/NZS 3000:2007: Electrical installations (known as the Australian/New Zealand Wiring Rules): including Amendment 1; or
+- (b) AS/NZS 3000:2007: Electrical installations (known as the Australian/New Zealand Wiring Rules): including Amendment 1 and Amendment A.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 118A: inserted, on 10 November 2011, by [regulation 44](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070482) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+
+</details>
 
 ### Arbitrators
 
@@ -2291,14 +2708,29 @@ The [Electricity Regulations 1997](https://github.com/joshmcarthur/nz-legislatio
 
 The following electrical work is prescribed electrical work, unless it is work described in [clause 2](#DLM2763781):
 
-- (a) the installation or maintenance of conductors used in works or installations:
-- (b) the installation or maintenance of fittings connected, or intended to be connected, to conductors used in works or installations:
+- (a) the installation, connection, or maintenance of conductors used in works or installations:
+- (b) the installation, connection, or maintenance of fittings where the fittings are connected, or intended to be connected, to conductors used in works or installations:
 - (c) the connection or disconnection of fittings to or from a power supply, other than by means of a plug or pin inserted into a socket, or an appliance connector inserted into an appliance inlet:
 - (d) the maintenance of appliances:
-- (e) the testing of work described in paragraphs (a) to (d) that is not work described in [clause 2](#DLM2763781):
+- (e) the testing of work described in paragraphs (a) to (d) that—
+  - (i) is not work described in clause (2); and
+  - (ii) is required by these regulations; and
+  - (iii) is carried out for the purpose of compliance with these regulations:
 - (f) the certification of work described in paragraphs (a) to (d) that is not work described in [clause 2](#DLM2763781):
-- (g) the inspection of work described in paragraphs (a) to (d) that is not work described in [clause 2](#DLM2763781):
+- (g) the inspection of work described in paragraphs (a) to (d) that—
+  - (i) is not work described in clause (2); and
+  - (ii) is required by these regulations; and
+  - (iii) is carried out for the purpose of compliance with these regulations:
 - (h) the supervision of any work described in paragraphs (a) to (d) that is not work described in [clause 2](#DLM2763781).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 1(a): amended, on 10 November 2011, by [regulation 45(1)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070486) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Schedule 1 clause 1(b): substituted, on 10 November 2011, by [regulation 45(2)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070486) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Schedule 1 clause 1(e): substituted, on 10 November 2011, by [regulation 45(3)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070486) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Schedule 1 clause 1(g): substituted, on 10 November 2011, by [regulation 45(4)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070486) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+
+</details>
 
 <a id="DLM2763781"></a>
 
@@ -2324,15 +2756,15 @@ The following work is not prescribed electrical work:
 
 **Operation**
 
-- (e) operating works, installations, or appliances:
+- (e) operating works, installations, or appliances, including the loading, removal, or replacement of fuse links:
 
 **Isolating and earthing**
 
-- (f) operating or switching works, installations, or appliances for the purpose of isolating and earthing the works, installations, or appliances, including manually connecting or disconnecting temporary earthing or bonding fittings and manually removing and reinserting fuses:
+- (f) operating or switching works, installations, or appliances for the purpose of isolating and earthing the works, installations, or appliances, including manually applying or removing temporary earthing or bonding fittings and manually removing and reinserting fuses:
 
 **Electric lines**
 
-- (g) constructing overhead electric lines as part of any works, but only if the lines are being connected to poles or other supports that do not carry fittings that are already connected to a power supply:
+- (g) constructing overhead electric lines as part of any works, but only if the lines are being installed on poles or other supports that do not carry fittings that are already connected to a power supply:
 - (h) constructing underground electric lines as part of any works, but only if the lines are being connected to fittings or installations that are not already connected to a power supply:
 
 **Permanent removal**
@@ -2347,7 +2779,7 @@ The following work is not prescribed electrical work:
 
 **Testing, teaching, experimenting, etc**
 
-- (m) installing temporary conductors between fittings (or between appliances, or between fittings and appliances) or repairing fittings and appliances, but only if the fittings or appliances are used for experimental testing, demonstration, teaching, or research purposes in any electrical engineering workshop, manufacturing facility, electrical test room, laboratory, hospital, research project, or teaching institution:
+- (m) installing temporary conductors between fittings (or between appliances, or between fittings and appliances) or repairing fittings and appliances, but only if the fittings or appliances are used for experimental, testing, demonstration, teaching, or research purposes in any electrical engineering workshop, manufacturing facility, electrical test facility, laboratory, hospital, research project, or teaching institution:
 - (n) experimental work on radio transmitters, receivers, and electronic apparatus, but only if the work is not carried out for payment or reward:
 
 **Telecommunications work**
@@ -2367,7 +2799,7 @@ The following work is not prescribed electrical work:
 
 **Temporary earthing**
 
-- (r) connecting or disconnecting temporary bonding conductors to or from any metal pipe or tube that forms (whether by design or not) part of an earthing system, but only if the temporary bonding conductor is for the purpose of maintaining a continuous path to earth during work on the pipe or tube:
+- (r) applying or removing temporary bonding conductors to or from any metal pipe or tube that forms (whether by design or not) part of an earthing system, but only if the temporary bonding conductor is for the purpose of maintaining a continuous path to earth during work on the pipe or tube:
 
 **New Zealand Defence Force apparatus**
 
@@ -2377,77 +2809,95 @@ The following work is not prescribed electrical work:
 
 - (t) work on any of the things identified in [regulation 3](#DLM2763508) as things that these regulations do not apply to.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 2(e): amended, on 10 November 2011, by [regulation 45(5)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070486) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Schedule 1 clause 2(f): amended, on 10 November 2011, by [regulation 45(6)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070486) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Schedule 1 clause 2(g): amended, on 10 November 2011, by [regulation 45(7)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070486) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Schedule 1 clause 2(m): amended, on 10 November 2011, by [regulation 45(8)(a)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070486) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Schedule 1 clause 2(m): amended, on 10 November 2011, by [regulation 45(8)(b)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070486) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Schedule 1 clause 2(r): amended, on 10 November 2011, by [regulation 45(9)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070486) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+
+</details>
+
 <a id="DLM2763782"></a>
 
 ## Schedule 2 Electrical codes of practice and official standards cited in these regulations
 
 [r 4(4)](#DLM2763510)
 
-<a id="DLM2763783"></a>
+<details><summary>Amendment history</summary>
+
+- Schedule 2: substituted, on 10 November 2011, by [regulation 46](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070487) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+
+</details>
+
+<a id="DLM4162022"></a>
 
 ### Electrical codes of practice referred to in regulations
 
-| **Abbreviations used in regulations** | **Full title** |
+| **Abbreviation used in regulations** | **Full title** |
 | --- | --- |
-| ECP 34 | New Zealand Electrical Code of Practice for Electrical Safe Distances (NZECP34:2001) approved on 21 December 2001 |
-| ECP 35 | New Zealand Electrical Code of Practice for Power Systems Earthing (NZECP35:1993) issued on 4 February 1993 |
-| ECP 36 | New Zealand Electrical Code of Practice for Harmonic Levels (NZECP36:1993) issued on 4 February 1993 |
-| ECP 41 | New Zealand Electrical Code of Practice for Single Wire Earth Return Systems (NZECP41:1993) issued on 4 February 1993 |
-| ECP 46 | New Zealand Electrical Code of Practice for High Voltage Live Line Work (NZECP46.2003) issued on 12 October 2001 |
-| ECP 50 | New Zealand Electrical Code of Practice for Repair of Domestic Electrical Equipment (NZECP50:1993) issued on 4 February 1993 |
-| ECP 51 | New Zealand Electrical Code of Practice for Electrical Wiring Work in Domestic Premises (NZECP51:1993) issued on 4 February 1993 |
-| ECP 60 | New Zealand Electrical Code of Practice for Inspection, Testing and Certification of Low Voltage AC Railway Signalling Control Circuits (NZECP 60: 1997) issued on 6 July 1997 |
+| ECP 34 | New Zealand Electrical Code of Practice for Electrical Safe Distances (NZECP 34:2001) approved on 21 December 2001 |
+| ECP 35 | New Zealand Electrical Code of Practice for Power Systems Earthing (NZECP 35:1993) approved on 18 March 1993 |
+| ECP 36 | New Zealand Electrical Code of Practice for Harmonic Levels (NZECP 36:1993) approved on 18 March 1993 |
+| ECP 46 | New Zealand Electrical Code of Practice for High Voltage Live Line Work (NZECP 46.2003) approved on 19 March 2003 |
+| ECP 50 | New Zealand Electrical Code of Practice for Repair and Maintenance of Domestic Electrical Appliances by the Owner of the Appliance (NZECP 50:2004) approved on 27 July 2004 |
+| ECP 51 | New Zealand Electrical Code of Practice for Homeowner/Occupier's Electrical Wiring Work in Domestic Installations (NZECP 51:2004) approved on 27 July 2004 |
+| ECP 60 | New Zealand Electrical Code of Practice for Inspection, Testing and Certification of Low Voltage A.C. Railway Signalling Control Circuits (NZECP 60:1997) approved on 11 March 1998 |
 
-<a id="DLM2763785"></a>
+<a id="DLM4162024"></a>
 
 ### Official standards referred to in regulations
 
-| **Abbreviations used in regulations** | **Full title** |
+| **Abbreviation used in regulations** | **Full title** |
 | --- | --- |
-| AS 4777.1 | AS 4777.1:2005: Grid connection of energy systems via inverters—Installation requirements |
-| AS/NZS 1677.2 | AS/NZS 1677.2:1998: Refrigerating systems—Safety requirements for fixed applications: including Amendment 2 |
+| AS 4777.1 | AS 4777.1:2005: Grid connection of energy systems via inverters—Part 1: Installation requirements |
+| AS/NZS 1677.2 | AS/NZS 1677.2:1998: Refrigerating systems—Part 2: Safety requirements for fixed applications: including Amendments 1 and 2 |
 | AS/NZS 2500 | AS/NZS 2500:2004: Guide to the safe use of electricity in patient care |
-| AS/NZS 3000 | AS/NZS 3000:2007: Electrical installations (known as the Australian/New Zealand Wiring Rules): including Amendment 1 |
-| AS/NZS 3001 | AS/NZS 3001:2008: Electrical Installations—Transportable structures and vehicles including their site supplies: including Amendment A |
-| AS/NZS 3002 | AS/NZS 3002:2008: Electrical installations—Shows and carnivals, subject to the variation that references to AS/NZS 3439.4 must be read as references to AS/NZS 3439.4.2009 |
-| AS/NZS 3003 | AS/NZS 3003:2003: Electrical installations—Patient areas of hospitals, medical and dental practices and dialyzing locations |
-| AS/NZS 3004.1 | AS/NZS 3004.1:2008: Electrical installations—Marinas and recreational boats—Marinas |
-| AS/NZS 3004.2 | AS/NZS 3004.2:2008: Electrical installations—Marinas and recreational boats—Recreational boats installations |
+| AS/NZS 3000 | AS/NZS 3000:2007: Electrical installations (known as the Australian/New Zealand Wiring Rules): including Amendment 1 and Amendment A |
+| AS/NZS 3001 | AS/NZS 3001:2008: Electrical installations—Transportable structures and vehicles including their site supplies: including Amendment A |
+| AS/NZS 3002 | AS/NZS 3002:2008: Electrical installations—Shows and carnivals, subject to the variation that references to AS/NZS 3439.4 must be read as references to AS/NZS 3439.4:2009 |
+| AS/NZS 3003 | AS/NZS 3003:2011: Electrical installations—Patient areas |
+| AS/NZS 3004.1 | AS/NZS 3004.1:2008: Electrical installations—Marinas and recreational boats—Part 1: Marinas |
+| AS/NZS 3004.2 | AS/NZS 3004.2:2008: Electrical installations—Marinas and recreational boats—Part 2: Recreational boats installations |
 | AS/NZS 3009 | AS/NZS 3009:1998: Electric installations—Emergency power supplies in hospitals |
 | AS/NZS 3010 | AS/NZS 3010:2005: Electrical installations—Generating sets |
-| AS/NZS 3012 | AS/NZS 3012:2003: Electrical installations—Construction and demolition sites, subject to the variation that references to AS/NZS 3439.4 must be read as references to AS/NZS 3439 |
+| AS/NZS 3012 | AS/NZS 3012:2010: Electrical installations—Construction and demolition sites |
 | AS/NZS 3014 | AS/NZS 3014:2003: Electrical installations—Electric fences: including Amendment 1 |
 | AS/NZS 3016 | AS/NZS 3016:2002: Electrical installations—Electric security fences: including Amendment 1 |
 | AS/NZS 3019 | AS/NZS 3019:2007: Electrical installations—Periodic verification |
-| AS/NZS 3112 | AS/NZS 3112:2004: Approval and test specification—Plugs and socket-outlets: including Amendment 1 |
-| AS/NZS 3190 | AS/NZS 3190:2009: Approval and test specification—Residual current devices (current-operated earth-leakage devices) |
-| AS/NZS 3439 | AS/NZS 3439.4.2009: Low-voltage switchgear and control gear assemblies—Particular requirements for assemblies for construction sites (ACS) |
+| AS/NZS 3112 | AS/NZS 3112:2011: Approval and test specification—Plugs and socket-outlets |
+| AS/NZS 3190 | AS/NZS 3190:2011: Approval and test specification—Residual current devices (current-operated earth-leakage devices) |
+| AS/NZS 3439 | AS/NZS 3439.4.2009: Low-voltage switchgear and controlgear assemblies—Part 4: Particular requirements for assemblies for construction sites (ACS) |
 | AS/NZS 3551 | AS/NZS 3551:2004: Technical management programs for medical devices: including Amendment 1 |
-| AS/NZS 3760 | AS/NZS 3760:2003: In-service safety inspection and testing of electrical equipment: including Amendment 1 |
+| AS/NZS 3760 | AS/NZS 3760:2010: In-service safety inspection and testing of electrical equipment: including Amendment 1 |
 | AS/NZS 3820 | AS/NZS 3820:2009: Essential safety requirements for electrical equipment |
 | AS/NZS 3832 | AS/NZS 3832:1998: Electrical installations—Cold-cathode illumination systems |
 | AS/NZS 4249 | AS/NZS 4249:1994: Electrical safety practices—Film, video and television sites |
-| AS/NZS 4509.1 | AS/NZS 4509.1:2009: Stand-alone power systems—Safety and installation |
+| AS/NZS 4509.1 | AS/NZS 4509.1:2009: Stand-alone power systems—Part 1: Safety and installation |
 | AS/NZS 4701 | AS/NZS 4701:2000: Requirements for domestic electrical appliances and equipment for reconditioning or parts recycling |
 | AS/NZS 5033 | AS/NZS 5033:2005: Installation of photovoltaic (PV) arrays: including Amendment 1 |
-| AS/NZS 5761 | AS/NZS 5761:2005: In-service safety inspection and testing—Second-hand electrical equipment prior to sale |
-| AS/NZS 5762 | AS/NZS 5762:2005: In-service safety inspection and testing—Repaired electrical equipment |
-| AS/NZS 60079.14 | AS/NZS 60079.14:2009: Explosive atmospheres—Electrical installations design, selection and erection |
-| AS/NZS 60079.17 | AS/NZS 60079.17:2009: Explosive atmospheres—Electrical installations inspection and maintenance |
-| AS/NZS 60950 | AS/NZS 60950.1:2003: Information technology equipment—Safety—General requirements: including Amendments 1, 2 & 3 |
-| AS/NZS 61000.3.2 | AS/NZS 61000.3.2:2007: Electromagnetic compatibility (EMC)—Limits—Limits for harmonic current emissions (equipment input current less than or equal to 16 amperes per phase): including Amendment 1 |
-| IEC 60050 | IEC 60050: International Electrotechnical Vocabulary |
-| IEC/TS 60479–1 | IEC/TS 60479-1 Ed 4.0: Effects of current on human beings and livestock—Part 1: General aspects |
-| IEC 61000-3-2 | IEC 61000-3-2 Ed 3.2: Electromagnetic compatibility (EMC)—Part 3-2: Limits—Limits for harmonic current emissions (equipment input current less than or equal to 16 amperes per phase): as amended by the deviation in IEC 61000-3-2:2007, including Amendment 1 |
-| IEC 61000-3-3 | IEC 61000-3-3 Ed 2.0: Electromagnetic compatibility (EMC)—Part 3-3: Limits—Limitation of voltage changes, voltage fluctuations and flicker in public low-voltage supply systems, for equipment with rated current less than or equal to 16 amperes per phase and not subject to conditional connection |
-| IEC/TS 61000-3-4 | IEC/TS 61000-3-4 Ed 1.0: Electromagnetic compatibility (EMC)—Part 3-4: Limits—Limitation of emission of harmonic currents in low-voltage power supply systems for equipment with rated current greater than 16 amperes |
-| IEC/TS 61000-3-5 | IEC/TS 61000-3-5 Ed 2.0: Electromagnetic compatibility (EMC)—Part 3-5: Limits—Limitation of voltage fluctuations and flicker in low-voltage power supply systems for equipment with rated current greater than 75 amperes |
-| IEC 61000-3-11 | IEC 61000-3-11 Ed 1.0: Electromagnetic compatibility (EMC)—Part 3-11: Limits—Limitation of voltage changes, voltage fluctuations and flicker in public low-voltage supply systems - Equipment with rated current greater than 16 amperes and less than or equal to 75 amperes and subject to conditional connection |
-| IEC 61000-3-12 | IEC 61000-3-12 Ed 1.0: Electromagnetic compatibility (EMC)—Part 3-12: Limits—Limits for harmonic currents produced by equipment connected to public low-voltage systems with input current greater than 16 amperes and less than or equal to 75 amperes per phase |
-| IEC 62128-1 | IEC 62128-1 Ed 1.0: Railway applications—Fixed installations—Part 1: Protective provisions relating to electrical safety and earthing |
-| ISO/IEC 17050-1 | ISO/IEC 17050-1: Conformity assessment—Supplier's declaration of conformity—Part 1: General requirements |
-| NZS 3003.1 | NZS 3003.1: Electrical installations—Patient areas of hospitals and medical and dental practices—Testing requirements |
-| NZS 6115 | NZS 6115:2006: Electrical Installations—Mobile Electro-medical Connectable Installations: subject to the variation that references in this standard to NZS 3019 must be read as references to AS/NZS 3001 |
+| AS/NZS 5761 | AS/NZS 5761:2011: In-service safety inspection and testing—Second-hand electrical equipment prior to sale |
+| AS/NZS 5762 | AS/NZS 5762:2011: In-service safety inspection and testing—Repaired electrical equipment |
+| AS/NZ 7000 | AS/NZS 7000:2010 Overhead line design—Detailed procedures |
+| AS/NZS 60079.14 | AS/NZS 60079.14:2009: Explosive atmospheres—Part 14: Electrical installations design, selection and erection: including Amendment 1 |
+| AS/NZS 60079.17 | AS/NZS 60079.17:2009: Explosive atmospheres—Part 17: Electrical installations inspection and maintenance: including Amendment 1 |
+| AS/NZS 60950.1 | AS/NZS 60950.1:2011: Information technology equipment—Safety—Part 1: General requirements |
+| AS/NZS 61000.3.2 | AS/NZS 61000.3.2:2007: Electromagnetic compatibility (EMC)—Part 3.2: Limits—Limits for harmonic current emissions (equipment input current ≤16A per phase): including Amendment 1 |
+| BS EN 50119 | BS EN 50119:2009: Railway applications—Fixed installations—Electric traction overhead contact lines |
+| IEC 60050 | IEC 60050-826 Ed 2: International electrotechnical vocabulary—Part 826: Electrical installations |
+| IEC/TS 60479-1 | IEC/TS 60479-1 Ed 4.0:2005: Effects of current on human beings and livestock—Part 1: General aspects |
+| IEC 61000-3-2 | IEC 61000-3-2 Ed 3.2:2009: Electromagnetic compatibility (EMC)—Part 3-2: Limits—Limits for harmonic current emissions (equipment input current ≤16 A per phase): as amended by the deviation in AS/NZS 61000.3.2:2007: including Amendment 1 |
+| IEC 61000-3-3 | IEC 61000-3-3 Ed 2.0:2008: Electromagnetic compatibility (EMC)—Part 3-3: Limits—Limitation of voltage changes, voltage fluctuations and flicker in public low-voltage supply systems, for equipment with rated current ≤16 A per phase and not subject to conditional connection |
+| IEC 61000-3-4 | IEC 61000-3-4 Ed 1.0:1998: Electromagnetic compatibility (EMC)—Part 3-4: Limits—Limitation of emission of harmonic currents in low-voltage power supply systems for equipment with rated current greater than 16 A |
+| IEC/TS 61000-3-5 | IEC/TS 61000-3-5 Ed 2.0:2009: Electromagnetic compatibility (EMC)—Part 3-5: Limits—Limitation of voltage fluctuations and flicker in low-voltage power supply systems for equipment with rated current greater than 75 A |
+| IEC 61000-3-11 | IEC 61000-3-11 Ed 1.0:2000: Electromagnetic compatibility (EMC)—Part 3-11: Limits—Limitation of voltage changes, voltage fluctuations and flicker in public low-voltage supply systems—Equipment with rated current ≤75 A and subject to conditional connection |
+| IEC 61000-3-12 | IEC 61000-3-12 Ed 2.0:2011: Electromagnetic compatibility (EMC)—Part 3-12: Limits—Limits for harmonic currents produced by equipment connected to public low-voltage systems with input current \>16 A and ≤75 A per phase |
+| IEC 62128-1 | IEC 62128-1 Ed 1.0:2003: Railway applications—Fixed installations—Part 1: Protective provisions relating to electrical safety and earthing |
+| IEEE 1222 | IEEE 1222-2011: IEEE standard for testing and performance for all-dielectric self-supporting (ADSS) fiber optic cable for use on electric utility power lines |
+| ISO/IEC 17050-1 | ISO/IEC 17050-1 Ed 1.0:2004: Conformity assessment—Supplier's declaration of conformity—Part 1: General requirements |
+| NZS 6115 | NZS 6115:2006: Electrical installations—Mobile medical facilities: including Amendment 1 |
 | NZS 6116 | NZS 6116:2006: Safe application of electricity in the meat processing industry |
 | NZS 7901 | NZS 7901:2008: Electricity and gas industries—Safety management systems for public safety |
 
@@ -2697,317 +3147,493 @@ Further information about infringement offences and fees is contained in [sectio
 
 ## Schedule 4 Standards applicable to fittings and appliances
 
-[rr 80](#DLM2763717), [81](#DLM2763718), [83](#DLM2763722)
+[rr 23(1)](#DLM2763647), [80](#DLM2763717), [81](#DLM2763718), [83](#DLM2763722)
 
-| **Equipment type** | **Applicable standard** | **1st alternative standard and expiry date (if applicable)** | **2nd alternative standard and expiry date (if applicable)** |
-| --- | --- | --- | --- |
-| *Household and similar electrical appliances* |  |  |  |
-| All household and similar electrical appliances | IEC 60335-1 Ed 4.2 as modified by Annex ZZ of AS/NZS 60335.1:2002, including Amendments 1 to 3, in conjunction with the requirements of the standard applicable to the product as listed below | AS/NZS 60335.1:2002, including Amendments 1 to 3, in conjunction with the requirements of the standard applicable to the product as listed below | AS/NZS 3350.1:2002, including Amendments 1 to 4, in conjunction with the requirements of the standard applicable to the product as listed below |
-| Vacuum cleaners and water suction cleaning devices | IEC 60335-2-2 Ed 5.2 |  |  |
-| Electric irons | IEC 60335-2-3 Ed 5.2 |  |  |
-| Spin extractors | IEC 60335-2-4 Ed 5.2 as modified by Annex ZZ of AS/NZS 60335.2.4:2002, including Amendments 1 and 2 |  |  |
-| Dishwashers | IEC 60335-2-5 Ed 5.2 as modified by Annex ZZ of AS/NZS 60335.2.5:2002, including Amendments 1 to 3 |  |  |
-| Stationary cooking ranges, hobs, ovens, and similar appliances | IEC 60335-2-6 Ed 5.2 as modified by Annex ZZ of AS/NZS 60335.2.6:2008, including Amendments 1 and 2 |  |  |
-| Washing machines | IEC 60335-2-7 Ed 7.0 | AS/NZS 60335.2.7:2000, including Amendments 1 to 3<br>Expiry: 29/05/2011 |  |
-| Electric shavers, hair clippers, and similar appliances | IEC 60335-2-8 Ed 5.2 |  | AS/NZS 3350.2.8:1995, including Amendments 1 to 3<br>Expiry: 31/05/2011 |
-| Grills, toasters, and similar portable cooking appliances | IEC 60335-2-9 Ed 6.0 as modified by Annex ZZ of AS/NZS 60335.2.9:2009 | AS/NZS 60335.2.9:2002, including Amendments 1 to 4<br>Expiry: 29/05/2011 |  |
-| Floor treatment machines and wet scrubbing machines | IEC 60335-2-10 Ed 5.1 |  | AS/NZS 3350.2.10:1996, including Amendments 1 to 3<br>Expiry: 23/06/2013 |
-| Tumble dryers | IEC 60335-2-11 Ed 7 as modified by Annex ZZ of AS/NZS 60335.2.11:2009 | AS/NZS 60335.2.11:2002, including Amendments 1 and 2<br>Expiry: 29/05/2011 |  |
-| Warming plates and similar appliances | IEC 60335-2-12 Ed 5.1 |  | AS/NZS 3350.2.12:1997, including Amendments 1 to 3<br>Expiry: 31/05/2011 |
-| Deep fat fryers, frying pans, and similar appliances | IEC 60335-2-13 Ed 5.2 |  | AS/NZS 3350.2.13:2001, including Amendment 1<br>Expiry: 31/05/2011 |
-| Kitchen machines | IEC 60335-2-14 Ed 5.1 as modified by Annex ZZ of AS/NZS 60335.2.14:2007, including Amendment 1 |  | AS/NZS 3350.2.14:1995, including Amendments 1 to 4<br>Expiry: 31/05/2011 |
-| Appliances for heating liquids | IEC 60335-2-15 Ed 5.2 as modified by Annex ZZ of AS/NZS 60335.2.15:2002, including Amendments 1 to 4 |  | AS/NZS 3350.2.15:1996, including Amendments 1 to 3<br>Expiry: 23/06/2013 |
-| Food waste disposers | IEC 60335-2-16 Ed 5.1 |  | AS/NZS 3350.2.16:1996, including Amendments 1 to 3<br>Expiry: 23/06/2013 |
-| Blankets, pads, and similar flexible heating appliances | IEC 60335-2-17 Ed 2.2 as modified by Annex ZZ of AS/NZS 60335.2.17:2004, including Amendments 1 and 2 |  | AS/NZS 3350.2.17:2000, including Amendments 1 to 3<br>Expiry: 31/05/2011 |
-| Storage water heaters | IEC 60335-2-21 Ed 5.2 as modified by Annex ZZ of AS/NZS 60335.2.21:2002, including Amendments 1 to 3 |  |  |
-| Appliances for skin or hair care | IEC 60335-2-23 Ed 5.1 as modified by Annex ZZ of AS/NZS 60335.2.23:2004, including Amendment 1 |  | AS/NZS 3350.2.23:2001, including Amendments 1 to 4<br>Expiry: 31/05/2011 |
-| Refrigerating appliances, ice-cream appliances, and ice-makers | IEC 60335-2-24 Ed 6.2 as modified by Annex ZZ of AS/NZS 60335.2.24:2003, including Amendments 1 and 2 |  | AS/NZS 3350.2.24:2001, including Amendment 1<br>Expiry: 14/11/2010 |
-| Microwave ovens, including combination microwave ovens | IEC 60335-2-25 Ed 5.2 |  |  |
-| Clocks | IEC 60335-2-26 Ed 4.1 |  | AS/NZS 3350.2.26:1996, including Amendments 1 to 3<br>Expiry: 23/06/2013 |
-| Appliances for skin exposure to ultraviolet and infrared radiation | IEC 60335-2-27 Ed 4.2 |  | AS/NZS 3350.2.27:1996, including Amendments 1 and 2<br>Expiry: 31/05/2011 |
-| Sewing machines | IEC 60335-2-28 Ed 4.1 |  | AS/NZS 3350.2.28:1996, including Amendments 1 to 3<br>Expiry: 23/06/2013 |
-| Battery chargers | IEC 60335-2-29 Ed 4.1 as modified by Annex ZZ of AS/NZS 60335.2.29:2004, including Amendment 1 |  | AS/NZS 3350.2.29:2001, including Amendment 1<br>Expiry: 31/05/2011 |
-| Room heaters | IEC 60335-2-30 Ed 4.2 as modified by Annex ZZ of AS/NZS 60335.2.30:2009 | AS/NZS 60335.2.30:2004 including Amendments 1 to 5<br>Expiry: 29/10/2010 | AS/NZS 3350.2.30:2007, including Amendment 1<br>Expiry: 29/10/2010 |
-| Range hoods | IEC 60335-2-31 Ed 4.2 as modified by Annex ZZ of AS/NZS 60335.2.31:2004, including Amendments 1 to 3 |  | AS/NZS 3350.2.31:2001, including Amendments 1 and 2<br>Expiry: 30/10/2010 |
-| Massage appliances | IEC 60335-2-32 Ed 4.1 |  | AS/NZS 3350.2.32:2001, including Amendment 1<br>Expiry: 15/10/2011 |
-| Motor-compressors | IEC 60335-2-34 Ed 4.2 |  | AS/NZS 3350.2.34:2001, including Amendment 1<br>Expiry: 14/11/2010 |
-| Instantaneous water heaters | IEC 60335-2-35 Ed 4.1 |  | AS/NZS 3350.2.35:1999, including Amendments 1 and 2<br>Expiry: 15/10/2011 |
-| Commercial electric cooking ranges, ovens, hobs, and hob elements | IEC 60335-2-36 Ed 5.2 |  |  |
-| Commercial electric deep fat fryers | IEC 60335-2-37 Ed 5.1 |  |  |
-| Commercial electric griddles and griddle grills | IEC 60335-2-38 Ed 5.1 |  |  |
-| Commercial electric multi-purpose cooking pans | IEC 60335-2-39 Ed 5.2 |  |  |
-| Electrical heat pumps, air conditioners, and dehumidifiers | IEC 60335-2-40 Ed 4.2 |  | AS/NZS 3350.2.40:2001, including Amendment 1<br>Expiry: 23/06/2013 |
-| Pumps | IEC 60335-2-41 Ed 3.1 as modified by Annex ZZ of AS/NZS 60335.2.41:2004 |  | AS/NZS 3350.2.41:1997, including Amendments 1 to 3<br>Expiry: 15/10/2011 |
-| Commercial electric forced convection ovens, steam cookers, and steam-convection ovens | IEC 60335-2-42 Ed 5.1 |  |  |
-| Clothes dryers and towel rails | IEC 60335-2-43 Ed 3.2 |  | AS/NZS 3350.2.43:2001, including Amendments 1 and 2<br>Expiry: 17/06/2012 |
-| Ironers | IEC 60335-2-44 Ed 3.1 |  | AS/NZS 3350.2.44:1999, including Amendment 1<br>Expiry: 23/06/2013 |
-| Portable heating tools and similar appliances | IEC 60335-2-45 Ed 3.1 |  | AS/NZS 3350.2.45:1997, including Amendments 1 to 3<br>Expiry: 15/10/2011 |
-| Commercial electric boiling pans | IEC 60335-2-47 Ed 4.1 |  |  |
-| Commercial electric grillers and toasters | IEC 60335-2-48 Ed 4.1 |  |  |
-| Commercial electric hot cupboards | IEC 60335-2-49 Ed 4.1 |  |  |
-| Commercial electric bains-marie | IEC 60335-2-50 Ed 3.1 |  |  |
-| Stationary circulation pumps for heating and service water installations | IEC 60335-2-51 Ed 3.1 |  | AS/NZS 3350.2.51:1998, including Amendments 1 to 3<br>Expiry: 23/06/2013 |
-| Oral hygiene appliances | IEC 60335-2-52 Ed 3.1 |  | AS/NZS 3350.2.52:1996, including Amendments 1 to 3<br>Expiry: 23/06/2013 |
-| Sauna heating appliances | IEC 60335-2-53 Ed 3.1 |  | AS/NZS 3350.2.53:1998, including Amendments 1 and 2<br>Expiry: 20/10/2013 |
-| Surface-cleaning appliances employing liquids | IEC 60335-2-54 Ed 3.2 |  | AS/NZS 3350.2.54:1997, including Amendments 1 to 3<br>Expiry: 17/06/2012 |
-| Electrical appliances for use with aquariums and garden ponds | IEC 60335-2-55 Ed 3.1 as modified by Annex ZZ of AS/NZS 60335.2.55:2004, including Amendments 1 and 2 |  | AS/NZS 3350.2.55:1998, including Amendments 1 to 3<br>Expiry: 15/10/2011 |
-| Projectors and similar appliances | IEC 60335-2-56 Ed 3.1 |  | AS/NZS 3350.2.56:1998, including Amendments 1 to 3<br>Expiry: 23/06/2013 |
-| Commercial electric dishwashing machines | IEC 60335-2-58 Ed 3.1 |  |  |
-| Insect killers | IEC 60335-2-59 Ed 3.1 as modified by Annex ZZ of AS/NZS 60335.2.59:2005, including Amendments 1 and 2 |  | AS/NZS 3350.2.59:1999, including Amendments 1 to 3<br>Expiry: 17/06/2012 |
-| Whirlpool baths and whirlpool spas | IEC 60335-2-60 Ed 3.2 as modified by Annex ZZ of AS/NZS 60335.2.60:2006, including Amendment 1 |  | AS/NZS 3350.2.60:2000, including Amendments 1 to 4<br>Expiry: 23/06/2013 |
-| Thermal-storage room heaters | IEC 60335-2-61 Ed 2.2 |  | AS/NZS 3350.2.61:2001, including Amendment 1<br>Expiry: 17/06/2012 |
-| Commercial electric rinsing sinks | IEC 60335-2-62 Ed 3.1 |  |  |
-| Commercial electric kitchen machines | IEC 60335-2-64 Ed 3.1 |  |  |
-| Air-cleaning appliances | IEC 60335-2-65 Ed 2.1 |  | AS/NZS 3350.2.65:1997, including Amendments 1 to 3<br>Expiry: 23/06/2013 |
-| Water-bed heaters | IEC 60335-2-66 Ed 2.1 |  | AS/NZS 3350.2.66:1997, including Amendments 1 to 3<br>Expiry: 15/10/2011 |
-| Floor treatment and floor cleaning machines, for industrial and commercial use | IEC 60335-2-67 Ed 3.1 |  |  |
-| Spray extraction appliances, for industrial and commercial use | IEC 60335-2-68 Ed 3.2 |  |  |
-| Wet and dry vacuum cleaners, including power brush, for industrial and commercial use | IEC 60335-2-69 Ed 3.2 as modified by Annex ZZ of AS/NZS 60335.2.69:2003, including Amendments 1 to 3 |  |  |
-| Milking machines | IEC 60335-2-70 Ed 2.1 |  |  |
-| Heating appliances for breeding and rearing animals | IEC 60335-2-71 Ed 2.1 |  |  |
-| Automatic machines for floor treatment for commercial and industrial use | IEC 60335-2-72 Ed 2.1 |  |  |
-| Fixed immersion heaters | IEC 60335-2-73 Ed 2.1 |  | AS/NZS 3350.2.73:1996, including Amendments 1 to 3<br>Expiry: 17/06/2012 |
-| Portable immersion heaters | IEC 60335-2-74 Ed 2.1 |  | AS/NZS 3350.2.74:2001, including Amendment 1<br>Expiry: 17/06/2012 |
-| Commercial dispensing appliances and vending machines | IEC 60335-2-75 Ed 2.2 as modified by Annex ZZ of AS/NZS 60335.2.75:2005, including Amendment 1 |  | AS/NZS 3350.2.75:2001, including Amendment 1<br>Expiry: 22/11/2012 |
-| Electric fence energizers | IEC 60335-2-76 Ed 2.1 as modified by Annex ZZ of AS/NZS 60335.2.76:2003, including Amendment 1 |  | AS/NZS 3350.2.76:1998, including Amendments 1 to 3<br>Expiry: 30/05/2010 |
-| Pedestrian controlled mains-operated lawnmowers | IEC 60335-2-77 Ed 2.0 |  |  |
-| Outdoor barbecues | IEC 60335-2-78 Ed 2.1 as modified by Annex ZZ of AS/NZS 60335.2.78:2005, including Amendments 1 and 2 |  | AS/NZS 3350.2.78:1996, including Amendments 1 to 3<br>Expiry: 17/06/2012 |
-| High pressure cleaners and steam cleaners, for industrial and commercial use | IEC 60335-2-79 Ed 2.2 |  |  |
-| Fans | IEC 60335-2-80 Ed 2.2 as modified by Annex ZZ of AS/NZS 60335.2.80:2004, including Amendment 1 |  | AS/NZS 3350.2.80:1998, including Amendments 1 to 4<br>Expiry: 15/10/2011 |
-| Foot warmers and heating mats | IEC 60335-2-81 Ed 2.1 |  | AS/NZS 3350.2.81:1998, including Amendments 1 and 2<br>Expiry: 20/10/2013 |
-| Amusement machines and personal service machines | IEC 60335-2-82 Ed 2.1 as modified by Annex ZZ of AS/NZS 60335.2.82:2006, including Amendment 1 |  | AS/NZS 3350.2.82:2000, including Amendments 1 and 2<br>Expiry: 20/10/2013 |
-| Heated gullies for roof drainage | IEC 60335-2-83 Ed 1.1 |  |  |
-| Toilets | IEC 60335-2-84 Ed 2.1 |  | AS/NZS 3350.2.84:2000, including Amendments 1 and 2<br>Expiry: 20/10/2013 |
-| Fabric steamers | IEC 60335-2-85 Ed 2.1 |  | AS/NZS 3350.2.85:1998, including Amendments 1 and 2<br>Expiry: 17/06/2012 |
-| Electric fishing machines | IEC 60335-2-86 Ed 2.1 as modified by Annex ZZ of AS/NZS 60335.2.86:2002, including Amendments 1 to 3 |  |  |
-| Electric animal-stunning equipment | IEC 60335-2-87 Ed 2.1 |  |  |
-| Humidifiers intended for use with heating, ventilation, or air-conditioning systems | IEC 60335-2-88 Ed 2 |  |  |
-| Commercial refrigerating appliances with an incorporated or remote refrigerant condensing unit or compressor | IEC 60335-2-89 Ed 1.2 |  |  |
-| Commercial microwave ovens | IEC 60335-2-90 Ed 3.0 |  |  |
-| Walk-behind and hand-held lawn trimmers and lawn edge trimmers | IEC 60335-2-91 Ed 3.0 as modified by Annex ZZ of AS/NZS 60335.2.91:2008, including Amendment 1 | AS/NZS 60335.2.91:2002, including Amendments 1 and 2<br>Expiry: 31/10/2010 |  |
-| Pedestrian-controlled mains-operated lawn scarifiers and aerators | IEC 60335-2-92 Ed 2.0 |  |  |
-| Scissors type grass shears | IEC 60335-2-94 Ed 3.0 | AS/NZS 60335.2.94:2002 <br>Expiry: 31/10/2010 |  |
-| Drives for vertically moving garage doors for residential use | IEC 60335-2-95 Ed 2.2 |  | AS/NZS 3350.2.95:2000, including Amendments 1 and 2<br>Expiry: 25/11/2012 |
-| Flexible sheet heating elements for room heating | IEC 60335-2-96 Ed 1.2 |  |  |
-| Drives for rolling shutters, awnings, blinds, and similar equipment | IEC 60335-2-97 Ed 2.1 |  | AS/NZS 3350.2.97:2000, including Amendments 1 and 2<br>Expiry: 20/05/2014 |
-| Humidifiers | IEC 60335-2-98 Ed 2.2 |  | AS/NZS 3350.2.98:1998, including Amendments 1 and 2<br>Expiry: 17/06/2012 |
-| Commercial electric hoods | IEC 60335-2-99 Ed 1 |  |  |
-| Hand-held mains-operated garden blowers, vacuums, and blower vacuums | IEC 60335-2-100 Ed 1.0 as modified by Annex ZZ of AS/NZS 60335.2.100:2003 |  |  |
-| Vaporizers | IEC 60335-2-101 Ed 1.1 |  |  |
-| Gas, oil, and solid-fuel burning appliances with electrical connections | IEC 60335-2-102 Ed 1.1 as modified by Annex ZZ of AS/NZS 60335.2.102:2004, including Amendments 1 and 2 |  |  |
-| Drives for gates, doors, and windows | IEC 60335-2-103 Ed 2.0 |  |  |
-| Appliances to recover and/or recycle refrigerant from air conditioning and refrigeration equipment | IEC 60335-2-104 Ed 1 |  |  |
-| Multifunctional shower cabinets | IEC 60335-2-105 Ed 1.1 |  |  |
-| Underfloor heating appliances | IEC 60335-2-106 Ed 1.0 |  |  |
-| Electrolysers | IEC 60335-2-108 Ed 1.0 |  |  |
-| *Other electrical appliances* |  |  |  |
-| Electric duct heaters | AS/NZS 3102:2002, including Amendments 1 and 2 |  |  |
-| Portable inverters | AS/NZS 4763:2006(Int), including Amendment 1 |  |  |
-| Electric toys | IEC 62115 Ed 1.1 |  |  |
-| *Low-voltage electrical apparatus* |  |  |  |
-| Electrical portable outlet devices | AS/NZS 3105:2007, including Amendment 1 |  |  |
-| Plugs and socket-outlets | AS/NZS 3112:2004, including Amendment 1 |  |  |
-| Ceiling roses | AS/NZS 3113:2005 |  |  |
-| Electrical equipment for spa and swimming pools | AS/NZS 3136:2001 including amendments 1 and 2 |  |  |
-| Bayonet lampholders | AS/NZS 61184:2007 | IEC 61184 Ed 2.0 as modified by AS/NZS 61884:2007 | AS/NZS 3117:2007<br>30/12/2016 |
-| Cord extension sockets | AS/NZS 3120:1999 |  |  |
-| Insulating mouldings | AS/NZS 3121:2002 |  |  |
-| Socket-outlet adaptors | AS/NZS 3122:2005 |  |  |
-| Plugs, socket-outlets, and couplers for general industrial application | AS/NZS 3123:2005 |  |  |
-| Cord-line switches | AS/NZS 3127:2005 |  |  |
-| Plugs and socket-outlets for stationary appliances | AS/NZS 3131:2001 |  |  |
-| Air-break switches | AS/NZS 3133:2008, including Amendment 1 |  |  |
-| Edison-type screw lampholders | AS/NZS 60238:2007 | IEC 60238 Ed 8.0 as modified by AS/NZS 60238:2007 | AS/NZS 3140:2007<br>Expiry: 30/12/2016 |
-| Thermostats and energy regulators | AS/NZS 3161:2005 |  |  |
-| Bayonet lampholder adaptor | AS 3119:1994 |  |  |
-| Electric shaver supply units | AS/NZS 3194:1993, including Amendment 1 |  |  |
-| Portable electrical control or conditioning devices | AS/NZS 3197:2005, including Amendment 1 |  |  |
-| Cord extension sets | AS/NZS 3199:2007 |  |  |
-| Appliance couplers for household and similar general purposes | AS/NZS 60320.1:2004 |  |  |
-| Sewing machine couplers | AS/NZS 60320.2.1:2004 |  |  |
-| Interconnection couplers for household and similar equipment | AS/NZS 60320.2.2:2004 |  |  |
-| Plugs, socket-outlets, and couplers for industrial purposes | IEC 60309-1 Ed 4.1 |  |  |
-| Plugs, socket-outlets, and couplers for industrial purposes | IEC 60309-2 Ed 4.1 |  |  |
-| Switched socket-outlets and connectors with or without interlock | IEC 60309-4 Ed 1.0 |  |  |
-| *Electric wires and cables* |  |  |  |
-| Electric cables—polymeric insulated—for working voltages up to and including 0.6/1 (1.2) KV | AS/NZS 5000.1:2005, including<br>Amendment 1 |  |  |
-| Electric cables—polymeric insulated—for working voltages up to and including 450/750 V | AS/NZS 5000.2:2006 |  |  |
-| Electric cables—polymeric insulated—multicore control cables | AS/NZS 5000.3:2003 |  |  |
-| Polymeric insulated cables for distribution and service applications | AS/NZS 4961:2003 |  |  |
-| Cables for high voltage luminous discharge tube installations | AS/NZS 3166:1993 |  |  |
-| Electric flexible cords | AS/NZS 3191:2008 |  |  |
-| Polyvinyl chloride insulated cables of rated voltages up to and including 450/750 V—flexible cables (cords) | AS/NZS 60227.5:2003, including Amendment 1 | IEC 60227-5 Ed 2.1 |  |
-| Rubber insulated cables—rated voltage up to and including 450/750 V—cords and flexible cables | AS/NZS 60245.4:2003, including Amendment 1 | IEC 60245-4 Ed 2 |  |
-| *Switches for circuits, installation protective devices, and connection devices* |  |  |  |
-| Type-tested and partially type-tested assemblies | AS/NZS 3439.1:2002 |  |  |
-| Low voltage switchgear assemblies for construction sites (ACS) | AS/NZS 3439.4:2009 | IEC 60439-4 Ed 2.0 |  |
-| Switches, disconnectors, switch-disconnectors, and fuse-combination units | AS/NZS 3947.3:2001 | IEC 60947-3 Ed 2.1 |  |
-| Contactors and motor-starters—AC semiconductor controllers and contactors for non-motor loads | AS/NZS 3947.4.3:2000 | IEC 60947-4-3 Ed 1.0 |  |
-| Control circuit devices and switching elements—proximity devices with defined behaviour under fault conditions | AS/NZS 3947.5.3:2000 | IEC 60947-5-3 Ed 1.0 |  |
-| Control circuit devices and switching elements—electrical emergency stop device with mechanical latching function | AS/NZS 3947.5.5:2000 | IEC 60947-5-5 Ed 1.0 |  |
-| Control circuit devices and switching elements—DC interface for proximity sensors and switching amplifiers (NAMUR) | AS/NZS 3947.5.6:2000 | IEC 60947-5-6 Ed 1 |  |
-| Multiple function equipment—automatic transfer switching equipment | AS/NZS 3947.6.1:2001 | IEC 60947-6-1 Ed 1.2 |  |
-| Residual current operated circuit-breakers without integral overcurrent protection for household and similar uses (RCCBs) | AS/NZS 61008.1:2004 | IEC 61008-1 Ed 2.1 as modified by AS/NZS 61008.1:2004 | AS/NZS 3190:2009 |
-| Residual current operated circuit-breakers with integral overcurrent protection for household and similar uses (RCBOs) | AS/NZS 61009.1:2004, including Amendment 1 | IEC 61009-1 Ed 1.2 as modified by AS/NZS 61009.1:2004 | AS/NZS 3190:2009 |
-| Circuit-breakers for overcurrent protection for household and similar installations—circuit-breakers for AC operation | AS/NZS 60898.1:2004 | IEC 60898-1 Ed 1.2 as modified by AS/NZS 60898.1:2004 | AS/NZS 3111:2009 |
-| Circuit-breakers for overcurrent protection for household and similar installations—circuit-breakers for AC and DC operation | AS/NZS 60898.2:2004 | IEC 60898-2 Ed 1.1 as modified by AS/NZS 60898.2:2004 |  |
-| Low voltage distribution boards intended to be installed in places where unskilled persons have access for their use | AS/NZS 3439.3:2002 | IEC 60439-3 Ed 1.2 as modified by AS/NZS 3439.3:2002 |  |
-| Assemblies for power distribution in public networks | AS/NZS 3439.5:2001 | IEC 60439-5 Ed 2.0 |  |
-| *Hand-held motor-operated electric tools* |  |  |  |
-| Electric tools | IEC 60745-1 Ed 4.0 as modified by AS/NZS 60745.1:2009, in conjunction with the requirements of the standard applicable to the product as listed below | AS/NZS 60745.1:2003, including Amendments 1 to 3, in conjunction with the requirements of the standard applicable to the product as listed below |  |
-| Reciprocating saws (jig and sabre saws) | IEC 60745-2-11 Ed 2.1 | AS/NZS 60745.2.11:2003<br>Expiry: 29/05/2011 |  |
-| Concrete vibrators | IEC 60745-2-12 Ed 2.1, as modified by Annex ZZ of AS/NZS 60745.2.12:2009 | AS/NZS 60745.2.12:2003<br>Expiry: 29/05/2011 |  |
-| Chain saws |  | AS/NZS 60745.2.13:2006 |  |
-| Planers |  | AS/NZS 60745.2.14:2003, including Amendment 1 |  |
-| Hedge trimmers |  | AS/NZS 60745.2.15:2006 |  |
-| Tackers | IEC 60745-2-16 Ed 2.0 |  | AS/NZS 3160:2009<br>Expiry: 29/05/2012 |
-| Routers and trimmers |  | AS/NZS 60745.2.17:2003 |  |
-| Strapping tools | IEC 60745-2-18 Ed 1.1 | AS/NZS 60745.2.18:2009<br>Expiry: 29/05/2011 |  |
-| Jointers |  | AS/NZS 60745.2.19:2005 |  |
-| Drills | IEC 60745-2-1 Ed 2.1 | AS/NZS 60745.2.1:2003<br>Expiry: 29/05/2011 |  |
-| Screwdrivers | IEC 60745-2-2 Ed 2.1 | AS/NZS 60745.2.2:2003<br>Expiry: 29/05/2011 |  |
-| Band saws | IEC 60745-2-20 Ed 1.1 | AS/NZS 60745.2.20:2003<br>Expiry: 29/05/2011 |  |
-| Drain cleaners | IEC 60745-2-21 Ed 1.1 | AS/NZS 60745.2.21:2003<br>Expiry: 29/05/2011 |  |
-| Grinders, polishers, and disc-type sanders |  | AS/NZS 60745.2.3:2006 |  |
-| Sanders and polishers other than disc type | IEC 60745-2-4 Ed 2.1 | AS/NZS 60745.2.4:2003<br>Expiry: 29/05/2011 |  |
-| Circular saws | IEC 60745-2-5 Ed 4.0 |  |  |
-| Hammers | IEC 60745-2-6 Ed 2.2 as modified by Annex ZZ of AS/NZS 60745.2.6:2009 | AS/NZS 60745.2.6:2003, including Amendment 1<br>Expiry: 29/05/2011 |  |
-| Spray guns for non-flammable liquids |  |  | AS/NZS 3160:2009 |
-| Shears and nibblers | IEC 60745-2-8 Ed 2.1 as modified by Annex ZZ of AS/NZS 60745.2.8:2009 | AS/NZS 60745.2.8:2003<br>Expiry: 29/05/2011 |  |
-| Tappers | IEC 60745-2-9 Ed 2.1 | AS/NZS 60745.2.9:2003<br>Expiry: 29/05/2011 |  |
-| Other hand-held motor-operated electric tools |  |  | AS/NZS 3160:2009 |
-| *Electric welding machines* |  |  |  |
-| Limited duty, portable AC arc welding machines | AS 60974.6:2006 | IEC 60974-6 Ed 1.0 as modified by AS 60974.6:2006 |  |
-| *Audio and video products* |  |  |  |
-| Audio, video, and similar electronic apparatus | AS/NZS 60065:2003, including Amendment 1 | IEC 60065 Ed 7.1 as modified by Annex ZZ of AS/NZS 60065:2003, including Amendment 1 |  |
-| Power supplies for AV equipment | AS/NZS 60065:2003, including Amendment 1 | IEC 60065 Ed 7.1 as modified by Annex ZZ of AS/NZS 60065:2003, including Amendment 1 |  |
-| *Information technology equipment* |  |  |  |
-| Information technology equipment | AS/NZS 60950.1:2003, including Amendments 1 to 3 | IEC 60950-1 Ed 2.0 as modified by Annex ZZ of AS/NZS 60950:2003, including Amendments 1 to 3 |  |
-| Power supplies for IT equipment | AS/NZS 60950.1:2003, including Amendments 1 to 3 | IEC 60950-1 Ed 2.0 as modified by Annex ZZ of AS/NZS 60950:2003, including Amendments 1 to 3 |  |
-| *Electrical medical devices* |  |  |  |
-| Electrical medical devices | IEC 60601-1 Ed 2.2 as modified by AS/NZS 3200.1.0:1998, in conjunction with the requirements of the standard(s) applicable to the product listed below | AS/NZS 3200.1.0:1998 and AS/NZS 3200.1.1:1995, including Amendment 1, in conjunction with the requirements of the standard(s) applicable to the product as listed below |  |
-| Requirements for medical electrical systems | IEC 60601-1-1 Ed 1.1 as modified by AS/NZS 3200.1.1:1995 | AS/NZS 3200.1.1:1995 |  |
-| Requirements for electromagnetic compatibility | IEC 60601-1-2 Ed 2.1 | AS/NZS 3200.1.2:2005 |  |
-| Requirements for radiation protection in diagnostic X-ray equipment | IEC 60601-1-3 Ed 1.0 | AS/NZS 3200.1.3:1996 |  |
-| Programmable electrical medical systems | IEC 60601-1-4 Ed 1.0 | AS/NZS 3200.1.4:1997 |  |
-| Alarm systems in medical electrical equipment and medical electrical systems | IEC 60601-1-8 Ed 1.0 | AS/NZS 3200.1.8:2005 |  |
-| Physiologic closed-loop controllers | IEC 60601-1-10 Ed 1.0 |  |  |
-| Nerve and muscle stimulators | IEC 60601-2-10 Ed 1.1 |  |  |
-| Critical care ventilators | IEC 60601-2-12 Ed 2.0 |  |  |
-| Infant incubators | IEC 60601-2-19 Ed 2.0 |  |  |
-| Infant transport incubators | IEC 60601-2-20 Ed 2.0 |  |  |
-| Ultrasonic medical diagnostic and monitoring equipment | IEC 60601-2-37 Ed 2.0 |  |  |
-| Ambulatory electrocardiographic systems | IEC 60601-2-47 Ed 1.0 |  |  |
-| Multifunction patient monitoring equipment | IEC 60601-2-49 Ed 1.0 |  |  |
-| Infant phototherapy equipment | IEC 60601-2-50 Ed 2.0 |  |  |
-| Recording and analysing single channel and multichannel electrocardiographs | IEC 60601-2-51 Ed 1.0 |  |  |
-| X-ray equipment for radiography and radioscopy | IEC 60601-2-54 Ed 1.0 |  |  |
-| Electron accelerators in the range of 1 MeV to 50 MeV | IEC 60601-2-1 Ed 2.0 | AS/NZS 3200.2.1:1999 |  |
-| Gamma beam therapy equipment | IEC 60601-2-11 Ed 2.0 | AS/NZS 3200.2.11:1999 |  |
-| Anaesthetic systems | IEC 60601-2-13 Ed 3.0 | AS/NZS 3200.2.13:2005 |  |
-| Capacitor discharge X-ray generators | IEC 60601-2-15 Ed 1.0 | AS/NZS 3200.2.15:1994 |  |
-| Haemodialysis, haemodiafiltration, and haemofiltration equipment | IEC 60601-2-16 Ed 2.0 | AS/NZS 3200.2.16:1999 |  |
-| Remote-controlled automatically driven gamma-ray afterloading equipment | IEC 60601-2-17 Ed 1.0 | AS/NZS 3200.2.17:1994, including Amendment 1 |  |
-| Endoscopic equipment | IEC 60601-2-18 Ed 2.0 | AS/NZS 3200.2.18:1997 |  |
-| High frequency surgical equipment | IEC 60601-2-2 Ed 3.0 as modified by AS/NZS 3200.2.2:1999 | AS/NZS 3200.2.2:1999 |  |
-| Oxygen concentrators for individual patient use | ISO 8359:1996 | AS/NZS 3200.2.200:2005 |  |
-| Dento-maxillofacial X-ray equipment | AS/NZS 3200.2.201:2000, including Amendment 1 |  |  |
-| Infant apnoea monitors for domestic use | AS/NZS 3200.2.202:1996 |  |  |
-| Infant radiant warmers | IEC 60601-2-21 Ed 1.0 | AS/NZS 3200.2.21:1994, including Amendment 1 |  |
-| Diagnostic and therapeutic laser equipment | IEC 60601-2-22 Ed 2.0 | AS/NZS 3200.2.22:1997 |  |
-| Transcutaneous partial pressure monitoring equipment | IEC 60601-2-23 Ed 2.0 | AS/NZS 3200.2.23:2001 |  |
-| Infusion pumps and controllers | IEC 60601-2-24 Ed 1.0 | AS/NZS 3200.2.24:1999 |  |
-| Electrocardiographs | IEC 60601-2-25 Ed 1.0 | AS/NZS 3200.2.25:1993 |  |
-| Electroencephalographs | IEC 60601-2-26 Ed 2.0 | AS/NZS 3200.2.26:2005 |  |
-| Electrocardiographic monitoring equipment | IEC 60601-2-27 Ed 1.0 as modified by AS/NZS 3200.2.27:1996 | AS/NZS 3200.2.27:1996 |  |
-| X-ray source assemblies and X-ray tube assemblies for medical diagnosis generators | IEC 60601-2-28 Ed 1.0 | AS/NZS 3200.2.28:1994 |  |
-| Transcutaneous oxygen and carbon dioxide partial pressure monitoring equipment | IEC 60601-3-1 Ed 1.0 | AS/NZS 3200.3.1:1998 |  |
-| Radiotherapy simulators | IEC 60601-2-29 Ed 2.0 | AS/NZS 3200.2.29:2000 |  |
-| Automatic cycling non-invasive blood pressure monitoring equipment | IEC 60601-2-30 Ed 2.0 as modified by AS/NZS 3200.2.30:2001 | AS/NZS 3200.2.30:2001 |  |
-| External cardiac pacemakers with internal power source | IEC 60601-2-31 Ed 1.1 | AS/NZS 3200.2.31:1996, including Amendment 1 |  |
-| Associated equipment of X-ray equipment | IEC 60601-2-32 Ed 1.0 | AS/NZS 3200.2.32:1994 |  |
-| Magnetic resonance equipment for medical diagnosis | IEC 60601-2-33 Ed 2.0 | AS/NZS 3200.2.33:2005 |  |
-| Direct blood-pressure monitoring equipment | IEC 60601-2-34 Ed 1.0 | AS/NZS 3200.2.34:1996 |  |
-| Blankets, pads, and mattresses intended for heating in medical use | IEC 60601-2-35 Ed 1.0 | AS/NZS 3200.2.35:1999 |  |
-| Extracorporeally induced lithotripsy | IEC 60601-2-36 Ed 1.0 | AS/NZS 3200.2.36:1998 |  |
-| Electrically and manually operated medical beds for adult use | IEC 60601-2-38 Ed 1.0 as modified by AS/NZS 3200.2.38:2007 | AS/NZS 3200.2.38:2007 |  |
-| Peritoneal dialysis equipment | IEC 60601-2-39 Ed 1.0 | AS/NZS 3200.2.39:2001 |  |
-| Cardiac defibrillators | IEC 60601-2-4 Ed 2.0 | AS/NZS 3200.2.4:2006 |  |
-| Electromyographs and evoked response equipment | IEC 60601-2-40 Ed 1.0 | AS/NZS 3200.2.40:1999 |  |
-| Surgical luminaires and luminaires for diagnosis | IEC 60601-2-30 Ed 1.0 as modified by AS/NZS 3200.2.40:1999 | AS/NZS 3200.2.40:1999 |  |
-| X-ray equipment for interventional procedures | IEC 60601-2-43 Ed 1.0 as modified by 3200.2.43:2002 | AS/NZS 3200.2.43:2002 |  |
-| X-ray equipment for computed tomography | IEC 60601-2-44 Ed 2.1 | AS/NZS 3200.2.44:2005 |  |
-| Mammographic X-ray equipment and mammographic stereotactic devices | IEC 60601-2-45 Ed 1.0 | AS/NZS 3200.2.45:1999 |  |
-| Operating tables | IEC 60601-2-46 Ed 1.0 | AS/NZS 3200.2.46:2003 |  |
-| Ultrasonic physiotherapy equipment | IEC 60601-2-5 Ed 2.0 as modified by AS/NZS 3200.2.5:2002 | AS/NZS 3200.2.5:2002 |  |
-| Microwave therapy equipment | IEC 60601-2-6 Ed 1.0 as modified by AS/NZS 3200.2.6:2005 | AS/NZS 3200.2.6:2005 |  |
-| High voltage generators of diagnostic X-ray generators | IEC 60601-2-7 Ed 2.0 as modified by AS/NZS 3200.2.7:1999 | AS/NZS 3200.2.7:1999 |  |
-| Therapeutic X-ray generators | IEC 60601-2-8 Ed 1.1 | AS/NZS 3200.2.8:1994, including Amendment 1 |  |
-| Patient contact dosemeters used in radiotherapy with electrically connected detectors | IEC 60601-2-9 Ed 2.0 | AS/NZS 3200.2.9:1997 |  |
-| Short-wave therapy equipment | IEC 60601-2-3 Ed 2.1 |  |  |
-| Medical beds | IEC 60601-2-52 Ed 1.0 |  |  |
-| *Lighting fittings* |  |  |  |
-| All light fittings | IEC 60598-1 Ed 6.0 as modified by Annex ZZ of AS/NZS 60598.1:2003 in conjunction with the requirements of the Standard(s) applicable to the product as listed below | AS/NZS 60598.1:2003 in conjunction with the requirements of the Standard(s) applicable to the product as listed below |  |
-| Fixed general purpose luminaires | IEC 60598-2-1 Ed 1.1 | AS/NZS 60598.2.1:1998 |  |
-| Recessed luminaires | IEC 60598-2-2 Ed 2.2 as modified by AS/NZS 60598.2.2:2001 | AS/NZS 60598.2.2:2001 |  |
-| Luminaires for road and street lighting | IEC 60598-2-3 Ed 3.0 |  |  |
-| Portable general purpose luminaires | IEC 60598-2-4 Ed 2.0 as modified by AS/NZS 60598.2.4:2005, including Amendment 1 | AS/NZS 60598.2.4:2005, including Amendment 1 |  |
-| Floodlights | IEC 60598-2-5 Ed 2.0 as modified by AS/NZS 60598.2.5:2002 | AS/NZS 60598.2.5:2002 |  |
-| Luminaires with built-in transformers or convertors for filament lamps | IEC 60598-2-6 Ed 2.1 as modified by Annex ZZ of AS/NZS 60598.2.6:1998 | AS/NZS 60598.2.6:1998 |  |
-| Portable luminaires for garden use | IEC 60598-2-7 Ed 1.2 as modified by AS/NZS 60598.2.7:2005 | AS/NZS 60598.2.7:2005 |  |
-| Handlamps | IEC 60598-2-8 Ed 2.2 as modified by AS/NZS 60598.2.8:2002 | AS/NZS 60598.2.8:2002 |  |
-| Photo and film luminaires (non-professional) | IEC 60598-2-9 Ed 2.1 as modified by AS/NZS 60598.2.9:2006 | AS/NZS 60598.2.9:2006 |  |
-| Portable child-appealing luminaires | IEC 60598-2-10 Ed 1.2 as modified by Annex ZZ of AS/NZS 60598.2.10:1998 | AS/NZS 60598.2.10:1998 |  |
-| Portable luminaires for children | IEC 60598-2-10 Ed 2.0 as modified by Annex ZZ of AS/NZS 60598.2.10:1998 |  |  |
-| Aquarium luminaires | IEC 60598-2-11 Ed 1.0 |  |  |
-| Mains socket-outlet mounted nightlights | IEC 60598-2-12 Ed 1.0 in conjunction with Annex J of AS/NZS 3112:2004, including Amendment 1 |  |  |
-| Ground recessed luminaires | IEC 60598-2-13 Ed 1.0 |  |  |
-| Luminaires for cold cathode tubular discharge lamps (neon tubes) and similar equipment | IEC 60598-2-14 Ed 1.0 |  |  |
-| Luminaires for stage lighting, television, film, and photographic studios (outdoor and indoor) | IEC 60598-2-17 Ed 1.2 as modified by AS/NZS 60598.2.17:2006 | AS/NZS 60598.2.17:2006 |  |
-| Luminaires for swimming pools and similar applications | IEC 60598-2-18 Ed 2.0 as modified by Annex ZZ of AS/NZS 60598.2.18:1998 | AS/NZS 60598.2.18:1998 |  |
-| Air handling luminaires | IEC 60598-2-19 Ed 1.2 as modified by AS/NZS 60598.2.19:2001 | AS/NZS 60598.2.19:2001 |  |
-| Lighting chains | IEC 60598-2-20 Ed 3.0 as modified by AS/NZS 60598.2.20:2002 | AS/NZS 60598.2.20:2002 |  |
-| Luminaires for emergency lighting | IEC 60598-2-22 Ed 3.2 as modified by AS/NZS 60598.2.22:2005 | AS/NZS 60598.2.22:2005 |  |
-| Extra low voltage lighting systems for filament lamps | IEC 60598-2-23 Ed 1.1 as modified by AS/NZS 60598.2.23:2002 | AS/NZS 60598.2.23:2002 |  |
-| Luminaires with limited surface temperatures | IEC 60598-2-24 Ed 1.0 |  |  |
-| Luminaires for use in clinical areas of hospitals and health care buildings | IEC 60598-2-25 Ed 1.1 as modified by AS/NZS 60598.2.25:2001 | AS/NZS 60598.2.25:2001 |  |
-| *Lamp control gear* |  |  |  |
-| Glow-starters for fluorescent lamps | AS/NZS 60155:2000, including Amendments 1 and 2 | IEC 60155 Ed 4.2, as modified by AS/NZS 60155:2000, including Amendments 1 and 2 |  |
-| Other lamp control gear | AS/NZS 61347.1:2002 in conjunction with the requirements of the standard(s) applicable to the product as listed below | IEC 61347-1:2002 as modified by AS/NZS 61347.1:2002 in conjunction with the requirements of the standard(s) applicable to the product as listed below |  |
-| Starting devices (other than glow starters) | AS/NZS 61347.2.1:2002 | IEC 61347-2-1 Ed 1.0 |  |
-| Electronic inverters and convertors for high-frequency operation of cold start tubular discharge lamps (neon tubes) | AS/NZS 61347.2.10:2004 | IEC 61347-2-10 Ed 1.0 as modified by AS/NZS 61347.2.10:2004 |  |
-| Miscellaneous electronic circuits used with luminaires | AS/NZS 61347.2.11:2003 | IEC 61347-2-11 Ed 1.0 as modified by AS/NZS 61347.2.11:2003 |  |
-| DC or AC supplied electronic step-down convertors for filament lamps | AS/NZS 61347.2.2:2007 | IEC 61347-2-2 Ed 1.2 as modified by AS/NZS 61347.2.2:2007 |  |
-| AC supplied electronic ballasts for fluorescent lamps | AS/NZS 61347.2.3:2004 | IEC 61347-2-3 Ed 1.0 as modified by AS/NZS 61347.2.3:2004 |  |
-| DC supplied electronic ballasts for general lighting | AS/NZS 61347.2.4:2002 | IEC 61347-2-4 Ed 1.0 |  |
-| DC supplied electronic ballasts for public transport | AS/NZS 61347.2.5:2002 | IEC 61347-2-5 Ed 1.0 (2000) |  |
-| DC supplied electronic ballasts for aircraft lighting | AS/NZS 61347.2.6:2002 | IEC 61347-2-6 Ed 1.0 (2000) |  |
-| Ballasts for fluorescent lamps | AS/NZS 61347.2.8:2003 | IEC 61347-2-8 Ed 1.0 as modified by AS/NZS 61347.2.8:2003 |  |
-| Ballasts for discharge lamps (excluding fluorescent lamps) | AS/NZS 61347.2.9:2004 | IEC 61347-2-9 Ed 1.1 as modified by AS/NZS 61347.2.9:2004 |  |
-| DC or AC supplied electronic controlgear for LED modules | IEC 61347-2-13 Ed 1.0 |  |  |
-| *Lamps* |  |  |  |
-| Tungsten filament lamps for domestic and similar general lighting purposes | AS/NZS 60432.1:2007 | IEC 60432-1 Ed 2.1 |  |
-| Tungsten-halogen lamps for domestic and similar general lighting purposes | AS/NZS 60432.2:2007 | IEC 60432-2 Ed 2.1 |  |
-| Tungsten-halogen lamps (non-vehicle) | AS/NZS 60432.3:2007 | IEC 60432-3 Ed 1.1 |  |
-| Self ballasted lamps for general lighting services | AS/NZS 60968:2001 | IEC 60968 Ed 1.2 as amended by AS/NZS 60968:2001 |  |
-| *Power transformers, power supplies, reactors, and similar products* |  |  |  |
-| All power transformers, power supplies, reactors, and similar products | IEC 61558-1 Ed 2.1 as modified by Annex ZZ AS/NZS 61558.1:2008, in conjunction with the requirements of the standard(s) applicable to the product as listed below | AS/NZS 61558.1:2000, including Amendments 1 to 6, in conjunction with the requirements of the standard(s) applicable to the product as listed below | IEC 61558-1 Ed 1.1 as modified by Annex ZZ AS/NZS 61558.1:2000, in conjunction with the requirements of the standard(s) applicable to the product as listed below |
-| Isolating transformers for the supply of medical locations |  | AS/NZS 61558.2.15:2001 |  |
-| Transformers for construction sites |  | AS/NZS 61558.2.23:2001 |  |
-| Ignition transformers for gas and oil burners |  | AS/NZS 61558.2.3:2001 |  |
-| Isolating transformers for general use | IEC 61558-2-4 Ed 4.0 | AS/NZS 61558.2.4:2001<br>Expiry: 30/10/2011 |  |
-| Shaver transformers |  | AS/NZS 61558.2.5:2003 |  |
-| Safety isolating transformers for general use | IEC 61558-2-6 Ed 2.0 as modified by AS/NZS 61558.2.6:2009 | AS/NZS 61558.2.6:2001, including Amendment 1<br>Expiry: 30/10/2011 |  |
-| Transformers and power supplies for toys | IEC 61558-2-7 Ed 2.0 | AS/NZS 61558.2.7:2001<br>Expiry: 31/10/2010 |  |
-| Bell and chime transformers |  | AS/NZS 61558.2.8:2001 |  |
-| Transformers for class III handlamps for tungsten filament lamps |  | AS/NZS 61558.2.9:2003 |  |
-| Separating transformers and power supplies incorporating separating transformers for general applications | IEC 61558-2-1 Ed 2.0 |  |  |
-| Constant voltage transformers |  |  | IEC 61558-2-12 Ed 1.0 |
-| Auto transformers and power supply units incorporating auto transformers | IEC 61558-2-13 Ed 2.0 |  |  |
-| Control transformers and power supplies incorporating control transformers | IEC 61558-2-2 Ed 2.0 |  |  |
-| Switch mode power supply units and transformers for switch mode power supply units | IEC 61558-2-16 Ed 1.0 |  |  |
-| Transformers for switch mode power supplies |  | AS/NZS 61558.2.17:2001 |  |
-| Small reactors |  |  | IEC 61558-2-20 Ed 1.0 |
+<details><summary>Amendment history</summary>
+
+- Schedule 4: substituted, on 10 November 2011, by [regulation 47](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070488) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+
+</details>
+
+<a id="DLM4162026"></a>
+
+#### 1 Household and similar electrical appliances
+
+(1) In subclause (2),—
+
+**standard A** means IEC 60335-1 Ed 4.2 as modified by Annex ZZ of AS/NZS 60335.1:2002, including Amendments 1 to 4
+
+**standard B** means IEC 60335-1 Ed 5.0 as modified by AS/NZS 60335.1:2011
+
+**standard C** means AS/NZS 60335.1:2002, including Amendments 1 to 4
+
+**standard D** means AS/NZS 3350.1:2002, including Amendments 1 to 4.
+
+(2) Standards apply to household and similar electrical appliances as set out in the following table:
+
+| **Household and similar electrical appliances** | **Applicable standard** |
+| --- | --- |
+| Air-cleaning appliances | Standard A, or standard B, in conjunction with IEC 60335-2-65 Ed 2.1 <br>**or**<br>Until 23/06/2013, standard D in conjunction with AS/NZS 3350.2.65:1997, including Amendments 1 to 3 |
+| Amusement machines and personal service machines | Standard A, or standard B, in conjunction with IEC 60335-2-82 Ed 2.1 as modified by Annex ZZ of AS/NZS 60335.2.82:2006, including Amendment 1<br>**or**<br>Until 20/10/2013, standard D in conjunction with AS/NZS 3350.2.82:2000, including Amendments 1 and 2 |
+| Appliances for heating liquids | Standard A, or standard B, in conjunction with IEC 60335-2-15 Ed 5.2 as modified by Annex ZZ of AS/NZS 60335.2.15:2002, including Amendments 1 to 4 |
+| Appliances for skin exposure to ultraviolet and infrared radiation | Standard A, or standard B, in conjunction with IEC 60335-2-27 Ed 5.0 as modified by AS/NZS 60335.2.27:2010<br>**or**<br>Until 29/10/2013, standard C in conjunction with IEC 60335-2-27 Ed 4.2 |
+| Appliances for skin or hair care | Standard A, or standard B, in conjunction with IEC 60335-2-23 Ed 5.1 as modified by Annex ZZ of AS/NZS 60335.2.23:2004, including Amendment 1 |
+| Appliances to recover and/or recycle refrigerant from air conditioning and refrigeration equipment | Standard A, or standard B, in conjunction with IEC 60335-2-104 Ed 1.0 |
+| Automatic machines for floor treatment for commercial and industrial use | Standard A, or standard B, in conjunction with IEC 60335-2-72 Ed 2.0 |
+| Battery chargers | Standard A, or standard B, in conjunction with IEC 60335-2-29 Ed 4.2 as modified by Annex ZZ of AS/NZS 60335.2.29:2004, including Amendments 1 and 2 |
+| Blankets, pads, clothing, and similar flexible heating appliances | Standard A, or standard B, in conjunction with IEC 60335-2-17 Ed 2.2 as modified by Annex ZZ of AS/NZS 60335.2.17:2004, including Amendments 1 and 2 |
+| Clocks | Standard A, or standard B, in conjunction with IEC 60335-2-26 Ed 4.1<br>**or**<br>Until 23/06/2013, standard D in conjunction with AS/NZS 3350.2.26:1996, including Amendments 1 to 3 |
+| Clothes dryers and towel rails | Standard A, or standard B, in conjunction with IEC 60335-2-43 Ed 3.2<br>**or**<br>Until 17/06/2012, standard D in conjunction with AS/NZS 3350.2.43:2001, including Amendments 1 and 2 |
+| Commercial dispensing appliances and vending machines | Standard A, or standard B, in conjunction with IEC 60335-2-75 Ed 2.2 as modified by Annex ZZ of AS/NZS 60335.2.75:2005, including Amendment 1<br>**or**<br>Until 22/11/2012, standard D in conjunction with AS/NZS 3350.2.75:2001, including Amendment 1 |
+| Commercial electric appliances for keeping food and crockery warm | Standard A, or standard B, in conjunction with IEC 60335-2-49 Ed 4.1 |
+| Commercial electric bains-marie | Standard A, or standard B, in conjunction with IEC 60335-2-50 Ed 4.1 |
+| Commercial electric boiling pans | Standard A, or standard B, in conjunction with IEC 60335-2-47 Ed 4.1 |
+| Commercial electric cooking ranges, ovens, hobs, and hob elements | Standard A, or standard B, in conjunction with IEC 60335-2-36 Ed 5.2 |
+| Commercial electric deep fat fryers | Standard A, or standard B, in conjunction with IEC 60335-2-37 Ed 5.1, including Amendment 2 |
+| Commercial electric dishwashing machines | Standard A, or standard B, in conjunction with IEC 60335-2-58 Ed 3.1 |
+| Commercial electric forced convection ovens, steam cookers, and steam-convection ovens | Standard A, or standard B, in conjunction with IEC 60335-2-42 Ed 5.1 |
+| Commercial electric griddles and griddle grills | Standard A, or standard B, in conjunction with IEC 60335-2-38 Ed 5.1 |
+| Commercial electric grillers and toasters | Standard A, or standard B, in conjunction with IEC 60335-2-48 Ed 4.1 |
+| Commercial electric hoods | Standard A, or standard B, in conjunction with IEC 60335-2-99 Ed 1.0 |
+| Commercial electric kitchen machines | Standard A, or standard B, in conjunction with IEC 60335-2-64 Ed 3.1 |
+| Commercial electric multi-purpose cooking pans | Standard A, or standard B, in conjunction with IEC 60335-2-39 Ed 5.2 |
+| Commercial electric rinsing sinks | Standard A, or standard B, in conjunction with IEC 60335-2-62 Ed 3.1 |
+| Commercial microwave ovens | Standard A, or standard B, in conjunction with IEC 60335-2-90 Ed 3.1<br>**or**<br>Until 29/04/2013, standard C in conjunction with IEC 60335-2-90 Ed 3.0 |
+| Commercial refrigerating appliances with an incorporated or remote refrigerant condensing unit or compressor | Standard A, or standard B, in conjunction with IEC 60335-2-89 Ed 2.0 as modified by AS/NZS 60335.2.89:2010<br>**or**<br>Until 29/10/2013, standard C in conjunction with IEC 60335-2-89 Ed 1.2 |
+| Deep fat fryers, frying pans, and similar appliances | Standard A, or standard B, in conjunction with IEC 60335-2-13 Ed 6.0<br>**or**<br>Until 29/10/2013, standard C in conjunction with IEC 60335-2-13 Ed 5.2 |
+| Dishwashers | Standard A, or standard B, in conjunction with IEC 60335-2-5 Ed 5.2 as modified by Annex ZZ of AS/NZS 60335.2.5:2002, including Amendments 1 to 3 |
+| Drives for gates, doors, and windows | Standard A, or standard B, in conjunction with IEC 60335-2-103 Ed 2.1 |
+| Drives for rolling shutters, awnings, blinds, and similar equipment | Standard A, or standard B, in conjunction with IEC 60335-2-97 Ed 2.2<br>**or**<br>Until 20/05/2014, standard D in conjunction with AS/NZS 3350.2.97:2000, including Amendments 1 and 2 |
+| Drives for vertically moving garage doors for residential use | Standard A, or standard B, in conjunction with IEC 60335-2-95 Ed 2.2<br>**or**<br>Until 25/11/2012, standard D in conjunction with AS/NZS 3350.2.95:2000, including Amendments 1 and 2 |
+| Electric fence energisers | Standard A, or standard B, in conjunction with IEC 60335-2-76 Ed 2.1 as modified by Annex ZZ of AS/NZS 60335.2.76:2003, including Amendments 1 and 2 |
+| Electric fishing machines | Standard A, or standard B, in conjunction with IEC 60335-2-86 Ed 2.1 as modified by Annex ZZ of AS/NZS 60335.2.86:2002, including Amendments 1 to 3 |
+| Electric irons | Standard A, or standard B, in conjunction with IEC 60335-2-3 Ed 5.2 |
+| Electrical animal-stunning equipment | Standard A, or standard B, in conjunction with IEC 60335-2-87 Ed 2.1 |
+| Electrical appliances for use with aquariums and garden ponds | Standard A, or standard B, in conjunction with IEC 60335-2-55 Ed 3.1 as modified by Annex ZZ of AS/NZS 60335.2.55:2011<br>**or**<br>Until 06/07/2013, standard C in conjunction with IEC 60335-2-55 Ed 3.1 as modified by Annex ZZ of AS/NZS 60335.2.55:2004, including Amendments 1 to 3 |
+| Electrical heat pumps, air conditioners, and dehumidifiers | Standard A, or standard B, in conjunction with IEC 60335-2-40 Ed 4.2<br>**or**<br>Until 23/06/2013, standard D in conjunction with AS/NZS 3350.2.40:2001, including Amendment 1 |
+| Electrolysers | Standard A, or standard B, in conjunction with IEC 60335-2-108 Ed 1.0 as modified by Annex ZZ of AS/NZS 60335.2.108:2008 |
+| Fabric steamers | Standard A, or standard B, in conjunction with IEC 60335-2-85 Ed 2.1<br>**or**<br>Until 17/06/2012, standard D in conjunction with AS/NZS 3350.2.85:1998, including Amendments 1 and 2 |
+| Fans | Standard A, or standard B, in conjunction with IEC 60335-2-80 Ed 2.2 as modified by Annex ZZ of AS/NZS 60335.2.80:2004, including Amendment 1 |
+| Fixed immersion heaters | Standard A, or standard B, in conjunction with IEC 60335-2-73 Ed 2.2<br>**or**<br>Until 17/06/2012, standard D in conjunction with AS/NZS 3350.2.73:1996, including Amendments 1 to 3 |
+| Flexible sheet heating elements for room heating | Standard A, or standard B, in conjunction with IEC 60335-2-96 Ed 1.2 |
+| Floor treatment and floor cleaning machines, for industrial and commercial use | Standard A, or standard B, in conjunction with IEC 60335-2-67 Ed 3.1 |
+| Floor treatment machines and wet scrubbing machines | Standard A, or standard B, in conjunction with IEC 60335-2-10 Ed 5.1<br>**or**<br>Until 23/06/2013, standard D in conjunction with AS/NZS 3350.2.10:1996, including Amendments 1 to 3 |
+| Food waste disposers | Standard A, or standard B, in conjunction with IEC 60335-2-16 Ed 5.1<br>**or**<br>Until 23/06/2013, standard D in conjunction with AS/NZS 3350.2.16:1996, including Amendments 1 to 3 |
+| Foot warmers and heating mats | Standard A, or standard B, in conjunction with IEC 60335-2-81 Ed 2.1<br>**or**<br>Until 20/10/2013, standard D in conjunction with AS/NZS 3350.2.81:1998, including Amendments 1 and 2 |
+| Gas, oil, and solid-fuel burning appliances with electrical connections | Standard A, or standard B, in conjunction with IEC 60335-2-102 Ed 1.1 as modified by Annex ZZ of AS/NZS 60335.2.102:2004, including Amendments 1 and 2 |
+| Grills, toasters, and similar portable cooking appliances | Standard A, or standard B, in conjunction with IEC 60335-2-9 Ed 6.0 as modified by Annex ZZ of AS/NZS 60335.2.9:2009 |
+| Hand-held mains-operated garden blowers, vacuums, and blower vacuums | Standard A, or standard B, in conjunction with IEC 60335-2-100 Ed 1.0 as modified by Annex ZZ of AS/NZS 60335.2.100:2003 |
+| Heated carpets and underfloor heating appliances | Standard A, or standard B, in conjunction with IEC 60335-2-106 Ed 1.0 |
+| Heated gullies for roof drainage | Standard A, or standard B, in conjunction with IEC 60335-2-83 Ed 1.1 |
+| Heating appliances for breeding and rearing animals | Standard A, or standard B, in conjunction with IEC 60335-2-71 Ed 2.1 |
+| High pressure cleaners and steam cleaners | Standard A, or standard B, in conjunction with IEC 60335-2-79 Ed 2.2 |
+| Humidifiers | Standard A, or standard B, in conjunction with IEC 60335-2-98 Ed 2.2<br>**or**<br>Until 17/06/2012, standard D in conjunction with AS/NZS 3350.2.98:1998, including Amendments 1 and 2 |
+| Humidifiers intended for use with heating, ventilation, or air-conditioning systems | Standard A, or standard B, in conjunction with IEC 60335-2-88 Ed 2.0 |
+| Insect killers | Standard A, or standard B, in conjunction with IEC 60335-2-59 Ed 3.2 as modified by Annex ZZ of AS/NZS 60335.2.59:2005, including Amendments 1 to 3<br>**or**<br>Until 17/06/2012, standard D in conjunction with AS/NZS 3350.2.59:1999, including Amendments 1 to 3 |
+| Instantaneous water heaters | Standard A, or standard B, in conjunction with IEC 60335-2-35 Ed 4.2 |
+| Ironers | Standard A, or standard B, in conjunction with IEC 60335-2-44 Ed 3.1<br>**or**<br>Until 23/06/2013, standard D in conjunction with AS/NZS 3350.2.44:1999, including Amendment 1 |
+| Kitchen machines | Standard A, or standard B, in conjunction with IEC 60335-2-14 Ed 5.1 as modified by Annex ZZ of AS/NZS 60335.2.14:2007, including Amendment 1 |
+| Massage appliances | Standard A, or standard B, in conjunction with IEC 60335-2-32 Ed 4.1 |
+| Microwave ovens, including combination microwave ovens | Standard A, or standard B, in conjunction with IEC 60335-2-25 Ed 6.0<br>**or**<br>Until 29/04/2014, standard C in conjunction with IEC 60335-2-25 Ed 5.2 |
+| Milking machines | Standard A, or standard B, in conjunction with IEC 60335-2-70 Ed 2.1 |
+| Motor-compressors | Standard A, or standard B, in conjunction with IEC 60335-2-34 Ed 4.2 |
+| Multifunctional shower cabinets | Standard A, or standard B, in conjunction with IEC 60335-2-105 Ed 1.1 |
+| Oral hygiene appliances | Standard A, or standard B, in conjunction with IEC 60335-2-52 Ed 3.1<br>**or**<br>Until 23/06/2013, standard D in conjunction with AS/NZS 3350.2.52:1996, including Amendments 1 to 3 |
+| Outdoor barbecues | Standard A, or standard B, in conjunction with IEC 60335-2-78 Ed 2.1 as modified by Annex ZZ of AS/NZS 60335.2.78:2005, including Amendments 1 and 2<br>**or**<br>Until 17/06/2012, standard D in conjunction with AS/NZS 3350.2.78:1996, including Amendments 1 to 3 |
+| Pedestrian-controlled mains-operated lawn scarifiers and aerators | Standard A, or standard B, in conjunction with IEC 60335-2-92 Ed 2.0 |
+| Pedestrian-controlled mains-operated lawnmowers | Standard A, or standard B, in conjunction with IEC 60335-2-77 Ed 2.0 |
+| Portable heating tools and similar appliances | Standard A, or standard B, in conjunction with IEC 60335-2-45 Ed 3.1 |
+| Portable immersion heaters | Standard A, or standard B, in conjunction with IEC 60335-2-74 Ed 2.2<br>**or**<br>Until 17/06/2012, standard D in conjunction with AS/NZS 3350.2.74:2001, including Amendment 1 |
+| Projectors and similar appliances | Standard A, or standard B, in conjunction with IEC 60335-2-56 Ed 3.1<br>**or**<br>Until 23/06/2013, standard D in conjunction with AS/NZS 3350.2.56:1998, including Amendments 1 to 3 |
+| Pumps | Standard A, or standard B, in conjunction with IEC 60335-2-41 Ed 3.2 as modified by Annex ZZ of AS/NZS 60335.2.41:2004, including Amendment 1 |
+| Range hoods and other cooking fume extractors | Standard A, or standard B, in conjunction with IEC 60335-2-31 Ed 4.2 as modified by Annex ZZ of AS/NZS 60335.2.31:2004, including Amendments 1 to 4 |
+| Refrigerating appliances, ice-cream appliances, and ice-makers | Standard A, or standard B, in conjunction with IEC 60335-2-24 Ed 7.0 as modified by AS/NZS 60335.2.24:2010<br>**or**<br>Until 29/10/2013, standard C in conjunction with IEC 60335-2-24 Ed 6.2 as modified by Annex ZZ of AS/NZS 60335.2.24:2003, including Amendments 1 to 3 |
+| Room heaters | Standard A, or standard B, in conjunction with IEC 60335-2-30 Ed 4.2 as modified by Annex ZZ of AS/NZS 60335.2.30:2009, including Amendment 1 |
+| Sauna heating appliances and infrared cabins | Standard A, or standard B, in conjunction with IEC 60335-2-53 Ed 4.0<br>**or**<br>Until 28/10/2013, standard C in conjunction with IEC 60335-2-53 Ed 3.1<br>**or**<br>Until 20/10/2013, standard D in conjunction with AS/NZS 3350.2.53:1998, including Amendments 1 and 2 |
+| Scissors type grass shears | Standard A, or standard B, in conjunction with IEC 60335-2-94 Ed 3.0 |
+| Sewing machines | Standard A, or standard B, in conjunction with IEC 60335-2-28 Ed 4.1<br>**or**<br>Until 23/06/2013, standard D in conjunction with AS/NZS 3350.2.28:1996, including Amendments 1 to 3 |
+| Shavers, hair clippers, and similar appliances | Standard A, or standard B, in conjunction with IEC 60335-2-8 Ed 5.2 |
+| Spin extractors | Standard A, or standard B, in conjunction with IEC 60335-2-4 Ed 6.0<br>**or**<br>Until 28/05/2013, standard C in conjunction with IEC 60335-2-4 Ed 5.2 as modified by Annex ZZ of AS/NZS 60335.2.4:2002, including Amendments 1 and 2 |
+| Spray extraction appliances, for industrial and commercial use | Standard A, or standard B, in conjunction with IEC 60335-2-68 Ed 3.2 |
+| Stationary circulation pumps for heating and service water installations | Standard A, or standard B, in conjunction with IEC 60335-2-51 Ed 3.1<br>**or**<br>Until 23/06/2013, standard D in conjunction with AS/NZS 3350.2.51:1998, including Amendments 1 to 3 |
+| Stationary cooking ranges, hobs, ovens, and similar appliances | Standard A, or standard B, in conjunction with IEC 60335-2-6 Ed 5.2 as modified by Annex ZZ of AS/NZS 60335.2.6:2008, including Amendments 1 and 3 |
+| Storage water heaters | Standard A, or standard B, in conjunction with IEC 60335-2-21 Ed 5.2 as modified by Annex ZZ of AS/NZS 60335.2.21:2002, including Amendments 1 to 3 |
+| Surface-cleaning appliances for household use employing liquids or steam | Standard A, or standard B, in conjunction with IEC 60335-2-54 Ed 4.0<br>**or**<br>Until 28/05/2013, standard C in conjunction with IEC 60335-2-54 Ed 3.2 |
+| Thermal storage room heaters | Standard A, or standard B, in conjunction with IEC 60335-2-61 Ed 2.2<br>**or**<br>Until 17/06/2012, standard D in conjunction with AS/NZS 3350.2.61:2001, including Amendment 1 |
+| Toilets | Standard A, or standard B, in conjunction with IEC 60335-2-84 Ed 2.1<br>**or**<br>Until 20/10/2013, standard D in conjunction with AS/NZS 3350.2.84:2000, including Amendments 1 and 2 |
+| Tumble dryers | Standard A, or standard B, in conjunction with IEC 60335-2-11 Ed 7.0 as modified by Annex ZZ of AS/NZS 60335.2.11:2009, including Amendment 1 |
+| UV radiation water treatment appliances | Standard A, or standard B, in conjunction with IEC 60335-2-109 Ed 1.0 |
+| Vacuum cleaners and water-suction cleaning devices | Standard A, or standard B, in conjunction with IEC 60335-2-2 Ed 6.0 as modified by AS/NZS 60335.2.2:2010<br>**or**<br>Until 29/10/2013, standard C in conjunction with IEC 60335-2-2 Ed 5.2 as modified by Annex ZZ of AS/NZS 60335.2.2:2002, including Amendments 1 and 2 |
+| Vaporisers | Standard A, or standard B, in conjunction with IEC 60335-2-101 Ed 1.1 |
+| Walk-behind and hand-held lawn trimmers and lawn edge trimmers | Standard A, or standard B, in conjunction with IEC 60335-2-91 Ed 3.0 as modified by Annex ZZ of AS/NZS 60335.2.91:2008, including Amendment 1 |
+| Warming plates and similar appliances | Standard A, or standard B, in conjunction with IEC 60335-2-12 Ed 5.1 |
+| Washing machines | Standard A, or standard B, in conjunction with IEC 60335-2-7 Ed 7.0 |
+| Water-bed heaters | Standard A, or standard B, in conjunction with IEC 60335-2-66 Ed 2.1 |
+| Wet and dry vacuum cleaners, including power brush, for industrial and commercial use | Standard A, or standard B, in conjunction with IEC 60335-2-69 Ed 3.2 as modified by Annex ZZ of AS/NZS 60335.2.69:2003, including Amendments 1 to 3 |
+| Whirlpool baths and whirlpool spas | Standard A, or standard B, in conjunction with IEC 60335-2-60 Ed 3.2 as modified by Annex ZZ of AS/NZS 60335.2.60:2006, including Amendment 1<br>**or**<br>Until 23/06/2013, standard D in conjunction with AS/NZS 3350.2.60:2000, including Amendments 1 to 4 |
+
+<a id="DLM4162036"></a>
+
+#### 2 Other electrical appliances
+
+Standards apply to other electrical appliances as set out in the following table:
+
+| **Other electrical appliances** | **Applicable standard** |
+| --- | --- |
+| Electric duct heaters | AS/NZS 3102:2002, including Amendments 1 and 2 |
+| Electric toys | IEC 62115 Ed 1.2 |
+| Portable inverters | AS/NZS 4763:2011 |
+| Smoke detectors | AS/NZS 3100:2009, including Amendment 1 |
+
+<a id="DLM4162038"></a>
+
+#### 3 Low voltage electrical apparatus
+
+Standards apply to low voltage electrical apparatus as set out in the following table:
+
+| **Low voltage electrical apparatus** | **Applicable standard** |
+| --- | --- |
+| Air-break switches | AS/NZS 3133:2008, including Amendment 1 |
+| Appliance couplers for household and similar general purposes | AS/NZS 60320.1:2004<br>**or**<br>IEC 60320-1 Ed 2.1 |
+| Bayonet lampholder adaptors | AS 3119:1994 |
+| Bayonet lampholders | AS/NZS 61184:2007<br>**or**<br>IEC 61184 Ed 3.0, including Amendment 1, as modified by AS/NZS 61184:2007<br>**or**<br>Until 30/12/2016, AS/NZS 3117:2007 |
+| Ceiling roses | AS/NZS 3113:2005 |
+| Cord extension sets | AS/NZS 3199:2007 |
+| Cord extension sockets | AS/NZS 3120:1999 |
+| Cord-line switches | AS/NZS 3127:2005<br>**or**<br>IEC 61058-2-1 Ed 2.0 |
+| Edison screw lampholders | AS/NZS 60238:2007<br>**or**<br>IEC 60238 Ed 8.2 as modified by AS/NZS 60238:2007<br>**or**<br>Until 30/12/2016, AS/NZS 3140:2007 |
+| Electric shaver supply units | AS/NZS 3194:1993, including Amendment 1 |
+| Electrical equipment for spa and swimming pools | AS/NZS 3136:2001, including Amendments 1 and 2 |
+| Electrical equipment of machines | IEC 60204-1 Ed 5.1 |
+| Electrical portable outlet devices | AS/NZS 3105:2007, including Amendment 1 |
+| Interconnection couplers for household and similar equipment | AS/NZS 60320.2.2:2004<br>**or**<br>IEC 60320-2-2 Ed 2.0 |
+| Plugs and socket-outlets | AS/NZS 3112:2011 |
+| Plugs and socket-outlets for stationary appliances | AS/NZS 3131:2001 |
+| Plugs, socket-outlets, and couplers for general industrial application | AS/NZS 3123:2005 |
+| Plugs, socket-outlets, and couplers for industrial purposes—general requirements | IEC 60309-1 Ed 4.1 |
+| Plugs, socket-outlets, and couplers for industrial purposes—dimensional interchangeability requirements for pin and contact-tube accessories | IEC 60309-2 Ed 4.1 |
+| Plugs, socket-outlets, and couplers for industrial purposes—switched socket-outlets and connectors with or without interlock | IEC 60309-4 Ed 1.0 |
+| Plugs, socket-outlets, vehicle couplers, and vehicle inlets—conductive charging of electric vehicles | IEC 62196-1 Ed 1.0 |
+| Portable electrical control or conditioning devices | AS/NZS 3197:2005, including Amendment 1 |
+| Sewing machine couplers | AS/NZS 60320.2.1:2004<br>**or**<br>IEC 60320-2-1 Ed 2.0 |
+| Socket-outlet adaptors | AS/NZS 3122:2005 |
+
+|  |  |
+| --- | --- |
+| Temperature sensing controls | IEC 60730-2-9 Ed 3.1 |
+
+<a id="DLM4162040"></a>
+
+#### 4 Electric wires and cables
+
+Standards apply to electric wires and cables as set out in the following table:
+
+| **Electric wires and cables** | **Applicable standard** |
+| --- | --- |
+| Cables for high voltage luminous discharge tube installations | AS/NZS 3166:1993 |
+| Electric cables—polymeric insulated—for distribution and service applications | AS/NZS 4961:2003 |
+| Electric cables—polymeric insulated—for working voltages up to and including 0.6/1 (1.2) kV | AS/NZS 5000.1:2005, including Amendment 1 |
+| Electric cables—polymeric insulated—for working voltages up to and including 450/750 V | AS/NZS 5000.2:2006 |
+| Electric cables—polymeric insulated—multicore control cables | AS/NZS 5000.3:2003 |
+| Electric flexible cords | AS/NZS 3191:2008<br>**or**<br>IEC 60227 and IEC 60245 series |
+| Heating cables with a rated voltage of 300/500 V for comfort heating and prevention of ice formation | IEC 60800 Ed 3.0<br>**or**<br>Until 29/10/2013, IEC 60800 Ed 2.0 |
+| Polyvinyl chloride insulated cables of rated voltages up to and including 450/750 V—flexible cables (cords) | AS/NZS 60227.5:2003, including Amendment 1<br>**or**<br>IEC 60227-5 Ed 2.2 |
+| Rubber insulated cables—rated voltage up to and including 450/750 V—cords and flexible cables | AS/NZS 60245.4:2003, including Amendment 1<br>**or**<br>IEC 60245-4 Ed 2.2 |
+| Rubber insulated cables—rated voltages up to and including 450/750 V—cords for applications requiring high flexibility | IEC 60245-8 Ed 1.1 |
+| Rubber insulated cables—rated voltages up to and including 450/750 V—heat resistant silicone insulated cables | IEC 60245-3 Ed 2.0, including Amendment 1 |
+
+<a id="DLM4162042"></a>
+
+#### 5 Switches for circuits, installation protective devices, and connection devices
+
+Standards apply to switches for circuits, installation protective devices, and connection devices as set out in the following table:
+
+| **Switches for circuits, installation protective devices, and connection devices** | **Applicable standard** |
+| --- | --- |
+| Assemblies for power distribution in public networks | AS/NZS 3439.5:2001<br>**or**<br>IEC 61439-5 Ed 1.0 |
+| Circuit-breakers for overcurrent protection for household and similar installations—circuit-breakers for AC operation | AS/NZS 60898.1:2004<br>**or**<br>IEC 60898-1 Ed 1.2 as modified by AS/NZS 60898.1:2004<br>**or**<br>AS/NZS 3111:2009 |
+| Circuit-breakers for overcurrent protection for household and similar installations—circuit-breakers for AC and DC operation | AS/NZS 60898.2:2004<br>**or**<br>IEC 60898-2 Ed 1.1 as modified by AS/NZS 60898.2:2004 |
+| Contactors and motor-starters—AC semiconductor controllers and contactors for non-motor loads | AS/NZS 3947.4.3:2000<br>**or**<br>IEC 60947-4-3 Ed 1.2 |
+| Control circuit devices and switching elements—DC interface for proximity sensors and switching amplifiers (NAMUR) | AS/NZS 3947.5.6:2000<br>**or**<br>IEC 60947-5-6 Ed 1.0 |
+| Control circuit devices and switching elements—electrical emergency stop device with mechanical latching function | AS/NZS 3947.5.5:2000<br>**or**<br>IEC 60947-5-5 Ed 1.1 |
+| Control circuit devices and switching elements—proximity devices with defined behaviour under fault conditions | AS/NZS 3947.5.3:2000<br>**or**<br>IEC 60947-5-3 Ed 1.1 |
+| Electromagnetic remote-control switches (RCS) | IEC 60669-1 Ed 3.2 in conjunction with IEC 60669-2-2 Ed 3.0 |
+| Electronic switches | IEC 60669-1 Ed 3.2 in conjunction with IEC 60669-2-1 Ed 4.1 |
+| Installation couplers intended for permanent connection in fixed installations | IEC 61535 Ed 1.0 |
+| Isolating switches | IEC 60669-1 Ed 3.2 in conjunction with IEC 60669-2-4, Ed 1.0 |
+| Low-voltage assemblies intended to be installed in places where unskilled persons have access for their use | AS/NZS 3439.3:2002<br>**or**<br>IEC 60439-3 Ed 1.2 as modified by AS/NZS 3439.3:2002 |
+| Low-voltage fuses for use by authorised persons | IEC 60269-1 Ed 4.1 in conjunction with IEC 60269-2 Ed 4.0 |
+| Low-voltage fuses for use by unskilled persons | IEC 60269-1 Ed 4.1 in conjunction with IEC 60269-3 Ed 4.0 |
+| Low-voltage switchgear and controlgears assemblies for construction sites (ACS) | AS/NZS 3439.4:2009<br>**or**<br>IEC 60439-4 Ed 2.0 |
+| Multiple function equipment—automatic transfer switching equipment | AS/NZS 3947.6.1:2001<br>**or**<br>IEC 60947-6-1 Ed 2.0 |
+| Residual current operated circuit-breakers with integral overcurrent protection for household and similar uses (RCBOs) | AS/NZS 61009.1:2004, including Amendment 1<br>**or**<br>IEC 61009-1 Ed 3.0 as modified by AS/NZS 61009.1:2004, including Amendment 1<br>**or**<br>AS/NZS 3190:2011 |
+| Residual current operated circuit-breakers without integral overcurrent protection for household and similar uses (RCCBs) | AS/NZS 61008.1:2004<br>**or**<br>IEC 61008-1 Ed 3.0 as modified by AS/NZS 61008.1:2004<br>**or**<br>AS/NZS 3190:2011 |
+| Switches, disconnectors, switch-disconnectors, and fuse-combination units | AS/NZS 3947.3:2001<br>**or**<br>IEC 60947-3 Ed 3.0 |
+| Time-delay switches (TDS) | IEC 60669-1 Ed 3.2 in conjunction with IEC 60669-2-3 Ed 3.0 |
+| Type F and type B residual current operated circuit-breakers with and without integral overcurrent protection for household and similar uses | IEC 62423 Ed 2.0 |
+| Type-tested and partially type-tested assemblies | AS/NZS 3439.1:2002<br>**or**<br>IEC 61439-1 Ed 2.0 |
+
+<a id="DLM4162044"></a>
+
+#### 6 Hand-held motor-operated electric tools
+
+(1) In subclause (2),—
+
+**standard E** means IEC 60745-1 Ed 4.0 as modified by AS/NZS 60745.1:2009
+
+**standard F** means AS/NZS 60745.1:2003, including Amendments 1 to 3.
+
+(2) Standards apply to hand-held motor-operated electric tools as set out in the following table:
+
+| **Hand-held motor-operated electric tools** | **Applicable standard** |
+| --- | --- |
+| Band saws | Standard E in conjunction with IEC 60745-2-20 Ed 1.1 |
+| Chain saws | Standard E in conjunction with IEC 60745-2-13 Ed 2.1<br>**or**<br>Until 28/05/2012, standard F in conjunction with AS/NZS 60745.2.13:2006 |
+| Circular saws | Standard E in conjunction with IEC 60745-2-5 Ed 5.0<br>**or**<br>Until 29/04/2013, standard F in conjunction with AS/NZS 60745.2.5:2007, including Amendment 1 |
+| Concrete vibrators | Standard E in conjunction with IEC 60745-2-12 Ed 2.1 as modified by Annex ZZ of AS/NZS 60745.2.12:2009 |
+| Cut-off machines | Standard E in conjunction with IEC 60745-2-22 Ed 1.0 as modified by AS/NZS 60745.2.22:2011 |
+| Drain cleaners | Standard E in conjunction with IEC 60745-2-21 Ed 1.1 |
+| Drills and impact drills | Standard E in conjunction with IEC 60745-2-1 Ed 2.1 |
+| Grinders, polishers, and disc-type sanders | Standard E in conjunction with IEC 60745-2-3 Ed 2.1 as modified by Annex ZZ of AS/NZS 60745.2.3:2011<br>**or**<br>Until 20/04/2012, standard F in conjunction with AS/NZS 60745.2.3:2006 |
+| Hammers | Standard E in conjunction with IEC 60745-2-6 Ed 2.2 as modified by Annex ZZ of AS/NZS 60745.2.6:2009 |
+| Hedge trimmers | Standard E in conjunction with IEC 60745-2-15 Ed 2.1<br>**or**<br>Until 28/05/2012, standard F in conjunction with AS/NZS 60745.2.15:2006 |
+| Jointers | Standard E in conjunction with IEC 60745-2-19 Ed 1.1<br>**or**<br>Until 29/04/2014, standard F in conjunction with AS/NZS 60745.2.19:2005 |
+| Other hand-held motor-operated electric tools | AS/NZS 3160:2009 |
+| Planers | Standard E in conjunction with IEC 60745-2-14 Ed 2.2<br>**or**<br>Until 29/04/2013, standard F in conjunction with AS/NZS 60745.2.14:2003, including Amendment 1 |
+| Reciprocating saws (jig and sabre saws) | Standard E in conjunction with IEC 60745-2-11 Ed 2.1 |
+| Routers and trimmers | Standard E in conjunction with IEC 60745-2-17 Ed 3.0<br>**or**<br>Until 29/04/2014, standard F in conjunction with AS/NZS 60745.2.17:2003 |
+| Sanders and polishers other than disc type | Standard E in conjunction with IEC 60745-2-4 Ed 2.1 |
+| Screwdrivers and impact wrenches | Standard E in conjunction with IEC 60745-2-2 Ed 2.1 |
+| Shears and nibblers | Standard E in conjunction with IEC 60745-2-8 Ed 2.1 as modified by Annex ZZ of AS/NZS 60745.2.8:2009 |
+| Spray guns for non-flammable liquids | AS/NZS 3160:2009 |
+| Strapping tools | Standard E in conjunction with IEC 60745-2-18 Ed 1.1 |
+| Tackers | Standard E in conjunction with IEC 60745-2-16 Ed 2.0<br>**or**<br>Until 29/05/2012, AS/NZS 3160:2009 |
+| Tappers | Standard E in conjunction with IEC 60745-2-9 Ed 2.1 |
+
+<a id="DLM4162050"></a>
+
+#### 7 Electric welding machines
+
+Standards apply to electric welding machines as set out in the following table:
+
+| **Electric welding machines** | **Applicable standard** |
+| --- | --- |
+| Limited duty, portable AC arc welding machines | IEC 60974-6 Ed 2.0<br>**or**<br>IEC 60974-6 Ed 1.0 as modified by AS 60974.6:2006 |
+
+<a id="DLM4162052"></a>
+
+#### 8 Audio and video products
+
+Standards apply to audio and video products as set out in the following table:
+
+| **Audio and video products** | **Applicable standard** |
+| --- | --- |
+| Audio, video, and similar electronic apparatus | AS/NZS 60065:2003, including Amendment 1<br>**or**<br>IEC 60065 Ed 7.2 as modified by Annex ZZ of AS/NZS 60065:2003, including Amendment 1 |
+| Power supplies for AV equipment | AS/NZS 60065:2003, including Amendment 1<br>**or**<br>IEC 60065 Ed 7.2 as modified by Annex ZZ of AS/NZS 60065:2003, including Amendment 1 |
+
+<a id="DLM4162054"></a>
+
+#### 9 Information technology equipment
+
+Standards apply to information technology equipment as set out in the following table:
+
+| **Information technology equipment** | **Applicable standard** |
+| --- | --- |
+| Information technology equipment | AS/NZS 60950.1:2011<br>**or**<br>IEC 60950-1 Ed 2.0, including Amendment 1, as modified by Annex ZZ of AS/NZS 60950.1:2003, including Amendments 1 to 3<br>**or**<br>Until 08/02/2013, AS/NZS 60950.1:2003, including Amendments 1 to 3 |
+| Power supplies for IT equipment | AS/NZS 60950.1:2011<br>**or**<br>IEC 60950-1 Ed 2.0, including Amendment 1, as modified by Annex ZZ of AS/NZS 60950.1:2003, including Amendments 1 to 3<br>**or**<br>Until 08/02/2013, AS/NZS 60950.1:2003, including Amendments 1 to 3 |
+
+<a id="DLM4162056"></a>
+
+#### 10 Electrical medical devices
+
+(1) In subclause (2),—
+
+**standard G** means IEC 60601-1 Ed 2.0, including Amendments 1 and 2, as modified by AS/NZS 3200.1.0:1998
+
+**standard H** means AS/NZS 3200.1.0:1998 and AS/NZS 3200.1.1:1995, including Amendment 1.
+
+(2) Standards apply to electrical medical devices as set out in the following table:
+
+| **Electrical medical devices** | **Applicable standard** |
+| --- | --- |
+| Alarm systems in medical electrical equipment and medical electrical systems | Standard G in conjunction with IEC 60601-1-8 Ed 2.0<br>**or**<br>Standard H in conjunction with AS/NZS 3200.1.8:2005 |
+| Ambulatory electrocardiographic systems | Standard G in conjunction with IEC 60601-2-47 Ed 1.0 |
+| Anaesthetic systems | Standard G in conjunction with IEC 60601-2-13 Ed 3.1 <br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.13:2005 |
+| Associated equipment of X-ray equipment | Standard G in conjunction with IEC 60601-2-32 Ed 1.0 <br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.32:1994 |
+| Automatic cycling non-invasive blood pressure monitoring equipment | Standard G in conjunction with IEC 60601-2-30 Ed 2.0 as modified by AS/NZS 3200.2.30:2001<br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.30:2001 |
+| Blankets, pads, and mattresses intended for heating in medical use | Standard G in conjunction with IEC 60601-2-35 Ed 2.0<br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.35:1999 |
+| Capacitor discharge X-ray generators | Standard H in conjunction with AS/NZS 3200.2.15:1994 |
+| Cardiac defibrillators | Standard G in conjunction with IEC 60601-2-4 Ed 2.0<br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.4:2006 |
+| Clinical thermometers for body temperature measurement | ISO 80601-2-56 |
+| Collateral standard—usability | Standard G in conjunction with IEC 60601-1-6 Ed 3.0 |
+| Critical care ventilators | Standard G in conjunction with IEC 60601-2-12 Ed 2.0 |
+| Dento-maxillofacial X-ray equipment | Standard H in conjunction with AS/NZS 3200.2.201:2000, including Amendment 1 |
+| Diagnostic and therapeutic laser equipment | Standard G in conjunction with IEC 60601-2-22 Ed 2.0<br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.22:1997 |
+| Direct blood-pressure monitoring equipment | Standard G in conjunction with IEC 60601-2-34 Ed 3.0<br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.34:1996 |
+| Electrically operated hospital beds | Standard H in conjunction with AS/NZS 3200.2.38:2007 |
+| Electrocardiographic monitoring equipment | Standard G in conjunction with IEC 60601-2-27 Ed 1.0 as modified by AS/NZS 3200.2.27:1996<br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.27:1996 |
+| Electrocardiographs | IEC 60601-2-25 Ed 1.0, including Amendment 1<br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.25:1993 |
+| Electroencephalographs | Standard G in conjunction with IEC 60601-2-26 Ed 2.0<br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.26:2005 |
+| Electromyographs and evoked response equipment | Standard G in conjunction with IEC 60601-2-40 Ed 1.0<br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.40:1999 |
+| Electron accelerators in the range of 1 MeV to 50 MeV | Standard G in conjunction with IEC 60601-2-1 Ed 2.0<br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.1:1999 |
+| Endoscopic equipment | Standard G in conjunction with IEC 60601-2-18 Ed 3.0 <br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.18:1997 |
+| External cardiac pacemakers with internal power source | Standard G in conjunction with IEC 60601-2-31 Ed 2.0<br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.31:1996, including Amendment 1 |
+| Extracorporeally induced lithotripsy | Standard G in conjunction with IEC 60601-2-36 Ed 1.0<br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.36:1998 |
+| Gamma beam therapy equipment | Standard G in conjunction with IEC 60601-2-11 Ed 2.0, including Amendment 1<br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.11:1999 |
+| Haemodialysis, haemodiafiltration, and haemofiltration equipment | Standard G in conjunction with IEC 60601-2-16 Ed 3.0 <br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.16:1999 |
+| High frequency surgical equipment | Standard G in conjunction with IEC 60601-2-2 Ed 3.0 as modified by AS/NZS 3200.2.2:1999<br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.2:1999 |
+| High voltage generators of diagnostic X-ray generators | Standard G in conjunction with IEC 60601-2-7 Ed 2.0 as modified by AS/NZS 3200.2.7:1999<br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.7:1999 |
+| Infant apnoea monitors for domestic use | Standard G in conjunction with AS/NZS 3200.2.202:1996 |
+| Infant incubators | Standard G in conjunction with IEC 60601-2-19 Ed 2.0 |
+| Infant phototherapy equipment | Standard G in conjunction with IEC 60601-2-50 Ed 2.0 |
+| Infant radiant warmers | Standard G in conjunction with IEC 60601-2-21 Ed 2.0<br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.21:1994, including Amendment 1 |
+| Infant transport incubators | Standard G in conjunction with IEC 60601-2-20 Ed 2.0 |
+| Infusion pumps and controllers | Standard G in conjunction with IEC 60601-2-24 Ed 1.0 <br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.24:1999 |
+| Lens removal devices and vitrectomy devices for ophthalmic surgery | Standard G in conjunction with IEC 80601-2-58 Ed 1.0 |
+| Magnetic resonance equipment for medical diagnosis | Standard G in conjunction with IEC 60601-2-33 Ed 3.0<br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.33:2005 |
+| Mammographic X-ray equipment and mammographic stereotactic devices | Standard G in conjunction with IEC 60601-2-45 Ed 3.0 <br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.45:1999 |
+| Medical beds | Standard G in conjunction with IEC 60601-2-52 Ed 1.0 |
+| Medical electrical equipment and medical electrical systems used in the home healthcare environment | Standard G in conjunction with IEC 60601-1-11 Ed 1.0 |
+| Medical electrical systems | Standard G in conjunction with IEC 60601-1-1 Ed 1.0, including Amendment 1, as modified by AS/NZS 3200.1.1:1995<br>**or**<br>Standard H in conjunction with AS/NZS 3200.1.1:1995 |
+| Microwave therapy equipment | Standard G in conjunction with IEC 60601-2-6 Ed 1.0 as modified by AS/NZS 3200.2.6:2005<br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.6:2005 |
+| Multifunction patient monitoring equipment | Standard G in conjunction with IEC 60601-2-49 Ed 2.0 |
+| Nerve and muscle stimulators | Standard G in conjunction with IEC 60601-2-10 Ed 1.0, including Amendment 1 |
+| Non-laser light source equipment intended for therapeutic, diagnostic, monitoring and cosmetic/aesthetic use | Standard G in conjunction with IEC 60601-2-57 Ed 1.0 |
+| Operating tables | Standard G in conjunction with IEC 60601-2-46 Ed 2.0 <br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.46:2003 |
+| Oxygen concentrators for individual patient use | Standard H in conjunction with AS/NZS 3200.2.200:2005<br>**or**<br>ISO 8359:1996 |
+| Patient contact dosemeters used in radiotherapy with electrically connected detectors | Standard H in conjunction with AS/NZS 3200.2.9:1997 |
+| Peritoneal dialysis equipment | Standard G in conjunction with IEC 60601-2-39 Ed 2.0<br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.39:2001 |
+| Physiologic closed-loop controllers | Standard G in conjunction with IEC 60601-1-10 Ed 1.0 |
+| Programmable electrical medical systems | Standard G in conjunction with IEC 60601-1-4 Ed 1.1<br>**or**<br>Standard H in conjunction with AS/NZS 3200.1.4:1997 |
+| Radiotherapy simulators | Standard G in conjunction with IEC 60601-2-29 Ed 2.0 <br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.29:2000 |
+| Radiation protection in diagnostic X-ray equipment | Standard G in conjunction with IEC 60601-1-3 Ed 1.0<br>**or**<br>Standard H in conjunction with AS/NZS 3200.1.3:1996 |
+| Recording and analysing single channel and multichannel electrocardiographs | Standard G in conjunction with IEC 60601-2-51 Ed 1.0 |
+| Remote-controlled automatically driven gamma-ray afterloading equipment | Standard G in conjunction with IEC 60601-2-17 Ed 2.0 <br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.17:1994, including Amendment 1 |
+| Requirements and tests for electromagnetic compatibility | Standard G in conjunction with IEC 60601-1-2 Ed 3.0<br>**or**<br>Standard H in conjunction with AS/NZS 3200.1.2:2005 |
+| Screening thermographs for human febrile temperature screening | Standard G in conjunction with IEC 80601-2-59 Ed 1.0 |
+| Short-wave therapy equipment | Standard G in conjunction with IEC 60601-2-3 Ed 2.0, including Amendment 1 |
+| Surgical luminaires and luminaires for diagnosis | Standard G in conjunction with IEC 60601-2-41 Ed 1.0 as modified by AS/NZS 3200.2.41:2002<br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.41:2002 |
+| Therapeutic X-ray generators | Standard G in conjunction with IEC 60601-2-8 Ed 1.1<br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.8:1994, including Amendment 1 |
+| Transcutaneous oxygen and carbon dioxide partial pressure monitoring equipment | Standard G in conjunction with IEC 60601-3-1 Ed 1.0 <br>**or**<br>Standard H in conjunction with AS/NZS 3200.3.1:1998 |
+| Transcutaneous partial pressure monitoring equipment | Standard G in conjunction with IEC 60601-2-23 Ed 2.0 <br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.23:2001 |
+| Ultrasonic medical diagnostic and monitoring equipment | Standard G in conjunction with IEC 60601-2-37 Ed 2.0 |
+| Ultrasonic physiotherapy equipment | Standard G in conjunction with IEC 60601-2-5 Ed 2.0 as modified by AS/NZS 3200.2.5:2002<br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.5:2002 |
+| X-ray equipment for interventional procedures | Standard G in conjunction with IEC 60601-2-43 Ed 1.0 as modified by 3200.2.43:2002<br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.43:2002 |
+| X-ray equipment for computed tomography | Standard G in conjunction with IEC 60601-2-44 Ed 3.0<br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.44:2005 |
+| X-ray equipment for radiography and radioscopy | Standard G in conjunction with IEC 60601-2-54 Ed 1.0 |
+| X-ray source assemblies and X-ray tube assemblies for medical diagnosis generators | Standard G in conjunction with IEC 60601-2-28 Ed 2.0<br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.28:1994 |
+
+<a id="DLM4162062"></a>
+
+#### 11 Lighting fittings
+
+(1) In subclause (2),—
+
+**standard J** means IEC 60598-1 Ed 7.0 as modified by Annex ZZ of AS/NZS 60598.1:2003
+
+**standard K** means AS/NZS 60598.1:2003.
+
+(2) Standards apply to lighting fittings as set out in the following table:
+
+| **Lighting fittings** | **Applicable standard** |
+| --- | --- |
+| Air handling luminaires | Standard J in conjunction with IEC 60598-2-19 Ed 1.0, including Amendments 1 and 2<br>**or**<br>Standard K in conjunction with AS/NZS 60598.2.19:2001 |
+| Aquarium luminaires | Standard J in conjunction with IEC 60598-2-11 Ed 1.0 |
+| Extra low voltage lighting systems for filament lamps | Standard J in conjunction with IEC 60598-2-23 Ed 1.1 as modified by AS/NZS 60598.2.23:2002<br>**or**<br>Standard K in conjunction with AS/NZS 60598.2.23:2002 |
+| Fixed general purpose luminaires | Standard J in conjunction with IEC 60598-2-1 Ed 1.0, including Amendment 1 (Annex ZZ of AS/NZS 60598.1:2003 is not applicable)<br>**or**<br>Standard K in conjunction with AS/NZS 60598.2.1:1998 |
+| Floodlights | Standard J in conjunction with IEC 60598-2-5 Ed 2.0 as modified by AS/NZS 60598.2.5:2002<br>**or**<br>Standard K in conjunction with AS/NZS 60598.2.5:2002 |
+| Ground recessed luminaires | Standard J in conjunction with IEC 60598-2-13 Ed 1.0 |
+| Handlamps | Standard J in conjunction with IEC 60598-2-8 Ed 2.2<br>**or**<br>Standard K in conjunction with AS/NZS 60598.2.8:2002 |
+| Lighting chains | Standard J in conjunction with IEC 60598-2-20 Ed 3.0 as modified by AS/NZS 60598.2.20:2002<br>**or**<br>Standard K in conjunction with AS/NZS 60598.2.20:2002 |
+| Luminaires for cold cathode tubular discharge lamps (neon tubes) and similar equipment | Standard J in conjunction with IEC 60598-2-14 Ed 1.0 |
+| Luminaires for emergency lighting | Standard J in conjunction with IEC 60598-2-22 Ed 3.2 as modified by Compliance Document for New Zealand Building Code Clause F6<br>**or**<br>Standard K in conjunction with AS/NZS 60598.2.22:2005 as modified by Compliance Document for New Zealand Building Code Clause F6 |
+| Luminaires for stage lighting, television, film, and photographic studios (outdoor and indoor) | Standard J in conjunction with IEC 60598-2-17 Ed 1.2<br>**or**<br>Standard K in conjunction with AS/NZS 60598.2.17:2006 |
+| Luminaires for swimming pools and similar applications | Standard J in conjunction with IEC 60598-2-18 Ed 2.0 as modified by Annex ZZ of AS/NZS 60598.2.18:1998<br>**or**<br>Standard K in conjunction with AS/NZS 60598.2.18:1998 |
+| Luminaires for road and street lighting | Standard J in conjunction with IEC 60598-2-3 Ed 3.0 |
+| Luminaires for use in clinical areas of hospitals and health care buildings | Standard J in conjunction with IEC 60598-2-25 Ed 1.0, including Amendment 1<br>**or**<br>Standard K in conjunction with AS/NZS 60598.2.25:2001 |
+| Luminaires with built-in transformers or convertors for filament lamps | Standard J in conjunction with IEC 60598-2-6 Ed 2.0, including Amendment 1<br>**or**<br>Standard K in conjunction with AS/NZS 60598.2.6:1998 |
+| Luminaires with limited surface temperatures | Standard J in conjunction with IEC 60598-2-24 Ed 1.0 |
+| Mains socket-outlet mounted nightlights | Standard J in conjunction with IEC 60598-2-12 Ed 1.0 in conjunction with Annex J of AS/NZS 3112:2011 |
+| Photo and film luminaires (non-professional) | Standard J in conjunction with IEC 60598-2-9 Ed 2.0, including Amendment 1<br>**or**<br>Standard K in conjunction with AS/NZS 60598.2.9:2006 |
+| Portable general purpose luminaires | Standard J in conjunction with IEC 60598-2-4 Ed 2.0 as modified by AS/NZS 60598.2.4:2005, including Amendment 1<br>**or**<br>Standard K in conjunction with AS/NZS 60598.2.4:2005, including Amendment 1 |
+| Portable luminaires for children | Standard J in conjunction with IEC 60598-2-10 Ed 2.0 as modified by Annex ZZ of AS/NZS 60598.2.10:1998 |
+| Portable luminaires for garden use | Standard J in conjunction with IEC 60598-2-7 Ed 1.0, including Amendments 1 and 2 <br>**or**<br>Standard K in conjunction with AS/NZS 60598.2.7:2005 |
+| Recessed luminaires | Standard J in conjunction with IEC 60598-2-2 Ed 2.1 as modified by AS/NZS 60598.2.2:2001, including Amendment A<br>**or**<br>Until 28/07/2012, standard K in conjunction with AS/NZS 60598.2.2:2001 |
+
+<a id="DLM4162068"></a>
+
+#### 12 Lamp control gear
+
+(1) In subclause (2),—
+
+**standard L** means AS/NZS 61347.1:2002
+
+**standard M** means IEC 61347-1 Ed 2.1 as modified by AS/NZS 61347.1:2002.
+
+(2) Standards apply to lamp control gear as set out in the following table:
+
+| **Lamp control gear** | **Applicable standard** |
+| --- | --- |
+| AC supplied electronic ballasts for fluorescent lamps | Standard L in conjunction with AS/NZS 61347.2.3:2004<br>**or**<br>Standard M in conjunction with IEC 61347-2-3 Ed 1.1, including Amendment 2<br>**or**<br>IEC 61347-2-3 Ed 2.0 |
+| Ballasts for discharge lamps (excluding fluorescent lamps) | Standard L in conjunction with AS/NZS 61347.2.9:2004<br>**or**<br>Standard M in conjunction with IEC 61347-2-9 Ed 1.2 |
+| Ballasts for fluorescent lamps | Standard L in conjunction with AS/NZS 61347.2.8:2003<br>**or**<br>Standard M in conjunction with IEC 61347-2-8 Ed 1.1 |
+| DC or AC supplied electronic ballasts for discharge lamps (excluding fluorescent lamps) | Standard M in conjunction with IEC 61347-2-12 Ed 1.1 |
+| DC or AC supplied electronic controlgear for LED modules | Standard L in conjunction with IEC 61347-2-13 Ed 1.0 |
+| DC or AC supplied electronic step-down convertors for filament lamps | Standard L in conjunction with AS/NZS 61347.2.2:2007<br>**or**<br>Standard M in conjunction with IEC 61347-2-2 Ed 1.2 as modified by AS/NZS 61347.2.2:2007 |
+| DC supplied electronic ballasts for aircraft lighting | Standard L in conjunction with AS/NZS 61347.2.6:2002<br>**or**<br>Standard M in conjunction with IEC 61347-2-6 Ed 1.0 <br>**or**<br>IEC 61347-2-3 Ed 2.0 |
+| DC supplied electronic ballasts for emergency lighting | Standard M in conjunction with IEC 61347-2-7 Ed 2.0 |
+| DC supplied electronic ballasts for general lighting | Standard L in conjunction with AS/NZS 61347.2.4:2002<br>**or**<br>Standard M in conjunction with IEC 61347-2-4 Ed 1.0<br>**or**<br>IEC 61347-2-3 Ed 2.0 |
+| DC supplied electronic ballasts for public transport | Standard L in conjunction with AS/NZS 61347.2.5:2002<br>**or**<br>Standard M in conjunction with IEC 61347-2-5 Ed 1.0 <br>**or**<br>IEC 61347-2-3 Ed 2.0 |
+| Electronic inverters and convertors for high-frequency operation of cold start tubular discharge lamps (neon tubes) | Standard L in conjunction with AS/NZS 61347.2.10:2004<br>**or**<br>Standard M in conjunction with IEC 61347-2-10 Ed 1.1 |
+| Glow-starters for fluorescent lamps | AS/NZS 60155:2000, including Amendments 1 and 2<br>**or**<br>IEC 60155 Ed 4.0, including Amendments 1 and 2, as modified by AS/NZS 60155:2000, including Amendments 1 and 2 |
+| Miscellaneous electronic circuits used with luminaires | Standard L in conjunction with AS/NZS 61347.2.11:2003<br>**or**<br>Standard M in conjunction with IEC 61347-2-11 Ed 1.0 |
+| Starting devices (other than glow starters) | Standard L in conjunction with AS/NZS 61347.2.1:2002<br>**or**<br>Standard M in conjunction with IEC 61347-2-1 Ed 1.1 |
+
+<a id="DLM4162074"></a>
+
+#### 13 Lamps
+
+Standards apply to lamps as set out in the following table:
+
+| **Lamps** | **Applicable standard** |
+| --- | --- |
+| Tungsten filament lamps for domestic and similar general lighting purposes | AS/NZS 60432.1:2007<br>**or**<br>IEC 60432-1 Ed 2.1 |
+| Tungsten-halogen lamps for domestic and similar general lighting purposes | AS/NZS 60432.2:2007<br>**or**<br>IEC 60432-2 Ed 2.1 |
+| Tungsten-halogen lamps (non-vehicle) | AS/NZS 60432.3:2007<br>**or**<br>IEC 60432-3 Ed 1.2 |
+| Self-ballasted lamps for general lighting services | AS/NZS 60968:2001<br>**or**<br>IEC 60968 Ed 1.2 |
+
+<a id="DLM4162076"></a>
+
+#### 14 Power transformers, power supplies, reactors, and similar products
+
+(1) In subclause (2),—
+
+**standard N** means IEC 61558-1 Ed 2.1 as modified by Annex ZZ of AS/NZS 61558.1:2008, including Amendment 1
+
+**standard O** means AS/NZS 61558.1:2000, including Amendments 1 to 8
+
+**standard P** means IEC 61558-1 Ed 1.1 as modified by Annex ZZ of AS/NZS 61558.1:2000, including Amendments 1 to 8.
+
+(2) Standards apply to power transformers, power supplies, reactors, and similar products as set out in the following table:
+
+| **Power transformers, power supplies, reactors, and similar products** | **Applicable standard** |
+| --- | --- |
+| Auto transformers and power supply units incorporating auto transformers | Standard N in conjunction with IEC 61558-2-13 Ed 2.0 |
+| Bell and chime transformers and power supply units | Standard N in conjunction with IEC 61558-2-8 Ed 2.0<br>**or**<br>Until 29/04/2013, standard O in conjunction with AS/NZS 61558.2.8:2001 |
+| Constant voltage transformers and power supply units | Standard P in conjunction with IEC 61558-2-12 Ed 2.0 |
+| Control transformers and power supplies incorporating control transformers | Standard N in conjunction with IEC 61558-2-2 Ed 2.0 |
+| Ignition transformers for gas and oil burners | Standard N in conjunction with IEC 61558-2-3 Ed 2.0<br>**or**<br>Until 29/05/2014, standard O in conjunction with AS/NZS 61558.2.3:2001 |
+| Isolating transformers and power supply units for isolating transformers for general use | Standard N in conjunction with IEC 61558-2-4 Ed 2.0 |
+| Isolating transformers for the supply of medical locations | Standard O in conjunction with AS/NZS 61558.2.15:2001 |
+| Safety isolating transformers and power supply units for isolating transformers for general use | Standard N in conjunction with IEC 61558-2-6 Ed 2.0 as modified by AS/NZS 61558.2.6:2009<br>**or**<br>Until 30/10/2012, standard O in conjunction with AS/NZS 61558.2.6:2001, including Amendment 1 |
+| Separating transformers and power supplies incorporating separating transformers for general applications | Standard N in conjunction with IEC 61558-2-1 Ed 2.0 |
+| Shaver transformers | Standard N in conjunction with IEC 61558-2-5 Ed 2.0 as modified by AS/NZS 61558.2.5:2011<br>**or**<br>Until 28/10/2014, standard O in conjunction with AS/NZS 61558.2.5:2003 |
+| Small reactors | Standard N in conjunction with IEC 61558-2-20 Ed 2.0<br>**or**<br>Until 29/04/2014, standard P in conjunction with IEC 61558-2-20 Ed 1.0 |
+| Switch mode power supply units and transformers for switch mode power supply units | Standard N in conjunction with IEC 61558-2-16 Ed 1.0 |
+| Transformers and power supplies for toys | Standard N in conjunction with IEC 61558-2-7 Ed 2.0 |
+| Transformers and power supply units for construction sites | Standard N in conjunction with IEC 61558-2-23 Ed 2.0<br>**or**<br>Until 29/04/2013, standard O in conjunction with AS/NZS 61558.2.23:2001 |
+| Transformers for class III handlamps for tungsten filament lamps | Standard N in conjunction with IEC 61558-2-9 Ed 2.0<br>**or**<br>Until 29/04/2013, standard O in conjunction with AS/NZS 61558.2.9:2003 |
+| Transformers for switch mode power supplies | Until 28/05/2012, standard O in conjunction with AS/NZS 61558.2.17:2001 |
 
 <a id="DLM2763792"></a>
 
@@ -3053,40 +3679,53 @@ The fee for arbitration (as referred to in regulation 119) is $80 per hour.
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-<a id="DLM2763797"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations replace the [Electricity Regulations 1997](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md). They consolidate and update the content of those regulations, bringing them into alignment with the amendments made to the [Electricity Act 1992](../../../act/public/1992/122-electricity-act-1992.md#DLM281857) (the **Act**) by the [Electricity Amendment Act 2006](../../../act/public/2006/70-electricity-amendment-act-2006.md#DLM394641). They come into force on 1 April 2010.
-
-Some of the significant features of these regulations, as compared to the [Electricity Regulations 1997](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md), are that these regulations—
-
-- gather together and state the generic rules and requirements about electrical safety, and what is deemed to be electrically safe and electrically unsafe; and
-- deal with the design of works, installations, fittings, and appliances; and
-- include a new offence of placing thermal insulating material around fittings in an installation in such a way as to compromise the installation's safety; and
-- provide for installations that are designed and installed under either Part 1 or Part 2 of AS/NZS 3000; and
-- include requirements relating to safety management systems, which are provided for in new section 61A of the Act; and
-- set out in schedules all the official standards referred to in the regulations, and all standards applying to fittings and appliances; and
-- provide for 2 levels of offences; and
-- provide for infringement offences.
-
-Much of the content of the [Electricity Regulations 1997](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md) is carried forward into these regulations largely unchanged, including the following:
-
-- the definition of prescribed electrical work:
-- the exemptions for domestic electrical wiring and maintenance of appliances:
-- rules about the supply of electricity:
-- rules about the testing, certification, and inspection of prescribed electrical work done on installations:
-- rules about connectable installations:
-- the application of particular standards to electrical medical devices, installations in medical locations, and other special cases:
-- provision for special restrictions on certain medium-risk and high-risk fittings and appliances:
-- the requirements for systems of operation for holders of employer licences:
-- fixing fees payable to the Secretary, including for warrants of electrical fitness:
-- fixing fees payable to the Electrical Workers Registration Board, including fees for certificates of compliance and applications for licences.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 4 March 2010.
 
-These regulations are administered by the Ministry of Economic Development.
+**Notes**
+
+### 1 General
+
+This is a reprint of the Electricity (Safety) Regulations 2010. The reprint incorporates all the amendments to the regulations as at 10 November 2011, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Electricity (Safety) Amendment Regulations 2011](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070400) (SR 2011/370)
