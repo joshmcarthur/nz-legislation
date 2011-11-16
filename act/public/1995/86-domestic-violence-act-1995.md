@@ -9,9 +9,9 @@ assent: "1995-12-15"
 
 # Domestic Violence Act 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/86-domestic-violence-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/86-domestic-violence-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/86/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/86-domestic-violence-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/86-domestic-violence-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/86/en/2011-11-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2011
+**Version as at:** 16 November 2011
 
 **Assent:** 15 December 1995
 
@@ -73,6 +73,8 @@ In this Act, unless the context otherwise requires,—
 
 **court** means a Family Court or a District Court; and includes a Judge of any such court
 
+**day-to-day care** has the meaning given to it by [section 8](../2004/90-care-of-children-act-2004.md#DLM317244) of the Care of Children Act 2004
+
 **domestic relationship** means one of the relationships set out in [section 4(1)](#DLM372120)
 
 **domestic violence** has the meaning set out in [section 3](#DLM372117)
@@ -107,6 +109,8 @@ In this Act, unless the context otherwise requires,—
 **lawyer** has the meaning given to it by [section 6](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Lawyers and Conveyancers Act 2006
 
 **occupation order** means an order made under [section 53](#DLM372406); and includes a temporary order made under that section
+
+**parenting order** has the meaning given to it by [section 8](../2004/90-care-of-children-act-2004.md#DLM317244) of the Care of Children Act 2004
 
 **partner**, in the phrase “spouse or partner” and in related contexts, means, in relation to a person,—
 
@@ -188,9 +192,11 @@ and **tenancy** has a corresponding meaning
 <details><summary>Amendment history</summary>
 
 - Section 2 **child**: amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 2 **day-to-day care**: inserted, on 16 November 2011, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/58-domestic-violence-amendment-act-2011.md) of the Domestic Violence Amendment Act 2011 (2011 No 58).
 - Section 2 **family member** paragraph (a): substituted, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 2 **family member** paragraph (c): repealed, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 2 **lawyer**: substituted, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Section 2 **parenting order**: inserted, on 16 November 2011, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/58-domestic-violence-amendment-act-2011.md) of the Domestic Violence Amendment Act 2011 (2011 No 58).
 - Section 2 **partner**: substituted, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 2 **representative** paragraph (a): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 2 **Secretary**: amended, on 1 October 2003, pursuant to [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
@@ -525,6 +531,16 @@ A court must not decline to make a protection order merely because of the existe
 
 (1) Where the court makes a protection order, that order applies for the benefit of any child of the applicant’s family.
 
+(1A) A protection order continues to apply for the benefit of a child of the applicant's family until—
+
+- (a) the child ceases to be a child of the applicant's family; or
+- (b) the order sooner lapses or is discharged.
+
+(1B) If a child of the applicant's family having attained the age of 17 years continues to ordinarily or periodically reside with the applicant (an **adult child**), a protection order continues to apply for the benefit of the adult child until—
+
+- (a) the adult child ceases to ordinarily or periodically reside with the applicant; or
+- (b) the order sooner lapses or is discharged.
+
 (2) Subject to subsection (3), where the court makes a protection order, it may direct that the order also apply for the benefit of a particular person with whom the applicant has a domestic relationship.
 
 (3) No direction may be made pursuant to subsection (2) in respect of a person unless the court is satisfied that—
@@ -535,6 +551,22 @@ A court must not decline to make a protection order merely because of the existe
 - (d) where practicable, the person consents to the direction being made.
 
 (4) Subsections (2) to (5) of [section 14](#DLM372148) apply, with the necessary modifications, in respect of an application for a direction pursuant to subsection (2) of this section.
+
+(5) If the applicant dies at any time after a protection order is made for the protection of the applicant, then, notwithstanding the death of the applicant, the order (if it has not sooner lapsed or been discharged) continues to apply for the benefit of—
+
+- (a) a child who at the time of the applicant's death was a child of the applicant's family, until that child attains the age of 17 years; and
+- (b) a person in respect of whom a direction has been made under subsection (2), until the order lapses or is discharged.
+
+(6) Subsections (1A), (1B), and (5) apply in respect of a protection order regardless of whether the protection order is made before or after the commencement of those subsections.
+
+<details><summary>Amendment history</summary>
+
+- Section 16(1A): inserted, on 16 November 2011, by [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/58-domestic-violence-amendment-act-2011.md) of the Domestic Violence Amendment Act 2011 (2011 No 58).
+- Section 16(1B): inserted, on 16 November 2011, by [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/58-domestic-violence-amendment-act-2011.md) of the Domestic Violence Amendment Act 2011 (2011 No 58).
+- Section 16(5): added, on 16 November 2011, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/58-domestic-violence-amendment-act-2011.md) of the Domestic Violence Amendment Act 2011 (2011 No 58).
+- Section 16(6): added, on 16 November 2011, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/58-domestic-violence-amendment-act-2011.md) of the Domestic Violence Amendment Act 2011 (2011 No 58).
+
+</details>
 
 <a id="DLM372152"></a>
 
@@ -870,6 +902,65 @@ that suspension ceases to be in force.
 - (a) the consent of a person (other than the respondent or, as the case may be, the associated respondent) who is specified, in a special condition of the protection order imposed pursuant to [section 27(3)](#DLM372166), as a person who is entitled to consent, on the protected person’s behalf, in relation to the matter:
 - (b) the withdrawal of consent by such a person.
 
+### Interim care and contact orders
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 16 November 2011, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/58-domestic-violence-amendment-act-2011.md) of the Domestic Violence Amendment Act 2011 (2011 No 58).
+
+</details>
+
+<a id="DLM4168494"></a>
+
+#### 28B Interim orders in respect of child of applicant's family
+
+(1) This section applies when—
+
+- (a) an application has been made to the Family Court for a protection order; and
+- (b) there is a child of the applicant's family.
+
+(2) The Family Court may make 1 or more of the following orders if it considers the order or orders are necessary to protect the welfare and best interests of the child concerned:
+
+- (a) an interim order or orders about the role of providing day-to-day care for, or about contact with, a child of the applicant's family:
+- (b) any interim order or orders varying any order of the kind referred to in paragraph (a).
+
+(3) An order must not be made under subsection (2) in respect of a child of the applicant's family of or over the age of 16 years unless there are special circumstances.
+
+<details><summary>Amendment history</summary>
+
+- Section 28B: inserted, on 16 November 2011, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/58-domestic-violence-amendment-act-2011.md) of the Domestic Violence Amendment Act 2011 (2011 No 58).
+
+</details>
+
+<a id="DLM4168496"></a>
+
+#### 28C Duration of interim order
+
+An interim order made under [section 28B](#DLM4168494) ceases to have effect (if it has not ceased to have effect sooner) on the earlier of—
+
+- (a) the date that is 1 year after the day on which the order is made; or
+- (b) the date that the child attains the age of 16 years, unless the Family Court in special circumstances orders otherwise on or after making the order.
+
+<details><summary>Amendment history</summary>
+
+- Section 28C: inserted, on 16 November 2011, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/58-domestic-violence-amendment-act-2011.md) of the Domestic Violence Amendment Act 2011 (2011 No 58).
+
+</details>
+
+<a id="DLM4168498"></a>
+
+#### 28D Application for parenting order under Care of Children Act 2004 must be made
+
+(1) Where 1 or more interim orders have been made under [section 28B](#DLM4168494), a party in whose favour an order has been made must as soon as possible (if that party has not already done so) make an application under the [Care of Children Act 2004](../2004/90-care-of-children-act-2004.md#DLM317232) for a parenting order.
+
+(2) For the purposes of [section 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) of the Legal Services Act 2000, proceedings that relate to, or arise out of, an application for a protection order under [Part 2](#DLM372124) of the Domestic Violence Act 1995 include proceedings commenced pursuant to an application referred to in subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 28D: inserted, on 16 November 2011, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/58-domestic-violence-amendment-act-2011.md) of the Domestic Violence Amendment Act 2011 (2011 No 58).
+
+</details>
+
 ### Programmes
 
 <a id="DLM372169"></a>
@@ -957,9 +1048,26 @@ A protected person and a respondent, or, as the case may be, a protected person 
   - (i) on the date and at the time and place specified in the direction; or
   - (ii) on a date and at a time and place to be advised by the programme provider as soon as practicable after the direction is made.
 
+(1A) Subsection (1B) applies if—
+
+- (a) the court makes a direction under [section 32](#DLM372172); and
+- (b) the respondent or associated respondent, as the case requires, has not been served with a copy of the protection order at least 10 working days prior to the date specified in the direction for his or her first attendance at the programme.
+
+(1B) The Registrar may amend the direction made under [section 32](#DLM372172) to specify that the respondent or associated respondent, as the case requires, attend the programme for the first time on a later date and, if necessary, at a different—
+
+- (a) time:
+- (b) place.
+
 (2) The number of programme sessions that are or may be specified under subsection (1) must be determined in accordance with regulations made under this Act (if any).
 
 1982 No 120 s 37C; 1994 No 30 s 3
+
+<details><summary>Amendment history</summary>
+
+- Section 33(1A): inserted, on 16 November 2011, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/58-domestic-violence-amendment-act-2011.md) of the Domestic Violence Amendment Act 2011 (2011 No 58).
+- Section 33(1B): inserted, on 16 November 2011, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/58-domestic-violence-amendment-act-2011.md) of the Domestic Violence Amendment Act 2011 (2011 No 58).
+
+</details>
 
 <a id="DLM372174"></a>
 
@@ -987,19 +1095,26 @@ Where, in any direction made under [section 32](#DLM372172), the court states, p
 
 (1) This section applies where the court makes a direction under [section 32](#DLM372172) on an application without notice.
 
-(2) Where this section applies, the direction does not take effect unless—
+(2) Where this section applies,—
 
-- (a) a copy of the order containing the direction is served on the person to whom the direction relates; and
-- (b) either—
-  - (i) that person does not notify the court, within 5 clear days after the order is served on him or her, that he or she objects to the direction; or
-  - (ii) the court, after considering the person’s objection, confirms the direction (whether with or without variation).
+- (a) the direction does not take effect until 10 working days after a copy of the direction is served on the person to whom it relates; and
+- (b) that person may, within those 10 days, notify the court that he or she objects to the direction.
 
-(3) Where the respondent or associated respondent notifies the court, in accordance with subsection (2), that he or she objects to the direction, and wishes to be heard, the Registrar must assign a hearing date, which must be—
+(3) Where the respondent or associated respondent notifies the court, in accordance with subsection (2)(b), that he or she objects to the direction,—
 
-- (a) as soon as practicable; and
-- (b) unless there are special circumstances, in no case later than 42 days after the receipt of the notice of objection.
+- (a) the Registrar must, if the respondent or associated respondent wishes to be heard, assign a hearing date, which must be—
+  - (i) as soon as practicable; and
+  - (ii) unless there are special circumstances, in no case later than 42 days after receipt of the notice of objection; and
+- (b) the direction is suspended from the date on which the court receives the notice of objection until the court, after considering the person's objection, confirms the direction (whether with or without variation).
 
 (4) Nothing in this section or [section 37](#DLM372177) gives the court power to review any order or decision other than the direction to which the notice relates, but nothing in this section limits [section 76](#DLM372448) or [section 79](#DLM372451).
+
+<details><summary>Amendment history</summary>
+
+- Section 36(2): substituted, on 16 November 2011, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/58-domestic-violence-amendment-act-2011.md) of the Domestic Violence Amendment Act 2011 (2011 No 58).
+- Section 36(3): substituted, on 16 November 2011, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/58-domestic-violence-amendment-act-2011.md) of the Domestic Violence Amendment Act 2011 (2011 No 58).
+
+</details>
 
 <a id="DLM372177"></a>
 
@@ -1524,6 +1639,8 @@ as the court thinks fit.
 
 (2) Any occupation order or tenancy order made on an application without notice is a temporary order that, subject to [sections 76 to 80](#DLM372448), and unless it is sooner discharged, becomes final by operation of law 3 months after the date on which it is made.
 
+(2A) When a temporary order becomes a final order pursuant to subsection (2), the final order comes into effect immediately.
+
 (3) An occupation order or a tenancy order may be made on an application without notice only where the court has made or, at the same time, makes a protection order, unless the court considers that there are special reasons for not making a protection order.
 
 (4) Where an occupation order or a tenancy order is made on an application without notice while the applicant and the respondent are living in the same dwellinghouse, that occupation order or tenancy order expires,—
@@ -1539,6 +1656,12 @@ as the court thinks fit.
 - (c) in the case of a tenancy order, apply pursuant to [section 59](#DLM372417) for the order to be discharged and the tenancy revested.
 
 1982 No 120 s 20
+
+<details><summary>Amendment history</summary>
+
+- Section 60(2A): inserted, on 16 November 2011, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/58-domestic-violence-amendment-act-2011.md) of the Domestic Violence Amendment Act 2011 (2011 No 58).
+
+</details>
 
 <a id="DLM372420"></a>
 
@@ -1728,6 +1851,8 @@ apply to the court for an order for the possession and use of all or any of the 
 
 (2) Any ancillary furniture order or furniture order made on an application without notice is a temporary order that, subject to [sections 76 to 80](#DLM372448), and unless it is sooner discharged, becomes final by operation of law 3 months after the date on which it is made.
 
+(2A) When a temporary order becomes a final order pursuant to subsection (2), the final order comes into effect immediately.
+
 (3) No ancillary furniture order may be made on an application without notice unless the court has made or, at the same time, makes an occupation order or a tenancy order.
 
 (4) No furniture order may be made on an application without notice unless the court has made or, at the same time, makes a protection order.
@@ -1743,6 +1868,12 @@ apply to the court for an order for the possession and use of all or any of the 
 - (a) notify the court, in accordance with [section 76](#DLM372448), that he or she wishes to be heard on whether a final order should be substituted for the temporary order:
 - (b) in the case of an ancillary furniture order, apply pursuant to [section 65](#DLM372425) for the order to be varied or discharged:
 - (c) in the case of a furniture order, apply pursuant to [section 69](#DLM372432) for the order to be varied or discharged.
+
+<details><summary>Amendment history</summary>
+
+- Section 70(2A): inserted, on 16 November 2011, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/58-domestic-violence-amendment-act-2011.md) of the Domestic Violence Amendment Act 2011 (2011 No 58).
+
+</details>
 
 ### General provisions relating to property orders
 
@@ -1844,6 +1975,8 @@ as if the minor were of full age.
 
 (1) Subject to [sections 36](#DLM372176), [78](#DLM372450), and [79](#DLM372451) and to subsections (2) and (3), unless the respondent notifies the court in accordance with [section 76(1)](#DLM372448) that he or she wishes to be heard, or the order is sooner discharged, a temporary order becomes final by operation of law 3 months after the date on which it is made.
 
+(1A) When a temporary order becomes a final order pursuant to subsection (1), the final order comes into effect immediately.
+
 (2) No temporary order becomes final pursuant to subsection (1) unless—
 
 - (a) the respondent has been served with a copy of the order not less than 10 clear days before the 3 month period specified in subsection (1) elapses; and
@@ -1852,6 +1985,12 @@ as if the minor were of full age.
 (3) Where, pursuant to subsection (2)(a), a temporary order does not become final, the court may from time to time extend the period within which the temporary order can be served. No such extensions may extend that period by more than 3 months in total, and the temporary order continues in force until the expiry of any such extensions.
 
 (4) Where the period for service is extended pursuant to subsection (3), and, at the expiry of the period or periods, the temporary order has not been served, the order lapses.
+
+<details><summary>Amendment history</summary>
+
+- Section 77(1A): inserted, on 16 November 2011, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/58-domestic-violence-amendment-act-2011.md) of the Domestic Violence Amendment Act 2011 (2011 No 58).
+
+</details>
 
 <a id="DLM372450"></a>
 
@@ -1883,6 +2022,41 @@ as if the minor were of full age.
 - (a) notice has been given pursuant to [section 74](#DLM372444) to any person having an interest in the property affected by the order; and
 - (b) the person so notified takes no steps in the proceedings.
 
+<a id="DLM4169307"></a>
+
+#### 79A Review of contact arrangements
+
+(1) When making a temporary protection order, the Family Court may direct the Registrar to convene a review before a Family Court Judge of the arrangements for contact between the respondent and a child of the applicant's family.
+
+(2) On receiving a direction under subsection (1), the Registrar must—
+
+- (a) appoint a time and place for the holding of the review; and
+- (b) inform the applicant and respondent of the date, time, and place of the review, and invite them to attend.
+
+(3) Only the following persons may attend the review:
+
+- (a) the applicant:
+- (b) the respondent:
+- (c) a lawyer representing the applicant:
+- (d) a lawyer representing the respondent:
+- (e) a lawyer appointed under [section 81](#DLM372454):
+- (f) any lawyer appointed under [section 7(1)](../2004/90-care-of-children-act-2004.md#DLM317243) of the Care of Children Act 2004 to act for a child who in proceedings under this Act is a child of the applicant's family:
+- (g) any other persons whom the Family Court Judge permits to be present.
+
+(4) If both the applicant and the respondent attend or are represented at the review, the Judge may—
+
+- (a) make an interim order relating to contact under [section 28B](#DLM4168494):
+- (b) impose any condition under [section 27](#DLM372166) relating to the matter set out in subsection (2)(a) of that section:
+- (c) give any directions that the Judge considers necessary.
+
+(5) The provisions of this section, so far as applicable and with the necessary modifications, apply to an associated respondent as if the person were a respondent.
+
+<details><summary>Amendment history</summary>
+
+- Section 79A: inserted, on 16 November 2011, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/58-domestic-violence-amendment-act-2011.md) of the Domestic Violence Amendment Act 2011 (2011 No 58).
+
+</details>
+
 <a id="DLM372452"></a>
 
 #### 80 Procedure where hearing required
@@ -1890,7 +2064,7 @@ as if the minor were of full age.
 (1) Where, pursuant to [section 76](#DLM372448) or section [79](#DLM372451), the respondent or an associated respondent or any person to whom section 79(3) applies notifies the court that he or she wishes to be heard, or in any other case where a hearing is required or held, the court may at the hearing—
 
 - (a) discharge the temporary order; or
-- (b) discharge the temporary order and make a final order in its place (whether with or without variation); or
+- (b) make the temporary order a final order (whether with or without variation); or
 - (c) in a case to which [section 78(3)](#DLM372450) or [section 79(2)](#DLM372451) applies and where part of the temporary order has become final in accordance with [section 77](#DLM372449),—
   - (i) confirm the temporary order to the extent that it has not already become final:
   - (ii) confirm the temporary order to the extent that it has not already become final, but exercise, in relation to that part of the temporary order so confirmed, any power conferred by this Act to vary or alter the terms and conditions of the order, or to impose new terms and conditions:
@@ -1904,6 +2078,26 @@ as if the minor were of full age.
 (4) Where a hearing is adjourned under subsection (1)(d) to another day, the court must not, at the adjourned hearing, exercise that power to adjourn the hearing to a further date unless there are special reasons for doing so.
 
 (5) Where a hearing is adjourned pursuant to subsection (1)(d) to a specified date, the temporary order continues in force until that date.
+
+<details><summary>Amendment history</summary>
+
+- Section 80(1)(b): substituted, on 16 November 2011, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/58-domestic-violence-amendment-act-2011.md) of the Domestic Violence Amendment Act 2011 (2011 No 58).
+
+</details>
+
+<a id="DLM4169310"></a>
+
+#### 80A Temporary order discharged when made final order under section 80(1)
+
+(1) When a temporary order becomes a final order pursuant to [section 80(1)(b)](#DLM372452), the temporary order is automatically discharged.
+
+(2) Where the part of a temporary order not already a final order is confirmed under [section 80(1)(c)(i) or (ii)](#DLM372452), the temporary order is automatically discharged.
+
+<details><summary>Amendment history</summary>
+
+- Section 80A: inserted, on 16 November 2011, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/58-domestic-violence-amendment-act-2011.md) of the Domestic Violence Amendment Act 2011 (2011 No 58).
+
+</details>
 
 ### General provisions
 
@@ -1986,6 +2180,7 @@ as if the minor were of full age.
 - (b) the parties to the proceedings:
 - (c) any lawyer representing any party to the proceedings:
 - (d) any lawyer appointed pursuant to [section 81](#DLM372454) in respect of the proceedings:
+- (da) any lawyer appointed under [section 7(1)](../2004/90-care-of-children-act-2004.md#DLM317243) of the Care of Children Act 2004 to act for a child who in proceedings under this Act is a child of the applicant's family:
 - (e) where, pursuant to any provision of this Act, any person is bringing or defending the proceedings on behalf of another person,—
   - (i) the person so bringing or defending the proceedings:
   - (ii) the person on whose behalf the proceedings are so brought or defended:
@@ -2010,6 +2205,7 @@ as if the minor were of full age.
 
 <details><summary>Amendment history</summary>
 
+- Section 83(1)(da): inserted, on 16 November 2011, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/58-domestic-violence-amendment-act-2011.md) of the Domestic Violence Amendment Act 2011 (2011 No 58).
 - Section 83(1)(fa): inserted, on 18 May 2009, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/77-domestic-violence-amendment-act-2008.md) of the Domestic Violence Amendment Act 2008 (2008 No 77).
 - Section 83(3): amended, on 18 May 2009, by [section 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/77-domestic-violence-amendment-act-2008.md) of the Domestic Violence Amendment Act 2008 (2008 No 77).
 - Section 83(5): substituted, on 18 May 2009, by [section 12(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/77-domestic-violence-amendment-act-2008.md) of the Domestic Violence Amendment Act 2008 (2008 No 77).
@@ -3222,7 +3418,7 @@ has effect and may be varied, discharged, and enforced, for the purposes of this
 
 ### 1 General
 
-This is a reprint of the Domestic Violence Act 1995. The reprint incorporates all the amendments to the Act as at 1 May 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Domestic Violence Act 1995. The reprint incorporates all the amendments to the Act as at 16 November 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3262,6 +3458,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Domestic Violence Amendment Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/58-domestic-violence-amendment-act-2011.md) (2011 No 58)
 
 [Domestic Violence Amendment Act 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/43-domestic-violence-amendment-act-2009.md) (2009 No 43)
 
