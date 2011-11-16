@@ -9,9 +9,9 @@ assent: "2004-11-21"
 
 # Care of Children Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/90-care-of-children-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/90-care-of-children-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/90-care-of-children-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/90/en/2010-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/90-care-of-children-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/90-care-of-children-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/90-care-of-children-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/90/en/2011-11-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 November 2010
+**Version as at:** 16 November 2011
 
 **Assent:** 21 November 2004
 
@@ -97,10 +97,16 @@ The principles referred to in [section 4(5)(b)](#DLM317240) are as follows:
 - (b) there should be continuity in arrangements for the child’s care, development, and upbringing, and the child’s relationships with his or her family, family group, whānau, hapu, or iwi, should be stable and ongoing (in particular, the child should have continuing relationships with both of his or her parents):
 - (c) the child’s care, development, and upbringing should be facilitated by ongoing consultation and co-operation among and between the child’s parents and guardians and all persons exercising the role of providing day-to-day care for, or entitled to have contact with, the child:
 - (d) relationships between the child and members of his or her family, family group, whānau, hapu, or iwi should be preserved and strengthened, and those members should be encouraged to participate in the child’s care, development, and upbringing:
-- (e) the child’s safety must be protected and, in particular, he or she must be protected from all forms of violence (whether by members of his or her family, family group, whānau, hapu, or iwi, or by other persons):
+- (e) the child’s safety must be protected and, in particular, he or she must be protected from all forms of violence as defined in [section 3(2) to (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995 (whether by members of his or her family, family group, whānau, hapu, or iwi, or by other persons):
 - (f) the child’s identity (including, without limitation, his or her culture, language, and religious denomination and practice) should be preserved and strengthened.
 
 1989 No 24 [ss 5](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149440), [13](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149454), [208](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM152193); 2003 No 116 [s 12](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM225187)
+
+<details><summary>Amendment history</summary>
+
+- Section 5(e): amended, on 16 November 2011, by [section 5](../2011/59-care-of-children-amendment-act-2011.md#DLM3315008) of the Care of Children Amendment Act 2011 (2011 No 59).
+
+</details>
 
 <a id="DLM317242"></a>
 
@@ -1184,13 +1190,19 @@ An application for a parenting order must include a statement made by or on beha
 (1) This section applies to a parenting order when—
 
 - (a) the order provides for a person (**person A**) to have contact with a child; and
-- (b) the court is satisfied that person A has used violence (as defined in [section 58](#DLM317629)) against the child or a person (**person B**) who has the role of providing day-to-day care for the child.
+- (b) the court is satisfied that person A has physically or sexually abused the child or a person (**person B**) who has the role of providing day-to-day care for the child.
 
 (2) The court must consider whether the order should be subject to conditions imposed for the purpose of protecting the safety of person B while person A’s contact with the child takes place (including while the child is being collected from, or returned to, person B).
 
 (3) This section does not limit [section 48(4) or (5)](#DLM317610) or [section 60](#DLM317639).
 
 1968 No 63 s 15(2B)
+
+<details><summary>Amendment history</summary>
+
+- Section 51(1)(b): amended, on 16 November 2011, by [section 6](../2011/59-care-of-children-amendment-act-2011.md#DLM3315009) of the Care of Children Amendment Act 2011 (2011 No 59).
+
+</details>
 
 <a id="DLM317616"></a>
 
@@ -1227,14 +1239,13 @@ If a court proposes to make a parenting order that does not give a parent the ro
 
 #### 54 Orders in proceedings under Domestic Violence Act 1995
 
-(1) A Family Court hearing or otherwise dealing with proceedings under the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) for a protection order may make any 1 or more of the following orders if it considers the order or orders necessary to protect the welfare and best interests of the child concerned:
+<details><summary>Amendment history</summary>
 
-- (a) any interim order or orders about the role of providing day-to-day care for, or about contact with, a child of the applicant’s family (as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995):
-- (b) any interim order or orders varying any order of the kind referred to in paragraph (a).
+- Section 54: repealed, on 16 November 2011, by [section 7](../2011/59-care-of-children-amendment-act-2011.md#DLM3315010) of the Care of Children Amendment Act 2011 (2011 No 59).
 
-(2) [Section 50](#DLM317612) applies with all necessary modifications to an order under subsection (1).
+</details>
 
-1968 No 63 s 12(1A), (6)(a)
+*\[Repealed\]*
 
 <a id="DLM317621"></a>
 
@@ -1310,9 +1321,15 @@ If a court proposes to make a parenting order that does not give a parent the ro
 (5) In this section, **interim order** means—
 
 - (a) an interim parenting order under [section 48(1)](#DLM317610); or
-- (b) an interim order under [section 53(2)](#DLM317617) or [section 54(1)](#DLM317620).
+- (b) an interim order under [section 53(2)](#DLM317617).
 
 1995 No 86 [s 76(1), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 57(5)(b): amended, on 16 November 2011, by [section 8](../2011/59-care-of-children-amendment-act-2011.md#DLM3315011) of the Care of Children Amendment Act 2011 (2011 No 59).
+
+</details>
 
 ### Cases involving violence
 
@@ -1321,6 +1338,12 @@ If a court proposes to make a parenting order that does not give a parent the ro
 #### 58 Interpretation
 
 In this section and [sections 59 to 62](#DLM317638), unless the context otherwise requires,—
+
+**allegation of violence**, in relation to a party to proceedings, means an allegation that that party has physically or sexually abused—
+
+- (a) another party to the proceedings; or
+- (b) a child who is the subject of the proceedings; or
+- (c) a child of the family
 
 **approved provider** means a supervised contact service provider who is—
 
@@ -1335,24 +1358,39 @@ In this section and [sections 59 to 62](#DLM317638), unless the context otherwis
 - (a) a child of the applicant and the respondent, or of either of them; or
 - (b) any child who was a member of the family of the applicant and the respondent, or either of them, immediately before the commencement of the proceedings
 
+**protection order** means—
+
+- (a) a protection order, including a temporary protection order, made under [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995:
+- (b) a protection order made under [section 123B](../2002/9-sentencing-act-2002.md#DLM3051172) of the Sentencing Act 2002
+
 **supervised contact** means direct (that is, face to face) contact between a party and a child, being contact that occurs—
 
 - (a) under the supervision of an approved provider; or
 - (b) in the immediate presence of a person approved by the court (for example, a relative, a friend of the family of the child, or any other person whom the court considers suitable)
 
-**violence** means physical abuse or sexual abuse.
+**violent party** means a party to the proceedings against whom—
+
+- (a) there is currently in force a protection order for the protection of any of the following persons:
+  - (i) another party to the proceedings:
+  - (ii) a child who is the subject of the proceedings:
+  - (iii) a child of the family; or
+- (b) an allegation of violence is made that, on the basis of the evidence presented by, or on behalf of, the parties to the proceedings (without the court being required to make inquiries on its own initiative), the court is satisfied is proved
 
 1968 No 63 s 16A
 
 <details><summary>Amendment history</summary>
 
+- Section 58 **allegation of violence**: inserted, on 16 November 2011, by [section 9(1)](../2011/59-care-of-children-amendment-act-2011.md#DLM3315012) of the Care of Children Amendment Act 2011 (2011 No 59).
 - Section 58 **approved provider**: substituted, on 18 May 2009, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/74-care-of-children-amendment-act-2008.md) of the Care of Children Amendment Act 2008 (2008 No 74).
+- Section 58 **protection order**: inserted, on 16 November 2011, by [section 9(1)](../2011/59-care-of-children-amendment-act-2011.md#DLM3315012) of the Care of Children Amendment Act 2011 (2011 No 59).
+- Section 58 **violence**: repealed, on 16 November 2011, by [section 9(2)](../2011/59-care-of-children-amendment-act-2011.md#DLM3315012) of the Care of Children Amendment Act 2011 (2011 No 59).
+- Section 58 **violent party**: added, on 16 November 2011, by [section 9(1)](../2011/59-care-of-children-amendment-act-2011.md#DLM3315012) of the Care of Children Amendment Act 2011 (2011 No 59).
 
 </details>
 
 <a id="DLM317638"></a>
 
-#### 59 Allegations of violence made in proceedings relating to parenting orders
+#### 59 Application of section 60
 
 (1) [Section 60](#DLM317639) applies to proceedings—
 
@@ -1360,29 +1398,33 @@ In this section and [sections 59 to 62](#DLM317638), unless the context otherwis
   - (i) an order about the person or persons who have the role of providing day-to-day care for a child:
   - (ii) an order about contact with a child:
   - (iii) the variation or discharge of, or of any condition of, an order in subparagraph (i) or subparagraph (ii); and
-- (b) in which an allegation is made that a party to the proceedings has used violence—
-  - (i) against the child or a child of the family; or
-  - (ii) against the other party to the proceedings.
+- (b) in which there is a violent party.
 
 (2) [Section 60](#DLM317639) applies to proceedings specified in subsection (1) whether or not those proceedings also relate to any other matter (whether arising under this Act or any other enactment).
 
 1968 No 63 s 16B(1), (2)
 
+<details><summary>Amendment history</summary>
+
+- Section 59 heading: substituted, on 16 November 2011, by [section 10(1)](../2011/59-care-of-children-amendment-act-2011.md#DLM3315020) of the Care of Children Amendment Act 2011 (2011 No 59).
+- Section 59(1)(b): substituted, on 16 November 2011, by [section 10(2)](../2011/59-care-of-children-amendment-act-2011.md#DLM3315020) of the Care of Children Amendment Act 2011 (2011 No 59).
+
+</details>
+
 <a id="DLM317639"></a>
 
 #### 60 Procedure for dealing with proceedings in section 59(1)
 
-(1) In proceedings to which this section applies in accordance with [section 59](#DLM317638) (the **proceedings**), the court must, as soon as practicable,—
+(1) *\[Repealed\]*
 
-- (a) consider whether to appoint a lawyer to act for the child under [section 7(1)](#DLM317243); and
-- (b) determine, on the basis of the evidence presented to it by, or on behalf of, the parties to the proceedings, whether the allegation of violence is proved.
+(2) *\[Repealed\]*
 
-(2) Nothing in subsection (1) requires the court to make any inquiries on its own initiative in order to make a determination on the allegation.
-
-(3) If the court is satisfied that a party to the proceedings (the **violent party**) has used violence against the child or a child of the family, or against the other party to the proceedings, then, unless subsection (4) applies, the court must not make—
+(3) In proceedings to which this section applies in accordance with section 59 (the **proceedings**), the court must not make—
 
 - (a) an order giving the violent party the role of providing day-to-day care for the child to whom the proceedings relate; or
 - (b) any order allowing the violent party contact (other than supervised contact) with that child.
+
+(3A) Subsection (3) is subject to subsection (4).
 
 (4) In the situation in subsection (3), the court may make an order in subsection (3)(a) or (b) if, after complying with [section 61](#DLM317642), the court is satisfied that the child will be safe while the violent party—
 
@@ -1394,12 +1436,19 @@ In this section and [sections 59 to 62](#DLM317638), unless the context otherwis
 - (a) under the supervision of an approved provider; or
 - (b) in the immediate presence of a person approved by the court (for example, a relative, a friend of the family of the child, or any other person whom the court considers suitable).
 
-(6) Despite subsection (1), the court may make any order under this Act that it thinks fit in order to protect the safety of the child if the court—
-
-- (a) is unable to determine, on the basis of the evidence presented to it by, or on behalf of, the parties to the proceedings, whether the allegation of violence is proved; but
-- (b) is satisfied there is a real risk to the child’s safety.
+(6) *\[Repealed\]*
 
 1968 No 63 s 16B(2)–(6)
+
+<details><summary>Amendment history</summary>
+
+- Section 60(1): repealed, on 16 November 2011, by [section 11(1)](../2011/59-care-of-children-amendment-act-2011.md#DLM3315021) of the Care of Children Amendment Act 2011 (2011 No 59).
+- Section 60(2): repealed, on 16 November 2011, by [section 11(1)](../2011/59-care-of-children-amendment-act-2011.md#DLM3315021) of the Care of Children Amendment Act 2011 (2011 No 59).
+- Section 60(3): substituted, on 16 November 2011, by [section 11(2)](../2011/59-care-of-children-amendment-act-2011.md#DLM3315021) of the Care of Children Amendment Act 2011 (2011 No 59).
+- Section 60(3A): inserted, on 16 November 2011, by [section 11(2)](../2011/59-care-of-children-amendment-act-2011.md#DLM3315021) of the Care of Children Amendment Act 2011 (2011 No 59).
+- Section 60(6): repealed, on 16 November 2011, by [section 11(3)](../2011/59-care-of-children-amendment-act-2011.md#DLM3315021) of the Care of Children Amendment Act 2011 (2011 No 59).
+
+</details>
 
 <a id="DLM317642"></a>
 
@@ -1420,6 +1469,25 @@ In considering, for the purposes of [section 60(4)](#DLM317639), whether a child
 - (i) all other matters the court considers relevant.
 
 1968 No 63 s 16B(5)
+
+<a id="DLM4169376"></a>
+
+#### 61A Court may make orders to ensure safety of child in other cases
+
+(1) This section applies if—
+
+- (a) there are proceedings before the court relating to any of the kinds of application specified in [section 59(1)(a)](#DLM317638); and
+- (b) [section 60](#DLM317639) does not apply to the proceedings because—
+  - (i) the court is not satisfied that an allegation of violence (as defined in [section 58](#DLM317629)) is proved; and
+  - (ii) there is not otherwise a violent party (as defined in [section 58](#DLM317629)) to the proceedings.
+
+(2) If the court is satisfied that there is a real risk to the safety of a child, the court may make any order under this Act that it thinks fit in order to ensure the safety of the child.
+
+<details><summary>Amendment history</summary>
+
+- Section 61A: inserted, on 16 November 2011, by [section 12](../2011/59-care-of-children-amendment-act-2011.md#DLM3315030) of the Care of Children Amendment Act 2011 (2011 No 59).
+
+</details>
 
 <a id="DLM317643"></a>
 
@@ -1719,7 +1787,7 @@ The following sections of the [Family Proceedings Act 1980](../1980/94-family-pr
 
 (1) In this section and [section 76](#DLM317664), **authority** means a High Court Judge or District Court Judge or Family Court Judge or, if no High Court Judge or District Court Judge or Family Court Judge is available, any Registrar of the High Court or of a District Court (not being a constable).
 
-(2) An authority may, on an application for the purpose by any person, exercise the powers stated in subsection (3) if the authority believes on reasonable grounds that a person is about to take a child out of New Zealand with intent to, or in circumstances where the taking of the child out of New Zealand would be likely to,—
+(2) An authority may, on an application for the purpose by any person, exercise the powers stated in subsection (3) if the authority believes on reasonable grounds that a person may take a child out of New Zealand with intent to, or in circumstances where the taking of the child out of New Zealand would be likely to,—
 
 - (a) defeat the claim of a person who has applied for, or is about to apply for, the role of providing day-to-day care for, or an order for contact with, the child; or
 - (b) prevent any order of any court (including an order registered under [section 81](#DLM317673)) about the role of providing day-to-day care for, or about contact with, the child from being complied with.
@@ -1728,7 +1796,14 @@ The following sections of the [Family Proceedings Act 1980](../1980/94-family-pr
 
 - (a) may issue a warrant directing a constable or a social worker to take the child (using reasonable force if necessary) and place the child in the care of some suitable person pending the order or further order of the court having jurisdiction in the case; and
 - (b) may, in addition, order that any tickets or travel documents (including the passport) of the child, or of the person believed to be about to take the child out of New Zealand, or of both, be surrendered to the authority for a period and on any conditions the authority thinks fit; and
-- (c) may, whether or not a warrant has been issued under paragraph (a) (either with or without an additional order under paragraph (b)), order that the child not be removed from New Zealand for a specified period, or until a further order of an authority.
+- (c) may, whether or not a warrant has been issued under paragraph (a) (either with or without an additional order under paragraph (b)), order that the child not be removed from New Zealand by—
+  - (i) any person; or
+  - (ii) any person other than a person named in the order.
+
+(3A) An order made under subsection (3)(c) may specify that the order is to continue until—
+
+- (a) the expiry of a specified period; or
+- (b) a further order is made by an authority.
 
 (4) [Sections 75](#DLM317663) and [79](#DLM317669) apply, with all necessary modifications, to every warrant under subsection (3)(a) as if every warrant of that kind were a warrant under [section 72](#DLM317658) or [section 73](#DLM317660).
 
@@ -1741,7 +1816,46 @@ The following sections of the [Family Proceedings Act 1980](../1980/94-family-pr
 <details><summary>Amendment history</summary>
 
 - Section 77(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 77(2): amended, on 16 November 2011, by [section 13(1)](../2011/59-care-of-children-amendment-act-2011.md#DLM3315024) of the Care of Children Amendment Act 2011 (2011 No 59).
 - Section 77(3)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 77(3)(c): substituted, on 16 November 2011, by [section 13(2)](../2011/59-care-of-children-amendment-act-2011.md#DLM3315024) of the Care of Children Amendment Act 2011 (2011 No 59).
+- Section 77(3A): inserted, on 16 November 2011, by [section 13(3)](../2011/59-care-of-children-amendment-act-2011.md#DLM3315024) of the Care of Children Amendment Act 2011 (2011 No 59).
+
+</details>
+
+<a id="DLM4169377"></a>
+
+#### 77A Orders under section 77(3)(c) in respect of children of or over 16 years
+
+(1) An order under [section 77(3)(c)](#DLM317665) must not be made in respect of a child of or over the age of 16 years unless there are special circumstances.
+
+(2) An order under [section 77(3)(c)](#DLM317665) made in respect of a child under the age of 16 years expires when the child attains that age unless the court in special circumstances orders otherwise on or after making the order.
+
+<details><summary>Amendment history</summary>
+
+- Section 77A: inserted, on 16 November 2011, by [section 14](../2011/59-care-of-children-amendment-act-2011.md#DLM3315025) of the Care of Children Amendment Act 2011 (2011 No 59).
+
+</details>
+
+<a id="DLM4169378"></a>
+
+#### 77B Orders under section 77(3)(c) may be suspended for specified period
+
+(1) On an application for the purpose by any person, a High Court Judge, a District Court Judge, or a Family Court Judge may suspend an order made under [section 77(3)(c)](#DLM317665).
+
+(2) On an application for the purpose, a Registrar of the High Court, or of a District Court, may suspend an order made under [section 77(3)(c)](#DLM317665) if—
+
+- (a) the application is made by a party to the proceedings under [section 77](#DLM317665) in which the order was made (the **earlier proceedings**); and
+- (b) every other person who was a party to the earlier proceedings consents.
+
+(3) A suspension of an order made under [section 77(3)(c)](#DLM317665) must be—
+
+- (a) for a specified time; and
+- (b) in relation to a specified person.
+
+<details><summary>Amendment history</summary>
+
+- Section 77B: inserted, on 16 November 2011, by [section 14](../2011/59-care-of-children-amendment-act-2011.md#DLM3315025) of the Care of Children Amendment Act 2011 (2011 No 59).
 
 </details>
 
@@ -2410,7 +2524,7 @@ Every application under [section 102](#DLM317925) or [section 112](#DLM317936) i
 - (b) may exercise, in respect of that child, or the person believed to be about to take the child out of New Zealand, or both, the power referred to in [section 77(3)(b)](#DLM317665); and
 - (c) may, whether or not the power referred to in paragraph (a) has been exercised (with or without the exercise of the power referred to in paragraph (b)), make an order of the kind referred to in [section 77(3)(c)](#DLM317665) in respect of that child.
 
-(3) If a power referred to in subsection (2)(a) or (b) or (c) is exercised, [section 77(4) and (5)](#DLM317665), so far as applicable and with all necessary modifications, applies accordingly.
+(3) If a power referred to in subsection (2)(a) or (b) or (c) is exercised, [sections 77(4) and (5)](#DLM317665), [77A](#DLM4169377), and [77B](#DLM4169378), so far as applicable and with all necessary modifications, apply accordingly.
 
 (4) A Registrar of the High Court or of a District Court (not being a constable) may exercise the power given by this section (which applies with all necessary modifications), but only if no High Court Judge or District Court Judge or Family Court Judge is available.
 
@@ -2418,6 +2532,8 @@ Every application under [section 102](#DLM317925) or [section 112](#DLM317936) i
 
 <details><summary>Amendment history</summary>
 
+- Section 118(3): amended, on 16 November 2011, by [section 15(a)](../2011/59-care-of-children-amendment-act-2011.md#DLM3315028) of the Care of Children Amendment Act 2011 (2011 No 59).
+- Section 118(3): amended, on 16 November 2011, by [section 15(b)](../2011/59-care-of-children-amendment-act-2011.md#DLM3315028) of the Care of Children Amendment Act 2011 (2011 No 59).
 - Section 118(4): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -2490,6 +2606,27 @@ Every application under [section 102](#DLM317925) or [section 112](#DLM317936) i
 (4) If, on an application for the purpose, it thinks fit to do so, the High Court may, at any time, set aside the lodging of an order under this section on any terms it thinks just.
 
 1991 No 19 s 28(4), (5)
+
+<a id="DLM4169379"></a>
+
+#### 122A Discharge of order under section 105 for return of child
+
+(1) This section applies where a court makes an order under [section 105(2)](#DLM317928) for the return of a child (the **return order**).
+
+(2) A party to the proceedings under [section 105](#DLM317928) in which the return order was made (the **return proceedings**) may apply to the court for the discharge of the return order.
+
+(3) On an application under subsection (2), the court may discharge the return order if—
+
+- (a) the application is made not earlier than 1 year after the return order was made, or any appeal in relation to the return order was determined, and the court is satisfied that—
+  - (i) the child is now settled in his or her new environment in New Zealand; and
+  - (ii) having regard to all the circumstances of the case, the discharge of the return order is warranted; or
+- (b) every other person who was a party to the return proceedings consents.
+
+<details><summary>Amendment history</summary>
+
+- Section 122A: inserted, on 16 November 2011, by [section 16](../2011/59-care-of-children-amendment-act-2011.md#DLM3315029) of the Care of Children Amendment Act 2011 (2011 No 59).
+
+</details>
 
 <a id="DLM317948"></a>
 
@@ -3719,7 +3856,7 @@ The Ministry of Foreign Affairs of the Kingdom of the Netherlands shall notify t
 
 ### 1 General
 
-This is a reprint of the Care of Children Act 2004. The reprint incorporates all the amendments to the Act as at 29 November 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Care of Children Act 2004. The reprint incorporates all the amendments to the Act as at 16 November 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3731,7 +3868,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -3759,6 +3896,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Care of Children Amendment Act 2011](../2011/59-care-of-children-amendment-act-2011.md#DLM3315002) (2011 No 59)
 
 Immigration Act 2009 (2009 No 51): [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347)
 
