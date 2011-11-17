@@ -10,9 +10,9 @@ gazetted: "1996-06-13"
 
 # Domestic Violence Rules 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/148/en/2009-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/148/en/2011-11-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2009
+**Version as at:** 17 November 2011
 
 Michael Hardie Boys, Governor-General
 
@@ -20,7 +20,7 @@ Michael Hardie Boys, Governor-General
 
 At Wellington this 10th day of June 1996
 
-Present: <br>His Excellency the Governor-General in Council
+Present:<br>His Excellency the Governor-General in Council
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
@@ -1463,8 +1463,14 @@ SR 1981/261 [r 37](../1981/261-family-proceedings-rules-1981.md#DLM76343); SR 19
 (2) Where a notice of objection is received, the Registrar must,—
 
 - (a) arrange for a copy of the notice to be served on the applicant for the protection order; and
-- (b) advise the applicant that he or she may make written submissions in relation to the objection, and that any such submissions must be received within 5 clear days of service of the notice on the applicant; and
+- (b) advise the applicant that he or she may make written submissions in relation to the objection, and that any such submissions must be received within 10 working days of service of the notice on the applicant; and
 - (c) where the objector wishes to be heard, advise the applicant that he or she is entitled to appear and be heard in the matter, either in person or by his or her lawyer.
+
+<details><summary>Amendment history</summary>
+
+- Rule 83(2)(b): amended, on 17 November 2011, by [rule 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/348-domestic-violence-amendment-rules-2011.md) of the Domestic Violence Amendment Rules 2011 (SR 2011/348).
+
+</details>
 
 <a id="DLM213429"></a>
 
@@ -3033,7 +3039,7 @@ The applicant has made an application to the court for a protection order, and t
 
 This order is a temporary order.
 
-(\*If you do nothing after being served, this order will automatically become a final order 3 months after the date on which it was made. **If you wish to dispute this order, you must notify the court as soon as possible**.)
+(\*If you do nothing after being served, this order will automatically become a final order 3 months after the date on which it was made. The final order will come into effect immediately. **If you wish to dispute this temporary protection order, you must notify the court as soon as possible**.)
 
 (\*The court has directed that a hearing be held in relation to (\*the whole of this order) (\*specified parts of this order).
 
@@ -3049,9 +3055,9 @@ If you do not surrender to the Police all weapons in your possession or under yo
 
 ###### Objection to direction to attend a programme
 
-The court has directed you to attend a programme. You have 5 days after you have been served with this order to notify the court if you object to that direction.
+The court has directed you to attend a programme. You have 10 working days after you have been served with this order to notify the court if you object to that direction.
 
-If you do not make an objection within the 5 day period, and then fail to attend programme sessions, you may be prosecuted for failing to comply with this order (see below).
+If you do not make an objection within the 10 working day period, and then fail to attend programme sessions, you may be prosecuted for failing to comply with this order (see below).
 
 ###### Prohibition on contact with a protected person
 
@@ -3062,6 +3068,10 @@ If the protected person has expressly consented to living in the same dwellingho
 **The protected person may withdraw that consent at any time.** If that happens (and this order has not in the meantime been discharged or varied), you must comply with all the standard conditions and special conditions of the order.
 
 Note that the special conditions of this order may specify who is entitled to consent (or withdraw consent) on behalf of a protected person.
+
+If a child of the applicant's family attains the age of 17 and continues to ordinarily or periodically reside with the applicant, then that adult child continues to be a protected person under this order.
+
+If the applicant dies, this order continues to apply for the benefit of the other protected persons until it lapses or is discharged. In the case of a protected person who at the time of the applicant's death was a child of the applicant's family, the order continues to apply to that person until he or she attains the age of 17, unless it sooner lapses or is discharged.
 
 ###### Modification or discharge of this order
 
@@ -3113,7 +3123,7 @@ This order has been made without notice first being given to the respondent.
 
 This order is a temporary order.
 
-(\*If the respondent or associated respondent does nothing after being served, this order will automatically become a final order 3 months after the date on which it was made. You will then be sent a copy of the final order. The respondent or associated respondent may, however, give notice that he or she wishes to dispute this order. In that case, a hearing will be held and you will be notified of the hearing date.)
+(\*If the respondent or associated respondent does nothing after being served, this order will automatically become a final order 3 months after the date on which it was made and will come into effect immediately. You will then be sent a copy of the final order. The respondent or associated respondent may, however, give notice that he or she wishes to dispute this order. In that case, a hearing will be held and you will be notified of the hearing date.)
 
 (\*The court has directed that a hearing be held in relation to (\*the whole of this order) (\*specified parts of this order).
 
@@ -3183,6 +3193,11 @@ The office of the District Court is open from  \_\_\_\_  to  \_\_\_\_  on Monday
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 form DV 16: amended, on 17 November 2011, by rule 5(1) of the Domestic Violence Amendment Rules 2011 (SR 2011/348).
+- Schedule 1 form DV 16: amended, on 17 November 2011, by rule 5(2) of the Domestic Violence Amendment Rules 2011 (SR 2011/348).
+- Schedule 1 form DV 16: amended, on 17 November 2011, by rule 5(3) of the Domestic Violence Amendment Rules 2011 (SR 2011/348).
+- Schedule 1 form DV 16: amended, on 17 November 2011, by rule 5(4) of the Domestic Violence Amendment Rules 2011 (SR 2011/348).
+- Schedule 1 form DV 16: amended, on 17 November 2011, by rule 5(5) of the Domestic Violence Amendment Rules 2011 (SR 2011/348).
 - Schedule 1 form DV 16: amended, on 28 October 2009, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/43-domestic-violence-amendment-act-2009.md) of the Domestic Violence Amendment Act 2009 (2009 No 43).
 
 </details>
@@ -3316,6 +3331,10 @@ The effect of this order is to prohibit you from having contact with any protect
 
 Note that the special conditions of this order may specify who is entitled to consent (or withdraw consent) on behalf of a protected person.
 
+If a child of the applicant's family attains the age of 17 and continues to ordinarily or periodically reside with the applicant, then that adult child continues to be a protected person under this order.
+
+If the applicant dies, this order continues to apply for the benefit of the other protected persons until it lapses or is discharged. In the case of a protected person who at the time of the applicant's death was a child of the applicant's family, the order continues to apply to that person until he or she attains the age of 17, unless it sooner lapses or is discharged.
+
 ###### Modification or discharge of this order
 
 You (or any other party) can apply to the court at any time—
@@ -3424,6 +3443,7 @@ The office of the District Court is open from  \_\_\_\_  to  \_\_\_\_  on Monday
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 form DV 17: amended, on 17 November 2011, by [rule 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/348-domestic-violence-amendment-rules-2011.md) of the Domestic Violence Amendment Rules 2011 (SR 2011/348).
 - Schedule 1 form DV 17: amended, on 28 October 2009, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/43-domestic-violence-amendment-act-2009.md) of the Domestic Violence Amendment Act 2009 (2009 No 43).
 
 </details>
@@ -4635,7 +4655,7 @@ Date of notification in *Gazette*: 13 June 1996.
 
 ### 1 General
 
-This is a reprint of the Domestic Violence Rules 1996. The reprint incorporates all the amendments to the rules as at 28 October 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Domestic Violence Rules 1996. The reprint incorporates all the amendments to the rules as at 17 November 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -4647,7 +4667,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -4675,6 +4695,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Domestic Violence Amendment Rules 2011 (SR 2011/348)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/348-domestic-violence-amendment-rules-2011.md)
 
 Domestic Violence Amendment Act 2009 (2009 No 43): [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/43-domestic-violence-amendment-act-2009.md)
 
