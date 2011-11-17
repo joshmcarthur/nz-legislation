@@ -10,9 +10,9 @@ gazetted: "2002-09-19"
 
 # Family Courts Rules 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/261/en/2010-11-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/261/en/2011-11-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 November 2010
+**Version as at:** 17 November 2011
 
 Silvia Cartwright, Governor-General
 
@@ -1612,13 +1612,19 @@ SR 1992/109 [r 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
   - (i) the name of the agent, or of his or her firm (if any); or
   - (ii) the postal address of the party's lawyer; and
 - (d) an address for service; and
-- (e) if the document is filed by a lawyer, any Post Office box address, document exchange number, or fax number where the lawyer will accept service of documents during the proceedings.
+- (e) if the document is filed by a lawyer, any post office box address, document exchange box number, fax number, or email address by which the lawyer will accept service of documents in the course of the proceedings.
 
 (2) The lawyer whose name is stated in the memorandum must, for the purposes of these rules, be treated as the lawyer on the record for that party.
 
 (3) Nothing in subclause (2) limits [rule 87](#DLM144780).
 
 SR 1992/109 [rr 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [43](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 82(1)(e): substituted, on 17 November 2011, by [rule 4](../2011/349-family-courts-amendment-rules-2011.md#DLM4046840) of the Family Courts Amendment Rules 2011 (SR 2011/349).
+
+</details>
 
 <a id="DLM144776"></a>
 
@@ -2316,15 +2322,20 @@ SR 1992/109 [r 44(5)–(7)](https://github.com/joshmcarthur/nz-legislation/blob/
 
 <a id="DLM145634"></a>
 
-#### 118 Service by post, document exchange, or fax, if address for service is lawyer's office
+#### 118 Methods of service if address for service is lawyer's office
 
-If an address for service given by a party under these rules is the office of a lawyer acting for the party, and the lawyer has a Post Office box number, document exchange box number, or fax number, a document may be served on the party by—
+If an address for service given by a party under these rules is the office of a lawyer acting for the party, and the lawyer has a post office box number, document exchange box number, fax number, or email address, a document may be served on the party by—
 
-- (a) posting the document to the Post Office box; or
+- (a) posting the document to the post office box; or
 - (b) leaving the document at a document exchange for direction to the document exchange box number; or
-- (c) transmitting the document to the fax number.
+- (c) transmitting the document to the fax number; or
+- (d) transmitting the document to the email address.
 
-SR 1992/109 [r 214(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+<details><summary>Amendment history</summary>
+
+- Rule 118: substituted, on 17 November 2011, by [rule 5](../2011/349-family-courts-amendment-rules-2011.md#DLM4046854) of the Family Courts Amendment Rules 2011 (SR 2011/349).
+
+</details>
 
 <a id="DLM145635"></a>
 
@@ -2340,28 +2351,44 @@ SR 1992/109 [r 214(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/gu
 - (a) the day on which it was received; and
 - (b) the second working day after the day on which it was left.
 
-(3) A document transmitted under [rule 118(c)](#DLM145634)—
+(3) A document transmitted under [rule 118(c) or (d)](#DLM145634)—
 
 - (a) before 5 pm on a day must be treated as having been served on that day unless the contrary is proved:
 - (b) on or after 5 pm on a day must be treated as having been served on the first working day after the day on which it was received unless the contrary is proved.
 
-(4) A document transmitted under [rule 118(c)](#DLM145634) must be treated as having been received in a complete and legible form unless—
+(4) A document transmitted under [rule 118(c) or (d)](#DLM145634) must be treated as having been received in a complete and legible form unless—
 
 - (a) the contrary is proved; or
 - (b) the lawyer receiving the document gave in relation to the document the notice required by [rule 120(b)](#DLM145636).
 
 SR 1992/109 [r 233(1)–(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
 
+<details><summary>Amendment history</summary>
+
+- Rule 119(3): amended, on 17 November 2011, by [rule 6(1)](../2011/349-family-courts-amendment-rules-2011.md#DLM4046856) of the Family Courts Amendment Rules 2011 (SR 2011/349).
+- Rule 119(4): amended, on 17 November 2011, by [rule 6(2)](../2011/349-family-courts-amendment-rules-2011.md#DLM4046856) of the Family Courts Amendment Rules 2011 (SR 2011/349).
+
+</details>
+
 <a id="DLM145636"></a>
 
-#### 120 Lawyer must acknowledge document faxed
+#### 120 Lawyer must acknowledge document faxed or emailed
 
-A lawyer to whom a document is transmitted under [rule 118(c)](#DLM145634) must, promptly after receiving the document, give the person who served the document—
+(1) A lawyer to whom a document is transmitted under [rule 118(c) or (d)](#DLM145634) must, promptly after receiving the document, give the person who served the document—
 
-- (a) a notice in writing or by fax, acknowledging receipt of the document and confirming the date of service of the document; or
-- (b) if the document was incomplete or illegible or both when it was received, a notice in writing or by fax, stating that the document was incomplete or illegible or both when it was received.
+- (a) a notice acknowledging receipt of the document and confirming the date of service of the document; or
+- (b) if the document was incomplete or illegible or both when it was received, a notice stating that the document was incomplete or illegible or both when it was received.
 
-SR 1992/109 [r 233(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+(2) A notice under subclause (1) may be—
+
+- (a) given in writing; or
+- (b) transmitted by fax or email.
+
+<details><summary>Amendment history</summary>
+
+- Rule 120: substituted, on 17 November 2011, by [rule 7](../2011/349-family-courts-amendment-rules-2011.md#DLM4046857) of the Family Courts Amendment Rules 2011 (SR 2011/349).
+
+</details>
 
 <a id="DLM145637"></a>
 
@@ -4544,10 +4571,54 @@ An application must be filed in accordance with [rules 75](#DLM144765) and [76](
 
 #### 230 Notice of opposition to application on notice
 
-A party served with notice of an application and who intends to oppose it must, no later than 1 pm on the last working day before the date fixed for the hearing of the application, file in the court and serve on the applicant and every other person served with the application, a notice of opposition that—
+(1) A party served with an application who intends to oppose the application must file and serve a notice of opposition.
 
-- (a) states the party's intention to oppose the application and the grounds of opposition on which the party relies; and
-- (b) refers to any statutory provision, regulation, rule, or principle of law, on which the party relies.
+(2) A notice of opposition must—
+
+- (a) state the party's intention to oppose the application and the grounds of opposition; and
+- (b) refer to any particular enactments or principles of law or judicial decisions on which the party relies.
+
+(3) A notice of opposition must be filed and served on every other party—
+
+- (a) within the period of 10 working days after service of the application; but
+- (b) if the hearing date for the application is within that 10-working-day period, not less than 3 working days before the hearing date.
+
+<details><summary>Amendment history</summary>
+
+- Rule 230: substituted, on 17 November 2011, by [rule 8](../2011/349-family-courts-amendment-rules-2011.md#DLM4046843) of the Family Courts Amendment Rules 2011 (SR 2011/349).
+
+</details>
+
+<a id="DLM4172500"></a>
+
+#### 230A Affidavit to be filed with notice of opposition
+
+An affidavit setting out evidence in support of the notice of oppostion must be filed and served with the notice of opposition.
+
+<details><summary>Amendment history</summary>
+
+- Rule 230A: inserted, on 17 November 2011, by [rule 8](../2011/349-family-courts-amendment-rules-2011.md#DLM4046843) of the Family Courts Amendment Rules 2011 (SR 2011/349).
+
+</details>
+
+<a id="DLM4172501"></a>
+
+#### 230B Affidavit in reply
+
+(1) Any person served with a notice of opposition and supporting affidavit may reply to any new matters raised in the notice of opposition or supporting affidavit.
+
+(2) A reply must be by an affidavit.
+
+(3) An affidavit in reply must be filed and served on every other party—
+
+- (a) within the period of 5 working days after service of the notice of opposition; but
+- (b) if the hearing date for the application is within that 5-working-day period, by 1 pm on the working day before that hearing date.
+
+<details><summary>Amendment history</summary>
+
+- Rule 230B: inserted, on 17 November 2011, by [rule 8](../2011/349-family-courts-amendment-rules-2011.md#DLM4046843) of the Family Courts Amendment Rules 2011 (SR 2011/349).
+
+</details>
 
 <a id="DLM147506"></a>
 
@@ -5745,7 +5816,15 @@ SR 1989/295 [r 46](../1989/295-children-young-persons-and-their-families-rules-1
 
 #### 305 Forms
 
-The forms in [Schedule 5](#DLM151500) must be used in proceedings under the Act.
+(1) The forms in [Schedule 5](#DLM151500) must be used in proceedings under the Act.
+
+(2) [Forms FP 36](#DLM2512636) and [FP 36B](#DLM2512638) of Schedule 6 must be used with such modifications as may be necessary if an interim order is made under [section 28B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act (interim orders in respect of child of applicant's family).
+
+<details><summary>Amendment history</summary>
+
+- Rule 305(2): added, on 17 November 2011, by [rule 9](../2011/349-family-courts-amendment-rules-2011.md#DLM4046836) of the Family Courts Amendment Rules 2011 (SR 2011/349).
+
+</details>
 
 <a id="DLM148219"></a>
 
@@ -6002,21 +6081,24 @@ SR 1996/148 [r 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 319 Notice of objection to direction to attend programme
 
-(1) A notice of objection, under [section 36(2)(b)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act, must be in [form DV 24](#DLM151500).
+(1) A notice of objection, under [section 36(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act, must be in [form DV 24](#DLM151500).
 
 (2) If a notice of objection is filed, a Registrar must—
 
 - (a) arrange for a copy of the notice to be served on the applicant; and
-- (b) advise the applicant that he or she may make written submissions in relation to the objection, and that any submissions of that kind must be received within 5 days after the day on which the notice is served on him or her; and
+- (b) advise the applicant that he or she may make written submissions in relation to the objection, and that any submissions of that kind must be received within 10 working days after the day on which the notice is served on him or her; and
 - (c) if the objector wishes to be heard, advise the applicant that the applicant is entitled to appear and be heard in person, or to have his or her lawyer appear on his or her behalf.
 
-(3) A Registrar may, on a written request by the objector for the purpose, amend a notice of objection made under [section 36(2)(b)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act before it is served under subclause (2)(a).
+(3) A Registrar may, on a written request by the objector for the purpose, amend a notice of objection made under [section 36(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act before it is served under subclause (2)(a).
 
 SR 1996/148 [rr 67(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md), [83](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md)
 
 <details><summary>Amendment history</summary>
 
+- Rule 319(1): amended, on 17 November 2011, by [rule 10(1)](../2011/349-family-courts-amendment-rules-2011.md#DLM4046838) of the Family Courts Amendment Rules 2011 (SR 2011/349).
 - Rule 319(2)(a): substituted, on 1 July 2010, by [rule 5](../2010/122-family-courts-amendment-rules-no-2-2010.md#DLM2976775) of the Family Courts Amendment Rules (No 2) 2010 (SR 2010/122).
+- Rule 319(2)(b): amended, on 17 November 2011, by [rule 10(2)](../2011/349-family-courts-amendment-rules-2011.md#DLM4046838) of the Family Courts Amendment Rules 2011 (SR 2011/349).
+- Rule 319(3): amended, on 17 November 2011, by [rule 10(1)](../2011/349-family-courts-amendment-rules-2011.md#DLM4046838) of the Family Courts Amendment Rules 2011 (SR 2011/349).
 
 </details>
 
@@ -8278,7 +8360,12 @@ Documents for service on the above-named applicant (*or* respondent, etc) may be
 
 - (a) posted to the lawyer at \[*Post Office box address*\]; or
 - (b) left for the lawyer at a document exchange for direction to \[*document exchange box number*\]; or
-- (c) transmitted to the lawyer by fax to \[*fax number*\].
+- (c) transmitted to the lawyer by fax to \[*fax number*\]; or
+- (\*(d) emailed to the lawyer at \[*email address*\].
+
+|  |
+| --- |
+| \*Omit if email service will not be accepted. |
 
 ***or***
 
@@ -8292,7 +8379,18 @@ Documents for service on the above-named applicant (*or* respondent, etc) may be
 
 - (a) posted to the lawyer at \[*Post Office box address*\]; or
 - (b) left for the lawyer at a document exchange for direction to \[*document exchange box number*\]; or
-- (c) transmitted to the lawyer by fax to \[*fax number*\].
+- (c) transmitted to the lawyer by fax to \[*fax number*\]; or
+- (\*(d) emailed to the lawyer at \[*email address*\].
+
+|  |
+| --- |
+| \*Omit if email service will not be accepted. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form G 4: amended, on 17 November 2011, by [rule 11](../2011/349-family-courts-amendment-rules-2011.md#DLM4046816) of the Family Courts Amendment Rules 2011 (SR 2011/349).
+
+</details>
 
 <a id="DLM2512083"></a>
 
@@ -8393,6 +8491,8 @@ Applicant's full name:
 \*Home address:
 
 \*Work address:
+
+\*Email address:
 
 \*Contact phone No: \[*home, work, mobile*\]
 
@@ -8501,11 +8601,10 @@ The accompanying applications are filed by:
 
 Address for service:
 
-Email address:
-
 <details><summary>Amendment history</summary>
 
 - Schedule 1 form G 7: substituted, on 7 August 2008, by [rule 23](../2008/207-family-courts-amendment-rules-2008.md#DLM1425834) of the Family Courts Amendment Rules 2008 (SR 2008/207).
+- Schedule 1 form G 7: amended, on 17 November 2011, by [rule 11](../2011/349-family-courts-amendment-rules-2011.md#DLM4046816) of the Family Courts Amendment Rules 2011 (SR 2011/349).
 - Schedule 1 form G 7: amended, on 22 November 2010, by [rule 5](../2010/368-family-courts-amendment-rules-no-3-2010.md#DLM3298508) of the Family Courts Amendment Rules (No 3) 2010 (SR 2010/368).
 
 </details>
@@ -13051,6 +13150,22 @@ I appoint \[*date*\] at \[*time*\] at the Family Court at \[*place*\] for this h
 | --- |
 | \*Delete if inapplicable. |
 
+<a id="DLM4046867"></a>
+
+###### \*Review of contact arrangements
+
+Although no application has been made to it, the court, on its own initiative, has decided to direct that there be a review of the arrangements for contact between the respondent and \[*full name of each child of the applicant's family in respect of whom contact arrangements are to be reviewed*\].
+
+<a id="DLM4046868"></a>
+
+###### Date of review
+
+I appoint \[*date*\] at \[*time*\] at the Family Court at \[*place*\] for this review.
+
+|  |
+| --- |
+| \*Omit if court does not direct that there be a review. |
+
 \_\_\_\_ <br>Registrar<br> \_\_\_\_ <br>Date
 
 ###### Important information for respondent (*or* associated respondent)
@@ -13065,7 +13180,7 @@ The applicant has made an application to the court for a protection order, and t
 
 This order is a temporary order.
 
-\*If you do nothing after being served, this order will automatically become a final order 3 months after the date on which it was made. If you wish to dispute this order, you must notify the court as soon as possible.
+\*If you do nothing after being served, this order will automatically become a final order 3 months after the date on which it was made. The final order will come into effect immediately. If you wish to dispute this temporary protection order, you must notify the court as soon as possible.
 
 \*The court has directed that a hearing be held in relation to the whole of this order (*or* specified parts of this order).
 
@@ -13085,9 +13200,9 @@ If you do not surrender to the Police all weapons in your possession or under yo
 
 ###### Objection to direction to attend programme
 
-The court has directed you to attend a programme. You have 5 days after you have been served with this order to notify the court if you object to that direction.
+The court has directed you to attend a programme. You have 10 working days after you have been served with this order to notify the court if you object to that direction.
 
-If you do not make an objection within the 5-day period, and then fail to attend programme sessions, you may be prosecuted for failing to comply with this order (*see* below).
+If you do not make an objection within this 10-working-day period, and then fail to attend programme sessions, you may be prosecuted for failing to comply with this order (*see* below).
 
 ###### Prohibition on contact with protected person
 
@@ -13098,6 +13213,10 @@ If the protected person has expressly consented to living in the same dwellingho
 The protected person may withdraw that consent at any time. If that happens (and this order has not in the meantime been discharged or varied), you must comply with all the standard conditions and special conditions of the order.
 
 Note that the special conditions of this order may specify who is entitled to consent (or withdraw consent) on behalf of a protected person.
+
+If a child of the applicant's family attains the age of 17 and continues to ordinarily or periodically reside with the applicant, then that adult child continues to be a protected person under this order.
+
+If the applicant dies, this order continues to apply for the benefit of the other protected persons until it lapses or is discharged. In the case of a protected person who at the time of the applicant's death was a child of the applicant's family, the order continues to apply to that person until he or she attains the age of 17, unless it sooner lapses or is discharged.
 
 ###### Modification or discharge of this order
 
@@ -13143,7 +13262,7 @@ This order has been made without notice first being given to the respondent.
 
 This order is a temporary order.
 
-\*If the respondent or associated respondent does nothing after being served, this order will automatically become a final order 3 months after the date on which it was made. You will then be sent a copy of the final order. The respondent or associated respondent may, however, give notice that he or she wishes to dispute this order. In that case, a hearing will be held and you will be notified of the hearing date.
+\*If the respondent or associated respondent does nothing after being served, this order will automatically become a final order 3 months after the date on which it was made and will come into effect immediately. You will then be sent a copy of the final order. The respondent or associated respondent may, however, give notice that he or she wishes to dispute this order. In that case, a hearing will be held and you will be notified of the hearing date.
 
 \*The court has directed that a hearing be held in relation to the whole of this order (*or* specified parts of this order).
 
@@ -13211,6 +13330,7 @@ The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Friday
 
 <details><summary>Amendment history</summary>
 
+- Schedule 5 form DV 14: amended, on 17 November 2011, by [rule 11](../2011/349-family-courts-amendment-rules-2011.md#DLM4046816) of the Family Courts Amendment Rules 2011 (SR 2011/349).
 - Schedule 5 form DV 14: amended, on 28 October 2009, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/43-domestic-violence-amendment-act-2009.md) of the Domestic Violence Amendment Act 2009 (2009 No 43).
 - Schedule 5 form DV 14: amended, on 1 July 2005, by [rule 33(1)](../2005/101-family-courts-amendment-rules-2005.md#DLM326651) of the Family Courts Amendment Rules 2005 (SR 2005/101).
 
@@ -13349,6 +13469,10 @@ The protected person may withdraw that consent at any time. If that happens (and
 
 Note that the special conditions of this order may specify who is entitled to consent (or withdraw consent) on behalf of a protected person.
 
+If a child of the applicant's family attains the age of 17 and continues to ordinarily or periodically reside with the applicant, then that adult child continues to be a protected person under this order.
+
+If the applicant dies, this order continues to apply for the benefit of the other protected persons until it lapses or is discharged. In the case of a protected person who at the time of the applicant's death was a child of the applicant's family, the order continues to apply to that person until he or she attains the age of 17, unless it sooner lapses or is discharged.
+
 ###### Modification or discharge of this order
 
 You (or any other party) may apply to the court at any time—
@@ -13446,6 +13570,7 @@ The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Friday
 <details><summary>Amendment history</summary>
 
 - Schedule 5 form DV 15 heading: amended, on 1 July 2010, by [rule 7(1)](../2010/122-family-courts-amendment-rules-no-2-2010.md#DLM2976783) of the Family Courts Amendment Rules (No 2) 2010 (SR 2010/122).
+- Schedule 5 form DV 15: amended, on 17 November 2011, by [rule 11](../2011/349-family-courts-amendment-rules-2011.md#DLM4046816) of the Family Courts Amendment Rules 2011 (SR 2011/349).
 - Schedule 5 form DV 15: amended, on 1 July 2010, by [rule 7(2)](../2010/122-family-courts-amendment-rules-no-2-2010.md#DLM2976783) of the Family Courts Amendment Rules (No 2) 2010 (SR 2010/122).
 - Schedule 5 form DV 15: amended, on 28 October 2009, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/43-domestic-violence-amendment-act-2009.md) of the Domestic Violence Amendment Act 2009 (2009 No 43).
 - Schedule 5 form DV 15: amended, on 1 July 2005, by [rule 33(2)](../2005/101-family-courts-amendment-rules-2005.md#DLM326651) of the Family Courts Amendment Rules 2005 (SR 2005/101).
@@ -13502,7 +13627,7 @@ The applicant has made an application to the court, and this order has been made
 
 This order is a temporary order.
 
-\*If you do nothing after being served, this order will (subject to notice being given to other persons with an interest in the property) automatically become a final order 3 months after the date on which it was made. If you wish to dispute this order, you must notify the court as soon as possible.
+\*If you do nothing after being served, this order will automatically become a final order 3 months after the date on which it was made. The final order will come into effect immediately. If you wish to dispute this temporary occupation order, you must notify the court as soon as possible.
 
 \*The court has directed that a hearing be held in relation to the whole of this order (*or* specified parts of this order).
 
@@ -13552,7 +13677,7 @@ This order has been made without notice first being given to the respondent.
 
 This order is a temporary order.
 
-\*If the respondent does nothing after being served, this order will (subject to notice being given to other persons with an interest in the property) automatically become a final order 3 months after the date on which it was made. You will then be sent a copy of the final order.
+\*If the respondent does nothing after being served, this order will (subject to notice being given to other persons with an interest in the property) automatically become a final order 3 months after the date on which it was made and will come into effect immediately. You will then be sent a copy of the final order.
 
 \*The respondent may, however, give notice that he or she wishes to dispute this order. In that case, a hearing will be held, and you will be notified of the hearing date.
 
@@ -13596,6 +13721,7 @@ The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Friday
 
 <details><summary>Amendment history</summary>
 
+- Schedule 5 form DV 16: amended, on 17 November 2011, by [rule 11](../2011/349-family-courts-amendment-rules-2011.md#DLM4046816) of the Family Courts Amendment Rules 2011 (SR 2011/349).
 - Schedule 5 form DV 16: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -13733,7 +13859,7 @@ The applicant has made an application to the court, and this order has been made
 
 This order is a temporary order.
 
-\*If you do nothing after being served, this order will (subject to notice being given to other persons with an interest in the property) automatically become a final order 3 months after the date on which it was made. If you wish to dispute this order, you must notify the court as soon as possible.
+\*If you do nothing after being served, this order will automatically become a final order 3 months after the date on which it was made. The final order will come into effect immediately. If you wish to dispute this temporary tenancy order, you must notify the court as soon as possible.
 
 \*The court has directed that a hearing be held in relation to this order.
 
@@ -13779,7 +13905,7 @@ This order has been made without notice first being given to the respondent.
 
 This order is a temporary order.
 
-\*If the respondent does nothing after being served, this order will (subject to notice being given to other persons with an interest in the property) automatically become a final order 3 months after the date on which it was made. You will then be sent a copy of the final order.
+\*If the respondent does nothing after being served, this order will (subject to notice being given to other persons with an interest in the property) automatically become a final order 3 months after the date on which it was made and will come into effect immediately. You will then be sent a copy of the final order.
 
 The respondent may, however, give notice that he or she wishes to dispute this order. In that case, a hearing will be held, and you will be notified of the hearing date.
 
@@ -13819,6 +13945,7 @@ The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Friday
 
 <details><summary>Amendment history</summary>
 
+- Schedule 5 form DV 18: amended, on 17 November 2011, by [rule 11](../2011/349-family-courts-amendment-rules-2011.md#DLM4046816) of the Family Courts Amendment Rules 2011 (SR 2011/349).
 - Schedule 5 form DV 18: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -13960,7 +14087,7 @@ The applicant has made an application to the court, and this order has been made
 
 This order is a temporary order.
 
-\*If you do nothing after being served, this order will (subject to notice being given to other persons with an interest in the property) automatically become a final order 3 months after the date on which it was made. If you wish to dispute this order, you must notify the court as soon as possible.
+\*If you do nothing after being served, this order will automatically become a final order 3 months after the date on which it was made. The final order will come into effect immediately. If you wish to dispute this temporary ancillary furniture order, you must notify the court as soon as possible.
 
 \*The court has directed that a hearing be held in relation to the whole of this order (*or* specified parts of this order).
 
@@ -14021,7 +14148,7 @@ This order has been made without notice first being given to the respondent.
 
 This order is a temporary order.
 
-\*If the respondent does nothing after being served, this order will (subject to notice being given to other persons with an interest in the property) automatically become a final order 3 months after the date on which it was made. You will then be sent a copy of the final order.
+\*If the respondent does nothing after being served, this order will (subject to notice being given to other persons with an interest in the property) automatically become a final order 3 months after the date on which it was made and will come into effect immediately. You will then be sent a copy of the final order.
 
 The respondent may, however, give notice that he or she wishes to dispute this order. In that case, a hearing will be held, and you will be notified of the hearing date.
 
@@ -14073,6 +14200,12 @@ If you need help, consult a lawyer or contact a Family Court office immediately.
 ###### Office hours
 
 The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 form DV 20: amended, on 17 November 2011, by [rule 11](../2011/349-family-courts-amendment-rules-2011.md#DLM4046816) of the Family Courts Amendment Rules 2011 (SR 2011/349).
+
+</details>
 
 <a id="DLM2512592"></a>
 
@@ -14237,7 +14370,7 @@ The applicant has made an application to the court, and this order has been made
 
 This order is a temporary order.
 
-\*If you do nothing after being served, this order will (subject to notice being given to other persons with an interest in the property) automatically become a final order 3 months after the date on which it was made. If you wish to dispute this order, you must notify the court as soon as possible.
+\*If you do nothing after being served, this order will automatically become a final order 3 months after the date on which it was made. The final order will come into effect immediately. If you wish to dispute this temporary furniture order, you must notify the court as soon as possible.
 
 \*The court has directed that a hearing be held in relation to the whole of this order (*or* specified parts of this order).
 
@@ -14298,7 +14431,7 @@ This order has been made without notice first being given to the respondent.
 
 This order is a temporary order.
 
-(\*If the respondent does nothing after being served, this order will (subject to notice being given to other persons with an interest in the property) automatically become a final order 3 months after the date on which it was made. You will then be sent a copy of the final order.
+(\*If the respondent does nothing after being served, this order will (subject to notice being given to other persons with an interest in the property) automatically become a final order 3 months after the date on which it was made and will come into effect immediately. You will then be sent a copy of the final order.
 
 The respondent may, however, give notice that he or she wishes to dispute this order. In that case, a hearing will be held, and you will be notified of the hearing date.)
 
@@ -14349,6 +14482,7 @@ The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Friday
 
 <details><summary>Amendment history</summary>
 
+- Schedule 5 form DV 22: amended, on 17 November 2011, by [rule 11](../2011/349-family-courts-amendment-rules-2011.md#DLM4046816) of the Family Courts Amendment Rules 2011 (SR 2011/349).
 - Schedule 5 form DV 22: amended, on 27 May 2010, by [rule 12](../2010/97-family-courts-amendment-rules-2010.md#DLM2912062) of the Family Courts Amendment Rules 2010 (SR 2010/97).
 
 </details>
@@ -16500,7 +16634,7 @@ If use of a faxed copy of this warrant is authorised by an authority to prevent 
 
 **To** every constable (*or* social worker)
 
-I have reason to believe that \[*full name*\], a child aged \[*specify*\] years, is about to be taken out of New Zealand with intent to, or in circumstances where the taking of the child would be likely to,—
+I have reason to believe that \[*full name*\], a child aged \[*specify*\] years, may be taken out of New Zealand with intent to, or in circumstances where the taking of the child would be likely to,—
 
 \*defeat the claim of \[*full name*\], of \[*address*\], \[*occupation*\], who has applied for (*or* is about to apply for) the role of providing day-to-day care for, or an order for contact with, the child; or
 
@@ -16534,6 +16668,7 @@ If use of a faxed copy of this warrant is authorised by an authority to prevent 
 <details><summary>Amendment history</summary>
 
 - Schedule 6 form FP 33: substituted, on 1 July 2005, by [rule 35(d)](../2005/101-family-courts-amendment-rules-2005.md#DLM326653) of the Family Courts Amendment Rules 2005 (SR 2005/101).
+- Schedule 6 form FP 33: amended, on 17 November 2011, by [rule 11](../2011/349-family-courts-amendment-rules-2011.md#DLM4046816) of the Family Courts Amendment Rules 2011 (SR 2011/349).
 
 </details>
 
@@ -16754,7 +16889,7 @@ To be an **eligible person** to make this application, either A or B must apply 
 
 [r 334](#DLM148261)
 
-[Sections 40(3)](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317476), [48](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317610), and [55](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317621), Care of Children Act 2004
+[Sections 40(3)](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317476), [48](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317610), and [55](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317621), Care of Children Act 2004; [Section 28B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), Domestic Violence Act 1995
 
 ###### (General heading—Form G 2)
 
@@ -16860,6 +16995,7 @@ It is also an offence to, without reasonable excuse and with the intention of pr
 <details><summary>Amendment history</summary>
 
 - Schedule 6 form FP 36: substituted, on 1 July 2005, by [rule 35(e)](../2005/101-family-courts-amendment-rules-2005.md#DLM326653) of the Family Courts Amendment Rules 2005 (SR 2005/101).
+- Schedule 6 form FP 36: amended, on 17 November 2011, by [rule 11](../2011/349-family-courts-amendment-rules-2011.md#DLM4046816) of the Family Courts Amendment Rules 2011 (SR 2011/349).
 
 </details>
 
@@ -20247,7 +20383,7 @@ Date of notification in *Gazette*: 19 September 2002.
 
 ### 1 General
 
-This is a reprint of the Family Courts Rules 2002. The reprint incorporates all the amendments to the rules as at 22 November 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Family Courts Rules 2002. The reprint incorporates all the amendments to the rules as at 17 November 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -20287,6 +20423,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Family Courts Amendment Rules 2011](../2011/349-family-courts-amendment-rules-2011.md#DLM4046847) (SR 2011/349)
 
 [Family Courts Amendment Rules (No 3) 2010](../2010/368-family-courts-amendment-rules-no-3-2010.md#DLM3298500) (SR 2010/368)
 
