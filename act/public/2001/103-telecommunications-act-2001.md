@@ -9,9 +9,9 @@ assent: "2001-12-19"
 
 # Telecommunications Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/103-telecommunications-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/103-telecommunications-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/103-telecommunications-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/103/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/103-telecommunications-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/103-telecommunications-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/103-telecommunications-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/103/en/2011-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2011
+**Version as at:** 30 November 2011
 
 **Assent:** 19 December 2001
 
@@ -64,7 +64,7 @@ In this Act,—
   - (ii) provided in telecommunications access codes ([Schedule 2](#DLM128206)) prepared by the Commission on its own initiative or formulated by the Telecommunications Industry Forum and approved by the Commission; and
 - (d) provisions concerning determinations by the Commission in respect of those regulated telecommunications services are set out in [subparts 2 to 5](#DLM125781) of Part 2; and
 - (e) provisions about altering regulated telecommunications services are set out in [subpart 6](#DLM126447) of Part 2 and [Schedules 3](#DLM128253) and [3A](#DLM128288); and
-- (ea) provisions requiring the operational separation of Telecom are set out in [Part 2A](#DLM126460); and
+- (ea) provisions concerning the structural separation of Telecom are set out in [Part 2A](#DLM126460); and
 - (eb) provisions about the preparation and disclosure of information are set out in [Part 2B](#DLM126830); and
 - (f) provisions about the supply of certain telecommunications services under TSO instruments, the enforcement of those instruments, and contributions payable by certain telecommunications service providers to the suppliers of those telecommunications services are set out in [Part 3](#DLM126858); and
 - (g) provisions from [Parts 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/116-telecommunications-act-1987.md) and [1A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/116-telecommunications-act-1987.md) of the 1987 Act about the following matters are set out in [Part 4](#DLM127180):
@@ -79,7 +79,7 @@ In this Act,—
 
 - Section 4(c)(ii): amended, on 22 December 2006, by [section 4(1)](../2006/83-telecommunications-amendment-act-no-2-2006.md#DLM401951) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
 - Section 4(e): amended, on 22 December 2006, by [section 4(2)](../2006/83-telecommunications-amendment-act-no-2-2006.md#DLM401951) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-- Section 4(ea): inserted, on 22 December 2006, by [section 4(3)](../2006/83-telecommunications-amendment-act-no-2-2006.md#DLM401951) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 4(ea): substituted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 61](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629642) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 - Section 4(eb): inserted, on 22 December 2006, by [section 4(3)](../2006/83-telecommunications-amendment-act-no-2-2006.md#DLM401951) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
 - Section 4(gaa): inserted, on 1 July 2011, by [section 88](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3387514) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 - Section 4(ga): inserted, on 22 December 2006, by [section 4(4)](../2006/83-telecommunications-amendment-act-no-2-2006.md#DLM401951) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
@@ -204,11 +204,14 @@ In this Act, unless the context otherwise requires,—
 **net cost**,—
 
 - (a) in relation to an instrument that is declared to be a TSO instrument under [section 70](#DLM126860), means the unavoidable net incremental cost to an efficient service provider of providing the service required by the TSO instrument to commercially non-viable end-users; and
-- (b) in relation to a deemed TSO instrument, means the unavoidable net incremental cost to an efficient service provider of providing the service required by the TSO instrument to all end-users connected to existing residential lines
+- (b) in relation to a deemed TSO instrument that requires the supply of a service to end-users, means the unavoidable net incremental cost to an efficient service provider of providing the service required by the TSO instrument to all end-users connected to existing residential lines; and
+- (c) in relation to a deemed TSO instrument that requires the supply of a wholesale service that is an input to a service supplied to end-users, means the unavoidable net incremental cost to an efficient service provider of providing the service required by the TSO instrument to another service provider for the purpose of making a retail service available to all end-users connected to existing residential lines
+
+**net revenue** means the range of direct and indirect revenues and associated benefits derived from providing telecommunications services to all end-users connected to existing residential lines, less the costs of providing those services to those end-users
 
 **network** means a system comprising telecommunication links to permit telecommunication
 
-**network operator** means Telecom and any person declared under—
+**network operator** means any person declared under—
 
 - (a) [section 105](#DLM127189) to be a network operator for the purposes of this Act or any provision of this Act; or
 - (b) [section 2A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/116-telecommunications-act-1987.md) of the 1987 Act (as it read immediately before the commencement of this Act) to be a network operator for the purposes of that Act or any provision of that Act
@@ -221,7 +224,7 @@ In this Act, unless the context otherwise requires,—
 
 **PDN** or **public data network** means a data network used, or intended for use, in whole or in part, by the public
 
-**price** includes—
+**price** (except in [subpart 6](#DLM4187693) of Part 2A) includes—
 
 - (a) valuable consideration in any form, whether direct or indirect; and
 - (b) any consideration that in effect relates to the acquisition of goods or services or the acquisition or disposition of any interest in land, even though it ostensibly relates to any other matter or thing
@@ -339,8 +342,13 @@ In this Act, unless the context otherwise requires,—
 - Section 5 **local loop network**: repealed, on 22 December 2006, by [section 5(6)](../2006/83-telecommunications-amendment-act-no-2-2006.md#DLM401952) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
 - Section 5 **Ministry**: inserted, on 1 July 2011, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/27-canterbury-earthquake-tax-administration-act-order-2011.md) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 - Section 5 **net cost**: substituted, on 1 July 2011, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/27-canterbury-earthquake-tax-administration-act-order-2011.md) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 5 **net cost** paragraph (b): substituted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 52(1)](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629625) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 5 **net cost** paragraph (c): added, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 52(1)](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629625) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 5 **net revenue**: inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 52(2)](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629625) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 5 **network operator**: amended, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 63(2)](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629645) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 - Section 5 **original KSO**: repealed, on 1 July 2011, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/27-canterbury-earthquake-tax-administration-act-order-2011.md) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 - Section 5 **party** or **parties**: substituted, on 22 December 2006, by [section 5(7)](../2006/83-telecommunications-amendment-act-no-2-2006.md#DLM401952) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 5 **price**: substituted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 62](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3729224) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 - Section 5 **PTN** or **public telecommunications network**: inserted, on 1 July 2011, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/27-canterbury-earthquake-tax-administration-act-order-2011.md) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 - Section 5 **qualified revenue**: inserted, on 1 July 2011, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/27-canterbury-earthquake-tax-administration-act-order-2011.md) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 - Section 5 **registered undertaking**: inserted, on 22 December 2006, by [section 5(8)](../2006/83-telecommunications-amendment-act-no-2-2006.md#DLM401952) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
@@ -2193,519 +2201,1173 @@ The Governor-General may, by Order in Council made on the recommendation of the 
 
 <a id="DLM126460"></a>
 
-## Part 2A Operational separation of Telecom
+## Part 2A Structural separation of Telecom
 
 <details><summary>Amendment history</summary>
 
-- Part 2A: inserted, on 22 December 2006, by [section 32](../2006/83-telecommunications-amendment-act-no-2-2006.md#DLM402651) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Part 2A: substituted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 51](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629159) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 
 </details>
 
-### Preliminary provisions
+<a id="DLM4187604"></a>
+
+### Subpart 1 Preliminary provisions
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 22 December 2006, by [section 32](../2006/83-telecommunications-amendment-act-no-2-2006.md#DLM402651) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Subpart 1 heading: inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 51](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629159) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 
 </details>
 
-<a id="DLM126463"></a>
+<a id="DLM4187605"></a>
 
-#### 69A Purposes
+#### 69A Purpose of Part
 
-The purposes of this Part are—
+The purpose of this Part is to provide for matters relating to the structural separation of Telecom to facilitate—
 
-- (a) to promote competition in telecommunications markets for the long-term benefit of end-users of telecommunications services in New Zealand; and
-- (b) to require transparency, non-discrimination, and equivalence of supply in relation to certain telecommunications services; and
-- (c) to facilitate efficient investment in telecommunications infrastructure and services.
+- (a) the promotion of competition in telecommunications markets for the long-term benefit of end-users of telecommunications services in New Zealand; and
+- (b) efficient investment in telecommunications infrastructure and services.
 
 <details><summary>Amendment history</summary>
 
-- Section 69A: inserted, on 22 December 2006, by [section 32](../2006/83-telecommunications-amendment-act-no-2-2006.md#DLM402651) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 69A: substituted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 51](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629159) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 
 </details>
 
-<a id="DLM126465"></a>
+<a id="DLM4187606"></a>
 
-#### 69B Overview
-
-(1) The main features of this Part are that it—
-
-- (a) provides for a robust operational separation of Telecom to achieve the purposes of this Part; and
-- (b) sets the process for the Minister and Telecom to settle a separation plan following public comments.
-
-(2) This section is intended only as a guide to the general scheme and effect of this Part.
-
-<details><summary>Amendment history</summary>
-
-- Section 69B: inserted, on 22 December 2006, by [section 32](../2006/83-telecommunications-amendment-act-no-2-2006.md#DLM402651) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-
-</details>
-
-<a id="DLM126467"></a>
-
-#### 69C Interpretation
+#### 69B Interpretation
 
 In this Part, unless the context otherwise requires,—
 
-**Minister's determination** means a determination made under [section 69F](#DLM126488)
+**asset**––
 
-**operational separation**—
+- (a) means property of any kind, whether or not situated in New Zealand, whether tangible or intangible, real or personal, corporeal or incorporeal, and whether or not subject to rights; and
+- (b) includes––
+  - (i) estates or interests in any land, including rights of occupation of land or buildings:
+  - (ii) buildings, vehicles, plant, equipment, machinery, fixtures and fittings, and rights in them:
+  - (iii) choses in action and money:
+  - (iv) rights of any kind, and applications, objections, submissions, and appeals in respect of those rights:
+  - (v) intellectual property and applications pending for intellectual property:
+  - (vi) goodwill, and any business undertaking
 
-- (a) includes the way in which business units are managed or structured, and the type of relationships, dealings, and transactions the units have:
-- (b) does not include a requirement that any business unit must be operated by different owners:
-- (c) may include business units being operated in different companies but only if Telecom wishes
+**Chorus**—
 
-**publish** means to publish on an Internet website in an electronic form that is publicly accessible (at all reasonable times)
+- (a) means ChorusCo; and
+- (b) includes any of its subsidiaries
 
-**relevant services** means any telecommunications services, or types of telecommunications services, specified in a Minister's determination
+**ChorusCo** means the company that is to be demerged from Telecom on separation day in accordance with the demerger arrangement
 
-**separation plan** means the plan that is required under this Part
+**demerger arrangement** means an arrangement approved by the court pursuant to [Part 15](../1993/105-companies-act-1993.md#DLM321178) of the Companies Act 1993 on the application of Telecom involving the distribution of 100% of the ordinary shares held by Telecom Corporation of New Zealand Limited in ChorusCo to the holders (including a nominee for holders) of ordinary shares in Telecom Corporation of New Zealand Limited
 
-**separation undertaking** means any instrument that is designed to promote the purposes of this Part and that is identified as a separation undertaking in the separation plan approved under this Part.
+**liabilities** means liabilities, debts, charges, duties, and obligations of every description, whether present or future, actual or contingent, and whether payable or to be observed or performed in New Zealand or elsewhere
 
-<details><summary>Amendment history</summary>
+**related party** has the meaning set out in [section 69U](#DLM4187651)
 
-- Section 69C: inserted, on 22 December 2006, by [section 32](../2006/83-telecommunications-amendment-act-no-2-2006.md#DLM402651) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-- Section 69C **Ministry**: repealed, on 1 July 2011, by [section 26(1)](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629142) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+**rights** includes all rights, powers, privileges, interests, leases, licences, approvals, consents, designations, permissions, dispensations, authorisations, benefits, defences, immunities, claims, and equities of any kind, whether arising from, accruing under, created or evidenced by, or the subject of, an instrument or otherwise, and whether liquidated or unliquidated, actual, contingent, or prospective
 
-</details>
-
-### Requirements for separation plan
-
-<details><summary>Amendment history</summary>
-
-- Heading: inserted, on 22 December 2006, by [section 32](../2006/83-telecommunications-amendment-act-no-2-2006.md#DLM402651) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-
-</details>
-
-<a id="DLM126484"></a>
-
-#### 69D Main requirements for separation plan
-
-(1) The separation plan must require a robust operational separation of Telecom, including undertakings to achieve the following in respect of relevant services:
-
-- (a) Telecom must establish and maintain the following business units:
-  - (i) a fixed network access service business unit (which may provide a wholesale function for those services); and
-  - (ii) 1 or more business units which must provide a wholesale function for all relevant services (except to the extent that a wholesale function is provided in accordance with subparagraph (i)); and
-  - (iii) 1 or more business units that provide 1 or more other functions (for example, retail); and
-- (b) Telecom must operate its fixed network access service business unit on a stand alone basis, at arms length from any other Telecom business unit; and
-- (c) Telecom must operate its wholesale business unit or units at arms length from any business unit that provides retail functions; and
-- (d) Telecom must operate any business unit that provides retail functions at arms length from any of Telecom's fixed network business units (whether access service units or other fixed network units); and
-- (e) Telecom must ensure that all Telecom business units are operated in a way that does not undermine the requirements in paragraphs (b) to (d); and
-- (f) Telecom must ensure transparency and equivalence in relation to the supply by Telecom of relevant services; and
-- (g) Telecom must be responsive in meeting its wholesale customers' needs in relation to relevant services; and
-- (h) Telecom must have systems, procedures, and processes that require—
-  - (i) compliance with the separation plan; and
-  - (ii) monitoring of, and reporting on, compliance with the separation plan by an independent oversight group that has a majority of members that are independent of Telecom; and
-  - (iii) the development of performance measures relating to compliance with the separation plan; and
-  - (iv) audit, and other checks, of compliance with the separation plan.
-
-(2) The separation plan must specify a separation day or a method of determining the separation day.
-
-(3) Each separation plan given to the Minister by Telecom under any provision of this Part must be accompanied by a certificate signed by at least 2 directors of Telecom certifying that the directors are satisfied that the plan complies with this Part and any Minister's determination.
-
-(4) This Part does not require separation undertakings to be given in respect of services other than relevant services.
+**separation day** means the day on which Telecom Corporation of New Zealand Limited distributes 100% of the ordinary shares it holds in ChorusCo in accordance with the demerger arrangement.
 
 <details><summary>Amendment history</summary>
 
-- Section 69D: inserted, on 22 December 2006, by [section 32](../2006/83-telecommunications-amendment-act-no-2-2006.md#DLM402651) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 69B: substituted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 51](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629159) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 
 </details>
 
-<a id="DLM126486"></a>
+<a id="DLM4187623"></a>
 
-#### 69E Meaning of equivalence
-
-[Section 69D(1)(f)](#DLM126484) requires equivalence of supply of wholesale telecommunications services and access to Telecom's network so that third party access seekers are treated in the same or an equivalent way to Telecom's own business operations, including in relation to pricing, procedures, operational support, supply of information, and other relevant matters.
+### Subpart 2 Monitoring of shared assets, services, and systems
 
 <details><summary>Amendment history</summary>
 
-- Section 69E: inserted, on 22 December 2006, by [section 32](../2006/83-telecommunications-amendment-act-no-2-2006.md#DLM402651) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Subpart 2 heading: inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 51](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629159) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 
 </details>
 
-<a id="DLM126488"></a>
+<a id="DLM4187624"></a>
 
-#### 69F Minister must determine further requirements for separation plan
+#### 69C Interpretation
 
-(1) The Minister must determine further requirements with which the separation plan must comply.
+In this subpart, unless the context otherwise requires,—
 
-(2) These further requirements may include—
+**arm's-length** has the meaning set out in [section 69D](#DLM4187631)
 
-- (a) the objectives and outcomes that the separation undertakings are required to give effect to; and
-- (b) the telecommunications services, or types of telecommunications services, to which equivalence and the other requirements in [section 69D](#DLM126484) are to apply, and how they are to apply; and
-- (c) the matters that must be addressed in the separation undertakings, and the minimum requirements for those undertakings.
+**executed**, in relation to a sharing arrangement or a material amendment to a sharing arrangement, means signed under the name of the relevant company by a person acting under the company's authority
 
-(3) In specifying the relevant services under subsection (2)(b), the Minister is not required to list individual named services and may instead—
+**sharing arrangement**—
 
-- (a) provide a general description of the type or class of service, for example, all broadband services:
-- (b) provide a general description of the parts of the Telecom network that are used to deliver the service, for example, the fixed PSTN:
-- (c) specify that all or any services that may from time to time be listed in [Schedule 1](#DLM127744) are relevant services:
-- (d) specify that all or any services that may from time to time be subject to a registered undertaking in accordance with [Schedule 3A](#DLM128288) are relevant services:
-- (e) provide a mechanism for including new services that are similar to, or replacements for, any relevant services:
-- (f) specify that certain services, or types of services, are not relevant services.
-
-(4) The Minister may amend the determination made under this section, or make a further determination under this section, at any time.
+- (a) means an arrangement, agreement, contract, or understanding between Telecom and Chorus for the purpose of providing either or both with access to, or continued use of, a system, asset, or service that is owned or controlled by Telecom at the close of the day before separation day; and
+- (b) includes an arrangement, agreement, contract, or understanding of the kind described in paragraph (a) that is conducted with or through a third party; but
+- (c) does not include any of the following, or anything that is wholly in accordance with the following:
+  - (i) the regulated terms of supply of a designated service or a specified service; or
+  - (ii) a registered undertaking; or
+  - (iii) an undertaking under [Part 4AA](#DLM3877893); or
+  - (iv) a deemed TSO instrument; or
+  - (v) an undertaking approved in accordance with [subpart 4](#DLM4187653) of this Part (undertakings by Chorus); or
+  - (vi) an arrangement that is exempted under [section 69N](#DLM4187643); or
+  - (vii) an arrangement that relates to ensuring compliance by Telecom, Chorus, or both with—
+    - (A) the duties imposed by the [Telecommunications (Interception Capability) Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/19-telecommunications-interception-capability-act-2004.md) on a network operator (within the meaning of that Act); or
+    - (B) duties or requirements imposed by any other Act, interception warrant, or other lawful authority that relate to the interception of communications.
 
 <details><summary>Amendment history</summary>
 
-- Section 69F: inserted, on 22 December 2006, by [section 32](../2006/83-telecommunications-amendment-act-no-2-2006.md#DLM402651) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 69C: substituted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 51](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629159) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 
 </details>
 
-<a id="DLM126490"></a>
+<a id="DLM4187631"></a>
 
-#### 69G How Ministerial determination of further requirements may be made
+#### 69D Meaning of arm's-length
 
-(1) The Minister must make a determination under [section 69F](#DLM126488) by notice in writing to Telecom.
+Without limiting the ordinary meaning of the expression, **arm's-length** includes having relationships, dealings, and transactions that—
 
-(2) The Minister must, by notice in the *Gazette*, state—
+- (a) do not include elements that parties in their respective positions would usually omit; and
+- (b) do not omit elements that parties in their respective positions would usually include,—
 
-- (a) a brief description of the nature of the determination; and
-- (b) where copies of the determination are available for inspection and purchase.
+if the parties were—
 
-(3) The notice in the *Gazette* need not contain the determination.
-
-(4) The Minister must make the determination available to the public by making copies of it available—
-
-- (a) for inspection, free of charge,—
-  - (i) at the head office of the Ministry (during ordinary office hours); and
-  - (ii) on an Internet website in an electronic form that is publicly accessible (at all reasonable times); and
-- (b) for purchase at a reasonable price.
-
-(5) A determination is deemed to be a regulation for the purpose of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) but not for the purpose of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
-
-(6) The Minister must present a copy of the determination to the House of Representatives in accordance with [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) of the Regulations (Disallowance) Act 1989.
+- (c) connected or related only by the transaction or dealing in question; and
+- (d) acting independently; and
+- (e) each acting in its own best interests.
 
 <details><summary>Amendment history</summary>
 
-- Section 69G: inserted, on 22 December 2006, by [section 32](../2006/83-telecommunications-amendment-act-no-2-2006.md#DLM402651) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 69D: substituted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 51](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629159) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 
 </details>
 
-### Process for settling separation plan
+<a id="DLM4187633"></a>
+
+#### 69E Requirements for sharing arrangements
+
+(1) Every sharing arrangement must—
+
+- (a) be recorded in writing and be executed by Telecom and Chorus; and
+- (b) be on arm's-length terms between Telecom and Chorus; and
+- (c) be unlikely to harm competition in any telecommunications market; and
+- (d) ensure the protection of confidential commercial and customer information.
+
+(2) Telecom and Chorus must not enter into a sharing arrangement unless the arrangement meets the requirements in subsection (1).
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 22 December 2006, by [section 32](../2006/83-telecommunications-amendment-act-no-2-2006.md#DLM402651) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 69E: substituted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 51](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629159) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 
 </details>
 
-<a id="DLM126493"></a>
+<a id="DLM4187634"></a>
 
-#### 69H Preparation of draft separation plan
+#### 69F Commission must be notified of proposed and final sharing arrangements
 
-(1) Telecom must prepare a draft separation plan, in consultation with the Minister, that complies with this Part and any Minister's determination.
+(1) Telecom and Chorus must,—
 
-(2) Telecom must give the draft separation plan to the Minister not later than 20 working days after the Minister first makes a determination under [section 69F](#DLM126488) (or a later date that the Minister may allow).
+- (a) not later than 10 working days after separation day, provide a copy of all sharing arrangements executed before separation day to the Commission; and
+- (b) if a sharing arrangement is entered into after separation day,—
+  - (i) not later than 10 working days before the sharing arrangement is executed, notify the Commission of their intention to enter into the sharing arrangement and provide a copy of the proposed arrangement to the Commission; and
+  - (ii) not later than 10 working days after the final sharing arrangement is executed, provide a copy of the arrangement to the Commission.
+
+(2) Subsection (1) applies to any material amendment to a sharing arrangement as if that amendment were a sharing arrangement.
+
+(3) *See* [sections 156L(3)](#DLM127495) and [156M](#DLM127497) for the maximum penalty of $1 million (and $50,000 per day) for breach of this section.
 
 <details><summary>Amendment history</summary>
 
-- Section 69H: inserted, on 22 December 2006, by [section 32](../2006/83-telecommunications-amendment-act-no-2-2006.md#DLM402651) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 69F: substituted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 51](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629159) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 
 </details>
 
-<a id="DLM126495"></a>
+<a id="DLM4187635"></a>
 
-#### 69I Minister must invite public comments on draft separation plan
+#### 69G Obligation to collect and retain information for monitoring purposes
 
-(1) The Minister must publish a notice, as soon as practicable after receiving the draft separation plan,—
-
-- (a) stating that a draft separation plan has been prepared; and
-- (b) stating that a copy of the draft is available on Telecom's Internet website and the Ministry's Internet website throughout the period of 20 working days after the publishing of the notice; and
-- (c) inviting persons to give written comments about the draft plan to the Minister by a specified date, which must be 20 working days after the publishing of the notice.
-
-(2) Telecom and the Ministry must publish the draft plan in accordance with the notice.
+Telecom and Chorus must each collect and retain information relating to the operation and performance of a sharing arrangement for the purpose of enabling the Commission to monitor compliance with this subpart.
 
 <details><summary>Amendment history</summary>
 
-- Section 69I: inserted, on 22 December 2006, by [section 32](../2006/83-telecommunications-amendment-act-no-2-2006.md#DLM402651) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 69G: substituted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 51](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629159) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 
 </details>
 
-<a id="DLM126497"></a>
+<a id="DLM4187636"></a>
 
-#### 69J Amendment of separation plan after public comments
+#### 69H Commission's monitoring, investigation, and enforcement powers
 
-(1) The Minister must, as soon as practicable after the date specified in [section 69I(1)(c)](#DLM126495), give Telecom a copy of all written comments that the Minister receives under that section.
+(1) The Commission may, by notice in writing, require Telecom and Chorus to prepare and disclose information consisting of, or about, the following:
 
-(2) Telecom must, in consultation with the Minister, prepare an amended separation plan.
+- (a) the terms, execution, or performance of a sharing arrangement:
+- (b) any report, agreement, or other information relating to the sharing arrangement that the Commission considers necessary for the purpose of monitoring compliance with this subpart.
 
-(3) Telecom must, not later than 15 working days after the date specified in [section 69I(1)(c)](#DLM126495) (or a later date that the Minister may allow), give to the Minister—
+(2) Telecom and Chorus must prepare and disclose the information required within the period specified in the notice.
 
-- (a) an amended separation plan; and
-- (b) a summary of how (if at all) the draft separation plan was amended as a result of the public comments.
+(3) A notice under this section may require either or both of the following:
+
+- (a) that all or any of the information be audited by a qualified auditor and that the auditor provide a report directly to the Commission on the matters that the Commission specifies as those that must be addressed in that report:
+- (b) that all or any of the information be verified by statutory declaration in the form and by the persons required by the Commission.
+
+(4) To avoid doubt, nothing in this section limits the application of [section 98](../1986/5-commerce-act-1986.md#DLM89917) of the Commerce Act 1986.
+
+(5) The Commission may, for the purpose of monitoring, investigation, and enforcement under this subpart, consult with any persons that the Commission considers may be affected by a sharing arrangement.
+
+(6) *See* [sections 156L(3)](#DLM127495) and [156M](#DLM127497) for the maximum penalty of $1 million (and $50,000 per day) for breach of this section.
 
 <details><summary>Amendment history</summary>
 
-- Section 69J: inserted, on 22 December 2006, by [section 32](../2006/83-telecommunications-amendment-act-no-2-2006.md#DLM402651) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 69H: substituted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 51](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629159) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 
 </details>
 
-<a id="DLM126499"></a>
+<a id="DLM4187637"></a>
 
-#### 69K Minister may approve, or decline to approve, separation plan
+#### 69I Commission may give non-compliance notice
 
-(1) The Minister must, as soon as practicable after receiving the amended separation plan under [section 69J(3)](#DLM126497), by notice in writing to Telecom,—
+(1) This section applies if the Commission considers that Telecom and Chorus are parties to a sharing arrangement that contravenes [section 69E](#DLM4187633) (a **non-compliance**).
 
-- (a) approve the separation plan; or
-- (b) decline to approve the separation plan.
+(2) The Commission may give written notice to each party (a **non-compliance notice**) setting out—
 
-(2) If the Minister declines to approve the separation plan,—
-
-- (a) the Minister must indicate the parts of the separation plan that require amendment; and
-- (b) the Minister must direct Telecom to prepare and submit a further amended separation plan; and
-- (c) Telecom must, in consultation with the Minister, prepare a further amended separation plan and give it to the Minister not later than 15 working days after the date on which approval was declined (or a later date that the Minister may allow).
-
-2001 No 51 [ss 55](51-dairy-industry-restructuring-act-2001.md#DLM109126), [56](51-dairy-industry-restructuring-act-2001.md#DLM109127); 2003 No 40 [ss 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/40-wool-industry-restructuring-act-2003.md), [32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/40-wool-industry-restructuring-act-2003.md)
+- (a) the nature of the non-compliance; and
+- (b) the 10-day time limit for responses in [section 69J](#DLM4187639); and
+- (c) the 40-day time limit for rectification and enforcement (*see* section 69K).
 
 <details><summary>Amendment history</summary>
 
-- Section 69K: inserted, on 22 December 2006, by [section 32](../2006/83-telecommunications-amendment-act-no-2-2006.md#DLM402651) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 69I: substituted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 51](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629159) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 
 </details>
 
-<a id="DLM126801"></a>
+<a id="DLM4187639"></a>
 
-#### 69L Minister may amend separation plan to give better effect to this Part
+#### 69J Process for responding to non-compliance notice
 
-(1) As soon as practicable after receiving an amended separation plan under [section 69K(2)(c)](#DLM126499), the Minister must—
+(1) Each party may, not later than 10 working days after the date of the non-compliance notice or any further time as the Commission may allow, respond in writing to the notice either—
 
-- (a) approve the plan; or
-- (b) make any amendments to the plan that the Minister considers would be desirable to give better effect to the purposes of this Part or any requirements under this Part, and approve the plan (as amended).
+- (a) by disputing the notice; or
+- (b) by setting out the reasons for the non-compliance.
 
-(2) Before making amendments to a separation plan, the Minister must advise Telecom of the Minister's intention to do so and must give Telecom a reasonable opportunity to make submissions on the matter.
+(2) The Commission must consider each party's response (if any) before deciding what action to take under subsection (3).
 
-(3) The Minister must give notice in writing to Telecom of the approval of the plan, accompanied by a copy of the plan as approved.
+(3) The Commission must, not later than 10 working days after the final date for the parties to respond to the non-compliance notice under subsection (1),—
 
-2001 No 51 [s 57](51-dairy-industry-restructuring-act-2001.md#DLM109128); 2003 No 40 [s 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/40-wool-industry-restructuring-act-2003.md)
+- (a) retract the non-compliance notice; or
+- (b) give a revised non-compliance notice; or
+- (c) confirm the non-compliance notice.
+
+(4) If the Commission gives a revised non-compliance notice, or confirms the non-compliance notice, the Commission must—
+
+- (a) set out the nature of the non-compliance; and
+- (b) require the parties to rectify the non-compliance.
 
 <details><summary>Amendment history</summary>
 
-- Section 69L: inserted, on 22 December 2006, by [section 32](../2006/83-telecommunications-amendment-act-no-2-2006.md#DLM402651) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 69J: substituted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 51](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629159) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 
 </details>
 
-<a id="DLM126803"></a>
+<a id="DLM4187640"></a>
 
-#### 69M Failure to submit separation plan
+#### 69K Commission may decide on appropriate enforcement action if non-compliance persists
 
-(1) The Minister must arrange for a separation plan to be prepared, and the Minister has all the powers necessary for that purpose, if Telecom does not give to the Minister—
+(1) This section applies if the Commission considers that a non-compliance has not been rectified within 40 working days after the date of a non-compliance notice given under [section 69I](#DLM4187637).
 
-- (a) a draft separation plan within the time specified in [section 69H(2)](#DLM126493); or
-- (b) an amended separation plan within the time specified in [section 69J(3)](#DLM126497) or [69K(2)(c)](#DLM126499).
+(2) The Commission may, at any time, do all or any of the following:
 
-(2) This Part applies to a separation plan prepared under subsection (1) with necessary modifications.
+- (a) direct Telecom and Chorus to amend the sharing arrangement in order to rectify the non-compliance within 10 working days of the direction (an **amendment direction**):
+- (b) apply for an injunction under [section 69M](#DLM4187642) in respect of the non-compliance or a failure to comply with an amendment direction:
+- (c) seek a pecuniary penalty under [Part 4A](#DLM127467) in respect of the non-compliance or a failure to comply with an amendment direction.
 
-(3) The Minister and the Ministry are entitled to be reimbursed by Telecom for the costs and expenses that they incur in taking action under subsection (1).
-
-2001 No 51 [s 58](51-dairy-industry-restructuring-act-2001.md#DLM109129); 2003 No 40 [s 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/40-wool-industry-restructuring-act-2003.md)
+(3) The Commission must give written notice of each decision to each party affected by the decision.
 
 <details><summary>Amendment history</summary>
 
-- Section 69M: inserted, on 22 December 2006, by [section 32](../2006/83-telecommunications-amendment-act-no-2-2006.md#DLM402651) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 69K: substituted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 51](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629159) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 
 </details>
 
-### Implementation of separation plan
+<a id="DLM4187641"></a>
+
+#### 69L Application of pecuniary penalty provisions
+
+(1) [Sections 156L](#DLM127495) and [156M](#DLM127497) apply to a party to a sharing arrangement who, without reasonable excuse, fails to rectify a non-compliance, or fails to comply with an amendment direction, in respect of which the Commission decides to take enforcement action under [section 69K(2)(c)](#DLM4187640).
+
+(2) *See* [sections 156L(3)](#DLM127495) and [156M](#DLM127497) for the maximum penalty of $10 million (and $500,000 per day) for breach of this section.
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 22 December 2006, by [section 32](../2006/83-telecommunications-amendment-act-no-2-2006.md#DLM402651) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 69L: substituted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 51](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629159) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 
 </details>
 
-<a id="DLM126806"></a>
+<a id="DLM4187642"></a>
 
-#### 69N Implementation of separation plan
+#### 69M Injunction may be granted by High Court
 
-On and from the separation day identified in the separation plan approved by the Minister under any provision of this Part, the separation undertakings identified in that plan take effect as, or as if they were, a deed that is—
+(1) If the High Court is satisfied that a non-compliance has not been rectified within 40 working days after the date of a non-compliance notice under [section 69I](#DLM4187637), the court may, on the application of the Commission, grant an injunction restraining Telecom and Chorus from further performing the sharing arrangement or engaging in any conduct for the purpose of giving effect to that arrangement.
 
-- (a) properly executed by, and binding on, Telecom; and
+(2) If the High Court is satisfied that there has been a failure to comply with a direction of the Commission given under [section 69K(2)(a)](#DLM4187640), the court may, on the application of the Commission, grant an injunction requiring Telecom and Chorus to comply with the direction of the Commission.
+
+(3) In any proceeding under this section, the Commission, on the order of the court, may obtain discovery and administer interrogatories.
+
+(4) The court may at any time rescind or vary an order made under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 69M: substituted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 51](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629159) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+
+</details>
+
+<a id="DLM4187643"></a>
+
+#### 69N Minister may grant exemption from application of subpart
+
+(1) The Minister may, by notice in the *Gazette*, exempt a sharing arrangement or class of sharing arrangements from the application of this subpart, if the Minister is satisfied that—
+
+- (a) any potential harm to competition in telecommunications markets would be likely to be trivial or inconsequential; and
+- (b) commercial information or customer confidential information would not be disclosed.
+
+(2) The Minister must consult the Commission before granting an exemption under this section.
+
+(3) The exemption takes effect from the date specified in the exemption (which may not be earlier than the date of the *Gazette* notice).
+
+(4) The Minister may grant the exemption on any terms and conditions that the Minister thinks fit.
+
+(5) The Minister may, in like manner, vary or revoke such an exemption.
+
+(6) An exemption under this section is a regulation for the purposes of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) but not for the purposes of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+
+(7) Telecom and Chorus must ensure that all exemptions granted under this section are available at all reasonable times, free of charge, on the Internet sites maintained by or on behalf of Telecom and Chorus.
+
+<details><summary>Amendment history</summary>
+
+- Section 69N: substituted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 51](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629159) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+
+</details>
+
+<a id="DLM4187644"></a>
+
+### Subpart 3 Line of business restrictions
+
+<details><summary>Amendment history</summary>
+
+- Subpart 3 heading: inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 51](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629159) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+
+</details>
+
+<a id="DLM4187645"></a>
+
+#### 69O No participation in supply of retail services
+
+(1) Chorus, or any related party of Chorus, must not participate in the supply of a telecommunications service to a person (**A**) if 25% or more of the services supplied, or to be supplied, by Chorus to A in any year are or will be supplied—
+
+- (a) for A’s own use or consumption; or
+- (b) for the use or consumption of persons who are related parties of A.
+
+(2) *See* [sections 156L(3)](#DLM127495) and [156M](#DLM127497) for the maximum penalty of $10 million (and $500,000 per day) for breach of this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 69O: substituted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 51](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629159) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+
+</details>
+
+<a id="DLM4187646"></a>
+
+#### 69P Register of non-retail users
+
+(1) The Commission must maintain a register of users for the purposes of [section 69O](#DLM4187645).
+
+(2) If the name of the user appears on the register maintained by the Commission under this section, it is conclusive evidence of the fact that Chorus does not breach [section 69O](#DLM4187645) by supplying to that person.
+
+(3) Chorus or any user of telecommunications services may make a written application to the Commission (in a form required by the Commission, if any) for a name of a user to be entered on the register.
+
+(4) The Commission must give public notice of the application as soon as practicable after receiving it.
+
+(5) The Commission must, within 15 working days of receiving the application, enter the name of the user on the register if the Commission is satisfied that Chorus would not breach [section 69O](#DLM4187645) by supplying to that person.
+
+(6) At separation day, the register must include all of Chorus's existing unbundled copper local loop customers and unbundled bitstream access customers as at separation day, as notified to the Commission by Chorus before separation day.
+
+(7) The Commission must, at all reasonable times, make the register available for inspection on the Commission's Internet site in an electronic form that is publicly accessible.
+
+<details><summary>Amendment history</summary>
+
+- Section 69P: substituted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 51](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629159) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+
+</details>
+
+<a id="DLM4187647"></a>
+
+#### 69Q Variations to, and removals from, register
+
+(1) The Commission may, at any time,—
+
+- (a) review and correct the register maintained under [section 69P](#DLM4187646); and
+- (b) remove the names of users from the register if—
+  - (i) the Commission ceases to be satisfied of the matters in [section 69P(5)](#DLM4187646); or
+  - (ii) the Commission is satisfied that the user is insolvent or has ceased business.
+
+(2) However, the Commission must give Chorus and the user—
+
+- (a) notice of its intention to remove the user from the register, and a reasonable opportunity to comment before removing a name from the register; and
+- (b) notice that the name has been removed, as soon as practicable after removal.
+
+(3) Chorus is not in breach of [section 69O](#DLM4187645) to the extent that it continues to supply a service to a user within the 6-month period following the removal of the user's name from the register.
+
+<details><summary>Amendment history</summary>
+
+- Section 69Q: substituted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 51](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629159) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+
+</details>
+
+<a id="DLM4187648"></a>
+
+#### 69R No services above layer 2
+
+(1) Every undertaking entered into by Chorus in favour of the Crown under [subpart 4](#DLM4187653) of this Part or [Part 4AA](#DLM3877893) must include a prohibition on participation by Chorus, or any related party of Chorus, in services above layer 2 services.
+
+(2) In this section, unless the context otherwise requires, **layer 2 services** has the same meaning as in the document “New Zealand Government Ultra-Fast Broadband Initiative Invitation to Participate in Partner Selection Process” dated October 2009 (as amended).
+
+(3) This Act applies to an undertaking required under this section as if the undertaking were required under [subpart 4](#DLM4187653) of this Part or [Part 4AA](#DLM3877893), as the case may be.
+
+<details><summary>Amendment history</summary>
+
+- Section 69R: substituted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 51](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629159) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+
+</details>
+
+<a id="DLM4187649"></a>
+
+#### 69S No end-to-end services
+
+(1) Chorus, or any related party of Chorus, must not provide telecommunications links to customers except—
+
+- (a) between an end-user’s building (or, in the case of a commercial building, the 2 building distribution frames) and a Chorus local or regional aggregation point; and
+- (b) between 2 Chorus local or regional aggregation points.
+
+(2) To avoid doubt,—
+
+- (a) telecommunications links provided by Chorus, or a related party of Chorus, to customers must terminate at a local or regional aggregation point; and
+- (b) Chorus, or a related party of Chorus, must not sell a service to customers that links 2 or more end-user sites together (but a customer of Chorus can create the linking between 2 or more end-user sites).
+
+(3) However, this section does not prevent the resale of PSTN-based services for the purposes of acting as a channel to market for Telecom.
+
+(4) *See* [sections 156L(3)](#DLM127495) and [156M](#DLM127497) for the maximum penalty of $10 million (and $500,000 per day) for breach of this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 69S: substituted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 51](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629159) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+
+</details>
+
+<a id="DLM4187650"></a>
+
+#### 69T Enforcement of breaches of sections 69O and 69S
+
+[Sections 69V](#DLM4187652) (injunctions) and [156B](#DLM127473) (enforcement actions) apply to Chorus, and any related party of Chorus, that, without reasonable excuse, participates in the supply of a telecommunications service in breach of [sections 69O](#DLM4187645) and [69S](#DLM4187649).
+
+<details><summary>Amendment history</summary>
+
+- Section 69T: substituted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 51](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629159) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+
+</details>
+
+<a id="DLM4187651"></a>
+
+#### 69U Application of line of business restrictions to related parties of Chorus
+
+(1) The test for related parties in this Part is that a person is related to another person if—
+
+- (a) they are acting jointly or in concert; or
+- (b) either person acts, or is accustomed to act, in accordance with the wishes of the other person; or
+- (c) they are related companies within the meaning of section 2(3) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569); or
+- (d) either person is able, directly or indirectly, to exert a substantial degree of influence over the activities of the other; or
+- (e) they are both, directly or indirectly, under the control of the same person.
+
+(2) However, for the purposes of subsection (1),—
+
+- (a) a director of a company or other body corporate is not related to that company or body corporate merely because he or she is a director of that company or body corporate; and
+- (b) a person is not able to exert a substantial degree of influence over another person merely because—
+  - (i) those persons are in competition in the same market; or
+  - (ii) one of them supplies goods or services to the other.
+
+(3) Any sharing of assets, services, and systems between Chorus and Telecom must be disregarded for the purposes of applying subsection (1) to the extent that it is provided for in a sharing arrangement of which a copy has been provided to the Commission under [section 69F(1)(a) or (b)(ii)](#DLM4187634).
+
+(4) Without limiting [section 69O](#DLM4187645), Chorus is deemed to participate in the supply of a telecommunications service if a related party of Chorus participates in the supply of the telecommunications service.
+
+(5) The order of responsibility for remedying breaches is, to the extent practical, that the breach must be remedied first by the party whose activity resulted in the breach.
+
+1993 No 106, [s 4A(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md), 1998 No 88 [s 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/88-electricity-industry-reform-act-1998.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 69U: substituted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 51](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629159) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+
+</details>
+
+<a id="DLM4187652"></a>
+
+#### 69V Injunctions may be granted by High Court for certain contraventions
+
+(1) The High Court may, on the application of the Commission, grant an injunction restraining a person from engaging in a breach of [sections 69O](#DLM4187645) or [69S](#DLM4187649).
+
+(2) The High Court may, at any time, rescind or vary an injunction granted under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 69V: substituted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 51](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629159) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+
+</details>
+
+<a id="DLM4187653"></a>
+
+### Subpart 4 Undertakings by Chorus
+
+<details><summary>Amendment history</summary>
+
+- Subpart 4 heading: inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 51](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629159) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+
+</details>
+
+<a id="DLM4187654"></a>
+
+#### 69W Purposes of subpart
+
+The purposes of this subpart are to—
+
+- (a) promote competition in telecommunications markets for the long-term benefit of end-users of telecommunications services in New Zealand; and
+- (b) require transparency, non-discrimination, and equivalence of supply in relation to certain telecommunications services; and
+- (c) facilitate efficient investment in telecommunications infrastructure and services.
+
+<details><summary>Amendment history</summary>
+
+- Section 69W: substituted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 51](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629159) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+
+</details>
+
+<a id="DLM4187655"></a>
+
+#### 69X Overview
+
+(1) This subpart imposes obligations on Chorus to give undertakings—
+
+- (a) to supply wholesale services using its copper access network (called relevant services in this subpart) on a non-discrimination basis; and
+- (b) to supply a subset of those services, which Chorus consumes and which it supplies to its competitors, (called relevant regulated services in this subpart) on an equivalence basis.
+
+(2) This section is intended only as a guide to the general scheme and effect of this subpart.
+
+<details><summary>Amendment history</summary>
+
+- Section 69X: substituted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 51](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629159) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+
+</details>
+
+<a id="DLM4187656"></a>
+
+#### 69XA Interpretation
+
+In this subpart, unless the context otherwise requires,—
+
+**equivalence**, in relation to the supply of a relevant regulated service, means equivalence of supply of the service and access to Chorus’s network so that third-party access seekers are treated in the same way to Chorus’s own business operations, including in relation to pricing, procedures, operational support, and supply of information and other relevant matters
+
+**legacy access network** means the network comprising—
+
+- (a) Chorus's local loop network, as defined in [clause 1](#DLM127745) of Part 1 of Schedule 1 (including any relevant line in Chorus's local telephone exchange or distribution cabinet); and
+- (b) Chorus's local telephone exchange, as defined in [clause 1](#DLM127745) of Part 1 of Schedule 1, and Chorus's distribution cabinet (or equivalent facility); and
+- (c) Chorus's backhaul network (whether copper, fibre, or anything else) between the local loop network handover point in Chorus's distribution cabinet (or equivalent facility) or Chorus's local telephone exchange and the first data switch (including the first data switch); and
+- (d) Chorus's digital subscriber line access multiplexer (or equivalent facility)
+
+**local access and calling service** means the designated access service described in [subpart 1](#DLM127774) of Part 2 of Schedule 1 as local access and calling service offered by means of a fixed telecommunications network
+
+**non-discrimination**, in relation to the supply of a relevant service, means that Chorus must not treat access seekers differently or, where Chorus supplies itself with a relevant service, must not treat itself differently from other access seekers, except to the extent that a particular difference in treatment is objectively justifiable and does not harm, and is unlikely to harm, competition in any telecommunications market
+
+**relevant regulated services** means the following designated access services:
+
+- (a) Chorus's unbundled copper local loop network service:
+- (b) Chorus's unbundled copper local loop network co-location service:
+- (c) Chorus's unbundled copper local loop network backhaul (distribution cabinet to telephone exchange):
+- (d) Chorus's unbundled copper local loop network backhaul (telephone exchange to interconnect point)
+
+**relevant services**—
+
+- (a) means—
+  - (i) wholesale telecommunications services that are provided using, or that provide access to the unbundled elements of, the legacy access network; and
+  - (ii) the designated access service described in [subpart 1](#DLM127774) of Part 2 of Schedule 1 as Chorus's unbundled bitstream access backhaul; but
+- (b) does not include any services that are agreed by the Commission in writing to be legacy input services, being inputs to services that are no longer offered to end-users other than customers who were end-users before separation day
+
+**UBA service** means the designated access service described in [subpart 1](#DLM127774) of Part 2 of Schedule 1 as unbundled bitstream access service.
+
+<details><summary>Amendment history</summary>
+
+- Section 69XA: inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 51](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629159) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+
+</details>
+
+<a id="DLM4187671"></a>
+
+#### 69XB Requirements for undertakings by Chorus relating to supply of certain wholesale telecommunications services
+
+Chorus must give undertakings that—
+
+- (a) require Chorus to achieve non-discrimination in relation to the supply of relevant services; and
+- (b) set out rules and principles that Chorus will apply to ensure that non-discrimination is achieved in relation to the supply of relevant services; and
+- (c) require Chorus to achieve equivalence of supply in relation to relevant regulated services; and
+- (d) require Chorus to develop, in consultation with the Commission and key industry stakeholders, key performance indicators for systems and processes for relevant regulated services by which it may be judged whether Chorus is achieving equivalence of supply in relation to those services; and
+- (e) require Chorus to develop, in consultation with the Commission and key industry stakeholders, key performance indicators by which it may be judged whether Chorus is achieving non-discrimination in relation to the supply of the UBA service; and
+- (f) require Chorus to—
+  - (i) conduct quarterly reviews of performance as measured against the key performance indicators referred to in paragraphs (d) and (e); and
+  - (ii) make all information relating to those reviews available to the Commission to support the Commission’s assessment of compliance with the undertakings; and
+  - (iii) publish quarterly reports on its performance as measured against the key performance indicators referred to in paragraphs (d) and (e); and
+  - (iv) internally audit the controls and processes behind the key performance indicator reporting; and
+- (g) require Chorus to carry out quarterly customer surveys of its performance in relation to relevant regulated services; and
+- (h) require Chorus to—
+  - (i) implement a policy of control of commercial information provided by access seekers for relevant services and relevant regulated services, in consultation with the Commission; and
+  - (ii) internally audit the effectiveness of that policy, at the end of each of the first two 6-month periods following separation day and then annually after that; and
+- (i) require Chorus to supply the UBA service in a bundle with the local access and calling service; and
+- (j) require the directors of Chorus to certify that Chorus has complied with the undertakings; and
+- (k) provide for disclosure of relevant information to the Commission, to support the Commission's assessment of compliance with the undertakings; and
+- (l) require Chorus to commit to a reasonable plan containing time frames for a transition to the end of the sharing arrangements referred to in subpart 2.
+
+<details><summary>Amendment history</summary>
+
+- Section 69XB: inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 51](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629159) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+
+</details>
+
+<a id="DLM4187672"></a>
+
+#### 69XC Implementation of Chorus undertakings
+
+(1) On and from separation day, the undertakings approved by the Minister on or before separation day under [sections 42 to 44](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629155) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 take effect as if they were a deed that is—
+
+- (a) properly executed by, and binding on, Chorus; and
 - (b) given in favour of the Crown.
 
+(2) The undertakings approved by the Minister after separation day under [sections 42 to 44](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629155) of that Act take effect in accordance with subsection (1), but with effect from the date of approval.
+
 <details><summary>Amendment history</summary>
 
-- Section 69N: inserted, on 22 December 2006, by [section 32](../2006/83-telecommunications-amendment-act-no-2-2006.md#DLM402651) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 69XC: inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 51](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629159) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 
 </details>
 
-<a id="DLM126808"></a>
+<a id="DLM4187673"></a>
 
-#### 69O Telecom must publish separation plan
+#### 69XD Chorus must publish Chorus undertakings
 
-As soon as practicable after the Minister approves the separation plan, Telecom must publish the plan.
+(1) As soon as practicable after the date on which an undertaking takes effect under [section 69XC](#DLM4187672), Chorus must publish the undertaking.
+
+(2) [Section 156AK](#DLM3878048) applies with necessary modifications.
 
 <details><summary>Amendment history</summary>
 
-- Section 69O: inserted, on 22 December 2006, by [section 32](../2006/83-telecommunications-amendment-act-no-2-2006.md#DLM402651) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 69XD: inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 51](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629159) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 
 </details>
 
-<a id="DLM126810"></a>
+<a id="DLM4187674"></a>
 
-#### 69P Employees
+#### 69XE Variation of Chorus undertakings
 
-(1) This section has effect only to the extent that—
-
-- (a) an employee is transferred within Telecom to a new business unit under the implementation of the separation plan; and
-- (b) the separation plan applies this section to the employee (whether by reference to a class of employees or otherwise).
-
-(2) For the avoidance of doubt,—
-
-- (a) the implementation of the separation plan under this Part does not affect any employment agreement between Telecom and an employee of Telecom; and
-- (b) the employee of Telecom continues to be an employee of Telecom and, for the purposes of every enactment, law, award, determination, contract, and agreement relating to the employment of the employee, his or her employment agreement is unbroken and the period of his or her service with Telecom and every other period of service that is recognised by Telecom as his or her continuous service, continues to be recognised; and
-- (c) the terms and conditions of the employment of the employee with Telecom are (until varied) identical to the terms and conditions of his or her employment before the implementation of the separation plan and are capable of variation in the same manner; and
-- (d) the employee is not entitled to receive any payment or other benefit by reason only of the implementation of the separation plan.
-
-2001 No 51 [s 61](51-dairy-industry-restructuring-act-2001.md#DLM109134)
+[Sections 156AL to 156AN](#DLM3878050) apply with necessary modifications to undertakings under this subpart.
 
 <details><summary>Amendment history</summary>
 
-- Section 69P: inserted, on 22 December 2006, by [section 32](../2006/83-telecommunications-amendment-act-no-2-2006.md#DLM402651) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 69XE: inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 51](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629159) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 
 </details>
 
-### Statutory provisions for enforcement of separation plan
+<a id="DLM4187675"></a>
+
+#### 69XF Termination of Chorus undertakings
+
+[Section 156AO](#DLM3878053) applies with necessary modifications to undertakings under this subpart.
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 22 December 2006, by [section 32](../2006/83-telecommunications-amendment-act-no-2-2006.md#DLM402651) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 69XF: inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 51](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629159) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 
 </details>
 
-<a id="DLM126813"></a>
+<a id="DLM4187676"></a>
 
-#### 69Q Enforcement and remedies under Part 4A
+#### 69XG Enforcement of Chorus undertakings
 
-[Sections 156L](#DLM127495), [156M](#DLM127497), and [sections 156O to 156R](#DLM127706) apply to a separation undertaking as provided in [Part 4A](#DLM127467).
+(1) [Sections 156AQ to 156AS](#DLM3878057) apply with necessary modifications to undertakings under this subpart.
+
+(2) *See* [sections 156L(3)](#DLM127495) and [156M](#DLM127497) for the maximum penalty of $10 million (and $500,000 per day) for failure to comply with undertakings).
 
 <details><summary>Amendment history</summary>
 
-- Section 69Q: inserted, on 22 December 2006, by [section 32](../2006/83-telecommunications-amendment-act-no-2-2006.md#DLM402651) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 69XG: inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 51](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629159) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 
 </details>
 
-<a id="DLM126815"></a>
+<a id="DLM4187677"></a>
 
-#### 69R Power of court to grant relief in respect of separation undertakings
-
-(1) If, on the application of the Commission, it appears to the High Court that Telecom intends to engage, or is engaging, or has engaged, in conduct that constitutes, or would constitute, a breach of the terms of a separation undertaking, the court may make any orders on any terms and conditions that it thinks appropriate, including, without limitation,—
-
-- (a) an order to—
-  - (i) restrain Telecom from engaging in conduct that constitutes, or would constitute, the breach:
-  - (ii) require Telecom to do a particular act or thing:
-  - (iii) require Telecom to comply with the terms of the separation undertaking:
-- (b) an interim order.
-
-(2) In any proceeding under this section, the Commission, on the order of the court, may obtain discovery and administer interrogatories.
-
-(3) The court may at any time rescind or vary an order made under this section.
+### Subpart 5 Miscellaneous
 
 <details><summary>Amendment history</summary>
 
-- Section 69R: inserted, on 22 December 2006, by [section 32](../2006/83-telecommunications-amendment-act-no-2-2006.md#DLM402651) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Subpart 5 heading: inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 51](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629159) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 
 </details>
 
-<a id="DLM126817"></a>
-
-#### 69S Interrelationship of remedies
-
-(1) Nothing in this Part or [Part 4A](#DLM127467) limits or affects any right, duty, liability, or remedy in respect of a separation undertaking that exists or is available apart from this Part or Part 4A.
-
-(2) Any right of action or other remedy available under this Part or [Part 4A](#DLM127467) in respect of a separation undertaking may be taken, proceeded with, or heard in conjunction with any other action or remedy available under this Act or otherwise.
-
-(3) However, in determining whether to order a person to pay a penalty, compensation, or damages in respect of a separation undertaking, the court must have regard to—
-
-- (a) whether that person has already been ordered to pay a penalty, compensation, or damages for the same matter; and
-- (b) if so, the amount and effect of that first order.
+### Public Works Act 1981
 
 <details><summary>Amendment history</summary>
 
-- Section 69S: inserted, on 22 December 2006, by [section 32](../2006/83-telecommunications-amendment-act-no-2-2006.md#DLM402651) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Heading: inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 51](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629159) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 
 </details>
 
-### Variation of separation plan
+<a id="DLM4187679"></a>
+
+#### 69XH Application of Public Works Act 1981
+
+(1) Despite [section 4(4)](../1990/20-finance-act-1990.md#DLM203567) of the Finance Act 1990 and [section 24(4)](../1986/124-state-owned-enterprises-act-1986.md#DLM98075) of the State-Owned Enterprises Act 1986, nothing in [sections 40 to 42](../1981/35-public-works-act-1981.md#DLM46055) of the Public Works Act 1981 applies to the transfer of affected land from Telecom to Chorus.
+
+(2) However, after that transfer, [sections 40 and 41](../1981/35-public-works-act-1981.md#DLM46055) of the Public Works Act 1981 apply to that land as if Chorus were the Crown and the transfer of the land from the Crown to Telecom and from Telecom to Chorus had not taken place.
+
+(3) If, in relation to affected land that has been transferred by Telecom to Chorus, an offer made by Chorus under [section 40(2)](../1981/35-public-works-act-1981.md#DLM46055) of the Public Works Act 1981 is not accepted within the time specified in subsection (4) and the parties have not agreed on other terms for the sale of the land, Chorus may sell or otherwise dispose of the land to any person and on such terms and conditions as it thinks fit.
+
+(4) The time referred to in subsection (3) is the later of the following:
+
+- (a) 40 working days after the offer is made or such further period as Chorus considers reasonable:
+- (b) if an application has been made to the Land Valuation Tribunal pursuant to [section 40(2A)](../1981/35-public-works-act-1981.md#DLM46055) of the Public Works Act 1981, 20 working days after the determination of the Tribunal.
+
+(5) In this section,—
+
+**affected land** means any land that, immediately before it was transferred by the Crown to Telecom pursuant to [section 4(4)](../1990/20-finance-act-1990.md#DLM203567) of the Finance Act 1990, was held by the Crown under the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426) for a public work
+
+**land** has the same meaning as in section 2 of the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426)
+
+**working day** has the same meaning as in section 2 of the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426).
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 22 December 2006, by [section 32](../2006/83-telecommunications-amendment-act-no-2-2006.md#DLM402651) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 69XH: inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 51](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629159) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 
 </details>
 
-<a id="DLM126820"></a>
-
-#### 69T Variation of separation plan
-
-[Sections 69U to 69X](#DLM126822) apply if Telecom or the Minister wish to vary the separation plan at any time, and for any reason, after the separation plan is implemented.
+### Resource Management Act 1991 issues
 
 <details><summary>Amendment history</summary>
 
-- Section 69T: inserted, on 22 December 2006, by [section 32](../2006/83-telecommunications-amendment-act-no-2-2006.md#DLM402651) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Heading: inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 51](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629159) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 
 </details>
 
-<a id="DLM126822"></a>
+<a id="DLM4187687"></a>
 
-#### 69U Variation by agreement
+#### 69XI Requiring authority status under Resource Management Act 1991
 
-(1) Telecom and the Minister may agree to a variation to the separation plan, and implement the varied separation plan.
+(1) Chorus is approved as a requiring authority, as a network utility operator, under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) for the following purposes:
 
-(2) [Sections 69N to 69S](#DLM126806) apply to the variation, and the amended separation undertakings that result.
+- (a) constructing or operating, or proposing to construct or operate, a network for the purpose of telecommunication as defined in [section 5](#DLM124974) of this Act; and
+- (b) constructing or operating, or proposing to construct or operate, a network for the purpose of radiocommunications as defined in section 2(1) of the [Radiocommunications Act 1989](../1989/148-radiocommunications-act-1989.md#DLM195575).
+
+(2) [Part 8](../1991/69-resource-management-act-1991.md#DLM236204) of the Resource Management Act 1991 applies with necessary modifications as if the approval had been given under [section 167](../1991/69-resource-management-act-1991.md#DLM236219) of that Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 69U: inserted, on 22 December 2006, by [section 32](../2006/83-telecommunications-amendment-act-no-2-2006.md#DLM402651) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 69XI: inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 51](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629159) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 
 </details>
 
-<a id="DLM126824"></a>
+<a id="DLM4187688"></a>
 
-#### 69V Variation by Minister
+#### 69XJ Designations under Resource Management Act 1991
 
-If the Minister proposes a variation to the separation plan with which Telecom does not agree,—
+(1) The Minister may, before separation day, by notice in the *Gazette*, issue 2 lists comprising all or any of the designations (within the meaning of [section 166](../1991/69-resource-management-act-1991.md#DLM236206) of the Resource Management Act 1991) for which Telecom is responsible, as follows:
 
-- (a) the Minister may amend any determination made under [section 69F](#DLM126488), or make a further determination under that section, specifying the Minister's requirement; and
-- (b) Telecom must prepare a variation to the separation plan within the time that the Minister requires; and
-- (c) [sections 69H to 69S](#DLM126493) apply to the variation, and the amended separation undertakings that result.
+- (a) designations that are to be transferred to Chorus:
+- (b) designations that are to be additionally granted back to Telecom.
+
+(2) On separation day,—
+
+- (a) all the rights and responsibilities of Telecom in relation to the designations listed in a *Gazette* notice under subsection (1)(a), as they existed immediately before separation day, are transferred to Chorus for the purposes of [section 180](../1991/69-resource-management-act-1991.md#DLM236280) of the Resource Management Act 1991; and
+- (b) the designations listed in a *Gazette* notice under subsection (1)(b), as they existed immediately before separation day, are (in addition to being transferred to Chorus) granted back to Telecom, with the effect that, subject to subsection (3), Telecom continues to have the same rights and responsibilities as Chorus in relation to the designations.
+
+(3) For the purposes of [section 177](../1991/69-resource-management-act-1991.md#DLM236269) of the Resource Management Act 1991,—
+
+- (a) the designations transferred to Chorus under subsection (2)(a) are treated as earlier designations; and
+- (b) the additional designations granted to Telecom under subsection (2)(b) are treated as later designations.
+
+(4) [Part 8](../1991/69-resource-management-act-1991.md#DLM236204) of the Resource Management 1991 applies with necessary modifications as if the designations had been transferred or made under that Part.
 
 <details><summary>Amendment history</summary>
 
-- Section 69V: inserted, on 22 December 2006, by [section 32](../2006/83-telecommunications-amendment-act-no-2-2006.md#DLM402651) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 69XJ: inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 51](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629159) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 
 </details>
 
-<a id="DLM126826"></a>
-
-#### 69W Variation by Telecom
-
-If Telecom proposes a variation to the separation plan with which the Minister does not agree,—
-
-- (a) the separation plan cannot be so varied; and
-- (b) the Minister must give notice in writing to Telecom of the reasons for the Minister's refusal to agree.
+### Restrictive covenants
 
 <details><summary>Amendment history</summary>
 
-- Section 69W: inserted, on 22 December 2006, by [section 32](../2006/83-telecommunications-amendment-act-no-2-2006.md#DLM402651) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Heading: inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 51](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629159) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 
 </details>
 
-<a id="DLM126828"></a>
+<a id="DLM4187690"></a>
 
-#### 69X Commission may request variation
+#### 69XK Certain restrictive covenants
 
-(1) The Commission may request the Minister to propose a variation to the separation plan.
+(1) This section applies to any restrictive covenant that is registered in favour of land—
 
-(2) The request may be made at any time and for any reason.
+- (a) of which Telecom was a registered proprietor immediately before separation day; and
+- (b) that is transferred from Telecom to Chorus on separation day.
 
-(3) [Sections 69U](#DLM126822) and [69V](#DLM126824) apply if the Minister agrees to propose the variation.
+(2) Despite the transfer of land to Chorus, Telecom is entitled to enforce the covenant against the persons bound by the covenant as if Telecom were an owner or occupier of the land.
+
+(3) This section does not limit the rights to enforce the covenant of Chorus, Chorus’s successors in title, and persons claiming through Chorus or Chorus’s successors in title.
+
+(4) The Registrar-General may enter in the register relating to the burdened land, the benefited land, or both, a notification of the effect of this section as if it were an instrument.
 
 <details><summary>Amendment history</summary>
 
-- Section 69X: inserted, on 22 December 2006, by [section 32](../2006/83-telecommunications-amendment-act-no-2-2006.md#DLM402651) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 69XK: inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 51](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629159) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+
+</details>
+
+### Government Superannuation Fund Act 1956
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 51](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629159) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+
+</details>
+
+<a id="DLM4187692"></a>
+
+#### 69XL Protection of existing members of Government Superannuation Fund
+
+(1) The [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) continues to apply to the persons referred to in subsection (2) in all respects as if service with Chorus were Government service.
+
+(2) The persons are every person who, immediately before separation day,—
+
+- (a) is employed by Telecom; and
+- (b) is deemed to be employed in the Government service under [section 2A](../1956/47-superannuation-act-1956.md#DLM446173) of the Government Superannuation Fund Act 1956; and
+- (c) is a contributor to the Government Superannuation Fund under [Part 2](../1956/47-superannuation-act-1956.md#DLM446395) or [2A](../1956/47-superannuation-act-1956.md#DLM446842) of that Act.
+
+(3) For the purpose of applying the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), the chief executive of Chorus is the controlling authority.
+
+<details><summary>Amendment history</summary>
+
+- Section 69XL: inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 51](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629159) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+
+</details>
+
+<a id="DLM4187693"></a>
+
+### Subpart 6 Taxation consequences of structural separation
+
+<details><summary>Amendment history</summary>
+
+- Subpart 6 heading: inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 51](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629159) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+
+</details>
+
+<a id="DLM4187694"></a>
+
+#### 69XM Interpretation in this subpart
+
+In this subpart, unless the context requires otherwise,––
+
+**appointed day** means,––
+
+- (a) for a purpose specified in a proposal approved by Order in Council made under [section 46](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3729219) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011, a day specified in that proposal for that purpose:
+- (b) if there is no relevant day under paragraph (a), the day on which the vesting of the designated assets and liabilities, and the demerger distribution, take effect
+
+**Chorus company** means a member of the group of companies comprising ChorusCo and the companies that are, or will be, its subsidiaries immediately following the demerger distribution and the vesting of the designated assets and liabilities
+
+**demerger distribution** means a distribution, or an entitlement to a distribution, to each holder of ordinary shares in Telecom Corporation of New Zealand Limited, where the distribution or entitlement––
+
+- (a) arises under the demerger arrangement; and
+- (b) comprises––
+  - (i) an amount determined by reference to the value of a holder's entitlement to ordinary shares in ChorusCo:
+  - (ii) ordinary shares in ChorusCo to which the holder is entitled, or proceeds from the disposal of that holder's entitlement to ordinary shares in ChorusCo
+
+**designated assets and liabilities** means assets and liabilities, or parts of assets and liabilities, as the case may be, specified in an Order in Council made under [section 46](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3729219) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011, and **designated assets** and **designated liabilities** have corresponding meanings
+
+**income year** has the same meaning as in the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300)
+
+**Inland Revenue Acts** has the same meaning as in the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342)
+
+**Telecom company** means a member of the group of companies comprising Telecom Corporation of New Zealand Limited and the companies that are, or will be, its subsidiaries immediately following the demerger distribution and the vesting of the designated assets and liabilities
+
+**vest** means the transfer of the designated assets and liabilities from a Telecom company to a Chorus company on the appointed day
+
+**vesting year** means the income year that includes the appointed day for the vesting of the designated assets and liabilities.
+
+<details><summary>Amendment history</summary>
+
+- Section 69XM: inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 51](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629159) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+
+</details>
+
+<a id="DLM4187715"></a>
+
+#### 69XN Purpose
+
+The purpose of this subpart is to ensure that––
+
+- (a) the vesting of the designated assets and liabilities in Chorus does not give rise to tax consequences under the Inland Revenue Acts for Telecom or Chorus that would not have arisen if they were the same person:
+- (b) no tax consequences arise under the Inland Revenue Acts on the appointed day for any shareholder of Telecom Corporation of New Zealand Limited or Chorus from the demerger distribution that would not have arisen if the vesting of the designated assets and liabilities and the demerger distribution had not occurred.
+
+<details><summary>Amendment history</summary>
+
+- Section 69XN: inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 51](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629159) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+
+</details>
+
+<a id="DLM4187716"></a>
+
+#### 69XO Depreciation
+
+(1) For the purposes of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300), for a designated asset (the **asset**) that is depreciable property,—
+
+- (a) the relevant Telecom company has a deduction for an amount of depreciation loss for the period beginning on the first day of the vesting year and ending on the day before the appointed day:
+- (b) the relevant Telecom company does not derive depreciation recovery income and does not have a deduction for an amount of depreciation loss under [sections EE 44 to EE 52](../2007/97-income-tax-act-2007.md#DLM1514649) of the Income Tax Act 2007 as a result of the vesting of the asset:
+- (c) the relevant Chorus company must calculate, on and after the appointed day, depreciation recovery income and deductions for amounts of depreciation loss as if, in respect of the period up to and including the appointed day, it and the Telecom company were the same person.
+
+(2) In this section, **depreciable property, depreciation loss**, and **depreciation recovery income** have the same meanings as in the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300).
+
+<details><summary>Amendment history</summary>
+
+- Section 69XO: inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 51](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629159) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+
+</details>
+
+<a id="DLM4187719"></a>
+
+#### 69XP Tax effect of distribution of ChorusCo shares
+
+(1) For the purposes of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300), the following transactions do not give rise to, and are ignored for the purposes of calculating, the available subscribed capital of a Chorus company or a Telecom company:
+
+- (a) the vesting of the designated assets and liabilities:
+- (b) the demerger distribution:
+- (c) a transaction necessary for carrying into effect the vesting of the designated assets and liabilities, or the demerger distribution, if, for that transaction, there is no party other than Chorus companies and Telecom companies.
+
+(2) The demerger distribution on the appointed day––
+
+- (a) is not a dividend or other kind of assessable income for the purposes of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300):
+- (b) is not a dutiable gift for the purposes of the [Estate and Gift Duties Act 1968](../1968/35-estate-and-gift-duties-act-1968.md#DLM385591):
+- (c) is, for any relevant Telecom company, a disposition for the cost price of the share, for the purposes of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300).
+
+(3) For the purposes of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300), a person who receives a demerger distribution by virtue of holding a Telecom Corporation of New Zealand Limited share or shares is treated as––
+
+- (a) acquiring the relevant ChorusCo share or shares at the same time and for the same purposes as the Telecom Corporation of New Zealand Limited share or shares that give rise to that person's entitlement to the demerger distribution:
+- (b) having paid the amount given by subsection (4) for the acquisition of the ChorusCo share or shares:
+- (c) having paid the amount given by subsection (5) for the acquisition of the Telecom Corporation of New Zealand Limited share or shares.
+
+(4) For the purposes of subsection (3)(b), the amount paid for the acquisition is calculated using the following formula:
+
+|  |  |  |
+| --- | --- | --- |
+| pre-calculation amount paid | × | Chorus mv |
+| combined mv |  |  |
+
+(5) For the purposes of subsection (3)(c), the amount paid for the acquisition is calculated using the following formula:
+
+|  |  |  |
+| --- | --- | --- |
+| pre-calculation amount paid | × | Telecom mv |
+| combined mv |  |  |
+
+(6) In the formulas in subsections (4) and (5),––
+
+- (a) **pre-calculation amount paid** is the person's expenditure or loss incurred in acquiring the relevant Telecom Corporation of New Zealand Limited share or shares, ignoring this section:
+- (b) **Chorus mv** is the market capitalisation of ChorusCo calculated in the manner prescribed in a proposal approved by Order in Council under [section 46](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3729219) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011, or, if none is prescribed, the number of ChorusCo shares on issue immediately following the demerger distribution multiplied by the volume weighted average price of ChorusCo shares as traded on the NZSX over the first 5 trading days commencing on the date of listing of ChorusCo:
+- (c) **Telecom mv** is the market capitalisation of Telecom Corporation of New Zealand Limited calculated in the manner prescribed in a proposal approved by Order in Council under [section 46](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3729219) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011, or, if none is prescribed, the number of Telecom Corporation of New Zealand Limited shares on issue immediately following the demerger distribution multiplied by the volume weighted average price of Telecom Corporation of New Zealand Limited shares as traded on the NZSX over the first 5 trading days commencing on the date of listing of ChorusCo:
+- (d) **combined mv** is the total market capitalisation of ChorusCo and of Telecom Corporation of New Zealand Limited calculated in the manner prescribed in a proposal approved by Order in Council under [section 46](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3729219) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011, or, if none is prescribed, the total of the market capitalisation of ChorusCo and of Telecom Corporation of New Zealand Limited determined in accordance with paragraphs (b) and (c).
+
+(7) Subsection (8) applies where––
+
+- (a) an arrangement entered into on or before the appointed day would, but for the demerger distribution, be a returning share transfer or share-lending arrangement in respect of which the original share is a Telecom Corporation of New Zealand Limited share; and
+- (b) if, under the relevant arrangement in respect of the Telecom Corporation of New Zealand Limited share, the share user is required to transfer a Telecom Corporation of New Zealand Limited share or shares and a ChorusCo share or shares to the share supplier.
+
+(8) If subsection (7) applies,––
+
+- (a) the relevant ChorusCo share or shares are treated as part of the relevant Telecom Corporation of New Zealand Limited share or shares for the purposes of the definitions of identical share, original share, returning share transfer, and share-lending arrangement in the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300):
+- (b) subsection (3) applies to the share supplier as if the share supplier were the person referred to in that subsection.
+
+(9) In this section, **available subscribed capital, dividend, identical share, original share, returning share transfer, share-lending arrangement, share supplier,** and **share user** have the same meanings as in the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300).
+
+<details><summary>Amendment history</summary>
+
+- Section 69XP: inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 51](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629159) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+
+</details>
+
+<a id="DLM4187730"></a>
+
+#### 69XQ Goods and Services Tax Act 1985
+
+(1) The vesting of the designated assets and liabilities is treated as being a taxable supply on the appointed day that is charged with tax at the rate of 0% for the purposes of the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034).
+
+(2) For the purpose of calculating, under the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034), the amount of tax payable, or input tax deductible, on or after the appointed day by a Chorus company in respect of, or in relation to, a designated asset or a designated liability, the Chorus company and the relevant Telecom company are treated as if they were the same person in respect of the period up to and including the appointed day, subject to subsection (1).
+
+(3) If it is necessary for a tax invoice, a credit note, or a debit note (the **document**) to be issued by or to a Telecom company in respect of a supply made by or to a Telecom company before the appointed day, the document may be issued by or to a Chorus company if the supply was in respect of or in relation to designated assets and liabilities. The Chorus company and the Telecom company are treated as if, in relation to that supply, they were the same person for the purposes of any requirement in the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034) that the Telecom company holds, has previously been issued with, or has issued to a person, a tax invoice, a debit note, or a credit note for the supply.
+
+(4) In this section, **credit note, debit note, input tax, supply, tax**, and **tax invoice** have the same meanings as in the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034).
+
+<details><summary>Amendment history</summary>
+
+- Section 69XQ: inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 51](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629159) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+
+</details>
+
+<a id="DLM4187733"></a>
+
+#### 69XR Prepayments
+
+(1) For the purposes of the Income Tax Act 2007,––
+
+- (a) for the vesting year, the relevant Telecom company is treated as having an unexpired amount of expenditure under [section EA 3](../2007/97-income-tax-act-2007.md#DLM1514272) of that Act (the **unexpired portion**) for expenditure connected with the designated assets and liabilities, calculated by applying [section EA 3(4) to (7)](../2007/97-income-tax-act-2007.md#DLM1514272) of that Act as if the day before the appointed day were the end of an income year:
+- (b) the relevant Telecom company has, for the vesting year, income under section CH 2 of that Act for the unexpired portion described in paragraph (a):
+- (c) for an income year starting after the appointed day, the relevant Telecom company is not allowed a deduction for the unexpired portion under [section DB 50](../2007/97-income-tax-act-2007.md#DLM1513728) of that Act, and no part of the unexpired portion is income under [section CH 2](../2007/97-income-tax-act-2007.md#DLM1512848) of that Act:
+- (d) the relevant Chorus company has, for the vesting year, a deduction for the unexpired portion described in paragraph (a) under [section DB 50](../2007/97-income-tax-act-2007.md#DLM1513728) of that Act:
+- (e) for the vesting year and any subsequent income year, [section EA 3](../2007/97-income-tax-act-2007.md#DLM1514272) of that Act applies to the relevant Chorus company as if that member had been allowed a deduction under that Act for expenditure to which paragraph (a) applies.
+
+(2) In this section, **expenditure** means expenditure that the relevant Telecom company has been allowed a deduction for under the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) or an earlier Act, and that was not incurred on the items described in [section EA 3(2)](../2007/97-income-tax-act-2007.md#DLM1514272) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 69XR: inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 51](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629159) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+
+</details>
+
+<a id="DLM4187735"></a>
+
+#### 69XS Expenditure or loss incurred, and amounts derived
+
+A Chorus company and the relevant Telecom company are treated as the same person for the period prior to and including the appointed day for the purpose of determining the following, under the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300):
+
+- (a) whether a deduction is allowed for an amount of expenditure or loss incurred by the Chorus company in connection with the designated assets or liabilities:
+- (b) the amount of any deduction of the Chorus company in connection with the designated assets or liabilities:
+- (c) whether an amount derived by the Chorus company in connection with the designated assets or liabilities is income:
+- (d) the amount of any income of the Chorus company in connection with the designated assets or liabilities.
+
+<details><summary>Amendment history</summary>
+
+- Section 69XS: inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 51](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629159) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+
+</details>
+
+<a id="DLM4187736"></a>
+
+#### 69XT Bad debts
+
+[Sections CG 3](../2007/97-income-tax-act-2007.md#DLM1512834) and [DB 31](../2007/97-income-tax-act-2007.md#DLM1513650) of the Income Tax Act 2007 apply to a relevant Chorus company in respect of any obligation that is owed to the relevant Telecom company immediately before the appointed day and that vests in the Chorus company, as if the Telecom company and the Chorus company were the same person in respect of the period up to and including the appointed day.
+
+<details><summary>Amendment history</summary>
+
+- Section 69XT: inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 51](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629159) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+
+</details>
+
+<a id="DLM4187737"></a>
+
+#### 69XU Unpaid employment expenditure
+
+[Sections DC 11(2) and (3)](../2007/97-income-tax-act-2007.md#DLM1513784) and [EA 4(6)](../2007/97-income-tax-act-2007.md#DLM1514274) of the Income Tax Act 2007 apply to any amount of employment income (as that term is defined in the Income Tax Act 2007) that a Chorus company assumes the obligation to pay in connection with the vesting. For the purposes of those sections, the Chorus company is treated as **person B**, and the relevant Telecom company that incurred the obligation to pay is treated as **person A**.
+
+<details><summary>Amendment history</summary>
+
+- Section 69XU: inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 51](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629159) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+
+</details>
+
+<a id="DLM4187738"></a>
+
+#### 69XV Vesting of designated assets and liabilities
+
+The vesting of the designated assets and liabilities in a Chorus company—
+
+- (a) does not give rise to a dutiable gift for the purposes of the [Estate and Gift Duties Act 1968](../1968/35-estate-and-gift-duties-act-1968.md#DLM385591):
+- (b) does not give rise to a dividend, or, except as provided in this subpart, other assessable income, for the purposes of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300):
+- (c) does not, except as provided in this subpart, give rise to a deduction for the purposes of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300).
+
+<details><summary>Amendment history</summary>
+
+- Section 69XV: inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 51](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629159) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+
+</details>
+
+<a id="DLM4187739"></a>
+
+#### 69XW Revenue account property
+
+(1) For the purposes of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300), for a designated asset or liability that is revenue account property (the **property**), the property is treated as being disposed of by the relevant Telecom company and acquired by the relevant Chorus company for an amount equal to the property's tax book value.
+
+(2) In this section, **tax book value** means,––
+
+- (a) for the property, if it is trading stock or an excepted financial arrangement acquired by the relevant Telecom company before the vesting year, the opening value of the property under [section DB 49](../2007/97-income-tax-act-2007.md#DLM1513726) of the Income Tax Act 2007 for that Telecom company for the vesting year:
+- (b) for the property, if paragraph (a) does not apply, the amount of expenditure or loss for which the relevant Telecom company is allowed a deduction in the vesting year as a result of the disposal.
+
+(3) In this section, **excepted financial arrangement**, **revenue account property**, and **trading stock** have the same meaning as in the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300).
+
+<details><summary>Amendment history</summary>
+
+- Section 69XW: inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 51](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629159) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+
+</details>
+
+<a id="DLM4187744"></a>
+
+#### 69XX Leased assets
+
+For the purposes of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300), for expenditure that a Telecom company incurs as a lessee under a lease that relates to a designated asset and to which [section EJ 10](../2007/97-income-tax-act-2007.md#DLM1515118) of the Income Tax Act 2007 applies,—
+
+- (a) the Telecom company must calculate an amount to be allocated to the vesting year under [section EJ 10(3) and (4)](../2007/97-income-tax-act-2007.md#DLM1515118) of that Act as if the day before the appointed day were the end of the vesting year:
+- (b) the relevant Chorus company must calculate an amount to be allocated to the vesting year under [section EJ 10(3) and (4)](../2007/97-income-tax-act-2007.md#DLM1515118) of that Act as if the appointed day were the start of the vesting year:
+- (c) [section EJ 10](../2007/97-income-tax-act-2007.md#DLM1515118) of that Act applies to the Chorus company for income years after the vesting year as if, in respect of the period up to and including the appointed day, the Telecom company and the Chorus company were the same person.
+
+<details><summary>Amendment history</summary>
+
+- Section 69XX: inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 51](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629159) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+
+</details>
+
+<a id="DLM4187745"></a>
+
+#### 69XY Finance leases: financial arrangements rules
+
+(1) For the purposes of the financial arrangements rules as defined in [section EW 1(2)](../2007/97-income-tax-act-2007.md#DLM1515231) of the Income Tax Act 2007, for a finance lease that a Telecom company is party to immediately before the appointed day and vests in a Chorus company on the appointed day,––
+
+- (a) if the finance lease is an asset of the Telecom company, the Chorus company is treated as paying to the Telecom company an amount of consideration for the finance lease that is equal to the tax book value of the finance lease on the relevant day:
+- (b) if the finance lease is a liability of the Telecom company, the Telecom company is treated as paying to the Chorus company an amount of consideration for the finance lease that is equal to the tax book value of the finance lease on the relevant day:
+- (c) the Telecom company must calculate, on the relevant day, a base price adjustment under [section EW 31](../2007/97-income-tax-act-2007.md#DLM1515304) of the Income Tax Act 2007:
+- (d) if the Chorus company calculates, on or after the relevant day, a base price adjustment under [section EW 31](../2007/97-income-tax-act-2007.md#DLM1515304) of that Act, that base price adjustment must be calculated as if, in respect of the period up to and including the relevant day, it and the Telecom company were the same person:
+- (e) [sections EW 38](../2007/97-income-tax-act-2007.md#DLM1515326), [EW 42](../2007/97-income-tax-act-2007.md#DLM1515335), and [GB 21](../2007/97-income-tax-act-2007.md#DLM1516953) of that Act do not apply for the vesting.
+
+(2) In this section,––
+
+- (a) **finance lease** has the same meaning as in the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300):
+- (b) **tax book value** means, for the relevant day and a finance lease, the value for tax purposes of the finance lease on the relevant day determined consistently with the method used in [subpart EW](../2007/97-income-tax-act-2007.md#DLM1515229) of the Income Tax Act 2007 to calculate and allocate income and expenditure under the finance lease as if the day immediately preceding the relevant day were the last day of an income year.
+
+<details><summary>Amendment history</summary>
+
+- Section 69XY: inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 51](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629159) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+
+</details>
+
+<a id="DLM4187748"></a>
+
+#### 69XZ Approved issuer levy and administrative status
+
+(1) For the purposes of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) and the [Stamp and Cheque Duties Act 1971](../1971/51-stamp-and-cheque-duties-act-1971.md#DLM399728), a transaction or class of transactions registered as a registered security or as registered securities by a Telecom company on or prior to the appointed day is treated as also being registered as a registered security or as registered securities, as the case may be, by the relevant Chorus company. The relevant Chorus company is treated as an approved issuer in respect of the registered security or registered securities, as the case may be.
+
+(2) The relevant Telecom company and the relevant Chorus company are treated as the same person, for the period prior to and including the appointed day, for the purposes of the making, giving, or receiving of any election, notice, certificate, and filing provided for under the Inland Revenue Acts.
+
+(3) A Telecom company and the relevant Chorus company are treated as the same person for the purposes of receiving the benefit of––
+
+- (a) a provisional rate, as defined in [section EE 67](../2007/97-income-tax-act-2007.md#DLM1514741) of the Income Tax Act 2007:
+- (b) a special rate, as defined in [section EE 67](../2007/97-income-tax-act-2007.md#DLM1514741) of that Act.
+
+(4) In this section, **registered security** has the same meaning as in the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300).
+
+<details><summary>Amendment history</summary>
+
+- Section 69XZ: inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 51](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629159) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 
 </details>
 
@@ -3575,9 +4237,12 @@ Not later than 60 working days after the end of each financial year, the Commiss
 - (a) in writing; and
 - (b) given not later than 90 working days after the end of the relevant financial year.
 
+(3) A TSO provider under a deemed TSO instrument who gives notice under subsection (1) must, at the time of giving that notice to the Commission, serve a copy of the notice on every other TSO provider under a deemed TSO instrument.
+
 <details><summary>Amendment history</summary>
 
 - Section 94: substituted, on 1 July 2011, by [section 15](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3387368) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 94(3): added, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 54](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629631) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 
 </details>
 
@@ -3697,6 +4362,47 @@ If a TSO provider under a TSO instrument that does not contain a specified amoun
 
 </details>
 
+<a id="DLM4189047"></a>
+
+#### 94EA Calculations of net revenue and auditor's report must be given to Commission
+
+(1) This section applies to a TSO provider under a deemed TSO instrument that requires the TSO provider to provide a telecommunications service to end-users and who is served with a copy of a notice under [section 94(3)](#DLM127148).
+
+(2) Not later than 60 days after receiving the copy of the notice served under [section 94(3)](#DLM127148), a TSO provider to whom this section applies must provide to the Commission—
+
+- (a) calculations of the net revenue of the TSO provider for the financial year; and
+- (b) a report prepared by a qualified auditor that includes a statement of whether the calculations comply with—
+  - (i) any prescribed requirements relating to those calculations; and
+  - (ii) any requirements of the Commission.
+
+<details><summary>Amendment history</summary>
+
+- Section 94EA: inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 55](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629632) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+
+</details>
+
+<a id="DLM4189048"></a>
+
+#### 94EB Considerations for determining net revenue
+
+(1) In calculating net revenue under [section 94EA](#DLM4189047) and calculating net revenue for the purposes of a draft TSO cost calculation determination under [section 94F](#DLM3872908) and a final TSO cost calculation determination under [section 94J](#DLM3872916), the provision of a reasonable return on the incremental capital employed in providing telecommunications services to end-users must be taken into account.
+
+(2) In calculating the net revenue for the purposes of a draft TSO cost calculation determination under [section 94F](#DLM3872908) and a final TSO cost calculation determination under [section 94J](#DLM3872916), the Commission—
+
+- (a) may choose not to include profits from any new telecommunications services that involve significant capital investment and that offer capabilities not available from established telecommunications services; and
+- (b) must not include any losses from telecommunications services other than services that the TSO instrument requires the TSO provider to provide; and
+- (c) must consider the purpose set out in [section 18](#DLM125775).
+
+(3) In calculating net revenue under [section 94EA](#DLM4189047), the TSO provider must comply with any requirements of the Commission relating to the application of subsection (2)(a) to (c).
+
+(4) In this section, **established telecommunications services** and **new telecommunications services** have the same meanings as in [section 94E](#DLM3872902).
+
+<details><summary>Amendment history</summary>
+
+- Section 94EB: inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 55](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629632) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+
+</details>
+
 <a id="DLM3872908"></a>
 
 #### 94F Commission to prepare draft TSO cost calculation determination
@@ -3726,6 +4432,9 @@ A draft TSO cost calculation determination must include,—
 - (a) if the TSO instrument does not contain a specified amount, the net cost to the TSO provider of complying with the TSO instrument during the financial year and all material information that—
   - (i) relates to the calculation of the net cost; and
   - (ii) would not, in the opinion of the Commission, be likely to unreasonably prejudice the commercial position of the TSO provider; and
+- (ab) if the TSO instrument does not contain a specified amount and is a deemed TSO instrument, the net revenue of all providers under deemed TSO instruments, excluding the provider whose net cost is set out in paragraph (a), and all material information that—
+  - (i) relates to the calculation of the net revenue; and
+  - (ii) would not, in the opinion of the Commission, be likely to unreasonably prejudice the commercial position of any TSO provider; and
 - (b) if the TSO instrument contains a specified amount, the dollar amount of the specified amount and all material information that—
   - (i) relates to the calculation of that amount; and
   - (ii) would not, in the opinion of the Commission, be likely to unreasonably prejudice the commercial position of the TSO provider; and
@@ -3736,6 +4445,7 @@ A draft TSO cost calculation determination must include,—
 <details><summary>Amendment history</summary>
 
 - Section 94G: inserted, on 1 July 2011, by [section 15](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3387368) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 94G(ab): inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 56](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629637) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 
 </details>
 
@@ -3795,12 +4505,16 @@ The Commission may—
 - (a) if the TSO instrument does not contain a specified amount, the net cost to the TSO provider of complying with the TSO instrument during the financial year and all material information that—
   - (i) relates to the calculation of the net cost; and
   - (ii) would not, in the opinion of the Commission, be likely to unreasonably prejudice the commercial position of the TSO provider; and
+- (ab) if the TSO instrument does not contain a specified amount and is a deemed TSO instrument, the net revenue for the financial year of all providers under deemed TSO instruments, excluding the provider whose net cost is set out under paragraph (a), and all material information that—
+  - (i) relates to the calculation of the net revenue; and
+  - (ii) would not, in the opinion of the Commission, be likely to unreasonably prejudice the commercial position of any TSO provider; and
 - (b) if the TSO instrument contains a specified amount, the dollar amount of the specified amount and all material information that—
   - (i) relates to the calculation of that amount; and
   - (ii) would not, in the opinion of the Commission, be likely to unreasonably prejudice the commercial position of the TSO provider; and
 - (c) the amount (if any) by which the total amount that the TSO provider would receive from the Crown in relation to the TSO instrument must be reduced because the TSO provider has not complied with the TSO instrument; and
 - (d) the amount payable by the Crown to the TSO provider in relation to the TSO instrument in respect of the financial year calculated,—
-  - (i) in the case of a TSO instrument that does not contain a specified amount, by subtracting the amount of the reduction (if any) referred to in paragraph (c) from the net cost referred to in paragraph (a); and
+  - (i) in the case of a TSO instrument that does not contain a specified amount and is not a deemed instrument, by subtracting the amount of the reduction (if any) referred to in paragraph (c) from the net cost referred to in paragraph (a); and
+  - (ia) in the case of a TSO instrument that does not contain a specified amount and is a deemed TSO instrument, by subtracting the amount of the reduction (if any) referred to in paragraph (c) and the net revenue referred to in paragraph (ab) from the net cost referred to in paragraph (a); and
   - (ii) in the case of a TSO instrument that contains a specified amount, by subtracting the amount of the reduction (if any) referred to in paragraph (c) from the specified amount referred to in paragraph (b); and
 - (e) the amount payable by the Crown to the TSO provider in relation to the TSO instrument for the loss of use of the amount referred to in paragraph (d), calculated at the 90-day bank bill rate (as at the date of the final determination) for the period commencing from the end of the financial year and ending with the date of the final TSO cost calculation determination; and
 - (f) the methodology used by the Commission in preparing the determination; and
@@ -3811,6 +4525,9 @@ The Commission may—
 <details><summary>Amendment history</summary>
 
 - Section 94K: inserted, on 1 July 2011, by [section 15](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3387368) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 94K(1)(ab): inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 57(1)](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629638) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 94K(1)(d)(i): amended, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 57(2)](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629638) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 94K(1)(d)(ia): inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 57(3)](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629638) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 
 </details>
 
@@ -3841,9 +4558,13 @@ The Commission may—
 
 #### 95 Application of sections 96 to 98 to TSO instruments that are company constitutions
 
-(1) Nothing in [sections 96 to 98](#DLM127158) applies in respect of a TSO instrument that is the constitution of a company in which the Crown is a shareholder.
+<details><summary>Amendment history</summary>
 
-(2) Nothing in subsection (1) or [sections 96 to 98](#DLM127158) limits or affects any right, duty, liability, or remedy in respect of a TSO instrument that exists or is available apart from this Act.
+- Section 95: repealed, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 58](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3819333) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM127158"></a>
 
@@ -4037,10 +4758,12 @@ For a determination made under this Part, the Commission—
 - (b) prescribe the information that must be provided to the Commission under [section 83(1)(a)](#DLM126892):
 - (c) provide for the appointment of auditors who may make an auditor's report under [section 83(1)(b)](#DLM126892) or [94D(1)(b)](#DLM3872900):
 - (d) prescribe requirements to which [section 94D(1)(b)(i)](#DLM3872900) applies:
+- (da) prescribe requirements to which [section 94EA(2)(b)(i)](#DLM4189047) applies:
 - (e) provide for any methods for all or any of the following:
   - (i) preparing a draft determination of the amount of qualified revenue referred to in [section 85(1)(a)](#DLM127104):
   - (ii) determining the amount of qualified revenue referred to in [section 88(a)](#DLM127116):
   - (iii) calculating the net cost under [section 94D](#DLM3872900):
+  - (iiia) calculating the net revenue under [section 94EA](#DLM4189047):
   - (iv) preparing a draft determination of the net cost referred to in [section 94G(a)](#DLM3872910):
   - (v) determining the net cost referred to in [section 94K(1)(a)](#DLM3872918).
 
@@ -4069,6 +4792,8 @@ where—
 <details><summary>Amendment history</summary>
 
 - Section 101: substituted, on 1 July 2011, by [section 21](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3387423) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 101(1)(da): inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 59(1)](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629639) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 101(1)(e)(iiia): inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 59(2)](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629639) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 
 </details>
 
@@ -4174,11 +4899,20 @@ The Minister must revoke a declaration if the Minister is satisfied that a netwo
 
 #### 105 Declaration made or revoked by notice in *Gazette*
 
-(1) A declaration is made or revoked by notice in the *Gazette*.
+(1) A declaration is made by notice in the *Gazette*, except that Chorus and Telecom are declared to be network operators by this Act.
+
+(1A) A declaration may be revoked by notice in the *Gazette* (including the declarations relating to Chorus and Telecom).
 
 (2) A notice in the *Gazette* under this section is a regulation for the purposes of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md), but not for the purposes of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 1987 No 116 [s 2A(3), (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/116-telecommunications-act-1987.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 105(1): substituted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 63(1)](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629645) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 105(1A): inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 63(1)](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629645) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+
+</details>
 
 ### Connection to network
 
@@ -6145,7 +6879,7 @@ In this subpart, unless the context otherwise requires,—
 
 #### 156A Application of section 156B
 
-[Section 156B](#DLM127473) applies to a person who commits any of the following breaches:
+(1) [Section 156B](#DLM127473) applies to a person who commits any of the following breaches:
 
 - (a) fails, without reasonable excuse, to comply with [section 22A](#DLM125789):
 - (b) fails, without reasonable excuse, to comply with a notice under [section 30F](#DLM126023) requiring a standard terms proposal to be submitted to the Commission:
@@ -6155,6 +6889,8 @@ In this subpart, unless the context otherwise requires,—
   - (i) the statement referred to in [section 45(2)(b)(i)](#DLM126411):
   - (ii) all the information referred to in [section 45(2)(b)(ii)](#DLM126411):
 - (f) knowingly provides false or misleading information or documents under [section 45](#DLM126411) or under the notice requirement (if any) set out in [subpart 1](#DLM127774) of Part 2 of Schedule 1 in respect of the applicable final pricing principle:
+- (fa) fails, without reasonable excuse, to comply with [section 69F](#DLM4187634):
+- (fb) fails, without reasonable excuse, to comply with a notice under [section 69H](#DLM4187636):
 - (g) fails, without reasonable excuse, to comply with an information disclosure requirement made under [section 69ZC(4)](#DLM126846), [69ZF(2)](#DLM126852), or [156AU](#DLM3878062):
 - (h) knowingly provides false or misleading information or documents under [Part 2B](#DLM126830):
 - (i) fails, without reasonable excuse, to provide to the Commission, not later than the time specified by it, the information or documents referred to in [section 81(2)](#DLM126884):
@@ -6166,26 +6902,38 @@ In this subpart, unless the context otherwise requires,—
 - (l) knowingly provides false or misleading information or documents under [section 83](#DLM126892):
 - (la) fails, without reasonable excuse, to comply with [section 94D](#DLM3872900):
 - (lb) knowingly provides false or misleading information or documents under [section 94D](#DLM3872900):
+- (lba) fails, without reasonable excuse, to comply with [section 94EA](#DLM4189047):
+- (lbb) knowingly provides false or misleading information under [section 94EA](#DLM4189047):
 - (lc) fails, without reasonable excuse, to comply with a requirement of the Commission under [section 100BA(3)](#DLM3874906):
 - (ld) knowingly provides false or misleading information or documents under [section 100BA](#DLM3874906):
 - (m) fails, without reasonable excuse, to comply with [section 111A](#DLM127404):
 - (ma) fails, without reasonable excuse, to comply with [section 156AK](#DLM3878048):
 - (n) fails, without reasonable excuse, to comply with any regulations made under [section 157(ch)](#DLM127738) in relation to emergency call services.
 
+(2) [Section 156B](#DLM127473) also applies as provided in—
+
+- (a) [section 69L](#DLM4187641):
+- (b) [section 69T](#DLM4187650).
+
 <details><summary>Amendment history</summary>
 
 - Section 156A: inserted, on 22 December 2006, by [section 54](../2006/83-telecommunications-amendment-act-no-2-2006.md#DLM402967) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-- Section 156A(g): amended, on 1 July 2011, by [section 82(1)](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3387504) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
-- Section 156A(i): substituted, on 1 July 2011, by [section 24(1)](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3387428) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
-- Section 156A(ia): inserted, on 1 July 2011, by [section 24(1)](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3387428) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
-- Section 156A(ib): inserted, on 1 July 2011, by [section 24(1)](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3387428) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
-- Section 156A(j): substituted, on 1 July 2011, by [section 24(1)](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3387428) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
-- Section 156A(ja): inserted, on 1 July 2011, by [section 24(1)](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3387428) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
-- Section 156A(la): inserted, on 1 July 2011, by [section 24(2)](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3387428) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
-- Section 156A(lb): inserted, on 1 July 2011, by [section 24(2)](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3387428) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
-- Section 156A(lc): inserted, on 1 July 2011, by [section 24(2)](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3387428) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
-- Section 156A(ld): inserted, on 1 July 2011, by [section 24(2)](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3387428) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
-- Section 156A(ma): amended, on 1 July 2011, by [section 82(2)](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3387504) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 156A(1)(fa): inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 64(1)](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629647) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 156A(1)(fb): inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 64(1)](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629647) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 156A(1)(g): amended, on 1 July 2011, by [section 82(1)](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3387504) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 156A(1)(i): substituted, on 1 July 2011, by [section 24(1)](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3387428) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 156A(1)(ia): inserted, on 1 July 2011, by [section 24(1)](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3387428) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 156A(1)(ib): inserted, on 1 July 2011, by [section 24(1)](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3387428) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 156A(1)(j): substituted, on 1 July 2011, by [section 24(1)](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3387428) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 156A(1)(ja): inserted, on 1 July 2011, by [section 24(1)](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3387428) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 156A(1)(la): inserted, on 1 July 2011, by [section 24(2)](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3387428) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 156A(1)(lb): inserted, on 1 July 2011, by [section 24(2)](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3387428) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 156A(1)(lba): inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 60](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629640) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 156A(1)(lbb): inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 60](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629640) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 156A(1)(lc): inserted, on 1 July 2011, by [section 24(2)](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3387428) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 156A(1)(ld): inserted, on 1 July 2011, by [section 24(2)](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3387428) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 156A(1)(ma): amended, on 1 July 2011, by [section 82(2)](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3387504) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 156A(2): added, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 64(2)](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629647) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 
 </details>
 
@@ -6413,7 +7161,7 @@ In making a decision about what action to take under [section 156B](#DLM127473),
 
 (1) The High Court may order a person to pay to the Crown any pecuniary penalty that the court determines to be appropriate if the High Court is satisfied, on the application of the Commission, that—
 
-- (a) the person has failed, without reasonable excuse, to comply with a separation undertaking under [Part 2A](#DLM126460); or
+- (a) the person has failed, without reasonable excuse, to comply with an undertaking under [Part 2A](#DLM126460); or
 - (ab) the person has failed, without reasonable excuse, to comply with an undertaking under [Part 4AA](#DLM3877893); or
 - (b) the person has committed a breach of any of the provisions set out in [section 156A](#DLM127471).
 
@@ -6426,7 +7174,11 @@ In making a decision about what action to take under [section 156B](#DLM127473),
 
 - (a) $10 million for a breach referred to in subsection (1)(a); and
 - (ab) $10 million for a breach referred to in subsection (1)(ab) ([Part 4AA](#DLM3877893) undertakings—UFB and RBI); and
-- (b) *\[Repealed\]*
+- (b) $10 million for a breach referred to in [section 69L](#DLM4187641) (failure to comply with or amend sharing arrangements); and
+- (ba) $10 million for a breach referred to in [section 69T](#DLM4187650) (line of business restrictions); and
+- (bb) $10 million for a breach referred to in [section 69XG](#DLM4187676) (Chorus undertakings); and
+- (bc) $1 million for a breach referred to in [section 156A(fa)](#DLM127471) (obligation in [section 69F](#DLM4187634) to notify sharing arrangements); and
+- (bd) $1 million for a breach referred to in [section 156A(fb)](#DLM127471) (obligation in [section 69H](#DLM4187636) to comply with Commission's investigation, etc, powers); and
 - (c) $300,000 in any other case.
 
 (4) The standard of proof in proceedings under this section is the standard of proof that applies in civil proceedings.
@@ -6440,10 +7192,15 @@ In making a decision about what action to take under [section 156B](#DLM127473),
 <details><summary>Amendment history</summary>
 
 - Section 156L: inserted, on 22 December 2006, by [section 54](../2006/83-telecommunications-amendment-act-no-2-2006.md#DLM402967) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 156L(1)(a): amended, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 65(1)](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629648) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 - Section 156L(1)(ab): inserted, on 1 July 2011, by [section 83(1)](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3387505) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 - Section 156L(2): substituted, on 1 July 2011, by [section 83(2)](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3387505) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 - Section 156L(3)(ab): inserted, on 1 July 2011, by [section 83(3)](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3387505) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
-- Section 156L(3)(b): repealed, on 1 July 2011, by [section 49](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3819329) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 156L(3)(b): substituted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 65(2)](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629648) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 156L(3)(ba): inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 65(2)](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629648) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 156L(3)(bb): inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 65(2)](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629648) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 156L(3)(bc): inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 65(2)](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629648) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 156L(3)(bd): inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 65(2)](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629648) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 
 </details>
 
@@ -6454,6 +7211,9 @@ In making a decision about what action to take under [section 156B](#DLM127473),
 (1) In addition to a pecuniary penalty imposed under [section 156L](#DLM127495), the High Court may, for a continuing breach of any of the provisions referred to in section 156L(1), impose for each day or part of a day during which the breach continues a further penalty of—
 
 - (a) $500,000 for a breach referred to in [section 156L(1)(a)](#DLM127495); and
+- (aa) $500,000 for a breach referred to in [section 69L](#DLM4187641); and
+- (ab) $500,000 for a breach referred to in [section 69T](#DLM4187650); and
+- (ac) $50,000 for a breach referred to in [section 156A(fa) or (fb)](#DLM127471); and
 - (b) $50,000 for a breach referred to in [section 156A(g)](#DLM127471) in relation to an information disclosure requirement made under [section 69ZC(4)](#DLM126846) or [69ZF(2)](#DLM126852); and
 - (c) $10,000 for any other case.
 
@@ -6465,6 +7225,9 @@ In making a decision about what action to take under [section 156B](#DLM127473),
 <details><summary>Amendment history</summary>
 
 - Section 156M: inserted, on 22 December 2006, by [section 54](../2006/83-telecommunications-amendment-act-no-2-2006.md#DLM402967) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 156M(1)(aa): inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 66](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629649) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 156M(1)(ab): inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 66](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629649) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 156M(1)(ac): inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 66](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629649) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 - Section 156M(1)(b): amended, on 1 July 2011, by [section 50](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3819330) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 
 </details>
@@ -6530,7 +7293,7 @@ In [sections 156O to 156R](#DLM127706),—
 
 - (a) must consider,—
   - (i) in the case of a complaint by a person referred to in subsection (1)(a), the purpose set out in [section 18](#DLM125775); and
-  - (ii) in the case of a complaint by a party relating to an undertaking under [Part 2A](#DLM126460), the purposes set out in [section 69A](#DLM126463); and
+  - (ii) in the case of a complaint by a party relating to an undertaking under [Part 2A](#DLM126460), the purpose set out in [section 69W](#DLM4187654); and
   - (iii) in the case of a complaint by a party relating to an undertaking under [Part 4AA](#DLM3877893), the purposes set out in [section 156AC](#DLM3878037); and
 - (b) may consider the financial means of the complainant.
 
@@ -6544,7 +7307,9 @@ In [sections 156O to 156R](#DLM127706),—
 
 - Section 156O: inserted, on 22 December 2006, by [section 54](../2006/83-telecommunications-amendment-act-no-2-2006.md#DLM402967) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
 - Section 156O(1): substituted, on 1 July 2011, by [section 86(1)](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3387512) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 156O(1)(b): substituted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 67(1)](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629654) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 - Section 156O(4): substituted, on 1 July 2011, by [section 86(2)](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3387512) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 156O(4)(a)(ii): substituted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 67(2)](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629654) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 - Section 156O(7): substituted, on 1 July 2011, by [section 86(3)](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3387512) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 
 </details>
@@ -6744,6 +7509,8 @@ In this schedule, unless the context otherwise requires,—
 
 **avoided costs saved** means the difference in the access provider's costs between supplying the service on a wholesale basis only and supplying the service on both a wholesale and retail basis, including a share of retail-specific fixed costs
 
+**Chorus's local telephone exchange** means a local telephone exchange (or equivalent facility) where Chorus's local loop network terminates, whether that local telephone exchange is owned and operated by Chorus or by any other person
+
 **fixed telecommunications network** means—
 
 - (a) any lines between a user's premises and the local telephone exchange or equivalent facility:
@@ -6758,7 +7525,9 @@ In this schedule, unless the context otherwise requires,—
 - (a) means those costs efficiently incurred by the service provider in providing the service that are not directly attributable to providing an additional unit to that service; but
 - (b) does not include any costs incurred by the service provider in relation to a TSO instrument
 
-**local loop network** means that part of Telecom's copper network that connects the end user's building (or, where relevant, the building distribution frames) to the handover point in Telecom's local telephone exchange or distribution cabinet (or equivalent facility)
+**geographically averaged price** means a price that is calculated as an average of all geographically non-averaged prices for a designated service throughout the geographical extent of New Zealand
+
+**local loop network** means that part of Chorus's copper network that connects the end-user's building (or, where relevant, the building's distribution frame) to the handover point in Chorus's local telephone exchange (including where it passes through a distribution cabinet) or distribution cabinet (or equivalent facility)
 
 **third generation cellular telephone network** means a cellular telephone network based on the IMT 2000 set of radio technology standards as recognised by the International Telecommunication Union
 
@@ -6769,7 +7538,9 @@ In this schedule, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 1 **local loop network**: inserted, on 22 December 2006, by [section 56](../2006/83-telecommunications-amendment-act-no-2-2006.md#DLM403332) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Schedule 1 clause 1 **Chorus's local telephone exchange**: inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 68](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629656) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Schedule 1 clause 1 **geographically averaged price**: inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 68](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629656) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Schedule 1 clause 1 **local loop network**: substituted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 68](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629656) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 
 </details>
 
@@ -6797,6 +7568,33 @@ In this schedule, unless the context otherwise requires,—
 #### 4 Application of pricing principles for designated interconnection access services
 
 In applying an applicable initial pricing principle or an applicable final pricing principle, the Commission may choose different pricing principles for different call types of voice and data calls (including dial-up Internet data calls) or calls with significantly different characteristics for designated interconnection access services.
+
+<a id="DLM4189661"></a>
+
+#### 4A Application of pricing principles for Chorus’s unbundled copper local loop network and Chorus’s unbundled bitstream access
+
+In applying the initial pricing principle or the final pricing principle for the following designated services, the Commission must determine a geographically averaged price:
+
+- (a) Chorus's unbundled bitstream access service:
+- (b) Chorus's unbundled copper local loop network service.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 4A: inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 68](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629656) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+
+</details>
+
+<a id="DLM4189662"></a>
+
+#### 4B Application of pricing principles for designated access services
+
+In applying an applicable initial pricing principle or an applicable final pricing principle, the Commission must ensure that an access provider of a designated service does not recover costs that the access provider is recovering in the price of a designated or specified service provided under a determination prepared under [section 27](#DLM125799) or [30M](#DLM126039) or a designated or specified service provided on commercial terms.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 4B: inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 68](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629656) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+
+</details>
 
 <a id="DLM127767"></a>
 
@@ -6853,10 +7651,10 @@ The following standard access principles apply to designated access services and
 
 |  |  |
 | --- | --- |
-| **Interconnection with Telecom's fixed PSTN** |  |
-| *Description of service:* | Origination and termination (and their associated functions) of voice and data calls (including dial-up Internet calls) on Telecom's fixed PSTN |
+| **Interconnection with a fixed PSTN** |  |
+| *Description of service:* | Origination and termination (and their associated functions) of voice and data calls (including dial-up Internet calls) on a fixed PSTN |
 | *Conditions:* | Nil |
-| *Access provider:* | Telecom |
+| *Access provider:* | A person who operates a fixed PSTN |
 | *Access seeker:* | A service provider who seeks access to the service |
 | *Access principles:* | The standard access principles set out in [clause 5](#DLM127768) |
 | *Limits on access principles:* | The limits set out in [clause 6](#DLM127770) |
@@ -6864,20 +7662,9 @@ The following standard access principles apply to designated access services and
 | *Final pricing principle:* | Either—<br>- (a) TSLRIC; or<br>- (b) if the Commission considers that TSLRIC does not best give effect to the purpose set out in [section 18](#DLM125775), whichever of the following methods that the Commission considers best gives effect to that purpose:<br>- (i) a pure bill and keep method; or<br>- (ii) a pure bill and keep method applied to two-way traffic in balance (or to a specified margin of out-of-balance traffic) and TSLRIC applied to out-of-balance traffic (or traffic beyond a specified out-of-balance margin) |
 | *Requirement referred to in [section 45](#DLM126411) for final pricing principle:* | If TSLRIC is the final pricing principle, the Commission must, by notice in writing, require the access provider to calculate the price payable for the service in accordance with TSLRIC and any regulations relating to that principle not later than the time specified in the notice |
 | *Additional matters that must be considered regarding application of [section 18](#DLM125775):* | In applying the initial pricing principle and final pricing principle, the Commission must consider—<br>- (a) incentives to terminate dial-up Internet traffic and other similar one-way traffic streams must be efficient; and<br>- (b) the effect of any obligation under the TSO instrument to provide price-capped unlimited calls |
-| **Interconnection with fixed PSTN other than Telecom's** |  |
-| *Description of service:* | Origination and termination (and their associated functions) of voice and data calls (including dial-up Internet calls) on a fixed PSTN other than Telecom's |
-| *Conditions:* | Any of the following:<br>- (a) an application for a determination by the access provider of this service for interconnection with Telecom's fixed PSTN must be pending; or<br>- (b) a standard terms development process has been initiated under [subpart 2A](#DLM126004) of Part 2 in respect of interconnection with Telecom's fixed PSTN; or<br>- (c) the access seeker of the service is a party to a determination under [section 27](#DLM125799) that has not expired, or is a party to a standard terms determination under [section 30M](#DLM126039), in respect of interconnection with Telecom's fixed PSTN |
-| *Access provider:* | A person who provides, or who can provide, access to the service |
-| *Access seeker:* | Telecom |
-| *Access principles:* | The standard access principles set out in [clause 5](#DLM127768) |
-| *Limits on access principles:* | The limits set out in [clause 6](#DLM127770) |
-| *Initial pricing principle:* | Either—<br>- (a) the price determined by the Commission (if any) for interconnection with a network of Telecom's that corresponds most closely in nature to the access provider's network; or<br>- (b) benchmarking against interconnection prices in comparable countries that result from the application to networks that are similar to the access provider's fixed PSTN of—<br>- (i) a forward-looking cost-based pricing method; or<br>- (ii) if the Commission considers that a forward-looking cost-based pricing method does not best give effect to the purpose set out in [section 18](#DLM125775), whichever of the following methods that the Commission considers best gives effect to that purpose:<br>- (A) a pure bill and keep method; or<br>- (B) a pure bill and keep method applied to two-way traffic in balance (or to a specified margin of out-of-balance traffic) and a forward-looking cost-based pricing method applied to out-of-balance traffic (or traffic beyond a specified out-of-balance margin) |
-| *Final pricing principle:* | Either—<br>- (a) the price determined by the Commission (if any) for interconnection with a network of Telecom's that corresponds most closely in nature to the access provider's network; or<br>- (b) TSLRIC; or<br>- (c) if the Commission considers that TSLRIC does not best give effect to the purpose set out in [section 18](#DLM125775), whichever of the following methods that the Commission considers best gives effect to that purpose:<br>- (i) a pure bill and keep method; or<br>- (ii) a pure bill and keep method applied to two-way traffic in balance (or to a specified margin of out-of-balance traffic) and TSLRIC applied to out-of-balance traffic (or traffic beyond a specified out-of-balance margin) |
-| *Requirement referred to in [section 45](#DLM126411) for final pricing principle:* | If TSLRIC is the final pricing principle, the Commission must, by notice in writing, require the access provider to calculate the price payable for the service in accordance with TSLRIC and any regulations relating to that principle not later than the time specified in the notice |
-| *Additional matters that must be considered regarding application of [section 18](#DLM125775):* | In applying the initial pricing principle and final pricing principle, the Commission must consider—<br>- (a) incentives to terminate dial-up Internet traffic and other similar one-way traffic streams must be efficient; and<br>- (b) the effect of any obligation under the TSO instrument to provide price-capped unlimited calls |
-| **Retail services offered by means of Telecom's fixed telecommunications network** |  |
-| *Description of service:* | A retail service that satisfies both of the following:<br>- (a) any of the following:<br>- (i) a non price-capped local access and calling service; or<br>- (ii) a non price-capped retail service (and its associated functions) supplying an access and calling service in a different form to the service described in subparagraph (i) (and including, for the avoidance of doubt, a service supplying ISDN digital access, or Centrex-based access or facsimile); or<br>- (iii) a value-added non price-capped retail service that is supplied in conjunction with a service described in subparagraph (i) or (ii) or a price-capped residential local access and calling service; and<br>- (b) a retail service offered by Telecom to end-users by means of its fixed telecommunications network in the following markets:<br>- (i) all markets in which Telecom faces limited, or is likely to face lessened, competition for that service:<br>- (ii) all, some, or no markets in which Telecom does not face limited, or is not likely to face lessened, competition for that service as determined by the Commission |
-| *Conditions:* | That either—<br>- (a) Telecom faces limited, or is likely to face lessened, competition in a market for the particular retail service offered by Telecom to end-users; or<br>- (b) Telecom does not face limited, or is not likely to face lessened, competition in a market for that particular retail service, and the Commission has decided to require that particular retail service to be wholesaled in that market |
+| **Retail services offered by means of a fixed telecommunications network** |  |
+| *Description of service applicable before the expiry of 3 years from separation day*: | A retail service that satisfies both of the following:<br>- (a) any of the following:<br>- (i) a non-price-capped local access and calling service; or<br>- (ii) a non-price-capped retail service (and its associated functions) supplying an access and calling service in a different form to the service described in subparagraph (i) (and including, for the avoidance of doubt, a service supplying ISDN digital access, or Centrex-based access or facsimile); or<br>- (iii) a value-added non-price-capped retail service that is supplied in conjunction with a service described in subparagraph (i) or (ii) above or a price-capped residential local access and calling service; and<br>- (b) a retail service offered by Telecom to end-users by means of a fixed telecommunications network in the following markets:<br>- (i) all markets in which Telecom faces limited, or is likely to face lessened, competition for that service:<br>- (ii) all, some, or no markets in which Telecom does not face limited, or is not likely to face lessened, competition for that service as determined by the Commission |
+| *Description of service applicable after the expiry of 3 years from separation day*: | A retail service that satisfies both of the following:<br>- (a) either of the following:<br>- (i) a non-price-capped retail service (and its associated functions) supplying an access and calling service in a different form to a local access and calling service (and including, for the avoidance of doubt, a service supplying ISDN digital access, or Centrex-based access or facsimile); or<br>- (ii) a value-added non-price-capped retail service that is supplied in conjunction with a service described in subparagraph (i) above or a local access and calling service; and<br>- (b) a retail service offered by Telecom to end-users by means of a fixed telecommunications network in the following markets:<br>- (i) all markets in which Telecom faces limited, or is likely to face lessened, competition for that service:<br>- (ii) all, some, or no markets in which Telecom does not face limited, or is not likely to face lessened, competition for that service as determined by the Commission |
 | *Access provider:* | Telecom |
 | *Access seeker:* | A service provider who seeks access to the service |
 | *Access principles:* | The standard access principles set out in [clause 5](#DLM127768) |
@@ -6886,19 +7673,24 @@ The following standard access principles apply to designated access services and
 | *Final pricing principle:* | Either—<br>- (a) average or best retail price minus a discount comprising avoided costs saved pricing, in the case of a service offered by Telecom in markets in which Telecom faces limited, or is likely to face lessened, competition for that service; or<br>- (b) average or best retail minus a discount comprising actual costs saved, in the case of a service offered by Telecom in markets in which Telecom does not face limited, or lessened, competition for that service |
 | *Requirement referred to in [section 45](#DLM126411) or final pricing principle:* | Nil |
 | *Additional matters that must be considered regarding application of [section 18](#DLM125775):* | Nil |
-| **Residential local access and calling service offered by means of Telecom's fixed telecommunications network** |  |
-| *Description of service:* | A price-capped residential local access and calling service offered by Telecom to end-users by means of its fixed telecommunications network, in the following markets:<br>- (a) all markets in which Telecom faces limited, or is likely to face lessened, competition for the service:<br>- (b) all, some, or no markets in which Telecom does not face limited, or is not likely to face lessened, competition for price-capped residential local access and calling service as determined by the Commission |
-| *Conditions:* | That either—<br>- (a) Telecom faces limited, or is likely to face lessened, competition in a market for price-capped residential local access and calling service offered by Telecom to end-users; or<br>- (b) Telecom does not face limited, or is not likely to face lessened, competition for price-capped residential local access and calling service offered by Telecom to end-users, and the Commission has decided to require price-capped residential local access and calling service to be wholesaled |
-| *Access provider:* | Telecom |
-| *Access seeker:* | A service provider who seeks access to the service |
-| *Access principles:* | The standard access principles set out in [clause 5](#DLM127768) |
-| *Limits on access principles:* | The limits set out in [clause 6](#DLM127770) |
-| *Initial pricing principle:* | Telecom's standard price for its price-capped residential local access and calling service offered to end-users by means of its fixed telecommunications network in the relevant market, minus 2% |
-| *Final pricing principle:* | Telecom's standard price for its price-capped residential local access and calling service offered to end-users by means of its fixed telecommunications network in the relevant market, minus actual costs saved |
-| *Requirement referred to in [section 45](#DLM126411) for final pricing principle:* | Nil |
-| *Additional matters that must be considered regarding application of [section 18](#DLM125775):* | Nil |
-| **Retail services offered by means of Telecom's fixed telecommunications network as part of bundle of retail services** |  |
-| *Description of service:* | A retail service that—<br>- (a) is, or has previously been, offered separately by Telecom to end-users by means of its fixed telecommunications network; and<br>- (b) is offered by Telecom to end-users as part of a bundle of retail services—<br>- (i) in markets in which Telecom faces limited, or is likely to face lessened, competition for that service; and<br>- (ii) if the effect of the bundled price is likely to significantly reduce the ability of an efficient rival to contest the market |
+| **Local access and calling service offered by means of fixed telecommunications network** |  |
+| *Description of service applicable before the expiry of 3 years from separation day*: | A price-capped residential local access and calling service offered by Telecom to end-users by means of a fixed telecommunications network in the following markets:<br>- (a) all markets in which Telecom faces limited, or is likely to face lessened, competition for the service:<br>- (b) all, some, or no markets in which Telecom does not face limited, or is not likely to face lessened, competition for price-capped residential local access and calling service as determined by the Commission |
+| *Description of service applicable after the expiry of 3 years from separation day*: | A local access and calling service offered by Telecom to end-users by means of a fixed telecommunications network in the following markets:<br>- (a) all markets in which Telecom faces limited, or is likely to face lessened, competition for the service:<br>- (b) all, some, or no markets in which Telecom does not face limited, or is not likely to face lessened, competition for the service as determined by the Commission |
+| *Conditions applicable before the expiry of 3 years from separation day*: | That either—<br>- (a) Telecom faces limited, or is likely to face lessened, competition in a market for a price-capped residential local access and calling service offered by Telecom to end-users; or<br>- (b) Telecom does not face limited, or is not likely to face lessened, competition for a price-capped residential local access and calling service offered by Telecom to end-users, and the Commission has decided to require a local access and calling service to be wholesaled |
+| *Conditions applicable after the expiry of 3 years from separation day*: | That either—<br>- (a) Telecom faces limited, or is likely to face lessened, competition in a market for a local access and calling service offered by Telecom to end-users; or<br>- (b) Telecom does not face limited, or is not likely to face lessened, competition for a local access and calling service offered by Telecom to end-users, and the Commission has decided to require a local access and calling service to be wholesaled |
+| *Access provider*: | Telecom |
+| *Access seeker*: | A service provider who seeks access to the service |
+| *Access principles*: | The standard access principles set out in clause 5 |
+| *Limits on access principles* | The limits set out in clause 6 |
+| *Initial pricing principle applicable before the expiry of 3 years from separation day* | Telecom's standard price for its price-capped residential local access and calling service offered to end-users by means of a fixed telecommunications network in the relevant market, minus 2% |
+| *Initial pricing principle applicable after the expiry of 3 years from separation day*: | For a price-capped residential local access and calling service, either—<br>- (a) Telecom’s standard price for its price-capped residential local access and calling service offered to end-users by means of a fixed telecommunications network in the relevant market, minus 2%; or<br>- (b) if a person is also purchasing Chorus’s unbundled bitstream access service in relation to the relevant subscriber line, the price in paragraph (a) minus the price for Chorus’s full unbundled copper local loop network plus the relevant price (if any) in either paragraph (b) of the initial pricing principle or paragraph (b) of the final pricing principle for Chorus's unbundled copper low frequency service |
+|  | For a non-price-capped local access and calling service, either—<br>- (a) retail price less a discount benchmarked against discounts in comparable countries that apply retail price minus avoided costs saved pricing in respect of these services, in the case of a service offered by Telecom in markets in which Telecom faces limited, or is likely to face lessened, competition for that service; or<br>- (b) retail price less a discount benchmarked against discounts in comparable countries that apply retail price minus actual costs saved pricing in respect of these services, in the case of a service offered by Telecom in markets in which Telecom does not face limited, or lessened, competition for that service; or<br>- (c) if a person is also purchasing Chorus’s unbundled bitstream access service in relation to the relevant subscriber line, the price in paragraph (a) minus the price for Chorus’s full unbundled copper local loop network plus the relevant price (if any) in either paragraph (b) of the initial pricing principle or paragraph (b) of the final pricing principle for Chorus's unbundled copper low frequency service; or<br>- (d) if a person is also purchasing Chorus’s unbundled bitstream access service in relation to the relevant subscriber line, the price in paragraph (b) minus the price for Chorus’s full unbundled copper local loop network plus the relevant price (if any) in either paragraph (b) of the initial pricing principle or paragraph (b) of the final pricing principle for Chorus's unbundled copper low frequency service |
+| *Final pricing principle applicable before the expiry of 3 years from separation day* | Telecom's standard price for its price-capped residential local access and calling service offered to end-users by means of a fixed telecommunications network in the relevant market, minus actual costs saved |
+| *Final pricing principle applicable after the expiry of 3 years from separation day*: | For a price-capped local access and calling service, either—<br>- (a) Telecom’s standard price for its price-capped residential local access and calling service offered to end-users by means of a fixed telecommunications network in the relevant market, minus actual costs saved; or<br>- (b) if a person is also purchasing Chorus’s unbundled bitstream access service in relation to the relevant subscriber line, the price in paragraph (a) minus the price for Chorus’s full unbundled copper local loop network plus the relevant price (if any) in either paragraph (b) of the initial pricing principle or paragraph (b) of the final pricing principle for Chorus's unbundled copper low frequency service<br>For a non-price-capped local access and calling service, either—<br>- (a) average or best retail price minus a discount comprising avoided costs saved pricing, in the case of a service offered by Telecom in markets in which Telecom faces limited, or is likely to face lessened, competition for that service; or<br>- (b) average or best retail price minus a discount comprising actual costs saved, in the case of a service offered by Telecom in markets in which Telecom does not face limited, or is not likely to face lessened, competition for that service; or<br>- (c) if a person is also purchasing Chorus’s unbundled bitstream access service in relation to the relevant subscriber line, the price in paragraph (a) minus the price for Chorus’s full unbundled copper local loop network plus the relevant price (if any) in either paragraph (b) of the initial pricing principle or paragraph (b) of the final pricing principle for Chorus's unbundled copper low frequency service; or<br>- (d) if a person is also purchasing Chorus’s unbundled bitstream access service in relation to the relevant subscriber line, the price in paragraph (b) minus the price for Chorus’s full unbundled copper local loop network plus the relevant price (if any) in either paragraph (b) of the initial pricing principle or paragraph (b) of the final pricing principle for Chorus's unbundled copper low frequency service |
+| *Requirement referred to in section 45 or final pricing principle*: | Nil |
+| *Additional matters that must be considered regarding application of section 18*: | Nil |
+| **Retail services offered by means of a fixed telecommunications network as part of bundle of retail services** |  |
+| *Description of service*: | A retail service that—<br>- (a) is, or has previously been, offered separately by Telecom to end-users by means of a fixed telecommunications network; and<br>- (b) is offered by Telecom to end-users as part of a bundle of retail services—<br>- (i) in markets in which Telecom faces limited, or is likely to face lessened, competition for that service; and<br>- (ii) if the effect of the bundled price is likely to significantly reduce the ability of an efficient rival to contest the market |
 | *Conditions:* | Nil |
 | *Access provider:* | Telecom |
 | *Access seeker:* | A service provider who seeks access to the service |
@@ -6912,76 +7704,85 @@ The following standard access principles apply to designated access services and
 | *Final pricing principle:* | The wholesale price for the retail service is the amount calculated using the following formula:<br>a − b = c<br>where—<br>*a* is the imputed retail price for the service. The imputed retail price must—<br>- (a) be based on the observed discount of the bundle relative to the total price of the services offered separately; and<br>- (b) take into account any price difference that arises from the lower cost of providing the services as a bundle, the lower cost of quantity supply, any difference in the cost of providing the services between different markets, and from any other difference in cost<br>*b* is the discount off the imputed retail price for the service. The discount must be determined by using,—<br>- (a) in the case of a non price-capped service offered by Telecom in markets in which Telecom faces limited, or is likely to face lessened, competition for that service, avoided costs saved pricing; or<br>- (b) in the case of Telecom's price-capped residential access and calling service in which Telecom faces limited, or is likely to face lessened, competition for that service, actual costs saved pricing<br>*c* is the wholesale price |
 | *Requirement referred to in [section 45](#DLM126411) for final pricing principle:* | Nil |
 | *Additional matters that must be considered regarding application of [section 18](#DLM125775):* | Nil |
-| **Telecom's unbundled bitstream access** |  |
-| *Description of service:* | A digital subscriber line enabled service (and its associated functions, including the associated functions of Telecom's operational support systems) that enables access to, and interconnection with, that part of Telecom's fixed PDN that connects the end-user's building (or, where relevant, the building distribution frames) to Telecom's first data switch (or equivalent facility), other than a digital subscriber line access multiplexer (**DSLAM**) |
-|  | To avoid doubt, unless requested by the access seeker, the supply of this service must not be conditional on a requirement that the access seeker, the end-user, or any other person must purchase any other service from the access provider |
-| *Conditions applicable before the expiry of 3 years from the date on which the [Telecommunications Amendment Act (No 2) 2006](../2006/83-telecommunications-amendment-act-no-2-2006.md#DLM401943) receives the Royal assent:* | Nil |
-| *Conditions applicable after the expiry of 3 years from the date on which the [Telecommunications Amendment Act (No 2) 2006](../2006/83-telecommunications-amendment-act-no-2-2006.md#DLM401943) receives the Royal assent:* | That either—<br>- (a) Telecom faces limited, or is likely to face lessened, competition in a relevant market; or<br>- (b) Telecom does not face limited, or is not likely to face lessened, competition in a relevant market, and the Commission has decided to require Telecom's unbundled bitstream access to be wholesaled in that market |
-| *Access provider:* | Telecom |
-| *Access seeker:* | A service provider who seeks access to the service |
-| *Access principles:* | The standard access principles set out in [clause 5](#DLM127768) |
-| *Limits on access principles:* | The limits set out in [clause 6](#DLM127770) and the additional limit that Telecom is only required to provide access to the trunk side of Telecom's first data switch or equivalent facility (for which purpose a DSLAM is not an equivalent facility) |
-| *Initial pricing principle:* | Retail price (as imputed by the Commission having regard to the price of any other digital subscriber line enabled service, including the imputed price of any such service offered as part of a bundle of retail services) minus a discount benchmarked against discounts in comparable countries that apply retail price minus avoided costs saved pricing in respect of the service |
-|  | Plus, if no person is also purchasing a local access and calling service from the access provider in relation to the relevant subscriber line, all or any of the costs of Telecom's local loop network that would usually be recovered by the access provider from an end-user of its local access and calling service, as determined by benchmarking against comparable countries (unless the Commission considers that the price already takes into account all of the relevant costs) |
-| *Final pricing principle:* | Either—<br>- (a) retail price (as imputed by the Commission having regard to the price of any other digital subscriber line enabled service including the imputed price of any such service offered as part of a bundle of retail services) minus a discount comprising avoided costs saved, in a case where Telecom faces limited, or is likely to face lessened, competition in a relevant market; or<br>- (b) retail price (as imputed by the Commission having regard to the price of any other digital subscriber line enabled service including the imputed price of any such service offered as part of a bundle of retail services) minus a discount comprising actual costs saved, in a case where Telecom does not face limited or lessened competition in a relevant market<br>Plus, in either case, if no person is also purchasing a local access and calling service from the access provider in relation to the relevant subscriber line, all or any of the costs of Telecom's local loop network that would usually be recovered by the access provider from an end-user of its local access and calling service, as determined by identifying the relevant costs (unless the Commission considers that the price already takes into account all of the relevant costs) |
-| *Requirement referred to in [section 45](#DLM126411) for final pricing principle:* | Nil |
-| *Additional matters that must be considered regarding application of [section 18](#DLM125775):* | The Commission must consider relativity between this service and Telecom's unbundled copper local loop network service (to the extent that terms and conditions have been determined for that service) |
-| **Telecom's unbundled bitstream access backhaul** |  |
-| *Description of service:* | A service (and its associated functions, including the associated functions of Telecom's operational support systems) that provides transmission capacity in Telecom's network (whether the transmission capacity is copper, fibre, or anything else) between the trunk side of Telecom's first data switch (or equivalent facility), other than a digital subscriber line access multiplexer (**DSLAM**), that is connected to the end-user's building (or, where relevant, the building distribution frames) and the access seeker's nearest available point of interconnection |
-| *Conditions applicable before the expiry of 3 years from the date on which the [Telecommunications Amendment Act (No 2) 2006](../2006/83-telecommunications-amendment-act-no-2-2006.md#DLM401943) receives the Royal assent:* | Any of the following:<br>- (a) an application for a determination by the access seeker of the service is pending in respect of Telecom's unbundled bitstream access; or<br>- (b) a standard terms development process has been initiated under [subpart 2A](#DLM126004) of Part 2 in respect of Telecom's unbundled bitstream access; or<br>- (c) the access seeker of the service is a party to a determination under [section 27](#DLM125799) that has not expired, or is a party to a standard terms determination under [section 30M](#DLM126039), in respect of Telecom's unbundled bitstream access; or<br>- (d) an agreement for Telecom's unbundled bitstream access (or similar unbundled bitstream access service) is in force between the access seeker of the service and Telecom |
-| *Conditions applicable after the expiry of 3 years from the date on which the [Telecommunications Amendment Act (No 2) 2006](../2006/83-telecommunications-amendment-act-no-2-2006.md#DLM401943) receives the Royal assent:* | Both of the following:<br>- (a) any of the following—<br>- (i) an application for a determination by the access seeker of the service is pending in respect of Telecom's unbundled bitstream access; or<br>- (ii) a standard terms development process has been initiated under [subpart 2A](#DLM126004) of Part 2 in respect of Telecom's unbundled bitstream access; or<br>- (iii) the access seeker of the service is a party to a determination under [section 27](#DLM125799) that has not expired, or is a party to a standard terms determination under [section 30M](#DLM126039), in respect of Telecom's unbundled bitstream access; or<br>- (iv) an agreement for Telecom's unbundled bitstream access (or similar unbundled bitstream access service) is in force between the access seeker of the service and Telecom; and<br>- (b) either—<br>- (i) Telecom faces limited, or is likely to face lessened, competition in a market for transmission capacity between Telecom's first data switch (or equivalent facility) and the access seeker's nearest available point of interconnection; or<br>- (ii) Telecom does not face limited, or is not likely to face lessened, competition in a market for transmission capacity between Telecom's first data switch (or equivalent facility) and the access seeker's nearest available point of interconnection, and the Commission has decided to require Telecom's unbundled bitstream access backhaul to be wholesaled in that market |
-| *Access provider:* | Telecom |
-| *Access seeker:* | A service provider who seeks access to the service |
-| *Access principles:* | The standard access principles set out in [clause 5](#DLM127768) |
-| *Limits on access principles:* | The limits set out in [clause 6](#DLM127770) |
-| *Initial pricing principle:* | Benchmarking against prices for similar services in comparable countries that use a forward-looking cost-based pricing method |
-| *Final pricing principle:* | TSLRIC |
-| *Requirement referred to in [section 45](#DLM126411) for final pricing principle:* | Nil |
-| *Additional matters that must be considered regarding application of [section 18](#DLM125775):* | Nil |
-| **Telecom's unbundled copper local loop network** |  |
-| *Description of service:* | A service (and its associated functions, including the associated functions of Telecom's operational support systems) that enables access to, and interconnection with, Telecom's copper local loop network (including any relevant line in the exchange or distribution cabinet) |
+| **Chorus's unbundled bitstream access** |  |
+| *Description of service*: | A digital subscriber line enabled service (and its associated functions, including the associated functions of operational support systems) that enables access to, and interconnection with, that part of a fixed PDN that connects the end-user’s building (or, where relevant, the building’s distribution frame) to a first data switch (or equivalent facility), other than a digital subscriber line access multiplexer (**DSLAM**)<br>To avoid doubt, unless otherwise requested by the access seeker, the supply of this service must not be conditional on a requirement that the access seeker, end-users, or any other person must purchase any other service from the access provider |
+| *Conditions*: | That either—<br>- (a) Chorus faces limited, or is likely to face lessened, competition in a relevant market; or<br>- (b) Chorus does not face limited, or is not likely to face lessened, competition in a relevant market, and the Commission has decided to require Chorus’s unbundled bitstream access to be wholesaled in that market |
+| *Access provider*: | Chorus |
+| *Access seeker*: | A service provider who seeks access to the service |
+| *Access principles*: | The standard access principles set out in clause 5 |
+| *Limits on access principles*: | The limits set out in clause 6 and the additional limit that Chorus is only required to provide access to the trunk side of the first data switch or equivalent facility (for which purpose a DSLAM is not an equivalent facility) |
+| *Initial pricing principle applicable before the expiry of 3 years from separation day*: | Retail price (as imputed by the Commission, having regard to the price of any other digital subscriber line enabled service, including the imputed price of any such service offered as part of a bundle of retail services) minus a discount benchmarked against discounts in comparable countries that apply retail price minus avoided costs saved pricing in respect of the service<br>Plus, if no person is also purchasing a local access and calling service from Telecom in relation to the relevant subscriber line, all or any of the costs of Chorus's local loop network that would usually be recovered by Telecom from an end-user of its local access and calling service, as determined by benchmarking against comparable countries (unless the Commission considers that the price already takes into account all of the relevant costs) |
+| *Initial pricing principle applicable after the expiry of 3 years from separation day*: | The price for the designated access service entitled Chorus's unbundled copper local loop network plus benchmarking additional costs incurred in providing the unbundled bitstream access service against prices in comparable countries that use a forward-looking cost-based pricing method |
+| *Final pricing principle applicable before the expiry of 3 years from separation day*: | Either—<br>- (a) retail price (as imputed by the Commission, having regard to the price of any other digital subscriber line enabled service, including the imputed price of any such service offered as part of a bundle of retail services) minus a discount comprising avoided costs saved, in a case where Chorus faces limited, or is likely to face lessened, competition in a relevant market; or<br>- (b) retail price (as imputed by the Commission, having regard to the price of any other digital subscriber line enabled service, including the imputed price of any such service offered as part of a bundle of retail services) minus a discount comprising actual costs saved, in a case where Chorus does not face limited, or lessened, competition in a relevant market<br>Plus, in either case, if no person is also purchasing a local access and calling service from Telecom in relation to the relevant subscriber line, all or any of the costs of Chorus's local loop network that would usually be recovered by Telecom from an end-user of its local access and calling service, as determined by identifying the relevant costs (unless the Commission considers that the price already takes into account all of the relevant costs) |
+| *Final pricing principle applicable after the expiry of 3 years from separation day*: | The price for Chorus’s unbundled copper local loop network plus TSLRIC of additional costs incurred in providing the unbundled bitstream access service |
+| *Requirement referred to in section 45 or final pricing principle*: | Nil |
+| *Additional matters that must be considered regarding application of section 18*: | The Commission must consider relativity between this service and Chorus’s unbundled copper local loop network service (to the extent that terms and conditions have been determined for that service) |
+| **Chorus's unbundled bitstream access backhaul** |  |
+| *Description of service*: | A service (and its associated functions, including the associated functions of operational support systems) that provides transmission capability (whether the transmission capacity is copper, fibre, or anything else) between the trunk side of a first data (or equivalent facility), other than a DSLAM, that is connected to the end-user’s building (or, where relevant, the building’s distribution frame) and the access seeker’s nearest available point of interconnection |
+| *Conditions*: | That either—<br>- (a) Chorus faces limited, or is likely to face lessened, competition in a market for transmission capacity between the first data switch (or equivalent facility) and the access seeker’s nearest available point of interconnection; or<br>- (b) Chorus does not face limited, or is not likely to face lessened, competition in a market for transmission capacity between the first data switch (or equivalent facility) and the access seeker's nearest available point of interconnection, and the Commission has decided to require Chorus’s unbundled bitstream access to be wholesaled in that market |
+| *Access provider*: | Chorus |
+| *Access seeker*: | A service provider who seeks access to the service |
+| *Access principles*: | The standard access principles set out in clause 5 |
+| *Limits on access principles*: | The limits set out in clause 6 |
+| *Initial pricing principle*: | Benchmarking against prices for similar services in comparable countries that use a forward-looking cost-based pricing method |
+| *Final pricing principle*: | TSLRIC |
+| *Requirement referred to in section 45 or final pricing principle*: | Nil |
+| *Additional matters that must be considered regarding application of section 18*: | Nil |
+| **Chorus's unbundled copper local loop network** |  |
+| *Description of service*: | A service (and its associated functions, including the associated functions of operational support systems) that enables access to, and interconnection with, Chorus's copper local loop network (including any relevant line in Chorus's local telephone exchange or distribution cabinet) |
+| *Conditions*: | Nil |
+| *Access provider*: | Chorus |
+| *Access seeker*: | A service provider who seeks access to the service, except, until 3 years after separation day, Telecom |
+| *Access principles*: | The standard access principles set out in clause 5 |
+| *Limits on access principles*: | The limits set out in clause 6 |
+| *Initial pricing principle*: | Benchmarking against prices for similar services in comparable countries that use a forward-looking cost-based pricing method |
+| *Final pricing principle*: | TSLRIC |
+| *Requirement referred to in section 45 or final pricing principle*: | Nil |
+| *Additional matters that must be considered regarding application of section 18*: | The Commission must consider relativity between this service and Chorus's unbundled bitstream access service (to the extent that the terms and conditions have been determined for that service) |
+| **Chorus's unbundled copper local loop network co-location** |  |
+| *Description of service*: | A service (and its associated functions, including the associated functions of operational support systems) that provides co-location facilities for an access seeker’s equipment, and access to the handover point, at Chorus’s local telephone exchange or distribution cabinet (or equivalent facility) for the purposes of providing access to, and interconnection with,—<br>- (a) Chorus’s unbundled copper local loop network (including any necessary supporting equipment); and<br>- (b) Chorus’s unbundled copper low frequency service (including any necessary supporting equipment)<br>To avoid doubt, the same instance of this service can be used to support both Chorus’s unbundled copper local loop network and Chorus’s unbundled copper low frequency service<br>To avoid doubt, **access seeker equipment** includes the equipment of any person other than the access seeker (including any line) if that equipment is being used to support the provision of backhaul for the access seeker<br>To avoid doubt, this service includes access to, and the use of, space in, on, or around Chorus’s local telephone exchange or distribution cabinet (or equivalent facility) for the purposes of installing and maintaining the access seeker’s equipment |
 | *Conditions:* | Nil |
-| *Access provider:* | Telecom |
-| *Access seeker:* | A service provider who seeks access to the service |
-| *Access principles:* | The standard access principles set out in [clause 5](#DLM127768) |
-| *Limits on access principles:* | The limits set out in [clause 6](#DLM127770) |
-| *Initial pricing principle:* | Benchmarking against prices for similar services in comparable countries that use a forward-looking cost-based pricing method |
-| *Final pricing principle:* | TSLRIC |
-| *Requirement referred to in [section 45](#DLM126411) for final pricing principle:* | Nil |
-| *Additional matters that must be considered regarding application of [section 18](#DLM125775):* | The Commission must consider relativity between this service and Telecom's unbundled bitstream access service (to the extent that terms and conditions have been determined for that service) |
-| **Telecom's unbundled copper local loop network co-location** |  |
-| *Description of service:* | A service (and its associated functions, including the associated functions of Telecom's operational support systems) that provides co-location facilities for an access seeker's equipment, and access to the handover point, at Telecom's local telephone exchange or distribution cabinet (or equivalent facility) for the purposes of providing access to, and interconnection with, Telecom's unbundled copper local loop network (including any necessary supporting equipment)<br>To avoid doubt, **access seeker's equipment** includes the equipment of any person other than the access seeker (including any line) if that equipment is being used to support the provision of backhaul for the access seeker<br>To avoid doubt, this service includes access to, and the use of, space in, on, or around Telecom's local telephone exchange or distribution cabinet (or equivalent facility) for the purposes of installing and maintaining the access seeker's equipment |
-| *Conditions:* | Any of the following:<br>- (a) an application for a determination by the access seeker of the service is pending in respect of Telecom's unbundled copper local loop network; or<br>- (b) a standard terms development process has been initiated under [subpart 2A](#DLM126004) of Part 2 in respect of Telecom's unbundled copper local loop network; or<br>- (c) the access seeker of the service is a party to a determination under [section 27](#DLM125799) that has not expired, or is a party to a standard terms determination under [section 30M](#DLM126039), in respect of Telecom's unbundled copper local loop network; or<br>- (d) an agreement for Telecom's unbundled copper local loop network (or similar unbundled local loop network service) is in force between the access seeker of the service and Telecom |
-| *Access provider:* | Telecom |
-| *Access seeker:* | A service provider who seeks access to the service |
-| *Access principles:* | The standard access principles set out in [clause 5](#DLM127768) |
-| *Limits on access principles:* | The limits set out in [clause 6](#DLM127770) and the additional limit of the interests of other service providers who are co-located in the relevant facilities |
-| *Initial pricing principle:* | Benchmarking against prices for similar services in comparable countries that use a forward looking cost-based pricing method |
-| *Final pricing principle:* | TSLRIC |
-| *Requirement referred to in [section 45](#DLM126411) for final pricing principle:* | Nil |
-| *Additional matters that must be considered regarding application of [section 18](#DLM125775):* | Nil |
-| **Telecom's unbundled copper local loop network backhaul (distribution cabinet to telephone exchange)** |  |
-| *Description of service:* | A service (and its associated functions, including the associated functions of Telecom's operational support systems) that provides transmission capacity in Telecom's network (whether the transmission capacity is copper, fibre, or anything else) between the handover point in Telecom's distribution cabinet (or equivalent facility) and the handover point in Telecom's local telephone exchange (or equivalent facility), for the purposes of providing access to, and interconnection with, Telecom's unbundled copper local loop network (including any necessary supporting equipment) |
-| *Conditions:* | Any of the following:<br>- (a) an application for a determination by the access seeker of the service is pending in respect of Telecom's unbundled copper local loop network; or<br>- (b) a standard terms development process has been initiated under [subpart 2A](#DLM126004) of Part 2 in respect of Telecom's unbundled copper local loop network; or<br>- (c) the access seeker of the service is a party to a determination under [section 27](#DLM125799) that has not expired, or is a party to a standard terms determination under [section 30M](#DLM126039), in respect of Telecom's unbundled copper local loop network; or<br>- (d) an agreement for Telecom's unbundled copper local loop network (or similar unbundled local loop network service) is in force between the access seeker of the service and Telecom |
-| *Access provider:* | Telecom |
-| *Access seeker:* | A service provider who seeks access to the service |
-| *Access principles:* | The standard access principles set out in [clause 5](#DLM127768) |
-| *Limits on access principles:* | The limits set out in [clause 6](#DLM127770) |
-| *Initial pricing principle:* | Benchmarking against prices for similar services in comparable countries that use a forward-looking cost-based pricing method |
-| *Final pricing principle:* | TSLRIC |
-| *Requirement referred to in [section 45](#DLM126411) for final pricing principle:* | Nil |
-| *Additional matters that must be considered regarding application of [section 18](#DLM125775):* | Nil |
-| **Telecom's unbundled copper local loop network backhaul (telephone exchange to interconnect point)** |  |
-| *Description of service:* | A service (and its associated functions, including the associated functions of Telecom's operational support systems) that provides transmission capacity in Telecom's network (whether the transmission capacity is copper, fibre, or anything else) between the handover point in Telecom's local telephone exchange (or equivalent facility) and the access seeker's nearest available point of interconnection, for the purposes of providing access to, and interconnection with, Telecom's unbundled copper local loop network (including any necessary supporting equipment) |
-| *Conditions:* | Both of the following:<br>- (a) any of the following:<br>- (i) an application for a determination by the access seeker of the service is pending in respect of Telecom's unbundled copper local loop network; or<br>- (ii) a standard terms development process has been initiated under [subpart 2A](#DLM126004) of Part 2 in respect of Telecom's unbundled copper local loop network; or<br>- (iii) the access seeker of the service is a party to a determination under [section 27](#DLM125799) that has not expired, or is a party to a standard terms determination under [section 30M](#DLM126039), in respect of Telecom's unbundled copper local loop network; or<br>- (iv) an agreement for Telecom's unbundled copper local loop network (or similar unbundled local loop network service) is in force between the access seeker of the service and Telecom; and<br>- (b) either—<br>- (i) Telecom faces limited, or is likely to face lessened, competition in a market for transmission capacity between Telecom's local telephone exchange (or equivalent facility) and the access seeker's nearest available point of interconnection; or<br>- (ii) Telecom does not face limited, or is not likely to face lessened, competition in a market for transmission capacity between Telecom's local telephone exchange (or equivalent facility) and the access seeker's nearest available point of interconnection, and the Commission has decided to require Telecom's unbundled copper local loop network backhaul (telephone exchange to interconnect point) to be wholesaled in that market |
-| *Access provider:* | Telecom |
-| *Access seeker:* | A service provider who seeks access to the service |
-| *Access principles:* | The standard access principles set out in [clause 5](#DLM127768) |
-| *Limits on access principles:* | The limits set out in [clause 6](#DLM127770) |
-| *Initial pricing principle:* | Benchmarking against prices for similar services in comparable countries that use a forward-looking cost-based pricing method |
-| *Final pricing principle:* | TSLRIC |
-| *Requirement referred to in [section 45](#DLM126411) for final pricing principles:* | Nil |
-| *Additional matters that must be considered regarding application of [section 18](#DLM125775):* | Nil |
+| *Access provider*: | Chorus |
+| *Access seeker*: | A service provider who seeks access to the service |
+| *Access principles*: | The standard access principles set out in clause 5 |
+| *Limits on access principles*: | The limits set out in clause 6 and the additional limit of the interests of other service providers who are co-located in the relevant facilities |
+| *Initial pricing principle*: | Benchmarking against prices for similar services in comparable countries that use a forward-looking cost-based pricing method |
+| *Final pricing principle*: | TSLRIC |
+| *Requirement referred to in section 45 or final pricing principle*: | Nil |
+| *Additional matters that must be considered regarding application of section 18*: | Nil |
+| **Chorus's unbundled copper local loop network backhaul (distribution cabinet to telephone exchange)** |  |
+| *Description of service*: | A service (and its associated functions, including the associated functions of operational support systems) that provides transmission capacity in a network (whether the transmission capacity is copper, fibre, or anything else) between the handover point in Chorus’s distribution cabinet (or equivalent facility) and the handover point in Chorus’s local telephone exchange for the purposes of providing access to, and interconnection with, Chorus’s unbundled copper local loop network (including any necessary supporting equipment) |
+| *Conditions*: | Nil |
+| *Access provider*: | Chorus |
+| *Access seeker*: | A service provider who seeks access to the service |
+| *Access principles*: | The standard access principles set out in clause 5 |
+| *Limits on access principles*: | The limits set out in clause 6 |
+| *Initial pricing principle*: | Benchmarking against prices for similar services in comparable countries that use a forward-looking cost-based pricing method |
+| *Final pricing principle*: | TSLRIC |
+| *Requirement referred to in section 45 or final pricing principle*: | Nil |
+| *Additional matters that must be considered regarding application of section 18*: | Nil |
+| **Chorus's unbundled copper local loop network backhaul (telephone exchange to interconnect point)** |  |
+| *Description of service*: | A service (and its associated functions, including the associated functions of operational support systems) that provides transmission capacity in a network (whether the transmission capacity is copper, fibre, or anything else) between the handover point in Chorus’s local telephone exchange and the access seeker’s nearest available point of interconnection for the purposes of providing access to, and interconnection with,—<br>- (a) Chorus’s unbundled copper local loop network (including any necessary supporting equipment); and<br>- (b) Chorus’s unbundled copper low frequency service (including any necessary supporting equipment)<br>To avoid doubt, the same instance of this service can be used to support both Chorus’s unbundled copper local loop network and Chorus’s unbundled copper low frequency service |
+| *Conditions*: | That either—<br>- (a) Chorus faces limited, or is likely to face lessened, competition in a market for transmission capacity between Chorus’s local telephone exchange and the access seeker’s nearest available point of interconnection; or<br>- (b) Chorus does not face limited, or is not likely to face lessened, competition in a market for transmission capacity between Chorus’s local telephone exchange and the access seeker’s nearest available point of interconnection, and the Commission has decided to require Chorus’s unbundled copper local loop network backhaul (telephone exchange to interconnect point) to be wholesaled in that market |
+| *Access provider*: | Chorus |
+| *Access seeker*: | A service provider who seeks access to the service |
+| *Access principles*: | The standard access principles set out in clause 5 |
+| *Limits on access principles*: | The limits set out in clause 6 |
+| *Initial pricing principle*: | Benchmarking against prices for similar services in comparable countries that use a forward-looking cost-based pricing method |
+| *Final pricing principle*: | TSLRIC |
+| *Requirement referred to in section 45 or final pricing principle*: | Nil |
+| *Additional matters that must be considered regarding application of section 18*: | Nil |
+| **Chorus's unbundled copper low frequency service** |  |
+| *Description of service*: | A service (and its associated functions, including the associated functions of operational support systems) that enables access to, and interconnection with, the low frequency (being the frequency band between 300 and 3400 Hz) in Chorus’s copper local loop network (including any relevant line in Chorus's local telephone exchange or distribution cabinet) that connects the end-user's building (or, where relevant, the building’s distribution frame) to the handover point in Chorus’s local telephone exchange |
+| *Conditions* | Chorus's unbundled copper low frequency service is only available where Chorus's local loop that connects the end-user's building (or, where relevant, the building's distribution frame) to the handover point in Chorus's local telephone exchange remains in place<br>To avoid doubt, there is no obligation on Chorus that Chorus's copper network that connects a cabinet (or equivalent facility) and Chorus's local telephone exchange remain in place or be maintained if that part of Chorus's copper network is only being used to provide Chorus's unbundled copper low frequency services |
+| *Access provider*: | Chorus |
+| *Access seeker*: | A service provider who seeks access to the service |
+| *Access principles*: | The standard access principles set out in clause 5 |
+| *Limits on access principles*: | The limits set out in clause 6 |
+| *Initial pricing principle*: | Either—<br>- (a) the geographically averaged price for Chorus’s full unbundled copper local loop network; or<br>- (b) if a person is also purchasing Chorus’s unbundled bitstream access service in relation to the relevant subscriber line, the cost of any additional elements of Chorus’s local loop network that are not recovered in the price for Chorus’s unbundled bitstream access service |
+| *Final pricing principle*: | Either—<br>- (a) the geographically averaged price for Chorus’s full unbundled copper local loop network; or<br>- (b) if a person is also purchasing Chorus’s unbundled bitstream access service in relation to the relevant subscriber line, the TSLRIC of any additional elements of Chorus’s local loop network that are not recovered by the price for Chorus’s unbundled bitstream access service |
+| *Requirement referred to in section 45 or final pricing principle*: | Nil |
+| *Additional matters that must be considered regarding application of section 18*: | Nil |
 | **Mobile termination access services (MTAS)** |  |
 | *Description of service:* | Termination (and its associated functions) on a cellular mobile telephone network of any, or any combination, of the following:<br>- (a) voice calls originating on a fixed telephone network:<br>- (b) voice calls originating on another cellular mobile telephone network:<br>- (c) short-message-service (SMS) originating on another cellular mobile telephone network<br>For the avoidance of doubt, these services include the termination of internationally originated voice calls and SMS, and voice-over-Internet-protocol-originated voice calls, where these are handed over at a mobile switching centre in New Zealand |
 | *Conditions:* | Nil |
@@ -7004,7 +7805,7 @@ The following standard access principles apply to designated access services and
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 Part 2 subpart 1: amended, on 30 June 2011, by [clause 3(1)](../../../secondary-legislation/pco-drafted/2011/200-telecommunications-retail-services-and-bundle-of-retail-services-order-2011.md#DLM3774215) of the Telecommunications (Retail Services and Bundle of Retail Services) Order 2011 (SR 2011/200).
+- Schedule 1 Part 2 subpart 1: amended, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 68](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629656) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 - Schedule 1 Part 2 subpart 1: amended, on 30 June 2011, by [clause 3(2)](../../../secondary-legislation/pco-drafted/2011/200-telecommunications-retail-services-and-bundle-of-retail-services-order-2011.md#DLM3774215) of the Telecommunications (Retail Services and Bundle of Retail Services) Order 2011 (SR 2011/200).
 - Schedule 1 Part 2 subpart 1: amended, on 23 September 2010, by [clause 3](../../../secondary-legislation/pco-drafted/2010/262-telecommunications-mobile-termination-access-services-order-2010.md#DLM3167638) of the Telecommunications (Mobile Termination Access Services) Order 2010 (SR 2010/262).
 
@@ -8683,7 +9484,7 @@ The separation undertakings given by Telecom in favour of the Crown for the purp
 
 ### 1 General
 
-This is a reprint of the Telecommunications Act 2001. The reprint incorporates all the amendments to the Act as at 1 July 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Telecommunications Act 2001. The reprint incorporates all the amendments to the Act as at 30 November 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
