@@ -10,9 +10,23 @@ gazetted: "2008-01-17"
 
 # Telecommunications (Operational Separation) Amendment Determination 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/3-telecommunications-operational-separation-amendment-determination-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/3-telecommunications-operational-separation-amendment-determination-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/3-telecommunications-operational-separation-amendment-determination-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/3/en/2007-12-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/3-telecommunications-operational-separation-amendment-determination-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/3-telecommunications-operational-separation-amendment-determination-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/3-telecommunications-operational-separation-amendment-determination-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/3/en/2011-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-Pursuant to [section 69F](../../../act/public/2001/103-telecommunications-act-2001.md#DLM126488) of the Telecommunications Act 2001, the Minister for Communications and Information Technology makes the following determination.
+**Version as at:** 30 November 2011
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This determination is administered by the Ministry of Business, Innovation, and Employment.
+
+<details><summary>Amendment history</summary>
+
+- Telecommunications (Operational Separation) Amendment Determination 2007: revoked, on 30 November 2011, pursuant to [section 51](../../../act/public/2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629159) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+
+</details>
+
+Pursuant to [section 69F](../../../act/public/2001/103-telecommunications-act-2001.md#DLM4187634) of the [Telecommunications Act 2001](../../../act/public/2001/103-telecommunications-act-2001.md#DLM124960), the Minister for Communications and Information Technology makes the following determination.
 
 **Determination**
 
@@ -28,15 +42,7 @@ This determination is the Telecommunications (Operational Separation) Amendment 
 
 (1) [Clause 7(3)](#DLM1093510) comes into force on 1 January 2009.
 
-(2) The rest of this determination comes into force on the day on which it is made under [section 69G(1)](../../../act/public/2001/103-telecommunications-act-2001.md#DLM126490) of the Telecommunications Act 2001 (which provides that it is made by notice in writing to Telecom New Zealand Limited).
-
-2007-12-24
-
-[cls 4–6, 7(1), (2), 8–15](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/302-telecommunications-operational-separation-determination-2007.md)
-
-2009-01-01
-
-[cl 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/302-telecommunications-operational-separation-determination-2007.md)
+(2) The rest of this determination comes into force on the day on which it is made under [section 69G(1)](../../../act/public/2001/103-telecommunications-act-2001.md#DLM4187635) of the Telecommunications Act 2001 (which provides that it is made by notice in writing to Telecom New Zealand Limited).
 
 <a id="DLM1093506"></a>
 
@@ -64,8 +70,6 @@ This determination amends the [Telecommunications (Operational Separation) Deter
 >   - (iii) any material change to the overall size or reach of the access network or to access network technologies:
 >   - (iv) any matter that materially impacts on the operation of the separation undertakings; and
 > - (b) in any other case, Telecom must, on request by the IOG, provide the IOG with copies of the final documentation (including the formal recommendation) provided to, and considered by, the TCNZ board or the chief executive of TCNZ, along with the documentation that records the decisions made; and
-
-.
 
 <a id="DLM1093509"></a>
 
@@ -177,8 +181,6 @@ The following clause is inserted after [clause 57](https://github.com/joshmcarth
 
 (5) [Clause 92(2)(a)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/302-telecommunications-operational-separation-determination-2007.md) is amended by omitting “that member” and substituting “the person”.
 
-Clause 13(5) cannot be compiled — other subclauses refer to clause 91, which suggests that clause 92 has been written in error into clause 13(5). There is no clause 92(2)(a)(i) in the principal.
-
 (6) [Clause 91(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/302-telecommunications-operational-separation-determination-2007.md) is amended by omitting “the persons listed in Part 4 of Schedule 2” and substituting “any of those persons (other than members of the Executive Committee whom Part 4 of Schedule 2 does not permit to receive that unit's customer confidential information)”.
 
 <a id="DLM1093519"></a>
@@ -217,8 +219,26 @@ David Cunliffe,<br>Minister for Communications and Information Technology.
 
 This determination amends the [Telecommunications (Operational Separation) Determination 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/302-telecommunications-operational-separation-determination-2007.md). [Clause 7(3)](#DLM1093510) (which provides that the interconnection with Telecom's NGN core referred to in subclause (2)(a)(iv) includes IP interconnection for voice services and IP interconnection for virtual private network services) comes into force on 1 January 2009. The rest of the determination comes into force on the day on which it is made.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 17 January 2008.
 
-This determination is administered by the Ministry of Economic Development.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Telecommunications (Operational Separation) Amendment Determination 2007 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27): [section 51](../../../act/public/2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629159)
