@@ -10,15 +10,21 @@ gazetted: "2001-12-13"
 
 # Securities Act (Group Investment Funds) Exemption Notice 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/393-securities-act-group-investment-funds-exemption-notice-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/393-securities-act-group-investment-funds-exemption-notice-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/393-securities-act-group-investment-funds-exemption-notice-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/393/en/2006-12-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/393-securities-act-group-investment-funds-exemption-notice-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/393-securities-act-group-investment-funds-exemption-notice-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/393-securities-act-group-investment-funds-exemption-notice-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/393/en/2011-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 December 2006
+**Version as at:** 1 December 2011
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 This notice is administered by the Securities Commission.
+
+<details><summary>Amendment history</summary>
+
+- Securities Act (Group Investment Funds) Exemption Notice 2001: expired, on 1 December 2011, by [clause 3](#DLM106402).
+
+</details>
 
 Pursuant to the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), the Securities Commission gives the following notice.
 
@@ -213,9 +219,9 @@ Date of notification in *Gazette*: 13 December 2001.
 
 ### 1 General
 
-This is a reprint of the Securities Act (Group Investment Funds) Exemption Notice 2001. The reprint incorporates all the amendments to the notice as at 31 December 2006, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Securities Act (Group Investment Funds) Exemption Notice 2001. The reprint incorporates all the amendments to the notice as at 1 December 2011, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -225,7 +231,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -259,3 +265,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 [Securities Act (Group Investment Funds) Exemption Notice 2001 Amendment Notice (No 2) 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/170-securities-act-group-investment-funds-exemption-notice-2001-amendment-notice-no.md) (SR 2002/170)
 
 [Securities Act (Group Investment Funds) Exemption Notice 2001 Amendment Notice 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/32-securities-act-group-investment-funds-exemption-notice-2001-amendment-notice.md) (SR 2002/32)
+
+Securities Act (Group Investment Funds) Exemption Notice 2001 (SR 2001/393): [clause 3](#DLM106402)
