@@ -10,9 +10,9 @@ gazetted: "1994-03-10"
 
 # Maori Land Court Rules 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/35-maori-land-court-rules-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1994/35-maori-land-court-rules-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1994/35-maori-land-court-rules-1994.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1994/35/en/2009-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/35-maori-land-court-rules-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1994/35-maori-land-court-rules-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1994/35-maori-land-court-rules-1994.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1994/35/en/2011-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2009
+**Version as at:** 1 December 2011
 
 Catherine A Tizard, Governor-General
 
@@ -27,6 +27,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 These rules are administered by Te Puni Kōkiri.
+
+<details><summary>Amendment history</summary>
+
+- Maori Land Court Rules 1994: revoked, on 1 December 2011, by [rule 17.1](../2011/374-maori-land-court-rules-2011.md#DLM4073145) of the Māori Land Court Rules 2011 (SR 2011/374).
+
+</details>
 
 Pursuant to [section 95](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290996) of Te Ture Whenua Maori Act 1993, Her Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, and with the concurrence of the Chief Judge of the Maori Land Court and at least 2 of the other members of the Rules Committee, hereby makes the following rules.
 
@@ -4150,11 +4156,66 @@ The purpose of this Act is to promote the purpose of local government set out in
 
 (2) However, those Acts and regulations continue in force as if they had not been amended to the extent necessary for the levying and collection of rates made or levied for the financial year ending on 30 June 2003 or a previous financial year.
 
+**Māori Land Court Rules 2011**
+
+Jerry Mateparae, Governor-General
+
+**Order in Council**
+
+At Wellington this 10th day of October 2011
+
+Present:<br>His Excellency the Governor-General in Council
+
+Pursuant to [section 95](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290996) of Te Ture Whenua Maori Act 1993, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and with the concurrence of the Chief Judge of the Māori Land Court and at least 2 of the other members of the Rules Committee, makes the following rules.
+
+**Rules**
+
+<a id="DLM4189270"></a>
+
+## Part 1 Title and commencement
+
+<a id="DLM4189271"></a>
+
+#### 1.1 Title
+
+(1) These rules are the [Māori Land Court Rules 2011](../2011/374-maori-land-court-rules-2011.md#DLM4072718).
+
+(2) These rules are also known as Nga Ture O Te Kooti Whenua Māori 2011.
+
+SR 1994/35 r 1
+
+<a id="DLM4189272"></a>
+
+#### 1.2 Commencement
+
+These rules come into force on 1 December 2011.
+
+<a id="DLM4189274"></a>
+
+## Part 17 Revocation and transitional provisions
+
+<a id="DLM4189276"></a>
+
+#### 17.2 Transitional provisions
+
+(1) Subject to rule 17.2(2) and (3),—
+
+- (a) the revocation of the Maori Land Court Rules 1994 (the **1994 Rules**) does not affect any document or thing done under those rules or under any corresponding rules; and
+- (b) every such document or thing, in so far as it is subsisting or in force immediately before revocation of the 1994 Rules and could have been made or done under these rules, continues to have effect as if it had been made or done under the corresponding provision of these rules and as if that provision had been in force when the document was made or the thing was done.
+
+(2) All proceedings in the Māori Land Court or the Māori Appellate Court commenced before and pending or in progress on the commencement of these rules may be continued, completed, and enforced under these rules, and accordingly these rules, so far as practicable, apply to those proceedings. In so far as it is not practicable for any provision of these rules to be applied to any of those proceedings, the 1994 Rules continue to apply to those proceedings to the extent necessary.
+
+(3) If, in any proceeding to which rule 17.2(2) applies, any question arises as to the application of any provision of these rules or of the 1994 Rules, the Court or the Registrar may, either on the application of any party to the proceedings or of the Court's or Registrar's own motion, determine the question and make the order or orders that the Court or the Registrar thinks fit.
+
+Rebecca Kitteridge,<br>Clerk of the Executive Council.
+
+Date of notification in *Gazette*: 13 October 2011.
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Maori Land Court Rules 1994. The reprint incorporates all the amendments to the rules as at 1 July 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Maori Land Court Rules 1994. The reprint incorporates all the amendments to the rules as at 1 December 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -4194,6 +4255,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Māori Land Court Rules 2011 (SR 2011/374): [rule 17.1](../2011/374-maori-land-court-rules-2011.md#DLM4073145)
 
 Māori Trustee Amendment Act 2009 (2009 No 12): [section 30(2)(a)](../../../act/public/2009/12-maori-trustee-amendment-act-2009.md#DLM1583888)
 
