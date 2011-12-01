@@ -10,9 +10,9 @@ gazetted: "1984-06-07"
 
 # Medicines Regulations 1984
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1984/143/en/2011-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1984/143/en/2011-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2011
+**Version as at:** 1 December 2011
 
 David Beattie, Governor-General
 
@@ -1002,50 +1002,47 @@ tricyclic, tetracyclic, and analogous antidepressants.
 
 <a id="DLM96519"></a>
 
-#### 39 Conditions under which authorised prescribers and veterinary surgeons may prescribe prescription medicines
+#### 39 Conditions under which authorised prescribers and veterinarians may prescribe prescription medicines
 
-(1) No medical practitioner shall prescribe any prescription medicine otherwise than for the treatment of a patient under his care, unless the medical practitioner is acting in the course of his employment in the service of the Crown.
+(1) An authorised prescriber (including a designated prescriber) may only prescribe a prescription medicine if the authorised prescriber—
 
-(2) No medical practitioner shall prescribe for any patient a quantity of any prescription medicine that exceeds,—
+- (a) is prescribing the prescription medicine—
+  - (i) for the treatment of a patient under the authorised prescriber's care; and
+  - (ii) within, and in accordance with all conditions (if any) stated in, the authorised prescriber's scope of practice, as determined by an authorisation granted under [section 21](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203397) of the Health Practitioners Competence Assurance Act 2003 by the authority responsible for the registration of the authorised prescriber; and
+- (b) is not prohibited by a notice under [section 48(1)](../../../act/public/1981/118-medicines-act-1981.md#DLM55471) of the Act from prescribing that prescription medicine or any prescription medicines of a class or description that includes that prescription medicine.
 
-- (a) in the case of an oral contraceptive, 6 months' supply; or
-- (b) in any other case, 3 months' supply.
+(2) An authorised prescriber who is a designated prescriber may only prescribe a prescription medicine if—
 
-(3) No dentist shall prescribe any prescription medicine otherwise than for the dental treatment of a patient under his care.
+- (a) the prescription medicine is of a class or description that the designated prescriber is authorised to prescribe by regulations made under the Act; and
+- (b) the requirements specified in or imposed under those regulations are satisfied.
 
-(4) No dentist shall prescribe for any patient a quantity of any prescription medicine exceeding 5 days' supply, or, if the prescription provides for a repeat for consecutive days, exceeding 10 days' supply in the aggregate.
+(3) A veterinarian may only prescribe a prescription medicine that is for the treatment of an animal under the veterinarian's care.
 
-(5) No veterinary surgeon shall prescribe any prescription medicine otherwise than in the practice of his profession for the treatment of an animal under his care.
-
-(6) No registered midwife shall—
-
-- (a) prescribe for any patient a quantity of any prescription medicine that exceeds 3 months' supply; or
-- (b) prescribe any prescription medicine otherwise than for antenatal, intrapartum, and post natal care.
-
-(7) No nurse authorised to prescribe a prescription medicine by regulations made under the Act may—
-
-- (a) prescribe any prescription medicine if the nurse is for the time being prohibited by a notice under [section 48(1)](../../../act/public/1981/118-medicines-act-1981.md#DLM55471) of the Act from prescribing that prescription medicine or any prescription medicines of a class or description that includes that prescription medicine:
-- (ab) prescribe any prescription medicine otherwise than for use within, and in accordance with all conditions (if any) stated in, his or her scope of practice, as determined by an authorisation granted under [section 21](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203397) of the Health Practitioners Competence Assurance Act 2003 by the Nursing Council of New Zealand:
-- (b) prescribe any prescription medicine otherwise than for the treatment of a patient who is under the nurse's care:
-- (c) prescribe for a patient any quantity of any prescription medicine that exceeds,—
-  - (i) in the case of an oral contraceptive, 6 months' supply; or
-  - (ii) in any other case, 3 months' supply.
-
-(8) No optometrist authorised to prescribe a prescription medicine by regulations made under the Act may—
-
-- (a) prescribe any prescription medicine if the optometrist is prohibited by a notice under [section 48(1)](../../../act/public/1981/118-medicines-act-1981.md#DLM55471) of the Act from prescribing that prescription medicine or any prescription medicines of a class or description that includes that prescription medicine; or
-- (b) prescribe any prescription medicine otherwise than for the treatment of a patient who is under the optometrist's care; or
-- (c) prescribe for a patient a quantity of a prescription medicine that exceeds 3 months' supply:
+(4) Subclause (1) does not apply to an authorised prescriber who is acting in the course of his or her employment by the Crown.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 39 heading: substituted, on 11 October 2001, by [regulation 10(1)](../2001/232-medicines-amendment-regulations-2001.md#DLM69570) of the Medicines Amendment Regulations 2001 (SR 2001/232).
-- Regulation 39 heading: amended, on 1 October 2005, by [regulation 8(1)](../2005/255-medicines-amendment-regulations-2005.md#DLM347891) of the Medicines Amendment Regulations 2005 (SR 2005/255).
-- Regulation 39(6): added, on 7 September 1990, by regulation 4 of the Medicines Regulations 1984, Amendment No 3 (SR 1990/221).
-- Regulation 39(7): added, on 11 October 2001, by [regulation 10(2)](../2001/232-medicines-amendment-regulations-2001.md#DLM69570) of the Medicines Amendment Regulations 2001 (SR 2001/232).
-- Regulation 39(7): amended, on 1 October 2005, by [regulation 8(2)](../2005/255-medicines-amendment-regulations-2005.md#DLM347891) of the Medicines Amendment Regulations 2005 (SR 2005/255).
-- Regulation 39(7)(ab): inserted, on 1 November 2005, by [regulation 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/266-medicines-designated-prescriber-nurse-practitioners-regulations-2005.md) of the Medicines (Designated Prescriber: Nurse Practitioners) Regulations 2005 (SR 2005/266).
-- Regulation 39(8): added, on 1 October 2005, by [regulation 8(3)](../2005/255-medicines-amendment-regulations-2005.md#DLM347891) of the Medicines Amendment Regulations 2005 (SR 2005/255).
+- Regulation 39: substituted, on 1 December 2011, by [regulation 14](../2011/245-medicines-amendment-regulations-2011.md#DLM3831944) of the Medicines Amendment Regulations 2011 (SR 2011/245).
+
+</details>
+
+<a id="DLM4189210"></a>
+
+#### 39A Limit on period of supply of prescription medicines
+
+(1) An authorised prescriber may not on any occasion prescribe for any patient a quantity of any prescription medicine that exceeds—
+
+- (a) 6 months' supply in the case of an oral contraceptive; or
+- (b) 3 months' supply in any other case.
+
+(2) However, the Director-General may, at his or her discretion, authorise—
+
+- (a) an authorised prescriber to prescribe for any patient, or any specified class or classes of patients, a quantity of a prescription medicine exceeding the period of supply in subclause (1)(a) or (b):
+- (b) a class of authorised prescribers to prescribe for any patient, or any specified class or classes of patients, a quantity of a prescription medicine exceeding the period of supply in subclause (1)(a) or (b).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 39A: inserted, on 1 December 2011, by [regulation 15](../2011/245-medicines-amendment-regulations-2011.md#DLM3831946) of the Medicines Amendment Regulations 2011 (SR 2011/245).
 
 </details>
 
@@ -1095,23 +1092,33 @@ Every prescription given under these regulations shall—
 
 - (a) be legibly and indelibly printed; and
 - (b) be signed personally by the prescriber with his usual signature (not being a facsimile or other stamp), and dated; and
-- (c) set out the address of the prescriber; and
+- (c) set out the following information in relation to the prescriber:
+  - (i) the prescriber's full name; and
+  - (ii) the full street address of the prescriber's place of work or, in the absence of the prescriber having a place of work, the postal address of the prescriber; and
+  - (iii) the prescriber's telephone number; and
 - (d) set out—
-  - (i) the title, surname, initial of each given name, and address of the person for whose use the prescription is given; and
+  - (i) the surname, each given name, and the address of the person for whose use the prescription is given; and
   - (ii) in the case of a child under the age of 13 years, the date of birth of the child; and
 - (e) indicate by name the medicine and, where appropriate, the strength that is required to be dispensed; and
-- (f) indicate the total amount of the medicine that may be sold or dispensed on the one occasion, or on each of the several occasions, authorised by that prescription; and
+- (f) indicate the total amount of medicine that may be sold or dispensed, or the total period of supply; and
 - (g) if the medicine is to be administered by injection, or by insertion into any cavity of the body, or by swallowing, indicate the dose and frequency of dose; and
 - (h) if the medicine is for application externally, indicate the method and frequency of use; and
-- (i) if it is the intention of the prescriber that the medicine should be supplied on more than 1 occasion, bear an indication of—
-  - (i) the number of occasions on which it may be supplied; or
-  - (ii) the interval to elapse between each date of supply; or
-  - (iii) the period of treatment during which the medicine is intended to be used; and
+- (i) *\[Revoked\]*
 - (j) in the case of a prescription relating to the treatment of an animal,—
-  - (i) set out the title, surname, initial of each given name, and the address of the owner of the animal; and
+  - (i) set out the surname, each given name, and the address of the owner of the animal; and
   - (ii) contain the following statement, or words of similar meaning:
 
     “Not for human use”.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 41(c): substituted, on 1 December 2011, by [regulation 18(1)](../2011/245-medicines-amendment-regulations-2011.md#DLM3831950) of the Medicines Amendment Regulations 2011 (SR 2011/245).
+- Regulation 41(d)(i): substituted, on 1 December 2011, by [regulation 18(2)](../2011/245-medicines-amendment-regulations-2011.md#DLM3831950) of the Medicines Amendment Regulations 2011 (SR 2011/245).
+- Regulation 41(f): substituted, on 1 December 2011, by [regulation 18(3)](../2011/245-medicines-amendment-regulations-2011.md#DLM3831950) of the Medicines Amendment Regulations 2011 (SR 2011/245).
+- Regulation 41(i): revoked, on 1 December 2011, by [regulation 18(4)](../2011/245-medicines-amendment-regulations-2011.md#DLM3831950) of the Medicines Amendment Regulations 2011 (SR 2011/245).
+- Regulation 41(j)(i): substituted, on 1 December 2011, by [regulation 18(5)](../2011/245-medicines-amendment-regulations-2011.md#DLM3831950) of the Medicines Amendment Regulations 2011 (SR 2011/245).
+
+</details>
 
 <a id="DLM96539"></a>
 
@@ -5097,7 +5104,7 @@ Date of notification in *Gazette*: 7 June 1984.
 
 ### 1 General
 
-This is a reprint of the Medicines Regulations 1984. The reprint incorporates all the amendments to the regulations as at 1 August 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Medicines Regulations 1984. The reprint incorporates all the amendments to the regulations as at 1 December 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -5109,7 +5116,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -5173,5 +5180,3 @@ Health Amendment Act 1993 (1993 No 24): [section 38(3)](../../../act/public/1993
 Medicines Regulations 1984, Amendment No 5 (SR 1992/43)
 
 Medicines Regulations 1984, Amendment No 4 (SR 1991/134)
-
-Medicines Regulations 1984, Amendment No 3 (SR 1990/221)
