@@ -10,9 +10,9 @@ gazetted: "1993-10-22"
 
 # Earthquake Commission Regulations 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/345-earthquake-commission-regulations-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1993/345-earthquake-commission-regulations-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1993/345-earthquake-commission-regulations-1993.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1993/345/en/2010-10-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/345-earthquake-commission-regulations-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1993/345-earthquake-commission-regulations-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1993/345-earthquake-commission-regulations-1993.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1993/345/en/2011-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 October 2010
+**Version as at:** 1 December 2011
 
 Catherine A Tizard, Governor-General
 
@@ -54,10 +54,12 @@ Expressions defined in the Act have the same meanings in these regulations.
 
 #### 3 Premiums
 
-(1) The premium payable in respect of the insurance of any residential building or personal property under the Act shall be—
+(1) The premium payable in respect of the insurance of any residential building or personal property under the Act is,—
 
-- (a) where the period of insurance is 1 year, 5 cents (plus goods and services tax) for every $100 of the relevant amount:
+- (a) where the period of insurance is 1 year, 15 cents (plus goods and services tax) for every $100 of the relevant amount:
 - (b) in the case of any other period of insurance, a pro rata proportion (on a daily basis) of the amount calculated in accordance with paragraph (a), rounded to the nearest 5 cents.
+
+(1A) However, if the premium is payable under a contract of fire insurance made before 1 February 2012 that provides cover for a period of insurance that commences before 1 February 2012, then the reference in subclause (1)(a) to 15 cents must be read as a reference to 5 cents.
 
 (2) In subclause (1), the term **relevant amount** means—
 
@@ -67,6 +69,13 @@ Expressions defined in the Act have the same meanings in these regulations.
 (3) No premium is payable in respect of the insurance of any residential land under the Act.
 
 (4) Subject to subclauses (1) to (3), the Commission may from time to time make and issue determinations relating to the method of calculation of premiums in respect of any class of insurance, class of property, or clauses or wordings contained in contracts of insurance.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3(1): substituted, on 1 December 2011, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/379-earthquake-commission-amendment-regulations-2011.md) of the Earthquake Commission Amendment Regulations 2011 (SR 2011/379).
+- Regulation 3(1A): inserted, on 1 December 2011, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/379-earthquake-commission-amendment-regulations-2011.md) of the Earthquake Commission Amendment Regulations 2011 (SR 2011/379).
+
+</details>
 
 <a id="DLM183245"></a>
 
@@ -122,7 +131,7 @@ Date of notification in *Gazette*: 22 October 1993.
 
 ### 1 General
 
-This is a reprint of the Earthquake Commission Regulations 1993. The reprint incorporates all the amendments to the regulations as at 4 October 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Earthquake Commission Regulations 1993. The reprint incorporates all the amendments to the regulations as at 1 December 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -162,5 +171,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Earthquake Commission Amendment Regulations 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/379-earthquake-commission-amendment-regulations-2011.md) (SR 2011/379)
 
 [Earthquake Commission Amendment Regulations 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/348-earthquake-commission-amendment-regulations-2010.md) (SR 2010/348)
