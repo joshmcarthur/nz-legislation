@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2011-08-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2011-12-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 August 2011
+**Version as at:** 2 December 2011
 
 **Assent:** 1 November 2007
 
@@ -64,7 +64,7 @@ income year , tax
 
 #### AA 1 Purpose of Act
 
-The main purpose of this Act are—
+The main purposes of this Act are—
 
 - (a) to define, and impose tax on, net income:
 - (b) to impose obligations concerning tax:
@@ -112,9 +112,9 @@ This Act binds the Crown.
 
 ## Part B Core provisions
 
-Flowchart B1
-
-**Outline of Part**
+|  |
+| --- |
+| *Flowchart B1: Outline of Part \_\_\_\_* |
 
 ![Image](97-income-tax-act-2007/act_nzl_pub.2007_097_bdy_pt.b_fig.flowchart_b1_gph.82_v1.jpg)
 
@@ -203,9 +203,9 @@ Commissioner , double tax agreement , income tax , tax , tax avoidance arrangeme
 
 ### Subpart BC Calculating and satisfying income tax liabilities
 
-Flowchart B2
-
-**Calculating and satisfying income tax liabilities**
+|  |
+| --- |
+| *Flowchart B2: Calculating and satisfying income tax*<br>*liabilities* |
 
 ![Image](97-income-tax-act-2007/act_nzl_pub.2007_097_bdy_pt.b_spt.bc_fig.flowchart_b2_gph.83_v1.jpg)
 
@@ -295,15 +295,15 @@ available tax loss , net income , tax loss , taxable income , tax year
 
 2004 No 35 s [BC 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
+|  |
+| --- |
+| *Flowchart B3: Calculating income tax liability* |
+
+![Image](97-income-tax-act-2007/act_nzl_pub.2007_097_bdy_pt.b_spt.bc_s.bc_6_fig.flowchart_b3_gph.85_v1.jpg)
+
 <a id="DLM1512347"></a>
 
 #### BC 6 Income tax liability of filing taxpayer
-
-Flowchart B3
-
-**Calculating income tax liability**
-
-![Image](97-income-tax-act-2007/act_nzl_pub.2007_097_bdy_pt.b_spt.bc_s.bc_6_fig.flowchart_b3_gph.85_v1.jpg)
 
 **Calculation of amount**
 
@@ -344,23 +344,23 @@ amount , income , income tax liability , multi-rate PIE , schedular income , sch
 
 2004 No 35 s [BC 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
+|  |
+| --- |
+| *Flowchart B4: Satisfying income tax liability* |
+
+![Image](97-income-tax-act-2007/act_nzl_pub.2007_097_bdy_pt.b_spt.bc_s.bc_8_fig.flowchart_b4_gph.86_v1.jpg)
+
 <details><summary>Amendment history</summary>
 
 - Section BC 7(4) heading: added, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 4(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400114) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section BC 7(4): added, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 4(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400114) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section BC 7 list of defined terms **multi-rate PIE**: inserted, on 1 April 2010, by [section 4(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400114) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section BC 7 list of defined terms **multi-rate PIE**: inserted, on 1 April 2010, by [section 4(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400114) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
 <a id="DLM1512355"></a>
 
 #### BC 8 Satisfaction of income tax liability
-
-Flowchart B4
-
-**Satisfying income tax liability**
-
-![Image](97-income-tax-act-2007/act_nzl_pub.2007_097_bdy_pt.b_spt.bc_s.bc_8_fig.flowchart_b4_gph.86_v1.jpg)
 
 **Use of tax credits**
 
@@ -388,7 +388,7 @@ income tax liability , pay , tax , tax credit , tax year , terminal tax
 
 <a id="DLM1512361"></a>
 
-#### BD 1 Income, exempt income, excluded income, nonresidents' foreign-sourced income, and assessable income
+#### BD 1 Income, exempt income, excluded income, non-residents' foreign-sourced income, and assessable income
 
 **Amounts of income**
 
@@ -396,7 +396,7 @@ income tax liability , pay , tax , tax credit , tax year , terminal tax
 
 **Exempt income**
 
-(2) An amount of **income** of a person is **exempt income** if it is their exempt income under a provision in subpart CW (Exempt income) or CZ (Terminating provisions).
+(2) An amount of income of a person is **exempt income** if it is their exempt income under a provision in subpart CW (Exempt income) or CZ (Terminating provisions).
 
 **Excluded income**
 
@@ -545,7 +545,7 @@ amount , deduction , income year , loss
 
 (6) *\[Repealed\]*
 
-amount , dividend , employer's superannuation cash contribution , ESCT , ESCT rules , FBT rules , fringe benefit , fringe benefit tax , non-resident passive income , NRWT rules , pay , PAYE income payment , PAYE rules , resident passive income , retirement savings scheme , retirement scheme contribution, RSCT , RSCT rules , RWT rules , superannuation fund
+amount , dividend , employer's superannuation cash contribution , ESCT , ESCT rules , FBT rules , fringe benefit , fringe benefit tax , non-resident passive income , NRWT rules , pay , PAYE income payment , PAYE rules , resident passive income , retirement savings scheme , retirement scheme contribution , RSCT , RSCT rules , RWT rules , superannuation fund
 
 2004 No 35 s [BE 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -720,7 +720,7 @@ amount , income
 
 **Exempt income**
 
-(2) An amount of income of a person is **exempt income** if it is their exempt income under a provision in subpart CW (Exempt income) or CZ (Terminating provisions).
+(2) An amount of income of a person is **exempt income** if it is their exempt income under a provision in [subpart CW](#DLM1513125) (Exempt income) or [CZ](#DLM1513492) (Terminating provisions).
 
 **Excluded income**
 
@@ -780,7 +780,7 @@ amount , business , income
 (4) In this section, a disposal—
 
 - (a) includes the passing of property by an exchange, gift, distribution under a will or on intestacy; and
-- (b) does not include a disposal under any of sections [FC 3](#DLM1516383) to FC 8 (which relate to distributions after death) that is not at market value.
+- (b) does not include a disposal under any of sections [FC 3 to FC 8](#DLM1516383) (which relate to distributions after death) that is not at market value.
 
 **Relationship with [section CB 1](#DLM1512399)**
 
@@ -843,7 +843,7 @@ amount , business , income , personal property
 
 **Land partially sold or sold with other land**
 
-(3) This section and sections [CB 7](#DLM1512416) to CB 23 apply whether the land disposed of—
+(3) This section and sections [CB 7 to CB 23](#DLM1512416) apply whether the land disposed of—
 
 - (a) is part only of the land to which the relevant section applies:
 - (b) is the whole of the land to which the relevant section applies:
@@ -851,7 +851,7 @@ amount , business , income , personal property
 
 amount , business , dispose , income , land
 
-2004 No 35 ss CB 5, OB 1 **land** paragraph (a)(i)
+2004 No 35 ss CB 5, OB 1 “land” paragraph (a)(i)
 
 <a id="DLM1512416"></a>
 
@@ -1013,7 +1013,7 @@ amount , business , dispose , income , land , year
 
 (1) An amount that a person derives from disposing of land is income of the person if—
 
-- (a) the amount is not income under any of sections [CB 6](#DLM1512414) to CB 12 and CB 14; and
+- (a) the amount is not income under any of [sections CB 6 to CB 12](#DLM1512414) and [CB 14](#DLM1512439); and
 - (b) the amount is derived in the following circumstances:
   - (i) an undertaking or scheme, which is not necessarily in the nature of a business, is carried on; and
   - (ii) the undertaking or scheme involves the development of the land or the division of the land into lots; and
@@ -1024,7 +1024,7 @@ amount , business , dispose , income , land , year
 
 (2) Subsection (1) is overridden by the exclusions for residential land in [section CB 17](#DLM1512446), for business premises in [section CB 20](#DLM1512455), for farm land in [section CB 21](#DLM1512458), and for investment land in [section CB 23](#DLM1512465).
 
-**Relationship with [section DB 27](#DLM1513637)**
+**Relationship with section DB 27**
 
 (3) [Section DB 27](#DLM1513637) (Amount from major development or division and not already in income) deals with a deduction for the value of the land.
 
@@ -1047,7 +1047,7 @@ amount , business , deduction , dispose , income , land
 
 (1) An amount that a person derives from disposing of land is income of the person if—
 
-- (a) the amount is not income under any of sections [CB 6](#DLM1512414) to CB 12; and
+- (a) the amount is not income under any of [sections CB 6 to CB 12](#DLM1512414) ; and
 - (b) the person disposed of the land within 10 years of acquiring it; and
 - (c) the total amount that they derive from its disposal is more than the cost of the land; and
 - (d) at least 20% of the excess arises from a factor, or more than 1 factor, that—
@@ -1086,16 +1086,16 @@ amount , dispose , income , land , year
 
 **Income**
 
-(1) An amount that a person (the **transferee**) derives from disposing of land is income of the transferee under whichever is applicable of sections [CB 6](#DLM1512414) to CB 14 if—
+(1) An amount that a person (the **transferee**) derives from disposing of land is income of the transferee under whichever is applicable of [sections CB 6 to CB 14](#DLM1512414) if—
 
 - (a) the land has been transferred to the transferee from another person (the **transferor**); and
 - (b) the transferor and the transferee are associated persons at the time of the transfer; and
 - (c) the amount derived is more than the cost of the land to the transferee; and
-- (d) the amount derived would have been income of the transferor under any of sections [CB 6](#DLM1512414) to CB 14 if the transferor had retained and disposed of the land.
+- (d) the amount derived would have been income of the transferor under any of [sections CB 6 to CB 14](#DLM1512414) if the transferor had retained and disposed of the land.
 
 **Date on which some transferees acquire land**
 
-(2) For the purposes of sections [CB 7](#DLM1512416) to CB 12 and CB 14, if the transferor and transferee are associated persons at the time of the transfer, the transferee is treated as having acquired the land on the date on which the transferor acquired it.
+(2) For the purposes of [sections CB 7 to CB 12](#DLM1512416)and [CB 14](#DLM1512437), if the transferor and transferee are associated persons at the time of the transfer, the transferee is treated as having acquired the land on the date on which the transferor acquired it.
 
 amount , associated person , dispose , income , land
 
@@ -1105,11 +1105,11 @@ amount , associated person , dispose , income , land
 
 <a id="DLM1512444"></a>
 
-#### CB 16 Residential exclusion from sections [CB 6](#DLM1512414) to CB 11
+#### CB 16 Residential exclusion from sections CB 6 to CB 11
 
 **Exclusion**
 
-(1) Sections [CB 6](#DLM1512414) to CB 11 do not apply if—
+(1) [Sections CB 6 to CB 11](#DLM1512414) do not apply if—
 
 - (a) the person—
   - (i) acquired the land with a dwellinghouse on it; or
@@ -1135,7 +1135,7 @@ dispose , land , trustee
 
 <a id="DLM1512446"></a>
 
-#### CB 17 Residential exclusion from sections [CB 12](#DLM1512433) and CB 13
+#### CB 17 Residential exclusion from sections CB 12 and CB 13
 
 **Exclusion: developing or dividing land for residential use**
 
@@ -1146,7 +1146,7 @@ dispose , land , trustee
 
 **Exclusion: dividing residential land**
 
-(2) Sections [CB 12](#DLM1512433) and CB 13 do not apply if—
+(2) [Sections CB 12](#DLM1512433) and [CB 13](#DLM1512435) do not apply if—
 
 - (a) the land is a lot that came out of a larger area of land that the person divided into 2 or more lots; and
 - (b) the larger area of land—
@@ -1165,7 +1165,7 @@ land
 
 <a id="DLM1512448"></a>
 
-#### CB 18 Residential exclusion from [section CB 14](#DLM1512437)
+#### CB 18 Residential exclusion from section CB 14
 
 **Exclusion**
 
@@ -1193,11 +1193,11 @@ dispose , land , residential purposes
 
 <a id="DLM1512452"></a>
 
-#### CB 19 Business exclusion from sections [CB 6](#DLM1512414) to CB 11
+#### CB 19 Business exclusion from sections CB 6 to CB 11
 
 **Exclusion**
 
-(1) Sections [CB 6](#DLM1512414) to CB 11 do not apply to a disposal of land if—
+(1) [Sections CB 6 to CB 11](#DLM1512414) do not apply to a disposal of land if—
 
 - (a) the land is the premises of a business; and
 - (b) the person acquired and occupied, or erected and occupied, the premises mainly to carry on a substantial business from them.
@@ -1242,11 +1242,11 @@ business , land
 
 <a id="DLM1512458"></a>
 
-#### CB 21 Farm land exclusion from sections [CB 12](#DLM1512433) and CB 13
+#### CB 21 Farm land exclusion from sections CB 12 and CB 13
 
 **Exclusion**
 
-(1) Sections [CB 12](#DLM1512433) and CB 13 do not apply if—
+(1) [Sections CB 12](#DLM1512433) and [CB 13](#DLM1512435) do not apply if—
 
 - (a) the land is a lot resulting from the division of a larger area of land into 2 or more lots; and
 - (b) immediately before the land was divided, the larger area of land was occupied or used by the person, their spouse, civil union partner or de facto partner, or both of them, mainly for the purposes of a farming or agricultural business carried on by either or both of them; and
@@ -1269,7 +1269,7 @@ business , dispose , land , pay
 
 <a id="DLM1512460"></a>
 
-#### CB 22 Farm land exclusion from [section CB 14](#DLM1512437)
+#### CB 22 Farm land exclusion from section CB 14
 
 **Exclusion**
 
@@ -1280,7 +1280,7 @@ business , dispose , land , pay
 
 **Purposes of acquisition for purposes of subsection (1)(b)**
 
-(2) For the purposes of subsection (1)(b), person B’s purposes in acquiring the land are ascertained from circumstances of the disposal arising after person A acquired the land and other relevant matters, not including the factors described in [CB 14(1)](#DLM1512437).
+(2) For the purposes of subsection (1)(b), person B’s purposes in acquiring the land are ascertained from circumstances of the disposal arising after person A acquired the land and other relevant matters, not including the factors described in [section CB 14(1)](#DLM1512437).
 
 business , dispose , land
 
@@ -1430,9 +1430,9 @@ amount , company , dividend , excluded income , fully imputed , ICA company , in
 
 Income derived by a person, as timed and quantified under any of the following provisions, is income of the person:
 
-- (a) sections [EH 11](#DLM1514843), EH 14, EH 16, EH 18, EH 20 to EH 22, EH 24, and EH 26 (which relate to the main income equalisation scheme):
-- (b) sections [EH 46](#DLM1514942), EH 48, EH 50 to EH 52, EH 54, and EH 56 (which relate to the adverse event income equalisation scheme):
-- (c) sections [EH 72](#DLM1515022), EH 74, and EH 76 (which relate to the thinning operations income equalisation scheme).
+- (a) [sections EH 11](#DLM1514843), [EH 14](#DLM1514850), [EH 16](#DLM1514854), [EH 18](#DLM1514858), [EH 20 to EH 22](#DLM1514862), [EH 24](#DLM1514870), and [EH 26](#DLM1514874) (which relate to the main income equalisation scheme):
+- (b) [sections EH 46](#DLM1514942), [EH 48](#DLM1514946), [EH 50 to EH 52](#DLM1514950), [EH 54](#DLM1514958), and [EH 56](#DLM1514962) (which relate to the adverse event income equalisation scheme):
+- (c) [sections EH 72](#DLM1515022), [EH 74](#DLM1515026), and [EH 76](#DLM1515030) (which relate to the thinning operations income equalisation scheme).
 
 adverse event income equalisation scheme , income , main income equalisation scheme , person , thinning operations income equalisation scheme
 
@@ -1445,7 +1445,6 @@ adverse event income equalisation scheme , income , main income equalisation sch
 <details><summary>Amendment history</summary>
 
 - Section CB 27B: repealed (with effect on 1 April 2009), on 6 October 2009, by [section 9(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178405) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section CB 27B: inserted, on 1 April 2008, by [section 4(1)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185008) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 
 </details>
 
@@ -1461,13 +1460,19 @@ adverse event income equalisation scheme , income , main income equalisation sch
 
 (1) A person who receives a refund for a tax year under [section EK 12](#DLM1515190) (Refund if request or excess balance) derives for the person’s corresponding income year an amount of income calculated using the formula—
 
-![Image](97-income-tax-act-2007/act_nzl_pub.2007_097_bdy_pt.c_spt.cb_sg.100_s.cb_28_ssg.101_ss.1_eqn.102_gph.103_v1.jpg)
+|  |
+| --- |
+| refund |
+| tax rate. |
 
 **Income from transfer from environmental restoration account**
 
-(2) If there is a transfer from a person’s environmental restoration account under [section EK 15](#DLM1515200), EK 16, or EK 19 (which relate to environmental restoration accounts), the person derives for the corresponding income year an amount of income calculated using the formula—
+(2) If there is a transfer from a person’s environmental restoration account under [section EK 15](#DLM1515200), [EK 16](#DLM1515202), or [EK 19](#DLM1515208) (which relate to environmental restoration accounts), the person derives for the corresponding income year an amount of income calculated using the formula—
 
-![Image](97-income-tax-act-2007/act_nzl_pub.2007_097_bdy_pt.c_spt.cb_sg.100_s.cb_28_ssg.104_ss.2_eqn.105_gph.106_v1.jpg)
+|  |
+| --- |
+| transfer |
+| tax rate. |
 
 **Definitions of items in formulas**
 
@@ -1490,7 +1495,7 @@ adverse event income equalisation scheme , income , main income equalisation sch
 
 **Income arising from renewal of resource consent**
 
-(7) A person who incurs expenditure of a type listed in schedule 19, part A, clauses 2 to 5 (Expenditure in avoiding, remedying, or mitigating detrimental effects of discharge of contaminant) and not in [schedule 19](#DLM1523354), part [C](#DLM1523369) derives income under subsection (8) if—
+(7) A person who incurs expenditure of a type listed in schedule 19, part A, clauses 2 to 5 (Expenditure in avoiding, remedying, or mitigating detrimental effects of discharge of contaminant) and not in [schedule 19](#DLM1523354), [part C](#DLM1523369) derives income under subsection (8) if—
 
 - (a) the deduction under [section DB 46](#DLM1513710) (Avoiding, remedying, or mitigating effects of discharge of contaminant) for the expenditure is determined by the period for which a resource consent is granted; and
 - (b) the period of the grant of the resource consent is extended by more than 50% in a later income year or a new resource consent is granted for a period that is more than 50% of the total period of the resource consent.
@@ -1790,7 +1795,6 @@ amount , income , partner , partnership
 <details><summary>Amendment history</summary>
 
 - Heading: substituted (with effect on 1 January 2009), on 6 October 2009, by [section 10](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178406) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Heading: added, on 26 September 2008, by [section 68](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131356) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 
 </details>
 
@@ -1861,12 +1865,11 @@ amount , income , partner , partnership
 
 (10) [Section CX 51C](#DLM3227607) (Disposal of fishing quota emissions units) applies to the disposal to another person of a fishing quota emissions unit.
 
-amount , employee , employer , exempt income , fishing quota emissions unit , forest sink emissions unit , overtime , pay
+amount , convert , emissions unit , employee , employer , exempt income , fishing quota emissions unit , forest land emissions unit , forest sink emissions unit , income Kyoto emissions unit New Zealand emissions unit , overtime , pay , pre-1990 forest land emissions unit , post-1989 forest land emissions unit , surrender
 
 <details><summary>Amendment history</summary>
 
 - Section CB 36: substituted (with effect on 1 January 2009), on 6 October 2009, by [section 10](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178406) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section CB 36: added, on 26 September 2008, by [section 68](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131356) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section CB 36(4B) heading: inserted (with effect on 1 January 2009), on 7 September 2010, by [section 6(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546311) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section CB 36(4B): inserted (with effect on 1 January 2009), on 7 September 2010, by [section 6(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546311) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section CB 36(6) heading: substituted (with effect on 1 January 2009), on 7 September 2010, by [section 6(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546311) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
@@ -1909,7 +1912,7 @@ amount , employee , employer , exempt income , fishing quota emissions unit , fo
 - (f) a payment for the benefit of a statutory privilege:
 - (g) other revenues.
 
-**Relationship with [section GC 5](#DLM1517081)**
+**Relationship with section GC 5**
 
 (3) The treatment of leases of property to related parties for less than an adequate rent is dealt with in [section GC 5](#DLM1517081) (Leases for inadequate rent).
 
@@ -1936,9 +1939,9 @@ amount , business , income , lease , own , pay
 
 (3) The income is allocated to the income year in which the lessor receives the amount.
 
-**Relationship with sections [EI 5](#DLM1515073) and EI 6**
+**Relationship with sections EI 5 and EI 6**
 
-(4) Subsection (3) is overridden by [sections EI 5](#DLM1515073) (Amount paid to lessor for non-compliance with covenant for repair) and EI 6 (Amount paid for non-compliance: when lessor ceases to own land).
+(4) Subsection (3) is overridden by [sections EI 5](#DLM1515073) (Amount paid to lessor for non-compliance with covenant for repair) and [EI 6](#DLM1515075) (Amount paid for non-compliance: when lessor ceases to own land).
 
 amount , income , income year , lease , repairs
 
@@ -1990,9 +1993,9 @@ income , interest , pay
 
 (2) Income under an annuity due but unpaid on the date on which a person disposes of the annuity is apportioned between the person disposing of the annuity and the person acquiring it.
 
-**Relationship with sections [CW 4](#DLM1513134) and CW 30**
+**Relationship with sections CW 4 and CW 30**
 
-(3) This section is overridden by [sections CW 4](#DLM1513134) (Annuities under life insurance policies) and CW 30 (Annuities from Crown Bank Accounts).
+(3) This section is overridden by [sections CW 4](#DLM1513134) (Annuities under life insurance policies) and [CW 30](#DLM1513234) (Annuities from Crown Bank Accounts).
 
 income , pay
 
@@ -2000,11 +2003,11 @@ income , pay
 
 <a id="DLM1512518"></a>
 
-#### CC 6 Prizes received under [Building Societies Act 1965](../1965/22-building-societies-act-1965.md#DLM367767)
+#### CC 6 Prizes received under Building Societies Act 1965
 
 **Income**
 
-(1) A prize received by a person under [section 31A](../1965/22-building-societies-act-1965.md#DLM371639) of the [Building Societies Act 1965](../1965/22-building-societies-act-1965.md#DLM367767) is income of the person, whether they take it as cash or as an advance.
+(1) A prize received by a person under [section 31A](../1965/22-building-societies-act-1965.md#DLM371639) of the Building Societies Act 1965 is income of the person, whether they take it as cash or as an advance.
 
 **Timing of income**
 
@@ -2050,7 +2053,7 @@ amount , business , income , interest , New Zealand , pay
 
 **Income**
 
-(1) Interest payable by the Commissioner to a person under [Part 7](../1994/166-tax-administration-act-1994.md#DLM354985) of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) is income of the person.
+(1) Interest payable by the Commissioner to a person under [Part 7](../1994/166-tax-administration-act-1994.md#DLM354985) of the Tax Administration Act 1994 is income of the person.
 
 **Timing of income**
 
@@ -2172,9 +2175,9 @@ income , natural resource , pay , royalty , standing timber
   - (v) the assignment of a right to derive income from the use of a right or interest; and
 - (b) an amount derived by the person from the rental, sale, use, or other exploitation of the film.
 
-**Relationship with sections [CV 17](#DLM1513123) and YD 7**
+**Relationship with sections CV 17 and YD 7**
 
-(4) This section is overridden by sections [CV 17](#DLM1513123) and YD 7 (which relate to film rental income).
+(4) This section is overridden by [sections CV 17](#DLM1513123) and [YD 7](#DLM1523149) (which relate to film rental income).
 
 amount , film , income
 
@@ -2237,7 +2240,7 @@ consideration , finance lease , income , lessee , lessor , pay , personal proper
 
 amount , hire purchase agreement , income , income year , pay
 
-2004 No 35 s FC 10(5)(d)-(f)
+2004 No 35 s FC 10(5)(d)–(f)
 
 <a id="DLM1512538"></a>
 
@@ -2277,7 +2280,7 @@ co-operative company , dividend , income
 
 #### CD 3 Meaning of dividend
 
-Sections [CD 4](#DLM1512548) to CD 21 define what is a **dividend**.
+[Sections CD 4 to CD 21](#DLM1512548) define what is a **dividend**.
 
 dividend
 
@@ -2292,11 +2295,11 @@ dividend
 (1) A transfer of value from a company to a person is a dividend if—
 
 - (a) the cause of the transfer is a shareholding in the company, as described in [section CD 6](#DLM1512553); and
-- (b) none of the exclusions in sections [CD 22](#DLM1512596) to CD 37 applies to the transfer.
+- (b) none of the exclusions in [sections CD 22 to CD 37](#DLM1512596) applies to the transfer.
 
 **Calculation rules**
 
-(2) Sections [CD 38](#DLM1512661) to CD 42 apply for the purposes of calculating the amount of the dividend.
+(2) [Sections CD 38 to CD 42](#DLM1512661) apply for the purposes of calculating the amount of the dividend.
 
 company , dividend , transfer of value
 
@@ -2366,7 +2369,7 @@ arrangement , close company , company , market value , pay , services , share , 
 (3) Despite subsection (1), a transfer of value by a statutory producer board to a member is not caused by a shareholding if—
 
 - (a) the transfer is a cash distribution; and
-- (b) the distribution is a deduction under subpart [HE](#DLM1517458) (Mutual associations) or any other provision of this Act; and
+- (b) the distribution is a deduction under [subpart HE](#DLM1517458) (Mutual associations) or any other provision of this Act; and
 - (c) the board does not choose to treat the distribution as a dividend under [section OB 73](#DLM1518899) (Statutory producer boards attaching imputation credits to cash distributions).
 
 **Deductible distributions of co-operative companies**
@@ -2418,7 +2421,7 @@ amount , bonus issue in lieu , dividend , pay , RWT
 
 - (a) the bonus issue—
   - (i) is issued fully paid from reserves of the company:
-  - (ii) if a dividend, would not be exempt income under [section CW 10](#DLM1513148) (Dividend within New Zealand wholly-owned group) or CW 11 (Dividend of conduit tax relief holding company); and
+  - (ii) if a dividend, would not be exempt income under [section CW 10](#DLM1513148) (Dividend within New Zealand wholly-owned group) or [CW 11](#DLM1513152) (Dividend of conduit tax relief holding company); and
 - (b) the company chooses under this section to treat the bonus issue as a dividend.
 
 **Form of election**
@@ -2507,7 +2510,7 @@ company , liquidation , superannuation fund , superannuation scheme
 
 (1) A notional distribution of a statutory producer board is a dividend if the board determines to attach an imputation credit to the notional distribution under [section OB 74](#DLM1518910) (Statutory producer boards attaching imputation credits to notional distributions).
 
-**Calculation: [section OB 75](#DLM1518922)**
+**Calculation: section OB 75**
 
 (2) The amount of the dividend is calculated under [section OB 75](#DLM1518922) (Statutory producer boards’ notional distributions that are dividends).
 
@@ -2515,7 +2518,7 @@ company , liquidation , superannuation fund , superannuation scheme
 
 (3) A notional distribution of a co-operative company is a dividend if the company determines to attach an imputation credit to the notional distribution under [section OB 79](#DLM1518943) (Co-operative companies attaching imputation credits to notional distributions).
 
-**Calculation: [section OB 80](#DLM1518950)**
+**Calculation: section OB 80**
 
 (4) The amount of the dividend is calculated under [section OB 80](#DLM1518950) (Co-operative companies’ notional distributions that are dividends).
 
@@ -2554,9 +2557,9 @@ amount , dividend , emigrating company , shareholder
 - (a) an imputation credit attached to the dividend:
 - (b) a foreign dividend payment (FDP) credit attached to the dividend.
 
-**Relationship with sections [CD 16](#DLM1512574) and CD 17**
+**Relationship with sections CD 16 and CD 17**
 
-(2) Subsection (1) is overridden by sections [CD 16](#DLM1512574) and CD 17.
+(2) Subsection (1) is overridden by [sections CD 16](#DLM1512574) and [CD 17](#DLM1512580).
 
 **When subsection (1) does not apply**
 
@@ -2809,7 +2812,7 @@ company , director , dividend , employee , fringe benefit , non-executive direct
 - (b) the share is—
   - (i) a redeemable share under [section 68](../1993/105-companies-act-1993.md#DLM320409) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) or an equivalent provision of foreign law; or
   - (ii) issued under 1 of New Zealand’s Acts relating to co-operative companies; or
-  - (iii) subject to [section FA 2](#DLM1516258) (Recharacterisation of certain debentures) and [FZ 1](#DLM1516838) (Treatment of interest payable under debentures issued before certain date) or [section FA 2B(2)](#DLM2546227) (Stapled debt securities); or
+  - (iii) subject to [sections FA 2](#DLM1516258) (Recharacterisation of certain debentures) and [FZ 1](#DLM1516838) (Treatment of interest payable under debentures issued before certain date) or [section FA 2B(2)](#DLM2546227) (Stapled debt securities); or
   - (iv) a unit in a unit trust that is not a widely-held trust; and
 - (c) the share is either a fixed-rate share or a share for which the amount payable on cancellation is no more than the available subscribed capital per share calculated under the slice rule; and
 - (d) the shareholder does not have shareholder decision-making rights in relation to the share except—
@@ -2847,7 +2850,10 @@ amount , associated person , available subscribed capital , cancellation , Commi
 
 (1) Under the **ordering rule**, the available subscribed capital per share is calculated for a share using the formula—
 
-![Image](97-income-tax-act-2007/act_nzl_pub.2007_097_bdy_pt.c_spt.cd_sg.274_s.cd_23_ssg.293_ss.1_eqn.294_gph.295_v1.jpg)
+|  |
+| --- |
+| available subscribed capital of class |
+| shares being cancelled of class. |
 
 **Definition of items in formula**
 
@@ -2859,6 +2865,11 @@ amount , associated person , available subscribed capital , cancellation , Commi
 **Slice rule**
 
 (3) Under the **slice rule**, the available subscribed capital per share is calculated for a share using the formula—
+
+|  |
+| --- |
+| available subscribed capital of class |
+| shares of class. |
 
 ![Image](97-income-tax-act-2007/act_nzl_pub.2007_097_bdy_pt.c_spt.cd_sg.274_s.cd_23_ssg.297_ss.3_eqn.298_gph.299_v1.jpg)
 
@@ -2916,7 +2927,7 @@ amount , available subscribed capital , company , dividend , imputation credit a
 
 (1) An amount paid by a company in acquiring any of its shares is not a dividend if—
 
-- (a) the acquisition is treated as not resulting in the cancellation of the share, under [section 67A(1)](../1993/105-companies-act-1993.md#DLM320401) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) or [section 24](../1996/24-co-operative-companies-act-1996.md#DLM376853) of the [Co-operative Companies Act 1996](../1996/24-co-operative-companies-act-1996.md#DLM376809) (each of which relates to treasury stock); and
+- (a) the acquisition is treated as not resulting in the cancellation of the share, under [section 67A(1)](../1993/105-companies-act-1993.md#DLM320401) of the Companies Act 1993 or [section 24](../1996/24-co-operative-companies-act-1996.md#DLM376853) of the Co-operative Companies Act 1996 (each of which relates to treasury stock); and
 - (b) the acquisition is not part of a pro rata cancellation or something that is in substance a pro rata cancellation.
 
 **Reversion to on-market cancellation treatment**
@@ -2949,7 +2960,7 @@ amount , available subscribed capital , company , dividend , imputation credit a
 
 **Relief from imputation penalty tax**
 
-(6) No imputation penalty tax is imposed under [section 140B](../1994/166-tax-administration-act-1994.md#DLM356183) of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) (nor any late payment penalty imposed under that Act in relation to the imputation penalty tax) if it would not have arisen had subsection (5) applied only with effect from the date of cancellation or first anniversary, depending on which first causes subsection (2) to apply.
+(6) No imputation penalty tax is imposed under [section 140B](../1994/166-tax-administration-act-1994.md#DLM356183) of the Tax Administration Act 1994 (nor any late payment penalty imposed under that Act in relation to the imputation penalty tax) if it would not have arisen had subsection (5) applied only with effect from the date of cancellation or first anniversary, depending on which first causes subsection (2) to apply.
 
 agent , amount , arrangement , associated person , available subscribed capital , cancellation , company , co-operative company , dividend , imputation credit account , imputation penalty tax , New Zealand , on-market cancellation , ordering rule , pay , pro rata cancellation , recognised exchange , share , shareholder
 
@@ -3022,7 +3033,7 @@ amount , available capital distribution amount , available subscribed capital , 
   - (i) a voting interest or, if there is a market value circumstance in relation to either the first company or the associated company, a market value interest in the first company; and
   - (ii) a voting interest or, if there is a market value circumstance in relation to either the first company or the associated company, a market value interest in the associated company, of more than 10%.
 
-**Relationship with [section FA 3](#DLM1516263)**
+**Relationship with section FA 3**
 
 (4) Subsection (3) does not apply to a transfer of value that is subject to [section FA 3](#DLM1516263) (Recharacterisation of certain dividends: recovery of cost of shares held on revenue account).
 
@@ -87988,7 +87999,7 @@ In this Act, unless the context requires otherwise,—
   - (vi) a company or organisation, as defined in [section 6(2)](../2002/84-local-government-act-2002.md#DLM171482) of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872), that is subject to the control, directly or indirectly, of the New Zealand Local Government Association Incorporated:
   - (vii) New Zealand Local Government Insurance Corporation and any subsidiaries it has:
   - (viii) Watercare Services Limited and any subsidiaries it has: but
-- (b) does not include Auckland Transport (as established by [section 38](../2009/32-local-government-auckland-council-act-2009.md#DLM2044961) of the Local Government (Auckland Council) Act 2009) or Auckland Regional Holdings (as established by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/57-local-government-auckland-amendment-act-2004.md) of the [Local Government (Auckland) Amendment Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/57-local-government-auckland-amendment-act-2004.md)
+- (b) does not include Auckland Transport (as established by [section 38](../2009/32-local-government-auckland-council-act-2009.md#DLM2044961) of the Local Government (Auckland Council) Act 2009) or Auckland Regional Holdings (as established by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/57-local-government-auckland-amendment-act-2004.md) of the [Local Government (Auckland) Amendment Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/57-local-government-auckland-amendment-act-2004.md) or the New Zealand Local Government Funding Agency Limited
 
 **counted associate** is defined in [section CD 22(9)](#DLM1512596) (Returns of capital: off-market share cancellations) for the purposes of that section
 
@@ -89650,7 +89661,8 @@ In this Act, unless the context requires otherwise,—
   - (v) the Canterbury Museum Trust Board continued in existence by [section 5(1)](../../local/1993/4-canterbury-museum-trust-board-act-1993.md#DLM81360) of the [Canterbury Museum Trust Board Act 1993](../../local/1993/4-canterbury-museum-trust-board-act-1993.md#DLM81341):
   - (vi) the Otago Museum Trust Board continued in existence by [section 5(1)](../../local/1996/1-otago-museum-trust-board-act-1996.md#DLM83331) of the [Otago Museum Trust Board Act 1996](../../local/1996/1-otago-museum-trust-board-act-1996.md#DLM83312):
   - (vii) Auckland Transport (as established by [section 38](../2009/32-local-government-auckland-council-act-2009.md#DLM2044961) of the Local Government (Auckland Council) Act 2009):
-  - (viii) other than for the purposes of [section CW 39(4)](#DLM1513263) (Local authorities), Auckland Regional Holdings as established by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/57-local-government-auckland-amendment-act-2004.md) of the [Local Government (Auckland) Amendment Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/57-local-government-auckland-amendment-act-2004.md)
+  - (viii) other than for the purposes of [section CW 39(4)](#DLM1513263) (Local authorities), Auckland Regional Holdings as established by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/57-local-government-auckland-amendment-act-2004.md) of the [Local Government (Auckland) Amendment Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/57-local-government-auckland-amendment-act-2004.md):
+  - (ix) the New Zealand Local Government Funding Agency Limited while it is a council-controlled organisation within the meaning of [section 6(1)](../2002/84-local-government-act-2002.md#DLM171482) of the Local Government Act 2002
 
 **logbook term** is defined in [section DE 8](#DLM1513871) (Logbook term)
 
@@ -92010,6 +92022,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **convert**: substituted (with effect on 1 January 2009), on 6 October 2009, by [section 557(32)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **convert**: inserted, on 26 September 2008, by [section 76(2)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131379) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section YA 1 **cost of timber**: substituted (with effect on 1 April 2008), on 7 December 2009, by [section 118(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section YA 1 **council-controlled organisation** paragraph (b): amended, on 2 December 2011, by [section 14(1)](../2011/77-local-government-borrowing-act-2011.md#DLM3620730) of the Local Government Borrowing Act 2011 (2011 No 77).
 - Section YA 1 **council-controlled organisation** paragraph (b): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section YA 1 **cover review period**: inserted, on 1 July 2010, by [section 557(33)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **credit account continuity provisions** paragraph (c): substituted (with effect on 30 June 2009), on 6 October 2009, by [section 557(34)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -92212,6 +92225,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **listed research provider**: repealed, on 1 October 2009, by [section 20(4)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764950) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section YA 1 **loan** paragraph (b): amended (with effect on 30 June 2009), on 6 October 2009, by [section 557(117)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **local authority** paragraph (b)(vii): substituted, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section YA 1 **local authority** paragraph (b)(ix): added, on 2 December 2011, by [section 14(2)](../2011/77-local-government-borrowing-act-2011.md#DLM3620730) of the Local Government Borrowing Act 2011 (2011 No 77).
 - Section YA 1 **look-through company**: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 132(24)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **look-through company deduction**: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 132(25)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **look-through counted owner**: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 132(26)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
@@ -115969,6 +115983,8 @@ This Act is the [Taxation (Tax Administration and Remedial Matters) Act 2011](..
 
 (3) Section IQ 2(1), other than its heading, is replaced by the following:
 
+> (1) The total amount of attributed CFC net loss and FIF net loss, relating to a CFC or FIF that is resident in the jurisdiction when the loss arises, that is subtracted from the person's net income for the tax year is—
+>
 > - (a) the total amount of attributed CFC income and FIF income calculated under the branch equivalent method that the person derives in the tax year in relation to a CFC or FIF that is resident in the jurisdiction, if that amount is less than or equal to the amount referred to in paragraph (b); or
 > - (b) the total amount of such attributed CFC net loss and FIF net loss that—
 >   - (i) the person carries forward to the tax year:
@@ -116014,7 +116030,7 @@ This Act is the [Taxation (Tax Administration and Remedial Matters) Act 2011](..
 
 ### 1 General
 
-This is an eprint of the Income Tax Act 2007. The eprint incorporates all the amendments to the Act as at 29 August 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Income Tax Act 2007. The eprint incorporates all the amendments to the Act as at 2 December 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -116023,6 +116039,8 @@ Relevant provisions of any amending enactments that contain transitional, saving
 This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Local Government Borrowing Act 2011 (2011 No 77): [section 14](../2011/77-local-government-borrowing-act-2011.md#DLM3620730)
 
 Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63): [sections 4 to 140](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819601)
 
