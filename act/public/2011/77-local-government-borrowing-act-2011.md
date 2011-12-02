@@ -9,11 +9,19 @@ assent: "2011-09-19"
 
 # Local Government Borrowing Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/77-local-government-borrowing-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/77-local-government-borrowing-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/77-local-government-borrowing-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/77/en/2011-09-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/77-local-government-borrowing-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/77-local-government-borrowing-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/77-local-government-borrowing-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/77/en/2011-12-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 2 December 2011
 
 **Assent:** 19 September 2011
 
 **Commencement:** see section 2
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Department of Internal Affairs.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -31,11 +39,11 @@ This Act is the Local Government Borrowing Act 2011.
 
 (2) However, this Act is repealed on the day that is 12 months after the date on which it receives the Royal assent if the Funding Agency has not been registered by that date.
 
-2011-12-02
+<details><summary>Amendment history</summary>
 
-[Local Government Borrowing Act 2011](#DLM3620700)
+- Section 2(1): this Act brought into force, on 2 December 2011, being the day after the Funding Agency was registered under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569).
 
-This Act comes into force on the day after the Funding Agency is registered under the Companies Act 1993. However, this Act is repealed on the day that is 12 months after the date on which it receives the Royal assent if the Funding Agency has not been registered by that date. Update: (5/12/11): Michelle received email from Leeanne on 1/12/11 to say that it was registered on the 1 December 2011 and enclosed pdf of certificate of Incorporation, so came into force the day after 2 December 2011 (Doreen).
+</details>
 
 ### Preliminary provisions
 
@@ -192,20 +200,47 @@ This Act comes into force on the day after the Funding Agency is registered unde
 
 (3) In this section, **incidental arrangement** means an arrangement that would, if the Funding Agency were a local authority, come within the meaning of that term in [section 112](../2002/84-local-government-act-2002.md#DLM172378) of the Local Government Act 2002.
 
-**Legislative history**
+**Notes**
 
-2011-04-06 Introduction (Bill 281–1)
+### 1 General
 
-2011-05-17 First reading and referral to Local Government and Environment Committee
+This is a reprint of the Local Government Borrowing Act 2011. The reprint incorporates all the amendments to the Act as at 2 December 2011, as specified in the list of amendments at the end of these notes.
 
-2011-07-19 Reported from Local Government and Environment Committee (Bill 281–2)
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
-2011-09-06 Second reading
+### 2 Status of reprints
 
-2011-09-08 Divided from Local Government Borrowing Bill by committee of the whole House as Bill 281–3
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
 
-2011-09-14 Third reading
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
 
-2011-09-19 Royal assent
+### 3 How reprints are prepared
 
-This Act is administered by the Department of Internal Affairs.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
