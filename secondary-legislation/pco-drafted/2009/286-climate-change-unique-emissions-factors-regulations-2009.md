@@ -10,9 +10,9 @@ gazetted: "2009-10-01"
 
 # Climate Change (Unique Emissions Factors) Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/286-climate-change-unique-emissions-factors-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/286-climate-change-unique-emissions-factors-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/286-climate-change-unique-emissions-factors-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/286/en/2011-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/286-climate-change-unique-emissions-factors-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/286-climate-change-unique-emissions-factors-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/286-climate-change-unique-emissions-factors-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/286/en/2011-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2011
+**Version as at:** 5 December 2011
 
 Rt Hon Sir Peter Blanchard, Administrator of the Government
 
@@ -57,8 +57,6 @@ These regulations come into force on 1 January 2010.
 **Act** means the [Climate Change Response Act 2002](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM158583)
 
 **calorific value** means the energy content of a fuel on a gross or high heating value basis expressed in terajoules per tonne of fuel
-
-**chief executive** means the chief executive of the department responsible for the administration of [Part 4](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662481) of the Act
 
 **coal importing participant** means a person who is a participant under [section 54(1)(a)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662483) of the Act in respect of the activity listed in [Part 3](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662846) of Schedule 3 of the Act of importing coal
 
@@ -143,6 +141,7 @@ These regulations come into force on 1 January 2010.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 3(1) **chief executive**: revoked, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
 - Regulation 3(1) **fuel**: amended, on 1 January 2011, by [regulation 4(2)](../2010/337-climate-change-unique-emissions-factors-amendment-regulations-2010.md#DLM3252807) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2010 (SR 2010/337).
 - Regulation 3(1) **IPCC waste model**: inserted, on 1 January 2011, by [regulation 4(1)](../2010/337-climate-change-unique-emissions-factors-amendment-regulations-2010.md#DLM3252807) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2010 (SR 2010/337).
 - Regulation 3(1) **LFG**: inserted, on 1 January 2011, by [regulation 4(1)](../2010/337-climate-change-unique-emissions-factors-amendment-regulations-2010.md#DLM3252807) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2010 (SR 2010/337).
@@ -156,7 +155,7 @@ These regulations come into force on 1 January 2010.
 
 #### 4 Application for approval to use unique emissions factor
 
-(1) A participant applying for approval to use a unique emissions factor must make the application using the form prescribed by the chief executive.
+(1) A participant applying for approval to use a unique emissions factor must make the application using the form prescribed by the EPA.
 
 (2) The application must—
 
@@ -169,7 +168,7 @@ These regulations come into force on 1 January 2010.
 - (d) be accompanied by—
   - (i) a verification statement that complies with subclause (3):
   - (ii) a plan for ongoing sampling and testing of the fuel, gas, or waste to which the application relates:
-  - (iii) any other information the chief executive may require.
+  - (iii) any other information the EPA may require.
 
 (3) The verification statement must—
 
@@ -178,39 +177,46 @@ These regulations come into force on 1 January 2010.
 - (c) state that the verifier is satisfied as to all the matters in [regulation 24(1)(b) to (d)](#DLM2378508) in relation to the establishment and calculation of the unique emissions factor under these regulations; and
 - (d) be signed by the verifier.
 
-(4) An application for approval to use a unique emissions factor to calculate emissions in relation to a year must be submitted to the chief executive by 31 January in the following year.
+(4) An application for approval to use a unique emissions factor to calculate emissions in relation to a year must be submitted to the EPA by 31 January in the following year.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 4(1): amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
 - Regulation 4(2)(b)(ii): amended, on 1 January 2011, by [regulation 5(1)](../2010/337-climate-change-unique-emissions-factors-amendment-regulations-2010.md#DLM3252818) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2010 (SR 2010/337).
 - Regulation 4(2)(b)(iii): added, on 1 January 2011, by [regulation 5(2)](../2010/337-climate-change-unique-emissions-factors-amendment-regulations-2010.md#DLM3252818) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2010 (SR 2010/337).
 - Regulation 4(2)(d)(ii): amended, on 1 January 2011, by [regulation 5(3)](../2010/337-climate-change-unique-emissions-factors-amendment-regulations-2010.md#DLM3252818) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2010 (SR 2010/337).
+- Regulation 4(2)(d)(iii): amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Regulation 4(4): amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
 
 </details>
 
 <a id="DLM2378454"></a>
 
-#### 5 Chief executive may approve use of unique emissions factor
+#### 5 EPA may approve use of unique emissions factor
 
-(1) The chief executive may approve the use by a participant of a unique emissions factor when calculating emissions from an activity if satisfied that—
+(1) The EPA may approve the use by a participant of a unique emissions factor when calculating emissions from an activity if satisfied that—
 
 - (a) the person's application complies with [regulation 4](#DLM2378453); and
 - (b) the criteria in—
   - (i) [regulation 6](#DLM2378455) are met, if the application relates to a class or category of fuel:
   - (ii) [regulation 6A](#DLM3515112) are met, if the application relates to a class of waste disposed of at a disposal facility; and
-- (c) the verifier who has provided the verification statement required by [regulation 4(2)(d)](#DLM2378453) has been recognised by the chief executive as a person who can verify a unique emissions factor for the activity and that the recognition has not expired, or been surrendered, suspended, or revoked.
+- (c) the verifier who has provided the verification statement required by [regulation 4(2)(d)](#DLM2378453) has been recognised by the EPA as a person who can verify a unique emissions factor for the activity and that the recognition has not expired, or been surrendered, suspended, or revoked.
 
 (2) A unique emissions factor approved for use by a participant—
 
 - (a) may be used by the participant to calculate emissions only in relation to—
   - (i) fuel within the class (or in the case of fugitive coal seam gas, coal within the category), if the approval relates to a class or category of fuel:
   - (ii) waste within the class, if the approval relates to a class of waste disposed of at a disposal facility; and
-- (b) is subject to any conditions notified by the chief executive at the time of approval.
+- (b) is subject to any conditions notified by the EPA at the time of approval.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 5 heading: amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Regulation 5(1): amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
 - Regulation 5(1)(b): substituted, on 1 January 2011, by [regulation 6(1)](../2010/337-climate-change-unique-emissions-factors-amendment-regulations-2010.md#DLM3252819) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2010 (SR 2010/337).
+- Regulation 5(1)(c): amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
 - Regulation 5(2)(a): substituted, on 1 January 2011, by [regulation 6(2)](../2010/337-climate-change-unique-emissions-factors-amendment-regulations-2010.md#DLM3252819) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2010 (SR 2010/337).
+- Regulation 5(2)(b): amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
 
 </details>
 
@@ -218,7 +224,7 @@ These regulations come into force on 1 January 2010.
 
 #### 6 Criteria for class or category of fuel for which unique emissions factor may be used
 
-(1) A class of fuel for which the chief executive may approve the use of a unique emissions factor must comply with the following criteria:
+(1) A class of fuel for which the EPA may approve the use of a unique emissions factor must comply with the following criteria:
 
 - (a) if the activity for which the approval is sought—
   - (i) relates to owning or purchasing obligation fuel, the class must be a subset of a type of obligation fuel described in [regulation 4(1)](../2008/356-climate-change-liquid-fossil-fuels-regulations-2008.md#DLM1635632) of the Climate Change (Liquid Fossil Fuels) Regulations 2008:
@@ -233,10 +239,17 @@ These regulations come into force on 1 January 2010.
     - (B) if the unique emissions factor is calculated in accordance with the periodic source testing option, be a class or subset of a class in [Table 7](285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md#DLM2390359) of Schedule 2 of the Climate Change (Stationary Energy and Industrial Processes) Regulations 2009 that is combusted in particular equipment; and
 - (b) the class must have well-defined parameters so that fuel within the class may be easily identified and accounted for separately from fuel that is not within the class.
 
-(2) A category of coal for which the chief executive may approve the use of a unique emissions factor for fugitive coal seam gas must—
+(2) A category of coal for which the EPA may approve the use of a unique emissions factor for fugitive coal seam gas must—
 
 - (a) relate to underground mining at a particular coal mine or a subset of underground mining at a particular coal mine; and
 - (b) have well-defined parameters so that coal within the category may be easily identified and accounted for separately from coal that is not within the category.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6(1): amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Regulation 6(2): amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
+
+</details>
 
 <a id="DLM3515112"></a>
 
@@ -265,9 +278,15 @@ A class of waste disposed of at a disposal facility for which the chief executiv
 
 #### 7 Obligation fuel participant may apply for approval to use unique emissions factor
 
-(1) An obligation fuel participant may apply to the chief executive for approval to use a unique emissions factor when calculating emissions in relation to a class of obligation fuel in accordance with the [Climate Change (Liquid Fossil Fuels) Regulations 2008](../2008/356-climate-change-liquid-fossil-fuels-regulations-2008.md#DLM1635600).
+(1) An obligation fuel participant may apply to the EPA for approval to use a unique emissions factor when calculating emissions in relation to a class of obligation fuel in accordance with the [Climate Change (Liquid Fossil Fuels) Regulations 2008](../2008/356-climate-change-liquid-fossil-fuels-regulations-2008.md#DLM1635600).
 
 (2) However, an obligation fuel participant may apply for approval to use a unique emissions factor only if the difference between the unique emissions factor and the default emissions factor that would otherwise apply to the obligation fuel is more than 2%.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7(1): amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
+
+</details>
 
 <a id="DLM2378459"></a>
 
@@ -322,7 +341,7 @@ An obligation fuel participant who wishes to apply for approval to use a unique 
 
 #### 9 Coal participant may apply for approval to use unique emissions factor
 
-(1) A coal participant may apply to the chief executive for approval to use a unique emissions factor when calculating emissions in relation to—
+(1) A coal participant may apply to the EPA for approval to use a unique emissions factor when calculating emissions in relation to—
 
 - (a) a class of coal in accordance with the Climate Change (Stationary Energy and Industrial Processes) Regulations 2009; and
 - (b) if the coal participant is a coal mining participant, fugitive coal seam gas from a category of coal mined from underground mining in accordance with the Climate Change (Stationary Energy and Industrial Processes) Regulations 2009.
@@ -337,6 +356,12 @@ An obligation fuel participant who wishes to apply for approval to use a unique 
 - (b) if the class relates to coal that is combusted in particular equipment, calculate a unique emissions factor for the class of coal in accordance with [regulation 11](#DLM2378468).
 
 (5) Despite subclauses (2) and (4)(a), a coal participant may apply for approval to use a unique emissions factor calculated in accordance with [regulation 10](#DLM2378464) in relation to a class of coal only if the unique emissions factor is lower than the threshold emissions factor for the relevant type of coal specified in [Table 2](#DLM2378523) of the Schedule.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9(1): amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
+
+</details>
 
 <a id="DLM2378464"></a>
 
@@ -508,7 +533,7 @@ where—
 
 #### 13 Natural gas purchasing participant may apply for approval to use unique emissions factor
 
-(1) A natural gas purchasing participant may apply to the chief executive for approval to use a unique emissions factor for N<sub>2</sub>O and CH<sub>4</sub> or for all emissions when calculating emissions in relation to a class of natural gas in accordance with the Climate Change (Stationary Energy and Industrial Processes) Regulations 2009.
+(1) A natural gas purchasing participant may apply to the EPA for approval to use a unique emissions factor for N<sub>2</sub>O and CH<sub>4</sub> or for all emissions when calculating emissions in relation to a class of natural gas in accordance with the Climate Change (Stationary Energy and Industrial Processes) Regulations 2009.
 
 (2) A natural gas purchasing participant who wishes to apply for approval to use—
 
@@ -538,15 +563,27 @@ where—
 - (c) the calculations done under subclause (3), if relevant, and [regulation 23](#DLM2378501); and
 - (d) any other information required by the recognised verifier as necessary to provide verification of the unique emissions factor for the purposes of [regulation 24](#DLM2378508).
 
+<details><summary>Amendment history</summary>
+
+- Regulation 13(1): amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
+
+</details>
+
 ### Using geothermal fluid
 
 <a id="DLM2378480"></a>
 
 #### 14 Geothermal participant may apply for approval to use unique emissions factor
 
-(1) A geothermal participant may apply to the chief executive for approval to use a unique emissions factor when calculating emissions in relation to a class of geothermal fluid in accordance with the Climate Change (Stationary Energy and Industrial Processes) Regulations 2009.
+(1) A geothermal participant may apply to the EPA for approval to use a unique emissions factor when calculating emissions in relation to a class of geothermal fluid in accordance with the Climate Change (Stationary Energy and Industrial Processes) Regulations 2009.
 
 (2) However, a geothermal participant may apply for approval to use a unique emissions factor only if the difference between the unique emissions factor and the default emissions factor that would otherwise apply to the geothermal fluid is more than the estimated uncertainty.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14(1): amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
+
+</details>
 
 <a id="DLM2378481"></a>
 
@@ -699,9 +736,15 @@ A geothermal participant who wishes to apply for approval to use a unique emissi
 
 #### 18 Waste combustion participant may apply for approval to use unique emissions factor
 
-(1) A waste combustion participant may apply to the chief executive for approval to use a unique emissions factor when calculating emissions in relation to a class of used or waste oil, used tyres, or waste in accordance with the Climate Change (Stationary Energy and Industrial Processes) Regulations 2009.
+(1) A waste combustion participant may apply to the EPA for approval to use a unique emissions factor when calculating emissions in relation to a class of used or waste oil, used tyres, or waste in accordance with the Climate Change (Stationary Energy and Industrial Processes) Regulations 2009.
 
 (2) However, a waste combustion participant may apply for approval to use a unique emissions factor only if the difference between the unique emissions factor and the default emissions factor that would otherwise apply to the used or waste oil, used tyres, or waste is more than the estimated uncertainty.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 18(1): amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
+
+</details>
 
 <a id="DLM2378493"></a>
 
@@ -1137,18 +1180,27 @@ A waste participant who wishes to calculate a unique emissions factor for a clas
 
 (1) An application for recognition as a verifier in relation to any activity must—
 
-- (a) be made to the chief executive on the form prescribed for the purpose by the chief executive; and
-- (b) be accompanied by any supporting information that the chief executive may require.
+- (a) be made to the EPA on the form prescribed for the purpose by the EPA; and
+- (b) be accompanied by any supporting information that the EPA may require.
 
-(2) For the purpose of assessing the application, the chief executive may require an applicant to supply information additional to that contained in the application.
+(2) For the purpose of assessing the application, the EPA may require an applicant to supply information additional to that contained in the application.
 
-(3) If the applicant fails to supply the information within 3 months after the request, or within such further time as the chief executive may allow, the application lapses.
+(3) If the applicant fails to supply the information within 3 months after the request, or within such further time as the EPA may allow, the application lapses.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 25(1)(a): amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Regulation 25(1)(b): amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Regulation 25(2): amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Regulation 25(3): amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
+
+</details>
 
 <a id="DLM2378511"></a>
 
-#### 26 Chief executive may recognise individuals as verifiers
+#### 26 EPA may recognise individuals as verifiers
 
-(1) The chief executive may, on the application of an individual who meets the requirements in subclause (2), recognise the individual as a person who can verify unique emissions factors for 1 or more of the activities referred to in [regulation 27](#DLM2378512).
+(1) The EPA may, on the application of an individual who meets the requirements in subclause (2), recognise the individual as a person who can verify unique emissions factors for 1 or more of the activities referred to in [regulation 27](#DLM2378512).
 
 (2) An applicant must—
 
@@ -1167,6 +1219,8 @@ A waste participant who wishes to calculate a unique emissions factor for a clas
 
 <details><summary>Amendment history</summary>
 
+- Regulation 26 heading: amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Regulation 26(1): amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
 - Regulation 26(2)(a)(i): amended, on 7 July 2010, by [section 11](../../../act/public/2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043114) of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
 
 </details>
@@ -1175,7 +1229,7 @@ A waste participant who wishes to calculate a unique emissions factor for a clas
 
 #### 27 Activities in respect of which recognition can be given
 
-The activities for which the chief executive may recognise an individual to verify unique emissions factors are 1 or more of the following:
+The activities for which the EPA may recognise an individual to verify unique emissions factors are 1 or more of the following:
 
 - (a) the activities relating to owning obligation fuel ([Part 2](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662844) of Schedule 3 of the Act) and purchasing obligation jet fuel ([Part 3](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662874) of Schedule 4 of the Act):
 - (b) the activities relating to importing coal ([Part 3](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662846) of Schedule 3 of the Act), mining coal (Part 3 of Schedule 3 of the Act), and purchasing coal ([Part 4](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662876) of Schedule 4 of the Act):
@@ -1186,6 +1240,7 @@ The activities for which the chief executive may recognise an individual to veri
 
 <details><summary>Amendment history</summary>
 
+- Regulation 27: amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
 - Regulation 27(f): added, on 1 January 2011, by [regulation 9](../2010/337-climate-change-unique-emissions-factors-amendment-regulations-2010.md#DLM3252834) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2010 (SR 2010/337).
 
 </details>
@@ -1194,7 +1249,7 @@ The activities for which the chief executive may recognise an individual to veri
 
 #### 28 Grant of recognition
 
-(1) Where the chief executive grants an application by an individual for recognition to verify unique emissions factors, the chief executive must supply to the applicant a notice of recognition that specifies—
+(1) Where the EPA grants an application by an individual for recognition to verify unique emissions factors, the EPA must supply to the applicant a notice of recognition that specifies—
 
 - (a) the activities for which the applicant may verify unique emissions factors; and
 - (b) any conditions applying to the recognition; and
@@ -1208,39 +1263,58 @@ The activities for which the chief executive may recognise an individual to veri
   - (ii) it is suspended under [regulation 30](#DLM2378515) or revoked under [regulation 31](#DLM2378516); or
   - (iii) in the case of recognition granted for a stated period, the expiry of the period.
 
-(3) If the chief executive proposes to refuse to grant recognition for the activities applied for, the chief executive must first give the applicant—
+(3) If the EPA proposes to refuse to grant recognition for the activities applied for, the EPA must first give the applicant—
 
-- (a) a notice containing the particulars that will clearly inform the applicant of the substance of the grounds on which the chief executive proposes to refuse to recognise the applicant; and
-- (b) a copy (or adequate summary) of any information on which the chief executive relies in proposing to refuse to grant recognition; and
+- (a) a notice containing the particulars that will clearly inform the applicant of the substance of the grounds on which the EPA proposes to refuse to recognise the applicant; and
+- (b) a copy (or adequate summary) of any information on which the EPA relies in proposing to refuse to grant recognition; and
 - (c) a reasonable opportunity to make written submissions or be heard in respect of the matter.
 
-(4) If the chief executive subsequently decides to refuse to grant recognition, the chief executive must, as soon as practicable, give the applicant written notice of his or her decision and the reasons for the decision.
+(4) If the EPA subsequently decides to refuse to grant recognition, the EPA must, as soon as practicable, give the applicant written notice of his or her decision and the reasons for the decision.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28(1): amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Regulation 28(3): amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Regulation 28(3)(a): amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Regulation 28(3)(b): amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Regulation 28(4): amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
+
+</details>
 
 <a id="DLM2378514"></a>
 
 #### 29 Conditions of recognition
 
-(1) A grant of recognition under [regulation 26](#DLM2378511) may be subject to any conditions that the chief executive thinks fit to specify in the notice of recognition.
+(1) A grant of recognition under [regulation 26](#DLM2378511) may be subject to any conditions that the EPA thinks fit to specify in the notice of recognition.
 
-(2) A recognised verifier must notify the chief executive if for any reason the verifier breaches the conditions of recognition.
+(2) A recognised verifier must notify the EPA if for any reason the verifier breaches the conditions of recognition.
 
-(3) The chief executive may at any time, by written notice to a recognised verifier, revoke, amend, or add to any conditions imposed under subclause (1).
+(3) The EPA may at any time, by written notice to a recognised verifier, revoke, amend, or add to any conditions imposed under subclause (1).
 
-(4) The chief executive may not vary any condition of recognition imposed under this regulation without (to the extent practicable) first giving the recognised verifier concerned a reasonable opportunity to make written submissions to, or be heard by, the chief executive in relation to the matter.
+(4) The EPA may not vary any condition of recognition imposed under this regulation without (to the extent practicable) first giving the recognised verifier concerned a reasonable opportunity to make written submissions to, or be heard by, the EPA in relation to the matter.
 
 (5) However, subclause (4) does not apply where any variation to the conditions of recognition is made on the application of the recognised verifier concerned and in accordance with the terms of the application.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 29(1): amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Regulation 29(2): amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Regulation 29(3): amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Regulation 29(4): amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
+
+</details>
 
 <a id="DLM2378515"></a>
 
 #### 30 Suspension of recognition
 
-(1) The chief executive may, by notice in writing to a recognised verifier, suspend the verifier's recognition for a period not exceeding 3 months if the chief executive has reasonable grounds to believe that the performance of the verifier is unsatisfactory having regard to the requirements of these regulations.
+(1) The EPA may, by notice in writing to a recognised verifier, suspend the verifier's recognition for a period not exceeding 3 months if the EPA has reasonable grounds to believe that the performance of the verifier is unsatisfactory having regard to the requirements of these regulations.
 
-(2) The chief executive may impose conditions or requirements that must be satisfied if the suspension is to be lifted.
+(2) The EPA may impose conditions or requirements that must be satisfied if the suspension is to be lifted.
 
-(3) If the chief executive considers that conditions or requirements have not been satisfied within the suspension period, the chief executive may, by notice in writing, extend the suspension for a further period not exceeding 3 months.
+(3) If the EPA considers that conditions or requirements have not been satisfied within the suspension period, the EPA may, by notice in writing, extend the suspension for a further period not exceeding 3 months.
 
-(4) If the chief executive suspends recognition or extends a period of suspension, the notice of suspension or extension must specify—
+(4) If the EPA suspends recognition or extends a period of suspension, the notice of suspension or extension must specify—
 
 - (a) the reason for the suspension or extension; and
 - (b) the period of the suspension or extension; and
@@ -1248,51 +1322,86 @@ The activities for which the chief executive may recognise an individual to veri
 - (d) the functions and activities that the suspension or extension relates to; and
 - (e) any conditions or requirements to be met before or during the suspension.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 30(1): amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Regulation 30(2): amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Regulation 30(3): amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Regulation 30(4): amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
+
+</details>
+
 <a id="DLM2378516"></a>
 
 #### 31 Revocation of recognition
 
-(1) The chief executive may at any time, by notice in writing to a recognised verifier, revoke the verifier's recognition if satisfied that—
+(1) The EPA may at any time, by notice in writing to a recognised verifier, revoke the verifier's recognition if satisfied that—
 
 - (a) the verifier is not, or is no longer, competent or able to undertake the functions or activities for which the recognition was granted; or
 - (b) the verifier has failed to comply with any conditions of the recognition; or
-- (c) the verifier has contravened, or failed to comply with, any requirement of these regulations in any particular that in the opinion of the chief executive casts doubt on the verifier's competency to undertake the functions or activities for which the recognition was granted.
+- (c) the verifier has contravened, or failed to comply with, any requirement of these regulations in any particular that in the opinion of the EPA casts doubt on the verifier's competency to undertake the functions or activities for which the recognition was granted.
 
-(2) The chief executive may not revoke recognition unless he or she has first given the verifier a reasonable opportunity to make written submissions to, or to be heard by, the chief executive in relation to the matter.
+(2) The EPA may not revoke recognition unless he or she has first given the verifier a reasonable opportunity to make written submissions to, or to be heard by, the EPA in relation to the matter.
 
-(3) If recognition is revoked by the chief executive, the verifier whose recognition is revoked must, as soon as practicable,—
+(3) If recognition is revoked by the EPA, the verifier whose recognition is revoked must, as soon as practicable,—
 
-- (a) surrender to the chief executive his or her notice of recognition; and
+- (a) surrender to the EPA his or her notice of recognition; and
 - (b) take all reasonable steps to notify the fact of the revocation of recognition to each person who was a client of the verifier (in the verifier's capacity as a recognised verifier) immediately before the revocation.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 31(1): amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Regulation 31(1)(c): amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Regulation 31(2): amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Regulation 31(3): amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Regulation 31(3)(a): amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
+
+</details>
 
 <a id="DLM2378517"></a>
 
 #### 32 Surrender of recognition
 
-(1) A recognised verifier may at any time surrender his or her recognition by notice in writing to the chief executive.
+(1) A recognised verifier may at any time surrender his or her recognition by notice in writing to the EPA.
 
 (2) A surrender takes effect on—
 
-- (a) the expiry of 3 months after the date of receipt of the notice by the chief executive; or
-- (b) any earlier date that the chief executive may approve.
+- (a) the expiry of 3 months after the date of receipt of the notice by the EPA; or
+- (b) any earlier date that the EPA may approve.
 
-(3) On or before the surrender takes effect, the recognised verifier must return his or her notice of recognition to the chief executive.
+(3) On or before the surrender takes effect, the recognised verifier must return his or her notice of recognition to the EPA.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 32(1): amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Regulation 32(2)(a): amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Regulation 32(2)(b): amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Regulation 32(3): amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
+
+</details>
 
 <a id="DLM2378518"></a>
 
 #### 33 Substituted notice of recognition
 
-The chief executive may, if he or she thinks fit, cancel a notice of recognition, and issue a new notice in substitution for it,—
+The EPA may, if he or she thinks fit, cancel a notice of recognition, and issue a new notice in substitution for it,—
 
 - (a) if the terms or conditions of the recognition are to be or have been varied under regulation 29; or
 - (b) if the existing notice has become disfigured or dilapidated or contains a mistake; or
-- (c) if the chief executive is satisfied that the notice has been lost or destroyed.
+- (c) if the EPA is satisfied that the notice has been lost or destroyed.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 33: amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Regulation 33(c): amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
+
+</details>
 
 <a id="DLM2378519"></a>
 
 #### 34 List of recognised individuals
 
-(1) The chief executive must keep a list of individuals who have been recognised as verifiers.
+(1) The EPA must keep a list of individuals who have been recognised as verifiers.
 
 (2) The list must—
 
@@ -1300,10 +1409,19 @@ The chief executive may, if he or she thinks fit, cancel a notice of recognition
   - (i) the names of recognised verifiers; and
   - (ii) the activities for which each recognised verifier is authorised to undertake verification functions under these regulations; and
 - (b) be available on—
-  - (i) the Internet site of the chief executive; and
-  - (ii) on request from the office of the chief executive at no cost.
+  - (i) the Internet site of the EPA; and
+  - (ii) on request from the office of the EPA at no cost.
 
-(3) The chief executive must note next to a verifier's name if his or her recognition has been suspended, and must remove the name immediately if the recognition expires or is revoked.
+(3) The EPA must note next to a verifier's name if his or her recognition has been suspended, and must remove the name immediately if the recognition expires or is revoked.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 34(1): amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Regulation 34(2)(b)(i): amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Regulation 34(2)(b)(ii): amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Regulation 34(3): amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
+
+</details>
 
 <a id="DLM2378520"></a>
 
@@ -1409,7 +1527,7 @@ Date of notification in *Gazette*: 1 October 2009.
 
 ### 1 General
 
-This is a reprint of the Climate Change (Unique Emissions Factors) Regulations 2009. The reprint incorporates all the amendments to the regulations as at 1 January 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Climate Change (Unique Emissions Factors) Regulations 2009. The reprint incorporates all the amendments to the regulations as at 5 December 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1449,6 +1567,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Environmental Protection Authority Act 2011 (2011 No 14): [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997)
 
 [Climate Change (Unique Emissions Factors) Amendment Regulations 2010](../2010/337-climate-change-unique-emissions-factors-amendment-regulations-2010.md#DLM3252800) (SR 2010/337)
 
