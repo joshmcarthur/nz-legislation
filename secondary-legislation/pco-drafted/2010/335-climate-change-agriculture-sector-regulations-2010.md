@@ -10,9 +10,9 @@ gazetted: "2010-09-24"
 
 # Climate Change (Agriculture Sector) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/335-climate-change-agriculture-sector-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/335-climate-change-agriculture-sector-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/335-climate-change-agriculture-sector-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/335/en/2011-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/335-climate-change-agriculture-sector-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/335-climate-change-agriculture-sector-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/335-climate-change-agriculture-sector-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/335/en/2011-12-05B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2011
+**Version as at:** 25 October 2012
 
 Anand Satyanand, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-These regulations are administered by the Ministry of Forestry and Agriculture.
+These regulations are administered by the Ministry for Primary Industries.
 
 Pursuant to [sections 163](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662740) and [168](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662745) of the Climate Change Response Act 2002, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister for Climate Change Issues, makes the following regulations.
 
@@ -52,21 +52,22 @@ In these regulations, unless the context otherwise requires,—
 
 **Act** means the [Climate Change Response Act 2002](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM158583)
 
-**bull** means an uncastrated male bovine, but, in relation to table 1 or 2 only, excludes a vealer
+**bull** means an uncastrated male bovine
 
-**cattle** means any group or combination of bulls, cows, heifers, steers, or vealers
+**calf** means a male or female bovine that—
 
-**cow** means a female bovine with more than 6 permanent teeth, but, in relation to table 1 or 2 only, excludes a vealer
+- (a) is under 12 months of age; and
+- (b) weighs less than 40 kg at the slaughter point
+
+**cattle** means any group or combination of bulls, calves, cows, heifers, steers, or vealers
+
+**cow** means a female bovine with more than 6 permanent teeth
 
 **customs point** means the point where goods are entered for import under [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) or export under [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996
 
-**deer** means any group or combination of hinds or stags
-
 **ewe** means a female sheep with more than 2 permanent teeth
 
-**heifer** means a female bovine with no more than 6 permanent teeth, but in relation to table 1 or 2 only, excludes a vealer
-
-**hind** means a female deer
+**heifer** means a female bovine with no more than 6 permanent teeth
 
 **hogget** means a male sheep or female sheep with 1 or 2 permanent teeth
 
@@ -74,13 +75,9 @@ In these regulations, unless the context otherwise requires,—
 
 **layer hen** means a bird that is kept to produce eggs for sale
 
-**milk fat** means the fat content of raw milk from sheep
-
-**milk solids** means milk-fat and protein components of raw milk from cows, heifers, or goats
+**milk solids** means milk-fat and protein components of raw milk (being untreated milk) from cows, heifers, or goats
 
 **ram** means an uncastrated male sheep with more than 2 permanent teeth
-
-**raw milk** means untreated milk from cows, heifers, sheep, or goats
 
 **sheep** means any group or combination of ewes, hoggets, lambs, rams, or wethers
 
@@ -89,9 +86,7 @@ In these regulations, unless the context otherwise requires,—
 - (a) broken down into cuts or boneless products; or
 - (b) chilled or frozen
 
-**stag** means a male deer
-
-**steer** means a castrated male bovine, but, in relation to table 1 or 2 only, excludes a vealer
+**steer** means a castrated male bovine
 
 **synthetic fertilisers containing nitrogen** means a nitrogen-containing substance or mix of substances, produced by chemical manufacture,—
 
@@ -106,6 +101,23 @@ In these regulations, unless the context otherwise requires,—
 - (b) weighs between 40 kg and 160 kg at the slaughter point
 
 **wether** means a castrated male sheep with more than 2 permanent teeth.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3 **bull**: replaced, on 25 October 2012 (applying on and from 1 January 2012), by [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/315-climate-change-agriculture-sector-amendment-regulations-2012.md) of the Climate Change (Agriculture Sector) Amendment Regulations 2012 (SR 2012/315).
+- Regulation 3 **calf**: inserted, on 25 October 2012 (applying on and from 1 January 2012), by [regulation 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/315-climate-change-agriculture-sector-amendment-regulations-2012.md) of the Climate Change (Agriculture Sector) Amendment Regulations 2012 (SR 2012/315).
+- Regulation 3 **cattle**: replaced, on 25 October 2012 (applying on and from 1 January 2012), by [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/315-climate-change-agriculture-sector-amendment-regulations-2012.md) of the Climate Change (Agriculture Sector) Amendment Regulations 2012 (SR 2012/315).
+- Regulation 3 **cow**: replaced, on 25 October 2012 (applying on and from 1 January 2012), by [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/315-climate-change-agriculture-sector-amendment-regulations-2012.md) of the Climate Change (Agriculture Sector) Amendment Regulations 2012 (SR 2012/315).
+- Regulation 3 **deer**: revoked, on 25 October 2012 (applying on and from 1 January 2012), by [regulation 5(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/315-climate-change-agriculture-sector-amendment-regulations-2012.md) of the Climate Change (Agriculture Sector) Amendment Regulations 2012 (SR 2012/315).
+- Regulation 3 **heifer**: replaced, on 25 October 2012 (applying on and from 1 January 2012), by [regulation 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/315-climate-change-agriculture-sector-amendment-regulations-2012.md) of the Climate Change (Agriculture Sector) Amendment Regulations 2012 (SR 2012/315).
+- Regulation 3 **hind**: revoked, on 25 October 2012 (applying on and from 1 January 2012), by [regulation 5(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/315-climate-change-agriculture-sector-amendment-regulations-2012.md) of the Climate Change (Agriculture Sector) Amendment Regulations 2012 (SR 2012/315).
+- Regulation 3 **milk fat**: revoked, on 25 October 2012 (applying on and from 1 January 2012), by [regulation 5(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/315-climate-change-agriculture-sector-amendment-regulations-2012.md) of the Climate Change (Agriculture Sector) Amendment Regulations 2012 (SR 2012/315).
+- Regulation 3 **milk solids**: replaced, on 25 October 2012 (applying on and from 1 January 2012), by [regulation 5(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/315-climate-change-agriculture-sector-amendment-regulations-2012.md) of the Climate Change (Agriculture Sector) Amendment Regulations 2012 (SR 2012/315).
+- Regulation 3 **raw milk**: revoked, on 25 October 2012 (applying on and from 1 January 2012), by [regulation 5(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/315-climate-change-agriculture-sector-amendment-regulations-2012.md) of the Climate Change (Agriculture Sector) Amendment Regulations 2012 (SR 2012/315).
+- Regulation 3 **stag**: revoked, on 25 October 2012 (applying on and from 1 January 2012), by [regulation 5(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/315-climate-change-agriculture-sector-amendment-regulations-2012.md) of the Climate Change (Agriculture Sector) Amendment Regulations 2012 (SR 2012/315).
+- Regulation 3 **steer**: replaced, on 25 October 2012 (applying on and from 1 January 2012), by [regulation 5(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/315-climate-change-agriculture-sector-amendment-regulations-2012.md) of the Climate Change (Agriculture Sector) Amendment Regulations 2012 (SR 2012/315).
+
+</details>
 
 <a id="DLM3253055"></a>
 
@@ -156,68 +168,95 @@ where—
 
 <a id="DLM3253059"></a>
 
-#### 7 Information required to calculate emissions from slaughtering cattle, deer, goats, pigs, poultry, or sheep
+#### 7 Information required to calculate emissions from slaughtering certain cattle, deer, goats, pigs, poultry, or sheep
 
-A participant who, in a year, carries out the activity of slaughtering cattle, deer, goats, pigs, poultry, or sheep and is the operator of a risk management programme registered under the [Animal Products Act 1999](../../../act/public/1999/93-animal-products-act-1999.md#DLM33501), but is not a retail butcher (as defined in [section 4(1)](../../../act/public/1999/93-animal-products-act-1999.md#DLM33515) of the Animal Products Act 1999), must collect and record the following information:
+(1) This regulation applies to a participant who, in a year,—
 
-- (a) for each animal type listed in [table 1](#DLM3253074) of the Schedule slaughtered during the year, the total number of tonnes of that slaughtered animal type as calculated at the slaughter point; and
-- (b) for each animal type listed in [table 2](#DLM3253076) of the Schedule slaughtered during the year, the total number of animals of that slaughtered animal type.
+- (a) carries out the activity of slaughtering for human consumption cattle (other than calves and vealers), deer, goats, pigs, poultry (other than layer hens), or sheep; and
+- (b) is the operator of a risk management programme registered under the [Animal Products Act 1999](../../../act/public/1999/93-animal-products-act-1999.md#DLM33501); but
+- (c) is not a retail butcher (as defined in [section 4(1)](../../../act/public/1999/93-animal-products-act-1999.md#DLM33515) of the Animal Products Act 1999).
+
+(2) The participant must collect and record, for each animal type listed in [table 1](#DLM4855229) of the Schedule slaughtered during the year, the total number of tonnes of that animal type slaughtered for human consumption, as calculated at the slaughter point.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7: replaced, on 25 October 2012 (applying on and from 1 January 2012), by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/315-climate-change-agriculture-sector-amendment-regulations-2012.md) of the Climate Change (Agriculture Sector) Amendment Regulations 2012 (SR 2012/315).
+
+</details>
 
 <a id="DLM3253060"></a>
 
-#### 8 Method of calculating emissions from slaughtering cattle, deer, goats, pigs, poultry, or sheep
+#### 8 Method of calculating emissions from slaughtering certain cattle, deer, goats, pigs, poultry, or sheep
 
-(1) A participant who, in a year, carries out the activity of slaughtering cattle, deer, goats, pigs, poultry, or sheep and is the operator of a risk management programme registered under the [Animal Products Act 1999](../../../act/public/1999/93-animal-products-act-1999.md#DLM33501), but is not a retail butcher (as defined in [section 4(1)](../../../act/public/1999/93-animal-products-act-1999.md#DLM33515) of the Animal Products Act 1999), must use the following formula to calculate emissions from the activity for the year for each animal type:
+(1) This regulation applies to a participant who, in a year,—
 
-E = (A × B) + (C × D)
+- (a) carries out the activity of slaughtering for human consumption cattle (other than calves and vealers), deer, goats, pigs, poultry (other than layer hens), or sheep; and
+- (b) is the operator of a risk management programme registered under the [Animal Products Act 1999](../../../act/public/1999/93-animal-products-act-1999.md#DLM33501); but
+- (c) is not a retail butcher (as defined in [section 4(1)](../../../act/public/1999/93-animal-products-act-1999.md#DLM33515) of the Animal Products Act 1999).
 
-where—
-
-*E* is the emissions in tonnes from the slaughter in the year of an animal type for which information is recorded under [regulation 7(a) or (b)](#DLM3253059) for that animal type
-
-*A* is, where information is recorded under [regulation 7(a)](#DLM3253059) for an animal type, the total number of tonnes as recorded under regulation 7(a) for that animal type
-
-*B* is the emissions factor for the animal type dealt with in A
-
-*C* is, where information is recorded under [regulation 7(b)](#DLM3253059) for an animal type, the total number of animals slaughtered as recorded under regulation 7(b) of that animal type
-
-*D* is the emissions factor for the animal type dealt with in C.
-
-(2) If a participant carries out the slaughtering of more than 1 animal type, the participant must add up the results of the calculation for each animal type and record the total.
-
-<a id="DLM3253062"></a>
-
-#### 9 Information required to calculate emissions from dairy processing of milk or colostrum
-
-A participant who, in a year, carries out the activity of dairy processing of milk or colostrum must collect and record the following information:
-
-- (a) the total quantity in tonnes of milk solids from goats subject to dairy processing by the participant in the year; and
-- (b) the total quantity in tonnes of milk solids from cows or heifers subject to dairy processing by the participant in the year; and
-- (c) the total quantity in tonnes of milk fat from sheep subject to dairy processing by the participant in the year.
-
-<a id="DLM3253063"></a>
-
-#### 10 Method of calculating emissions from dairy processing of milk or colostrum
-
-(1) A participant who, in a year, carries out the activity of dairy processing of milk or colostrum must use the following formula to calculate emissions from the activity for the year:
+(2) The participant must use the following formula to calculate emissions from the activity for the year for each animal type:
 
 E = A × B
 
 where—
 
-*E* is the emissions in tonnes from the dairy processing of milk or colostrum for each animal type listed in [table 3](#DLM3253078) of the Schedule
+*E* is the emissions in tonnes from the slaughter of an animal type for which information is recorded under regulation 7
 
-*A* is the total quantity in tonnes of—<br>- (a) milk solids from goats recorded under [regulation 9(a)](#DLM3253062) that is subject to dairy processing by the participant; or<br>- (b) milk solids from cows or heifers recorded under [regulation 9(b)](#DLM3253062) that is subject to dairy processing by the participant; or<br>- (c) milk fat from sheep recorded under [regulation 9(c)](#DLM3253062) that is subject to dairy processing by the participant
+*A* is the total number of tonnes of that animal type as recorded under regulation 7
 
-*B* is the emissions factor, as listed in [table 3](#DLM3253078) of the Schedule, for goats, cows, heifers, or sheep from which milk solids or milk fat was produced.
+*B* is the emissions factor set out in [table 1](#DLM4855229) of the Schedule for that animal type.
 
-(2) If a participant carries out dairy processing for more than 1 animal type, the participant must add up the results of the calculation for each animal type and record the total.
+(3) If the participant carries out the slaughtering of more than 1 animal type, the participant must add up the results of the calculation for each animal type and record the total.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8: replaced, on 25 October 2012 (applying on and from 1 January 2012), by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/315-climate-change-agriculture-sector-amendment-regulations-2012.md) of the Climate Change (Agriculture Sector) Amendment Regulations 2012 (SR 2012/315).
+
+</details>
+
+<a id="DLM3253062"></a>
+
+#### 9 Information required to calculate emissions from dairy processing of milk or colostrum
+
+A participant who, in a year, carries out the activity of dairy processing of milk or colostrum from cows or heifers must collect and record the total quantity in tonnes of milk solids from the cows or heifers subject to dairy processing by the participant in the year.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9: replaced, on 25 October 2012 (applying on and from 1 January 2012), by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/315-climate-change-agriculture-sector-amendment-regulations-2012.md) of the Climate Change (Agriculture Sector) Amendment Regulations 2012 (SR 2012/315).
+
+</details>
+
+<a id="DLM3253063"></a>
+
+#### 10 Method of calculating emissions from dairy processing of milk or colostrum
+
+A participant who, in a year, carries out the activity of dairy processing of milk or colostrum from cows or heifers must use the following formula to calculate emissions from the activity for the year:
+
+E = A × 8.5
+
+where—
+
+*E* is the emissions in tonnes from the dairy processing of milk or colostrum from the cows or heifers
+
+*A* is the total quantity in tonnes of milk solids from the cows or heifers as recorded under regulation 9.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10: replaced, on 25 October 2012 (applying on and from 1 January 2012), by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/315-climate-change-agriculture-sector-amendment-regulations-2012.md) of the Climate Change (Agriculture Sector) Amendment Regulations 2012 (SR 2012/315).
+
+</details>
 
 <a id="DLM3253065"></a>
 
 #### 11 Information required to calculate emissions from exporting from New Zealand live cattle, pigs, or sheep
 
-A participant who, in a year, carries out the activity of exporting from New Zealand live cattle, pigs, or sheep in accordance with an animal welfare export certificate must collect and record the total number of animals of each animal type listed in [table 4](#DLM3253080) of the Schedule that are exported live from New Zealand during the year.
+A participant who, in a year, carries out the activity of exporting from New Zealand live cattle, pigs, or sheep in accordance with an animal welfare export certificate must collect and record the total number of animals of each animal type listed in [table 2](#DLM4855231) of the Schedule that are exported live from New Zealand during the year.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11: amended, on 25 October 2012 (applying on and from 1 January 2012), by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/315-climate-change-agriculture-sector-amendment-regulations-2012.md) of the Climate Change (Agriculture Sector) Amendment Regulations 2012 (SR 2012/315).
+
+</details>
 
 <a id="DLM3253066"></a>
 
@@ -286,86 +325,45 @@ An emissions return submitted by a participant required to comply with these reg
 
 ## Schedule Emissions factors
 
-[rr 7](#DLM3253059), [10](#DLM3253063), [11](#DLM3253065)
+[rr 7](#DLM3253059), [8](#DLM3253060), [11](#DLM3253065)
 
-<a id="DLM3253074"></a>
+<details><summary>Amendment history</summary>
 
-### Table 1 Slaughtering cattle, deer, goats, pigs, poultry, and sheep
+- Schedule: replaced, on 25 October 2012 (applying on and from 1 January 2012), by [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/315-climate-change-agriculture-sector-amendment-regulations-2012.md) of the Climate Change (Agriculture Sector) Amendment Regulations 2012 (SR 2012/315).
+
+</details>
+
+<a id="DLM4855229"></a>
+
+### Table 1 Slaughtering certain cattle, deer, goats, pigs, poultry, or sheep
 
 | **Animal type** | **Emissions factor for each tonne of animal type calculated at slaughter point** |
 | --- | --- |
-| Bull | 11.0 |
-| Cow | 7.9 |
-| Heifer | 7.1 |
-| Steer | 10.5 |
-| Vealer | 5.2 |
-| Hind | 7.3 |
-| Stag (less than 80 kg) | 8.2 |
-| Stag (80 kg or more) | 17.0 |
-| Goat | 17.6 |
-| Pig | 3.5 |
-| Poultry | 0.5 |
-| Ewe | 7.5 |
-| Hogget | 8.3 |
-| Lamb | 4.5 |
-| Ram | 23.5 |
-| Wether | 23.1 |
-| Adult sheep (being ewes or wethers not distinguished by processors) | 15.7 |
+| *Cattle* |  |
+| Bull (other than a calf or vealer) | 12.70 |
+| Cow (other than a calf or vealer) | 12.70 |
+| Heifer (other than a calf or vealer) | 12.70 |
+| Steer (other than a calf or vealer) | 12.70 |
+| *Sheep* |  |
+| Hogget | 12.70 |
+| Lamb | 12.70 |
+| Ram | 12.70 |
+| Other adult sheep (being a ewe or wether) | 12.70 |
+| *Others* |  |
+| Deer | 21.00 |
+| Goat | 12.70 |
+| Pig | 1.76 |
+| Poultry (other than a layer hen) | 0.20 |
 
-<a id="DLM3253076"></a>
+<a id="DLM4855231"></a>
 
-### Table 2 Slaughtering cattle, deer, goats, pigs, poultry, and sheep
-
-| **Animal type** | **Emissions factor for each animal type** |
-| --- | --- |
-| Bull | 1.980 |
-| Cow | 1.980 |
-| Heifer | 1.980 |
-| Steer | 1.980 |
-| Vealer | 1.980 |
-| Hind | 0.770 |
-| Stag (less than 90 kg) | 0.770 |
-| Stag (90 kg or more) | 0.770 |
-| Goat | 0.250 |
-| Pig | 0.027 |
-| Poultry | 0.000 |
-| Ewe | 0.300 |
-| Hogget | 0.300 |
-| Lamb | 0.300 |
-| Ram | 0.300 |
-| Wether | 0.300 |
-| Adult sheep (being ewes and wethers not distinguished by processors) | 0.300 |
-
-<a id="DLM3253078"></a>
-
-### Table 3 Processing of milk or colostrum
-
-| **Animal type** | **Emissions factor for each tonne of milk solids or milk fat** |
-| --- | --- |
-| Cow or heifer | 6.14 |
-| Goat | 2.69 |
-| Sheep | 7.61 |
-
-<a id="DLM3253080"></a>
-
-### Table 4 Exporting live cattle, pigs, or sheep
+### Table 2 Exporting live cattle, pigs, or sheep
 
 | **Animal type** | **Emissions factor for each animal type for live export** |
 | --- | --- |
-| Bull less than 1 year | 3.10 |
-| Bull 1 year up to 2 years | 5.70 |
-| Bull 2 years and older | 8.20 |
-| Cow or heifer older than 1 year | 4.50 |
-| Heifer younger than 1 year | 2.70 |
-| Steer younger than 1 year | 3.00 |
-| Steer older than 1 year | 5.40 |
-| Pig up to 6 months | 0.32 |
-| Pig 6 months up to 1 year | 0.61 |
-| Pig 1 year and older | 0.61 plus 0.59 for each additional year (for example: 3-year-old = 0.61 + 0.59 + 0.59 = 1.79) |
-| Ewe and female hogget | 0.49 |
-| Lamb | 0.39 |
-| Male hogget | 0.61 |
-| Ram or wether | 1.00 |
+| Cattle | 2.30 |
+| Pig | 0.12 |
+| Sheep | 0.27 |
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
@@ -377,7 +375,7 @@ Date of notification in *Gazette*: 24 September 2010.
 
 ### 1 General
 
-This is a reprint of the Climate Change (Agriculture Sector) Regulations 2010. The reprint incorporates all the amendments to the regulations as at 5 December 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Climate Change (Agriculture Sector) Regulations 2010. The reprint incorporates all the amendments to the regulations as at 25 October 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -417,5 +415,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Climate Change (Agriculture Sector) Amendment Regulations 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/315-climate-change-agriculture-sector-amendment-regulations-2012.md) (SR 2012/315)
 
 Environmental Protection Authority Act 2011 (2011 No 14): [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997)
