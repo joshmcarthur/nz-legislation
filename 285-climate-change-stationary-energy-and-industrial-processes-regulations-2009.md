@@ -10,9 +10,9 @@ gazetted: "2009-10-01"
 
 # Climate Change (Stationary Energy and Industrial Processes) Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/285/en/2011-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/285/en/2011-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2011
+**Version as at:** 5 December 2011
 
 Rt Hon Sir Peter Blanchard, Administrator of the Government
 
@@ -79,8 +79,6 @@ These regulations come into force on 1 January 2010.
 - (b) in relation to motor vehicles, means a category specified in [table 3](#DLM3514041) of Schedule 2A
 
 **charge**, in relation to sulphur hexafluoride or a class of hydro fluorocarbons or per fluorocarbons contained in pre-charged equipment or motor vehicles, means the amount of the gas or class of gas contained in the equipment or motor vehicles
-
-**chief executive** means the chief executive of the department responsible for the administration of [Part 4](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662481) of the Act
 
 **class** has the meaning set out in [regulation 4](#DLM2390306)
 
@@ -175,7 +173,7 @@ These regulations come into force on 1 January 2010.
 
 **type**, in relation to pre-charged equipment or a motor vehicle, means a model or type of pre-charged equipment or motor vehicle that has the same characteristics, including (but not limited to) the amount and composition of synthetic greenhouse gases it contains
 
-**unique emissions factor** means a unique emissions factor that the chief executive has, under [section 91](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662656) of the Act, approved a participant to use for the purpose of calculating emissions in accordance with these regulations
+**unique emissions factor** means a unique emissions factor that the EPA has, under [section 91](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662656) of the Act, approved a participant to use for the purpose of calculating emissions in accordance with these regulations
 
 **vent**, in relation to natural gas, means release uncombusted gas into the atmosphere during the production and processing of natural gas.
 
@@ -210,7 +208,7 @@ These regulations come into force on 1 January 2010.
 
 (5) A unique emissions factor is in force for the purposes of these regulations if—
 
-- (a) its use to calculate emissions has been approved by the chief executive under [section 91(1)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662656) of the Act; and
+- (a) its use to calculate emissions has been approved by the EPA under [section 91(1)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662656) of the Act; and
 - (b) the approval has not ceased to have effect under [section 91(2)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662656) of the Act.
 
 <details><summary>Amendment history</summary>
@@ -218,6 +216,7 @@ These regulations come into force on 1 January 2010.
 - Regulation 3(1) **ASHRAE designation**: inserted, on 1 January 2011, by [regulation 4(1)](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256601) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
 - Regulation 3(1) **category**: substituted, on 1 January 2011, by [regulation 4(2)](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256601) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
 - Regulation 3(1) **charge**: inserted, on 1 January 2011, by [regulation 4(1)](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256601) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
+- Regulation 3(1) **chief executive**: revoked, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
 - Regulation 3(1) **coal miner**: substituted, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Regulation 3(1) **excluded goods**: inserted, on 1 January 2011, by [regulation 4(1)](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256601) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
 - Regulation 3(1) **gas miner**: substituted, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
@@ -227,6 +226,8 @@ These regulations come into force on 1 January 2010.
 - Regulation 3(1) **pre-charged equipment**: inserted, on 1 January 2011, by [regulation 4(1)](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256601) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
 - Regulation 3(1) **synthetic greenhouse gas**: inserted, on 1 January 2011, by [regulation 4(1)](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256601) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
 - Regulation 3(1) **type**: inserted, on 1 January 2011, by [regulation 4(1)](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256601) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
+- Regulation 3(1) **unique emissions factor**: amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Regulation 3(5)(a): amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
 
 </details>
 
@@ -286,13 +287,21 @@ In these regulations, unless the context otherwise requires, **class**,—
 
 <a id="DLM2394272"></a>
 
-#### 5 Chief executive may issue guidelines or standards
+#### 5 EPA may issue guidelines or standards
 
-(1) The chief executive may, by notice in the *Gazette*, issue guidelines or standards in relation to the information required to be collected by these regulations.
+(1) The EPA may, by notice in the *Gazette*, issue guidelines or standards in relation to the information required to be collected by these regulations.
 
-(2) The chief executive may, by notice in the *Gazette*, amend or revoke a guideline or standard.
+(2) The EPA may, by notice in the *Gazette*, amend or revoke a guideline or standard.
 
 (3) A participant who complies with a guideline or standard that is issued under this regulation, and is in force, is to be treated as complying with the requirements of these regulations to which the guideline or standard relates.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5 heading: amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Regulation 5(1): amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Regulation 5(2): amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
+
+</details>
 
 <a id="DLM2394273"></a>
 
@@ -2651,7 +2660,7 @@ Date of notification in *Gazette*: 1 October 2009.
 
 ### 1 General
 
-This is a reprint of the Climate Change (Stationary Energy and Industrial Processes) Regulations 2009. The reprint incorporates all the amendments to the regulations as at 1 January 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Climate Change (Stationary Energy and Industrial Processes) Regulations 2009. The reprint incorporates all the amendments to the regulations as at 5 December 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2691,6 +2700,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Environmental Protection Authority Act 2011 (2011 No 14): [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997)
 
 [Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256655) (SR 2010/340)
 
