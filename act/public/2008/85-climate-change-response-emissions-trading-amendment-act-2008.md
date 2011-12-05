@@ -9,11 +9,19 @@ assent: "2008-09-25"
 
 # Climate Change Response (Emissions Trading) Amendment Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/85-climate-change-response-emissions-trading-amendment-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/85-climate-change-response-emissions-trading-amendment-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/85-climate-change-response-emissions-trading-amendment-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/85/en/2008-09-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/85-climate-change-response-emissions-trading-amendment-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/85-climate-change-response-emissions-trading-amendment-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/85-climate-change-response-emissions-trading-amendment-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/85/en/2011-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 5 December 2011
 
 **Assent:** 25 September 2008
 
 **Commencement:** see section 2
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Ministry for the Environment.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -3496,9 +3504,9 @@ The following Parts are inserted after [section 53](../2002/40-climate-change-re
 >
 > #### 182 Offsetting in relation to pre-1990 forest land
 >
-> (1) A landowner of pre-1990 forest land (or, in the circumstances specified in section 180, a third party) who intends to carry out the activity in Part 1 of Schedule 3 may apply to the chief executive to offset the pre-1990 forest land proposed to be deforested with other forest land.
+> (1) A landowner of pre-1990 forest land (or, in the circumstances specified in section 180, a third party) who intends to carry out the activity in Part 1 of Schedule 3 may apply to the EPA to offset the pre-1990 forest land proposed to be deforested with other forest land.
 >
-> (2) The chief executive—
+> (2) The EPA—
 >
 > - (a) must approve the offsetting of the pre-1990 forest land by other forest land (the **offsetting forest land**) if satisfied that—
 >   - (i) the area of proposed offsetting forest land meets the prescribed criteria; and
@@ -3507,7 +3515,7 @@ The following Parts are inserted after [section 53](../2002/40-climate-change-re
 >
 > (3) Despite anything in this Act,—
 >
-> - (a) if the chief executive approves the offsetting of pre-1990 forest land, subject to complying with any conditions of the approval,—
+> - (a) if the EPA approves the offsetting of pre-1990 forest land, subject to complying with any conditions of the approval,—
 >   - (i) the pre-1990 forest land ceases to be pre-1990 forest land; and
 >   - (ii) the applicant does not become a participant in respect of the deforestation of the pre-1990 forest land; and
 > - (b) no person is liable to comply with section 62, submit an emissions return, or surrender units in relation to the deforestation of the pre-1990 forest land unless—
@@ -4290,6 +4298,12 @@ The following Parts are inserted after [section 53](../2002/40-climate-change-re
 >
 > (5) To avoid doubt, any number of targets may be set using the process under this section.
 
+<details><summary>Amendment history</summary>
+
+- Section 50: amended, on 5 December 2011, by [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946) of the Climate Change Response Amendment Act 2011 (2011 No 15).
+
+</details>
+
 <a id="DLM1370224"></a>
 
 #### 51 Regulations upon which consultation has been undertaken before commencement of this section
@@ -5071,7 +5085,7 @@ In [section 2(1)](../1985/141-goods-and-services-tax-act-1985.md#DLM81045), the 
 
 ## Schedule New Schedules 3 and 4 added
 
-s [52](#DLM1131291)
+[s 52](#DLM1131291)
 
 > ## Schedule 3 Activities with respect to which persons must be participants
 >
@@ -5264,12 +5278,49 @@ s [52](#DLM1131291)
 > - (b) for the purpose of trade in those animals, or in animal material or animal products taken or derived from those animals; and
 > - (c) where the total number of animals, or emissions from those animals, exceeds the prescribed amount.
 
-**Legislative history**
+**Notes**
 
-2008-09-09 Divided from the Climate Change (Emissions Trading and Renewable Preference) Bill (Bill 187–2) as Bill 187–3A
+### 1 General
 
-2008-09-10 Third reading
+This is a reprint of the Climate Change Response (Emissions Trading) Amendment Act 2008. The reprint incorporates all the amendments to the Act as at 5 December 2011, as specified in the list of amendments at the end of these notes.
 
-2008-09-25 Royal assent
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
-This Act is administered by the Ministry for the Environment.
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Climate Change Response Amendment Act 2011 (2011 No 15): [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946)
