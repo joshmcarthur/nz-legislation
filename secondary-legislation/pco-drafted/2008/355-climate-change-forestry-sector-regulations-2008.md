@@ -10,9 +10,9 @@ gazetted: "2008-10-02"
 
 # Climate Change (Forestry Sector) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/355/en/2011-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/355/en/2011-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2011
+**Version as at:** 5 December 2011
 
 Anand Satyanand, Governor-General
 
@@ -205,21 +205,30 @@ These regulations apply on and after 1 January 2008.
 
 #### 6 Mapping information
 
-If these regulations require an application, notice, or emissions return to be submitted with geospatial mapping information about an area of land referred to in that application, notice, or emissions return, the information must be provided in the format prescribed by the chief executive under [section 90](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662655) of the Act.
+If these regulations require an application, notice, or emissions return to be submitted with geospatial mapping information about an area of land referred to in that application, notice, or emissions return, the information must be provided in the format prescribed by the EPA under [section 90](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662655) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6: amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
+
+</details>
 
 <a id="DLM1633794"></a>
 
-#### 7 Chief executive may issue guidelines or standards
+#### 7 EPA may issue guidelines or standards
 
-(1) The chief executive may, by notice in the *Gazette*, issue guidelines or standards in relation to the data or other information to be collected under [regulation 14](#DLM1633705), [19](#DLM1633707), [22B](#DLM3983424), or [22C](#DLM3983425).
+(1) The EPA may, by notice in the *Gazette*, issue guidelines or standards in relation to the data or other information to be collected under [regulation 14](#DLM1633705), [19](#DLM1633707), [22B](#DLM3983424), or [22C](#DLM3983425).
 
-(2) The chief executive may, by notice in the *Gazette*, amend or revoke a guideline or standard.
+(2) The EPA may, by notice in the *Gazette*, amend or revoke a guideline or standard.
 
 (3) A participant who complies with a guideline or standard that is issued under this regulation, and is in force, is to be treated as complying with the requirements of these regulations to which the guideline or standard relates.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 7 heading: amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Regulation 7(1): amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
 - Regulation 7(1): amended, on 1 September 2011, by [regulation 5](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733306) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
+- Regulation 7(2): amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
 
 </details>
 
@@ -227,26 +236,31 @@ If these regulations require an application, notice, or emissions return to be s
 
 #### 8 Fees and charges
 
-(1) The fees and charges set out in [Schedule 2](#DLM1633709) are payable to the chief executive in respect of the matters to which they relate.
+(1) The fees and charges set out in [Schedule 2](#DLM1633709) are payable to the EPA in respect of the matters to which they relate.
 
 (2) The fees and charges are inclusive of any goods and services tax payable under the [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md#DLM81034).
 
-(3) Subject to subclause (4), the fees and charges payable under these regulations are payable to the chief executive,—
+(3) Subject to subclause (4), the fees and charges payable under these regulations are payable to the EPA,—
 
-- (a) in the case of the fees for the following matters, at the time of making the application, notifying the chief executive, or submitting the return:
+- (a) in the case of the fees for the following matters, at the time of making the application, notifying the EPA, or submitting the return:
   - (i) an application for—
     - (A) registration as a participant:
     - (B) the addition of a carbon accounting area:
     - (C) the removal of a carbon accounting area:
   - (ii) a notification of a transmission of interest:
   - (iii) a submission of an emissions return; and
-- (b) in the case of any other charge, upon an invoice issued by or on behalf of the chief executive and within the time specified in the invoice.
+- (b) in the case of any other charge, upon an invoice issued by or on behalf of the EPA and within the time specified in the invoice.
 
-(4) The chief executive may approve other arrangements for the payment of fees or charges by any person under this regulation.
+(4) The EPA may approve other arrangements for the payment of fees or charges by any person under this regulation.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 8(1): amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Regulation 8(3): amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
 - Regulation 8(3)(a): substituted, on 19 June 2011, by [regulation 6](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733403) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
+- Regulation 8(3)(a): amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Regulation 8(3)(b): amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Regulation 8(4): amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
 
 </details>
 
@@ -290,13 +304,13 @@ If these regulations require an application, notice, or emissions return to be s
 
 #### 10 Notification of status of forest land
 
-(1) This regulation applies if the chief executive—
+(1) This regulation applies if the EPA—
 
 - (a) is satisfied that any forest land is pre-1990 forest land; or
 - (b) records any post-1989 forest land as a carbon accounting area in respect of which there is a post-1989 forest land participant; or
 - (c) declares any pre-1990 forest land to be exempt land under [section 183](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662770) of the Act.
 
-(2) If this regulation applies, the chief executive must,—
+(2) If this regulation applies, the EPA must,—
 
 - (a) if the forest land is Māori land, give notice to the Registrar of the Maori Land Court in whose jurisdiction the land is located that the land is—
   - (i) pre-1990 forest land; or
@@ -314,11 +328,19 @@ If these regulations require an application, notice, or emissions return to be s
 (3) A notice under subclause (2)—
 
 - (a) must be in form 1 of [Schedule 3](#DLM1633711); and
-- (b) may contain any additional information that the chief executive thinks fit; and
+- (b) may contain any additional information that the EPA thinks fit; and
 - (c) must, if any pre-1990 forest land, post-1989 forest land that forms part of a carbon accounting area in respect of which a person is a participant under the Act, or exempt land constitutes part of a greater area of land contained in a record of the Maori Land Court, computer register, or deeds index, indicate that only part of the land is—
   - (i) pre-1990 forest land; or
   - (ii) post-1989 forest land that forms part of a carbon accounting area in respect of which a person is a participant under the Act; or
   - (iii) exempt land under [section 183](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662770) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10(1): amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Regulation 10(2): amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Regulation 10(3)(b): amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
+
+</details>
 
 <a id="DLM1633797"></a>
 
@@ -332,19 +354,19 @@ A Registrar who receives notice under [regulation 10](#DLM1633713) that land is 
 
 (1) This regulation applies if—
 
-- (a) the chief executive has notified a Registrar under [regulation 10](#DLM1633713) that any land is—
+- (a) the EPA has notified a Registrar under [regulation 10](#DLM1633713) that any land is—
   - (i) pre-1990 forest land; or
   - (ii) post-1989 forest land that forms part of a carbon accounting area in respect of which a person is a participant under the Act; or
   - (iii) exempt land under [section 183](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662770) of the Act; and
-- (b) the chief executive is satisfied that—
+- (b) the EPA is satisfied that—
   - (i) any land, or part of any land, notified as—
     - (A) pre-1990 forest land is not, or has ceased to be, pre-1990 forest land; or
     - (B) post-1989 forest land is not, or has ceased to be, part of a carbon accounting area in respect of which a person is a participant under the Act; or
   - (ii) any land or part of the land notified as exempt land under [section 183](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662770) of the Act is not or has ceased to be exempt land.
 
-(2) If this regulation applies, the chief executive must, by notice to the appropriate Registrar, cancel or partially cancel the notice given under [regulation 10](#DLM1633713).
+(2) If this regulation applies, the EPA must, by notice to the appropriate Registrar, cancel or partially cancel the notice given under [regulation 10](#DLM1633713).
 
-(3) If a Registrar receives a notice from the chief executive under subclause (2), the Registrar—
+(3) If a Registrar receives a notice from the EPA under subclause (2), the Registrar—
 
 - (a) must amend the relevant Maori Land Court record, computer register, or deeds index relating to the land to reflect the cancellation or partial cancellation of the notice given under [regulation 10](#DLM1633713); and
 - (b) may take any other action in respect of a Maori Land Court record, computer register, or deeds index for the land to ensure that the land is not noted as—
@@ -352,7 +374,17 @@ A Registrar who receives notice under [regulation 10](#DLM1633713) that land is 
   - (ii) post-1989 forest land that is part of a carbon accounting area in respect of which a person is a participant under the Act; or
   - (iii) exempt land under [section 183](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662770) of the Act.
 
-(4) A notice under subclause (2) must be in form 2 of [Schedule 3](#DLM1633711) and may contain such additional information as the chief executive thinks fit.
+(4) A notice under subclause (2) must be in form 2 of [Schedule 3](#DLM1633711) and may contain such additional information as the EPA thinks fit.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 12(1)(a): amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Regulation 12(1)(b): amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Regulation 12(2): amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Regulation 12(3): amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Regulation 12(4): amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
+
+</details>
 
 <a id="DLM1633798"></a>
 
@@ -493,7 +525,13 @@ An emissions return of a pre-1990 forest land participant must be accompanied by
 
 #### 18 Mapping information for post-1989 forest land
 
-The geospatial mapping information specified in the second column of [Schedule 5](#DLM1633728) must be submitted to the chief executive with the document specified in the first column of Schedule 5.
+The geospatial mapping information specified in the second column of [Schedule 5](#DLM1633728) must be submitted to the EPA with the document specified in the first column of Schedule 5.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 18: amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
+
+</details>
 
 <a id="DLM1633707"></a>
 
@@ -1516,7 +1554,13 @@ Date:
 
 Signature:
 
-(chief executive)
+(authorised signatory)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 form 1: amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
+
+</details>
 
 <a id="DLM1634016"></a>
 
@@ -1548,7 +1592,7 @@ Date:
 
 Signature:
 
-(chief executive)
+(authorised signatory)
 
 ###### **Schedule**
 
@@ -1559,6 +1603,12 @@ Signature:
 ###### Part B Description of land that is not pre-1990 forest land, post-1989 forest land that forms part of a carbon accounting area in respect of which a person is a participant, or exempt land
 
 \[*Insert legal description of land that is not pre-1990 forest land, post-1989 forest land that forms part of a carbon accounting area in respect of which a person is a participant under the Climate Change Response Act 2002, or exempt land under section 183 of the Climate Change Response Act 2002, including the computer register reference (if relevant).*\]
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 form 2: amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
+
+</details>
 
 <a id="DLM1633721"></a>
 
@@ -1732,9 +1782,15 @@ Signature:
 
 <a id="DLM1633728"></a>
 
-## Schedule 5 Geospatial mapping information that must be submitted to chief executive with specified documents
+## Schedule 5 Geospatial mapping information that must be submitted to EPA with specified documents
 
 [r 18](#DLM1633754)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 heading: amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
+
+</details>
 
 | **Document** | **Geospatial mapping information** |
 | --- | --- |
@@ -2152,7 +2208,7 @@ Date of notification in *Gazette*: 2 October 2008.
 
 ### 1 General
 
-This is a reprint of the Climate Change (Forestry Sector) Regulations 2008. The reprint incorporates all the amendments to the regulations as at 1 September 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Climate Change (Forestry Sector) Regulations 2008. The reprint incorporates all the amendments to the regulations as at 5 December 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2192,6 +2248,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Environmental Protection Authority Act 2011 (2011 No 14): [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997)
 
 [Climate Change (Forestry Sector) Amendment Regulations 2011](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733367) (SR 2011/138)
 
