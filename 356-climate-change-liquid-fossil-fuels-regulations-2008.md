@@ -10,9 +10,9 @@ gazetted: "2008-10-02"
 
 # Climate Change (Liquid Fossil Fuels) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/356-climate-change-liquid-fossil-fuels-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/356-climate-change-liquid-fossil-fuels-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/356-climate-change-liquid-fossil-fuels-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/356/en/2010-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/356-climate-change-liquid-fossil-fuels-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/356-climate-change-liquid-fossil-fuels-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/356-climate-change-liquid-fossil-fuels-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/356/en/2011-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2010
+**Version as at:** 5 December 2011
 
 Anand Satyanand, Governor-General
 
@@ -79,7 +79,7 @@ These regulations come into force on 1 January 2009.
 
 **tCO****<sub>2</sub>e** means tonnes of carbon dioxide equivalent greenhouse gas
 
-**unique emissions factor** means a unique emissions factor that the chief executive has, under [section 91](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662656) of the Act, approved a participant to use for the purpose of calculating emissions in accordance with these regulations
+**unique emissions factor** means a unique emissions factor that the EPA has, under [section 91](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662656) of the Act, approved a participant to use for the purpose of calculating emissions in accordance with these regulations
 
 **volume**, in relation to an obligation fuel or a biofuel, means,—
 
@@ -88,7 +88,7 @@ These regulations come into force on 1 January 2009.
 
 (2) A unique emissions factor is in force in relation to a class of obligation fuel if—
 
-- (a) its use to calculate emissions in relation to the class of obligation fuel has been approved by the chief executive under [section 91(1)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662656) of the Act; and
+- (a) its use to calculate emissions in relation to the class of obligation fuel has been approved by the EPA under [section 91(1)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662656) of the Act; and
 - (b) the approval has not expired or ceased to have effect under [section 91(2)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662656) of the Act.
 
 <details><summary>Amendment history</summary>
@@ -96,7 +96,9 @@ These regulations come into force on 1 January 2009.
 - Regulation 3(1) **class**: inserted, on 1 January 2010, by [regulation 4(1)](../2009/283-climate-change-liquid-fossil-fuels-amendment-regulations-2009.md#DLM2378207) of the Climate Change (Liquid Fossil Fuels) Amendment Regulations 2009 (SR 2009/283).
 - Regulation 3(1) **Excise and Excise-equivalent Duties Table**: inserted, on 1 January 2010, by [section 11(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Regulation 3(1) **unique emissions factor**: inserted, on 1 January 2010, by [regulation 4(1)](../2009/283-climate-change-liquid-fossil-fuels-amendment-regulations-2009.md#DLM2378207) of the Climate Change (Liquid Fossil Fuels) Amendment Regulations 2009 (SR 2009/283).
+- Regulation 3(1) **unique emissions factor**: amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
 - Regulation 3(2): added, on 1 January 2010, by [regulation 4(2)](../2009/283-climate-change-liquid-fossil-fuels-amendment-regulations-2009.md#DLM2378207) of the Climate Change (Liquid Fossil Fuels) Amendment Regulations 2009 (SR 2009/283).
+- Regulation 3(2)(a): amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
 
 </details>
 
@@ -294,7 +296,7 @@ Date of notification in *Gazette*: 2 October 2008.
 
 ### 1 General
 
-This is a reprint of the Climate Change (Liquid Fossil Fuels) Regulations 2008. The reprint incorporates all the amendments to the regulations as at 1 October 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Climate Change (Liquid Fossil Fuels) Regulations 2008. The reprint incorporates all the amendments to the regulations as at 5 December 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -334,6 +336,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Environmental Protection Authority Act 2011 (2011 No 14): [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997)
 
 [Climate Change (Liquid Fossil Fuels) Amendment Regulations 2010](../2010/334-climate-change-liquid-fossil-fuels-amendment-regulations-2010.md#DLM3253506) (SR 2010/334)
 
