@@ -10,9 +10,9 @@ gazetted: "2008-10-02"
 
 # Climate Change (Unit Register) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/357-climate-change-unit-register-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/357-climate-change-unit-register-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/357-climate-change-unit-register-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/357/en/2009-12-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/357-climate-change-unit-register-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/357-climate-change-unit-register-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/357-climate-change-unit-register-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/357/en/2011-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 December 2009
+**Version as at:** 5 December 2011
 
 Anand Satyanand, Governor-General
 
@@ -181,7 +181,7 @@ The Registrar may require an applicant to provide any additional information rea
 
 #### 6A Nominated entities of consolidated groups
 
-(1) This regulation applies if the nominated entity of a consolidated group gives notice to the chief executive under [section 152(3)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662727) of the Act that—
+(1) This regulation applies if the nominated entity of a consolidated group gives notice to the EPA under [section 152(3)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662727) of the Act that—
 
 - (a) the nominated entity is to cease to be the agent for the consolidated group; and
 - (b) another entity that is a member of the consolidated group is to become the agent for the consolidated group.
@@ -191,7 +191,7 @@ The Registrar may require an applicant to provide any additional information rea
 - (a) a copy of the notice; and
 - (b) the information referred to in [regulation 4(2)(b)](#DLM1313024) for the entity that is to become the agent of the consolidated group.
 
-(3) The nominated entity must comply with subclause (2) no later than 10 working days after the date on which the entity gave notice to the chief executive.
+(3) The nominated entity must comply with subclause (2) no later than 10 working days after the date on which the entity gave notice to the EPA.
 
 (4) The Registrar must—
 
@@ -207,6 +207,8 @@ The Registrar may require an applicant to provide any additional information rea
 <details><summary>Amendment history</summary>
 
 - Regulation 6A: inserted, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Regulation 6A(1): amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Regulation 6A(3): amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
 
 </details>
 
@@ -291,9 +293,16 @@ New Zealand units may not be transferred from the unit register to an overseas r
 
 <a id="DLM1313036"></a>
 
-#### 13 Holding accounts with units may be closed only if chief executive directs Registrar to close them
+#### 13 Holding accounts with units may be closed only if EPA directs Registrar to close them
 
-A holding account with units in it may be closed only if the chief executive responsible for [Part 2](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM159521) of the Act directs the Registrar to close it.
+A holding account with units in it may be closed only if the EPA directs the Registrar to close it.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 13 heading: amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Regulation 13: amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
+
+</details>
 
 ### Primary representatives
 
@@ -475,7 +484,7 @@ Date of notification in *Gazette*: 2 October 2008.
 
 ### 1 General
 
-This is a reprint of the Climate Change (Unit Register) Regulations 2008. The reprint incorporates all the regulations to the regulations as at 8 December 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Climate Change (Unit Register) Regulations 2008. The reprint incorporates all the regulations to the regulations as at 5 December 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -515,5 +524,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Environmental Protection Authority Act 2011 (2011 No 14): [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997)
 
 Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57): [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617)
