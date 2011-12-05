@@ -9,9 +9,9 @@ assent: "2011-05-17"
 
 # Environmental Protection Authority Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/14-environmental-protection-authority-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/14-environmental-protection-authority-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/14-environmental-protection-authority-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/14/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/14-environmental-protection-authority-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/14-environmental-protection-authority-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/14-environmental-protection-authority-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/14/en/2011-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2011
+**Version as at:** 5 December 2011
 
 **Assent:** 17 May 2011
 
@@ -45,6 +45,7 @@ This Act is the Environmental Protection Authority Act 2011.
 
 - Section 2(2): Part 3 (except sections 44–49) brought into force, on 1 July 2011, by [clause 2(1)](../../../secondary-legislation/pco-drafted/2011/193-environmental-protection-authority-act-commencement-order-2011.md#DLM3755005) of the Environmental Protection Authority Act Commencement Order 2011 (SR 2011/193).
 - Section 2(2): Part 4 (except section 53(2)) brought into force, on 1 July 2011, by [clause 2(2)](../../../secondary-legislation/pco-drafted/2011/193-environmental-protection-authority-act-commencement-order-2011.md#DLM3755005) of the Environmental Protection Authority Act Commencement Order 2011 (SR 2011/193).
+- Section 2(2): sections 44 to 49 and 53(2) brought into force, on 5 December 2011, by the [Environmental Protection Authority Act Commencement Order (No 2) 2011](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955432) (SR 2011/321).
 
 </details>
 
@@ -1432,7 +1433,7 @@ Subclause (1): omit “Minister appealed against under regulation 41 shall conti
 
 ### 1 General
 
-This is a reprint of the Environmental Protection Authority Act 2011. The reprint incorporates all the amendments to the Act as at 1 July 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Environmental Protection Authority Act 2011. The reprint incorporates all the amendments to the Act as at 5 December 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1472,5 +1473,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Environmental Protection Authority Act Commencement Order (No 2) 2011](../../../secondary-legislation/pco-drafted/2011/321-environmental-protection-authority-act-commencement-order-no-2-2011.md#DLM3995000) (SR 2011/321)
 
 [Environmental Protection Authority Act Commencement Order 2011](../../../secondary-legislation/pco-drafted/2011/193-environmental-protection-authority-act-commencement-order-2011.md#DLM3755000) (SR 2011/193)
