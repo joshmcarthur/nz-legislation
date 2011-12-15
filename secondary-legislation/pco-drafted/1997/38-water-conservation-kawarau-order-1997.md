@@ -10,9 +10,9 @@ gazetted: "1997-03-20"
 
 # Water Conservation (Kawarau) Order 1997
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/38-water-conservation-kawarau-order-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1997/38-water-conservation-kawarau-order-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1997/38-water-conservation-kawarau-order-1997.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1997/38/en/1997-03-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/38-water-conservation-kawarau-order-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1997/38-water-conservation-kawarau-order-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1997/38-water-conservation-kawarau-order-1997.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1997/38/en/2011-12-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 March 1997
+**Version as at:** 15 December 2011
 
 Michael Hardie Boys, Governor-General
 
@@ -112,20 +112,30 @@ The restrictions and prohibitions in [clauses 3(5)](#DLM227686) and [4(5)](#DLM2
 (1) This clause applies to—
 
 - (a) the Dart River mainstem from Lake Wakatipu to its confluence with the Beans Burn; and
-- (b) the Rees River mainstem from Lake Wakatipu to its confluence with Hunter Stream.
+- (b) the Rees River mainstem from Lake Wakatipu to its confluence with Hunter Stream; and
+- (c) the Shotover River from the present State highway bridge (NZTopo50 CC11 657 082) to its confluence with the Kawarau River.
 
 (2) The restrictions and prohibitions in [clause 4(5)](#DLM227687) and [Schedule 2](#DLM227696) do not limit the regional council’s functions and powers to grant a resource consent or to make a rule for the waters referred to in subclause (1) for all or any of the following purposes:
 
-- (a) the construction, maintenance, and protection of roads and bridges:
+- (a) the construction, maintenance, and protection of roads and bridges except for the water body referred to in subclause (1)(c):
 - (b) any exercise of the powers of a Catchment Board under the [Soil Conservation and Rivers Control Act 1941](../../../act/public/1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM230364):
 - (c) any exercise of the powers of a River Board or local authority under the [River Boards Act 1908](../../../act/public/1908/165-river-boards-act-1908.md#DLM172771):
 - (d) any exercise of the powers of a Land Drainage Board or local authority under the [Land Drainage Act 1908](../../../act/public/1908/96-land-drainage-act-1908.md#DLM160976).
 
 (3) The purposes in subclause (2) include—
 
-- (a) the undertaking of work necessary to prevent or control soil erosion and flooding affecting properties adjacent to the above water bodies including work in the riverbed such as (but not by way of limitation) the diversion of water and damming of water to construct river training works, groynes, and other flood protection works:
+- (a) the undertaking of work necessary to prevent or control soil erosion and flooding affecting properties adjacent to the above water bodies and any connected water bodies including work in the riverbed such as (but not by way of limitation) the diversion of water and damming of water to construct river training works, groynes, and other flood protection works:
 - (b) the maintenance of existing flood protection and erosion control works both in and adjacent to the above water bodies:
 - (c) action taken in accordance with [section 330](../../../act/public/1991/69-resource-management-act-1991.md#DLM239003) of the Resource Management Act 1991 to carry out any of the works referred to in paragraphs (a) and (b).
+
+<details><summary>Amendment history</summary>
+
+- Clause 6(1)(b): amended, on 15 December 2011, by clause 4(1) of the Water Conservation (Kawarau) Amendment Order 2011 (*Gazette* 2011, p 5046).
+- Clause 6(1)(c): added, on 15 December 2011, by clause 4(2) of the Water Conservation (Kawarau) Amendment Order 2011 (*Gazette* 2011, p 5046).
+- Clause 6(2)(a): amended, on 15 December 2011, by clause 4(3) of the Water Conservation (Kawarau) Amendment Order 2011 (*Gazette* 2011, p 5046).
+- Clause 6(3)(a): amended, on 15 December 2011, by clause 4(4) of the Water Conservation (Kawarau) Amendment Order 2011 (*Gazette* 2011, p 5046).
+
+</details>
 
 <a id="DLM227690"></a>
 
@@ -225,19 +235,6 @@ References to classes are Water quality classes as in [Schedule 3](../../../act/
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-<a id="DLM227699"></a>
-
-## Explanatory note
-
-*This note is not part of the order, but is intended to indicate its general effect.*
-
-This order, which comes into force on the 28th day after the date of its notification in the *Gazette*, declares—
-
-- (a) the waters described in *[Schedule 1](#DLM227694)* (the waters in the upper reaches of the Dart River and some of its tributaries, parts of the Route Burn, the upper reaches of the Rees River and some of its tributaries, the upper reaches of the Greenstone and Caples Rivers, Lochnagar and Lake Creek, and the Nevis wetland) are to be preserved as far as possible in their natural state because of the outstanding amenity and intrinsic values of the waters:
-- (b) the characteristics of the waters described in *[Schedule 2](#DLM227696)* (the waters in parts of the Kawarau River, Nevis River, Shotover River, lower reaches of the Dart River and Rees River, Diamond Lake, Diamond Creek, Reid Lake, Lake Wakatipu, and parts of the Lochy and Von Rivers) are to be protected because of the outstanding intrinsic and amenity values specified in that schedule.
-
-The order specifies how the waters are to be preserved or protected. The order also specifies the limitations of the protection or preservation.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 20 March 1997.
@@ -246,7 +243,7 @@ Date of notification in *Gazette*: 20 March 1997.
 
 ### 1 General
 
-This is a reprint of the Water Conservation (Kawarau) Order 1997. The reprint incorporates all the amendments to the order as at 21 March 1997, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Water Conservation (Kawarau) Order 1997. The reprint incorporates all the amendments to the order as at 15 December 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -286,3 +283,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Water Conservation (Kawarau) Amendment Order 2011 (*Gazette* 2011, p 5046)
