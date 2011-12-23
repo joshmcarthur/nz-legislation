@@ -10,9 +10,9 @@ gazetted: "2008-10-02"
 
 # Climate Change (Unit Register) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/357-climate-change-unit-register-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/357-climate-change-unit-register-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/357-climate-change-unit-register-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/357/en/2011-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/357-climate-change-unit-register-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/357-climate-change-unit-register-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/357-climate-change-unit-register-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/357/en/2011-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2011
+**Version as at:** 23 December 2011
 
 Anand Satyanand, Governor-General
 
@@ -235,6 +235,44 @@ The Registrar may require an applicant to provide any additional information rea
 #### 8 Temporary certified emission reduction units
 
 An account holder may not transfer temporary certified emission reduction units from a holding account to a surrender account.
+
+<a id="DLM4229603"></a>
+
+#### 8A Certain industrial gas certified emission reduction units not to be transferred to surrender account
+
+(1) In this regulation, **industrial gas certified emission reduction unit** means a certified emission reduction unit generated from—
+
+- (a) the destruction of hydrofluorocarbon-23 (HFC-23); or
+- (b) the destruction of nitrous oxide (N<sub>2</sub>O) resulting from the production of adipic acid.
+
+(2) An account holder may not, after 23 December 2011, transfer an industrial gas certified emission reduction unit to a surrender account.
+
+(3) The prohibition in subclause (2) does not apply to the following:
+
+- (a) an industrial gas certified emission reduction unit held in an account in the Registry immediately before 24 December 2011:
+- (b) an industrial gas certified emission reduction unit purchased by an account holder under a forward contract if—
+  - (i) the forward contract was entered into before 23 December 2011; and
+  - (ii) the account holder has complied with subclause (4); and
+  - (iii) the industrial gas certified emission reduction unit purchased under the forward contract is transferred to a surrender account by the account holder on or before 1 June 2013.
+
+(4) An account holder complies with this subclause if the account holder provides to the Registrar by 10 February 2012—
+
+- (a) a copy of the forward contract; and
+- (b) a statutory declaration by the account holder that the forward contract was entered into before 23 December 2011.
+
+(5) If at any time the Registrar discovers that an industrial gas certified emission reduction unit appears to have been transferred to a surrender account in contravention of subclause (2), the Registrar must notify the account holder and the Environmental Protection Authority accordingly and set out in the notification the terms or effect of subclauses (6), (7), and (8).
+
+(6) If, within 20 working days after the notification under subclause (5), the account holder does not satisfy the Registrar that the transfer of the industrial gas certified emission reduction unit to a surrender account was permitted under subclause (3)(a) or (b), the Registrar must reverse the transfer of the unit.
+
+(7) If a transfer of a unit is reversed under subclause (6), the transfer is to be treated as if it had never taken place for the purpose of assessing whether the account holder has surrendered the required number of units by the due date as required under the relevant section of the Act.
+
+(8) If, within 20 working days after the notification under subclause (5), the account holder transfers a unit (a **replacement unit**) to a surrender account for the purpose of replacing the unit to which the notification relates (the **original unit**), the replacement unit is to be treated as if it had been transferred to the surrender account on the date on which the original unit was transferred to the surrender account.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8A: inserted, on 23 December 2011, by [regulation 4](../2011/431-climate-change-unit-register-amendment-regulations-2011.md#DLM4174613) of the Climate Change (Unit Register) Amendment Regulations 2011 (SR 2011/431).
+
+</details>
 
 <a id="DLM1313032"></a>
 
@@ -484,9 +522,9 @@ Date of notification in *Gazette*: 2 October 2008.
 
 ### 1 General
 
-This is a reprint of the Climate Change (Unit Register) Regulations 2008. The reprint incorporates all the regulations to the regulations as at 5 December 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Climate Change (Unit Register) Regulations 2008. The reprint incorporates all the amendments to the regulations as at 23 December 2011, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -496,7 +534,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -524,6 +562,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Climate Change (Unit Register) Amendment Regulations 2011](../2011/431-climate-change-unit-register-amendment-regulations-2011.md#DLM4174606) (SR 2011/431)
 
 Environmental Protection Authority Act 2011 (2011 No 14): [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997)
 
