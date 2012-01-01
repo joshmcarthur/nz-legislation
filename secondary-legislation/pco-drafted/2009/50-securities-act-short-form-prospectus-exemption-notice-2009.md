@@ -10,9 +10,9 @@ gazetted: "2009-03-23"
 
 # Securities Act (Short Form Prospectus) Exemption Notice 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/50-securities-act-short-form-prospectus-exemption-notice-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/50-securities-act-short-form-prospectus-exemption-notice-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/50-securities-act-short-form-prospectus-exemption-notice-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/50/en/2009-12-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/50-securities-act-short-form-prospectus-exemption-notice-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/50-securities-act-short-form-prospectus-exemption-notice-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/50-securities-act-short-form-prospectus-exemption-notice-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/50/en/2012-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 December 2009
+**Version as at:** 1 January 2012
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
@@ -98,75 +98,86 @@ Clauses 5 to 10 and 11(1)
 
 #### 5 Exemption from regulation 4(1)(c) and (d) of Regulations for securities offered to existing security holders
 
-Every issuer and every person acting on its behalf are exempted from [regulation 4(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) and (d) of the Regulations in respect of any securities offered by the issuer to existing security holders.
+<details><summary>Amendment history</summary>
+
+- Clause 5: expired, on 1 January 2012, by [clause 3(1)](#DLM1914306).
+
+</details>
+
+*\[Expired\]*
 
 <a id="DLM1914325"></a>
 
 #### 6 Conditions of exemption in clause 5
 
-(1) The exemption in [clause 5](#DLM1914324) is subject to the condition that either—
+<details><summary>Amendment history</summary>
 
-- (a) a copy of the relevant financial statements—
-  - (i) has previously been distributed or sent to the persons who were, at the time those relevant financial statements were distributed or sent, holders of the same class of securities as that held by the persons to whom the offer is made; or
-  - (ii) is attached to, or contained in, every registered prospectus distributed or sent to any person under the Act; or
-- (b) both—
-  - (i) a notice under [section 209(1)(b)](../../../act/public/1993/105-companies-act-1993.md#DLM321107) of the Companies Act 1993 (being a notice that refers to an annual report that includes the most recent financial statements) has previously been sent to the persons who were, at the time that notice was sent, holders of the same class of securities as that held by the persons to whom the offer is made; and
-  - (ii) every registered prospectus distributed or sent to any person under the Act contains, or is accompanied by,—
-    - (A) another notice containing the statements specified in [section 209(3)](../../../act/public/1993/105-companies-act-1993.md#DLM321107) of the Companies Act 1993 with necessary modifications, including that the statements required by section 209(3)(a) and (d)(i) must refer to the period of the offer rather than to within 15 working days of receiving the notice; and
-    - (B) a statement that the annual report includes the relevant financial statements; and
-    - (C) a statement that those financial statements comply with generally accepted accounting practice; and
-    - (D) in the case of an offer of debt securities, a statement that identifies the financial statements referred to in the annual report that are the relevant financial statements.
+- Clause 6: expired, on 1 January 2012, by [clause 3(1)](#DLM1914306).
 
-(2) The exemption in [clause 5](#DLM1914324) is subject, in the case of an offer of convertible securities guaranteed by guaranteeing subsidiaries of the issuer, to the condition that the registered prospectus contains, or is accompanied by, a statement that identifies by name—
+</details>
 
-- (a) the entities that are members of the borrowing group; and
-- (b) the entities that are members of the group comprising the issuer and all of its subsidiaries but that are not members of the borrowing group.
+*\[Expired\]*
 
 <a id="DLM1914326"></a>
 
 #### 7 Exemption from regulation 4(2)(e) of Regulations
 
-Every issuer and every person acting on its behalf are exempted from [regulation 4(2)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) of the Regulations in respect of any registered prospectus.
+<details><summary>Amendment history</summary>
+
+- Clause 7: expired, on 1 January 2012, by [clause 3(1)](#DLM1914306).
+
+</details>
+
+*\[Expired\]*
 
 <a id="DLM1914327"></a>
 
 #### 8 Conditions of exemption in clause 7
 
-The exemption in [clause 7](#DLM1914326) is subject to the conditions that, if an interim statement of financial position is contained in the registered prospectus in accordance with [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) of the Regulations,—
+<details><summary>Amendment history</summary>
 
-- (a) the registered prospectus contains a statement of financial performance of, and a statement of cash flows for, the issuing group or borrowing group for the period from the date of the last statement of financial position referred to in the prospectus in accordance with [regulation 4(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) of the Regulations to the date of the interim statement of financial position (except that a statement of cash flows need not be included if it is not required in accordance with an applicable financial reporting standard, within the meaning of [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993); and
-- (b) that statement of financial performance and statement of cash flows is prepared in accordance with either—
-  - (i) generally accepted accounting practice, except that they need not be audited; or
-  - (ii) NZ IAS 34 (as if that standard applied to interim financial statements included in a registered prospectus) except that they need not be audited.
+- Clause 8: expired, on 1 January 2012, by [clause 3(1)](#DLM1914306).
+
+</details>
+
+*\[Expired\]*
 
 <a id="DLM1914328"></a>
 
 #### 9 Exemption from regulation 4(3)(b) of Regulations
 
-Every issuer and every person acting on its behalf are exempted from [regulation 4(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) of the Regulations in respect of any registered prospectus.
+<details><summary>Amendment history</summary>
+
+- Clause 9: expired, on 1 January 2012, by [clause 3(1)](#DLM1914306).
+
+</details>
+
+*\[Expired\]*
 
 <a id="DLM1914329"></a>
 
 #### 10 Condition of exemption in clause 9
 
-The exemption in [clause 9](#DLM1914328) is subject to the condition that the issuer complies with [regulation 4(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) of the Regulations as if the requirement to comply with the requirements of the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) were a requirement to comply with NZ IAS 34 (as if that standard applied to interim financial statements included in a registered prospectus), except that the interim statement of financial position need not be audited.
+<details><summary>Amendment history</summary>
+
+- Clause 10: expired, on 1 January 2012, by [clause 3(1)](#DLM1914306).
+
+</details>
+
+*\[Expired\]*
 
 <a id="DLM1914330"></a>
 
 #### 11 Exemptions from section 34(2)(a) of Act
 
-(1) Every issuer and every person acting on its behalf are exempted from [section 34(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act in respect of any registered prospectus issued under [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) of the Regulations—
-
-- (a) that is distributed by or on behalf of that issuer; and
-- (b) in respect of which the requirements of either of the following sets of provisions are satisfied:
-  - (i) [regulation 4(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) and (d) of the Regulations; or
-  - (ii) [clause 6](#DLM1914325) of this notice.
+(1) *\[Expired\]*
 
 (2) Every issuer and every person acting on its behalf are exempted from [section 34(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act in respect of any registered prospectus issued under [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) of the Securities Regulations 2009 that is distributed by or on behalf of that issuer.
 
 <details><summary>Amendment history</summary>
 
 - Clause 11 heading: amended, on 11 December 2009, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/382-securities-act-short-form-prospectus-exemption-amendment-notice-2009.md) of the Securities Act (Short Form Prospectus) Exemption Amendment Notice 2009 (SR 2009/382).
+- Clause 11(1): expired, on 1 January 2012, by [clause 3(1)](#DLM1914306).
 - Clause 11(2): added, on 11 December 2009, by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/382-securities-act-short-form-prospectus-exemption-amendment-notice-2009.md) of the Securities Act (Short Form Prospectus) Exemption Amendment Notice 2009 (SR 2009/382).
 
 </details>
@@ -222,7 +233,7 @@ Date of notification in *Gazette*: 23 March 2009.
 
 ### 1 General
 
-This is a reprint of the Securities Act (Short Form Prospectus) Exemption Notice 2009. The reprint incorporates all the amendments to the notice as at 11 December 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Securities Act (Short Form Prospectus) Exemption Notice 2009. The reprint incorporates all the amendments to the notice as at 1 January 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -264,3 +275,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 [Securities Act (Short Form Prospectus) Exemption Amendment Notice 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/382-securities-act-short-form-prospectus-exemption-amendment-notice-2009.md) (SR 2009/382)
+
+Securities Act (Short Form Prospectus) Exemption Notice 2009 (SR 2009/50): [clause 3(1)](#DLM1914306)
