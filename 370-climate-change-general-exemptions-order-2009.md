@@ -10,9 +10,9 @@ gazetted: "2009-12-03"
 
 # Climate Change (General Exemptions) Order 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/370-climate-change-general-exemptions-order-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/370-climate-change-general-exemptions-order-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/370-climate-change-general-exemptions-order-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/370/en/2011-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/370-climate-change-general-exemptions-order-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/370-climate-change-general-exemptions-order-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/370-climate-change-general-exemptions-order-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/370/en/2012-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2011
+**Version as at:** 1 January 2012
 
 Anand Satyanand, Governor-General
 
@@ -243,6 +243,35 @@ A person who carries out the activity of mining coal where the volume of coal mi
 
 </details>
 
+<a id="DLM4235400"></a>
+
+#### 16 Exemption for activity of mining natural gas, other than for export
+
+(1) A person who carries out the activity (listed in [Part 3](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662846) of Schedule 3 of the Act) of mining natural gas, other than for export, is exempt as a participant (to the extent determined under subclause (2)) in respect of the mining of natural gas that is—
+
+- (a) sold to another person; and
+- (b) used to make natural gasoline.
+
+(2) If subclause (1) applies, the following formula must be used to calculate the amount of natural gas for which the person is exempt as a participant:
+
+G = (m<sub>cg</sub>/m<sub>c</sub>) × N
+
+where—
+
+*G* is the amount in tonnes of natural gas for which the person is exempt as a participant
+
+*m<sub>cg</sub>* is the mass fraction of carbon in the natural gasoline that is derived from the natural gas
+
+*m<sub>c</sub>* is the mass fraction of carbon in the natural gas (as recorded under [regulation 16](285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md#DLM2390315) of the Climate Change (Stationary Energy and Industrial Processes) Regulations 2009
+
+*N* is the amount in tonnes of natural gasoline derived from the natural gas.
+
+<details><summary>Amendment history</summary>
+
+- Clause 16: inserted, on 1 January 2012, by [clause 4](../2011/362-climate-change-general-exemptions-amendment-order-2011.md#DLM4077013) of the Climate Change (General Exemptions) Amendment Order 2011 (SR 2011/362).
+
+</details>
+
 <a id="DLM2534749"></a>
 
 ## Schedule Exemption thresholds for certain activities
@@ -287,7 +316,7 @@ Date of notification in *Gazette*: 3 December 2009.
 
 ### 1 General
 
-This is a reprint of the Climate Change (General Exemptions) Order 2009. The reprint incorporates all the amendments to the order as at 1 January 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Climate Change (General Exemptions) Order 2009. The reprint incorporates all the amendments to the order as at 1 January 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -327,5 +356,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Climate Change (General Exemptions) Amendment Order 2011](../2011/362-climate-change-general-exemptions-amendment-order-2011.md#DLM4077006) (SR 2011/362)
 
 [Climate Change (General Exemptions) Amendment Order 2010](../2010/339-climate-change-general-exemptions-amendment-order-2010.md#DLM3252600) (SR 2010/339)
