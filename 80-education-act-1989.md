@@ -9,9 +9,9 @@ assent: "1989-09-29"
 
 # Education Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2011-08-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2012-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 August 2011
+**Version as at:** 1 January 2012
 
 **Assent:** 29 September 1989
 
@@ -5640,7 +5640,7 @@ if the effect of the appointment of the maximum number of trustees under such ap
 - (b) parents of students (other than adult students) likely to be enrolled full-time at an intermediate school that the board administers in the year after the year the election is held; or
 - (c) adult students (other than adult students who are also parents of students so enrolled) enrolled full-time at a school administered by the board when the roll for the election closes.
 
-Compare: 1989 No 3 s 5(2), (3)
+1989 No 3 s 5(2), (3)
 
 <details><summary>Amendment history</summary>
 
@@ -9030,7 +9030,7 @@ Subject to [section 157](#DLM182482), and to [section 33](https://github.com/jos
 
 (5) The school that was, immediately before the commencement of the [Education Amendment Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md), a correspondence school shall be deemed to have been—
 
-- (a) established under [section 146](#DLM182402)  as a composite school; and
+- (a) established under [section 146](#DLM182402) as a composite school; and
 - (b) designated under subsection (1) as a correspondence school.
 
 1964 No 135 [s 105](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md)
@@ -10698,7 +10698,7 @@ The Commission may permit more than 1 organisation to prepare and submit a combi
 
 (2) After applying the assessment criteria, the Commission may decide to—
 
-- (a) fund (in whole or in part) all of the tertiary education programmes and activities described in the proposed plan under [section 159P(d)(i) and (ii)](#DLM183624)  in relation to which funding is sought; or
+- (a) fund (in whole or in part) all of the tertiary education programmes and activities described in the proposed plan under [section 159P(d)(i) and (ii)](#DLM183624) in relation to which funding is sought; or
 - (b) fund (in whole or in part) some of the tertiary education programmes and activities described in the proposed plan under [section 159P(d)(i) and (ii)](#DLM183624) in relation to which funding is sought; or
 - (c) not fund any of the tertiary education programmes or activities described in the proposed plan under [section 159P(d)(i) and (ii)](#DLM183624) in relation to which funding is sought.
 
@@ -11564,9 +11564,7 @@ and a reference in any other Act to an institution established under this Act sh
 - (b) the chief executive of the institution:
 - (c) at least 1, but not more than 3, permanent members of the academic staff of the institution elected by the permanent members of that staff:
 - (d) at least 1, but not more than 3, permanent members of the general staff of the institution elected by the permanent members of that staff:
-- (e) at least 1, but not more than 3, persons who must be appointed,—
-  - (i) in the case of an institution at which membership of a students association is compulsory, in accordance with the constitution or rules of the association; or
-  - (ii) in any other case, following an election (conducted in accordance with statutes made by the council) by the students at the institution:
+- (e) at least 1, but not more than 3, persons who must be appointed following an election (conducted in accordance with statutes made by the council) by the students at the institution:
 - (ea) *\[Repealed\]*
 - (f) having regard to the courses provided by the institution—
   - (i) 1 person appointed in accordance with the council's constitution after consultation by the person or body making the appointment with the central organisation of employers within the meaning of the Labour Relations Act 1987:
@@ -11623,7 +11621,7 @@ and a reference in any other Act to an institution established under this Act sh
 <details><summary>Amendment history</summary>
 
 - Section 171: added, on 23 July 1990, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
-- Section 171(2)(e): substituted, on 8 July 2000, by [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
+- Section 171(2)(e): replaced, on 1 January 2012, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/80-education-freedom-of-association-amendment-act-2011.md) of the Education (Freedom of Association) Amendment Act 2011 (2011 No 80).
 - Section 171(2)(ea): repealed, on 8 July 2000, by [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
 - Section 171(6)(a): repealed, on 25 October 2001, by [section 44(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Section 171(6)(b): substituted, on 10 September 2008, by [section 4(4)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404030) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
@@ -13068,7 +13066,7 @@ shall give to the council of the disestablished institution any assistance that 
 
 (1) For the purposes of the Acts specified in the [Schedule](../1994/166-tax-administration-act-1994.md#DLM359333) of the Tax Administration Act 1994 and any other enactment that imposes, or provides for the collection of, a tax, duty, levy, or other charge—
 
-- (a) a disestablished institution referred to in [section 217(5)](#DLM184683)  and the other institution referred to in that section shall be deemed to be the same person with effect on and from the date on which the real and personal property of the disestablished institution vests in the other institution pursuant to that section; and
+- (a) a disestablished institution referred to in [section 217(5)](#DLM184683) and the other institution referred to in that section shall be deemed to be the same person with effect on and from the date on which the real and personal property of the disestablished institution vests in the other institution pursuant to that section; and
 - (b) in respect of the liability under any such enactment for, and the assessment, determination, or imposition of, taxes, duties, levies, or other charges accruing on and from the day on which the real and personal property of the disestablished institution so vests in the other institution, all transactions entered into by, and acts of, the disestablished institution before the vesting effected by [section 217(5)](#DLM184683) shall be deemed to have been entered into by, or to be those of, the other institution and to have been entered into or performed by the other institution at the time when they were entered into or performed by the disestablished institution.
 
 (2) For the purposes of determining whether—
@@ -13103,7 +13101,7 @@ shares held by a disestablished institution in any company (whether directly or 
 
 (1) For the purposes of the Acts specified in the [Schedule](../1994/166-tax-administration-act-1994.md#DLM359333) of the Tax Administration Act 1994 and any other enactment that imposes, or provides for the collection of, a tax, duty, levy, or other charge—
 
-- (a) a disestablished institution referred to in [section 217(6)](#DLM184683)  and the Minister shall be deemed to be the same person with effect on and from the date on which the real and personal property of the disestablished institution vests in the Minister pursuant to that section; and
+- (a) a disestablished institution referred to in [section 217(6)](#DLM184683) and the Minister shall be deemed to be the same person with effect on and from the date on which the real and personal property of the disestablished institution vests in the Minister pursuant to that section; and
 - (b) in respect of the liability under any such enactment for, and the assessment, determination, or imposition of, taxes, duties, levies, or other charges accruing on and from the day on which the real and personal property of the disestablished institution so vests in the Minister, all transactions entered into by, and acts of, the disestablished institution before the vesting effected by [section 217(6)](#DLM184683) shall be deemed to have been entered into by, or to be those of, the Minister and to have been entered into or performed by the Minister at the time when they were entered into or performed by the disestablished institution.
 
 (2) For the purposes of determining whether—
@@ -14330,75 +14328,104 @@ An institution (as defined in [section 159(1)](#DLM182904)) must ensure that pro
 
 </details>
 
-<a id="DLM185170"></a>
+<a id="DLM4234708"></a>
 
-#### 229A Institutions at which membership of students association is compulsory
+#### 229A Membership of students association voluntary
 
-(1) This section applies to every institution at which membership of a students association is compulsory.
+No student or prospective student at an institution is required to be a member of a students association.
 
-(2) The students association that, at the commencement of this section, is recognised by the council of the institution as being the institution's students association for the purpose of representation on the council, is the students association at that institution for the purposes of [section 171(2)(e)](#DLM184101), this section, and [sections 229B](#DLM185173) and [229C](#DLM185176).
+<details><summary>Amendment history</summary>
 
-(3) The council must, if asked to by the institution's student association, collect the membership fees of the association, but only if the association provides the council with—
+- Section 229A: replaced, on 1 January 2012, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/80-education-freedom-of-association-amendment-act-2011.md) of the Education (Freedom of Association) Amendment Act 2011 (2011 No 80).
+
+</details>
+
+<a id="DLM4234709"></a>
+
+#### 229B Undue influence
+
+A person must not exert undue influence on any student or prospective student with intent to make that student or prospective student—
+
+- (a) become or remain a member of a students association; or
+- (b) cease to be a member of a students association; or
+- (c) not become a member of a students association.
+
+<details><summary>Amendment history</summary>
+
+- Section 229B: replaced, on 1 January 2012, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/80-education-freedom-of-association-amendment-act-2011.md) of the Education (Freedom of Association) Amendment Act 2011 (2011 No 80).
+
+</details>
+
+<a id="DLM4234710"></a>
+
+#### 229C Complaints
+
+(1) A student or prospective student who, on reasonable grounds, considers that any person has exerted undue influence in breach of section 229B may lodge a complaint with the council of the institution.
+
+(2) A complaint must be in writing, and must specify the grounds on which the person believes that undue influence has been exerted.
+
+(3) A student or prospective student who lodges a complaint—
+
+- (a) is entitled to be heard on the matter by the council; and
+- (b) may represent himself or herself, or be represented by an advocate.
+
+(4) A students association in respect of which a complaint has been lodged—
+
+- (a) is entitled to be heard on the matter by the council; and
+- (b) may be represented by a member of the association or by an advocate.
+
+(5) The council may refuse to hear a complaint if it believes that no reasonable grounds exist for it to be made.
+
+(6) If the council hears a complaint, it must deal with that complaint in accordance with the principles of natural justice and the procedures (if any) prescribed by the council in statutes made under section 194.
+
+(7) The council may uphold, reject, or otherwise decide on the complaint as it considers appropriate in the circumstances, and its decision is final.
+
+<details><summary>Amendment history</summary>
+
+- Section 229C: replaced, on 1 January 2012, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/80-education-freedom-of-association-amendment-act-2011.md) of the Education (Freedom of Association) Amendment Act 2011 (2011 No 80).
+
+</details>
+
+<a id="DLM4234711"></a>
+
+#### 229CA Students association membership fees
+
+(1) No person is required to pay a membership fee to a students association, or to pay money to any other person as an alternative to paying such a membership fee, unless that person chooses to become or remain a member of that association.
+
+(2) A person who is not a member of a students association may not be required to pay a representation fee to that association for any services that the association provides generally to the institution's student body.
+
+(3) Subsections (1) and (2) do not prevent a students association—
+
+- (a) charging a person who is not a member of the association for the provision of a specific service to that person, at that person's request; or
+- (b) being contracted by an institution or any other person to provide services to students of an institution.
+
+(4) The council of an institution must, if asked by a students association of the institution, collect the membership fees of that association, but only if the association provides the council with—
 
 - (a) a copy of its current constitution; and
 - (b) an independently audited set of financial accounts of the association for the last financial year.
 
-(4) The council must pay all membership fees collected on behalf of the students association to the association in a timely manner, but may charge the association for the actual and reasonable costs incurred by the council in collecting the fees.
+(5) The council must pay all membership fees collected on behalf of the students association to the association in a timely manner.
 
-(5) A students association may, on the grounds of hardship, exempt any student from the obligation to pay the membership fee of the association; and a student so exempted may nonetheless be a member of the association.
+(6) Despite subsections (4) and (5), the council may decline a request to collect membership fees on behalf of a students association, or may withhold all or part of any membership fees collected, if the council believes that—
 
-(6) A students association may exempt any student from membership of the association on the grounds of conscientious objection; and, if exempted, the association must pay the student's membership fee to a charity of its choice.
+- (a) the terms of the constitution of the association are being breached; or
+- (b) the accounts disclose financial irregularities.
 
-(7) Every students association must ensure that information about the rights in subsections (5) and (6) is available to students before enrolment, and must make rules for dealing in a fair, timely, and consistent way with applications for exemption under either subsection.
+(7) The council may retain any membership fees that have been withheld under subsection (6) until the council is satisfied that all breaches of the terms of the association's constitution, and all financial irregularities, have been appropriately addressed by the association.
 
-<details><summary>Amendment history</summary>
-
-- Section 229A: substituted, on 8 July 2000, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
-
-</details>
-
-<a id="DLM185173"></a>
-
-#### 229B Initiating change relating to compulsory membership of students association
-
-(1) The students of an institution at which membership of a students association is compulsory may request the council to conduct a vote of all students at the institution on whether membership of the students association should continue to be compulsory.
-
-(2) The students of an institution at which membership of a students association is not compulsory may request the council to conduct a vote of all students at the institution on whether membership of a specified students association at the institution should become compulsory.
-
-(3) A request under subsection (1) or subsection (2) is not effective unless it is accompanied by a petition requesting the vote, signed by at least 10% (as calculated according to figures provided by the Ministry) of all students currently enrolled at the institution.
+(8) The council may charge a students association for the actual and reasonable costs incurred by the council in collecting membership fees on behalf of that association.
 
 <details><summary>Amendment history</summary>
 
-- Section 229B: substituted, on 8 July 2000, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
-
-</details>
-
-<a id="DLM185176"></a>
-
-#### 229C Council to conduct vote on issue of compulsory membership of students association
-
-(1) A council that receives an effective request under [section 229B](#DLM185173) must conduct (and pay for) a vote of all students at the institution as soon as practicable after receiving the request, but may not hold a vote more than once every 2 years.
-
-(2) The council must make statutes setting out the procedures for conducting a vote under this section in consultation with,—
-
-- (a) in the case of an institution at which membership of a students association is compulsory, the institution's students association; or
-- (b) in the case of an institution at which membership of a students association is not compulsory, any associations that represent students and that the council considers should be consulted.
-
-(3) The result of a vote of students held under this section determines whether, in and after the following year, membership of the association referred to in the vote is compulsory or not.
-
-(4) Despite subsection (1), a vote may be held in 2000 under this section.
-
-<details><summary>Amendment history</summary>
-
-- Section 229C: substituted, on 8 July 2000, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
+- Section 229CA: inserted, on 1 January 2012, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/80-education-freedom-of-association-amendment-act-2011.md) of the Education (Freedom of Association) Amendment Act 2011 (2011 No 80).
 
 </details>
 
 <a id="DLM185179"></a>
 
-#### 229D Sections 229A to 229C apply to private training establishments
+#### 229D Sections 229A to 229CA apply to private training establishments
 
-[Sections 229A to 229C](#DLM185170) apply to private training establishments; and, for the purpose of those sections,—
+[Sections 229A to 229CA](#DLM185170) apply to private training establishments; and, for the purpose of those sections,—
 
 - (a) every reference to an institution includes a reference to a private training establishment; and
 - (b) every reference to a council includes a reference to the governing body of the private training establishment.
@@ -14406,6 +14433,8 @@ An institution (as defined in [section 159(1)](#DLM182904)) must ensure that pro
 <details><summary>Amendment history</summary>
 
 - Section 229D: substituted, on 8 July 2000, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
+- Section 229D heading: amended, on 1 January 2012, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/80-education-freedom-of-association-amendment-act-2011.md) of the Education (Freedom of Association) Amendment Act 2011 (2011 No 80).
+- Section 229D: amended, on 1 January 2012, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/80-education-freedom-of-association-amendment-act-2011.md) of the Education (Freedom of Association) Amendment Act 2011 (2011 No 80).
 
 </details>
 
@@ -18371,7 +18400,7 @@ shares held by the National Council in any company (whether directly or through 
 - (a) the Authority is substituted for the Board as a party to the contract, other instrument, or proceeding; and
 - (b) any reference in the contract or other instrument, or in a pleading, affidavit or other document in the proceeding, to the Board in its capacity as a party to the contract, other instrument or pleading is (except in relation to matters that occurred before that commencement) a reference to the Authority.
 
-(5) A person who was an officer or employee of the Board immediately before the commencement of this section and becomes an employee of the Authority by virtue of clause 9(1) of [Schedule 15](#DLM188300)  shall be employed by the Authority on the same terms and conditions as those on which the person was employed immediately before that commencement until the person's employment terminates or is terminated in accordance with those terms and conditions, but nothing in this section prevents the variation of those terms and conditions in the same way as the terms and conditions of other employees may be varied.
+(5) A person who was an officer or employee of the Board immediately before the commencement of this section and becomes an employee of the Authority by virtue of clause 9(1) of [Schedule 15](#DLM188300) shall be employed by the Authority on the same terms and conditions as those on which the person was employed immediately before that commencement until the person's employment terminates or is terminated in accordance with those terms and conditions, but nothing in this section prevents the variation of those terms and conditions in the same way as the terms and conditions of other employees may be varied.
 
 (6) All regulations, rulings, decisions, and other acts of authority of the Board, so far as they were subsisting immediately before the commencement of this section, continue in force as if they were regulations, rulings, decisions, and other acts of authority, respectively, of the Authority.
 
@@ -18428,7 +18457,7 @@ shares held by the Board in any company (whether directly or through any 1 or mo
 
 (1) Upon the commencement of this section,—
 
-- (a) all real and personal property that, immediately before that commencement, was vested in the University Grants Committee other than property to which [section 243(1)](#DLM185956)  applies, is, by force of this subsection, vested in the Minister subject to all charges, encumbrances, estates, and interests, and the provisions of any enactment, affecting that property; and
+- (a) all real and personal property that, immediately before that commencement, was vested in the University Grants Committee other than property to which [section 243(1)](#DLM185956) applies, is, by force of this subsection, vested in the Minister subject to all charges, encumbrances, estates, and interests, and the provisions of any enactment, affecting that property; and
 - (b) the Minister becomes, by force of this subsection, liable to pay and discharge all the debts, liabilities and obligations of the University Grants Committee that existed immediately before that commencement.
 
 (2) Where any land vests in the Minister under subsection (1), the District Land Registrar for the land registration district in which the land is situated, on the deposit with him or her of such plans and documents as he or she may require, shall make such entries in the register, and generally do all such other things, as may be necessary to give full effect to the provisions of that subsection.
@@ -21896,7 +21925,7 @@ An Act to consolidate and amend certain enactments of the Parliament of New Zeal
 
 **composite school** means a State school that provides primary education and secondary education
 
-**continuing education** means education, including vocational education, provided for persons who are no longer required to attend school under the provisions of this Act, and who are not, unless otherwise expressly provided for by this Act, enrolled as pupils in any secondary school or department; but does not include education at a university or university college of agriculture or college of education
+**continuing education** means education, including vocational education, provided for persons who are no longer required to attend school under the provisions of this Act, and who are not, unless otherwise expressly provided for by this Act, enrolled as pupils in any secondary school or department; but does not include education at a university or university college of agriculture or teachers college
 
 **contributing school** means a State primary school that is for the time being established under this Act without provision for classes for pupils of forms 1 and 2 or either of those forms
 
@@ -21916,7 +21945,7 @@ An Act to consolidate and amend certain enactments of the Parliament of New Zeal
 - (b) the holder of a residence class visa granted under the Immigration Act 2009; or
 - (c) a person of a class or description of persons required by the Minister, by notice in the *Gazette*, to be treated as if they are not foreign students
 
-**education authority** means a body that is a board, or the governing body of a college of education, a polytechnic, or a wananga, established under the Education Amendment Act 1990
+**education authority** means a body that is an education board, the governing body of a secondary school, technical institute, or community college, a secondary schools council, a teachers college council, or a body declared to be an education authority by the Governor-General by Order in Council
 
 **education centre** means an education centre established under section 107A(1)
 
@@ -21982,7 +22011,7 @@ An Act to consolidate and amend certain enactments of the Parliament of New Zeal
 
 **State primary school** means any school providing primary education established under Part 3 by an education board; and includes any intermediate school or district high school subject to the control and management of an education board; and also includes a school established under this Act or a former Education Act as a Chatham Islands School
 
-**teacher** means a schoolmaster or schoolmistress, or an assistant schoolmaster or assistant schoolmistress, engaged in teaching or eligible for appointment to a teaching position in any State primary school or correspondence school, or in a college of education, or in a secondary school, or technical institute or community college, or in an intermediate department, or engaged or eligible to be engaged as a teacher of a special subject (including manual training), or in any specialist training service; and, in sections 157 to 161B, includes a kindergarten teacher, but does not include a probationary assistant, a junior assistant in a Maori school, or a student at a college of education
+**teacher** means a schoolmaster or schoolmistress, or an assistant schoolmaster or assistant schoolmistress, engaged in teaching or eligible for appointment to a teaching position in any State primary school or correspondence school, or in a teachers college, or in a secondary school, or technical institute or community college, or in an intermediate department, or engaged or eligible to be engaged as a teacher of a special subject (including manual training), or in any specialist training service; and, in sections 157 to 161B, includes a kindergarten teacher, but does not include a probationary assistant, a junior assistant in a Maori school, or a student at a teachers college
 
 **teacher appointed by the Director-General** means a teacher placed under the control of the Director-General by an Order in Council made under section 164
 
@@ -22005,7 +22034,7 @@ An Act to consolidate and amend certain enactments of the Parliament of New Zeal
 
 - Section 2(1) **appointments committee**: repealed, on 1 October 1989, by [section 142(1)](#DLM182043) of the Education Act 1989 (1989 No 80).
 - Section 2(1) **board**: inserted, on 1 October 1989, by [section 142(1)](#DLM182043) of the Education Act 1989 (1989 No 80).
-- Section 2(1) **board** or **education board**: repealed, on 1 October 1989 by [section 142(1)](#DLM182043) of the Education Act 1989 (1989 No 80).
+- Section 2(1) **board** or **education board**: repealed, on 1 October 1989, by [section 142(1)](#DLM182043) of the Education Act 1989 (1989 No 80).
 - Section 2(1) **bylaws**: repealed, on 1 October 1989, by [section 142(1)](#DLM182043) of the Education Act 1989 (1989 No 80).
 - Section 2(1) **Central Advisory Committee**: repealed, on 1 October 1989, by [section 142(1)](#DLM182043) of the Education Act 1989 (1989 No 80).
 - Section 2(1) **Chief Review Officer**: inserted, on 1 January 1990, by [section 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
@@ -22022,12 +22051,11 @@ An Act to consolidate and amend certain enactments of the Parliament of New Zeal
 - Section 2(1) **district** or **education district**: repealed, on 1 October 1989, by [section 142(1)](#DLM182043) of the Education Act 1989 (1989 No 80).
 - Section 2(1) **district high school**: repealed, on 1 October 1989, by [section 142(1)](#DLM182043) of the Education Act 1989 (1989 No 80).
 - Section 2(1) **domestic student**: substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
-- Section 2(1) **education authority**: substituted, on 20 July 1987, pursuant to [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 2(1) **education authority**: inserted, on 23 October 1981, by section 7(2) of the Education Amendment Act 1981 (1981 No 124).
 - Section 2(1) **education centre**: inserted, on 20 July 1987, by section 9(2) of the Education Amendment Act (No 2) 1987 (1987 No 177).
 - Section 2(1) **education centre council**: inserted, on 20 July 1987, by section 9(2) of the Education Amendment Act (No 2) 1987 (1987 No 177).
 - Section 2(1) **employing authority**: inserted, on 20 July 1987, by section 26(1) of the Education Amendment Act (No 2) 1987 (1987 No 177).
 - Section 2(1) **foreign student**: substituted, on 23 July 1990, by [section 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
-- Section 2(1) **former Teachers Register**: repealed (without coming into force), on 1 October 1989, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/67-state-sector-amendment-act-1989.md) of the State Sector Amendment Act 1989 (1989 No 67).
 - Section 2(1) **further education**: repealed, on 8 November 1974, by [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/136-education-amendment-act-no-2-1974.md) of the Education Amendment Act (No 2) 1974 (1974 No 136).
 - Section 2(1) **householder**: repealed, on 18 May 1989, by section 24(1) of the School Trustees Act 1989 (1989 No 3).
 - Section 2(1) **Maori**: repealed, on 1 October 1989, by [section 142(1)](#DLM182043) of the Education Act 1989 (1989 No 80).
@@ -22037,8 +22065,6 @@ An Act to consolidate and amend certain enactments of the Parliament of New Zeal
 - Section 2(1) **private primary school**: repealed, on 21 December 2010, by [section 35(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 2(1) **private school**: repealed, on 21 December 2010, by [section 35(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 2(1) **private secondary school**: repealed, on 21 December 2010, by [section 35(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
-- Section 2(1) **registered teacher**: repealed (without coming into force), on 1 October 1989, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/67-state-sector-amendment-act-1989.md) of the State Sector Amendment Act 1989 (1989 No 67).
-- Section 2(1) **Registration Board**: repealed (without coming into force), on 1 October 1989, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/67-state-sector-amendment-act-1989.md) of the State Sector Amendment Act 1989 (1989 No 67).
 - Section 2(1) **review officer**: inserted, on 1 January 1990, by [section 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
 - Section 2(1) **salary order**: substituted, on 1 April 1988, by [section 81(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
 - Section 2(1) **school district**: repealed, on 1 October 1989, by [section 142(1)](#DLM182043) of the Education Act 1989 (1989 No 80).
@@ -22085,7 +22111,7 @@ every State primary school shall be kept open 5 days in each week for at least 4
 
 Notwithstanding anything to the contrary in section 77, if the school's board for the school district in which the school is situated, after consultation with the principal, so determines, any class or classes at the school, or the school as a whole, may be closed at any time or times of the school day for any period or periods exceeding in the aggregate neither 60 minutes in any week nor 20 hours in any school year, for any class, for the purposes of religious instruction given by voluntary instructors approved by the school's board and of religious observances conducted in a manner approved by the school's board or for either of those purposes; and the school buildings may be used for those purposes or for either of them.
 
-Compare: 1962 No 129 s 2
+1962 No 129 s 2
 
 <details><summary>Amendment history</summary>
 
@@ -22150,7 +22176,7 @@ Nothing in this Act shall affect religious instruction or religious observances 
 
 </details>
 
-### Further education: Technical and continuation
+### Further education—technical and continuation
 
 #### 89 Saving of technical institutes already established
 
@@ -22238,9 +22264,9 @@ provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Section 98(1): amended, on 18 May 1989, pursuant to section 22(3)(b) of the School Trustees Act 1989 (1989 No 3).
 - Section 98(1)(b): amended, on 16 August 1976, by section 83(9) of the Private Conditional Integration Act 1975 (1975 No 129).
 - Section 98(1)(b): amended, on 8 November 1974, by [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/136-education-amendment-act-no-2-1974.md) of the Education Amendment Act (No 2) 1974 (1974 No 136).
+- Section 98(1) proviso: amended, on 18 May 1989, pursuant to section 22(3)(b) of the School Trustees Act 1989 (1989 No 3).
 
 </details>
 
@@ -22250,22 +22276,20 @@ provided that in the last-mentioned case he shall, if the controlling authority 
 
 #### 162 Teachers to take oath of allegiance
 
-(1) No person shall be employed or shall continue to be employed, or shall act as a teacher, in any State primary school, secondary school, technical institute, community college, college of education, endowed school, or private school or in any teaching position under the control of the Ministry of Education or under an education board unless, in the case of a New Zealand citizen, he has made and subscribed an oath or affirmation of allegiance, and, in any other case, he has made and subscribed such an oath or affirmation or has made and subscribed in the prescribed form an oath or affirmation that he will not, directly or indirectly, use words or be concerned in any act which would be disloyal to Her Majesty if those words were spoken or written, or that act was committed, by a New Zealand citizen.
+(1) No person shall be employed or shall continue to be employed, or shall act as a teacher, in any State primary school, secondary school, technical institute, community college, teachers college, endowed school, or private school or in any teaching position under the control of the Ministry of Education or under an education board unless, in the case of a New Zealand citizen, he has made and subscribed an oath or affirmation of allegiance, and, in any other case, he has made and subscribed such an oath or affirmation or has made and subscribed in the prescribed form an oath or affirmation that he will not, directly or indirectly, use words or be concerned in any act which would be disloyal to Her Majesty if those words were spoken or written, or that act was committed, by a New Zealand citizen.
 
-(2) Any oath or affirmation required to be made under this section may be made and subscribed before a Justice of the Peace, or a solicitor of the High Court, or the chairman of an education board or of the governing body or controlling authority of a secondary school, technical institute, community college, or college of education, or of a school's board, and every such Justice, solicitor, and chairman shall have authority to administer and receive any such oath or affirmation.
+(2) Any oath or affirmation required to be made under this section may be made and subscribed before a Justice of the Peace, or a solicitor of the High Court, or the chairman of an education board or of the governing body or controlling authority of a secondary school, technical institute, community college, or teachers college, or of a school's board, and every such Justice, solicitor, and chairman shall have authority to administer and receive any such oath or affirmation.
 
-(3) If any person is employed or continues to be employed, or acts, in a private school in contravention of this section, the managers of that private school commit an offence, and shall be jointly and severally liable on summary conviction to a fine not exceeding $100.
+(3) If any person is employed or continues to be employed, or acts, in a private school in contravention of this section, the managers of that private school commit an offence, and shall be jointly and severally liable on summary conviction to a fine not exceeding 50 pounds.
 
 1921–22 No 27 s 11
 
 <details><summary>Amendment history</summary>
 
-- Section 162(1): amended, on 23 July 1990, pursuant to [section 162(1)(b)](#DLM183668) of the Education Act 1989 (1989 No 80).
 - Section 162(1): amended, on 1 October 1989, pursuant to [section 144(2)](#DLM182047) of the Education Act 1989 (1989 No 80).
 - Section 162(1): amended, on 8 November 1974, by [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/136-education-amendment-act-no-2-1974.md) of the Education Amendment Act (No 2) 1974 (1974 No 136).
 - Section 162(1): amended, on 20 October 1972, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/34-education-amendment-act-1972.md) of the Education Amendment Act 1972 (1972 No 34).
-- Section 162(2): amended, on 23 July 1990, pursuant to [section 162(1)(b)](#DLM183668) of the Education Act 1989 (1989 No 80).
-- Section 162(2): amended, on, 18 May 1989, pursuant to section 22(3)(b) of the School Trustees Act 1989 (1989 No 3).
+- Section 162(2): amended, on 18 May 1989, pursuant to section 22(3)(b) of the School Trustees Act 1989 (1989 No 3).
 - Section 162(2): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 - Section 162(2): amended, on 8 November 1974, by [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/136-education-amendment-act-no-2-1974.md) of the Education Amendment Act (No 2) 1974 (1974 No 136).
 - Section 162(2): amended, on 20 October 1972, by [section 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/34-education-amendment-act-1972.md) of the Education Amendment Act 1972 (1972 No 34).
@@ -22276,9 +22300,9 @@ provided that in the last-mentioned case he shall, if the controlling authority 
 
 #### 187 Exemptions from taxation
 
-(1) Every education board and secondary schools council, and every governing body of a secondary school, college of education, technical institute, or community college, being a school, college, or institute established or deemed to have been established under Part 3, and every education centre council, shall be deemed to be the agent of the Crown in respect of its property and the exercise of its functions, and shall be entitled accordingly to all the privileges which the Crown enjoys in respect of exemption from taxation and the payment of fees or charges, and from other obligations.
+(1) Every education board and secondary schools council, and every governing body of a secondary school, teachers college, technical institute, or community college, being a school, college, or institute established or deemed to have been established under Part 3, and every education centre council, shall be deemed to be the agent of the Crown in respect of its property and the exercise of its functions, and shall be entitled accordingly to all the privileges which the Crown enjoys in respect of exemption from taxation and the payment of fees or charges, and from other obligations.
 
-(2) Nothing in subsection (1) exempts an education board, a secondary schools council, the governing body of a secondary school, college of education, technical institute, or community college, or an education centre council, from—
+(2) Nothing in subsection (1) exempts an education board, a secondary schools council, the governing body of a secondary school, teachers college, technical institute, or community college, or an education centre council, from—
 
 - (a) the payment of goods and services tax under the Goods and Services Tax Act 1985; or
 - (b) any obligation imposed by that Act.
@@ -22287,13 +22311,11 @@ provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Section 187(1): amended, on 23 July 1990, pursuant to [section 162(1)(b)](#DLM183668) of the Education Act 1989 (1989 No 80).
 - Section 187(1): amended, on 20 July 1987, by section 26(3) of the Education Amendment Act (No 2) 1987 (1987 No 177).
 - Section 187(1): amended (with effect on 15 October 1965), on 6 December 1983, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/57-education-amendment-act-1983.md) of the Education Amendment Act 1983 (1983 No 57).
 - Section 187(1): amended, on 8 November 1974, by [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/136-education-amendment-act-no-2-1974.md) of the Education Amendment Act (No 2) 1974 (1974 No 136).
 - Section 187(1): amended, on 9 December 1971, by section 14 of the Education Amendment Act 1971 (1971 No 145).
-- Section 187(2): added, on, 11 March 1989, by section 18(2) of the School Trustees Act 1989 (1989 No 3).
-- Section 187(2): amended, on 23 July 1990, pursuant to [section 162(1)(b)](#DLM183668) of the Education Act 1989 (1989 No 80).
+- Section 187(2): added, on 11 March 1989, by section 18(2) of the School Trustees Act 1989 (1989 No 3).
 
 </details>
 
@@ -22911,7 +22933,7 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 ### Transitional provision in relation to Police vetting
 
-<a id="DLM6618004"></a>
+<a id="DLM6619302"></a>
 
 #### 75 Transitional provision in relation to Police vetting
 
@@ -22924,7 +22946,7 @@ Despite sections 78C, 78CA, 319D, and 319E of the Education Act 1989 (as substit
 
 ### Validations
 
-<a id="DLM6618006"></a>
+<a id="DLM6619304"></a>
 
 #### 76 Validation in respect of Part 20
 
@@ -22935,7 +22957,7 @@ The validity of any action of the Authority must be determined as if at all mate
   - (ii) did not contain the definition of **secondary school**, as repealed by section 52 of this Act; and
 - (b) every other reference in Part 20 of the Education Act 1989 to a **secondary school** were a reference to a **relevant school**, within the meaning of that term as inserted in section 246 of that Act by section 52 of this Act.
 
-<a id="DLM6618007"></a>
+<a id="DLM6619305"></a>
 
 #### 77 Validation in respect of change of proprietor of integrated school
 
@@ -23049,6 +23071,38 @@ On the commencement of this Act,—
 
 (3) In subsection (1), a **registered private training establishment** means a private training establishment that was granted registration by the Authority under section 236 of the principal Act before it was amended by this Act.
 
+**Education (Freedom of Association) Amendment Act 2011**
+
+2011-09-30
+
+see section 2
+
+<a id="DLM4234703"></a>
+
+#### 1 Title
+
+This Act is the [Education (Freedom of Association) Amendment Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/80-education-freedom-of-association-amendment-act-2011.md).
+
+<a id="DLM4234704"></a>
+
+#### 2 Commencement
+
+This Act comes into force on 1 January 2012.
+
+<a id="DLM4234705"></a>
+
+#### 9 Transitional provision
+
+(1) This section applies to any student who on 1 January 2012—
+
+- (a) is enrolled at an institution or private training establishment; and
+- (b) is a member of that institution's or that private training establishment's students association.
+
+(2) Despite sections 229A to 229CA of the principal Act (as inserted by this Act),—
+
+- (a) a student to whom this section applies continues to be a member of the students association until the expiry of his or her current term of enrolment; and
+- (b) the provisions of the constitution of the students association that existed when the student last joined or rejoined the association continue to apply until the expiry of that period.
+
 **Reprints notes**
 
 ### 1 General
@@ -23064,6 +23118,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Education (Freedom of Association) Amendment Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/80-education-freedom-of-association-amendment-act-2011.md) (2011 No 80)
 
 [Education Amendment Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) (2011 No 66)
 
@@ -23197,6 +23253,6 @@ Judicature Amendment Act 1991 (1991 No 60): [section 3(4)](https://github.com/jo
 
 [Education Amendment Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) (1989 No 156)
 
-Education Act 1989 (1989 No 80): [sections 9(8)](#DLM177471), [162(1)(b)](#DLM183668)
+Education Act 1989 (1989 No 80): [section 9(8)](#DLM177471)
 
 Public Finance Act 1989 (1989 No 44): [section 65R(3)](44-public-finance-act-1989.md#DLM162942)
