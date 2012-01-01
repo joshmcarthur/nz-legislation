@@ -10,9 +10,9 @@ gazetted: "1999-06-03"
 
 # Accident Insurance (Occupational Hearing Assessment Procedures) Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/167-accident-insurance-occupational-hearing-assessment-procedures-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/167-accident-insurance-occupational-hearing-assessment-procedures-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/167-accident-insurance-occupational-hearing-assessment-procedures-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/167/en/2011-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/167-accident-insurance-occupational-hearing-assessment-procedures-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/167-accident-insurance-occupational-hearing-assessment-procedures-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/167-accident-insurance-occupational-hearing-assessment-procedures-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/167/en/2012-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2011
+**Version as at:** 1 January 2012
 
 Michael Hardie Boys, Governor-General
 
@@ -50,7 +50,9 @@ In these regulations, unless the context otherwise requires,—
 
 **Act** means the Accident Insurance Act 1998
 
-**audiometer** means an audiometer that complies with the requirements of ISO 6189 and has been calibrated in accordance with ISO 6189 at a laboratory registered by the Testing Laboratory Registration Council under the [Testing Laboratory Registration Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/36-testing-laboratory-registration-act-1972.md)
+**AS ISO 8253.1** means the Australian Standard: International Organisation for Standardization on Acoustics - Audiometric Test Methods, Part 1: Basic Pure Tone Air and Bone Conduction Threshold on Audiometry: AS ISO 8253.1-2009
+
+**audiometer** means an audiometer that complies with the requirements of AS ISO 8253.1 and has been calibrated in accordance with AS ISO 8253.1 at a laboratory registered by the Testing Laboratory Registration Council under the [Testing Laboratory Registration Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/36-testing-laboratory-registration-act-1972.md)
 
 **better ear** means the ear with the lesser HTL at the relevant audiometric frequency
 
@@ -67,8 +69,6 @@ In these regulations, unless the context otherwise requires,—
 **Hz**, which is the international measure of frequency, means hertz where 1 hertz equals 1 cycle per second
 
 **insurer** means an insurer within the meaning of section 75 of the Act
-
-**ISO 6189** means the International Organisation for Standardization Standard on Acoustics—Pure Tone Air Conduction Threshold Audiometry for Hearing Conservation Purposes: Ref No ISO 6189—1983(E)
 
 **Leq (8)** means that steady noise level measured in “A”-weighted decibels referenced to 20 micropascals that, when present for 8 hours, causes the same “A”-weighted noise energy to be received as that due to the actual noise over the actual working day
 
@@ -89,8 +89,11 @@ In these regulations, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Regulation 2 **AS ISO 8253.1**: inserted, on 1 January 2012, by [regulation 4(2)](../2010/425-accident-insurance-occupational-hearing-assessment-procedures-amendment.md#DLM3344669) of the Accident Insurance (Occupational Hearing Assessment Procedures) Amendment Regulations 2010 (SR 2010/425).
+- Regulation 2 **audiometer**: amended, on 1 January 2012, by [regulation 4(3)](../2010/425-accident-insurance-occupational-hearing-assessment-procedures-amendment.md#DLM3344669) of the Accident Insurance (Occupational Hearing Assessment Procedures) Amendment Regulations 2010 (SR 2010/425).
 - Regulation 2 **base-line hearing test**: revoked, on 1 January 2011, by [regulation 4(4)](../2010/425-accident-insurance-occupational-hearing-assessment-procedures-amendment.md#DLM3344669) of the Accident Insurance (Occupational Hearing Assessment Procedures) Amendment Regulations 2010 (SR 2010/425).
 - Regulation 2 **gradual process hearing test**: amended, on 1 January 2011, by [regulation 4(5)](../2010/425-accident-insurance-occupational-hearing-assessment-procedures-amendment.md#DLM3344669) of the Accident Insurance (Occupational Hearing Assessment Procedures) Amendment Regulations 2010 (SR 2010/425).
+- Regulation 2 **ISO 6189**: revoked, on 1 January 2012, by [regulation 4(6)](../2010/425-accident-insurance-occupational-hearing-assessment-procedures-amendment.md#DLM3344669) of the Accident Insurance (Occupational Hearing Assessment Procedures) Amendment Regulations 2010 (SR 2010/425).
 - Regulation 2 **otolaryngologist**: substituted, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Regulation 2 **scope of practice**: inserted, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 
@@ -124,12 +127,13 @@ These regulations apply to a claimant who is required to undergo a gradual proce
 
 (6) The percentage loss of hearing calculated at each of the 8 audiometric frequencies is added together to obtain the overall percentage loss of hearing.
 
-(7) Every pure tone audiometry test undertaken under these regulations must comply with the technical and procedural standards of ISO 6189.
+(7) Every pure tone audiometry test undertaken under these regulations must comply with the technical and procedural standards of AS ISO 8253.1.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 4(1): amended, on 1 January 2011, by [regulation 6(1)](../2010/425-accident-insurance-occupational-hearing-assessment-procedures-amendment.md#DLM3344671) of the Accident Insurance (Occupational Hearing Assessment Procedures) Amendment Regulations 2010 (SR 2010/425).
 - Regulation 4(2): amended, on 1 January 2011, by [regulation 6(2)](../2010/425-accident-insurance-occupational-hearing-assessment-procedures-amendment.md#DLM3344671) of the Accident Insurance (Occupational Hearing Assessment Procedures) Amendment Regulations 2010 (SR 2010/425).
+- Regulation 4(7): amended, on 1 January 2012, by [regulation 6(3)](../2010/425-accident-insurance-occupational-hearing-assessment-procedures-amendment.md#DLM3344671) of the Accident Insurance (Occupational Hearing Assessment Procedures) Amendment Regulations 2010 (SR 2010/425).
 
 </details>
 
@@ -505,7 +509,7 @@ Date of notification in *Gazette*: 3 June 1999.
 
 ### 1 General
 
-This is a reprint of the Accident Insurance (Occupational Hearing Assessment Procedures) Regulations 1999. The reprint incorporates all the amendments to the regulations as at 1 January 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Accident Insurance (Occupational Hearing Assessment Procedures) Regulations 1999. The reprint incorporates all the amendments to the regulations as at 1 January 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
