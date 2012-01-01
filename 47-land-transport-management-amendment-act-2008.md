@@ -9,9 +9,9 @@ assent: "2008-07-14"
 
 # Land Transport Management Amendment Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/47-land-transport-management-amendment-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/47-land-transport-management-amendment-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/47-land-transport-management-amendment-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/47/en/2011-05-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/47-land-transport-management-amendment-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/47-land-transport-management-amendment-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/47-land-transport-management-amendment-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/47/en/2012-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 May 2011
+**Version as at:** 1 January 2012
 
 **Assent:** 14 July 2008
 
@@ -3196,19 +3196,17 @@ If a matter or thing is continued with a specified effect by this Act, the matte
 
 #### 43 Transitional regulations
 
-(1) The Governor-General may, by Order in Council, make regulations—
-
-- (a) prescribing transitional and savings provisions concerning the coming into force of this Act that may be in addition to, or in place of, the transitional and savings provisions in this Act:
-- (b) providing that, subject to such conditions as may be specified in the regulations, during a specified transitional period,—
-  - (i) specified provisions of this Act (including definitions) do not apply:
-  - (ii) specified terms have the meaning given to them by the regulations:
-  - (iii) specified provisions repealed or amended or revoked by this Act are to continue to apply.
-
-(2) This clause expires on 1 January 2012.
-
 2012-01-01
 
 [LTMAA 2008](#DLM1313735)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 43: expired, on 1 January 2012, by [Schedule 2 clause 43(2)](#DLM1313735).
+
+</details>
+
+*\[Expired\]*
 
 <a id="DLM1313736"></a>
 
@@ -7017,7 +7015,7 @@ Clause 6(c) of Part 2 of Schedule 1: omit “Transit New Zealand” and substitu
 
 ### 1 General
 
-This is a reprint of the Land Transport Management Amendment Act 2008. The reprint incorporates all the amendments to the Act as at 10 May 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Land Transport Management Amendment Act 2008. The reprint incorporates all the amendments to the Act as at 1 January 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -7059,3 +7057,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293)
+
+Land Transport Management Amendment Act 2008 (2008 No 47): [Schedule 2 clause 43(2)](#DLM1313735)
