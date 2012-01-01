@@ -10,9 +10,9 @@ gazetted: "1993-07-08"
 
 # Forestry (Indigenous Timber Milling) Regulations 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/227-forestry-indigenous-timber-milling-regulations-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1993/227-forestry-indigenous-timber-milling-regulations-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1993/227-forestry-indigenous-timber-milling-regulations-1993.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1993/227/en/1998-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/227-forestry-indigenous-timber-milling-regulations-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1993/227-forestry-indigenous-timber-milling-regulations-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1993/227-forestry-indigenous-timber-milling-regulations-1993.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1993/227/en/2012-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 1998
+**Version as at:** 1 January 2012
 
 Thomas Eichelbaum, Administrator of the Government
 
@@ -46,7 +46,7 @@ Pursuant to [section 72](../../../act/public/1949/19-forests-act-1949.md#DLM2574
 
 In these regulations, unless the context otherwise requires,—
 
-**the Act** means the [Forest Act 1949](../../../act/public/1949/19-forests-act-1949.md#DLM255625)
+**the Act** means the [Forests Act 1949](../../../act/public/1949/19-forests-act-1949.md#DLM255625)
 
 **application** means an application for a certificate of registration
 
@@ -54,7 +54,7 @@ In these regulations, unless the context otherwise requires,—
 
 **chief executive** means the chief executive of Agriculture and Forestry
 
-**record book** means a record book to be kept in accordance with [regulation 7(1)](#DLM179622)
+**record book** means a record book to be kept in accordance with [regulation 6(1)](#DLM179621)
 
 **sawmill** means a sawmill used for milling indigenous timber
 
@@ -62,8 +62,10 @@ In these regulations, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Regulation 2 **Secretary**: revoked, on 1 March 1998, pursuant to [section 5(1)(b)](../../../act/public/1997/100-ministries-of-agriculture-and-forestry-restructuring-act-1997.md#DLM418619) of the Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).
+- Regulation 2 **the Act**: amended, on 1 January 2012, by [regulation 4(1)](../2011/344-forestry-indigenous-timber-milling-amendment-regulations-2011.md#DLM4054615) of the Forestry (Indigenous Timber Milling) Amendment Regulations 2011 (SR 2011/344).
 - Regulation 2 **chief executive**: inserted, on 1 March 1998, pursuant to [section 5(1)(b)](../../../act/public/1997/100-ministries-of-agriculture-and-forestry-restructuring-act-1997.md#DLM418619) of the Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).
+- Regulation 2 **record book**: amended, on 1 January 2012, by [regulation 4(2)](../2011/344-forestry-indigenous-timber-milling-amendment-regulations-2011.md#DLM4054615) of the Forestry (Indigenous Timber Milling) Amendment Regulations 2011 (SR 2011/344).
+- Regulation 2 **Secretary**: revoked, on 1 March 1998, pursuant to [section 5(1)(b)](../../../act/public/1997/100-ministries-of-agriculture-and-forestry-restructuring-act-1997.md#DLM418619) of the Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).
 
 </details>
 
@@ -133,34 +135,67 @@ issue a further certificate of registration in respect of that sawmill; and the 
 
 </details>
 
-<a id="DLM179621"></a>
+<a id="DLM4234816"></a>
 
-#### 6 Keeping of record books
+#### 6 Sawmiller must keep record books
 
-(1) Every sawmiller shall keep a record book for each sawmill required to be registered under [Part 3A](../../../act/public/1949/19-forests-act-1949.md#DLM256491) of the Act and shall enter in that record book the following information:
+(1) Every sawmiller must keep a separate record book for each sawmill operated by the sawmiller and required to be registered under [Part 3A](../../../act/public/1949/19-forests-act-1949.md#DLM256491) of the Act.
 
-- (a) a description of all roundwood and milled indigenous timber received at that sawmill, and in particular—
-  - (i) the location of the landholding from which the timber was harvested and (where applicable) of the sawmills from which milled timber has been received; and
-  - (ii) the owner of the landholding; and
-  - (iii) the date the timber was received at that sawmill:
-- (b) a description of all roundwood indigenous timber received by volume in cubic metres and the number of logs received:
-- (c) the dimensions of sawn indigenous timber received:
-- (d) the species of indigenous timber received:
-- (e) the destination of sawn indigenous timber or other indigenous timber products dispatched from the sawmill.
+(2) A record book must be kept in a form approved by the chief executive.
 
-(2) The record book shall be kept in respect of the period commencing on 1 January in each year and ending with the close of 31 December in that year or the close of the date on which the sawmill ceases to operate or changes ownership (if that occurs before that 31 December).
+(3) A record book must contain the following information for each consignment of indigenous timber received at a sawmill for processing:
 
-(3) Each completed record book shall be provided to the chief executive not later than 31 March in the year following the year to which the book relates.
+- (a) the name and number of the sawmill concerned as specified in the certificate of registration issued under [regulation 4(1)](#DLM179619); and
+- (b) if the sawmill is portable, the location of the sawmill; and
+- (c) reference to—
+  - (i) an annual logging plan approved under [section 67H](../../../act/public/1949/19-forests-act-1949.md#DLM256638) of the Act for a registered sustainable forest management plan or permit; or
+  - (ii) a statement given under [section 67D(1)](../../../act/public/1949/19-forests-act-1949.md#DLM256611) of the Act (including any identifying number allocated by the chief executive); or
+  - (iii) an approval given under [section 67D(3)](../../../act/public/1949/19-forests-act-1949.md#DLM256611) of the Act (including any identifying number allocated by the chief executive); and
+- (d) the date on which the timber was received; and
+- (e) a description of the timber received, in particular—
+  - (i) the number of logs by named species of the timber received; and
+  - (ii) the volume of logs in cubic metres by named species of the timber received.
 
-(4) The chief executive may after examination seek such further information regarding entries in the record book as he or she may require for the purposes of these regulations.
+(4) However, a record book is not required to contain the information specified in subclause (3)(e)(i) if, and to the extent that,—
 
-(5) Every sawmiller shall supply to the chief executive, for each sawmill required to be registered under [Part 3A](../../../act/public/1949/19-forests-act-1949.md#DLM256491) of the Act, 3-monthly returns of the quantities of indigenous timber milled at those sawmills. The returns shall be for the 3-monthly periods ending on the last day of March, June, September, and December in each year. The returns shall be supplied to the chief executive not later than 28 days after the close of the period to which the return applies.
+- (a) it is not reasonably practicable to count the number of logs; and
+- (b) the chief executive has notified the sawmiller in writing before the 3-monthly return must be supplied that the chief executive confirms that it is not reasonably practicable to count the number of logs.
+
+(5) A completed record book must be retained until the end of the calendar year after the year in which the information was entered in the record book.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 6(3): amended, on 1 March 1998, pursuant to [section 5(1)(b)](../../../act/public/1997/100-ministries-of-agriculture-and-forestry-restructuring-act-1997.md#DLM418619) of the Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).
-- Regulation 6(4): amended, on 1 March 1998, pursuant to [section 5(1)(b)](../../../act/public/1997/100-ministries-of-agriculture-and-forestry-restructuring-act-1997.md#DLM418619) of the Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).
-- Regulation 6(5): amended, on 1 March 1998, pursuant to [section 5(1)(b)](../../../act/public/1997/100-ministries-of-agriculture-and-forestry-restructuring-act-1997.md#DLM418619) of the Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).
+- Regulation 6: replaced, on 1 January 2012, by [regulation 5](../2011/344-forestry-indigenous-timber-milling-amendment-regulations-2011.md#DLM4054618) of the Forestry (Indigenous Timber Milling) Amendment Regulations 2011 (SR 2011/344).
+
+</details>
+
+<a id="DLM4234817"></a>
+
+#### 6A Sawmiller must supply 3-monthly returns
+
+(1) Every sawmiller must supply to the chief executive a return (**3-monthly return**) for each period of 3 months ending on the last day of March, June, September, and December in each year.
+
+(2) A separate 3-monthly return must be supplied for each sawmill operated by a sawmiller and required to be registered under [Part 3A](../../../act/public/1949/19-forests-act-1949.md#DLM256491) of the Act.
+
+(3) A sawmiller must supply a 3-monthly return to the chief executive within 28 days after the end of the 3-month period it relates to.
+
+(4) The 3-monthly return must—
+
+- (a) be on a form approved by the chief executive; and
+- (b) have attached to it a copy of the pages of the record book kept under regulation 6 that relate to the period covered by the return.
+
+(5) If a sawmill changes ownership during a 3-month period for which a return is required by this regulation,—
+
+- (a) the sawmiller transferring ownership of the sawmill must make a return containing the information required by subclause (4) for the period beginning on the first day of the 3-month period in which the transfer occurs and ending on the day before the ownership of the sawmill is transferred:
+- (b) the sawmiller or person obtaining ownership of the sawmill must make a return containing the information required by subclause (4) for the period beginning on the day on which the transfer occurs and ending on the last day of the 3-month period in which the transfer occurs.
+
+(6) A return required for the purposes of subclause (5) must be made on a form approved by the chief executive.
+
+(7) The chief executive may, after examining a return made under this regulation, seek any further information about entries in the return that he or she may require for the purposes of these regulations.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6A: inserted, on 1 January 2012, by [regulation 5](../2011/344-forestry-indigenous-timber-milling-amendment-regulations-2011.md#DLM4054618) of the Forestry (Indigenous Timber Milling) Amendment Regulations 2011 (SR 2011/344).
 
 </details>
 
@@ -181,7 +216,7 @@ issue a further certificate of registration in respect of that sawmill; and the 
 
 (5) Upon receipt of any notice given under subclause (1) or subclause (2), and on verification thereof to his or her satisfaction, the chief executive may make such entries in the register as the case may require, and shall, if he or she considers it desirable, issue a fresh certificate of registration in respect of the sawmill concerned.
 
-(6) Every sawmiller who holds a current certificate of registration in respect of a portable sawmill shall notify any office of the Ministry of Agriculture and Forestry, in writing, within 5 working days of either—
+(6) Every sawmiller who holds a current certificate of registration in respect of a portable sawmill shall notify the chief executive, in writing, within 5 working days of either—
 
 - (a) ceasing operations at that sawmill at a particular location; or
 - (b) moving that sawmill to a different location and commencing operations at that location.
@@ -193,7 +228,7 @@ issue a further certificate of registration in respect of that sawmill; and the 
 - Regulation 7(2): amended, on 1 March 1998, pursuant to [section 5(1)(b)](../../../act/public/1997/100-ministries-of-agriculture-and-forestry-restructuring-act-1997.md#DLM418619) of the Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).
 - Regulation 7(3): amended, on 1 March 1998, pursuant to [section 5(1)(b)](../../../act/public/1997/100-ministries-of-agriculture-and-forestry-restructuring-act-1997.md#DLM418619) of the Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).
 - Regulation 7(5): amended, on 1 March 1998, pursuant to [section 5(1)(b)](../../../act/public/1997/100-ministries-of-agriculture-and-forestry-restructuring-act-1997.md#DLM418619) of the Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).
-- Regulation 7(6): amended, on 1 March 1998, pursuant to [section 5(1)(d)](../../../act/public/1997/100-ministries-of-agriculture-and-forestry-restructuring-act-1997.md#DLM418619) of the Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).
+- Regulation 7(6): amended, on 1 January 2012, by [regulation 6](../2011/344-forestry-indigenous-timber-milling-amendment-regulations-2011.md#DLM4054622) of the Forestry (Indigenous Timber Milling) Amendment Regulations 2011 (SR 2011/344).
 
 </details>
 
@@ -258,7 +293,7 @@ Date of notification in *Gazette*: 8 July 1993.
 
 ### 1 General
 
-This is a reprint of the Forestry (Indigenous Timber Milling) Regulations 1993. The reprint incorporates all the amendments to the regulations as at 1 March 1998, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Forestry (Indigenous Timber Milling) Regulations 1993. The reprint incorporates all the amendments to the regulations as at 1 January 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -298,5 +333,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Forestry (Indigenous Timber Milling) Amendment Regulations 2011](../2011/344-forestry-indigenous-timber-milling-amendment-regulations-2011.md#DLM4054608) (SR 2011/344)
 
 Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100): [section 5(1)(b), (d)](../../../act/public/1997/100-ministries-of-agriculture-and-forestry-restructuring-act-1997.md#DLM418619)
