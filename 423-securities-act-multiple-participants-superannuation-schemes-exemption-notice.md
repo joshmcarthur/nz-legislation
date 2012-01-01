@@ -10,15 +10,21 @@ gazetted: "1998-11-26"
 
 # Securities Act (Multiple Participants Superannuation Schemes) Exemption Notice 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/423-securities-act-multiple-participants-superannuation-schemes-exemption-notice.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/423-securities-act-multiple-participants-superannuation-schemes-exemption-notice.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/423-securities-act-multiple-participants-superannuation-schemes-exemption-notice.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/423/en/2009-11-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/423-securities-act-multiple-participants-superannuation-schemes-exemption-notice.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/423-securities-act-multiple-participants-superannuation-schemes-exemption-notice.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/423-securities-act-multiple-participants-superannuation-schemes-exemption-notice.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/423/en/2012-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 November 2009
+**Version as at:** 1 January 2012
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 This notice is administered by the Securities Commission.
+
+<details><summary>Amendment history</summary>
+
+- Securities Act (Multiple Participants Superannuation Schemes) Exemption Notice 1998: revoked, on 1 January 2012, by [clause 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/429-securities-act-multiple-participants-superannuation-schemes-exemption-notice.md) of the Securities Act (Multiple Participants Superannuation Schemes) Exemption Notice 2011 (SR 2011/429).
+
+</details>
 
 Pursuant to the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), the Securities Commission gives the following notice.
 
@@ -326,11 +332,47 @@ Issued under the authority of the [Acts and Regulations Publication Act 1989](ht
 
 Date of notification in *Gazette*: 26 November 1998.
 
+**Securities Act (Multiple Participants Superannuation Schemes) Exemption Notice 2011**
+
+Pursuant to section 70B of the Securities Act 1978, the Financial Markets Authority gives the following notice (to which is appended a statement of reasons of the Financial Markets Authority).
+
+**Notice**
+
+<a id="DLM4233507"></a>
+
+#### 1 Title
+
+This notice is the [Securities Act (Multiple Participants Superannuation Schemes) Exemption Notice 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/429-securities-act-multiple-participants-superannuation-schemes-exemption-notice.md).
+
+<a id="DLM4233509"></a>
+
+#### 2 Commencement
+
+This notice comes into force on 20 December 2011.
+
+### Revocation and transitional provision
+
+<a id="DLM4233510"></a>
+
+#### 18 Transitional provision
+
+(1) If, on or before 31 December 2011, an offer of interests in a superannuation scheme is made in reliance on the Securities Act (Multiple Participants Superannuation Schemes) Exemption Notice 1998 and the Securities Act (Transition to Securities Regulations 2009) Exemption Notice 2009 under a prospectus that is registered on or before that date, the superannuation trustee, every participant, and every director of a participant may continue to rely on those notices in respect of interests in a superannuation scheme offered under that prospectus (as if both of those notices continued in force after 31 December 2011).
+
+(2) However, subclause (1) ceases to apply to a prospectus on an amendment being made to the prospectus after 31 December 2011 for the purpose of preventing it from being false or misleading in a material particular by reason of failing to refer, or give proper emphasis, to adverse circumstances.
+
+(3) In this clause, **superannuation scheme** and **participant** have the same meanings as in the Securities Act (Multiple Participants Superannuation Schemes) Exemption Notice 1998.
+
+Dated at Wellington this 16th day of December 2011.
+
+Sue Brown,<br>Head of Primary Regulatory Operations.
+
+Date of notification in *Gazette*: 19 December 2011.
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Securities Act (Multiple Participants Superannuation Schemes) Exemption Notice 1998. The reprint incorporates all the amendments to the notice as at 20 November 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Securities Act (Multiple Participants Superannuation Schemes) Exemption Notice 1998. The reprint incorporates all the amendments to the notice as at 1 January 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -370,6 +412,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Securities Act (Multiple Participants Superannuation Schemes) Exemption Notice 2011 (SR 2011/429): [clause 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/429-securities-act-multiple-participants-superannuation-schemes-exemption-notice.md)
 
 [Securities Act (Multiple Participants Superannuation Schemes) Exemption Amendment Notice 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/346-securities-act-multiple-participants-superannuation-schemes-exemption-amendment.md) (SR 2009/346)
 
