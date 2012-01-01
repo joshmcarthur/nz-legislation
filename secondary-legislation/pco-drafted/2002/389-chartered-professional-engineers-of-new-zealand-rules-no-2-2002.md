@@ -10,9 +10,9 @@ gazetted: "2002-12-05"
 
 # Chartered Professional Engineers of New Zealand Rules (No 2) 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/389/en/2006-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/389/en/2012-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2006
+**Version as at:** 1 January 2012
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
@@ -67,7 +67,10 @@ In these rules, unless the context otherwise requires,—
 
 **complex engineering problems** has the meaning set out in [rule 7](#DLM172047)
 
-**CPEng equivalence** means a qualification or title that the Registration Authority determines requires the holder to have competence at least equivalent to the competence required to be a chartered professional engineer
+**CPEng equivalence** means a qualification or title that the Registration Authority determines requires the holder to—
+
+- (a) have demonstrated competence at least equivalent to the minimum standard for registration under these rules; and
+- (b) be bound by a code of ethical conduct that is substantially equivalent to the code of ethical conduct under these rules
 
 **disciplinary committee** means a disciplinary committee appointed under [Part 5](#DLM172563)
 
@@ -90,6 +93,12 @@ In these rules, unless the context otherwise requires,—
 
 - (a) the area within which he or she has engineering knowledge and skills; and
 - (b) the nature of his or her professional engineering activities.
+
+<details><summary>Amendment history</summary>
+
+- Rule 3 **CPEng equivalence**: replaced, on 1 January 2012, by [rule 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/408-chartered-professional-engineers-of-new-zealand-amendment-rules-2011.md) of the Chartered Professional Engineers of New Zealand Amendment Rules 2011 (SR 2011/408).
+
+</details>
 
 <a id="DLM172040"></a>
 
@@ -182,15 +191,23 @@ For the purposes of [rule 6](#DLM172046),—
 - (c) contain or be accompanied by—
   - (i) a statement signed by the applicant to the effect that all the information is accurate and any evidence provided is genuine; and
   - (ii) a statement of the applicant's agreement to be bound by the rules as amended from time to time; and
+  - (iii) consent from the applicant for the applicant's name to be published on the Registration Authority's Internet site for a period not exceeding 21 days, along with an invitation to the public to provide evidence about whether the applicant meets the minimum standard for registration; and
 - (d) be accompanied by the registration application charge set out in [Schedule 2](#DLM172598).
 
-(3) The applicant must provide all information in writing and must provide 3 copies of that information.
+(3) The applicant may provide information in hard copy (in which case 3 copies must be provided) or in electronic form.
+
+<details><summary>Amendment history</summary>
+
+- Rule 8(2)(c): inserted, on 1 January 2012, by [rule 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/408-chartered-professional-engineers-of-new-zealand-amendment-rules-2011.md) of the Chartered Professional Engineers of New Zealand Amendment Rules 2011 (SR 2011/408).
+- Rule 8(3): replaced, on 1 January 2012, by [rule 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/408-chartered-professional-engineers-of-new-zealand-amendment-rules-2011.md) of the Chartered Professional Engineers of New Zealand Amendment Rules 2011 (SR 2011/408).
+
+</details>
 
 <a id="DLM172055"></a>
 
 #### 9 Information that must be provided to support application
 
-An applicant must provide the following information in or with an application:
+(1) An applicant must provide the following information in or with an application:
 
 - (a) evidence of the following (if applicable):
   - (i) academic and other relevant qualifications; and
@@ -198,14 +215,25 @@ An applicant must provide the following information in or with an application:
   - (iii) results from other relevant competency assessments; and
   - (iv) professional development activities undertaken; and
 - (b) a chronological summary of the applicant's work history (including a description of previous employment positions and professional engineering activities); and
-- (ba) a statement of self-review reflecting on the applicant's competence and development as a professional engineer; and
-- (c) any other information that the applicant wishes to be considered (which may include work samples from recent professional engineering activities); and
-- (d) annotations explaining how the information demonstrates that the applicant meets the minimum standard for registration.
+- (ba) any evidence provided by the public in response to the invitation described in [rule 8(2)(c)(iii)](#DLM172054), along with any statement by the applicant in reply; and
+- (bb) a statement of self-review explaining how the applicant meets the minimum standard for registration; and
+- (bc) work samples from recent engineering activities with annotations explaining how the samples demonstrate that the applicant meets the minimum standard for registration; and
+- (c) any other information that the applicant wishes to be considered.
+- (d) *\[Revoked\]*
+
+(2) The Registration Authority may excuse an applicant from having to provide the information described in [rule 9(1)(bb) or 9(1)(bc)](#DLM172055) if either of the following applies:
+
+- (a) the applicant has previously been registered; or
+- (b) the applicant has CPEng equivalence.
 
 <details><summary>Amendment history</summary>
 
-- Rule 9(ba): inserted, on 1 January 2005, by [rule 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/413-chartered-professional-engineers-of-new-zealand-amendment-rules-2004.md) of the Chartered Professional Engineers of New Zealand Amendment Rules 2004 (SR 2004/413).
-- Rule 9(c): amended, on 1 January 2005, by [rule 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/413-chartered-professional-engineers-of-new-zealand-amendment-rules-2004.md) of the Chartered Professional Engineers of New Zealand Amendment Rules 2004 (SR 2004/413).
+- Rule 9(1)(ba): replaced, on 1 January 2012, by [rule 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/408-chartered-professional-engineers-of-new-zealand-amendment-rules-2011.md) of the Chartered Professional Engineers of New Zealand Amendment Rules 2011 (SR 2011/408).
+- Rule 9(1)(bb): inserted, on 1 January 2012, by [rule 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/408-chartered-professional-engineers-of-new-zealand-amendment-rules-2011.md) of the Chartered Professional Engineers of New Zealand Amendment Rules 2011 (SR 2011/408).
+- Rule 9(1)(bc): inserted, on 1 January 2012, by [rule 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/408-chartered-professional-engineers-of-new-zealand-amendment-rules-2011.md) of the Chartered Professional Engineers of New Zealand Amendment Rules 2011 (SR 2011/408).
+- Rule 9(1)(c): amended, on 1 January 2012, by [rule 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/408-chartered-professional-engineers-of-new-zealand-amendment-rules-2011.md) of the Chartered Professional Engineers of New Zealand Amendment Rules 2011 (SR 2011/408).
+- Rule 9(1)(d): revoked, on 1 January 2012, by [rule 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/408-chartered-professional-engineers-of-new-zealand-amendment-rules-2011.md) of the Chartered Professional Engineers of New Zealand Amendment Rules 2011 (SR 2011/408).
+- Rule 9(2): inserted, on 1 January 2012, by [rule 6(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/408-chartered-professional-engineers-of-new-zealand-amendment-rules-2011.md) of the Chartered Professional Engineers of New Zealand Amendment Rules 2011 (SR 2011/408).
 
 </details>
 
@@ -237,7 +265,13 @@ An applicant must provide the following information in or with an application:
 An assessment panel must evaluate each application for registration to assess—
 
 - (a) whether or not the applicant has demonstrated that he or she meets the minimum standard for registration; and
-- (b) if so, whether the applicant's continued registration should be assessed by the end of the fifth year from 31 December of the year of this assessment, or in an earlier year.
+- (b) if so, whether the applicant's continued registration should be assessed by the end of the sixth year from 31 December of the year of this assessment, or in an earlier year.
+
+<details><summary>Amendment history</summary>
+
+- Rule 10(b): amended, on 1 January 2012, by [rule 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/408-chartered-professional-engineers-of-new-zealand-amendment-rules-2011.md) of the Chartered Professional Engineers of New Zealand Amendment Rules 2011 (SR 2011/408).
+
+</details>
 
 <a id="DLM172062"></a>
 
@@ -250,14 +284,15 @@ An assessment panel must evaluate each application for registration to assess—
   - (i) carry out an interactive assessment with the applicant by any meeting method; and
   - (ii) require the applicant to carry out a written assignment; and
   - (iii) carry out an assessment of the applicant's engineering knowledge by any method the panel considers appropriate; and
-- (c) if the panel thinks it necessary, invite the applicant to provide, within a specified period,—
-  - (i) any additional supporting information:
-  - (ii) up to 2 further independent referees; and
+- (c) if the panel thinks it necessary, invite the applicant to provide, within a specified period, any or all of the following:
+  - (i) other information:
+  - (ii) the applicant's information in another form:
+  - (iii) the contact details of up to 2 further independent referees; and
 - (d) in evaluating the information provided, assess—
   - (i) the extent to which the applicant is able to do the things in subclause (2) of the minimum standard for registration; and
   - (ii) whether or not the applicant meets the overall standard in subclause (1) of the minimum standard for registration, taking its evaluation under subparagraph (i) into account; and
   - (iii) any other matters the panel considers necessary to carry out the assessment; and
-- (e) have regard to any advice provided by a member of the Competency Assessment Board for the purposes of moderating between assessments; and
+- (e) have regard to any advice provided by a member of the Competency Assessment Board for the purposes of moderating between assessments.
 - (f) *\[Revoked\]*
 
 (2) The assessment panel may take these steps in a different order, repeat or combine any steps, or take additional steps to carry out the assessment.
@@ -267,7 +302,8 @@ An assessment panel must evaluate each application for registration to assess—
 <details><summary>Amendment history</summary>
 
 - Rule 11(1)(b): substituted, on 1 January 2006, by [rule 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/262-chartered-professional-engineers-of-new-zealand-amendment-rules-2005.md) of the Chartered Professional Engineers of New Zealand Amendment Rules 2005 (SR 2005/262).
-- Rule 11(1)(c)(ii): amended, on 1 January 2005, by [rule 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/413-chartered-professional-engineers-of-new-zealand-amendment-rules-2004.md) of the Chartered Professional Engineers of New Zealand Amendment Rules 2004 (SR 2004/413).
+- Rule 11(1)(c): replaced, on 1 January 2012, by [rule 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/408-chartered-professional-engineers-of-new-zealand-amendment-rules-2011.md) of the Chartered Professional Engineers of New Zealand Amendment Rules 2011 (SR 2011/408).
+- Rule 11(1)(e): amended, on 1 January 2012, by [rule 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/408-chartered-professional-engineers-of-new-zealand-amendment-rules-2011.md) of the Chartered Professional Engineers of New Zealand Amendment Rules 2011 (SR 2011/408).
 - Rule 11(1)(f): revoked, on 1 January 2005, by [rule 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/413-chartered-professional-engineers-of-new-zealand-amendment-rules-2004.md) of the Chartered Professional Engineers of New Zealand Amendment Rules 2004 (SR 2004/413).
 - Rule 11(3): added, on 1 January 2005, by [rule 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/413-chartered-professional-engineers-of-new-zealand-amendment-rules-2004.md) of the Chartered Professional Engineers of New Zealand Amendment Rules 2004 (SR 2004/413).
 
@@ -280,12 +316,18 @@ An assessment panel must evaluate each application for registration to assess—
 (1) The Competency Assessment Board must, after considering the assessment panel's recommendations and [section 8](../../../act/public/2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144830) of the Act,—
 
 - (a) decide to register the applicant or to decline the application; and
-- (b) if it decides to register the applicant, determine whether the applicant's continued registration must be assessed by the end of the fifth year from 31 December of the year of this assessment, or in an earlier year.
+- (b) if it decides to register the applicant, determine whether the applicant's continued registration must be assessed by the end of the sixth year from 31 December of the year of this assessment, or in an earlier year.
 
 (2) However, the Competency Assessment Board may only decide—
 
 - (a) to decline an application after complying with [rule 13](#DLM172068); and
 - (b) to reject or vary a recommendation of the assessment panel after complying with [rule 14](#DLM172070).
+
+<details><summary>Amendment history</summary>
+
+- Rule 12(1)(b): amended, on 1 January 2012, by [rule 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/408-chartered-professional-engineers-of-new-zealand-amendment-rules-2011.md) of the Chartered Professional Engineers of New Zealand Amendment Rules 2011 (SR 2011/408).
+
+</details>
 
 <a id="DLM172068"></a>
 
@@ -382,9 +424,15 @@ To meet the minimum standard for continued registration, a person must demonstra
 
 #### 21 Minimum frequency of assessment of continued registration
 
-(1) The Registration Authority must assess whether or not a person meets the minimum standard for continued registration within 5 years from 31 December of the year of the person's last assessment.
+(1) The Registration Authority must assess whether or not a person meets the minimum standard for continued registration within 6 years from 31 December of the year of the person's last assessment.
 
 (2) Subclause (1) does not limit the Registration Authority's power under [section 11](../../../act/public/2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144833) of the Act to carry out an assessment at any earlier time (including, without limitation, in a year fixed on the person's last assessment).
+
+<details><summary>Amendment history</summary>
+
+- Rule 21(1): amended, on 1 January 2012, by [rule 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/408-chartered-professional-engineers-of-new-zealand-amendment-rules-2011.md) of the Chartered Professional Engineers of New Zealand Amendment Rules 2011 (SR 2011/408).
+
+</details>
 
 ### Commencement of assessment
 
@@ -408,7 +456,8 @@ To meet the minimum standard for continued registration, a person must demonstra
 
 - (a) a form containing the information set out in [Schedule 1](#DLM172594); and
 - (b) the supporting information set out in subclause (2); and
-- (c) a statement signed by the applicant to the effect that all the information is accurate and any evidence provided is genuine.
+- (c) a statement signed by the candidate to the effect that all the information is accurate and any evidence provided is genuine; and
+- (d) consent from the candidate for the candidate's name to be published on the Registration Authority's Internet site for a period not exceeding 21 days, along with an invitation to the public to provide evidence about whether the candidate meets the minimum standard for continued registration.
 
 (2) A candidate must provide the following supporting information:
 
@@ -418,16 +467,23 @@ To meet the minimum standard for continued registration, a person must demonstra
   - (iii) results from other relevant competency assessments since his or her last assessment; and
   - (iv) professional development activities undertaken since his or her last assessment; and
 - (b) a chronological summary of the candidate's work history since his or her last assessment (including a description of employment positions and professional engineering activities in that period); and
-- (ba) a statement of self-review reflecting on the candidate's competence and development as a professional engineer; and
-- (c) any other information that the candidate wishes to be considered (which may include work samples from recent professional engineering activities); and
-- (d) annotations explaining how the information demonstrates that the candidate meets the minimum standard for continued registration.
+- (ba) any evidence provided by the public in response to the invitation described in subclause (1)(d), along with any statement by the candidate in reply; and
+- (bb) 2 or more work samples from recent engineering activities with annotations explaining how the samples demonstrate that the candidate meets the minimum standard for continued registration; and
+- (c) any other information that the candidate wishes to be considered.
+- (d) *\[Revoked\]*
 
-(3) The candidate must provide all information in writing and must provide 3 copies of that information.
+(3) The candidate may provide information in hard copy (in which case 3 copies must be provided) or in electronic form.
 
 <details><summary>Amendment history</summary>
 
-- Rule 23(2)(ba): inserted, on 1 January 2005, by [rule 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/413-chartered-professional-engineers-of-new-zealand-amendment-rules-2004.md) of the Chartered Professional Engineers of New Zealand Amendment Rules 2004 (SR 2004/413).
-- Rule 23(2)(c): amended, on 1 January 2005, by [rule 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/413-chartered-professional-engineers-of-new-zealand-amendment-rules-2004.md) of the Chartered Professional Engineers of New Zealand Amendment Rules 2004 (SR 2004/413).
+- Rule 23(1)(c): amended, on 1 January 2012, by [rule 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/408-chartered-professional-engineers-of-new-zealand-amendment-rules-2011.md) of the Chartered Professional Engineers of New Zealand Amendment Rules 2011 (SR 2011/408).
+- Rule 23(1)(c): amended, on 1 January 2012, by [rule 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/408-chartered-professional-engineers-of-new-zealand-amendment-rules-2011.md) of the Chartered Professional Engineers of New Zealand Amendment Rules 2011 (SR 2011/408).
+- Rule 23(1)(d): inserted, on 1 January 2012, by [rule 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/408-chartered-professional-engineers-of-new-zealand-amendment-rules-2011.md) of the Chartered Professional Engineers of New Zealand Amendment Rules 2011 (SR 2011/408).
+- Rule 23(2)(ba): replaced, on 1 January 2012, by [rule 11(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/408-chartered-professional-engineers-of-new-zealand-amendment-rules-2011.md) of the Chartered Professional Engineers of New Zealand Amendment Rules 2011 (SR 2011/408).
+- Rule 23(2)(bb): inserted, on 1 January 2012, by [rule 11(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/408-chartered-professional-engineers-of-new-zealand-amendment-rules-2011.md) of the Chartered Professional Engineers of New Zealand Amendment Rules 2011 (SR 2011/408).
+- Rule 23(2)(c): amended, on 1 January 2012, by [rule 11(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/408-chartered-professional-engineers-of-new-zealand-amendment-rules-2011.md) of the Chartered Professional Engineers of New Zealand Amendment Rules 2011 (SR 2011/408).
+- Rule 23(2)(d): revoked, on 1 January 2012, by [rule 11(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/408-chartered-professional-engineers-of-new-zealand-amendment-rules-2011.md) of the Chartered Professional Engineers of New Zealand Amendment Rules 2011 (SR 2011/408).
+- Rule 23(3): replaced, on 1 January 2012, by [rule 11(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/408-chartered-professional-engineers-of-new-zealand-amendment-rules-2011.md) of the Chartered Professional Engineers of New Zealand Amendment Rules 2011 (SR 2011/408).
 
 </details>
 
@@ -440,13 +496,19 @@ To meet the minimum standard for continued registration, a person must demonstra
 (1) An assessment panel must evaluate each candidate for continued registration to assess—
 
 - (a) whether or not the candidate has demonstrated that he or she meets the minimum standard for continued registration; and
-- (b) if so, whether the candidate's continued registration should next be assessed by the end of the fifth year from 31 December of the year of this assessment, or in an earlier year; and
+- (b) if so, whether the candidate's continued registration should next be assessed by the end of the sixth year from 31 December of the year of this assessment, or in an earlier year; and
 - (c) if not, whether the candidate's registration should be suspended or removed.
 
 (2) However, if the candidate does not provide the information required under [rule 23](#DLM172085) by the specified date,—
 
 - (a) only 1 assessor must evaluate the candidate's continued registration; and
 - (b) this subpart applies as if the assessor were the assessment panel (with any necessary modifications).
+
+<details><summary>Amendment history</summary>
+
+- Rule 24(1)(b): amended, on 1 January 2012, by [rule 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/408-chartered-professional-engineers-of-new-zealand-amendment-rules-2011.md) of the Chartered Professional Engineers of New Zealand Amendment Rules 2011 (SR 2011/408).
+
+</details>
 
 <a id="DLM172090"></a>
 
@@ -455,14 +517,16 @@ To meet the minimum standard for continued registration, a person must demonstra
 (1) The assessment panel must evaluate the candidate's continued registration in the following way:
 
 - (a) carry out a preliminary evaluation of the information provided and assess whether or not the panel needs more information to complete the assessment; and
-- (b) if the panel thinks it necessary, do both of the following or only an interactive assessment:
-  - (i) require the candidate to pay the interactive assessment charge set out in [Schedule 2](#DLM172598) and carry out an interactive assessment with the candidate by any meeting method:
+- (aa) conduct an interactive assessment with the candidate by any meeting method; and
+- (b) if the panel thinks it necessary, do both of the following or only a further interactive assessment:
+  - (i) require the candidate to pay the further interactive assessment charge set out in [Schedule 2](#DLM172598) and carry out a further interactive assessment with the candidate by any meeting method:
   - (ii) require the candidate to carry out a written assignment; and
-- (c) if the panel thinks it necessary, invite the candidate to provide, within a specified period,—
-  - (i) any additional supporting information:
-  - (ii) up to 2 further independent referees; and
-- (d) evaluate the information provided and any other information that the Registration Authority has on the candidate; and
-- (e) have regard to any advice provided by a member of the Competency Assessment Board for the purposes of moderating between assessments; and
+- (c) if the panel thinks it necessary, invite the candidate to provide, within a specified period, any or all of the following information:
+  - (i) other information (which may include a statement of self-review explaining how the candidate meets the minimum standard for continued registration):
+  - (ii) the candidate's information in another form:
+  - (iii) the contact details of up to 2 further independent referees; and
+- (d) evaluate the information provided and any relevant information that the Registration Authority has about the candidate; and
+- (e) have regard to any advice provided by a member of the Competency Assessment Board for the purposes of moderating between assessments.
 - (f) *\[Revoked\]*
 
 (2) The assessment panel may take these steps in a different order, repeat or combine any steps, or take additional steps to carry out the assessment.
@@ -471,7 +535,13 @@ To meet the minimum standard for continued registration, a person must demonstra
 
 <details><summary>Amendment history</summary>
 
-- Rule 25(1)(c)(ii): amended, on 1 January 2005, by [rule 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/413-chartered-professional-engineers-of-new-zealand-amendment-rules-2004.md) of the Chartered Professional Engineers of New Zealand Amendment Rules 2004 (SR 2004/413).
+- Rule 25(1)(aa): inserted, on 1 January 2012, by [rule 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/408-chartered-professional-engineers-of-new-zealand-amendment-rules-2011.md) of the Chartered Professional Engineers of New Zealand Amendment Rules 2011 (SR 2011/408).
+- Rule 25(1)(b): amended, on 1 January 2012, by [rule 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/408-chartered-professional-engineers-of-new-zealand-amendment-rules-2011.md) of the Chartered Professional Engineers of New Zealand Amendment Rules 2011 (SR 2011/408).
+- Rule 25(1)(b)(i): amended, on 1 January 2012, by [rule 13(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/408-chartered-professional-engineers-of-new-zealand-amendment-rules-2011.md) of the Chartered Professional Engineers of New Zealand Amendment Rules 2011 (SR 2011/408).
+- Rule 25(1)(b)(i): amended, on 1 January 2012, by [rule 13(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/408-chartered-professional-engineers-of-new-zealand-amendment-rules-2011.md) of the Chartered Professional Engineers of New Zealand Amendment Rules 2011 (SR 2011/408).
+- Rule 25(1)(c): replaced, on 1 January 2012, by [rule 13(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/408-chartered-professional-engineers-of-new-zealand-amendment-rules-2011.md) of the Chartered Professional Engineers of New Zealand Amendment Rules 2011 (SR 2011/408).
+- Rule 25(1)(d): replaced, on 1 January 2012, by [rule 13(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/408-chartered-professional-engineers-of-new-zealand-amendment-rules-2011.md) of the Chartered Professional Engineers of New Zealand Amendment Rules 2011 (SR 2011/408).
+- Rule 25(1)(e): amended, on 1 January 2012, by [rule 13(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/408-chartered-professional-engineers-of-new-zealand-amendment-rules-2011.md) of the Chartered Professional Engineers of New Zealand Amendment Rules 2011 (SR 2011/408).
 - Rule 25(1)(f): revoked, on 1 January 2005, by [rule 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/413-chartered-professional-engineers-of-new-zealand-amendment-rules-2004.md) of the Chartered Professional Engineers of New Zealand Amendment Rules 2004 (SR 2004/413).
 - Rule 25(3): added, on 1 January 2005, by [rule 8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/413-chartered-professional-engineers-of-new-zealand-amendment-rules-2004.md) of the Chartered Professional Engineers of New Zealand Amendment Rules 2004 (SR 2004/413).
 
@@ -484,12 +554,18 @@ To meet the minimum standard for continued registration, a person must demonstra
 (1) The Competency Assessment Board must, after considering the assessment panel's recommendations and [section 11](../../../act/public/2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144833) of the Act,—
 
 - (a) decide to confirm the candidate's continued registration, or to remove or suspend the candidate's registration; and
-- (b) if it decides to confirm the candidate's continued registration, determine whether the candidate's continued registration must next be assessed by the end of the fifth year from 31 December of the year of this assessment, or in an earlier year.
+- (b) if it decides to confirm the candidate's continued registration, determine whether the candidate's continued registration must next be assessed by the end of the sixth year from 31 December of the year of this assessment, or in an earlier year.
 
 (2) However, the Competency Assessment Board may only decide—
 
 - (a) to remove or suspend a candidate's registration after complying with [rule 27](#DLM172095); or
 - (b) to reject or vary a recommendation of the assessment panel after complying with [rule 28](#DLM172097).
+
+<details><summary>Amendment history</summary>
+
+- Rule 26(1)(b): amended, on 1 January 2012, by [rule 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/408-chartered-professional-engineers-of-new-zealand-amendment-rules-2011.md) of the Chartered Professional Engineers of New Zealand Amendment Rules 2011 (SR 2011/408).
+
+</details>
 
 <a id="DLM172095"></a>
 
@@ -825,8 +901,14 @@ A chartered professional engineer must disclose to an employer or client any fin
 
 The Registration Authority must, as soon as practicable after receiving a complaint, carry out an initial investigation of the complaint in accordance with [rule 58](#DLM172546) and—
 
-- (a) refer the complaint to an investigating committee; or
+- (a) refer the complaint to an investigating committee in accordance with rule 59(b); or
 - (b) dismiss the complaint on a ground in [rule 57](#DLM172544).
+
+<details><summary>Amendment history</summary>
+
+- Rule 56(a): amended, on 1 January 2012, by [rule 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/408-chartered-professional-engineers-of-new-zealand-amendment-rules-2011.md) of the Chartered Professional Engineers of New Zealand Amendment Rules 2011 (SR 2011/408).
+
+</details>
 
 <a id="DLM172544"></a>
 
@@ -857,7 +939,17 @@ The Registration Authority must carry out an initial investigation of a complain
 - (a) the Registration Authority must notify the person complained about of the general nature of the complaint before commencing the investigation; and
 - (b) a complaints research officer must carry out the initial investigation of the complaint and recommend to the chairperson of investigating committees that the complaint proceed or be dismissed on a ground in [rule 57](#DLM172544); and
 - (c) the complaints research officer, or chairperson of investigating committees, may seek to verify the information provided in the complaint by a statutory declaration from the complainant; and
-- (d) after considering the complaints research officer's recommendation, the chairperson must decide whether the complaint should proceed or should be dismissed on a ground in [rule 57](#DLM172544).
+- (d) after considering the complaints research officer's recommendation, the chairperson may explore (with the complainant and the person complained about) the possibility of the complaint being referred to conciliation, mediation, or another dispute resolution process for 60 days or any other time period that the chairperson thinks fit; and
+- (e) if alternative dispute resolution is not used or if it fails to resolve the dispute within the requisite time period, the chairperson must decide whether the complaint should be—
+  - (i) referred to an investigating committee in accordance with [rule 59(b)](#DLM172547); or
+  - (ii) dismissed on a ground in [rule 57](#DLM172544).
+
+<details><summary>Amendment history</summary>
+
+- Rule 58(d): replaced, on 1 January 2012, by [rule 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/408-chartered-professional-engineers-of-new-zealand-amendment-rules-2011.md) of the Chartered Professional Engineers of New Zealand Amendment Rules 2011 (SR 2011/408).
+- Rule 58(e): inserted, on 1 January 2012, by [rule 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/408-chartered-professional-engineers-of-new-zealand-amendment-rules-2011.md) of the Chartered Professional Engineers of New Zealand Amendment Rules 2011 (SR 2011/408).
+
+</details>
 
 <a id="DLM172547"></a>
 
@@ -865,8 +957,14 @@ The Registration Authority must carry out an initial investigation of a complain
 
 The Registration Authority must—
 
-- (a) notify the complainant and the person complained about of the decision under [rule 58](#DLM172546) and the reasons for the decision; and
+- (a) notify the complainant and the person complained about of the decision under [rule 58(e)](#DLM172546) and the reasons for the decision; and
 - (b) unless the chairperson of investigating committees decides that the complaint should be dismissed, appoint an investigating committee under [rule 84](#DLM172584) and refer the complaint to that committee.
+
+<details><summary>Amendment history</summary>
+
+- Rule 59(a): amended, on 1 January 2012, by [rule 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/408-chartered-professional-engineers-of-new-zealand-amendment-rules-2011.md) of the Chartered Professional Engineers of New Zealand Amendment Rules 2011 (SR 2011/408).
+
+</details>
 
 ### Investigation of complaint or inquiry by investigating committee
 
@@ -1280,12 +1378,18 @@ The fact that the rules give a function or power to a person does not prevent th
 
 (2) In this rule, **publish** means publish by all or any of the following means:
 
-- (a) on a website maintained by the Registration Authority:
+- (a) on the Registration Authority's Internet site:
 - (b) by specifically notifying chartered professional engineers and, if practicable, other professional engineers:
 - (c) in journals for professional engineering:
 - (d) by any other means that the Registration Authority considers necessary or desirable to give notice to professional engineers and other persons whom it reasonably considers to be representative of other persons or classes of persons affected by the proposed rule.
 
 (3) The requirements of this rule that apply to making a rule apply also to any amendment or revocation of a rule.
+
+<details><summary>Amendment history</summary>
+
+- Rule 86(2)(a): replaced, on 1 January 2012, by [rule 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/408-chartered-professional-engineers-of-new-zealand-amendment-rules-2011.md) of the Chartered Professional Engineers of New Zealand Amendment Rules 2011 (SR 2011/408).
+
+</details>
 
 <a id="DLM172591"></a>
 
@@ -1327,72 +1431,70 @@ An assessment form for an applicant for registration or candidate for continued 
 
 </details>
 
-<a id="DLM172598"></a>
+<a id="DLM4235826"></a>
 
 ## Schedule 2 Charges
 
-[rr 8](#DLM172054), [15](#DLM172071), [16](#DLM172073), [25](#DLM172090), [29](#DLM172098), [31](#DLM172501), [37](#DLM172511)
+[rr 8](#DLM172054), [9](#DLM172055), [15](#DLM172071), [16](#DLM172073), [25](#DLM172090), [29](#DLM172098), [31](#DLM172501), [37](#DLM172511)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2: substituted, on 1 January 2006, by [rule 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/262-chartered-professional-engineers-of-new-zealand-amendment-rules-2005.md) of the Chartered Professional Engineers of New Zealand Amendment Rules 2005 (SR 2005/262).
+- Schedule 2: replaced, on 1 January 2012, by [rule 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/408-chartered-professional-engineers-of-new-zealand-amendment-rules-2011.md) of the Chartered Professional Engineers of New Zealand Amendment Rules 2011 (SR 2011/408).
 
 </details>
 
-<a id="DLM2500212"></a>
+<a id="DLM4235754"></a>
 
 ##### Initial registration
 
-| **Charge or rebate** | **Amount (excl GST)** |
+| **Charge or rebate** | **Amount (excl GST)($)** |
 | --- | --- |
-| Registration application charge: | $2,652.50 |
+| Registration application charge | 3,120 |
 | *less any of the following rebates that apply:* |  |
-| if there is no engineering knowledge assessment: | $1,000 |
-| if there is no interactive assessment: | $725 |
-| for each assessor (if any) who is not remunerated for an assessment during which there is an interactive assessment: | $530 |
-| for each assessor (if any) who is not remunerated for an assessment during which there is no interactive assessment: | $280 |
-| if the applicant applies for registration within 6 months after achieving CPEng equivalence through assessment by the Registration Authority: | $375 |
-| if the applicant applies for registration within 24 months (but later than 6 months) after achieving CPEng equivalence through assessment by the Registration Authority: | $125 |
-| if the applicant has enrolled in a graduate competence development programme recognised by the Registration Authority for at least 3 years before making the application for registration, but has not achieved CPEng equivalence through assessment by the Registration Authority: | $90 |
+| if there is no engineering knowledge assessment | 1,175 |
+| if there is no interactive assessment | 850 |
+| for each assessor (if any) who is not remunerated for an assessment during which there is an interactive assessment | 625 |
+| for each assessor (if any) who is not remunerated for an assessment during which there is no interactive assessment | 330 |
+| for applicants exempted under rule 9(2) from having to provide certain information, if the assessment panel uses only a single interactive assessment | 350 |
 
-<a id="DLM2500213"></a>
+<a id="DLM4235756"></a>
 
 ##### Registration certificates
 
 |  |  |
 | --- | --- |
-| **Charge** | **Amount (excl GST)** |
-| Registration certificate charge for a certificate issued for 1 year commencing 1 January: | $285 |
-| Registration certificate charge for each calendar month, or part of a calendar month, for which a certificate is issued if issued for less than 1 year: | $23.75 |
+| **Charge** | **Amount (excl GST)($)** |
+| Registration certificate charge for a certificate issued for 1 year commencing 1 January | 285 |
+| Registration certificate charge for each calendar month, or part of a calendar month, for which a certificate is issued if issued for less than 1 year | 30 |
 
-<a id="DLM2500214"></a>
+<a id="DLM4235758"></a>
 
 ##### Continued registration
 
 |  |  |
 | --- | --- |
-| **Charge or rebate** | **Amount (excl GST)** |
-| Interactive assessment charge: | $725 |
+| **Charge or rebate** | **Amount (excl GST)($)** |
+| Further interactive assessment charge | 850 |
 | *less the following rebate if it applies:* |  |
-| for each assessor (if any) who is not remunerated for the interactive assessment: | $280 |
+| for each assessor (if any) who is not remunerated for the further interactive assessment | 330 |
 
-<a id="DLM2500215"></a>
+<a id="DLM4235760"></a>
 
 ##### Review of registration decision procedures
 
 |  |  |
 | --- | --- |
-| **Charge** | **Amount (excl GST)** |
-| Charge for review of decision procedures: | $750 |
+| **Charge** | **Amount (excl GST)($)** |
+| Charge for review of decision procedures | 1,000 |
 
-<a id="DLM2500216"></a>
+<a id="DLM4235762"></a>
 
 ##### Voluntary abeyance
 
 |  |  |
 | --- | --- |
-| **Charge** | **Amount (excl GST)** |
-| Charge for each 12-month period of abeyance: | $150 |
+| **Charge** | **Amount (excl GST)($)** |
+| Charge for each 12-month period of abeyance | 220 |
 
 Dated at Wellington this 3rd day of December 2002.
 
@@ -1452,13 +1554,57 @@ A C Cleland,<br>Chief Executive.
 
 Date of notification in *Gazette*: 2 December 2004.
 
+**Chartered Professional Engineers of New Zealand Amendment Rules 2011**
+
+Pursuant to section 40(2) of the Chartered Professional Engineers of New Zealand Act 2002, the Institution of Professional Engineers of New Zealand Incorporated, after complying with rule 86 of the Chartered Professional Engineers of New Zealand Rules (No 2) 2002, makes the following rules.
+
+**Rules**
+
+<a id="DLM4235767"></a>
+
+#### 1 Title
+
+These rules are the Chartered Professional Engineers of New Zealand Amendment Rules 2011.
+
+<a id="DLM4235768"></a>
+
+#### 2 Commencement
+
+(1) Rule 20 comes into force on 1 January 2013.
+
+(2) The rest of these rules come into force on 1 January 2012.
+
+<a id="DLM4235770"></a>
+
+#### 21 Transitional provisions
+
+(1) Every application for registration under rule 8 of the principal rules that has been made before the commencement of these rules must be considered and determined as if these rules had not been made.
+
+(2) Every application for continued registration under rule 23 of the principal rules that has been made before the commencement of these rules must be considered and determined as if these rules had not been made.
+
+(3) All inquiries, investigations, hearings, and disciplinary proceedings under the principal rules that have been commenced before the commencement of these rules and that have not been completed before that commencement are to be continued and completed as if these rules had not been made.
+
+(4) The principal rules, as amended by these rules, apply to any inquiry or complaint commenced or made on or after 1 January 2012, regardless of whether the matter that is the subject of the inquiry or complaint occurred before or after that date.
+
+Dated at Wellington this 11th day of October 2011.
+
+The Common Seal of the Institution of Professional Engineers New Zealand Incorporated was affixed in the presence of:
+
+\[Seal\]
+
+Mr Stephen Reindler,<br>President.
+
+Dr Andrew Cleland,<br>Chief Executive.
+
+Date of notification in *Gazette*: 10 November 2011.
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Chartered Professional Engineers of New Zealand Rules (No 2) 2002. The reprint incorporates all the amendments to the rules as at 1 January 2006, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Chartered Professional Engineers of New Zealand Rules (No 2) 2002. The reprint incorporates all the amendments to the rules as at 1 January 2012, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -1468,7 +1614,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -1496,6 +1642,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Chartered Professional Engineers of New Zealand Amendment Rules 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/408-chartered-professional-engineers-of-new-zealand-amendment-rules-2011.md) (SR 2011/408)
 
 [Chartered Professional Engineers of New Zealand Amendment Rules 2005](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/262-chartered-professional-engineers-of-new-zealand-amendment-rules-2005.md) (SR 2005/262)
 
