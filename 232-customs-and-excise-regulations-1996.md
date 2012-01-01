@@ -10,9 +10,9 @@ gazetted: "1996-08-22"
 
 # Customs and Excise Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2011-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2012-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2011
+**Version as at:** 1 January 2012
 
 Michael Hardie Boys, Governor General
 
@@ -46,7 +46,7 @@ Pursuant to the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz
 
 (1) In these regulations, unless the context otherwise requires,—
 
-**the Act** means the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
+**Act** means the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
 
 **certificate of identity** has the same meaning as in [section 4](../../../act/public/2009/51-immigration-act-2009.md#DLM1440311) of the Immigration Act 2009
 
@@ -929,7 +929,7 @@ In [regulations 32 to 39G](#DLM220524), unless the context otherwise requires,�
   - (ix) any other costs incurred after the completion of all processes performed by, or on behalf of, the principal manufacturer:
   - (x) the cost of processing goods in a place that is not in the territory of a party
 
-**Annex G** means Annex G of the ANZCERTA as compiled by the chief executive under [regulation 32A](#DLM3988004)
+**Annex G** means Annex G of the ANZCERTA as compiled by the chief executive under [regulation 32A(1)](#DLM3988004) and as required to be read in the manner set out in the list made under regulation 32A(3)
 
 **ANZCERTA** means the Australia New Zealand Closer Economic Relations Trade Agreement done at Canberra on 28 March 1983
 
@@ -1031,6 +1031,7 @@ In [regulations 32 to 39G](#DLM220524), unless the context otherwise requires,�
 - Regulation 32 **allowable expenditure** (in relation to overheads) paragraph (b)(xx): substituted, on 22 October 2009, by [regulation 4(2)](../2009/264-customs-and-excise-rules-of-origin-amendment-regulations-2009.md#DLM2337526) of the Customs and Excise (Rules of Origin) Amendment Regulations 2009 (SR 2009/264).
 - Regulation 32 **allowable expenditure** (in relation to overheads) paragraph (b)(xxi): added, on 22 October 2009, by [regulation 4(2)](../2009/264-customs-and-excise-rules-of-origin-amendment-regulations-2009.md#DLM2337526) of the Customs and Excise (Rules of Origin) Amendment Regulations 2009 (SR 2009/264).
 - Regulation 32 **Annex G**: inserted, on 1 September 2011, by [regulation 4](../2011/276-customs-and-excise-rules-of-originproduct-specific-rules-for-australian-goods.md#DLM3922328) of the Customs and Excise (Rules of Origin—Product-specific Rules for Australian Goods) Amendment Regulations 2011 (SR 2011/276).
+- Regulation 32 **Annex G**: amended, on 1 January 2012, by [regulation 4](../2011/353-customs-and-excise-rules-of-originharmonised-system-amendment-regulations-2011.md#DLM4051737) of the Customs and Excise (Rules of Origin—Harmonised System) Amendment Regulations 2011 (SR 2011/353).
 - Regulation 32 **ANZCERTA**: inserted, on 13 December 2007, by [regulation 4(4)](../2007/346-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM1034937) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2007 (SR 2007/346).
 - Regulation 32 **Customs Valuation Agreement**: revoked, on 13 December 2007, by [regulation 4(3)](../2007/346-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM1034937) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2007 (SR 2007/346).
 
@@ -1040,14 +1041,20 @@ In [regulations 32 to 39G](#DLM220524), unless the context otherwise requires,�
 
 #### 32A Chief executive must compile up-to-date version of Annex G
 
-The chief executive must, by 1 September 2011, compile a document that accurately sets out the text of Annex G of the ANZCERTA as—
+(1) The chief executive must, by 1 September 2011, compile a document that accurately sets out the text of Annex G of the ANZCERTA as—
 
 - (a) replaced by the text set out in Attachment A to the letter dated 5 June 2010 from the Minister of Trade of New Zealand to the Minister for Trade of Australia (which is part of an exchange of letters constituting an agreement between the Government of New Zealand and the Government of Australia to amend the ANZCERTA); and
 - (b) corrected by the deletion shown in the attachment to the note dated 8 July 2011 from the New Zealand High Commission at Canberra to the Department of Foreign Affairs and Trade of Australia.
 
+(2) On and from 1 January 2012, the document compiled under subclause (1) must be read in the manner set out in the list made by the chief executive under subclause (3).
+
+(3) The chief executive must, by 1 January 2012, make a list that sets out the manner in which the document compiled under subclause (1) is required to be read in order to align it with the Harmonised System as in force in respect of New Zealand as at 1 January 2012.
+
 <details><summary>Amendment history</summary>
 
 - Regulation 32A: inserted, on 1 September 2011, by [regulation 5](../2011/276-customs-and-excise-rules-of-originproduct-specific-rules-for-australian-goods.md#DLM3932801) of the Customs and Excise (Rules of Origin—Product-specific Rules for Australian Goods) Amendment Regulations 2011 (SR 2011/276).
+- Regulation 32A(2): inserted, on 1 January 2012, by [regulation 5](../2011/353-customs-and-excise-rules-of-originharmonised-system-amendment-regulations-2011.md#DLM4051738) of the Customs and Excise (Rules of Origin—Harmonised System) Amendment Regulations 2011 (SR 2011/353).
+- Regulation 32A(3): inserted, on 1 January 2012, by [regulation 5](../2011/353-customs-and-excise-rules-of-originharmonised-system-amendment-regulations-2011.md#DLM4051738) of the Customs and Excise (Rules of Origin—Harmonised System) Amendment Regulations 2011 (SR 2011/353).
 
 </details>
 
@@ -1431,7 +1438,7 @@ provided that with respect to specific goods, the chief executive may determine 
 
 #### 41 Originating goods
 
-Particular goods are deemed for the purposes of the Act and the [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md#DLM136767) to be the produce or manufacture of Malaysia if the goods meet all applicable requirements set out in the following provisions of the Malaysia–New Zealand Free Trade Agreement done at Kuala Lumpur on 26 October 2009:
+(1) Particular goods are deemed for the purposes of the Act and the [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md#DLM136767) to be the produce or manufacture of Malaysia if the goods meet all applicable requirements set out in the following provisions of the Malaysia–New Zealand Free Trade Agreement done at Kuala Lumpur on 26 October 2009:
 
 - (a) Chapter 3; and
 - (b) Annex 2; and
@@ -1439,9 +1446,15 @@ Particular goods are deemed for the purposes of the Act and the [Tariff Act 1988
 - (d) the appendix to the headnote to Annex 2; and
 - (e) Annex 3.
 
+(2) On and from 1 January 2012, the documents specified in subclause (1) must be read in the manner set out in the list made by the chief executive under subclause (3).
+
+(3) The chief executive must, by 1 January 2012, make a list that sets out the manner in which the documents specified in subclause (1) are required to be read in order to align them with the Harmonised System as in force in respect of New Zealand as at 1 January 2012.
+
 <details><summary>Amendment history</summary>
 
 - Regulation 41: substituted, on 1 August 2010, by [regulation 4](../2010/192-customs-and-excise-rules-of-origin-for-malaysia-free-trade-agreement-goods.md#DLM3055314) of the Customs and Excise (Rules of Origin for Malaysia Free Trade Agreement Goods) Amendment Regulations 2010 (SR 2010/192).
+- Regulation 41(2): inserted, on 1 January 2012, by [regulation 6](../2011/353-customs-and-excise-rules-of-originharmonised-system-amendment-regulations-2011.md#DLM4051739) of the Customs and Excise (Rules of Origin—Harmonised System) Amendment Regulations 2011 (SR 2011/353).
+- Regulation 41(3): inserted, on 1 January 2012, by [regulation 6](../2011/353-customs-and-excise-rules-of-originharmonised-system-amendment-regulations-2011.md#DLM4051739) of the Customs and Excise (Rules of Origin—Harmonised System) Amendment Regulations 2011 (SR 2011/353).
 
 </details>
 
@@ -3303,9 +3316,15 @@ In this regulation and [regulation 51ZZ](#DLM3516513), unless the context otherw
   - (i) Article 17 of Chapter 4 of the CEP Agreement; and
   - (ii) the operational certification procedures.
 
+(3) On and from 1 January 2012, the documents specified in subclause (1) must be read in the manner set out in the list made by the chief executive under subclause (4).
+
+(4) The chief executive must, by 1 January 2012, make a list that sets out the manner in which the documents specified in subclause (1) are required to be read in order to align them with the Harmonised System as in force in respect of New Zealand as at 1 January 2012.
+
 <details><summary>Amendment history</summary>
 
 - Regulation 51ZZ: inserted, on 1 January 2011, by [regulation 7](../2010/430-customs-and-excise-rules-of-origin-for-new-zealandhong-kong-china-closer.md#DLM3369647) of the Customs and Excise (Rules of Origin for New Zealand–Hong Kong, China Closer Economic Partnership Agreement Goods) Amendment Regulations 2010 (SR 2010/430).
+- Regulation 51ZZ(3): inserted, on 1 January 2012, by [regulation 7](../2011/353-customs-and-excise-rules-of-originharmonised-system-amendment-regulations-2011.md#DLM4051740) of the Customs and Excise (Rules of Origin—Harmonised System) Amendment Regulations 2011 (SR 2011/353).
+- Regulation 51ZZ(4): inserted, on 1 January 2012, by [regulation 7](../2011/353-customs-and-excise-rules-of-originharmonised-system-amendment-regulations-2011.md#DLM4051740) of the Customs and Excise (Rules of Origin—Harmonised System) Amendment Regulations 2011 (SR 2011/353).
 
 </details>
 
@@ -5019,6 +5038,7 @@ Signature:
 <details><summary>Amendment history</summary>
 
 - Schedule 3: substituted, on 1 January 2007, by [regulation 5](../2006/333-customs-and-excise-tariff-changes-amendment-regulations-2006.md#DLM414440) of the Customs and Excise (Tariff Changes) Amendment Regulations 2006 (SR 2006/333).
+- Schedule 3: amended, on 1 January 2012, by [regulation 8](../2011/353-customs-and-excise-rules-of-originharmonised-system-amendment-regulations-2011.md#DLM4051720) of the Customs and Excise (Rules of Origin—Harmonised System) Amendment Regulations 2011 (SR 2011/353).
 
 </details>
 
@@ -5030,7 +5050,7 @@ Signature:
 
 ## Schedule 3A Rules of origin for Chinese goods
 
-r [51ZA](#DLM1657831)
+[r 51ZA](#DLM1657831)
 
 <details><summary>Amendment history</summary>
 
@@ -5067,45 +5087,46 @@ r [51ZA](#DLM1657831)
 
 ##### Product specific rules of origin
 
-| Tariff item | Description of products | Product specific rules |
+| **Tariff item** | **Description of products** | **Product specific rules** |
 | --- | --- | --- |
-| Chapter 01 | Live animals |  |
-| 0101 | Live horses, asses, mules and hinnies. | Origin is conferred if the animal was born and raised in the territory of the party. |
-| 0102 | Live bovine animals. | Origin is conferred if the animal was born and raised in the territory of the party. |
-| 0103 | Live swine. | Origin is conferred if the animal was born and raised in the territory of the party. |
-| 0104 | Live sheep and goats. | Origin is conferred if the animal was born and raised in the territory of the party. |
-| 0105 | Live poultry, that is to say, fowls of the species *Gallus domesticus*, ducks, geese, turkeys and guinea fowls. | Origin is conferred if the animal was born and raised in the territory of the party. |
+| **Chapter 01** | **Live animals** |  |
+| **0101** | Live horses, asses, mules and hinnies. | Origin is conferred if the animal was born and raised in the territory of the party. |
+| **0102** | Live bovine animals. | Origin is conferred if the animal was born and raised in the territory of the party. |
+| **0103** | Live swine. | Origin is conferred if the animal was born and raised in the territory of the party. |
+| **0104** | Live sheep and goats. | Origin is conferred if the animal was born and raised in the territory of the party. |
+| **0105** | Live poultry, that is to say, fowls of the species *Gallus domesticus*, ducks, geese, turkeys and guinea fowls. | Origin is conferred if the animal was born and raised in the territory of the party. |
 | 0106 | Other live animals. | Origin is conferred if the animal was born and raised in the territory of the party. |
 
-| Tariff item | Description of products | Product specific rules |
+| **Tariff item** | **Description of products** | **Product specific rules** |
 | --- | --- | --- |
-| Chapter 02 | Meat and edible meat offal |  |
+| **Chapter 02** | **Meat and edible meat offal** |  |
 |  |  | **Chapter note:**<br>Slaughtering does not confer origin on goods of headings 0201, 0202, 0204 and 0210 |
-| 0201 | Meat of bovine animals, fresh or chilled. | Change to heading 0201 from any other chapter |
-| 0202 | Meat of bovine animals, frozen. | Change to heading 0202 from any other chapter |
-| 0203 | Meat of swine, fresh, chilled or frozen. | Change to heading 0203 from any other chapter |
-| 0204 | Meat of sheep or goats, fresh, chilled or frozen. | Change to heading 0204 from any other chapter |
-| 0205 | Meat of horses, asses, mules or hinnies, fresh, chilled or frozen. | Change to heading 0205 from any other chapter |
-| 0206 | Edible offal of bovine animals, swine, sheep, goats, horses, asses, mules or hinnies, fresh, chilled or frozen. | Change to heading 0206 from any other chapter |
-| 0207 | Meat and edible offal, of the poultry of heading 0105, fresh, chilled or frozen. | Change to heading 0207 from any other chapter |
-| 0208 | Other meat and edible meat offal, fresh, chilled or frozen. | Change to heading 0208 from any other chapter |
-| 0209 | Pig fat, free of lean meat, and poultry fat, not rendered or otherwise extracted, fresh, chilled, frozen, salted, in brine, dried or smoked. | Change to heading 0209 from any other chapter |
-| 0210 | Meat and edible meat offal, salted, in brine, dried or smoked, edible flours and meals of meat or meat offal. | Change to heading 0210 from any other chapter |
+| **0201** | Meat of bovine animals, fresh or chilled. | Change to heading 0201 from any other chapter |
+| **0202** | Meat of bovine animals, frozen. | Change to heading 0202 from any other chapter |
+| **0203** | Meat of swine, fresh, chilled or frozen. | Change to heading 0203 from any other chapter |
+| **0204** | Meat of sheep or goats, fresh, chilled or frozen. | Change to heading 0204 from any other chapter |
+| **0205** | Meat of horses, asses, mules or hinnies, fresh, chilled or frozen. | Change to heading 0205 from any other chapter |
+| **0206** | Edible offal of bovine animals, swine, sheep, goats, horses, asses, mules or hinnies, fresh, chilled or frozen. | Change to heading 0206 from any other chapter |
+| **0207** | Meat and edible offal, of the poultry of heading 0105, fresh, chilled or frozen. | Change to heading 0207 from any other chapter |
+| **0208** | Other meat and edible meat offal, fresh, chilled or frozen. | Change to heading 0208 from any other chapter |
+| **0209** | Pig fat, free of lean meat, and poultry fat, not rendered or otherwise extracted, fresh, chilled, frozen, salted, in brine, dried or smoked. | Change to heading 0209 from any other chapter |
+| **0210** | Meat and edible meat offal, salted, in brine, dried or smoked, edible flours and meals of meat or meat offal. | Change to heading 0210 from any other chapter |
 
-| Tariff item | Description of products | Product specific rules |
+| **Tariff item** | **Description of products** | **Product specific rules** |
 | --- | --- | --- |
-| Chapter 03 | Fish and crustaceans, molluscs and other aquatic invertebrates |  |
+| **Chapter 03** | **Fish and crustaceans, molluscs and other aquatic invertebrates** |  |
 | 0301 | Live fish. | Change to heading 0301 from any other chapter |
 | 0302 | Fish, fresh or chilled, excluding fish fillets and other fish meat of heading 0304. | Change to heading 0302 from any other chapter |
 | 0303 | Fish, frozen, excluding fish fillets and other fish meat of heading 0304. | Change to heading 0303 from any other chapter |
 | 0304 | Fish filets and other fish meat (whether or not minced), fresh, chilled or frozen. | Change to heading 0304 from any other heading |
 | 0305 | Fish, dried, salted or in brine; smoked fish, whether or not cooked before or during the smoking process; flours, meals and pellets of fish, fit for human consumption. | Change to heading 0305 from any other heading |
-| 0306 | Crustaceans, whether in shell or not, live, fresh, chilled, frozen, dried, salted or in brine; crustaceans, in shell, cooked by steaming or by boiling in water, whether or not chilled, frozen, dried, salted or in brine; flours, meals and pellets of crustaceans, fit for human consumption. | Change to heading 0306 from any other chapter |
-| 0307 | Molluscs, whether in shell or not, live, fresh, chilled, frozen, dried, salted or in brine; aquatic invertebrates other than crustaceans and molluscs, live, fresh, chilled, frozen, dried, salted or in brine; flours, meals and pellets of aquatic invertebrates other than crustaceans, fit for human consumption. | Change to heading 0307 from any other chapter |
+| **0306** | Crustaceans, whether in shell or not, live, fresh, chilled, frozen, dried, salted or in brine; smoked crustaceans, whether in shell or not, whether or not cooked before or during the smoking process; crustaceans, in shell, cooked by steaming or by boiling in water, whether or not chilled, frozen, dried, salted or in brine; flours, meals and pellets of crustaceans, fit for human consumption. | Change to heading 0306 from any other chapter; or no change in tariff classification is required provided the good is smoked in the territory of a Party |
+| **0307** | Molluscs, whether in shell or not, live, fresh, chilled, frozen, dried, salted or in brine; smoked molluscs, whether in shell or not, whether or not cooked before or during the smoking process; flours, meals and pellets of molluscs, fit for human consumption. | Change to heading 0307 from any other chapter; or no change in tariff classification is required provided the good is smoked in the territory of a Party |
+| **0308** | Aquatic invertebrates other than crustaceans and molluscs, live, fresh, chilled, frozen, dried, salted or in brine; smoked aquatic invertebrates other than crustaceans and molluscs, whether or not cooked before or during the smoking process; flours, meals and pellets of aquatic invertebrates other than crustaceans and molluscs, fit for human consumption. | Change to heading 0308 from any other chapter; or no change in tariff classification is required provided the good is smoked in the territory of a Party |
 
-| Tariff item | Description of products | Product specific rules |
+| **Tariff item** | **Description of products** | **Product specific rules** |
 | --- | --- | --- |
-| Chapter 04 | Dairy produce; birds’ eggs; natural honey; edible products of animal origin, not elsewhere specified or included |  |
+| **Chapter 04** | **Dairy produce; birds’ eggs; natural honey; edible products of animal origin, not elsewhere specified or included** |  |
 | 0401 | Milk and cream, not concentrated nor containing added sugar or other sweetening matter. | Change to heading 0401 from any other chapter |
 | 0402 | Milk and cream, concentrated or containing added sugar or other sweetening matter. | Change to heading 0402 from any other chapter |
 | 0403 | Buttermilk, curdled milk and cream, yogurt, kephir and other fermented or acidified milk and cream, whether or not concentrated or containing added sugar or other sweetening matter or flavoured or containing added fruit, nuts or cocoa. | Change to heading 0403 from any other chapter |
@@ -5117,9 +5138,9 @@ r [51ZA](#DLM1657831)
 | 0409 | Natural honey. | Change to heading 0409 from any other chapter |
 | 0410 | Edible products of animal origin, not elsewhere specified or included. | Change to heading 0410 from any other chapter |
 
-| Tariff item | Description of products | Product specific rules |
+| **Tariff item** | **Description of products** | **Product specific rules** |
 | --- | --- | --- |
-| Chapter 05 | Products of animal origin, not elsewhere specified or included |  |
+| **Chapter 05** | **Products of animal origin, not elsewhere specified or included** |  |
 | 0501 | Human hair, unworked, whether or not washed or scoured; waste of human hair. | Change to heading 0501 from any other chapter |
 | 0502 | Pigs’, hogs’ or boars’ bristles and hair; badger hair and other brush making hair; waste of such bristles or hair. | Change to heading 0502 from any other chapter |
 | 0504 | Guts, bladders and stomachs of animals (other than fish), whole and pieces thereof, fresh, chilled, frozen, salted, in brine, dried or smoked. | Change to heading 0504 from any other chapter |
@@ -5130,9 +5151,9 @@ r [51ZA](#DLM1657831)
 | 0510 | Ambergris, castoreum, civet and musk; cantharides; bile, whether or not dried; glands and other animal products used in the preparation of pharmaceutical products, fresh, chilled, frozen or otherwise provisionally preserved. | Change to heading 0510 from any other chapter |
 | 0511 | Animal products not elsewhere specified or included; dead animals of Chapter 1 or 3, unfit for human consumption. | Change to heading 0511 from any other chapter |
 
-| Tariff item |  | Description of products | Product specific rules |
+| **Tariff item** |  | **Description of products** | **Product specific rules** |
 | --- | --- | --- | --- |
-| Chapter 06 |  | Live trees and other plants; bulbs, roots and the like; cut flowers and ornamental foliage |  |
+| **Chapter 06** |  | **Live trees and other plants; bulbs, roots and the like; cut flowers and ornamental foliage** |  |
 | 0601 |  | Bulbs, tubers, tuberous roots, corms, crowns and rhizomes, dormant, in growth or in flower; chicory plants and roots other than roots of heading 1212. |  |
 |  | 060110 | \- Bulbs, tubers, tuberous roots, corms, crowns and rhizomes, dormant | Change to subheading 060110 from any other subheading |
 |  | 060120 | \- Bulbs, tubers, tuberous roots, corms, crowns and rhizomes, in growth or in flower; chicory plants and roots | Change to subheading 060120 from any other subheading |
@@ -5145,9 +5166,9 @@ r [51ZA](#DLM1657831)
 | 0603 |  | Cut flowers and flower buds of a kind suitable for bouquets or for ornamental purposes, fresh, dried, dyed, bleached, impregnated or otherwise prepared. | Change to heading 0603 from any other heading |
 | 0604 |  | Foliage, branches and other parts of plants, without flowers or flower buds, and grasses, mosses and lichens, being goods of a kind suitable for bouquets or for ornamental purposes, fresh, dried, dyed, bleached, impregnated or otherwise prepared. | Change to heading 0604 from any other heading |
 
-| Tariff item | Description of products | Product specific rules |
+| **Tariff item** | **Description of products** | **Product specific rules** |
 | --- | --- | --- |
-| Chapter 07 | Edible vegetables and certain roots and tubers |  |
+| **Chapter 07** | **Edible vegetables and certain roots and tubers** |  |
 | 0701 | Potatoes, fresh or chilled. | Change to heading 0701 from any other chapter |
 | 0702 | Tomatoes, fresh or chilled. | Change to heading 0702 from any other chapter |
 | 0703 | Onions, shallots, garlic, leeks and other alliaceous vegetables, fresh or chilled. | Change to heading 0703 from any other chapter |
@@ -5163,9 +5184,9 @@ r [51ZA](#DLM1657831)
 | 0713 | Dried leguminous vegetables, shelled, whether or not skinned or split. | Change to heading 0713 from any other heading |
 | 0714 | Manioc, arrowroot, salep, Jerusalem artichokes, sweet potatoes and similar roots and tubers with high starch or inulin content, fresh, chilled, frozen or dried, whether or not sliced or in the form of pellets; sago pith. | Change to heading 0714 from any other chapter |
 
-| Tariff item | Description of products | Product specific rules |
+| **Tariff item** | **Description of products** | **Product specific rules** |
 | --- | --- | --- |
-| Chapter 08 | Edible fruit and nuts; peel of citrus fruit or melons |  |
+| **Chapter 08** | **Edible fruit and nuts; peel of citrus fruit or melons** |  |
 | 0801 | Coconuts, Brazil nuts and cashew nuts, fresh or dried, whether or not shelled or peeled. | Change to heading 0801 from any other chapter |
 | 0802 | Other nuts, fresh or dried, whether or not shelled or peeled. | Change to heading 0802 from any other chapter |
 | 0803 | Bananas, including plantains, fresh or dried. | Change to heading 0803 from any other chapter |
@@ -5181,9 +5202,9 @@ r [51ZA](#DLM1657831)
 | 0813 | Fruit, dried, other than that of headings 08.01 to 08.06; mixtures of nuts or dried fruits of this chapter. | Change to heading 0813 from any other heading |
 | 0814 | Peel of citrus fruit or melons (including watermelons), fresh, frozen, dried or provisionally preserved in brine, in sulphur water or in other preservative solutions. | Change to heading 0814 from any other heading |
 
-| Tariff item |  | Description of products | Product specific rules |
+| **Tariff item** |  | **Description of products** | **Product specific rules** |
 | --- | --- | --- | --- |
-| Chapter 09 |  | Coffee, tea, maté and spices |  |
+| **Chapter 09** |  | **Coffee, tea, maté and spices** |  |
 | 0901 |  | Coffee, whether or not roasted or decaffeinated; coffee husks and skins; coffee substitutes containing coffee in any proportion. |  |
 |  |  | \- Coffee, not roasted: |  |
 |  | 090111 | \- - Not decaffeinated | Change to subheading 090111 from any other chapter |
@@ -5198,7 +5219,8 @@ r [51ZA](#DLM1657831)
 |  |  | \- Pepper: |  |
 |  | 090411 | \- - Neither crushed nor ground | Change to subheading 090411 from any other chapter |
 |  | 090412 | \- - Crushed or ground | Change to subheading 090412 from any other subheading |
-|  | 090420 | \- Fruits of the genus Capsicum or of the genus Pimenta, dried or crushed or ground | Change to subheading 090420 from any other chapter |
+|  | 090421 | \- Fruits of the genus *Capsicum* or of the genus *Pimenta*: dried, neither crushed nor ground | Change to subheading 090421 from any other chapter |
+|  | 090422 | \- Fruits of the genus *Capsicum* or of the genus *Pimenta*: crushed or ground | Change to subheading 090422 from any other chapter |
 | 0905 |  | Vanilla. | Change to heading 0905 from any other chapter |
 | 0906 |  | Cinnamon and cinnamon-tree flowers. |  |
 |  |  | \- Neither crushed nor ground: |  |
@@ -5210,9 +5232,9 @@ r [51ZA](#DLM1657831)
 | 0909 |  | Seeds of anise, badian, fennel, coriander, cumin or caraway; juniper berries. | Change to heading 0909 from any other chapter |
 | 0910 |  | Ginger, saffron, turmeric (curcuma), thyme, bay leaves, curry and other spices. | Change to heading 0910 from any other chapter |
 
-| Tariff item | Description of products | Product specific rules |
+| **Tariff item** | **Description of products** | **Product specific rules** |
 | --- | --- | --- |
-| Chapter 10 | Cereals |  |
+| **Chapter 10** | **Cereals** |  |
 | 1001 | Wheat and meslin. | A good of this heading must be wholly obtained within the territory of the party |
 | 1002 | Rye. | A good of this heading must be wholly obtained within the territory of the party |
 | 1003 | Barley. | A good of this heading must be wholly obtained within the territory of the party |
@@ -5222,9 +5244,9 @@ r [51ZA](#DLM1657831)
 | 1007 | Grain sorghum. | A good of this heading must be wholly obtained within the territory of the party |
 | 1008 | Buckwheat, millet and canary seed; other cereals. | A good of this heading must be wholly obtained within the territory of the party |
 
-| Tariff item | Description of products | Product specific rules |
+| **Tariff item** | **Description of products** | **Product specific rules** |
 | --- | --- | --- |
-| Chapter 11 | Products of the milling industry; malt; starches; inulin; wheat gluten |  |
+| **Chapter 11** | **Products of the milling industry; malt; starches; inulin; wheat gluten** |  |
 | 1101 | Wheat or meslin flour. | Change to heading 1101 from any other chapter |
 | 1102 | Cereal flours other than of wheat or meslin. | Change to heading 1102 from any other chapter |
 | 1103 | Cereal groats, meal and pellets. | Change to heading 1103 from any other chapter |
@@ -5235,9 +5257,9 @@ r [51ZA](#DLM1657831)
 | 1108 | Starches; inulin. | Change to heading 1108 from any other chapter |
 | 1109 | Wheat gluten, whether or not dried. | Change to heading 1109 from any other chapter |
 
-| Tariff item | Description of products | Product specific rules |
+| **Tariff item** | **Description of products** | **Product specific rules** |
 | --- | --- | --- |
-| Chapter 12 | Oil seeds and oleaginous fruits; miscellaneous grains, seeds and fruit; industrial or medical plants; straw and fodder |  |
+| **Chapter 12** | **Oil seeds and oleaginous fruits; miscellaneous grains, seeds and fruit; industrial or medical plants; straw and fodder** |  |
 | 1201 | Soya beans, whether or not broken. | Change to heading 1201 from any other chapter |
 | 1202 | Ground-nuts, not roasted or otherwise cooked, whether or not shelled or broken. | Change to heading 1202 from any other chapter |
 | 1203 | Copra. | Change to heading 1203 from any other chapter |
@@ -5253,15 +5275,15 @@ r [51ZA](#DLM1657831)
 | 1213 | Cereal straw and husks, unprepared, whether or not chopped, ground, pressed or in the form of pellets. | Change to heading 1213 from any other chapter |
 | 1214 | Swedes, mangolds, fodder roots, hay, lucerne (alfalfa), clover, sainfoin, forage kale, lupines, vetches and similar forage products, whether or not in the form of pellets. | Change to heading 1214 from any other chapter |
 
-| Tariff item | Description of products | Product specific rules |
+| **Tariff item** | **Description of products** | **Product specific rules** |
 | --- | --- | --- |
-| Chapter 13 | Lac; gums, resins and other vegetable saps and extracts |  |
+| **Chapter 13** | **Lac; gums, resins and other vegetable saps and extracts** |  |
 | 1301 | Lac; natural gums, resins, gum-resins and oleoresins (for example, balsams). | Change to heading 1301 from any other chapter |
 | 1302 | Vegetable saps and extracts; pectic substances, pectinates and pectates; agar-agar and other mucilages and thickeners, whether or not modified, derived from vegetable products. | Change to heading 1302 from any other chapter |
 
-| Tariff item | Description of products | Product specific rules |
+| **Tariff item** | **Description of products** | **Product specific rules** |
 | --- | --- | --- |
-| Chapter 14 | Vegetable plaiting materials; vegetable products not elsewhere specified or included |  |
+| **Chapter 14** | **Vegetable plaiting materials; vegetable products not elsewhere specified or included** |  |
 | 1401 | Vegetable materials of a kind used primarily for plaiting (for example, bamboos, rattans, reeds, rushes, osier, raffia, cleaned, bleached or dyed cereal straw, and lime bark). | Change to heading 1401 from any other chapter |
 | 1404 | Vegetable products not elsewhere specified or included. | Change to heading 1404 from any other chapter |
 
@@ -5669,7 +5691,7 @@ r [51ZA](#DLM1657831)
 |  | 284920 | \- Of silicon | Change to subheading 284920 from any other subheading |
 |  | 284990 | \- Other | Change to subheading 284990 from any other subheading |
 | 2850 |  | Hydrides, nitrides, azides, silicides and borides, whether or not chemically defined, other than compounds which are also carbides of heading 2849. | Change to heading 2850 from any other heading |
-| 2852 |  | Compounds, inorganic or organic, of mercury, excluding amalgams. | Change to heading 2852 from any other heading |
+| **2852** |  | Inorganic or organic compounds of mercury, whether or not chemically defined, excluding amalgams | Change to heading 2852 from any other heading |
 | 2853 |  | Other inorganic compounds (including distilled or conductivity water and water of similar purity); liquid air (whether or not rare gases have been removed); compressed air; amalgams, other than amalgams of precious metals. | Change to heading 2853 from any other heading |
 
 | Tariff item | Description of products | Product specific rules |
@@ -5722,8 +5744,8 @@ r [51ZA](#DLM1657831)
 | --- | --- | --- | --- |
 | Chapter 30 |  | Pharmaceutical products |  |
 | 3001 |  | Glands and other organs for organo-therapeutic uses, dried, whether or not powdered; extracts of glands or other organs or of their secretions for organo-therapeutic uses; heparin and its salts; other human or animal substances prepared for therapeutic or prophylactic uses, not elsewhere specified or included. | Change to heading 3001 from any other heading |
-| 3002 |  | Human blood; animal blood prepared for therapeutic, prophylactic or diagnostic uses; antisera and other blood fractions and modified immunological products, whether or not obtained by means of biotechnological processes; vaccines, toxins, cultures of micro-organisms (excluding yeasts) and similar products. |  |
-|  | 300210 | \- Antisera and other blood fractions and modified immunological products, whether or not obtained by means of biotechnological processes | Change to subheading 300210 from any other subheading |
+| **3002** |  | Human blood; animal blood prepared for therapeutic, prophylactic or diagnostic uses; antisera, other blood fractions and immunological products, whether or not modified or obtained by means of biotechnological processes; vaccines, toxins, cultures of micro-organisms (excluding yeasts) and similar products. |  |
+|  | 300210 | \- Antisera, other blood fractions and immunological products, whether or not modified or obtained by means of biotechnological processes | Change to subheading 300210 from any other subheading |
 |  | 300220 | \- Vaccines for human medicine | Change to subheading 300220 from any other subheading |
 |  | 300230 | \- Vaccines for veterinary medicine | Change to subheading 300230 from any other subheading |
 |  | 300290 | \- Other | Change to subheading 300290 from any other subheading |
@@ -5958,6 +5980,7 @@ r [51ZA](#DLM1657831)
 |  | 382483 | \- - Containing tris(2,3-dibromopropyl) phosphate | Change to subheading 382483 from any other subheading |
 |  | 382490 | \- Other | Change to subheading 382490 from any other subheading |
 | 3825 |  | Residual products of the chemical or allied industries, not elsewhere specified or included; municipal waste; sewage sludge; other wastes specified in Note 6 to this chapter. | The country of origin shall be the country in which a good of this heading is derived |
+| **3826** |  | Biodiesel and mixtures thereof, not containing or containing less than 70% by weight of petroleum oils or oils obtained from bituminous minerals. | Change to heading 3826 from any other heading |
 
 | Tariff item | Description of products | Product specific rules |
 | --- | --- | --- |
@@ -6054,7 +6077,8 @@ r [51ZA](#DLM1657831)
 |  |  | \- Wood in chips or particles: |  |
 |  | 440121 | \- - Coniferous | Change to subheading 440121 from any other heading |
 |  | 440122 | \- - Non-coniferous | Change to subheading 440122 from any other heading |
-|  | 440130 | \- Sawdust and wood waste and scrap, whether or not agglomerated in logs, briquettes, pellets or similar forms | The country of origin shall be the country in which a good of this subheading is derived |
+|  | 440131 | \- Sawdust and wood waste and scrap, whether or not agglomerated in logs, briquettes, pellets or similar forms: wood pellets | The country of origin shall be the country in which a good of this subheading is derived |
+|  | 440139 | \- Sawdust and wood waste and scrap, whether or not agglomerated in logs, briquettes, pellets or similar forms: other | The country of origin shall be the country in which a good of this subheading is derived |
 | 4402 |  | Wood charcoal (including shell or nut charcoal), whether or not agglomerated. | Change to heading 4402 from any other chapter |
 | 4403 |  | Wood in the rough, whether or not stripped of bark or sapwood, or roughly squared. | Change to heading 4403 from any other heading |
 | 4404 |  | Hoopwood; split poles; piles, pickets and stakes of wood, pointed but not sawn lengthwise; wooden sticks, roughly trimmed but not turned, bent or otherwise worked, suitable for the manufacture of walking-sticks, umbrellas, tool handles or the like; chipwood and the like. | Change to heading 4404 from any other heading |
@@ -6113,8 +6137,7 @@ r [51ZA](#DLM1657831)
 | 4807 |  | Composite paper and paperboard (made by sticking flat layers of paper or paperboard together with an adhesive), not surface-coated or impregnated, whether or not internally reinforced, in rolls or sheets. | Change to heading 4807 from any other heading |
 | 4808 |  | Paper and paperboard, corrugated (with or without glued flat surface sheets), creped, crinkled, embossed or perforated, in rolls or sheets, other than paper of the kind described in heading 48.03. |  |
 |  | 480810 | \- Corrugated paper and paperboard, whether or not perforated | Change to subheading 480810 from any other heading |
-|  | 480820 | \- Sack kraft paper, creped or crinkled, whether or not embossed or perforated | Change to subheading 480820 from any other heading except from 4804 |
-|  | 480830 | \- Other kraft paper, creped or crinkled, whether or not embossed or perforated | Change to subheading 480830 from any other heading except from 4804 |
+|  | 480840 | \- Kraft paper, creped or crinkled, whether or not embossed or perforated | Change to subheading 480840 from any other heading except from 4804 |
 |  | 480890 | \- Other | Change to subheading 480890 from any other chapter |
 | 4809 |  | Carbon paper, self-copy paper and other copying or transfer papers (including coated or impregnated paper for duplicator stencils or offset plates), whether or not printed, in rolls or sheets. | Change to heading 4809 from any other heading |
 | 4810 |  | Paper and paperboard, coated on one or both sides with kaolin (China clay) or other inorganic substances, with or without a binder, and with no other coating, whether or not surface-coloured, surface-decorated or printed, in rolls or rectangular (including square) sheets, of any size. | Change to heading 4810 from any other heading |
@@ -6124,11 +6147,10 @@ r [51ZA](#DLM1657831)
 | 4814 |  | Wallpaper and similar wall coverings; window transparencies of paper. | Change to heading 4814 from any other heading |
 | 4816 |  | Carbon paper, self-copy paper and other copying or transfer papers (other than those of heading 48.09), duplicator stencils and offset plates, of paper, whether or not put up in boxes. | Change to heading 4816 from any other heading except from heading 4809 |
 | 4817 |  | Envelopes, letter cards, plain postcards and correspondence cards, of paper or paperboard; boxes, pouches, wallets and writing compendiums, of paper or paperboard, containing an assortment of paper stationery. | Change to heading 4817 from any other heading |
-| 4818 |  | Toilet paper and similar paper, cellulose wadding or webs of cellulose fibres, of a kind used for household or sanitary purposes, in rolls of a width not exceeding 36 cm, or cut to size or shape; handkerchiefs, cleansing tissues, towels, tablecloths, serviettes, napkins for babies, tampons, bed sheets and similar household, sanitary or hospital articles, articles of apparel and clothing accessories, of paper pulp, paper, cellulose wadding or webs of cellulose fibres. |  |
+| **4818** |  | Toilet paper and similar paper, cellulose wadding or webs of cellulose fibres, of a kind used for household or sanitary purposes, in rolls of a width not exceeding 36 cm, or cut to size or shape; handkerchiefs, cleansing tissues, towels, tablecloths, serviettes, bed sheets and similar household, sanitary or hospital articles, articles of apparel and clothing accessories, of paper pulp, paper, cellulose wadding or webs of cellulose fibres. |  |
 |  | 481810 | \- Toilet paper | Change to subheading 481810 from any other heading except from heading 4803 |
 |  | 481820 | \- Handkerchiefs, cleansing or facial tissues and towels | Change to subheading 481820 from any other heading except from heading 4803 |
 |  | 481830 | \- Tablecloths and serviettes | Change to subheading 481830 from any other heading except from heading 4803 |
-|  | 481840 | \- Sanitary towels and tampons, napkins and napkin liners for babies and similar sanitary articles | Change to subheading 481840 from any other heading |
 |  | 481850 | \- Articles of apparel and clothing accessories | Change to subheading 481850 from any other heading |
 |  | 481890 | \- Other | Change to subheading 481890 from any other heading |
 | 4819 |  | Cartons, boxes, cases, bags and other packing containers, of paper, paperboard, cellulose wadding or webs of cellulose fibres; box files, letter trays, and similar articles, of paper or paperboard of a kind used in offices, shops or the like. | Change to heading 4819 from any other heading |
@@ -7098,7 +7120,7 @@ r [51ZA](#DLM1657831)
 | 8451 |  | Machinery (other than machines of heading 84.50) for washing, cleaning, wringing, drying, ironing, pressing (including fusing presses), bleaching, dyeing, dressing, finishing, coating or impregnating textile yarns, fabrics or made up textile articles and machines for applying the paste to the base fabric or other support used in the manufacture of floor coverings such as linoleum; machines for reeling, unreeling, folding, cutting or pinking textile fabrics. |  |
 |  | 845110 | \- Dry-cleaning machines | Change to subheading 845110 from any other subheading |
 |  |  | \- Drying machines: |  |
-|  | 845121 | \- - Each of a dry linen capacity not exceeding 10kg | Change to subheading 845121 from any other subheading |
+|  | 845121 | \- - Each of a dry linen capacity not exceeding 10 kg | Change to subheading 845121 from any other subheading |
 |  | 845129 | \- - Other | Change to subheading 845129 from any other subheading |
 |  | 845130 | \- Ironing machines and presses (including fusing presses) | Change to subheading 845130 from any other subheading |
 |  | 845140 | \- Washing, bleaching or dyeing machines | Change to subheading 845140 from any other subheading |
@@ -7111,8 +7133,7 @@ r [51ZA](#DLM1657831)
 |  | 845221 | \- - Automatic units | Change to subheading 845221 from any other subheading |
 |  | 845229 | \- - Other | Change to subheading 845229 from any other subheading |
 |  | 845230 | \- Sewing machine needles | Change to subheading 845230 from any other heading |
-|  | 845240 | \- Furniture, bases and covers for sewing machines and parts thereof | Change to subheading 845240 from any other heading |
-|  | 845290 | \- Other parts of sewing machines | Change to subheading 845290 from any other heading |
+|  | 845290 | Furniture, bases and covers for sewing machines and parts thereof; other parts of sewing machines | Change to subheading 845290 from any other heading |
 | 8453 |  | Machinery for preparing, tanning or working hides, skins or leather or for making or repairing footwear or other articles of hides, skins or leather, other than sewing machines. |  |
 |  | 845310 | \- Machinery for preparing, tanning or working hides, skins or leather | Change to subheading 845310 from any other subheading |
 |  | 845320 | \- Machinery for making or repairing footwear | Change to subheading 845320 from any other subheading |
@@ -7130,7 +7151,7 @@ r [51ZA](#DLM1657831)
 |  | 845522 | \- - Cold | Change to subheading 845522 from any other subheading |
 |  | 845530 | \- Rolls for rolling mills | Change to subheading 845530 from any other subheading |
 |  | 845590 | \- Other parts | Change to subheading 845590 from any other heading |
-| 8456 |  | Machine-tools for working any material by removal of material, by laser or other light or photon beam, ultrasonic, electro-discharge, electro-chemical, electron beam, ionic-beam or plasma arc processes. | Change to heading 8456 from any other heading provided there is a regional value content of not less than 40% |
+| **8456** |  | Machine-tools for working any material by removal of material, by laser or other light or photon beam, ultrasonic, electro-discharge, electro-chemical, electron beam, ionic-beam or plasma arc processes; water-jet cutting machines. | Change to heading 8456 from any other heading provided there is a regional value content of not less than 40 percent |
 | 8457 |  | Machining centres, unit construction machines (single station) and multi-station transfer machines, for working metal. | Change to heading 8457 from any other heading provided there is a regional value content of not less than 40% |
 | 8458 |  | Lathes (including turning centres) for removing metal. | Change to heading 8458 from any other heading provided there is a regional value content of not less than 40% |
 | 8459 |  | Machine-tools (including way-type unit head machines) for drilling, boring, milling, threading or tapping by removing metal, other than lathes (including turning centres) of heading 84.58. | Change to heading 8459 from any other heading provided there is a regional value content of not less than 40% |
@@ -7210,6 +7231,8 @@ r [51ZA](#DLM1657831)
 |  | 847950 | \- Industrial robots, not elsewhere specified or included | Change to subheading 847950 from any other subheading |
 |  | 847960 | \- Evaporative air coolers | Change to subheading 847960 from any other subheading |
 |  |  | \- Other machines and mechanical appliances: |  |
+|  | 847971 | \- Passenger boarding bridges: of a kind used in airports | Change to subheading 847971 from any other heading provided that there is a regional value content of not less than 40 percent |
+|  | 847979 | \- Passenger boarding bridges: other | Change to subheading 847979 from any other heading provided there is a regional value content of not less that 40 percent |
 |  | 847981 | \- - For treating metal, including electric wire coil-winders | Change to subheading 847981 from any other subheading |
 |  | 847982 | \- - Mixing, kneading, crushing, grinding, screening, sifting, homogenising, emulsifying or stirring machines | Change to subheading 847982 from any other subheading |
 |  | 847989 | \- - Other | Change to subheading 847989 from any other heading provided there is a regional value content of not less than 40% |
@@ -7290,6 +7313,8 @@ r [51ZA](#DLM1657831)
 |  | 850720 | \- Other lead-acid accumulators | Change to subheading 850720 from any other subheading |
 |  | 850730 | \- Nickel-cadmium | Change to subheading 850730 from any other subheading |
 |  | 850740 | \- Nickel-iron | Change to subheading 850740 from any other subheading |
+|  | 850750 | \- Nickel-metal hydride | Change to subheading 850750 from any other subheading |
+|  | 850760 | \- Lithium-ion | Change to subheading 850760 from any other subheading |
 |  | 850780 | \- Other accumulators | Change to subheading 850780 from any other subheading |
 |  | 850790 | \- Parts | Change to subheading 850790 from any other heading |
 | 8508 |  | Vacuum cleaners |  |
@@ -7375,7 +7400,7 @@ r [51ZA](#DLM1657831)
 |  | 851890 | \- Parts | Change to subheading 851890 from any other heading |
 | 8519 |  | Sound recording or reproducing apparatus. | Change to heading 8519 from any other heading |
 | 8521 |  | Video recording or reproducing apparatus, whether or not incorporating a video tuner. | Change to heading 8521 from any other heading |
-| 8522 |  | Parts and accessories suitable for use solely or principally with the apparatus of headings 85.19 to 85.21. | Change to heading 8522 from any other heading |
+| **8522** |  | Parts and accessories suitable for use solely or principally with the apparatus of heading 8519 or 8521. | Change to heading 8522 from any other heading |
 | 8523 |  | Discs, tapes, solid-state non-volatile storage devices, “smart cards” and other media for the recording of sound or of other phenomena, whether or not recorded, including matrices and masters for the production of discs, but excluding products of Chapter 37. | Change to heading 8523 from any other heading |
 | 8525 |  | Transmission apparatus for radio-broadcasting or television, whether or not incorporating reception apparatus or sound recording or reproducing apparatus; television cameras, digital cameras and video camera recorders. | Change to heading 8525 from any other heading |
 | 8526 |  | Radar apparatus, radio navigational aid apparatus and radio remote control apparatus. | Change to heading 8526 from any other heading |
@@ -7434,14 +7459,12 @@ r [51ZA](#DLM1657831)
 | 8540 |  | Thermionic, cold cathode or photo-cathode valves and tubes (for example, vacuum or vapour or gas-filled valves and tubes, mercury arc rectifying valves and tubes, cathode-ray tubes, television camera tubes). |  |
 |  |  | \- Cathode-ray television picture tubes, including video monitor cathode-ray tubes: |  |
 |  | 854011 | \- - Colour | Change to subheading 854011 from any other subheading |
-|  | 854012 | \- - Black and white or other monochrome | Change to subheading 854012 from any other subheading |
+|  | 854012 | Cathode-ray television picture tubes, including video monitor cathode-ray tubes: monochrome | Change to subheading 854012 from any other subheading |
 |  | 854020 | \- Television camera tubes; image converters and intensifiers; other photo-cathode tubes | Change to subheading 854020 from any other subheading |
-|  | 854040 | \- Data/graphic display tubes, colour, with a phosphor dot screen pitch smaller than 0.4 mm | Change to subheading 854040 from any other subheading |
-|  | 854050 | \- Data/graphic display tubes, black and white or other monochrome | Change to subheading 854050 from any other subheading |
+|  | 854040 | Data/graphic display tubes, monochrome; data/graphic display tubes, colour, with a phosphor dot screen pitch smaller than 0.4 mm | Change to subheading 854040 from any other subheading |
 |  | 854060 | \- Other cathode-ray tubes | Change to subheading 854060 from any other subheading |
 |  |  | \- Microwave tubes (for example, magnetrons, klystrons, travelling wave tubes, carcinotrons), excluding grid-controlled tubes: |  |
 |  | 854071 | \- - Magnetrons | Change to subheading 854071 from any other subheading |
-|  | 854072 | \- - Klystrons | Change to subheading 854072 from any other subheading |
 |  | 854079 | \- - Other | Change to subheading 854079 from any other subheading |
 |  |  | \- Other valves and tubes: |  |
 |  | 854081 | \- - Receiver or amplifier valves and tubes | Change to subheading 854081 from any other subheading |
@@ -7575,18 +7598,13 @@ r [51ZA](#DLM1657831)
 |  | 900691 | \- - For cameras | Change to subheading 900691 from any other heading |
 |  | 900699 | \- - Other | Change to subheading 900699 from any other heading |
 | 9007 |  | Cinematographic cameras and projectors, whether or not incorporating sound recording or reproducing apparatus. |  |
-|  |  | \- Cameras: |  |
-|  | 900711 | \- - For film of less than 16 mm width or for double-8 mm film | Change to subheading 900711 from any other subheading |
-|  | 900719 | \- - Other | Change to subheading 900719 from any other subheading |
+|  | 900710 | \- Cameras | Change to subheading 900710 from any other subheading |
 |  | 900720 | \- Projectors | Change to subheading 900720 from any other subheading |
 |  |  | \- Parts and accessories: |  |
 |  | 900791 | \- - For cameras | Change to subheading 900791 from any other heading |
 |  | 900792 | \- - For projectors | Change to subheading 900792 from any other heading |
 | 9008 |  | Image projectors, other than cinematographic; photographic (other than cinematographic) enlargers and reducers. |  |
-|  | 900810 | \- Slide projectors | Change to subheading 900810 from any other subheading |
-|  | 900820 | \- Microfilm, microfiche or other microform readers, whether or not capable of producing copies | Change to subheading 900820 from any other subheading |
-|  | 900830 | \- Other image projectors | Change to subheading 900830 from any other subheading |
-|  | 900840 | \- Photographic (other than cinematographic) enlargers and reducers | Change to subheading 900840 from any other subheading |
+|  | 900850 | \- Projectors, enlargers and reducers | Change to subheading 900850 from any other subheading |
 |  | 900890 | \- Parts and accessories | Change to subheading 900890 from any other heading |
 | 9010 |  | Apparatus and equipment for photographic (including cinematographic) laboratories, not specified or included elsewhere in this chapter; negatoscopes; projection screens. |  |
 |  | 901010 | \- Apparatus and equipment for automatically developing photographic (including cinematographic) film or paper in rolls or for automatically exposing developed film to rolls of photographic paper | Change to subheading 901010 from any other subheading provided there is a regional value content of not less than 30% |
@@ -7730,7 +7748,7 @@ r [51ZA](#DLM1657831)
 | Chapter 92 | Musical instruments; parts and accessories of such articles |  |
 | 9201 | Pianos, including automatic pianos; harpsichords and other keyboard stringed instruments. | Change to heading 9201 from any other heading |
 | 9202 | Other string musical instruments (for example, guitars, violins, harps). | Change to heading 9202 from any other heading |
-| 9205 | Other wind musical instruments (for example, clarinets, trumpets, bagpipes). | Change to heading 9205 from any other heading |
+| **9205** | Wind musical instruments (for example, keyboard pipe organs, accordions, clarinets, trumpets, bagpipes), other than fairground organs and mechanical street organs. | Change to heading 9205 from any other heading |
 | 9206 | Percussion musical instruments (for example, drums, xylophones, cymbals, castanets, maracas). | Change to heading 9206 from any other heading |
 | 9207 | Musical instruments, the sound of which is produced, or must be amplified, electrically (for example, organs, guitars, accordions). | Change to heading 9207 from any other heading |
 | 9208 | Musical boxes, fairground organs, mechanical street organs, mechanical singing birds, musical saws and other musical instruments not falling within any other heading of this chapter; decoy calls of all kinds; whistles, call horns and other mouth-blown sound signalling instruments. | Change to heading 9208 from any other heading |
@@ -7797,7 +7815,7 @@ r [51ZA](#DLM1657831)
 | --- | --- | --- |
 | Chapter 95 | Toys, games and sports requisites; parts and accessories thereof |  |
 | 9503 | Tricycles, scooters, pedal cars and similar wheeled toys; dolls’ carriages; dolls; other toys; reduced-size (“scale”) models and similar recreational models, working or not; puzzles of all kinds. | Change to heading 9503 from any other chapter |
-| 9504 | Articles for funfair, table or parlour games, including pintables, billiards, special tables for casino games and automatic bowling alley equipment. | Change to heading 9504 from any other heading |
+| **9504** | Video game consoles and machines, articles for funfair, table or parlour games, including pintables, billiards, special tables for casino games and automatic bowling alley equipment. | Change to heading 9504 from any other heading |
 | 9505 | Festive, carnival or other entertainment articles, including conjuring tricks and novelty jokes. | Change to heading 9505 from any other heading |
 | 9506 | Articles and equipment for general physical exercise, gymnastics, athletics, other sports (including table-tennis) or outdoor games, not specified or included elsewhere in this chapter; swimming pools and paddling pools. | Change to heading 9506 from any other heading |
 | 9507 | Fishing rods, fish-hooks and other line fishing tackle; fish landing nets, butterfly nets and similar nets; decoy “birds” (other than those of heading 92.08 or 97.05) and similar hunting or shooting requisites. | Change to heading 9507 from any other chapter |
@@ -7824,16 +7842,23 @@ r [51ZA](#DLM1657831)
 | 9616 | Scent sprays and similar toilet sprays, and mounts and heads therefor; powder-puffs and pads for the application of cosmetics or toilet preparations. | Change to heading 9616 from any other heading |
 | 9617 | Vacuum flasks and other vacuum vessels, complete with cases; parts thereof other than glass inners. | Change to heading 9617 from any other heading |
 | 9618 | Tailors' dummies and other lay figures; automata and other animated displays used for shop window dressing. | Change to heading 9618 from any other heading |
+| **9619** | Sanitary towels (pads) and tampons, napkins and napkin liners for babies and similar articles, of any material. | Change to heading 9619 from any other heading |
 
-| Tariff item | Description of products | Product specific rules |
+| **Tariff item** | **Description of products** | **Product specific rules** |
 | --- | --- | --- |
-| Chapter 97 | Works of art, collectors’ pieces and antiques |  |
+| **Chapter 97** | **Works of art, collectors’ pieces and antiques** |  |
 | 9701 | Paintings, drawings and pastels, executed entirely by hand, other than drawings of heading 49.06 and other than hand-painted or hand-decorated manufactured articles; collages and similar decorative plaques. | Change to heading 9701 from any other heading |
 | 9702 | Original engravings, prints and lithographs. | Change to heading 9702 from any other heading |
 | 9703 | Original sculptures and statuary, in any material. | Change to heading 9703 from any other heading |
 | 9704 | Postage or revenue stamps, stamp-postmarks, first-day covers, postal stationery (stamped paper), and the like, used or unused, other than those of heading 49.07. | Change to heading 9704 from any other heading |
 | 9705 | Collections and collectors= pieces of zoological, botanical, mineralogical, anatomical, historical, archaeological, palaeontological, ethnographic or numismatic interest. | Change to heading 9705 from any other heading |
 | 9706 | Antiques of an age exceeding 100 years. | Change to heading 9706 from any other heading |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3A: amended, on 1 January 2012, by [regulation 9](../2011/353-customs-and-excise-rules-of-originharmonised-system-amendment-regulations-2011.md#DLM4051722) of the Customs and Excise (Rules of Origin—Harmonised System) Amendment Regulations 2011 (SR 2011/353).
+
+</details>
 
 <a id="DLM221679"></a>
 
@@ -7880,7 +7905,8 @@ Goods classified in the following Tariff subheadings may be considered remanufac
 | 02.01 – 02.10 | A change to heading 02.01 through 02.10 from any other chapter. |
 | **Chapter 03** | **Fish and crustaceans, molluscs and other aquatic invertebrates** |
 | **Note:** | *Live fish, fish, crustaceans, molluscs, and other aquatic invertebrates will be considered as originating when obtained from fry or larvae.* |
-| 03.01 – 03.07 | A change to heading 03.01 through 03.07 from any other chapter. |
+| 03.01 – 03.05 | A change to heading 03.01 through 03.05 from any other chapter. |
+| 03.06 – 03.08 | A change to heading 03.06 to 03.08 from any other chapter or no change in tariff classification required provided the good is smoked in the territory of a Party. |
 | **Chapter 04** | **Dairy produce; birds' eggs; natural honey; edible products of animal origin, not elsewhere specified or included** |
 | 04.01 – 04.10 | A change to heading 04.01 through 04.10 from any other chapter. |
 | **Chapter 05** | **Products of animal origin, not elsewhere specified or included** |
@@ -7945,9 +7971,9 @@ Goods classified in the following Tariff subheadings may be considered remanufac
 |  | A change of heading is not required provided there is a regional value content of not less than 45%. |
 | 2008.11 – 2008.91 | A change to subheading 2008.11 through 2008.91 from any other heading; or |
 |  | A change of heading is not required provided there is a regional value content of not less than 45%. |
-| 2008.92 – 2008.99 | A change to subheading 2008.92 through 2008.99 from any other subheading, provided there is a regional value content of not less than 45%. |
-| 2009.11 – 2009.80 | A change to subheading 2009.11 through 2009.80 from any other heading; or |
-|  | A change of heading is not required provided there is a regional value content of not less than 45%. |
+| 2008.93 – 2008.99 | A change to subheading 2008.93 through 2008.99 from any other subheading, provided there is a regional value content of not less than 45 percent. |
+| 2009.11 – 2009.89 | A change to subheading 2009.11 through 2009.89 from any other heading; or |
+|  | A change of heading is not required provided there is a regional value content of not less than 45 percent. |
 | 2009.90 | A change to subheading 2009.90 from any other subheading; or |
 |  | A change of subheading is not required provided there is a regional value content of not less than 45%. |
 | **Chapter 21** | **Miscellaneous edible preparations** |
@@ -8255,6 +8281,7 @@ Goods classified in the following Tariff subheadings may be considered remanufac
 | 38.16 – 38.23 | A change to heading 38.16 through 38.23 from any other heading, including another heading within that group; or |
 |  | A change of heading is not required provided there is a regional value content of not less than 45%. |
 | 3824.10 – 3825.90 | A change to subheading 3824.10 through 3825.90 from any other subheading, including another subheading within that group. |
+| 38.26 | A change to heading 38.26 from any other heading. |
 | **SECTION VII** | **PLASTICS AND ARTICLES THEREOF; RUBBER AND ARTICLES THEREOF** |
 | **Chapter 39** | **Plastics and articles thereof** |
 
@@ -8775,9 +8802,9 @@ Goods classified in the following Tariff subheadings may be considered remanufac
 | 9005.90 | A change to subheading 9005.90 from any other heading. |
 | 9006.10 – 9006.69 | A change to subheading 9006.10 through 9006.69 from any other subheading, including another subheading within that group. |
 | 9006.91 – 9006.99 | A change to subheading 9006.91 through 9006.99 from any other heading. |
-| 9007.11 – 9007.20 | A change to subheading 9007.11 through 9007.20 from any other subheading, including another subheading within that group. |
+| 9007.10 – 9007.20 | A change to subheading 9007.10 through 9007.20 from any other subheading, including another subheading within that group. |
 | 9007.91 – 9007.92 | A change to subheading 9007.91 through 9007.92 from any other heading. |
-| 9008.10 – 9008.40 | A change to subheading 9008.10 through 9008.40 from any other subheading, including another subheading within that group. |
+| 9008.50 | A change to subheading 9008.50 from any other subheading. |
 | 9008.90 | A change to subheading 9008.90 from any other heading. |
 | 9010.10 – 9010.60 | A change to subheading 9010.10 through 9010.60 from any other subheading, including another subheading within that group. |
 | 9010.90 | A change to subheading 9010.90 from any other heading. |
@@ -8871,8 +8898,8 @@ Goods classified in the following Tariff subheadings may be considered remanufac
 | 9607.11 – 9607.19 | A change to subheading 9607.11 through 9607.19 from any other heading; or |
 |  | A change of heading is not required provided there is a regional value content of not less than 45%. |
 | 9607.20 | A change to subheading 9607.20 from any other heading. |
-| 9608.10 – 9608.31 | A change to subheading 9608.10 through 9608.31 from any other subheading, including another subheading within that group. |
-| 9608.39 – 9608.99 | A change to subheading 9608.39 through 9608.99 from any other heading. |
+| 9608.10 – 9608.30 | A change to subheading 9608.10 through 9608.30 from any other subheading, including another subheading within that group. |
+| 9608.40 – 9608.99 | A change to subheading 9608.40 through 9608.99 from any other heading. |
 | 96.09 – 96.12 | A change to heading 96.09 through 96.12 from any other chapter. |
 | 9613.10 – 9613.80 | A change to subheading 9613.10 through 9613.80 from any other heading; or |
 |  | A change of heading is not required provided there is a regional value content of not less than 45%. |
@@ -8882,12 +8909,14 @@ Goods classified in the following Tariff subheadings may be considered remanufac
 | 96.17 | A change to heading 96.17 from any other heading; or |
 |  | A change of heading is not required provided there is a regional value content of not less than 45%. |
 | 96.18 | A change to heading 96.18 from any other heading. |
+| 96.19 | A change to heading 96.19 from any other heading. |
 | **SECTION XXI** | **WORKS OF ART, COLLECTORS' PIECES AND ANTIQUES** |
 | **Chapter 97** | **Works of art, collectors' pieces and antiques** |
 | 97.01 – 97.06 | A change to heading 97.01 through 97.06 from any other chapter. |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 5: amended, on 1 January 2012, by [regulation 10](../2011/353-customs-and-excise-rules-of-originharmonised-system-amendment-regulations-2011.md#DLM4051724) of the Customs and Excise (Rules of Origin—Harmonised System) Amendment Regulations 2011 (SR 2011/353).
 - Schedule 5: amended, on 1 January 2007, by [regulation 7](../2006/333-customs-and-excise-tariff-changes-amendment-regulations-2006.md#DLM414442) of the Customs and Excise (Tariff Changes) Amendment Regulations 2006 (SR 2006/333).
 
 </details>
@@ -9084,35 +9113,52 @@ Goods classified in the following Tariff subheadings are goods to which [regulat
 | 0303 |  | Fish, frozen, excluding fish fillets and other fish meat of heading 0304 | WO |
 | 0304 |  | Fish fillets and other fish meat (whether or not minced), fresh, chilled or frozen | RVC(40) or CTH |
 | 0305 |  | Fish, dried, salted or in brine; smoked fish, whether or not cooked before or during the smoking process; flours, meals and pellets of fish, fit for human consumption | RVC(40) or CTH |
-| 0306 |  | Crustaceans, whether in shell or not, live, fresh, chilled, frozen, dried, salted or in brine; crustaceans, in shell, cooked by steaming or by boiling in water, whether or not chilled, frozen, dried, salted or in brine; flours, meals and pellets of crustaceans, fit for human consumption: |  |
-| 0306 | 0306.11 | -frozen: rock lobster and other sea crawfish (*palinurus* spp., *panulirus* spp., *jasus* spp.) | WO |
-| 0306 | 0306.12 | -frozen: lobsters (*homarus* spp.) | WO |
-| 0306 | 0306.13 | -frozen: shrimps and prawns | WO |
-| 0306 | 0306.14 | -frozen: crabs | WO |
-| 0306 | 0306.19 | -frozen: other, including flours, meals and pellets of crustaceans, fit for human consumption | RVC(40) or CTSH |
-| 0306 | 0306.21 | -not frozen: rock lobster and other sea crawfish (*palinurus* spp., *panulirus* spp., *jasus* spp.) | WO |
-| 0306 | 0306.22 | -not frozen: lobsters (*homarus* spp.) | WO |
-| 0306 | 0306.23 | -not frozen: shrimps and prawns | WO |
-| 0306 | 0306.24 | -not frozen: crabs | WO |
-| 0306 | 0306.29 | -not frozen: other, including flours, meals and pellets of crustaceans, fit for human consumption | RVC(40) or CTSH |
-| 0307 |  | Molluscs, whether in shell or not, live, fresh, chilled, frozen, dried, salted or in brine; aquatic invertebrates other than crustaceans and molluscs, live, fresh, chilled, frozen, dried, salted or in brine; flours, meals and pellets of aquatic invertebrates other than crustaceans, fit for human consumption: |  |
-| 0307 | 0307.10 | -oysters | WO |
+| 0306 |  | Crustaceans, whether in shell or not, live, fresh, chilled, frozen, dried, salted or in brine; smoked crustaceans, whether in shell or not, whether or not cooked before or during the smoking process; crustaceans, in shell, cooked by steaming or by boiling in water, whether or not chilled, frozen, dried, salted or in brine; flours, meals and pellets of crustaceans, fit for human consumption: |  |
+| 0306 | 0306.11 | -frozen: rock lobster and other sea crawfish (*Palinurus spp.*, *Panulirus spp.*, *Jasus spp*.) | WO or no change in tariff classification required provided the good is smoked in the territory of a Party |
+| 0306 | 0306.12 | -frozen: lobsters (*Homarus spp.*) | WO or no change in tariff classification required provided the good is smoked in the territory of a Party |
+| 0306 | 0306.14 | -frozen: crabs | WO or no change in tariff classification required provided the good is smoked in the territory of a Party |
+| 0306 | 0306.15 | -frozen: Norway lobsters (*Nephrops norvegicus*) | WO or no change in tariff classification required provided the good is smoked in the territory of a Party |
+| 0306 | 0306.16 | -frozen: cold-water shrimps and prawns (*Pandalus spp.*, *Crangon crangon*) | WO or no change in tariff classification required provided the good is smoked in the territory of a Party |
+| 0306 | 0306.17 | -frozen: other shrimps and prawns | WO or no change in tariff classification required provided the good is smoked in the territory of a Party |
+| 0306 | 0306.19 | -frozen: other, including flours, meals and pellets of crustaceans, fit for human consumption | RVC (40) or CTSH or no change in tariff classification required provided the good is smoked in the territory of a Party |
+| 0306 | 0306.21 | -not frozen: other, including flours, meals and pellets of crustaceans, fit for human consumption | WO or no change in tariff classification required provided the good is smoked in the territory of a Party |
+| 0306 | 0306.22 | -frozen: rock lobster and other sea crawfish (*Palinurus spp.*, *Panulirus spp.*, *Jasus spp.*) | WO or no change in tariff classification required provided the good is smoked in the territory of a Party |
+| 0306 | 0306.24 | -not frozen: crabs | WO or no change in tariff classification required provided the good is smoked in the territory of a Party |
+| 0306 | 0306.25 | -not frozen: Norway lobsters (*Nephrops norvegicus*) | WO or no change in tariff classification required provided the good is smoked in the territory of a Party |
+| 0306 | 0306.26 | -not frozen: cold-water shrimps and prawns (*Pandalus spp.*, *Crangon crangon*) | WO or no change in tariff classification required provided the good is smoked in the territory of a Party |
+| 0306 | 0306.27 | -not frozen: other shrimps and prawns | WO or no change in tariff classification required provided the good is smoked in the territory of a Party |
+| 0306 | 0306.29 | -not frozen: other, including flours, meals and pellets of crustaceans, fit for human consumption | RVC (40) or CTSH or no change in tariff classification required provided the good is smoked in the territory of a Party |
+| 0307 |  | Molluscs, whether in shell or not, live, fresh, chilled, frozen, dried, salted or in brine; smoked molluscs, whether in shell or not, whether or not cooked before or during the smoking process; flours, meals and pellets of molluscs, fit for human consumption: |  |
+| 0307 | 0307.11 | -oysters: live, fresh or chilled | WO |
+| 0307 | 0307.19 | -oysters: other | WO or no change in tariff classification required provided the good is smoked in the territory of a Party |
 | 0307 | 0307.21 | -scallops, including queen scallops, of the genera *pecten*, *chlamys* or *placopecten*: live, fresh or chilled | WO |
-| 0307 | 0307.29 | -scallops, including queen scallops, of the genera *pecten*, *chlamys* or *placopecten*: other | WO |
+| 0307 | 0307.29 | -scallops, including queen scallops, of the genera *Pecten*, *Chlamys* or *Placopecten*: other | WO or no change in tariff classification required provided the good is smoked in the territory of a Party |
 | 0307 | 0307.31 | -mussels (*mytilus* spp., *perna* spp.): live, fresh or chilled | WO |
-| 0307 | 0307.39 | -mussels (*mytilus* spp., *perna* spp.): other | WO |
+| 0307 | 0309.39 | -mussels (*Mytilus spp.*, *Perna spp.*): other | WO or no change in tariff classification required provided the good is smoked in the territory of a Party |
 | 0307 | 0307.41 | -cuttle fish (*sepia officinalis*, *rossia macrosoma*, *sepiola* spp.) and squid (*ommastrephes* spp., *loligo* spp., *nototodarus* spp., *sepioteuthis* spp.): live, fresh or chilled | WO |
-| 0307 | 0307.49 | -cuttle fish (*sepia officinalis*, *rossia macrosoma*, *sepiola* spp.) and squid (*ommastrephes* spp., *loligo* spp., *nototodarus* spp., *sepioteuthis* spp.): other | WO |
+| 0307 | 0307.49 | -cuttlefish (*Sepia officinalis*, *Rossia macrosoma*, *Sepiola spp.*) and squid (*Ommastrephes spp.*, *Loligo spp.*, *Nototodarus spp.*, *Sepioteuthis spp.*): other | WO or no change in tariff classification required provided the good is smoked in the territory of a Party |
 | 0307 | 0307.51 | -octopus (*octopus* spp.): live, fresh or chilled | WO |
-| 0307 | 0307.59 | -octopus (*octopus* spp.): other | WO |
-| 0307 | 0307.60 | -snails, other than sea snails | WO |
-| 0307 | 0307.91 | -other, including flours, meals and pellets of aquatic invertebrates other than crustaceans, fit for human consumption: live, fresh or chilled | WO |
-| 0307 | 0307.99 | -other, including flours, meals and pellets of aquatic invertebrates other than crustaceans, fit for human consumption: other | RVC(40) or CTSH |
+| 0307 | 0307.59 | -octopus (*Octopus* *spp.*): other | WO or no change in tariff classification required provided the good is smoked in the territory of a Party |
+| 0307 | 0307.60 | -snails, other than sea snails | WO or no change in tariff classification required provided the good is smoked in the territory of a Party |
+| 0307 | 0307.71 | -clams, cockles and ark shells (families *Arcidae*, *Arcticidae*, *Cardiidae*, *Donacidae*, *Hiatellidae*, *Mactridae*, *Mesodesmatidae*, *Myidae*, *Semelidae*, *Solecurtidae*, *Solenidae*, *Tridacnidae* and *Veneridae*): live, fresh or chilled | WO |
+| 0307 | 0307.79 | -clams, cockles and ark shells (families *Arcidae*, *Arcticidae*, *Cardiidae*, *Donacidae*, *Hiatellidae*, *Mactridae*, *Mesodesmatidae*, *Myidae*, *Semelidae*, *Solecurtidae*, *Solenidae*, *Tridacnidae* and *Veneridae*): other | WO or no change in tariff classification required provided the good is smoked in the territory of a Party |
+| 0307 | 0307.81 | -abalone (*Haliotis spp.*): live, fresh or chilled | WO |
+| 0307 | 0307.89 | -abalone (*Haliotis spp.*): other | WO or no change in tariff classification required provided the good is smoked in the territory of a Party |
+| 0307 | 0307.91 | -other, including flours, meals and pellets, fit for human consumption: live, fresh or chilled | WO or no change in tariff classification required provided the good is smoked in the territory of a Party |
+| 0307 | 0307.99 | -other, including flours, meals and pellets, fit for human consumption: other | RVC (40) or CTSH or no change in tariff classification required provided the good is smoked in the territory of a Party |
+| 0308 |  | Aquatic invertebrates other than crustaceans and molluscs, live, fresh, chilled, frozen, dried, salted or in brine; smoked aquatic invertebrates other than crustaceans and molluscs, whether or not cooked before or during the smoking process; flours, meals and pellets of aquatic invertebrates other than crustaceans and molluscs, fit for human consumption: |  |
+| 0308 | 0308.11 | -sea cucumbers (*Stichopus japonicus*, *Holothurioidea*): live, fresh or chilled | WO |
+| 0308 | 0308.19 | -sea cucumbers (*Stichopus japonicus*, *Holothurioidea*): other | RVC (40) or CTSH or no change in tariff classification required provided the good is smoked in the territory of a Party |
+| 0308 | 0308.21 | -sea urchins (*Strongylocentrotus spp.*, *Paracentrotus lividus*, *Loxechinus albus*, *Echichinus esculentus*): live, fresh or chilled | WO |
+| 0308 | 0308.29 | -sea urchins (*Strongylocentrotus spp.*, *Paracentrotus lividus*, *Loxechinus albus*, *Echichinus esculentus*): other | WO or no change in tariff classification required provided the good is smoked in the territory of a Party |
+| 0308 | 0308.30 | -jellyfish (*Rhopilema spp.*) | WO or no change in tariff classification required provided the good is smoked in the territory of a Party |
+| 0308 | 0308.90 | -other | RVC (40) or CTSH or no change in tariff classification required provided the good is smoked in the territory of a Party |
 | **Chapter 4** |  | **Dairy produce; birds' eggs; natural honey; edible products of animal origin, not elsewhere specified or included** |  |
 | 0401 |  | Milk and cream, not concentrated nor containing added sugar or other sweetening matter: |  |
 | 0401 | 0401.10 | -of a fat content, by weight, not exceeding 1% | RVC(40) or CTSH |
 | 0401 | 0401.20 | -of a fat content, by weight, exceeding 1% but not exceeding 6% | RVC(40) or CTSH |
-| 0401 | 0401.30 | -of a fat content, by weight, exceeding 6% | RVC(40) or CTSH |
+| 0401 | 0401.40 | -of a fat content, by weight, exceeding 6% but not exceeding 10% | RVC (40) or CTSH |
+| 0401 | 0401.50 | -of a fat content, by weight, exceeding 10% | RVC (40) or CTSH |
 | 0402 |  | Milk and cream, concentrated or containing added sugar or other sweetening matter: |  |
 | 0402 | 0402.10 | -in powder, granules or other solid forms, of a fat content, by weight, not exceeding 1.5% | RVC(40) or CTSH |
 | 0402 | 0402.21 | -in powder, granules or other solid forms, of a fat content, by weight, exceeding 1.5%: not containing added sugar or other sweetening matter | RVC(40) or CTSH |
@@ -9179,6 +9225,7 @@ Goods classified in the following Tariff subheadings are goods to which [regulat
 | **Chapter 8** |  | **Edible fruit and nuts; peel of citrus fruit or melons** |  |
 | 0801 |  | Coconuts, brazil nuts and cashew nuts, fresh or dried, whether or not shelled or peeled: |  |
 | 0801 | 0801.11 | -coconuts: desiccated | RVC(40) or CC |
+| 0801 | 0801.12 | -coconuts: in the inner shell (endocarp) | RVC (40) or CC |
 | 0801 | 0801.19 | -coconuts: other | RVC(40) or CC |
 | 0801 | 0801.21 | -brazil nuts: in shell | WO |
 | 0801 | 0801.22 | -brazil nuts: shelled | RVC(40) or CC |
@@ -9191,9 +9238,14 @@ Goods classified in the following Tariff subheadings are goods to which [regulat
 | 0802 | 0802.22 | -hazelnuts or filberts (*corylus* spp.): shelled | RVC(40) or CC |
 | 0802 | 0802.31 | -walnuts: in shell | WO |
 | 0802 | 0802.32 | -walnuts: shelled | RVC(40) or CC |
-| 0802 | 0802.40 | -chestnuts (*castanea* spp.) | RVC(40) or CC |
-| 0802 | 0802.50 | -pistachios | RVC(40) or CC |
-| 0802 | 0802.60 | -macadamia nuts | RVC(40) or CC |
+| 0802 | 0802.41 | -chestnuts (*Castanea spp.*): in shell | RVC (40) or CC |
+| 0802 | 0802.42 | -chestnuts (*Castanea spp.*): shelled | RVC (40) or CC |
+| 0802 | 0802.51 | -pistachios: in shell | RVC (40) or CC |
+| 0802 | 0802.52 | -pistachios: shelled | RVC (40) or CC |
+| 0802 | 0802.61 | -macadamia nuts: in shell | RVC (40) or CC |
+| 0802 | 0802.62 | -macadamia nuts: shelled | RVC (40) or CC |
+| 0802 | 0802.70 | -kola nuts (*Cola spp.*) | RVC (40) or CC |
+| 0802 | 0802.80 | -areca nuts | RVC (40) or CC |
 | 0802 | 0802.90 | -other | RVC(40) or CC |
 | 0803 |  | Bananas, including plantains, fresh or dried | RVC(40) or CC |
 | 0804 |  | Dates, figs, pineapples, avocados, guavas, mangoes and mangosteens, fresh or dried | WO |
@@ -9223,17 +9275,35 @@ Goods classified in the following Tariff subheadings are goods to which [regulat
 | 0904 |  | Pepper of the genus *piper*; dried or crushed or ground fruits of the genus *capsicum* or of the genus *pimenta*: |  |
 | 0904 | 0904.11 | -pepper: neither crushed nor ground | RVC(40) or CC |
 | 0904 | 0904.12 | -pepper: crushed or ground | RVC(40) or CTSH |
-| 0904 | 0904.20 | -fruits of the genus *capsicum* or of the genus *pimenta*, dried or crushed or ground | RVC(40) or CTSH |
+| 0904 | 0904.21 | -fruits of the genus *Capsicum* or of the genus *Pimenta*: dried, neither crushed nor ground | RVC (40) or CC |
+| 0904 | 0904.22 | -fruits of the genus *Capsicum* or of the genus *Pimenta*: crushed or ground | RVC (40) or CTSH |
 | 0905 |  | Vanilla | RVC( 40) or CC |
+| 0905 | 0905.10 | -neither crushed nor ground | RVC(40) or CC |
+| 0905 | 0905.20 | -crushed or ground | RVC(40) or CTSH |
 | 0906 |  | Cinnamon and cinnamon-tree flowers |  |
 | 0906 | 0906.11 | -neither crushed nor ground: cinnamon (*cinnamomum zeylanicum blume*) | RVC(40) or CC |
 | 0906 | 0906.19 | -neither crushed not ground: other | RVC(40) or CC |
 | 0906 | 0906.20 | -crushed or ground | RVC(40) or CTSH |
 | 0907 |  | Cloves (whole fruit, cloves and stems) | RVC(40) or CC |
+| 0907 | 0907.10 | -neither crushed nor ground | RVC(40) or CC |
+| 0907 | 0907.20 | -crushed or ground | RVC(40) or CTSH |
 | 0908 |  | Nutmeg, mace and cardamoms | RVC(40) or CC |
+| 0908 | 0908.11 | -nutmeg: neither crushed nor ground | RVC(40) or CC |
+| 0908 | 0908.12 | -nutmeg: crushed or ground | RVC(40) or CTSH |
+| 0908 | 0908.21 | -mace: neither crushed nor ground | RVC(40) or CC |
+| 0908 | 0908.22 | -mace: crushed or ground | RVC(40) or CTSH |
+| 0908 | 0908.31 | -cardamoms: neither crushed nor ground | RVC(40) or CC |
+| 0908 | 0908.32 | -cardamoms: crushed or ground | RVC(40) or CTSH |
 | 0909 |  | Seeds of anise, badian, fennel, coriander, cumin or caraway; juniper berries | RVC(40) or CC |
+| 0909 | 0909.21 | -seeds of coriander: neither crushed nor ground | RVC(40) or CC |
+| 0909 | 0909.22 | -seeds of coriander: crushed or ground | RVC(40) or CTSH |
+| 0909 | 0909.31 | -seeds of cumin: neither crushed nor ground | RVC(40) or CC |
+| 0909 | 0909.32 | -seeds of cumin: crushed or ground | RVC(40) or CTSH |
+| 0909 | 0909.61 | -seeds of anise, badian, caraway or fennel; juniper berries: neither crushed nor ground | RVC (40) or CC |
+| 0909 | 0909.62 | -seeds of anise, badian, caraway or fennel; juniper berries: crushed or ground | RVC (40) or CTSH |
 | 0910 |  | Ginger, saffron, turmeric (curcuma), thyme, bay leaves, curry and other spices: |  |
-| 0910 | 0910.10 | -ginger | RVC(40) or CC |
+| 0910 | 0910.11 | -ginger: neither crushed nor ground | RVC(40) or CC |
+| 0910 | 0910.12 | -ginger: crushed or ground | RVC(40) or CTSH |
 | 0910 | 0910.20 | -saffron | RVC(40) or CC |
 | 0910 | 0910.30 | -turmeric (curcuma) | RVC(40) or CC |
 | 0910 | 0910.91 | -other spices: mixtures referred to in Note 1(b) to this chapter | RVC(40) or CTH |
@@ -9268,8 +9338,9 @@ Goods classified in the following Tariff subheadings are goods to which [regulat
 | **Chapter 12** |  | **Oil seeds and oleaginous fruits; miscellaneous grains, seeds and fruit; industrial or medicinal plants; straw and fodder** |  |
 | 1201 |  | Soya beans, whether or not broken | WO |
 | 1202 |  | Ground-nuts, not roasted or otherwise cooked, whether or not shelled or broken: |  |
-| 1202 | 1202.10 | -in shell | WO |
-| 1202 | 1202.20 | -shelled, whether or not broken | RVC(40) or CC |
+| 1202 | 1202.30 | -seed | WO |
+| 1202 | 1202.41 | -other: in shell | WO |
+| 1202 | 1202.42 | -other: shelled, whether or not broken | RVC (40) or CC |
 | 1203 |  | Copra | WO |
 | 1204 |  | Linseed, whether or not broken | RVC(40) or CC |
 | 1205 |  | Rape or colza seeds, whether or not broken | WO |
@@ -9691,7 +9762,9 @@ Goods classified in the following Tariff subheadings are goods to which [regulat
 | 2849 | 2849.20 | -of silicon | RVC(40) or CTSH |
 | 2849 | 2849.90 | -other | RVC(40) or CTSH |
 | 2850 |  | Hydrides, nitrides, azides, silicides and borides, whether or not chemically defined, other than compounds which are also carbides of heading 2849 | RVC(40) or CTH |
-| 2852 |  | Compounds, inorganic or organic, of mercury, excluding amalgams | RVC(40) or CTH |
+| 2852 |  | Inorganic or organic compounds of mercury, whether or not chemically defined, excluding amalgams: |  |
+| 2852 | 2852.10 | -chemically defined | RVC (40) or CTSH |
+| 2852 | 2852.90 | -other | RVC (40) or CTSH |
 | 2853 |  | Other inorganic compounds (including distilled or conductivity water and water of similar purity); liquid air (whether or not rare gases have been removed); compressed air; amalgams, other than amalgams of precious metals | RVC(40) or CTH |
 | **Chapter 29** |  | **Organic chemicals** |  |
 |  |  | **Chapter note:** Any goods of this chapter that are the product of a chemical reaction must be considered to be originating goods if the chemical reaction occurred in a party. The “chemical reaction” rule may be applied to any goods classified in this chapter if the product fails to satisfy the regional value content and change in tariff classification criteria provided for in the product specific rule. Note: For the purposes of this chapter a “chemical reaction” is a process (including a biochemical process) which results in a molecule with a new structure by breaking intramolecular bonds and by forming new intramolecular bonds, or by altering the spatial arrangement of the molecule. The following are not considered to be chemical reactions for the purposes of determining whether products are originating goods: (a) dissolving in water or other solvents; (b) the elimination of solvents including solvent water; or (c) the addition or elimination of water of crystallization. |  |
@@ -9728,20 +9801,21 @@ Goods classified in the following Tariff subheadings are goods to which [regulat
 | 2903 | 2903.29 | -unsaturated chlorinated derivatives of acyclic hydrocarbons: other | RVC(40) or CTSH |
 | 2903 | 2903.31 | -fluorinated, brominated or iodinated derivatives of acyclic hydrocarbons: ethylene dibromide (ISO) (1,2-dibromoethane) | RVC(40) or CTSH |
 | 2903 | 2903.39 | -fluorinated, brominated or iodinated derivatives of acyclic hydrocarbons: other | RVC(40) or CTSH |
-| 2903 | 2903.41 | -halogenated derivatives of acyclic hydrocarbons containing 2 or more different halogens: trichlorofluoromethane | RVC(40) or CTSH |
-| 2903 | 2903.42 | -halogenated derivatives of acyclic hydrocarbons containing 2 or more different halogens: dichlorodifluoromethane | RVC(40) or CTSH |
-| 2903 | 2903.43 | -halogenated derivatives of acyclic hydrocarbons containing 2 or more different halogens: trichlorotrifluoroethanes | RVC(40) or CTSH |
-| 2903 | 2903.44 | -halogenated derivatives of acyclic hydrocarbons containing 2 or more different halogens: dichlorotetrafluoroethanes and chloropentafluoroethane | RVC(40) or CTSH |
-| 2903 | 2903.45 | -halogenated derivatives of acyclic hydrocarbons containing 2 or more different halogens: other derivatives perhalogenated only with fluorine and chlorine | RVC(40) or CTSH |
-| 2903 | 2903.46 | -halogenated derivatives of acyclic hydrocarbons containing 2 or more different halogens: bromochlorodifluoromethane, bromotrifluoromethane and dibromotetrafluoroethanes | RVC(40) or CTSH |
-| 2903 | 2903.47 | -halogenated derivatives of acyclic hydrocarbons containing 2 or more different halogens: other perhalogenated derivatives | RVC(40) or CTSH |
-| 2903 | 2903.49 | -halogenated derivatives of acyclic hydrocarbons containing 2 or more different halogens: other | RVC(40) or CTSH |
-| 2903 | 2903.51 | -halogenated derivatives of cyclanic, cyclenic or cycloterpenic hydrocarbons: 1,2,3,4,5,6-hexachlorocyclohexane (HCH (ISO)), including lindane (ISO, INN) | RVC(40) or CTSH |
-| 2903 | 2903.52 | -halogenated derivatives of cyclanic, cyclenic or cycloterpenic hydrocarbons: aldrin (ISO), chlordane (ISO) and heptachlor (ISO) | RVC(40) or CTSH |
-| 2903 | 2903.59 | -halogenated derivatives of cyclanic, cyclenic or cycloterpenic hydrocarbons: other | RVC(40) or CTSH |
-| 2903 | 2903.61 | -halogenated derivatives of aromatic hydrocarbons: chlorobenzene, *o*-dichlorobenzene and *p*-dichlorobenzene | RVC(40) or CTSH |
-| 2903 | 2903.62 | -halogenated derivatives of aromatic hydrocarbons: hexachlorobenzene (ISO) and DDT (ISO) (clofenotane (INN), 1,1,1-trichloro-2,2-bis(*p*-chlorophenyl)ethane) | RVC(40) or CTSH |
-| 2903 | 2903.69 | -halogenated derivatives of aromatic hydrocarbons: other | RVC(40) or CTSH |
+| 2903 | 2903.71 | -halogenated derivatives of acyclic hydrocarbons containing two or more different halogens: chlorodifluoromethane | RVC(40) or CTSH |
+| 2903 | 2903.72 | -halogenated derivatives of acyclic hydrocarbons containing two or more different halogens: dichlorotrifluoroethanes | RVC(40) or CTSH |
+| 2903 | 2903.73 | -halogenated derivatives of acyclic hydrocarbons containing two or more different halogens: dichlorofluoroethanes | RVC(40) or CTSH |
+| 2903 | 2903.74 | -halogenated derivatives of acyclic hydrocarbons containing two or more different halogens: chlorodifluoroethanes | RVC(40) or CTSH |
+| 2903 | 2903.75 | -halogenated derivatives of acyclic hydrocarbons containing two or more different halogens: dichloropentafluoropropanes | RVC(40) or CTSH |
+| 2903 | 2903.76 | -halogenated derivatives of acyclic hydrocarbons containing two or more different halogens: bromochlorodifluoromethane, bromotrifluoromethane and dibromotetrafluoroethanes | RVC(40) or CTSH |
+| 2903 | 2903.77 | -halogenated derivatives of acyclic hydrocarbons containing two or more different halogens: other, perhalogenated only with fluorine and chlorine | RVC(40) or CTSH |
+| 2903 | 2903.78 | -halogenated derivatives of acyclic hydrocarbons containing two or more different halogens: other perhalogenated derivatives | RVC(40) or CTSH |
+| 2903 | 2903.79 | -halogenated derivatives of acyclic hydrocarbons containing two or more different halogens: other | RVC(40) or CTSH |
+| 2903 | 2903.81 | -halogenated derivatives of cyclanic, cyclenic or cycloterpenic hydrocarbons: 1,2,3,4,5,6-hexachlorocyclohexane (HCH (ISO)), including lindane (ISO, INN) | RVC(40) or CTSH |
+| 2903 | 2903.82 | -halogenated derivatives of cyclanic, cyclenic or cycloterpenic hydrocarbons: Aldrin (ISO), chlordane (ISO) and heptachlor (ISO) | RVC(40) or CTSH |
+| 2903 | 2903.89 | -halogenated derivatives of cyclanic, cyclenic or cycloterpenic hydrocarbons: other | RVC(40) or CTSH |
+| 2903 | 2903.91 | -halogenated derivatives of aromatic hydrocarbons: chlorobenzene, *o*-dichlorobenzene and *p*-dichlorobenzene | RVC(40) or CTSH |
+| 2903 | 2903.92 | -halogenated derivatives of aromatic hydrocarbons: hexachlorobenzene (ISO) and DDT (ISO) (clofenotane (INN), 1,1,1-trichloro-2,2-bis(*p*-chlorophenyl)ethane) | RVC(40) or CTSH |
+| 2903 | 2903.99 | -halogenated derivatives of aromatic hydrocarbons: other | RVC(40) or CTSH |
 | 2904 |  | Sulphonated, nitrated or nitrosated derivatives of hydrocarbons, whether or not halogenated: |  |
 | 2904 | 2904.10 | -derivatives containing only sulpho groups, their salts and ethyl esters | RVC(40) or CTSH |
 | 2904 | 2904.20 | -derivatives containing only nitro or only nitroso groups | RVC(40) or CTSH |
@@ -9809,10 +9883,9 @@ Goods classified in the following Tariff subheadings are goods to which [regulat
 | 2912 | 2912.19 | -acyclic aldehydes without other oxygen function: other | RVC(40) or CTSH |
 | 2912 | 2912.21 | -cyclic aldehydes without other oxygen function: benzaldehyde | RVC(40) or CTSH |
 | 2912 | 2912.29 | -cyclic aldehydes without other oxygen function: other | RVC(40) or CTSH |
-| 2912 | 2912.30 | -aldehyde-alcohols | RVC(40) or CTSH |
-| 2912 | 2912.41 | -aldehyde-ethers, aldehyde-phenols and aldehydes with other oxygen function: vanillin (4-hydroxy-3-methoxybenzaldehyde) | RVC(40) or CTSH |
-| 2912 | 2912.42 | -aldehyde-ethers, aldehyde-phenols and aldehydes with other oxygen function: ethylvanillin (3-ethoxy-4-hydroxybenzaldehyde) | RVC(40) or CTSH |
-| 2912 | 2912.49 | -aldehyde-ethers, aldehyde-phenols and aldehydes with other oxygen function: other | RVC(40) or CTSH |
+| 2912 | 2912.41 | -aldehyde-alcohols, aldehyde-ethers, aldehyde-phenols and aldehydes with other oxygen function: vanillin (4-hydroxy-3-methoxybenzaldehyde) | RVC(40) or CTSH |
+| 2912 | 2912.42 | -aldehyde-alcohols, aldehyde-ethers, aldehyde-phenols and aldehydes with other oxygen function: ethylvanillin (3-ethoxy-4-hydroxybenzaldehyde) | RVC(40) or CTSH |
+| 2912 | 2912.49 | -aldehyde-alcohols, aldehyde-ethers, aldehyde-phenols and aldehydes with other oxygen function: other | RVC(40) or CTSH |
 | 2912 | 2912.50 | -cyclic polymers of aldehydes | RVC(40) or CTSH |
 | 2912 | 2912.60 | -paraformaldehyde | RVC(40) or CTSH |
 | 2913 |  | Halogenated, sulphonated, nitrated or nitrosated derivatives of products of heading 2912 | RVC(40) or CTH |
@@ -9821,7 +9894,6 @@ Goods classified in the following Tariff subheadings are goods to which [regulat
 | 2914 | 2914.12 | -acyclic ketones without other oxygen function: butanone (methyl ethyl ketone) | RVC(40) or CTSH |
 | 2914 | 2914.13 | -acyclic ketones without other oxygen function: 4-methylpentan-2-one (methyl isobutyl ketone) | RVC(40) or CTSH |
 | 2914 | 2914.19 | -acyclic ketones without other oxygen function: other | RVC(40) or CTSH |
-| 2914 | 2914.21 | -cyclanic, cyclenic or cycloterpenic ketones without other oxygen function: camphor | RVC(40) or CTSH |
 | 2914 | 2914.22 | -cyclanic, cyclenic or cycloterpenic ketones without other oxygen function: cyclohexanone and methylcyclohexanones | RVC(40) or CTSH |
 | 2914 | 2914.23 | -cyclanic, cyclenic or cycloterpenic ketones without other oxygen function: ionones and methylionones | RVC(40) or CTSH |
 | 2914 | 2914.29 | -cyclanic, cyclenic or cycloterpenic ketones without other oxygen function: other | RVC(40) or CTSH |
@@ -9855,13 +9927,12 @@ Goods classified in the following Tariff subheadings are goods to which [regulat
 | 2916 | 2916.13 | -unsaturated acyclic monocarboxylic acids, their anhydrides, halides, peroxides, peroxyacids and their derivatives: methacrylic acid and its salts | RVC(40) or CTSH |
 | 2916 | 2916.14 | -unsaturated acyclic monocarboxylic acids, their anhydrides, halides, peroxides, peroxyacids and their derivatives: esters of methacrylic acid | RVC(40) or CTSH |
 | 2916 | 2916.15 | -unsaturated acyclic monocarboxylic acids, their anhydrides, halides, peroxides, peroxyacids and their derivatives: oleic, linoleic or linolenic acids, their salts and esters | RVC(40) or CTSH |
+| 2916 | 2916.16 | -unsaturated acyclic monocarboxylic acids, their anhydrides, halides, peroxides, peroxyacids and their derivatives: binapacryl (ISO) | RVC(40) or CTSH |
 | 2916 | 2916.19 | -unsaturated acyclic monocarboxylic acids, their anhydrides, halides, peroxides, peroxyacids and their derivatives: other | RVC(40) or CTSH |
 | 2916 | 2916.20 | -cyclanic, cyclenic or cycloterpenic monocarboxylic acids, their anhydrides, halides, peroxides, peroxyacids and their derivatives | RVC(40) or CTSH |
 | 2916 | 2916.31 | -aromatic monocarboxylic acids, their anhydrides, halides, peroxides, peroxyacids and their derivatives: benzoic acid, its salts and esters | RVC(40) or CTSH |
 | 2916 | 2916.32 | -aromatic monocarboxylic acids, their anhydrides, halides, peroxides, peroxyacids and their derivatives: benzoyl peroxide and benzoyl chloride | RVC(40) or CTSH |
 | 2916 | 2916.34 | -aromatic monocarboxylic acids, their anhydrides, halides, peroxides, peroxyacids and their derivatives: phenylacetic acid and its salts | RVC(40) or CTSH |
-| 2916 | 2916.35 | -aromatic monocarboxylic acids, their anhydrides, halides, peroxides, peroxyacids and their derivatives: esters of phenylacetic acid | RVC(40) or CTSH |
-| 2916 | 2916.36 | -aromatic monocarboxylic acids, their anhydrides, halides, peroxides, peroxyacids and their derivatives: binapacryl (ISO) | RVC(40) or CTSH |
 | 2916 | 2916.39 | -aromatic monocarboxylic acids, their anhydrides, halides, peroxides, peroxyacids and their derivatives: other | RVC(40) or CTSH |
 | 2917 |  | Polycarboxylic acids, their anhydrides, halides, peroxides and peroxyacids; their halogenated, sulphonated, nitrated or nitrosated derivatives: |  |
 | 2917 | 2917.11 | -acyclic polycarboxylic acids, their anhydrides, halides, peroxides, peroxyacids and their derivatives: oxalic acid, its salts and esters | RVC(40) or CTSH |
@@ -9965,13 +10036,15 @@ Goods classified in the following Tariff subheadings are goods to which [regulat
 | 2930 | 2930.50 | -captafol (ISO) and methamidophos (ISO) | RVC(40) or CTSH |
 | 2930 | 2930.90 | -other | RVC(40) or CTSH |
 | 2931 |  | Other organo-inorganic compounds | RVC(40) or CTH |
+| 2931 | 2931.10 | -tetramethyl lead and tetraethyl lead | RVC(40) or CTSH |
+| 2931 | 2931.20 | -tributyltin compounds | RVC(40) or CTSH |
+| 2931 | 2931.90 | -other | RVC(40) or CTSH |
 | 2932 |  | Heterocyclic compounds with oxygen hetero-atom(s) only: |  |
 | 2932 | 2932.11 | -compounds containing an unfused furan ring (whether or not hydrogenated) in the structure: tetrahydrofuran | RVC(40) or CTSH |
 | 2932 | 2932.12 | -compounds containing an unfused furan ring (whether or not hydrogenated) in the structure: 2-furaldehyde (furfuraldehyde) | RVC(40) or CTSH |
 | 2932 | 2932.13 | -compounds containing an unfused furan ring (whether or not hydrogenated) in the structure: furfuryl alcohol and tetrahydrofurfuryl alcohol | RVC(40) or CTSH |
 | 2932 | 2932.19 | -compounds containing an unfused furan ring (whether or not hydrogenated) in the structure: other | RVC(40) or CTSH |
-| 2932 | 2932.21 | -lactones: coumarin, methylcoumarins and ethylcoumarins | RVC(40) or CTSH |
-| 2932 | 2932.29 | -lactones: other lactones | RVC(40) or CTSH |
+| 2932 | 2932.20 | -lactones | RVC(40) or CTSH |
 | 2932 | 2932.91 | -other: isosafrole | RVC(40) or CTSH |
 | 2932 | 2932.92 | -other: 1-(1,3-benzodioxol-5-yl)propan-2-one | RVC(40) or CTSH |
 | 2932 | 2932.93 | -other: piperonal | RVC(40) or CTSH |
@@ -10029,8 +10102,8 @@ Goods classified in the following Tariff subheadings are goods to which [regulat
 | 3001 |  | Glands and other organs for organo-therapeutic uses, dried, whether or not powdered; extracts of glands or other organs or of their secretions for organo-therapeutic uses; heparin and its salts; other human or animal substances prepared for therapeutic or prophylactic uses, not elsewhere specified or included: |  |
 | 3001 | 3001.20 | -extracts of glands or other organs or of their secretions | RVC(40) or CTSH |
 | 3001 | 3001.90 | -other | RVC(40) or CTSH |
-| 3002 |  | Human blood; animal blood prepared for therapeutic, prophylactic or diagnostic uses; antisera and other blood fractions and modified immunological products, whether or not obtained by means of biotechnological processes; vaccines, toxins, cultures of micro-organisms (excluding yeasts) and similar products: |  |
-| 3002 | 3002.10 | -antisera and other blood fractions and modified immunological products, whether or not obtained by means of biotechnological processes | RVC(40) or CTSH |
+| 3002 |  | Human blood; animal blood prepared for therapeutic, prophylactic or diagnostic uses; antisera, other blood fractions and immunological products, whether or not modified or obtained by means of biotechnological processes; vaccines, toxins, cultures of micro-organisms (excluding yeasts) and similar products: |  |
+| 3002 | 3002.10 | -antisera, other blood fractions and immunological products, whether or not modified or obtained by means of biotechnological processes | RVC(40) or CTSH |
 | 3002 | 3002.20 | -vaccines for human medicine | RVC(40) or CTSH |
 | 3002 | 3002.30 | -vaccines for veterinary medicine | RVC(40) or CTSH |
 | 3002 | 3002.90 | -other | RVC(40) or CTSH |
@@ -10287,6 +10360,7 @@ Goods classified in the following Tariff subheadings are goods to which [regulat
 | 3824 | 3824.83 | -mixtures and preparations containing oxirane (ethylene oxide), polybrominated biphenyls (PBBS), polychlorinated biphenyls (PCBS), polychlorinated terpenyls (PCTS) or tris(2,3-dibromopropyl) phosphate: containing tris(2,3-dibromopropyl) phosphate | RVC(40) or CTSH |
 | 3824 | 3824.90 | -other | RVC(40) or CTSH |
 | 3825 |  | Residual products of the chemical or allied industries, not elsewhere specified or included; municipal waste; sewage sludge; other wastes specified in Note 6 to this chapter | Origin is conferred to goods of this heading that are derived from production or consumption in a party |
+| 3826 |  | Biodiesel and mixtures thereof, not containing or containing less than 70% by weight of petroleum oils or oils obtained from bituminous minerals | RVC(40) or CTH |
 | **Chapter 39** |  | **Plastics and articles thereof** |  |
 | 3901 |  | Polymers of ethylene, in primary forms | RVC(40) or CTH |
 | 3902 |  | Polymers of propylene or of other olefins, in primary forms | RVC(40) or CTH |
@@ -10426,8 +10500,7 @@ Goods classified in the following Tariff subheadings are goods to which [regulat
 | 4807 |  | Composite paper and paperboard (made by sticking flat layers of paper or paperboard together with an adhesive), not surface-coated or impregnated, whether or not internally reinforced, in rolls or sheets | RVC(40) or CTH |
 | 4808 |  | Paper and paperboard, corrugated (with or without glued flat surface sheets), creped, crinkled, embossed or perforated, in rolls or sheets, other than paper of the kind described in heading 4803: |  |
 | 4808 | 4808.10 | -corrugated paper and paperboard, whether or not perforated | RVC(40) or CTH |
-| 4808 | 4808.20 | -sack kraft paper, creped or crinkled, whether or not embossed or perforated | RVC(40) or CTH, except from 4804 |
-| 4808 | 4808.30 | -other kraft paper, creped or crinkled, whether or not embossed or perforated | RVC(40) or CTH, except from 4804 |
+| 4808 | 4808.40 | -kraft paper, creped or crinkled, whether or not embossed or perforated | Change to subheading 4808.40 from any other heading except from 4804 |
 | 4808 | 4808.90 | -other | RVC(40) or CTH |
 | 4809 |  | Carbon paper, self-copy paper and other copying or transfer papers (including coated or impregnated paper for duplicator stencils or offset plates), whether or not printed, in rolls or sheets | RVC(40) or CTH |
 | 4810 |  | Paper and paperboard, coated on 1 or both sides with kaolin (china clay) or other inorganic substances, with or without a binder, and with no other coating, whether or not surface-coloured, surface-decorated or printed, in rolls or rectangular (including square) sheets, of any size | RVC(40) or CTH |
@@ -10437,7 +10510,7 @@ Goods classified in the following Tariff subheadings are goods to which [regulat
 | 4814 |  | Wallpaper and similar wall coverings; window transparencies of paper | RVC(40) or CTH |
 | 4816 |  | Carbon paper, self-copy paper and other copying or transfer papers (other than those of heading 4809), duplicator stencils and offset plates, of paper, whether or not put up in boxes | RVC(40) or CTH, except from 4809 |
 | 4817 |  | Envelopes, letter cards, plain postcards and correspondence cards, of paper or paperboard; boxes, pouches, wallets and writing compendiums, of paper or paperboard, containing an assortment of paper stationery | RVC(40) or CTH |
-| 4818 |  | Toilet paper and similar paper, cellulose wadding or webs of cellulose fibres, of a kind used for household or sanitary purposes, in rolls of a width not exceeding 36 cm, or cut to size or shape; handkerchiefs, cleansing tissues, towels, tablecloths, serviettes, napkins for babies, tampons, bed sheets and similar household, sanitary or hospital articles, articles of apparel and clothing accessories, of paper pulp, paper, cellulose wadding or webs of cellulose fibres | RVC(40) or CTH |
+| 4818 |  | Toilet paper and similar paper, cellulose wadding or webs of cellulose fibres, of a kind used for household or sanitary purposes, in rolls of a width not exceeding 36 cm, or cut to size or shape; handkerchiefs, cleansing tissues, towels, tablecloths, serviettes, bed sheets and similar household, sanitary or hospital articles, articles of apparel and clothing accessories, of paper pulp, paper, cellulose wadding or webs of cellulose fibres | RVC(40) or CTH |
 | 4819 |  | Cartons, boxes, cases, bags and other packing containers, of paper, paperboard, cellulose wadding or webs of cellulose fibres; box files, letter trays, and similar articles, of paper or paperboard of a kind used in offices, shops or the like | RVC(40) or CTH |
 | 4820 |  | Registers, account books, note books, order books, receipt books, letter pads, memorandum pads, diaries and similar articles, exercise books, blotting-pads, binders (loose-leaf or other), folders, file covers, manifold business forms, interleaved carbon sets and other articles of stationery, of paper or paperboard; albums for samples or for collections and book covers, of paper or paperboard | RVC(40) or CTH |
 | 4821 |  | Paper or paperboard labels of all kinds, whether or not printed | RVC(40) or CTH |
@@ -10772,15 +10845,13 @@ Goods classified in the following Tariff subheadings are goods to which [regulat
 | 5801 | 5801.21 | -of cotton: uncut weft pile fabrics | CC or A change from fabric that is constructed but not further prepared or finished provided that it is dyed or printed and undergoes at least 2 subsequent finishing processes in the territory of 1 or more of the parties to render it directly usable |
 | 5801 | 5801.22 | -of cotton: cut corduroy | CC or A change from fabric that is constructed but not further prepared or finished provided that it is dyed or printed and undergoes at least 2 subsequent finishing processes in the territory of 1 or more of the parties to render it directly usable |
 | 5801 | 5801.23 | -of cotton: other weft pile fabrics | CC or A change from fabric that is constructed but not further prepared or finished provided that it is dyed or printed and undergoes at least 2 subsequent finishing processes in the territory of 1 or more of the parties to render it directly usable |
-| 5801 | 5801.24 | -of cotton: warp pile fabrics, epingle (uncut) | CC or A change from fabric that is constructed but not further prepared or finished provided that it is dyed or printed and undergoes at least 2 subsequent finishing processes in the territory of 1 or more of the parties to render it directly usable |
-| 5801 | 5801.25 | -of cotton: warp pile fabrics, cut | CC or A change from fabric that is constructed but not further prepared or finished provided that it is dyed or printed and undergoes at least 2 subsequent finishing processes in the territory of 1 or more of the parties to render it directly usable |
 | 5801 | 5801.26 | -of cotton: chenille fabrics | CC or A change from fabric that is constructed but not further prepared or finished provided that it is dyed or printed and undergoes at least 2 subsequent finishing processes in the territory of 1 or more of the parties to render it directly usable |
+| 5801 | 5801.27 | -of cotton: warp pile fabrics | CC or a change from fabric that is constructed but not further prepared or finished provided that it is dyed or printed and undergoes at least two subsequent finishing processes in the territory of one or more of the Parties to render it directly usable |
 | 5801 | 5801.31 | -of man-made fibres: uncut weft pile fabrics | CC or A change from fabric that is constructed but not further prepared or finished provided that it is dyed or printed and undergoes at least 2 subsequent finishing processes in the territory of 1 or more of the parties to render it directly usable |
 | 5801 | 5801.32 | -of man-made fibres: cut corduroy | CC or A change from fabric that is constructed but not further prepared or finished provided that it is dyed or printed and undergoes at least 2 subsequent finishing processes in the territory of 1 or more of the parties to render it directly usable |
 | 5801 | 5801.33 | -of man-made fibres: other weft pile fabrics | CC or A change from fabric that is constructed but not further prepared or finished provided that it is dyed or printed and undergoes at least 2 subsequent finishing processes in the territory of 1 or more of the parties to render it directly usable |
-| 5801 | 5801.34 | -of man-made fibres: warp pile fabrics, epingle (uncut) | CC or A change from fabric that is constructed but not further prepared or finished provided that it is dyed or printed and undergoes at least 2 subsequent finishing processes in the territory of 1 or more of the parties to render it directly usable |
-| 5801 | 5801.35 | -of man-made fibres: warp pile fabrics, cut | CC or A change from fabric that is constructed but not further prepared or finished provided that it is dyed or printed and undergoes at least 2 subsequent finishing processes in the territory of 1 or more of the parties to render it directly usable |
 | 5801 | 5801.36 | -of man-made fibres: chenille fabrics | CC or A change from fabric that is constructed but not further prepared or finished provided that it is dyed or printed and undergoes at least 2 subsequent finishing processes in the territory of 1 or more of the parties to render it directly usable |
+| 5801 | 5801.37 | -of man-made fibres: warp pile fabrics | CC or a change from fabric that is constructed but not further prepared or finished provided that it is dyed or printed and undergoes at least two subsequent finishing processes in the territory of one or more of the Parties to render it directly usable |
 | 5801 | 5801.90 | -of other textile materials | CC or A change from fabric that is constructed but not further prepared or finished provided that it is dyed or printed and undergoes at least 2 subsequent finishing processes in the territory of 1 or more of the parties to render it directly usable |
 | 5802 |  | Terry towelling and similar woven terry fabrics, other than narrow fabrics of heading 5806; tufted textile fabrics, other than products of heading 5703: |  |
 | 5802 | 5802.11 | -terry towelling and similar woven terry fabrics, of cotton: unbleached | CC |
@@ -10950,7 +11021,6 @@ Goods classified in the following Tariff subheadings are goods to which [regulat
 | 6211 | 6211.32 | -other garments, men's or boys': of cotton | RVC(40) provided that the goods are cut or knit to shape and assembled in the territory of 1 or more of the parties or CC |
 | 6211 | 6211.33 | -other garments, men's or boys': of man-made fibres | RVC(40) provided that the goods are cut or knit to shape and assembled in the territory of 1 or more of the parties or CC |
 | 6211 | 6211.39 | -other garments, men's or boys': of other textile materials | RVC(40) provided that the goods are cut or knit to shape and assembled in the territory of 1 or more of the parties or CC |
-| 6211 | 6211.41 | -other garments, women's or girls': of wool or fine animal hair | RVC(40) provided that the goods are cut or knit to shape and assembled in the territory of 1 or more of the parties or CC |
 | 6211 | 6211.42 | -other garments, women's or girls': of cotton | RVC(40) or CC |
 | 6211 | 6211.43 | -other garments, women's or girls': of man-made fibres | RVC(40) provided that the goods are cut or knit to shape and assembled in the territory of 1 or more of the parties or CC |
 | 6211 | 6211.49 | -other garments, women's or girls': of other textile materials | RVC(40) provided that the goods are cut or knit to shape and assembled in the territory of 1 or more of the parties or CC |
@@ -10973,8 +11043,7 @@ Goods classified in the following Tariff subheadings are goods to which [regulat
 | 6306 | 6306.29 | -tents: of other textile materials | CC |
 | 6306 | 6306.30 | -sails | CC |
 | 6306 | 6306.40 | -pneumatic mattresses | CC |
-| 6306 | 6306.91 | -other: of cotton | CC |
-| 6306 | 6306.99 | -other: of other textile materials | CC |
+| 6306 | 6306.90 | -other | CC |
 | 6307 |  | Other made up articles, including dress patterns: |  |
 | 6307 | 6307.10 | -floor-cloths, dish-cloths, dusters and similar cleaning cloths | CC, except from 5111 through 5113, 5208 through 5212, 5309 through 5311, 5407, 5408, 5512 through 5516, 5603, 5801, 5802, 5806, 5903 or 6001 through 6006 |
 | 6307 | 6307.20 | -life-jackets and life-belts | RVC(40) or CC, provided that where the starting material is fabric, the fabric is raw or unbleached fabric and fully finished in the territory of a party |
@@ -10993,9 +11062,7 @@ Goods classified in the following Tariff subheadings are goods to which [regulat
 | 6501 |  | Hat-forms, hat bodies and hoods of felt, neither blocked to shape nor with made brims; plateaux and manchons (including slit manchons), of felt | RVC(40) or CC |
 | 6502 |  | Hat-shapes, plaited or made by assembling strips of any material, neither blocked to shape, nor with made brims, nor lined, nor trimmed | RVC(40) or CC |
 | 6504 |  | Hats and other headgear, plaited or made by assembling strips of any material, whether or not lined or trimmed | RVC(40) or CTH |
-| 6505 |  | Hats and other headgear, knitted or crocheted, or made up from lace, felt or other textile fabric, in the piece (but not in strips), whether or not lined or trimmed; hair-nets of any material, whether or not lined or trimmed: |  |
-| 6505 | 6505.10 | -hair-nets | RVC( 40) or CC |
-| 6505 | 6505.90 | -other | RVC(40) or CTH |
+| 6505 |  | Hats and other headgear, knitted or crocheted, or made up from lace, felt or other textile fabric, in the piece (but not in strips), whether or not lined or trimmed; hair-nets of any material, whether or not lined or trimmed | RVC(40) or CTH |
 | 6506 |  | Other headgear, whether or not lined or trimmed | RVC(40) or CTH |
 | 6507 |  | Head-bands, linings, covers, hat foundations, hat frames, peaks and chinstraps, for headgear | RVC(40) or CC |
 | **Chapter 66** |  | **Umbrellas, sun umbrellas, walking-sticks, seat-sticks, whips, riding-crops, and parts thereof** |  |
@@ -11644,8 +11711,7 @@ Goods classified in the following Tariff subheadings are goods to which [regulat
 | 8452 | 8452.21 | -other sewing machines: automatic units | RVC(40) or CTSH |
 | 8452 | 8452.29 | -other sewing machines: other | RVC(40) or CTSH |
 | 8452 | 8452.30 | -sewing machine needles | RVC(40) or CTH |
-| 8452 | 8452.40 | -furniture, bases and covers for sewing machines and parts thereof | RVC(40) or CTH |
-| 8452 | 8452.90 | -other parts of sewing machines | RVC(40) or CTH |
+| 8452 | 8452.90 | -furniture, bases and covers for sewing machines and parts thereof; other parts of sewing machines | RVC(40) or CTH |
 | 8453 |  | Machinery for preparing, tanning or working hides, skins or leather or for making or repairing footwear or other articles of hides, skins or leather, other than sewing machines: |  |
 | 8453 | 8453.10 | -machinery for preparing, tanning or working hides, skins or leather | RVC(40) or CTSH |
 | 8453 | 8453.20 | -machinery for making or repairing footwear | RVC(40) or CTSH |
@@ -11662,7 +11728,7 @@ Goods classified in the following Tariff subheadings are goods to which [regulat
 | 8455 | 8455.22 | -other rolling mills: cold | RVC(40) or CTSH |
 | 8455 | 8455.30 | -rolls for rolling mills | RVC(40) or CTSH |
 | 8455 | 8455.90 | -other parts | RVC(40) or CTH |
-| 8456 |  | Machine-tools for working any material by removal of material, by laser or other light or photon beam, ultrasonic, electro-discharge, electro-chemical, electron beam, ionic-beam or plasma arc processes | RVC(40) or CTH |
+| 8456 |  | Machine-tools for working any material by removal of material, by laser or other light or photon beam, ultrasonic, electro-discharge, electro-chemical, electron beam, ionic-beam or plasma arc processes; water-jet cutting machines | RVC(40) or CTH |
 | 8457 |  | Machining centres, unit construction machines (single station) and multi-station transfer machines, for working metal | RVC(40) or CTH |
 | 8458 |  | Lathes (including turning centres) for removing metal | RVC(40) or CTH |
 | 8459 |  | Machine-tools (including way-type unit head machines) for drilling, boring, milling, threading or tapping by removing metal, other than lathes (including turning centres) of heading 8458 | RVC(40) or CTH |
@@ -11740,6 +11806,8 @@ Goods classified in the following Tariff subheadings are goods to which [regulat
 | 8479 | 8479.40 | -rope or cable-making machines | RVC(40) or CTSH |
 | 8479 | 8479.50 | -industrial robots, not elsewhere specified or included | RVC(40) or CTSH |
 | 8479 | 8479.60 | -evaporative air coolers | RVC(40) or CTSH |
+| 8479 | 8479.71 | -passenger boarding bridges: of a kind used in airports | RVC(40) or CTSH |
+| 8479 | 8479.79 | -passenger boarding bridges: other | RVC(40) or CTSH |
 | 8479 | 8479.81 | -other machines and mechanical appliances: for treating metal, including electric wire coil-winders | RVC(40) or CTSH |
 | 8479 | 8479.82 | -other machines and mechanical appliances: mixing, kneading, crushing, grinding, screening, sifting, homogenising, emulsifying or stirring machines | RVC(40) or CTSH |
 | 8479 | 8479.89 | -other machines and mechanical appliances: other | RVC(40) or CTSH |
@@ -11813,6 +11881,8 @@ Goods classified in the following Tariff subheadings are goods to which [regulat
 | 8507 | 8507.20 | -other lead-acid accumulators | RVC(40) |
 | 8507 | 8507.30 | -nickel-cadmium | RVC(40) |
 | 8507 | 8507.40 | -nickel-iron | RVC(40) |
+| 8507 | 8507.50 | -nickel-metal hydride | RVC(40) |
+| 8507 | 8507.60 | -lithium-ion | RVC(40) |
 | 8507 | 8507.80 | -other accumulators | RVC(40) |
 | 8507 | 8507.90 | -parts | RVC(40) or CTH |
 | 8508 |  | Vacuum cleaners: |  |
@@ -11895,11 +11965,12 @@ Goods classified in the following Tariff subheadings are goods to which [regulat
 | 8518 | 8518.90 | -parts | RVC(40) or CTH |
 | 8519 |  | Sound recording or reproducing apparatus | RVC(40) or CTH |
 | 8521 |  | Video recording or reproducing apparatus, whether or not incorporating a video tuner | RVC(40) or CTH |
-| 8522 |  | Parts and accessories suitable for use solely or principally with the apparatus of headings 8519 to 8521 | RVC(40) or CTH |
+| 8522 |  | Parts and accessories suitable for use solely or principally with the apparatus of headings 8519 or 8521 | RVC(40) or CTH |
 | 8523 |  | Discs, tapes, solid-state non-volatile storage devices, “smart cards” and other media for the recording of sound or of other phenomena, whether or not recorded, including matrices and masters for the production of discs, but excluding products of Chapter 37: |  |
 | 8523 | 8523.21 | -magnetic media: cards incorporating a magnetic stripe | RVC(40) or CTH, or Recording sound or other similarly recorded phenomena onto blank or unrecorded media of subheading 8523.21 confers origin whether or not there has been a change in tariff classification |
 | 8523 | 8523.29 | -magnetic media: other | RVC(40) or CTH, or Recording sound or other similarly recorded phenomena onto blank or unrecorded media of subheading 8523.29 confers origin whether or not there has been a change in tariff classification |
-| 8523 | 8523.40 | -optical media | RVC(40) or CTH, or Recording sound or other similarly recorded phenomena onto blank or unrecorded media of subheading 8523.40 confers origin whether or not there has been a change in tariff classification |
+| 8523 | 8523.41 | -optical media: unrecorded | RVC(40) or CTH or Recording sound or other similarly recorded phenomena onto blank or unrecorded media of subheading 8523.21 shall confer origin whether or not there has been a change in tariff classification |
+| 8523 | 8523.49 | -optical media: other | RVC(40) or CTH or Recording sound or other similarly recorded phenomena onto blank or unrecorded media of subheading 8523.21 shall confer origin whether or not there has been a change in tariff classification |
 | 8523 | 8523.51 | -semiconductor media: solid-state non-volatile storage devices | RVC(40) or CTH, or Recording sound or other similarly recorded phenomena onto blank or unrecorded media of subheading 8523.51 confers origin whether or not there has been a change in tariff classification |
 | 8523 | 8523.52 | -semiconductor media: “smart cards” | CTH, or Recording sound or other similarly recorded phenomena onto blank or unrecorded media of subheading 8523.52 confers origin whether or not there has been a change in tariff classification |
 | 8523 | 8523.59 | -semiconductor media: other | CTH, or Recording sound or other similarly recorded phenomena onto blank or unrecorded media of subheading 8523.59 confers origin whether or not there has been a change in tariff classification |
@@ -11927,7 +11998,7 @@ Goods classified in the following Tariff subheadings are goods to which [regulat
 | 8528 | 8528.69 | -projectors: other | RVC(40) or CTH or RVC(35) + CTSH |
 | 8528 | 8528.71 | -reception apparatus for television, whether or not incorporating radio-broadcast receivers or sound or video recording or reproducing apparatus: not designed to incorporate a video display or screen | RVC(40) or CTH or RVC(35) + CTSH |
 | 8528 | 8528.72 | -reception apparatus for television, whether or not incorporating radio-broadcast receivers or sound or video recording or reproducing apparatus: other, colour | RVC(40) or CTH or RVC(35) + CTSH |
-| 8528 | 8528.73 | -reception apparatus for television, whether or not incorporating radio-broadcast receivers or sound or video recording or reproducing apparatus: other, black and white or other monochrome | RVC(40) or CTH or RVC(35) + CTSH |
+| 8528 | 8528.73 | -reception apparatus for television, whether or not incorporating radio-broadcast receivers or sound or video recording or reproducing apparatus: other, monochrome | RVC(40) or CTH or RVC(35) + CTSH |
 | 8529 |  | Parts suitable for use solely or principally with the apparatus of headings 8525 to 8528 | RVC(40) or CTH |
 | 8530 |  | Electrical signalling, safety or traffic control equipment for railways, tramways, roads, inland waterways, parking facilities, port installations or airfields (other than those of heading 8608): |  |
 | 8530 | 8530.10 | -equipment for railways or tramways | RVC(40) or CTSH |
@@ -11980,13 +12051,11 @@ Goods classified in the following Tariff subheadings are goods to which [regulat
 | 8539 | 8539.90 | -parts | RVC(40) or CTH |
 | 8540 |  | Thermionic, cold cathode or photo-cathode valves and tubes (for example, vacuum or vapour or gas filled valves and tubes, mercury arc rectifying valves and tubes, cathode-ray tubes, television camera tubes): |  |
 | 8540 | 8540.11 | -cathode-ray television picture tubes, including video monitor cathode-ray tubes: colour | RVC(40) or CTH or RVC(35) + CTSH |
-| 8540 | 8540.12 | -cathode-ray television picture tubes, including video monitor cathode-ray tubes: black and white or other monochrome | RVC(40) or CTH or RVC(35) + CTSH |
+| 8540 | 8540.12 | -cathode-ray television picture tubes, including video monitor cathode-ray tubes: monochrome | RVC(40) or CTH or RVC(35) + CTSH |
 | 8540 | 8540.20 | -television camera tubes; image converters and intensifiers; other photo-cathode tubes | RVC(40) or CTSH |
-| 8540 | 8540.40 | -data/graphic display tubes, colour, with a phosphor dot screen pitch smaller than 0.4 mm | RVC(40) or CTSH |
-| 8540 | 8540.50 | -data/graphic display tubes, black and white or other monochrome | RVC(40) or CTH or RVC(35) + CTSH |
+| 8540 | 8540.40 | -data/graphic display tubes, monochrome; data/graphic display tubes, colour, with a phosphor dot screen pitch smaller than 0.4 mm | RVC(40) or CTSH |
 | 8540 | 8540.60 | -other cathode-ray tubes | RVC(40) or CTSH |
 | 8540 | 8540.71 | -microwave tubes (for example, magnetrons, klystrons, travelling wave tubes, carcinotrons), excluding grid-controlled tubes: magnetrons | RVC(40) or CTSH |
-| 8540 | 8540.72 | -microwave tubes (for example, magnetrons, klystrons, travelling wave tubes, carcinotrons), excluding grid-controlled tubes: klystrons | RVC(40) or CTSH |
 | 8540 | 8540.79 | -microwave tubes (for example, magnetrons, klystrons, travelling wave tubes, carcinotrons), excluding grid-controlled tubes: other | RVC(40) or CTH or RVC(35) + CTSH |
 | 8540 | 8540.81 | -other valves and tubes: receiver or amplifier valves and tubes | RVC(40) or CTH or RVC(35) + CTSH |
 | 8540 | 8540.89 | -other valves and tubes: other | RVC(40) or CTSH |
@@ -12105,16 +12174,12 @@ Goods classified in the following Tariff subheadings are goods to which [regulat
 | 9006 | 9006.91 | -parts and accessories: for cameras | RVC(40) or CTH |
 | 9006 | 9006.99 | -parts and accessories: other | RVC(40) or CTH |
 | 9007 |  | Cinematographic cameras and projectors, whether or not incorporating sound recording or reproducing apparatus: |  |
-| 9007 | 9007.11 | -cameras: for film of less than 16 mm width or for double-8 mm film | RVC(40) or CTH or RVC(35) + CTSH |
-| 9007 | 9007.19 | -cameras: other | RVC(40) or CTH or RVC(35) + CTSH |
+| 9007 | 9007.10 | -cameras | RVC(40) or CTH or RVC(35) + CTSH |
 | 9007 | 9007.20 | -projectors | RVC( 40) or CTH or RVC(35) + CTSH |
 | 9007 | 9007.91 | -parts and accessories: for cameras | RVC(40) or CTH |
 | 9007 | 9007.92 | -parts and accessories: for projectors | RVC(40) or CTH |
 | 9008 |  | Image projectors, other than cinematographic; photographic (other than cinematographic) enlargers and reducers: |  |
-| 9008 | 9008.10 | -slide projectors | RVC(40) or CTSH |
-| 9008 | 9008.20 | -microfilm, microfiche or other microform readers, whether or not capable of producing copies | RVC(40) or CTSH |
-| 9008 | 9008.30 | -other image projectors | RVC(40) or CTSH |
-| 9008 | 9008.40 | -photographic (other than cinematographic) enlargers and reducers | RVC(40) or CTSH |
+| 9008 | 9008.50 | -projectors, enlargers and reducers | RVC(40) or CTSH |
 | 9008 | 9008.90 | -parts and accessories | RVC(40) or CTH |
 | 9010 |  | Apparatus and equipment for photographic (including cinematographic) laboratories, not specified or included elsewhere in this chapter; negatoscopes; projection screens: |  |
 | 9010 | 9010.10 | -apparatus and equipment for automatically developing photographic (including cinematographic) film or paper in rolls or for automatically exposing developed film to rolls of photographic paper | RVC(40) or CTSH |
@@ -12245,7 +12310,7 @@ Goods classified in the following Tariff subheadings are goods to which [regulat
 | **Chapter 92** |  | **Musical instruments; parts and accessories of such articles** |  |
 | 9201 |  | Pianos, including automatic pianos; harpsichords and other keyboard stringed instruments | RVC(40) or CTH |
 | 9202 |  | Other string musical instruments (for example, guitars, violins, harps) | RVC(40) or CTH |
-| 9205 |  | Other wind musical instruments (for example, clarinets, trumpets, bagpipes) | RVC(40) or CTH |
+| 9205 |  | Wind musical instruments (for example, keyboard pipe organs, accordions, clarinets, trumpets, bagpipes), other than fairground organs and mechanical street organs | RVC(40) or CTH |
 | 9206 |  | Percussion musical instruments (for example, drums, xylophones, cymbals, castanets, maracas) | RVC(40) or CTH |
 | 9207 |  | Musical instruments, the sound of which is produced, or must be amplified, electrically (for example, organs, guitars, accordions) | RVC(40) or CTH |
 | 9208 |  | Musical boxes, fairground organs, mechanical street organs, mechanical singing birds, musical saws and other musical instruments not falling within any other heading of this chapter; decoy calls of all kinds; whistles, call horns and other mouth-blown sound signalling instruments | RVC(40) or CTH |
@@ -12303,7 +12368,7 @@ Goods classified in the following Tariff subheadings are goods to which [regulat
 | 9406 |  | Prefabricated buildings | RVC(40) or CTH |
 | **Chapter 95** |  | **Toys, games and sports requisites; parts and accessories thereof** |  |
 | 9503 |  | Tricycles, scooters, pedal cars and similar wheeled toys; dolls' carriages; dolls; other toys; reduced-size (“scale”) models and similar recreational models, working or not; puzzles of all kinds | RVC(40) or CTH |
-| 9504 |  | Articles for funfair, table or parlour games, including pintables, billiards, special tables for casino games and automatic bowling alley equipment | RVC(40) or CTH |
+| 9504 |  | Video game consoles and machines, articles for funfair, table or parlour games, including pintables, billiards, special tables for casino games and automatic bowling alley equipment | RVC(40) or CTH |
 | 9505 |  | Festive, carnival or other entertainment articles, including conjuring tricks and novelty jokes | RVC(40) or CTH |
 | 9506 |  | Articles and equipment for general physical exercise, gymnastics, athletics, other sports (including table-tennis) or outdoor games, not specified or included elsewhere in this chapter; swimming pools and paddling pools | RVC(40) or CTH |
 | 9507 |  | Fishing rods, fish-hooks and other line fishing tackle; fish landing nets, butterfly nets and similar nets; decoy “birds” (other than those of heading 9208 or 9705) and similar hunting or shooting requisites | RVC(40) or CTH |
@@ -12322,8 +12387,7 @@ Goods classified in the following Tariff subheadings are goods to which [regulat
 | 9608 |  | Ball point pens; felt tipped and other porous-tipped pens and markers; fountain pens, stylograph pens and other pens; duplicating stylos; propelling or sliding pencils; pen-holders, pencil-holders and similar holders; parts (including caps and clips) of the foregoing articles, other than those of heading 9609: |  |
 | 9608 | 9608.10 | -ball point pens | RVC(40) or CTSH |
 | 9608 | 9608.20 | -felt tipped and other porous-tipped pens and markers | RVC(40) or CTSH |
-| 9608 | 9608.31 | -fountain pens, stylograph pens and other pens: Indian ink drawing pens | RVC(40) or CTSH |
-| 9608 | 9608.39 | -fountain pens, stylograph pens and other pens: other | RVC(40) or CTSH |
+| 9608 | 9608.30 | -fountain pens, stylograph pens and other pens | RVC(40) or CTSH |
 | 9608 | 9608.40 | -propelling or sliding pencils | RVC(40) or CTSH |
 | 9608 | 9608.50 | -sets of articles from 2 or more of the foregoing subheadings | RVC(40) or CTH |
 | 9608 | 9608.60 | -refills for ball point pens, comprising the ball point and ink-reservoir | RVC(40) or CTH |
@@ -12346,6 +12410,7 @@ Goods classified in the following Tariff subheadings are goods to which [regulat
 | 9616 |  | Scent sprays and similar toilet sprays, and mounts and heads therefor; powder-puffs and pads for the application of cosmetics or toilet preparations | RVC(40) or CTH |
 | 9617 |  | Vacuum flasks and other vacuum vessels, complete with cases; parts thereof other than glass inners | RVC(40) or CTH |
 | 9618 |  | Tailors' dummies and other lay figures; automata and other animated displays used for shop window dressing | RVC(40) or CTH |
+| 9619 |  | Sanitary towels (pads) and tampons, napkins and napkin liners for babies and similar articles, of any material | RVC(40) or CC |
 | **Chapter 97** |  | **Works of art, collectors' pieces and antiques** |  |
 | 9701 |  | Paintings, drawings and pastels, executed entirely by hand, other than drawings of heading 4906 and other than hand-painted or hand-decorated manufactured articles; collages and similar decorative plaques | RVC(40) or CTH |
 | 9702 |  | Original engravings, prints and lithographs | RVC(40) or CTH |
@@ -12353,6 +12418,12 @@ Goods classified in the following Tariff subheadings are goods to which [regulat
 | 9704 |  | Postage or revenue stamps, stamp-postmarks, first-day covers, postal stationery (stamped paper), and the like, used or unused, other than those of heading 4907 | RVC(40) or CTH |
 | 9705 |  | Collections and collectors' pieces of zoological, botanical, mineralogical, anatomical, historical, archaeological, palaeontological, ethnographic or numismatic interest | RVC(40) or CTH |
 | 9706 |  | Antiques of an age exceeding 100 years | RVC(40) or CTH |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8: amended, on 1 January 2012, by [regulation 11](../2011/353-customs-and-excise-rules-of-originharmonised-system-amendment-regulations-2011.md#DLM4051726) of the Customs and Excise (Rules of Origin—Harmonised System) Amendment Regulations 2011 (SR 2011/353).
+
+</details>
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
@@ -12370,7 +12441,7 @@ At Wellington this 30th day of May 2011
 
 Present:<br>His Excellency the Governor-General in Council
 
-Pursuant to [section 286(1)(m)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) and (2) of the Customs and Excise Act 1996, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Pursuant to section 286(1)(m) and (2) of the Customs and Excise Act 1996, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -12442,7 +12513,7 @@ Date of notification in *Gazette*: 18 August 2011.
 
 ### 1 General
 
-This is a reprint of the Customs and Excise Regulations 1996. The reprint incorporates all the amendments to the regulations as at 1 September 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Customs and Excise Regulations 1996. The reprint incorporates all the amendments to the regulations as at 1 January 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -12482,6 +12553,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Customs and Excise (Rules of Origin—Harmonised System) Amendment Regulations 2011 (SR 2011/353)](../2011/353-customs-and-excise-rules-of-originharmonised-system-amendment-regulations-2011.md#DLM4051730)
 
 [Customs and Excise (Rules of Origin—Product-specific Rules for Australian Goods) Amendment Regulations 2011](../2011/276-customs-and-excise-rules-of-originproduct-specific-rules-for-australian-goods.md#DLM3922321) (SR 2011/276)
 
