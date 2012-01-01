@@ -2,6 +2,7 @@
 title: "Securities Act (Multiple Participants Superannuation Schemes) Exemption Amendment Notice 2003"
 work: "secondary-legislation/pco-drafted/2003/352"
 number: "SR 2003/352"
+made: "2003-11-28"
 gazetted: "2003-12-04"
 ---
 
@@ -9,9 +10,21 @@ gazetted: "2003-12-04"
 
 # Securities Act (Multiple Participants Superannuation Schemes) Exemption Amendment Notice 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/352-securities-act-multiple-participants-superannuation-schemes-exemption-amendment.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/352-securities-act-multiple-participants-superannuation-schemes-exemption-amendment.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/352-securities-act-multiple-participants-superannuation-schemes-exemption-amendment.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/352/en/2007-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/352-securities-act-multiple-participants-superannuation-schemes-exemption-amendment.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/352-securities-act-multiple-participants-superannuation-schemes-exemption-amendment.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/352-securities-act-multiple-participants-superannuation-schemes-exemption-amendment.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/352/en/2012-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-This notice is administered in the Securities Commission.
+**Version as at:** 1 January 2012
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+This notice is administered by the Securities Commission.
+
+<details><summary>Amendment history</summary>
+
+- Securities Act (Multiple Participants Superannuation Schemes) Exemption Amendment Notice 2003: revoked, on 1 January 2012, pursuant to [clause 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/429-securities-act-multiple-participants-superannuation-schemes-exemption-notice.md) of the Securities Act (Multiple Participants Superannuation Schemes) Exemption Notice 2011 (SR 2011/429).
+
+</details>
 
 Pursuant to the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), the Securities Commission gives the following notice.
 
@@ -56,3 +69,19 @@ This notice, which comes into force on the day after the date of its notificatio
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 4 December 2003.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Securities Act (Multiple Participants Superannuation Schemes) Exemption Amendment Notice 2003. The eprint incorporates all the amendments to the notice as at 1 January 2012. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Securities Act (Multiple Participants Superannuation Schemes) Exemption Notice 2011 (SR 2011/429): [clause 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/429-securities-act-multiple-participants-superannuation-schemes-exemption-notice.md)
