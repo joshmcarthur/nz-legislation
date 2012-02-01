@@ -10,9 +10,9 @@ gazetted: "2009-10-01"
 
 # Climate Change (Other Removal Activities) Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/284-climate-change-other-removal-activities-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/284-climate-change-other-removal-activities-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/284-climate-change-other-removal-activities-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/284/en/2011-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/284-climate-change-other-removal-activities-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/284-climate-change-other-removal-activities-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/284-climate-change-other-removal-activities-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/284/en/2012-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2011
+**Version as at:** 1 February 2012
 
 Rt Hon Sir Peter Blanchard, Administrator of the Government
 
@@ -84,6 +84,8 @@ These regulations come into force on 1 January 2010.
 
 **in New Zealand temporarily**, in relation to goods, means goods whose presence in New Zealand does not exceed a continuous period of 180 days
 
+**LPG** means liquefied petroleum gas
+
 **motor vehicle** has the same meaning as in [section 2(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998
 
 **passing through New Zealand**, in relation to an aircraft or a ship, means an aircraft or a ship—
@@ -125,6 +127,7 @@ These regulations come into force on 1 January 2010.
 - Regulation 3(1) **exporting synthetic greenhouse gases activity**: added, on 1 January 2011, by [regulation 4(1)](../2010/336-climate-change-other-removal-activities-amendment-regulations-2010.md#DLM3253320) of the Climate Change (Other Removal Activities) Amendment Regulations 2010 (SR 2010/336).
 - Regulation 3(1) **GWP**: added, on 1 January 2011, by [regulation 4(1)](../2010/336-climate-change-other-removal-activities-amendment-regulations-2010.md#DLM3253320) of the Climate Change (Other Removal Activities) Amendment Regulations 2010 (SR 2010/336).
 - Regulation 3(1) **in New Zealand temporarily**: added, on 1 January 2011, by [regulation 4(1)](../2010/336-climate-change-other-removal-activities-amendment-regulations-2010.md#DLM3253320) of the Climate Change (Other Removal Activities) Amendment Regulations 2010 (SR 2010/336).
+- Regulation 3(1) **LPG**: inserted (with effect on 1 January 2011), on 1 February 2012, by [regulation 5](../2011/363-climate-change-other-removal-activities-amendment-regulations-2011.md#DLM4077118) of the Climate Change (Other Removal Activities) Amendment Regulations 2011 (SR 2011/363).
 - Regulation 3(1) **motor vehicle**: added, on 1 January 2011, by [regulation 4(1)](../2010/336-climate-change-other-removal-activities-amendment-regulations-2010.md#DLM3253320) of the Climate Change (Other Removal Activities) Amendment Regulations 2010 (SR 2010/336).
 - Regulation 3(1) **passing through New Zealand**: added, on 1 January 2011, by [regulation 4(1)](../2010/336-climate-change-other-removal-activities-amendment-regulations-2010.md#DLM3253320) of the Climate Change (Other Removal Activities) Amendment Regulations 2010 (SR 2010/336).
 - Regulation 3(1) **pre-charged equipment**: added, on 1 January 2011, by [regulation 4(1)](../2010/336-climate-change-other-removal-activities-amendment-regulations-2010.md#DLM3253320) of the Climate Change (Other Removal Activities) Amendment Regulations 2010 (SR 2010/336).
@@ -151,19 +154,28 @@ These regulations come into force on 1 January 2010.
 
 </details>
 
-### Threshold for embedding activity
+### Thresholds for embedding activities
 
 <details><summary>Amendment history</summary>
 
-- Heading: amended, on 1 January 2011, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/335-climate-change-agriculture-sector-regulations-2010.md) of the Climate Change (Other Removal Activities) Amendment Regulations 2010 (SR 2010/336).
+- Heading: replaced (with effect on 1 January 2011), on 1 February 2012, by [regulation 6](../2011/363-climate-change-other-removal-activities-amendment-regulations-2011.md#DLM4077121) of the Climate Change (Other Removal Activities) Amendment Regulations 2011 (SR 2011/363).
 
 </details>
 
 <a id="DLM2381212"></a>
 
-#### 4 Threshold for embedding activity
+#### 4 Thresholds for embedding activities
 
-The threshold for the embedding activity is that the embedding of the substance results in at least 5 000 tonnes of removals in a year.
+The threshold for the embedding activity of—
+
+- (a) producing methanol is that the embedding of methanol results in at least 5 000 tonnes of removals in a year:
+- (b) exporting LPG is that the embedding of LPG results in at least 300 tonnes of removals in a year.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4: replaced (with effect on 1 January 2011), on 1 February 2012, by [regulation 6](../2011/363-climate-change-other-removal-activities-amendment-regulations-2011.md#DLM4077121) of the Climate Change (Other Removal Activities) Amendment Regulations 2011 (SR 2011/363).
+
+</details>
 
 ### Production of methanol
 
@@ -173,8 +185,14 @@ The threshold for the embedding activity is that the embedding of the substance 
 
 A person must comply with [regulations 6](#DLM2381215) and [7](#DLM2381216) if—
 
-- (a) the person, in any year, is a participant under [section 54(1)(b)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662483) of the Act in relation to the embedding activity; and
+- (a) the person, in any year, is a participant under [section 54(1)(b)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662483) of the Act in relation to an embedding activity; and
 - (b) the embedding activity carried out by the person is producing methanol.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5(a): amended (with effect on 1 January 2011), on 1 February 2012, by [regulation 7](../2011/363-climate-change-other-removal-activities-amendment-regulations-2011.md#DLM4077124) of the Climate Change (Other Removal Activities) Amendment Regulations 2011 (SR 2011/363).
+
+</details>
 
 <a id="DLM2381215"></a>
 
@@ -198,6 +216,65 @@ where—
 *A* is the total number of tonnes of methanol produced by the person in the year or other period covered by the emissions return, as recorded under [regulation 6(a) or (b)](#DLM2381215)
 
 *R* is the removals in tonnes from the production of methanol for the year or other period covered by the emissions return.
+
+### Exporting LPG
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted (with effect on 1 January 2011), on 1 February 2012, by [regulation 8](../2011/363-climate-change-other-removal-activities-amendment-regulations-2011.md#DLM4077125) of the Climate Change (Other Removal Activities) Amendment Regulations 2011 (SR 2011/363).
+
+</details>
+
+<a id="DLM4267108"></a>
+
+#### 7A Application of regulations 7B and 7C
+
+A person must comply with [regulations 7B](#DLM4267109) and [7C](#DLM4267110) if—
+
+- (a) the person, in any year, is a participant under [section 54(1)(b)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662483) of the Act in relation to an embedding activity; and
+- (b) the embedding activity carried out by the person is exporting LPG; and
+- (c) the LPG is included in any information that a person is required to collect and record under [regulation 16](285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md#DLM2390315) of the Climate Change (Stationary Energy and Industrial Processes) Regulations 2009.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7A: inserted (with effect on 1 January 2011), on 1 February 2012, by [regulation 8](../2011/363-climate-change-other-removal-activities-amendment-regulations-2011.md#DLM4077125) of the Climate Change (Other Removal Activities) Amendment Regulations 2011 (SR 2011/363).
+
+</details>
+
+<a id="DLM4267109"></a>
+
+#### 7B Collection of information for purpose of calculating removals from exporting LPG
+
+Information must be collected about—
+
+- (a) the total number of tonnes of LPG exported by the person in the year; and
+- (b) if the person wishes to submit a return for a period other than a year under [section 66](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662496) of the Act, the total number of tonnes of LPG exported by the person in the other period.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7B: inserted (with effect on 1 January 2011), on 1 February 2012, by [regulation 8](../2011/363-climate-change-other-removal-activities-amendment-regulations-2011.md#DLM4077125) of the Climate Change (Other Removal Activities) Amendment Regulations 2011 (SR 2011/363).
+
+</details>
+
+<a id="DLM4267110"></a>
+
+#### 7C Method of calculating removals by exporting LPG
+
+Removals in relation to LPG exported by the person in the year or other period covered by an emissions return must be calculated in accordance with the following formula:
+
+R = A × 3.003
+
+where—
+
+*A* is the total number of tonnes of LPG exported by the person in the year or other period covered by the emissions return, as recorded under [regulation 7B](#DLM4267109)
+
+*R* is the removals in tonnes from the exportation of LPG for the year or other period covered by the emissions return.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7C: inserted (with effect on 1 January 2011), on 1 February 2012, by [regulation 8](../2011/363-climate-change-other-removal-activities-amendment-regulations-2011.md#DLM4077125) of the Climate Change (Other Removal Activities) Amendment Regulations 2011 (SR 2011/363).
+
+</details>
 
 ### Threshold for exporting synthetic greenhouse gases activity
 
@@ -691,7 +768,7 @@ Date of notification in *Gazette*: 1 October 2009.
 
 ### 1 General
 
-This is a reprint of the Climate Change (Other Removal Activities) Regulations 2009. The reprint incorporates all the amendments to the regulations as at 1 January 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Climate Change (Other Removal Activities) Regulations 2009. The reprint incorporates all the amendments to the regulations as at 1 February 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -731,5 +808,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Climate Change (Other Removal Activities) Amendment Regulations 2011](../2011/363-climate-change-other-removal-activities-amendment-regulations-2011.md#DLM4077110) (SR 2011/363)
 
 [Climate Change (Other Removal Activities) Amendment Regulations 2010](../2010/336-climate-change-other-removal-activities-amendment-regulations-2010.md#DLM3253313) (SR 2010/336)
