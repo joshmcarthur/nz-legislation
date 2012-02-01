@@ -10,9 +10,9 @@ gazetted: "2009-09-03"
 
 # District Courts Rules 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/257/en/2011-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/257/en/2012-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2011
+**Version as at:** 1 February 2012
 
 Anand Satyanand, Governor-General
 
@@ -1565,8 +1565,8 @@ HCR [7.2–7.4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/pu
 | --- | --- | --- |
 | 1 | Application for summary judgment, except an application to which [rule 2.43](#DLM2300308) applies | [2.42](#DLM2300307) |
 | 2 | Pre-trial disclosure for a simplified trial | [2.51.3](#DLM2300323) |
-| 3 | Interrogatories | [3.58](#DLM2300437) |
-| 4 | Discovery, except for discovery of particular documents before proceeding starts | [3.60 to 3.65](#DLM2300440) |
+| 3 | Interrogatories | [3.63](#DLM2300443) |
+| 4 | Discovery, except for discovery of particular documents before proceeding starts | [3.58 to 3.62](#DLM2300437) and [3.65](#DLM2300446) |
 | 5 | Inspection or testing of property | [3.66](#DLM2300447) |
 | 6 | Any other interlocutory relief or order provided for in [rules 3.46 to 3.78](#DLM2300417), except an application for an injunction or interlocutory injunction | [3.46 to 3.78](#DLM2300417) |
 
@@ -1580,6 +1580,13 @@ HCR [7.2–7.4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/pu
 
 - (a) it is not in the public interest that the matter be dealt with in open court; or
 - (b) a Judge considers there are other reasons why the matter should not be dealt with in open court.
+
+<details><summary>Amendment history</summary>
+
+- Rule 2.49.4 table item 3: amended, on 1 February 2012, by [rule 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/347-district-courts-discovery-inspection-and-interrogatories-amendment-rules-2011.md) of the District Courts (Discovery, Inspection, and Interrogatories) Amendment Rules 2011 (SR 2011/347).
+- Rule 2.49.4 table item 4: amended, on 1 February 2012, by [rule 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/347-district-courts-discovery-inspection-and-interrogatories-amendment-rules-2011.md) of the District Courts (Discovery, Inspection, and Interrogatories) Amendment Rules 2011 (SR 2011/347).
+
+</details>
 
 <a id="DLM2300321"></a>
 
@@ -2831,137 +2838,221 @@ SR 1992/109 [rr 355A–355J](https://github.com/joshmcarthur/nz-legislation/blob
 
 SR 1992/109 [r 385A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
 
-### Interrogatories
+### Discovery and inspection
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 1 February 2012, by [rule 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/347-district-courts-discovery-inspection-and-interrogatories-amendment-rules-2011.md) of the District Courts (Discovery, Inspection, and Interrogatories) Amendment Rules 2011 (SR 2011/347).
+
+</details>
 
 <a id="DLM2300437"></a>
 
-#### 3.58 Interrogatories
+#### 3.58 Discovery orders
 
-(3.58.1) [HCR 8.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—interrogatories by notice.
+(3.58.1) [HCR 8.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—interpretation. For the purposes of applying [subpart 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of Part 8 of the High Court Rules to a claim that proceeds under [rule 2.17](#DLM2300266) of these rules, **pleading** means a notice of claim or counterclaim, a response to a claim or counterclaim, a reply, a third party notice, or a subsequent party notice.
 
-(3.58.2) [HCR 8.2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—duties of party served.
+(3.58.2) [HCR 8.2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—co-operation.
 
-(3.58.3) [HCR 8.3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—limitation of interrogatories by notice.
+(3.58.3) [HCR 8.3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—preservation of documents.
 
-(3.58.4) [HCR 8.4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—multiple parties.
+(3.58.4) [HCR 8.4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—initial disclosure.
 
-(3.58.5) [HCR 8.5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—order to answer.
+(3.58.5) [HCR 8.5(1) and (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—discovery orders to be made at case management conferences. The reference to a case management conference is to be read as a reference to a judicial directions conference.
 
-(3.58.6) [HCR 8.6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—contents of statement.
+(3.58.6) [HCR 8.6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—two kinds of discovery order.
 
-(3.58.7) [HCR 8.7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—objection to answer.
+(3.58.7) [HCR 8.7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—standard discovery.
 
-(3.58.8) [HCR 8.8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—who may swear affidavit verifying statement in answer to interrogatories.
+(3.58.8) [HCR 8.8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—tailored discovery.
 
-(3.58.9) [HCR 8.9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—insufficient answer.
+(3.58.9) [HCR 8.9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—presumption as to tailored discovery. Disregard paragraphs (b), (d), and (e).
 
-(3.58.10) [HCR 8.10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—incorrect answer to be amended.
+(3.58.10) [HCR 8.10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—obligation of a party ordered to make tailored discovery.
 
-(3.58.11) [HCR 8.11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—answers as evidence.
+(3.58.11) [HCR 8.11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—preparation for first case management conference. The reference to a case management conference is to be read as a reference to a judicial directions conference.
 
-(3.58.12) [HCR 8.12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—public interest.
+(3.58.12) [HCR 8.12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—orders that may be made. The reference to a case management conference is to be read as a reference to a judicial directions conference.
 
-(3.58.13) [HCR 8.13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—defamation proceedings.
+(3.58.13) [HCR 8.13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—solicitor's discovery obligations.
 
-SR 1992/109 [rr 300–312](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+(3.58.14) [HCR 8.14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—extent of search.
+
+(3.58.15) [HCR 8.15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—affidavit of documents.
+
+(3.58.16) [HCR 8.16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—schedule appended to affidavit of documents.
+
+(3.58.17) [HCR 8.17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—variation of discovery order.
+
+(3.58.18) [HCR 8.18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—continuing obligations.
+
+(3.58.19) HCR Schedule 9—discovery checklist and listing and exchange protocol. In the definition of **document** in Part 3 of Schedule 9, the reference to [HCR 1.3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) is to be read as a reference to [rule 1.8](#DLM2300113) of these rules.
+
+<details><summary>Amendment history</summary>
+
+- Rule 3.58: replaced, on 1 February 2012, by [rule 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/347-district-courts-discovery-inspection-and-interrogatories-amendment-rules-2011.md) of the District Courts (Discovery, Inspection, and Interrogatories) Amendment Rules 2011 (SR 2011/347).
+
+</details>
 
 <a id="DLM2300438"></a>
 
-#### 3.59 Admission of facts
+#### 3.59 Orders for particular discovery
 
-(3.59.1) [HCR 8.14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—notice to admit facts.
+(3.59.1) [HCR 8.19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—order for particular discovery against party after proceeding commenced.
 
-(3.59.2) [HCR 8.15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—judgment on admission of facts.
+(3.59.2) [HCR 8.20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—order for particular discovery before proceeding commenced.
 
-SR 1992/109 rr 313, 314
+(3.59.3) [HCR 8.21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—order for particular discovery against non-party after proceeding commenced.
+
+(3.59.4) [HCR 8.22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—costs of discovery.
+
+<details><summary>Amendment history</summary>
+
+- Rule 3.59: replaced, on 1 February 2012, by [rule 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/347-district-courts-discovery-inspection-and-interrogatories-amendment-rules-2011.md) of the District Courts (Discovery, Inspection, and Interrogatories) Amendment Rules 2011 (SR 2011/347).
+
+</details>
 
 ### Discovery
 
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 1 February 2012, by [rule 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/347-district-courts-discovery-inspection-and-interrogatories-amendment-rules-2011.md) of the District Courts (Discovery, Inspection, and Interrogatories) Amendment Rules 2011 (SR 2011/347).
+
+</details>
+
 <a id="DLM2300440"></a>
 
-#### 3.60 Discovery orders
+#### 3.60 Discovery: affidavits of documents, privilege, public interest
 
-(3.60.1) [HCR 8.16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—contents of discovery order.
+(3.60.1) [HCR 8.23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—incorrect affidavit of documents to be amended.
 
-(3.60.2) [HCR 8.17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), (2), and (4)—where discovery orders to be made. References to case management conferences are to be read as references to judicial directions conferences and disregard the reference to HCR 7.5.
+(3.60.2) [HCR 8.24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—who may swear affidavit of documents.
 
-(3.60.3) [HCR 8.18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—default terms of discovery order.
+(3.60.3) [HCR 8.25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—challenge to privilege or confidentiality claim.
 
-(3.60.4) [HCR 8.19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—solicitor’s obligations on discovery.
+(3.60.4) [HCR 8.26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—Crown documents and public interest.
 
-(3.60.5) [HCR 8.20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—affidavit of documents.
+<details><summary>Amendment history</summary>
 
-(3.60.6) [HCR 8.21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—schedule appended to affidavit of documents.
+- Rule 3.60: replaced, on 1 February 2012, by [rule 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/347-district-courts-discovery-inspection-and-interrogatories-amendment-rules-2011.md) of the District Courts (Discovery, Inspection, and Interrogatories) Amendment Rules 2011 (SR 2011/347).
 
-(3.60.7) [HCR 8.22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—variation of discovery order.
-
-(3.60.8) [HCR 8.23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—inspection of document referred to in pleading or other document.
-
-SR 1992/109 [rr 319](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [320](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [328](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+</details>
 
 <a id="DLM2300441"></a>
 
-#### 3.61 Orders for particular discovery
+#### 3.61 Discovery: inspection, copying, contempt
 
-(3.61.1) [HCR 8.24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—order for particular discovery against party after proceeding commenced.
+(3.61.1) [HCR 8.27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—inspection of documents.
 
-(3.61.2) [HCR 8.25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—order to discover particular documents before proceeding commenced.
+(3.61.2) [HCR 8.28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—privilege and confidentiality.
 
-(3.61.3) [HCR 8.26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—order for particular discovery against non-party after proceeding commenced.
+(3.61.3) [HCR 8.29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—order facilitating inspection.
 
-(3.61.4) [HCR 8.27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—expenses.
+(3.61.4) [HCR 8.30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—use of documents.
 
-(3.61.5) [HCR 8.42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—contempt of court.
+(3.61.5) [HCR 8.33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—contempt of court.
 
-SR 1992/109 [rr 321–324](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+<details><summary>Amendment history</summary>
 
-<a id="DLM2300442"></a>
+- Rule 3.61: replaced, on 1 February 2012, by [rule 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/347-district-courts-discovery-inspection-and-interrogatories-amendment-rules-2011.md) of the District Courts (Discovery, Inspection, and Interrogatories) Amendment Rules 2011 (SR 2011/347).
 
-#### 3.62 Discovery: affidavits of documents, privilege, and public interest
-
-(3.62.1) [HCR 8.28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—incorrect affidavit of documents to be amended.
-
-(3.62.2) [HCR 8.29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—where process impeded by discovery of irrelevant documents.
-
-(3.62.3) [HCR 8.30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—who may swear affidavit of documents.
-
-(3.62.4) [HCR 8.31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—challenge to privilege or confidentiality claim.
-
-(3.62.5) [HCR 8.32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—Crown documents and public interest.
-
-SR 1992/109 [rr 325](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [326](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [335](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
-
-<a id="DLM2300443"></a>
-
-#### 3.63 Inspecting and copying discovered documents
-
-(3.63.1) [HCR 8.33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—inspection of documents.
-
-(3.63.2) [HCR 8.34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—order facilitating inspection.
-
-(3.63.3) [HCR 8.35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—cost of production by non-party.
-
-(3.63.4) [HCR 8.36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—right to make copies.
-
-SR 1992/109 [rr 330](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [331](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+</details>
 
 ### Evidence
 
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 February 2012, by [rule 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/347-district-courts-discovery-inspection-and-interrogatories-amendment-rules-2011.md) of the District Courts (Discovery, Inspection, and Interrogatories) Amendment Rules 2011 (SR 2011/347).
+
+</details>
+
+<a id="DLM2300442"></a>
+
+#### 3.62 Evidentiary provisions related to discovery and inspection
+
+(3.62.1) [HCR 8.31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—effect of failure to include document.
+
+(3.62.2) [HCR 8.32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—notice to produce documents or things.
+
+<details><summary>Amendment history</summary>
+
+- Rule 3.62: replaced, on 1 February 2012, by [rule 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/347-district-courts-discovery-inspection-and-interrogatories-amendment-rules-2011.md) of the District Courts (Discovery, Inspection, and Interrogatories) Amendment Rules 2011 (SR 2011/347).
+
+</details>
+
+### Interrogatories
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 February 2012, by [rule 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/347-district-courts-discovery-inspection-and-interrogatories-amendment-rules-2011.md) of the District Courts (Discovery, Inspection, and Interrogatories) Amendment Rules 2011 (SR 2011/347).
+
+</details>
+
+<a id="DLM2300443"></a>
+
+#### 3.63 Interrogatories
+
+(3.63.1) [HCR 8.34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—interrogatories by notice.
+
+(3.63.2) [HCR 8.35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—duties of party served.
+
+(3.63.3) [HCR 8.36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—limitation of interrogatories by notice.
+
+(3.63.4) [HCR 8.37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—multiple parties.
+
+(3.63.5) [HCR 8.38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—order to answer.
+
+(3.63.6) [HCR 8.39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—contents of statement.
+
+(3.63.7) [HCR 8.40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—objection to answer.
+
+(3.63.8) [HCR 8.41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—who may swear affidavit verifying statement in answer to interrogatories.
+
+(3.63.9) [HCR 8.42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—insufficient answer.
+
+(3.63.10) HCR 8.43—incorrect answer to be amended.
+
+(3.63.11) HCR 8.44—answers as evidence.
+
+(3.63.12) HCR 8.45—public interest.
+
+(3.64.13) HCR 8.46—defamation proceedings.
+
+<details><summary>Amendment history</summary>
+
+- Rule 3.63: replaced, on 1 February 2012, by [rule 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/347-district-courts-discovery-inspection-and-interrogatories-amendment-rules-2011.md) of the District Courts (Discovery, Inspection, and Interrogatories) Amendment Rules 2011 (SR 2011/347).
+
+</details>
+
+### Admission of facts
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 1 February 2012, by [rule 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/347-district-courts-discovery-inspection-and-interrogatories-amendment-rules-2011.md) of the District Courts (Discovery, Inspection, and Interrogatories) Amendment Rules 2011 (SR 2011/347).
+
+</details>
+
 <a id="DLM2300445"></a>
 
-#### 3.64 Evidentiary provisions related to discovery and inspection
+#### 3.64 Admission of facts
 
-(3.64.1) [HCR 8.37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—effect of failure to include document.
+(3.64.1) HCR 8.47—notice to admit facts.
 
-(3.64.2) [HCR 8.38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—admission of documents discovered.
+(3.64.2) HCR 8.48—judgment on admission of facts.
 
-(3.64.3) [HCR 8.39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—notice to produce documents or things.
+<details><summary>Amendment history</summary>
 
-(3.64.4) [HCR 8.40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—notice to admit authenticity of documents.
+- Rule 3.64: replaced, on 1 February 2012, by [rule 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/347-district-courts-discovery-inspection-and-interrogatories-amendment-rules-2011.md) of the District Courts (Discovery, Inspection, and Interrogatories) Amendment Rules 2011 (SR 2011/347).
 
-(3.64.5) [HCR 8.41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—restricted effect of admission.
+</details>
 
-SR 1992/109 [rr 327](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [336–339](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+### Evidence
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 February 2012, by [rule 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/347-district-courts-discovery-inspection-and-interrogatories-amendment-rules-2011.md) of the District Courts (Discovery, Inspection, and Interrogatories) Amendment Rules 2011 (SR 2011/347).
+
+</details>
 
 <a id="DLM2300446"></a>
 
@@ -3359,7 +3450,7 @@ SR 1992/109 [r 47B](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
   - (i) failing to comply with these rules or a direction of the court; or
   - (ii) taking or pursuing an unnecessary step or an argument that lacks merit; or
   - (iii) failing, without reasonable justification, to admit facts, evidence, or documents or accept a legal argument; or
-  - (iv) failing, without reasonable justification, to comply with a notice for discovery, notice for further particulars, notice for interrogatories, or other similar requirement under these rules; or
+  - (iv) failing, without reasonable justification, to comply with an order for discovery, notice for further particulars, notice for interrogatories, or other similar requirement under these rules; or
   - (v) failing, without reasonable justification, to accept an offer of settlement whether in the form of an offer under [rule 4.10](#DLM2300479) or some other offer to settle or dispose of the proceeding; or
 - (c) the proceeding is of general importance to persons other than just the parties and it was reasonably necessary for the party claiming costs to bring the proceeding or participate in the proceeding in the interests of those affected; or
 - (d) some other reason exists that justifies the court making an order for increased costs despite the principle that the determination of costs should be predictable and expeditious.
@@ -3378,6 +3469,12 @@ SR 1992/109 [r 47B](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 SR 1992/109 [r 47C](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
 
+<details><summary>Amendment history</summary>
+
+- Rule 4.6.3(b)(iv): amended, on 1 February 2012, by rule 6 of the District Courts (Discovery, Inspection, and Interrogatories) Amendment Rules 2011 (SR 2011/347).
+
+</details>
+
 <a id="DLM2300476"></a>
 
 #### 4.7 Refusal of, or reduction in, costs
@@ -3392,11 +3489,17 @@ Despite [rules 4.2](#DLM2300468) to 4.5, the court may refuse to make an order f
   - (i) failing to comply with these rules or a direction of the court; or
   - (ii) taking or pursuing an unnecessary step or an argument that lacks merit; or
   - (iii) failing, without reasonable justification, to admit facts, evidence, or documents or accept a legal argument; or
-  - (iv) failing, without reasonable justification, to comply with a notice for discovery, notice for further particulars, notice for interrogatories, or other similar requirement under these rules; or
+  - (iv) failing, without reasonable justification, to comply with an order for discovery, notice for further particulars, notice for interrogatories, or other similar requirement under these rules; or
   - (v) failing, without reasonable justification, to accept an offer of settlement, whether in the form of an offer under [rule 4.10](#DLM2300479) or some other offer to settle or dispose of the proceeding; or
 - (f) some other reason exists that justifies the court refusing costs or reducing costs despite the principle that the determination of costs should be predictable and expeditious.
 
 SR 1992/109 [r 47D](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 4.7(e)(iv): amended, on 1 February 2012, by rule 7 of the District Courts (Discovery, Inspection, and Interrogatories) Amendment Rules 2011 (SR 2011/347).
+
+</details>
 
 <a id="DLM2300477"></a>
 
@@ -17911,7 +18014,7 @@ Date of notification in *Gazette*: 22 April 2010.
 
 ### 1 General
 
-This is a reprint of the District Courts Rules 2009. The reprint incorporates all the amendments to the rules as at 1 September 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the District Courts Rules 2009. The reprint incorporates all the amendments to the rules as at 1 February 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -17951,6 +18054,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[District Courts (Discovery, Inspection, and Interrogatories) Amendment Rules 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/347-district-courts-discovery-inspection-and-interrogatories-amendment-rules-2011.md) (SR 2011/347)
 
 [District Courts (Financial Markets Authority Form of Search Warrant) Amendment Rules 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/286-district-courts-financial-markets-authority-form-of-search-warrant-amendment.md) (SR 2011/286)
 
