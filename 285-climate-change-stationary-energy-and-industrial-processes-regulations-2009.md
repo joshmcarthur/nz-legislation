@@ -10,9 +10,9 @@ gazetted: "2009-10-01"
 
 # Climate Change (Stationary Energy and Industrial Processes) Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/285/en/2011-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/285/en/2012-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2011
+**Version as at:** 1 February 2012
 
 Rt Hon Sir Peter Blanchard, Administrator of the Government
 
@@ -116,6 +116,8 @@ These regulations come into force on 1 January 2010.
 
 **holding company** has the same meaning as in [section 5](../../../act/public/1993/105-companies-act-1993.md#DLM319999) of the Companies Act 1993
 
+**industrial waste** means waste from the production of aluminium or the refinement of oil
+
 **lignite** has the meaning set out in [Schedule 2](#DLM2390302)
 
 **LNG** means liquefied natural gas
@@ -124,7 +126,11 @@ These regulations come into force on 1 January 2010.
 
 **mass fraction** means the ratio of the mass of a component in a mixture to the total mass of the mixture
 
+**mining facility** means a facility where coal is mined; and includes coal mined from different seams within the facility
+
 **motor vehicle** has the same meaning as in [section 2(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998
+
+**municipal waste** means waste other than industrial waste
 
 **obligation coal**—
 
@@ -172,6 +178,13 @@ These regulations come into force on 1 January 2010.
 - (c) sulphur hexafluoride (SF<sub>6</sub>)
 
 **type**, in relation to pre-charged equipment or a motor vehicle, means a model or type of pre-charged equipment or motor vehicle that has the same characteristics, including (but not limited to) the amount and composition of synthetic greenhouse gases it contains
+
+**UCG operation** means an underground coal gasification operation in which—
+
+- (a) coal is converted to gas by—
+  - (i) pumping air into an underground coal seam; and
+  - (ii) partially combusting coal in the coal seam; and
+- (b) the gas is brought to the surface
 
 **unique emissions factor** means a unique emissions factor that the EPA has, under [section 91](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662656) of the Act, approved a participant to use for the purpose of calculating emissions in accordance with these regulations
 
@@ -222,10 +235,14 @@ These regulations come into force on 1 January 2010.
 - Regulation 3(1) **gas miner**: substituted, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Regulation 3(1) **GWP**: inserted, on 1 January 2011, by [regulation 4(1)](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256601) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
 - Regulation 3(1) **holding company**: inserted, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Regulation 3(1) **industrial waste**: inserted, on 1 February 2012 (applying on and from 1 January 2011), by [regulation 5](../2011/364-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM4077361) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2011 (SR 2011/364).
+- Regulation 3(1) **mining facility**: inserted, on 1 February 2012 (applying on and from 1 January 2011), by [regulation 5](../2011/364-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM4077361) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2011 (SR 2011/364).
 - Regulation 3(1) **motor vehicle**: inserted, on 1 January 2011, by [regulation 4(1)](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256601) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
+- Regulation 3(1) **municipal waste**: inserted, on 1 February 2012 (applying on and from 1 January 2011), by [regulation 5](../2011/364-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM4077361) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2011 (SR 2011/364).
 - Regulation 3(1) **pre-charged equipment**: inserted, on 1 January 2011, by [regulation 4(1)](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256601) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
 - Regulation 3(1) **synthetic greenhouse gas**: inserted, on 1 January 2011, by [regulation 4(1)](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256601) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
 - Regulation 3(1) **type**: inserted, on 1 January 2011, by [regulation 4(1)](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256601) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
+- Regulation 3(1) **UCG operation**: inserted, on 1 February 2012 (applying on and from 1 January 2011), by [regulation 5](../2011/364-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM4077361) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2011 (SR 2011/364).
 - Regulation 3(1) **unique emissions factor**: amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
 - Regulation 3(5)(a): amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
 
@@ -380,7 +397,7 @@ where—
 
 #### 10 Collection and recording of information for purpose of calculating emissions from mining coal
 
-(1) The following information must be collected and recorded in relation to each class of mined coal for the year:
+(1) The following information must be collected and recorded in relation to each class of mined coal at each mining facility for the year:
 
 - (a) the total number of tonnes of mined coal of the class sold by the person in the year (including for export) as recorded at the point of sale; and
 - (b) the calorific value of the coal referred to in paragraph (a); and
@@ -408,6 +425,7 @@ where—
 
 <details><summary>Amendment history</summary>
 
+- Regulation 10(1): amended, on 1 February 2012 (applying on and from 1 January 2011), by [regulation 6](../2011/364-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM4077370) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2011 (SR 2011/364).
 - Regulation 10(1)(a): amended, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Regulation 10(1)(ba): inserted, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Regulation 10(1)(bb): inserted, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
@@ -420,7 +438,7 @@ where—
 
 #### 11 Method of calculating emissions from mining coal
 
-(1) Emissions for the year in relation to each class of mined coal must be calculated in accordance with the following formula:
+(1) Emissions for the year in relation to each class of mined coal at each mining facility must be calculated in accordance with the following formula:
 
 E = ((A × CV) + (C × CV) + (D × CV) − (B × CV) − (BA × CV)) × EF<sub>1</sub>
 
@@ -442,7 +460,7 @@ where—
 
 *EF<sub>1</sub>* is,—<br>- (a) in relation to a class of coal for which no unique emissions factor is in force, the emissions factor for the class of coal from [table 2](#DLM2390349) in Schedule 2:<br>- (b) in relation to a class of coal for which a unique emissions factor is in force, the unique emissions factor.
 
-(2) Emissions for the year in relation to fugitive coal seam gas from each category of coal must be calculated in accordance with the following formula:
+(2) Emissions for the year in relation to fugitive coal seam gas from each category of coal at each mining facility must be calculated in accordance with the following formula:
 
 E<sub>CSG</sub> = F × EF<sub>2</sub>
 
@@ -474,9 +492,71 @@ where—
 
 <details><summary>Amendment history</summary>
 
+- Regulation 11(1): amended, on 1 February 2012 (applying on and from 1 January 2011), by [regulation 7(1)](../2011/364-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM4077371) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2011 (SR 2011/364).
 - Regulation 11(1) formula: substituted, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Regulation 11(1) formula item BA: inserted, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Regulation 11(1) formula item B: amended (with effect on 1 January 2010), on 25 September 2010, by [regulation 8](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256682) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
+- Regulation 11(2): amended, on 1 February 2012 (applying on and from 1 January 2011), by [regulation 7(2)](../2011/364-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM4077371) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2011 (SR 2011/364).
+
+</details>
+
+<a id="DLM4267517"></a>
+
+#### 11A Application of regulations 11B and 11C
+
+(1) Despite [regulation 9](#DLM2394278), a person must comply with [regulations 11B](#DLM4267518) and [11C](#DLM4267519) if the person, in any year, is a participant under [section 54(1)(a)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662483) of the Act in respect of the activity in [Part 3](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662846) of Schedule 3 of the Act of mining coal where—
+
+- (a) the volume of coal mined exceeds 2 000 tonnes in a year; and
+- (b) the coal is converted to gas via a UCG operation.
+
+(2) [Regulations 11B](#DLM4267518) and [11C](#DLM4267519) apply only in relation to coal that is converted to gas via a UCG operation by the person on or after 1 January 2011.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11A: inserted, on 1 February 2012 (applying on and from 1 January 2011), by [regulation 8](../2011/364-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM4077372) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2011 (SR 2011/364).
+
+</details>
+
+<a id="DLM4267518"></a>
+
+#### 11B Collection and recording of information for purpose of calculating emissions from coal converted to gas via UCG operation
+
+The following information must be collected and recorded in relation to each class of mined coal at each mining facility for the year that the coal is converted to gas via a UCG operation:
+
+- (a) the total quantity, in tonnes, of the gas brought to the surface; and
+- (b) the total mass fraction of carbon in the gas brought to the surface.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11B: inserted, on 1 February 2012 (applying on and from 1 January 2011), by [regulation 8](../2011/364-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM4077372) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2011 (SR 2011/364).
+
+</details>
+
+<a id="DLM4267519"></a>
+
+#### 11C Method of calculating emissions from coal converted to gas via UCG operation
+
+Emissions for the year in relation to each class of mined coal, at each mining facility, that is converted to gas via a UCG operation must be calculated in accordance with the following formula:
+
+E = C × \[(0.995 × m<sub>c</sub> × 3.6641) + 0.0099\]
+
+where—
+
+*E* is the emissions for the class of coal in tCO<sub>2</sub>e
+
+*C* is the quantity, in tonnes, of gas brought to the surface, as recorded under [regulation 11B(a)](#DLM4267518)
+
+*0.995* is the relevant oxidation factor
+
+*m<sub>c</sub>* is the mass fraction of carbon in the gas brought to the surface, as recorded under [regulation 11B(b)](#DLM4267518)
+
+*3.6641* is the emissions factor for pure carbon
+
+*0.0099* is the combined emissions factor for methane and nitrous oxide.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11C: inserted, on 1 February 2012 (applying on and from 1 January 2011), by [regulation 8](../2011/364-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM4077372) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2011 (SR 2011/364).
 
 </details>
 
@@ -805,9 +885,9 @@ where—
 
 #### 21 Application of regulations 22 to 26
 
-(1) A person who in any year, is a participant under [section 54(1)(a)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662483) of the Act in respect of the activity in Part 3 of Schedule 3 of the Act of combusting used oil, waste oil, used tyres, or waste for the purpose of generating electricity or industrial heat must—
+(1) A person who in any year, is a participant under [section 54(1)(a)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662483) of the Act in respect of the activity in [Part 3](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662846) of Schedule 3 of the Act of combusting used oil, waste oil, used tyres, or waste for the purpose of generating electricity or industrial heat must—
 
-- (a) collect and record information and calculate emissions in respect of each class of used oil, waste oil, used tyres, or waste combusted by the person in the year in accordance with 1 of the following regulations:
+- (a) collect and record information and calculate emissions in respect of each class of used oil, waste oil, used tyres, or municipal waste combusted by the person in the year in accordance with 1 of the following regulations:
   - (i) [regulation 22](#DLM2391625) (standard method option 1):
   - (ii) [regulation 23](#DLM2391627) (standard method option 2):
   - (iii) [regulation 24](#DLM2391629) (continuous emissions monitoring method):
@@ -816,47 +896,71 @@ where—
 
 (2) The person may—
 
-- (a) use different methods for calculating emissions for different classes of used oil, waste oil, used tyres, or waste; but
-- (b) use the methods referred to in subclause (1)(a)(ii), (iii), and (iv) only if the class of used oil, waste oil, used tyres, or waste is a class referred to in [regulation 4(g)(i)(B)](#DLM2391635) or a class referred to in regulation 4(g)(ii) that is defined by reference to being combusted in particular equipment.
+- (a) use different methods for calculating emissions for different classes of used oil, waste oil, used tyres, or municipal waste; but
+- (b) use the methods referred to in subclause (1)(a)(ii), (iii), and (iv) only if the class of used oil, waste oil, used tyres, or municipal waste is a class referred to in [regulation 4(g)(i)(B)](#DLM2391635) or a class referred to in regulation 4(g)(ii) that is defined by reference to being combusted in particular equipment.
 
 (3) If the person is required to submit an emissions return for a period other than a year, subclause (1) and [regulations 22 to 26](#DLM2391625) apply with any necessary modifications.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 21(1)(a): amended, on 1 February 2012 (applying on and from 1 January 2011), by [regulation 9(1)](../2011/364-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM4077377) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2011 (SR 2011/364).
+- Regulation 21(2)(a): amended, on 1 February 2012 (applying on and from 1 January 2011), by [regulation 9(2)](../2011/364-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM4077377) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2011 (SR 2011/364).
+- Regulation 21(2)(b): amended, on 1 February 2012 (applying on and from 1 January 2011), by [regulation 9(3)](../2011/364-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM4077377) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2011 (SR 2011/364).
+
+</details>
+
 <a id="DLM2391625"></a>
 
-#### 22 Standard method for calculating emissions from combusting used oil, waste oil, used tyres, or waste—option 1
+#### 22 Standard method for calculating emissions from combusting used oil, waste oil, used tyres, or municipal waste—option 1
 
-A person who wishes to use the standard method option 1 to calculate emissions from a class of used oil, waste oil, used tyres, or waste, for a year must—
+A person who wishes to use the standard method option 1 to calculate emissions from a class of used oil, waste oil, used tyres, or municipal waste, for a year must—
 
 - (a) collect and record the following information:
-  - (i) the total number of tonnes of the class of used or waste oil, used tyres, or waste combusted by the person in the year, minus in the case of used or waste oil, the total number of tonnes of obligation fuel component of the used or waste oil; and
-  - (ii) the calorific value of the used or waste oil, used tyres, or waste referred to in paragraph (a); and
-- (b) calculate emissions in relation to the class of used or waste oil, used tyres, or waste as follows:
+  - (i) the total number of tonnes of the class of used or waste oil, used tyres, or municipal waste combusted by the person in the year, minus in the case of used or waste oil, the total number of tonnes of obligation fuel component of the used or waste oil; and
+  - (ii) the calorific value of the used or waste oil, used tyres, or municipal waste referred to in paragraph (a); and
+- (b) calculate emissions in relation to the class of used or waste oil, used tyres, or municipal waste as follows:
 
   E<sub>1</sub> = A × CV × EF
 
   where—
 
-  *A* is the total number of tonnes of the class of used or waste oil, used tyres, or waste combusted by the person in the year, as recorded under paragraph (a)(i)
+  *A* is the total number of tonnes of the class of used or waste oil, used tyres, or municipal waste combusted by the person in the year, as recorded under paragraph (a)(i)
 
-  *CV* is the weighted average calorific value of the class of used or waste oil, used tyres, or waste calculated by reference to the information recorded under paragraph (a)(ii)
+  *CV* is the weighted average calorific value of the class of used or waste oil, used tyres, or municipal waste calculated by reference to the information recorded under paragraph (a)(ii)
 
-  *E<sub>1</sub>* is the emissions for the class of used or waste oil, used tyres, or waste combusted in the year in tonnes
+  *E<sub>1</sub>* is the emissions for the class of used or waste oil, used tyres, or municipal waste combusted in the year in tonnes
 
-  *EF* is,—<br>- (a) in relation to a class of used or waste oil, used tyres, or waste for which no unique emissions factor is in force, the emissions factor for the class of used or waste oil, used tyres, or waste from [table 7](#DLM2390359) in Schedule 2:<br>- (b) in relation to a class of used or waste oil, used tyres, or waste for which a unique emissions factor is in force, the unique emissions factor.
+  *EF* is,—<br>- (a) in relation to a class of used or waste oil, used tyres, or municipal waste for which no unique emissions factor is in force, the emissions factor for the class of used or waste oil, used tyres, or municipal waste from [table 7](#DLM2390359) in Schedule 2:<br>- (b) in relation to a class of used or waste oil, used tyres, or municipal waste for which a unique emissions factor is in force, the unique emissions factor.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 22 heading: amended, on 1 February 2012 (applying on and from 1 January 2011), by [regulation 10(1)](../2011/364-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM4077378) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2011 (SR 2011/364).
+- Regulation 22: amended, on 1 February 2012 (applying on and from 1 January 2011), by [regulation 10(2)](../2011/364-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM4077378) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2011 (SR 2011/364).
+- Regulation 22(a)(i): amended, on 1 February 2012 (applying on and from 1 January 2011), by [regulation 10(3)](../2011/364-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM4077378) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2011 (SR 2011/364).
+- Regulation 22(a)(ii): amended, on 1 February 2012 (applying on and from 1 January 2011), by [regulation 10(4)](../2011/364-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM4077378) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2011 (SR 2011/364).
+- Regulation 22(b): amended, on 1 February 2012 (applying on and from 1 January 2011), by [regulation 10(5)](../2011/364-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM4077378) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2011 (SR 2011/364).
+- Regulation 22(b) formula item A: amended, on 1 February 2012 (applying on and from 1 January 2011), by [regulation 10(6)](../2011/364-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM4077378) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2011 (SR 2011/364).
+- Regulation 22(b) formula item CV: amended, on 1 February 2012 (applying on and from 1 January 2011), by [regulation 10(7)](../2011/364-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM4077378) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2011 (SR 2011/364).
+- Regulation 22(b) formula item E<sub>1</sub>: amended, on 1 February 2012 (applying on and from 1 January 2011), by [regulation 10(8)](../2011/364-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM4077378) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2011 (SR 2011/364).
+- Regulation 22(b) formula item EF paragraph (a): amended, on 1 February 2012 (applying on and from 1 January 2011), by [regulation 10(9)](../2011/364-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM4077378) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2011 (SR 2011/364).
+- Regulation 22(b) formula item EF paragraph (a): amended, on 1 February 2012 (applying on and from 1 January 2011), by [regulation 10(10)](../2011/364-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM4077378) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2011 (SR 2011/364).
+- Regulation 22(b) formula item EF paragraph (b): amended, on 1 February 2012 (applying on and from 1 January 2011), by [regulation 10(11)](../2011/364-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM4077378) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2011 (SR 2011/364).
+
+</details>
 
 <a id="DLM2391627"></a>
 
-#### 23 Standard method for calculating emissions from combusting used oil, waste oil, used tyres, or waste—option 2
+#### 23 Standard method for calculating emissions from combusting used oil, waste oil, used tyres, or municipal waste—option 2
 
-A person who wishes to use the standard method option 2 to calculate emissions from a class of used oil, waste oil, used tyres, or waste, for a year must—
+A person who wishes to use the standard method option 2 to calculate emissions from a class of used oil, waste oil, used tyres, or municipal waste, for a year must—
 
 - (a) collect and record the following information:
-  - (i) the total energy output produced by the particular equipment through combusting the class of used or waste oil, used tyres, or waste in the year expressed in terajoules; and
+  - (i) the total energy output produced by the particular equipment through combusting the class of used or waste oil, used tyres, or municipal waste in the year expressed in terajoules; and
   - (ii) the estimated efficiency, on a gross energy basis, of the particular equipment over the year; and
   - (iii) if the class relates to used or waste oil,—
     - (A) the total number of tonnes of the obligation fuel component of the class of used or waste oil combusted by the person in the year; and
     - (B) the calorific value of the used or waste oil; and
-- (b) calculate emissions from the class of used or waste oil, used tyres, or waste as follows:
+- (b) calculate emissions from the class of used or waste oil, used tyres, or municipal waste as follows:
 
   |  |  |  |  |  |  |  |  |
   | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -869,22 +973,37 @@ A person who wishes to use the standard method option 2 to calculate emissions f
 
   *CV* is,—<br>- (a) if the class relates to used or waste oil, the weighted average calorific value of the class of used or waste oil as calculated by reference to the information recorded under paragraph (a)(iii)(B); and<br>- (b) in every other case, zero
 
-  *D* is the total energy output produced by the particular equipment through its combustion of the class of waste or used oil, used tyres, or waste in the year, as collected under paragraph (a)(i)
+  *D* is the total energy output produced by the particular equipment through its combustion of the class of used or waste oil, used tyres, or municipal waste in the year, as collected under paragraph (a)(i)
 
-  *E<sub>2</sub>* is the emissions for the class of used or waste oil, used tyres, or waste combusted in the particular equipment in the year in tonnes
+  *E<sub>2</sub>* is the emissions for the class of used or waste oil, used tyres, or municipal waste combusted in the particular equipment in the year in tonnes
 
-  *EF* is,—<br>- (a) in relation to a class of used or waste oil, used tyres, or waste for which no unique emissions factor is in force, the emissions factor for the class of used or waste oil, used tyres, or waste from [table 7](#DLM2390359) in Schedule 2:<br>- (b) in relation to a class of used or waste oil, used tyres, or waste for which a unique emissions factor is in force, the unique emissions factor
+  *EF* is,—<br>- (a) in relation to a class of used or waste oil, used tyres, or municipal waste for which no unique emissions factor is in force, the emissions factor for the class of used or waste oil, used tyres, or municipal waste from [table 7](#DLM2390359) in Schedule 2:<br>- (b) in relation to a class of used or waste oil, used tyres, or municipal waste for which a unique emissions factor is in force, the unique emissions factor
 
   *U* is the gross estimated efficiency of the particular equipment over the course of the year, as collected under paragraph (a)(ii).
 
+<details><summary>Amendment history</summary>
+
+- Regulation 23 heading: amended, on 1 February 2012 (applying on and from 1 January 2011), by [regulation 11(1)](../2011/364-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM4077379) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2011 (SR 2011/364).
+- Regulation 23: amended, on 1 February 2012 (applying on and from 1 January 2011), by [regulation 11(2)](../2011/364-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM4077379) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2011 (SR 2011/364).
+- Regulation 23(a)(i): amended, on 1 February 2012 (applying on and from 1 January 2011), by [regulation 11(3)](../2011/364-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM4077379) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2011 (SR 2011/364).
+- Regulation 23(b): amended, on 1 February 2012 (applying on and from 1 January 2011), by [regulation 11(4)](../2011/364-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM4077379) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2011 (SR 2011/364).
+- Regulation 23(b) formula item D: amended, on 1 February 2012 (applying on and from 1 January 2011), by [regulation 11(5)](../2011/364-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM4077379) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2011 (SR 2011/364).
+- Regulation 23(b) formula item D: amended, on 1 February 2012 (applying on and from 1 January 2011), by [regulation 11(6)](../2011/364-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM4077379) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2011 (SR 2011/364).
+- Regulation 23(b) formula item E<sub>2</sub>: amended, on 1 February 2012 (applying on and from 1 January 2011), by [regulation 11(7)](../2011/364-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM4077379) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2011 (SR 2011/364).
+- Regulation 23(b) formula item EF paragraph (a): amended, on 1 February 2012 (applying on and from 1 January 2011), by [regulation 11(8)](../2011/364-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM4077379) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2011 (SR 2011/364).
+- Regulation 23(b) formula item EF paragraph (a): amended, on 1 February 2012 (applying on and from 1 January 2011), by [regulation 11(9)](../2011/364-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM4077379) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2011 (SR 2011/364).
+- Regulation 23(b) formula item EF paragraph (b): amended, on 1 February 2012 (applying on and from 1 January 2011), by [regulation 11(10)](../2011/364-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM4077379) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2011 (SR 2011/364).
+
+</details>
+
 <a id="DLM2391629"></a>
 
-#### 24 Continuous emissions monitoring method for calculating emissions from combusting used oil, waste oil, used tyres, or waste
+#### 24 Continuous emissions monitoring method for calculating emissions from combusting used oil, waste oil, used tyres, or municipal waste
 
-(1) A person who wishes to use the continuous emissions monitoring method to calculate emissions from a class of used oil, waste oil, used tyres, or waste must,—
+(1) A person who wishes to use the continuous emissions monitoring method to calculate emissions from a class of used oil, waste oil, used tyres, or municipal waste must,—
 
 - (a) using continuous monitoring equipment, at least every 30 minutes during the operation of the monitoring equipment,—
-  - (i) measure in accordance with the procedures in ISO 10780:1994 or ISO 14164:1999 the volumetric flow rate for the stacks from which gases resulting from combustion of the class of used oil, waste oil, used tyres, or waste are emitted; and
+  - (i) measure in accordance with the procedures in ISO 10780:1994 or ISO 14164:1999 the volumetric flow rate for the stacks from which gases resulting from combustion of the class of used oil, waste oil, used tyres, or municipal waste are emitted; and
   - (ii) have tests to measure the CO<sub>2</sub>, CH<sub>4</sub>, and N<sub>2</sub>O concentrations in the gas stream from the stacks carried out in accordance with one of the following standards by a person or laboratory that is accredited according to ISO 17025:2005 by International Accreditation New Zealand, an overseas accreditation agency with whom International Accreditation New Zealand has a mutual recognition agreement, or by an overseas accreditation agency recognised under New Zealand’s mutual recognition arrangements to carry out the tests:
     - (A) ISO 12039:2001:
     - (B) USEPA—Method 3A—2006:
@@ -930,13 +1049,13 @@ A person who wishes to use the standard method option 2 to calculate emissions f
 
   *t* is the number of hours that the equipment has operated in the year.
 
-- (f) calculate the emissions for the class of waste or used oil, used tyres, or waste in accordance with the following formula:
+- (f) calculate the emissions for the class of used or waste oil, used tyres, or municipal waste in accordance with the following formula:
 
   E<sub>3</sub> = (E<sub>CO2 year</sub> × G) + (E<sub>CH4 year</sub> × 21) + (E<sub>N2O year</sub> × 310)
 
   where—
 
-  *E<sub>3</sub>* is the emissions for the class of used or waste oil, used tyres, or waste combusted in the particular equipment in the year in tonnes
+  *E<sub>3</sub>* is the emissions for the class of used or waste oil, used tyres, or municipal waste combusted in the particular equipment in the year in tonnes
 
   *E<sub>gastype year</sub>* is the emissions of each of CO<sub>2</sub>, CH<sub>4</sub> and N<sub>2</sub>O for the year, as determined under paragraph (e)
 
@@ -950,36 +1069,108 @@ A person who wishes to use the standard method option 2 to calculate emissions f
 
 <details><summary>Amendment history</summary>
 
+- Regulation 24 heading: amended, on 1 February 2012 (applying on and from 1 January 2011), by [regulation 12(1)](../2011/364-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM4077380) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2011 (SR 2011/364).
+- Regulation 24(1): amended, on 1 February 2012 (applying on and from 1 January 2011), by [regulation 12(2)](../2011/364-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM4077380) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2011 (SR 2011/364).
+- Regulation 24(1)(a)(i): amended, on 1 February 2012 (applying on and from 1 January 2011), by [regulation 12(3)](../2011/364-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM4077380) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2011 (SR 2011/364).
 - Regulation 24(1)(e): substituted (with effect on 1 January 2010), on 25 September 2010, by [regulation 10](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256684) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
+- Regulation 24(1)(f): amended, on 1 February 2012 (applying on and from 1 January 2011), by [regulation 12(4)](../2011/364-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM4077380) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2011 (SR 2011/364).
+- Regulation 24(1)(f): amended, on 1 February 2012 (applying on and from 1 January 2011), by [regulation 12(5)](../2011/364-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM4077380) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2011 (SR 2011/364).
+- Regulation 24(1)(f) formula item E<sub>3</sub>: amended, on 1 February 2012 (applying on and from 1 January 2011), by [regulation 12(6)](../2011/364-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM4077380) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2011 (SR 2011/364).
 
 </details>
 
 <a id="DLM2391631"></a>
 
-#### 25 Periodic source testing method for calculating emissions from combusting used oil, waste oil, used tyres, or waste
+#### 25 Periodic source testing method for calculating emissions from combusting used oil, waste oil, used tyres, or municipal waste
 
-A person who wishes to use the periodic source testing method to calculate emissions from a class of used oil, waste oil, used tyres, or waste must—
+A person who wishes to use the periodic source testing method to calculate emissions from a class of used oil, waste oil, used tyres, or municipal waste must—
 
 - (a) take the measurements and have the tests specified in [regulation 24(1)(a)](#DLM2391629) and (b) carried out over the period of a year at intervals that are sufficient to produce representative data that may be reliably extrapolated to provide estimates of emissions across the full range of operating conditions for that year; and
 - (b) using each set of data obtained under paragraph (a), calculate the rate of emissions of CO<sub>2</sub>, CH<sub>4</sub>, and N<sub>2</sub>O from the relevant stacks at the time of measurement in accordance with the formula in [regulation 24(1)(c)](#DLM2391629); and
 - (c) estimate total tonnes of emissions for the year of each of CO<sub>2</sub>, CH<sub>4</sub>, and N<sub>2</sub>O by reference to the results of the calculations under paragraph (b), the number of seconds during the year when the particular equipment was operating, and the full range of operating conditions for the year; and
-- (d) estimate total tonnes of emissions for the class of used or waste oil, used tyres, or waste, in accordance with the following formula:
+- (d) estimate total tonnes of emissions for the class of used or waste oil, used tyres, or municipal waste, in accordance with the following formula:
 
   E<sub>4</sub> = (E<sub>CO2 year</sub> × G) + (E<sub>CH4 year</sub> × 21) + (E<sub>N2O year</sub> × 310)
 
   where—
 
-  *E<sub>4</sub>* is the emissions for the class of used or waste oil, used tyres, or waste combusted in the particular equipment in the year in tonnes
+  *E<sub>4</sub>* is the emissions for the class of used or waste oil, used tyres, or municipal waste combusted in the particular equipment in the year in tonnes
 
   *E<sub>gastype year</sub>* is the emissions for each of CO<sub>2</sub>, CH<sub>4</sub>, and N<sub>2</sub>O for the year as determined under paragraph (c)
 
   *G* is,—<br>- (a) if the fuel combusted contains biomass, the representative non-biomass fraction of E<sub>CO2 year</sub> determined in accordance with ASTM D6866–08; or<br>- (b) in every other case, 1.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 25 heading: amended, on 1 February 2012 (applying on and from 1 January 2011), by [regulation 13(1)](../2011/364-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM4077381) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2011 (SR 2011/364).
+- Regulation 25: amended, on 1 February 2012 (applying on and from 1 January 2011), by [regulation 13(2)](../2011/364-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM4077381) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2011 (SR 2011/364).
+- Regulation 25(d): amended, on 1 February 2012 (applying on and from 1 January 2011), by [regulation 13(3)](../2011/364-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM4077381) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2011 (SR 2011/364).
+- Regulation 25(d) formula item E<sub>4</sub>: amended, on 1 February 2012 (applying on and from 1 January 2011), by [regulation 13(4)](../2011/364-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM4077381) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2011 (SR 2011/364).
+
+</details>
+
 <a id="DLM2391633"></a>
 
-#### 26 Calculating total emissions from combusting used oil, waste oil, used tyres, or waste
+#### 26 Calculating total emissions from combusting used oil, waste oil, used tyres, or municipal waste
 
-An emissions return submitted by a person who is required to comply with this regulation must record the person’s total emissions from the activity of combusting used oil, waste oil, used tyres, or waste for the purpose of generating electricity or industrial heat in the relevant year calculated by adding together the emissions for each class of used or waste oil, used tyres, or waste combusted in the year calculated under [regulations 22 to 25](#DLM2391625).
+An emissions return submitted by a person who is required to comply with this regulation must record the person’s total emissions from the activity of combusting used oil, waste oil, used tyres, or municipal waste for the purpose of generating electricity or industrial heat in the relevant year calculated by adding together the emissions for each class of used or waste oil, used tyres, or municipal waste combusted in the year calculated under [regulations 22 to 25](#DLM2391625).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 26 heading: amended, on 1 February 2012 (applying on and from 1 January 2011), by [regulation 14(1)](../2011/364-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM4077382) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2011 (SR 2011/364).
+- Regulation 26: amended, on 1 February 2012 (applying on and from 1 January 2011), by [regulation 14(2)](../2011/364-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM4077382) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2011 (SR 2011/364).
+- Regulation 26: amended, on 1 February 2012 (applying on and from 1 January 2011), by [regulation 14(3)](../2011/364-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM4077382) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2011 (SR 2011/364).
+
+</details>
+
+<a id="DLM4267571"></a>
+
+#### 26A Application of regulations 26B and 26C
+
+A person who, in any year, is a participant under [section 54(1)(a)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662483) of the Act in respect of the activity in [Part 3](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662846) of Schedule 3 of the Act of combusting used oil, waste oil, used tyres, or waste for the purpose of generating electricity or industrial heat must—
+
+- (a) collect and record information in respect of each class of industrial waste combusted by the person in the year in accordance with [regulation 26B](#DLM4267572); and
+- (b) calculate emissions in respect of each class of industrial waste combusted by the person in the year in accordance with [regulation 26C](#DLM4267573).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 26A: inserted, on 1 February 2012 (applying on and from 1 January 2011), by [regulation 15](../2011/364-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM4077383) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2011 (SR 2011/364).
+
+</details>
+
+<a id="DLM4267572"></a>
+
+#### 26B Collection and recording of information for purpose of calculating emissions in respect of industrial waste
+
+The information that must be collected and recorded in relation to each class of industrial waste combusted in the year is the total quantity, in tonnes, of pure carbon in the industrial waste.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 26B: inserted, on 1 February 2012 (applying on and from 1 January 2011), by [regulation 15](../2011/364-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM4077383) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2011 (SR 2011/364).
+
+</details>
+
+<a id="DLM4267573"></a>
+
+#### 26C Method of calculating emissions from coal converted to gas via UCG operation in respect of industrial waste
+
+Emissions for the year in relation to each class of industrial waste must be calculated in accordance with the following formula:
+
+E = (C × 3.6641)
+
+where—
+
+*E* is the emissions from the activity of combusting industrial waste for the year
+
+*C* is the quantity, in tonnes, of carbon in the class of industrial waste combusted in the year, as recorded under [regulation 26B](#DLM4267572)
+
+*3.6641* is the emissions factor for pure carbon.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 26C: inserted, on 1 February 2012 (applying on and from 1 January 2011), by [regulation 15](../2011/364-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM4077383) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2011 (SR 2011/364).
+
+</details>
 
 ### Refining petroleum
 
@@ -1040,7 +1231,7 @@ where—
 
 #### 30 Application of regulations 31 and 32
 
-A person must comply with [regulations 31](#DLM2391655) and [32](#DLM2391657) if the person, in any year, is a participant under [section 54(1)(a)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662483) of the Act in respect of the activity in subpart 1 of [Part 4](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662848) of Schedule 3 of the Act of producing iron or steel.
+A person must comply with [regulations 31](#DLM2391655) and [32](#DLM2391657) if the person, in any year, is a participant under [section 54(1)(a)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662483) of the Act in respect of the activity in [subpart 1](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662849) of Part 4 of Schedule 3 of the Act of producing iron or steel.
 
 <a id="DLM2391655"></a>
 
@@ -1084,7 +1275,7 @@ where—
 
 #### 33 Application of regulations 34 and 35
 
-A person must comply with [regulations 34](#DLM2391668) and [35](#DLM2391670) if the person, in any year, is a participant under [section 54(1)(a)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662483) of the Act in respect of the activity in subpart 1 of [Part 4](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662848) of Schedule 3 of the Act of producing aluminium, resulting in the consumption of anodes or the production of anode effects.
+A person must comply with [regulations 34](#DLM2391668) and [35](#DLM2391670) if the person, in any year, is a participant under [section 54(1)(a)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662483) of the Act in respect of the activity in [subpart 1](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662849) of Part 4 of Schedule 3 of the Act of producing aluminium, resulting in the consumption of anodes or the production of anode effects.
 
 <a id="DLM2391668"></a>
 
@@ -1140,7 +1331,7 @@ where—
 
 #### 36 Application of regulations 37 and 38
 
-A person must comply with [regulations 37](#DLM2391681) and [38](#DLM2391684) if the person, in any year, is a participant under [section 54(1)(a)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662483) of the Act in respect of the activity in subpart 1 of [Part 4](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662848) of Schedule 3 of the Act of producing clinker or burnt lime, resulting in calcination of limestone, or calcium carbonates.
+A person must comply with [regulations 37](#DLM2391681) and [38](#DLM2391684) if the person, in any year, is a participant under [section 54(1)(a)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662483) of the Act in respect of the activity in [subpart 1](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662849) of Part 4 of Schedule 3 of the Act of producing clinker or burnt lime, resulting in calcination of limestone, or calcium carbonates.
 
 <a id="DLM2391681"></a>
 
@@ -1228,7 +1419,7 @@ where—
 
 #### 42 Application of regulations 43 and 44
 
-A person must comply with [regulations 43](#DLM2393412) and [44](#DLM2393414) if the person, in any year, is a participant under [section 54(1)(a)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662483) of the Act in respect of the activity in subpart 1 of Part 4 of Schedule 3 of the Act of producing gold.
+A person must comply with [regulations 43](#DLM2393412) and [44](#DLM2393414) if the person, in any year, is a participant under [section 54(1)(a)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662483) of the Act in respect of the activity in [subpart 1](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662849) of Part 4 of Schedule 3 of the Act of producing gold.
 
 <a id="DLM2393412"></a>
 
@@ -1722,7 +1913,7 @@ where—
 
 (1) A person must comply with regulations 46 and 47 if the person, in any year, is a participant under [section 54(1)(b)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662483) of the Act in respect of the activity in [Part 4](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662876) of Schedule 4 of the Act of purchasing coal from 1 or more participants who mine coal where the total coal purchased exceeds 250 000 tonnes per year.
 
-(2) Regulations 46 and 47 apply only if the purchased coal is coal mined—
+(2) [Regulations 46](#DLM2390333) and [47](#DLM2390335) apply only if the purchased coal is coal mined—
 
 - (a) on or after 1 January 2010; and
 - (b) by a person who is required to comply with [regulations 10](#DLM2390309) and [11](#DLM2390311).
@@ -2487,27 +2678,29 @@ In this schedule—
 
 ### Table 10 Mining or purchasing natural gas
 
-| **Class** | **Emissions** <br>**factor** | **Unit** |
+|  |  |  |
 | --- | --- | --- |
-| Kaimiro | 55.95 | tCO<sub>2</sub>e/TJ |
-| Kapuni | 53.01 | tCO<sub>2</sub>e/TJ |
+| **Class** | **Emissions factor** | **Unit** |
+| Kaimiro | 55.08 | tCO<sub>2</sub>e/TJ |
+| Kapuni | 53.30 | tCO<sub>2</sub>e/TJ |
 | Kapuni LTS | 84.15 | tCO<sub>2</sub>e/TJ |
-| Mangahewa | 54.11 | tCO<sub>2</sub>e/TJ |
-| Maui | 52.85 | tCO<sub>2</sub>e/TJ |
-| McKee | 52.66 | tCO<sub>2</sub>e/TJ |
-| Ngatoro | 55.72 | tCO<sub>2</sub>e/TJ |
-| Pohokura | 54.03 | tCO<sub>2</sub>e/TJ |
-| Rimu/Kauri | 51.96 | tCO<sub>2</sub>e/TJ |
+| Kupe | 53.70 | tCO<sub>2</sub>e/TJ |
+| McKee | 53.99 | tCO<sub>2</sub>e/TJ |
+| Mangahewa | 53.33 | tCO<sub>2</sub>e/TJ |
+| Maui | 52.45 | tCO<sub>2</sub>e/TJ |
+| Ngatoro | 55.08 | tCO<sub>2</sub>e/TJ |
+| Pohokura | 53.73 | tCO<sub>2</sub>e/TJ |
+| Rimū/Kauri | 51.87 | tCO<sub>2</sub>e/TJ |
 | TAWN | 52.78 | tCO<sub>2</sub>e/TJ |
-| Turangi | 54.17 | tCO<sub>2</sub>e/TJ |
-| National average (2009 calendar year) | 53.48 | tCO<sub>2</sub>e/TJ |
+| Turangi | 54.37 | tCO<sub>2</sub>e/TJ |
+| National average (2011 calendar year) | 53.35 | tCO<sub>2</sub>e/TJ |
 
 <details><summary>Amendment history</summary>
 
 - Schedule 2 table 6 Part A: amended (with effect on 1 January 2010), on 25 September 2010, by [regulation 16(1)](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256642) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
 - Schedule 2 table 6 Part A: amended (with effect on 1 January 2010), on 25 September 2010, by [regulation 16(2)](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256642) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
 - Schedule 2 table 7: substituted (with effect on 1 January 2010), on 25 September 2010, by [regulation 16(3)](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256642) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
-- Schedule 2 table 10: substituted (with effect on 1 January 2010), on 25 September 2010, by [regulation 16(4)](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256642) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
+- Schedule 2 table 10: replaced, on 1 February 2012 (applying on and from 1 January 2011), by [regulation 16](../2011/364-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM4077347) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2011 (SR 2011/364).
 
 </details>
 
@@ -2660,7 +2853,7 @@ Date of notification in *Gazette*: 1 October 2009.
 
 ### 1 General
 
-This is a reprint of the Climate Change (Stationary Energy and Industrial Processes) Regulations 2009. The reprint incorporates all the amendments to the regulations as at 5 December 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Climate Change (Stationary Energy and Industrial Processes) Regulations 2009. The reprint incorporates all the amendments to the regulations as at 1 February 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2672,7 +2865,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -2700,6 +2893,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2011](../2011/364-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM4077353) (SR 2011/364)
 
 Environmental Protection Authority Act 2011 (2011 No 14): [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997)
 
