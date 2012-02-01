@@ -10,9 +10,9 @@ gazetted: "1998-06-30"
 
 # Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Order 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/179-biosecurity-national-bovine-tuberculosis-pest-management-strategy-order-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/179-biosecurity-national-bovine-tuberculosis-pest-management-strategy-order-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/179-biosecurity-national-bovine-tuberculosis-pest-management-strategy-order-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/179/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/179-biosecurity-national-bovine-tuberculosis-pest-management-strategy-order-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/179-biosecurity-national-bovine-tuberculosis-pest-management-strategy-order-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/179-biosecurity-national-bovine-tuberculosis-pest-management-strategy-order-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/179/en/2012-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2011
+**Version as at:** 1 February 2012
 
 Michael Hardie Boys, Governor-General
 
@@ -524,6 +524,51 @@ The strategy remains in force until 30 June 2026.
 
 </details>
 
+<a id="DLM4266100"></a>
+
+#### 15A Obligation of operator of commercial slaughter premises
+
+(1) This clause applies to—
+
+- (a) the operator of a risk management programme registered under [Part 2](../../../act/public/1999/93-animal-products-act-1999.md#DLM34308) of the Animal Products Act 1999 under which cattle or deer are slaughtered:
+- (b) a person subject to the requirements of a regulated control scheme made under [Part 3](../../../act/public/1999/93-animal-products-act-1999.md#DLM34388) of the Animal Products Act 1999 under which cattle or deer are slaughtered:
+- (c) a person listed as a homekill or recreational catch service provider under [Part 6](../../../act/public/1999/93-animal-products-act-1999.md#DLM34877) of the Animal Products Act 1999 who slaughters cattle or deer (and a person whom [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) of the Animal Products (Ancillary and Transitional Provisions) Act 1999 deems to be listed).
+
+(2) The operator must maintain systems that connect each cattle beast and deer's official animal identification and herd identification number with its carcass to at least the point of post-mortem inspection.
+
+(3) For each cattle beast and deer slaughtered, the operator must record and report—
+
+- (a) its official animal identification; and
+- (b) its herd identification number.
+
+(4) For each cattle beast and deer slaughtered in which a suspect bovine tuberculosis lesion is found at post-mortem inspection, the operator must record and report—
+
+- (a) its official animal identification; and
+- (b) its herd identification number; and
+- (c) the name and address of the person who supplied it for slaughter.
+
+(5) The operator must report under subclauses (3) and (4)—
+
+- (a) to the Board; and
+- (b) in the form required by the Board; and
+- (c) as soon as is practicable after the cattle beast or deer is slaughtered.
+
+(6) The operator must enable the Board to audit the operator's compliance with this rule and must assist the Board to do so when the Board requires.
+
+(7) In this rule,—
+
+**herd identification number** means the number of the herd from which a cattle beast or deer is supplied for slaughter as given to the herd under an identification system
+
+**slaughter** includes dressing and processing.
+
+(8) A breach of this rule, without reasonable excuse, is an offence under [section 154(q)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316713) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 15A: inserted, on 1 February 2012, by [clause 7](../2011/150-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM3765101) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2011 (SR 2011/150).
+
+</details>
+
 <a id="DLM252685"></a>
 
 #### 16 Obligation to supply information
@@ -683,7 +728,7 @@ Date of notification in the *Gazette*: 30 June 1998.
 
 ### 1 General
 
-This is a reprint of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Order 1998. The reprint incorporates all the amendments to the order as at 1 July 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Order 1998. The reprint incorporates all the amendments to the order as at 1 February 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
