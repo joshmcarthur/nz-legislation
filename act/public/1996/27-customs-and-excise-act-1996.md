@@ -9,9 +9,9 @@ assent: "1996-06-04"
 
 # Customs and Excise Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/27/en/2012-01-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/27/en/2012-02-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 January 2012
+**Version as at:** 13 February 2012
 
 **Assent:** 4 June 1996
 
@@ -8418,6 +8418,8 @@ In [section 280B](#DLM380103), unless the context otherwise requires,—
 
 In [sections 280D](#DLM380121) and [280E](#DLM380123), unless the context otherwise requires,—
 
+**amount of reparation** has the same meaning as in [section 79](../1957/87-summary-proceedings-act-1957.md#DLM311866) of the Summary Proceedings Act 1957
+
 **authorised officer**—
 
 - (a) means any officer, employee, or agent of the Department who is authorised by the chief executive of the Department to supply information to, or receive information from, the chief executive of the Customs under [sections 280D](#DLM380121); and
@@ -8427,19 +8429,15 @@ In [sections 280D](#DLM380121) and [280E](#DLM380123), unless the context otherw
 
 **fine** means—
 
-- (a) a fine within the meaning of [section 79](../1957/87-summary-proceedings-act-1957.md#DLM311866) of the Summary Proceedings Act 1957 or an amount of reparation:
-- (b) a fine or other sum of money to which any of [sections 19 to 19E](../1961/43-crimes-act-1961.md#DLM328088) of the Crimes Act 1961 applies:
-- (c) a fine to which any of [sections 43 to 46](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM24025) of the Misuse of Drugs Amendment Act 1978 applies:
-- (d) a levy payable under [section 105B](../2002/9-sentencing-act-2002.md#DLM3051112) of the Sentencing Act 2002
+- (a) a fine within the meaning of [section 79](../1957/87-summary-proceedings-act-1957.md#DLM311866) of the Summary Proceedings Act 1957:
+- (b) a fine to which [section 19](../1961/43-crimes-act-1961.md#DLM328088) of the Crimes Act 1961 applies:
+- (c) a fine to which [section 43](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM24025) or [45](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM24040) of the Misuse of Drugs Amendment Act 1978 applies:
+- (d) a fine to which [section 28I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 applies:
+- (e) any amount payable under [section 138A(1)](../2002/9-sentencing-act-2002.md#DLM2602799) of the Sentencing Act 2002
 
 **fines enforcement action** includes the execution of a warrant to arrest a person in respect of the non-payment of the whole, or of any part, of any fine
 
 **identifying information** means personal information that identifies an individual, which may include the individual's passport number
-
-**reparation** means—
-
-- (a) any amount that is required to be paid under a sentence of reparation; or
-- (b) any amount that is required to be paid under any order of reparation as defined in [section 145D](../2002/9-sentencing-act-2002.md#DLM136888) of the Sentencing Act 2002
 
 **serious default**, in relation to a person, means that—
 
@@ -8452,8 +8450,10 @@ In [sections 280D](#DLM380121) and [280E](#DLM380123), unless the context otherw
 <details><summary>Amendment history</summary>
 
 - Section 280C: inserted, on 10 April 2006, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/7-customs-and-excise-amendment-act-2006.md) of the Customs and Excise Amendment Act 2006 (2006 No 7).
+- Section 280C **amount of reparation**: inserted, on 13 February 2012, by [section 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/36-customs-and-excise-amendment-act-2011.md) of the Customs and Excise Amendment Act 2011 (2011 No 36).
 - Section 280C **authorised officer** paragraph (b): amended, on 8 December 2009, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
-- Section 280C **fine** paragraph (d): added, on 1 July 2010, by [section 10](../2009/42-sentencing-offender-levy-amendment-act-2009.md#DLM2251002) of the Sentencing (Offender Levy) Amendment Act 2009 (2009 No 42).
+- Section 280C **fine**: replaced, on 13 February 2012, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/36-customs-and-excise-amendment-act-2011.md) of the Customs and Excise Amendment Act 2011 (2011 No 36).
+- Section 280C **reparation**: repealed, on 13 February 2012, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/36-customs-and-excise-amendment-act-2011.md) of the Customs and Excise Amendment Act 2011 (2011 No 36).
 
 </details>
 
@@ -8531,7 +8531,10 @@ In [sections 280D](#DLM380121) and [280E](#DLM380123), unless the context otherw
 
 (3) In this section,—
 
-**fine** means a fine within the meaning of that term in [section 280C](#DLM380105), other than a fine imposed by, or resulting from the enforcement of, an order made or deemed to have been made under [section 21(5), (5A), or (9)](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957
+**fine** means a fine within the meaning of that term in [section 280C](#DLM380105), other than—
+
+- (a) a fine imposed by, or resulting from the enforcement of, an order made or deemed to have been made under [section 21(5), (5A), or (9)](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957; or
+- (b) any amount payable under [section 138A(1)](../2002/9-sentencing-act-2002.md#DLM2602799) of the Sentencing Act 2002
 
 **specified fines defaulter** means a person—
 
@@ -8543,6 +8546,7 @@ In [sections 280D](#DLM380121) and [280E](#DLM380123), unless the context otherw
 <details><summary>Amendment history</summary>
 
 - Section 280F: inserted, on 10 April 2006, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/7-customs-and-excise-amendment-act-2006.md) of the Customs and Excise Amendment Act 2006 (2006 No 7).
+- Section 280F(3) **fine**: replaced, on 13 February 2012, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/36-customs-and-excise-amendment-act-2011.md) of the Customs and Excise Amendment Act 2011 (2011 No 36).
 
 </details>
 
@@ -11100,7 +11104,7 @@ Sections 231 to 235 of the principal Act, as in force before the commencement of
 
 ### 1 General
 
-This is a reprint of the Customs and Excise Act 1996. The reprint incorporates all the amendments to the Act as at 2 January 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Customs and Excise Act 1996. The reprint incorporates all the amendments to the Act as at 13 February 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -11142,6 +11146,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54): [section 13(2)](../2011/54-misuse-of-drugs-amendment-act-no-2-2011.md#DLM2827725)
+
+[Customs and Excise Amendment Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/36-customs-and-excise-amendment-act-2011.md) (2011 No 36)
 
 Limitation Act 2010 (2010 No 110): [section 58](../2010/110-limitation-act-2010.md#DLM2033287)
 
