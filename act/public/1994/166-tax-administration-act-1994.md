@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2011-08-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2012-02-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 August 2011
+**Version as at:** 13 February 2012
 
 **Assent:** 20 December 1994
 
@@ -8687,10 +8687,10 @@ the Commissioner may take action under subsection (6).
 **fines defaulter** means any person who is in default in the payment of—
 
 - (a) a fine within the meaning of [section 79](../1957/87-summary-proceedings-act-1957.md#DLM311866) of the Summary Proceedings Act 1957:
-- (b) an amount of reparation as defined in [section 145D](../2002/9-sentencing-act-2002.md#DLM136888) of the Sentencing Act 2002:
-- (c) a fine or other sum of money to which any of [sections 19 to 19E](../1961/43-crimes-act-1961.md#DLM328088) of the Crimes Act 1961 applies:
-- (d) a fine to which any of [sections 43 to 46](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM24025) of the Misuse of Drugs Amendment Act 1978 applies:
-- (e) a levy payable under [section 105B](../2002/9-sentencing-act-2002.md#DLM3051112) of the Sentencing Act 2002
+- (b) a fine to which [section 19](../1961/43-crimes-act-1961.md#DLM328088) of the Crimes Act 1961 applies:
+- (c) a fine to which [section 43](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM24025) or [45](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM24040) of the Misuse of Drugs Amendment Act 1978 applies:
+- (d) a fine to which [section 28I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 applies:
+- (e) any amount payable under [section 138A(1)](../2002/9-sentencing-act-2002.md#DLM2602799) of the Sentencing Act 2002
 
 **fines defaulter information**—
 
@@ -8711,8 +8711,7 @@ the Commissioner may take action under subsection (6).
 - Section 85A(6) **authorised officer**: amended, on 23 July 2011, by [section 4(5)(a)](../2011/49-tax-administration-amendment-act-2011.md#DLM3558802) of the Tax Administration Amendment Act 2011 (2011 No 49).
 - Section 85A(6) **authorised officer**: amended, on 23 July 2011, by [section 4(5)(b)](../2011/49-tax-administration-amendment-act-2011.md#DLM3558802) of the Tax Administration Amendment Act 2011 (2011 No 49).
 - Section 85A(6) **chief executive**: amended, on 23 July 2011, by [section 4(6)](../2011/49-tax-administration-amendment-act-2011.md#DLM3558802) of the Tax Administration Amendment Act 2011 (2011 No 49).
-- Section 85A(6) **fines defaulter**: substituted, on 10 April 2006, by [section 4(2)](../2006/14-tax-administration-amendment-act-2006.md#DLM372716) of the Tax Administration Amendment Act 2006 (2006 No 14).
-- Section 85A(6) **fines defaulter** paragraph (e): added, on 1 July 2010, by [section 10](../2009/42-sentencing-offender-levy-amendment-act-2009.md#DLM2251002) of the Sentencing (Offender Levy) Amendment Act 2009 (2009 No 42).
+- Section 85A(6) **fines defaulter**: replaced, on 13 February 2012, by [section 4(7)](../2011/49-tax-administration-amendment-act-2011.md#DLM3558802) of the Tax Administration Amendment Act 2011 (2011 No 49).
 - Section 85A(6) **fines defaulter information**: substituted, on 10 April 2006, by [section 4(2)](../2006/14-tax-administration-amendment-act-2006.md#DLM372716) of the Tax Administration Amendment Act 2006 (2006 No 14).
 
 </details>
@@ -8813,7 +8812,7 @@ Where information is supplied to the Commissioner under [section 85B(2)](#DLM352
 
 **earnings as a shareholder-employee** has the meaning given to it by [section 15](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100645) of the Accident Compensation Act 2001
 
-**earnings as an employee, employer, private domestic worker**, and **self-employed person** have the meanings given to them by [section 6](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100103) of the Accident Compensation Act 2001.
+**earnings as an employee, employer, private domestic worker,** and **self-employed person** have the meanings given to them by [section 6](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100103) of the Accident Compensation Act 2001.
 
 <details><summary>Amendment history</summary>
 
@@ -20834,7 +20833,7 @@ Defined in this Act: commencement of this Act, taxation law,
 - (a) the new law applies to the arrangement or to the person and the arrangement; or
 - (b) this subsection applies to the arrangement or to the person and the arrangement.
 
-arrangement, binding ruling, commencement of this Act, Commissioner, taxation law
+arrangement, binding ruling, commencement of this Act, Commissioner, taxation law,
 
 #### YA 5 Saving of accrual determinations
 
@@ -21226,49 +21225,6 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
-
-**Tax Administration Amendment Act 2011**
-
-2011-07-22
-
-see section 2
-
-<a id="DLM4045200"></a>
-
-#### 1 Title
-
-This Act is the Tax Administration Amendment Act 2011.
-
-<a id="DLM4045201"></a>
-
-#### 2 Commencement
-
-(1) This Act (except [section 4(7)](../2011/49-tax-administration-amendment-act-2011.md#DLM3558802)) comes into force on the day after the date on which it receives the Royal assent.
-
-(2) [Section 4(7)](../2011/49-tax-administration-amendment-act-2011.md#DLM3558802) comes into force on the earlier of—
-
-- (a) a date appointed by the Governor-General by Order in Council; and
-- (b) the expiry of the period of 15 months that starts on the date on which this Act receives the Royal assent.
-
-#### 3 Principal Act amended
-
-This Act amends the [Tax Administration Act 1994](#DLM348342).
-
-<a id="DLM4045205"></a>
-
-#### 4 Disclosure of certain information in relation to fines defaulters
-
-(1)–(6) *Amendment(s) incorporated in the Act(s).*
-
-(7) [Section 85A(6)](#DLM352698) is amended by repealing the definition of **fines defaulter** and substituting the following definition:
-
-> **fines defaulter** means any person who is in default in the payment of—
->
-> - (a) a fine within the meaning of section 79 of the Summary Proceedings Act 1957:
-> - (b) a fine to which section 19 of the Crimes Act 1961 applies:
-> - (c) a fine to which section 43 or 45 of the Misuse of Drugs Amendment Act 1978 applies:
-> - (d) a fine to which section 28I of the District Courts Act 1947 applies:
-> - (e) any amount payable under section 138A(1) of the Sentencing Act 2002
 
 **Taxation (Tax Administration and Remedial Matters) Act 2011**
 
