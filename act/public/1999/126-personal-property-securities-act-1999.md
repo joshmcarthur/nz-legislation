@@ -9,9 +9,9 @@ assent: "1999-10-14"
 
 # Personal Property Securities Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/126-personal-property-securities-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/126-personal-property-securities-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/126-personal-property-securities-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/126/en/2010-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/126-personal-property-securities-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/126-personal-property-securities-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/126-personal-property-securities-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/126/en/2012-02-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2010
+**Version as at:** 13 February 2012
 
 **Assent:** 14 October 1999
 
@@ -535,8 +535,8 @@ A loan by a bank for the purchase of a car where the loan is secured over the ca
 
 - (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, Labour Day, and Waitangi Day; and
 - (b) a day in the period commencing on 25 December in any year and,—
-  - (i) except in [sections 165](#DLM47193), [168](#DLM47197), and [178](#DLM47623), ending with 2 January in the following year; and
-  - (ii) in [sections 165](#DLM47193), [168](#DLM47197), and [178](#DLM47623), ending with 15 January in the following year
+  - (i) except in [sections 165](#DLM47193), [167A](#DLM4303401), [168](#DLM47197), and [178](#DLM47623), ending with 2 January in the following year; and
+  - (ii) in [sections 165](#DLM47193), [167A](#DLM4303401), [168](#DLM47197), and [178](#DLM47623), ending with 15 January in the following year
 
 **writing** includes—
 
@@ -558,6 +558,8 @@ A loan by a bank for the purchase of a car where the loan is secured over the ca
 - Section 16(1) **investment security** paragraph (a): substituted, on 26 September 2008, by [section 81(3)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131412) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 16(1) **registered trader**: inserted, on 15 December 2003, by [section 145](../2003/12-motor-vehicle-sales-act-2003.md#DLM188945) of the Motor Vehicle Sales Act 2003 (2003 No 12).
 - Section 16(1) **related company**: inserted, on 15 April 2004, by [section 5](../2004/30-personal-property-securities-amendment-act-2004.md#DLM244539) of the Personal Property Securities Amendment Act 2004 (2004 No 30).
+- Section 16(1) **working day** paragraph (b)(i): amended, on 13 February 2012, by [section 4](../2011/42-personal-property-securities-amendment-act-2011.md#DLM3558102) of the Personal Property Securities Amendment Act 2011 (2011 No 42).
+- Section 16(1) **working day** paragraph (b)(ii): amended, on 13 February 2012, by [section 4](../2011/42-personal-property-securities-amendment-act-2011.md#DLM3558102) of the Personal Property Securities Amendment Act 2011 (2011 No 42).
 
 </details>
 
@@ -3342,6 +3344,46 @@ Personal Property Security Act 1993 s 50(7) (New Brunswick)
 
 </details>
 
+<a id="DLM4303401"></a>
+
+#### 167A Financing change statement consequential on sale effected by court under certain enactments
+
+(1) This section applies to any personal property (the **personal property**) that—
+
+- (a) falls within the collateral description included in a registered financing statement (the **applicable financing statement**); and
+- (b) has been sold or disposed of under—
+  - (i) [section 89](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md), [91](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md), or [93](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947; or
+  - (ii) [section 137(1)](../2002/9-sentencing-act-2002.md#DLM136866), [138](../2002/9-sentencing-act-2002.md#DLM136867), or [141(3)(b)](../2002/9-sentencing-act-2002.md#DLM136870) of the Sentencing Act 2002; or
+  - (iii) [section 100L(1)(a)](../1957/87-summary-proceedings-act-1957.md#DLM2603838) or [100P(1)](../1957/87-summary-proceedings-act-1957.md#DLM2603842) of the Summary Proceedings Act 1957; or
+  - (iv) a sale order issued under rule 17.63 of the [High Court Rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md).
+
+(2) A court registrar may enter in the register a financing change statement that—
+
+- (a) discharges the registration of the applicable financing statement if the collateral description in the applicable financing statement relates exclusively to the personal property; or
+- (b) amends the applicable financing statement to exclude the personal property from the collateral description if the collateral description in the applicable financing statement does not relate exclusively to the personal property.
+
+(3) As soon as is reasonably practicable after the financing change statement is entered in the register, the Registrar must ensure that the secured party is given a notice stating that the financing change statement will be registered unless a court order, under subsection (4), cancelling that statement is served on the Registrar within 15 working days of the notice being given to the secured party.
+
+(4) The court on whose behalf the financing change statement was entered may, on application, order the cancellation of that statement on the ground that the statement would affect collateral that is not personal property within the meaning of subsection (1).
+
+(5) An order under subsection (4) may be made by the court registrar of the appropriate court and any order made by that registrar is subject to review by a Judge of the appropriate court.
+
+(6) If an order, under subsection (4), cancelling the financing change statement is served on the Registrar within the period of 15 working days referred to in the notice given under subsection (3), the financing change statement will not be registered and may be removed from the register by the Registrar.
+
+(7) If an order, under subsection (4), cancelling the financing change statement is not served on the Registrar within the period of 15 working days referred to in the notice given under subsection (3), the financing change statement will be registered in accordance with [section 144](#DLM47165).
+
+(8) In this section, **court registrar**—
+
+- (a) means any registrar of the High Court or of a District Court as appropriate; and
+- (b) includes any deputy registrar of the High Court or of a District Court as appropriate.
+
+<details><summary>Amendment history</summary>
+
+- Section 167A(1)(b)(i), (ii), (iv): not yet in force.
+- Section 167A: inserted, on 13 February 2012 (except as it relates to subparagraphs (i), (ii), and (iv) of section 167A(1)(b)), by [section 5](../2011/42-personal-property-securities-amendment-act-2011.md#DLM3558110) of the Personal Property Securities Amendment Act 2011 (2011 No 42).
+
+</details>
+
 <a id="DLM47197"></a>
 
 #### 168 Procedure where non-compliance with demand and security trust deed involved
@@ -4339,7 +4381,7 @@ During the transitional period,—
 
 ### 1 General
 
-This is a reprint of the Personal Properties Securities Act 1999. The reprint incorporates all the amendments to the Act as at 1 November 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Personal Properties Securities Act 1999. The reprint incorporates all the amendments to the Act as at 13 February 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -4379,6 +4421,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Personal Property Securities Amendment Act 2011](../2011/42-personal-property-securities-amendment-act-2011.md#DLM3558105) (2011 No 42)
 
 Civil Aviation (Cape Town Convention and Other Matters) Amendment Act 2010 (2010 No 42): [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/42-civil-aviation-cape-town-convention-and-other-matters-amendment-act-2010.md)
 
