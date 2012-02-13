@@ -10,9 +10,19 @@ gazetted: "2007-09-27"
 
 # Criminal Proceedings (Enforcement of Fines) Amendment Rules 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/295-criminal-proceedings-enforcement-of-fines-amendment-rules-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/295-criminal-proceedings-enforcement-of-fines-amendment-rules-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/295-criminal-proceedings-enforcement-of-fines-amendment-rules-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/295/en/2007-11-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/295-criminal-proceedings-enforcement-of-fines-amendment-rules-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/295-criminal-proceedings-enforcement-of-fines-amendment-rules-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/295-criminal-proceedings-enforcement-of-fines-amendment-rules-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/295/en/2012-02-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-These rules are administered by the Ministry of Justice.
+**Version as at:** 13 February 2012
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+<details><summary>Amendment history</summary>
+
+- Criminal Proceedings (Enforcement of Fines) Amendment Rules 2007: revoked, on 13 February 2012, pursuant to [rule 6](../2011/397-criminal-proceedings-enforcement-of-fines-rules-2011.md#DLM4120622) of the Criminal Proceedings (Enforcement of Fines) Rules 2011 (SR 2011/397).
+
+</details>
 
 Pursuant to section 409(1) of the Crimes Act 1961 and section 51C of the Judicature Act 1908, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and with the concurrence of the Right Honourable the Chief Justice and at least 2 other members of the Rules Committee established under section 51B of the Judicature Act 1908 (of whom at least 1 was a Judge of the High Court), makes the following rules.
 
@@ -126,3 +136,19 @@ These rules, which come into force on 1 October 2007, amend the Criminal Proceed
 Issued under the authority of the Acts and Regulations Publication Act 1989.
 
 Date of notification in *Gazette*: 27 September 2007.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Criminal Proceedings (Enforcement of Fines) Amendment Rules 2007. The eprint incorporates all the amendments to the rules as at 13 February 2012. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Criminal Proceedings (Enforcement of Fines) Rules 2011](../2011/397-criminal-proceedings-enforcement-of-fines-rules-2011.md#DLM4120612) (SR 2011/397)
