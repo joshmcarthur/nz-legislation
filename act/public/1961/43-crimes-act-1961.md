@@ -9,9 +9,9 @@ assent: "1961-11-01"
 
 # Crimes Act 1961
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2011-07-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2012-02-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 July 2011
+**Version as at:** 13 February 2012
 
 **Assent:** 1 November 1961
 
@@ -706,19 +706,54 @@ Nothing in this Act shall be construed to limit or affect in any way any provisi
 
 <a id="DLM328088"></a>
 
-#### 19 Payment of fine, etc
+#### 19 Enforcement of fines by High Court
 
-(1) Where the court sentences an offender on conviction on indictment to pay a fine, or orders him to pay any other sum of money, it may do all or any of the following things—
+(1) If the High Court imposes 1 or more fines, [Part 3](../1957/87-summary-proceedings-act-1957.md#DLM311863) of the Summary Proceedings Act 1957 applies to the fine or fines, subject to any necessary modifications and subject to the modifications in subsections (2) to (5).
 
-- (a) allow time for payment:
-- (b) direct payment to be made by instalments:
-- (c) direct payment to be made to such person or persons and in such place or places as the court may specify.
+(2) Without limiting the actions that the High Court may take under [Part 3](../1957/87-summary-proceedings-act-1957.md#DLM311863) of the Summary Proceedings Act 1957 in relation to the fine or fines, the High Court may make any orders that it thinks fit, including a charging order or sale order in relation to the offender's real property.
 
-(2) Where a sum is directed to be paid by instalments and default is made in the payment of any 1 instalment, the same proceedings may be taken as if default had been made in the payment of all instalments then remaining unpaid.
+(3) To avoid doubt, [section 88A](../1957/87-summary-proceedings-act-1957.md#DLM3918200) of the Summary Proceedings Act 1957 does not apply if the High Court makes, in accordance with subsection (2), a charging order or sale order in relation to real property.
+
+(4) If an offender is sentenced by the High Court to community work, community detention, or home detention under [section 88AE(1)](../1957/87-summary-proceedings-act-1957.md#DLM4290130) of the Summary Proceedings Act 1957 or is imprisoned under a warrant of commitment issued under that section,—
+
+- (a) [section 89(2) and (3)](../1957/87-summary-proceedings-act-1957.md#DLM312505) of the Summary Proceedings Act 1957 apply with any necessary modifications as if—
+  - (i) the references in those subsections to a District Court Judge were references to a High Court Judge; and
+  - (ii) the reference to the High Court was a reference to the Court of Appeal; and
+- (b) [sections 115](../1957/87-summary-proceedings-act-1957.md#DLM312674) and [121](../1957/87-summary-proceedings-act-1957.md#DLM312912) of the Summary Proceedings Act 1957, and any other relevant provisions of that Act relating to appeals against sentence, apply with any necessary modifications as if—
+  - (i) the references in those sections to a District Court were references to the High Court; and
+  - (ii) the references in those sections to the High Court were references to the Court of Appeal.
+
+(5) Despite [section 90](../1957/87-summary-proceedings-act-1957.md#DLM312513) of the Summary Proceedings Act 1957, the period of imprisonment that the High Court may impose on the offender for the non-payment of 1 or more fines must not exceed, for each fine, the lesser of—
+
+- (a) the maximum term of imprisonment to which the offender was liable on the conviction; or
+- (b) a period of 2 years.
+
+(6) If the High Court enforces 1 or more fines under this section, the court may, at the same time, enforce any outstanding fine or fines imposed on the offender by a District Court.
+
+(7) For the purposes of subsection (6), the outstanding fine or fines imposed by the District Court must be treated as if the fine or fines were imposed by the High Court and, in accordance with subsection (1), [Part 3](../1957/87-summary-proceedings-act-1957.md#DLM311863) of the Summary Proceedings Act 1957 applies to the fine or fines, subject to any necessary modifications, and—
+
+- (a) subject to the modifications in subsections (2) to (5), if the outstanding fine or fines were imposed in the District Court's indictable jurisdiction; and
+- (b) subject to the modifications in subsections (2) and (4), but not the modification in subsection (5), if the outstanding fine or fines were imposed in the District Court's summary jurisdiction.
+
+(8) A Registrar of a District Court or of the High Court may exercise any jurisdiction and powers conferred on a Registrar of a District Court by [Part 3](../1957/87-summary-proceedings-act-1957.md#DLM311863) of the Summary Proceedings Act 1957 in respect of the fine or fines imposed by the High Court to which, under subsection (1), that Part applies.
+
+(9) A bailiff of a District Court may exercise any jurisdiction and powers conferred on a bailiff of a District Court by [Part 3](../1957/87-summary-proceedings-act-1957.md#DLM311863) of the Summary Proceedings Act 1957 in respect of the fine or fines imposed by the High Court to which, under subsection (1), that Part applies.
+
+(10) The amount of the fee payable if default is made in the payment of 1 or more fines imposed by the High Court to which, under subsection (1), [Part 3](../1957/87-summary-proceedings-act-1957.md#DLM311863) of the Summary Proceedings Act 1957 applies is the same as that prescribed by regulations, made under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), in respect of enforcement action taken under that Act to enforce the fine or fines.
+
+(11) To avoid doubt, [sections 92A to 92I](../1957/87-summary-proceedings-act-1957.md#DLM4294431) of the Summary Proceedings Act 1957 apply, subject to any necessary modifications, to any fine or fines imposed by the High Court, and accordingly, the chief executive of the Ministry of Justice may, among other things authorised by those sections, disclose information about default balances relating to such fine or fines in accordance with those sections.
+
+(12) For the purposes of this section, and subject to subsection (4), any reference in [Part 3](../1957/87-summary-proceedings-act-1957.md#DLM311863) of the Summary Proceedings Act 1957 to—
+
+- (a) a Court is, unless the context otherwise requires, taken to be a reference to the High Court; and
+- (b) a District Court Judge is, unless the context otherwise requires, taken to be a reference to a High Court Judge; and
+- (c) a Registrar is, unless the context otherwise requires, taken to be a reference to a Registrar of the High Court or of a District Court and includes a Deputy Registrar.
+
+(13) In this section, **fine** has the meaning given to it in [section 79](../1957/87-summary-proceedings-act-1957.md#DLM311866) of the Summary Proceedings Act 1957.
 
 <details><summary>Amendment history</summary>
 
-- Section 19: substituted, on 1 January 1967, by section 2 of the Crimes Amendment Act 1966 (1966 No 98).
+- Section 19: replaced, on 13 February 2012, by [section 4](../2011/34-crimes-amendment-act-no-2-2011.md#DLM3556003) of the Crimes Amendment Act (No 2) 2011 (2011 No 34).
 
 </details>
 
@@ -738,118 +773,73 @@ Nothing in this Act shall be construed to limit or affect in any way any provisi
 
 #### 19B Immediate execution
 
-If the court which sentences an offender to pay a fine or which orders an offender to pay any other sum of money is of opinion—
-
-- (a) that the offender has sufficient means to pay the fine or other sum of money forthwith; or
-- (b) that the offender has no fixed place of residence; or
-- (c) that for any other reason, having reference to the gravity of the offence, the character of the offender, or other special circumstances, execution should issue without delay—
-
-the court may direct that a writ of sale be issued against the personal property of an offender, without waiting for the expiration of the period mentioned in the rules of court made under this Act, or it may impose on the offender a period of imprisonment in default of payment of the fine or other sum of money (not exceeding the appropriate maximum period prescribed in [section 19E](#DLM328208)).
-
 <details><summary>Amendment history</summary>
 
-- Section 19B: inserted, on 1 January 1967, by section 2 of the Crimes Amendment Act 1966 (1966 No 98).
+- Section 19B: repealed, on 13 February 2012, by [section 5](../2011/34-crimes-amendment-act-no-2-2011.md#DLM3556006) of the Crimes Amendment Act (No 2) 2011 (2011 No 34).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM328095"></a>
 
 #### 19C Warrant to collect fine or other sum of money ordered to be paid
 
-(1) Where any fine imposed on conviction on indictment or any other sum of money which an offender has been ordered to pay is not paid within 14 days thereafter, or within such further time as may be allowed or fixed for the payment thereof, any Registrar may issue a warrant in the form prescribed in the rules of court made under this Act to collect the sum or so much of it as remains unpaid.
-
-(2) Where a warrant has been issued under this section, the constable or bailiff executing it shall demand payment from the offender if he can be found and shall, unless the fine or other sum of money, or so much of it as remains unpaid, and the fee for the issue of the warrant are sooner paid, make a report as to the means of the offender so far as he has been able to ascertain them, or, as the case may be, a report that after reasonable inquiry the offender could not be found.
-
-(3) In this section and [section 19D](#DLM328200), **bailiff** means a bailiff of a District Court; and includes any deputy bailiff and any person acting as bailiff under [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947.
-
 <details><summary>Amendment history</summary>
 
-- Section 19C: inserted, on 1 January 1967, by section 2 of the Crimes Amendment Act 1966 (1966 No 98).
-- Section 19C(2): amended, on 10 April 2006, by [section 4(1)](../2006/6-crimes-amendment-act-2006.md#DLM371823) of the Crimes Amendment Act 2006 (2006 No 6).
-- Section 19C(3): added, on 10 April 2006, by [section 4(2)](../2006/6-crimes-amendment-act-2006.md#DLM371823) of the Crimes Amendment Act 2006 (2006 No 6).
+- Section 19C: repealed, on 13 February 2012, by [section 5](../2011/34-crimes-amendment-act-no-2-2011.md#DLM3556006) of the Crimes Amendment Act (No 2) 2011 (2011 No 34).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM328200"></a>
 
 #### 19D Execution
 
-Where a constable or bailiff makes a report as mentioned in [section 19C](#DLM328095), the Judge who sentenced the offender to pay the fine or who ordered the offender to pay the other sum of money or, if that Judge is not available, any other Judge, shall consider the report and may make such order as he thinks fit including an order for the remission of either the whole or part of the fine or other sum of money, an order for the issue of a writ of sale or an order for the immediate imprisonment of the offender, or an order allowing time for payment or allowing payment by instalments.
-
 <details><summary>Amendment history</summary>
 
-- Section 19D: inserted, on 1 January 1967, by section 2 of the Crimes Amendment Act 1966 (1966 No 98).
-- Section 19D: amended, on 10 April 2006, by [section 5](../2006/6-crimes-amendment-act-2006.md#DLM371825) of the Crimes Amendment Act 2006 (2006 No 6).
+- Section 19D: repealed, on 13 February 2012, by [section 5](../2011/34-crimes-amendment-act-no-2-2011.md#DLM3556006) of the Crimes Amendment Act (No 2) 2011 (2011 No 34).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM328203"></a>
 
 #### 19DA Community work, community detention, and home detention for non-payment of fine
 
-(1) In any case where, under [section 19D](#DLM328200), an order may be made for the imprisonment of any person in respect of the non-payment of any fine or other sum of money, the Judge may issue a summons to that person, or, whether or not a summons has been issued or served, may issue a warrant to arrest that person and bring him before the High Court.
-
-(2) On the appearance of that person before the court, the court may, in its discretion, after considering the report referred to in [section 19D](#DLM328200), and after taking into account any other fines and any amount of reparation owing by that person, sentence that person to community work, community detention, or home detention in accordance with the relevant provisions of [Part 2](../2002/9-sentencing-act-2002.md#DLM135593) of the Sentencing Act 2002.
-
-(3) A sentence of community work, community detention, or home detention may be imposed under this section, even though none of the offences in respect of which the fines were imposed was punishable by imprisonment.
-
-(4) If any person is sentenced to community work, community detention, or home detention under this section for the non-payment of the whole or any part of a fine or other sum of money, that fine or part of a fine or other sum of money is deemed to be remitted.
-
-(5) If the court sentences any person to community work, community detention, or home detention under this section, that person has the same right of appeal to the Court of Appeal against the sentence as the person would have had if the sentence had been imposed by the High Court after his or her conviction in the High Court.
-
-(6) If the Court of Appeal quashes the sentence of community work, community detention, or home detention on appeal, it must, at the same time, direct that the case be remitted to the High Court to be dealt with under [section 19D](#DLM328200).
-
-(7) If, on appeal from the Court of Appeal, the Supreme Court quashes the sentence of community work, community detention, or home detention, it must, at the same time, direct that the case be remitted to the High Court to be dealt with under [section 19D](#DLM328200).
-
 <details><summary>Amendment history</summary>
 
-- Section 19DA: inserted, on 1 October 1985, by section 5 of the Crimes Amendment Act (No 2) 1985 (1985 No 121).
-- Section 19DA heading: amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
-- Section 19DA heading: amended, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
-- Section 19DA(2): substituted, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
-- Section 19DA(2): amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
-- Section 19DA(3): substituted, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
-- Section 19DA(3): amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
-- Section 19DA(4): substituted, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
-- Section 19DA(4): amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
-- Section 19DA(5): substituted, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
-- Section 19DA(5): amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
-- Section 19DA(6): substituted, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
-- Section 19DA(6): amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
-- Section 19DA(7): added, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
-- Section 19DA(7): amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 19DA: repealed, on 13 February 2012, by [section 5](../2011/34-crimes-amendment-act-no-2-2011.md#DLM3556006) of the Crimes Amendment Act (No 2) 2011 (2011 No 34).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM328208"></a>
 
 #### 19E Period of imprisonment for non-payment of money
 
-(1) The period of imprisonment imposed under this Act in respect of the non-payment of any fine or other sum of money shall not exceed the maximum term of imprisonment to which the offender was liable on the conviction or 2 years, whichever is the less.
-
-(2) Where a person is imprisoned for non-payment of any fine or other sum of money, he may pay or cause to be paid to the prison manager of the prison in which he is imprisoned the sum payable and the prison manager shall thereupon discharge that person, unless he is in custody for some other matter.
-
-(3) Where any person who is imprisoned for non-payment of any fine or other sum of money pays or causes to be paid to any person authorised or entitled to receive the same any sum in partial satisfaction of the total amount (including costs and charges) for which he is liable, the term of his imprisonment shall be reduced by a number of days bearing as nearly as possible the same proportion to the total number of days for which he has been committed as the sum so paid bears to the total amount (including costs and charges) for which he is liable, and the prison manager of the prison in which he is imprisoned shall, upon the expiration of the term so reduced, discharge that person unless he is in custody for some other matter.
-
 <details><summary>Amendment history</summary>
 
-- Section 19E: inserted, on 1 January 1967, by section 2 of the Crimes Amendment Act 1966 (1966 No 98).
-- Section 19E(2): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
-- Section 19E(3): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
+- Section 19E: repealed, on 13 February 2012, by [section 5](../2011/34-crimes-amendment-act-no-2-2011.md#DLM3556006) of the Crimes Amendment Act (No 2) 2011 (2011 No 34).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM328211"></a>
 
 #### 19F Stay of execution on appeal
 
-The court may at any time, in the case of any appeal or application for leave to appeal, or in any case if it thinks fit, suspend any order made under [sections 19](#DLM328088), [19A](#DLM328090), [19B](#DLM328093), or [19D](#DLM328200) or any warrant issued under [section 19C](#DLM328095).
-
 <details><summary>Amendment history</summary>
 
-- Section 19F: inserted, on 1 January 1967, by section 2 of the Crimes Amendment Act 1966 (1966 No 98).
+- Section 19F: repealed, on 13 February 2012, by [section 5](../2011/34-crimes-amendment-act-no-2-2011.md#DLM3556006) of the Crimes Amendment Act (No 2) 2011 (2011 No 34).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM328213"></a>
 
@@ -12668,7 +12658,7 @@ Despite section 384A of the Crimes Act 1961, every appeal filed before the comme
 
 ### 1 General
 
-This is a reprint of the Crimes Act 1961. The reprint incorporates all the amendments to the Act as at 13 July 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Crimes Act 1961. The reprint incorporates all the amendments to the Act as at 13 February 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -12708,6 +12698,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Crimes Amendment Act (No 2) 2011](../2011/34-crimes-amendment-act-no-2-2011.md#DLM3556400) (2011 No 34)
 
 [Crimes Amendment Act 2011](../2011/29-crimes-amendment-act-2011.md#DLM3840004) (2011 No 29)
 
@@ -12754,8 +12746,6 @@ Sentencing Amendment Act 2007 (2007 No 27): [section 58](../2007/27-sentencing-a
 Evidence Act 2006 (2006 No 69): [sections 215](../2006/69-evidence-act-2006.md#DLM394551), [216](../2006/69-evidence-act-2006.md#DLM394552)
 
 [Crimes Amendment Act Commencement Order 2006](../../../secondary-legislation/pco-drafted/2006/121-crimes-amendment-act-commencement-order-2006.md#DLM381594) (SR 2006/121)
-
-[Crimes Amendment Act 2006](../2006/6-crimes-amendment-act-2006.md#DLM371816) (2006 No 6)
 
 [Crimes Amendment Act 2005](../2005/41-crimes-amendment-act-2005.md#DLM346154)(2005 No 41)
 
