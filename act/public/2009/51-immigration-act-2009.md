@@ -9,9 +9,9 @@ assent: "2009-11-16"
 
 # Immigration Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/51-immigration-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/51-immigration-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/51-immigration-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/51/en/2011-10-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/51-immigration-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/51-immigration-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/51-immigration-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/51/en/2012-02-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 October 2011
+**Version as at:** 13 February 2012
 
 **Assent:** 16 November 2009
 
@@ -5977,23 +5977,21 @@ For the purposes of this Act, a constable has all the powers of an immigration o
 
 (4) In this section and section 296, unless the context otherwise requires,—
 
+**amount of reparation** has the same meaning as in [section 79](../1957/87-summary-proceedings-act-1957.md#DLM311866) of the Summary Proceedings Act 1957
+
 **authorised officer** means an officer, employee, or agent of the responsible department who is authorised by the chief executive of that department to supply information to or receive information from the chief executive of the Department in accordance with this section
 
 **fine** means—
 
-- (a) a fine within the meaning of [section 79](../1957/87-summary-proceedings-act-1957.md#DLM311866) of the Summary Proceedings Act 1957 or an amount of reparation:
-- (b) a fine or other sum of money to which any of [sections 19 to 19E](../1961/43-crimes-act-1961.md#DLM328088) of the Crimes Act 1961 applies:
-- (c) a fine to which any of [sections 43 to 46](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM24025) of the Misuse of Drugs Amendment Act 1978 applies:
-- (d) any levy payable under the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341)
+- (a) a fine within the meaning of [section 79](../1957/87-summary-proceedings-act-1957.md#DLM311866) of the Summary Proceedings Act 1957:
+- (b) a fine to which [section 19](../1961/43-crimes-act-1961.md#DLM328088) of the Crimes Act 1961 applies:
+- (c) a fine to which [section 43](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM24025) or [45](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM24040) of the Misuse of Drugs Amendment Act 1978 applies:
+- (d) a fine to which [section 28I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 applies:
+- (e) any amount payable under [section 138A(1)](../2002/9-sentencing-act-2002.md#DLM2602799) of the Sentencing Act 2002
 
 **fines enforcement action** includes the execution of a warrant to arrest a person in respect of the non-payment of the whole or any part of any fine
 
 **identifying information** means personal information that identifies an individual, which may include the individual’s passport number
-
-**reparation** means—
-
-- (a) any amount that is required to be paid under a sentence of reparation; or
-- (b) any amount that is required to be paid under any order of reparation as defined in [section 145D](../2002/9-sentencing-act-2002.md#DLM136888) of the Sentencing Act 2002
 
 **serious default**, in relation to a person, means that—
 
@@ -6004,6 +6002,14 @@ For the purposes of this Act, a constable has all the powers of an immigration o
 - (c) the warrant has not been withdrawn or executed.
 
 1987 No 74 [ss 141AD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), [141AE](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 295(4) **amount of reparation**: inserted, on 13 February 2012, by [section 4(3)](../2011/39-immigration-amendment-act-2011.md#DLM3556900) of the Immigration Amendment Act 2011 (2011 No 39).
+- Section 295(4) **fine**: replaced, on 13 February 2012, by [section 4(1)](../2011/39-immigration-amendment-act-2011.md#DLM3556900) of the Immigration Amendment Act 2011 (2011 No 39).
+- Section 295(4) **reparation**: repealed, on 13 February 2012, by [section 4(2)](../2011/39-immigration-amendment-act-2011.md#DLM3556900) of the Immigration Amendment Act 2011 (2011 No 39).
+
+</details>
 
 <a id="DLM1441064"></a>
 
@@ -11719,7 +11725,7 @@ Clause 3(a) of Schedule 1: revoke and substitute:
 
 ### 1 General
 
-This is a reprint of the Immigration Act 2009. The reprint incorporates all the amendments to the Act as at 20 October 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Immigration Act 2009. The reprint incorporates all the amendments to the Act as at 13 February 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -11759,6 +11765,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Immigration Amendment Act 2011](../2011/39-immigration-amendment-act-2011.md#DLM3556906) (2011 No 39)
 
 [Immigration Act 2009 Commencement Order 2011](../../../secondary-legislation/pco-drafted/2011/316-immigration-act-2009-commencement-order-2011.md#DLM3985495) (SR 2011/316)
 
