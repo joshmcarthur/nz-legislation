@@ -10,9 +10,9 @@ gazetted: "2007-12-13"
 
 # Summary Proceedings (Electronic Transactions) Rules 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/384-summary-proceedings-electronic-transactions-rules-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/384-summary-proceedings-electronic-transactions-rules-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/384-summary-proceedings-electronic-transactions-rules-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/384/en/2007-12-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/384-summary-proceedings-electronic-transactions-rules-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/384-summary-proceedings-electronic-transactions-rules-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/384-summary-proceedings-electronic-transactions-rules-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/384/en/2012-02-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 December 2007
+**Version as at:** 13 February 2012
 
 Anand Satyanand, Governor-General
 
@@ -27,6 +27,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 The Summary Proceedings (Electronic Transactions) Rules 2007 are administered by the Ministry of Justice.
+
+<details><summary>Amendment history</summary>
+
+- Summary Proceedings (Electronic Transactions) Rules 2007: revoked, on 13 February 2012, by [clause 3](../2011/400-summary-proceedings-electronic-transactions-rules-revocation-order-2011.md#DLM4137709) of the Summary Proceedings (Electronic Transactions) Rules Revocation Order 2011 (SR 2011/400).
+
+</details>
 
 Pursuant to [section 212](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM314098) of the Summary Proceedings Act 1957, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following rules.
 
@@ -141,7 +147,7 @@ Date of notification in *Gazette*: 13 December 2007.
 
 ### 1 General
 
-This is a reprint of the Summary Proceedings (Electronic Transactions) Rules 2007. The reprint incorporates all the amendments to the Summary Proceedings (Electronic Transactions) Rules 2007 as at 14 December 2007, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Summary Proceedings (Electronic Transactions) Rules 2007. The reprint incorporates all the amendments to the Summary Proceedings (Electronic Transactions) Rules 2007 as at 13 February 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -181,3 +187,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Summary Proceedings (Electronic Transactions) Rules Revocation Order 2011](../2011/400-summary-proceedings-electronic-transactions-rules-revocation-order-2011.md#DLM4137703) (SR 2011/400)
