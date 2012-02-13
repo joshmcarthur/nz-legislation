@@ -10,9 +10,9 @@ gazetted: "1992-06-04"
 
 # Criminal Proceedings (Enforcement of Fines) Fee Regulations 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/139-criminal-proceedings-enforcement-of-fines-fee-regulations-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/139-criminal-proceedings-enforcement-of-fines-fee-regulations-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/139-criminal-proceedings-enforcement-of-fines-fee-regulations-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/139/en/1992-06-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/139-criminal-proceedings-enforcement-of-fines-fee-regulations-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/139-criminal-proceedings-enforcement-of-fines-fee-regulations-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/139-criminal-proceedings-enforcement-of-fines-fee-regulations-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/139/en/2012-02-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 June 1992
+**Version as at:** 13 February 2012
 
 Thomas Eichelbaum, Administrator of the Government
 
@@ -27,6 +27,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 These regulations are administered by the Ministry of Justice.
+
+<details><summary>Amendment history</summary>
+
+- Criminal Proceedings (Enforcement of Fines) Fee Regulations 1992: revoked, on 13 February 2012, by [regulation 3](../2011/396-criminal-proceedings-enforcement-of-fines-fee-regulations-revocation-order-2011.md#DLM4121511) of the Criminal Proceedings (Enforcement of Fines) Fee Regulations Revocation Order 2011 (SR 2011/396).
+
+</details>
 
 Pursuant to the [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md#DLM327381) and to [section 100A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908 (as substituted by [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) of the Judicature Amendment Act (No 2) 1985), His Excellency the Administrator of the Government, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
@@ -78,7 +84,7 @@ Date of notification in *Gazette*: 4 June 1992.
 
 ### 1 General
 
-This is a reprint of the Criminal Proceedings (Enforcement of Fines) Fee Regulations 1992. The reprint incorporates all the amendments to the regulations as at 5 June 1992, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Criminal Proceedings (Enforcement of Fines) Fee Regulations 1992. The reprint incorporates all the amendments to the regulations as at 13 February 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -118,3 +124,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Criminal Proceedings (Enforcement of Fines) Fee Regulations Revocation Order 2011](../2011/396-criminal-proceedings-enforcement-of-fines-fee-regulations-revocation-order-2011.md#DLM4121505) (SR 2011/396)
