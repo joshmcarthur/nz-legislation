@@ -9,9 +9,9 @@ assent: "2002-05-05"
 
 # Sentencing Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/9-sentencing-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/9-sentencing-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/9-sentencing-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/9/en/2011-05-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/9-sentencing-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/9-sentencing-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/9-sentencing-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/9/en/2012-02-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 May 2011
+**Version as at:** 13 February 2012
 
 **Assent:** 5 May 2002
 
@@ -512,19 +512,24 @@ In sentencing or otherwise dealing with an offender the court—
 
 #### 12 Reparation
 
-(1) If a court is lawfully entitled under [Part 2](#DLM135593) to impose a sentence of reparation, it must impose it unless it is satisfied that the sentence would result in undue hardship for the offender or the dependants of the offender, or that any other special circumstances would make it inappropriate.
+(1) If a court is lawfully entitled under [Part 2](#DLM135593) to impose a sentence or order of reparation, it must impose it unless it is satisfied that the sentence or order would result in undue hardship for the offender or the dependants of the offender, or that any other special circumstances would make it inappropriate.
 
 (1A) When considering undue hardship or other special circumstances under subsection (1), a court must not take into account that the offender is required to pay a levy under [section 105B](#DLM3051112).
 
 (2) A sentence of reparation may be imposed, in relation to any particular offence, on its own or in addition to any other sentence.
 
-(3) If a court does not impose a sentence of reparation in a case where it is lawfully entitled to do so, it must give reasons for not doing so.
+(3) If a court does not impose a sentence or order of reparation in a case where it is lawfully entitled to do so, it must give reasons for not doing so.
+
+(4) In this section, **order of reparation** means an order under [section 106(3)(b)](#DLM136807), [108(2)(b)](#DLM136810), or [110(3)(b](#DLM136814)).
 
 1985 No 120 [s 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
 
 <details><summary>Amendment history</summary>
 
+- Section 12(1): amended, on 13 February 2012, by [section 4(1)](../2011/47-sentencing-amendment-act-2011.md#DLM3558559) of the Sentencing Amendment Act 2011 (2011 No 47).
 - Section 12(1A): inserted, on 1 July 2010, by [section 4](../2009/42-sentencing-offender-levy-amendment-act-2009.md#DLM1826713) of the Sentencing (Offender Levy) Amendment Act 2009 (2009 No 42).
+- Section 12(3): amended, on 13 February 2012, by [section 4(2)](../2011/47-sentencing-amendment-act-2011.md#DLM3558559) of the Sentencing Amendment Act 2011 (2011 No 47).
+- Section 12(4): inserted, on 13 February 2012, by [section 4(3)](../2011/47-sentencing-amendment-act-2011.md#DLM3558559) of the Sentencing Amendment Act 2011 (2011 No 47).
 
 </details>
 
@@ -1064,39 +1069,40 @@ No sentence of any kind may be imposed cumulatively on an indeterminate sentence
 - (b) payment by instalments in respect of the loss, damage, or harm; or
 - (c) both (a) and (b).
 
-(2) If the court imposes on an offender a sentence of reparation and a sentence of a fine, any payments received from the offender must be applied first in satisfaction of the amount due under the sentence of reparation.
+(2) Subsection (3) applies if the court is considering whether to impose—
 
-(3) Subsection (2) is subject to [section 105C](#DLM3051113).
+- (a) more than 1 sentence of reparation on an offender; or
+- (b) a sentence of reparation and a sentence of a fine on an offender; or
+- (c) a sentence of reparation on an offender who is subject to an earlier sentence or order of reparation or an earlier sentence of a fine, or a combination of any of those.
+
+(3) The court must take into account that any payments received from the offender must be applied in the order of priority set out in sections 86E to 86G of the Summary Proceedings Act 1957.
 
 1985 No 120 [s 22(6), (8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
 
 <details><summary>Amendment history</summary>
 
-- Section 35(3): added, on 1 July 2010, by [section 5](../2009/42-sentencing-offender-levy-amendment-act-2009.md#DLM1826714) of the Sentencing (Offender Levy) Amendment Act 2009 (2009 No 42).
+- Section 35(2): replaced, on 13 February 2012, by [section 5](../2011/47-sentencing-amendment-act-2011.md#DLM3558504) of the Sentencing Amendment Act 2011 (2011 No 47).
+- Section 35(3): replaced, on 13 February 2012, by [section 5](../2011/47-sentencing-amendment-act-2011.md#DLM3558504) of the Sentencing Amendment Act 2011 (2011 No 47).
 
 </details>
 
 <a id="DLM136003"></a>
 
-#### 36 Conditions of sentence of reparation
+#### 36 Payment conditions of sentence of reparation
 
-(1) If a court sentences an offender to make reparation, the court must determine the conditions of the sentence in respect of the following matters:
+(1) If a court sentences an offender to make reparation, the court may—
 
-- (a) the total amount of reparation to be paid by the offender:
-- (b) whether the amount is to be paid in 1 lump sum or in instalments:
-- (c) if the amount is to be paid in 1 lump sum, whether it is to be paid immediately or at some specified future date:
-- (d) if the amount is to be paid in instalments, the frequency and amounts of the instalments.
+- (a) make an order, under [section 81(1)(a)](../1957/87-summary-proceedings-act-1957.md#DLM311883) of the Summary Proceedings Act 1957, allowing the offender greater time to pay or allowing the offender to pay by instalments, or both; or
+- (b) make an order, under [section 83(1)](../1957/87-summary-proceedings-act-1957.md#DLM311891) of the Summary Proceedings Act 1957, requiring the offender to pay immediately; or
+- (c) direct the Registrar to determine the conditions of payment of the reparation, including whether to—
+  - (i) require the offender to pay the reparation immediately under [section 83(1)](../1957/87-summary-proceedings-act-1957.md#DLM311891) of the Summary Proceedings Act 1957 (which applies with any necessary modifications); or
+  - (ii) enter into an arrangement with the offender allowing the offender greater time to pay or allowing the offender to pay by instalments, or both, under [section 86](../1957/87-summary-proceedings-act-1957.md#DLM312217) of the Summary Proceedings Act 1957.
 
-(2) The court may not impose a condition that an amount to be paid in 1 lump sum must be paid immediately unless the court is satisfied that the offender has sufficient means to pay it immediately.
-
-(3) If the court imposes a condition on a sentence of reparation that it must be paid immediately in 1 lump sum, [section 83(2)](../1957/87-summary-proceedings-act-1957.md#DLM311891) of the Summary Proceedings Act 1957 applies as if the condition were an order under section 83(1) of that Act.
-
-1985 No 120 [s 24(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
+(2) If the court does not make an order or give a direction under subsection (1), the reparation must be paid in 1 lump sum within the time allowed for the payment of fines generally by [section 80](../1957/87-summary-proceedings-act-1957.md#DLM311879) of the Summary Proceedings Act 1957.
 
 <details><summary>Amendment history</summary>
 
-- Section 36(2): added, on 7 July 2004, by [section 5](../2004/68-sentencing-amendment-act-2004.md#DLM304581) of the Sentencing Amendment Act 2004 (2004 No 68).
-- Section 36(3): added, on 7 July 2004, by [section 5](../2004/68-sentencing-amendment-act-2004.md#DLM304581) of the Sentencing Amendment Act 2004 (2004 No 68).
+- Section 36: replaced, on 13 February 2012, by [section 6](../2011/47-sentencing-amendment-act-2011.md#DLM3558562) of the Sentencing Amendment Act 2011 (2011 No 47).
 
 </details>
 
@@ -1159,7 +1165,15 @@ No sentence of any kind may be imposed cumulatively on an indeterminate sentence
 
 (3) If under an enactment an offender is liable to a fine of a specified amount, the offender may be sentenced to pay a fine of any less amount, unless a minimum fine is expressly provided for by that enactment.
 
-(4) If a court imposes a fine in addition to a sentence of reparation, it must, in fixing the amount of the fine, take into account the amount payable under the sentence of reparation.
+(4) Subsection (4A) applies if a court imposes a fine—
+
+- (a) in addition to a sentence of reparation; or
+- (b) on an offender who is subject to an earlier sentence or order of reparation.
+
+(4A) In fixing the amount of the fine, the court must take into account—
+
+- (a) the amount of reparation payable; and
+- (b) that any payments received from the offender must be applied in the order of priority set out in sections 86E to 86G of the Summary Proceedings Act 1957.
 
 (5) When considering the financial capacity of the offender under subsection (1), the court must not take into account that the offender is required to pay a levy under [section 105B](#DLM3051112).
 
@@ -1167,7 +1181,9 @@ No sentence of any kind may be imposed cumulatively on an indeterminate sentence
 
 <details><summary>Amendment history</summary>
 
-- Section 40(5): added, on 1 July 2010, by [section 6](../2009/42-sentencing-offender-levy-amendment-act-2009.md#DLM1826715) of the Sentencing (Offender Levy) Amendment Act 2009 (2009 No 42).
+- Section 40(4): replaced, on 13 February 2012, by [section 8](../2011/47-sentencing-amendment-act-2011.md#DLM3558508) of the Sentencing Amendment Act 2011 (2011 No 47).
+- Section 40(4A): inserted, on 13 February 2012, by [section 8](../2011/47-sentencing-amendment-act-2011.md#DLM3558508) of the Sentencing Amendment Act 2011 (2011 No 47).
+- Section 40(5): inserted, on 1 July 2010, by [section 6](../2009/42-sentencing-offender-levy-amendment-act-2009.md#DLM1826715) of the Sentencing (Offender Levy) Amendment Act 2009 (2009 No 42).
 
 </details>
 
@@ -1205,6 +1221,18 @@ A declaration as to financial capacity must contain information on all sources o
 - (i) income and realisable assets that the offender does not currently have but which it is anticipated that the offender will receive during the 12 months following the date of giving the declaration:
 - (j) debts:
 - (k) essential outgoings of the offender and his or her dependants.
+
+<a id="DLM4286234"></a>
+
+#### 42A Offender may be detained for purpose of making declaration
+
+A court may direct that an offender be detained in the custody of the court for a period not exceeding 2 hours for the purpose of making a declaration of financial capacity in accordance with [section 42](#DLM136012).
+
+<details><summary>Amendment history</summary>
+
+- Section 42A: inserted, on 13 February 2012, by [section 9](../2011/47-sentencing-amendment-act-2011.md#DLM3558509) of the Sentencing Amendment Act 2011 (2011 No 47).
+
+</details>
 
 <a id="DLM136013"></a>
 
@@ -4465,17 +4493,13 @@ For the purposes of this subpart, unless the context otherwise requires,—
 
 #### 105C Priority of payments received from offender
 
-If the court imposes or has previously imposed on an offender a sentence or an order of reparation or a sentence of a fine, or both, any payments received from the offender must be applied in the following order of priority:
-
-- (a) in payment of the amount due under any sentence or order of reparation:
-- (b) in payment of the offender levy:
-- (c) in payment of any fine.
-
 <details><summary>Amendment history</summary>
 
-- Section 105C: inserted, on 1 July 2010, by [section 7](../2009/42-sentencing-offender-levy-amendment-act-2009.md#DLM1826716) of the Sentencing (Offender Levy) Amendment Act 2009 (2009 No 42).
+- Section 105C: repealed, on 13 February 2012, by [section 11](../2011/47-sentencing-amendment-act-2011.md#DLM3558512) of the Sentencing Amendment Act 2011 (2011 No 47).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM3051114"></a>
 
@@ -4596,21 +4620,25 @@ The Governor-General may, by Order in Council, make regulations for all or any o
   - (iii) loss or damage consequential on any emotional or physical harm or loss of, or damage to, property:
 - (c) make any order that the court is required to make on conviction.
 
-(3A) If the court is considering making an order under subsection (3)(b), it may order a report to be prepared under [section 33](#DLM135597) as if the court were considering imposing a sentence of reparation.
+(3A) [Sections 32 to 38A](#DLM135596) apply, with any necessary modifications, to an order under subsection (3)(b) as they apply to a sentence of reparation.
 
-(4) Despite subsection (3)(b), the court must not order the payment of compensation in respect of any emotional harm, or loss or damage consequential on emotional harm, unless the person who suffered the emotional harm is a person described in paragraph (a) of the definition of victim in [section 4](#DLM135350).
+(4) *\[Repealed\]*
 
-(5) Despite subsection (3)(b), the court must not order the payment of compensation in respect of any consequential loss or damage described in subsection (3)(b)(iii) for which the court believes that a person has entitlements under the [Injury Prevention, Rehabilitation, and Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493).
+(5) *\[Repealed\]*
 
-(6) When determining the amount of compensation to be paid, the court must take into account any offer, agreement, response, measure, or action as described in [section 10](#DLM135548).
+(6) *\[Repealed\]*
 
-(7) Nothing in [section 320](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103478) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 applies to sentencing proceedings.
+(7) *\[Repealed\]*
 
 1985 No 120 [s 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
 
 <details><summary>Amendment history</summary>
 
-- Section 106(3A): inserted, on 7 July 2004, by [section 13](../2004/68-sentencing-amendment-act-2004.md#DLM304595) of the Sentencing Amendment Act 2004 (2004 No 68).
+- Section 106(3A): replaced, on 13 February 2012, by [section 12(1)](../2011/47-sentencing-amendment-act-2011.md#DLM3558564) of the Sentencing Amendment Act 2011 (2011 No 47).
+- Section 106(4): repealed, on 13 February 2012, by [section 12(2)](../2011/47-sentencing-amendment-act-2011.md#DLM3558564) of the Sentencing Amendment Act 2011 (2011 No 47).
+- Section 106(5): repealed, on 13 February 2012, by [section 12(2)](../2011/47-sentencing-amendment-act-2011.md#DLM3558564) of the Sentencing Amendment Act 2011 (2011 No 47).
+- Section 106(6): repealed, on 13 February 2012, by [section 12(2)](../2011/47-sentencing-amendment-act-2011.md#DLM3558564) of the Sentencing Amendment Act 2011 (2011 No 47).
+- Section 106(7): repealed, on 13 February 2012, by [section 12(2)](../2011/47-sentencing-amendment-act-2011.md#DLM3558564) of the Sentencing Amendment Act 2011 (2011 No 47).
 
 </details>
 
@@ -4635,21 +4663,25 @@ The court must not discharge an offender without conviction unless the court is 
   - (iii) loss or damage consequential on any emotional or physical harm or loss of, or damage to, property:
 - (c) make any order that the court is required to make on conviction.
 
-(2A) If the court is considering making an order under subsection (2)(b), it may order a report to be prepared under [section 33](#DLM135597) as if the court were considering imposing a sentence of reparation.
+(2A) [Sections 32 to 38A](#DLM135596) apply, with any necessary modifications, to an order under subsection (2)(b) as they apply to a sentence of reparation.
 
-(3) Despite subsection (2)(b), the court must not order the payment of compensation in respect of any emotional harm, or loss or damage consequential on emotional harm, unless the person who suffered the emotional harm is a person described in paragraph (a) of the definition of victim in [section 4](#DLM135350).
+(3) *\[Repealed\]*
 
-(4) Despite subsection (2)(b), the court must not order the payment of compensation in respect of any consequential loss or damage described in subsection (2)(b)(iii) for which the court believes that a person has entitlements under the [Injury Prevention, Rehabilitation, and Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493).
+(4) *\[Repealed\]*
 
-(5) When determining the amount of compensation to be paid, the court must take into account any offer, agreement, response, measure, or action as described in [section 10](#DLM135548).
+(5) *\[Repealed\]*
 
-(6) Nothing in [section 320](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103478) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 applies to sentencing proceedings.
+(6) *\[Repealed\]*
 
 1985 No 120 [s 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
 
 <details><summary>Amendment history</summary>
 
-- Section 108(2A): inserted, on 7 July 2004, by [section 14](../2004/68-sentencing-amendment-act-2004.md#DLM304596) of the Sentencing Amendment Act 2004 (2004 No 68).
+- Section 108(2A): replaced, on 13 February 2012, by [section 13(1)](../2011/47-sentencing-amendment-act-2011.md#DLM3558565) of the Sentencing Amendment Act 2011 (2011 No 47).
+- Section 108(3): repealed, on 13 February 2012, by [section 13(2)](../2011/47-sentencing-amendment-act-2011.md#DLM3558565) of the Sentencing Amendment Act 2011 (2011 No 47).
+- Section 108(4): repealed, on 13 February 2012, by [section 13(2)](../2011/47-sentencing-amendment-act-2011.md#DLM3558565) of the Sentencing Amendment Act 2011 (2011 No 47).
+- Section 108(5): repealed, on 13 February 2012, by [section 13(2)](../2011/47-sentencing-amendment-act-2011.md#DLM3558565) of the Sentencing Amendment Act 2011 (2011 No 47).
+- Section 108(6): repealed, on 13 February 2012, by [section 13(2)](../2011/47-sentencing-amendment-act-2011.md#DLM3558565) of the Sentencing Amendment Act 2011 (2011 No 47).
 
 </details>
 
@@ -4677,21 +4709,25 @@ The court must not convict and discharge an offender unless it is satisfied that
   - (ii) emotional harm; or
   - (iii) loss or damage consequential on any emotional or physical harm or loss of, or damage to, property.
 
-(3A) If the court is considering making an order under subsection (3)(b), it may order a report to be prepared under [section 33](#DLM135597) as if the court were considering imposing a sentence of reparation.
+(3A) [Sections 32 to 38A](#DLM135596) apply, with any necessary modifications, to an order under subsection (3)(b) as they apply to a sentence of reparation.
 
-(4) Despite subsection (3)(b), the court must not order the payment of compensation in respect of any emotional harm, or loss or damage consequential on emotional harm, unless the person who suffered the emotional harm is a person described in paragraph (a) of the definition of victim in [section 4](#DLM135350).
+(4) *\[Repealed\]*
 
-(5) Despite subsection (3)(b), the court must not order the payment of compensation in respect of any consequential loss or damage described in subsection (3)(b)(iii) for which the court believes that a person has entitlements under the [Injury Prevention, Rehabilitation, and Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493).
+(5) *\[Repealed\]*
 
-(6) When determining the amount of compensation to be paid, the court must take into account any offer, agreement, response, measure, or action as described in [section 10](#DLM135548).
+(6) *\[Repealed\]*
 
-(7) Nothing in [section 320](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103478) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 applies to sentencing proceedings.
+(7) *\[Repealed\]*
 
 1985 No 120 [s 21(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
 
 <details><summary>Amendment history</summary>
 
-- Section 110(3A): inserted, on 7 July 2004, by [section 15](../2004/68-sentencing-amendment-act-2004.md#DLM304597) of the Sentencing Amendment Act 2004 (2004 No 68).
+- Section 110(3A): replaced, on 13 February 2012, by [section 14(1)](../2011/47-sentencing-amendment-act-2011.md#DLM3558566) of the Sentencing Amendment Act 2011 (2011 No 47).
+- Section 110(4): repealed, on 13 February 2012, by [section 14(2)](../2011/47-sentencing-amendment-act-2011.md#DLM3558566) of the Sentencing Amendment Act 2011 (2011 No 47).
+- Section 110(5): repealed, on 13 February 2012, by [section 14(2)](../2011/47-sentencing-amendment-act-2011.md#DLM3558566) of the Sentencing Amendment Act 2011 (2011 No 47).
+- Section 110(6): repealed, on 13 February 2012, by [section 14(2)](../2011/47-sentencing-amendment-act-2011.md#DLM3558566) of the Sentencing Amendment Act 2011 (2011 No 47).
+- Section 110(7): repealed, on 13 February 2012, by [section 14(2)](../2011/47-sentencing-amendment-act-2011.md#DLM3558566) of the Sentencing Amendment Act 2011 (2011 No 47).
 
 </details>
 
@@ -5757,13 +5793,16 @@ If the Registrar has reasonable grounds to believe that a motor vehicle that is 
 
 (3) Subsection (1) applies regardless of whether the offender owned or had an interest in the motor vehicle.
 
-(4) [Part 3](../1957/87-summary-proceedings-act-1957.md#DLM311863) (except [sections 84](../1957/87-summary-proceedings-act-1957.md#DLM312202) and [85](../1957/87-summary-proceedings-act-1957.md#DLM312206)) of the Summary Proceedings Act 1957 or (as the case may require) [sections 19 to 19F](../1961/43-crimes-act-1961.md#DLM328088) of the Crimes Act 1961 apply with any necessary modifications to any amount the offender is liable to pay under subsection (1) as if it were a fine.
+(4) Part 3 (except [section 84](../1957/87-summary-proceedings-act-1957.md#DLM312202)) of the Summary Proceedings Act 1957 (or, if applicable, [section 19](../1961/43-crimes-act-1961.md#DLM328088) of the Crimes Act 1961 or [section 28I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947) applies with any necessary modifications to any amount the offender is liable to pay under subsection (1) as if it were a fine.
 
-(5) A certificate appearing to have been signed by the Registrar that, following the sale or disposal of a motor vehicle, the offender is liable to pay a sum under subsection (1) is, in the absence of proof to the contrary, sufficient evidence of the facts certified, without proof of the signature or office of the person appearing to have signed the certificate.
+(5) A certificate issued by the Registrar that, following the sale or disposal of a motor vehicle, the offender is liable to pay a sum under subsection (1) is, in the absence of proof to the contrary, sufficient evidence of the facts certified.
 
 <details><summary>Amendment history</summary>
 
 - Section 138A: inserted, on 1 December 2009, by [section 18](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2470241) of the Sentencing (Vehicle Confiscation) Amendment Act 2009 (2009 No 37).
+- Section 138A(4): replaced, on 13 February 2012, by [section 31(1)](../2011/47-sentencing-amendment-act-2011.md#DLM3558540) of the Sentencing Amendment Act 2011 (2011 No 47).
+- Section 138A(5): amended, on 13 February 2012, by [section 31(2)(a)](../2011/47-sentencing-amendment-act-2011.md#DLM3558540) of the Sentencing Amendment Act 2011 (2011 No 47).
+- Section 138A(5): amended, on 13 February 2012, by [section 31(2)(b)](../2011/47-sentencing-amendment-act-2011.md#DLM3558540) of the Sentencing Amendment Act 2011 (2011 No 47).
 
 </details>
 
@@ -6271,32 +6310,40 @@ Nothing in this Act limits or affects the Royal prerogative of mercy.
 
 <a id="DLM136879"></a>
 
-#### 145 Enforcement of payment of amounts under sentence of reparation, reparation orders, etc
+#### 145 Maximum period of detention for administrative tasks
 
-(1) This section applies to—
+(1) The purpose of this section is to provide for the maximum period for which an offender may be detained in the custody of the court, on any 1 occasion, to allow any administrative tasks to be completed if—
 
-- (a) any amount that is required to be paid under a sentence of reparation; or
-- (b) any amount that is required to be paid under any order made under [section 106](#DLM136807), [section 108](#DLM136810), or [section 110](#DLM136814); or
-- (c) the amount of any levy payable under [section 105B](#DLM3051112).
+- (a) 2 or more of those tasks apply or relate to the offender; and
+- (b) they have to be completed at the same time.
 
-(2) [Part 3](../1957/87-summary-proceedings-act-1957.md#DLM311863) of the Summary Proceedings Act 1957 or (as the case may require) [sections 19 to 19F](../1961/43-crimes-act-1961.md#DLM328088) of the Crimes Act 1961 apply with all necessary modifications as if the amount to be paid were a fine.
+(2) An offender may be detained in the custody of the court for a period not exceeding 3 hours if the offender is required, at any time before sentencing, to complete both of the following:
 
-(2A) However, if the only amount payable is the levy,—
+- (a) make a declaration of financial capacity in accordance with [section 42](#DLM136012):
+- (b) make a declaration of ownership of a motor vehicle in accordance with [section 130](#DLM136859).
 
-- (a) [Part 3](../1957/87-summary-proceedings-act-1957.md#DLM311863) of the Summary Proceedings Act 1957 applies (even if [sections 19](../1961/43-crimes-act-1961.md#DLM328088) and [19B to 19F](../1961/43-crimes-act-1961.md#DLM328093) of the Crimes Act 1961 would be applicable); but
-- (b) [sections 83(2)(a) and (b)](../1957/87-summary-proceedings-act-1957.md#DLM311891), [87(1)(a)](../1957/87-summary-proceedings-act-1957.md#DLM312228), and [88](../1957/87-summary-proceedings-act-1957.md#DLM312264) of the Summary Proceedings Act 1957 do not apply and the following references must be read as follows:
-  - (i) the reference in [section 88B(1)(a)](../1957/87-summary-proceedings-act-1957.md#DLM312502) to the amount of $25 must be read as a reference to the amount of the levy (being $50 or any other amount that may be prescribed by regulation); and
-  - (ii) the reference in [section 88B(1)(b)](../1957/87-summary-proceedings-act-1957.md#DLM312502) to 3 years must be read as a reference to 1 year.
+(3) An offender may be detained in the custody of the court for a period specified in subsection (4) if, at any time after sentencing, 2 or more of the following are required to be completed:
 
-(3) The remission of the whole or any part of the amount required to be paid under a sentence of reparation does not affect the right of the person who suffered the harm, loss, or damage to bring civil proceedings, or make claims under any accident compensation legislation applicable at the time of the offending, to recover the amount so remitted.
+- (a) the offender to make a declaration of financial capacity in accordance with [section 42](#DLM136012):
+- (b) an order for a community-based sentence to be drawn up and a copy given to the offender under [section 74](#DLM136090):
+- (c) an order for a sentence of home detention to be drawn up and a copy given to the offender under [section 80ZC](#DLM136429):
+- (d) a non-association order to be drawn up and a copy given to the offender under [section 115](#DLM136821):
+- (e) a protection order to be drawn up and served on the offender under [section 123E](#DLM3051175).
 
-1985 No 120 [s 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
+(4) The period referred to in subsection (3) is—
+
+- (a) a period not exceeding 3 hours if any 2 administrative tasks are required to be completed; or
+- (b) a period not exceeding 4 hours if any 3 or more administrative tasks are required to be completed.
+
+(5) If an offender is detained in the custody of the court for 2 or more orders for community-based sentences to be drawn up under [section 74](#DLM136090), each order is a separate administrative task for the purposes of subsection (4).
+
+(6) Nothing in this section limits or affects [sections 42A](#DLM4286234), [74(4)](#DLM136090), [80ZC(4)](#DLM136429), [115(2)](#DLM136821), [123E(2)](#DLM3051175), and [130(3)](#DLM136859) if the administrative task described in each of those sections is undertaken separately on any 1 occasion, rather than in conjunction with other administrative tasks.
+
+(7) In this section, **administrative task** means a task of a kind specified in subsection (2) or, as the case may be, subsection (3).
 
 <details><summary>Amendment history</summary>
 
-- Section 145(1)(b): amended, on 1 July 2010, by [section 8(1)](../2009/42-sentencing-offender-levy-amendment-act-2009.md#DLM1826734) of the Sentencing (Offender Levy) Amendment Act 2009 (2009 No 42).
-- Section 145(1)(c): added, on 1 July 2010, by [section 8(1)](../2009/42-sentencing-offender-levy-amendment-act-2009.md#DLM1826734) of the Sentencing (Offender Levy) Amendment Act 2009 (2009 No 42).
-- Section 145(2A): inserted, on 1 July 2010, by [section 8(2)](../2009/42-sentencing-offender-levy-amendment-act-2009.md#DLM1826734) of the Sentencing (Offender Levy) Amendment Act 2009 (2009 No 42).
+- Section 145: replaced, on 13 February 2012, by [section 39](../2011/47-sentencing-amendment-act-2011.md#DLM3558549) of the Sentencing Amendment Act 2011 (2011 No 47).
 
 </details>
 
@@ -6304,85 +6351,49 @@ Nothing in this Act limits or affects the Royal prerogative of mercy.
 
 #### 145A Manner in which amounts of reparation must be applied in cases involving same offence
 
-(1) This section applies if a person (the **liable person**) is required to pay an amount of reparation to 2 or more persons in relation to the same offence (whether the requirement to pay the amount of reparation arose before or after the commencement of this section).
-
-(2) Any payments received from the liable person must be applied, as between the persons in whose favour the sentence of reparation or order of reparation (or both) was made, in the proportion that reflects the relative total or proportionate amounts ordered to be paid to each of them under the sentence or order (or both or if there was no such order, in equal amounts).
-
-(3) Subsection (2) applies subject to any contrary direction by a court.
-
 <details><summary>Amendment history</summary>
 
-- Section 145A: inserted, on 10 April 2006, by [section 4](../2006/12-sentencing-amendment-act-2006.md#DLM372241) of the Sentencing Amendment Act 2006 (2006 No 12).
+- Section 145A: repealed, on 13 February 2012, by [section 40](../2011/47-sentencing-amendment-act-2011.md#DLM3558552) of the Sentencing Amendment Act 2011 (2011 No 47).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM136883"></a>
 
 #### 145B Manner in which amounts of reparation must be applied in cases involving different offences
 
-(1) This section applies—
-
-- (a) if a person (the **liable person**) is required to pay an amount of reparation to a person or persons in relation to an offence; and
-- (b) if the liable person is later required to pay an amount of reparation to another person or other persons in relation to another offence; and
-- (c) if both the amounts referred to in paragraphs (a) and (b) have not been paid in full; and
-- (d) whether the requirements to pay the amounts referred to in paragraphs (a) and (b) arose before or after the commencement of this section.
-
-(2) For the purpose of subsection (1) it does not matter whether or not the offence referred to in subsection (1)(b) is of the same kind as the offence referred to in subsection (1)(a).
-
-(3) Any payments received from the liable person must, in respect of 1 or more sentences of reparation or orders of reparation (or both) imposed on the same day in respect of different offences committed by the liable person, be applied (in accordance with [section 145A](#DLM136880) if applicable)—
-
-- (a) as between the persons in whose favour the sentences of reparation or orders of reparation (or both) were made; and
-- (b) in the proportion that reflects the relative total or proportionate amounts ordered to be paid to each of them under the sentences or orders (or both).
-
-(4) Any payments received from the liable person must, in respect of sentences of reparation or orders of reparation (or both) imposed on the liable person on different days, be applied (in accordance with [section 145A](#DLM136880) or subsection (3), if applicable) first in satisfaction of the amount of reparation that is payable to the person or persons in whose favour the sentence of reparation or the order of reparation (or both) was made first.
-
-(5) After the amount of reparation referred to in subsection (4) has been paid in full, any further payments received from the liable person must next be applied (in accordance with [section 145A](#DLM136880) or subsection (3), if applicable) to the person or persons in whose favour the sentence of reparation or the order of reparation (or both) was next made.
-
-(6) This section applies subject to any contrary direction by a court.
-
 <details><summary>Amendment history</summary>
 
-- Section 145B: inserted, on 10 April 2006, by [section 4](../2006/12-sentencing-amendment-act-2006.md#DLM372241) of the Sentencing Amendment Act 2006 (2006 No 12).
+- Section 145B: repealed, on 13 February 2012, by [section 40](../2011/47-sentencing-amendment-act-2011.md#DLM3558552) of the Sentencing Amendment Act 2011 (2011 No 47).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM136886"></a>
 
 #### 145C No Crown liability for error, etc, in applying payments of amounts of reparation
 
-The Crown is not liable to any person for any error, omission, or delay in applying any payment of an amount of reparation in accordance with [section 145A](#DLM136880) or [section 145B](#DLM136883).
-
 <details><summary>Amendment history</summary>
 
-- Section 145C: inserted, on 10 April 2006, by [section 4](../2006/12-sentencing-amendment-act-2006.md#DLM372241) of the Sentencing Amendment Act 2006 (2006 No 12).
+- Section 145C: repealed, on 13 February 2012, by [section 40](../2011/47-sentencing-amendment-act-2011.md#DLM3558552) of the Sentencing Amendment Act 2011 (2011 No 47).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM136888"></a>
 
 #### 145D Definitions for sections 145A to 145C
 
-In [sections 145A to 145C](#DLM136880),—
-
-**amount of reparation** means—
-
-- (a) any amount that is required to be paid under a sentence of reparation; or
-- (b) any amount that is required to be paid under any order of reparation
-
-**order of reparation** means—
-
-- (a) an order made under [section 106](#DLM136807), [section 108](#DLM136810), or [section 110](#DLM136814); or
-- (b) an order made in respect of a child, or any parent or guardian of that child, under [section 84(1)(b)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM150084) of the Children, Young Persons, and Their Families Act 1989; or
-- (c) an order made in respect of a young person, or any parent or guardian of that young person, under [section 283(f) or (g)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153436) of the Children, Young Persons, and Their Families Act 1989; or
-- (d) an order that—
-  - (i) requires the payment of any amount as compensation or restitution to the victim of an offence against any enactment; and
-  - (ii) is declared by the Governor-General, by Order in Council, to be an order of reparation for the purposes of [sections 145A to 145C](#DLM136880).
-
 <details><summary>Amendment history</summary>
 
-- Section 145D: inserted, on 10 April 2006, by [section 4](../2006/12-sentencing-amendment-act-2006.md#DLM372241) of the Sentencing Amendment Act 2006 (2006 No 12).
+- Section 145D: repealed, on 13 February 2012, by [section 40](../2011/47-sentencing-amendment-act-2011.md#DLM3558552) of the Sentencing Amendment Act 2011 (2011 No 47).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM136894"></a>
 
@@ -7301,7 +7312,7 @@ The purpose of this Act is to—
 
 ### 1 General
 
-This is a reprint of the Sentencing Act 2002. The reprint incorporates all the amendments to the Act as at 10 May 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Sentencing Act 2002. The reprint incorporates all the amendments to the Act as at 13 February 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -7341,6 +7352,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Sentencing Amendment Act 2011](../2011/47-sentencing-amendment-act-2011.md#DLM3558554) (2011 No 47)
 
 Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293)
 
