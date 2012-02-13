@@ -9,9 +9,9 @@ assent: "1957-10-24"
 
 # Summary Proceedings Act 1957
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2011-08-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2012-02-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 August 2011
+**Version as at:** 13 February 2012
 
 **Assent:** 24 October 1957
 
@@ -53,12 +53,6 @@ An Act to consolidate and amend certain enactments of the General Assembly relat
   - (iii) a building society within the meaning of the [Building Societies Act 1965](../1965/22-building-societies-act-1965.md#DLM367767); but
 - (b) does not include the Reserve Bank of New Zealand established under the [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363) (except in relation to an account maintained by that bank for an employee of the bank)
 
-<details><summary>Amendment history</summary>
-
-- Bank: this definition was inserted, as from 1 November 1998, by [section 2](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428844) Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
-
-</details>
-
 **benefit**—
 
 - (a) means a benefit within the meaning of [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964; but
@@ -68,13 +62,6 @@ An Act to consolidate and amend certain enactments of the General Assembly relat
   - (iii) a child disability allowance payable under [section 39A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act; or
   - (iv) temporary additional support under [section 61G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act or a special benefit continued under [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004; or
   - (v) a disability allowance payable under [section 69C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act
-
-<details><summary>Amendment history</summary>
-
-- Benefit: this definition was inserted, as from 1 November 1998, by [section 2](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428844) Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
-- Benefit: paragraph (b)(iv) was substituted, as from 1 April 2006, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) Social Security (Working for Families) Amendment Act 2004 (2004 No 51). *See*[sections 23 to 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of that Act as to the transitional provisions.
-
-</details>
 
 **committal for trial** means committal to the High Court or a District Court under [section 184N](#DLM2185868)
 
@@ -86,19 +73,7 @@ An Act to consolidate and amend certain enactments of the General Assembly relat
 
 **Court nearest to the committing Court** or any similar expression, includes, in relation to a District Court, any such Court presided over by a trial Judge sitting at the same place as the committing Court
 
-<details><summary>Amendment history</summary>
-
-- Court nearest to the committing Court: this definition was inserted, as from 1 May 1981, by section 3(1) and (2) Summary Proceedings Amendment Act 1980 (1980 No 84).
-
-</details>
-
 **Crown organisation** has the same meaning as in section 4 of the Crown Organisations (Criminal Liability) Act 2002
-
-<details><summary>Amendment history</summary>
-
-- Crown organisation: this definition was inserted, as from 18 October 2002, by [section 29(1)](../2002/37-crown-organisations-criminal-liability-act-2002.md#DLM157108) Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
-
-</details>
 
 **defendant** means any person charged with an offence; and includes—
 
@@ -106,15 +81,6 @@ An Act to consolidate and amend certain enactments of the General Assembly relat
 - (b) any person on whom a notice of prosecution has been served pursuant to [section 20A](#DLM311328); and
 - (c) in relation to an infringement offence for which an infringement notice has been issued, any person served with a reminder notice in respect of the offence, or any person who gives notice requesting a hearing in respect of the offence, pursuant to [section 21](#DLM311346); and
 - (d) a Crown organisation, if proceedings are brought against that organisation for an offence referred to in [section 6](../2002/37-crown-organisations-criminal-liability-act-2002.md#DLM156462) of the Crown Organisations (Criminal Liability) Act 2002
-
-<details><summary>Amendment history</summary>
-
-- Defendant: this definition was substituted, as from 1 November 1980, by section 15(1) Transport Amendment Act 1980 (1980 No 96).
-- Defendant: paragraph (c) of this definition was substituted, as from 1 November 1987, by [section 2(1)](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122222) Summary Proceedings Amendment Act 1987 (1987 No 165).
-- Defendant: paragraph (c) of this definition was amended, as from 18 October 2002, by [section 29(2)](../2002/37-crown-organisations-criminal-liability-act-2002.md#DLM157108) Crown Organisations (Criminal Liability) Act 2002 (2002 No 37) by inserting the expression “; and”.
-- Defendant: paragraph (d) of this definition was inserted, as from 18 October 2002, by [section 29(2)](../2002/37-crown-organisations-criminal-liability-act-2002.md#DLM157108) Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
-
-</details>
 
 **indictable offence** means any offence for which the defendant may be proceeded against by indictment:
 
@@ -126,21 +92,7 @@ provided that an offence shall not be deemed to be an indictable offence solely 
 - (b) a person who files a notice of prosecution pursuant to [section 20A(2)](#DLM311328); and
 - (c) in relation to an infringement offence for which an infringement notice has been issued, the Department, local body, or other authority in or by which the officer or employee who issued the notice was employed
 
-<details><summary>Amendment history</summary>
-
-- Informant: this definition was substituted, as from 1 November 1980, by section 15(1) Transport Amendment Act 1980 (1980 No 96). *See* section 1(2) of that Act and [SR 1981/294](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1981/294-transport-amendment-act-commencement-order-no-2-1981.md).
-- Informant: paragraph (c) was substituted, as from 1 November 1987, by [section 2(1)](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122222) Summary Proceedings Amendment Act 1987 (1987 No 165).
-- Informant: paragraph (c) was amended, as from 1 July 1991, by section 21 Weights and Measures Amendment Act 1991 (1991 No 9) by adding the words “or employee”.
-
-</details>
-
 **infringement fee**, in relation to an infringement offence, means the amount fixed as the infringement fee for the offence by or under the Act under which the offence is created
-
-<details><summary>Amendment history</summary>
-
-- Infringement fee: this definition was inserted, as from 1 November 1987, by [section 2(3)](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122222) Summary Proceedings Amendment Act 1987 (1987 No 165).
-
-</details>
 
 **infringement notice** means a notice issued under—
 
@@ -162,29 +114,9 @@ provided that an offence shall not be deemed to be an indictable offence solely 
 
 **infringement offence** means any offence under any Act in respect of which a person may be issued with an infringement notice
 
-<details><summary>Amendment history</summary>
-
-- infringement offence: this definition was inserted, as from 1 November 1987, by [section 2(3)](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122222) Summary Proceedings Amendment Act 1987 (1987 No 165).
-
-</details>
-
 **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
 
-<details><summary>Amendment history</summary>
-
-- medical practitioner: this definition was inserted, as from 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) Health Practitioners Competence Assurance Act 2003 (2003 No 48). *See* [sections 178 to 227](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205017) of that Act as to the transitional provisions.
-
-</details>
-
-**minor traffic offence**
-
-<details><summary>Amendment history</summary>
-
-- Minor traffic offence: this definition was inserted, as from 1 November 1980, by section 15(2) Transport Amendment Act 1980 (1980 No 96).
-- Minor traffic offence: this definition was amended, as from 30 April 1986, by section [52](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) Transport (Vehicle and Driver Registration and Licensing) Act 1986 (1986 No 6) by substituting the words “Part 4 or Part 5 of the Transport Act 1962 or against any regulation or bylaw made under that Act, the Transport (Vehicle and Driver Registration and Licensing) Act 1986 or any regulation made under that Act” for the words “Parts 2 to 5 of the Transport Act 1962 or against any regulation or bylaw made under that Act”.
-- Minor traffic offence: this definition was repealed, as from 1 November 1987, by [section 2(4)](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122222) Summary Proceedings Amendment Act 1987 (1987 No 165).
-
-</details>
+**Police employee** has the same meaning as in section 4 of the Policing Act 2008
 
 **Registrar** means the Registrar of a Court; and includes any Deputy Registrar
 
@@ -192,21 +124,9 @@ provided that an offence shall not be deemed to be an indictable offence solely 
 
 **sentenced to detention** includes sentenced to imprisonment or borstal training or detention in a detention centre; and **sentence of detention** has a corresponding meaning
 
-<details><summary>Amendment history</summary>
-
-- Sentenced to detention: this definition was amended by section 2 Summary Proceedings Amendment Act 1973 (1973 No 117) by omitting the words “or corrective training”.
-
-</details>
-
 **summary offence** means any offence for which the defendant may not, except pursuant to an election made under [section 66](#DLM311786), be proceeded against by indictment; and, where the enactment creating an offence expressly provides that it may be dealt with either summarily or on indictment, includes such an offence that is dealt with summarily
 
 **trial Judge**, in relation to a District Court, means a Judge who holds a warrant under [section 28B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 to conduct trials on indictment.
-
-<details><summary>Amendment history</summary>
-
-- Trial Judge: this definition was inserted, as from 1 May 1981, by section 3(3) Summary Proceedings Amendment Act 1980 (1980 No 84).
-
-</details>
 
 (2) A representative of a corporation need not be appointed under the seal of the corporation, and a statement in writing purporting to be signed by a managing director of the corporation, or by any person (by whatever name called) having, or being one of the persons having, the management of the affairs of the corporation to the effect that the person named in the statement has been appointed as the representative of the corporation for the purposes of this Act shall be admissible without further proof as *prima facie* evidence that that person has been so appointed.
 
@@ -214,25 +134,47 @@ provided that an offence shall not be deemed to be an indictable offence solely 
 
 <details><summary>Amendment history</summary>
 
+- Section 2(1) **bank**: inserted, on 1 November 1998, by [section 2](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428844) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 2(1) **benefit**: inserted, on 1 November 1998, by [section 2](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428844) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 2(1) **benefit** paragraph (b)(iv): substituted, on 1 April 2006, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 - Section 2(1) **committal for trial**: inserted, on 1 May 1981, by section 3 of the Summary Proceedings Amendment Act 1980 (1980 No 84).
 - Section 2(1) **committal for trial**: amended, on 29 June 2009, by [section 15](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380046) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 - Section 2(1) **constable**: substituted, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
-- Infringement notice: this definition was substituted, as from 1 July 1996, by [section 79](../1996/13-dog-control-act-1996.md#DLM375484) Dog Control Act 1996 (1996 No 13).
+- Section 2(1) **Court nearest to the committing Court**: inserted, on 1 May 1981, by section 3(1) and (2) Summary Proceedings Amendment Act 1980 (1980 No 84).
+- Section 2(1) **Crown organisation**: inserted, on 18 October 2002, by [section 29(1)](../2002/37-crown-organisations-criminal-liability-act-2002.md#DLM157108) of the Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
+- Section 2(1) **defendant**: substituted, on 1 November 1980, by section 15(1) of the Transport Amendment Act 1980 (1980 No 96).
+- Section 2(1) **defendant** paragraph (c): substituted, on 1 November 1987, by [section 2(1)](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122222) of the Summary Proceedings Amendment Act 1987 (1987 No 165).
+- Section 2(1) **defendant** paragraph (c): amended, on 18 October 2002, by [section 29(2)](../2002/37-crown-organisations-criminal-liability-act-2002.md#DLM157108) of the Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
+- Section 2(1) **defendant** paragraph (d): inserted, on 18 October 2002, by [section 29(2)](../2002/37-crown-organisations-criminal-liability-act-2002.md#DLM157108) of the Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
+- Section 2(1) **informant**: substituted, on 1 November 1980, by section 15(1) of the Transport Amendment Act 1980 (1980 No 96).
+- Section 2(1) **informant** paragraph (c): substituted, on 1 November 1987, by [section 2(1)](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122222) of the Summary Proceedings Amendment Act 1987 (1987 No 165).
+- Section 2(1) **informant** paragraph (c): amended, on 1 July 1991, by section 21 of the Weights and Measures Amendment Act 1991 (1991 No 9).
+- Section 2(1) **infringement fee**: inserted, on 1 November 1987, by [section 2(3)](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122222) of the Summary Proceedings Amendment Act 1987 (1987 No 165).
+- Section 2(1) **infringement notice**: substituted, on 1 July 1996, by [section 79](../1996/13-dog-control-act-1996.md#DLM375484) of the Dog Control Act 1996 (1996 No 13).
 - Section 2(1) **infringement notice** paragraph (a): repealed, on 10 May 2011, by [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Infringement notice: paragraph (ba) of this definition was inserted, as from 18 June 2007, by [section 22(2)](../2006/64-financial-reporting-amendment-act-2006.md#DLM392468) Financial Reporting Amendment Act 2006 (2006 No 64). *See* [section 23(3) and (4)](../2006/64-financial-reporting-amendment-act-2006.md#DLM392470) of that Act regarding the accounting periods to which amendments apply. *See* [clause 2(1)](../../../secondary-legislation/pco-drafted/2007/110-financial-reporting-amendment-act-2006-commencement-order-2007.md#DLM435719) Financial Reporting Amendment Act 2006 Commencement Order 2007 (SR 2007/110).
+- Section 2(1) **infringement notice** paragraph (ba): inserted, on 18 June 2007, by [section 22(2)](../2006/64-financial-reporting-amendment-act-2006.md#DLM392468) of the Financial Reporting Amendment Act 2006 (2006 No 64).
 - Section 2(1) **infringement notice** paragraph (ca): inserted, on 4 May 2010, by [section 18](../2006/71-gas-amendment-act-2006.md#DLM396751) of the Gas Amendment Act 2006 (2006 No 71).
 - Section 2(1) **infringement notice** paragraph (da): inserted, on 1 April 2010, by [section 185](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397798) of the Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74).
-- Infringement notice: paragraph (e) of this definition was substituted, as from 7 May 1999, by [section 6](../1999/29-biosecurity-amendment-act-1999.md#DLM23933) Biosecurity Amendment Act 1999 (1999 No 29).
-- Infringement notice: paragraph (f) of this definition was substituted, as from 9 October 2006, by [section 4](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372259) Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 2(1) **infringement notice**  paragraph (e): substituted, on 7 May 1999, by [section 6](../1999/29-biosecurity-amendment-act-1999.md#DLM23933) of the Biosecurity Amendment Act 1999 (1999 No 29).
+- Section 2(1) **infringement notice** paragraph (f): substituted, on 9 October 2006, by [section 4](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372259) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 2(1) **infringement notice** paragraph (fa): inserted, on 1 April 2010, by [section 43](../2006/70-electricity-amendment-act-2006.md#DLM396293) of the Electricity Amendment Act 2006 (2006 No 70).
-- Infringement notice: paragraph (fa) of this definition was inserted, as from 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) Land Transport Act 1998 (1998 No 110).
-- Infringement notice: a second paragraph (fa) of this definition was inserted, as from 9 September 1999, by [section 87(1)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM41012) Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Infringement notice: a third paragraph (fa) of this definition was inserted, as from 1 January 2000, by [section 194](../1999/142-animal-welfare-act-1999.md#DLM51965) Animal Welfare Act (1999 No 142).
-- Infringement notice: the three paragraphs (fa) of this definition were repealed, as from 9 October 2006, by [section 4](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372259) Summary Proceedings Amendment Act 2006 (2006 No 13).
-- Infringement notice: paragraph (fb) of this definition was inserted, as from 1 July 2004, by [section 374](../2003/51-gambling-act-2003.md#DLM210735) Gambling Act 2003 (2003 No 51). *See*[sections 376](../2003/51-gambling-act-2003.md#DLM210737) and [377](../2003/51-gambling-act-2003.md#DLM210738) of that Act for the savings and transitional provisions. See [clause 2(3)](../../../secondary-legislation/pco-drafted/2003/384-gambling-act-commencement-order-2003.md#DLM235762) Gambling Act Commencement Order 2003 (SR 2003/384).
-- Infringement notice: paragraph (fb) of this definition was repealed, as from 9 October 2006, by [section 4](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372259) Summary Proceedings Amendment Act 2006 (2006 No 13).
-- Infringement notice: paragraph (g) of this definition was substituted, as from 9 October 2006, by [section 4](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372259) Summary Proceedings Amendment Act 2006 (2006 No 13).
-- Infringement notice: paragraphs (h) to (k) of this definition were inserted, as from 9 October 2006, by [section 4](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372259) Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 2(1) **infringement notice** paragraph (fa): inserted, on 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) of the Land Transport Act 1998 (1998 No 110).
+- Section 2(1) **infringement notice** a second paragraph (fa): inserted, on 9 September 1999, by [section 87(1)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM41012) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 2(1) **infringement notice** a third paragraph (fa): inserted, on 1 January 2000, by [section 194](../1999/142-animal-welfare-act-1999.md#DLM51965) of the Animal Welfare Act (1999 No 142).
+- Section 2(1) **infringement notice** the three paragraphs (fa): repealed, on 9 October 2006, by [section 4](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372259) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 2(1) **infringement notice** paragraph (fb): inserted, on 1 July 2004, by [section 374](../2003/51-gambling-act-2003.md#DLM210735) of the Gambling Act 2003 (2003 No 51).
+- Section 2(1) **infringement notice** paragraph (fb): repealed, on 9 October 2006, by [section 4](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372259) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 2(1) **infringement notice** paragraph (g): substituted, on 9 October 2006, by [section 4](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372259) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 2(1) **infringement notice** paragraph (h): inserted, on 9 October 2006, by [section 4](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372259) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 2(1) **infringement notice** paragraph (i): inserted, on 9 October 2006, by [section 4](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372259) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 2(1) **infringement notice** paragraph (j): inserted, on 9 October 2006, by [section 4](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372259) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 2(1) **infringement notice** paragraph (k): inserted, on 9 October 2006, by [section 4](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372259) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 2(1) **infringement offence**: inserted, on 1 November 1987, by [section 2(3)](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122222) of the Summary Proceedings Amendment Act 1987 (1987 No 165).
+- Section 2(1) **medical practitioner**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 2(1) **minor traffic offence**: repealed, on 1 November 1987, by [section 2(4)](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122222) of the Summary Proceedings Amendment Act 1987 (1987 No 165).
+- Section 2(1) **Police employee**: inserted, on 13 February 2012, by [section 4](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3557948) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 2(1) **sentenced to detention**: amended, by section 2 of the Summary Proceedings Amendment Act 1973 (1973 No 117).
+- Section 2(1) **trial Judge**: inserted, on 1 May 1981, by section 3(3) of the Summary Proceedings Amendment Act 1980 (1980 No 84).
 
 </details>
 
@@ -273,10 +215,10 @@ provided that an offence shall not be deemed to be an indictable offence solely 
 
 <details><summary>Amendment history</summary>
 
-- Section 3 was substituted by section 2 Summary Proceedings Amendment Act 1961 (1961 No 44).
-- Subsection (1)(i) was repealed, as from 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) Bail Act 2000 (2000 No 38). *See* [section 75](../2000/38-bail-act-2000.md#DLM69644) of that Act as to the savings provisions.
-- Subsection (1)(jj) was inserted by section 3(1) Summary Proceedings Amendment Act 1973 (1973 No 117).
-- Subsection (1)(k) was repealed, as from 1 August 2007, by [section 215](../2006/69-evidence-act-2006.md#DLM394551) Evidence Act 2006 (2006 No 69). *See* [clause 2(2)](../../../secondary-legislation/pco-drafted/2007/190-evidence-act-2006-commencement-order-2007.md#DLM442435) Evidence Act 2006 Commencement Order 2007 (SR 2007/190).
+- Section 3: substituted, by section 2 of the Summary Proceedings Amendment Act 1961 (1961 No 44).
+- Section 3(1)(i): repealed, on 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) of the Bail Act 2000 (2000 No 38).
+- Section 3(1)(jj): inserted, by section 3(1) of the Summary Proceedings Amendment Act 1973 (1973 No 117).
+- Section 3(1)(k): repealed, on 1 August 2007, by [section 215](../2006/69-evidence-act-2006.md#DLM394551) of the Evidence Act 2006 (2006 No 69).
 
 </details>
 
@@ -296,8 +238,8 @@ The summary criminal jurisdiction of a District Court must be exercised in accor
 
 <details><summary>Amendment history</summary>
 
-- Section 4 was substituted, as from 1 May 1981, by section 4 Summary Proceedings Amendment Act 1980 (1980 No 84).
-- Sections 4 and 5 were substituted, as from 30 June 1998, by [section 2(1)](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427934) Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
+- Section 4: substituted, on 1 May 1981, by section 4 of the Summary Proceedings Amendment Act 1980 (1980 No 84).
+- Section 4: substituted, on 30 June 1998, by [section 2(1)](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427934) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
 
 </details>
 
@@ -337,8 +279,9 @@ The summary criminal jurisdiction of a District Court must be exercised in accor
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was substituted by section 3(1) Summary Proceedings Amendment Act 1961 (1961 No 44).
-- Subsection (2)(aa) and (bb) were inserted respectively by section 4(1) and (2) Summary Proceedings Amendment Act 1973 (1973 No 117).
+- Section 6(2): substituted, by section 3(1) of the Summary Proceedings Amendment Act 1961 (1961 No 44).
+- Section 6(2)(aa): inserted, respectively by section 4(1) and (2) of the Summary Proceedings Amendment Act 1973 (1973 No 117).
+- Section 6(2)(bb): inserted, respectively by section 4(1) and (2) of the Summary Proceedings Amendment Act 1973 (1973 No 117).
 - Section 6(3): added, on 1 June 2010, by [section 13](../2010/33-sentencing-and-parole-reform-act-2010.md#DLM2836314) of the Sentencing and Parole Reform Act 2010 (2010 No 33).
 
 </details>
@@ -364,8 +307,7 @@ The summary criminal jurisdiction of a District Court must be exercised in accor
 
 <details><summary>Amendment history</summary>
 
-- The original section 7 was amended by section 2(1) Summary Proceedings Amendment Act 1969 (1969 No 43) by substituting the words “not exceeding $1,000” for the words “not exceeding $400”. These words were further substituted, as from 1 May 1981, by the words “not exceeding $4,000” by section 5(1) Summary Proceedings Amendment Act 1980 (1980 No 84).
-- Section 7 was substituted, as from 2 September 1996, by [section 2](../1996/146-summary-proceedings-amendment-act-no-2-1996.md#DLM407206) Summary Proceedings Amendment Act (No 2) 1996 (1996 No 146).
+- Section 7: substituted, on 2 September 1996, by [section 2](../1996/146-summary-proceedings-amendment-act-no-2-1996.md#DLM407206) of the Summary Proceedings Amendment Act (No 2) 1996 (1996 No 146).
 
 </details>
 
@@ -394,11 +336,11 @@ the plea of previous acquittal or, as the case may be, previous conviction, shal
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(a) was amended by section 4(1)(a) Summary Proceedings Amendment Act 1961 (1961 No 44) by substituting the words “subsection (3) of section 345 of the Crimes Act 1961” for the words “section 369 or subsection (2) of section 407 of the Crimes Act 1908”.
-- Subsection (1)(c) was substituted, as from 1 May 1981, by section 6 Summary Proceedings Amendment Act 1980 (1980 No 84).
-- Subsection (1)(e) was amended, as from 1 April 1975, by section 110(3) Children and Young Persons Act 1974 (1974 No 72), by substituting the words “Children and Young Persons Court established under section 20 of the Children and Young Persons Act 1974” for the words “Children's Court under the Child Welfare Act 1925”.
-- Subsection (1)(e) was substituted, as from 1 November 1989, by [section 449](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM155091) Children, Young Persons, and Their Families Act 1989 (1989 No 24).
-- Subsection (2) was amended by section 4(1)(b) Summary Proceedings Amendment Act 1961 (1961 No 44) by substituting the words “the Crimes Act 1961, and the provisions of sections 357 to 359” for the words “the Crimes Act 1908, and the provisions of sections 402 to 404”.
+- Section 8(1)(a): amended, by section 4(1)(a) ofthe Summary Proceedings Amendment Act 1961 (1961 No 44).
+- Section 8(1)(c): substituted, on 1 May 1981, by section 6 of the Summary Proceedings Amendment Act 1980 (1980 No 84).
+- Section 8(1)(e): amended, on 1 April 1975, by section 110(3) of the Children and Young Persons Act 1974 (1974 No 72).
+- Section 8(1)(e): substituted, on 1 November 1989, by [section 449](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM155091) of the Children, Young Persons, and Their Families Act 1989 (1989 No 24).
+- Section 8(2): amended, by section 4(1)(b) of the Summary Proceedings Amendment Act 1961 (1961 No 44).
 
 </details>
 
@@ -412,8 +354,7 @@ the plea of previous acquittal or, as the case may be, previous conviction, shal
 
 <details><summary>Amendment history</summary>
 
-- Subsection (3)(b) of the original section 9 was substituted, as from 1 November 1987, by [section 3](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122223) Summary Proceedings Amendment Act 1987 (1987 No 165).
-- Section 9 was substituted, and sections 9A to 9G were inserted, as from 30 June 1998, by section [3(1)](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427935) Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
+- Section 9: substituted, on 30 June 1998, by [section 3(1)](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427935) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
 
 </details>
 
@@ -434,7 +375,7 @@ the plea of previous acquittal or, as the case may be, previous conviction, shal
 
 <details><summary>Amendment history</summary>
 
-- Section 9 was substituted, and sections 9A to 9G were inserted, as from 30 June 1998, by [section 3(1)](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427935) Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
+- Section 9A: inserted, on 30 June 1998, by [section 3(1)](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427935) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
 
 </details>
 
@@ -455,7 +396,7 @@ the plea of previous acquittal or, as the case may be, previous conviction, shal
 
 <details><summary>Amendment history</summary>
 
-- Section 9 was substituted, and sections 9A to 9G were inserted, as from 30 June 1998, by [section 3(1)](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427935) Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
+- Section 9B: inserted, on 30 June 1998, by [section 3(1)](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427935) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
 
 </details>
 
@@ -490,11 +431,11 @@ the plea of previous acquittal or, as the case may be, previous conviction, shal
 
 <details><summary>Amendment history</summary>
 
-- Sections 9A to 9G were inserted, as from 30 June 1998, by [section 3(1)](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427935) Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
-- Subsection (2) was substituted, as from 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) Sentencing Act 2002 (2002 No 9). *See* [sections 148 to 160](../2002/9-sentencing-act-2002.md#DLM136897) Sentencing Act 2002 (2002 No 9) for the savings and transitional provisions. *See* [clause 2](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131759) Sentencing Act Commencement Order 2002 (SR 2002/176).
+- Section 9C: inserted, on 30 June 1998, by [section 3(1)](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427935) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
+- Section 9C(2): substituted, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
 - Section 9C(2)(ia): inserted, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 9C(2)(ib): inserted, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
-- Subsection (3) was amended, as from 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) Sentencing Act 2002 (2002 No 9), by substituting the words “a sentence of imprisonment (within the meaning of section 4(1) of the Sentencing Act 2002)” for the words “a full-time custodial sentence (within the meaning of section 2(1) of the Criminal Justice Act 1985)”. *See* [sections 148 to 160](../2002/9-sentencing-act-2002.md#DLM136897) Sentencing Act 2002 (2002 No 9) for the savings and transitional provisions. *See* [clause 2](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131759) Sentencing Act Commencement Order 2002 (SR 2002/176).
+- Section 9C(3): amended, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
 
 </details>
 
@@ -520,8 +461,7 @@ the plea of previous acquittal or, as the case may be, previous conviction, shal
 
 <details><summary>Amendment history</summary>
 
-- Section 9 was substituted, and sections 9A to 9G were inserted, as from 30 June 1998, by section [3(1)](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427935) Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
-- Sections 9D and 9E were substituted, as from 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) Land Transport Act 1998 (1998 No 110).
+- Section 9D: substituted, on 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) of the Land Transport Act 1998 (1998 No 110).
 
 </details>
 
@@ -537,10 +477,9 @@ A Court presided over by 1 or more Community Magistrates has, in exercising any 
 
 <details><summary>Amendment history</summary>
 
-- Sections 9A to 9G were inserted, as from 30 June 1998, by [section 3(1)](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427935) Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
-- Sections 9D and 9E were substituted, as from 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) Land Transport Act 1998 (1998 No 110).
-- The heading to section 9E was amended, as from 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) Sentencing Act 2002 (2002 No 9), by inserting the expression “, Sentencing Act 2002,” after the expression “Criminal Justice Act 1985”. *See* [sections 148 to 160](../2002/9-sentencing-act-2002.md#DLM136897) Sentencing Act 2002 (2002 No 9) for the savings and transitional provisions. *See* [clause 2](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131759) Sentencing Act Commencement Order 2002 (SR 2002/176).
-- Paragraph (c) was amended, as from 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) Sentencing Act 2002 (2002 No 9), by inserting the expression “, the Sentencing Act 2002,” after the expression “Criminal Justice Act 1985”. *See* [sections 148 to 160](../2002/9-sentencing-act-2002.md#DLM136897) Sentencing Act 2002 (2002 No 9) for the savings and transitional provisions. *See* [clause 2](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131759) Sentencing Act Commencement Order 2002 (SR 2002/176).
+- Section 9E: substituted, on 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) of the Land Transport Act 1998 (1998 No 110).
+- Section 9E heading: amended, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
+- Section 9E(c): amended, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
 
 </details>
 
@@ -558,8 +497,8 @@ A Court presided over by 1 or more Community Magistrates has, in exercising any 
 
 <details><summary>Amendment history</summary>
 
-- Sections 9A to 9G were inserted, as from 30 June 1998, by [section 3(1)](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427935) Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
-- Subsection (2A) was inserted, as from 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) Sentencing Act 2002 (2002 No 9). *See* [sections 148 to 160](../2002/9-sentencing-act-2002.md#DLM136897) Sentencing Act 2002 (2002 No 9) for the savings and transitional provisions. *See* [clause 2](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131759) Sentencing Act Commencement Order 2002 (SR 2002/176).
+- Section 9F: inserted, on 30 June 1998, by [section 3(1)](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427935) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
+- Section 9F(2A): inserted, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
 
 </details>
 
@@ -573,7 +512,7 @@ A Court presided over by 1 or more Community Magistrates has, in exercising any 
 
 <details><summary>Amendment history</summary>
 
-- Section 9 was substituted, and sections 9A to 9G were inserted, as from 30 June 1998, by [section 3(1)](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427935) Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
+- Section 9G: inserted, on 30 June 1998, by [section 3(1)](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427935) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
 
 </details>
 
@@ -585,7 +524,7 @@ A Court presided over by 1 or more Community Magistrates has, in exercising any 
 
 <details><summary>Amendment history</summary>
 
-- Section 10 was repealed, as from 1 September 1999, by [section 111](../1999/55-extradition-act-1999.md#DLM27330) Extradition Act 1999 (1999 No 55).
+- Section 10: repealed, on 1 September 1999, by [section 111](../1999/55-extradition-act-1999.md#DLM27330) of the Extradition Act 1999 (1999 No 55).
 
 </details>
 
@@ -611,7 +550,7 @@ This Part shall apply to all proceedings where the defendant is proceeded agains
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended by section 7(2) Summary Proceedings Amendment Act 1973 (1973 No 117) by inserting the words “, subject to section 20A of this Act,”, which were in turn substituted by section 17(1) Transport Amendment Act 1980 (1980 No 96) by the words “, subject to sections 20A and 21 of this Act,”.
+- Section 12(1): amended, by section 7(2) of the Summary Proceedings Amendment Act 1973 (1973 No 117).
 
 </details>
 
@@ -645,7 +584,7 @@ Except where some other period of limitation is provided by the Act creating the
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was inserted, as from 15 December 1994, by section 2 Summary Proceedings Amendment Act 1994 (1994 No 161).
+- Section 15(2): inserted, on 15 December 1994, by section 2 of the Summary Proceedings Amendment Act 1994 (1994 No 161).
 
 </details>
 
@@ -698,7 +637,7 @@ Every information shall contain such particulars as will fairly inform the defen
 
 <details><summary>Amendment history</summary>
 
-- Section 17A was inserted, as from 1 April 1999, by [section 2(1)](../1999/7-summary-proceedings-amendment-act-1999.md#DLM19379) Summary Proceedings Amendment Act 1999 (1999 No 7). *See* [section 2(2)](../1999/7-summary-proceedings-amendment-act-1999.md#DLM19379) of that Act as to this Act applying to proceedings commenced before 1 April 1999, as if this section had not been inserted.
+- Section 17A: inserted, on 1 April 1999, by [section 2(1)](../1999/7-summary-proceedings-amendment-act-1999.md#DLM19379) of the Summary Proceedings Amendment Act 1999 (1999 No 7).
 
 </details>
 
@@ -738,10 +677,11 @@ Provided also that failure to comply with the provisions of this section shall n
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(a) was amended, as from 30 June 1998, by [section 4(1)](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427936) Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77) by inserting the words “or Community Magistrate”.
-- Subsection (1)(b) was amended, as from 30 June 1998, by [section 4(2)(a)](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427936) Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77) by inserting the words “or any Community Magistrate”.
-- Subsection (1)(b)(i) and (ii) were amended, as from 30 June 1998, by [section 4(2)(b)](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427936) Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77) by inserting the words “or Community Magistrate”.
-- Subsection (2) was inserted by section 2(1) Summary Proceedings Amendment Act 1968 (1968 No 108).
+- Section 19(1)(a): amended, on 30 June 1998, by [section 4(1)](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427936) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
+- Section 19(1)(b): amended, on 30 June 1998, by [section 4(2)(a)](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427936) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
+- Section 19(1)(b)(i): amended, on 30 June 1998, by [section 4(2)(b)](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427936) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
+- Section 19(1)(b)(ii): amended, on 30 June 1998, by [section 4(2)(b)](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427936) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
+- Section 19(2): inserted, by section 2(1) of the Summary Proceedings Amendment Act 1968 (1968 No 108).
 
 </details>
 
@@ -761,8 +701,8 @@ Provided also that failure to comply with the provisions of this section shall n
 
 <details><summary>Amendment history</summary>
 
-- Section 19A was inserted by section 5 Summary Proceedings Amendment Act 1973 (1973 No 117).
-- Subsection (1) was substituted by [section 2](../1976/169-summary-proceedings-amendment-act-1976.md#DLM442142) Summary Proceedings Amendment Act 1976 (1976 No 169).
+- Section 19A: inserted, by section 5 of the Summary Proceedings Amendment Act 1973 (1973 No 117).
+- Section 19A(1): substituted, by [section 2](../1976/169-summary-proceedings-amendment-act-1976.md#DLM442142) of the Summary Proceedings Amendment Act 1976 (1976 No 169).
 
 </details>
 
@@ -784,12 +724,9 @@ Provided also that failure to comply with the provisions of this section shall n
 
 <details><summary>Amendment history</summary>
 
-- Section 19B was inserted, as from 7 January 1989, by section 18(1) Transport Amendment Act (No 2) 1988 (1988 No 170).
-- Subsection (1) was amended, as from 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) Land Transport Act 1998 (1998 No 110) by inserting the words “or section 69 of the Land Transport Act 1998”.
-- Subsection (1)(a) was amended, as from 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) Land Transport Act 1998 (1998 No 110) by substituting the words “the Transport Act 1962 or section 77(3)(a) of the Land Transport Act 1998” for the words “that Act”.
-- Subsection (1)(b) was amended, as from 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) Land Transport Act 1998 (1998 No 110) by substituting the words “the Transport Act 1962 or section 2(1) of the Land Transport Act 1998,” for the words “that Act”.
-- Subsection (1) was substituted, as from 29 December 2001, by [section 14(1)](../2001/104-land-transport-road-safety-enforcement-amendment-act-2001.md#DLM128668) Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
-- Subsection (6) was amended, as from 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) Land Transport Act 1998 (1998 No 110) by substituting the words “has the same meaning as it has in section 2(1) of the Land Transport Act 1998” for the words “means a traffic officer or a constable”.
+- Section 19B: inserted, on 7 January 1989, by section 18(1) of the Transport Amendment Act (No 2) 1988 (1988 No 170).
+- Section 19B(1): substituted, on 29 December 2001, by [section 14(1)](../2001/104-land-transport-road-safety-enforcement-amendment-act-2001.md#DLM128668) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
+- Section 19B(6): amended, on 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) of the Land Transport Act 1998 (1998 No 110).
 
 </details>
 
@@ -829,18 +766,16 @@ Provided also that failure to comply with the provisions of this section shall n
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 30 June 1998, by [section 5](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427937) Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77) by inserting the words “or Community Magistrate”.
+- Section 20(1): amended, on 30 June 1998, by [section 5](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427937) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
 - Section 20(1A): inserted, on 29 June 2009, by [section 40(1)](../2008/38-criminal-disclosure-act-2008.md#DLM1379000) of the Criminal Disclosure Act 2008 (2008 No 38).
-- Subsection (3) was amended, as from 20 May 1981, by section 7 Summary Proceedings Amendment Act 1980 (1980 No 84) by substituting the expression “15 kilometres” for the expression “10 miles”.
-- Subsection (4) was amended, as from 1 September 1993, by [section 3](../1993/47-summary-proceedings-amendment-act-1993.md#DLM302284) Summary Proceedings Amendment Act 1993 (1993 No 47) by inserting the words “or Registrar”.
-- Subsections (4A) and (4B) were inserted, as from 23 November 1973, by section 6(1) Summary Proceedings Amendment Act 1973 (1973 No 117).
-- Subsections (4A) and (4B) were substituted, as from 1 August 1987, by section 8(2) Summary Proceedings Amendment Act 1987 (1987 No 172).
-- Subsection (4B) was amended, as from 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) Corrections Act 2004 (2004 No 50) by substituting the words “a prisoner” for the words “an inmate”. *See* [clause 2](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315413) Corrections Act Commencement Order 2005 (SR 2005/52).
-- Subsections (4C) and (4D) were inserted, as from 23 November 1973, by section 6(1) Summary Proceedings Amendment Act 1973 (1973 No 117).
-- Subsections (4C) and (4D) were substituted, as from 1 August 1987, by section 8(2) Summary Proceedings Amendment Act 1987 (1987 No 172).
-- Subsection (4D)(d) was amended by section 2 Summary Proceedings Amendment Act 1991 (1991 No 105) by inserting the words “appearance or”.
-- Subsection (4D) was substituted, as from 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) Bail Act 2000 (2000 No 38). *See* [section 75](../2000/38-bail-act-2000.md#DLM69644) of that Act as to the savings provisions.
-- Subsection (5) was inserted by section 5 Summary Proceedings Amendment Act 1961 (1961 No 44), and was amended, as from 20 May 1981, by section 24 Summary Proceedings Amendment Act 1980 (1980 No 84) by substituting the expression “$300” for the expression “$40”.
+- Section 20(3): amended, on 20 May 1981, by section 7 of the Summary Proceedings Amendment Act 1980 (1980 No 84).
+- Section 20(4): amended, on 1 September 1993, by [section 3](../1993/47-summary-proceedings-amendment-act-1993.md#DLM302284) of the Summary Proceedings Amendment Act 1993 (1993 No 47).
+- Section 20(4A): substituted, on 1 August 1987, by section 8(2) of the Summary Proceedings Amendment Act 1987 (1987 No 172).
+- Section 20(4B): substituted, on 1 August 1987, by section 8(2) of the Summary Proceedings Amendment Act 1987 (1987 No 172).
+- Section 20(4B): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
+- Section 20(4C): substituted, on 1 August 1987, by section 8(2) of the Summary Proceedings Amendment Act 1987 (1987 No 172).
+- Section 20(4D): substituted, on 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) of the Bail Act 2000 (2000 No 38).
+- Section 20(5): inserted, by section 5 of the Summary Proceedings Amendment Act 1961 (1961 No 44).
 
 </details>
 
@@ -903,23 +838,21 @@ Provided also that failure to comply with the provisions of this section shall n
 
 <details><summary>Amendment history</summary>
 
-- Section 20A was substituted by section 7(1) Summary Proceedings Amendment Act 1973 (1973 No 117).
-- Subsection (1) was amended, as from 30 June 1998, by [section 6(1)](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427938) Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77) by inserting the words “or Community Magistrate”.
-- Subsection (3)(c)(ii) was amended, as from 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) Land Transport Act 1998 (1998 No 110), by substituting the words “the Land Transport Act 1998” for the words “the Transport Act 1962”.
-- Subsection (3)(d) was amended by [section 150(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) Criminal Justice Act 1985 (1985 No 120) by substituting the words “section 19 of the Criminal Justice Act 1985” for the words “section 42 of the Criminal Justice Act 1954”.
-- Subsection (3)(d) was substituted, as from 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) Sentencing Act 2002 (2002 No 9). *See* [sections 148 to 160](../2002/9-sentencing-act-2002.md#DLM136897) Sentencing Act 2002 (2002 No 9) for the savings and transitional provisions. See [clause 2](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131759) Sentencing Act Commencement Order 2002 (SR 2002/176).
-- Subsection (6)(c) was amended by [section 150(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) Criminal Justice Act 1985 (1985 No 120) by substituting the words “section 19 of the Criminal Justice Act 1985” for the words “section 42 of the Criminal Justice Act 1954”.
-- Subsection (6)(c) was amended, as from 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) Sentencing Act 2002 (2002 No 9), by substituting the words “section 106 of the Sentencing Act 2002” for the words “section 19 of the Criminal Justice Act 1985”. *See* [sections 148 to 160](../2002/9-sentencing-act-2002.md#DLM136897) Sentencing Act 2002 (2002 No 9) for the savings and transitional provisions. See [clause 2](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131759) Sentencing Act Commencement Order 2002 (SR 2002/176).
-- Subsection (7) was amended by section 2 Summary Proceedings Amendment Act 1975 (1975 No 105) by substituting the words in the first set of double square brackets for the words “Unless, before the date specified in the notice referred to in subsection (2) of this section, the defendant indicates in accordance with subsection (5) of this section that he wishes to deny the charge or to appear before the Court for that or any other purpose or pleads guilty in writing in accordance with section 41 of this Act”.
-- Subsection (7) was amended, as from 30 June 1998, by [section 6(2)](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427938) Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77) by inserting the words “or Community Magistrate”.
-- Subsection (8) was substituted, as from 30 June 1998, by [section 6(3)](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427938) Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
-- Subsection (9) was amended, as from 1 July 1993, by [section 129(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) Privacy Act 1993 (1993 No 28) by omitting the words “, and the Wanganui Computer Centre Act 1976” (as inserted by section 17(2)(a) Transport Amendment Act 1980 (1980 No 96): *See* [section 1(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Act and [SR 1981/294](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1981/294-transport-amendment-act-commencement-order-no-2-1981.md).
-- Subsection (10)(b) was substituted, as from 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) Land Transport Act 1998 (1998 No 110).
-- Subsection (12) was amended by section 17(2)(b) Transport Amendment Act 1980 (1980 No 96) by inserting the words “; but does not include a minor traffic offence”, which were omitted, as from 1 November 1987, by [section 4](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122225) Summary Proceedings Amendment Act 1987 (1987 No 165).
-- Subsection (12) was substituted, as from 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) Land Transport Act 1998 (1998 No 110).
+- Section 20A: substituted, by section 7(1) of the Summary Proceedings Amendment Act 1973 (1973 No 117).
+- Section 20A(1): amended, on 30 June 1998, by [section 6(1)](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427938) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
+- Section 20A(3)(c)(ii): amended, on 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) of the Land Transport Act 1998 (1998 No 110).
+- Section 20A(3)(d): substituted, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
+- Section 20A(6)(c): amended, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
+- Section 20A(6)(c): amended, by [section 150(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985 (1985 No 120).
+- Section 20A(7): amended, on 30 June 1998, by [section 6(2)](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427938) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
+- Section 20A(7): amended, by section 2 of the Summary Proceedings Amendment Act 1975 (1975 No 105).
+- Section 20A(8): substituted, on 30 June 1998, by [section 6(3)](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427938) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
+- Section 20A(9): amended, on 1 July 1993, by [section 129(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 (1993 No 28).
+- Section 20A(10)(b): substituted, on 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) of the Land Transport Act 1998 (1998 No 110).
+- Section 20A(12): substituted, on 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) of the Land Transport Act 1998 (1998 No 110).
 - Section 20A(12)(a): amended, on 10 May 2011, by [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Subsection (13) was substituted, as from 1 November 1989, by [section 449](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM155091) Children, Young Persons, and Their Families Act 1989.
-- Subsection (14) was amended by [section 71(5)](#DLM311813) of this Act by substituting the reference to the “Criminal Records kept pursuant to s 71 of this Act”, for a reference to the Criminal Record Book.
+- Section 20A(13): substituted, on 1 November 1989, by [section 449](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM155091) of the Children, Young Persons, and Their Families Act 1989.
+- Section 20A(14): amended, by [section 71(5)](#DLM311813) of this Act.
 
 </details>
 
@@ -1039,29 +972,29 @@ the informant may, but is not required to, enter into an arrangement allowing th
 
 <details><summary>Amendment history</summary>
 
-- Section 21 was repealed, as from 17 December 1976, by [section 4(1)](../1976/169-summary-proceedings-amendment-act-1976.md#DLM442145) Summary Proceedings Amendment Act 1976 (1976 No 169).
-- Section 21 was inserted, as from 1 November 1981, by section 16 Transport Amendment Act 1980 (1980 No 84).
-- Subsections (2) and (3) were substituted, as from 1 April 1985, by section 2(1) Summary Proceedings Amendment Act 1985 (1985 No 51).
-- Subsection (5) was amended, as from 1 April 1985, by section 2(2) Summary Proceedings Amendment Act 1985 (1985 No 51) by substituting “14 days” for “35 days”.
-- Subsections (5A) and (5B) were inserted, as from 1 November 1998, by [section 3(2)](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428845) Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
-- Section 21 was substituted, as from 1 November 1987, by [section 5](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122226) Summary Proceedings Amendment Act 1987 (1987 No 165).
-- Subsection (1)(b) was amended, as from 1 March 2007, by [section 6(1)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372261) Summary Proceedings Amendment Act 2006 (2006 No 13) by substituting “providing particulars of a reminder notice in accordance with subsections (4) and (4A), or by filing a notice of hearing in a Court” for “filing in a Court a copy of a reminder notice, or a notice of hearing”. *See* [section 39](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372704) of that Act for the transitional provision relating to filing of reminder notices.
-- Subsection (2) was amended, as from 9 October 2006, by [section 5(1)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372260) Summary Proceedings Amendment Act 2006 (2006 No 13) by substituting “that contains” for “in the prescribed form containing”.
-- Subsection (2AA) was inserted, as from 9 October 2006, by [section 5(2)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372260) Summary Proceedings Amendment Act 2006 (2006 No 13).
-- Subsection (2A) was inserted, as from 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) Land Transport Act 1998 (1998 No 110).
-- Subsection (2A) was amended, as from 9 October 2006, by [section 5(3)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372260) Summary Proceedings Amendment Act 2006 (2006 No 13) by substituting “any Act or in any regulations made under that Act is to be treated as containing substantially the same particulars as the relevant infringement notice under that Act or those regulations” for “the Land Transport Act 1998 is to be treated as containing substantially the same particulars as the relevant infringement notice under that Act”.
-- Subsection (3) was amended, as from 9 October 2006, by [section 5(4)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372260) Summary Proceedings Amendment Act 2006 (2006 No 13) by adding “and the full address at which the reminder notice was served”.
-- Subsection (3) was substituted, as from 1 March 2007, by [section 6(2)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372261) Summary Proceedings Amendment Act 2006 (2006 No 13). *See* [section 39](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372704) of that Act for the transitional provision relating to filing of reminder notices.
-- Subsection (3A) was inserted, as from 1 November 1998, by [section 3(1)](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428845) Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
-- Subsection (3A)(a) was amended, as from 1 March 2007, by [section 6(3)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372261) Summary Proceedings Amendment Act 2006 (2006 No 13) by substituting “provided particulars of a reminder notice under subsection (3), in accordance with subsections (4) and (4A)” for “filed in a Court a copy of a reminder notice under subsection (3)”. *See* [section 39](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372704) of that Act for the transitional provision relating to filing of reminder notices.
-- Subsections (3B) to (3D) were inserted, as from 1 November 1998, by [section 3(1)](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428845) Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
-- Subsection (3D) was amended, as from 9 October 2006, by [section 5(5)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372260) Summary Proceedings Amendment Act 2006 (2006 No 13) by inserting “and the full address at which the reminder notice was served,” after “service of the reminder notice,”.
-- Subsection (3D) was substituted, as from 1 March 2007, by [section 6(4)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372261) Summary Proceedings Amendment Act 2006 (2006 No 13). *See* [section 39](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372704) of that Act for the transitional provision relating to filing of reminder notices.
-- Subsection (4) was substituted, as from 1 March 2007, by [section 6(5)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372261) Summary Proceedings Amendment Act 2006 (2006 No 13). *See* [section 39](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372704) of that Act for the transitional provision relating to filing of reminder notices.
-- Subsections (4A) to (4D) were inserted, as from 1 March 2007, by [section 6(5)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372261) Summary Proceedings Amendment Act 2006 (2006 No 13). *See* [section 39](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372704) of that Act for the transitional provision relating to filing of reminder notices.
-- Subsections (5) and (5A) were substituted, as from 1 March 2007, by [section 6(5)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372261) Summary Proceedings Amendment Act 2006 (2006 No 13). *See* [section 39](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372704) of that Act for the transitional provision relating to filing of reminder notices.
-- Subsection (5AB) was inserted, as from 1 March 2007, by [section 6(5)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372261) Summary Proceedings Amendment Act 2006 (2006 No 13). *See* [section 39](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372704) of that Act for the transitional provision relating to filing of reminder notices.
-- Subsection (13) was inserted, as from 1 November 1998, by [section 3(3)](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428845) Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 21: inserted, on 1 November 1981, by section 16 Transport Amendment Act 1980 (1980 No 84).
+- Section 21(1)(b): amended, on 1 March 2007, by [section 6(1)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372261) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 21(2): substituted, on 1 April 1985, by section 2(1) of the Summary Proceedings Amendment Act 1985 (1985 No 51).
+- Section 21(2): amended, on 9 October 2006, by [section 5(1)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372260) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 21(2AA): inserted, on 9 October 2006, by [section 5(2)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372260) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 21(2A): inserted, on 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) of the Land Transport Act 1998 (1998 No 110).
+- Section 21(2A): amended, on 9 October 2006, by [section 5(3)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372260) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 21(3): substituted, on 1 March 2007, by [section 6(2)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372261) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 21(3A): inserted, on 1 November 1998, by [section 3(1)](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428845) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 21(3A)(a): amended, on 1 March 2007, by [section 6(3)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372261) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 21(3B): inserted, on 1 November 1998, by [section 3(1)](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428845) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 21(3C): inserted, on 1 November 1998, by [section 3(1)](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428845) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 21(3D): substituted, on 1 March 2007, by [section 6(4)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372261) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 21(4): substituted, on 1 March 2007, by [section 6(5)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372261) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 21(4A): inserted, on 1 March 2007, by [section 6(5)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372261) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 21(4B): inserted, on 1 March 2007, by [section 6(5)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372261) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 21(4C): inserted, on 1 March 2007, by [section 6(5)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372261) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 21(4D): inserted, on 1 March 2007, by [section 6(5)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372261) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 21(5): substituted, on 1 March 2007, by [section 6(5)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372261) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 21(5A): substituted, on 1 March 2007, by [section 6(5)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372261) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 21(5AB): inserted, on 1 March 2007, by [section 6(5)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372261) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 21(5B): inserted, on 1 November 1998, by [section 3(2)](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428845) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 21(13): inserted, on 1 November 1998, by [section 3(3)](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428845) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
 
 </details>
 
@@ -1076,7 +1009,7 @@ In any proceedings, a computer printout of the particulars of a reminder notice 
 
 <details><summary>Amendment history</summary>
 
-- Section 21A was inserted, as from 1 March 2007, by [section 7](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372263) Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 21A: inserted, on 1 March 2007, by [section 7](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372263) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 
 </details>
 
@@ -1105,12 +1038,24 @@ provided that, if the constable executing the warrant is not in uniform and any 
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) amended, as from 30 June 1998, by [section 7](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427939) Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77) by inserting the words “or Community Magistrate”.
-- Subsection (2) was inserted, as from 1 November 1998, by [section 4](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428846) Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 23(1): amended, on 30 June 1998, by [section 7](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427939) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
+- Section 23(2): inserted, on 1 November 1998, by [section 4](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428846) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
 
 </details>
 
 ### Service of documents
+
+<a id="DLM4289103"></a>
+
+#### 23A Service of documents: sections 24 to 29 not to apply to Part 3
+
+[Sections 24 to 29](#DLM311378) do not apply to any summons or other document required to be served under [Part 3](#DLM311863); [sections 79A to 79D](#DLM4289162) apply instead.
+
+<details><summary>Amendment history</summary>
+
+- Section 23A: inserted, on 13 February 2012, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/32-securities-act-fletcher-building-limited-and-fletcher-building-industries.md) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+
+</details>
 
 <a id="DLM311378"></a>
 
@@ -1139,17 +1084,17 @@ provided that a District Court Judge or Justice or Community Magistrate or the R
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(c) was amended by section 3(1) Summary Proceedings Amendment Act 1985 (1985 No 51) by inserting the word “; or”, which was repealed, as from 1 November 1987, by [section 18](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122240) Summary Proceedings Amendment Act 1987 (1987 No 165).
+- Section 24(1)(c): amended, by section 3(1) of the Summary Proceedings Amendment Act 1985 (1985 No 51).
 - Section 24(1)(d): substituted, on1 November 1987, by [section 6](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122227) of the Summary Proceedings Amendment Act 1987 (1987 No 165).
 - Section 24(1)(d): amended, on 10 May 2011, by [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 24(1)(d): amended, on 1 May 2011, by [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
-- Subsection (1)(d) was amended, as from 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) Land Transport Act 1998 (1998 No 110) by inserting the words “the Land Transport Act 1998,”.
-- Subsection (1) proviso was amended, as from 30 June 1998, by [section 8](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427940) Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77) by inserting the words “or Community Magistrate”.
-- Subsection (1A) was inserted, as from 18 October 2002, by [section 30](../2002/37-crown-organisations-criminal-liability-act-2002.md#DLM157111) Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
-- Subsection (2) was amended, as from 1 January 2002, by [section 69](../2001/96-human-rights-amendment-act-2001.md#DLM122577) Human Rights Amendment Act 2001 (2001 No 96) by inserting the words “de facto partner of the same or different sex,” after the word “husband”.
-- Subsection (2) was amended, as from 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) Relationships (Statutory References) Act 2005 (2005 No 3) by substituting the words “civil union partner, de facto partner” for the words “de facto partner of the same or different sex”.
-- Subsection (3) was substituted by section 2(2) Summary Proceedings Amendment Act 1968 (1968 No 108).
-- Subsection (3) was amended by section 3(2) Summary Proceedings Amendment Act 1985 (1985 No 51) by inserting the words “or paragraph (d)”.
+- Section 24(1)(d): amended, on 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) of the Land Transport Act 1998 (1998 No 110).
+- Section 24(1) proviso: amended, on 30 June 1998, by [section 8](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427940) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
+- Section 24(1A): inserted, on 18 October 2002, by [section 30](../2002/37-crown-organisations-criminal-liability-act-2002.md#DLM157111) of the Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
+- Section 24(2): amended, on 1 January 2002, by [section 69](../2001/96-human-rights-amendment-act-2001.md#DLM122577) of the Human Rights Amendment Act 2001 (2001 No 96).
+- Section 24(2): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 24(3): substituted, by section 2(2) of the Summary Proceedings Amendment Act 1968 (1968 No 108).
+- Section 24(3): amended, by section 3(2) of the Summary Proceedings Amendment Act 1985 (1985 No 51).
 
 </details>
 
@@ -1172,11 +1117,9 @@ provided that a District Court Judge or Justice or Community Magistrate or the R
 
 <details><summary>Amendment history</summary>
 
-- The original subsection (1) was amended, as from 27 November 1970, by section 2(1) Summary Proceedings Amendment Act 1970 (1970 No 103) by inserting the words “or, in the case of a summons to the defendant, or any other document which is required to be served on the defendant, in proceedings for an offence against the Transport Act 1962 or any regulations or bylaws under that Act, by any of the aforesaid persons or by a traffic officer within the meaning of that Act”.
-- The original subsection (2) was amended, as from 1 April 1985, by section 3(3) Summary Proceedings Amendment Act 1985 (1985 No 51) by inserting, after the word “registered”, the words “or ordinary”.
-- Section 25 was substituted, as from 1 November 1987, by [section 7](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122228) Summary Proceedings Amendment Act 1987 (1987 No 165).
-- Subsection (1)(a) was substituted, as from 1 September 1993, by [section 4](../1993/47-summary-proceedings-amendment-act-1993.md#DLM302285) Summary Proceedings Amendment Act 1993 (1993 No 47).
-- Subsection (1)(d) was substituted, as from 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) Land Transport Act 1998 (1998 No 110).
+- Section 25: substituted, on 1 November 1987, by [section 7](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122228) of the Summary Proceedings Amendment Act 1987 (1987 No 165).
+- Section 25(1)(a): substituted, on 1 September 1993, by [section 4](../1993/47-summary-proceedings-amendment-act-1993.md#DLM302285) of the Summary Proceedings Amendment Act 1993 (1993 No 47).
+- Section 25(1)(d): substituted, on 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) of the Land Transport Act 1998 (1998 No 110).
 - Section 25(1)(d): amended, on 10 May 2011, by [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 
 </details>
@@ -1195,7 +1138,7 @@ Every summons calling on any person to appear as a witness, and every other docu
 
 <details><summary>Amendment history</summary>
 
-- Section 27 was amended, as from 1 September 1993, by [section 5](../1993/47-summary-proceedings-amendment-act-1993.md#DLM302286) Summary Proceedings Amendment Act 1993 (1993 No 47) by substituting the words “sworn or non-sworn member of the Police” for the word “constable”.
+- Section 27: amended, on 1 September 1993, by [section 5](../1993/47-summary-proceedings-amendment-act-1993.md#DLM302286) of the Summary Proceedings Amendment Act 1993 (1993 No 47).
 
 </details>
 
@@ -1215,9 +1158,7 @@ Every summons calling on any person to appear as a witness, and every other docu
 
 <details><summary>Amendment history</summary>
 
-- Subsection (5) was amended, as from 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) Corrections Act 2004 (2004 No 50) by substituting the words “a prisoner” for the words “an inmate”. *See* [clause 2](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315413) Corrections Act Commencement Order 2005 (SR 2005/52).
-- Subsection (5) was amended, as from 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) Corrections Act 2004 (2004 No 50) by substituting the word “prison” for the words “penal institution”. For consistency, the word “prison” was editorially substituted for the word “institution” *See* [clause 2](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315413) Corrections Act Commencement Order 2005 (SR 2005/52).
-- Subsection (5) was amended, as from 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) Corrections Act 2004 (2004 No 50) by substituting the word “manager” for the word “Superintendent”. *See* [clause 2](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315413) Corrections Act Commencement Order 2005 (SR 2005/52).
+- Section 28(5): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 
 </details>
 
@@ -1235,11 +1176,11 @@ Every summons calling on any person to appear as a witness, and every other docu
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 27 November 1970, by section 2(2) Summary Proceedings Amendment Act 1970 (1970 No 103) by inserting the words “or a traffic officer within the meaning of the Transport Act 1962”.
-- Subsection (1) was amended, as from 1 September 1993, by [section 6](../1993/47-summary-proceedings-amendment-act-1993.md#DLM302287) Summary Proceedings Amendment Act 1993 (1993 No 47) by substituting the words “sworn or non-sworn member of the Police” for the word “constable”.
-- Subsection (1) was amended, as from 1 April 1996, by [section 2(1)](../1995/64-summary-proceedings-amendment-act-1995.md#DLM371084) Summary Proceedings Amendment Act 1995 (1995 No 64) by substituting the word “, or” for the words “or, where service is effected by an officer of the Court or a sworn or non-sworn member of the Police or a traffic officer within the meaning of the Transport Act 1962,”. *See* [clause 2](../../../secondary-legislation/pco-drafted/1996/27-summary-proceedings-amendment-act-commencement-order-1996.md#DLM208482) Summary Proceedings Amendment Act Commencement Order 1996 (SR 1996/27).
-- Subsection (1A) was inserted, as from 1 April 1996, by [section 2(2)](../1995/64-summary-proceedings-amendment-act-1995.md#DLM371084) Summary Proceedings Amendment Act 1995 (1995 No 64). *See* [clause 2](../../../secondary-legislation/pco-drafted/1996/27-summary-proceedings-amendment-act-commencement-order-1996.md#DLM208482) Summary Proceedings Amendment Act Commencement Order 1996 (SR 1996/27).
-- Subsection (2) was amended by section 24 Summary Proceedings Amendment Act 1980 (1980 No 84) by substituting the expression “$2,000” for the expression “$400”.
+- Section 29(1): amended, on 1 April 1996, by [section 2(1)](../1995/64-summary-proceedings-amendment-act-1995.md#DLM371084) of the Summary Proceedings Amendment Act 1995 (1995 No 64).
+- Section 29(1): amended, on 1 September 1993, by [section 6](../1993/47-summary-proceedings-amendment-act-1993.md#DLM302287) of the Summary Proceedings Amendment Act 1993 (1993 No 47).
+- Section 29(1): amended, on 27 November 1970, by section 2(2) of the Summary Proceedings Amendment Act 1970 (1970 No 103).
+- Section 29(1A): inserted, on 1 April 1996, by [section 2(2)](../1995/64-summary-proceedings-amendment-act-1995.md#DLM371084) of the Summary Proceedings Amendment Act 1995 (1995 No 64)..
+- Section 29(2): amended, by section 24 of the Summary Proceedings Amendment Act 1980 (1980 No 84).
 
 </details>
 
@@ -1269,9 +1210,10 @@ Where a document is served on any person who is a Maori within the meaning of th
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 1 September 1993, by [section 7](../1993/47-summary-proceedings-amendment-act-1993.md#DLM302289) Summary Proceedings Amendment Act 1993 (1993 No 47) by inserting references to “the Registrar” in both places where they occur.
-- Subsection (1A) was inserted by section 2 Summary Proceedings Amendment Act 1964 (1964 No 22) and was amended by section 7 Land Transport Act 1993 (1993 No 88) by inserting references to “the Registrar” in both places where they occur.
-- Subsection (2) was amended, as from 30 June 1998, by [section 9](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427941) Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77) by inserting the words “or Community Magistrate”.
+- Section 31(1): amended, on 1 September 1993, by [section 7](../1993/47-summary-proceedings-amendment-act-1993.md#DLM302289) of the Summary Proceedings Amendment Act 1993 (1993 No 47).
+- Section 31(1A): inserted, by section 2 of the Summary Proceedings Amendment Act 1964 (1964 No 22).
+- Section 31(1A): amended, by section 7 of the Land Transport Act 1993 (1993 No 88).
+- Section 31(2): amended, on 30 June 1998, by [section 9](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427941) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
 
 </details>
 
@@ -1285,8 +1227,8 @@ Where a document is served on any person who is a Maori within the meaning of th
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 1 September 1993, by [section 8](../1993/47-summary-proceedings-amendment-act-1993.md#DLM302290) Summary Proceedings Amendment Act 1993 (1993 No 47) by inserting references to the Registrar in both places where they occur.
-- Subsection (2) was amended, as from 30 June 1998, by [section 10](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427942) Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77) by inserting the words “or Community Magistrate”.
+- Section 32(1): amended, on 1 September 1993, by [section 8](../1993/47-summary-proceedings-amendment-act-1993.md#DLM302290) of the Summary Proceedings Amendment Act 1993 (1993 No 47).
+- Section 32(2): amended, on 30 June 1998, by [section 10](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427942) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
 
 </details>
 
@@ -1302,7 +1244,7 @@ Any statement taken under [section 164](#DLM313506) (which relates to statements
 <details><summary>Amendment history</summary>
 
 - Section 33: amended, on 29 June 2009, by [section 15](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380046) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
-- Section 33 was amended as from 1 January 2001, by [section 4(1)](../2000/82-summary-proceedings-amendment-act-2000.md#DLM78374) Summary Proceedings Amendment Act 2000 (2000 No 82), by substituting the word “given” for the word “read” wherever it appeared.
+- Section 33: amended on 1 January 2001, by [section 4(1)](../2000/82-summary-proceedings-amendment-act-2000.md#DLM78374) of the Summary Proceedings Amendment Act 2000 (2000 No 82).
 - Section 33(b): amended, on 29 June 2009, by [section 15](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380046) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 
 </details>
@@ -1323,9 +1265,8 @@ Any statement taken under [section 164](#DLM313506) (which relates to statements
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) of the original section 34 was amended, as from 29 June 1974, by section 2(2) Magistrate's Court Amendment Act 1974 (1974 No 20) by inserting the words “or an order is made under section 4A of the District Courts Act 1947”.
-- Section 34 was substituted, as from 15 August 1991, by section 2 Summary Proceedings Amendment Act 1991 (1991 No 62).
-- Subsection (2) was amended, as from 30 June 1998, by [section 11](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427943) Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77) by inserting the words “or Community Magistrate”.
+- Section 34: substituted, on 15 August 1991, by section 2 of the Summary Proceedings Amendment Act 1991 (1991 No 62).
+- Section 34(2): amended, on 30 June 1998, by [section 11](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427943) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
 
 </details>
 
@@ -1335,7 +1276,7 @@ Any statement taken under [section 164](#DLM313506) (which relates to statements
 
 <details><summary>Amendment history</summary>
 
-- Section 35 was repealed, as from 1 October 1985, by [section 150(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) Criminal Justice Act 1985 (1985 No 120).
+- Section 35: repealed, on 1 October 1985, by [section 150(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985 (1985 No 120).
 
 </details>
 
@@ -1362,9 +1303,9 @@ Any statement taken under [section 164](#DLM313506) (which relates to statements
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1A) was inserted, as from 1 April 1996, by [section 3](../1995/64-summary-proceedings-amendment-act-1995.md#DLM371085) Summary Proceedings Amendment Act 1995 (1995 No 64). *See* [clause 2](../../../secondary-legislation/pco-drafted/1996/27-summary-proceedings-amendment-act-commencement-order-1996.md#DLM208482) Summary Proceedings Amendment Act Commencement Order 1996 (SR 1996/27).
-- Subsection (1B) was inserted, as from 1 November 1998, by [section 5](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428847) Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
-- Subsection (2) was repealed by [section 14(2)](../1967/129-costs-in-criminal-cases-act-1967.md#DLM385070) Costs in Criminal Cases Act 1967 (1967 No 129).
+- Section 36(1A): inserted, on 1 April 1996, by [section 3](../1995/64-summary-proceedings-amendment-act-1995.md#DLM371085) of the Summary Proceedings Amendment Act 1995 (1995 No 64).
+- Section 36(1B): inserted, on 1 November 1998, by [section 5](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428847) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 36(2): repealed, by [section 14(2)](../1967/129-costs-in-criminal-cases-act-1967.md#DLM385070) of the Costs in Criminal Cases Act 1967 (1967 No 129).
 
 </details>
 
@@ -1384,8 +1325,9 @@ Any statement taken under [section 164](#DLM313506) (which relates to statements
 
 <details><summary>Amendment history</summary>
 
-- Subsection (4) was amended by section 21 Weights and Measures Amendment Act 1991 (1991 No 9) by inserting in two places the words “or employee”.
-- Subsection (5) was inserted, as from 1 November 1987, by [section 8](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122229) Summary Proceedings Amendment Act 1987 (1987 No 165) and amended by section 21 Weights and Measures Amendment Act 1991 (1991 No 9) by inserting the words “or employee”.
+- Section 37(4): amended, by section 21 of the Weights and Measures Amendment Act 1991 (1991 No 9).
+- Section 37(5): inserted, on 1 November 1987, by [section 8](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122229) of the Summary Proceedings Amendment Act 1987 (1987 No 165).
+- Section 37(5): amended, by section 21 of the Weights and Measures Amendment Act 1991 (1991 No 9).
 
 </details>
 
@@ -1401,7 +1343,7 @@ Any statement taken under [section 164](#DLM313506) (which relates to statements
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was inserted by section 6(2) Summary Proceedings Amendment Act 1973 (1973 No 117).
+- Section 38(2): inserted, by section 6(2) of the Summary Proceedings Amendment Act 1973 (1973 No 117).
 
 </details>
 
@@ -1433,7 +1375,7 @@ Any statement taken under [section 164](#DLM313506) (which relates to statements
 
 (1) Any person charged with a summary offence in respect of which he is not liable on conviction to a sentence of imprisonment may in writing addressed to the Registrar give notice that he pleads guilty, and the Court shall then have the same power to deal with him as if he had appeared before it and pleaded guilty:
 
-Provided that nothing in this section shall operate to prevent the issue of a warrant to arrest the defendant.
+provided that nothing in this section shall operate to prevent the issue of a warrant to arrest the defendant.
 
 (2) As soon as practicable after receiving any such notice from the defendant, the Registrar shall give notice thereof to the informant.
 
@@ -1458,8 +1400,8 @@ Provided that nothing in this section shall operate to prevent the issue of a wa
 
 <details><summary>Amendment history</summary>
 
-- Section 41A was inserted, as from 1 November 1998, by [section 6](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428848) Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
-- Subsection (2)(b)(i) was substituted, as from 1 February 2001, by [section 128](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) Legal Services Act 2000 (2000 No 42).
+- Section 41A: inserted, on 1 November 1998, by [section 6](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428848) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 41A(2)(b)(i): substituted, on 1 February 2001, by [section 128](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) of the Legal Services Act 2000 (2000 No 42).
 
 </details>
 
@@ -1519,7 +1461,7 @@ the Court may, subject to subsections (3) to (6), make such amendments to the in
 
 <details><summary>Amendment history</summary>
 
-- Section 43A was inserted, as from 15 December 1994, by section 3(1) Summary Proceedings Amendment Act 1994 (1994 No 161).
+- Section 43A: inserted, on 15 December 1994, by section 3(1) of the Summary Proceedings Amendment Act 1994 (1994 No 161).
 
 </details>
 
@@ -1538,7 +1480,7 @@ the Court may, subject to subsections (3) to (6), make such amendments to the in
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2)(a) was amended, as from 1 April 1996, by [section 2(2)](../1995/64-summary-proceedings-amendment-act-1995.md#DLM371084) Summary Proceedings Amendment Act 1995 (1995 No 64) by substituting the words “found guilty” for the word “convicted”. *See* [clause 2](../../../secondary-legislation/pco-drafted/1996/27-summary-proceedings-amendment-act-commencement-order-1996.md#DLM208482) Summary Proceedings Amendment Act Commencement Order 1996 (SR 1996/27).
+- Section 44(2)(a): amended, on 1 April 1996, by [section 2(2)](../1995/64-summary-proceedings-amendment-act-1995.md#DLM371084) of the Summary Proceedings Amendment Act 1995 (1995 No 64).
 
 </details>
 
@@ -1557,7 +1499,7 @@ the Court may, subject to subsections (3) to (6), make such amendments to the in
 
 <details><summary>Amendment history</summary>
 
-- Section 44A was inserted, as from 1 April 1996, by [section 5](../1995/64-summary-proceedings-amendment-act-1995.md#DLM371087) Summary Proceedings Amendment Act 1995 (1995 No 64). *See* [clause 2](../../../secondary-legislation/pco-drafted/1996/27-summary-proceedings-amendment-act-commencement-order-1996.md#DLM208482) Summary Proceedings Amendment Act Commencement Order 1996 (SR 1996/27).
+- Section 44A: inserted, on 1 April 1996, by [section 5](../1995/64-summary-proceedings-amendment-act-1995.md#DLM371087) of the Summary Proceedings Amendment Act 1995 (1995 No 64).
 
 </details>
 
@@ -1577,7 +1519,7 @@ the Court may, subject to subsections (3) to (6), make such amendments to the in
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was amended, as from 30 June 1998, by [section 12](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427944) Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77) by inserting the words “or Community Magistrate”.
+- Section 45(2): amended, on 30 June 1998, by [section 12](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427944) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
 - Section 45(3): repealed, on 29 June 2009, by [section 4](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1379714) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 
 </details>
@@ -1605,10 +1547,10 @@ the Court may, subject to subsections (3) to (6), make such amendments to the in
 
 <details><summary>Amendment history</summary>
 
-- Section 45A was inserted by section 3 Summary Proceedings Amendment Act 1991 (1991 No 62).
-- Subsection (2)(a) was amended, as from 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) Bail Act 2000 (2000 No 38) by substituting the words “section 34 of the Bail Act 2000” for the words “section 50A of this Act”. *See* [section 75](../2000/38-bail-act-2000.md#DLM69644) of that Act as to the savings provisions.
-- Subsection (4) was inserted, as from 1 April 1996, by [section 6(1)](../1995/64-summary-proceedings-amendment-act-1995.md#DLM371088) Summary Proceedings Amendment Act 1995 (1995 No 64). *See* [clause 2](../../../secondary-legislation/pco-drafted/1996/27-summary-proceedings-amendment-act-commencement-order-1996.md#DLM208482) Summary Proceedings Amendment Act Commencement Order 1996 (SR 1996/27).
-- Subsection (4)(a) was amended, as from 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) Bail Act 2000 (2000 No 38) by substituting the words “section 21 of the Bail Act 2000” for the words “section 51 of this Act”.
+- Section 45A: inserted, by section 3 of the Summary Proceedings Amendment Act 1991 (1991 No 62).
+- Section 45A(2)(a): amended, on 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) of the Bail Act 2000 (2000 No 38).
+- Section 45A(4): inserted, on 1 April 1996, by [section 6(1)](../1995/64-summary-proceedings-amendment-act-1995.md#DLM371088) of the Summary Proceedings Amendment Act 1995 (1995 No 64)..
+- Section 45A(4)(a): amended, on 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) of the Bail Act 2000 (2000 No 38).
 
 </details>
 
@@ -1633,7 +1575,7 @@ the Court may, subject to subsections (3) to (6), make such amendments to the in
 
 <details><summary>Amendment history</summary>
 
-- Section 46 was substituted, as from 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) Bail Act 2000 (2000 No 38). *See* [section 75](../2000/38-bail-act-2000.md#DLM69644) of that Act as to the savings provisions.
+- Section 46: substituted, on 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) of the Bail Act 2000 (2000 No 38).
 - Section 46(3): substituted, on 29 June 2009, by [section 5](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1379715) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 
 </details>
@@ -1658,9 +1600,9 @@ the Court may, subject to subsections (3) to (6), make such amendments to the in
 
 <details><summary>Amendment history</summary>
 
-- Section 46A was inserted, as from 1 November 1998, by [section 7](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428849) Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
-- Subsection (1)(a)(ii) was amended, as from 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) Bail Act 2000 (2000 No 38) by substituting the words “section 28 of the Bail Act 2000” for the expression “section 46(2)”. *See* [section 75](../2000/38-bail-act-2000.md#DLM69644) of that Act as to the savings provisions.
-- Subsection (1)(a)(iii) was amended, as from 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) Bail Act 2000 (2000 No 38) by substituting the expression “46(2)” for the expression “46(3)”. *See* [section 75](../2000/38-bail-act-2000.md#DLM69644) of that Act as to the savings provisions.
+- Section 46A: inserted, on 1 November 1998, by [section 7](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428849) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 46A(1)(a)(ii): amended, on 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) of the Bail Act 2000 (2000 No 38).
+- Section 46A(1)(a)(iii): amended, on 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) of the Bail Act 2000 (2000 No 38).
 
 </details>
 
@@ -1688,7 +1630,7 @@ the Court may, subject to subsections (3) to (6), make such amendments to the in
 
 <details><summary>Amendment history</summary>
 
-- Sections 46AB and 46AC were inserted, as from 19 December 2006, by [section 4](../2006/91-summary-proceedings-amendment-act-no-2-2006.md#DLM404751) Summary Proceedings Amendment Act (No 2) 2006 (2006 No 91).
+- Section 46AC: inserted, on 19 December 2006, by [section 4](../2006/91-summary-proceedings-amendment-act-no-2-2006.md#DLM404751) of the Summary Proceedings Amendment Act (No 2) 2006 (2006 No 91).
 - Section 46AC(1): substituted, on 29 June 2009, by [section 7(1)](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1379702) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 - Section 46AC(3): added, on 29 June 2009, by [section 7(2)](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1379702) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 
@@ -1702,12 +1644,7 @@ Where the defendant is remanded in custody under [section 46](#DLM311662), the C
 
 <details><summary>Amendment history</summary>
 
-- Section 47 was substituted, as from 1 August 1987, by section 2 Summary Proceedings Amendment Act (No 2) 1987 (1987 No 172).
-- Subsection (1) was amended, as from 1 April 1996, by [section 7(3)](../1995/64-summary-proceedings-amendment-act-1995.md#DLM371089) Summary Proceedings Amendment Act 1995 (1995 No 64) by inserting the words “or Registrar”. *See* [clause 2](../../../secondary-legislation/pco-drafted/1996/27-summary-proceedings-amendment-act-commencement-order-1996.md#DLM208482) Summary Proceedings Amendment Act Commencement Order 1996 (SR 1996/27).
-- Subsection (2) was amended by section 4 Summary Proceedings Amendment Act (No 2) 1991 (1991 No 105) by substituting the words “, the Court or Justice may, and shall if the defendant is not released within the period specified in section 50(2A)(a) of this Act,” for the words “but is not released immediately, the Court or Justice shall”.
-- Subsection (2) was amended, as from 1 April 1996, by [section 7(3)](../1995/64-summary-proceedings-amendment-act-1995.md#DLM371089) Summary Proceedings Amendment Act 1995 (1995 No 64) by inserting the words “or Registrar”. *See* [clause 2](../../../secondary-legislation/pco-drafted/1996/27-summary-proceedings-amendment-act-commencement-order-1996.md#DLM208482) Summary Proceedings Amendment Act Commencement Order 1996 (SR 1996/27).
-- Sections 46 to 51 were substituted, as from 30 June 1998, by [section 13(1)](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427945) Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
-- Section 47 was substituted, as from 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) Bail Act 2000 (2000 No 38). *See* [section 75](../2000/38-bail-act-2000.md#DLM69644) of that Act as to the savings provisions.
+- Section 47: substituted, on 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) of the Bail Act 2000 (2000 No 38).
 
 </details>
 
@@ -1717,7 +1654,7 @@ Where the defendant is remanded in custody under [section 46](#DLM311662), the C
 
 <details><summary>Amendment history</summary>
 
-- Sections 48 and 49 were repealed, as from 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) Bail Act 2000 (2000 No 38). *See* [section 75](../2000/38-bail-act-2000.md#DLM69644) of that Act as to the savings provisions.
+- Section 48: repealed, on 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) of the Bail Act 2000 (2000 No 38).
 
 </details>
 
@@ -1729,7 +1666,7 @@ Where the defendant is remanded in custody under [section 46](#DLM311662), the C
 
 <details><summary>Amendment history</summary>
 
-- Sections 48 and 49 were repealed, as from 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) Bail Act 2000 (2000 No 38). *See* [section 75](../2000/38-bail-act-2000.md#DLM69644) of that Act as to the savings provisions.
+- Section 49: repealed, on 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) of the Bail Act 2000 (2000 No 38).
 
 </details>
 
@@ -1741,7 +1678,7 @@ Where the defendant is remanded in custody under [section 46](#DLM311662), the C
 
 <details><summary>Amendment history</summary>
 
-- Section 49A was repealed, as from 1 August 1987, by section 2 Summary Proceedings Amendment Act (No 2) 1987 (1987 No 172).
+- Section 49A: repealed, on 1 August 1987, by section 2 of the Summary Proceedings Amendment Act (No 2) 1987 (1987 No 172).
 
 </details>
 
@@ -1753,7 +1690,7 @@ Where the defendant is remanded in custody under [section 46](#DLM311662), the C
 
 <details><summary>Amendment history</summary>
 
-- Sections 50, 50A, 51, 52, 53, 54, 55, 56, and 57 were repealed, as from 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) Bail Act 2000 (2000 No 38). *See* [section 75](../2000/38-bail-act-2000.md#DLM69644) of that Act as to the savings provisions.
+- Section 50: repealed, on 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) of the Bail Act 2000 (2000 No 38).
 
 </details>
 
@@ -1765,7 +1702,7 @@ Where the defendant is remanded in custody under [section 46](#DLM311662), the C
 
 <details><summary>Amendment history</summary>
 
-- Sections 50, 50A, 51, 52, 53, 54, 55, 56, and 57 were repealed, as from 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) Bail Act 2000 (2000 No 38). *See* [section 75](../2000/38-bail-act-2000.md#DLM69644) of that Act as to the savings provisions.
+- Section 50A: repealed, on 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) of the Bail Act 2000 (2000 No 38).
 
 </details>
 
@@ -1777,7 +1714,7 @@ Where the defendant is remanded in custody under [section 46](#DLM311662), the C
 
 <details><summary>Amendment history</summary>
 
-- Sections 50, 50A, 51, 52, 53, 54, 55, 56, and 57 were repealed, as from 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) Bail Act 2000 (2000 No 38). *See* [section 75](../2000/38-bail-act-2000.md#DLM69644) of that Act as to the savings provisions.
+- Section 51: repealed, on 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) of the Bail Act 2000 (2000 No 38).
 
 </details>
 
@@ -1789,7 +1726,7 @@ Where the defendant is remanded in custody under [section 46](#DLM311662), the C
 
 <details><summary>Amendment history</summary>
 
-- Sections 50, 50A, 51, 52, 53, 54, 55, 56, and 57 were repealed, as from 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) Bail Act 2000 (2000 No 38). *See* [section 75](../2000/38-bail-act-2000.md#DLM69644) of that Act as to the savings provisions.
+- Section 52: repealed, on 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) of the Bail Act 2000 (2000 No 38).
 
 </details>
 
@@ -1801,7 +1738,7 @@ Where the defendant is remanded in custody under [section 46](#DLM311662), the C
 
 <details><summary>Amendment history</summary>
 
-- Sections 50, 50A, 51, 52, 53, 54, 55, 56, and 57 were repealed, as from 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) Bail Act 2000 (2000 No 38). *See* [section 75](../2000/38-bail-act-2000.md#DLM69644) of that Act as to the savings provisions.
+- Section 53: repealed, on 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) of the Bail Act 2000 (2000 No 38).
 
 </details>
 
@@ -1813,7 +1750,7 @@ Where the defendant is remanded in custody under [section 46](#DLM311662), the C
 
 <details><summary>Amendment history</summary>
 
-- Sections 50, 50A, 51, 52, 53, 54, 55, 56, and 57 were repealed, as from 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) Bail Act 2000 (2000 No 38). *See* [section 75](../2000/38-bail-act-2000.md#DLM69644) of that Act as to the savings provisions.
+- Section 54: repealed, on 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) of the Bail Act 2000 (2000 No 38).
 
 </details>
 
@@ -1825,7 +1762,7 @@ Where the defendant is remanded in custody under [section 46](#DLM311662), the C
 
 <details><summary>Amendment history</summary>
 
-- Sections 50, 50A, 51, 52, 53, 54, 55, 56, and 57 were repealed, as from 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) Bail Act 2000 (2000 No 38). *See* [section 75](../2000/38-bail-act-2000.md#DLM69644) of that Act as to the savings provisions.
+- Section 55: repealed, on 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) of the Bail Act 2000 (2000 No 38).
 
 </details>
 
@@ -1837,7 +1774,7 @@ Where the defendant is remanded in custody under [section 46](#DLM311662), the C
 
 <details><summary>Amendment history</summary>
 
-- Sections 50, 50A, 51, 52, 53, 54, 55, 56, and 57 were repealed, as from 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) Bail Act 2000 (2000 No 38). *See* [section 75](../2000/38-bail-act-2000.md#DLM69644) of that Act as to the savings provisions.
+- Section 56: repealed, on 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) of the Bail Act 2000 (2000 No 38).
 
 </details>
 
@@ -1849,7 +1786,7 @@ Where the defendant is remanded in custody under [section 46](#DLM311662), the C
 
 <details><summary>Amendment history</summary>
 
-- Sections 50, 50A, 51, 52, 53, 54, 55, 56, and 57 were repealed, as from 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) Bail Act 2000 (2000 No 38). *See* [section 75](../2000/38-bail-act-2000.md#DLM69644) of that Act as to the savings provisions.
+- Section 57: repealed, on 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) of the Bail Act 2000 (2000 No 38).
 
 </details>
 
@@ -1861,7 +1798,7 @@ Where the defendant is remanded in custody under [section 46](#DLM311662), the C
 
 <details><summary>Amendment history</summary>
 
-- Section 58 was repealed, as from 1 August 1987, by section 4 Summary Proceedings Amendment Act (No 2) 1987 (1987 No 172).
+- Section 58: repealed, on 1 August 1987, by section 4 of the Summary Proceedings Amendment Act (No 2) 1987 (1987 No 172).
 
 </details>
 
@@ -1883,7 +1820,7 @@ Any defendant who has been remanded in custody on any charge and has not been re
 
 <details><summary>Amendment history</summary>
 
-- Section 60 was repealed, as from 1 August 2007, by [section 215](../2006/69-evidence-act-2006.md#DLM394551) Evidence Act 2006 (2006 No 69). *See* [clause 2(2)](../../../secondary-legislation/pco-drafted/2007/190-evidence-act-2006-commencement-order-2007.md#DLM442435) Evidence Act 2006 Commencement Order 2007 (SR 2007/190).
+- Section 60: repealed, on 1 August 2007, by [section 215](../2006/69-evidence-act-2006.md#DLM394551) of the Evidence Act 2006 (2006 No 69).
 
 </details>
 
@@ -1905,8 +1842,8 @@ In any case where a summons has been served on the defendant a reasonable time b
 
 <details><summary>Amendment history</summary>
 
-- Paragraph (a) was amended, as from 1 April 1996, by [section 10(2)](../1995/64-summary-proceedings-amendment-act-1995.md#DLM371096) Summary Proceedings Amendment Act 1995 (1995 No 64) by inserting the words “or any Registrar”. *See* [clause 2](../../../secondary-legislation/pco-drafted/1996/27-summary-proceedings-amendment-act-commencement-order-1996.md#DLM208482) Summary Proceedings Amendment Act Commencement Order 1996 (SR 1996/27).
-- Paragraph (c) was inserted, as from 1 September 1993, by [section 10](../1993/47-summary-proceedings-amendment-act-1993.md#DLM302292) Summary Proceedings Amendment Act 1993 (1993 No 47).
+- Section 61(a): amended, on 1 April 1996, by [section 10(2)](../1995/64-summary-proceedings-amendment-act-1995.md#DLM371096) of the Summary Proceedings Amendment Act 1995 (1995 No 64).
+- Section 61(c): inserted, on 1 September 1993, by [section 10](../1993/47-summary-proceedings-amendment-act-1993.md#DLM302292) of the Summary Proceedings Amendment Act 1993 (1993 No 47).
 
 </details>
 
@@ -1930,8 +1867,9 @@ In any case where a summons has been served on the defendant a reasonable time b
 
 <details><summary>Amendment history</summary>
 
-- Section 61A was inserted, as from 1 April 1996, by [section 10(1)](../1995/64-summary-proceedings-amendment-act-1995.md#DLM371096) Summary Proceedings Amendment Act 1995 (1995 No 64). *See* [clause 2](../../../secondary-legislation/pco-drafted/1996/27-summary-proceedings-amendment-act-commencement-order-1996.md#DLM208482) Summary Proceedings Amendment Act Commencement Order 1996 (SR 1996/27).
-- Subsection (3) was substituted, and subsection (4) was inserted, as from 1 November 1998, by [section 9](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428851) Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 61A: inserted, on 1 April 1996, by [section 10(1)](../1995/64-summary-proceedings-amendment-act-1995.md#DLM371096) of the Summary Proceedings Amendment Act 1995 (1995 No 64)..
+- Section 61A(3): substituted, on 1 November 1998, by [section 9](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428851) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 61A(4): inserted, on 1 November 1998, by [section 9](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428851) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
 
 </details>
 
@@ -2013,18 +1951,19 @@ provided that, if it thinks fit, the Court may, if the defendant is not personal
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1A) was inserted, as from 1 November 1998, by [section 10(1)](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428852) Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
-- Subsection (2) was substituted by section 10 Summary Proceedings Amendment Act 1973 (1973 No 117), and the words “in the High Court” (as amended by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979) were omitted by section 8(1) Summary Proceedings Amendment Act 1980 (1980 No 84).
-- Subsection (2) was amended, as from 1 November 1998, by [section 10(2)](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428852) Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91) by inserting the words “or section 66A(1)”.
+- Section 66(1A): inserted, on 1 November 1998, by [section 10(1)](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428852) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 66(2): substituted, by section 10 of the Summary Proceedings Amendment Act 1973 (1973 No 117), and the words “in the High Court” (as amended by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979) were omitted by section 8(1) Summary Proceedings Amendment Act 1980 (1980 No 84).
+- Section 66(2): substituted, by section 10 of the Summary Proceedings Amendment Act 1973 (1973 No 117), and the words “in the High Court” (as amended by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979) were omitted by section 8(1) Summary Proceedings Amendment Act 1980 (1980 No 84).
+- Section 66(2): amended, on 1 November 1998, by [section 10(2)](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428852) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
 - Section 66(5A): inserted, on 26 June 2008, by [section 8](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1379716) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 - Section 66(5B): inserted, on 26 June 2008, by [section 8](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1379716) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 - Section 66(6): amended, on 29 June 2009, by [section 15](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380046) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
-- Subsection (6) was amended by [section 20(1)](../1976/169-summary-proceedings-amendment-act-1976.md#DLM442162) Summary Proceedings Amendment Act 1976 (1976 No 169) by inserting the words “section 153A or”.
-- Subsection (6) was amended, as from 20 May 1981, by section 8(2) Summary Proceedings Amendment Act 1980 (1980 No 84) by omitting the words “to the High Court” (as amended by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
-- The proviso to subsection (6) was inserted, as from 16 October 1964, by section 5(1) Summary Proceedings Amendment Act 1964 (1964 No 22).
+- Section 66(6): amended, on 20 May 1981, by section 8(2) of the Summary Proceedings Amendment Act 1980 (1980 No 84).
+- Section 66(6): amended, by [section 20(1)](../1976/169-summary-proceedings-amendment-act-1976.md#DLM442162) of the Summary Proceedings Amendment Act 1976 (1976 No 169).
 - Section 66(6) proviso: amended, on 29 June 2009, by [section 15](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380046) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
-- The proviso to subsection (6) was amended, as from 30 June 1998, by [section 17](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427953) Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77) by inserting the words “or one or more Community Magistrates”.
-- Subsection (6A) was inserted, as from 16 October 1964, by section 5(2) Summary Proceedings Amendment Act 1964 (1964 No 22).
+- Section 66(6) proviso: amended, on 30 June 1998, by [section 17](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427953) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
+- Section 66(6) proviso: inserted, on 16 October 1964, by section 5(1) of the Summary Proceedings Amendment Act 1964 (1964 No 22).
+- Section 66(6A): inserted, on 16 October 1964, by section 5(2) of the Summary Proceedings Amendment Act 1964 (1964 No 22).
 - Section 66(6A): amended, on 29 June 2009, by [section 15](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380046) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 
 </details>
@@ -2051,8 +1990,8 @@ provided that, if it thinks fit, the Court may, if the defendant is not personal
 
 <details><summary>Amendment history</summary>
 
-- Section 66A was inserted, as from 1 November 1998, by [section 11](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428853) Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
-- Subsection (2)(b)(i) was substituted, as from 1 February 2001, by [section 128](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) Legal Services Act 2000 (2000 No 42).
+- Section 66A: inserted, on 1 November 1998, by [section 11](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428853) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 66A(2)(b)(i): substituted, on 1 February 2001, by [section 128](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) of the Legal Services Act 2000 (2000 No 42).
 
 </details>
 
@@ -2084,8 +2023,8 @@ Provided that the defendant, whether or not he calls evidence, may address the C
 
 <details><summary>Amendment history</summary>
 
-- Subsection (7) proviso was inserted, as from 23 November 1973, by section 11 Summary Proceedings Amendment Act 1973 (1973 No 117).
-- Subsection (1A) was inserted, as from 1 November 1998, by [section 12](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428854) Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 67 proviso: inserted, on 23 November 1973, by section 11 of the Summary Proceedings Amendment Act 1973 (1973 No 117).
+- Section 67(1A): inserted, on 1 November 1998, by [section 12](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428854) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
 
 </details>
 
@@ -2097,7 +2036,7 @@ Where any evidence of identity is given against the defendant and the defendant 
 
 <details><summary>Amendment history</summary>
 
-- Section 67A was inserted by section 2 Summary Proceedings Amendment Act 1982 (1982 No 47).
+- Section 67A: inserted, by section 2 of the Summary Proceedings Amendment Act 1982 (1982 No 47).
 
 </details>
 
@@ -2117,7 +2056,7 @@ Where any evidence of identity is given against the defendant and the defendant 
 
 <details><summary>Amendment history</summary>
 
-- Subsection (4) was amended by [section 71(5)](#DLM311813) of this Act by substituting the reference to “the Criminal Records kept pursuant to s 71 of this Act” for a reference to “the Criminal Record Book”.
+- Section 68(4): amended, by [section 71(5)](#DLM311813) of this Act.
 
 </details>
 
@@ -2147,7 +2086,7 @@ Where any evidence of identity is given against the defendant and the defendant 
 
 <details><summary>Amendment history</summary>
 
-- Section 69 was substituted, and section 69AA was inserted, as from 15 December 1994, by section 4(1) Summary Proceedings Amendment Act 1994 (1994 No 161).
+- Section 69: substituted, inserted, on 15 December 1994, by section 4(1) of the Summary Proceedings Amendment Act 1994 (1994 No 161).
 
 </details>
 
@@ -2173,7 +2112,7 @@ it shall not be necessary for the informant to prove any previous conviction to 
 
 <details><summary>Amendment history</summary>
 
-- Section 69 was substituted, and section 69AA was inserted, as from 15 December 1994, by section 4(1) Summary Proceedings Amendment Act 1994 (1994 No 161).
+- Section 69AA: inserted, on 15 December 1994, by section 4(1) of the Summary Proceedings Amendment Act 1994 (1994 No 161).
 
 </details>
 
@@ -2195,7 +2134,7 @@ it shall not be necessary for the informant to prove any previous conviction to 
 
 <details><summary>Amendment history</summary>
 
-- Section 69A was inserted by section 4(1) Summary Proceedings Amendment Act 1969 (1969 No 43).
+- Section 69A: inserted, by section 4(1) of the Summary Proceedings Amendment Act 1969 (1969 No 43).
 
 </details>
 
@@ -2205,7 +2144,7 @@ it shall not be necessary for the informant to prove any previous conviction to 
 
 <details><summary>Amendment history</summary>
 
-- Section 70 was repealed by section 4(1)(d) Summary Proceedings Amendment Act 1961 (1961 No 44).
+- Section 70: repealed, by section 4(1)(d) of the Summary Proceedings Amendment Act 1961 (1961 No 44).
 
 </details>
 
@@ -2233,18 +2172,16 @@ it shall not be necessary for the informant to prove any previous conviction to 
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 17 December 1976, by [section 6(1)](../1976/169-summary-proceedings-amendment-act-1976.md#DLM442147) Summary Proceedings Amendment Act 1976 (1976 No 169) by substituting the words “Criminal Records” for the words “a Criminal Record Book”
-- Subsection (1) was amended, as from 30 June 1998, by [section 18](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427954) Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77) by inserting the words “or Community Magistrate or Community Magistrates”.
-- Subsection (1A) was inserted by section 18(2) Criminal Justice Amendment Act 1975 (1975 No 47).
-- Subsection (1A) was amended, as from 17 December 1976, by [section 6(2)](../1976/169-summary-proceedings-amendment-act-1976.md#DLM442147) Summary Proceedings Amendment Act 1976 (1976 No 169) by inserting the words “to which that section 13A applies”.
-- Subsection (1A) was amended, as from 17 December 1976, by [section 6(3)](../1976/169-summary-proceedings-amendment-act-1976.md#DLM442147) Summary Proceedings Amendment Act 1976 (1976 No 169) by substituting the word “Records” for the words “Record Books”.
-- Subsection (1A) was substituted, as from 1 October 1985, by [section 150(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) Criminal Justice Act 1985 (1985 No 120).
-- Subsection (1A) was amended, as from 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) Sentencing Act 2002 (2002 No 9), by substituting the words “section 30 of the Sentencing Act 2002” for the words “section 10 of the Criminal Justice Act 1985”. *See* [sections 148 to 160](../2002/9-sentencing-act-2002.md#DLM136897) Sentencing Act 2002 (2002 No 9) for the savings and transitional provisions. See [clause 2](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131759) Sentencing Act Commencement Order 2002 (SR 2002/176).
-- Subsection (1B) was inserted, as from 1 March 2007, by [section 8](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372265) Summary Proceedings Amendment Act 2006 (2006 No 13).
-- Subsection (2) was amended, as from 17 December 1976, by [section 6(3)](../1976/169-summary-proceedings-amendment-act-1976.md#DLM442147) Summary Proceedings Amendment Act 1976 (1976 No 169) by substituting the word “Records” for the words “Record Book”.
-- Subsection (2) was amended, as from 30 June 1998, by [section 18](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427954) Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77) by inserting the words “or Community Magistrate or Community Magistrates”.
-- Subsections (3) and (4) were amended, as from 17 December 1976, by [section 6(3)](../1976/169-summary-proceedings-amendment-act-1976.md#DLM442147) Summary Proceedings Amendment Act 1976 (1976 No 169) by substituting the word “Records” for the words “Record Book”.
-- Subsection (5) was inserted, as from 17 December 1976, by [section 6(4)](../1976/169-summary-proceedings-amendment-act-1976.md#DLM442147) Summary Proceedings Amendment Act 1976 (1976 No 169).
+- Section 71(1): amended, on 30 June 1998, by [section 18](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427954) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
+- Section 71(1): amended, on 17 December 1976, by [section 6(1)](../1976/169-summary-proceedings-amendment-act-1976.md#DLM442147) of the Summary Proceedings Amendment Act 1976 (1976 No 169).
+- Section 71(1A): substituted, on 1 October 1985, by [section 150(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985 (1985 No 120).
+- Section 71(1A): amended, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
+- Section 71(1B): inserted, on 1 March 2007, by [section 8](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372265) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 71(2): amended, on 30 June 1998, by [section 18](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427954) Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
+- Section 71(2): amended, on 17 December 1976, by [section 6(3)](../1976/169-summary-proceedings-amendment-act-1976.md#DLM442147) of the Summary Proceedings Amendment Act 1976 (1976 No 169).
+- Section 71(3): amended, on 17 December 1976, by [section 6(3)](../1976/169-summary-proceedings-amendment-act-1976.md#DLM442147) of the Summary Proceedings Amendment Act 1976 (1976 No 169).
+- Section 71(4): amended, on 17 December 1976, by [section 6(3)](../1976/169-summary-proceedings-amendment-act-1976.md#DLM442147) of the Summary Proceedings Amendment Act 1976 (1976 No 169).
+- Section 71(5): inserted, on 17 December 1976, by [section 6(4)](../1976/169-summary-proceedings-amendment-act-1976.md#DLM442147) of the Summary Proceedings Amendment Act 1976 (1976 No 169).
 
 </details>
 
@@ -2256,7 +2193,7 @@ it shall not be necessary for the informant to prove any previous conviction to 
 
 <details><summary>Amendment history</summary>
 
-- Section 72 was repealed by [section 14(2)](../1967/129-costs-in-criminal-cases-act-1967.md#DLM385070) Costs in Criminal Cases Act 1967 (1967 No 129).
+- Section 72: repealed, by [section 14(2)](../1967/129-costs-in-criminal-cases-act-1967.md#DLM385070) of the Costs in Criminal Cases Act 1967 (1967 No 129).
 
 </details>
 
@@ -2313,18 +2250,18 @@ provided that, if any such District Court Judge or Justice or Community Magistra
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 30 June 1998, by [section 19(a)](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427955) Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77) by inserting the words “or Community Magistrate or Community Magistrates”.
-- The proviso to subsection (1) was amended, as from 30 June 1998, by [section 19(b)](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427955) Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77) by inserting the words “or Community Magistrate”.
-- Subsection (1A) was inserted by section 3 Summary Proceedings Amendment Act 1968 (1968 No 108), and substituted, as from 1 November 1981, by section 17(3) Transport Amendment Act 1980 (1980 No 96) (see section 1(2) of that Act and SR 1981/294).
-- Subsection (1A) was amended by section 4(2) Summary Proceedings Amendment Act 1985 (1985 No 51) by omitting the words “or copy of a notice of traffic prosecution under section 21 of this Act, or a notice of time and place of hearing has been posted to a defendant under section 21 of this Act”, and by omitting from paragraph (b) the words “or require the copy of the notice of time and place of hearing to be served on the defendant,”.
-- Subsection (1A) was amended, as from 1 November 1987, by [section 9](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122230) Summary Proceedings Amendment Act 1987 (1987 No 165) by inserting the words “or ordinary”.
-- Subsection (1AA) was inserted, as from 1 November 1998, by [section 13(1)](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428855) Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
-- Subsection (3) was amended, as from 30 June 1998, by [section 19(a)](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427955) Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77) by inserting the words “or Community Magistrate or Community Magistrates”.
-- Subsection (3) was amended, as from 1 November 1998, by [section 13(2)](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428855) Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91) by inserting the words “or Registrar”.
-- Subsection (4) was amended by section 4(1)(e) Summary Proceedings Amendment Act 1961 (1961 No 44) by substituting the words “section 319 of the Crimes Act 1961” for the words “section 368 of the Crimes Act 1908”.
-- Subsection (4) was amended, as from 1 October 1985, by [section 150(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) Criminal Justice Act 1985 (1985 No 120) by substituting the words “section 142 of the Criminal Justice Act 1985” for the words “section 47 of the Criminal Justice Act 1954”.
-- Subsection (4) was amended by section 10 Summary Proceedings Amendment Act (No 2) 1991 (1991 No 105) by substituting the expression “sections 318 and 319 of the Crimes Act 1961” for the expression “section 319 of the Crimes Act 1961”.
-- Subsection (4) was amended, as from 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) Bail Act 2000 (2000 No 38), by substituting the words “section 7 and sections 9 to 12 of the Bail Act 2000” for the words “sections 318 and 319 of the Crimes Act 1961”. *See* [section 75](../2000/38-bail-act-2000.md#DLM69644) of that Act as to the savings provisions.
+- Section 75(1): amended, on 30 June 1998, by [section 19(a)](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427955) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
+- Section 75(1) proviso: amended, on 30 June 1998, by [section 19(b)](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427955) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
+- Section 75(1A): substituted, on 1 November 1981, by section 17(3) of the Transport Amendment Act 1980 (1980 No 96).
+- Section 75(1A): amended, on 1 November 1987, by [section 9](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122230) of the Summary Proceedings Amendment Act 1987 (1987 No 165).
+- Section 75(1A): amended, by section 4(2) of the Summary Proceedings Amendment Act 1985 (1985 No 51).
+- Section 75(1AA): inserted, on 1 November 1998, by [section 13(1)](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428855) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 75(3): amended, on 1 November 1998, by [section 13(2)](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428855) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 75(3): amended, on 30 June 1998, by [section 19(a)](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427955) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
+- Section 75(4): amended, on 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) of the Bail Act 2000 (2000 No 38).
+- Section 75(4): amended, by section 10 of the Summary Proceedings Amendment Act (No 2) 1991 (1991 No 105).
+- Section 75(4): amended, on 1 October 1985, by [section 150(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985 (1985 No 120).
+- Section 75(4): amended, by section 4(1)(e) of the Summary Proceedings Amendment Act 1961 (1961 No 44).
 
 </details>
 
@@ -2348,8 +2285,8 @@ Every party to an offence (not being the person who actually committed it) may b
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended by section 7 Summary Proceedings Amendment Act 1961 (1961 No 44) by substituting the words “imposes a sentence or makes an order that is not within the jurisdiction of the Court to impose or make” for the words “imposes a sentence that is not within the jurisdiction of the Court to impose”, and by [section 71(5)](#DLM311813) of this Act by substituting the reference to “the Criminal Records”, etc, for a reference to “the Criminal Record Book”.
-- Subsection (1) was amended, as from 30 June 1998, by [section 20](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427956) Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77) by inserting the words “or by one or more Community Magistrates”.
+- Section 77(1): amended, on 30 June 1998, by [section 20](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427956) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
+- Section 77(1): amended, by section 7 of the Summary Proceedings Amendment Act 1961 (1961 No 44).
 
 </details>
 
@@ -2363,9 +2300,9 @@ Every party to an offence (not being the person who actually committed it) may b
 
 <details><summary>Amendment history</summary>
 
-- Section 77A was inserted by section 2 Summary Proceedings Amendment Act 1967 (1967 No 33).
-- Subsection (1) was amended by [section 71(5)](#DLM311813) of this Act by substituting the reference to “the Criminal Records kept pursuant to section 71 of this Act” for a reference to “the Criminal Record Book”.
-- Subsection (2) was inserted, as from 18 October 2002, by [section 31](../2002/37-crown-organisations-criminal-liability-act-2002.md#DLM157112) Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
+- Section 77A: inserted, by section 2 of the Summary Proceedings Amendment Act 1967 (1967 No 33).
+- Section 77A(1): amended, by [section 71(5)](#DLM311813) of this Act.
+- Section 77A(2): inserted, on 18 October 2002, by [section 31](../2002/37-crown-organisations-criminal-liability-act-2002.md#DLM157112) of the Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
 
 </details>
 
@@ -2398,7 +2335,7 @@ be deemed to be a reference to the making of that order.
 
 <details><summary>Amendment history</summary>
 
-- Section 78A was inserted, as from 1 November 1981, by section 18(1) Transport Amendment Act 1980 (1980 No 96), and was substituted, as from 1 November 1987, by [section 10](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122231) Summary Proceedings Amendment Act 1987 (1987 No 165).
+- Section 78A: substituted, on 1 November 1987, by [section 10](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122231) of the Summary Proceedings Amendment Act 1987 (1987 No 165).
 
 </details>
 
@@ -2440,10 +2377,7 @@ be deemed to be a reference to the making of that order.
 
 <details><summary>Amendment history</summary>
 
-- Section 78B was inserted, as from 1 April 1985, by section 4(1) Summary Proceedings Amendment Act 1985 (1985 No 51), and was substituted, as from 1 November 1987, by [section 11](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122232) Summary Proceedings Amendment Act 1987 (1987 No 165).
-- Subsection (2) was amended, as from 1 September 1993, by [section 11(1)](../1993/47-summary-proceedings-amendment-act-1993.md#DLM302293) Summary Proceedings Amendment Act 1993 (1993 No 47) by inserting references to the Registrar in the three places where they occur.
-- Subsections (3) and (4) were substituted, as from 1 September 1993, by [section 11(2)](../1993/47-summary-proceedings-amendment-act-1993.md#DLM302293) Summary Proceedings Amendment Act 1993 (1993 No 47).
-- Section 78B was substituted, as from 9 October 2006, by [section 9](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372266) Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 78B: substituted, on 9 October 2006, by [section 9](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372266) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 
 </details>
 
@@ -2453,8 +2387,8 @@ be deemed to be a reference to the making of that order.
 
 <details><summary>Amendment history</summary>
 
-- The original Part 3 (sections 79 to 105) and the previous heading “ENFORCEMENT OF PENALTIES”, was substituted, and section 106 was repealed, as from 23 November 1973, by section 12 Summary Proceedings Amendment Act 1973 (1973 No 117).
-- Part 3 (sections 79 to 106F) was substituted, as from 1 November 1987, by [section 14](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122235) Summary Proceedings Amendment Act 1987 (1987 No 165).
+- Part 3: substituted, on 1 November 1987, by [section 14](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122235) of the Summary Proceedings Amendment Act 1987 (1987 No 165).
+- Part 3 header: substituted, pursuant to 1 November 1987, by [section 14](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122235) of the Summary Proceedings Amendment Act 1987 (1987 No 165).
 
 </details>
 
@@ -2462,37 +2396,247 @@ be deemed to be a reference to the making of that order.
 
 #### 79 Interpretation
 
-In this Part, unless the context otherwise requires,—
+(1) In this Part, unless the context otherwise requires,—
 
-**employer** includes, in relation to payments of the kind referred to in this section in the definition of the term **salary or wages**, the person or body making the payments
+**amount of reparation** or **reparation** means—
 
-**fine** includes—
+- (a) any amount that is required to be paid under a sentence of reparation; or
+- (b) any amount that is required to be paid under an order of reparation
 
-- (a) any sum of money adjudged or ordered to be paid by a conviction or order, whether described as a fine, or as costs, expenses, fees, or otherwise:
-- (b) any prescribed costs, expenses, or fees payable in respect of the enforcement of any fine as defined in paragraph (a)
+**chief executive** means the chief executive of the Ministry of Justice
+
+**default balance** means the amount owed by a defendant in respect of 1 or more overdue fines
+
+**employer** includes, in relation to payments of the kind referred to in this section in the definition of salary or wages, the person or body making the payments
+
+**fine**—
+
+- (a) includes any amount of money, or any part of an amount of money, that a person is obliged to pay under a sentence or an order imposed by a court, whether that amount is described as a fine or as costs, levies, expenses, fees, reparation, or otherwise; and
+- (b) includes any offender levy and any prescribed costs, expenses, or fees payable in respect of the enforcement of an obligation to pay any amount of money, or any part of an amount of money, described in paragraph (a); but
+- (c) does not include any amount of money ordered to be paid in a civil proceeding
+
+**hire purchase agreement** means—
+
+- (a) an agreement under which goods are let or hired with an option to purchase, however the agreement describes the payments, under which the person who agrees to purchase the goods is given possession of them before the total amount payable has been paid:
+- (b) an agreement for the purchase of goods by instalment payments, however the agreement describes the payments, under which the person who agrees to purchase the goods is given possession of them before the total amount payable has been paid
+
+**imposed**, in relation to a fine, includes ordered and deemed to be ordered
+
+**impoundment costs**, in relation to a motor vehicle that has been seized while impounded under [section 96](../1998/110-land-transport-act-1998.md#DLM435033) or [96A](../1998/110-land-transport-act-1998.md#DLM435045) of the Land Transport Act 1998, means the fees and charges for towage and storage that are prescribed or assessed in the manner specified by regulations made under [section 167](../1998/110-land-transport-act-1998.md#DLM435407) of that Act, and, where those fees and charges have already been paid by the chief executive, means the amount required to reimburse the chief executive for that payment
+
+**interest** means any proprietary interest, whether legal or equitable, and whether vested or contingent
+
+**lease** does not include a hire purchase agreement or a rental service agreement to which the holder of a rental service licence under the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612) is a party
+
+**negotiable instrument** has the same meaning as in [section 16](../1999/126-personal-property-securities-act-1999.md#DLM45928) of the Personal Property Securities Act 1999
+
+**offender levy** means a levy imposed under [section 105B](../2002/9-sentencing-act-2002.md#DLM3051112) of the Sentencing Act 2002
+
+**order of reparation** means—
+
+- (a) an order made under [section 106](../2002/9-sentencing-act-2002.md#DLM136807), [108](../2002/9-sentencing-act-2002.md#DLM136810), or [110](../2002/9-sentencing-act-2002.md#DLM136814) of the Sentencing Act 2002; or
+- (b) an order made in respect of a child, or any parent or guardian of that child, under [section 84(1)(b)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM150084) of the Children, Young Persons, and Their Families Act 1989; or
+- (c) an order made in respect of a young person, or any parent or guardian of that young person, under [section 283(f)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153436) or (g) of the Children, Young Persons, and Their Families Act 1989; or
+- (d) an order that—
+  - (i) requires the payment of any amount as compensation or restitution to the victim of an offence against any enactment; and
+  - (ii) is declared by the Governor-General, by Order in Council, to be an order of reparation for the purposes of this Part
+
+**overdue**, in relation to a fine, means—
+
+- (a) that the fine has, in breach of the provisions of an enactment or the terms of a sentence, an order, or a direction, not been paid in full within the time provided or fixed by the enactment, sentence, order, or direction; and
+- (b) that the defendant's obligation to pay the fine has not been resolved
+
+**person who is registered**, in relation to a motor vehicle, means the person who is registered under the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612) in respect of the vehicle, and where several persons are so registered, means any one of those persons
+
+**property** includes money and negotiable instruments
+
+**resolved**, in relation to a defendant's obligation to pay a fine, means that—
+
+- (a) the fine is being reduced, or is to be reduced,—
+  - (i) by an arrangement under any of [sections 81](#DLM311883), [86](#DLM312217), and [86C](#DLM4289560); or
+  - (ii) by a deduction notice issued under [section 83(1B)(b)](#DLM311891), [83(2)(c)](#DLM311891), [87(2)(c)](#DLM312228), [87B(1A)](#DLM312242), or [88AE(1)(a)](#DLM4290130); or
+  - (iii) by an attachment order issued under [section 87(2)(b)](#DLM312228) or [88AE(1)(a)](#DLM4290130); or
+  - (iv) in accordance with a direction given under [section 88AE(1)(h)](#DLM4290130); or
+- (b) the defendant is currently subject to a substituted sentence in respect of that fine; or
+- (c) the fine may not be further enforced because of a direction given under [section 88AE(1)(i)](#DLM4290130); or
+- (d) the order to pay the fine is set aside under [section 78B(2)(d)](#DLM311858) or the fine otherwise ceases to be payable as a result of an appeal
 
 **salary or wages** includes—
 
 - (a) a retiring allowance or pension or other payment of a similar nature:
-- (b) all payments of weekly compensation made by the Accident Compensation Corporation under the [Injury Prevention, Rehabilitation, and Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493):
+- (b) all payments of weekly compensation made by the Accident Compensation Corporation under the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493):
 - (c) a bonus or an incentive payment:
 - (d) a payment of commission:
 - (e) a payment in consideration of work performed under a contract for services:
-- (f) a benefit.
+- (f) a benefit
+
+**secured party** has the same meaning as in [section 16](../1999/126-personal-property-securities-act-1999.md#DLM45928) of the Personal Property Securities Act 1999, except that the reference to security interest is a reference to security interest as defined by this subsection
+
+**security agreement** has the same meaning as in [section 16](../1999/126-personal-property-securities-act-1999.md#DLM45928) of the Personal Property Securities Act 1999, but does not include a lease
+
+**security interest** has the same meaning as in [section 17](../1999/126-personal-property-securities-act-1999.md#DLM46187) of the Personal Property Securities Act 1999, but does not include a lease
+
+**substituted sentence** means a warrant of commitment issued under [section 83(2)(a)](#DLM311891) or [88AE(1)(b)](#DLM4290130) or any sentence imposed under section [88AE(1)(c) to (e)](#DLM4290130)
+
+**traffic fine** means a fine payable in respect of a traffic offence
+
+**traffic offence** means—
+
+- (a) any offence against the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), the [Road User Charges Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md), the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612), or the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229) or against any regulation, rule, or bylaw made under any of those Acts:
+- (b) any offence against any regulation, rule, or bylaw made under any other Act if the offence relates to the use of motor vehicles or parking places or transport stations
+
+**use**, in relation to a motor vehicle, includes driving, drawing, towing, or propelling by means of another vehicle, and permitting to be on any road
+
+**written caution** means a caution issued under [section 93](#DLM312531).
+
+(2) For the purposes of this section and [sections 93 to 100T](#DLM312531), a person is, in relation to a defendant, a **substitute for the defendant** or a **substitute** if—
+
+- (a) the person is served with a written caution, under [section 93](#DLM312531), about the defendant's default in paying a traffic fine for a traffic offence; and
+- (b) within 4 years after the date of service of that written caution, the defendant—
+  - (i) commits a further traffic offence while using a motor vehicle that, at the time of the commission of that further offence, the person owned or had an interest in; and
+  - (ii) has a traffic fine imposed on him or her for that further traffic offence; and
+  - (iii) defaults, and continues to be in default, on the fine described in subparagraph (ii).
+
+(3) For the purposes of [sections 93 to 100T](#DLM312531), property is owned by a person whether the person owns it solely or as a joint tenant or tenant in common with any other person.
+
+(4) For the purposes of the exercise of any power, or the performance of any duty or function, under this Part, the person who is registered in respect of a motor vehicle is taken to be the owner of the motor vehicle unless the person exercising the power or performing the duty or function is satisfied that the person who is registered is not the owner of that motor vehicle.
+
+(5) A reference in [sections 93 to 100T](#DLM312531) to a person holding a motor vehicle as nominee for a defendant or for a substitute for the defendant is a reference to a person who purports to be the owner or who is the person who is registered in respect of the motor vehicle but whose purported ownership or registration is subject to an understanding or arrangement that the person—
+
+- (a) is not to acquire any rights, or only limited rights, in the motor vehicle; and
+- (b) will, in relation to the motor vehicle, act on behalf of the defendant or a substitute for the defendant.
 
 <details><summary>Amendment history</summary>
 
-- Salary or wages: paragraph (b) was amended, as from 1 April 1996, by [section 11](../1995/64-summary-proceedings-amendment-act-1995.md#DLM371097) Summary Proceedings Amendment Act 1995 (1995 No 64) by inserting the words “or the Accident Rehabilitation and Compensation Insurance Act 1992”. *See* [clause 2](../../../secondary-legislation/pco-drafted/1996/27-summary-proceedings-amendment-act-commencement-order-1996.md#DLM208482)Summary Proceedings Amendment Act Commencement Order 1996 (SR 1996/27).
-- Salary or wages: paragraphs (c) to (f) of this definition were inserted, as from 1 November 1998, by [section 14](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428856) Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
-- Salary or wages: paragraph (b) of this definition was substituted, as from 1 July 1999, by section 415(1) Accident Insurance Act 1998 (SR 1998/114)
-- Salary or wages: paragraph (b) was substituted, as from 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49). *See* [Part 10](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104120) of that Act for provisions relating to transition from competitive provision of workplace accident insurance. *See* [Part 11](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104145) of that Act for transitional provisions relating to entitlements provided by Corporation.
+- Section 79: replaced, on 13 February 2012, by [section 10](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3557960) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 
 </details>
 
+### Service under this Part
+
 <details><summary>Amendment history</summary>
 
-- The original Part 3 (sections 79 to 105) was substituted, and section 106 was repealed, as from 23 November 1973, by section 12 Summary Proceedings Amendment Act 1973 (1973 No 117).
-- Part 3 (sections 79 to 106F) was substituted, as from 1 November 1987, by [section 14](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122235) Summary Proceedings Amendment Act 1987 (1987 No 165).
+- Heading: inserted, on 13 February 2012, by [section 10](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3557960) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+
+</details>
+
+<a id="DLM4289162"></a>
+
+#### 79A Service of documents under this Part
+
+(1) If a person is required to serve a document under this Part, the requirement may be met in any of the following ways:
+
+- (a) by an authorised process server—
+  - (i) delivering the document to the recipient or bringing it to the recipient's notice if the recipient refuses to accept it; or
+  - (ii) in the case of a written caution,—
+    - (A) leaving the document for the recipient at the recipient's place of residence with another person (other than the defendant) who appears to be of or over the age of 14 years; or
+    - (B) leaving the document for the recipient at the recipient's place of business or place of work with another person (other than the defendant); or
+  - (iii) in any other case,—
+    - (A) leaving the document for the recipient at the recipient's place of residence with another person who appears to be of or over the age of 14 years; or
+    - (B) leaving the document for the recipient at the recipient's place of business or place of work with another person:
+- (b) by sending the document to the recipient by prepaid post addressed to the recipient's last known place of residence or business:
+- (c) if the recipient has a known electronic address, by sending it to the recipient at that address in electronic form:
+- (d) if authorised by regulations made under [section 212](#DLM314098), by the Registrar or the chief executive conveying, in accordance with those regulations, the contents of the document to the recipient orally (including by telephone).
+
+(2) However, a District Court Judge or Justice or Community Magistrate or the Registrar may, if he or she thinks fit, direct that a document must be served in accordance with subsection (1)(a)(i).
+
+(3) For recipients to whom [section 79B](#DLM4289171) applies, subsection (1) is modified to the extent provided by that section.
+
+(4) Despite subsection (1), a written caution under [section 93](#DLM312531) must be served by an authorised process server in accordance with paragraph (a) of that subsection or, where applicable, [section 79B(2)(b)](#DLM4289171) or (4).
+
+(5) In this section and in [section 79B](#DLM4289171),—
+
+**authorised process server** means a person who is—
+
+- (a) a constable; or
+- (b) a Police employee authorised by the Commissioner of Police to serve documents under this Part; or
+- (c) an officer of the Court; or
+- (d) a person or a member of a class of persons authorised by a District Court Judge or Registrar to serve documents either generally or in respect of a particular case or class of case; or
+- (e) an officer or employee of a corporation that is authorised by the Secretary for Justice to serve documents under this Part
+
+**officer**, in relation to a body corporate or Crown organisation, includes a person involved in the decision making or management of the body or organisation
+
+**recipient** means the person required to be served
+
+**serve**, in relation to a document,—
+
+- (a) includes giving the document to a person; but
+- (b) does not include filing the document in a Court under rules of court or otherwise.
+
+<details><summary>Amendment history</summary>
+
+- Section 79A: inserted, on 13 February 2012, by [section 10](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3557960) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+
+</details>
+
+<a id="DLM4289171"></a>
+
+#### 79B Service provisions modified in special cases
+
+(1) If a document is served in accordance with this section, it is, for the purposes of [section 79A](#DLM4289162), taken to be served on the recipient concerned.
+
+(2) If the recipient is a body corporate or a Crown organisation, a document may be served—
+
+- (a) if it may be sent under [section 79A(1)(b)](#DLM4289162) or (c) by being sent, in accordance with either of those paragraphs, to the body corporate or Crown organisation for the attention of an officer or employee of that body or organisation:
+- (b) by an authorised process server delivering the document to an officer or employee of the body corporate or Crown organisation at its head office, principal place of business, or registered office, or bringing it to the officer's notice or the employee's notice if that person refuses to accept it.
+
+(3) If a solicitor has signed a memorandum stating that the solicitor is authorised to accept service of a document on behalf of the recipient, the document may be served on the solicitor in any way authorised by [section 79A](#DLM4289162).
+
+(4) In addition to the ways of service authorised by [section 79A](#DLM4289162), an authorised process server may, in the following cases, serve a document by delivering or sending it to, or by leaving it with,—
+
+- (a) in the case of a recipient who lives or works on board a vessel (including a vessel belonging to the Royal New Zealand Navy), the person on board who is apparently in charge of the vessel:
+- (b) in the case of a recipient who is a member of the New Zealand Armed Forces, the officer apparently in command of the unit or detachment to which the recipient belongs:
+- (c) in the case of a recipient who is a prisoner, the manager or other officer apparently in charge of the prison.
+
+<details><summary>Amendment history</summary>
+
+- Section 79B: inserted, on 13 February 2012, by [section 10](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3557960) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+
+</details>
+
+<a id="DLM4289172"></a>
+
+#### 79C Manner of notification not requiring particular document
+
+(1) If a provision in this Part requires or contemplates that an official notify a person about a matter, without requiring that the person receive a particular document, the official may notify the person face to face or by telephone, or by prepaid post, fax, email, text, or other electronic means.
+
+(2) In this section, **official** means—
+
+- (a) a Registrar; or
+- (b) a bailiff; or
+- (c) any other officer of the Court; or
+- (d) the chief executive; or
+- (e) a person authorised by the chief executive.
+
+<details><summary>Amendment history</summary>
+
+- Section 79C: inserted, on 13 February 2012, by [section 10](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3557960) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+
+</details>
+
+<a id="DLM4289173"></a>
+
+#### 79D Proof of service or notification
+
+(1) The service of any document or the notification of a matter may be proved—
+
+- (a) by affidavit or oral evidence made or given by the person who served the document or made the notification, stating the fact, date, time, and mode of service or notification; or
+- (b) by an endorsement on a copy of the document or, where applicable, on a printout that records an electronic document, showing the fact, date, time, and mode of service or notification; or
+- (c) in any manner prescribed by regulations.
+
+(2) An endorsement under subsection (1)(b) must be signed by the person who served the document or who made the notification.
+
+(3) Every person who wilfully endorses any false statement of the fact, date, time, or mode of service on a copy of any document or on a computer printout commits an offence, and is liable on conviction on indictment to imprisonment for a term not exceeding 2 years or to a fine not exceeding $2,000 or to both.
+
+(4) If a document is served by sending it by prepaid post, then, unless the contrary is shown, the document is served when it would have been delivered in the ordinary course of post, and in proving service it is sufficient to prove that the letter concerned was properly addressed and posted.
+
+(5) If a document is served by sending it in electronic form, then, unless the contrary is shown, the document is served at the time the electronic communication first enters an information system outside the control of its originator, and in proving service it is sufficient to prove that the document concerned was properly addressed and sent.
+
+(6) In this section, **information system** means a system for producing, sending, receiving, storing, displaying, or otherwise processing electronic communications.
+
+<details><summary>Amendment history</summary>
+
+- Section 79D: inserted, on 13 February 2012, by [section 10](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3557960) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 
 </details>
 
@@ -2500,13 +2644,12 @@ In this Part, unless the context otherwise requires,—
 
 #### 80 Fines generally payable within 28 days
 
-Except as otherwise provided in this Act, every fine shall be paid within 28 days after the day on which it is imposed.
+Except as otherwise provided in this Act or the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341), every fine shall be paid within 28 days after the day on which it is imposed.
 
 <details><summary>Amendment history</summary>
 
-- The original Part 3 (sections 79 to 105) was substituted, and section 106 was repealed, as from 23 November 1973, by section 12 Summary Proceedings Amendment Act 1973 (1973 No 117).
-- Section 80 (as substituted by section 12 Summary Proceedings Amendment Act 1973) was amended, as from 17 December 1976, by [section 7](../1976/169-summary-proceedings-amendment-act-1976.md#DLM442148) Summary Proceedings Amendment Act 1976 (1976 No 169) by substituting the words “issued under this Part of this Act” for the words “(whether issued under this Part of this Act or otherwise)”.
-- Part 3 (sections 79 to 106F) was substituted, as from 1 November 1987, by [section 14](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122235) Summary Proceedings Amendment Act 1987 (1987 No 165).
+- Section 80: substituted, on 1 November 1987, by [section 14](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122235) of the Summary Proceedings Amendment Act 1987 (1987 No 165).
+- Section 80: amended, on 13 February 2012, by [section 12](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3556261) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 
 </details>
 
@@ -2514,49 +2657,41 @@ Except as otherwise provided in this Act, every fine shall be paid within 28 day
 
 #### 81 Time to pay or payment by instalments
 
-(1) Where a fine is payable, the Court may make an order doing either or both of the following:
+(1) If a fine is payable, the Court may—
 
-- (a) allowing a greater time than 28 days for payment:
-- (b) allowing payment to be made by instalments.
+- (a) make an order doing either or both of the following:
+  - (i) allowing a greater time than 28 days for payment:
+  - (ii) allowing payment to be made by instalments; or
+- (b) direct the Registrar to determine whether to enter into an arrangement with the defendant allowing greater time to pay or to pay by instalments, or both, under [section 86](#DLM312217).
 
-(1A) Where a levy is payable under [section 105B](../2002/9-sentencing-act-2002.md#DLM3051112) of the Sentencing Act 2002, an order made under subsection (1)—
+(2) If an amount of reparation or an offender levy (whenever imposed) is payable, an order made under subsection (1)(a) or an arrangement entered into under [section 86](#DLM312217)—
 
-- (a) must require payment of the levy; and
-- (b) must not result in amounts owed by an offender being paid in a different order of priority to that set out in [section 105C](../2002/9-sentencing-act-2002.md#DLM3051113) of the Sentencing Act 2002.
+- (a) must include payment of—
+  - (i) the reparation:
+  - (ii) the levy; and
+- (b) must not result in amounts owed by a defendant being paid in a different order of priority to that set out in [section 86E](#DLM4289562).
 
-(2) Where a fine may be paid by instalments and default is made in the payment of any instalment, proceedings may be taken as if default had been made in the payment of all instalments then remaining unpaid.
+(3) The Court may take into account information received from any source about the defendant's financial capacity before making an order under subsection (1)(a).
+
+(4) If the Court makes an order under subsection (1)(a) and the Court is subsequently satisfied either that the defendant provided false or misleading information about the defendant's financial capacity before the order was made or that the defendant's financial capacity has changed significantly since the order was made, the Court may, after giving the defendant the opportunity to be heard, vary, suspend, or cancel the order.
 
 <details><summary>Amendment history</summary>
 
-- The original Part 3 (sections 79 to 105) was substituted, and section 106 was repealed, as from 23 November 1973, by section 12 Summary Proceedings Amendment Act 1973 (1973 No 117).
-- Part 3 (sections 79 to 106F) was substituted, as from 1 November 1987, by [section 14](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122235) Summary Proceedings Amendment Act 1987 (1987 No 165).
-- Section 81(1A): inserted, on 1 July 2010, by [section 10](../2009/42-sentencing-offender-levy-amendment-act-2009.md#DLM2251002) of the Sentencing (Offender Levy) Amendment Act 2009 (2009 No 42).
+- Section 81: replaced, on 13 February 2012, by [section 13](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3556262) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 
 </details>
 
 <a id="DLM311886"></a>
 
-#### 82 Statement of means
+#### 82 Financial capacity of defendant
 
-(1) Where a Court, on the determination of a complaint, proposes to order that the defendant pay a fine, the Court shall, unless satisfied on the basis of information before the Court that the defendant has the financial ability to pay the fine or fines or that any document held in the Court contains a sufficiently accurate statement of the defendant's means, order that the defendant supply a statement of means before imposing the fine.
+(1) If a Court, on the determination of a complaint, proposes to order that the defendant pay a fine, the Court must take into account the defendant's financial capacity, and [sections 41 to 43](../2002/9-sentencing-act-2002.md#DLM136010) of the Sentencing Act 2002 apply with any necessary modifications.
 
-(2) The Court may require such statement of means to be given orally or completed in writing.
-
-(3) For the purpose of having any statement of means given or completed, as the case may require, a Court may direct that a person be detained in the custody of the Court for such time, not exceeding 2 hours, as may be necessary to complete the statement of means.
-
-(4) The failure of any Court to make an order under subsection (1) shall not affect the validity of any other order of the Court.
-
-(5) The provisions of this section shall not prevent a Court making an order that the defendant pay a fine where—
-
-- (a) the defendant is not present in Court; or
-- (b) the fee or fine payable is fixed by law.
+(2) If a Court is considering making an order under [section 81(1)(a)](#DLM311883) or[83(1)](#DLM311891), or makes a direction under section 81(1)(b) of this Act or [section 36(1)(c)](../2002/9-sentencing-act-2002.md#DLM136003) of the Sentencing Act 2002, the Court may direct that the defendant make a declaration as to financial capacity (in which case [sections 42 to 43](../2002/9-sentencing-act-2002.md#DLM136012) of the Sentencing Act 2002 apply with any necessary modifications).
 
 <details><summary>Amendment history</summary>
 
-- The original Part 3 (sections 79 to 105) was substituted, and section 106 was repealed, as from 23 November 1973, by section 12 Summary Proceedings Amendment Act 1973 (1973 No 117).
-- Part 3 (sections 79 to 106F) was substituted, as from 1 November 1987, by [section 14](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122235) Summary Proceedings Amendment Act 1987 (1987 No 165).
-- Section 82 was substituted, as from 1 September 1993, by [section 12](../1993/47-summary-proceedings-amendment-act-1993.md#DLM302294) Summary Proceedings Amendment Act 1993 (1993 No 47).
-- Subsection (1) was amended, as from 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) Sentencing Act 2002 (2002 No 9), by substituting the word “a” for the words “an information or”. *See* [sections 148 to 160](../2002/9-sentencing-act-2002.md#DLM136897) Sentencing Act 2002 (2002 No 9) for the savings and transitional provisions. *See* [clause 2](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131759) Sentencing Act Commencement Order 2002 (SR 2002/176)
+- Section 82: replaced, on 13 February 2012, by [section 14](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3556264) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 
 </details>
 
@@ -2564,22 +2699,33 @@ Except as otherwise provided in this Act, every fine shall be paid within 28 day
 
 #### 83 Order for immediate payment of fine
 
-(1) Where a fine is to be paid and—
+(1) If a fine is payable, the Court may order the defendant to pay the fine immediately if,—
 
-- (a) the Court is satisfied that the defendant has sufficient means to pay the fine immediately; and
-- (b) either—
+- (a) in the case of a fine that consists of or includes an amount of reparation, the Court is satisfied that the defendant has sufficient means to pay the fine immediately; or
+- (b) in any other case, the Court is satisfied that the defendant has sufficient means to pay the fine immediately and either—
   - (i) the defendant has no fixed place of residence; or
-  - (ii) the Court is satisfied that, by reason of the gravity of the offence, the character of the defendant, or other special circumstances, the fine should be paid immediately,—
+  - (ii) the Court is satisfied that, because of the gravity of the offence, the character of the defendant, or other special circumstances, the fine should be paid immediately.
 
-the Court may order the defendant to pay the fine immediately.
+(1A) If an amount of reparation or an offender levy (whenever imposed) is payable, an order made under subsection (1)—
 
-(1A) Where a levy is payable under [section 105B](../2002/9-sentencing-act-2002.md#DLM3051112) of the Sentencing Act 2002, an order made under subsection (1) must require payment of the levy at the same time as any other amount payable under the order.
+- (a) must require payment of the following at the same time as any other amount payable under the order:
+  - (i) the reparation:
+  - (ii) the levy; and
+- (b) must not result in amounts owed by a defendant being paid in a different order of priority to that set out in [section 86E](#DLM4289562).
 
-(2) Where any order under subsection (1) is not complied with, the Court may—
+(1B) If any order of a Registrar to pay an amount of reparation immediately is not complied with, the Registrar may—
 
-- (a) direct that a warrant to seize property be issued in the prescribed form; or
+- (a) issue a warrant to seize property in a form approved under [section 209A](#DLM4296866); or
+- (b) issue a deduction notice requiring a bank to deduct the amount due from a sum payable or to become payable to the defendant; or
+- (c) refer the matter to a District Court Judge for the Judge to consider whether a warrant of commitment should be issued under subsection (2)(b) (which applies with any necessary modifications).
+
+(2) Where any order to pay a fine immediately is not complied with, the Court may—
+
+- (a) direct that a warrant to seize property be issued in a form approved under [section 209A](#DLM4296866); or
 - (b) subject to subsection (3A), direct that a warrant of commitment be issued in the prescribed form for the imprisonment of the defendant for a period not exceeding the maximum prescribed by [section 90](#DLM312513); or
 - (c) direct that the Registrar issue a deduction notice requiring a bank to deduct the amount due from a sum payable or to become payable to the defendant.
+
+(2A) Subsection (2)(a) and (b) do not apply if the only amount payable under the order is an offender levy.
 
 (3) Any warrant of commitment directed to be issued under subsection (2)(b) may be issued by any District Court Judge and may be withdrawn at any time by any District Court Judge.
 
@@ -2592,17 +2738,17 @@ the Court may order the defendant to pay the fine immediately.
 
 <details><summary>Amendment history</summary>
 
-- The original Part 3 (comprising sections 79 to 105) was substituted, as from 23 November 1973, by section 12 Summary Proceedings Amendment Act 1973 (1973 No 117).
-- Part 3 (comprising sections 79 to 106F) was substituted, as from 1 November 1987, by [section 14](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122235) Summary Proceedings Amendment Act 1987 (1987 No 165).
-- Subsection (1) was substituted, as from 1 September 1993, by [section 13(1)](../1993/47-summary-proceedings-amendment-act-1993.md#DLM302296) Summary Proceedings Amendment Act 1993 (1993 No 47).
-- Subsection (1)(b) was amended, as from 1 November 1998, by [section 15](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428857) Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91) by inserting the expression “; or”.
-- Subsection (1)(c) was inserted, as from 1 November 1998, by [section 15](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428857) Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
-- Section 83(1A): inserted, on 1 July 2010, by [section 10](../2009/42-sentencing-offender-levy-amendment-act-2009.md#DLM2251002) of the Sentencing (Offender Levy) Amendment Act 2009 (2009 No 42).
-- Subsection (2)(b) was amended, as from 1 September 1993, by [section 13(2)](../1993/47-summary-proceedings-amendment-act-1993.md#DLM302296) Summary Proceedings Amendment Act 1993 (1993 No 47) by substituting the words “Subject to subsection (3A) of this section, direct” for the word “Direct”.
-- Subsection (2)(b) was amended, as from 1 November 1998, by [section 15](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428857) Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91), by adding the expression “; or”.
-- Subsection (2)(c) was inserted, as from 1 November 1998, by [section 15](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428857) Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
-- Subsection (3A) was inserted, as from 1 September 1993, by [section 13(3)](../1993/47-summary-proceedings-amendment-act-1993.md#DLM302296) Summary Proceedings Amendment Act 1993 (1993 No 47).
-- Subsection (3A)(a) was amended, as from 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) Sentencing Act 2002 (2002 No 9), by substituting the words “sentence of imprisonment under section 30 of the Sentencing Act 2002” for the words “full-time custodial sentence under section 10 of the Criminal Justice Act 1985”. *See* [sections 148 to 160](../2002/9-sentencing-act-2002.md#DLM136897) Sentencing Act 2002 (2002 No 9) for the savings and transitional provisions. *See* [clause 2](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131759) Sentencing Act Commencement Order 2002 (SR 2002/176)
+- Section 83(1): replaced, on 13 February 2012, by [section 15(1)](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3556266) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 83(1A): replaced, on 13 February 2012, by [section 15(1)](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3556266) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 83(1B): inserted, on 13 February 2012, by [section 15(1)](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3556266) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 83(2): amended, on 13 February 2012, by [section 15(2)](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3556266) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 83(2)(a): amended, on 13 February 2012, by [section 15(3)](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3556266) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 83(2)(b): amended, on 1 November 1998, by [section 15](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428857) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 83(2)(b): amended, on 1 September 1993, by [section 13(2)](../1993/47-summary-proceedings-amendment-act-1993.md#DLM302296) of the Summary Proceedings Amendment Act 1993 (1993 No 47).
+- Section 83(2)(c): inserted, on 1 November 1998, by [section 15](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428857) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 83(2A): inserted, on 13 February 2012, by [section 15(4)](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3556266) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 83(3A): inserted, on 1 September 1993, by [section 13(3)](../1993/47-summary-proceedings-amendment-act-1993.md#DLM302296) of the Summary Proceedings Amendment Act 1993 (1993 No 47).
+- Section 83(3A)(a): amended, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
 
 </details>
 
@@ -2610,28 +2756,36 @@ the Court may order the defendant to pay the fine immediately.
 
 #### 84 Notice of fine
 
-(1) Where, on the determination of an information or complaint, the defendant is ordered to pay or becomes liable to pay a fine and no order is made under [section 83(1)](#DLM311891) for immediate payment, the Registrar shall, as soon as practicable, deliver to the defendant or send to the defendant by ordinary post addressed to the defendant's last known place of residence or business, a notice of the fine.
+(1) Where, on the determination of an information or a complaint, the defendant is ordered to pay or becomes liable to pay a fine, the Registrar must promptly give the defendant a notice of the fine.
 
-(2) Every notice given under subsection (1) shall set out—
+(2) Every notice given under subsection (1) must—
 
-- (a) the amount of the fine:
-- (b) the date on or before which payment of the fine is to be made:
-- (c) the times and places at which payment of the fine may be made:
-- (d) the defendant's rights of appeal:
-- (e) that a Registrar or bailiff may enter into an arrangement with the defendant for an extension of time to pay, whether by instalments or otherwise:
-- (f) a general description of the action that may be taken if the fine is not paid.
+- (a) state the amount of the fine:
+- (b) state the date on or before which payment of the fine is to be made:
+- (c) state the times and places at which payment of the fine may be made:
+- (d) inform the defendant of the defendant's rights of appeal:
+- (e) inform the defendant that a Registrar or bailiff may enter into an arrangement with the defendant for an extension of time to pay, whether by instalments or otherwise:
+- (f) inform the defendant that if the fine is not paid within 28 days after the day on which it was imposed, and no order has been made under [section 81(1)(a)](#DLM311883) and no arrangement has been entered into under [section 86](#DLM312217) or [86C](#DLM4289560), the following kinds of enforcement may be taken (which must be explained in general terms):
+  - (i) a warrant to seize property:
+  - (ii) an attachment order:
+  - (iii) a deduction notice:
+  - (iv) a driver licence stop order:
+- (g) notify the defendant that, instead of taking the kinds of enforcement action described in paragraph (f), the Registrar may issue a warrant to arrest the defendant and have the defendant brought before a District Court Judge:
+- (h) notify the defendant that any default balance of the defendant will be disclosed to recognised users (within the meaning of [section 92A](#DLM4294431)) who are authorised to receive that information.
 
-(3) Failure to comply with this section shall not of itself invalidate any subsequent proceeding.
+(3) Failure to comply with this section does not of itself invalidate any subsequent proceeding.
 
-(4) Notwithstanding the requirements of this section, it shall be the responsibility of the defendant to take all necessary steps to find out the decision of the Court, the defendant's obligations under that decision, and the defendant's rights in relation to that decision.
+(4) Despite the requirements of this section, it is the responsibility of the defendant to take all necessary steps to find out the decision of the Court, the defendant's obligations under that decision, and the defendant's rights in relation to that decision.
 
-(5) It shall not be necessary to comply with the requirements of this section in any case where a fine is paid in full before the notice is delivered or sent.
+(5) It is not necessary to comply with the requirements of this section in any case where, before the notice is given,—
+
+- (a) a fine is paid in full; or
+- (b) an order is made under [section 81(1)(a)](#DLM311883) or [83(1](#DLM311891)); or
+- (c) an arrangement is entered into under [section 86](#DLM312217) or [86C](#DLM4289560).
 
 <details><summary>Amendment history</summary>
 
-- The original Part 3 (sections 79 to 105) was substituted, and section 106 was repealed, as from 23 November 1973, by section 12 Summary Proceedings Amendment Act 1973 (1973 No 117).
-- Part 3 (sections 79 to 106F) was substituted, as from 1 November 1987, by [section 14](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122235) Summary Proceedings Amendment Act 1987 (1987 No 165).
-- Subsection (2)(e) was substituted, as from 1 November 1998, by [section 16](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428858) Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 84: replaced, on 13 February 2012, by [section 16](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558618) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 
 </details>
 
@@ -2649,147 +2803,300 @@ the Court may order the defendant to pay the fine immediately.
 
 <a id="DLM312217"></a>
 
-#### 86 Extension of time to pay
+#### 86 Registrar may arrange extension of time to pay
 
-(1) If a fine is payable and is not subject to an order for immediate payment, the Registrar may enter into an arrangement with a defendant providing for either or both of the following:
+(1) If a fine is payable and is not subject to an order for immediate payment, the Registrar may enter into an arrangement with a defendant or with a representative of the defendant to allow for either or both of the following:
 
-- (a) allowing a greater time for payment:
-- (b) allowing payment to be made by instalments.
+- (a) a greater time for payment:
+- (b) payment to be made by instalments.
 
-(2) If the Registrar enters into an arrangement under subsection (1), the period for which the fine remains unpaid must not exceed 5 years after the date on which the arrangement is entered into.
+(2) No arrangement under subsection (1) may permit a fine to remain unpaid for more than 5 years after the date on which the arrangement is entered into.
 
-(3) Before the Registrar enters into an arrangement under subsection (1), the Registrar may consider any information received from any source about the defendant's financial position.
+(3) Before the Registrar enters into an arrangement under subsection (1), the Registrar may consider any information received from any person about the financial position of the defendant or, as the case requires, about the defendant's representative.
 
-(4) If a fine may be paid by instalments and default is made in the payment of any instalment, proceedings may be taken as if default had been made in the payment of all instalments then remaining unpaid.
+(4) In any case where any information described in subsection (3) comes from a third party, the information must include details of the source of the information and the date to which the information relates.
+
+(5) In this section and in [sections 86A](#DLM312222), [86C](#DLM4289560), and [86D](#DLM4289561), **representative** means—
+
+- (a) a person who—
+  - (i) enters into the arrangement concerned with the defendant's written or oral consent; and
+  - (ii) appears to the Registrar to have the defendant's consent to do so; or
+- (b) a person who is authorised to enter into the arrangement concerned by operation of law.
 
 <details><summary>Amendment history</summary>
 
-- Part 3 (sections 79 to 106A) was substituted for the original Part 3 (comprising sections 79 to 105), as from 23 November 1973, by section 12 Summary Proceedings Amendment Act 1973 (1973 No 117).
-- Part 3 (sections 79 to 106F) was substituted for the previous Part 3 (comprising sections 79 to 106A), as from 1 November 1987, by [section 14](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122235) Summary Proceedings Amendment Act 1987 (1987 No 165).
-- Section 86 was substituted, as from 1 November 1998, by [section 18](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428860) Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
-- Subsection (2) was amended, as from 30 June 2002, by [section 183](../2002/9-sentencing-act-2002.md#DLM137263) Sentencing Act 2002 (2002 No 9), by substituting the words “5 years” for the words “18 months”. *See* [sections 148 to 160](../2002/9-sentencing-act-2002.md#DLM136897) Sentencing Act 2002 (2002 No 9) for the savings and transitional provisions. *See* [clause 2](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131759) Sentencing Act Commencement Order 2002 (SR 2002/176).
+- Section 86: replaced, on 13 February 2012, by [section 18](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558621) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 
 </details>
 
 <a id="DLM312222"></a>
 
-#### 86A Bailiff may arrange extension of time to pay
+#### 86A Registrar may vary, suspend, or cancel arrangement for extension of time to pay fine or attachment order
 
-(1) If a fine is payable and is not subject to an order for immediate payment, a bailiff may enter into an arrangement with a defendant providing for either or both of the following:
+(1) A Registrar may determine that an arrangement extending the time to pay a fine, or an attachment order, be varied, suspended, or cancelled if the Registrar has reason to believe that—
 
-- (a) allowing a greater time for payment:
-- (b) allowing payment to be made by instalments.
+- (a) the defendant or, as the case requires, the defendant's representative has, for the purpose of entering into the arrangement, supplied false or misleading information about the financial position of the defendant or, as the case requires, the defendant's representative; or
+- (b) the financial position of the defendant or, as the case requires, the defendant's representative has changed significantly since the date on which the arrangement was entered into; or
+- (c) the defendant has, in connection with the making of the attachment order, supplied false or misleading information about the financial position of the defendant; or
+- (d) the financial position of the defendant has changed significantly since the date on which the attachment order was made.
 
-(2) If a bailiff enters into an arrangement under subsection (1),—
+(2) A Registrar may determine that an arrangement extending the time to pay a fine be varied, suspended, or cancelled if another fine that is not subject to the arrangement is imposed on the defendant and—
 
-- (a) the period for which the fine remains unpaid must not exceed 5 years after the date on which the arrangement is entered into; and
-- (b) the bailiff must, as soon as practicable, notify the Registrar of that arrangement.
+- (a) the defendant agrees to the determination proposed by the Registrar; or
+- (b) the defendant defaults in the payment of the subsequent fine, and—
+  - (i) the Registrar is unable to contact the defendant; or
+  - (ii) the Registrar contacts the defendant but is unable to reach an agreement with the defendant as to how the subsequent fine is to be paid.
 
-(3) When the Registrar is notified of an arrangement, the Registrar may, after taking into account any information received from any source about the defendant's financial position, cancel the arrangement within 7 days after being notified of that arrangement.
+(3) If, in a case where there is an arrangement extending the time to pay a fine with a representative of the defendant, a further fine that is not subject to the arrangement is imposed on the defendant, the Registrar may determine that the arrangement—
 
-(4) If a Registrar does not cancel an arrangement,—
+- (a) be varied, suspended, or cancelled if the representative agrees to the determination proposed by the Registrar:
+- (b) be suspended or cancelled if the defendant defaults in the payment of the subsequent fine, and—
+  - (i) the Registrar is unable to contact the representative; or
+  - (ii) the Registrar contacts the representative but is unable to reach an agreement with the representative as to how the subsequent fine is to be paid.
 
-- (a) the arrangement comes into force 8 days after the Registrar was notified of that arrangement; and
-- (b) the defendant may make payments under the arrangement.
+(4) A Registrar may determine that an attachment order be varied, suspended, or cancelled if—
 
-(5) Subsection (4)(b) does not prevent the defendant from making payments in respect of a fine if those payments are not part of the arrangement entered into under subsection (1).
+- (a) another fine that is not subject to the attachment order is imposed on the defendant; and
+- (b) the defendant defaults in the payment of the subsequent fine.
 
-(6) If a fine may be paid by instalments and default is made in the payment of any instalment, proceedings may be taken as if default had been made in the payment of all instalments then remaining unpaid.
+(5) If subsection (1)(a) or (b), (2)(b)(ii), or (3)(b)(ii) applies, the Registrar must, before he or she makes a determination in relation to the arrangement,—
+
+- (a) notify the defendant or, as the case requires, the defendant's representative—
+  - (i) of the proposed determination and the reasons for the proposed determination; and
+  - (ii) that the defendant or, as the case requires, the defendant's representative may give reasons, in an oral or written submission to the Registrar, why the proposed determination should not be made; and
+  - (iii) that, if it is intended to make an oral submission, that intention must be advised to the Registrar within 10 days after the date of the notification and that any such submission must be made at a time specified by the Registrar; and
+  - (iv) that any written submission must be received by the Registrar within 10 days after the date of the notification; and
+- (b) consider any—
+  - (i) oral submission made in accordance with paragraph (a)(iii); and
+  - (ii) written submissions received within the 10-day period referred to in paragraph (a)(iv).
+
+(6) Any written submissions that may be made under subsection (5) may be made electronically.
+
+(7) In no case may a fine to which a determination relates remain unpaid for more than 5 years after the date on which the determination takes effect.
+
+(8) A determination under this section takes effect on the following dates:
+
+- (a) where subsection (1)(a) or (b), (2)(b)(ii), or (3)(b)(ii) applies,—
+  - (i) if the Registrar receives neither a request to make an oral submission nor a written submission within the 10-day period referred to in subsection (5)(a)(iii) or (iv), on the date on which that period expires; or
+  - (ii) if after hearing an oral submission in accordance with subsection (5)(a)(iii), or considering a written submission received within the 10-day period referred to in subsection (5)(a)(iv), the Registrar decides to proceed with the proposed determination, on a specified date that the Registrar notifies to the defendant or, as the case requires, the defendant's representative:
+- (b) where subsection (2)(a) or (3)(a) applies, on the date that the Registrar obtains the agreement of the defendant or, as the case requires, the defendant's representative under either of those subsections:
+- (c) where subsection (1)(c) or (d), (2)(b)(i), (3)(b)(i), or (4) applies, on a date specified by the Registrar.
+
+(9) In this section and [sections 86C](#DLM4289560), [86D](#DLM4289561), [87](#DLM312228), and [87AA](#DLM312233), **arrangement extending the time to pay a fine** means an arrangement that—
+
+- (a) allows for either or both of the following:
+  - (i) a greater time to pay a fine:
+  - (ii) payment by instalments; and
+- (b) is entered into by—
+  - (i) a Registrar under [section 86](#DLM312217); or
+  - (ii) a bailiff under [section 86C](#DLM4289560) (in which case the arrangement must have come into force in accordance with that section).
 
 <details><summary>Amendment history</summary>
 
-- Section 86A was inserted, as from 1 November 1998, by [section 19](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428861) Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
-- Subsection (2)(a) was amended, as from 30 June 2002, by [section 184](../2002/9-sentencing-act-2002.md#DLM137264) Sentencing Act 2002 (2002 No 9), by substituting the words “5 years” for the words “18 months”. *See* [sections 148 to 160](../2002/9-sentencing-act-2002.md#DLM136897) Sentencing Act 2002 (2002 No 9) for the savings and transitional provisions. *See* [clause 2](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131759) Sentencing Act Commencement Order 2002 (SR 2002/176).
+- Section 86A: replaced, on 13 February 2012, by [section 18](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558621) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 
 </details>
 
 <a id="DLM312225"></a>
 
-#### 86B Registrar may vary, suspend, or cancel arrangement for extension of time to pay fine or attachment order
+#### 86B Determinations affecting attachment orders
 
-(1) A Registrar may vary, suspend, or cancel an arrangement extending the time to pay a fine, or an attachment order, if the Registrar has reason to believe that—
+(1) If an attachment order is cancelled or suspended under [section 86A](#DLM312222), the Registrar must serve notice of the cancellation or suspension on the employer to whom it relates and the cancellation or suspension takes effect when it is so served.
 
-- (a) the defendant has, for the purpose of entering into the arrangement, or in connection with the making of the attachment order, supplied false or misleading information about the defendant's financial position; or
-- (b) the defendant's financial position has changed significantly since the date on which—
-  - (i) the arrangement was entered into; or
-  - (ii) the attachment order was made.
-
-(2) A Registrar may vary, suspend, or cancel an arrangement extending the time to pay a fine if another fine that is not subject to the arrangement is imposed on the defendant and—
-
-- (a) the defendant agrees in writing to the variation, suspension, or cancellation proposed by the Registrar; or
-- (b) the defendant defaults in the payment of the subsequent fine, and—
-  - (i) the Registrar is unable to contact the defendant; or
-  - (ii) the Registrar contacts the defendant but is unable to reach any agreement with the defendant as to how the subsequent fine is to be paid.
-
-(3) A Registrar may vary, suspend, or cancel an attachment order, if another fine that is not subject to the attachment order is imposed on the defendant and the defendant defaults in the payment of the subsequent fine, and—
-
-- (a) the Registrar is unable to contact the defendant; or
-- (b) the Registrar contacts the defendant, but is unable to reach any agreement with the defendant as to how the subsequent fine is to be paid.
-
-(4) Before exercising the power in subsection (1) on the ground that subsection (1)(b) applies, the Registrar must consult with the chief executive of any appropriate government department or other government body that the Registrar has reasonable grounds to believe has information that is relevant to the defendant's financial position.
-
-(5) If subsection (1), (2)(b)(ii), or (3)(b) applies, before varying, suspending, or cancelling an arrangement extending the time to pay or the attachment order, as the case may be, the Registrar must—
-
-- (a) serve on the defendant a written notice—
-  - (i) setting out the action that the Registrar proposes to take and the reasons for the action; and
-  - (ii) indicating that the defendant may make a written submission to the Registrar as to why the Registrar should not take the proposed action and that this submission must be received by the Registrar within 10 working days after the date of the notice; and
-- (b) consider any written submissions received from the defendant within the 10-working day period referred to in paragraph (a)(ii).
-
-(6) A notice under subsection (5) is sufficiently served if—
-
-- (a) it is delivered to the defendant; or
-- (b) it is sent to the defendant by ordinary post to the defendant's last known place of residence or business.
-
-(7) The variation, suspension, or cancellation of an arrangement extending the time to pay takes effect,—
-
-- (a) where subsections (1) or (2)(b)(ii) apply,—
-  - (i) if no written submissions are received by the Registrar within the 10-working day period referred to in subsection (5)(b), on the expiry of that period; or
-  - (ii) if written submissions are received by the Registrar within the 10-working day period referred to in subsection (5)(b) and the Registrar decides to proceed with the proposed action, on a date specified by the Registrar in a further written notice served on the defendant; or
-- (b) where subsection (2)(a) applies, on the date that the Registrar receives the written agreement of the defendant under that subsection; or
-- (c) where subsection (2)(b)(i) applies, on a date specified by the Registrar.
-
-(8) If the Registrar suspends or cancels an attachment order in accordance with this section,—
-
-- (a) the Registrar must serve a notice of the suspension or cancellation on the employer to whom it relates; and the provisions relating to service in subsections (1) and (2) of [section 104](#DLM312596) apply with any necessary modifications; and
-- (b) the suspension or cancellation takes effect when the notice is served on the employer in accordance with this subsection.
-
-(9) If the Registrar varies an attachment order under this section, the Registrar must issue a new attachment order under [section 87](#DLM312228) in place of the existing order.
-
-(10) In this section and [sections 87](#DLM312228) and [87AA](#DLM312233), **arrangement extending the time to pay a fine** means an arrangement that—
-
-- (a) provides for either or both of the following:
-  - (i) allowing a defendant a greater time to pay a fine:
-  - (ii) allowing a defendant to pay a fine by instalments; and
-- (b) is entered into by—
-  - (i) a Registrar under [section 86](#DLM312217); or
-  - (ii) a bailiff under [section 86A](#DLM312222) (in which case the arrangement must have come into force in accordance with that section).
+(2) If a variation of an attachment order takes effect under [section 86A](#DLM312222), the Registrar must issue a new attachment order under [section 87](#DLM312228) in place of the existing order.
 
 <details><summary>Amendment history</summary>
 
-- Section 86B was inserted, as from 9 October 2006, by [section 11](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372269) Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 86B: replaced, on 13 February 2012, by [section 18](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558621) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+
+</details>
+
+<a id="DLM4289560"></a>
+
+#### 86C Bailiff may arrange extension of time to pay
+
+(1) If a fine is payable and is not subject to an order for immediate payment, a bailiff may enter into an arrangement extending the time to pay the fine with a defendant or with a representative of the defendant.
+
+(2) No arrangement extending the time to pay the fine may permit a fine to remain unpaid for more than 5 years after the date on which the arrangement is entered into.
+
+(3) As soon as practicable after a bailiff enters into an arrangement extending the time to pay the fine, the bailiff must notify the Registrar of the arrangement.
+
+(4) When the Registrar is notified of the arrangement, the Registrar may, after taking into account any information received from any person about the financial position of the defendant or, as the case requires, of the defendant's representative, cancel the arrangement within 7 days after being notified of that arrangement.
+
+(5) In any case where any information described in subsection (4) comes from a third party, the information must include details of the source of the information and the date to which the information relates.
+
+(6) The arrangement comes into force,—
+
+- (a) if the Registrar approves the arrangement before the expiry of 7 days after the day on which the Registrar is notified of the arrangement, when the Registrar gives that approval:
+- (b) if on the expiry of 7 days after the day on which the Registrar is notified of the arrangement the Registrar has neither approved nor cancelled the arrangement, on the eighth day after the day on which the Registrar is so notified.
+
+(7) The defendant or, as the case requires, the defendant's representative—
+
+- (a) may make payments under the arrangement when it comes into force in accordance with subsection (6); and
+- (b) is not prevented from making payments in respect of a fine if those payments are not part of the arrangement.
+
+<details><summary>Amendment history</summary>
+
+- Section 86C: inserted, on 13 February 2012, by [section 18](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558621) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+
+</details>
+
+<a id="DLM4289561"></a>
+
+#### 86D Bailiff may vary, suspend, or cancel arrangement for extension of time to pay fine
+
+(1) A bailiff may determine that an arrangement extending the time to pay a fine be varied, suspended, or cancelled if the bailiff has reason to believe that—
+
+- (a) the defendant or, as the case requires, the defendant's representative has, for the purpose of entering into the arrangement, supplied false or misleading information about the financial position of the defendant or, as the case requires, the defendant's representative; or
+- (b) the financial position of the defendant or, as the case requires, the defendant's representative has changed significantly since the date on which the arrangement was entered into.
+
+(2) A bailiff may determine that an arrangement extending the time to pay a fine be varied, suspended, or cancelled if another fine that is not subject to the arrangement is imposed on the defendant and—
+
+- (a) the defendant agrees to the determination proposed by the bailiff; or
+- (b) the defendant defaults in the payment of the subsequent fine, and—
+  - (i) the bailiff is unable to contact the defendant; or
+  - (ii) the bailiff contacts the defendant but is unable to reach an agreement with the defendant as to how the subsequent fine is to be paid.
+
+(3) If, in a case where a representative of a defendant is party to an arrangement extending the time to pay a fine, a further fine that is not subject to the arrangement is imposed on the defendant, the bailiff may determine that the arrangement—
+
+- (a) be varied, suspended, or cancelled if the representative agrees to the determination proposed by the bailiff:
+- (b) be suspended or cancelled if the defendant defaults in the payment of the subsequent fine, and—
+  - (i) the bailiff is unable to contact the representative; or
+  - (ii) the bailiff contacts the representative but is unable to reach an agreement with the representative as to how the subsequent fine is to be paid.
+
+(4) If subsection (1), (2)(b)(ii), or (3)(b)(ii) applies, the bailiff must, before he or she makes a determination in relation to the arrangement,—
+
+- (a) notify the defendant or, as the case requires, the representative—
+  - (i) of the proposed determination and the reasons for the proposed determination; and
+  - (ii) that the defendant or, as the case requires, the defendant's representative may give reasons, in an oral or a written submission to the bailiff, why the proposed determination should not be made; and
+  - (iii) that, if it is intended to make an oral submission, that intention must be advised to the bailiff within 10 days after the date of the notification and that any such submission must be made at a time specified by the bailiff; and
+  - (iv) that any written submission must be received by the bailiff within 10 days after the date of the notification; and
+- (b) consider any—
+  - (i) oral submission made in accordance with paragraph (a)(iii); and
+  - (ii) written submissions received within the 10-day period referred to in paragraph (a)(iv).
+
+(5) Any written submissions that may be made under subsection (4) may be made electronically.
+
+(6) In no case may a fine to which a determination relates remain unpaid for more than 5 years after the date on which the determination takes effect.
+
+(7) As soon as practicable after the bailiff makes a determination under this section, the bailiff must notify the Registrar of the determination.
+
+(8) When the Registrar is notified of the determination, the Registrar may, after taking into account any information received from any person about the financial position of the defendant or, as the case requires, the defendant's representative, cancel the determination within 7 days after being notified of that determination.
+
+(9) In any case where any information described in subsection (8) comes from a third party, the information must include details of the source of the information and the date to which the information relates.
+
+(10) If the Registrar does not cancel the determination, the determination comes into force 8 days after the Registrar is notified of that determination or on the day on which the Registrar sooner approves the determination.
+
+<details><summary>Amendment history</summary>
+
+- Section 86D: inserted, on 13 February 2012, by [section 18](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558621) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+
+</details>
+
+<a id="DLM4289562"></a>
+
+#### 86E Priority of payments received from defendant
+
+(1) Any payments received from a defendant in respect of a fine must be applied in the following order of priority:
+
+- (a) in payment of any amount of reparation:
+- (b) in payment of any offender levy:
+- (c) in payment of any other type of fine.
+
+(2) Subsection (1) applies regardless of when any amount owed by the defendant was imposed or became due.
+
+<details><summary>Amendment history</summary>
+
+- Section 86E: inserted, on 13 February 2012, by [section 18](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558621) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+
+</details>
+
+<a id="DLM4289563"></a>
+
+#### 86F Manner in which amounts of reparation must be applied in cases involving same offence
+
+(1) This section applies if a person (the **liable person**) is required to pay an amount of reparation to 2 or more persons in relation to the same offence (whether the requirement to pay the amount of reparation arose before or after the commencement of this section).
+
+(2) Any payments received from the liable person must be applied, as between the persons to whom the defendant is required to pay reparation, in the proportion that reflects the relative total or proportionate amounts ordered to be paid to each of them (or in equal amounts if the Court did not specify different amounts).
+
+(3) Subsection (2) applies subject to any contrary direction by a Court.
+
+<details><summary>Amendment history</summary>
+
+- Section 86F: inserted, on 13 February 2012, by [section 18](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558621) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+
+</details>
+
+<a id="DLM4289565"></a>
+
+#### 86G Manner in which amounts of reparation must be applied in cases involving different offences
+
+(1) This section applies—
+
+- (a) if a person (the **liable person**) is required to pay an amount of reparation to a person or persons in relation to an offence; and
+- (b) if the liable person is later required to pay an amount of reparation to another person or other persons in relation to another offence; and
+- (c) if both the amounts referred to in paragraphs (a) and (b) have not been paid in full; and
+- (d) whether the requirements to pay the amounts referred to in paragraphs (a) and (b) arose before or after the commencement of this section.
+
+(2) For the purpose of subsection (1), it does not matter whether or not the offence referred to in subsection (1)(b) is of the same kind as the offence referred to in subsection (1)(a).
+
+(3) Any payments received from the liable person must, in respect of 1 or more amounts of reparation imposed on the same day in respect of different offences committed by the liable person, be applied (in accordance with [section 86F](#DLM4289563) if applicable)—
+
+- (a) as between the persons to whom the defendant is required to pay the reparation; and
+- (b) in the proportion that reflects the relative total or proportionate amounts ordered to be paid to each of them.
+
+(4) Any payments received from the liable person must, in respect of any amounts of reparation imposed on the liable person on different days, be applied (in accordance with [section 86F](#DLM4289563) or subsection (3), if applicable) first in satisfaction of the amount of reparation that was imposed first in time.
+
+(5) After the amount of reparation referred to in subsection (4) has been paid in full, any further payments received from the liable person must next be applied (in accordance with [section 86F](#DLM4289563) or subsection (3), if applicable) in satisfaction of the amount of reparation that was imposed next in time.
+
+(6) This section applies subject to any contrary direction by a Court.
+
+<details><summary>Amendment history</summary>
+
+- Section 86G: inserted, on 13 February 2012, by [section 18](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558621) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+
+</details>
+
+<a id="DLM4289567"></a>
+
+#### 86H No Crown liability for error, etc, in applying payments of amounts of reparation
+
+The Crown is not liable to any person for any error, omission, or delay in applying any payment of an amount of reparation in accordance with [sections 86E to 86G](#DLM4289562).
+
+<details><summary>Amendment history</summary>
+
+- Section 86H: inserted, on 13 February 2012, by [section 18](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558621) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 
 </details>
 
 <a id="DLM312228"></a>
 
-#### 87 Action where fine not paid or where arrangement or attachment order cancelled
+#### 87 Action if fine or instalment not paid or if arrangement or attachment order cancelled
 
-(1) If the defendant defaults in the payment of any fine or a Registrar cancels an arrangement extending the time to pay a fine, or an attachment order, in accordance with [section 86B](#DLM312225), the Registrar may—
+(1) This section applies if—
+
+- (a) the defendant defaults in the payment of any fine; or
+- (b) the defendant defaults in the payment of any instalment in respect of a fine that may be paid by instalments; or
+- (c) a Registrar cancels an arrangement extending the time to pay a fine, or an attachment order, in accordance with [section 86A](#DLM312222); or
+- (d) an arrangement extending the time to pay a fine is cancelled in accordance with [section 86D](#DLM4289561).
+
+(2) The Registrar may—
 
 - (a) issue a warrant to seize property; or
 - (b) make an attachment order attaching any salary or wages payable or to become payable to the defendant; or
 - (c) issue a deduction notice requiring a bank to deduct the amount due from a sum payable or to become payable to the defendant.
 
-(2) Enforcement procedures commenced under this section must cease on payment of the unpaid amount of the fine.
+(3) Enforcement procedures commenced under this section must cease on payment of the unpaid amount of the fine.
 
-(3) The powers conferred by this section may not be exercised by a Registrar who is a constable.
+(4) If a default is made in the payment of any instalment in respect of a fine that may be paid by instalments, proceedings may be taken as if default had been made in the payment of all instalments that remain unpaid.
+
+(5) Subsection (2)(a) does not apply if the only amount in default is an offender levy.
+
+(6) The powers conferred by this section may not be exercised by a Registrar who is a constable.
 
 <details><summary>Amendment history</summary>
 
-- The original Part 3 (sections 79 to 105) was substituted, and section 106 was repealed, as from 23 November 1973, by section 12 Summary Proceedings Amendment Act 1973 (1973 No 117).
-- Part 3 (sections 79 to 106F) was substituted, as from 1 November 1987, by [section 14](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122235) Summary Proceedings Amendment Act 1987 (1987 No 165).
-- Subsection (1)(b) was amended by inserting the expression “; or”, and subsection (1)(c) was inserted, as from 1 November 1998, by [section 20](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428862) Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
-- Section 87 was substituted, as from 9 October 2006, by [section 12](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372272) Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 87: replaced, on 13 February 2012, by [section 19](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3556274) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 
 </details>
 
@@ -2800,13 +3107,13 @@ the Court may order the defendant to pay the fine immediately.
 (1) If—
 
 - (a) the Registrar is—
-  - (i) considering whether to make an attachment order under [section 87(1)(b)](#DLM312228) in respect of salary or wages payable or to become payable to a defendant; or
-  - (ia) considering whether to vary, suspend, or cancel an arrangement extending the time to pay a fine or an attachment order under [section 86B](#DLM312225); or
-  - (ii) assessing the amount of the protected earnings rate referred to in [section 105(3)](#DLM312606); and
+  - (i) considering whether to make an attachment order under [section 87(2)(b)](#DLM312228) in respect of salary or wages payable or to become payable to a defendant; or
+  - (ia) considering whether an arrangement extending the time to pay a fine or an attachment order is to be varied, suspended, or cancelled under [section 86A](#DLM312222) or [86D](#DLM4289561); or
+  - (ii) assessing the amount of the protected earnings rate referred to in [section 105(7)](#DLM312606); and
 - (b) the salary or wages of the defendant includes a benefit; and
 - (c) the Registrar wishes to verify information supplied by the defendant in respect of that benefit, or obtain information relating to the defendant in respect of that benefit, or obtain and verify that information,—
 
-the Registrar may, by notice in writing, require the chief executive of the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) (**the chief executive**) to provide the Registrar with the information specified in subsection (2) that is known to the chief executive.
+the Registrar may require the chief executive of the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) (**the chief executive**) to provide the Registrar with the information specified in subsection (2) that is known to the chief executive.
 
 (2) The information referred to in subsection (1) is—
 
@@ -2818,45 +3125,59 @@ the Registrar may, by notice in writing, require the chief executive of the depa
   - (iv) the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342):
 - (c) any amount that is being recovered from the defendant under [section 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964:
 - (d) the composition of the defendant's family, including the number of family members who are dependent on the defendant.
-- (e) the residential address and residential telephone number of the defendant:
+- (e) the residential address and all telephone numbers of the defendant:
 - (f) the type of any benefit that is paid to the defendant:
-- (g) the unique number assigned to any benefit that is paid to the defendant.
+- (g) the unique number assigned to the defendant in his or her capacity as a beneficiary.
 
-(3) The chief executive must comply with any request under subsection (1)—
+(3) The chief executive must comply with a requirement under subsection (1)—
 
 - (a) within a reasonable period; and
-- (b) in the manner specified in the notice; and
+- (b) in the manner specified in the requirement; and
 - (c) without imposing a charge.
 
-(3A) If the defendant has died and the chief executive is aware of that fact, the chief executive must advise the Registrar accordingly on receipt of a notice under subsection (1).
+(3AA) A requirement under subsection (1) may be made by post or by fax, email, or other electronic means.
 
-(4) This section does not apply if the Registrar is directed under [section 88(3)(a)](#DLM312264) to issue a warrant to seize property or to make an attachment order or to issue a deduction notice.
+(3A) If the defendant has died and the chief executive is aware of that fact, the chief executive must advise the Registrar accordingly on receipt of a requirement under subsection (1).
+
+(4) This section does not apply if the Registrar is directed under [section 88AE(1)(a)](#DLM4290130) to issue a warrant to seize property or to make an attachment order or to issue a deduction notice.
 
 <details><summary>Amendment history</summary>
 
-- Section 87AA (as amended by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96)) was inserted, as from 1 November 1998, by [section 21](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428863) Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
-- Subsection (1)(a)(ia) was inserted, as from 9 October 2006, by [section 13(1)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372274) Summary Proceedings Amendment Act 2006 (2006 No 13).
-- Subsection (2)(e) to (g) was inserted, as from 9 October 2006, by [section 13(2)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372274) Summary Proceedings Amendment Act 2006 (2006 No 13).
-- Subsection (3A) was inserted, as from 9 October 2006, by [section 13(3)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372274) Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 87AA: inserted, on 1 November 1998, by [section 21](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428863) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 87AA(1): amended, on 13 February 2012, by [section 20(4)](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558629) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 87AA(1)(a)(i): amended, on 13 February 2012, by [section 20(1)](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558629) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 87AA(1)(a)(ia): replaced, on 13 February 2012, by [section 20(2)](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558629) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 87AA(1)(a)(ii): amended, on 13 February 2012, by [section 20(3)](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558629) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 87AA(2)(e): inserted, on 9 October 2006, by [section 13(2)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372274) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 87AA(2)(e): amended, on 13 February 2012, by [section 20(5)](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558629) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 87AA(2)(f): inserted, on 9 October 2006, by [section 13(2)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372274) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 87AA(2)(g): inserted, on 9 October 2006, by [section 13(2)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372274) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 87AA(2)(g): amended, on 13 February 2012, by [section 20(6)](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558629) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 87AA(3): amended, on 13 February 2012, by [section 20(7)(a)](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558629) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 87AA(3)(b): amended, on 13 February 2012, by [section 20(7)(b)](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558629) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 87AA(3AA): inserted, on 13 February 2012, by [section 20(8)](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558629) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 87AA(3A): inserted, on 9 October 2006, by [section 13(3)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372274) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 87AA(3A): amended, on 13 February 2012, by [section 20(9)](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558629) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 87AA(4): amended, on 13 February 2012, by [section 26](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3556289) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 
 </details>
 
 <a id="DLM312238"></a>
 
-#### 87A Publication of name of fines defaulter
+#### 87A Publication of name of fine defaulter
 
 (1) This section applies if—
 
 - (a) a defendant has been ordered by a Court (other than a Youth Court) to pay any fine; and
 - (b) the defendant has not made any payment in respect of the fine for at least 3 months before the date on which the Registrar proposes to arrange the publication of a notice under subsection (2) relating to the defendant; and
-- (c) the defendant owes not less than $500 in unpaid fines; and
-- (d) either the fine is not subject to any arrangement under [section 81](#DLM311883) or [section 86](#DLM312217) or [section 86A](#DLM312222) allowing payment of the fine over a specified period or the fine is subject to such an arrangement but the defendant is not for the time being observing the terms of the arrangement; and
+- (c) the defendant owes not less than $500 in 1 or more unpaid fines; and
+- (d) either the fine is not subject to any arrangement under [section 81(1)(a)](#DLM311883) or [86](#DLM312217) or [86C](#DLM4289560) allowing payment of the fine over a specified period or the fine is subject to such an arrangement but the defendant is not for the time being observing the terms of the arrangement; and
 - (e) no name suppression order was made in respect of the defendant in the proceedings in which the fine was imposed; and
 - (f) the Registrar has been unable to locate the defendant after using reasonably available sources of information; and
 - (g) the Registrar has confirmed the identity of the defendant by checking information held in relation to the defendant on any database accessible to the Registrar; and
 - (h) the Registrar has no reason to suspect that the defendant has died.
 
-(2) If this section applies, the Registrar may cause notice of the fines defaulter to be published in any newspaper and the notice may include 1 or more of the following details:
+(2) If this section applies, the Registrar may cause notice of the fine defaulter to be published in any newspaper and the notice may include 1 or more of the following details:
 
 - (a) the name of the defendant:
 - (b) the defendant's current or last known address:
@@ -2866,9 +3187,12 @@ the Registrar may, by notice in writing, require the chief executive of the depa
 
 <details><summary>Amendment history</summary>
 
-- Section 87A was inserted, as from 1 April 1996, by [section 12](../1995/64-summary-proceedings-amendment-act-1995.md#DLM371098) Summary Proceedings Amendment Act 1995 (1995 No 64). *See* [clause 2](../../../secondary-legislation/pco-drafted/1996/27-summary-proceedings-amendment-act-commencement-order-1996.md#DLM208482) Summary Proceedings Amendment Act Commencement Order (SR 1996/27).
-- Subsection (1)(d) was amended, as from 1 November 1998, by [section 22](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428864) Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91) by inserting the expression “or section 86A”.
-- Subsection (2) was amended, as from 9 October 2006, by [section 14](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372275) Summary Proceedings Amendment Act 2006 (2006 No 13) by substituting the words “any newspaper” for the words “a newspaper circulating in the area where the Court is located”.
+- Section 87A: inserted, on 1 April 1996, by [section 12](../1995/64-summary-proceedings-amendment-act-1995.md#DLM371098) of the Summary Proceedings Amendment Act 1995 (1995 No 64).
+- Section 87A heading: amended, on 13 February 2012, by [section 46](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3557920) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 87A(1)(c): amended, on 13 February 2012, by [section 46](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3557920) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 87A(1)(d): amended, on 13 February 2012, by [section 21](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3556276) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 87A(2): amended, on 13 February 2012, by [section 46](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3557920) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 87A(2): amended, on 9 October 2006, by [section 14](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372275) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 
 </details>
 
@@ -2876,14 +3200,18 @@ the Registrar may, by notice in writing, require the chief executive of the depa
 
 #### 87B Deduction of fines
 
-(1) If—
+(1) This section applies if—
 
-- (a) a fine is payable by a defendant and the defendant is, by virtue of an order made under [section 81(1)](#DLM311883) or [section 83(1)](#DLM311891) or an arrangement made under [section 86](#DLM312217) or [section 86A](#DLM312222) or a direction given under [section 88(3)(fb)](#DLM312264), ordered to pay the fine immediately or allowed a greater time for payment or allowed to make payment by instalments; and
-- (b) the defendant either—
-  - (i) fails to comply with the order or arrangement or direction; or
-  - (ii) refuses, without reasonable excuse, to enter into such an arrangement,—
+- (a) a fine is payable by a defendant; and
+- (b) the defendant is, by virtue of an order made under [section 81(1)(a)](#DLM311883) or[83(1)](#DLM311891), an arrangement made under [section 86](#DLM312217) or [86C](#DLM4289560), or a direction given under [section 88AE(1)(h)](#DLM4290130),—
+  - (i) ordered to pay the fine immediately; or
+  - (ii) allowed a greater time for payment; or
+  - (iii) allowed to pay by instalments; and
+- (c) the defendant either—
+  - (i) fails to comply with the order, arrangement, direction, or condition; or
+  - (ii) refuses, without reasonable excuse, to enter into an arrangement.
 
-  the Registrar may issue, in writing, a deduction notice requiring a bank to deduct the amount due from a sum that is payable or becomes payable to the defendant, until the deduction notice is revoked in accordance with [section 87C](#DLM312247) or discharged under [section 87H](#DLM312258).
+(1A) The Registrar may issue a deduction notice requiring a bank to deduct the amount due from a sum that is payable or becomes payable to the defendant, until the deduction notice is revoked in accordance with [section 87C](#DLM312247) or discharged under [section 87H](#DLM312258).
 
 (2) The Registrar must specify in the deduction notice—
 
@@ -2894,9 +3222,9 @@ the Registrar may, by notice in writing, require the chief executive of the depa
 
 (2A) The deduction notice issued by the Registrar must specify that if on any occasion the amount of a deduction required to be made is greater than the amount that is payable or becomes payable to the defendant, the amount to be deducted on that occasion is the amount that is payable or becomes payable to the defendant.
 
-(3) The Registrar must issue a copy of the deduction notice to the defendant at his or her usual or last known place of residence or business.
+(3) The Registrar must give the defendant a copy of the deduction notice.
 
-(4) Every bank to which a deduction notice is issued must, on request, issue to the defendant a statement in writing of any amount deducted, and of the purpose for which the deduction was made.
+(4) Every bank to which a deduction notice is issued must, on request, give the defendant a statement in writing of any amount deducted, and of the purpose for which the deduction was made.
 
 (5) If any question arises in any case as to the priority to be accorded to deduction notices issued under this section, the following have priority over those deduction notices:
 
@@ -2911,10 +3239,14 @@ the Registrar may, by notice in writing, require the chief executive of the depa
 
 <details><summary>Amendment history</summary>
 
-- Sections 87B to 87J were inserted, as from 1 November 1998, by [section 23](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428865) Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
-- Subsection (2)(b) was substituted, as from 9 October 2006, by [section 15(1)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372276) Summary Proceedings Amendment Act 2006 (2006 No 13).
-- Subsection (2)(ba) was inserted, as from 9 October 2006, by [section 15(1)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372276) Summary Proceedings Amendment Act 2006 (2006 No 13).
-- Subsection (2A) was inserted, as from 9 October 2006, by [section 15(2)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372276) Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 87B: inserted, on 1 November 1998, by [section 23](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428865) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 87B(1): replaced, on 13 February 2012, by [section 22](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3556277) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 87B(1A): inserted, on 13 February 2012, by [section 22](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3556277) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 87B(2)(b): substituted, on 9 October 2006, by [section 15(1)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372276) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Secton 87B(2)(ba): inserted, on 9 October 2006, by [section 15(1)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372276) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 87B(2A): inserted,on 9 October 2006, by [section 15(2)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372276) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 87B(3): replaced, on 13 February 2012, by [section 11](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558615) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 87B(4): amended, on 13 February 2012, by [section 11](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558615) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 
 </details>
 
@@ -2922,7 +3254,7 @@ the Registrar may, by notice in writing, require the chief executive of the depa
 
 #### 87C Revocation of deduction notices
 
-(1) The Registrar may revoke a deduction notice at any time by giving notice in writing to the bank to which the deduction notice was issued, or by issuing a new deduction notice.
+(1) The Registrar may revoke a deduction notice at any time by giving notice to the bank to which the deduction notice was issued, or by issuing a new deduction notice.
 
 (2) At the request of the defendant, the Registrar must, in the manner specified in subsection (1), revoke the deduction notice if the Registrar is satisfied that the total amount due has been paid.
 
@@ -2932,8 +3264,10 @@ the Registrar may, by notice in writing, require the chief executive of the depa
 
 <details><summary>Amendment history</summary>
 
-- Sections 87B to 87J were inserted, as from 1 November 1998, by [section 23](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428865) Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
-- Subsections (3) and (4) were repealed, as from 9 October 2006, by [section 16](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372277) Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 87C: inserted, on 1 November 1998, by [section 23](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428865) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 87C(1): amended, on 13 February 2012, by [section 11](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558615) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 87C(3): repealed, on 9 October 2006, by [section 16](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372277) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 87C(4): repealed, on 9 October 2006, by [section 16](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372277) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 
 </details>
 
@@ -2947,7 +3281,7 @@ the Registrar may, by notice in writing, require the chief executive of the depa
 
 <details><summary>Amendment history</summary>
 
-- Sections 87B to 87J were inserted, as from 1 November 1998, by [section 23](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428865) Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 87D: inserted, on 1 November 1998, by [section 23](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428865) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
 
 </details>
 
@@ -2961,7 +3295,7 @@ the Registrar may, by notice in writing, require the chief executive of the depa
 
 <details><summary>Amendment history</summary>
 
-- Sections 87B to 87J were inserted, as from 1 November 1998, by [section 23](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428865) Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 87E: inserted, on 1 November 1998, by [section 23](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428865) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
 
 </details>
 
@@ -2982,7 +3316,7 @@ the Registrar may, by notice in writing, require the chief executive of the depa
 
 <details><summary>Amendment history</summary>
 
-- Sections 87B to 87J were inserted, as from 1 November 1998, by [section 23](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428865) Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 87F: inserted, on 1 November 1998, by [section 23](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428865) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
 
 </details>
 
@@ -2993,11 +3327,12 @@ the Registrar may, by notice in writing, require the chief executive of the depa
 A person commits an offence and is liable on summary conviction to a fine not exceeding $2,000 who, without reasonable excuse,—
 
 - (a) fails to make any deduction required by a deduction notice; or
-- (b) fails, after making a deduction, to pay the amount deducted to the Registrar within the time specified in the notice.
+- (b) fails, after making a deduction, to pay the amount deducted in accordance with [section 208](#DLM314087) within the time specified in the notice.
 
 <details><summary>Amendment history</summary>
 
-- Sections 87B to 87J were inserted, as from 1 November 1998, by [section 23](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428865) Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 87G: inserted, on 1 November 1998, by [section 23](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428865) Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 87G(b): amended, on 13 February 2012, by [section 23](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3556278) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 
 </details>
 
@@ -3011,11 +3346,12 @@ A person commits an offence and is liable on summary conviction to a fine not ex
 
 (3) If the Court is satisfied that an error has been made and that the notice ought to be varied or discharged, the Court may vary or discharge the notice, and make any other orders that it considers just in the circumstances.
 
-(4) The variation or discharge takes effect when notice of it is served on the bank or defendant (as the case may be) in accordance with [section 87J](#DLM312262).
+(4) The variation or discharge takes effect when notice of it is served on the bank or defendant (as the case may be).
 
 <details><summary>Amendment history</summary>
 
-- Sections 87B to 87J were inserted, as from 1 November 1998, by [section 23](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428865) Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 87H: inserted, on 1 November 1998, by [section 23](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428865) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 87H(4): amended, on 13 February 2012, by [section 11](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558615) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 
 </details>
 
@@ -3028,7 +3364,7 @@ A person commits an offence and is liable on summary conviction to a fine not ex
 - (a) deduct the full amount or part of the amount required by the notice; or
 - (b) pay the full amount or part of the amount required by the notice to the Registrar by the time specified in the notice,—
 
-the bank is liable to pay to the Registrar a penalty calculated in accordance with subsection (2).
+the bank is liable to pay in accordance with [section 208](#DLM314087) a penalty calculated in accordance with subsection (2).
 
 (2) The penalty referred to in subsection (1) must be calculated as follows:
 
@@ -3042,11 +3378,13 @@ the bank is liable to pay to the Registrar a penalty calculated in accordance wi
 
 (4) If the Registrar decides to remit the whole or part of any penalty and any amount of the penalty has been paid under this section, the Registrar may refund any excess.
 
-(5) Any amount payable to the Registrar under subsection (1) is a debt due to the Crown and may be recovered from the bank by the Crown in any Court of competent jurisdiction.
+(5) Any amount payable  under subsection (1) is a debt due to the Crown and may be recovered from the bank by the Crown in any Court of competent jurisdiction.
 
 <details><summary>Amendment history</summary>
 
-- Sections 87B to 87J were inserted, as from 1 November 1998, by [section 23](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428865) Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 87I: inserted, on 1 November 1998, by [section 23](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428865) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 87I(1): amended, on 13 February 2012, by [section 24(1)](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3556279) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 87I(5): amended, on 13 February 2012, by [section 24(2)](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3556279) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 
 </details>
 
@@ -3054,186 +3392,213 @@ the bank is liable to pay to the Registrar a penalty calculated in accordance wi
 
 #### 87J Giving of notices
 
-(1) A notice given to a person under any of [sections 87B to 87I](#DLM312242) must be given by delivering it to that person—
-
-- (a) personally; or
-- (b) by leaving it at that person's usual or last known place of residence or business; or
-- (c) by posting it in an envelope addressed to that person at that place of residence or business.
-
-(2) If the notice is sent to the person by post, then, in the absence of evidence to the contrary,—
-
-- (a) the notice must be treated as having been received by that person on the fourth day after the date on which it is posted; and
-- (b) in proving the delivery of that notice, it is sufficient to prove the envelope was properly addressed and posted.
-
 <details><summary>Amendment history</summary>
 
-- Sections 87B to 87J were inserted, as from 1 November 1998, by [section 23](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428865) Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 87J: repealed, on 13 February 2012, by [section 11](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558615) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 
 </details>
 
+*\[Repealed\]*
+
 <a id="DLM312264"></a>
 
-#### 88 Action where fine remains unpaid
+#### 88 Actions if fine remains unpaid
 
 (1) This section applies if—
 
-- (a) the Registrar has taken enforcement action under [section 87](#DLM312228) but the fine remains unpaid; or
+- (a) the Registrar has taken enforcement action under [section 87(2)](#DLM312228), but the fine remains unpaid; or
 - (b) the Registrar is satisfied that the defendant does not have the means to pay the fine; or
 - (c) the Registrar is satisfied that—
-  - (i) reasonable steps have been taken to locate the defendant but the defendant has not been located and therefore enforcement action would be unlikely to be effective; or
+  - (i) reasonable steps have been taken to locate the defendant, but the defendant has not been located and therefore enforcement action would be unlikely to be effective; or
   - (ii) for any other reason enforcement action would be unlikely to be effective.
-
-(1A) *\[Repealed\]*
-
-(1B) *\[Repealed\]*
 
 (2) The Registrar may—
 
 - (a) order that the defendant be brought before the Registrar; or
 - (b) refer the matter to a District Court Judge or Community Magistrate with a report on the circumstances of the case.
 
-(2A) If the Registrar refers a matter to a District Court Judge or a Community Magistrate, the Registrar may order that the defendant be brought before the Judge or Community Magistrate.
+(3) If the Registrar refers a matter to a District Court Judge or Community Magistrate, the Registrar may order that the defendant be brought before the Judge or Community Magistrate.
 
-(2B) For the purposes of subsection (2)(a) or subsection (2A) the Registrar may, if necessary, issue a warrant for the defendant's arrest.
+(4) For the purposes of subsection (2)(a) or (3), the Registrar may, if necessary, issue a warrant for the arrest of the defendant.
 
-(2C) Without limiting any other provision of this Act, a warrant for the defendant's arrest under subsection (2B) may be in the form of a computer printout of information entered by a Registrar into a computer system accessible to the police or a bailiff, and the following provisions apply in relation to every such warrant:
-
-- (a) information about a defendant that is so entered by the Registrar may be printed out by a sworn member of the police or a bailiff, and for all purposes constitutes a warrant for the arrest of the defendant:
-- (b) the absence of any signature on the printout does not affect its validity as a warrant:
-- (c) the warrant is valid for a period of 7 days beginning on the date of its printing, and the warrant then lapses:
-- (d) at any time and from time to time after a warrant lapses under paragraph (c),—
-  - (i) the Registrar may re-enter the particulars into the same computer system or enter the particulars into any other computer system available to the police or a bailiff:
-  - (ii) a sworn member of the police or a bailiff may obtain a further printout of the original information entered by the Registrar or obtain a printout of the re-entered information or of the information entered into the other computer system, and every such printout constitutes a fresh warrant for the arrest of the defendant.
-
-(2D) A warrant issued under this section may be executed by a sworn member of the police or by a bailiff.
-
-(2E) If a defendant is arrested under a warrant issued for the purpose of subsection (2)(a), the following provisions apply:
-
-- (a) the defendant must be brought before the Registrar:
-- (b) the defendant is bailable as of right:
-- (c) [section 46](#DLM311662) and [Part 3](../2000/38-bail-act-2000.md#DLM68938) of the Bail Act 2000 apply with any necessary modifications as if the appearance before the Registrar constituted part of the hearing of a charge:
-- (d) for the purpose of any bail application by the defendant, if the defendant cannot practicably be brought immediately before the Registrar, a District Court Judge or a Community Magistrate, any member of the police or a bailiff may take the bail bond of the defendant and [Parts 1 to 3](../2000/38-bail-act-2000.md#DLM68901) of the Bail Act 2000 apply with necessary modifications as if the bail bond were taken by a member of the police under [section 21(1)](../2000/38-bail-act-2000.md#DLM68931) of the Bail Act 2000.
-
-(2F) If a defendant is arrested under a warrant issued for the purpose of subsection (2A), the following provisions apply:
-
-- (a) the defendant must be brought before a District Court Judge or a Community Magistrate or, if neither a District Court Judge nor a Community Magistrate is available, the Registrar:
-- (b) where the defendant is brought before the Registrar, the Registrar must appoint a time and place for the defendant to appear before a District Court Judge or a Community Magistrate:
-- (c) the defendant is bailable as of right:
-- (d) [section 46](#DLM311662) of this Act and [Part 3](../2000/38-bail-act-2000.md#DLM68938) of the Bail Act 2000 apply with necessary modifications as if the appearance before the Registrar or a District Court Judge or a Community Magistrate constituted part of the hearing of a charge:
-- (e) if the defendant cannot practicably be brought immediately before a District Court Judge or a Community Magistrate or the Registrar, any member of the police or a bailiff may take the bail bond of the defendant and [Parts 1 to 3](../2000/38-bail-act-2000.md#DLM68901) of the Bail Act 2000 apply with necessary modifications as if the bail bond were taken by a member of the police under [section 21(1)](../2000/38-bail-act-2000.md#DLM68931) of the Bail Act 2000.
-
-(2G) If a defendant is brought before a Registrar under subsection (2)(a), the Registrar may examine the defendant as to his or her financial position and may—
-
-- (a) invoke 1 or more of the enforcement actions in [section 87](#DLM312228); or
-- (b) enter into an arrangement with the defendant under [section 86](#DLM312217); or
-- (c) if the Registrar is satisfied that neither of the actions described in paragraphs (a) or (b) will be effective, refer the defendant to a District Court Judge or a Community Magistrate with a report on the case, in which case subsections (2A) to (2D) and subsection (2F) apply.
-
-(3) Subject to subsection (3AA), the District Court Judge or Community Magistrate may, after considering the report of the Registrar, and the financial position of the defendant (whether determined from any financial statement prepared by the defendant or from other sources)—
-
-- (a) refer the matter to the Registrar with a direction that 1 or more of the enforcement procedures referred to in [section 87(1)](#DLM312228), as specified in the direction, be invoked; or
-- (b) subject to [section 106E](#DLM312642), direct that a warrant of commitment in the prescribed form be issued; or
-- (ba) subject to [sections 80A to 80ZM](../2002/9-sentencing-act-2002.md#DLM136401) of the Sentencing Act 2002 and [section 106E](#DLM312642) of this Act, sentence the defendant to a sentence of home detention; or
-- (bb) subject to [sections 69B to 69M](../2002/9-sentencing-act-2002.md#DLM136069) and [sections 70 to 80](../2002/9-sentencing-act-2002.md#DLM136082) of the Sentencing Act 2002 and [section 106E](#DLM312642) of this Act, sentence the defendant to a sentence of community detention; or
-- (c) subject to [sections 55 to 80](../2002/9-sentencing-act-2002.md#DLM136044) of the Sentencing Act 2002 and [section 106E](#DLM312642) of this Act, sentence the defendant to community work; or
-- (d) *\[Repealed\]*
-- (e) *\[Repealed\]*
-- (f) direct that action be taken under paragraph (a) or paragraph (b) in respect of a lesser amount than the fine due; or
-- (fa) if the amount that the defendant owes in respect of 1 unpaid fine, or in total in respect of more than 1 unpaid fine, is $5,000 or more, refer the matter to the Registrar with a direction that action be taken under [section 96A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 in relation to 1 or all of the fines making up the total owing by the defendant as if the fine or fines were an order for the payment of money and as if the Registrar had obtained the order; or
-- (fb) direct that a greater time for payment of the fine be allowed subject to such conditions as may be directed by the Judge or Community Magistrate; or
-- (g) direct that no further enforcement proceedings be taken in respect of the fine for such period or subject to such conditions as may be directed by the Judge or Community Magistrate; or
-- (h) remit the fine or a part of the fine.
-
-(3AAA) No Community Magistrate may direct, under subsection (3)(b), the issue of a warrant of commitment; but, in any case where a Community Magistrate considers the issue of such a warrant to be appropriate, the Community Magistrate must refer the matter to a District Court Judge, in which case sections 45 to 59, so far as they are applicable and with the necessary modifications, apply.
-
-(3AAB) No Community Magistrate may sentence a defendant to a sentence of home detention under subsection (3)(ba); but in any case where a Community Magistrate considers such a sentence to be appropriate, the Community Magistrate must refer the matter to a District Court Judge, in which case [sections 45 to 59](#DLM311655), so far as they are applicable and with the necessary modifications, apply.
-
-(3AA) Notwithstanding anything in subsection (3), where—
-
-- (a) the fine was imposed in respect of a traffic offence (as defined in [section 2(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Children, Young Persons, and Their Families Act 1989) not punishable by imprisonment; and
-- (b) at the date of the commission of the offence, the defendant was a young person within the meaning of that Act,—
-
-a period of imprisonment or sentence of home detention must not be imposed under subsection (3) on the defendant in respect of the fine.
-
-(3A) Where a District Court Judge or Community Magistrate exercises any power conferred by subsection (3) and considers it appropriate to do so, he or she may also make an order under subsection (9) for the return of the defendant.
-
-(4) *\[Repealed\]*
-
-(5) A warrant of commitment, or a sentence of community work, community detention, or home detention, may be issued or imposed under this section notwithstanding that the defendant was not liable to be imprisoned on the determination of the information or complaint in respect of which the fine was imposed.
-
-(6) Any warrant of commitment directed to be issued under this section may be issued by any District Court Judge and may be withdrawn at any time by any District Court Judge.
-
-(7) Where any direction is given under subsection (3)(f), the difference between the amount due under the fine and the amount in respect of which action is directed to be taken under that provision shall cease to be payable and no proceedings shall be taken or continued for its recovery.
-
-(8) Where a District Court Judge or Community Magistrate makes any order (other than a direction for the issue of a warrant of commitment) under this section, the Judge or Community Magistrate may postpone the issue or defer the operation of the order for such period and subject to such conditions as he or she may direct.
-
-(9) Where a District Court Judge or Community Magistrate makes any order (other than an order that directs the issue of a warrant of commitment) under this section, and considers it appropriate to do so, he or she may also issue an order for the return of the defendant; but the order shall not be executed until such time as the defendant ceases to comply with any of the conditions of the order, including (without limitation) the making of periodic payments due under an attachment order.
-
-(10) An order for the return of the defendant issued under subsection (9) may be executed by a bailiff.
-
-(11) Where a fine is being paid by attachment order, no order issued under subsection (9) for the return of a defendant shall be executed until such time as the Registrar has confirmed with the employer that no periodic payments or payments have been made and the reason why no such payment or payments have been made.
-
-(12) Where a defendant is detained pursuant to an order issued under subsection (9), the provisions of subsection (2) shall apply.
+(5) Despite subsection (1), this section does not apply if the only amount that remains unpaid is an offender levy.
 
 <details><summary>Amendment history</summary>
 
-- The original Part 3 (comprising sections 79 to 105) was substituted, as from 23 November 1973, by section 12 Summary Proceedings Amendment Act 1973 (1973 No 117).
-- Subsection (4)(b) was amended, as from 17 December 1976, by [section 8](../1976/169-summary-proceedings-amendment-act-1976.md#DLM442149) Summary Proceedings Amendment Act 1976 (1976 No 169) by substituting “make” for “apply for”.
-- Part 3 (comprising sections 79 to 106F) was substituted, as from 1 November 1987, by [section 14](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122235) Summary Proceedings Amendment Act 1987 (1987 No 165).
-- Subsection (1) was substituted, as from 9 October 2006, by [section 17(1)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372278) Summary Proceedings Amendment Act 2006 (2006 No 13). *See* [section 40](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372705) of that Act for the transitional provisions.
-- Subsection (1)(c) and (d) were amended, as from 30 June 1998, by [section 21(1)](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427957) Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77) by inserting “or Community Magistrate”.
-- Subsection (1A) was substituted, as from 1 November 1998, by [section 24(1)](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428866) Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
-- Subsection (1A) was repealed, as from 9 October 2006, by [section 17(1)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372278) Summary Proceedings Amendment Act 2006 (2006 No 13). *See* [section 40](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372705) of that Act for the transitional provisions.
-- Subsection (1B) was inserted, as from 1 November 1998, by [section 24(1)](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428866) Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
-- Subsection (1B) was repealed, as from 9 October 2006, by [section 17(1)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372278) Summary Proceedings Amendment Act 2006 (2006 No 13). *See* [section 40](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372705) of that Act for the transitional provisions.
-- Subsection (2)(a) was substituted, as from 30 June 1998, by [section 21(2)](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427957) Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
-- Subsection (2)(b) to (e) were amended, as from 30 June 1998, by [section 21(3)](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427957) Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77) by inserting “or a Community Magistrate”.
-- Subsection (2)(d) and (e) were substituted, as from 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) Bail Act 2000 (2000 No 38). *See* [section 75](../2000/38-bail-act-2000.md#DLM69644) of that Act as to the savings provisions.
-- Subsection (2) was substituted, as from 9 October 2006, by [section 17(1)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372278) Summary Proceedings Amendment Act 2006 (2006 No 13). *See* [section 40](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372705) of that Act for the transitional provisions.
-- Subsections (2A) to (2G) were inserted, as from 9 October 2006, by [section 17(1)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372278) Summary Proceedings Amendment Act 2006 (2006 No 13). *See* [section 40](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372705) of that Act for the transitional provisions.
-- Subsection (3) was amended, as from 8 January 1995, by [section 47(1)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344640) Children, Young Persons, and their Families Amendment Act 1994 (1994 No 121) by inserting the words “Subject to subsection (3AA) of this section,”. *See* [section 47(3) and (4)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344640) of that Act.
-- Subsection (3) was amended, as from 30 June 1998, by [section 21(4)](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427957) Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77) by inserting “or Community Magistrate”.
-- Subsection (3)(a) was amended, as from 1 November 1998, by [section 24(2)](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428866) Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91) by substituting “more” for “both”.
-- Section 88(3)(ba): inserted, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
-- Section 88(3)(bb): inserted, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
-- Subsection (3)(c) was substituted, as from 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) Sentencing Act 2002 (2002 No 9). *See* [sections 148 to 160](../2002/9-sentencing-act-2002.md#DLM136897) Sentencing Act 2002 (2002 No 9) for the savings and transitional provisions. See [clause 2](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131759) Sentencing Act Commencement Order 2002 (SR 2002/176).
-- Subsection (3)(c) was amended, as from 9 October 2006, by [section 17(2)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372278) Summary Proceedings Amendment Act 2006 (2006 No 13) by substituting “55 to 80” for “56 to 77”. *See* [section 40](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372705) of that Act for the transitional provisions.
-- Subsection (3)(d) and (e) were repealed, as from 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) Sentencing Act 2002 (2002 No 9). *See* [sections 148 to 160](../2002/9-sentencing-act-2002.md#DLM136897) Sentencing Act 2002 (2002 No 9) for the savings and transitional provisions. See [clause 2](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131759) Sentencing Act Commencement Order 2002 (SR 2002/176).
-- Subsection (3)(fa) and (fb) were inserted, as from 1 November 1998, by [section 24(3)](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428866) Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
-- Subsection (3)(fa) was substituted, as from 9 October 2006, by [section 17(3)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372278) Summary Proceedings Amendment Act 2006 (2006 No 13). *See* [section 40](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372705) of that Act for the transitional provisions.
-- Subsection (3)(fb) was amended, as from 9 October 2006, by [section 17(4)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372278) Summary Proceedings Amendment Act 2006 (2006 No 13) by inserting “or Community Magistrate” after “Judge”. *See* [section 40](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372705) of that Act for the transitional provisions.
-- Subsection (3AAA) was inserted, as from 30 June 1998, by [section 21(5)](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427957) Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
-- Subsection (3AAA) was amended, as from 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) Sentencing Act 2002 (2002 No 9), by omitting “or impose, under subsection (3)(e), a sentence of corrective training”. *See* [sections 148 to 160](../2002/9-sentencing-act-2002.md#DLM136897) Sentencing Act 2002 (2002 No 9) for the savings and transitional provisions. See [clause 2](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131759) Sentencing Act Commencement Order 2002 (SR 2002/176).
-- Subsection (3AAA) was amended, as from 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) Sentencing Act 2002 (2002 No 9), by omitting the words “or the imposition of such a sentence”. *See* [sections 148 to 160](../2002/9-sentencing-act-2002.md#DLM136897) Sentencing Act 2002 (2002 No 9) for the savings and transitional provisions. See [clause 2](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131759) Sentencing Act Commencement Order 2002 (SR 2002/176).
-- Section 88(3AAB): inserted, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
-- Section 88(3AA): amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
-- Subsection (3AA) was inserted, as from 8 January 1995, by [section 47(2)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344640) Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121). *See* [section 47(3) and (4)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344640) of that Act.
-- Subsection (3AA) was amended, as from 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) Sentencing Act 2002 (2002 No 9), by substituting “a period of imprisonment must not” for “neither a period of imprisonment nor a sentence of corrective training shall”. *See* [sections 148 to 160](../2002/9-sentencing-act-2002.md#DLM136897) Sentencing Act 2002 (2002 No 9) for the savings and transitional provisions. See [clause 2](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131759) Sentencing Act Commencement Order 2002 (SR 2002/176).
-- Subsection (3A) was inserted, as from 1 September 1993, by [section 14](../1993/47-summary-proceedings-amendment-act-1993.md#DLM302297) Summary Proceedings Amendment Act 1993 (1993 No 47).
-- Subsection (3A) was amended, as from 30 June 1998, by [section 21(6)](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427957) Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77) by inserting “or Community Magistrate”.
-- Subsection (4) was repealed, as from 1 November 1998, by [section 24(4)](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428866) Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
-- Section 88(5): amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
-- Subsection (5) was amended, as from 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) Sentencing Act 2002 (2002 No 9), by substituting “or a sentence of community work” for “or a sentence of community service, periodic detention, or corrective training”. *See* [sections 148 to 160](../2002/9-sentencing-act-2002.md#DLM136897) Sentencing Act 2002 (2002 No 9) for the savings and transitional provisions. See [clause 2](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131759) Sentencing Act Commencement Order 2002 (SR 2002/176).
-- Subsection (8) was substituted, as from 1 September 1993, by [section 14](../1993/47-summary-proceedings-amendment-act-1993.md#DLM302297) Summary Proceedings Amendment Act 1993 (1993 No 47).
-- Subsections (9) to (12) were inserted, as from 1 September 1993, by [section 14](../1993/47-summary-proceedings-amendment-act-1993.md#DLM302297) Summary Proceedings Amendment Act 1993 (1993 No 47).
-- Subsections (8) and (9) were amended, as from 30 June 1998, by [section 21(7)](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427957) Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77) by inserting “or Community Magistrate”.
+- Section 88: replaced, on 13 February 2012, by [section 25](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3556280) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+
+</details>
+
+<a id="DLM4290126"></a>
+
+#### 88AA Form and execution of warrant for arrest
+
+(1) A warrant for arrest issued under [section 88(4)](#DLM312264) may be in the form of a computer printout of information entered by a Registrar into a computer system accessible to the Police or a bailiff.
+
+(2) In addition to subsection (1), the following provisions apply to the warrant for arrest:
+
+- (a) information about a defendant that the Registrar entered may be printed out by a constable or bailiff, and for all purposes constitutes a warrant for the arrest of the defendant:
+- (b) the warrant is valid for a period of 7 days beginning on the date of its printing, and the warrant then lapses:
+- (c) at any time and from time to time after a warrant lapses under paragraph (b),—
+  - (i) the Registrar may re-enter the particulars into the same computer system or enter the particulars into any other computer system available to the Police or a bailiff:
+  - (ii) a constable or bailiff may obtain a further printout of the original information entered by the Registrar or obtain a printout of the re-entered information or of the information entered into the other computer system, and each one of the printouts constitutes a fresh warrant for the arrest of the defendant.
+
+(3) A constable or bailiff may execute a warrant for arrest issued under [section 88(4)](#DLM312264) or a computer printout that, under this section, constitutes a warrant for arrest.
+
+(4) This section does not limit any other provision of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 88AA: inserted, on 13 February 2012, by [section 25](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3556280) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+
+</details>
+
+<a id="DLM4290127"></a>
+
+#### 88AB Provisions for defendant arrested under warrant for arrest issued for purpose of section 88(2)(a)
+
+If a defendant is arrested under a warrant for arrest issued for the purpose of [section 88(2)(a)](#DLM312264), the following provisions apply:
+
+- (a) the defendant must be brought before the Registrar:
+- (b) the defendant is bailable as of right:
+- (c) [section 46](#DLM311662) of this Act and [Part 3](../2000/38-bail-act-2000.md#DLM68938) of the Bail Act 2000 apply with any necessary modifications as if the appearance before the Registrar constituted part of the hearing of a charge:
+- (d) for the purpose of any bail application by the defendant, if the defendant cannot practicably be brought immediately before the Registrar, a District Court Judge, or a Community Magistrate, then a Police employee or a bailiff may take the bail bond of the defendant and [Parts 1 to 3](../2000/38-bail-act-2000.md#DLM68901) of the Bail Act 2000 apply with any necessary modifications as if the bail bond were taken by a Police employee under [section 21(1)](../2000/38-bail-act-2000.md#DLM68931) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 88AB: inserted, on 13 February 2012, by [section 25](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3556280) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+
+</details>
+
+<a id="DLM4290128"></a>
+
+#### 88AC Provisions for defendant arrested under warrant for arrest issued for purpose of section 88(3)
+
+If a defendant is arrested under a warrant for arrest issued for the purpose of [section 88(3)](#DLM312264), the following provisions apply:
+
+- (a) the defendant must be brought before a District Court Judge or Community Magistrate or, if neither a District Court Judge nor a Community Magistrate is available, the Registrar:
+- (b) if the defendant is brought before the Registrar, the Registrar must appoint a time and place for the defendant to appear before a District Court Judge or Community Magistrate:
+- (c) the defendant is bailable as of right:
+- (d) [section 46](#DLM311662) of this Act and [Part 3](../2000/38-bail-act-2000.md#DLM68938) of the Bail Act 2000 apply with any necessary modifications as if the appearance before the Registrar or a District Court Judge or Community Magistrate constituted part of the hearing of a charge:
+- (e) if the defendant cannot practicably be brought immediately before a District Court Judge or Community Magistrate or the Registrar, then a Police employee or a bailiff may take the bail bond of the defendant and [Parts 1 to 3](../2000/38-bail-act-2000.md#DLM68901) of the Bail Act 2000 apply with any necessary modifications as if the bail bond were taken by a Police employee under [section 21(1)](../2000/38-bail-act-2000.md#DLM68931) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 88AC: inserted, on 13 February 2012, by [section 25](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3556280) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+
+</details>
+
+<a id="DLM4290129"></a>
+
+#### 88AD Powers of Registrar in relation to defendant brought before Registrar
+
+(1) If a defendant is brought before a Registrar under [section 88(2)(a)](#DLM312264), the Registrar may examine the defendant as to the defendant's financial position.
+
+(2) The Registrar may also—
+
+- (a) invoke 1 or more of the enforcement actions in [section 87(2)](#DLM312228); or
+- (b) enter into an arrangement with the defendant under [section 86](#DLM312217); or
+- (c) if the Registrar is satisfied that neither of the actions described in paragraphs (a) and (b) will be effective, refer the defendant to a District Court Judge or Community Magistrate with a report on the case (in which case [sections 88(3)](#DLM312264) and (4), [88AA](#DLM4290126), and [88AC](#DLM4290128) apply).
+
+<details><summary>Amendment history</summary>
+
+- Section 88AD: inserted, on 13 February 2012, by [section 25](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3556280) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+
+</details>
+
+<a id="DLM4290130"></a>
+
+#### 88AE Powers of District Court Judge or Community Magistrate after considering report of Registrar under section 88AD
+
+(1) After considering the report of the Registrar prepared under [section 88AD](#DLM4290129) and the defendant's financial position (whether determined from a declaration of financial capacity prepared by the defendant or from other sources), a District Court Judge or Community Magistrate may—
+
+- (a) refer the matter to the Registrar with a direction that 1 or more of the enforcement actions referred to in [section 87(2)](#DLM312228), as specified in the direction, be invoked; or
+- (b) subject to [section 106E](#DLM312642), direct that a warrant of commitment in the prescribed form be issued; or
+- (c) subject to [sections 80A](../2002/9-sentencing-act-2002.md#DLM136401) to 80ZM of the Sentencing Act 2002 and [section 106E](#DLM312642) of this Act, sentence the defendant to a sentence of home detention; or
+- (d) subject to [sections 69B](../2002/9-sentencing-act-2002.md#DLM136069) to 80 of the Sentencing Act 2002 and [section 106E](#DLM312642) of this Act, sentence the defendant to a sentence of community detention; or
+- (e) subject to [sections 55](../2002/9-sentencing-act-2002.md#DLM136044) to 80 of the Sentencing Act 2002 and [section 106E](#DLM312642) of this Act, sentence the defendant to community work; or
+- (f) direct that action be taken for a lesser amount than the fine due; or
+- (g) if the amount that the defendant owes for 1 unpaid fine, or in total for more than 1 unpaid fine, is $5,000 or more, refer the matter to the Registrar with a direction that action be taken to enforce 1 or all of the fines making up the total owing by the defendant as if the fine or fines were an order for the payment of money and as if the Registrar had obtained the order; or
+- (h) direct that a greater time for payment of the fine be allowed, subject to any conditions that the Judge or Community Magistrate may direct; or
+- (i) direct that no further enforcement proceedings be taken for the fine for any period or subject to any conditions that the Judge or Community Magistrate may direct; or
+- (j) remit the fine or a part of the fine.
+
+(2) A Community Magistrate may not—
+
+- (a) direct the issue of a warrant of commitment under subsection (1)(b):
+- (b) sentence a defendant to a sentence of home detention under subsection (1)(c).
+
+(3) If a Community Magistrate considers that the issue of a warrant of commitment or a sentence of home detention is appropriate in any case, the Community Magistrate must refer the matter to a District Court Judge (in which case [sections 45 to 59](#DLM311655), to the extent that they are applicable and with the necessary modifications, apply).
+
+(4) Despite subsection (1), a period of imprisonment or a sentence of home detention must not be imposed on the defendant for a fine if—
+
+- (a) the fine was imposed for a traffic offence (as defined in [section 2(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Children, Young Persons, and Their Families Act 1989) not punishable by imprisonment; and
+- (b) at the date of the commission of the offence, the defendant was a young person within the meaning of that Act.
+
+(5) If a District Court Judge or Community Magistrate exercises any power conferred by subsection (1) and considers it appropriate to do so, he or she may also make an order under [section 88AG](#DLM4290132) for the return of the defendant.
+
+(6) The remission of the whole or any part of an amount of reparation does not affect the right of the person who suffered the harm, loss, or damage to bring civil proceedings, or make claims under any accident compensation legislation applicable at the time of the offending, to recover the amount so remitted.
+
+<details><summary>Amendment history</summary>
+
+- Section 88AE: inserted, on 13 February 2012, by [section 25](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3556280) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+
+</details>
+
+<a id="DLM4290131"></a>
+
+#### 88AF Further provisions relating to powers of District Court Judge or Community Magistrate in section 88AE
+
+(1) A warrant of commitment or a sentence of community work, community detention, or home detention may be issued or imposed under [section 88AE(1)](#DLM4290130) even though the defendant was not liable to be imprisoned on the determination of the information or complaint for which the fine was imposed.
+
+(2) Any warrant of commitment directed to be issued under [section 88AE(1)(b)](#DLM4290130) may be issued by any District Court Judge and may be withdrawn at any time by any District Court Judge.
+
+(3) If any direction is given under [section 88AE(1)(f)](#DLM4290130), the difference between the amount due under the fine and the amount for which action is directed to be taken under that provision is no longer payable and no proceedings may be taken or continued for its recovery.
+
+(4) If a District Court Judge or Community Magistrate makes any order (other than a direction for the issue of a warrant of commitment) under [section 88AE](#DLM4290130), the Judge or Community Magistrate may postpone the issue or defer the operation of the order for any period and subject to any conditions that he or she may direct.
+
+<details><summary>Amendment history</summary>
+
+- Section 88AF: inserted, on 13 February 2012, by [section 25](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3556280) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+
+</details>
+
+<a id="DLM4290132"></a>
+
+#### 88AG Power of District Court Judge or Community Magistrate to order return of defendant
+
+(1) If a District Court Judge or Community Magistrate makes any order (other than an order that directs the issue of a warrant of commitment) under [section 88AE](#DLM4290130) and considers it appropriate to do so, he or she may also issue an order for the return of the defendant. However, the order must not be executed until the time that the defendant ceases to comply with any of the conditions of the order under section 88AE, including (without limitation) the making of periodic payments due under an attachment order.
+
+(2) A constable or bailiff may execute an order for the return of the defendant issued under subsection (1).
+
+(3) If a fine is being paid by attachment order, no order issued under subsection (1) for the return of a defendant may be executed until the time that the Registrar has confirmed with the employer that no periodic payment or payments have been made and the reason why no payment or payments have been made.
+
+(4) If a defendant is detained in accordance with an order issued under subsection (1), the provisions of [section 88AC](#DLM4290128) apply.
+
+<details><summary>Amendment history</summary>
+
+- Section 88AG: inserted, on 13 February 2012, by [section 25](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3556280) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 
 </details>
 
 <a id="DLM3918200"></a>
 
-#### 88A Charging orders
+#### 88A Civil enforcement of fines
 
-(1) If, under [section 88(3)(fa)](#DLM312264), a District Court Judge refers a matter to the Registrar with a direction that action be taken under [section 96A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, then, in respect of any proceedings commenced by the Registrar under that direction,—
+(1) If, under [section 88AE(1)(g)](#DLM4290130), a District Court Judge gives a direction in relation to 1 or more fines, the District Court is deemed to have made, in its civil jurisdiction, an order that the defendant pay the Registrar the total amount of that fine or those fines.
 
-- (a) [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 and [rules 586 to 608](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the District Courts Rules 1992 apply so far as practicable to those proceedings; and
-- (b) in so far as it is not practicable for any provision of [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) or those rules to be applied to those proceedings, the Registrar may apply to a District Court Judge for directions; and
-- (c) the District Court Judge may give such directions as he or she thinks best calculated to promote the ends of justice.
+(2) The order deemed to have been made under subsection (1) may be enforced as if that order were a final order for the payment of money and as if the Registrar were the relevant judgment creditor.
 
-(2) If the matter is removed into the High Court, the High Court Rules apply so far as practicable to those proceedings.
+(3) The Registrar may take steps, under[section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, to have the order deemed to have been made under subsection (1) removed into the High Court.
+
+(4) Action to enforce the order deemed to have been made under subsection (1) must be taken—
+
+- (a) under the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) and the [District Courts Rules 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) unless that order is removed into the High Court; or
+- (b) under the High Court Rules if that order is removed into the High Court.
 
 <details><summary>Amendment history</summary>
 
-- Section 88A: inserted, on 1 November 1998, by [section 25](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428867) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 88A: replaced, on 13 February 2012, by [section 27](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558631) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 
 </details>
 
@@ -3272,25 +3637,23 @@ a period of imprisonment or sentence of home detention must not be imposed under
 
 #### 89 Rights of representation and appeal
 
-(1) Every defendant attending before a District Court Judge or Community Magistrate pursuant to any provision of [section 88](#DLM312264) is entitled to be represented by a barrister or solicitor.
+(1) Every defendant attending before a District Court Judge or Community Magistrate pursuant to any provision of [sections 88 to 88AG](#DLM312264) is entitled to be represented by a barrister or solicitor.
 
-(2) Where a defendant is sentenced to community work, community detention, or home detention under [section 88(3)](#DLM312264) or is imprisoned pursuant to a warrant of commitment issued under that provision,—
+(2) Where a defendant is sentenced to community work, community detention, or home detention under [section 88AE(1)](#DLM4290130) or is imprisoned pursuant to a warrant of commitment issued under that provision,—
 
 - (a) the defendant has, if sentenced by a District Court Judge, the same right to appeal under [section 115](#DLM312674) as if the defendant had been convicted on an information or complaint; and
 - (b) the defendant has, if sentenced by a Community Magistrate, a right of appeal under [section 114A](#DLM312668).
 
-(3) On any such appeal under [section 115](#DLM312674) by a defendant sentenced by a District Court Judge, the High Court may, in addition to its powers under [section 121](#DLM312912), remit the matter to a District Court Judge to be dealt with as that Judge thinks fit under [section 88(3)](#DLM312264), except that that Judge must not impose a sentence the same as that appealed against.
+(3) On any such appeal under [section 115](#DLM312674) by a defendant sentenced by a District Court Judge, the High Court may, in addition to its powers under [section 121](#DLM312912), remit the matter to a District Court Judge to be dealt with as that Judge thinks fit under [section 88AE(1)](#DLM4290130), except that that Judge must not impose a sentence the same as that appealed against.
 
 <details><summary>Amendment history</summary>
 
-- The original Part 3 (comprising sections 79 to 105) was substituted, as from 23 November 1973, by section 12 Summary Proceedings Amendment Act 1973 (1973 No 117).
-- Subsection (6) was amended, as from 1 May 1981, by section 9 Summary Proceedings Amendment Act 1980 (1980 No 84) by substituting “15 kilometres” for “10 miles”.
-- Subsection (12) was amended, as from 1 May 1981, by section 24 Summary Proceedings Amendment Act 1980 (1980 No 84) by substituting “$500” for the words “$200” for “$200”.
-- Part 3 (comprising sections 79 to 106F) was substituted, as from 1 November 1987, by [section 14](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122235) Summary Proceedings Amendment Act 1987 (1987 No 165).
+- Section 89: substituted, on 30 June 1998, by [section 22(1)](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427958) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
+- Section 89(1): amended, on 13 February 2012, by [section 26](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3556289) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 89(2): amended, on 13 February 2012, by [section 26](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3556289) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 89(2): amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
-- Subsection (2) was amended, as from 1 September 1993, by [section 15](../1993/47-summary-proceedings-amendment-act-1993.md#DLM302298) Summary Proceedings Amendment Act 1993 (1993 No 47), by inserting “or is imprisoned pursuant to a warrant of commitment issued under that provision”.
-- Section 89 was substituted, as from 30 June 1998, by [section 22(1)](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427958) Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
-- Subsection (2) was amended, as from 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) Sentencing Act 2002 (2002 No 9), by substituting “community work” for “community service, periodic detention, or corrective training”. *See* [sections 148 to 160](../2002/9-sentencing-act-2002.md#DLM136897) Sentencing Act 2002 (2002 No 9) for the savings and transitional provisions. *See* [clause 2](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131759) Sentencing Act Commencement Order 2002 (SR 2002/176).
+- Section 89(2): amended, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
+- Section 89(3): amended, on 13 February 2012, by [section 26](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3556289) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 
 </details>
 
@@ -3298,15 +3661,16 @@ a period of imprisonment or sentence of home detention must not be imposed under
 
 #### 90 Scale of imprisonment for non-payment of fine
 
-The period of imprisonment imposed under this Act in respect of the non-payment of any fine or where the sale of any property under any process does not produce sufficient proceeds to pay the fine, shall be such period as in the opinion of the Court or District Court Judge fixing the period will satisfy the justice of the case, not exceeding,—
+The period of imprisonment imposed under this Act in respect of the non-payment of 1 or more fines or where the sale of any property under any process does not produce sufficient proceeds to pay the fine, shall be such period as in the opinion of the Court or District Court Judge fixing the period will satisfy the justice of the case, not exceeding, for each fine,—
 
-- (a) in the case of an offence that was punishable by imprisonment, the maximum term of imprisonment to which the defendant was liable on the conviction, or a period of 1 year, whichever is the lesser:
+- (a) in the case of an offence that was punishable by a period of imprisonment of more than 3 months, the maximum term of imprisonment to which the defendant was liable on the conviction, or a period of 1 year, whichever is the lesser:
 - (b) in any other case, a period of 3 months.
 
 <details><summary>Amendment history</summary>
 
-- The original Part 3 (sections 79 to 105) was substituted, and section 106 was repealed, as from 23 November 1973, by section 12 Summary Proceedings Amendment Act 1973 (1973 No 117).
-- Part 3 (sections 79 to 106F) was substituted, as from 1 November 1987, by [section 14](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122235) Summary Proceedings Amendment Act 1987 (1987 No 165).
+- Section 90: substituted, on 1 November 1987, by [section 14](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122235) of the Summary Proceedings Amendment Act 1987 (1987 No 165).
+- Section 90: amended, on 13 February 2012, by [section 46](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3557920) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 90(a): amended, on 13 February 2012, by [section 28](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3556290) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 
 </details>
 
@@ -3314,29 +3678,23 @@ The period of imprisonment imposed under this Act in respect of the non-payment 
 
 #### 91 Defendant on substituted sentence to be discharged on payment of fine
 
-(1) Where a defendant is, on the non-payment of a fine, imprisoned on a warrant of commitment and the manager of the prison in which the defendant is imprisoned receives written notice from a Registrar that the fine in respect of which the warrant was issued has been paid, the manager shall discharge the defendant from the prison unless the defendant is also in custody for some other reason.
+(1) On the payment of 1 or more fines for which a defendant is imprisoned on a warrant of commitment for non-payment of the fine, the Registrar must immediately notify the prison manager of the payment, and the manager must discharge the defendant from the prison unless the defendant is also in custody for some other reason.
 
-(2) *\[Repealed\]*
+(2) On the payment of 1 or more fines for which a defendant is subject to a sentence of community work, community detention, or home detention for non-payment of the fine, the Registrar must immediately notify the probation officer supervising the sentence of the payment, and the probation officer must direct that the defendant be no longer subject to that sentence unless the defendant is also subject to a sentence of community work, community detention, or home detention (as the case may be) for some other reason.
 
-(3) If a defendant is, on the non-payment of a fine, subject to a sentence of community work, community detention, or home detention and a probation officer receives written notice from a Registrar that the fine in respect of which the sentence was imposed has been paid, the probation officer must direct that the defendant is no longer subject to that sentence in respect of the fine.
+(3) If a defendant who is subject to a period of imprisonment or any sentence referred to in subsection (2) makes part payment of not less than 10% of the total amount for which the period of imprisonment or sentence was imposed, the Registrar must immediately—
 
-(4) *\[Repealed\]*
+- (a) calculate the amount of the part payment as a proportion of the total amount for which the period of imprisonment or sentence was imposed; and
+- (b) reduce the period of imprisonment or the sentence by the number of hours or days (whichever applies) that, as nearly as possible, bears the same proportion as the proportion referred to in paragraph (a); and
+- (c) notify the prison manager or the probation officer supervising the sentence of the payment and the reduction in the defendant's period of imprisonment or sentence.
 
-(5) On completion of a term of imprisonment or any sentence referred to in any of subsections (1) to (4), the fine in respect of which the term of imprisonment or the sentence was imposed shall be deemed to be remitted.
+(4) On completion of a term of imprisonment or any sentence referred to in subsection (2), the fine in respect of which the term of imprisonment or the sentence was imposed is remitted.
 
 <details><summary>Amendment history</summary>
 
-- The original Part 3 (comprising sections 79 to 105) was substituted, as from 23 November 1973, by section 12 Summary Proceedings Amendment Act 1973 (1973 No 117).
-- Subsection (1) was amended, as from 17 December 1976, by [section 9](../1976/169-summary-proceedings-amendment-act-1976.md#DLM442150) Summary Proceedings Amendment Act 1976 (1976 No 169) by substituting “Where it appears to the Registrar of a Court in which a” for “Where default is made in the payment of a sum adjudged to be paid by a conviction and it appears to the Registrar of the Court in which the”.
-- Part 3 (comprising sections 79 to 106F) was substituted, as from 1 November 1987, by [section 14](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122235) Summary Proceedings Amendment Act 1987 (1987 No 165).
-- Subsection (1) was amended, as from 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) Corrections Act 2004 (2004 No 50) by substituting “prison” for “penal institution” in both places it appeared. *See* [clause 2](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315413) Corrections Act Commencement Order 2005 (SR 2005/52).
-- Subsection (1) was amended, as from 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) Corrections Act 2004 (2004 No 50) by substituting “manager” for “Superintendent” in both places it appeared. *See* [clause 2](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315413) Corrections Act Commencement Order 2005 (SR 2005/52).
-- Subsection (2) was repealed, as from 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) Sentencing Act 2002 (2002 No 9). *See* [sections 148 to 160](../2002/9-sentencing-act-2002.md#DLM136897) Sentencing Act 2002 (2002 No 9) for the savings and transitional provisions. See [clause 2](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131759) Sentencing Act Commencement Order 2002 (SR 2002/176).
-- Section 91(3): amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
-- Subsection (3) was substituted, as from 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) Sentencing Act 2002 (2002 No 9). *See* [sections 148 to 160](../2002/9-sentencing-act-2002.md#DLM136897) Sentencing Act 2002 (2002 No 9) for the savings and transitional provisions. See [clause 2](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131759) Sentencing Act Commencement Order 2002 (SR 2002/176).
-- Subsection (4) was amended, as from 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) Sentencing Act 2002 (2002 No 9), by substituting “sentence of community work and a probation officer” for “community service order and the probation officer supervising the sentence”. *See* [sections 148 to 160](../2002/9-sentencing-act-2002.md#DLM136897) Sentencing Act 2002 (2002 No 9) for the savings and transitional provisions. See [clause 2](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131759) Sentencing Act Commencement Order 2002 (SR 2002/176).
-- Subsection (4) was repealed, as from 9 October 2006, by [section 19](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372280) Summary Proceedings Amendment Act 2006 (2006 No 13).
-- Subsection (5) was inserted, as from 1 September 1993, by [section 16](../1993/47-summary-proceedings-amendment-act-1993.md#DLM302500) Summary Proceedings Amendment Act 1993 (1993 No 47).
+- Section 91: replaced, on 13 February 2012, by [section 29](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558634) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 91(1): amended, on 13 February 2012, by [section 46](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3557920) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 91(2): amended, on 13 February 2012, by [section 46](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3557920) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 
 </details>
 
@@ -3344,13 +3702,226 @@ The period of imprisonment imposed under this Act in respect of the non-payment 
 
 #### 92 Effect of warrant of commitment
 
-A warrant of commitment issued under [section 83(2)(b)](#DLM311891) or [section 88(3)(b)](#DLM312264) shall require that the defendant be imprisoned in some prison for such time as the District Court Judge considers appropriate (not exceeding the appropriate maximum period specified in [section 90](#DLM312513)) unless the fine or any lesser amount directed by the Judge under [section 88(3)(f)](#DLM312264) is sooner paid.
+A warrant of commitment issued under [section 83(2)(b)](#DLM311891) or [section 88AE(1)(b)](#DLM4290130) shall require that the defendant be imprisoned in some prison for such time as the District Court Judge considers appropriate (not exceeding the appropriate maximum period specified in [section 90](#DLM312513), or [section 28I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, or [section 19](../1961/43-crimes-act-1961.md#DLM328088) of the Crimes Act 1961, as the case may be) unless the fine or any lesser amount directed by the Judge under [section 88AE(1)(f)](#DLM4290130) is sooner paid.
 
 <details><summary>Amendment history</summary>
 
-- The original Part 3 (sections 79 to 105) was substituted, and section 106 was repealed, as from 23 November 1973, by section 12 Summary Proceedings Amendment Act 1973 (1973 No 117).
-- Part 3 (sections 79 to 106F) was substituted, as from 1 November 1987, by [section 14](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122235) Summary Proceedings Amendment Act 1987 (1987 No 165).
-- Section 92 was amended, as from 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) Corrections Act 2004 (2004 No 50) by substituting the word “prison” for the words “penal institution”. *See* [clause 2](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315413) Corrections Act Commencement Order 2005 (SR 2005/52).
+- Section 92: substituted, on 1 November 1987, by [section 14](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122235) of the Summary Proceedings Amendment Act 1987 (1987 No 165).
+- Section 92: amended, on 13 February 2012, by [section 26](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3556289) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 92: amended, on 13 February 2012, by [section 30](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3556291) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 92: amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
+
+</details>
+
+### Disclosure of default balances to certain authorised persons
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 13 February 2012, by [section 31](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558636) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+
+</details>
+
+<a id="DLM4294431"></a>
+
+#### 92A Interpretation
+
+(1) In this section and in [sections 92B to 92I](#DLM4294454), unless the context otherwise requires,—
+
+**access code** means any form of data that enables a recognised user to submit a fine status query
+
+**agency** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993
+
+**credit reporter** has the same meaning as in the credit reporting code of practice, but regardless of whether payment for information about creditworthiness is involved and whether that information is in respect of individuals or bodies corporate
+
+**credit reporting code of practice** means a code of practice relating to credit reporting for the time being issued under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)
+
+**fine status query** means a query as to whether a query subject has a default balance and, if so, the amount of that balance
+
+**fine status response** means a response to a fine status query
+
+**fines enforcement records** means the records of the Ministry of Justice described in [Schedule 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 in the item relating to the enforcement of fines and other orders
+
+**identifying particulars** means,—
+
+- (a) in the case of an individual, the individual's—
+  - (i) full name; and
+  - (ii) former names and aliases (if any); and
+  - (iii) sex; and
+  - (iv) date of birth; and
+  - (v) current address; and
+  - (vi) previous addresses (if applicable), but not more than 2; and
+  - (vii) occupation (if applicable); and
+  - (viii) employer (if any) identified by name; and
+  - (ix) driver licence number (if any) as defined in the credit reporting code of practice; and
+  - (x) driver licence card number (if any) as defined in the credit reporting code of practice; and
+- (b) in the case of a person that is not an individual, the person's—
+  - (i) full name; and
+  - (ii) current address; and
+  - (iii) previous addresses (if applicable), but not more than 2; and
+  - (iv) trading name (if applicable)
+
+**query subject** means the person about whom a fine status query is to be made, is being made, or has been made, under [section 92D](#DLM4294456)
+
+**recognised user** means an agency that—
+
+- (a) is a credit reporter; or
+- (b) is a member of a class of persons specified by regulations made under [section 92I](#DLM3912964) for the purposes of this definition; or
+- (c) the Minister for Courts has, in accordance with criteria prescribed by regulations made under [section 92I](#DLM3912964), authorised as a recognised user
+
+**subscriber**, in relation to a credit reporter, means a person who, under an agreement that complies with requirements prescribed by the credit reporting code of practice, has access to information held by that credit reporter.
+
+(2) Subparagraphs (ix) and (x) of the definition of **identifying particulars** in subsection (1) do not apply unless the definition of credit information in the credit reporting code of practice includes driver licence numbers and driver licence card numbers.
+
+<details><summary>Amendment history</summary>
+
+- Section 92A: inserted, on 13 February 2012, by [section 31](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558636) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+
+</details>
+
+<a id="DLM4294454"></a>
+
+#### 92B Purpose of disclosure and use of information
+
+(1) The purpose of [sections 92C to 92I](#DLM4294455) is to provide incentives to defendants who have default balances to pay or resolve the required payments in accordance with this Act.
+
+(2) In order to achieve that purpose, [sections 92C to 92I](#DLM4294455)—
+
+- (a) authorise the chief executive to disclose fine status responses to recognised users to enable—
+  - (i) credit reporters to report that information to subscribers; and
+  - (ii) recognised users other than credit reporters to assess the creditworthiness of query subjects and to protect themselves against the possible subordination of their security interests that might otherwise be required by this Act:
+- (b) authorise credit reporters to disclose fine status responses—
+  - (i) to subscribers to enable them to assess the creditworthiness of query subjects; and
+  - (ii) in particular, to those subscribers who are credit providers to enable them to protect themselves against the possible subordination of their security interests that might otherwise be required by this Act:
+- (c) authorise the chief executive to use identifying particulars received from recognised users to enhance the accuracy and completeness of the fines enforcement records:
+- (d) require the chief executive to monitor the compliance of recognised users and to audit their records for that compliance.
+
+<details><summary>Amendment history</summary>
+
+- Section 92B: inserted, on 13 February 2012, by [section 31](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558636) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+
+</details>
+
+<a id="DLM4294455"></a>
+
+#### 92C Access codes
+
+(1) If satisfied that an agency is a recognised user, the chief executive may issue to the agency an access code.
+
+(2) The access code may be issued subject to any conditions or restrictions that the chief executive considers appropriate.
+
+(3) If satisfied that a recognised user has breached any provision of this Act or regulations made under [section 92I](#DLM3912964) or has failed to comply with any conditions or restrictions imposed under subsection (2), the chief executive may, in accordance with regulations made under [section 92I](#DLM3912964), cancel the access code issued to the recognised user.
+
+(4) If the chief executive is satisfied that the access code of a recognised user should not have been cancelled or that any breach on the part of any recognised user whose access code has been cancelled is unlikely to recur, the chief executive may issue to that recognised user another access code.
+
+<details><summary>Amendment history</summary>
+
+- Section 92C: inserted, on 13 February 2012, by [section 31](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558636) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+
+</details>
+
+<a id="DLM4294456"></a>
+
+#### 92D Recognised user may submit fine status query
+
+(1) A fine status query must—
+
+- (a) be sent in a manner approved by the chief executive; and
+- (b) identify the recognised user; and
+- (c) set out the identifying particulars of the query subject; and
+- (d) provide an assurance that—
+  - (i) the query subject has consented to the submission of a fine status query that includes the identifying particulars of the query subject, and to the disclosure of any resulting fine status response to the recognised user and, if the recognised user is a credit reporter, also to any subscriber on whose behalf the fine status response is sought; and
+  - (ii) if the fine status query is sent by a credit reporter, the credit reporter is acting on a request by a subscriber.
+
+(2) A recognised user who sends a fine status query must keep, for the period specified by regulations made under [section 92I](#DLM3912964), a record evidencing the consent given by the query subject for the purpose of the fine status query.
+
+<details><summary>Amendment history</summary>
+
+- Section 92D: inserted, on 13 February 2012, by [section 31](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558636) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+
+</details>
+
+<a id="DLM4294457"></a>
+
+#### 92E Fine status response by chief executive
+
+(1) When the chief executive receives a fine status query, the chief executive must, where practicable, perform, or have an electronic system perform, the following operations:
+
+- (a) check if the fine status query has been submitted by a recognised user:
+- (b) if the identity of the recognised user is confirmed, compare the identifying particulars of the query subject with identifying particulars recorded in the fines enforcement records:
+- (c) if the identifying particulars of the query subject in the fine status query are, according to prescribed criteria, shown to correspond with those of a defendant recorded in the fines enforcement records as having a default balance, the chief executive must send the recognised user a fine status response stating that, as at the date of the response, the query subject has a default balance and the amount of that balance:
+- (d) in any case to which paragraph (c) does not apply, the chief executive must send the recognised user a fine status response stating that the identifying particulars of the query subject do not correspond with the identifying particulars of any defendant shown in the fines enforcement records as having a default balance.
+
+(2) If compliance with subsection (1) is for any reason impracticable, the chief executive must notify the recognised user that the fine status query cannot be processed and may ask the recognised user to submit another fine status query.
+
+<details><summary>Amendment history</summary>
+
+- Section 92E: inserted, on 13 February 2012, by [section 31](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558636) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+
+</details>
+
+<a id="DLM4294458"></a>
+
+#### 92F Disclosure and use of fine status response restricted
+
+(1) A recognised user may not disclose the information contained in a fine status response unless the decision is made—
+
+- (a) for the purpose of making the information available, in accordance with the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), to the query subject to whom the information relates; or
+- (b) for the purposes of an audit conducted under [section 92H](#DLM4294460) or to a Registrar under [section 100K](#DLM2603837); or
+- (c) in accordance with subsection (2), in any case where the recognised user is a credit reporter.
+
+(2) A credit reporter may only disclose the information contained in a fine status response to the subscriber who requested the information, and only if the disclosure is made not later than 24 hours after receipt, under [section 92E](#DLM4294457), of that response.
+
+(3) A person who contravenes this section or who discloses or uses information in contravention of any regulations made under [section 92I](#DLM3912964) is, for the purposes of [Part 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993, taken to have breached an information privacy principle under [section 66(1)(a)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 92F: inserted, on 13 February 2012, by [section 31](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558636) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+
+</details>
+
+<a id="DLM4294459"></a>
+
+#### 92G Query subject to be notified of proposed combination of information
+
+(1) This section applies where—
+
+- (a) the identifying particulars submitted in a fine status query about a query subject diverge in 1 or more respects (the **diverging particulars**) from the identifying particulars by which a particular defendant, with a default balance, is identified in the fines enforcement records; and
+- (b) the chief executive nevertheless has reason to believe that the identifying particulars are those of that defendant; and
+- (c) the chief executive proposes to combine the diverging particulars with the identifying particulars shown in the fines enforcement records about the defendant.
+
+(2) Before the chief executive combines the diverging particulars with the identifying particulars shown in the fines enforcement records about the defendant, the chief executive must first comply with [section 103](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 as if the diverging particulars were a discrepancy and the proposed combination were an adverse action taken against the query subject.
+
+(3) If, following the chief executive's compliance with [section 103](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993, any information in the fine status response sent to a recognised user about a query subject is shown to be incorrect, the chief executive must notify the recognised user of the corrected information.
+
+(4) If the recognised user is a credit reporter who has disclosed the information contained in the fine status response to a subscriber, the credit reporter must promptly advise the subscriber of the corrected information.
+
+(5) For the purposes of [section 100K](#DLM2603837), any corrected information received by a recognised user or subscriber under subsection (3) or (4) must be disregarded.
+
+<details><summary>Amendment history</summary>
+
+- Section 92G: inserted, on 13 February 2012, by [section 31](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558636) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+
+</details>
+
+<a id="DLM4294460"></a>
+
+#### 92H Monitoring and audits by chief executive
+
+(1) The chief executive must—
+
+- (a) monitor the compliance of recognised users with [sections 92D](#DLM4294456) and [92F](#DLM4294458), with regulations made under [section 92I](#DLM3912964), and with conditions imposed on recognised users by the chief executive:
+- (b) in accordance with regulations made under [section 92I](#DLM3912964), audit the records of recognised users for that compliance.
+
+(2) In performing the chief executive's functions under subsection (1), the chief executive must periodically report to the Privacy Commissioner on the performance of the chief executive's functions under that subsection.
+
+(3) The chief executive must—
+
+- (a) monitor his or her compliance with [sections 92C to 92G](#DLM4294455) and this section and with any regulations made under [section 92I](#DLM3912964); and
+- (b) report to the Privacy Commissioner, at agreed intervals, on that compliance.
+
+<details><summary>Amendment history</summary>
+
+- Section 92H: inserted, on 13 February 2012, by [section 31](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558636) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 
 </details>
 
@@ -3391,28 +3962,43 @@ A warrant of commitment issued under [section 83(2)(b)](#DLM311891) or [section 
 
 </details>
 
-<a id="DLM312531"></a>
-
-#### 93 Warrant to seize property
-
-(1) Where any warrant to seize property is issued under [section 83(2)(a)](#DLM311891), [section 87(1)(a)](#DLM312228), or [section 88(3)(a)](#DLM312264), the warrant shall apply so as to authorise the seizure of any property apparently property of the defendant.
-
-(2) Every warrant to seize property shall contain full details of the fine and the amount remaining unpaid in respect of the fine.
-
-(3) Without limiting any other provision of this Act, a warrant to seize property referred to in subsection (1) may be in the form of a computer printout of information entered by a Registrar into a computer system accessible to the police or a bailiff, and the following provisions apply in relation to every such warrant:
-
-- (a) information about a defendant that is so entered by the Registrar may be printed out by a sworn member of the police or a bailiff, and for all purposes constitutes a warrant to seize property:
-- (b) the absence of any signature on the printout does not affect its validity as a warrant:
-- (c) the warrant is valid for a period of 28 days beginning on the date of its printing, and the warrant then lapses:
-- (d) at any time and from time to time after a warrant lapses under paragraph (c),—
-  - (i) the Registrar may re-enter the particulars into the same computer system or enter the particulars into any other computer system available to the police or a bailiff:
-  - (ii) a sworn member of the police or a bailiff may obtain a further printout of the original information entered by the Registrar or obtain a printout of the re-entered information or of the information entered into the other computer system, and every such printout constitutes a fresh warrant to seize property.
+### Written cautions in case of certain traffic fines
 
 <details><summary>Amendment history</summary>
 
-- The original Part 3 (sections 79 to 105) was substituted, and section 106 was repealed, as from 23 November 1973, by section 12 Summary Proceedings Amendment Act 1973 (1973 No 117).
-- Part 3 (sections 79 to 106F) was substituted, as from 1 November 1987, by [section 14](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122235) Summary Proceedings Amendment Act 1987 (1987 No 165).
-- Subsection (3) was inserted, as from 9 October 2006, by [section 20(1)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372281) Summary Proceedings Amendment Act 2006 (2006 No 13). *See* [section 41](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372706) of that Act for the transitional provisions.
+- Heading: inserted, on 13 February 2012, by [section 32](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558667) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+
+</details>
+
+<a id="DLM312531"></a>
+
+#### 93 Written caution to person holding interest in motor vehicle
+
+(1) If a defendant defaults in paying any traffic fine for a traffic offence committed while using a motor vehicle in which the defendant does not appear to have an interest, the Registrar may order that a written caution be issued and served on any person who appears to own or to have an interest in the motor vehicle.
+
+(2) Despite subsection (1), a written caution is not to be served—
+
+- (a) on anyone if the Registrar is satisfied that the motor vehicle—
+  - (i) was stolen or converted at the material time; or
+  - (ii) was let on hire at the material time in accordance with a rental service licence under the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612); or
+- (b) on a person who the Registrar is satisfied is a secured party under a security agreement relating to the motor vehicle, or the lessor of the motor vehicle under a lease, but who has no relationship of another kind with the defendant.
+
+(3) The written caution must state that any motor vehicle in which the person has an interest is liable to be seized if the defendant defaults in paying a traffic fine for any further traffic offence committed—
+
+- (a) while using a motor vehicle in which the person has an interest as owner or otherwise; and
+- (b) within 4 years after the date on which the written caution is served on the person.
+
+(4) A written caution must provide the following information:
+
+- (a) the name and identifying details of the defendant:
+- (b) the relevant traffic fine that the defendant has defaulted in paying:
+- (c) the identifying details of the motor vehicle in which the relevant traffic offence or traffic offences were committed:
+- (d) that the recipient is believed to have owned or to have had an interest in the motor vehicle at the material time and that none of the reasons stated in subsection (2) has been established to the satisfaction of the Registrar:
+- (e) the recipient’s right to seek a review of the Registrar’s decision to order the service of the written caution on the recipient.
+
+<details><summary>Amendment history</summary>
+
+- Section 93: replaced, on 13 February 2012, by [section 32](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558667) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 
 </details>
 
@@ -3420,36 +4006,37 @@ A warrant of commitment issued under [section 83(2)(b)](#DLM311891) or [section 
 
 #### 93A Seizure and disposal of motor vehicles: application of sections 100A to 100Y instead of sections 94 to 100
 
-[Sections 94 to 100](#DLM312535) do not apply to any property that is a motor vehicle; [sections 100A to 100Y](#DLM2603807) apply instead.
-
 <details><summary>Amendment history</summary>
 
-- Section 93A: inserted, on 1 December 2009, by [section 5](../2009/38-summary-proceedings-vehicle-seizure-amendment-act-2009.md#DLM2471708) of the Summary Proceedings (Vehicle Seizure) Amendment Act 2009 (2009 No 38).
+- Section 93A: repealed, on 13 February 2012, by [section 32](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558667) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 
 </details>
 
 <a id="DLM312535"></a>
 
-#### 94 Seizure and delivery of property
+#### 94 Review of written caution
 
-(1) For the purpose of executing any warrant to seize property any bailiff or constable may, after producing the warrant to any person in apparent charge of the premises, enter on any premises occupied by or under the control of the defendant, by force if necessary, if that bailiff or constable has reasonable cause to believe that property in respect of which the warrant is issued is on the premises.
+(1) A person served with a written caution under [section 93](#DLM312531) may, within 20 working days after the date of service, apply to the Court for a review by a District Court Judge of the decision to serve the person, on 1 or more of the following grounds:
 
-(2) Where the fine is paid on the production of a warrant to seize property, the payment shall be recorded on the warrant and the warrant shall be of no further effect.
+- (a) the motor vehicle was stolen or converted at the material time:
+- (b) the person did not own or have an interest in the motor vehicle at the material time:
+- (c) the person is a secured party under a security agreement relating to the motor vehicle, or the lessor of the motor vehicle under a lease, but who has no relationship of another kind with the defendant:
+- (d) the motor vehicle was let on hire at the material time in accordance with a rental service licence under the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612).
 
-(3) *\[Repealed\]*
+(2) Every application must include a statutory declaration that specifies a ground stated in subsection (1) and why that ground applies.
 
-(4) Where property is seized under a warrant to seize property, the bailiff or constable shall forthwith deliver to the defendant, or leave for the defendant in a conspicuous place at the premises from which the property is seized, a notice in the prescribed form—
+(3) The Judge must conduct the review on the papers unless the Judge considers that a hearing is necessary.
 
-- (a) listing all of the property seized; and
-- (b) directing the defendant to notify the Registrar, within 7 days after the date of the seizure, whether the property listed is property of the defendant and the name and address of any other person who has an interest in the property as owner or otherwise.
+(4) If the Judge is satisfied that a ground stated in subsection (1) applies, the following provisions apply:
 
-(5) All property seized under a warrant to seize property shall be delivered by the bailiff or constable to the Registrar or to any person or place specified for the purpose by the Registrar, and the Registrar must ensure that the property is retained until the fine is paid, or the property is sold, or a District Court Judge determines otherwise upon the hearing of a claim in respect of the property.
+- (a) the Judge must cancel the written caution served on the applicant:
+- (b) if the ground for cancelling the applicant's written caution is that stated in subsection (1)(a) or (d), the Judge must also cancel the written caution served on any other person under the same order that required service of the written caution on the applicant:
+- (c) the Registrar must notify every person (including the applicant) whose written caution is cancelled of that outcome:
+- (d) if a written caution served on a person is cancelled, the written caution is deemed not to have been served on the person.
 
 <details><summary>Amendment history</summary>
 
-- Part 3 (sections 79 to 106F) was substituted, as from 1 November 1987, by [section 14](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122235) Summary Proceedings Amendment Act 1987 (1987 No 165).
-- Section 94(3): repealed, on 1 December 2009, by [section 6](../2009/38-summary-proceedings-vehicle-seizure-amendment-act-2009.md#DLM2471710) of the Summary Proceedings (Vehicle Seizure) Amendment Act 2009 (2009 No 38).
-- Subsection (5) was amended, as from 9 October 2006, by [section 21](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372282) Summary Proceedings Amendment Act 2006 (2006 No 13) by substituting the words “or to any person or place specified for the purpose by the Registrar, and the Registrar must ensure that the property is retained” for the words “who shall retain the property”.
+- Section 94: replaced, on 13 February 2012, by [section 32](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558667) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 
 </details>
 
@@ -3479,311 +4066,132 @@ A warrant of commitment issued under [section 83(2)(b)](#DLM311891) or [section 
 
 <a id="DLM312546"></a>
 
-#### 95 Sale of property seized
+#### 95 Written caution of no effect if fine quashed or set aside
 
-Any property seized under a warrant to seize property may, after the expiration of 7 days from the date of seizure, if the fine remains unpaid and no claim has been made by a person other than the defendant in respect of the property, be sold at public auction or in such other manner as may be directed by a District Court Judge or the Registrar, and the purchaser of any property so sold shall, by virtue of this section, obtain good title to the property notwithstanding the interests of the owner or any other person in the property prior to the sale.
+(1) If the fine in respect of which a written caution has been served on a person is quashed or set aside, the written caution ceases to have effect and is deemed not to have been served.
+
+(2) If a written caution ceases to have effect under subsection (1), the Registrar must notify every person served with the written caution of that outcome.
 
 <details><summary>Amendment history</summary>
 
-- The original Part 3 (sections 79 to 105) was substituted, and section 106 was repealed, as from 23 November 1973, by section 12 Summary Proceedings Amendment Act 1973 (1973 No 117).
-- Section 95 (as substituted by section 12 (1973 No 117)) was substituted, as from 1 October 1981, by [section 189(1)](../1980/94-family-proceedings-act-1980.md#DLM42213) Family Proceedings Act 1980 (1980 No 94).
-- Part 3 (sections 79 to 106F) was substituted, as from 1 November 1987, by [section 14](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122235) Summary Proceedings Amendment Act 1987 (1987 No 165).
-- Section 95 was amended, as from 1 September 1993, by [section 19](../1993/47-summary-proceedings-amendment-act-1993.md#DLM302503) Summary Proceedings Amendment Act 1993 (1993 No 47) by substituting the words “or in such other manner as may be directed by” for the words “on the orders of”.
+- Section 95: replaced, on 13 February 2012, by [section 32](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558667) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 
 </details>
 
 <a id="DLM312551"></a>
 
-#### 96 Claims to property seized
+#### 96 Challenge of seizure by persons treated as substitutes
 
-(1) Where a claim is made by a person other than the defendant in respect of property seized under a warrant to seize property, the claimant may—
+(1) If a motor vehicle is seized on the basis that the person who owns or appears to own it or has or appears to have an interest in it, is a substitute for the defendant, that person may, within 7 days after the date of the seizure, apply to a District Court Judge to challenge the seizure on 1 or more of the following grounds:
 
-- (a) deposit with the Registrar the amount determined by the Registrar as being the value of the property claimed; or
-- (b) give the Registrar such security as the Registrar may require for the value of the property claimed,—
+- (a) the motor vehicle was stolen or converted at the material time:
+- (b) the person did not own or have an interest in the motor vehicle at the material time:
+- (c) the person is a secured party under a security agreement relating to the motor vehicle or the lessor of the motor vehicle under a lease, but has no relationship of another kind with the defendant:
+- (d) the motor vehicle was let on hire at the material time in accordance with a rental service licence under the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612):
+- (e) the person took all reasonable steps to prevent the defendant from committing the traffic offence or traffic offences:
+- (f) the person had not, before the commission of the relevant traffic offence, been served with a written caution under [section 93](#DLM312531) in relation to the defendant.
 
-pending the decision of a District Court Judge upon the claim.
+(2) Every application must include a statutory declaration that specifies a ground stated in subsection (1) and why that ground applies.
 
-(2) Where a claimant fails to comply with paragraph (a) or paragraph (b) of subsection (1), the property may be sold as if no such claim had been made and the proceeds of the sale shall be held to abide the decision of a District Court Judge upon the claim.
+(3) The Judge must consider the application on the papers unless the Judge considers that a hearing is necessary.
 
-(3) Where a person other than the defendant has made a claim in respect of property seized under a warrant to seize property, or in respect of the value of the property or the proceeds of its sale, the Registrar shall issue a summons calling the defendant and the claimant before a District Court Judge and, in that event, any action brought in respect of the claim shall be stayed.
+(4) The Judge may order the return of the motor vehicle if satisfied that—
 
-(4) On the hearing of the summons, the District Court Judge shall adjudicate upon the claim and shall make such order in respect of the claim and the costs of the proceedings as the Judge thinks fit.
+- (a) a ground stated in subsection (1)(a) or (d) applies; or
+- (b) another ground stated in subsection (1) applies to the applicant and to every other person who is treated as a substitute for the defendant; or
+- (c) it would, in the circumstances, be unreasonable for the vehicle to be sold or disposed of.
 
 <details><summary>Amendment history</summary>
 
-- The original Part 3 (sections 79 to 105) was substituted, and section 106 was repealed, as from 23 November 1973, by section 12 Summary Proceedings Amendment Act 1973 (1973 No 117).
-- Part 3 (sections 79 to 106F) was substituted, as from 1 November 1987, by [section 14](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122235) Summary Proceedings Amendment Act 1987 (1987 No 165).
+- Section 96: replaced, on 13 February 2012, by [section 32](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558667) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+
+</details>
+
+### Seizure, release, and sale of property
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 13 February 2012, by [section 32](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558667) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 
 </details>
 
 <a id="DLM312554"></a>
 
-#### 97 Procedure where property seized subject to hire purchase agreement, bill of sale, etc
+#### 97 Purposes of sections 98 to 100T
 
-(1) Notwithstanding the other provisions of this Act, where any property is seized under a warrant to seize property and, before the sale of the property under [section 95](#DLM312546), any person (other than the defendant) claims an interest in the property,—
+The purposes of [sections 98 to 100T](#DLM312558) are—
 
-- (a) as owner under a hire purchase agreement; or
-- (b) under a bill of sale or otherwise as a security for a debt,—
-
-a District Court Judge may order the sale of all or part of the property in such manner and on such terms as the Judge thinks fit, and may direct the application of the proceeds of the sale in such manner and on such terms as the Judge thinks fit.
-
-(2) Where any property is sold under [section 95](#DLM312546) and a claim of the kind referred to in subsection (1) is made before the proceeds of the sale are fully applied or distributed, a District Court Judge may direct the application of the proceeds of the sale in such manner and on such terms as the Judge thinks fit where the Judge is satisfied that it would have been appropriate to have made an order under subsection (1) before the sale.
+- (a) to enable a fine or any fines in default to be collected more effectively through the seizure of property; and
+- (b) in cases where the fine or fines in default relate to traffic offending, to reduce opportunities for offending of that kind.
 
 <details><summary>Amendment history</summary>
 
-- The original Part 3 (sections 79 to 105) was substituted, and section 106 was repealed, as from 23 November 1973, by section 12 Summary Proceedings Amendment Act 1973 (1973 No 117).
-- Subsections (3), (6) and (9) of the previous section 97 were amended, as from 17 December 1976, by [section 10](../1976/169-summary-proceedings-amendment-act-1976.md#DLM442151) Summary Proceedings Amendment Act 1976 (1976 No 169) by inserting the words “or constable”.
-- Part 3 (sections 79 to 106F) was substituted, as from 1 November 1987, by [section 14](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122235) Summary Proceedings Amendment Act 1987 (1987 No 165).
+- Section 97: replaced, on 13 February 2012, by [section 32](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558667) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 
 </details>
 
 <a id="DLM312558"></a>
 
-#### 98 Application of proceeds of sale
+#### 98 Warrant to seize property
 
-Except as provided in any order made by a District Court Judge under [section 97](#DLM312554), any surplus from the sale of any property under [section 95](#DLM312546) after payment of the fine shall be paid to the defendant.
+(1) If any warrant to seize property is issued under [section 83(2)(a)](#DLM311891), [87(2)(a)](#DLM312228), or [88AE(1)(a)](#DLM4290130), the warrant applies so as to authorise the seizure of—
+
+- (a) any property that is apparently the property of the defendant:
+- (b) any motor vehicle that is apparently the property of the substitute if the warrant is issued for a traffic fine and there is a substitute for the defendant.
+
+(2) Every warrant to seize property of the kind described in subsection (1)(a) or (b), or both, must—
+
+- (a) be in a form approved under [section 209A](#DLM4296866); and
+- (b) contain full details of the fine and the amount remaining unpaid in respect of the fine.
+
+(3) A warrant to seize property referred to in subsection (1) may be in the form of a computer printout of information entered by a Registrar into a computer system accessible to the Police or a bailiff.
+
+(4) In addition to subsection (3), the following provisions apply to the warrant to seize property:
+
+- (a) information about a defendant that the Registrar entered may be printed out by a constable or bailiff, and for all purposes constitutes a warrant to seize property:
+- (b) the warrant is valid for a period of 28 days beginning on the date of its printing, and the warrant then lapses:
+- (c) at any time and from time to time after a warrant lapses under paragraph (b),—
+  - (i) the Registrar may re-enter the particulars into the same computer system or enter the particulars into any other computer system available to the Police or a bailiff:
+  - (ii) a constable or bailiff may obtain a further printout of the original information entered by the Registrar or obtain a printout of the re-entered information or of the information entered into the other computer system, and each one of the printouts constitutes a fresh warrant to seize property.
+
+(5) A constable or bailiff may execute a warrant to seize property referred to in subsection (1) or a computer printout that, under this section, constitutes a warrant to seize property.
+
+(6) Subsection (3) does not limit any other provision of this Act.
 
 <details><summary>Amendment history</summary>
 
-- The original Part 3 (sections 79 to 105) was substituted, and section 106 was repealed, as from 23 November 1973, by section 12 Summary Proceedings Amendment Act 1973 (1973 No 117).
-- Part 3 (sections 79 to 106F) was substituted, as from 1 November 1987, by [section 14](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122235) Summary Proceedings Amendment Act 1987 (1987 No 165).
+- Section 98: replaced, on 13 February 2012, by [section 32](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558667) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 
 </details>
 
 <a id="DLM312561"></a>
 
-#### 99 Compensation to third party with interest in property sold
+#### 99 Seizure of property
 
-(1) Where—
+(1) For the purpose of executing any warrant to seize property, the bailiff or constable executing it may enter any premises, by force if necessary, if that bailiff or constable has reasonable cause to believe that property in respect of which the warrant is issued is on the premises.
 
-- (a) a person (other than the defendant) suffers loss through the sale under [section 95](#DLM312546) of property in which the person had an interest; and
-- (b) the defendant had not before the sale notified the Registrar of the person's interest in the property,—
+(2) If any person is in actual occupation of the premises, the bailiff or constable must, on entering, produce the warrant to that person and demand payment.
 
-a Court may, on the application of that person, order the defendant to pay to the person compensation in respect of the loss.
+(3) Where the fine is paid on the production of a warrant to seize property, the payment must be recorded on the warrant and the warrant is then of no further effect.
 
-(2) Subsection (1) shall not limit or affect any other remedy that a person may have in respect of loss referred to in that subsection.
+(4) Without limiting anything in [section 100C](#DLM2603829), any bailiff or constable seizing a motor vehicle under a warrant to seize property may, instead of or while seizing the vehicle, immobilise the vehicle by attaching to the vehicle any device designed for that purpose.
+
+(5) When property is seized under a warrant to seize property, the bailiff or constable must promptly give the defendant or the substitute a notice in a form approved by the chief executive—
+
+- (a) identifying the property seized; and
+- (b) directing the defendant or the substitute for the defendant to notify the Registrar, within 7 days after the date of the seizure, whether the defendant or the substitute owns or has an interest in the property and to give the Registrar the name and address of any other person who owns or has an interest (including a lease or security interest) in the property.
+
+(6) The notice required to be given by subsection (5) must be delivered to the defendant or the substitute, or left for the defendant or the substitute in a conspicuous place at the premises from which the property is seized, or sent to the defendant or the substitute by ordinary post, fax, email, or other electronic means.
 
 <details><summary>Amendment history</summary>
 
-- The original Part 3 (sections 79 to 105) was substituted, and section 106 was repealed, as from 23 November 1973, by section 12 Summary Proceedings Amendment Act 1973 (1973 No 117).
-- Part 3 (sections 79 to 106F) was substituted, as from 1 November 1987, by [section 14](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122235) Summary Proceedings Amendment Act 1987 (1987 No 165).
+- Section 99: replaced, on 13 February 2012, by [section 32](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558667) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 
 </details>
 
 <a id="DLM312564"></a>
 
-#### 100 Return of property on payment of fine
-
-Where any property is seized under a warrant to seize property and not sold, it shall, on payment of the fine, be returned to the person from whom it was seized or to the person apparently lawfully entitled to it.
-
-<details><summary>Amendment history</summary>
-
-- The original Part 3 (sections 79 to 105) was substituted, and section 106 was repealed, as from 23 November 1973, by section 12 Summary Proceedings Amendment Act 1973 (1973 No 117).
-- Subsection (3)(c) of the previous section 100 was substituted, as from 1 February 1981, by section 30(1) Criminal Justice Amendment Act 1980 (1980 No 21).
-- Subsection (3)(c) of the previous section 100 was amended, as from 1 April 1981, by section 11(1) Criminal Justice Amendment Act (No 2) 1980 (1980 No 76) by omitting the words “for a term of 3 months”.
-- Subsection (3)(f) of the previous section 100 was amended, as from 17 December 1976, by [section 11(1)](../1976/169-summary-proceedings-amendment-act-1976.md#DLM442152) Summary Proceedings Amendment Act 1976 (1976 No 169) by inserting the words “or part thereof”.
-- Subsection (5) of the previous section 100 was amended, as from 17 December 1976, by [section 11(2)](../1976/169-summary-proceedings-amendment-act-1976.md#DLM442152) Summary Proceedings Amendment Act 1976 (1976 No 169) by inserting the words “or part thereof”.
-- Subsection (5) of the previous section 100 was substituted, as from 1 February 1981, by section 30(2) Criminal Justice Amendment Act 1980 (1980 No 21).
-- Subsections (5) and (6) of the previous section 100 were substituted, as from 1 October 1985, by [section 150(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) Criminal Justice Amendment Act 1985 (1985 No 120).
-- Subsection (8) of the previous section 100 was amended, as from 1 February 1981, by section 30(3) Criminal Justice Amendment Act 1980 (1980 No 21) by substituting the words “to community service” for the words “releases the defendant on probation”.
-- Subsection (8) was amended, as from 1 April 1981, by section 8(1) Criminal Justice Amendment Act 1975 (1975 No 47) by substituting the words “corrective training for a term of 3 months” for the words “detention in a detention centre”.
-- Subsection (8) of the previous section 100 was amended, as from 1 April 1981, by section 11(2) Criminal Justice Amendment Act (No 2) 1980 (1980 No 76) by substituting the words “corrective training” for the words “corrective training for a term of 3 months”.
-- Part 3 (sections 79 to 106F) was substituted, as from 1 November 1987, by [section 14](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122235) Summary Proceedings Amendment Act 1987 (1987 No 165).
-
-</details>
-
-### Seizure, release, and sale of motor vehicles
-
-<details><summary>Amendment history</summary>
-
-- Heading: inserted, on 1 December 2009, by [section 8](../2009/38-summary-proceedings-vehicle-seizure-amendment-act-2009.md#DLM2471712) of the Summary Proceedings (Vehicle Seizure) Amendment Act 2009 (2009 No 38).
-
-</details>
-
-<a id="DLM2603807"></a>
-
-#### 100A Interpretation
-
-(1) In this section and in [sections 100C to 100Y](#DLM2603829), unless the context otherwise requires,—
-
-**encumbrance**, in relation to a motor vehicle, includes—
-
-- (a) a hire purchase agreement:
-- (b) a leasing agreement:
-- (c) any other agreement entered into between the defendant and another party under which the other party obtains or retains any interest in the motor vehicle
-
-**hire purchase agreement** means a hire purchase agreement within the meaning of [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
-
-**impoundment costs**, in relation to a motor vehicle that has been seized while impounded under [section 96](../1998/110-land-transport-act-1998.md#DLM435033) or [96A](../1998/110-land-transport-act-1998.md#DLM435045) of the Land Transport Act 1998, means the fees and charges for towage and storage that are prescribed or assessed in the manner specified by regulations made under [section 167](../1998/110-land-transport-act-1998.md#DLM435407) of that Act, and, where those fees and charges have already been paid by the chief executive of the Ministry of Justice, means the amount required to reimburse the chief executive for that payment
-
-**interest** means any proprietary interest, whether legal or equitable, and whether vested or contingent
-
-**leasing agreement** does not include any agreement entered into between the defendant and the holder of a rental service licence under the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612)
-
-**person who is registered**, in relation to a motor vehicle, means the person who is registered under the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612) in respect of the vehicle, and where several persons are so registered, means any one of those persons
-
-**traffic offence** means—
-
-- (a) any offence against the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), the [Road User Charges Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md), the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612), or the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229), or against any regulation or bylaw made under any of those Acts:
-- (b) any offence against any regulation or bylaw made under any other Act if the offence relates to the use of motor vehicles or parking places or transport stations
-
-**use**, in relation to a motor vehicle, includes driving, drawing, towing, or propelling by means of another vehicle, and permitting to be on any road
-
-**written caution** means a caution issued under [section 100C](#DLM2603829).
-
-(2) For the purposes of [sections 100C to 100Y](#DLM2603829), a person is, in relation to a defendant, a **substitute for the defendant** or a **substitute** if—
-
-- (a) the person is served with a written caution, under [section 100C](#DLM2603829), about the defendant's default in paying a fine for a traffic offence; and
-- (b) within 4 years after the date of service of that written caution, the defendant defaults, and continues to be in default, on a further fine for a traffic offence committed while using a motor vehicle that, at the time of the commission of that offence, the person owned or had an interest in.
-
-(3) For the purposes of [sections 100C to 100Y](#DLM2603829), a motor vehicle is owned by a person whether the person owns it solely or as a joint tenant or tenant in common with any other person.
-
-(4) For the purposes of the exercise of any power, or the performance of any duty or function, under this Part, the person who is registered in respect of a motor vehicle is taken to be the owner of the motor vehicle unless the person exercising the power or performing the duty or function is satisfied that the person who is registered is not the owner of that motor vehicle.
-
-(5) A reference in [sections 100C to 100Y](#DLM2603829) to a person holding a motor vehicle as nominee for a defendant or for a substitute for the defendant is a reference to a person who purports to be the owner or who is the person who is registered in respect of the motor vehicle but whose purported ownership or registration is subject to an understanding or arrangement that the person—
-
-- (a) is not to acquire any rights, or only limited rights, in the motor vehicle; and
-- (b) will, in relation to the motor vehicle, act on behalf of the defendant or the substitute for the defendant.
-
-<details><summary>Amendment history</summary>
-
-- Section 100A: inserted, on 1 December 2009, by [section 8](../2009/38-summary-proceedings-vehicle-seizure-amendment-act-2009.md#DLM2471712) of the Summary Proceedings (Vehicle Seizure) Amendment Act 2009 (2009 No 38).
-
-</details>
-
-<a id="DLM2603828"></a>
-
-#### 100B Purpose of sections 100C to 100Y
-
-The purpose of [sections 100C to 100Y](#DLM2603829) is—
-
-- (a) to enable fines in default to be collected more effectively through the seizure of motor vehicles; and
-- (b) in cases where the fines in default relate to traffic offending, to reduce opportunities for offending of that kind.
-
-<details><summary>Amendment history</summary>
-
-- Section 100B: inserted, on 1 December 2009, by [section 8](../2009/38-summary-proceedings-vehicle-seizure-amendment-act-2009.md#DLM2471712) of the Summary Proceedings (Vehicle Seizure) Amendment Act 2009 (2009 No 38).
-
-</details>
-
-<a id="DLM2603829"></a>
-
-#### 100C Written caution to person holding interest in motor vehicle
-
-(1) If a defendant defaults in paying any fine for a traffic offence committed while using a motor vehicle in which the defendant does not appear to have an interest, the Registrar may order that a written caution be served on any person who appears to own or to have an interest in the motor vehicle.
-
-(2) Despite subsection (1), a written caution is not to be served—
-
-- (a) on anyone if the Registrar is satisfied that the motor vehicle—
-  - (i) was stolen or converted at the material time; or
-  - (ii) was let on hire at the material time in accordance with a rental service licence under the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612):
-- (b) on a person who the Registrar is satisfied is a party to an encumbrance relating to the motor vehicle but has no relationship of another kind with the offender.
-
-(3) The written caution must state that any motor vehicle in which the person has an interest is liable to be seized if the defendant defaults in paying a fine for any further traffic offence committed—
-
-- (a) while using a motor vehicle in which the person has an interest as owner or otherwise; and
-- (b) within 4 years after the date on which the written caution is served on the person.
-
-(4) A written caution must provide the following information:
-
-- (a) the name and identifying details of the defendant:
-- (b) the relevant traffic fine that the defendant has defaulted in paying:
-- (c) the identifying details of the motor vehicle in which the relevant traffic offence or traffic offences were committed:
-- (d) that the recipient is believed to have owned or to have had an interest in the motor vehicle at the material time and that none of the reasons stated in subsection (2) has been established to the satisfaction of the Registrar:
-- (e) the recipient’s right to seek a review of the Registrar’s decision to order the service of the written caution on the recipient.
-
-(5) A written caution ordered to be served on a person must be served on the person in one of the following ways:
-
-- (a) by being delivered to the person personally or by being brought to the person's notice if the person refuses to accept it:
-- (b) by being left for the person at the person's place of residence with another person (other than the defendant) who appears to be of or over the age of 14 years.
-
-(6) A written caution may be served by one of the following persons:
-
-- (a) a Police employee:
-- (b) an officer of the court:
-- (c) any person who is authorised to serve the written caution under a general or particular authority given by a District Court Judge or Registrar:
-- (d) any officer or employee of a corporation that is authorised by the Secretary for Justice to serve the written caution.
-
-(7) An endorsement on a copy of a written caution stating the fact, the date, and the time of service and purporting to be signed by a person of the kind described in subsection (6) is, in the absence of evidence to the contrary, sufficient proof of service of the written caution in accordance with this section.
-
-<details><summary>Amendment history</summary>
-
-- Section 100C: inserted, on 1 December 2009, by [section 8](../2009/38-summary-proceedings-vehicle-seizure-amendment-act-2009.md#DLM2471712) of the Summary Proceedings (Vehicle Seizure) Amendment Act 2009 (2009 No 38).
-
-</details>
-
-<a id="DLM2603830"></a>
-
-#### 100D Review of written caution
-
-(1) A person served with a written caution under [section 100C](#DLM2603829) may, within 20 working days after the date of service, apply to the court for a review by a District Court Judge of the decision to serve the person, on 1 or more of the following grounds:
-
-- (a) the motor vehicle was stolen or converted at the material time:
-- (b) the person did not own or have an interest in the motor vehicle at the material time:
-- (c) the person is a party to an encumbrance relating to the motor vehicle but has no relationship of another kind with the defendant:
-- (d) the motor vehicle was let on hire at the material time in accordance with a rental service licence under the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612).
-
-(2) Every application must include a statutory declaration that specifies a ground stated in subsection (1) and why that ground applies.
-
-(3) The Judge must conduct the review on the papers unless the Judge considers that a hearing is necessary.
-
-(4) If satisfied that a ground stated in subsection (1) applies, the following provisions apply:
-
-- (a) the court must cancel the written caution served on the applicant:
-- (b) if the ground for cancelling the applicant's written caution is that stated in subsection (1)(a) or (d), the court must also cancel the written caution served on any other person under the same order that required service of the written caution on the applicant:
-- (c) the Registrar must advise, by ordinary post, facsimile, email, or other electronic means, every person (including the applicant) whose written caution is cancelled of that outcome:
-- (d) if a written caution served on a person is cancelled, the written caution is deemed not to have been served on the person.
-
-<details><summary>Amendment history</summary>
-
-- Section 100D: inserted, on 1 December 2009, by [section 8](../2009/38-summary-proceedings-vehicle-seizure-amendment-act-2009.md#DLM2471712) of the Summary Proceedings (Vehicle Seizure) Amendment Act 2009 (2009 No 38).
-
-</details>
-
-<a id="DLM2603831"></a>
-
-#### 100E Written caution of no effect if fine quashed or set aside
-
-(1) If the fine in respect of which a written caution has been served on a person is quashed or set aside, the written caution ceases to have effect and is deemed not to have been served.
-
-(2) If a written caution ceases to have effect under subsection (1), the Registrar must send, by ordinary post, facsimile, email, or other electronic means, a notice advising every person served with the written caution of that outcome.
-
-<details><summary>Amendment history</summary>
-
-- Section 100E: inserted, on 1 December 2009, by [section 8](../2009/38-summary-proceedings-vehicle-seizure-amendment-act-2009.md#DLM2471712) of the Summary Proceedings (Vehicle Seizure) Amendment Act 2009 (2009 No 38).
-
-</details>
-
-<a id="DLM2603832"></a>
-
-#### 100F Seizure of motor vehicles
-
-(1) In addition to the matters provided for by [section 93(1)](#DLM312531), a warrant to seize property issued under [section 83(2)(a)](#DLM311891), [87(1)(a)](#DLM312228), or [88(3)(a)](#DLM312264) also authorises the seizure of any motor vehicle in which the defendant or a substitute for the defendant appears to have an ownership interest or other interest.
-
-(2) For the purpose of executing any warrant to seize property, the bailiff or constable executing it may enter on any premises, by force if necessary, if that bailiff or constable has reasonable cause to believe that a motor vehicle is on the premises, being a motor vehicle in which the defendant or a substitute for the defendant appears to have an ownership interest or other interest.
-
-(3) If any person is in actual occupation of the premises, the bailiff or constable must, on entering, produce the warrant to that person.
-
-(4) Where the fine is paid on the production of a warrant to seize property, the payment must be recorded on the warrant and the warrant is then of no further effect.
-
-(5) Without limiting anything in [section 100J](#DLM2603836), any bailiff or constable seizing a motor vehicle under a warrant to seize property may, instead of or while seizing the vehicle, immobilise the vehicle by attaching to the vehicle any device designed for that purpose.
-
-(6) When a motor vehicle is seized, under a warrant to seize property, the bailiff or constable must forthwith give the defendant or the substitute a notice in the prescribed form—
-
-- (a) identifying the motor vehicle seized; and
-- (b) directing the defendant or the substitute for the defendant to notify the Registrar, within 7 days after the date of the seizure, whether the defendant or the substitute owns or has an interest in the motor vehicle and the name and address of any other person who owns or has an interest (including any encumbrance) in the motor vehicle.
-
-(7) The notice required to be given by subsection (6) must be delivered to the defendant or the substitute, or left for the defendant or the substitute in a conspicuous place at the premises from which the motor vehicle is seized, or sent to the defendant or the substitute by ordinary post, facsimile, email, or other electronic means.
-
-<details><summary>Amendment history</summary>
-
-- Section 100F: inserted, on 1 December 2009, by [section 8](../2009/38-summary-proceedings-vehicle-seizure-amendment-act-2009.md#DLM2471712) of the Summary Proceedings (Vehicle Seizure) Amendment Act 2009 (2009 No 38).
-
-</details>
-
-<a id="DLM2603833"></a>
-
-#### 100G Seizure of motor vehicles impounded under Land Transport Act 1998
+#### 100 Seizure of motor vehicles impounded under Land Transport Act 1998
 
 (1) Any motor vehicle in which the defendant or a substitute for the defendant appears to have an ownership interest or other interest may be seized under a warrant to seize property even if it is impounded under [section 96](../1998/110-land-transport-act-1998.md#DLM435033) or [96A](../1998/110-land-transport-act-1998.md#DLM435045) of the Land Transport Act 1998, as long as it has been impounded under that Act for at least 14 days.
 
@@ -3791,47 +4199,55 @@ The purpose of [sections 100C to 100Y](#DLM2603829) is—
 
 <details><summary>Amendment history</summary>
 
-- Section 100G: inserted, on 1 December 2009, by [section 8](../2009/38-summary-proceedings-vehicle-seizure-amendment-act-2009.md#DLM2471712) of the Summary Proceedings (Vehicle Seizure) Amendment Act 2009 (2009 No 38).
+- Section 100: replaced, on 13 February 2012, by [section 32](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558667) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 
 </details>
 
-<a id="DLM2603834"></a>
-
-#### 100H Seizure not precluded by low value or low interest
-
-Consistent with the purpose stated in [section 100B](#DLM2603828), a motor vehicle may be seized in accordance with this Part even though the value of the vehicle, or the value of the interest that the defendant or any substitute for the defendant has, or appears to have, in the vehicle, is, or is likely to be, less than the fine in default.
+### Seizure, release, and sale of motor vehicles
 
 <details><summary>Amendment history</summary>
 
-- Section 100H: inserted, on 1 December 2009, by [section 8](../2009/38-summary-proceedings-vehicle-seizure-amendment-act-2009.md#DLM2471712) of the Summary Proceedings (Vehicle Seizure) Amendment Act 2009 (2009 No 38).
+- Heading: repealed, on 13 February 2012, pursuant to [section 32](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558667) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 
 </details>
 
-<a id="DLM2603835"></a>
+<a id="DLM2603807"></a>
 
-#### 100I Seized motor vehicle to be retained by or for Registrar
+#### 100A Seizure of motor vehicle not precluded by low value or low interest
 
-(1) The bailiff or constable executing a warrant to seize property must ensure that a motor vehicle seized under the warrant is—
+Consistent with the purposes stated in [section 97](#DLM312554), a motor vehicle may be seized in accordance with this Part even though it would be uneconomic to sell the vehicle or the proceeds from a sale of the vehicle would be insufficient to pay the fine in default or any part of that fine, whether because of the low value of the vehicle or the low value of the interest that the defendant or the substitute has in the motor vehicle, or for any other reason.
+
+<details><summary>Amendment history</summary>
+
+- Section 100A: replaced, on 13 February 2012, by [section 32](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558667) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+
+</details>
+
+<a id="DLM2603828"></a>
+
+#### 100B Seized property to be retained by or for Registrar
+
+(1) The bailiff or constable executing a warrant to seize property must ensure that property seized under the warrant is—
 
 - (a) taken to the Registrar; or
 - (b) if the Registrar so directs, taken to, or retained by, any person or at any place specified for the purpose by the Registrar.
 
-(2) If any motor vehicle that is seized under a warrant to seize property fails to comply in any respect with section 242 of the Land Transport Act 1998, then—
+(2) If any motor vehicle that is seized under a warrant to seize property fails to comply in any respect with [section 242](../1998/110-land-transport-act-1998.md#DLM3701427) of the Land Transport Act 1998, then—
 
-- (a) the vehicle may, despite that Act or any other enactment, be towed to any place specified by the Registrar; and
+- (a) the vehicle may, despite that [Act](../1998/110-land-transport-act-1998.md#DLM433612) or any other enactment, be towed to any place specified by the Registrar; and
 - (b) no person who seizes, retains, or disposes of the vehicle in accordance with this Act is under any criminal or civil liability merely because of the failure of the vehicle to comply with that section.
 
-(3) The Registrar must ensure the seized motor vehicle is retained until the motor vehicle is sold or released in accordance with a determination of the Registrar or a District Court Judge.
+(3) The Registrar must ensure the seized property is retained until the fine is paid or the property is sold, or assigned or applied, or otherwise disposed of or released in accordance with a determination of the Registrar or a District Court Judge.
 
 <details><summary>Amendment history</summary>
 
-- Section 100I: inserted, on 1 December 2009, by [section 8](../2009/38-summary-proceedings-vehicle-seizure-amendment-act-2009.md#DLM2471712) of the Summary Proceedings (Vehicle Seizure) Amendment Act 2009 (2009 No 38).
+- Section 100B: replaced, on 13 February 2012, by [section 32](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558667) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 
 </details>
 
-<a id="DLM2603836"></a>
+<a id="DLM2603829"></a>
 
-#### 100J Immobilisation of motor vehicles
+#### 100C Immobilisation of motor vehicles
 
 (1) Any bailiff or constable executing a warrant to seize property may, while seizing or instead of seizing any motor vehicle, immobilise the vehicle by attaching to the vehicle any device designed for the purpose, pending the payment of the fine in default.
 
@@ -3845,279 +4261,497 @@ Consistent with the purpose stated in [section 100B](#DLM2603828), a motor vehic
 - (a) may at any time seize the vehicle:
 - (b) must, on the direction of a Registrar, seize the vehicle.
 
-(4) When the motor vehicle is seized under subsection (3), [section 100I](#DLM2603835) applies accordingly.
+(4) When a motor vehicle is seized under subsection (3), [section 100B](#DLM2603828) applies accordingly.
 
-(5) If, 14 days after the date of the immobilisation of any motor vehicle under subsection (1), the fine remains unpaid, the Registrar must direct a bailiff or constable to seize the vehicle.
+(5) If, 14 days after the date of the immobilisation of any motor vehicle under subsection (1), the fine remains unpaid or is not resolved, the Registrar must direct a bailiff or constable to seize the vehicle.
 
 (6) Every person commits an offence and is liable on summary conviction to a fine not exceeding $1,000 who, without reasonable excuse,—
 
 - (a) tampers with, removes, or attempts to remove a device attached to a motor vehicle under subsection (1); or
 - (b) removes, or attempts to remove,—
-  - (i) a motor vehicle to which a device is, or has been, attached; or
+  - (i) a motor vehicle to which a device is, or has been, attached under subsection (1); or
   - (ii) any part of that vehicle; or
   - (iii) any other property from that vehicle.
 
 <details><summary>Amendment history</summary>
 
-- Section 100J: inserted, on 1 December 2009, by [section 8](../2009/38-summary-proceedings-vehicle-seizure-amendment-act-2009.md#DLM2471712) of the Summary Proceedings (Vehicle Seizure) Amendment Act 2009 (2009 No 38).
+- Section 100C: replaced, on 13 February 2012, by [section 32](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558667) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 
 </details>
 
-<a id="DLM2603837"></a>
+<a id="DLM2603830"></a>
 
-#### 100K Personal property securities register to be checked
+#### 100D Personal property securities register to be checked
 
-(1) If a motor vehicle is seized under a warrant to seize property, the Registrar must, on the next working day after the vehicle is seized, check whether a financing statement has been registered in respect of the vehicle on the personal property securities register kept under the [Personal Property Securities Act 1999](../1999/126-personal-property-securities-act-1999.md#DLM45599).
+(1) If property is seized under a warrant to seize property, the Registrar must, on the next working day after the property is seized, check whether a financing statement that relates to the property has been registered on the personal property securities register kept under the Personal Property Securities Act 1999.
 
-(2) If a financing statement has been registered, the Registrar must forthwith notify the person named as the secured party in the financing statement of the following:
+(2) If a financing statement has been registered, the Registrar must promptly notify the person named as the secured party (including any lessor) in the financing statement of the following:
 
-- (a) that the Registrar may, under [section 100M](#DLM2603839), sell the motor vehicle after the expiration of 7 days from the date of seizure, if the fine remains unpaid and no claim has been made in respect of the vehicle by a person other than—
+- (a) that the Registrar may, under [section 100P](#DLM2603842), sell the property after the expiration of 7 days from the date of seizure if the fine remains unpaid and no claim has been made in respect of the property by a person other than—
   - (i) the defendant; or
-  - (ii) a substitute for the defendant; or
-  - (iii) a nominee for the defendant or the substitute:
-- (b) of the rights that may be available to the person under [sections 100N](#DLM2603840), [100T](#DLM2603847), and [100U](#DLM2603848).
+  - (ii) where the property is a motor vehicle seized in respect of a traffic fine, a substitute for the defendant or a nominee for the defendant or the substitute:
+- (b) the rights that may be available to the person under [sections 100H](#DLM2603834), [100J](#DLM2603836), and [100Q](#DLM2603844).
 
 <details><summary>Amendment history</summary>
 
-- Section 100K: inserted, on 1 December 2009, by [section 8](../2009/38-summary-proceedings-vehicle-seizure-amendment-act-2009.md#DLM2471712) of the Summary Proceedings (Vehicle Seizure) Amendment Act 2009 (2009 No 38).
+- Section 100D: replaced, on 13 February 2012, by [section 32](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558667) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 
 </details>
 
-<a id="DLM2603838"></a>
+<a id="DLM2603831"></a>
 
-#### 100L Release of vehicles if fine and other costs paid or if certain appeals successful
+#### 100E Release of property if fine and other costs paid or if certain appeals successful
 
-(1) A motor vehicle that has been seized and is retained by the Registrar may be returned to the person from whom it was seized or to the person apparently lawfully entitled to it if the following are paid:
+(1) Any property that has been seized and is retained by the Registrar may be returned to the person from whom it was seized or to the person apparently lawfully entitled to it if the following are paid:
 
 - (a) the fine:
-- (b) if the motor vehicle has been impounded under [section 96](../1998/110-land-transport-act-1998.md#DLM435033) or [96A](../1998/110-land-transport-act-1998.md#DLM435045) of the Land Transport Act 1998, any impoundment costs:
-- (c) all costs incurred in seizing, towing, and storing the motor vehicle.
+- (b) if the property is a motor vehicle that has been impounded under [section 96](../1998/110-land-transport-act-1998.md#DLM435033) or [96A](../1998/110-land-transport-act-1998.md#DLM435045) of the Land Transport Act 1998, any impoundment costs:
+- (c) all costs incurred in seizing, transporting, and storing the property.
 
-(2) Subsection (1) applies even though claims under any of [sections 100Q](#DLM2603844), [100T](#DLM2603847), and [100U](#DLM2603848) are pending in respect of the motor vehicle.
+(2) Subsection (1) applies even though claims under any of [sections 100F](#DLM2603832), [100H](#DLM2603834), and [100J](#DLM2603836) are pending in respect of the property.
 
-(3) If the motor vehicle has been seized from a substitute for the defendant, the only type of fines required to be paid under subsection (1)(a) are ones imposed in respect of traffic offences committed by the defendant in a motor vehicle that, at the time of the commission of the offence, was owned by the substitute or in which the substitute had an interest.
+(3) If the property is a motor vehicle that has been seized from a substitute for the defendant, the only type of fines required to be paid under subsection (1)(a) are ones imposed in respect of traffic offences committed by the defendant in a motor vehicle that, at the time of the commission of the offence, was owned by the substitute or in which the substitute had an interest.
 
-(4) If the motor vehicle has been seized while impounded under [section 96](../1998/110-land-transport-act-1998.md#DLM435033) or [96A](../1998/110-land-transport-act-1998.md#DLM435045) of the Land Transport Act 1998, the motor vehicle may not be released under subsection (1) before the day after the close of the 28-day period for which the vehicle would otherwise be required to be impounded under that Act.
+(4) If the property is a motor vehicle that has been seized while impounded under [section 96](../1998/110-land-transport-act-1998.md#DLM435033) or [96A](../1998/110-land-transport-act-1998.md#DLM435045) of the Land Transport Act 1998, the motor vehicle may not be released under subsection (1) before the day after the close of the 28-day period for which the vehicle would otherwise be required to be impounded under that [Act](../1998/110-land-transport-act-1998.md#DLM433612).
 
-(5) Subsection (4) is subject to [section 100U(1)(a) and (2)](#DLM2603848).
+(5) Subsection (4) is subject to [section 100L(1)(a)](#DLM2603838) and (3).
 
-(6) Despite subsection (1), [section 100M](#DLM2603839), and [sections 100Q to 100U](#DLM2603844), if an appeal, under [section 102](../1998/110-land-transport-act-1998.md#DLM435070) or [110](../1998/110-land-transport-act-1998.md#DLM435089) of the Land Transport Act 1998, against the impoundment of the motor vehicle is allowed before the expiry of the 28-day period for which the vehicle would otherwise be required to be impounded under [section 96](../1998/110-land-transport-act-1998.md#DLM435033) or [96A](../1998/110-land-transport-act-1998.md#DLM435045) of the Land Transport Act 1998, the Registrar must release the vehicle to the person who is registered in respect of the vehicle.
+(6) If an appeal under [section 102](../1998/110-land-transport-act-1998.md#DLM435070) or [110](../1998/110-land-transport-act-1998.md#DLM435089) of the Land Transport Act 1998 against the impoundment of the motor vehicle is allowed before the expiry of the 28-day period for which the motor vehicle would otherwise be required to be impounded under [section 96](../1998/110-land-transport-act-1998.md#DLM435033) or [96A](../1998/110-land-transport-act-1998.md#DLM435033) of that Act,—
 
-(7) Subsection (6) does not apply if the motor vehicle has already been released to a lessor or creditor under [section 100T](#DLM2603847) or [100U(1)(a)](#DLM2603848) or been sold under section 100U(1)(b).
+- (a) the Registrar must release the motor vehicle to the person who is registered in respect of that vehicle; and
+- (b) that person is not liable for any fees and costs payable under an enactment in respect of the motor vehicle.
 
-<details><summary>Amendment history</summary>
+(7) Subsection (6)—
 
-- Section 100L: inserted, on 1 December 2009, by [section 8](../2009/38-summary-proceedings-vehicle-seizure-amendment-act-2009.md#DLM2471712) of the Summary Proceedings (Vehicle Seizure) Amendment Act 2009 (2009 No 38).
-
-</details>
-
-<a id="DLM2603839"></a>
-
-#### 100M Sale of motor vehicle seized
-
-(1) If any fine remains unpaid, any motor vehicle seized under a warrant to seize property may, after the expiry of the relevant period specified in subsection (2), be sold at public auction or in any other manner directed by a District Court Judge or the Registrar, and the purchaser of the motor vehicle so sold obtains, by virtue of this section, good title to the motor vehicle despite the interests of the owner or any other person in the motor vehicle before the sale.
-
-(2) The relevant period referred to in subsection (1) is 7 days after the day on which the motor vehicle was seized or, if the motor vehicle was seized while impounded under [section 96](../1998/110-land-transport-act-1998.md#DLM435033) or [96A](../1998/110-land-transport-act-1998.md#DLM435045) of the Land Transport Act 1998, the later of—
-
-- (a) the day after the close of the 28-day period for which the motor vehicle would otherwise be required to be impounded under that Act; or
-- (b) the expiry of 8 days after the day on which the motor vehicle was seized.
-
-(3) A motor vehicle may be sold under this section even though it fails to comply in any respect with section 242 of the Land Transport Act 1998, and the purchaser of that motor vehicle—
-
-- (a) is, despite that Act or any other enactment, entitled to tow the motor vehicle to any appropriate place; and
-- (b) in so towing the vehicle, is under no criminal or civil liability merely because of the failure of the vehicle to comply with that section; and
-- (c) must comply in all respects with that Act as soon as the motor vehicle has been towed to that place.
-
-(4) If the Registrar considers that a motor vehicle is not roadworthy and that it would be uneconomic to render it roadworthy, the Registrar must, before the motor vehicle is sold under this section, seek to have the registration of the motor vehicle cancelled by taking, so far as practicable, any steps required to be taken, under the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612), for that purpose by the owner of, or by the person who is registered in respect of, the motor vehicle.
-
-(5) The sale of a motor vehicle that has been seized while impounded under [section 96](../1998/110-land-transport-act-1998.md#DLM435033) or [96A](../1998/110-land-transport-act-1998.md#DLM435045) of the Land Transport Act 1998 is not affected by any appeal that is pending after the 28-day period for which the motor vehicle would otherwise be required to be impounded under that Act or by any appeal that is determined after that period.
-
-(6) In any case where a motor vehicle has been seized while impounded under [section 96](../1998/110-land-transport-act-1998.md#DLM435033) or [96A](../1998/110-land-transport-act-1998.md#DLM435045) of the Land Transport Act 1998, the vehicle may be sold under this section (even if the fine and all costs incurred in seizing, towing, and storing the vehicle have been paid) if any impoundment costs are not paid within—
-
-- (a) 10 days after the close of the 28-day period for which the vehicle would otherwise be required to be impounded under that Act; or
-- (b) any longer period specified by the Registrar in writing.
-
-(7) The sale of a motor vehicle by the Registrar is deferred by a pending claim in respect of the motor vehicle only if the costs of storage have been paid under [section 100N](#DLM2603840) or a deposit has been paid, or security has been provided, under [section 100Q](#DLM2603844).
+- (a) applies despite subsection (1) and [sections 100F to 100J](#DLM2603832), [100L](#DLM2603838), and [100P](#DLM2603842); but
+- (b) does not apply if the motor vehicle has already been released to a lessor or secured party under [section 100H](#DLM2603834) or [100L(1)(a)](#DLM2603838) or been sold by the Court under [section 100P](#DLM2603842).
 
 <details><summary>Amendment history</summary>
 
-- Section 100M: inserted, on 1 December 2009, by [section 8](../2009/38-summary-proceedings-vehicle-seizure-amendment-act-2009.md#DLM2471712) of the Summary Proceedings (Vehicle Seizure) Amendment Act 2009 (2009 No 38).
+- Section 100E: replaced, on 13 February 2012, by [section 32](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558667) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 
 </details>
 
-<a id="DLM2603840"></a>
+<a id="DLM2603832"></a>
 
-#### 100N Registrar must defer sale if storage costs paid
+#### 100F Release of property to certain owners
 
-Any person may pay into court the costs incurred by the court in storing a motor vehicle for at least 8 days and as long as those costs, and any recurring storage costs, are paid, the Registrar must defer the sale of the motor vehicle.
+(1) If satisfied that the defendant does not own the seized property, the Registrar or a District Court Judge must release the property to a person who satisfies the Registrar or the Judge that—
 
-<details><summary>Amendment history</summary>
+- (a) the person is the owner of the property; and
+- (b) in the case of a motor vehicle seized in respect of a traffic fine, the person is not a substitute for the defendant or a nominee for the defendant or the substitute.
 
-- Section 100N: inserted, on 1 December 2009, by [section 8](../2009/38-summary-proceedings-vehicle-seizure-amendment-act-2009.md#DLM2471712) of the Summary Proceedings (Vehicle Seizure) Amendment Act 2009 (2009 No 38).
+(2) If a person other than the defendant claims to own the property and the Registrar is not satisfied of the matters specified in subsection (1), the Registrar must issue a summons in a form approved under [section 209A](#DLM4296866) calling before the Court the claimant and the defendant or, if applicable in the case of a motor vehicle seized in respect of a traffic fine, the substitute for the defendant.
 
-</details>
+(3) The issue of a summons under subsection (2) stays any action brought in respect of the claim.
 
-<a id="DLM2603841"></a>
+(4) Where a summons has been, or is to be, issued under subsection (2), the Registrar may release the property to the defendant or, if applicable in the case of a motor vehicle, to the substitute for the defendant if a deposit is paid or security is provided for whichever is the lesser of—
 
-#### 100O Application of proceeds of sale
-
-(1) When a motor vehicle is sold under [section 100M](#DLM2603839), the proceeds of the sale must be applied in the following manner and order of priority:
-
-- (a) if the motor vehicle has been impounded under [section 96](../1998/110-land-transport-act-1998.md#DLM435033) or [96A](../1998/110-land-transport-act-1998.md#DLM435045) of the Land Transport Act 1998, in payment of any impoundment costs:
-- (b) in payment of the costs of the sale (including all costs incurred in seizing, towing, and storing the motor vehicle, and complying with the provisions of this Part preliminary to sale):
-- (c) in satisfaction of any amount owed under any encumbrance established, before the proceeds of the sale are fully applied, to the satisfaction of the Registrar or a District Court Judge:
-- (d) in payment of any sentence or order of reparation payable by the defendant:
-- (e) in payment of any levy payable by the defendant under the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341):
-- (f) in payment of the fine specified in the warrant:
-- (g) to the defendant or, as the case requires, to the substitute for the defendant.
-
-(2) If the proceeds arise out of the sale of a motor vehicle owned by a substitute for the defendant or in which the substitute had an interest, the proceeds must be applied in the manner and order of priority specified in subsection (1), except that the payments described in paragraph (d) or (f) of that subsection are limited to amounts imposed in respect of traffic offences committed by the defendant in a motor vehicle that, at the time of the commission of the offence, was owned by the substitute or in which the substitute had an interest.
-
-(3) The Judge may, on application or on his or her own initiative, give any directions as to the application of the proceeds of sale under this section.
-
-<details><summary>Amendment history</summary>
-
-- Section 100O: inserted, on 1 December 2009, by [section 8](../2009/38-summary-proceedings-vehicle-seizure-amendment-act-2009.md#DLM2471712) of the Summary Proceedings (Vehicle Seizure) Amendment Act 2009 (2009 No 38).
-
-</details>
-
-<a id="DLM2603842"></a>
-
-#### 100P Remission of fine and costs of sale in certain cases
-
-(1) This section applies where a sale of a motor vehicle under [section 100M](#DLM2603839) (other than a sale ordered under [section 100U(1)(a) or (b)](#DLM2603848)) does not result in a reduction of the defendant's fine by more than $100.
-
-(2) If this section applies, the Registrar—
-
-- (a) must remit the costs of the sale of the motor vehicle, as described in [section 100O(1)(a) and (b)](#DLM2603841); and
-- (b) must remit—
-  - (i) the entire fine in default, in any case where the amount of that fine is $100 or smaller:
-  - (ii) $100 less any proceeds of that sale that have been applied towards paying the fine, in any case where the fine in default is greater than $100.
-
-(3) The reference to **fine** in subsection (2)(b) does not include any reparation that the defendant is liable to pay, but includes any court costs and other costs that have been added to that reparation.
-
-<details><summary>Amendment history</summary>
-
-- Section 100P: inserted, on 1 December 2009, by [section 8](../2009/38-summary-proceedings-vehicle-seizure-amendment-act-2009.md#DLM2471712) of the Summary Proceedings (Vehicle Seizure) Amendment Act 2009 (2009 No 38).
-
-</details>
-
-<a id="DLM2603844"></a>
-
-#### 100Q Release of motor vehicle to certain owners
-
-(1) If satisfied that the defendant does not own the seized motor vehicle, the Registrar or a District Court Judge must release the motor vehicle to a person who satisfies the Registrar or the Judge that the person—
-
-- (a) is the owner of the motor vehicle; and
-- (b) is not a substitute for the defendant; and
-- (c) is not a nominee for the defendant or the substitute.
-
-(2) If a person other than the defendant claims to own the motor vehicle and the Registrar is not satisfied of the matters specified in subsection (1), the Registrar must issue a summons calling before the court the claimant and the defendant, and, in that event, any action brought in respect of the claim is stayed.
-
-(3) Where a summons has been, or is to be, issued under subsection (2), the Registrar may release the motor vehicle to the defendant or to the substitute for the defendant if a deposit is paid or security is provided for whichever is the lesser of—
-
-- (a) the value of the seized motor vehicle; or
-- (b) the fine in default, including the costs incurred in seizing, towing, and storing the motor vehicle, and any impoundment costs.
-
-(4) If, on the determination of the claim, the claim is dismissed, the amount of the deposit or the amount obtained from the security may be applied as if it were the proceeds of the sale of the motor vehicle.
+- (a) the value of the seized property; or
+- (b) the fine in default, including the costs incurred in seizing, transporting, and storing the property, and any impoundment costs.
 
 (5) In any case where a motor vehicle has been seized while impounded under [section 96](../1998/110-land-transport-act-1998.md#DLM435033) or [96A](../1998/110-land-transport-act-1998.md#DLM435045) of the Land Transport Act 1998, the motor vehicle—
 
 - (a) may not be released under this section unless—
   - (i) the 28-day period for which the vehicle would otherwise be required to be impounded under that Act has expired; and
-  - (ii) any impoundment costs have been paid into court within 10 days after the close of that period or within any longer period specified by the Registrar in writing; and
-- (b) may be sold under [section 100M](#DLM2603839) if those costs are not paid in accordance with paragraph (a)(ii).
+  - (ii) any impoundment costs have been paid into Court within 7 days after the close of that period or within any longer period specified by the Registrar in writing; and
+- (b) may be sold under [section 100P](#DLM2603842) if those costs are not paid in accordance with paragraph (a)(ii).
 
 <details><summary>Amendment history</summary>
 
-- Section 100Q: inserted, on 1 December 2009, by [section 8](../2009/38-summary-proceedings-vehicle-seizure-amendment-act-2009.md#DLM2471712) of the Summary Proceedings (Vehicle Seizure) Amendment Act 2009 (2009 No 38).
+- Section 100F: replaced, on 13 February 2012, by [section 32](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558667) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 
 </details>
 
-<a id="DLM2603845"></a>
+<a id="DLM2603833"></a>
 
-#### 100R Challenge of seizure by persons treated as substitutes
+#### 100G Determination of claim by owners
 
-(1) If a motor vehicle is seized on the basis that the person who owns, or appears to own, it, or has, or appears to have, an interest in it, is a substitute for the defendant, that person may, within 7 days after the date of the seizure, apply to a District Court Judge to challenge the seizure on 1 or more of the following grounds:
+(1) In determining a claim under [section 100F(2)](#DLM2603832), a District Court Judge may, if the property has not yet been sold, assigned, applied, or otherwise disposed of, release the property to the claimant if satisfied that—
 
-- (a) the person did not own or have an interest in the motor vehicle at the material time:
-- (b) the motor vehicle was stolen or converted at the material time:
-- (c) the person took all reasonable steps to prevent the defendant from committing the traffic offence or traffic offences:
-- (d) the person had not, prior to the commission of the relevant traffic offence, been served with a written caution under [section 100C](#DLM2603829) in relation to the defendant:
-- (e) the person is a party to an encumbrance relating to the motor vehicle but has no relationship of another kind with the defendant:
-- (f) the motor vehicle was let on hire at the material time in accordance with a rental service licence under the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612).
+- (a) the defendant does not own the property; and
+- (b) in the case of a motor vehicle seized in respect of a traffic fine, the claimant is not a substitute for the defendant or a nominee for the defendant or the substitute.
 
-(2) Every application must include a statutory declaration that specifies a ground stated in subsection (1) and why that ground applies.
+(2) The Judge may, if the property is a motor vehicle that has not yet been sold or otherwise disposed of, release the motor vehicle to a person whose motor vehicle was seized because the person was taken to be a substitute for the defendant if satisfied that 1 or more of the following grounds apply:
 
-(3) The Judge must consider the application on the papers unless the Judge considers that a hearing is necessary.
-
-(4) The Judge may order the return of the motor vehicle if satisfied that—
-
-- (a) a ground stated in subsection (1)(b) or (f) applies; or
-- (b) another ground stated in that subsection applies to the applicant and to every other person who is treated as a substitute for the defendant.
-
-<details><summary>Amendment history</summary>
-
-- Section 100R: inserted, on 1 December 2009, by [section 8](../2009/38-summary-proceedings-vehicle-seizure-amendment-act-2009.md#DLM2471712) of the Summary Proceedings (Vehicle Seizure) Amendment Act 2009 (2009 No 38).
-
-</details>
-
-<a id="DLM2603846"></a>
-
-#### 100S Determination of claim by owners
-
-(1) In determining a claim under [section 100Q(3)](#DLM2603844), a District Court Judge may, if the motor vehicle has not yet been sold, release the motor vehicle to the claimant if satisfied that—
-
-- (a) the defendant does not have an interest in the motor vehicle; and
-- (b) the claimant is not a substitute for the defendant; and
-- (c) the claimant owns the motor vehicle neither as nominee for the defendant nor for the substitute.
-
-(2) The Judge may, if the motor vehicle has not yet been sold, release the motor vehicle to a person whose motor vehicle was seized because the person was taken to be a substitute for the defendant if satisfied that 1 or more of the following grounds apply:
-
-- (a) the person did not own or have an interest in the motor vehicle at the material time:
-- (b) the motor vehicle was stolen or converted at the material time:
-- (c) the person is a party to an encumbrance relating to the motor vehicle but has no relationship of another kind with the defendant:
+- (a) the motor vehicle was stolen or converted at the material time:
+- (b) the person did not own or have an interest in the motor vehicle at the material time:
+- (c) the person is a secured party under a security agreement relating to the motor vehicle, or is the lessor of the motor vehicle under a lease, but who has no relationship of another kind with the defendant:
 - (d) the motor vehicle was let on hire at the material time in accordance with a rental service licence under the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612).
 
-(3) The Judge may ask any claimant to satisfy the Judge that any agreement, transfer, or change in registration or ownership is genuine if the Judge has reason to question whether the claimant is a nominee for the defendant or any substitute for the defendant.
+(3) In the case of a motor vehicle seized in respect of a traffic fine, the Judge may ask any claimant to satisfy the Judge that any agreement, transfer, or change in registration or ownership is genuine if the Judge has reason to question whether the claimant is a nominee for the defendant or any substitute for the defendant.
 
-(4) A person who claims to have acquired a motor vehicle from the defendant after the commission of any offence or after the taking of any enforcement action against the defendant must satisfy the Judge that the transaction on which the acquisition was based was genuine.
+(4) A person who claims to have acquired property from the defendant after the commission of any offence or after the taking of any enforcement action against the defendant must satisfy the Judge that the transaction on which the acquisition was based was genuine.
 
 (5) In any case where the motor vehicle has been seized while impounded under [section 96](../1998/110-land-transport-act-1998.md#DLM435033) or [96A](../1998/110-land-transport-act-1998.md#DLM435045) of the Land Transport Act 1998, the motor vehicle—
 
 - (a) may not be released under this section unless—
-  - (i) the 28-day period for which the vehicle would otherwise be required to be impounded under that Act has expired; and
-  - (ii) any impoundment costs have been paid into court within 10 days after the close of that period or within any longer period specified by the Registrar in writing; and
-- (b) may be sold under [section 100M](#DLM2603839) if those costs are not paid in accordance with paragraph (a)(ii).
+  - (i) the 28-day period for which the vehicle would otherwise be required to be impounded under that [Act](../1998/110-land-transport-act-1998.md#DLM433612) has expired; and
+  - (ii) any impoundment costs have been paid into Court within 7 days after the close of that period or within any longer period specified by the Registrar in writing; and
+- (b) may be sold under [section 100P](#DLM2603842) if those costs are not paid in accordance with paragraph (a)(ii).
 
-(6) If the claimant succeeds in the claim to the motor vehicle,—
+(6) If the claimant succeeds in the claim to the property,—
 
-- (a) any deposit paid or security provided by the claimant must be returned to the claimant; and
-- (b) a District Court Judge may order the defendant to reimburse the claimant for any costs the claimant has paid into court under [section 100N](#DLM2603840).
+- (a) any deposit paid or security provided must be returned to the person who provided it; and
+- (b) a District Court Judge may order the defendant to reimburse any person for any costs that have been paid into Court under [section 100Q](#DLM2603844).
+
+(7) If the claimant does not succeed in the claim to the property, any deposit paid or security provided may be applied as if it were the proceeds of the sale of the property.
 
 <details><summary>Amendment history</summary>
 
-- Section 100S: inserted, on 1 December 2009, by [section 8](../2009/38-summary-proceedings-vehicle-seizure-amendment-act-2009.md#DLM2471712) of the Summary Proceedings (Vehicle Seizure) Amendment Act 2009 (2009 No 38).
+- Section 100G: replaced, on 13 February 2012, by [section 32](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558667) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 
 </details>
 
-<a id="DLM2603847"></a>
+<a id="DLM2603834"></a>
 
-#### 100T Lessor under leasing agreement may apply to Registrar
+#### 100H Lessor may apply to Registrar
 
-(1) The lessor (not being the defendant or a substitute for the defendant or a nominee for the defendant or the substitute) under a leasing agreement of a seized motor vehicle may apply to the court, at any time before the Registrar has sold the motor vehicle, for the release of the motor vehicle to the lessor as if the defendant or the substitute for the defendant or the nominee for the defendant or the substitute had breached the terms of the agreement.
+(1) This section applies if—
 
-(2) If subsection (1) applies, the Registrar or a District Court Judge may release the motor vehicle to the lessor.
+- (a) the property seized is subject to a lease; and
+- (b) the lessor is not the defendant; and
+- (c) the property is a motor vehicle seized in respect of a traffic fine, and the lessor is neither—
+  - (i) a substitute for the defendant; nor
+  - (ii) a nominee for the defendant or the substitute.
 
-(3) A motor vehicle may also be released under subsection (2) if it has been seized while impounded under [section 96](../1998/110-land-transport-act-1998.md#DLM435033) or [96A](../1998/110-land-transport-act-1998.md#DLM435045) of the Land Transport Act 1998 even though the 28-day period of impoundment for which the motor vehicle would otherwise be required to be impounded under that Act has not yet expired.
+(2) The lessor may apply to the Court, at any time before the Registrar has sold the property, for the release of the property to the lessor as if the defendant or the substitute for the defendant or the nominee for the defendant or the substitute had breached the terms of the lease.
 
-(4) This section is subject to [section 100V](#DLM2603849).
+(3) On an application under subsection (2), the Registrar or a District Court Judge may release the property to the lessor.
+
+(4) Property that is a motor vehicle may also be released under subsection (3) if it has been seized while impounded under [section 96](../1998/110-land-transport-act-1998.md#DLM435033) or [96A](../1998/110-land-transport-act-1998.md#DLM435045) of the Land Transport Act 1998 even though the 28-day period of impoundment for which the motor vehicle would otherwise be required to be impounded under that [Act](../1998/110-land-transport-act-1998.md#DLM433612) has not yet expired.
+
+(5) On the release of property under subsection (3) to the lessor, the lease is cancelled.
+
+(6) This section is subject to [section 100M](#DLM2603839).
 
 2002 No 9 [s 140](../2002/9-sentencing-act-2002.md#DLM136869)
 
 <details><summary>Amendment history</summary>
 
-- Section 100T: inserted, on 1 December 2009, by [section 8](../2009/38-summary-proceedings-vehicle-seizure-amendment-act-2009.md#DLM2471712) of the Summary Proceedings (Vehicle Seizure) Amendment Act 2009 (2009 No 38).
+- Section 100H: replaced, on 13 February 2012, by [section 32](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558667) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+
+</details>
+
+<a id="DLM2603835"></a>
+
+#### 100I What happens if lessor does not apply to Registrar before property sold or disposed of
+
+(1) This section applies if—
+
+- (a) [section 100H](#DLM2603834) applies; but
+- (b) the lessor does not apply to the Court for the release of the property under [section 100H(2)](#DLM2603834) before it is sold or disposed of; and
+- (c) the proceeds of the sale have not been fully applied.
+
+(2) The lessor may apply to the Court for the release of the proceeds of the sale of the property that have not been applied.
+
+(3) On an application under subsection (2), the Registrar or a District Court Judge may release the proceeds of the sale of the property in accordance with subsections (4) and (5).
+
+(4) The proceeds of the sale of the property must be applied in accordance with [section 100R](#DLM2603845) as if the definitions of security agreement and security interest in [section 79](#DLM311866) included a lease and the lessor were a secured party as defined in that subsection.
+
+(5) However, despite subsection (4), [section 100R](#DLM2603845) applies subject to the following modifications:
+
+- (a) the proceeds of the sale of the property must be applied in payment to the lessor of the amount to which the lessor would, but for the sale, have been entitled under the lease; and
+- (b) the proceeds of the sale of the property must be applied in the manner and order of priority set out in [section 100R](#DLM2603845), except that,—
+  - (i) in the case of a lease for a term of less than 1 year, those proceeds must be applied for the payment to the lessor described in paragraph (a) after they are applied for the payments described in [section 100R(1)(a)](#DLM2603845) and (b), but before they are applied for the remainder of the payments described in section 100R(1)(c) to (j); and
+  - (ii) in the case of a lease for a term of more than 1 year, those proceeds must be applied for the payment to the lessor described in paragraph (a) as if they were payments described in [section 100R(1)(c)](#DLM2603845), and section 100R(2) applied.
+
+(6) On the release of the proceeds of the sale of the property to the lessor, the lease is cancelled.
+
+<details><summary>Amendment history</summary>
+
+- Section 100I: replaced, on 13 February 2012, by [section 32](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558667) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+
+</details>
+
+<a id="DLM2603836"></a>
+
+#### 100J Claims by secured parties
+
+(1) The Registrar or a District Court Judge must, on application or on his or her own initiative, recognise a security agreement in respect of seized property if satisfied that a person has rights over that property as a secured party.
+
+(2) The rights of a secured party may not be recognised under subsection (1) if the secured party is—
+
+- (a) the defendant; or
+- (b) in the case of a motor vehicle seized in respect of a traffic fine, a substitute for the defendant or a nominee for the defendant or the substitute.
+
+(3) When a security agreement has been recognised under subsection (1), the Registrar must take the action prescribed in [section 100K](#DLM2603837) if it appears to the Registrar that—
+
+- (a) the secured party is a person who enters into security agreements in the course of the person's business; and
+- (b) the defendant is the debtor under the security agreement; and
+- (c) the defendant has not become bankrupt or been put into liquidation since the date on which the defendant signed or assented to the security agreement (in this section and in [section 100K](#DLM2603837) referred to as the **agreement date**).
+
+(4) The Registrar must—
+
+- (a) establish the agreement date—
+  - (i) from the security agreement or any other documentary evidence; or
+  - (ii) if the agreement date cannot be so established, by determining the agreement date on the basis of any information that the Registrar considers relevant:
+- (b) ascertain, in accordance with [section 100K](#DLM2603837), whether the defendant had a default balance recorded against the defendant's name.
+
+<details><summary>Amendment history</summary>
+
+- Section 100J: replaced, on 13 February 2012, by [section 32](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558667) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+
+</details>
+
+<a id="DLM2603837"></a>
+
+#### 100K Certification of default balance
+
+(1) In order to assist the Registrar to ascertain whether the defendant had a default balance recorded against the defendant's name, the secured party may present to the Registrar evidence of a fine status response about the defendant.
+
+(2) On being satisfied of the authenticity of the evidence presented under subsection (1), the Registrar must accept the fine status response if—
+
+- (a) the date to which the fine status response relates is not earlier than—
+  - (i) 20 working days before the agreement date; or
+  - (ii) 20 working days before the date on which the provision of credit secured under the security agreement was approved, where the Registrar is presented with satisfactory evidence of the date of that approval; or
+- (b) where the fine status response does not come within paragraph (a), the Registrar is satisfied that, in providing the credit secured under the security agreement, the secured party relied on that fine status response, and that there are exceptional circumstances that justify that reliance.
+
+(3) If—
+
+- (a) a fine status response accepted under subsection (2) does disclose a default balance consisting of 1 or more fines; and
+- (b) the defendant still owes those fines in whole or part—
+
+the Registrar must certify that the secured party's security interest is subject to that default balance, less any amounts by which those fines have since been paid or reduced.
+
+(4) If—
+
+- (a) there is no evidence, or no satisfactory evidence, of a fine status response or if a fine status response has not been accepted under subsection (2); and
+- (b) as at the agreement date, the defendant had a default balance consisting of 1 or more fines; and
+- (c) the defendant still owes those fines in whole or part—
+
+the Registrar must certify that the secured party's security interest is subject to that default balance, less any amounts by which those fines have since been paid or reduced.
+
+(5) If [section 92D](#DLM4294456) was not in force as at the agreement date, the Registrar must certify that the secured party's security interest is not subject to a default balance.
+
+(6) In this section, **fine status response** has the same meaning as in [section 92A](#DLM4294431).
+
+<details><summary>Amendment history</summary>
+
+- Section 100K: replaced, on 13 February 2012, by [section 32](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558667) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+
+</details>
+
+<a id="DLM2603838"></a>
+
+#### 100L Sale of secured property by secured party or by Court
+
+(1) When the applicability of a default balance has been ascertained under [section 100K](#DLM2603837), a District Court Judge or the Registrar may, if the property has not yet been sold,—
+
+- (a) release the property to a secured party, at the request of the secured party, and direct the secured party to sell the property and account for the proceeds of sale in accordance with [section 100N](#DLM2603840); or
+- (b) order the sale of the property under [section 100P](#DLM2603842).
+
+(2) If the Judge or Registrar takes action under subsection (1)(a) and 2 or more secured parties have requested the taking of that action, then the Judge or Registrar must release the property to the secured party with the highest-ranking security interest under the order of priority determined by [Part 7](../1999/126-personal-property-securities-act-1999.md#DLM46724) or [8](../1999/126-personal-property-securities-act-1999.md#DLM46763) of the Personal Property Securities Act 1999.
+
+(3) If the property is a motor vehicle that has been seized while impounded under [section 96](../1998/110-land-transport-act-1998.md#DLM435033) or [96A](../1998/110-land-transport-act-1998.md#DLM435045) of the Land Transport Act 1998, the motor vehicle may also be released under subsection (1)(a) even though the 28-day period of impoundment for which the motor vehicle would otherwise be required to be impounded under that [Act](../1998/110-land-transport-act-1998.md#DLM433612) has not yet expired.
+
+(4) A purchaser of property that is sold to the purchaser under a direction given under subsection (1)(a) obtains, by virtue of this section, good title to the property free of all ownership interests and other proprietary interests held in the property before that sale.
+
+(5) Subsection (1)(a) is subject to [section 100M](#DLM2603839).
+
+<details><summary>Amendment history</summary>
+
+- Section 100L: replaced, on 13 February 2012, by [section 32](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558667) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+
+</details>
+
+<a id="DLM2603839"></a>
+
+#### 100M Certain payments required before release to lessor or secured party takes effect
+
+(1) An order for the release of property under [section 100H(3)](#DLM2603834) or [100L(1)(a)](#DLM2603838) does not take effect unless the following costs have been paid into court:
+
+- (a) if the property is a motor vehicle that has been impounded under [section 96](../1998/110-land-transport-act-1998.md#DLM435033) or [96A](../1998/110-land-transport-act-1998.md#DLM435045) of the Land Transport Act 1998, any impoundment costs:
+- (b) any costs incurred in seizing, transporting, and storing the property and in complying with the provisions of this Part:
+- (c) in the case of a secured party claiming under a security agreement, any applicable default balance certified under [section 100K](#DLM2603837) in respect of that agreement.
+
+(2) Any payments required to be paid by subsection (1) must be paid within 7 days after the day on which the lessor or secured party is notified of the decision to release the property, or within any longer period specified by the Registrar in writing.
+
+(3) If the payments specified in subsection (1) are not paid in accordance with subsection (2), the property may be sold under [section 100P](#DLM2603842).
+
+<details><summary>Amendment history</summary>
+
+- Section 100M: replaced, on 13 February 2012, by [section 32](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558667) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+
+</details>
+
+<a id="DLM2603840"></a>
+
+#### 100N Application of proceeds of sale by secured party
+
+(1) A person to whom property is released under [section 100L(1)(a)](#DLM2603838) must, on selling the property,—
+
+- (a) account to the Registrar for the proceeds of the sale:
+- (b) pay into Court the proceeds of the sale, less—
+  - (i) any amount paid under [section 100M](#DLM2603839); and
+  - (ii) the amount of the costs and expenses of, and incidental to, the sale.
+
+(2) The Registrar must then apply the balance remaining in accordance with [section 100R(1)(c)](#DLM2603845) to (j) and (2), with all necessary modifications.
+
+<details><summary>Amendment history</summary>
+
+- Section 100N: replaced, on 13 February 2012, by [section 32](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558667) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+
+</details>
+
+<a id="DLM2603841"></a>
+
+#### 100O Failure by secured party to sell or account for proceeds
+
+(1) If the secured party fails to comply with a direction under [section 100L(1)(a)](#DLM2603838) and has not sold the property,—
+
+- (a) the Registrar must issue, in a form approved by the chief executive, a warrant to recover property; and
+- (b) the property may be recovered under that warrant as the property of the defendant or (if the property is a motor vehicle seized from a substitute of the defendant) the substitute for the defendant; and
+- (c) [section 98](#DLM312558) applies in respect of the property with all necessary modifications.
+
+(2) As soon as practicable after the property is delivered into a Registrar’s custody under subsection (1), the Registrar must arrange for the sale of the property as if it were a sale under [section 100P](#DLM2603842) and apply the proceeds of sale in accordance with [section 100R(1)](#DLM2603845) or, as the case requires, in accordance with a direction under section 100R(5).
+
+(3) A secured party who fails, in whole or in part, to pay into Court the money required under [section 100N(1)(b)](#DLM2603840) is liable to the Crown for any amount not paid, and that amount may be recovered from the secured party as a debt due to the Crown.
+
+<details><summary>Amendment history</summary>
+
+- Section 100O: replaced, on 13 February 2012, by [section 32](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558667) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+
+</details>
+
+<a id="DLM2603842"></a>
+
+#### 100P Sale or disposal of property seized
+
+(1) If any fine in respect of which property has been seized under a warrant to seize property remains unpaid, a District Court Judge or the Registrar may, after the expiry of the relevant period specified in subsection (2), order—
+
+- (a) that the property be sold at public auction or in any other manner that the Judge or Registrar directs; or
+- (b) in the case of a negotiable instrument, that the Registrar obtain payment under, assign, or otherwise dispose of the negotiable instrument; or
+- (c) in the case of money, that the Registrar apply the money in accordance with [section 100R](#DLM2603845).
+
+(2) The relevant period referred to in subsection (1) is 7 days after the day on which the property was seized or, if the property is a motor vehicle that was seized while impounded under [section 96](../1998/110-land-transport-act-1998.md#DLM435033) or [96A](../1998/110-land-transport-act-1998.md#DLM435045) of the Land Transport Act 1998, the later of—
+
+- (a) the day after the close of the 28-day period for which the motor vehicle would otherwise be required to be impounded under that [Act](../1998/110-land-transport-act-1998.md#DLM433612); or
+- (b) the expiry of 8 days after the day on which the motor vehicle was seized.
+
+(3) A motor vehicle may be sold under this section even though it fails to comply in any respect with [section 242](../1998/110-land-transport-act-1998.md#DLM3701427) of the Land Transport Act 1998, and the purchaser of that motor vehicle—
+
+- (a) is, despite that [Act](../1998/110-land-transport-act-1998.md#DLM433612) or any other enactment, entitled to tow the motor vehicle to any appropriate place; and
+- (b) in so towing the vehicle, is under no criminal or civil liability merely because of the failure of the vehicle to comply with that section; and
+- (c) must comply in all respects with that [Act](../1998/110-land-transport-act-1998.md#DLM433612) as soon as the motor vehicle has been towed to that place.
+
+(4) Despite subsections (1) to (3), the Registrar may dispose of a motor vehicle in any manner that he or she thinks fit if the Registrar has reasonable grounds to believe that the motor vehicle is a low-value motor vehicle referred to in [section 100A](#DLM2603807).
+
+(5) If the Registrar considers that a motor vehicle is not roadworthy and that it would be uneconomic to render it roadworthy, the Registrar must, before the motor vehicle is sold or disposed of under this section, apply, under the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612), to have the registration of the motor vehicle cancelled as if the Registrar were the person who, under that Act, is entitled to apply for that cancellation.
+
+(6) The sale of a motor vehicle that has been seized while impounded under [section 96](../1998/110-land-transport-act-1998.md#DLM435033) or [96A](../1998/110-land-transport-act-1998.md#DLM435045) of the Land Transport Act 1998 is not affected by any appeal that is pending after the 28-day period for which the motor vehicle would otherwise be required to be impounded under that [Act](../1998/110-land-transport-act-1998.md#DLM433612), or by any appeal that is determined after that period.
+
+(7) In any case where a motor vehicle has been seized while impounded under [section 96](../1998/110-land-transport-act-1998.md#DLM435033) or [96A](../1998/110-land-transport-act-1998.md#DLM435045) of the Land Transport Act 1998, the vehicle may be sold under this section (even if the fine and all costs incurred in seizing, towing, and storing the vehicle have been paid) if any impoundment costs are not paid within—
+
+- (a) 7 days after the close of the 28-day period for which the vehicle would otherwise be required to be impounded under that [Act](../1998/110-land-transport-act-1998.md#DLM433612); or
+- (b) any longer period specified by the Registrar in writing.
+
+(8) The sale of property by the Registrar is deferred by a pending claim in respect of the property only if the costs of storage have been paid under [section 100Q](#DLM2603844) or a deposit has been paid, or security has been provided, under [section 100F](#DLM2603832).
+
+(9) However, the property may be sold and the proceeds of the sale must be held until the pending claim is determined if—
+
+- (a) the costs of storage have not been paid under [section 100Q](#DLM2603844); or
+- (b) a deposit has not been paid, or security has not been provided, under [section 100F](#DLM2603832).
+
+(10) The purchaser or assignee of property sold or disposed of under this section obtains, by virtue of this section, good title to the property free of all ownership interests and other proprietary interests held in the property before that sale or disposition.
+
+<details><summary>Amendment history</summary>
+
+- Section 100P: replaced, on 13 February 2012, by [section 32](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558667) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+
+</details>
+
+<a id="DLM2603844"></a>
+
+#### 100Q Registrar must defer sale if storage costs paid
+
+(1) Any person may pay into Court the costs incurred by the Court in storing any property and as long as those costs, and any recurring storage costs, are paid, the Registrar must defer the sale of the property.
+
+(2) A payment made under subsection (1) may not be less than the amount of the costs incurred in a period of 8 days.
+
+<details><summary>Amendment history</summary>
+
+- Section 100Q: replaced, on 13 February 2012, by [section 32](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558667) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+
+</details>
+
+<a id="DLM2603845"></a>
+
+#### 100R Application of proceeds of sale
+
+(1) When property is sold under [section 100P](#DLM2603842), the proceeds of the sale must be applied in the following manner and order of priority:
+
+- (a) if the property is a motor vehicle that has been impounded under [section 96](../1998/110-land-transport-act-1998.md#DLM435033) or [96A](../1998/110-land-transport-act-1998.md#DLM435045) of the Land Transport Act 1998, in payment of any impoundment costs:
+- (b) in payment of the costs of the sale (including all costs incurred in seizing, transporting, and storing the property and in complying with the provisions of this Part preliminary to sale):
+- (c) if 1 or more security agreements have been recognised under [section 100J](#DLM2603836) before the proceeds of the sale are fully applied, in payment to each secured party of the amount to which the secured party would, but for the extinguishment of the security interest concerned, have been entitled under that agreement less any applicable default balance certified, under [section 100K](#DLM2603837), in respect of that agreement:
+- (d) in payment of any amount of reparation payable by the defendant:
+- (e) in payment of any offender levy:
+- (f) in payment of the fine specified in the warrant:
+- (g) in payment to any secured party or secured parties of the applicable default balance or the applicable default balances certified under [section 100K](#DLM2603837) and deducted under paragraph (c):
+- (h) in payment of any fees and accident insurance levies prescribed under [section 242(2)(b)](../1998/110-land-transport-act-1998.md#DLM3701427) of the Land Transport Act 1998 that are outstanding in respect of the vehicle:
+- (i) in payment of any road user charges under [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md) of the Road User Charges Act 1977 that are outstanding in respect of the vehicle:
+- (j) to the defendant or, as the case requires, to the substitute for the defendant.
+
+(2) If any proceeds of sale are required to be applied to 2 or more security interests under subsection (1)(c), those proceeds must be applied in the order of the priority determined for those security interests by [Part 7](../1999/126-personal-property-securities-act-1999.md#DLM46724) or [8](../1999/126-personal-property-securities-act-1999.md#DLM46763) of the Personal Property Securities Act 1999.
+
+(3) If any proceeds of sale are required to be applied to 2 or more default balances under subsection (1)(g), those proceeds must be applied to those default balances in the order of the priority determined for the applicable security interests by [Part 7](../1999/126-personal-property-securities-act-1999.md#DLM46724) or [8](../1999/126-personal-property-securities-act-1999.md#DLM46763) of the Personal Property Securities Act 1999.
+
+(4) If the proceeds arise out of the sale of a motor vehicle owned by a substitute for the defendant or in which the substitute had an interest, the proceeds must be applied in the manner and order of priority specified in subsection (1), except that the payments described in paragraphs (d) to (f) of that subsection are limited to amounts imposed in respect of traffic offences committed by the defendant in a motor vehicle that, at the time of the commission of the offence, was owned by the substitute or in which the substitute had an interest.
+
+(5) The Judge may, on application or on his or her own initiative, give any directions as to the application of the proceeds of sale under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 100R: replaced, on 13 February 2012, by [section 32](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558667) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+
+</details>
+
+<a id="DLM2603846"></a>
+
+#### 100S Remission of fine and costs of sale in certain cases involving motor vehicles
+
+(1) This section applies if the realisation under [section 100N](#DLM2603840) or [100P](#DLM2603842) of any motor vehicle seized in respect of a fine does not result in a reduction of the defendant's fine by more than $100.
+
+(2) The Registrar must—
+
+- (a) remit the impoundment costs and the costs of the sale of the motor vehicle (as those costs are described in [section 100R(1)(a)](#DLM2603845) and (b)); and
+- (b) remit—
+  - (i) the entire fine in default for which the motor vehicle was seized, if the amount of that fine is $100 or less; or
+  - (ii) $100 less any proceeds of that sale that have been applied towards paying the fine in default, if the amount of that fine is greater than $100.
+
+  **Example**
+
+  **Example**
+
+  A motor vehicle seized in respect of a fine sells for $350. The impoundment costs and the costs of the sale of that motor vehicle are $300. This leaves a balance of $50 to be deducted from the fine. However, the Registrar must remit a further $50 of the fine in order to comply with the requirement for $100 to be deducted from the fine.
+
+(3) The reference to **fine** in subsection (2)(b) excludes—
+
+- (a) any reparation that the defendant is liable to pay, other than Court costs and other costs that have been added to that reparation; and
+- (b) any offender levy.
+
+<details><summary>Amendment history</summary>
+
+- Section 100S: replaced, on 13 February 2012, by [section 32](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558667) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+
+</details>
+
+<a id="DLM2603847"></a>
+
+#### 100T Compensation to person with interest in property sold
+
+(1) This section applies if—
+
+- (a) a person (other than the defendant or a substitute for the defendant or a nominee for the defendant or the substitute) suffers loss through the sale under [section 100P](#DLM2603842) of property in which the person had an interest; and
+- (b) the defendant or the substitute had not before the sale notified the Registrar of the person's interest in the property.
+
+(2) If this section applies, a Judge may, on the application of that person, order the defendant to pay to the person compensation in respect of the loss.
+
+(3) Subsection (2) does not limit or affect any other remedy that a person may have in respect of loss referred to in that subsection.
+
+<details><summary>Amendment history</summary>
+
+- Section 100T: replaced, on 13 February 2012, by [section 32](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558667) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 
 </details>
 
@@ -4125,95 +4759,61 @@ Any person may pay into court the costs incurred by the court in storing a motor
 
 #### 100U Claims by creditors
 
-(1) Where, on an application or on his or her own initiative, the Registrar or a District Court Judge is satisfied that a person (not being the defendant or a substitute for the defendant) is a creditor under an encumbrance (other than a leasing agreement) over the seized motor vehicle, the Registrar or Judge may, if the motor vehicle has not yet been sold,—
-
-- (a) release the motor vehicle to the creditor and direct the creditor to sell the motor vehicle and account for the proceeds of sale in accordance with [section 100W](#DLM2603850); or
-- (b) order the sale of the motor vehicle under [section 100M](#DLM2603839).
-
-(2) A motor vehicle may also be released under subsection (1)(a) if it has been seized while impounded under [section 96](../1998/110-land-transport-act-1998.md#DLM435033) or [96A](../1998/110-land-transport-act-1998.md#DLM435045) of the Land Transport Act even though the 28-day period of impoundment for which the motor vehicle would otherwise be required to be impounded under that Act has not yet expired.
-
-(3) A purchaser of a motor vehicle that is sold to the purchaser in compliance with a direction under subsection (1)(a) obtains, by virtue of this section, good title to the motor vehicle despite the interests of the owner or any other person in the motor vehicle before the sale.
-
-(4) This section is subject to [section 100V](#DLM2603849).
-
 <details><summary>Amendment history</summary>
 
-- Section 100U: inserted, on 1 December 2009, by [section 8](../2009/38-summary-proceedings-vehicle-seizure-amendment-act-2009.md#DLM2471712) of the Summary Proceedings (Vehicle Seizure) Amendment Act 2009 (2009 No 38).
+- Section 100U: repealed, on 13 February 2012, by [section 32](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558667) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM2603849"></a>
 
 #### 100V Certain payments required before release to lessor or creditor takes effect
 
-(1) An order for the release of a motor vehicle under [section 100T(2)](#DLM2603847) or [100U(1)(a)](#DLM2603848) does not take effect unless the following costs have been paid into court:
-
-- (a) if the motor vehicle has been impounded under the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612), any impoundment costs:
-- (b) any costs incurred in seizing the motor vehicle, towing, and storing the motor vehicle, and complying with the provisions of this Part.
-
-(2) Any costs required to be paid by subsection (1) must be paid within 10 working days after the day on which the lessor or creditor is notified of the decision to release the vehicle, or within any longer period specified by the Registrar in writing.
-
-(3) If the costs specified in subsection (1) are not paid in accordance with subsection (2), the motor vehicle may be sold under [section 100M](#DLM2603839).
-
 <details><summary>Amendment history</summary>
 
-- Section 100V: inserted, on 1 December 2009, by [section 8](../2009/38-summary-proceedings-vehicle-seizure-amendment-act-2009.md#DLM2471712) of the Summary Proceedings (Vehicle Seizure) Amendment Act 2009 (2009 No 38).
+- Section 100V: repealed, on 13 February 2012, by [section 32](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558667) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM2603850"></a>
 
 #### 100W Application of proceeds of sale by creditor
 
-(1) Every person to whom a motor vehicle is released under [section 100U(1)(a)](#DLM2603848) must, on disposing of the motor vehicle,—
-
-- (a) account to the Registrar for the proceeds of the sale:
-- (b) pay into court the proceeds of the sale, less any costs paid under [section 100V](#DLM2603849), and—
-  - (i) if the encumbrance is a hire purchase agreement and the motor vehicle is used or was acquired for use primarily for personal, domestic, or household purposes, the amount of the costs and expenses of, and incidental to, the sale within the meaning of [section 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/85-credit-repossession-act-1997.md) of the Credit (Repossession) Act 1997 and the amount required to settle the agreement under [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/85-credit-repossession-act-1997.md) of that Act; or
-  - (ii) in any other case, the amount of the costs and expenses of, and incidental to, the sale within the meaning of [section 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/85-credit-repossession-act-1997.md) of the Credit (Repossession) Act 1997 and the amount owed by the offender under the encumbrance.
-
-(2) The Registrar must then apply the balance remaining in accordance with [section 100O(1)(d) to (g)](#DLM2603841) with all necessary modifications.
-
 <details><summary>Amendment history</summary>
 
-- Section 100W: inserted, on 1 December 2009, by [section 8](../2009/38-summary-proceedings-vehicle-seizure-amendment-act-2009.md#DLM2471712) of the Summary Proceedings (Vehicle Seizure) Amendment Act 2009 (2009 No 38).
+- Section 100W: repealed, on 13 February 2012, by [section 32](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558667) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM2603851"></a>
 
 #### 100X Failure by creditor to sell or account for proceeds
 
-(1) If the creditor fails to comply with a direction under [section 100U(1)(a)](#DLM2603848), the Registrar must issue, in the prescribed form, a warrant to recover property and the motor vehicle may be recovered under that warrant as property of the defendant or the substitute for the defendant, and [section 100F](#DLM2603832) applies in respect of the motor vehicle with all necessary modifications.
-
-(2) As soon as practicable after a motor vehicle is delivered into a Registrar’s custody under subsection (1), the Registrar must arrange for the sale of the motor vehicle and apply the proceeds of sale in accordance with [section 100O(1)](#DLM2603841) or, as the case requires, in accordance with a direction under section 100O(3).
-
-(3) A creditor who fails, in whole or in part, to pay into court the money required under [section 100W(1)](#DLM2603850) is liable to the Crown for any amount not paid, and that amount may be recovered from the creditor as a debt due to the Crown.
-
 <details><summary>Amendment history</summary>
 
-- Section 100X: inserted, on 1 December 2009, by [section 8](../2009/38-summary-proceedings-vehicle-seizure-amendment-act-2009.md#DLM2471712) of the Summary Proceedings (Vehicle Seizure) Amendment Act 2009 (2009 No 38).
+- Section 100X: repealed, on 13 February 2012, by [section 32](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558667) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM2603852"></a>
 
 #### 100Y Compensation to person with interest in motor vehicle sold
 
-(1) This section applies if—
-
-- (a) a person (other than the defendant or a substitute for the defendant or a nominee for the defendant or the substitute) suffers loss through the sale under [section 100M](#DLM2603839) of a motor vehicle in which the person had an interest; and
-- (b) the defendant or the substitute had not before the sale notified the Registrar of the person's interest in the property.
-
-(2) If this section applies, a Judge may, on the application of that person, order the defendant to pay to the person compensation in respect of the loss.
-
-(3) Subsection (1) does not limit or affect any other remedy that a person may have in respect of loss referred to in that subsection.
-
 <details><summary>Amendment history</summary>
 
-- Section 100Y: inserted, on 1 December 2009, by [section 8](../2009/38-summary-proceedings-vehicle-seizure-amendment-act-2009.md#DLM2471712) of the Summary Proceedings (Vehicle Seizure) Amendment Act 2009 (2009 No 38).
+- Section 100Y: repealed, on 13 February 2012, by [section 32](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558667) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM312576"></a>
 
@@ -4223,11 +4823,7 @@ Every person commits an offence who interferes with, or rescues or attempts to r
 
 <details><summary>Amendment history</summary>
 
-- The original Part 3 (sections 79 to 105) was substituted, and section 106 was repealed, as from 23 November 1973, by section 12 Summary Proceedings Amendment Act 1973 (1973 No 117).
-- The second proviso to the previous section 101 was repealed, as from 19 September 1975, by section 13(4) Criminal Justice Amendment Act 1975 (1975 No 47).
-- The previous section 101 was amended, as from 1 November 1981, by section 18(3) Transport Amendment Act 1980 (1980 No 96) by inserting the expression “(1)”.
-- Subsection (2) of the previous section 101 was inserted, as from 1 November 1981, by section 18(3) Transport Amendment Act 1980 (1980 No 96).
-- Part 3 (sections 79 to 106F) was substituted, as from 1 November 1987, by [section 14](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122235) Summary Proceedings Amendment Act 1987 (1987 No 165).
+- Section 101: substituted, on 1 November 1987, by [section 14](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122235) of the Summary Proceedings Amendment Act 1987 (1987 No 165).
 
 </details>
 
@@ -4235,14 +4831,13 @@ Every person commits an offence who interferes with, or rescues or attempts to r
 
 #### 102 Protection of Registrar, Bailiff, etc
 
-No Registrar and no bailiff, constable or other officer shall be personally liable for any act done or omitted in good faith in the performance or purported performance of any power or function under this Act relating to the immobilisation of any vehicle or to the seizure of property or its subsequent disposal.
+No Registrar and no bailiff, constable or other officer shall be personally liable for any act done or omitted in good faith in the performance or purported performance of any power or function under this Act relating to the immobilisation of any vehicle or to the seizure of property or its subsequent sale, assignment, application, or disposal.
 
 <details><summary>Amendment history</summary>
 
-- The original Part 3 (sections 79 to 105) was substituted, and section 106 was repealed, as from 23 November 1973, by section 12 Summary Proceedings Amendment Act 1973 (1973 No 117).
-- The previous section 102 was amended, as from 1 October 1985, by [section 150(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) Criminal Justice Act 1985 (1985 No 120) by substituting the words “penal institution” for the word “prison”.
-- Part 3 (sections 79 to 106F) was substituted, as from 1 November 1987, by [section 14](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122235) Summary Proceedings Amendment Act 1987 (1987 No 165).
-- Section 102 was amended, as from 15 December 1994, by section 5 Summary Proceedings Amendment Act 1994 (1994 No 161) by inserting the words “the immobilisation of any vehicle or to”.
+- Section 102: substituted, on 1 November 1987, by [section 14](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122235) of the Summary Proceedings Amendment Act 1987 (1987 No 165).
+- Section 102: amended, on 13 February 2012, by [section 33](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3557906) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 102: amended, on 15 December 1994, by section 5 of the Summary Proceedings Amendment Act 1994 (1994 No 161).
 
 </details>
 
@@ -4250,7 +4845,7 @@ No Registrar and no bailiff, constable or other officer shall be personally liab
 
 #### 102A Resisting or obstructing Bailiffs
 
-(1) If any person, without reasonable excuse, resists or obstructs a bailiff while the bailiff is executing a warrant under [section 88](#DLM312264), the bailiff or any constable may take that person into custody, with or without a warrant, and bring that person before a Judge.
+(1) If any person, without reasonable excuse, resists or obstructs a bailiff while the bailiff is executing a warrant for arrest issued under [section 88(4)](#DLM312264) or a computer printout that, under [section 88AA](#DLM4290126), constitutes a warrant for arrest, the bailiff or any constable may take that person into custody, with or without a warrant, and bring that person before a Judge.
 
 (2) The Judge may order the person to pay a fine not exceeding $300.
 
@@ -4258,7 +4853,8 @@ No Registrar and no bailiff, constable or other officer shall be personally liab
 
 <details><summary>Amendment history</summary>
 
-- Sections 102A and 102B were inserted, as from 1 November 1998, by [section 26](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428868) Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 102A: inserted, on 1 November 1998, by [section 26](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428868) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 102A(1): amended, on 13 February 2012, by [section 26](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3556289) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 
 </details>
 
@@ -4266,7 +4862,7 @@ No Registrar and no bailiff, constable or other officer shall be personally liab
 
 #### 102B Proceedings against Bailiffs acting under warrants
 
-(1) No proceeding may be commenced against a bailiff for anything done under a warrant issued under [section 88](#DLM312264), unless—
+(1) No proceeding may be commenced against a bailiff for anything done under a warrant for arrest issued under [section 88(4)](#DLM312264) or a computer printout that, under [section 88AA](#DLM4290126), constitutes a warrant for arrest, unless—
 
 - (a) a demand for inspection of the warrant and for a copy of the warrant is made or left at the office of the Court by the party intending to bring the proceeding, or by his or her solicitor or agent; and
 - (b) the demand is in writing and is signed by the person making the demand; and
@@ -4278,7 +4874,8 @@ No Registrar and no bailiff, constable or other officer shall be personally liab
 
 <details><summary>Amendment history</summary>
 
-- Sections 102A and 102B were inserted, as from 1 November 1998, by [section 26](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428868) Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Sections 102B: inserted, on 1 November 1998, by [section 26](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428868) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 102B(1): amended, on 13 February 2012, by [section 26](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3556289) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 
 </details>
 
@@ -4286,16 +4883,17 @@ No Registrar and no bailiff, constable or other officer shall be personally liab
 
 #### 103 Effect of attachment order
 
-(1) An attachment order under [section 87(1)(b)](#DLM312228) or [section 88(3)(a)](#DLM312264) shall be in writing in the prescribed form and shall be dealt with and have effect as provided in [sections 104 to 106B](#DLM312596).
+(1) An attachment order under [section 87(2)(b)](#DLM312228) or [section 88AE(1)(a)](#DLM4290130) shall be in a form approved under [section 209A](#DLM4296866) and shall be dealt with and have effect as provided in [sections 104 to 106B](#DLM312596).
 
 (2) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
-- The original section 103 was substituted, as from 27 November 1970, by section 3 Summary Proceedings Amendment Act 1970 (1970 No 103).
-- The original Part 3 (sections 79 to 105) was substituted, and section 106 was repealed, as from 23 November 1973, by section 12 Summary Proceedings Amendment Act 1973 (1973 No 117).
-- Part 3 (sections 79 to 106F) was substituted, as from 1 November 1987, by [section 14](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122235) Summary Proceedings Amendment Act 1987 (1987 No 165).
-- Subsection (2) was repealed, as from 1 April 1996, by [section 15](../1995/64-summary-proceedings-amendment-act-1995.md#DLM371201) Summary Proceedings Amendment Act 1995 (1995 No 64). *See* [clause 2](../../../secondary-legislation/pco-drafted/1996/27-summary-proceedings-amendment-act-commencement-order-1996.md#DLM208482) Summary Proceedings Amendment Act Commencement Order 1996 (SR 1996/27).
+- Section 103: substituted, on 1 November 1987, by [section 14](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122235) of the Summary Proceedings Amendment Act 1987 (1987 No 165).
+- Section 103(1): amended, on 13 February 2012, by [section 34(a)](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3557907) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 103(1): amended, on 13 February 2012, by [section 34(b)](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3557907) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 103(1): amended, on 13 February 2012, by [section 26](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3556289) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 103(2): repealed, on 1 April 1996, by [section 15](../1995/64-summary-proceedings-amendment-act-1995.md#DLM371201) of the Summary Proceedings Amendment Act 1995 (1995 No 64).
 
 </details>
 
@@ -4303,17 +4901,18 @@ No Registrar and no bailiff, constable or other officer shall be personally liab
 
 #### 104 Attachment order to be served on employer
 
-(1) Where an attachment order is made, a copy of the order shall be served on the employer to whom it relates, either personally or by leaving it at the employer's place of residence or business, or by sending it by letter addressed to the employer at the employer's place of residence or business.
+(1) When an attachment order is made, a copy of the order must be served on the employer to whom it relates.
 
-(2) Where service of an attachment order is effected by letter, then, in the absence of proof to the contrary, the order shall be deemed to have been served when it would have been delivered in the ordinary course of post, and in proving service it shall be sufficient to prove that the letter was properly addressed and posted.
+(2) *\[Repealed\]*
 
-(3) Every attachment order shall take effect when a copy of the order is served on the employer in accordance with this section.
+(3) Every attachment order shall take effect when a copy of the order is served on the employer in accordance with [section 79A](#DLM4289162) or [79B](#DLM4289171).
 
 <details><summary>Amendment history</summary>
 
-- The original Part 3 (sections 79 to 105) was substituted, and section 106 was repealed, as from 23 November 1973, by section 12 Summary Proceedings Amendment Act 1973 (1973 No 117).
-- Section 104 was amended, as from 1 October 1985, by [section 150(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) Criminal Justice Act 1985 (1985 No 120) by substituting the words “penal institution” for the word “prison”.
-- Part 3 (sections 79 to 106F) was substituted, as from 1 November 1987, by [section 14](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122235) Summary Proceedings Amendment Act 1987 (1987 No 165).
+- Section 104: substituted, on 1 November 1987, by [section 14](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122235) of the Summary Proceedings Amendment Act 1987 (1987 No 165).
+- Section 104(1): replaced, on 13 February 2012, by [section 11](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558615) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 104(2): repealed, on 13 February 2012, by [section 11](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558615) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 104(3): amended, on 13 February 2012, by [section 11](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558615) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 
 </details>
 
@@ -4326,78 +4925,77 @@ No Registrar and no bailiff, constable or other officer shall be personally liab
 - (a) an attachment order is being made in respect of a defendant, or the Registrar is considering whether to vary, suspend, or cancel an attachment order made in respect of a defendant; and
 - (b) the name, address, and telephone number of the employer of the defendant, or any of those details, are unknown or require clarification.
 
-(1A) If this section applies, a Registrar may, by notice in writing, require the Commissioner of Inland Revenue to provide the Registrar with all or any of the following details:
+(1A) If this section applies, a Registrar may require the Commissioner of Inland Revenue to provide the Registrar with all or any of the following details:
 
 - (a) the name of the employer of the defendant:
 - (b) the address of the employer of the defendant:
 - (c) the telephone number of the employer of the defendant.
 
-(2) The Commissioner of Inland Revenue must comply with any request under subsection (1A)—
+(2) The Commissioner of Inland Revenue must comply with a requirement under subsection (1A)—
 
 - (a) within a reasonable period; and
-- (b) in the manner specified in the notice; and
+- (b) in the manner specified in the requirement; and
 - (c) without imposing a charge.
 
-(3) If the defendant has died and the Commissioner of Inland Revenue is aware of that fact, the Commissioner of Inland Revenue must advise the Registrar accordingly on receipt of a notice under subsection (1A).
+(2A) A requirement under subsection (1A) may be made by post or by fax, email, or other electronic means.
+
+(3) If the defendant has died and the Commissioner of Inland Revenue is aware of that fact, the Commissioner of Inland Revenue must advise the Registrar accordingly on receipt of a requirement under subsection (1A).
 
 <details><summary>Amendment history</summary>
 
-- Section 104A was inserted, as from 1 November 1998, by [section 27](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428869) Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
-- Subsection (1) was substituted, as from 9 October 2006, by [section 22(1)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372283) Summary Proceedings Amendment Act 2006 (2006 No 13).
-- Subsection (1A) was inserted, as from 9 October 2006, by [section 22(1)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372283) Summary Proceedings Amendment Act 2006 (2006 No 13).
-- Subsection (2) was amended, as from 9 October 2006, by [section 22(2)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372283) Summary Proceedings Amendment Act 2006 (2006 No 13) by substituting the expression “subsection (1A)” for the expression “subsection (1)”.
-- Subsection (3) was inserted, as from 9 October 2006, by [section 22(3)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372283) Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 104A: inserted, on 1 November 1998, by [section 27](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428869) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 104A(1): substituted, on 9 October 2006, by [section 22(1)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372283) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 104A(1A): inserted, on 9 October 2006, by [section 22(1)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372283) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 104A(1A): amended, on 13 February 2012, by [section 35(1)](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3557908) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 104A(2): amended, on 13 February 2012, by [section 35(2)(a)](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3557908) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 104A(2)(b): amended, on 13 February 2012, by [section 35(2)(b)](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3557908) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 104A(2): amended, on 9 October 2006, by [section 22(2)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372283) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 104A(2A): inserted, on 13 February 2012, by [section 35(3)](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3557908) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 104A(3): inserted, on 9 October 2006, by [section 22(3)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372283) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 104A(3): amended, on 13 February 2012, by [section 35(4)](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3557908) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 
 </details>
 
 <a id="DLM312606"></a>
 
-#### 105 Operation of attachment order
+#### 105 Content of attachment orders
 
-(1) An attachment order shall direct that the money due and payable under the fine shall, by way of weekly payments of such amount as is specified in the attachment order, be a charge on any salary or wages that from time to time while the attachment order remains in force become due and payable by the employer to the defendant.
+(1) An attachment order must state—
 
-(2) The charge so created—
+- (a) when deductions are to be made, by reference to a period of a week, fortnight, month, or some other period (the **earnings period**); and
+- (b) the amount or percentage to be deducted from the defendant's salary or wages for the earnings period; and
+- (c) an amount or percentage below which the net amount paid to the defendant for the earnings period must not fall; and
+- (d) that the money due and payable under the fine is, by way of the directed deductions, to be a charge on any salary or wages that from time to time while the attachment order remains in force become due and payable by the employer to the defendant.
 
-- (a) shall accrue from week to week, and on such day of the week as is specified in the attachment order; and
-- (b) shall attach to all salary or wages that become due by the employer to the defendant at any time while the attachment order is in force, whether or not the contract of employment in respect of which the salary or wages so become due existed at the date of the attachment order; and
-- (c) shall prevail over and have priority to any assignment or charge created by the defendant (whether before or after the making of the attachment order against the defendant), and so that the attachment order shall have the same effect as if no such assignment or charge had been made or created.
+(2) The charge created by the attachment order—
 
-(3) Every attachment order shall specify an amount (the **protected earnings rate**) below which the net earnings paid to the defendant shall not be reduced by reason of compliance with the order.
+- (a) accrues from earnings period to earnings period, and on a day within, or following, each period that is specified in the attachment order; and
+- (b) attaches to all salary or wages that become due by the employer to the defendant at any time while the attachment order is in force, whether or not the contract of employment in respect of which the salary or wages so become due existed at the date of the attachment order; and
+- (c) prevails over and has priority to any assignment or charge created by the defendant (whether before or after the making of the attachment order against the defendant), so that the attachment order has the same effect as if no such assignment or charge had been made or created.
 
-(4) Every attachment order applies for a fixed period stated in the order, and must not apply for a period of more than 5 years after the date on which the order is made by the Registrar.
+(3) Every attachment order applies for a fixed period stated in the order, and must not apply for a period of more than 5 years after the date on which the order is made by the Registrar.
 
-(5) No attachment order made under this Act may operate so that, together with—
+(4) Despite subsections (1) and (2), no attachment order is to operate so that, when its effect is considered either alone or with the effect of any item specified in subsection (5), the net amount paid to a defendant for an earnings period is below the protected earnings rate for the earnings period; and, where necessary, the amount to be deducted from the defendant's salary or wages for the earnings period is treated as being reduced or cancelled accordingly.
 
-- (a) any attachment order or deduction notice made or given or issued under any of the following Acts, namely:
-  - (i) the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md):
-  - (ii) the [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722):
-  - (iii) the [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150):
-  - (iv) the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342); or
-- (b) The recovery of payments under [section 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964,—
+(5) The items referred to in subsection (4) are—
 
-the net earnings of the defendant are reduced below the protected earnings rate.
+- (a) a deduction notice or an attachment order under the [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150), the [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722), the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), or the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342):
+- (b) a deduction for the recovery of payments under [section 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964.
 
-(6) If the net earnings of the defendant were to be reduced below the protected earnings rate under subsection (5), the specified amount to be deducted in an attachment order under this Act must be reduced or cancelled.
+(6) If any question arises in any case as to the priority to be accorded to an attachment order made under this Act, each of the items specified in subsection (5) has priority over that attachment order.
 
-(7) If any question arises in any case as to the priority to be accorded to attachments made under this Act, the following have priority over those attachments:
+(7) In this section,—
 
-- (a) 1 or more attachment orders or deduction notices made or given or issued under any of the following Acts:
-  - (i) the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md):
-  - (ii) the [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722):
-  - (iii) the [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150):
-  - (iv) the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342):
-- (b) the recovery of payments under [section 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964.
+**net earnings**, in relation to an earnings period, means the balance left after deducting from the defendant's salary or wages for the earnings period the amount of tax required to be withheld or deducted in accordance with the PAYE rules of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) if the salary or wages were the only salary or wages paid to the defendant by the employer for the earnings period
+
+**protected earnings rate**, in relation to an earnings period, means the higher of—
+
+- (a) 60% of net earnings for the earnings period; and
+- (b) the amount or percentage stated under subsection (1)(c).
 
 <details><summary>Amendment history</summary>
 
-- The original Part 3 (comprising sections 79 to 105) was substituted, and section 106 was repealed, as from 23 November 1973, by section 12 Summary Proceedings Amendment Act 1973 (1973 No 117).
-- Section 105 was amended, as from 1 October 1985, by [section 150(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) Criminal Justice Act 1985 (1985 No 120) by substituting the words “penal institution” for the word “prison”.
-- Part 3 (comprising sections 79 to 106F) was substituted, as from 1 November 1987, by [section 14](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122235) Summary Proceedings Amendment Act 1987 (1987 No 165).
-- Subsection (3) was amended, as from 1 November 1998, by [section 28(1)](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428870) Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91) by inserting the words “(**the protected earnings rate**)”.
-- Subsection (4) was substituted, as from 1 November 1998, by [section 28(2)](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428870) Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
-- Subsection (4) was amended, as from 30 June 2002, by [section 185](../2002/9-sentencing-act-2002.md#DLM137265) Sentencing Act 2002 (2002 No 9), by substituting the words “5 years” for the words “18 months”. *See* [sections 148 to 160](../2002/9-sentencing-act-2002.md#DLM136897) Sentencing Act 2002 (2002 No 9) for the savings and transitional provisions. See [clause 2](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131759) Sentencing Act Commencement Order 2002 (SR 2002/176).
-- Subsection (5) was substituted, as from 1 November 1998, by [section 28(2)](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428870) Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
-- Subsections (6) and (7) were inserted, as from 1 November 1998, by [section 28(2)](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428870) Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 105: replaced, on 13 February 2012, by [section 36](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558699) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 
 </details>
 
@@ -4414,7 +5012,9 @@ the net earnings of the defendant are reduced below the protected earnings rate.
 
 (3) All sums so deducted are hereby deemed to have been paid by the defendant in satisfaction of the defendant's liability to pay the fine.
 
-(4) Where a defendant in respect of whom an attachment order is in force leaves or is dismissed from the employment of the employer, the employer shall within 7 days notify the Registrar of the Court in which the attachment order was issued.
+(4) If the defendant gives notice of resignation, or is given notice of dismissal, from the employment of the employer to whom the attachment order relates, the employer must, within 7 days after receiving or giving the notice, notify the Registrar of the Court in which the attachment order was issued of the date of the last day of the defendant's employment.
+
+(4A) If the employer to whom the attachment order relates ceases to pay salary or wages to the defendant for a reason other than the defendant's dismissal or resignation from the employment of the employer, the employer must, within 7 days after ceasing to pay the salary or wages, notify the Registrar of the Court in which the attachment order was issued of the day on which the salary or wages ceased to be paid.
 
 (5) Where the employer makes default in the payment of any money in satisfaction of any such charge, that money shall become a debt due by the employer to the Crown, and may be recovered by the Crown by action in any Court of competent jurisdiction.
 
@@ -4422,9 +5022,10 @@ the net earnings of the defendant are reduced below the protected earnings rate.
 
 <details><summary>Amendment history</summary>
 
-- The original Part 3 (sections 79 to 105) was substituted, and section 106 was repealed, as from 23 November 1973, by section 12 Summary Proceedings Amendment Act 1973 (1973 No 117).
-- Part 3 (sections 79 to 106F) was substituted, as from 1 November 1987, by [section 14](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122235) Summary Proceedings Amendment Act 1987 (1987 No 165).
-- Subsection (1)(b) was amended, as from 9 October 2006, by [section 23](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372284) Summary Proceedings Amendment Act 2006 (2006 No 13) by substituting the words “a person, or into a trust account, in accordance with section 208” for the words “the Registrar specified in the attachment order”.
+- Section 106: substituted, on 1 November 1987, by [section 14](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122235) of the Summary Proceedings Amendment Act 1987 (1987 No 165).
+- Section 106(1)(b): amended, on 9 October 2006, by [section 23](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372284) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 106(4): replaced, on 13 February 2012, by [section 37](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558706) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 106(4A): inserted, on 13 February 2012, by [section 37](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558706) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 
 </details>
 
@@ -4432,33 +5033,15 @@ the net earnings of the defendant are reduced below the protected earnings rate.
 
 #### 106A Wrongful treatment of employee
 
-(1) Every employer commits an offence and is liable on summary conviction to a fine not exceeding $1,000 who dismisses any employee or alters any employee's position in the employer's business or undertaking to the employee's prejudice by reason of—
+Every employer commits an offence and is liable on summary conviction to a fine not exceeding $1,000 who dismisses any employee or alters any employee's position in the employer's business or undertaking to the employee's prejudice by reason of—
 
 - (a) the employee having been ordered to pay 1 or more fines; or
 - (b) an attachment order having been served on the employer; or
-- (c) the employer becoming aware that an attachment order is being or has been made in respect of the employee.
-
-(2) In the prosecution for an offence against subsection (1) in which it is proved that the employer, within the period referred to in subsection (3), dismissed the employee or altered the employee's position in the employer's business or undertaking to the employee's prejudice, it shall be deemed to be proved that the action was taken by reason of the circumstances referred to in subsection (1)(a) or (b) or (c) unless the employer proves to the contrary.
-
-(3) The period is 6 months after, as the case may be,—
-
-- (a) the employer becomes aware that the employee has been ordered to pay 1 or more fines; or
-- (b) the employer is served with an attachment order in respect of the employee; or
-- (c) the employer becomes aware that an attachment order is being made or has been made in respect of the employee.
-
-(4) Nothing in this section affects the employer's right to take disciplinary action against the employee for breaching a condition of the employee's employment that relates to—
-
-- (a) the commission of an offence; or
-- (b) the failure to pay any fine in full before enforcement action is due.
+- (c) the employer becoming aware that an attachment order is being made or has been made in respect of the employee.
 
 <details><summary>Amendment history</summary>
 
-- The original Part 3 (sections 79 to 105) was substituted, and section 106 was repealed, as from 23 November 1973, by section 12 Summary Proceedings Amendment Act 1973 (1973 No 117).
-- Part 3 (sections 79 to 106F) was substituted, as from 1 November 1987, by [section 14](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122235) Summary Proceedings Amendment Act 1987 (1987 No 165).
-- Subsection (1) was substituted, as from 9 October 2006, by [section 24(1)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372285) Summary Proceedings Amendment Act 2006 (2006 No 13).
-- Subsection (2) was amended, as from 9 October 2006, by [section 24(2)(a)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372285) Summary Proceedings Amendment Act 2006 (2006 No 13) by substituting the words “within the period referred to in subsection (3)” for the words “within 6 months after the serving on the employer of an attachment order in respect of any employee”.
-- Subsection (2) was substituted, as from 9 October 2006, by [section 24(2)(b)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372285) Summary Proceedings Amendment Act 2006 (2006 No 13) by substituting the words “circumstances referred to in subsection (1)(a) or (b) or (c)” for the words “order having been served on the employer”.
-- Subsections (3) and (4) were inserted, as from 9 October 2006, by [section 24(3)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372285) Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 106A: replaced, on 13 February 2012, by [section 38](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3557909) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 
 </details>
 
@@ -4475,26 +5058,17 @@ the net earnings of the defendant are reduced below the protected earnings rate.
   - (i) out of the Government Superannuation Fund, the Government Superannuation Fund Authority:
   - (ii) out of the National Provident Fund, the Board of Trustees of the National Provident Fund
 
-<details><summary>Amendment history</summary>
-
-- Employing department: this definition was amended, as from 2 October 2001, by [section 40](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM99003) Government Superannuation Fund Amendment Act 2001 (2001 No 47) by substituting the words “the Government Superannuation Fund Authority” for the words “the Superintendent”. *See* [sections 2(3) and 2(4)](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98392) of that Act for transitional provisions relating to the period between 21 August 2001 (the date the [Government Superannuation Fund Amendment Act 2001](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98387) was assented) and 2 October 2001. *See* [section 28](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98886) Government Superannuation Fund Amendment Act 2001, which allows the minister to enter into transitional agreements. See [Part 2](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98878) of that Act as to various miscellaneous provisions.
-
-</details>
-
 **servant of the Crown** means a person in the service of Her Majesty in respect of the Government of New Zealand; and includes a person in temporary or casual service but does not include a person in honorary service; and also includes any person serving in any of the New Zealand Armed Forces; and also includes a person to whom any retiring allowance or pension or other payment of a similar nature is payable out of the Government Superannuation Fund or the National Provident Fund.
 
 (2) [Sections 104 to 106A](#DLM312596) shall bind the Crown to the extent of and subject to subsection (3).
 
-(3) Where the defendant liable to pay a fine or related costs is a servant of the Crown, an attachment order may be made against the Crown as employer, and—
-
-- (a) the employing department shall be named in the order as the employer; and
-- (b) service of the order shall be effected on the permanent head of the employing department, and also on any officer of the Crown (described by the name of the office, the name of the department, and the place where the officer is stationed) specified in the order; and
-- (c) service of the order shall be effected in accordance with [section 104](#DLM312596), and, where service is effected by post, it shall be sufficient if the letter is addressed to the person to be served by that person's official title or any sufficient description without that person's personal name.
+(3) If the defendant liable to pay a fine is a servant of the Crown, an attachment order may be made against the Crown as employer.
 
 <details><summary>Amendment history</summary>
 
-- The original Part 3 (sections 79 to 105) was substituted, and section 106 was repealed, as from 23 November 1973, by section 12 Summary Proceedings Amendment Act 1973 (1973 No 117).
-- Part 3 (sections 79 to 106F) was substituted, as from 1 November 1987, by [section 14](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122235) Summary Proceedings Amendment Act 1987 (1987 No 165).
+- Section 106B: substituted, on 1 November 1987, by [section 14](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122235) of the Summary Proceedings Amendment Act 1987 (1987 No 165).
+- Section 106B **employing department**: amended, on 2 October 2001, by [section 40](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM99003) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 106B(3): replaced, on 13 February 2012, by [section 39](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3557911) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 
 </details>
 
@@ -4506,8 +5080,7 @@ For the purpose of determining the means of any defendant for the purposes of th
 
 <details><summary>Amendment history</summary>
 
-- The original Part 3 (sections 79 to 105) was substituted, and section 106 was repealed, as from 23 November 1973, by section 12 Summary Proceedings Amendment Act 1973 (1973 No 117).
-- Part 3 (sections 79 to 106F) was substituted, as from 1 November 1987, by [section 14](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122235) Summary Proceedings Amendment Act 1987 (1987 No 165).
+- Section 106C: substituted, on 1 November 1987, by [section 14](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122235) of the Summary Proceedings Amendment Act 1987 (1987 No 165).
 
 </details>
 
@@ -4519,82 +5092,82 @@ If a fine has been ordered to be paid or an order has been made by a Court or th
 
 <details><summary>Amendment history</summary>
 
-- The original Part 3 (sections 79 to 105) was substituted, and section 106 was repealed, as from 23 November 1973, by section 12 Summary Proceedings Amendment Act 1973 (1973 No 117).
-- Part 3 (sections 79 to 106F) was substituted, as from 1 November 1987, by [section 14](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122235) Summary Proceedings Amendment Act 1987 (1987 No 165).
-- Section 106D was substituted, as from 1 November 1998, by [section 29](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428871) Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 106D: substituted, on 1 November 1998, by [section 29](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428871) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
 
 </details>
 
 <a id="DLM312642"></a>
 
-#### 106E Restrictions on alternative sentences
+#### 106E Restrictions on substituted sentences
 
-(1) A District Court Judge or Community Magistrate shall not sentence a defendant to community work under this Part for non-payment of a fine unless—
+(1) A District Court Judge or Community Magistrate must not impose a substituted sentence on a defendant for non-payment of 1 or more fines under this Part unless—
 
-- (a) a statement of means has been completed by the defendant; and
-- (b) the Judge or Community Magistrate has considered the statement of means; and
-- (c) the Judge or Community Magistrate is satisfied that all other methods of enforcing the fine, other than a sentence of community detention or home detention, or the issue of a warrant of commitment, have been considered or tried and that they are inappropriate or unsuccessful.
+- (a) an assessment of the defendant's financial capacity has been recently completed, being an assessment that does not include information given by a third party unless it also gives details of the source of the information and the date to which the information relates; and
+- (b) the Judge or Community Magistrate has considered the assessment; and
+- (c) the Judge or Community Magistrate is satisfied that all other methods of enforcing the fine or fines have been considered or tried and that they are inappropriate or have been unsuccessful.
 
-(1A) A District Court Judge or Community Magistrate must not sentence a defendant to a sentence of community detention under this Part for non-payment of a fine unless—
+(2) A District Court Judge or Community Magistrate may, subject to the restrictions set out in this section, sentence a defendant to community work or community detention for non-payment of 1 or more fines under this Part.
 
-- (a) a statement of means has been completed by the defendant; and
-- (b) the Judge or Community Magistrate has considered the statement of means; and
-- (c) the Judge or Community Magistrate is satisfied that all other methods of enforcing the fine, other than a sentence of home detention or the issue of a warrant of commitment, have been considered or tried and that they are inappropriate or unsuccessful; and
-- (d) a pre-sentence report has been provided in accordance with [section 26A](../2002/9-sentencing-act-2002.md#DLM135582) of the Sentencing Act 2002; and
-- (e) the Judge or Community Magistrate is satisfied of the matters in [section 69C](../2002/9-sentencing-act-2002.md#DLM136070) of the Sentencing Act 2002.
+(3) A District Court Judge may, subject to the restrictions set out in this section,—
 
-(1B) A District Court Judge must not sentence a defendant to a sentence of home detention under this Part for non-payment of a fine unless—
+- (a) sentence a defendant to home detention for non-payment of 1 or more fines under this Part:
+- (b) issue, or direct the issue of, a warrant of commitment for the imprisonment of a defendant for non-payment of 1 or more fines under this Part.
 
-- (a) a statement of means has been completed by the defendant within the immediately preceding 14 days; and
-- (b) the defendant is before a District Court Judge; and
-- (c) the defendant's last completed statement of means has been considered by the District Court Judge; and
-- (d) a pre-sentence report has been provided in accordance with [section 26A](../2002/9-sentencing-act-2002.md#DLM135582) of the Sentencing Act 2002; and
-- (e) the Judge is satisfied of the matters in [section 80A(2)(a)](../2002/9-sentencing-act-2002.md#DLM136401) of the Sentencing Act 2002; and
-- (f) the Judge is satisfied that all other methods of enforcing the fine, other than the issue of a warrant of commitment, have been considered or tried and that they are inappropriate or unsuccessful; and
-- (g) the Judge is satisfied that the defendant has the means to pay the fine.
+(4) In sentencing a defendant for non-payment of 1 or more fines under this Part, the Court must impose the least restrictive sentence that is appropriate in the circumstances.
 
-(2) Subject to [section 83](#DLM311891), a District Court Judge shall not direct the issue of a warrant of commitment for the imprisonment of the defendant under this Part for non-payment of a fine unless—
+(5) A District Court Judge or Community Magistrate must not sentence a defendant to a sentence of community detention in accordance with subsection (2) unless—
 
-- (a) a statement of means has been completed by the defendant within the immediately preceding 14 days; and
-- (b) the defendant has had the same opportunity for legal representation as is available to a defendant who is liable to a sentence of imprisonment under [section 30](../2002/9-sentencing-act-2002.md#DLM135591) of the Sentencing Act 2002; and
-- (c) the defendant is before a District Court Judge; and
-- (d) the defendant's last completed statement of means has been considered by the District Court Judge; and
-- (e) the warrant of commitment can be executed immediately; and
-- (f) the Judge is satisfied that all other methods of enforcing the fine have been considered or tried and that they are inappropriate or unsuccessful; and
-- (g) the Judge is satisfied that the defendant has the means to pay the fine.
+- (a) a pre-sentence report has been provided in accordance with [section 26A](../2002/9-sentencing-act-2002.md#DLM135582) of the Sentencing Act 2002; and
+- (b) the Judge or Community Magistrate is satisfied of the matters in [section 69C](../2002/9-sentencing-act-2002.md#DLM136070) of the Sentencing Act 2002.
 
-(3) Before a District Court Judge imposes a sentence of home detention or directs that a warrant of commitment be issued under [section 88(3)](#DLM312264), he or she may direct that a warrant for the defendant's arrest be issued to have the defendant brought before a District Court Judge to enable the defendant's financial ability to pay the fine to be assessed.
+(6) A District Court Judge must not sentence a defendant to a sentence of home detention in accordance with subsection (3)(a) unless—
 
-(4) Where a defendant is arrested pursuant to subsection (3), the provisions of [section 88(2F)](#DLM312264) shall apply.
+- (a) a pre-sentence report has been provided in accordance with [section 26A](../2002/9-sentencing-act-2002.md#DLM135582) of the Sentencing Act 2002; and
+- (b) the Judge is satisfied of the matters in [section 80A(2)(a)](../2002/9-sentencing-act-2002.md#DLM136401) of the Sentencing Act 2002; and
+- (c) either of the following applies:
+  - (i) the defendant is already undergoing a sentence of home detention or is about to be sentenced to home detention for another offence at the time that the Judge is considering sentencing the defendant for non-payment of 1 or more fines under this Part:
+  - (ii) the Judge is satisfied that the defendant has the financial capacity to pay the fine or fines.
 
-(5) In assessing the defendant's financial ability to pay the fine, a District Court Judge or Community Magistrate shall take into account—
+(7) A District Court Judge must not issue, or direct the issue of, a warrant of commitment for the imprisonment of a defendant in accordance with subsection (3)(b) unless—
 
-- (a) the Court's assessment of the defendant's ability to pay the fine (whether based on the defendant's statement of means or otherwise) when the fine was imposed; and
-- (b) any change of circumstances since that original assessment was made; and
-- (c) the defendant's current financial position.
+- (a) the defendant has had the same opportunity for legal representation as is available to a defendant who is liable to a sentence of imprisonment under [section 30](../2002/9-sentencing-act-2002.md#DLM135591) of the Sentencing Act 2002; and
+- (b) the warrant of commitment can be executed immediately; and
+- (c) either of the following applies:
+  - (i) the defendant is already undergoing a sentence of imprisonment or is about to be sentenced to imprisonment for another offence at the time that the Judge is considering the sentence for the defendant for non-payment of 1 or more fines under this Part:
+  - (ii) the Judge is satisfied that the defendant has the financial capacity to pay the fine or fines.
 
-(6) If a District Court Judge directs that a warrant for the defendant's arrest be issued pursuant to subsection (3), a Registrar may issue the warrant.
+(8) Subsection (7) is subject to [section 83](#DLM311891).
 
-(7) Nothing in subsections (1), (1A), (1B), or (2) shall apply in the case of a defendant who, at the time of the sentence being imposed, is already undergoing a sentence of detention in a prison.
+(9) [Section 19](../2002/9-sentencing-act-2002.md#DLM135564) of the Sentencing Act 2002 applies if a defendant is already undergoing a sentence or is about to be sentenced for another offence at the time that a District Court Judge is considering the sentence for the defendant for non-payment of 1 or more fines under this Part.
 
 <details><summary>Amendment history</summary>
 
-- The original Part 3 (comprising sections 79 to 105) was substituted, was repealed, as from 23 November 1973, by section 12 Summary Proceedings Amendment Act 1973 (1973 No 117).
-- Part 3 (comprising sections 79 to 106F) was substituted, as from 1 November 1987, by [section 14](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122235) Summary Proceedings Amendment Act 1987 (1987 No 165).
-- Section 106E was substituted, as from 1 September 1993, by [section 20](../1993/47-summary-proceedings-amendment-act-1993.md#DLM302504) Summary Proceedings Amendment Act 1993 (1993 No 47).
-- Section 106E heading: substituted, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
-- Subsection (1) was amended, as from 30 June 1998, by [section 23(a)](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427959) Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77) by inserting “or Community Magistrate”.
-- Subsection (1) was amended, as from 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) Sentencing Act 2002 (2002 No 9), by substituting “community work” for “periodic detention”. *See* [sections 148 to 160](../2002/9-sentencing-act-2002.md#DLM136897) Sentencing Act 2002 (2002 No 9) for the savings and transitional provisions. See [clause 2](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131759) Sentencing Act Commencement Order 2002 (SR 2002/176).
-- Section 106E(1)(c): amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
-- Section 106E(1A): inserted, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
-- Section 106E(1B): inserted, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
-- Subsection (2)(b) was amended, as from 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) Sentencing Act 2002 (2002 No 9), by substituting “sentence of imprisonment under section 30 of the Sentencing Act 2002” for “full-time custodial sentence under section 10 of the Criminal Justice Act 1985”. *See* [sections 148 to 160](../2002/9-sentencing-act-2002.md#DLM136897) Sentencing Act 2002 (2002 No 9) for the savings and transitional provisions.
-- Section 106E(3): amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
-- Subsection (4) was amended, as from 1 April 1996, by [section 16](../1995/64-summary-proceedings-amendment-act-1995.md#DLM371202) Summary Proceedings Amendment Act 1995 (1995 No 64) by substituting “subsection (3)” for “subsection (2)”. *See* [clause 2](../../../secondary-legislation/pco-drafted/1996/27-summary-proceedings-amendment-act-commencement-order-1996.md#DLM208482) Summary Proceedings Amendment Act Commencement Order 1996 (SR 1996/27).
-- Subsection (4) was amended, as from 9 October 2006, by [section 25](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372286) Summary Proceedings Amendment Act 2006 (2006 No 13) by substituting “88(2F)” for “88(2)”.
-- Subsection (5) was amended, as from 30 June 1998, by [section 23(b)](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427959) Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77) by inserting “or Community Magistrate”.
-- Section 106E(7): amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
-- Subsection (7) was amended, as from 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) Corrections Act 2004 (2004 No 50) by substituting “prison” for “penal institution”. *See* [clause 2](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315413) Corrections Act Commencement Order 2005 (SR 2005/52).
+- Section 106E: replaced, on 13 February 2012, by [section 40](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3557912) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+
+</details>
+
+<a id="DLM4296839"></a>
+
+#### 106EA Defendant may be arrested for assessment of financial capacity
+
+(1) Before a District Court Judge sentences a defendant to home detention, or issues or directs the issue of a warrant of commitment, under [section 88AE(1)](#DLM4290130), he or she may direct that a warrant for the defendant's arrest be issued to have the defendant brought before a District Court Judge to enable the defendant's financial capacity to pay the fine or fines to be assessed.
+
+(2) In assessing the defendant's financial capacity to pay the fine or fines, a District Court Judge must take into account—
+
+- (a) the Court's assessment of the defendant's capacity to pay the fine or fines (whether based on the defendant's declaration of financial capacity or otherwise) when the fine or fines were imposed; and
+- (b) any change of circumstances since that original assessment was made; and
+- (c) the defendant's current financial position.
+
+(3) If a defendant is arrested under subsection (1), the provisions of [section 88AC](#DLM4290128) apply.
+
+(4) If a District Court Judge directs that a warrant for the defendant's arrest be issued under subsection (1),—
+
+- (a) the Registrar may issue the warrant; and
+- (b) a constable or bailiff may execute the warrant.
+
+<details><summary>Amendment history</summary>
+
+- Section 106EA: inserted, on 13 February 2012, by [section 40](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3557912) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 
 </details>
 
@@ -4606,10 +5179,29 @@ If a fine has been ordered to be paid or an order has been made by a Court or th
 
 (2) On any such review the Judge may confirm, rescind, or vary the Registrar's order or decision and the order or decision shall have effect, or cease to have effect, accordingly.
 
+(3) If the decision to which the application under subsection (1) relates is a decision to issue a warrant to seize property and that warrant has been executed,—
+
+- (a) any seized property that has not been sold, assigned, applied, released, or otherwise disposed of must be retained under [section 100B(3)](#DLM2603828) if an application for review is made under subsection (1) and the review is pending; or
+- (b) if the seized property has been sold but the proceeds of the sale have not been applied in accordance with [section 100N](#DLM2603840) or [100R](#DLM2603845), the proceeds must be retained if an application for review is made under subsection (1) and the review is pending.
+
+(4) If, on the determination of the review, the Judge confirms the Registrar's decision to issue the warrant to seize property, the property must be dealt with, and any fees and costs payable under an enactment in respect of the property are payable, as if the application had not been made.
+
+(5) If, on the determination of the review, the Judge rescinds the Registrar's decision to issue the warrant to seize property, the owner—
+
+- (a) is entitled to—
+  - (i) the return of the property if the property has been retained in accordance with subsection (3)(a); or
+  - (ii) the proceeds of any sale if the proceeds have been retained in accordance with subsection (3)(b); and
+- (b) is not liable for any fees and costs payable under an enactment in respect of the property.
+
+(6) On a review of a Registrar's decision to issue a warrant to seize property, the Judge may, subject to subsection (5)(b), make any order on any matter (including costs) that the Judge thinks just, having regard to all the circumstances of the case.
+
 <details><summary>Amendment history</summary>
 
-- The original Part 3 (sections 79 to 105) was substituted, and section 106 was repealed, as from 23 November 1973, by section 12 Summary Proceedings Amendment Act 1973 (1973 No 117).
-- Part 3 (sections 79 to 106F) was substituted, as from 1 November 1987, by [section 14](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122235) Summary Proceedings Amendment Act 1987 (1987 No 165).
+- Section 106F: substituted, on 1 November 1987, by [section 14](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122235) of the Summary Proceedings Amendment Act 1987 (1987 No 165).
+- Section 106F(3): inserted, on 13 February 2012, by [section 41(2)](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3557917) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 106F(4): inserted, on 13 February 2012, by [section 41(2)](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3557917) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 106F(5): inserted, on 13 February 2012, by [section 41(2)](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3557917) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 106F(6): inserted, on 13 February 2012, by [section 41(2)](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3557917) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 
 </details>
 
@@ -4645,8 +5237,8 @@ If a fine has been ordered to be paid or an order has been made by a Court or th
 
 <details><summary>Amendment history</summary>
 
-- Subsection (3) was amended by section 6(a) Summary Proceedings Amendment Act 1961 (1961 No 44) by inserting the words “file it in the office of the Court in which the notice of appeal was filed, and the Registrar shall as soon as practicable”.
-- Subsection (8) was amended by section 6(b) Summary Proceedings Amendment Act 1961 (1961 No 44) by substituting the words “file a case” for the words “submit a case to the Magistrate or Justice or Justices”.
+- Section 107(3): amended, by section 6(a) of the Summary Proceedings Amendment Act 1961 (1961 No 44).
+- Section 107(8): amended, by section 6(b) of the Summary Proceedings Amendment Act 1961 (1961 No 44).
 
 </details>
 
@@ -4729,8 +5321,8 @@ A defendant who appeals by way of case stated against any determination shall no
 
 <details><summary>Amendment history</summary>
 
-- Section 114A was inserted, as from 30 June 1998, by [section 24](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427960) Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
-- Subsection (1) was amended, as from 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) Bail Act 2000 (2000 No 38) by substituting the expression “and 115C” for the expression “115C, and 115D”. *See* [section 75](../2000/38-bail-act-2000.md#DLM69644) of that Act as to the savings provisions.
+- Section 114A: inserted, on 30 June 1998, by [section 24](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427960) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
+- Section 114A(1): amended, on 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) of the Bail Act 2000 (2000 No 38).
 
 </details>
 
@@ -4752,11 +5344,11 @@ Provided that, if the District Court refuses to grant leave to appeal to the Hig
 
 (6) The decision of the High Court on any application to that Court for leave to appeal is to be final.
 
-(7) Nothing in section [144](#DLM313122) applies in relation to a decision of the High Court made under this section.
+(7) Nothing in [section 144](#DLM313122) applies in relation to a decision of the High Court made under this section.
 
 <details><summary>Amendment history</summary>
 
-- Section 114B was inserted, as from 30 June 1998, by [section 25](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427961) Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
+- Section 114B: inserted, on 30 June 1998, by [section 25](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427961) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
 
 </details>
 
@@ -4788,10 +5380,10 @@ Provided that, if the District Court refuses to grant leave to appeal to the Hig
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was substituted, as from 3 June 1998, by [section 2(1)](../1998/61-summary-proceedings-amendment-act-1998.md#DLM426862) Summary Proceedings Amendment Act 1998 (1998 No 61).
+- Section 115(1): substituted, on 3 June 1998, by [section 2(1)](../1998/61-summary-proceedings-amendment-act-1998.md#DLM426862) of the Summary Proceedings Amendment Act 1998 (1998 No 61).
 - Section 115(2A): inserted, on 26 June 2008, by [section 9](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1379717) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
-- Subsection (4) amended by section 5(2) Summary Proceedings Amendment Act 1969 (1969 No 43) by inserting the words “or under section 115A of this Act”, and by [section 12(2)](../1976/169-summary-proceedings-amendment-act-1976.md#DLM442153) Summary Proceedings Amendment Act 1976 (1976 No 169) by inserting the words “or section 115B”, and by section 2(2) Summary Proceedings Amendment Act 1985 (1985 No 191) by inserting the words “or section 115C”, and, as from 1 August 1987, by section 8(2) Summary Proceedings Amendment Act 1987 (1987 No 172) by inserting the words “or section 115D”.
-- Subsection (4) was substituted, as from 3 June 1998, by [section 2(2)](../1998/61-summary-proceedings-amendment-act-1998.md#DLM426862) Summary Proceedings Amendment Act 1998 (1998 No 61).
+- Section 115(4): amended, by section 5(2) of the Summary Proceedings Amendment Act 1969 (1969 No 43).
+- Section 115(4): substituted, on 3 June 1998, by [section 2(2)](../1998/61-summary-proceedings-amendment-act-1998.md#DLM426862) of the Summary Proceedings Amendment Act 1998 (1998 No 61).
 
 </details>
 
@@ -4819,12 +5411,11 @@ Provided that any document evidencing the Solicitor-General's consent may be sig
 
 <details><summary>Amendment history</summary>
 
-- Section 115A was inserted by section 5(1) Summary Proceedings Amendment Act 1969 (1969 No 43).
+- Section 115A: inserted, by section 5(1) of the Summary Proceedings Amendment Act 1969 (1969 No 43).
 - Section 115A(1A): inserted, on 26 June 2008, by [section 10](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1379718) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
-- Subsection (2) proviso was inserted by section 13 Summary Proceedings Amendment Act 1973 (1973 No 117).
-- Subsection (2A) was inserted, as from 18 October 2002, by [section 32](../2002/37-crown-organisations-criminal-liability-act-2002.md#DLM157113) Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
-- Subsection (3) was amended, as from 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) Corrections Act 2004 (2004 No 50) by substituting the word “prison” for the words “penal institution”. *See* [clause 2](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315413) Corrections Act Commencement Order 2005 (SR 2005/52).
-- Subsection (3) was amended, as from 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) Corrections Act 2004 (2004 No 50) by substituting the word “manager” for the word “Superintendent”. *See* [clause 2](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315413) Corrections Act Commencement Order 2005 (SR 2005/52).
+- Section 115A(2) proviso: inserted, by section 13 of the Summary Proceedings Amendment Act 1973 (1973 No 117).
+- Section 115A(2A): inserted, on 18 October 2002, by [section 32](../2002/37-crown-organisations-criminal-liability-act-2002.md#DLM157113) of the Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
+- Section 115A(3): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 
 </details>
 
@@ -4836,7 +5427,7 @@ Any person against whom an order (other than an order to the effect only that a 
 
 <details><summary>Amendment history</summary>
 
-- Section 115B was inserted by [section 12(1)](../1976/169-summary-proceedings-amendment-act-1976.md#DLM442153) Summary Proceedings Amendment Act 1976 (1976 No 169).
+- Section 115B: inserted, by [section 12(1)](../1976/169-summary-proceedings-amendment-act-1976.md#DLM442153) of the Summary Proceedings Amendment Act 1976 (1976 No 169).
 
 </details>
 
@@ -4855,7 +5446,7 @@ Any person against whom an order (other than an order to the effect only that a 
 
 <details><summary>Amendment history</summary>
 
-- Section 115C was inserted by section 2(1) Summary Proceedings Amendment Act 1985 (1985 No 191).
+- Section 115C: inserted, by section 2(1) of the Summary Proceedings Amendment Act 1985 (1985 No 191).
 
 </details>
 
@@ -4865,7 +5456,7 @@ Any person against whom an order (other than an order to the effect only that a 
 
 <details><summary>Amendment history</summary>
 
-- Section 115D was repealed, as from 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) Bail Act 2000 (2000 No 38). *See* [section 75](../2000/38-bail-act-2000.md#DLM69644) of that Act as to the savings provisions.
+- Section 115D: repealed, on 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) of the Bail Act 2000 (2000 No 38).
 
 </details>
 
@@ -4879,7 +5470,7 @@ An informant may appeal to the High Court against an order for the payment of co
 
 <details><summary>Amendment history</summary>
 
-- Section 115DA was inserted, as from 3 June 1998, by [section 3](../1998/61-summary-proceedings-amendment-act-1998.md#DLM426863) Summary Proceedings Amendment Act 1998 (1998 No 61).
+- Section 115DA: inserted, on 3 June 1998, by [section 3](../1998/61-summary-proceedings-amendment-act-1998.md#DLM426863) of the Summary Proceedings Amendment Act 1998 (1998 No 61).
 
 </details>
 
@@ -4901,7 +5492,7 @@ An informant may appeal to the High Court against an order for the payment of co
 
 <details><summary>Amendment history</summary>
 
-- Section 115E was repealed, as from 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) Bail Act 2000 (2000 No 38). *See* [section 75](../2000/38-bail-act-2000.md#DLM69644) of that Act as to the savings provisions.
+- Section 115E: repealed, on 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) of the Bail Act 2000 (2000 No 38).
 
 </details>
 
@@ -4923,10 +5514,13 @@ An informant may appeal to the High Court against an order for the payment of co
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended by section 2(3) Summary Proceedings Amendment Act 1985 (1985 No 191) by inserting the words “Subject to subsection (1A) of this section,”, and by [section 13(a)](../1976/169-summary-proceedings-amendment-act-1976.md#DLM442155) Summary Proceedings Amendment Act 1976 (1976 No 169) by substituting the words “28 days after the defendant has been sentenced or otherwise dealt with or the order has been made” for the words “10 days after he has been sentenced or otherwise dealt with or the order has been made or, in the case of an appeal under section 115A of this Act, within 28 days after the person convicted has been sentenced”.
-- Subsection (1A) was inserted by section 2(4) Summary Proceedings Amendment Act 1985 (1985 No 191), and amended by section 12 Summary Proceedings Amendment Act 1991 (1991 No 105) by omitting the words “or section 115D” (as inserted, as from 1 August 1987, by section 8(2) Summary Proceedings Amendment Act (No 2) 1987 (1987 No 172)).
+- Section 116(1): amended, by section 2(3) of the Summary Proceedings Amendment Act 1985 (1985 No 191).
 - Section 116(1A): amended, on 29 June 2009, by [section 40(1)](../2008/38-criminal-disclosure-act-2008.md#DLM1379000) of the Criminal Disclosure Act 2008 (2008 No 38).
-- Subsection (3) was amended by section 5(2) of the Summary Proceedings Amendment Act 1969 (1969 No 43) by inserting the words “and also for the words “28 days””, and by [section 13(b)](../1976/169-summary-proceedings-amendment-act-1976.md#DLM442155) Summary Proceedings Amendment Act 1976 (1976 No 169) by omitting the words “for the words “10 days”” and the words “and also” (as inserted by section 5(2) Summary Proceedings Amendment Act 1969 (1969 No 43)). Subsection (3) was amended by section 2(5) Summary Proceedings Amendment Act 1985 (1985 No 191) by inserting the words “, and subsection (1A) of this section shall be read as if for the words “3 days” there were substituted the words “10 days””.
+- Section 116(1A): amended, by section 12 of the Summary Proceedings Amendment Act 1991 (1991 No 105).
+- Section 116(1A): inserted, by section 2(4) of the Summary Proceedings Amendment Act 1985 (1985 No 191).
+- Section 116(3): amended, by section 2(5)of the Summary Proceedings Amendment Act 1985 (1985 No 191).
+- Section 116(3): amended, by [section 13(b)](../1976/169-summary-proceedings-amendment-act-1976.md#DLM442155) of the Summary Proceedings Amendment Act 1976 (1976 No 169).
+- Section 116(3): amended, by section 5(2) of the Summary Proceedings Amendment Act 1969 (1969 No 43).
 
 </details>
 
@@ -4959,10 +5553,11 @@ unless otherwise directed by the presiding High Court Judge; but the Registrar s
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2)(a) was amended, as from 17 December 1976, by [section 14](../1976/169-summary-proceedings-amendment-act-1976.md#DLM442156) Summary Proceedings Amendment Act 1976 (1976 No 169) by substituting the word “defendant” for the word “appellant”.
-- Subsection (2)(a) was substituted, as from 1 August 1987, by section 8(2) Summary Proceedings Amendment Act (No 2) 1987 (1987 No 172).
-- The words “Criminal Records kept pursuant to section 71 of this Act”, in subsection (2)(c), were substituted, as from 17 December 1976, for the words “Criminal Record Book” pursuant to [section 71(5)](#DLM311813) of this Act.
-- Subsection (2)(d) and (g) was amended and subsection (3) was inserted, as from 1 September 1993, by [section 21](../1993/47-summary-proceedings-amendment-act-1993.md#DLM302505) Summary Proceedings Amendment Act 1993 (1993 No 47).
+- Section 117(2)(a): substituted, on 1 August 1987, by section 8(2) of the Summary Proceedings Amendment Act (No 2) 1987 (1987 No 172).
+- Section 117(2)(c): substituted, on 17 December 1976, pursuant to [section 71(5)](#DLM311813) of this Act.
+- Section 117(2)(d): amended, on 1 September 1993, by [section 21](../1993/47-summary-proceedings-amendment-act-1993.md#DLM302505) of the Summary Proceedings Amendment Act 1993 (1993 No 47).
+- Section 117(2)(g): amended, on 1 September 1993, by [section 21](../1993/47-summary-proceedings-amendment-act-1993.md#DLM302505) of the Summary Proceedings Amendment Act 1993 (1993 No 47).
+- Section 117(3): inserted, on 1 September 1993, by [section 21](../1993/47-summary-proceedings-amendment-act-1993.md#DLM302505) of the Summary Proceedings Amendment Act 1993 (1993 No 47).
 
 </details>
 
@@ -4974,7 +5569,8 @@ When the Registrar of the High Court receives the documents referred to in [sect
 
 <details><summary>Amendment history</summary>
 
-- Section 118 was amended by section 14 Summary Proceedings Amendment Act 1973 (1973 No 117) by omitting the words “whether or not that place is in the same judicial district”, and amended by section 13 Summary Proceedings Amendment Act (No 2) 1991 (1991 No 105) by inserting the words “or cause to be notified”.
+- Section 118: amended, by section 13 of the Summary Proceedings Amendment Act (No 2) 1991 (1991 No 105).
+- Section 118: amended, by section 14 of the Summary Proceedings Amendment Act 1973 (1973 No 117).
 
 </details>
 
@@ -5045,9 +5641,9 @@ Provided that, whether or not any objection is allowed, the Court may direct or 
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2A) was inserted by section 3 Criminal Justice Amendment Act 1969 (1969 No 17).
-- Subsection (2A) was amended by [section 150(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) Summary Proceedings Amendment Act 1985 (1985 No 120) by substituting the words “sections 115, 117, and 119 of the Criminal Justice Act 1985” for the words “sections 39G, 39I, and 39K of the Criminal Justice Act 1954”.
-- Subsection (2A) was amended, as from 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115) by substituting the words “sections 23 to 26, 28, and 33 of the Criminal Procedure (Mentally Impaired Persons) Act 2003” for the words “sections 115, 117, and 119 of the Criminal Justice Act 1985”. *See* [clause 2](../../../secondary-legislation/pco-drafted/2004/147-criminal-procedure-mentally-impaired-persons-act-commencement-order-2004.md#DLM261165) Criminal Procedure (Mentally Impaired Persons) Act Commencement Order 2004 (SR 2004/147).
+- Section 121(2A): inserted, by section 3 of the Criminal Justice Amendment Act 1969 (1969 No 17).
+- Section 121(2A): amended, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 121(2A): amended, by [section 150(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Summary Proceedings Amendment Act 1985 (1985 No 120).
 
 </details>
 
@@ -5057,7 +5653,7 @@ Provided that, whether or not any objection is allowed, the Court may direct or 
 
 <details><summary>Amendment history</summary>
 
-- Section 122 was repealed, as from 17 December 1985, by section 3 Summary Proceedings Amendment Act (No 5) 1985 (1985 No 191).
+- Section 122: repealed, on 17 December 1985, by section 3 of the Summary Proceedings Amendment Act (No 5) 1985 (1985 No 191).
 
 </details>
 
@@ -5095,28 +5691,37 @@ Provided that, whether or not any objection is allowed, the Court may direct or 
 
 (4) Except as provided in subsection (1) or in any other enactment, no warrant or order shall be issued or take effect in execution of any determination in respect of which a notice of appeal has been filed until the appeal has been determined or, as the case may be, until the District Court Judge or Justice or Justices have certified that it has not been prosecuted, or the Registrar of the High Court has certified that it has been dismissed for non-prosecution.
 
-(5) Where any warrant to seize is issued before a notice of intention to appeal is filed, then—
+(5) If a warrant to seize property is issued before a notice of intention to appeal is filed and—
 
-- (a) if the warrant has not been executed, it shall be suspended until the appeal has been determined or, as the case may be, until the District Court Judge or Justice or Justices have certified that it has not been prosecuted, or the Registrar of the High Court has certified that it has been dismissed for non-prosecution:
-- (b) if the warrant has been executed, any goods that have been seized but not sold shall be returned to the owner.
+- (a) the warrant has not been executed, it must be suspended until the appeal has been determined or, as the case may be, until the District Court Judge or Justice or Justices have certified that it has not been prosecuted, or the Registrar of the High Court has certified that it has been dismissed for non-prosecution:
+- (b) the warrant has been executed,—
+  - (i) any seized property that has not been sold, assigned, applied, released, or otherwise disposed of must be retained while the appeal is pending; or
+  - (ii) if the seized property has been sold but the proceeds of the sale have not been applied in accordance with [section 100N](#DLM2603840) or [100R](#DLM2603845), the proceeds must be retained while the appeal is pending.
+
+(6) If, on the determination of the appeal or the issue of a certificate described in subsection (5)(a), the determination in respect of which the warrant was issued continues in effect, the property must be dealt with, and any fees and costs payable under an enactment in respect of the property are payable, as if the notice of appeal had not been given.
+
+(7) If, on the determination of the appeal, the determination in respect of which the warrant was issued is set aside or quashed, the owner—
+
+- (a) is entitled to—
+  - (i) the return of the property if the property has been retained in accordance with subsection (5)(b)(i); or
+  - (ii) the proceeds of any sale if the proceeds have been retained in accordance with subsection (5)(b)(ii); and
+- (b) is not liable for any fees and costs payable under an enactment in respect of the property.
 
 1927 No 37 ss 306, 317; 1952 No 44 ss 3, 8
 
 <details><summary>Amendment history</summary>
 
-- Subsections (1) and (3) were amended by section 5(2) Summary Proceedings Amendment Act 1969 (1969 No 43) by substituting “either party appeals” for “the defendant appeals”.
+- Section 124(1): amended, by section 5(2) of the Summary Proceedings Amendment Act 1969 (1969 No 43).
 - Section 124(3): amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
-- Subsection (3) was amended by [section 150(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) Criminal Justice Act 1985 (1985 No 120) by substituting “sentenced the defendant to supervision, the term of the sentence” for “released the defendant on probation, the term of probation”.
-- Subsection (3A) was inserted by section 15 Summary Proceedings Amendment Act 1973 (1973 No 117).
-- Subsection (3A) was amended by section 29(1) Criminal Justice Amendment Act 1980 (1980 No 21) by inserting “(including any period of probation ordered as part of the sentence)”.
-- Subsection (3A) was amended by [section 150(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) Criminal Justice Act 1985 (1985 No 120) by omitting “(including any period of probation ordered as part of the sentence)”.
-- Subsection (3A) was substituted, as from 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) Sentencing Act 2002 (2002 No 9). *See* [sections 148 to 160](../2002/9-sentencing-act-2002.md#DLM136897) Sentencing Act 2002 (2002 No 9) for the savings and transitional provisions. See [clause 2](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131759) Sentencing Act Commencement Order 2002 (SR 2002/176).
-- Subsection (3B) was inserted by section 31(1) Criminal Justice Amendment Act 1980 (1980 No 21).
-- Subsection (3B) was repealed, as from 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) Sentencing Act 2002 (2002 No 9). *See* [sections 148 to 160](../2002/9-sentencing-act-2002.md#DLM136897) Sentencing Act 2002 (2002 No 9) for the savings and transitional provisions. *See* [clause 2](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131759) Sentencing Act Commencement Order 2002 (SR 2002/176).
-- Subsection (3C) was inserted by [section 150(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) Criminal Justice Act 1985 (1985 No 120).
-- Subsection (3C) was repealed, as from 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) Sentencing Act 2002 (2002 No 9). *See* [sections 148 to 160](../2002/9-sentencing-act-2002.md#DLM136897) Sentencing Act 2002 (2002 No 9) for the savings and transitional provisions. *See* [clause 2](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131759) Sentencing Act Commencement Order 2002 (SR 2002/176).
-- Subsection (3D) was inserted by section 3 Summary Proceedings Amendment Act 1989 (1989 No 21).
-- Subsection (5) was amended, as from 9 October 2006, by [section 26](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372287) Summary Proceedings Amendment Act 2006 (2006 No 13) by substituting “warrant to seize” for “warrant of distress”.
+- Section 124(3): amended, by [section 150(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985 (1985 No 120).
+- Section 124(3): amended, by section 5(2) of the Summary Proceedings Amendment Act 1969 (1969 No 43).
+- Section 124(3A): substituted, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
+- Section 124(3B): repealed, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
+- Section 124(3C): repealed, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
+- Section 124(3D): inserted, by section 3 of the Summary Proceedings Amendment Act 1989 (1989 No 21).
+- Section 124(5): replaced, on 13 February 2012, by [section 42](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3557915) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 124(6): inserted, on 13 February 2012, by [section 42](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3557915) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 124(7): inserted, on 13 February 2012, by [section 42](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3557915) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 
 </details>
 
@@ -5126,7 +5731,7 @@ Provided that, whether or not any objection is allowed, the Court may direct or 
 
 <details><summary>Amendment history</summary>
 
-- Section 125 was repealed, as from 1 January 2001, by[section 74(2)](../2000/38-bail-act-2000.md#DLM69643) Bail Act 2000 (2000 No 38). *See* [section 75](../2000/38-bail-act-2000.md#DLM69644) of that Act as to the savings provisions.
+- Section 125: repealed, on 1 January 2001, by[section 74(2)](../2000/38-bail-act-2000.md#DLM69643) of the Bail Act 2000 (2000 No 38).
 
 </details>
 
@@ -5138,7 +5743,7 @@ Provided that, whether or not any objection is allowed, the Court may direct or 
 
 <details><summary>Amendment history</summary>
 
-- Section 126 was repealed, as from 1 August 1987, by section 8(1) Summary Proceedings Amendment Act (No 2) 1987 (1987 No 172).
+- Section 126: repealed, on 1 August 1987, by section 8(1) of the Summary Proceedings Amendment Act (No 2) 1987 (1987 No 172).
 
 </details>
 
@@ -5150,7 +5755,7 @@ Provided that, whether or not any objection is allowed, the Court may direct or 
 
 <details><summary>Amendment history</summary>
 
-- Section 127 was repealed, as from 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) Bail Act 2000 (2000 No 38). *See* [section 75](../2000/38-bail-act-2000.md#DLM69644) of that Act as to the savings provisions.
+- Section 127: repealed, on 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) of the Bail Act 2000 (2000 No 38).
 
 </details>
 
@@ -5162,7 +5767,7 @@ Provided that, whether or not any objection is allowed, the Court may direct or 
 
 <details><summary>Amendment history</summary>
 
-- Section 128 was repealed, as from 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) Bail Act 2000 (2000 No 38). *See* [section 75](../2000/38-bail-act-2000.md#DLM69644) of that Act as to the savings provisions.
+- Section 128: repealed, on 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) of the Bail Act 2000 (2000 No 38).
 
 </details>
 
@@ -5192,12 +5797,12 @@ An appellant may at any time after he has given notice of appeal, or after he ha
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was amended by section 5(2) Summary Proceedings Amendment Act 1969 (1969 No 43) by substituting the words “by the informant against the sentence passed on the conviction or by the person convicted against a conviction and the sentence passed on the conviction or against the conviction only, the person convicted,” for the words “against a conviction and the sentence passed on the conviction or against the conviction only, the appellant,” and by section 5(2) of that Act by substituting the words “the person convicted is detained” for the words “the appellant is detained”.
-- Subsection (2) was amended, as from 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) Corrections Act 2004 (2004 No 50) by substituting the word “manager” for the word “Superintendent”. *See* [clause 2](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315413) Corrections Act Commencement Order 2005 (SR 2005/52).
-- Subsection (2) was amended, as from 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) Corrections Act 2004 (2004 No 50) by substituting the word “prison” for the words “penal institution”. *See* [clause 2](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315413) Corrections Act Commencement Order 2005 (SR 2005/52).
-- Subsection (3) was amended by section 5(2) Summary Proceedings Amendment Act 1969 (1969 No 43) by inserting the words “by the person convicted”, and was amended, as from 1 September 1993, by [section 22](../1993/47-summary-proceedings-amendment-act-1993.md#DLM302506) Summary Proceedings Amendment Act 1993 (1993 No 47) by inserting the words “or of any appeal made under section 115D of this Act”.
-- Subsection (4) was amended, as from 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) Corrections Act 2004 (2004 No 50) by substituting the word “manager” for the word “Superintendent” in both places it appeared. *See* [clause 2](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315413) Corrections Act Commencement Order 2005 (SR 2005/52).
-- Subsections (4) and (5) were amended, as from 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) Corrections Act 2004 (2004 No 50) by substituting the word “prison” for the words “penal institution”. *See* [clause 2](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315413) Corrections Act Commencement Order 2005 (SR 2005/52).
+- Section 130(2): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
+- Section 130(2): amended, by section 5(2) of the Summary Proceedings Amendment Act 1969 (1969 No 43).
+- Section 130(3): amended, on 1 September 1993, by [section 22](../1993/47-summary-proceedings-amendment-act-1993.md#DLM302506) of the Summary Proceedings Amendment Act 1993 (1993 No 47).
+- Section 130(3): amended, by section 5(2) of the Summary Proceedings Amendment Act 1969 (1969 No 43).
+- Section 130(4): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
+- Section 130(5): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 
 </details>
 
@@ -5270,15 +5875,13 @@ that party shall be entitled, subject to the order of the High Court, to a retur
 
 <details><summary>Amendment history</summary>
 
-- The item relating to the modified section 135 was amended, as from 30 June 2002, by section 186 Sentencing Act 2002 (2002 No 9), by substituting the words “section 91 of the Sentencing Act 2002” for the words “section 143 of the Criminal Justice Act 1985”. *See* [sections 148 to 160](../2002/9-sentencing-act-2002.md#DLM136897) Sentencing Act 2002 (2002 No 9) for the savings and transitional provisions.
-- Subsection (2) was amended by [section 71(5)](#DLM311813) of this Act by substituting the reference to “the Criminal Records kept pursuant to section 71 of this Act” for a reference to “the Criminal Record Book”.
-- Subsection (3) was amended by [section 150(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) Criminal Justice Act 1985 (1985 No 120) by substituting the words “section 143 of the Criminal Justice Act 1985” for the words “section 50 of the Criminal Justice Act 1954”.
-- Subsection (3) was amended, as from 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) Sentencing Act 2002 (2002 No 9), by substituting the words “section 91 of the Sentencing Act 2002” for the words “section 143 of the Criminal Justice Act 1985”. *See* [sections 148 to 160](../2002/9-sentencing-act-2002.md#DLM136897) Sentencing Act 2002 (2002 No 9) for the savings and transitional provisions. See [clause 2](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131759) Sentencing Act Commencement Order 2002 (SR 2002/176).
-- Subsection (3) third proviso was inserted by section 15 Summary Proceedings Amendment Act (No 2) 1991 (1991 No 105).
-- Subsection (3) third proviso was repealed, as from 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) Bail Act 2000 (2000 No 38). *See* [section 75](../2000/38-bail-act-2000.md#DLM69644) of that Act as to the savings provisions.
-- Subsections (3A) and (3B) were inserted by section 15 Summary Proceedings Amendment Act (No 2) 1991 (1991 No 105).
-- Subsections (3A) and (3B) were repealed, as from 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) Bail Act 2000 (2000 No 38). *See* [section 75](../2000/38-bail-act-2000.md#DLM69644) of that Act as to the savings provisions.
-- Subsection (4) was amended by section 5(2) Summary Proceedings Amendment Act 1969 (1969 No 43) by substituting the words “a party to an appeal” and “that party” (in two places) for the words “the appellant”.
+- Section 135 **modified**: amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9.
+- Section 135(2): amended, by [section 71(5)](#DLM311813) of this Act.
+- Section 135(3): amended, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
+- Section 135(3) third proviso: repealed, on 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) of the Bail Act 2000 (2000 No 38).
+- Section 135(3A): repealed, on 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) of the Bail Act 2000 (2000 No 38).
+- Section 135(3B): repealed, on 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) of the Bail Act 2000 (2000 No 38).
+- Section 135(4): amended, by section 5(2) of the Summary Proceedings Amendment Act 1969 (1969 No 43).
 
 </details>
 
@@ -5298,14 +5901,12 @@ that party shall be entitled, subject to the order of the High Court, to a retur
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 1 December 1991, by section 16 Summary Proceedings Amendment Act (No 2) 1991 (1991 No 105) by inserting the words “or to be detained in custody”.
-- Subsection (1) was amended, as from 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) Corrections Act 2004 (2004 No 50) by substituting the word “prison” for the words “penal institution”. *See* [clause 2](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315413) Corrections Act Commencement Order 2005 (SR 2005/52).
-- Subsection (2) was amended by section 5(2) Summary Proceedings Amendment Act 1969 (1969 No 43) by substituting the words “the person sentenced” and the words “that person” for the words “the appellant”.
-- Subsection (2) was amended, as from 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) Corrections Act 2004 (2004 No 50) by substituting the word “prison” for the words “penal institution”. *See* [clause 2](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315413) Corrections Act Commencement Order 2005 (SR 2005/52).
-- Subsections (2) and (3) were amended, as from 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) Corrections Act 2004 (2004 No 50) by substituting the word “manager” for the word “Superintendent” wherever it appeared. *See* [clause 2](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315413) Corrections Act Commencement Order 2005 (SR 2005/52).
-- Subsection (4) was amended by section 5(2) Summary Proceedings Amendment Act 1969 (1969 No 43) by substituting the words “any party to the appeal” for the words “the appellant”.
-- Subsection (4) was amended, as from 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) Corrections Act 2004 (2004 No 50) by substituting the word “prison” for the words “penal institution”. *See* [clause 2](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315413) Corrections Act Commencement Order 2005 (SR 2005/52).
-- Subsection (4) was amended, as from 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) Corrections Act 2004 (2004 No 50) by substituting the word “manager” for the word “Superintendent” in both places it appeared. *See* [clause 2](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315413) Corrections Act Commencement Order 2005 (SR 2005/52).
+- Section 136(1): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
+- Section 136(2): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
+- Section 136(2): amended, by section 5(2) of the Summary Proceedings Amendment Act 1969 (1969 No 43).
+- Section 136(3): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
+- Section 136(4): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
+- Section 136(4): amended, by section 5(2) of the Summary Proceedings Amendment Act 1969 (1969 No 43).
 
 </details>
 
@@ -5352,18 +5953,16 @@ and the appeal is dismissed for non-prosecution and the Registrar of the High Co
 
 <details><summary>Amendment history</summary>
 
-- The original section 137 (that part before paragraph (a)) was amended, as from 1 January 1970, by section 5(2) Summary Proceedings Amendment Act 1969 by substituting “either party” for “the defendant”.
-- Section 137 was substituted, as from 1 September 1993, by [section 23](../1993/47-summary-proceedings-amendment-act-1993.md#DLM302507) Summary Proceedings Amendment Act 1993 (1993 No 47).
-- Subsection (1)(a) was substituted, as from 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) Sentencing Act 2002 (2002 No 9). *See* [sections 148 to 160](../2002/9-sentencing-act-2002.md#DLM136897) Sentencing Act 2002 (2002 No 9) for the savings and transitional provisions. See [clause 2](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131759) Sentencing Act Commencement Order 2002 (SR 2002/176).
+- Section 137: substituted, on 1 September 1993, by [section 23](../1993/47-summary-proceedings-amendment-act-1993.md#DLM302507) of the Summary Proceedings Amendment Act 1993 (1993 No 47).
+- Section 137(1)(a): substituted, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
 - Section 137(1)(a): amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
-- Subsection (2)(a) was substituted, as from 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) Sentencing Act 2002 (2002 No 9). *See* [sections 148 to 160](../2002/9-sentencing-act-2002.md#DLM136897) Sentencing Act 2002 (2002 No 9) for the savings and transitional provisions. See [clause 2](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131759) Sentencing Act Commencement Order 2002 (SR 2002/176).
+- Section 137(2)(a): substituted, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
 - Section 137(2)(a): amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
-- Subsection (3)(a) was substituted, as from 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) Sentencing Act 2002 (2002 No 9). *See* [sections 148 to 160](../2002/9-sentencing-act-2002.md#DLM136897) Sentencing Act 2002 (2002 No 9) for the savings and transitional provisions. See [clause 2](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131759) Sentencing Act Commencement Order 2002 (SR 2002/176).
+- Section 137(3)(a): substituted, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
 - Section 137(3)(a): amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
-- Subsection (4) was amended, as from 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) Sentencing Act 2002 (2002 No 9), by substituting “community work” for “periodic detention”. *See* [sections 148 to 160](../2002/9-sentencing-act-2002.md#DLM136897) Sentencing Act 2002 (2002 No 9) for the savings and transitional provisions. See [clause 2](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131759) Sentencing Act Commencement Order 2002 (SR 2002/176).
-- Subsection (4) was amended, as from 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) Sentencing Act 2002 (2002 No 9), by substituting “community work centre” for “periodic detention centre”. *See* [sections 148 to 160](../2002/9-sentencing-act-2002.md#DLM136897) Sentencing Act 2002 (2002 No 9) for the savings and transitional provisions. See [clause 2](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131759) Sentencing Act Commencement Order 2002 (SR 2002/176).
-- Subsection (5) was amended, as from 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) Sentencing Act 2002 (2002 No 9), by substituting “controlling officer of the probation area” for “Manager Community Corrections of the district”. *See* [sections 148 to 160](../2002/9-sentencing-act-2002.md#DLM136897) Sentencing Act 2002 (2002 No 9) for the savings and transitional provisions. See [clause 2](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131759) Sentencing Act Commencement Order 2002 (SR 2002/176).
-- Subsection (5)(b) was substituted, as from 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) Sentencing Act 2002 (2002 No 9). *See* [sections 148 to 160](../2002/9-sentencing-act-2002.md#DLM136897) Sentencing Act 2002 (2002 No 9) for the savings and transitional provisions. See [clause 2](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131759) Sentencing Act Commencement Order 2002 (SR 2002/176).
+- Section 137(4): amended, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
+- Section 137(5): amended, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
+- Section 137(5)(b): substituted, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
 
 </details>
 
@@ -5373,7 +5972,7 @@ and the appeal is dismissed for non-prosecution and the Registrar of the High Co
 
 <details><summary>Amendment history</summary>
 
-- Section 137A was repealed, as from 1 September 1993, by [section 23](../1993/47-summary-proceedings-amendment-act-1993.md#DLM302507) Summary Proceedings Amendment Act 1993 (1993 No 47).
+- Section 137A: repealed, on 1 September 1993, by [section 23](../1993/47-summary-proceedings-amendment-act-1993.md#DLM302507) of the Summary Proceedings Amendment Act 1993 (1993 No 47).
 
 </details>
 
@@ -5385,7 +5984,7 @@ and the appeal is dismissed for non-prosecution and the Registrar of the High Co
 
 <details><summary>Amendment history</summary>
 
-- Section 137B was repealed, as from 1 September 1993, by [section 23](../1993/47-summary-proceedings-amendment-act-1993.md#DLM302507) Summary Proceedings Amendment Act 1993 (1993 No 47).
+- Section 137B: repealed, on 1 September 1993, by [section 23](../1993/47-summary-proceedings-amendment-act-1993.md#DLM302507) of the Summary Proceedings Amendment Act 1993 (1993 No 47).
 
 </details>
 
@@ -5397,7 +5996,7 @@ and the appeal is dismissed for non-prosecution and the Registrar of the High Co
 
 <details><summary>Amendment history</summary>
 
-- Section 137C was repealed, as from 1 September 1993, by [section 23](../1993/47-summary-proceedings-amendment-act-1993.md#DLM302507) Summary Proceedings Amendment Act 1993 (1993 No 47).
+- Section 137C: repealed, on 1 September 1993, by [section 23](../1993/47-summary-proceedings-amendment-act-1993.md#DLM302507) of the Summary Proceedings Amendment Act 1993 (1993 No 47).
 
 </details>
 
@@ -5409,7 +6008,7 @@ and the appeal is dismissed for non-prosecution and the Registrar of the High Co
 
 <details><summary>Amendment history</summary>
 
-- Section 137D was repealed, as from 1 September 1993, by [section 23](../1993/47-summary-proceedings-amendment-act-1993.md#DLM302507) Summary Proceedings Amendment Act 1993 (1993 No 47).
+- Section 137D: repealed, on 1 September 1993, by [section 23](../1993/47-summary-proceedings-amendment-act-1993.md#DLM302507) of the Summary Proceedings Amendment Act 1993 (1993 No 47).
 
 </details>
 
@@ -5430,7 +6029,8 @@ and, in cases where the operation of any such order or the operation of the said
 
 <details><summary>Amendment history</summary>
 
-- Subsections (1) and (2) were amended by section 4(1)(f) Summary Proceedings Amendment Act 1961 (1961 No 44) by omitting the words “made under this Act”.
+- Section 138(1): amended, by section 4(1)(f) of the Summary Proceedings Amendment Act 1961 (1961 No 44).
+- Section 138(2): amended, by section 4(1)(f) of the Summary Proceedings Amendment Act 1961 (1961 No 44).
 
 </details>
 
@@ -5440,7 +6040,7 @@ and, in cases where the operation of any such order or the operation of the said
 
 <details><summary>Amendment history</summary>
 
-- Section 139 was repealed, as from 1 August 1987, by section 6 Summary Proceedings Amendment Act (No 2) 1987 (1987 No 172).
+- Section 139: repealed, on 1 August 1987, by section 6 of the Summary Proceedings Amendment Act (No 2) 1987 (1987 No 172).
 
 </details>
 
@@ -5452,7 +6052,7 @@ and, in cases where the operation of any such order or the operation of the said
 
 <details><summary>Amendment history</summary>
 
-- Sections 140-142 were repealed by [section 14(2)](../1967/129-costs-in-criminal-cases-act-1967.md#DLM385070) Costs in Criminal Cases Act 1967 (1967 No 129).
+- Section 140: repealed, by [section 14(2)](../1967/129-costs-in-criminal-cases-act-1967.md#DLM385070) of the Costs in Criminal Cases Act 1967 (1967 No 129).
 
 </details>
 
@@ -5464,7 +6064,7 @@ and, in cases where the operation of any such order or the operation of the said
 
 <details><summary>Amendment history</summary>
 
-- Sections 140-142 were repealed by [section 14(2)](../1967/129-costs-in-criminal-cases-act-1967.md#DLM385070) Costs in Criminal Cases Act 1967 (1967 No 129).
+- Section 141: repealed, by [section 14(2)](../1967/129-costs-in-criminal-cases-act-1967.md#DLM385070) of the Costs in Criminal Cases Act 1967 (1967 No 129).
 
 </details>
 
@@ -5476,7 +6076,7 @@ and, in cases where the operation of any such order or the operation of the said
 
 <details><summary>Amendment history</summary>
 
-- Sections 140-142 were repealed by [section 14(2)](../1967/129-costs-in-criminal-cases-act-1967.md#DLM385070) Costs in Criminal Cases Act 1967 (1967 No 129).
+- Section 142: repealed, by [section 14(2)](../1967/129-costs-in-criminal-cases-act-1967.md#DLM385070) of the Costs in Criminal Cases Act 1967 (1967 No 129).
 
 </details>
 
@@ -5492,7 +6092,7 @@ Where any party to an appeal has been sentenced to detention under the convictio
 
 <details><summary>Amendment history</summary>
 
-- Section 143 was amended by section 5(2) Summary Proceedings Amendment Act 1969 (1969 No 43) by substituting the words “any party to an appeal” for the words “an appellant”, and by substituting the word “the” for the word “his”.
+- Section 143: amended, by section 5(2) of the Summary Proceedings Amendment Act 1969 (1969 No 43).
 
 </details>
 
@@ -5520,7 +6120,9 @@ Provided that, if the High Court refuses to grant leave to appeal to the Court o
 
 <details><summary>Amendment history</summary>
 
-- Subsections (4) to (6) were repealed, as from 1 January 2004, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) Supreme Court Act 2003 (2003 No 53). *See* [sections 50 to 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of that Act for the transitional and savings provisions.
+- Section 144A(4): repealed, on 1 January 2004, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
+- Section 144A(5): repealed, on 1 January 2004, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
+- Section 144A(6): repealed, on 1 January 2004, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 
 </details>
 
@@ -5538,7 +6140,7 @@ Provided that, if the High Court refuses to grant leave to appeal to the Court o
 
 <details><summary>Amendment history</summary>
 
-- Sections 144A and 144B were inserted, as from 1 January 2004, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) Supreme Court Act 2003 (2003 No 53). *See* [sections 50 to 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of that Act for the transitional and savings provisions.
+- Section 144A: inserted, on 1 January 2004, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 
 </details>
 
@@ -5553,7 +6155,7 @@ On an appeal under [section 144](#DLM313122) or [section 144A](#DLM313124) to th
 
 <details><summary>Amendment history</summary>
 
-- Sections 144A and 144B were inserted, as from 1 January 2004, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) Supreme Court Act 2003 (2003 No 53). *See* [sections 50 to 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of that Act for the transitional and savings provisions.
+- Section 144B: inserted, on 1 January 2004, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 
 </details>
 
@@ -7521,11 +8123,17 @@ Any person may apply, by complaint, to a Court presided over by a District Court
 
 <details><summary>Amendment history</summary>
 
-- Paragraph (a)(i) was substituted, as from 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) Relationships (Statutory References) Act 2005 (2005 No 3).
-- Paragraph (a)(ii) was amended, as from 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) Relationships (Statutory References) Act 2005 (2005 No 3) by substituting the words “the complainant's” for the word “his”.
-- Paragraph (c) was substituted by section 24(1) Summary Proceedings Amendment Act 1973 (1973 No 117).
-- Paragraph (c)(iv) to (c)(vii) was substituted, as from 1 October 2003, by [section 34](../2003/39-crimes-amendment-act-2003.md#DLM200436) Crimes Amendment Act 2003 (2003 No 39).
-- Paragraph (c)(viii) to (c)(xi) was repealed, as from 1 October 2003, by [section 34](../2003/39-crimes-amendment-act-2003.md#DLM200436) Crimes Amendment Act 2003 (2003 No 39).
+- Section 186 paragraph (a)(i): substituted, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 186 paragraph (a)(ii): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 186 paragraph (c): substituted, by section 24(1) of the Summary Proceedings Amendment Act 1973 (1973 No 117).
+- Section 186 paragraph (c)(iv): substituted, on 1 October 2003, by [section 34](../2003/39-crimes-amendment-act-2003.md#DLM200436) of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 186 paragraph (c)(v): substituted, on 1 October 2003, by [section 34](../2003/39-crimes-amendment-act-2003.md#DLM200436) of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 186 paragraph (c)(vi): substituted, on 1 October 2003, by [section 34](../2003/39-crimes-amendment-act-2003.md#DLM200436) of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 186 paragraph (c)(vii): substituted, on 1 October 2003, by [section 34](../2003/39-crimes-amendment-act-2003.md#DLM200436) of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 186 paragraph (c)(viii): repealed, on 1 October 2003, by [section 34](../2003/39-crimes-amendment-act-2003.md#DLM200436) of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 186 paragraph (c)(ix): repealed, on 1 October 2003, by [section 34](../2003/39-crimes-amendment-act-2003.md#DLM200436) of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 186 paragraph (c)(x): repealed, on 1 October 2003, by [section 34](../2003/39-crimes-amendment-act-2003.md#DLM200436) of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 186 paragraph (c)(xi): repealed, on 1 October 2003, by [section 34](../2003/39-crimes-amendment-act-2003.md#DLM200436) of the Crimes Amendment Act 2003 (2003 No 39).
 
 </details>
 
@@ -7561,9 +8169,9 @@ Where any person is charged before a Court presided over by a District Court Jud
 
 If a defendant refuses to enter into a bond for keeping the peace when ordered or fails to obtain surety or sureties as required by the order, the Court may order that he be committed to a prison for any period not exceeding 2 months:
 
-Provided that a defendant who has failed to obtain the required surety or sureties shall not be ordered to be committed to a prison if he satisfies the Court that he has taken reasonable steps to obtain them:
+provided that a defendant who has failed to obtain the required surety or sureties shall not be ordered to be committed to a prison if he satisfies the Court that he has taken reasonable steps to obtain them:
 
-Provided further that a defendant who has been committed to a prison shall be immediately released if he enters into the bond, or obtains the required surety or sureties, or before the expiry of the period of his detention satisfies a Court presided over by a District Court Judge that he had taken reasonable steps to obtain the surety or sureties.
+provided further that a defendant who has been committed to a prison shall be immediately released if he enters into the bond, or obtains the required surety or sureties, or before the expiry of the period of his detention satisfies a Court presided over by a District Court Judge that he had taken reasonable steps to obtain the surety or sureties.
 
 1927 No 37 s 19
 
@@ -7608,7 +8216,7 @@ If the person for whose protection a Court has required the defendant to find a 
 <details><summary>Amendment history</summary>
 
 - This heading was substituted for the heading “PROTECTION OF DISTRICT COURT JUDGES AND JUSTICES”, as from 30 June 1998, by [section 44](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427987) Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
-- This heading was substituted for the heading “Protection of District Court Judges, Justices, and Community Magistrates”, as from 20 May 2004, by [section 3](../2004/47-summary-proceedings-amendment-act-2004.md#DLM294369) Summary Proceedings Amendment Act 2004 (2004 No 47).
+- Heading: substituted, on 20 May 2004, by [section 3](../2004/47-summary-proceedings-amendment-act-2004.md#DLM294369) of the Summary Proceedings Amendment Act 2004 (2004 No 47).
 
 </details>
 
@@ -7618,20 +8226,21 @@ If the person for whose protection a Court has required the defendant to find a 
 
 (1) No action shall be brought against any Justice or Community Magistrate for any act done by him, unless he has exceeded his jurisdiction or has acted without jurisdiction.
 
-(2) Where a conviction or order is entered or made or by 1 or more Justices or 1 or more Community Magistrates and a warrant to seize or warrant of commitment is granted thereon bona fide by some other Justice or Community Magistrate, no action shall be brought against the Justice who granted the warrant by reason of any defect in the conviction or order or of any want of jurisdiction in the Justice or Justices or Community Magistrate or Community Magistrates who entered or made it.
+(2) Where a conviction or order is entered or made or by 1 or more Justices or 1 or more Community Magistrates and a warrant to seize property or warrant of commitment is granted thereon bona fide by some other Justice or Community Magistrate, no action shall be brought against the Justice who granted the warrant by reason of any defect in the conviction or order or of any want of jurisdiction in the Justice or Justices or Community Magistrate or Community Magistrates who entered or made it.
 
 1927 No 37 ss 341, 344, 345, 348
 
 <details><summary>Amendment history</summary>
 
-- The heading to section 193 was amended, as from 20 May 2004, by [section 4(1)](../2004/47-summary-proceedings-amendment-act-2004.md#DLM294370) Summary Proceedings Amendment Act 2004 (2004 No 47), by omitting the words “District Court Judge or”.
-- Subsection (1) was amended, as from 30 June 1998, by [section 45(a)](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427988) Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77) by inserting the words “or Community Magistrate”.
-- Subsection (1) was amended, as from 20 May 2004, by [section 4(2)](../2004/47-summary-proceedings-amendment-act-2004.md#DLM294370) Summary Proceedings Amendment Act 2004 (2004 No 47), by omitting the words “District Court Judge or”.
-- Subsection (2) was amended by section 21 Summary Proceedings Amendment Act 1980 (1980 No 84) by omitting the words “or a warrant issued under section 87 of this Act”.
-- Subsection (2) was amended, as from 30 June 1998, by [section 45(b)–(d)](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427988) Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77) by inserting the words “or one or more Community Magistrates”, “or Community Magistrate”, and “or Community Magistrate or Community Magistrates”.
-- Subsection (2) was amended, as from 20 May 2004, by [section 4(3)(a)](../2004/47-summary-proceedings-amendment-act-2004.md#DLM294370) Summary Proceedings Amendment Act 2004 (2004 No 47), by omitting the words “by a District Court Judge or”.
-- Subsection (2) was amended, as from 20 May 2004, by [section 4(3)(b)](../2004/47-summary-proceedings-amendment-act-2004.md#DLM294370) Summary Proceedings Amendment Act 2004 (2004 No 47), by omitting the words “District Court Judge or”.
-- Subsection (2) was amended, as from 9 October 2006, by [section 27](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372288) Summary Proceedings Amendment Act 2006 (2006 No 13) by substituting the words “warrant to seize or warrant” for the words “warrant of distress or”.
+- Section 193 heading: amended, on 20 May 2004, by [section 4(1)](../2004/47-summary-proceedings-amendment-act-2004.md#DLM294370) of the Summary Proceedings Amendment Act 2004 (2004 No 47).
+- Section 193(1): amended, on 20 May 2004, by [section 4(2)](../2004/47-summary-proceedings-amendment-act-2004.md#DLM294370) of the Summary Proceedings Amendment Act 2004 (2004 No 47).
+- Section 193(1): amended, on 30 June 1998, by [section 45(a)](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427988) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
+- Section 193(2): amended, on 13 February 2012, by [section 43](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558709) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 193(2): amended, on 9 October 2006, by [section 27](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372288) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 193(2): amended, on 20 May 2004, by [section 4(3)(a)](../2004/47-summary-proceedings-amendment-act-2004.md#DLM294370) of the Summary Proceedings Amendment Act 2004 (2004 No 47).
+- Section 193(2): amended, on 20 May 2004, by [section 4(3)(b)](../2004/47-summary-proceedings-amendment-act-2004.md#DLM294370) of the Summary Proceedings Amendment Act 2004 (2004 No 47).
+- Section 193(2): amended, on 30 June 1998, by [section 45(b)–(d)](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427988) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
+- Section 193(2): amended, by section 21 of the Summary Proceedings Amendment Act 1980 (1980 No 84).
 
 </details>
 
@@ -7645,9 +8254,9 @@ No action against any Justice or Community Magistrate by any person claiming to 
 
 <details><summary>Amendment history</summary>
 
-- The heading to section 195 was amended, as from 20 May 2004, by [section 5(1)](../2004/47-summary-proceedings-amendment-act-2004.md#DLM294371) Summary Proceedings Amendment Act 2004 (2004 No 47), by omitting the words “District Court Judge or”.
-- Section 194 was amended, as from 30 June 1998, by [section 46](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427989) Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77) by inserting the words “or Community Magistrate”.
-- Section 194 was amended, as from 20 May 2004, by [section 5(2)](../2004/47-summary-proceedings-amendment-act-2004.md#DLM294371) Summary Proceedings Amendment Act 2004 (2004 No 47), by omitting the words “District Court Judge or” in both places they appear.
+- Section 194 heading: amended, on 20 May 2004, by [section 5(1)](../2004/47-summary-proceedings-amendment-act-2004.md#DLM294371) of the Summary Proceedings Amendment Act 2004 (2004 No 47).
+- Section 194: amended, on 20 May 2004, by [section 5(2)](../2004/47-summary-proceedings-amendment-act-2004.md#DLM294371) of the Summary Proceedings Amendment Act 2004 (2004 No 47).
+- Section 194: amended, on 30 June 1998, by [section 46](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427989) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
 
 </details>
 
@@ -7661,8 +8270,8 @@ In any action brought against a Justice or Community Magistrate by a person clai
 
 <details><summary>Amendment history</summary>
 
-- Section 195 was amended, as from 30 June 1998, by [section 47](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427990) Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77) by inserting the words “or Community Magistrate”.
-- Section 195 was amended, as from 20 May 2004, by [section 6](../2004/47-summary-proceedings-amendment-act-2004.md#DLM294372) Summary Proceedings Amendment Act 2004 (2004 No 47), by omitting the words “District Court Judge or” in both places they appear.
+- Section 195: amended, on 20 May 2004, by [section 6](../2004/47-summary-proceedings-amendment-act-2004.md#DLM294372) of the Summary Proceedings Amendment Act 2004 (2004 No 47).
+- Section 195: amended, on 30 June 1998, by [section 47](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427990) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
 
 </details>
 
@@ -7678,9 +8287,9 @@ In any action brought against a Justice or Community Magistrate by a person clai
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended by section 22 Summary Proceedings Amendment Act 1980 (1980 No 84) by substituting the expression “$500” for the expression “$100”.
-- Subsection (1) was amended, as from 30 June 1998, by [section 48](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427991) Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77) by inserting the words “or Community Magistrate”.
-- Subsection (1) was amended, as from 20 May 2004, by [section 7](../2004/47-summary-proceedings-amendment-act-2004.md#DLM294373) Summary Proceedings Amendment Act 2004 (2004 No 47), by omitting the words “District Court Judge or” in each place they occur.
+- Section 196(1): amended, on 20 May 2004, by [section 7](../2004/47-summary-proceedings-amendment-act-2004.md#DLM294373) of the Summary Proceedings Amendment Act 2004 (2004 No 47).
+- Section 196(1): amended, on 30 June 1998, by [section 48](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427991) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
+- Section 196(1): amended, by section 22 of the Summary Proceedings Amendment Act 1980 (1980 No 84).
 
 </details>
 
@@ -7690,7 +8299,7 @@ In any action brought against a Justice or Community Magistrate by a person clai
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was repealed, as from 20 May 2004, by [section 7](../2004/47-summary-proceedings-amendment-act-2004.md#DLM294373) Summary Proceedings Amendment Act 2004 (2004 No 47).
+- Section 196A(1): repealed, on 20 May 2004, by [section 7](../2004/47-summary-proceedings-amendment-act-2004.md#DLM294373) of the Summary Proceedings Amendment Act 2004 (2004 No 47).
 
 </details>
 
@@ -7712,8 +8321,11 @@ Provided that, if he is not so satisfied, the Judge may issue the certificate in
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) in three places, subsection (2) in two places, and subsection (3) and (4) were amended by section 3(2) Summary Proceedings Amendment Act 1979 (1979 No 126) by omitting the words “Magistrate or”.
-- Section 197 was amended, as from 30 June 1998, by [section 49](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427992) Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77) by inserting the words “or Community Magistrate”.
+- Section 197: amended, on 30 June 1998, by [section 49](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427992) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
+- Section 197(1): amended, by section 3(2) of the Summary Proceedings Amendment Act 1979 (1979 No 126).
+- Section 197(2): amended, by section 3(2) of the Summary Proceedings Amendment Act 1979 (1979 No 126).
+- Section 197(3): amended, by section 3(2) of the Summary Proceedings Amendment Act 1979 (1979 No 126).
+- Section 197(4): amended, by section 3(2) of the Summary Proceedings Amendment Act 1979 (1979 No 126).
 
 </details>
 
@@ -7755,9 +8367,9 @@ may issue a search warrant in the prescribed form.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 30 June 1998, by [section 50(a)](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427993) Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77) by inserting the words “or Community Magistrate”.
-- Subsection (1A) was inserted, as from 22 February 2005, by [section 23(5)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333288) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
-- Subsection (6) was amended, as from 30 June 1998, by [section 50(b)](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427993) Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77) by inserting the words “Community Magistrate,”.
+- Section 198(1): amended, on 30 June 1998, by [section 50(a)](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427993) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
+- Section 198(1A): inserted, on 22 February 2005, by [section 23(5)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333288) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 198(6): amended, on 30 June 1998, by [section 50(b)](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427993) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
 
 </details>
 
@@ -7794,7 +8406,7 @@ may issue a search warrant in the prescribed form.
 
 <details><summary>Amendment history</summary>
 
-- Section 198A was inserted by section 2 Summary Proceedings Amendment Act (No 2) 1985 (1985 No 55).
+- Section 198A: inserted, by section 2 of the Summary Proceedings Amendment Act (No 2) 1985 (1985 No 55).
 - Section 198A(1): substituted, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 
 </details>
@@ -7830,7 +8442,7 @@ may issue a search warrant in the prescribed form.
 
 <details><summary>Amendment history</summary>
 
-- Section 198B was inserted, as from 31 October 2003, by [section 3](../2003/110-summary-proceedings-amendment-act-2003.md#DLM220319) Summary Proceedings Amendment Act 2003 (2003 No 110).
+- Section 198B: inserted, on 31 October 2003, by [section 3](../2003/110-summary-proceedings-amendment-act-2003.md#DLM220319) of the Summary Proceedings Amendment Act 2003 (2003 No 110).
 
 </details>
 
@@ -7867,7 +8479,7 @@ an application shall be made by a constable, or by the prosecutor or informant, 
 
 <details><summary>Amendment history</summary>
 
-- Subsection (4)(a) was amended by substituting the reference to “the Crimes Act 1961” for a reference to “the Criminal Appeal Act 1945”.
+- Section 199(4)(a): amended, by substituting the reference to “the Crimes Act 1961” for a reference to “the Criminal Appeal Act 1945”.
 
 </details>
 
@@ -7883,7 +8495,7 @@ Nothing in [sections 198](#DLM314010) and [199](#DLM314018) shall derogate from 
 
 <details><summary>Amendment history</summary>
 
-- This heading was inserted, as from 31 October 2003, by [section 4](../2003/110-summary-proceedings-amendment-act-2003.md#DLM220321) Summary Proceedings Amendment Act 2003 (2003 No 110).
+- Section 200 heading: inserted, on 31 October 2003, by [section 4](../2003/110-summary-proceedings-amendment-act-2003.md#DLM220321) of the Summary Proceedings Amendment Act 2003 (2003 No 110).
 
 </details>
 
@@ -7912,7 +8524,7 @@ For the purposes of this section and [sections 200B to 200P](#DLM314034),—
 
 <details><summary>Amendment history</summary>
 
-- Sections 200A to 200P were inserted, as from 31 October 2003, by [section 4](../2003/110-summary-proceedings-amendment-act-2003.md#DLM220321) Summary Proceedings Amendment Act 2003 (2003 No 110).
+- Section 200A: inserted, on 31 October 2003, by [section 4](../2003/110-summary-proceedings-amendment-act-2003.md#DLM220321) of the Summary Proceedings Amendment Act 2003 (2003 No 110).
 
 </details>
 
@@ -7937,7 +8549,7 @@ For the purposes of this section and [sections 200B to 200P](#DLM314034),—
 
 <details><summary>Amendment history</summary>
 
-- Sections 200A to 200P were inserted, as from 31 October 2003, by [section 4](../2003/110-summary-proceedings-amendment-act-2003.md#DLM220321) Summary Proceedings Amendment Act 2003 (2003 No 110).
+- Section 200B: inserted, on 31 October 2003, by [section 4](../2003/110-summary-proceedings-amendment-act-2003.md#DLM220321) of the Summary Proceedings Amendment Act 2003 (2003 No 110).
 
 </details>
 
@@ -7958,7 +8570,7 @@ For the purposes of this section and [sections 200B to 200P](#DLM314034),—
 
 <details><summary>Amendment history</summary>
 
-- Sections 200A to 200P were inserted, as from 31 October 2003, by [section 4](../2003/110-summary-proceedings-amendment-act-2003.md#DLM220321) Summary Proceedings Amendment Act 2003 (2003 No 110).
+- Section 200C: inserted, on 31 October 2003, by [section 4](../2003/110-summary-proceedings-amendment-act-2003.md#DLM220321) of the Summary Proceedings Amendment Act 2003 (2003 No 110).
 
 </details>
 
@@ -7979,7 +8591,7 @@ For the purposes of this section and [sections 200B to 200P](#DLM314034),—
 
 <details><summary>Amendment history</summary>
 
-- Sections 200A to 200P were inserted, as from 31 October 2003, by [section 4](../2003/110-summary-proceedings-amendment-act-2003.md#DLM220321) Summary Proceedings Amendment Act 2003 (2003 No 110).
+- Section 200D: inserted, on 31 October 2003, by [section 4](../2003/110-summary-proceedings-amendment-act-2003.md#DLM220321) of the Summary Proceedings Amendment Act 2003 (2003 No 110).
 
 </details>
 
@@ -7995,7 +8607,7 @@ For the purposes of this section and [sections 200B to 200P](#DLM314034),—
 
 <details><summary>Amendment history</summary>
 
-- Sections 200A to 200P were inserted, as from 31 October 2003, by [section 4](../2003/110-summary-proceedings-amendment-act-2003.md#DLM220321) Summary Proceedings Amendment Act 2003 (2003 No 110).
+- Section 200E: inserted, on 31 October 2003, by [section 4](../2003/110-summary-proceedings-amendment-act-2003.md#DLM220321) of the Summary Proceedings Amendment Act 2003 (2003 No 110).
 
 </details>
 
@@ -8024,7 +8636,7 @@ For the purposes of this section and [sections 200B to 200P](#DLM314034),—
 
 <details><summary>Amendment history</summary>
 
-- Sections 200A to 200P were inserted, as from 31 October 2003, by [section 4](../2003/110-summary-proceedings-amendment-act-2003.md#DLM220321) Summary Proceedings Amendment Act 2003 (2003 No 110).
+- Section 200F: inserted, on 31 October 2003, by [section 4](../2003/110-summary-proceedings-amendment-act-2003.md#DLM220321) of the Summary Proceedings Amendment Act 2003 (2003 No 110).
 
 </details>
 
@@ -8064,7 +8676,7 @@ For the purposes of this section and [sections 200B to 200P](#DLM314034),—
 
 <details><summary>Amendment history</summary>
 
-- Sections 200A to 200P were inserted, as from 31 October 2003, by [section 4](../2003/110-summary-proceedings-amendment-act-2003.md#DLM220321) Summary Proceedings Amendment Act 2003 (2003 No 110).
+- Section 200G: inserted, on 31 October 2003, by [section 4](../2003/110-summary-proceedings-amendment-act-2003.md#DLM220321) of the Summary Proceedings Amendment Act 2003 (2003 No 110).
 
 </details>
 
@@ -8084,7 +8696,7 @@ For the purposes of this section and [sections 200B to 200P](#DLM314034),—
 
 <details><summary>Amendment history</summary>
 
-- Sections 200A to 200P were inserted, as from 31 October 2003, by [section 4](../2003/110-summary-proceedings-amendment-act-2003.md#DLM220321) Summary Proceedings Amendment Act 2003 (2003 No 110).
+- Section 200H: inserted, on 31 October 2003, by [section 4](../2003/110-summary-proceedings-amendment-act-2003.md#DLM220321) of the Summary Proceedings Amendment Act 2003 (2003 No 110).
 
 </details>
 
@@ -8109,7 +8721,7 @@ For the purposes of this section and [sections 200B to 200P](#DLM314034),—
 
 <details><summary>Amendment history</summary>
 
-- Sections 200A to 200P were inserted, as from 31 October 2003, by [section 4](../2003/110-summary-proceedings-amendment-act-2003.md#DLM220321) Summary Proceedings Amendment Act 2003 (2003 No 110).
+- Section 200I: inserted, on 31 October 2003, by [section 4](../2003/110-summary-proceedings-amendment-act-2003.md#DLM220321) of the Summary Proceedings Amendment Act 2003 (2003 No 110).
 
 </details>
 
@@ -8128,7 +8740,7 @@ The Commissioner of Police and the chief executive of the New Zealand Customs Se
 
 <details><summary>Amendment history</summary>
 
-- Sections 200A to 200P were inserted, as from 31 October 2003, by [section 4](../2003/110-summary-proceedings-amendment-act-2003.md#DLM220321) Summary Proceedings Amendment Act 2003 (2003 No 110).
+- Section 200J: inserted, on 31 October 2003, by [section 4](../2003/110-summary-proceedings-amendment-act-2003.md#DLM220321) of the Summary Proceedings Amendment Act 2003 (2003 No 110).
 
 </details>
 
@@ -8146,7 +8758,7 @@ The Commissioner of Police and the chief executive of the New Zealand Customs Se
 
 <details><summary>Amendment history</summary>
 
-- Sections 200A to 200P were inserted, as from 31 October 2003, by [section 4](../2003/110-summary-proceedings-amendment-act-2003.md#DLM220321) Summary Proceedings Amendment Act 2003 (2003 No 110).
+- Section 200K: inserted, on 31 October 2003, by [section 4](../2003/110-summary-proceedings-amendment-act-2003.md#DLM220321) of the Summary Proceedings Amendment Act 2003 (2003 No 110).
 
 </details>
 
@@ -8163,7 +8775,7 @@ The Commissioner of Police and the chief executive of the New Zealand Customs Se
 
 <details><summary>Amendment history</summary>
 
-- Sections 200A to 200P were inserted, as from 31 October 2003, by [section 4](../2003/110-summary-proceedings-amendment-act-2003.md#DLM220321) Summary Proceedings Amendment Act 2003 (2003 No 110).
+- Section 200L: inserted, on 31 October 2003, by [section 4](../2003/110-summary-proceedings-amendment-act-2003.md#DLM220321) of the Summary Proceedings Amendment Act 2003 (2003 No 110).
 
 </details>
 
@@ -8187,7 +8799,7 @@ The Commissioner of Police and the chief executive of the New Zealand Customs Se
 
 <details><summary>Amendment history</summary>
 
-- Sections 200A to 200P were inserted, as from 31 October 2003, by [section 4](../2003/110-summary-proceedings-amendment-act-2003.md#DLM220321) Summary Proceedings Amendment Act 2003 (2003 No 110).
+- Section 200M: inserted, on 31 October 2003, by [section 4](../2003/110-summary-proceedings-amendment-act-2003.md#DLM220321) of the Summary Proceedings Amendment Act 2003 (2003 No 110).
 
 </details>
 
@@ -8206,7 +8818,7 @@ The Commissioner of Police and the chief executive of the New Zealand Customs Se
 
 <details><summary>Amendment history</summary>
 
-- Sections 200A to 200P were inserted, as from 31 October 2003, by [section 4](../2003/110-summary-proceedings-amendment-act-2003.md#DLM220321) Summary Proceedings Amendment Act 2003 (2003 No 110).
+- Section 200N: inserted, on 31 October 2003, by [section 4](../2003/110-summary-proceedings-amendment-act-2003.md#DLM220321) of the Summary Proceedings Amendment Act 2003 (2003 No 110).
 
 </details>
 
@@ -8229,7 +8841,7 @@ The Commissioner of Police and the chief executive of the New Zealand Customs Se
 
 <details><summary>Amendment history</summary>
 
-- Sections 200A to 200P were inserted, as from 31 October 2003, by [section 4](../2003/110-summary-proceedings-amendment-act-2003.md#DLM220321) Summary Proceedings Amendment Act 2003 (2003 No 110).
+- Section 200N: inserted, on 31 October 2003, by [section 4](../2003/110-summary-proceedings-amendment-act-2003.md#DLM220321) of the Summary Proceedings Amendment Act 2003 (2003 No 110).
 
 </details>
 
@@ -8241,7 +8853,7 @@ A Judge presiding over proceedings in which the issue of a tracking device warra
 
 <details><summary>Amendment history</summary>
 
-- Sections 200A to 200P were inserted, as from 31 October 2003, by [section 4](../2003/110-summary-proceedings-amendment-act-2003.md#DLM220321) Summary Proceedings Amendment Act 2003 (2003 No 110).
+- Section 200P: inserted, on 31 October 2003, by [section 4](../2003/110-summary-proceedings-amendment-act-2003.md#DLM220321) of the Summary Proceedings Amendment Act 2003 (2003 No 110).
 
 </details>
 
@@ -8267,7 +8879,7 @@ An affidavit required for the purposes of this Act may be sworn or affirmed befo
 
 <details><summary>Amendment history</summary>
 
-- Section 202 was amended, as from 30 June 1998, by [section 51](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427994) Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77) by inserting the words “or Community Magistrate”.
+- Section 202: amended, on 30 June 1998, by [section 51](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427994) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
 
 </details>
 
@@ -8292,7 +8904,7 @@ An affidavit required for the purposes of this Act may be sworn or affirmed befo
 - (k) any person may be served with a summons under [section 19B](#DLM311308).
 - (l) a Registrar or bailiff or constable may exercise any power, duty, or function conferred on him or her under [Part 3](#DLM311863), or under any regulations made under this Act as far as they relate to [Part 3](#DLM311863):
 - (m) any fine or any other money payable on any conviction or order made by a Court may be paid, or may be accepted by any person authorised to accept that payment:
-- (n) any act necessary to give effect to a direction under [section 88(3)(fa)](#DLM312264):
+- (n) any act necessary to give effect to a direction under [section 88AE(1)(g)](#DLM4290130):
 - (na) an informant may provide particulars of a reminder notice under section [21](#DLM311346):
 - (o) any other act specified in regulations made under this Act as an act that can be done on Sunday.
 
@@ -8303,15 +8915,16 @@ An affidavit required for the purposes of this Act may be sworn or affirmed befo
 <details><summary>Amendment history</summary>
 
 - Section 203(2)(h): amended, on 29 June 2009, by [section 15](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380046) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
-- Subsection (2)(i) was amended, as from 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) Health Practitioners Competence Assurance Act 2003 (2003 No 48) by omitting the word “registered”. *See* [sections 178 to 227](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205017) of that Act as to the transitional provisions.
-- Subsection (2)(j) was inserted by [section 18](../1976/169-summary-proceedings-amendment-act-1976.md#DLM442160) Summary Proceedings Amendment Act 1976 (1976 No 169).
-- Subsection (2)(k) was inserted by section 17(4) Transport Amendment Act 1980 (1980 No 96), and repealed, as from 1 November 1987, by [section 12](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122233) Summary Proceedings Amendment Act 1987 (1987 No 165).
-- A new subsection (2)(k) was inserted, as from 10 December 1988, by section 18(2) Transport Amendment Act (No 2) 1988 (1988 No 170).
-- Subsection (2)(l) to (n) was inserted, as from 9 October 2006, by [section 28(1)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372289) Summary Proceedings Amendment Act 2006 (2006 No 13).
-- Subsection (2)(na) was inserted, as from 1 March 2007, by [section 28(2)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372289) Summary Proceedings Amendment Act 2006 (2006 No 13).
-- Subsection (2)(o) was inserted, as from 9 October 2006, by [section 28(1)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372289) Summary Proceedings Amendment Act 2006 (2006 No 13).
-- Subsection (3) was amended by section 24 Summary Proceedings Amendment Act 1980 (1980 No 84) by substituting the expression “$150” for the expression “$20” (as substituted by [section 7](../1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27)).
-- Subsection (3) was substituted, as from 9 October 2006, by [section 28(3)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372289) Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 203(2)(i): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 203(2)(j): inserted, by [section 18](../1976/169-summary-proceedings-amendment-act-1976.md#DLM442160) of the Summary Proceedings Amendment Act 1976 (1976 No 169).
+- Section 203(2)(k): inserted, on 10 December 1988, by section 18(2) of the Transport Amendment Act (No 2) 1988 (1988 No 170).
+- Section 203(2)(l): inserted, on 9 October 2006, by [section 28(1)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372289) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 203(2)(m): inserted, on 9 October 2006, by [section 28(1)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372289) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 203(2)(n): inserted, on 9 October 2006, by [section 28(1)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372289) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 203(2)(n): amended, on 13 February 2012, by [section 26](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3556289) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 203(2)(na): inserted, on 1 March 2007, by [section 28(2)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372289) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 203(2)(o): inserted, on 9 October 2006, by [section 28(1)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372289) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 203(3): substituted, on 9 October 2006, by [section 28(3)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372289) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 
 </details>
 
@@ -8333,7 +8946,7 @@ No information, complaint, summons, conviction, sentence, order, bond, warrant, 
 
 <details><summary>Amendment history</summary>
 
-- Section 205 was substituted, as from 1 November 1989, by [section 449](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM155091) Children, Young Persons, and Their Families Act 1989 (1989 No 24).
+- Section 205: substituted, on 1 November 1989, by [section 449](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM155091) of the Children, Young Persons, and Their Families Act 1989 (1989 No 24).
 
 </details>
 
@@ -8353,8 +8966,9 @@ any constable or officer of the Court, with or without the assistance of any oth
 
 <details><summary>Amendment history</summary>
 
-- Section 206 was amended by section 3(a) and (b) Summary Proceedings Amendment Act (No 2) 1982 (1982 No 131) by substituting the expression “3 months” for the expression “10 days”, and by substituting the expression “$1,000” for the expression “$150” (as substituted by section 24 Summary Proceedings Amendment Act 1980 (1980 No 84)).
-- Section 206 was amended, as from 30 June 1998, by [section 52](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427995) Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77) by inserting the words “or Community Magistrate”.
+- Section 206: amended, on 30 June 1998, by [section 52](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427995) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
+- Section 206: amended, by section 3(a) of the Summary Proceedings Amendment Act (No 2) 1982 (1982 No 131).
+- Section 206: amended, by section 3(b) of the Summary Proceedings Amendment Act (No 2) 1982 (1982 No 131).
 
 </details>
 
@@ -8376,8 +8990,9 @@ any constable or officer of the Court, with or without the assistance of any oth
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was amended, as from 30 June 1998, by [section 53](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427996) Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77) by inserting the words “or Community Magistrate”.
-- Subsection (3) was amended, as from 1 November 1987, by [section 13](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122234) Summary Proceedings Amendment Act 1987 (1987 No 165) by substituting the words “Except as provided in regulations made under this Act, no” for the word “No”, and by section 21 Weights and Measures Amendment Act 1991 (1991 No 9) by inserting the words “or employee”.
+- Section 207(2): amended, on 30 June 1998, by [section 53](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427996) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
+- Section 207(3): amended, on 1 July 1991, by section 21 of the Weights and Measures Amendment Act 1991 (1991 No 9).
+- Section 207(3): amended, on 1 November 1987, by [section 13](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122234) of the Summary Proceedings Amendment Act 1987 (1987 No 165).
 
 </details>
 
@@ -8403,11 +9018,7 @@ any constable or officer of the Court, with or without the assistance of any oth
 
 <details><summary>Amendment history</summary>
 
-- Subsection (3) was amended by section 23 Summary Proceedings Amendment Act 1980 (1980 No 84) by omitting the words “or section 105”, and by [section 150(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) Criminal Justice Act 1985 (1985 No 120) by substituting the words “penal institution” for the word “prison”.
-- Subsection (3) was amended, as from 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) Corrections Act 2004 (2004 No 50) by substituting the word “manager” for the word “Superintendent” in both places it appeared. *See* [clause 2](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315413) Corrections Act Commencement Order 2005 (SR 2005/52).
-- Subsection (3) was amended, as from 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) Corrections Act 2004 (2004 No 50) by substituting the word “prison” for the words “penal institution”. *See* [clause 2](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315413) Corrections Act Commencement Order 2005 (SR 2005/52).
-- Subsection (4)(b) was amended, as from 1 July 1989, by [section 86(1)](../1989/44-public-finance-act-1989.md#DLM163175) Public Finance Act 1989 (1989 No 44) by substituting the words “a Crown Bank Account or a Departmental Bank Account in accordance with the Public Finance Act 1989” for the words “the Public Account”.
-- Section 208 was substituted, as from 9 October 2006, by [section 29](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372290) Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 208: substituted, on 9 October 2006, by [section 29](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372290) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 
 </details>
 
@@ -8419,7 +9030,26 @@ Except as expressly provided in the [Children, Young Persons, and Their Families
 
 <details><summary>Amendment history</summary>
 
-- Section 209 was substituted, as from 1 November 1989, by [section 449](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM155091) Children, Young Persons, and Their Families Act 1989 (1989 No 24).
+- Section 209: substituted, on 1 November 1989, by [section 449](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM155091) of the Children, Young Persons, and Their Families Act 1989 (1989 No 24).
+
+</details>
+
+<a id="DLM4296866"></a>
+
+#### 209A Chief executive of Ministry of Justice may approve forms
+
+(1) The chief executive of the Ministry of Justice may approve and issue forms that the chief executive considers necessary for the purposes of this Act, not being forms required to be prescribed by regulations made under this Act.
+
+(2) Without limiting subsection (1),—
+
+- (a) more than 1 form may be approved and issued in relation to the same matter; and
+- (b) a form may be described by any name that the chief executive considers appropriate even though it relates to a matter that is described by a different name under this Act, so long as the form refers to the appropriate provision of this Act.
+
+(3) Every document purporting to be a form approved and issued by the chief executive under and for the purposes of this Act is deemed to have been so approved and issued unless the chief executive otherwise certifies.
+
+<details><summary>Amendment history</summary>
+
+- Section 209A: inserted, on 13 February 2012, by [section 44](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3557918) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 
 </details>
 
@@ -8429,7 +9059,7 @@ Except as expressly provided in the [Children, Young Persons, and Their Families
 
 <details><summary>Amendment history</summary>
 
-- Section 210 was repealed by section 311(1) Customs Act 1966 (1966 No 19).
+- Section 210: repealed, by section 311(1) of the Customs Act 1966 (1966 No 19).
 
 </details>
 
@@ -8481,17 +9111,18 @@ Except as expressly provided in the [Children, Young Persons, and Their Families
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2)(b) was amended, as from 9 October 2006, by [section 30(1)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372292) Summary Proceedings Amendment Act 2006 (2006 No 13) by inserting the words “or any processes” after the words “any proceedings”.
+- Section 212(2)(b): amended, on 9 October 2006, by [section 30(1)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372292) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 212(2)(ca): inserted, on 23 July 2011, by [section 45(1)](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558710) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
-- Subsection (2)(da) and (db) was inserted, as from 9 October 2006, by [section 30(2)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372292) Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 212(2)(da): inserted, on 9 October 2006, by [section 30(2)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372292) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 212(2)(db): inserted, on 9 October 2006, by [section 30(2)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372292) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 212(2)(daa): inserted, on 23 July 2011, by [section 45(2)](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558710) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 212(2)(dab): inserted, on 23 July 2011, by [section 45(2)](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558710) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
-- Subsection (2)(ea) was inserted, as from 23 November 1973, by section 25 Summary Proceedings Amendment Act 1973 (1973 No 117).
-- Subsection (2)(eb) was inserted, as from 1 July 1996, by section 5 Summary Proceedings Amendment Act (No 2) 1995 (1995 No 87). *See* [clause 2](../../../secondary-legislation/pco-drafted/1996/147-summary-proceedings-amendment-act-commencement-order-no-2-1996.md#DLM212166) Summary Proceedings Amendment Act Commencement Order (No 2) 1996 (SR 1996/147).
-- Subsection (2)(eb) was amended, as from 1 January 1998, by [section 44](../1997/92-harassment-act-1997.md#DLM417798) Harassment Act 1997 (1997 No 92) by inserting the words “or the Harassment Act 1997”.
+- Section 212(2)(ea): inserted, on 23 November 1973, by section 25 of the Summary Proceedings Amendment Act 1973 (1973 No 117).
+- Section 212(2)(eb): inserted, on 1 July 1996, by section 5 of the Summary Proceedings Amendment Act (No 2) 1995 (1995 No 87).
+- Section 212(2)(eb): amended, on 1 January 1998, by [section 44](../1997/92-harassment-act-1997.md#DLM417798) of the Harassment Act 1997 (1997 No 92).
 - Section 212(2)(ec): inserted, on 26 June 2008, by [section 13](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380026) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 - Section 212(2)(ed): inserted, on 26 June 2008, by [section 13](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380026) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
-- Subsection (3) was repealed, as from 19 December 1989, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) Regulations (Disallowance) Act 1989 (1989 No 143).
+- Section 212(3): repealed, on 19 December 1989, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) of the Regulations (Disallowance) Act 1989 (1989 No 143).
 
 </details>
 
@@ -8652,9 +9283,9 @@ The enactments specified in [Schedule 3](#DLM314549) are hereby amended in the m
 - Schedule 1 Part 1 section 135: item amended, on 26 June 2008, by [section 14(2)(c)](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380027) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 - Schedule 1 Part 1 section 216F: item inserted, on 26 June 2008, by [section 14(3)](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380027) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 - Schedule 1 Part 1 section 219: item omitted, on 26 June 2008, by [section 14(4)(a)](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380027) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
-- Schedule 1 Part 1 section 219, 223(a) to (c): item inserted, on 26 June 2008, by [section 14(4)(a)](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380027) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
-- Schedule 1 Part 1 section 220, 223(a) to (c): item inserted, on 26 June 2008, by [section 14(4)(a)](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380027) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
-- Schedule 1 Part 1 section 221, 223(a) to (c): item inserted, on 26 June 2008, by [section 14(4)(a)](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380027) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Schedule 1 Part 1 section 219, 223(a): item inserted, on 26 June 2008, by [section 14(4)(a)](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380027) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Schedule 1 Part 1 section 220, 223(b): item inserted, on 26 June 2008, by [section 14(4)(a)](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380027) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Schedule 1 Part 1 section 221, 223(c): item inserted, on 26 June 2008, by [section 14(4)(a)](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380027) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 - Schedule 1 Part 1 section 232(2): item inserted, on 26 June 2008, by [section 14(4)(b)](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380027) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 - Schedule 1 Part 1 section 236(2): item substituted, on 27 March 2008, by [section 4(1)](../2008/18-summary-proceedings-amendment-act-2008.md#DLM1208907) of the Summary Proceedings Amendment Act 2008 (2008 No 18).
 - Schedule 1 Part 1 section 239(2): item amended, on 26 June 2008, by [section 14(4)(d)](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380027) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
@@ -8664,10 +9295,10 @@ The enactments specified in [Schedule 3](#DLM314549) are hereby amended in the m
 - Schedule 1 Part 1 section 252: item inserted, on 26 June 2008, by [section 14(4)(g)](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380027) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 - Schedule 1 Part 1 section 269(2) and (3): item amended, on 26 June 2008, by [section 14(4)(h)](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380027) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 - Schedule 1 Part 1 section 270: item omitted, on 26 June 2008, by [section 14(4)(i)](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380027) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
-- Part 1 was amended, as from 1 October 2003, by [section 34](../2003/39-crimes-amendment-act-2003.md#DLM200436) Crimes Amendment Act 2003 (2003 No 39) by substituting the heading and all the items under the heading relating to Part 10 of the Crimes Act 1961.
-- Part 1 was amended, as from 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) Corrections Act 2004 (2004 No 50) by substituting in the item relating to section 119 of the Crimes Act 1961 the word “prison” for the words “penal institution”. *See* [clause 2](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315413) Corrections Act Commencement Order 2005 (SR 2005/52).
-- Part 1 was amended, as from 20 May 2005, by [section 10](../2005/41-crimes-amendment-act-2005.md#DLM346419) Crimes Amendment Act 2005 (2005 No 41) by substituting the items relating to sections 130 to 142 of the Crimes Act 1961.
-- Part 1 was amended, as from 5 December 2006, by [section 4](../2006/75-crimes-intimate-covert-filming-amendment-act-2006.md#DLM398244) Crimes (Intimate Covert Filming) Amendment Act 2006 (2006 No 75) by inserting the items relating to ss 216H, 216I, and 216J of the Crimes Act 1961.
+- Schedule 1 Part 1: amended, on 1 October 2003, by [section 34](../2003/39-crimes-amendment-act-2003.md#DLM200436) of the Crimes Amendment Act 2003 (2003 No 39).
+- Schedule 1 Part 1: amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
+- Schedule 1 Part 1: amended, on 20 May 2005, by [section 10](../2005/41-crimes-amendment-act-2005.md#DLM346419) of the Crimes Amendment Act 2005 (2005 No 41).
+- Schedule 1 Part 1: amended, on 5 December 2006, by [section 4](../2006/75-crimes-intimate-covert-filming-amendment-act-2006.md#DLM398244) of the Crimes (Intimate Covert Filming) Amendment Act 2006 (2006 No 75).
 
 </details>
 
@@ -9058,8 +9689,7 @@ The enactments specified in [Schedule 3](#DLM314549) are hereby amended in the m
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 was inserted, as from 15 December 1994, by section 9 Summary Proceedings Amendment Act 1994 (1994 No 161).
-- Forms 1 and 2 were amended, as from 30 June 1998, by section [54](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427997) Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77) by inserting the words “Community Magistrate”.
+- Schedule 2: inserted, on 15 December 1994, by section 9 of the Summary Proceedings Amendment Act 1994 (1994 No 161).
 
 </details>
 
@@ -9085,6 +9715,12 @@ District Court Judge/Justice of the Peace/Community Magistrate/ Registrar (not b
 | --- |
 | \*Delete if inapplicable. |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 1: amended, on 30 June 1998, by [section 54](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427997) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
+
+</details>
+
 <a id="DLM314532"></a>
 
 ### 2 Information where defendant is to be proceeded against by indictment
@@ -9106,6 +9742,12 @@ District Court Judge/Justice of the Peace/Community Magistrate/ Registrar (not b
 |  |
 | --- |
 | \*Delete if inapplicable. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 2: amended, on 30 June 1998, by [section 54](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427997) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
+
+</details>
 
 <a id="DLM314533"></a>
 
@@ -9453,12 +10095,14 @@ By omitting this section.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2A was inserted, as from 30 June 1998, by [section 55](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427998) Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
-- The items relating to sections 115D, 115E, 125, and 128 were repealed, as from 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) Bail Act 2000 (2000 No 38). *See* [section 75](../2000/38-bail-act-2000.md#DLM69644) of that Act as to the savings provisions.
-- The item relating to the modified section 135 was amended by omitting the second proviso to subs (3), and subs (3A), as from 1 January 2001, by s 74(2) Bail Act 2000 (2000 No 38). *See* [section 75](../2000/38-bail-act-2000.md#DLM69644) of that Act as to the savings provisions.
-- The item relating to the modified section 135 was amended, as from 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) Sentencing Act 2002 (2002 No 9), by substituting the words “section 91 of the Sentencing Act 2002” for the words “section 143 of the Criminal Justice Act 1985”. *See* [sections 148 to 160](../2002/9-sentencing-act-2002.md#DLM136897) Sentencing Act 2002 (2002 No 9) for the savings and transitional provisions. See [clause 2](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131759) Sentencing Act Commencement Order 2002 (SR 2002/176).
-- The item relating to section 136 was amended, as from 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) Corrections Act 2004 (2004 No 50) by substituting the word “prison” for the words “penal institution” in both places they appeared. *See* [clause 2](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315413) Corrections Act Commencement Order 2005 (SR 2005/52).
-- The item relating to section 136 was amended, as from 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) Corrections Act 2004 (2004 No 50) by substituting the word “manager” for the word “Superintendent” in both places they appeared. *See* [clause 2](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315413) Corrections Act Commencement Order 2005 (SR 2005/52).
+- Schedule 2A: inserted, on 30 June 1998, by [section 55](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427998) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
+- Schedule 2 item section 115D: repealed, on 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) of the Bail Act 2000 (2000 No 38).
+- Schedule 2 item section 115E: repealed, on 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) of the Bail Act 2000 (2000 No 38).
+- Schedule 2 item section 125: repealed, on 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) of the Bail Act 2000 (2000 No 38).
+- Schedule 2 item section 128: repealed, on 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) of the Bail Act 2000 (2000 No 38).
+- Schedule 2 item section 135: amended, by omitting the second proviso to subs (3), and subs (3A), as from 1 January 2001, by s 74(2) Bail Act 2000 (2000 No 38). *See* [section 75](../2000/38-bail-act-2000.md#DLM69644) of that Act as to the savings provisions.
+- Schedule 2 item relating to the modified section 135, amended, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
+- Schedule 2 item section 136: amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 
 </details>
 
@@ -9467,6 +10111,8 @@ By omitting this section.
 ## Schedule 3 Enactments amended
 
 [s 213](#DLM314305)
+
+*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM314550"></a>
 
@@ -9687,26 +10333,26 @@ see section 2
 
 #### 1 Title
 
-This Act is the Summary Proceedings Amendment Act (No 2) 2008.
+This Act is the [Summary Proceedings Amendment Act (No 2) 2008](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1379706).
 
 <a id="DLM1408035"></a>
 
 #### 2 Commencement
 
-(1) This Act (other than this section and [sections 3](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1379712), [8 to 11](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1379716), [13](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380026), and [14](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380027)) comes into force on a date to be appointed by the Governor-General by Order in Council.
+(1) This Act (other than this section and sections 3, 8 to 11, 13, and 14) comes into force on a date to be appointed by the Governor-General by Order in Council.
 
-(2) This section and [sections 3](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1379712), [8 to 11](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1379716), [13](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380026), and [14](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380027) come into force on the day after the date on which this Act receives the Royal assent.
+(2) This section and sections 3, 8 to 11, 13, and 14 come into force on the day after the date on which this Act receives the Royal assent.
 
 <a id="DLM1408044"></a>
 
 #### 20 Transitional provision
 
-(1) If, before the commencement of [section 12](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1379721) of this Act, an information has been laid indictably or a defendant has elected trial by jury under [section 66](#DLM311786), the preliminary hearing must proceed as if this Act had not been passed.
+(1) If, before the commencement of section 12 of this Act, an information has been laid indictably or a defendant has elected trial by jury under section 66, the preliminary hearing must proceed as if this Act had not been passed.
 
-(2) Despite subsection (1), proceedings against a defendant who has elected trial by jury under [section 66](#DLM311786) or in respect of whom an information has been laid indictably, must be conducted in accordance with the principal Act as amended by [section 12](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1379721) of this Act if,—
+(2) Despite subsection (1), proceedings against a defendant who has elected trial by jury under section 66 or in respect of whom an information has been laid indictably, must be conducted in accordance with the principal Act as amended by section 12 of this Act if,—
 
 - (a) before the preliminary hearing has begun, the defendant named in the information absconds and he or she is not located until more than 1 month after the commencement of this Act; or
-- (b) after the commencement of [section 12](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1379721) of this Act,—
+- (b) after the commencement of section 12 of this Act,—
   - (i) the information or one of the informations is withdrawn and another information is substituted; or
   - (ii) an additional information, arising from the same transaction, or set of circumstances, or incident, or series of incidents, is laid; or
   - (iii) an information is laid against another person, charging him or her with an offence arising from the same transaction, or set of circumstances, or incident, or series of incidents, specified in the first information, and the prosecutor wishes the charges against both defendants to be heard together.
@@ -9779,11 +10425,53 @@ Section 5 does not apply to the following legal proceedings:
 - (a) any appeal from the decision in *NZ Police v Selwen* (District Court, Hamilton, CRI 2010-019-003388, 21 June 2010, Marshall DCJ); or
 - (b) any other legal proceedings that expressly challenge the validity of a conviction for an offence against section 223(d), 241(c), or 247(c) of the Crimes Act 1961 on the ground that that provision was not referred to in Part 1 of Schedule 1 of the Summary Proceedings Act 1957 at the date of that conviction, if those proceedings were commenced, and contained that ground, before the date on which this Act receives the Royal assent.
 
+**Summary Proceedings Amendment Act 2011**
+
+2011-07-22
+
+see section 2
+
+<a id="DLM4296895"></a>
+
+#### 1 Title
+
+This Act is the [Summary Proceedings Amendment Act 2011](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3557941).
+
+<a id="DLM4296896"></a>
+
+#### 2 Commencement
+
+(1) The following provisions come into force on the day after the date on which this Act receives the Royal assent:
+
+- (a) section 3:
+- (b) section 17:
+- (c) section 27 (but only to the extent that it relates to section 88B of the Summary Proceedings Act 1957):
+- (d) section 31 (but only to the extent that it relates to section 92I of the Summary Proceedings Act 1957):
+- (e) section 45.
+
+(2) The rest of this Act comes into force on a date appointed by the Governor-General by Order in Council, and 1 or more orders may be made bringing different provisions into force on different dates.
+
+(3) Any provisions of this Act that are not in force on the expiry of the period of 15 months that starts on the date on which this Act receives the Royal assent come into force (despite subsection (2)) on that expiry.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(2): sections 4, 6, 10–16, 18–26, 27 (but only to the extent that it relates to section 88A of the Summary Proceedings Act 1957), 28–30, 31 (except as it relates to section 92I of the Summary Proceedings Act 1957), 32–40, 41(2), 42–44, 46, 47, and Schedules 1, 2, and 3 brought into force, on 13 February 2012, by the [Summary Proceedings Amendment Act 2011 Commencement Order 2011](../../../secondary-legislation/pco-drafted/2011/394-summary-proceedings-amendment-act-2011-commencement-order-2011.md#DLM4118923) (SR 2011/394).
+
+</details>
+
+<a id="DLM4298105"></a>
+
+#### 47 Transitional provisions relating to pre-commencement fines and warrants
+
+(1) The principal Act as amended by this Act applies to the enforcement of any fine whether adjudged, ordered, or deemed to be ordered to be paid before or after the commencement of this Act.
+
+(2) *Amendment(s) incorporated in the Act(s).*
+
 **Notes**
 
 ### 1 General
 
-This is an eprint of the Summary Proceedings Act 1957. The eprint incorporates all the amendments to the Act as at 17 August 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Summary Proceedings Act 1957. The eprint incorporates all the amendments to the Act as at 13 February 2012. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -9793,9 +10481,11 @@ This eprint has not been officialised. For more information about eprints and of
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
+[Summary Proceedings Amendment Act 2011 Commencement Order 2011](../../../secondary-legislation/pco-drafted/2011/394-summary-proceedings-amendment-act-2011-commencement-order-2011.md#DLM4118923) (SR 2011/394)
+
 Adoption Amendment Act 2011 (2011 No 60): [section 7(2)](../2011/60-adoption-amendment-act-2011.md#DLM3314954)
 
-Summary Proceedings Amendment Act 2011 (2011 No 32): [sections 3](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3557947), [17](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558620), [27](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558631), [31](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558636), [45](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558710)
+[Summary Proceedings Amendment Act 2011](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3557941) (2011 No 32)
 
 Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293)
 
