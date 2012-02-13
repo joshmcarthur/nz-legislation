@@ -9,9 +9,9 @@ assent: "1947-10-24"
 
 # District Courts Act 1947
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1947/16-magistrates-courts-act-1947.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1947/16-magistrates-courts-act-1947.md) · [Official version](https://www.legislation.govt.nz/act/public/1947/16/en/2011-07-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1947/16-magistrates-courts-act-1947.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1947/16-magistrates-courts-act-1947.md) · [Official version](https://www.legislation.govt.nz/act/public/1947/16/en/2012-02-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 July 2011
+**Version as at:** 13 February 2012
 
 **Assent:** 24 October 1947
 
@@ -1215,13 +1215,20 @@ Notwithstanding [section 28F](#DLM243295), in any case to which that section wou
 
 <a id="DLM243605"></a>
 
-#### 28I Enforcement of penalties
+#### 28I Enforcement of fines
 
-Where a court exercising jurisdiction under this Part adjudges or orders any sum of money to be paid by a conviction or an order, whether as a fine or for costs or otherwise, the sum may be recovered under [Part 3](../1957/87-summary-proceedings-act-1957.md#DLM311863) of the Summary Proceedings Act 1957; and that Part, with any necessary modifications, shall apply.
+(1) If a court exercising jurisdiction under this Part imposes 1 or more fines, Part 3 of the Summary Proceedings Act 1957 applies subject to any necessary modifications and subject to the modification in subsection (2).
+
+(2) Despite section 90 of the Summary Proceedings Act 1957, the period of imprisonment that the court may impose on the offender for the non-payment of the fine or fines must not exceed, for each fine, the lesser of—
+
+- (a) the maximum term of imprisonment to which the offender was liable on conviction; or
+- (b) a period of 2 years.
+
+(3) In this section, **fine** has the meaning given to it in section 79 of the Summary Proceedings Act 1957.
 
 <details><summary>Amendment history</summary>
 
-- Section 28I: inserted, on 1 May 1981, by section 9 of the District Courts Amendment Act 1980 (1980 No 83).
+- Section 28I: replaced, on 13 February 2012, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
 
 </details>
 
@@ -3878,6 +3885,7 @@ No privilege shall be allowed to any solicitor to exempt him from the jurisdicti
 - (h) *\[Repealed\]*
 - (i) *\[Repealed\]*
 - (ia) prescribing the circumstances in which an order under [section 56A](#DLM243727) or [section 56B](#DLM243729) can be made:
+- (ib) providing for documents to be sent in electronic form under section 108A(1)(c), including (without limitation) provisions for the retention of records that evidence the fact that, and the date and time when, such documents were sent to electronic addresses:
 - (j) regulating and providing for any other matters which were regulated or provided for by the District Courts Rules in force on the date of the passing of this Act:
 - (k) regulating or providing for any other matters which immediately prior to the coming into force of this Act were regulated or provided for by the enactments (repealed by this Act) which are referred to in [Schedule 2](#DLM244612):
 - (l) providing for any other matters in respect of which rules are contemplated or specially authorized by this Act.
@@ -3905,6 +3913,7 @@ No privilege shall be allowed to any solicitor to exempt him from the jurisdicti
 - Section 122(3)(h): repealed, on 31 August 1999, by [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/89-district-courts-amendment-act-no-2-1999.md) of the District Courts Amendment Act (No 2) 1999 (1999 No 89).
 - Section 122(3)(i): repealed, on 31 August 1999, by [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/89-district-courts-amendment-act-no-2-1999.md) of the District Courts Amendment Act (No 2) 1999 (1999 No 89).
 - Section 122(3)(ia): inserted, on 1 July 1992, by [section 8(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/17-district-courts-amendment-act-1992.md) of the District Courts Amendment Act 1992 (1992 No 17).
+- Section 122(3)(ib): inserted, on 13 February 2012, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
 - Section 122(3)(j): amended, on 1 April 1980, pursuant to [section 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 
 </details>
@@ -3915,7 +3924,7 @@ No privilege shall be allowed to any solicitor to exempt him from the jurisdicti
 
 (1) The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
 
-- (a) prescribing fees payable in respect of proceedings, including fees for the service of documents, in the District Court pursuant to this Act or other Acts:
+- (a) prescribing fees payable in respect of proceedings, including fees for the filing and service of documents, in the District Court pursuant to this Act or other Acts:
 - (b) prescribing fees payable to persons giving evidence and to referees and arbitrators in proceedings in the District Court pursuant to this Act or other Acts:
 - (ba) in order to promote access to justice, empowering Registrars or Deputy Registrars to waive, reduce, or postpone the payment of a fee required in connection with a proceeding or an intended proceeding (including a proceeding in a Disputes Tribunal), or to refund, in whole or in part, such a fee that has already been paid, if satisfied on the basis of criteria specified under paragraph (bb) that—
   - (i) the person otherwise responsible for payment of the fee is unable to pay or absorb the fee in whole or in part; or
@@ -3939,6 +3948,7 @@ No privilege shall be allowed to any solicitor to exempt him from the jurisdicti
 <details><summary>Amendment history</summary>
 
 - Section 123: substituted, on 31 August 1999, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/89-district-courts-amendment-act-no-2-1999.md) of the District Courts Amendment Act (No 2) 1999 (1999 No 89).
+- Section 123(1)(a): amended, on 13 February 2012, by [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
 - Section 123(1)(ba): inserted, on 9 October 2001, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/82-district-courts-amendment-act-2001.md) of the District Courts Amendment Act 2001 (2001 No 82).
 - Section 123(1)(bb): inserted, on 9 October 2001, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/82-district-courts-amendment-act-2001.md) of the District Courts Amendment Act 2001 (2001 No 82).
 - Section 123(1)(bc): inserted, on 9 October 2001, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/82-district-courts-amendment-act-2001.md) of the District Courts Amendment Act 2001 (2001 No 82).
@@ -4443,11 +4453,43 @@ Martin Bell,<br>for Clerk of the Executive Council.
 
 Date of notification in *Gazette*: 17 July 2008.
 
+**District Courts Amendment Act 2011**
+
+2011-07-22
+
+see section 2
+
+#### 1 Title
+
+This Act is the [District Courts Amendment Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md).
+
+#### 2 Commencement
+
+(1) Sections 3 and 5 to 8 come into force on the day after the date on which this Act receives the Royal assent.
+
+(2) The rest of this Act comes into force on a date appointed by the Governor-General by Order in Council, and 1 or more orders may be made bringing different provisions into force on different dates.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(2): sections 9, 40, 41, and 44(1) brought into force, on 13 February 2012, by the [District Courts Amendment Act 2011 Commencement Order 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/386-district-courts-amendment-act-2011-commencement-order-2011.md) (SR 2011/386).
+
+</details>
+
+#### 44 Transitional provisions
+
+(1) Section 28I of the principal Act, as inserted by section 9 of this Act, does not apply in respect of any fine (as defined in section 79 of the Summary Proceedings Act 1957) that was imposed before the commencement of section 9 by a District Court in the exercise of its jurisdiction under Part 2A of the principal Act.
+
+(2) A person affected by any order or direction that was made before the commencement of section 22 of this Act by a Registrar under section 84B of the principal Act (as it read immediately before that commencement) may, on and after that commencement, apply to a District Court Judge for a review of the order or direction under section 84N of the principal Act (as it read immediately before that commencement) as if this Act had not been enacted.
+
+(3) If, before the commencement of section 14 of this Act, the examination of a judgment debtor had commenced under section 84B of the principal Act (as it read immediately before that commencement) as to the judgment debtor's means for satisfying the judgment debt, the District Court may, on and after that commencement, do any 1 or more of the things referred to in section 84E(1) of the principal Act (as it read immediately before that commencement) as if this Act had not been enacted.
+
+(4) If, before the commencement of section 23 of this Act, a judgment debtor was examined under section 84B of the principal Act (as it read immediately before that commencement) as to the judgment debtor's means for satisfying the judgment debt, a judgment creditor may, on and after that commencement, apply for an order of community work under section 84O(1) of the principal Act (as it read immediately before that commencement) as if this Act had not been enacted.
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the District Courts Act 1947. The reprint incorporates all the amendments to the Act as at 23 July 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the District Courts Act 1947. The reprint incorporates all the amendments to the Act as at 13 February 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
