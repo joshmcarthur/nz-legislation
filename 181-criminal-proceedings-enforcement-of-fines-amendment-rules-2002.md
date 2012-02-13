@@ -2,6 +2,7 @@
 title: "Criminal Proceedings (Enforcement of Fines) Amendment Rules 2002"
 work: "secondary-legislation/pco-drafted/2002/181"
 number: "SR 2002/181"
+made: "2002-06-13"
 gazetted: "2002-06-20"
 ---
 
@@ -9,9 +10,19 @@ gazetted: "2002-06-20"
 
 # Criminal Proceedings (Enforcement of Fines) Amendment Rules 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/181-criminal-proceedings-enforcement-of-fines-amendment-rules-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/181-criminal-proceedings-enforcement-of-fines-amendment-rules-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/181-criminal-proceedings-enforcement-of-fines-amendment-rules-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/181/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/181-criminal-proceedings-enforcement-of-fines-amendment-rules-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/181-criminal-proceedings-enforcement-of-fines-amendment-rules-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/181-criminal-proceedings-enforcement-of-fines-amendment-rules-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/181/en/2012-02-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-This order is administered in the Ministry of Justice and the Department for Courts.
+**Version as at:** 13 February 2012
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+<details><summary>Amendment history</summary>
+
+- Criminal Proceedings (Enforcement of Fines) Amendment Rules 2002: revoked, on 13 February 2012, pursuant to [rule 6](../2011/397-criminal-proceedings-enforcement-of-fines-rules-2011.md#DLM4120622) of the Criminal Proceedings (Enforcement of Fines) Rules 2011 (SR 2011/397).
+
+</details>
 
 Pursuant to section [409(1)](../../../act/public/1961/43-crimes-act-1961.md#DLM332190) of the [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md#DLM327381) and section [51C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and with the concurrence of the Right Honourable the Chief Justice and at least 2 of the other members of the Rules Committee (of whom at least 1 was a Judge of the High Court), makes the following rules.
 
@@ -180,3 +191,19 @@ These rules, which come into force on 30 June 2002, amend the [Criminal Proceedi
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 20 June 2002.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Criminal Proceedings (Enforcement of Fines) Amendment Rules 2002. The eprint incorporates all the amendments to the rules as at 13 February 2012. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Criminal Proceedings (Enforcement of Fines) Rules 2011](../2011/397-criminal-proceedings-enforcement-of-fines-rules-2011.md#DLM4120612) (SR 2011/397)
