@@ -9,9 +9,9 @@ assent: "2005-06-03"
 
 # Prisoners' and Victims' Claims Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/74/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/74/en/2012-02-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2011
+**Version as at:** 13 February 2012
 
 **Assent:** 3 June 2005
 
@@ -493,7 +493,9 @@ This subpart expires with the close of 30 June 2012.
 - (a) an order under [section 106](../2002/9-sentencing-act-2002.md#DLM136807), [section 108](../2002/9-sentencing-act-2002.md#DLM136810), or [section 110](../2002/9-sentencing-act-2002.md#DLM136814) of the Sentencing Act 2002; or
 - (b) an order under [section 84(1)(b)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM150084) of the Children, Young Persons, and Their Families Act 1989; or
 - (c) an order under [section 283(f) or (g)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153436) of the Children, Young Persons, and Their Families Act 1989; or
-- (d) an order that requires the payment of an amount to compensate, or to make restitution to, the victim of an offence against an enactment.
+- (d) an order that—
+  - (i) requires the payment of an amount to compensate, or to make restitution to, the victim of an offence against an enactment; and
+  - (ii) is declared by the Governor-General, by Order in Council, to be an order of reparation for the purposes of [Part 3](../1957/87-summary-proceedings-act-1957.md#DLM311863) of the Summary Proceedings Act 1957.
 
 (3) Subsection (1)(b) applies regardless of the conditions of a relevant sentence of reparation or order of reparation, for example, any conditions in respect of the following matters:
 
@@ -505,6 +507,7 @@ This subpart expires with the close of 30 June 2012.
 
 - Section 18(1)(a)(i): amended, on 1 July 2011, by [section 144](../2011/4-legal-services-act-2011.md#DLM3143015) of the Legal Services Act 2011 (2011 No 4).
 - Section 18(1)(a)(iii): amended, on 1 July 2011, by [section 144](../2011/4-legal-services-act-2011.md#DLM3143015) of the Legal Services Act 2011 (2011 No 4).
+- Section 18(2) **order of reparation** paragraph (d): replaced, on 13 February 2012, by [section 4](../2011/43-prisoners-and-victims-claims-amendment-act-2011.md#DLM3557507) of the Prisoners' and Victims' Claims Amendment Act 2011 (2011 No 43).
 
 </details>
 
@@ -1406,7 +1409,7 @@ Despite [section 16](#DLM351432) of the principal Act (as in force immediately b
 
 ### 1 General
 
-This is a reprint of the Prisoners’ and Victims’ Claims Act 2005. The reprint incorporates all the amendments to the Act as at 1 July 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Prisoners’ and Victims’ Claims Act 2005. The reprint incorporates all the amendments to the Act as at 13 February 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1446,6 +1449,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Prisoners’ and Victims’ Claims Amendment Act 2011](../2011/43-prisoners-and-victims-claims-amendment-act-2011.md#DLM3557502) (2011 No 43)
 
 Legal Services Act 2011 (2011 No 4): [section 144](../2011/4-legal-services-act-2011.md#DLM3143015)
 
