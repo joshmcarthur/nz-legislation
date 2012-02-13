@@ -9,9 +9,9 @@ assent: "2008-09-16"
 
 # Policing Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/72-policing-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/72-policing-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/72-policing-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/72/en/2011-08-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/72-policing-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/72-policing-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/72-policing-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/72/en/2012-02-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 August 2011
+**Version as at:** 13 February 2012
 
 **Assent:** 16 September 2008
 
@@ -854,9 +854,15 @@ The outcomes mentioned in [section 34(2)(b)](#DLM1351207) are as follows:
 - (a) the Court trying it must enter a verdict for the Police employee concerned; and
 - (b) the employee may recover his or her costs.
 
-(4) In this section, **court process** includes a computer printout to which [section 88](../1957/87-summary-proceedings-act-1957.md#DLM312264) or [93](../1957/87-summary-proceedings-act-1957.md#DLM312531) of the Summary Proceedings Act 1957 applies.
+(4) In this section, **court process** includes a computer printout to which section 88AA or [98](../1957/87-summary-proceedings-act-1957.md#DLM312558) of the Summary Proceedings Act 1957 applies.
 
 1958 No 109 [s 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 44(4): amended, on 13 February 2012, by [section 26](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3556289) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+
+</details>
 
 <a id="DLM1102247"></a>
 
@@ -3085,7 +3091,7 @@ Definition of **police officer** in regulation 2: omit “rank,” and substitut
 
 ### 1 General
 
-This is a reprint of the Policing Act 2008. The reprint incorporates all the amendments to the Act as at 30 August 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Policing Act 2008. The reprint incorporates all the amendments to the Act as at 13 February 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3125,6 +3131,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Summary Proceedings Amendment Act 2011 (2011 No 32): [section 26](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3556289)
 
 [Policing (Storage of Youth Identifying Particulars) Amendment Act 2011](../2011/65-policing-storage-of-youth-identifying-particulars-amendment-act-2011.md#DLM3937702) (2011 No 65)
 
