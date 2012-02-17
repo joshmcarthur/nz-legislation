@@ -10,7 +10,9 @@ gazetted: "2011-08-25"
 
 # Social Security (Income and Cash Assets Exemptions) Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/287-social-security-income-and-cash-assets-exemptions-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/287-social-security-income-and-cash-assets-exemptions-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/287-social-security-income-and-cash-assets-exemptions-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/287/en/2011-09-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/287-social-security-income-and-cash-assets-exemptions-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/287-social-security-income-and-cash-assets-exemptions-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/287-social-security-income-and-cash-assets-exemptions-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/287/en/2012-02-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 17 February 2012
 
 Anand Satyanand, Governor-General
 
@@ -19,6 +21,12 @@ Anand Satyanand, Governor-General
 At Wellington this 22nd day of August 2011
 
 Present:<br>His Excellency the Governor-General in Council
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+These regulations are administered by the Ministry of Social Development.
 
 Pursuant to [sections 132](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and [132AA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -333,9 +341,17 @@ SR 2004/363 [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 #### 20 Application
 
-This Part applies to payments for home-based education and care received by a caregiver on or after 18 November 2004.
+(1) This Part applies to payments for home-based education and care received by a caregiver on or after 18 November 2004.
+
+(2) Despite subclause (1), [regulation 21(2)(a)](#DLM3923810) (as amended on 17 February 2012 by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/4-social-security-income-and-cash-assets-exemptions-amendment-regulations-2012.md) of the Social Security (Income and Cash Assets Exemptions) Amendment Regulations 2012) applies only to payments for home-based education and care received by a caregiver on or after 22 September 2011.
 
 SR 2004/363 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/363-social-security-income-exemption-home-based-care-regulations-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 20(2): inserted, on 17 February 2012, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/4-social-security-income-and-cash-assets-exemptions-amendment-regulations-2012.md) of the Social Security (Income and Cash Assets Exemptions) Amendment Regulations 2012 (SR 2012/4).
+
+</details>
 
 <a id="DLM3923810"></a>
 
@@ -345,12 +361,18 @@ SR 2004/363 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (2) For the purposes of subclause (1), the payment in respect of each child is the greater of—
 
-- (a) $3.15 per hour:
+- (a) $3.27 per hour:
 - (b) the caregiver’s actual expenses per hour of providing home-based education and care to that child in accordance with the code of practice, verified by receipts and supporting documents needed to calculate those expenses provided by the caregiver in a form acceptable to the chief executive.
 
 (3) Any payment to which subclause (1) applies is not income for the purposes of the [Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md).
 
 SR 2004/363 [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/363-social-security-income-exemption-home-based-care-regulations-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 21(2)(a): amended, on 17 February 2012, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/4-social-security-income-and-cash-assets-exemptions-amendment-regulations-2012.md) of the Social Security (Income and Cash Assets Exemptions) Amendment Regulations 2012 (SR 2012/4).
+
+</details>
 
 <a id="DLM3923811"></a>
 
@@ -786,6 +808,93 @@ The regulations specified in the [Schedule](#DLM3923619) are revoked on the comm
 
 (3) This regulation does not limit the provisions of the [Interpretation Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md).
 
+<a id="DLM4304705"></a>
+
+## Part 14 Payments under Sleepover Wages (Settlement) Act 2011
+
+<details><summary>Amendment history</summary>
+
+- Part 14: inserted, on 17 February 2012, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/4-social-security-income-and-cash-assets-exemptions-amendment-regulations-2012.md) of the Social Security (Income and Cash Assets Exemptions) Amendment Regulations 2012 (SR 2012/4).
+
+</details>
+
+<a id="DLM4304706"></a>
+
+#### 49 Interpretation
+
+(1) In this Part, unless the context otherwise requires,—
+
+**Sleepover Act** means the [Sleepover Wages (Settlement) Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/98-sleepover-wages-settlement-act-2011.md)
+
+**specified employer** means—
+
+- (a) Idea Services; or
+- (b) Timata Hou; or
+- (c) any other employer in the health and disability sector to whom [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/98-sleepover-wages-settlement-act-2011.md) of Part 2 of the Sleepover Act applies (with or without modifications) because of an order made under [section 24(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/98-sleepover-wages-settlement-act-2011.md) of the Sleepover Act; or
+- (d) any other employer to whom [subparts 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/98-sleepover-wages-settlement-act-2011.md) and [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/98-sleepover-wages-settlement-act-2011.md) of Part 2 of the Sleepover Act apply (with or without modifications) because of an order made under [section 24(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/98-sleepover-wages-settlement-act-2011.md) of the Sleepover Act.
+
+(2) A term that is defined in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/98-sleepover-wages-settlement-act-2011.md) or [23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/98-sleepover-wages-settlement-act-2011.md) of the Sleepover Act and that is used but not defined in this Part has the same meaning as in section 4 or 23 of the Sleepover Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 49: inserted, on 17 February 2012, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/4-social-security-income-and-cash-assets-exemptions-amendment-regulations-2012.md) of the Social Security (Income and Cash Assets Exemptions) Amendment Regulations 2012 (SR 2012/4).
+
+</details>
+
+<a id="DLM4304711"></a>
+
+#### 50 Application
+
+(1) The exemption in [regulation 51](#DLM4304712) applies on and after the date on which the performance of the sleepover concerned ended.
+
+(2) The exemption in [regulation 52](#DLM4304713) applies only for the first 12 months after the payment concerned is made.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 50: inserted, on 17 February 2012, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/4-social-security-income-and-cash-assets-exemptions-amendment-regulations-2012.md) of the Social Security (Income and Cash Assets Exemptions) Amendment Regulations 2012 (SR 2012/4).
+
+</details>
+
+<a id="DLM4304712"></a>
+
+#### 51 Items declared not to be income
+
+(1) This subclause applies to every payment—
+
+- (a) of back wages that are for a sleepover that began to be performed on or after 1 June 2004; and
+- (b) made by a specified employer, made on or after 18 October 2011, and made to any of the following who is entitled to the payment under any of [sections 14 to 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/98-sleepover-wages-settlement-act-2011.md) of the Sleepover Act:
+  - (i) a current employee:
+  - (ii) a recent employee:
+  - (iii) a historic employee.
+
+(2) Any payment to which subclause (1) applies is not income for the purposes of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 51: inserted, on 17 February 2012, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/4-social-security-income-and-cash-assets-exemptions-amendment-regulations-2012.md) of the Social Security (Income and Cash Assets Exemptions) Amendment Regulations 2012 (SR 2012/4).
+
+</details>
+
+<a id="DLM4304713"></a>
+
+#### 52 Items declared not to be cash assets
+
+(1) This subclause applies to every payment—
+
+- (a) of back wages that are for a sleepover that began to be performed on or after 1 June 2004; and
+- (b) made by a specified employer, made on or after 18 October 2011, and made to any of the following who is entitled to the payment under any of [sections 14 to 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/98-sleepover-wages-settlement-act-2011.md) of the Sleepover Act:
+  - (i) a current employee:
+  - (ii) a recent employee:
+  - (iii) a historic employee.
+
+(2) Any payment to which subclause (1) applies is not cash assets for the purposes of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 52: inserted, on 17 February 2012, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/4-social-security-income-and-cash-assets-exemptions-amendment-regulations-2012.md) of the Social Security (Income and Cash Assets Exemptions) Amendment Regulations 2012 (SR 2012/4).
+
+</details>
+
 <a id="DLM3923619"></a>
 
 ## Schedule Regulations revoked
@@ -810,38 +919,53 @@ The regulations specified in the [Schedule](#DLM3923619) are revoked on the comm
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-<a id="DLM3923893"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on the 28th day after the date of their notification in the *Gazette*, consolidate the following regulations into a single set of regulations:
-
-- [Social Security (Income and Cash Asset Exemptions—Viet Nam Veterans and Their Families Trust Payments) Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/348-social-security-income-and-cash-asset-exemptionsviet-nam-veterans-and-their.md):
-- [Social Security (Income and Cash Assets Exemptions—Canterbury Earthquake) Regulations 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/15-social-security-income-and-cash-assets-exemptionscanterbury-earthquake.md):
-- [Social Security (Income and Cash Assets Exemptions—EVSA (Neville Wallace Memorial) Children’s & Grandchildren’s Trust Payments) Regulations 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/405-social-security-income-and-cash-assets-exemptionsevsa-neville-wallace-memorial.md):
-- [Social Security (Income and Cash Assets Exemptions: Ex Gratia and Compensation Payments Made by the Crown) Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/347-social-security-income-and-cash-assets-exemptions-ex-gratia-and-compensation.md):
-- [Social Security (Income and Cash Assets Exemptions—Lake Alice Compensation or Ex Gratia Payments) Regulations 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/321-social-security-income-and-cash-assets-exemptionslake-alice-compensation-or-ex.md):
-- [Social Security (Income and Cash Assets Exemptions—Payments to Victims of Crime) Regulations 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/404-social-security-income-and-cash-assets-exemptionspayments-to-victims-of-crime.md):
-- [Social Security (Income and Cash Assets Exemptions: Personal Injury from Hepatitis C Infection Contracted Through New Zealand Blood Supply) Regulations 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/377-social-security-income-and-cash-assets-exemptions-personal-injury-from.md):
-- [Social Security (Income and Cash Assets Exemptions: Superannuation Schemes) Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/68-social-security-income-and-cash-assets-exemptions-superannuation-schemes.md):
-- [Social Security (Income and Cash Assets Exemptions—Vietnam Veterans Ex Gratia Payments) Regulations 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/98-social-security-income-and-cash-assets-exemptionsvietnam-veterans-ex-gratia.md):
-- [Social Security (Income Exemption: Health Services and Disability Support Services Funded or Provided by the Crown) Regulations 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/167-social-security-income-exemption-health-services-and-disability-support.md):
-- [Social Security (Income Exemption: Home-based Care) Regulations 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/363-social-security-income-exemption-home-based-care-regulations-2004.md):
-- [Social Security (Income Exemption: Operational Allowances) Regulations 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/55-social-security-income-exemption-operational-allowances-regulations-2007.md).
-
-These regulations revoke, but do not incorporate, the [Social Security (Cash Assets Exemption—Redundancy Payment) Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/448-social-security-cash-assets-exemptionredundancy-payment-regulations-2008.md) because those regulations relate to a programme that has ended.
-
-The regulations also provide exemptions for deposit and settlement payments made by the Crown in purchasing properties in the residential red zone in Christchurch under the terms of a Government offer of purchase. The payments will be exempt from being treated as cash assets for 12 months after each payment is received, and related interest derived on those payments within that period of 12 months will be exempt income.
-
-The various regulations consolidated by these regulations—
-
-- provide that certain payments or amounts are not to be treated as a person's income for the purposes of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) (the **Act**):
-- provide that certain items of cash assets are not to be treated as a person's cash assets for the purposes of the [Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md).
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 25 August 2011.
 
-These regulations are administered by the Ministry of Social Development.
+**Notes**
+
+### 1 General
+
+This is a reprint of the Social Security (Income and Cash Assets Exemptions) Regulations 2011. The reprint incorporates all the amendments to the regulations as at 17 February 2012, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Social Security (Income and Cash Assets Exemptions) Amendment Regulations 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/4-social-security-income-and-cash-assets-exemptions-amendment-regulations-2012.md) (SR 2012/4)
