@@ -10,9 +10,9 @@ gazetted: "2005-06-30"
 
 # Social Security (Long-term Residential Care) Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/183/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/183/en/2012-02-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2011
+**Version as at:** 17 February 2012
 
 Silvia Cartwright, Governor-General
 
@@ -409,12 +409,18 @@ For the purposes of a means assessment as to assets conducted under [section 146
     - (D) a withdrawal that the member has applied to receive from the scheme that the member is permitted to receive under the provisions of the scheme:
 - (j) any payment made to the person by the trust established under the trust deed dated 16 August 2007 and known, on that date, as the Viet Nam Veterans and Their Families Trust, other than a payment of the kind referred to in any of paragraphs (a) to (d) of clause 14.2 of that trust deed:
 - (ja) any amount of income derived by the person from a payment of the kind referred to in paragraph (j):
-- (k) any compensation or *ex gratia* payment of the kind described in [regulation 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/347-social-security-income-and-cash-assets-exemptions-ex-gratia-and-compensation.md) of the Social Security (Income and Cash Assets Exemptions: Ex Gratia and Compensation Payments Made by the Crown) Regulations 2008:
+- (k) any compensation or *ex gratia* payment of the kind described in [regulation 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/287-social-security-income-and-cash-assets-exemptions-regulations-2011.md) of the Social Security (Income and Cash Assets Exemptions) Regulations 2011:
 - (l) any payment made to the person on or after 17 August 2007 by the trust established under the trust deed dated 4 December 1993 and known, on that date, as the EVSA Youth Development Trust, but known immediately before the commencement of this paragraph as the EVSA (Neville Wallace Memorial) Children's & Grandchildren's Trust:
 - (la) for the first 12 months after the payment concerned is made, any payment in relation to the effects of the Canterbury earthquake of 4 September 2010 made to a person on or after 13 September 2010 by the Canterbury Earthquake Commission (a body set up by the National Board of New Zealand Red Cross Incorporated in consultation with the Mayors of Christchurch City, the Waimakariri District, and the Selwyn District, and proposed to be incorporated as a charitable trust under the [Charitable Trusts Act 1957](../../../act/public/1957/18-charitable-trusts-act-1957.md#DLM308795)) out of the fund created by donations made to the Canterbury Earthquake Appeal of New Zealand Red Cross Incorporated (and by money from other sources):
 - (lb) any money paid to a person by the Earthquake Commission continued in existence by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/84-earthquake-commission-act-1993.md) of the Earthquake Commission Act 1993, or by an insurance company,—
   - (i) in respect of the destruction of or any damage to any property caused by the Canterbury earthquake; or
   - (ii) for or towards the costs of renting accommodation in place of residential premises destroyed or made uninhabitable by the Canterbury earthquake:
+- (1c) for the first 12 months after the payment concerned is made, every payment—
+  - (i) of back wages for a sleepover that began to be performed on or after 1 June 2004; and
+  - (ii) made by a specified employer, made on or after 18 October 2011, and made to any of the following who is entitled to the payment under any of [sections 14 to 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/98-sleepover-wages-settlement-act-2011.md) of the Sleepover Act:
+    - (A) a current employee:
+    - (B) a recent employee:
+    - (C) a historic employee:
 - (m) any amount of income derived by the person from a payment of a kind referred to in paragraph (l):
 - (n) any payment made by or on behalf of the Crown to the person because the person is a victim:
 - (o) any amount of income derived by the person from a payment of the kind referred to in paragraph (n).
@@ -469,7 +475,20 @@ For the purposes of a means assessment as to assets conducted under [section 146
 - (a) includes any benefit (as defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Superannuation Schemes Act 1989) provided from, and debited against the member's interest in, the scheme; but
 - (b) does not include a permitted withdrawal or permitted proposed withdrawal that is a transfer (with or without the member's consent) from the scheme to a KiwiSaver scheme or to another non-KiwiSaver scheme.
 
-(1E) In subclause (1)(n), **victim** has the meaning given to it by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/404-social-security-income-and-cash-assets-exemptionspayments-to-victims-of-crime.md) of the Social Security (Income and Cash Assets Exemptions—Payments to Victims of Crime) Regulations 2009.
+(1DA) In subclause (1)(lc),—
+
+**Sleepover Act** means the [Sleepover Wages (Settlement) Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/98-sleepover-wages-settlement-act-2011.md)
+
+**specified employer** means—
+
+- (a) Idea Services; or
+- (b) Timata Hou; or
+- (c) any other employer in the health and disability sector to whom [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/98-sleepover-wages-settlement-act-2011.md) of Part 2 of the Sleepover Act applies because of an order made under [section 24(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/98-sleepover-wages-settlement-act-2011.md) of the Sleepover Act; or
+- (d) any other employer to whom [subparts 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/98-sleepover-wages-settlement-act-2011.md) and [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/98-sleepover-wages-settlement-act-2011.md) of Part 2 of the Sleepover Act apply because of an order made under [section 24(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/98-sleepover-wages-settlement-act-2011.md) of the Sleepover Act.
+
+(1DB) A term that is defined in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/98-sleepover-wages-settlement-act-2011.md) or [23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/98-sleepover-wages-settlement-act-2011.md) of the Sleepover Act and that is used but not defined in subclause (1)(lc) or (1DA) of this regulation has the same meaning as in section 4 or 23 of the Sleepover Act.
+
+(1E) In subclause (1)(n), **victim** has the meaning given to it by [regulation 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/287-social-security-income-and-cash-assets-exemptions-regulations-2011.md) of the Social Security (Income and Cash Assets Exemptions) Regulations 2011.
 
 (2) For the purpose of paragraph (f) of the definition of exempt assets in [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of Part 2 of Schedule 27 of the Act, exempt assets include an amount of assets that represents the total increase in value of the non-exempt assets since the date of the last means assessment.
 
@@ -487,9 +506,11 @@ For the purposes of a means assessment as to assets conducted under [section 146
 - Regulation 10(1)(j): added, on 3 November 2008, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/349-social-security-long-term-residential-care-amendment-regulations-no-4-2008.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 4) 2008 (SR 2008/349).
 - Regulation 10(1)(ja): inserted, on 1 January 2010, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/403-social-security-long-term-residential-care-amendment-regulations-no-4-2009.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 4) 2009 (SR 2009/403).
 - Regulation 10(1)(k): added, on 3 November 2008, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/349-social-security-long-term-residential-care-amendment-regulations-no-4-2008.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 4) 2008 (SR 2008/349).
+- Regulation 10(1)(k): amended, on 17 February 2012, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/5-social-security-long-term-residential-care-amendment-regulations-2012.md) of the Social Security (Long-term Residential Care) Amendment Regulations 2012 (SR 2012/5).
 - Regulation 10(1)(l): added, on 1 January 2010, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/403-social-security-long-term-residential-care-amendment-regulations-no-4-2009.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 4) 2009 (SR 2009/403).
 - Regulation 10(1)(la): inserted, on 16 September 2010, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/321-social-security-long-term-residential-care-amendment-regulations-no-3-2010.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 3) 2010 (SR 2010/321).
 - Regulation 10(1)(lb): inserted, on 24 December 2010, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/485-social-security-long-term-residential-care-amendment-regulations-no-5-2010.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 5) 2010 (SR 2010/485).
+- Regulation 10(1)(1c): inserted, on 17 February 2012, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/5-social-security-long-term-residential-care-amendment-regulations-2012.md) of the Social Security (Long-term Residential Care) Amendment Regulations 2012 (SR 2012/5).
 - Regulation 10(1)(m): added, on 1 January 2010, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/403-social-security-long-term-residential-care-amendment-regulations-no-4-2009.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 4) 2009 (SR 2009/403).
 - Regulation 10(1)(n): added, on 1 January 2010, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/403-social-security-long-term-residential-care-amendment-regulations-no-4-2009.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 4) 2009 (SR 2009/403).
 - Regulation 10(1)(o): added, on 1 January 2010, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/403-social-security-long-term-residential-care-amendment-regulations-no-4-2009.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 4) 2009 (SR 2009/403).
@@ -497,7 +518,10 @@ For the purposes of a means assessment as to assets conducted under [section 146
 - Regulation 10(1B): inserted, on 15 December 2006, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/378-social-security-long-term-residential-care-amendment-regulations-no-3-2006.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 3) 2006 (SR 2006/378).
 - Regulation 10(1C): inserted, on 27 April 2007, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/97-social-security-long-term-residential-care-amendment-regulations-no-2-2007.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2007 (SR 2007/97).
 - Regulation 10(1D): inserted, on 1 May 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/69-social-security-long-term-residential-care-amendment-regulations-no-2-2008.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2008 (SR 2008/69).
+- Regulation 10(1DA): inserted, on 17 February 2012, by [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/5-social-security-long-term-residential-care-amendment-regulations-2012.md) of the Social Security (Long-term Residential Care) Amendment Regulations 2012 (SR 2012/5).
+- Regulation 10(1DB): inserted, on 17 February 2012, by [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/5-social-security-long-term-residential-care-amendment-regulations-2012.md) of the Social Security (Long-term Residential Care) Amendment Regulations 2012 (SR 2012/5).
 - Regulation 10(1E): inserted, on 1 January 2010, by [regulation 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/403-social-security-long-term-residential-care-amendment-regulations-no-4-2009.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 4) 2009 (SR 2009/403).
+- Regulation 10(1E): amended, on 17 February 2012, by [regulation 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/5-social-security-long-term-residential-care-amendment-regulations-2012.md) of the Social Security (Long-term Residential Care) Amendment Regulations 2012 (SR 2012/5).
 
 </details>
 
@@ -587,7 +611,7 @@ Date of notification in *Gazette*: 30 June 2005.
 
 ### 1 General
 
-This is a reprint of the Social Security (Long-term Residential Care) Regulations 2005. The reprint incorporates all the amendments to the regulations as at 1 July 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Social Security (Long-term Residential Care) Regulations 2005. The reprint incorporates all the amendments to the regulations as at 17 February 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -627,6 +651,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Social Security (Long-term Residential Care) Amendment Regulations 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/5-social-security-long-term-residential-care-amendment-regulations-2012.md) (SR 2012/5)
 
 [Social Security (Long-term Residential Care) Amendment Regulations (No 3) 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/180-social-security-long-term-residential-care-amendment-regulations-no-3-2011.md) (SR 2011/180)
 
