@@ -9,9 +9,9 @@ assent: "1977-12-23"
 
 # Wild Animal Control Act 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/111-wild-animal-control-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/111-wild-animal-control-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/111-wild-animal-control-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/111/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/111-wild-animal-control-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/111-wild-animal-control-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/111-wild-animal-control-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/111/en/2012-02-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 July 2010
+**Version as at:** 21 February 2012
 
 **Assent:** 23 December 1977
 
@@ -138,7 +138,7 @@ This Act may be cited as the Wild Animal Control Act 1977.
   - (ii) any chamois, thar, wallaby, or possum *(Trichosurus vulpecula)*:
   - (iii) any goat that is not—
     - (A) held behind effective fences or otherwise constrained; and
-    - (B) identified in accordance with an identification system registered under [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/96-animal-identification-act-1993.md) of the Animal Identification Act 1993 or in accordance with an identification system approved under [section 50](../1993/95-biosecurity-act-1993.md#DLM315356) of the Biosecurity Act 1993 and approved by the Director-General for the purposes of this Act:
+    - (B) identified in accordance with an animal identification device approved under the [National Animal Identification and Tracing Act 2012](../2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430202) or in accordance with an identification system approved under [section 50](../1993/95-biosecurity-act-1993.md#DLM315356) of the Biosecurity Act 1993 and approved by the Director-General for the purposes of this Act:
   - (iv) any pig that is living in a wild state and is not being herded or handled as a domestic animal or kept within an effective fence or enclosure for farming purposes:
   - (v) any member of any species or class of land mammals that the Governor-General may from time to time, by Order in Council, declare to be wild animals for the purposes of this Act; and
 - (b) includes the whole or any part of the carcass of any such animal:
@@ -181,6 +181,7 @@ This Act may be cited as the Wild Animal Control Act 1977.
 - Section 2(1) **wild animal** paragraph (a)(ii): substituted, on 14 December 1979, by section 2(2) of the Wild Animal Control Amendment Act 1979 (1979 No 146).
 - Section 2(1) **wild animal** paragraph (a)(ii): amended, on 1 October 1997, by [section 2(6)](../1997/80-wild-animal-control-amendment-act-1997.md#DLM413161) of the Wild Animal Control Amendment Act 1997 (1997 No 80).
 - Section 2(1) **wild animal** paragraph (a)(iii): substituted, on 25 November 1994, by [section 2(2)](../1994/114-wild-animal-control-amendment-act-1994.md#DLM341465) of the Wild Animal Control Amendment Act 1994 (1994 No 114).
+- Section 2(1) **wild animal** paragraph (a)(iii)(B): amended, on 21 February 2012, by [section 75](../2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430572) of the National Animal Identification and Tracing Act 2012 (2012 No 2).
 - Section 2(1) **wild animal** paragraph (a)(iii)(B): amended, on 7 May 1999, by [section 2](../1999/52-wild-animal-control-amendment-act-1999.md#DLM25228) of the Wild Animal Control Amendment Act 1999 (1999 No 52).
 - Section 2(1) **wild animal** paragraph (c): amended, on 12 October 1982, by section 3(1) of the Wild Animal Control Amendment Act 1982 (1982 No 26).
 - Section 2(1) **wild animal recovery operation**: added, on 1 October 1999, by [section 2(7)](../1997/80-wild-animal-control-amendment-act-1997.md#DLM413161) of the Wild Animal Control Amendment Act 1997 (1997 No 80).
@@ -407,7 +408,7 @@ provided also that nothing in this subsection shall have effect so as to impose 
 - (b) killed by a person who hunts or kills a wild animal on the land with the consent of the owner or occupier; or
 - (c) hunted or killed by the owner or occupier by lawful means; or
 - (d) identified in accordance with an identification system—
-  - (i) registered under [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/96-animal-identification-act-1993.md) of the Animal Identification Act 1993; or
+  - (i) approved under the [National Animal Identification and Tracing Act 2012](../2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430202); or
   - (ii) approved under [section 50](../1993/95-biosecurity-act-1993.md#DLM315356) of the Biosecurity Act 1993 and approved by the Director-General for the purposes of this Act.
 
 (3) The taking or killing of any wild animal shall be deemed to be unlawful where any person takes or kills the animal—
@@ -424,6 +425,7 @@ provided also that nothing in this subsection shall have effect so as to impose 
 <details><summary>Amendment history</summary>
 
 - Section 9(2): substituted, on 7 May 1999, by [section 3](../1999/52-wild-animal-control-amendment-act-1999.md#DLM25229) of the Wild Animal Control Amendment Act 1999 (1999 No 52).
+- Section 9(2)(d)(i): replaced, on 21 February 2012, by [section 75](../2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430572) of the National Animal Identification and Tracing Act 2012 (2012 No 2).
 - Section 9(3)(c): amended, on 1 September 1990, pursuant to [section 101(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990 (1990 No 98).
 - Section 9(3)(c): amended, on 1 January 1981, pursuant to [section 14](../1980/65-trespass-act-1980.md#DLM36961) of the Trespass Act 1980 (1980 No 65).
 - Section 9(4): substituted, on 19 October 1978, by section 2 of the Wild Animal Control Amendment Act 1978 (1978 No 135).
@@ -479,7 +481,7 @@ provided also that nothing in this subsection shall have effect so as to impose 
 - (b) any wild animal for the purposes of any zoo within the meaning of the Zoological Gardens Regulations 1977; or
 - (c) any wild animal for the purposes of operating a safari park.
 
-(2) Notwithstanding anything to the contrary in this section, any person may muster, herd, drive, capture, or convey any wild goat without a permit where the purpose of the mustering, herding, driving, capturing, or conveying of the animal is the immediate slaughter thereof, or the branding thereof as provided for pursuant to [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/96-animal-identification-act-1993.md) of the Animal Identification Act 1993.
+(2) Notwithstanding anything to the contrary in this section, any person may muster, herd, drive, capture, or convey any wild goat without a permit where the purpose of the mustering, herding, driving, capturing, or conveying of the animal is the immediate slaughter thereof, or the identification of it under the [National Animal Identification and Tracing Act 2012](../2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430202).
 
 (3) For the purposes of subsection (1), the following permits and licences shall be effective in relation to any specified wild animal:
 
@@ -537,7 +539,7 @@ provided that a warranted officer shall not enter any dwellinghouse or the enclo
 - Section 12(1): amended, on 14 December 1979, by section 4(1) of the Wild Animal Control Amendment Act 1979 (1979 No 146).
 - Section 12(1)(b): substituted, on 1 October 1997, by [section 6(1)](../1997/80-wild-animal-control-amendment-act-1997.md#DLM413171) of the Wild Animal Control Amendment Act 1997 (1997 No 80).
 - Section 12(1)(c): added, on 1 October 1997, by [section 6(1)](../1997/80-wild-animal-control-amendment-act-1997.md#DLM413171) of the Wild Animal Control Amendment Act 1997 (1997 No 80).
-- Section 12(2): amended, on 25 November 1994, by [section 4(1)](../1994/114-wild-animal-control-amendment-act-1994.md#DLM341467) of the Wild Animal Control Amendment Act 1994 (1994 No 114).
+- Section 12(2): amended, on 21 February 2012, by [section 75](../2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430572) of the National Animal Identification and Tracing Act 2012 (2012 No 2).
 - Section 12(3)(a): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 12(3)(b): amended, on 1 July 1995, pursuant to [section 6(1)(a)](../1995/31-ministry-of-agriculture-and-fisheries-restructuring-act-1995.md#DLM366838) of the Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31).
 - Section 12(3)(b): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
@@ -611,7 +613,7 @@ provided that a warranted officer shall not enter any dwellinghouse or the enclo
 - (a) escapes from its enclosure; or
 - (b) strays while being lawfully captured, conveyed, or held in captivity, for the purposes of farming,—
 
-shall remain the property of the owner if that deer is identified in accordance with an identification system registered under [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/96-animal-identification-act-1993.md) of the Animal Identification Act 1993 or in accordance with an identification system approved under [section 50](../1993/95-biosecurity-act-1993.md#DLM315356) of the Biosecurity Act 1993 and approved by the Director-General for the purposes of this Act.
+shall remain the property of the owner if that deer is identified in accordance with an identification system approved under the [National Animal Identification and Tracing Act 2012](../2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430202) or in accordance with an identification system approved under [section 50](../1993/95-biosecurity-act-1993.md#DLM315356) of the Biosecurity Act 1993 and approved by the Director-General for the purposes of this Act.
 
 (9) Notwithstanding subsection (8), the following provisions apply in relation to any deer on Crown-owned land:
 
@@ -628,6 +630,7 @@ shall remain the property of the owner if that deer is identified in accordance 
 
 - Section 12A: substituted, on 25 November 1994, by [section 5(1)](../1994/114-wild-animal-control-amendment-act-1994.md#DLM341468) of the Wild Animal Control Amendment Act 1994 (1994 No 114).
 - Section 12A(2A): inserted, on 1 October 1997, by [section 7(1)](../1997/80-wild-animal-control-amendment-act-1997.md#DLM413172) of the Wild Animal Control Amendment Act 1997 (1997 No 80).
+- Section 12A(8): amended, on 21 February 2012, by [section 75](../2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430572) of the National Animal Identification and Tracing Act 2012 (2012 No 2).
 - Section 12A(8): amended, on 7 May 1999, by [section 4](../1999/52-wild-animal-control-amendment-act-1999.md#DLM25230) of the Wild Animal Control Amendment Act 1999 (1999 No 52).
 - Section 12A(11): added, on 1 October 1997, by [section 7(2)](../1997/80-wild-animal-control-amendment-act-1997.md#DLM413172) of the Wild Animal Control Amendment Act 1997 (1997 No 80).
 
@@ -647,7 +650,7 @@ shall remain the property of the owner if that deer is identified in accordance 
 
 (3) The Minister may from time to time, by notice in the *Gazette*, specify those areas or places in which safari parks are prohibited.
 
-(4) Any animal that escapes from its enclosure and strays while being lawfully captured, conveyed, or held in captivity for the purposes of a safari park shall remain the property of the owner if that animal is identified in accordance with an identification system registered under [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/96-animal-identification-act-1993.md) of the Animal Identification Act 1993 or in accordance with an identification system approved under [section 50](../1993/95-biosecurity-act-1993.md#DLM315356) of the Biosecurity Act 1993 and approved by the Director-General for the purposes of this Act.
+(4) Any animal that escapes from its enclosure and strays while being lawfully captured, conveyed, or held in captivity for the purposes of a safari park shall remain the property of the owner if that animal is identified in accordance with an identification system approved under the [National Animal Identification and Tracing Act 2012](../2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430202) or in accordance with an identification system approved under [section 50](../1993/95-biosecurity-act-1993.md#DLM315356) of the Biosecurity Act 1993 and approved by the Director-General for the purposes of this Act.
 
 (5) Notwithstanding subsection (4), the following provisions apply in relation to any animal that has escaped from a safari park and is on Crown-owned land:
 
@@ -663,6 +666,7 @@ shall remain the property of the owner if that deer is identified in accordance 
 - Section 12B: inserted, on 25 November 1994, by [section 5(1)](../1994/114-wild-animal-control-amendment-act-1994.md#DLM341468) of the Wild Animal Control Amendment Act 1994 (1994 No 114).
 - Section 12B(1A): inserted, on 1 October 1997, by [section 8](../1997/80-wild-animal-control-amendment-act-1997.md#DLM413173) of the Wild Animal Control Amendment Act 1997 (1997 No 80).
 - Section 12B(1B): inserted, on 1 October 1997, by [section 8](../1997/80-wild-animal-control-amendment-act-1997.md#DLM413173) of the Wild Animal Control Amendment Act 1997 (1997 No 80).
+- Section 12B(4): amended, on 21 February 2012, by [section 75](../2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430572) of the National Animal Identification and Tracing Act 2012 (2012 No 2).
 - Section 12B(4): amended, on 7 May 1999, by [section 5](../1999/52-wild-animal-control-amendment-act-1999.md#DLM25231) of the Wild Animal Control Amendment Act 1999 (1999 No 52).
 
 </details>
@@ -1411,7 +1415,7 @@ The enactments specified in the Schedule are hereby repealed.
 
 ### 1 General
 
-This is a reprint of the Wild Animal Control Act 1977. The reprint incorporates all the amendments to the Act as at 7 July 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Wild Animal Control Act 1977. The reprint incorporates all the amendments to the Act as at 21 February 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1451,6 +1455,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+National Animal Identification and Tracing Act 2012 (2012 No 2): [section 75](../2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430572)
 
 [Wild Animal Control Amendment Act 2010](../2010/92-wild-animal-control-amendment-act-2010.md#DLM3045000) (2010 No 92)
 
