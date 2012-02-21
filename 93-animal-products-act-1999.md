@@ -9,13 +9,13 @@ assent: "1999-09-08"
 
 # Animal Products Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/93-animal-products-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/93-animal-products-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/93-animal-products-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/93/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/93-animal-products-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/93-animal-products-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/93-animal-products-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/93/en/2012-02-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 July 2010
+**Version as at:** 21 February 2012
 
 **Assent:** 8 September 1999
 
-**Commencement:** see section 1(2)–(4)
+**Commencement:** see section 1
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
@@ -4197,7 +4197,7 @@ A person who is required by or under [section 159](#DLM35796) to keep records or
   - (vi) the [Food Act 1981](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md):
   - (vii) the [Medicines Act 1981](../1981/118-medicines-act-1981.md#DLM53789):
   - (viii) the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622):
-  - (viiia) the [Animal Identification Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/96-animal-identification-act-1993.md):
+  - (viiia) the [National Animal Identification and Tracing Act 2012](../2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430202):
   - (viiib) the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221):
   - (ix) the [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191) or the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md):
   - (x) the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md):
@@ -4216,7 +4216,7 @@ A person who is required by or under [section 159](#DLM35796) to keep records or
 - Section 161(5)(a)(ii): repealed, on 1 June 2005, by [section 24(a)](../2005/26-animal-products-amendment-act-2005.md#DLM338089) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 161(5)(a)(iva): inserted, on 1 June 2005, by [section 24(b)](../2005/26-animal-products-amendment-act-2005.md#DLM338089) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 161(5)(a)(ivb): inserted, on 1 June 2005, by [section 24(b)](../2005/26-animal-products-amendment-act-2005.md#DLM338089) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 161(5)(a)(viiia): inserted, on 1 June 2005, by [section 24(c)](../2005/26-animal-products-amendment-act-2005.md#DLM338089) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 161(5)(a)(viiia): replaced, on 21 February 2012, by [section 75](../2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430572) of the National Animal Identification and Tracing Act 2012 (2012 No 2).
 - Section 161(5)(a)(viiib): inserted, on 1 June 2005, by [section 24(c)](../2005/26-animal-products-amendment-act-2005.md#DLM338089) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 161(5)(a)(xia): inserted, on 1 January 2000, by [section 194](142-animal-welfare-act-1999.md#DLM51965) of the Animal Welfare Act 1999 (1999 No 142).
 - Section 161(5)(a)(xib): inserted, on 1 June 2005, by [section 24(d)](../2005/26-animal-products-amendment-act-2005.md#DLM338089) of the Animal Products Amendment Act 2005 (2005 No 26).
@@ -4573,7 +4573,7 @@ District Court Judge<br>(*or* Community Magistrate)<br>(*or* Justice of the Peac
 
 ### 1 General
 
-This is a reprint of the Animal Products Act 1999. The reprint incorporates all the amendments to the Act as at 7 July 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Animal Products Act 1999. The reprint incorporates all the amendments to the Act as at 21 February 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -4613,6 +4613,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+National Animal Identification and Tracing Act 2012 (2012 No 2): [section 75](../2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430572)
 
 [Animal Products Amendment Act 2010](../2010/47-animal-products-amendment-act-2010.md#DLM3039700) (2010 No 47)
 
