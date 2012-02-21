@@ -9,9 +9,9 @@ assent: "1993-08-26"
 
 # Animal Identification Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/96-animal-identification-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/96-animal-identification-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/96-animal-identification-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/96/en/1999-05-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/96-animal-identification-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/96-animal-identification-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/96-animal-identification-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/96/en/2012-02-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 May 1999
+**Version as at:** 21 February 2012
 
 **Assent:** 26 August 1993
 
@@ -22,6 +22,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 This Act is administered by the Ministry of Agriculture and Forestry.
+
+<details><summary>Amendment history</summary>
+
+- Animal Identification Act 1993: repealed, on 21 February 2012, by [section 74](../2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430571) of the National Animal Identification and Tracing Act 2012 (2012 No 2).
+
+</details>
 
 An Act to facilitate the identification of animals, with the object of providing evidence of ownership of animals
 
@@ -238,7 +244,7 @@ The following orders are hereby revoked:
 
 ### 1 General
 
-This is a reprint of the Animal Identification Act 1993. The reprint incorporates all the amendments to the Act as at 7 May 1999, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Animal Identification Act 1993. The reprint incorporates all the amendments to the Act as at 21 February 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -278,5 +284,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+National Animal Identification and Tracing Act 2012 (2012 No 2): [section 74](../2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430571)
 
 [Animal Identification Amendment Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/27-animal-identification-amendment-act-1999.md) (1999 No 27)
