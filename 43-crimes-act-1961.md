@@ -9,9 +9,9 @@ assent: "1961-11-01"
 
 # Crimes Act 1961
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2012-02-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2012-02-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 February 2012
+**Version as at:** 25 February 2012
 
 **Assent:** 1 November 1961
 
@@ -72,6 +72,14 @@ An Act to consolidate and amend the Crimes Act 1908 and certain other enactments
 [Part 13](#DLM331790)—Appeals ([sections 379 to 399](#DLM331791))
 
 [Part 14](#DLM332164)—Miscellaneous provisions ([sections 400 to 415](#DLM332165))
+
+<details><summary>Amendment history</summary>
+
+- Section 1(3): amended, on 25 February 2012, by [section 4](../2012/8-crimes-amendment-act-2012.md#DLM4014007) of the Crimes Amendment Act 2012 (2012 No 8).
+- Section 1(3): amended, on 1 October 2003, by [section 3](../2003/39-crimes-amendment-act-2003.md#DLM199773) of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 1(3): amended, on 6 August 1979, by section 5 of the Crimes Amendment Act 1979 (1979 No 5).
+
+</details>
 
 <a id="DLM327394"></a>
 
@@ -12658,7 +12666,7 @@ Despite section 384A of the Crimes Act 1961, every appeal filed before the comme
 
 ### 1 General
 
-This is a reprint of the Crimes Act 1961. The reprint incorporates all the amendments to the Act as at 13 February 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Crimes Act 1961. The reprint incorporates all the amendments to the Act as at 25 February 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -12698,6 +12706,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Crimes Amendment Act 2012](../2012/8-crimes-amendment-act-2012.md#DLM4014000) (2012 No 8)
 
 [Crimes Amendment Act (No 2) 2011](../2011/34-crimes-amendment-act-no-2-2011.md#DLM3556400) (2011 No 34)
 
