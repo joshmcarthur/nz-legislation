@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Companies Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2012-02-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2011
+**Version as at:** 25 February 2012
 
 **Assent:** 28 September 1993
 
@@ -8483,7 +8483,10 @@ If a licensed insurer may be put into liquidation under or in accordance with th
   - (va) if the company is a financial markets participant, the FMA; or
   - (vi) the Registrar; or
   - (vii) if the company is a licensed insurer, the Reserve Bank of New Zealand; or
+  - (viii) in the case of a company that has been removed from the New Zealand register, the Registrar or a person who, immediately before the company was removed from the New Zealand register, was a person described in subparagraph (ii), (iii), (iv), or (vii); or
 - (d) a resolution of the creditors passed at the watershed meeting held under [section 239AT](#DLM321545).
+
+(2A) However, the court must not appoint a liquidator under subsection (2)(c)(viii) unless the company is restored to the New Zealand register under [section 328](#DLM322855) or [329](#DLM322857).
 
 (3) An Official Assignee may be appointed liquidator of a company only—
 
@@ -8507,6 +8510,8 @@ If a licensed insurer may be put into liquidation under or in accordance with th
 - Section 241(2)(c)(va): inserted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 241(2)(c)(vii): added, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 - Section 241(2)(c)(vii): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 241(2)(c)(viii): inserted, on 25 February 2012, by [regulation 4(1)](../2012/7-companies-amendment-act-2012.md#DLM4013907) of the Companies Amendment Act 2012 (2012 No 7).
+- Section 241(2A): inserted, on 25 February 2012, by [regulation 4(2)](../2012/7-companies-amendment-act-2012.md#DLM4013907) of the Companies Amendment Act 2012 (2012 No 7).
 - Section 241(5): substituted, on 26 April 1999, by [section 3](../1999/19-companies-amendment-act-1999.md#DLM22770) of the Companies Amendment Act 1999 (1999 No 19).
 
 </details>
@@ -11728,14 +11733,21 @@ Where, pursuant to this Act or any regulations under this Act, any action is req
 
 is kept in New Zealand.
 
-(2) The New Zealand register may be divided into different parts which may be kept in such places in New Zealand as the Registrar determines from time to time.
+(2) *\[Repealed\]*
 
-(3) The overseas register must be kept at such place in New Zealand as the Registrar determines from time to time.
+(3) *\[Repealed\]*
 
 (4) The New Zealand register and the overseas register may be kept in such manner as the Registrar thinks fit including, either wholly or partly, by means of a device or facility—
 
 - (a) that records or stores information electronically or by other means; and
 - (b) that permits the information so recorded or stored to be readily inspected or reproduced in usable form.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 360(2): repealed, on 25 February 2012, by [regulation 5](../2012/7-companies-amendment-act-2012.md#DLM4013908) of the Companies Amendment Act 2012 (2012 No 7).
+- Regulation 360(3): repealed, on 25 February 2012, by [regulation 5](../2012/7-companies-amendment-act-2012.md#DLM4013908) of the Companies Amendment Act 2012 (2012 No 7).
+
+</details>
 
 <a id="DLM323204"></a>
 
@@ -11788,20 +11800,13 @@ is kept in New Zealand.
 
 #### 361 Registrar may direct transfer
 
-(1) Subject to this section, the Registrar may direct the transfer of part of the New Zealand register and of any record relating to a company from one place in New Zealand to another place in New Zealand.
+<details><summary>Amendment history</summary>
 
-(2) Except where the company has requested the transfer, the Registrar must not direct the transfer of any part of the New Zealand register or of any record relating to a particular company unless written notice of the proposed transfer is given to the company.
+- Regulation 361: repealed, on 25 February 2012, by [regulation 6](../2012/7-companies-amendment-act-2012.md#DLM4013909) of the Companies Amendment Act 2012 (2012 No 7).
 
-(3) The Registrar must give notice in the *Gazette* of any transfer under subsection (1) as soon as practicable after the transfer is made.
+</details>
 
-(4) Nothing in subsections (2) and (3) applies to the transfer of part of the New Zealand register or of any record relating to a particular company from one place in New Zealand to another place in New Zealand if—
-
-- (a) the New Zealand register is kept by means of a device or facility referred to in [section 360(4)](#DLM323203); and
-- (b) the transfer is of the whole of the register kept in that place.
-
-(5) All the records relating to a particular company must be kept in the same place.
-
-1955 No 63 s 7
+*\[Repealed\]*
 
 <a id="DLM323209"></a>
 
@@ -13946,7 +13951,7 @@ The amendments in Part 1 do not apply to any special resolution passed under sec
 
 ### 1 General
 
-This is a reprint of the Companies Act 1993. The reprint incorporates all the amendments to the Act as at 1 May 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Companies Act 1993. The reprint incorporates all the amendments to the Act as at 25 February 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -13986,6 +13991,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Companies Amendment Act 2012](../2012/7-companies-amendment-act-2012.md#DLM4013902) (2012 No 7)
 
 Financial Markets Authority Act 2011 (2011 No 5): [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793)
 
