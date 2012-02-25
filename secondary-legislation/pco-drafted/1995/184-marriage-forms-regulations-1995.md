@@ -10,9 +10,9 @@ gazetted: "1995-09-07"
 
 # Marriage (Forms) Regulations 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/184-marriage-forms-regulations-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/184-marriage-forms-regulations-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/184-marriage-forms-regulations-1995.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/184/en/2009-01-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/184-marriage-forms-regulations-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/184-marriage-forms-regulations-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/184-marriage-forms-regulations-1995.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/184/en/2012-02-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 January 2009
+**Version as at:** 25 February 2012
 
 Catherine A Tizard, Governor-General
 
@@ -61,8 +61,8 @@ There are hereby prescribed—
 - (c) for a marriage licence under [section 24(1)](../../../act/public/1955/92-marriage-act-1955.md#DLM292310) of the Act, [form 3](#DLM204722):
 - (d) subject to paragraph (da), for a form to be issued under [section 24(1)(b)](../../../act/public/1955/92-marriage-act-1955.md#DLM292310) of the Act by a Registrar for the purpose of returning (under [section 56(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995) information relating to marriages solemnised by marriage celebrants, exempt religious bodies, or under [section 32](../../../act/public/1955/92-marriage-act-1955.md#DLM292333) of the Act, [form 4](#DLM204724):
 - (da) for a form to be issued under [section 24(1)(b)](../../../act/public/1955/92-marriage-act-1955.md#DLM292310) of the Act by a Registrar for the purpose of returning (under [section 56(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995) information relating to marriages solemnised by marriage celebrants, exempt religious bodies, or under [section 32](../../../act/public/1955/92-marriage-act-1955.md#DLM292333) of the Act, which are a change in the form of relationship from civil union, [form 4A](#DLM204727):
-- (e) for a notice to the Registrar-General under subsection (1) of [section 41](../../../act/public/1955/92-marriage-act-1955.md#DLM292372) of the Act from a person who intends to be married in a country other than New Zealand and according to the law of that country and who desires to obtain a certificate under subsection (4) of that section, [form 5](#DLM204730):
-- (f) for a certificate under [section 41(4)](../../../act/public/1955/92-marriage-act-1955.md#DLM292372) of the Act that after proper notices have been given no lawful impediment to a marriage has been shown to the Registrar-General to exist, [form 6](#DLM204733):
+- (e) for an application under [section 41](../../../act/public/1955/92-marriage-act-1955.md#DLM292372) by a person who intends to marry outside New Zealand for a certificate of no impediment, [form 5](#DLM204730):
+- (f) *\[Revoked\]*
 - (g) for a notice to a Registrar under [section 42(1)](../../../act/public/1955/92-marriage-act-1955.md#DLM292373) of the Act from a citizen of a Commonwealth country or the Republic of Ireland resident in New Zealand who desires to marry outside New Zealand, [form 7](#DLM204735):
 - (h) for a certificate issued by a Registrar under subsection (5) of [section 42](../../../act/public/1955/92-marriage-act-1955.md#DLM292373) of the Act that notice of an intended marriage has been given under subsection (1) of that section, [form 8](#DLM204738):
 - (i) for a certificate from a New Zealand representative under [section 43(1)](../../../act/public/1955/92-marriage-act-1955.md#DLM292375) of the Act that the representative has attended the marriage of a New Zealand citizen in a country other than New Zealand and is satisfied that the marriage has been solemnised in accordance with the formalities of the law of that other country, [form 9](#DLM204740).
@@ -75,6 +75,8 @@ There are hereby prescribed—
 - Regulation 3(d): amended, on 24 January 2009, by [section 49(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Regulation 3(da): inserted, on 26 April 2005, by [regulation 3(3)](../2005/84-marriage-forms-amendment-regulations-2005.md#DLM322486) of the Marriage (Forms) Amendment Regulations 2005 (SR 2005/84).
 - Regulation 3(da): amended, on 24 January 2009, by [section 49(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Regulation 3(e): replaced, on 25 February 2012, by [section 5(2)](../../../act/public/2012/13-marriage-amendment-act-2012.md#DLM4014509) of the Marriage Amendment Act 2012 (2012 No 13).
+- Regulation 3(f): revoked, on 25 February 2012, by [section 5(3)](../../../act/public/2012/13-marriage-amendment-act-2012.md#DLM4014509) of the Marriage Amendment Act 2012 (2012 No 13).
 
 </details>
 
@@ -426,51 +428,83 @@ The following regulations are hereby consequentially revoked:
 
 <a id="DLM204730"></a>
 
-### 5 Notice of intended marriage of New Zealand citizen in another country
+### 5 Application for certificate of no impediment
 
-[Section 41](../../../act/public/1955/92-marriage-act-1955.md#DLM292372), Marriage Act 1955
+[r 3(e)](#DLM204703)
 
-Notice No:
+Section 41, Marriage Act 1955
 
-\[*Please print clearly.*\]
+**To**  the Registrar-General
 
-**To** the Registrar-General,
+- (1) I, \[*full name*\], at present residing at \[*place*\], intend to marry \[*full name*\], a national or citizen of \[*country of nationality of partner*\], in \[*country of intended marriage*\].
+- (2) I apply for a certificate of no impediment to my intended marriage.
+- (3) My details are—
 
-PO Box 10 526
+  Name at birth (if different from above):
 
-WELLINGTON
+  Date of birth:
 
-I give notice that I, \[*name*\] a New Zealand citizen, at present residing at \[*place*\] intend to marry \[*name*\] a national or citizen of \[*country of nationality of partner*\] in \[*country of intended marriage*\].
+  Place of birth:
 
-The following particulars are provided to enable searches and inquiries to be made in order to check whether or not there is an impediment to the intended marriage:
+  Father's full name:
 
-- (1) date and year of birth:
-- (2) place of birth:
-- (3) father’s first/given names and surname/family name:
-- (4) father’s surname/family name at birth (if different from above):
-- (5) mother’s first/given names and surname/family name:
-- (6) mother’s surname/family name at birth (if different from above):
-- (7) if previously married or in a civil union—
-  - (a) date of former marriage/civil union:
-  - (b) place of former marriage/civil union:
-  - (c) how and when previous marriage/civil union was dissolved:
-- (8) if not born in New Zealand—
-  - (a) how and when citizenship acquired:
-  - (b) year of arrival in New Zealand:
-- (9) address of parents, if living in New Zealand:
-- (10) name and address of a relative or friend in New Zealand who has known me over a period of time \[*to be completed if no parent living in New Zealand*\]:
+  Father's full name at birth:
 
-Signature of person giving notice:
+  Mother's full name:
 
-Print full name of person giving notice:
+  Mother's full name at birth:
 
-\[*Please see notes on reverse of this form.*\]
+###### Select any of paragraphs 4 to 6 that apply.
 
-**In the course of inquiries, persons named on this form may be contacted**.
+- (4) I have previously been married—
+
+  Date of previous marriage:
+
+  Place of previous marriage:
+
+  How marriage ended:
+
+  Date and place of dissolution (if applicable):
+
+- (5) I have previously been in a civil union—
+
+  Date of previous civil union:
+
+  Place of previous civil union:
+
+  How civil union ended:
+
+  Date and place of dissolution (if applicable):
+
+- (6) *For this paragraph select the statement that applies*.
+
+  *Statement A*
+
+  My mother/father/parents\* live in New Zealand.
+
+  My mother's/father's/parents'\* address is:
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+  *Statement B*
+
+  Neither of my parents live in New Zealand.
+
+  The name and address of a relative/friend\* in New Zealand who has known me over a period of time is:
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+Date:
+
+Signature of applicant:
 
 <details><summary>Amendment history</summary>
 
-- Schedule form 5: substituted, on 26 April 2005, by [regulation 4](../2005/84-marriage-forms-amendment-regulations-2005.md#DLM322487) of the Marriage (Forms) Amendment Regulations 2005 (SR 2005/84).
+- Schedule form 5: replaced, on 25 February 2012, by [section 5(4)(a)](../../../act/public/2012/13-marriage-amendment-act-2012.md#DLM4014509) of the Marriage Amendment Act 2012 (2012 No 13).
 
 </details>
 
@@ -480,15 +514,11 @@ Print full name of person giving notice:
 
 [r 3(f)](#DLM204703)
 
-Notice No:
+<details><summary>Amendment history</summary>
 
-Whereas notice has been given to me that AB, a New Zealand citizen at present residing at \[*specify*\], intends to marry CD, a national or citizen of \[*name of country*\], in \[*name of country*\].
+- Schedule form 6: revoked, on 25 February 2012, by [section 5(4)(b)](../../../act/public/2012/13-marriage-amendment-act-2012.md#DLM4014509) of the Marriage Amendment Act 2012 (2012 No 13).
 
-And whereas such searches and inquiries have been made and such notices have been given as are prescribed by law, I certify that no lawful impediment to the marriage has been shown to me to exist.
-
-Issued at Wellington, New Zealand, this \[*date*\]
-
-Registrar-General:
+</details>
 
 <a id="DLM204735"></a>
 
@@ -616,7 +646,7 @@ Date of notification in *Gazette*: 7 September 1995.
 
 ### 1 General
 
-This is a reprint of the Marriage (Forms) Regulations 1995. It incorporates all the amendments to the regulations as at 24 January 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Marriage (Forms) Regulations 1995. It incorporates all the amendments to the regulations as at 25 February 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -656,6 +686,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Marriage Amendment Act 2012 (2012 No 13): [section 5](../../../act/public/2012/13-marriage-amendment-act-2012.md#DLM4014509)
 
 Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): [section 49(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md)
 
