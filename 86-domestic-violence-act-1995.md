@@ -9,9 +9,9 @@ assent: "1995-12-15"
 
 # Domestic Violence Act 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/86-domestic-violence-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/86-domestic-violence-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/86/en/2011-11-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/86-domestic-violence-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/86-domestic-violence-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/86/en/2012-02-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 November 2011
+**Version as at:** 25 February 2012
 
 **Assent:** 15 December 1995
 
@@ -2849,13 +2849,19 @@ In this Part, unless the context otherwise requires,—
 
 **constable** has the meaning given to it by [section 4](../2008/72-policing-act-2008.md#DLM1102132) of the Policing Act 2008
 
+**District Court** includes a Justice or Justices, or a Community Magistrate or Community Magistrates, presiding over a District Court; but does not include a Registrar
+
 **Police safety order** or **order** means an on-the-spot order issued by a qualified constable under [section 124B](#DLM3071011) in the prescribed form
 
-**qualified constable** means a constable who is of or above the level of position of sergeant.
+**qualified constable** means a constable who is of or above the level of position of sergeant
+
+**Registrar** means any Registrar of a District Court; and includes a Deputy Registrar.
 
 <details><summary>Amendment history</summary>
 
 - Section 124A: inserted, on 1 July 2010, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/43-domestic-violence-amendment-act-2009.md) of the Domestic Violence Amendment Act 2009 (2009 No 43).
+- Section 124A **District Court**: inserted, on 25 February 2012, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/10-domestic-violence-amendment-act-2012.md) of the Domestic Violence Amendment Act 2012 (2012 No 10).
+- Section 124A **Registrar**: inserted, on 25 February 2012, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/10-domestic-violence-amendment-act-2012.md) of the Domestic Violence Amendment Act 2012 (2012 No 10).
 
 </details>
 
@@ -3056,7 +3062,7 @@ On the issue of an order, and for the period that the order is in force,—
 
 #### 124L Contravention of Police safety order
 
-(1) Subsection (2) applies where a person against whom an order is issued refuses or fails to comply with—
+(1) Subsection (2) applies where a person who has been served with an order refuses or fails to comply with—
 
 - (a) the order; or
 - (b) any condition of the order.
@@ -3073,6 +3079,7 @@ On the issue of an order, and for the period that the order is in force,—
 <details><summary>Amendment history</summary>
 
 - Section 124L: inserted, on 1 July 2010, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/43-domestic-violence-amendment-act-2009.md) of the Domestic Violence Amendment Act 2009 (2009 No 43).
+- Section 124L(1): amended, on 25 February 2012, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/10-domestic-violence-amendment-act-2012.md) of the Domestic Violence Amendment Act 2012 (2012 No 10).
 
 </details>
 
@@ -3087,7 +3094,7 @@ On the issue of an order, and for the period that the order is in force,—
 
 (2) A summons served under subsection (1)(b) must be in the prescribed form.
 
-(3) If a person who has been served with a summons under subsection (1)(b) does not attend personally at the place and time specified in the summons, the District Court may issue a warrant, in the prescribed form, to—
+(3) If a person who has been served with a summons under subsection (1)(b) does not attend personally at the place and time specified in the summons, a District Court or Registrar may issue a warrant, in the prescribed form, to—
 
 - (a) arrest him or her; and
 - (b) bring him or her before the court.
@@ -3095,6 +3102,7 @@ On the issue of an order, and for the period that the order is in force,—
 <details><summary>Amendment history</summary>
 
 - Section 124M: inserted, on 1 July 2010, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/43-domestic-violence-amendment-act-2009.md) of the Domestic Violence Amendment Act 2009 (2009 No 43).
+- Section 124M(3): amended, on 25 February 2012, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/10-domestic-violence-amendment-act-2012.md) of the Domestic Violence Amendment Act 2012 (2012 No 10).
 
 </details>
 
@@ -3147,7 +3155,7 @@ On the issue of an order, and for the period that the order is in force,—
 - (a) a person against whom a Police safety order is issued refuses or fails to comply with the order, or any condition of the order; or
 - (b) a person who the District Court is satisfied has refused or failed to comply with a Police safety order does not attend personally at the time and place to which proceedings have been adjourned under section 124N(1)(c)(i).
 
-(2) The District Court may issue a warrant in the prescribed form.
+(2) A District Court or Registrar may issue a warrant in the prescribed form.
 
 (3) A warrant to arrest a person under this section—
 
@@ -3169,6 +3177,7 @@ On the issue of an order, and for the period that the order is in force,—
 <details><summary>Amendment history</summary>
 
 - Section 124O: inserted, on 1 July 2010, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/43-domestic-violence-amendment-act-2009.md) of the Domestic Violence Amendment Act 2009 (2009 No 43).
+- Section 124O(2): amended, on 25 February 2012, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/10-domestic-violence-amendment-act-2012.md) of the Domestic Violence Amendment Act 2012 (2012 No 10).
 
 </details>
 
@@ -3418,7 +3427,7 @@ has effect and may be varied, discharged, and enforced, for the purposes of this
 
 ### 1 General
 
-This is a reprint of the Domestic Violence Act 1995. The reprint incorporates all the amendments to the Act as at 16 November 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Domestic Violence Act 1995. The reprint incorporates all the amendments to the Act as at 25 February 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3458,6 +3467,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Domestic Violence Amendment Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/10-domestic-violence-amendment-act-2012.md) (2012 No 10)
 
 [Domestic Violence Amendment Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/58-domestic-violence-amendment-act-2011.md) (2011 No 58)
 
