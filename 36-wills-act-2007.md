@@ -9,9 +9,9 @@ assent: "2007-08-28"
 
 # Wills Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/36-wills-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/36-wills-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/36-wills-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/36/en/2008-04-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/36-wills-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/36-wills-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/36-wills-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/36/en/2012-02-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 April 2008
+**Version as at:** 25 February 2012
 
 **Assent:** 28 August 2007
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-The Wills Act 2007 is administered by the Ministry of Justice.
+This Act is administered by the Ministry of Justice.
 
 <a id="DLM413276"></a>
 
@@ -188,7 +188,7 @@ Wills Act 1837 [ss 1](../../imperial/1837/26-wills-act-1837-uk.md#DLM11566), [3]
 - (b) is about to comply with an order to train for or join the Armed Forces for operational service; or
 - (c) is about to comply with an order to join a ship as a seafarer.
 
-1955 No 94 [s 6(b)](../1955/94-wills-amendment-act-1955.md#DLM293388), (c); 1969 No 40 [s 2(1)–(3)](../1969/40-wills-amendment-act-1969.md#DLM392342); 2005 No 25 [s 6](../2005/25-wills-amendment-act-2005.md#DLM338022)
+1955 No 94 [s 6(b), (c)](../1955/94-wills-amendment-act-1955.md#DLM293388); 1969 No 40 [s 2(1)–(3)](../1969/40-wills-amendment-act-1969.md#DLM392342); 2005 No 25 [s 6](../2005/25-wills-amendment-act-2005.md#DLM338022)
 
 <a id="DLM413517"></a>
 
@@ -216,15 +216,38 @@ Wills Act 1837 [ss 1](../../imperial/1837/26-wills-act-1837-uk.md#DLM11566), [3]
 (3) The will-maker must—
 
 - (a) sign the document; or
-- (b) acknowledge that a person directed by the will-maker signed the document in the will-maker's presence.
+- (b) direct another person to sign the document on his or her behalf in his or her presence.
 
 (4) At least 2 witnesses must—
 
-- (a) be together in the will-maker's presence when the will-maker complies with subsection (3); and
-- (b) each state on the document, in the will-maker's presence, that the witness was present when the will-maker complied with subsection (3); and
-- (c) each sign the document in the will-maker's presence.
+- (a) be together in the will-maker's presence when the will-maker—
+  - (i) complies with subsection (3); or
+  - (ii) acknowledges that—
+    - (A) he or she signed the document earlier and that the signature on the document is his or her own; or
+    - (B) another person directed by him or her signed the document earlier on his or her behalf in his or her presence; and
+- (b) each sign the document in the will-maker's presence.
+
+(5) As evidence of compliance with subsection (4), at least 2 witnesses may each state on the document, in the will-maker's presence, the following:
+
+- (a) that he or she was present with the other witnesses when the will-maker—
+  - (i) signed the document; or
+  - (ii) acknowledged that he or she signed the document earlier and that the signature on the document is his or her own; or
+  - (iii) directed another person whose signature appears on the document to sign the document on his or her behalf in his or her presence; or
+  - (iv) acknowledged that another person directed by him or her signed the document earlier on his or her behalf in his or her presence; and
+- (b) that he or she signed the document in the will-maker's presence.
+
+(6) No particular form of words is required for the purposes of subsection (5).
 
 Wills Act 1837 [s 9](../../imperial/1837/26-wills-act-1837-uk.md#DLM11588) (UK)
+
+<details><summary>Amendment history</summary>
+
+- Section 11(3): replaced (with effect on 1 November 2007), on 25 February 2012, by [section 4](../2012/22-wills-amendment-act-2012.md#DLM4015407) of the Wills Amendment Act 2012 (2012 No 22).
+- Section 11(4): replaced (with effect on 1 November 2007), on 25 February 2012, by [section 4](../2012/22-wills-amendment-act-2012.md#DLM4015407) of the Wills Amendment Act 2012 (2012 No 22).
+- Section 11(5): inserted (with effect on 1 November 2007), on 25 February 2012, by [section 4](../2012/22-wills-amendment-act-2012.md#DLM4015407) of the Wills Amendment Act 2012 (2012 No 22).
+- Section 11(6): inserted (with effect on 1 November 2007), on 25 February 2012, by [section 4](../2012/22-wills-amendment-act-2012.md#DLM4015407) of the Wills Amendment Act 2012 (2012 No 22).
+
+</details>
 
 <a id="DLM413520"></a>
 
@@ -503,7 +526,7 @@ Wills Act 1837 ss [26](../../imperial/1837/26-wills-act-1837-uk.md#DLM11810), [2
 
 (4) Subsection (2) does not apply if the will makes it clear that the will-maker intended to dispose of the property other than to the grandchild or grandchildren.
 
-Wills Act 1837 [s 33](../../imperial/1837/26-wills-act-1837-uk.md#DLM11818) (UK); [1955 No 94](../1955/94-wills-amendment-act-1955.md#DLM293352) s [16(1)–(4)](../1955/94-wills-amendment-act-1955.md#DLM293817)
+Wills Act 1837 [s 33](../../imperial/1837/26-wills-act-1837-uk.md#DLM11818) (UK); 1955 No 94 [s 16(1)–(4)](../1955/94-wills-amendment-act-1955.md#DLM293817)
 
 <a id="DLM413536"></a>
 
@@ -699,7 +722,7 @@ Wills Act 1837 [s 25](../../imperial/1837/26-wills-act-1837-uk.md#DLM11809) (UK)
 
 **prisoner of war** means a protected prisoner of war as defined in [section 2(1)](../1958/19-geneva-conventions-act-1958.md#DLM318008) of the Geneva Conventions Act 1958.
 
-1955 No 94 ss [3](../1955/94-wills-amendment-act-1955.md#DLM293360), [4](../1955/94-wills-amendment-act-1955.md#DLM293384)
+1955 No 94 [ss 3](../1955/94-wills-amendment-act-1955.md#DLM293360), [4](../1955/94-wills-amendment-act-1955.md#DLM293384)
 
 <a id="DLM413561"></a>
 
@@ -766,9 +789,9 @@ Informal testamentary actions may be proved by any evidence that the High Court 
 
 #### 38 Modification of provisions in application to wills of military or seagoing persons
 
-(1) [Section 13(1)(a)](#DLM413521) and (b) do not apply to a valid will or an informal will if the will-maker was a military or seagoing person when he or she made the will.
+(1) [Section 13(1)(a) and (b)](#DLM413521) do not apply to a valid will or an informal will if the will-maker was a military or seagoing person when he or she made the will.
 
-(2) [Section 15(a)](#DLM413524) and (b) do not apply to a change to a valid will or an informal will if the change is made—
+(2) [Section 15(a) and (b)](#DLM413524) do not apply to a change to a valid will or an informal will if the change is made—
 
 - (a) while the will-maker is a military or seagoing person; and
 - (b) by—
@@ -832,12 +855,12 @@ Informal testamentary actions may be proved by any evidence that the High Court 
 
 - (g) [section 9(4)](#DLM413516) must be read as if it said “of 16 or 17 years”, not “under 18 years”; and
 - (h) [section 10](#DLM413517) does not apply; and
-- (i) [section 11(3)(a)](#DLM413519) and (b) must be read as if the words “at its foot or end” appeared at the end of each of them; and
-- (j) [section 13(2)(c)](#DLM413521) and (d) do not apply; and
-- (k) [section 14](#DLM413522) does not apply; and
-- (l) [section 15(d)](#DLM413524) does not apply; and
+- (i) *\[Repealed\]*
+- (j) [section 13(2)(c) and (d)](#DLM413521) do not apply; and
+- (k) *\[Repealed\]*
+- (l) *\[Repealed\]*
 - (m) [section 16(c)](#DLM413525) must be read as if it did not contain the words “or enters a civil union”; and
-- (n) [section 16(g)](#DLM413525) and (h) do not apply; and
+- (n) [section 16(g)](#DLM413525) does not apply; and
 - (o) [section 18(1), (3), and (4)](#DLM413528) must be read as if they did not contain the words “or enters a civil union”, “or civil union”, and “or entering a civil union”; and
 - (p) [section 18(2)(a)](#DLM413528) does not apply; and
 - (q) [section 19](#DLM413529) must be read as if—
@@ -865,7 +888,39 @@ Informal testamentary actions may be proved by any evidence that the High Court 
 
 (7) For wills made before 5 December 1944, [section 18(2)(b)](#DLM413528) and (3) do not apply.
 
-1955 No 94 [ss 11(5)](../1955/94-wills-amendment-act-1955.md#DLM293805), [13(2)](../1955/94-wills-amendment-act-1955.md#DLM293809), [14(5)](../1955/94-wills-amendment-act-1955.md#DLM293810), [16(6)](../1955/94-wills-amendment-act-1955.md#DLM293817), [(7)](../1955/94-wills-amendment-act-1955.md#DLM293397); 1969 No 40 [ss 2(4)](../1969/40-wills-amendment-act-1969.md#DLM392342), [5](../1969/40-wills-amendment-act-1969.md#DLM392348); 1977 No 55 [ss 2(5)](../1977/55-wills-amendment-act-1977.md#DLM443678), [3(2)](../1977/55-wills-amendment-act-1977.md#DLM443679), [4](../1977/55-wills-amendment-act-1977.md#DLM443682); 2005 No 25 [s 8(1)](../2005/25-wills-amendment-act-2005.md#DLM338026)
+1955 No 94 [ss 11(5)](../1955/94-wills-amendment-act-1955.md#DLM293805), [13(2)](../1955/94-wills-amendment-act-1955.md#DLM293809), [14(5)](../1955/94-wills-amendment-act-1955.md#DLM293810), [16(6), (7)](../1955/94-wills-amendment-act-1955.md#DLM293817); 1969 No 40 [ss 2(4)](../1969/40-wills-amendment-act-1969.md#DLM392342), [5](../1969/40-wills-amendment-act-1969.md#DLM392348); 1977 No 55 [ss 2(5)](../1977/55-wills-amendment-act-1977.md#DLM443678), [3(2)](../1977/55-wills-amendment-act-1977.md#DLM443679), [4](../1977/55-wills-amendment-act-1977.md#DLM443682); 2005 No 25 [s 8(1)](../2005/25-wills-amendment-act-2005.md#DLM338026)
+
+<details><summary>Amendment history</summary>
+
+- Section 40(2)(i): repealed (with effect on 1 November 2007), on 25 February 2012, by [section 5](../2012/22-wills-amendment-act-2012.md#DLM4015408) of the Wills Amendment Act 2012 (2012 No 22).
+- Section 40(2)(k): repealed (with effect on 1 November 2007), on 25 February 2012, by [section 5](../2012/22-wills-amendment-act-2012.md#DLM4015408) of the Wills Amendment Act 2012 (2012 No 22).
+- Section 40(2)(l): repealed (with effect on 1 November 2007), on 25 February 2012, by [section 5](../2012/22-wills-amendment-act-2012.md#DLM4015408) of the Wills Amendment Act 2012 (2012 No 22).
+- Section 40(2)(n): replaced (with effect on 1 November 2007), on 25 February 2012, by [section 5](../2012/22-wills-amendment-act-2012.md#DLM4015408) of the Wills Amendment Act 2012 (2012 No 22).
+
+</details>
+
+<a id="DLM4328104"></a>
+
+#### 40A Application of Wills (Validity) Amendment Act 2012
+
+(1) [Sections 11](#DLM413519) and [40](#DLM413568) as amended by the [Wills Amendment Act 2012](../2012/22-wills-amendment-act-2012.md#DLM4015402) apply (instead of those sections as in force before they were amended by that Act) in making after the commencement of that Act (in this section called the **commencement**) a determination whether a document is, or can and is to be declared by order of the High Court to be, a valid will.
+
+(2) Subsection (1) applies whether or not the determination—
+
+- (a) is made by the High Court, a Judge of the High Court, a Registrar or Senior Deputy Registrar of the High Court, a personal representative (as defined in [section 6](#DLM413282)) of a person who has died, or any other court or person:
+- (b) arises from, or without, an application for administration (whether without notice, or in solemn form) made before or after the commencement (including, without limitation, one in solemn form made before or after the commencement and following one without notice made unsuccessfully before the commencement):
+- (c) arises from an application made before or after the commencement for a review by the High Court or a Judge of the High Court of a determination made by a Registrar or Senior Deputy Registrar of the High Court made before or after the commencement.
+
+(3) But this section and [sections 11](#DLM413519) and [40](#DLM413568) (as amended by the [Wills Amendment Act 2012](../2012/22-wills-amendment-act-2012.md#DLM4015402)) do not affect the validity or consequences of the following to the extent (if any) that they are based on sections 11 and 40 (as in force before they were amended by that Act):
+
+- (a) a grant of administration (as defined in [section 2(1)](../1969/52-administration-act-1969.md#DLM392635) of the Administration Act 1969) made before the commencement:
+- (b) a payment made or other action taken before the commencement and that an enactment authorised without a grant of administration (as so defined).
+
+<details><summary>Amendment history</summary>
+
+- Section 40A: inserted, on 25 February 2012, by [section 6](../2012/22-wills-amendment-act-2012.md#DLM4015409) of the Wills Amendment Act 2012 (2012 No 22).
+
+</details>
 
 <a id="DLM413569"></a>
 
@@ -979,9 +1034,9 @@ Section 36(8): omit and substitute:
 
 ### 1 General
 
-This is a reprint of the Wills Act 2007. The reprint incorporates all the amendments to the Wills Act 2007 as at 24 April 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Wills Act 2007. The reprint incorporates all the amendments to the Act as at 25 February 2012, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -991,7 +1046,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -1019,3 +1074,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Wills Amendment Act 2012](../2012/22-wills-amendment-act-2012.md#DLM4015402) (2012 No 22)
