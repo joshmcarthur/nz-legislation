@@ -9,9 +9,9 @@ assent: "1989-07-26"
 
 # Public Finance Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2011-07-23B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2012-02-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 July 2011
+**Version as at:** 25 February 2012
 
 **Assent:** 26 July 1989
 
@@ -634,13 +634,14 @@ Except as otherwise provided by a resolution of the House of Representatives, th
 
 #### 13 Estimates and other supporting information must be presented with first Appropriation Bill
 
-(1) The Minister must present to the House of Representatives the Estimates immediately after he or she has delivered the Budget.
+(1) The Minister must present to the House of Representatives the Estimates immediately after he or she has delivered the Budget, or at any time prior to that time on the same day.
 
 (2) The Minister must also present to the House of Representatives the other supporting information referred to in [section 15](#DLM161617) at the same time he or she presents the Estimates under subsection (1), unless that other supporting information is already contained in the Estimates.
 
 <details><summary>Amendment history</summary>
 
 - Section 13: substituted, on 25 January 2005, by [section 7](../2004/113-public-finance-amendment-act-2004.md#DLM328140) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 13(1): amended, on 25 February 2012, by [section 4](../2012/17-public-finance-amendment-act-2012.md#DLM4014907) of the Public Finance Amendment Act 2012 (2012 No 17).
 
 </details>
 
@@ -1132,13 +1133,14 @@ All financial statements and forecast financial statements included in reports a
 
 (1) The Minister must, in each financial year and in accordance with subsection (2), present to the House of Representatives a report on the Government's fiscal strategy.
 
-(2) The Minister must present the fiscal strategy report immediately after he or she has delivered the Budget for the financial year to which the report relates.
+(2) The Minister must present the fiscal strategy report immediately after he or she has delivered the Budget for the financial year to which the report relates, or at any time prior to that time on the same day.
 
 (3) [Sections 26J to 26L](#DLM161675) set out the contents of the fiscal strategy report.
 
 <details><summary>Amendment history</summary>
 
 - Section 26I: inserted, on 25 January 2005, by [section 7](../2004/113-public-finance-amendment-act-2004.md#DLM328140) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 26I(2): amended, on 25 February 2012, by [section 5](../2012/17-public-finance-amendment-act-2012.md#DLM4014908) of the Public Finance Amendment Act 2012 (2012 No 17).
 
 </details>
 
@@ -1302,7 +1304,7 @@ All financial statements and forecast financial statements included in reports a
 
 (1) The Minister must, in accordance with subsection (2), present to the House of Representatives an economic and fiscal update prepared by the Treasury for each financial year.
 
-(2) The Minister must present the economic and fiscal update immediately after he or she has delivered the Budget for the financial year to which the update relates.
+(2) The Minister must present the economic and fiscal update immediately after he or she has delivered the Budget for the financial year to which the update relates, or at any time prior to that time on the same day.
 
 (3) The update must—
 
@@ -1320,6 +1322,7 @@ All financial statements and forecast financial statements included in reports a
 <details><summary>Amendment history</summary>
 
 - Section 26O: inserted, on 25 January 2005, by [section 7](../2004/113-public-finance-amendment-act-2004.md#DLM328140) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 26O(2): amended, on 25 February 2012, by [section 6](../2012/17-public-finance-amendment-act-2012.md#DLM4014909) of the Public Finance Amendment Act 2012 (2012 No 17).
 
 </details>
 
@@ -2023,7 +2026,7 @@ The chief executive of a department is not responsible for the outputs or financ
 
 #### 39 Obligation to present and publish information on future operating intentions
 
-(1) The Minister must present the information for each department (other than an intelligence and security department) to the House of Representatives immediately after he or she has delivered the Budget for the financial year to which the information relates.
+(1) The Minister must present the information for each department (other than an intelligence and security department) to the House of Representatives immediately after he or she has delivered the Budget for the financial year to which the information relates, or at any time prior to that time on the same day.
 
 (2) The information presented under subsection (1) must—
 
@@ -2040,6 +2043,7 @@ The chief executive of a department is not responsible for the outputs or financ
 <details><summary>Amendment history</summary>
 
 - Section 39: substituted, on 25 January 2005, by [section 16](../2004/113-public-finance-amendment-act-2004.md#DLM328421) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 39(1): amended, on 25 February 2012, by [section 7](../2012/17-public-finance-amendment-act-2012.md#DLM4014910) of the Public Finance Amendment Act 2012 (2012 No 17).
 
 </details>
 
@@ -4516,9 +4520,9 @@ Notwithstanding [section 14](../1957/87-summary-proceedings-act-1957.md#DLM31119
 Notwithstanding the repeal by [section 87](#DLM163176) of—
 
 - (a) *\[Repealed\]*
-- (b) Part 6A of the Reserve Bank of New Zealand Act 1964:
-- (c) section 4 of the Reserve Bank of New Zealand Amendment Act 1977 and so much of Schedule 3 as relates to section 109(2A) of the Local Authorities Loans Act 1951:
-- (d) section 4(5) of the Public Finance Amendment Act 1980,—
+- (b) *Amendment(s) incorporated in the Act(s)*:
+- (c) *Amendment(s) incorporated in the Act(s)*:
+- (d) *Amendment(s) incorporated in the Act(s)*,—
 
 those provisions shall continue to apply to—
 
@@ -5572,7 +5576,7 @@ Every reference to section 25 of the principal Act that is in a trust deed at th
 
 ### 1 General
 
-This is a reprint of the Public Finance Act 1989. The reprint incorporates all the amendments to the Act as at 23 July 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Public Finance Act 1989. The reprint incorporates all the amendments to the Act as at 25 February 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -5612,6 +5616,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Public Finance Amendment Act 2012](../2012/17-public-finance-amendment-act-2012.md#DLM4014902) (2012 No 17)
 
 Weathertight Homes Resolution Services (Financial Assistance Package) Amendment Act 2011 (2011 No 50): [section 8](../2011/50-weathertight-homes-resolution-services-financial-assistance-package-amendment.md#DLM3389770)
 
