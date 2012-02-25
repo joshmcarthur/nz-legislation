@@ -9,9 +9,9 @@ assent: "2001-10-11"
 
 # New Zealand Superannuation and Retirement Income Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/84/en/2011-08-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/84/en/2012-02-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 August 2011
+**Version as at:** 25 February 2012
 
 **Former title:** New Zealand Superannuation Act 2001
 
@@ -203,7 +203,15 @@ No person is entitled to New Zealand superannuation unless the person—
 
 (2) Subsection (1) applies only if the chief executive is satisfied that during the absence of the applicant he or she remained ordinarily resident in New Zealand.
 
+(3) The reference in subsection (1)(d) to “Volunteer Service Abroad Incorporated” must for all purposes relating to the operation of subsection (1)(d) on or after its commencement on 12 October 2001, and despite any later changes to that body's name, be read as a reference to the body incorporated under the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) on 8 April 1963 as “Volunteer Service Abroad Inc”.
+
 1990 No 26 [s 4(2)(a)–(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 9(3): inserted, on 25 February 2012, by [section 4](../2012/16-new-zealand-superannuation-and-retirement-income-amendment-act-2012.md#DLM4014807) of the New Zealand Superannuation and Retirement Income Amendment Act 2012 (2012 No 16).
+
+</details>
 
 <a id="DLM113991"></a>
 
@@ -1557,6 +1565,21 @@ Every person who, immediately before the commencement of this section, was entit
 
 1990 No 26 [s 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md)
 
+<a id="DLM4324602"></a>
+
+#### 79A References to Volunteer Service Abroad Incorporated
+
+The references in the following provisions to “Volunteer Service Abroad Incorporated” must for all purposes relating to the operation of those provisions be read as references to the body incorporated under the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) on 8 April 1963 as “Volunteer Service Abroad Inc”:
+
+- (a) [section 14(2)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 (as inserted on 29 September 1969 by section 4 of the Social Security Amendment Act 1969, and repealed on 1 April 1990 by [section 14(18)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990):
+- (b) [section 4(2)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990 (which commenced on 1 April 1990, and was repealed by [section 77](#DLM114875) of this Act on 12 October 2001).
+
+<details><summary>Amendment history</summary>
+
+- Section 79A: inserted, on 25 February 2012, by [section 5](../2012/16-new-zealand-superannuation-and-retirement-income-amendment-act-2012.md#DLM4014808) of the New Zealand Superannuation and Retirement Income Amendment Act 2012 (2012 No 16).
+
+</details>
+
 <a id="DLM114879"></a>
 
 ## Part 4 Retirement Commissioner
@@ -2813,7 +2836,7 @@ Despite [section 73](../2004/115-crown-entities-act-2004.md#DLM330308) of the Cr
 
 ### 1 General
 
-This is a reprint of the New Zealand Superannuation and Retirement Income Act 2001. The reprint incorporates all the amendments to the Act as at 29 August 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the New Zealand Superannuation and Retirement Income Act 2001. The reprint incorporates all the amendments to the Act as at 25 February 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2853,6 +2876,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[New Zealand Superannuation and Retirement Income Amendment Act 2012 (2012 No 16)](../2012/16-new-zealand-superannuation-and-retirement-income-amendment-act-2012.md#DLM4014802)
 
 Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63): [section 209](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389052)
 
