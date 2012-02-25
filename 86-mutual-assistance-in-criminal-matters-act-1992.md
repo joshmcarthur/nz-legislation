@@ -9,9 +9,9 @@ assent: "1992-09-25"
 
 # Mutual Assistance in Criminal Matters Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/86/en/2011-08-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/86/en/2012-02-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 August 2011
+**Version as at:** 25 February 2012
 
 **Assent:** 25 September 1992
 
@@ -1501,7 +1501,7 @@ Where, pursuant to [section 51](#DLM274468), a foreign country requests the assi
 - (a) that the order has, since being registered in New Zealand, ceased to have effect in the foreign country in which it was made; or
 - (b) that cancelling the order is appropriate having regard to arrangements entered into between New Zealand and the foreign country in relation to the enforcing of orders of that kind; or
 - (c) that the registration of the order in New Zealand contravened [section 56](#DLM274477); or
-- (d) that, in the case of a foreign restraining order registered in New Zealand, 1 year has passed since the foreign country made the order; or
+- (d) *\[Repealed\]*
 - (e) that, after consultation with the foreign country where the order was made, it is desirable that the registration of the foreign order be cancelled; or
 - (f) that the foreign order has been discharged, wholly or in part.
 
@@ -1510,6 +1510,7 @@ Where, pursuant to [section 51](#DLM274468), a foreign country requests the assi
 <details><summary>Amendment history</summary>
 
 - Section 58: substituted, on 1 December 2009, by [section 10](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935982) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+- Section 58(2)(d): repealed, on 25 February 2012, by [section 4](../2012/14-mutual-assistance-in-criminal-matters-amendment-act-2012.md#DLM4017401) of the Mutual Assistance in Criminal Matters Amendment Act 2012 (2012 No 14).
 
 </details>
 
@@ -1958,7 +1959,7 @@ The Mutual Assistance in Criminal Matters Act 1992 continues in force as it did 
 
 ### 1 General
 
-This is a reprint of the Mutual Assistance in Criminal Matters Act 1992. The reprint incorporates all the amendments to the Act as at 17 August 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Mutual Assistance in Criminal Matters Act 1992. The reprint incorporates all the amendments to the Act as at 25 February 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1998,6 +1999,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Mutual Assistance in Criminal Matters Amendment Act 2012](../2012/14-mutual-assistance-in-criminal-matters-amendment-act-2012.md#DLM4014700) (2012 No 14)
 
 Adoption Amendment Act 2011 (2011 No 60): [section 9](../2011/60-adoption-amendment-act-2011.md#DLM3314957)
 
