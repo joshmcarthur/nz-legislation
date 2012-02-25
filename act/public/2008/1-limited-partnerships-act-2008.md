@@ -9,9 +9,9 @@ assent: "2008-03-13"
 
 # Limited Partnerships Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/1-limited-partnerships-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/1-limited-partnerships-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/1-limited-partnerships-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/1/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/1-limited-partnerships-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/1-limited-partnerships-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/1-limited-partnerships-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/1/en/2012-02-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2011
+**Version as at:** 25 February 2012
 
 **Assent:** 13 March 2008
 
@@ -66,8 +66,6 @@ In this Act, unless the context requires otherwise,—
 
 **Court** means the High Court
 
-**Deputy Registrar** means a Deputy Registrar of Companies holding office under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569)
-
 **document** means—
 
 - (a) any material, whether or not it is signed or otherwise authenticated, that bears symbols (including words and figures), images, or sounds or from which symbols, images, or sounds can be derived, and includes—
@@ -99,9 +97,16 @@ In this Act, unless the context requires otherwise,—
     - (B) if the limited partnership or overseas limited partnership has more than 1 place of business, its principal place of business; or
     - (C) in the case of a limited partnership that has no place of business or neither its place of business nor its principal place of business is known, its registered office
 
-**Registrar** means the Registrar of Companies
+**Registrar** means the Registrar of Companies holding office under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) and includes a Deputy Registrar acting in accordance with [section 357(2)](../1993/105-companies-act-1993.md#DLM323200) of that Act
 
 **resolution of the limited partnership** means, unless the partnership agreement provides otherwise, a resolution passed or signed by partners having contributed at least 75% of the capital contributions of all the partners.
+
+<details><summary>Amendment history</summary>
+
+- Section 4 **Deputy Registrar**: repealed, on 25 February 2012, by [section 4(1)](../2012/12-limited-partnerships-amendment-act-2012.md#DLM4014407) of the Limited Partnerships Amendment Act 2012 (2012 No 12).
+- Section 4 **Registrar**: replaced, on 25 February 2012, by [section 4(2)](../2012/12-limited-partnerships-amendment-act-2012.md#DLM4014407) of the Limited Partnerships Amendment Act 2012 (2012 No 12).
+
+</details>
 
 <a id="DLM1139135"></a>
 
@@ -1094,7 +1099,7 @@ Any document may be served on a limited partnership by—
 - (c) any person authorised by the Registrar to receive the document, information, or report for the purposes of this Act or in connection with the exercise of powers conferred by this Act; or
 - (d) a liquidator for the purposes of the liquidation of a limited partnership.
 
-(2) A person authorised by the Registrar for the purposes of [section 78](#DLM1139239) who has obtained a document or information in the course of making an inspection under that section or prepared a report in relation to an inspection under that section must give the document, information, or report to the Registrar or a Deputy Registrar when directed to do so by any person holding either of those offices.
+(2) A person authorised by the Registrar for the purposes of [section 78](#DLM1139239) who has obtained a document or information in the course of making an inspection under that section or prepared a report in relation to an inspection under that section must give the document, information, or report to the Registrar when directed to do so by a person holding that office.
 
 (3) A person authorised by the Registrar for the purposes of [section 78](#DLM1139239) who has obtained a document or information in the course of making an inspection under that section or prepared a report in relation to an inspection under that section must not disclose that document, information, or report except—
 
@@ -1107,6 +1112,12 @@ Any document may be served on a limited partnership by—
 (4) A person who fails to comply with this section commits an offence and is liable on summary conviction to a fine not exceeding $10,000.
 
 1993 No 105 [s 366](../1993/105-companies-act-1993.md#DLM323220)
+
+<details><summary>Amendment history</summary>
+
+- Section 79(2): amended, on 25 February 2012, by [section 5](../2012/12-limited-partnerships-amendment-act-2012.md#DLM4014412) of the Limited Partnerships Amendment Act 2012 (2012 No 12).
+
+</details>
 
 <a id="DLM1139241"></a>
 
@@ -1792,7 +1803,7 @@ The following is the list of activities that do not constitute taking part in th
 
 ### 1 General
 
-This is a reprint of the Limited Partnerships Act 2008. The reprint incorporates all the amendments to the Act as at 1 May 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Limited Partnerships Act 2008. The reprint incorporates all the amendments to the Act as at 25 February 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1832,6 +1843,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Limited Partnerships Amendment Act 2012](../2012/12-limited-partnerships-amendment-act-2012.md#DLM4014400) (2012 No 12)
 
 Financial Markets Authority Act 2011 (2011 No 5): [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793)
 
