@@ -9,9 +9,9 @@ assent: "2002-12-04"
 
 # Trade Marks Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/49-trade-marks-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/49-trade-marks-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/49-trade-marks-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/49/en/2011-10-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/49-trade-marks-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/49-trade-marks-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/49-trade-marks-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/49/en/2012-02-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 October 2011
+**Version as at:** 25 February 2012
 
 **Assent:** 4 December 2002
 
@@ -845,12 +845,18 @@ The Commissioner must reject an application if, within the time specified by the
 
 #### 44 Abandonment of application
 
-(1) If, within the time specified by the Commissioner, the applicant has not responded to a notification under [section 41](#DLM164605), the Commissioner must treat the application as abandoned.
+(1) If, within the time specified by the Commissioner, the Commissioner does not receive a response from the applicant to a notification under [section 41](#DLM164605), the Commissioner must treat the application as abandoned.
 
 (2) The Commissioner must not treat an application as abandoned under subsection (1) if the application is awaiting the outcome of—
 
 - (a) opposition proceedings in respect of a prior application; or
 - (b) cancellation, revocation, or invalidity proceedings in respect of a prior registration.
+
+<details><summary>Amendment history</summary>
+
+- Section 44(1): amended, on 25 February 2012, by [section 4](../2012/20-trade-marks-amendment-act-2012.md#DLM4015207) of the Trade Marks Amendment Act 2012 (2012 No 20).
+
+</details>
 
 <a id="DLM164609"></a>
 
@@ -4471,7 +4477,7 @@ An Order in Council made under section 72 of the Trade Marks Act 1953 has effect
 
 ### 1 General
 
-This is a reprint of the Trade Marks Act 2002. The reprint incorporates all the amendments to the Act as at 7 October 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Trade Marks Act 2002. The reprint incorporates all the amendments to the Act as at 25 February 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -4511,6 +4517,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Trade Marks Amendment Act 2012](../2012/20-trade-marks-amendment-act-2012.md#DLM4015202) (2012 No 20)
 
 [Trade Marks Amendment Act 2011](../2011/71-trade-marks-amendment-act-2011.md#DLM2290000) (2011 No 71)
 
