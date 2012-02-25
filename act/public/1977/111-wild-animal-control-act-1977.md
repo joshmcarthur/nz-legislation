@@ -9,9 +9,9 @@ assent: "1977-12-23"
 
 # Wild Animal Control Act 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/111-wild-animal-control-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/111-wild-animal-control-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/111-wild-animal-control-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/111/en/2012-02-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/111-wild-animal-control-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/111-wild-animal-control-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/111-wild-animal-control-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/111/en/2012-02-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 February 2012
+**Version as at:** 25 February 2012
 
 **Assent:** 23 December 1977
 
@@ -135,7 +135,7 @@ This Act may be cited as the Wild Animal Control Act 1977.
 
 - (a) means—
   - (i) any deer (including wapiti or moose):
-  - (ii) any chamois, thar, wallaby, or possum *(Trichosurus vulpecula)*:
+  - (ii) any chamois, tahr, wallaby, or possum *(Trichosurus vulpecula)*:
   - (iii) any goat that is not—
     - (A) held behind effective fences or otherwise constrained; and
     - (B) identified in accordance with an animal identification device approved under the [National Animal Identification and Tracing Act 2012](../2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430202) or in accordance with an identification system approved under [section 50](../1993/95-biosecurity-act-1993.md#DLM315356) of the Biosecurity Act 1993 and approved by the Director-General for the purposes of this Act:
@@ -179,6 +179,7 @@ This Act may be cited as the Wild Animal Control Act 1977.
 - Section 2(1) **warranted officer**: inserted, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 2(1) **wild animal** paragraph (a)(i): substituted, on 14 December 1979, by section 2(2) of the Wild Animal Control Amendment Act 1979 (1979 No 146).
 - Section 2(1) **wild animal** paragraph (a)(ii): substituted, on 14 December 1979, by section 2(2) of the Wild Animal Control Amendment Act 1979 (1979 No 146).
+- Section 2(1) **wild animal** paragraph (a)(ii): amended, on 25 February 2012, by [section 4](../2012/21-wild-animal-control-amendment-act-2012.md#DLM4015307) of the Wild Animal Control Amendment Act 2012 (2012 No 21).
 - Section 2(1) **wild animal** paragraph (a)(ii): amended, on 1 October 1997, by [section 2(6)](../1997/80-wild-animal-control-amendment-act-1997.md#DLM413161) of the Wild Animal Control Amendment Act 1997 (1997 No 80).
 - Section 2(1) **wild animal** paragraph (a)(iii): substituted, on 25 November 1994, by [section 2(2)](../1994/114-wild-animal-control-amendment-act-1994.md#DLM341465) of the Wild Animal Control Amendment Act 1994 (1994 No 114).
 - Section 2(1) **wild animal** paragraph (a)(iii)(B): amended, on 21 February 2012, by [section 75](../2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430572) of the National Animal Identification and Tracing Act 2012 (2012 No 2).
@@ -504,7 +505,7 @@ unless satisfied, after consulting the relevant regional council, as to the matt
 
 (5) Except as authorised by a permit or licence that is effective for the purposes of subsection (1), no person may, without a permit issued by the Director-General,—
 
-- (a) capture or convey or keep in captivity any thar, chamois, possum, or wallaby; or
+- (a) capture or convey or keep in captivity any tahr, chamois, possum, or wallaby; or
 - (b) except for the purposes of farming or operating a safari park, capture or convey or keep in captivity any deer.
 
 (5A) The Director-General must not issue, under subsection (5), any permit to keep an animal in captivity unless the Director-General is satisfied that—
@@ -548,6 +549,7 @@ provided that a warranted officer shall not enter any dwellinghouse or the enclo
 - Section 12(4): substituted, on 1 October 1997, by [section 6(2)](../1997/80-wild-animal-control-amendment-act-1997.md#DLM413171) of the Wild Animal Control Amendment Act 1997 (1997 No 80).
 - Section 12(4A): inserted, on 1 October 1997, by [section 6(2)](../1997/80-wild-animal-control-amendment-act-1997.md#DLM413171) of the Wild Animal Control Amendment Act 1997 (1997 No 80).
 - Section 12(5): substituted, on 1 January 2000, by [section 194](../1999/142-animal-welfare-act-1999.md#DLM51965) of the Animal Welfare Act 1999 (1999 No 142).
+- Section 12(5)(a): amended, on 25 February 2012, by [section 5](../2012/21-wild-animal-control-amendment-act-2012.md#DLM4015309) of the Wild Animal Control Amendment Act 2012 (2012 No 21).
 - Section 12(5A): inserted, on 1 January 2000, by [section 194](../1999/142-animal-welfare-act-1999.md#DLM51965) of the Animal Welfare Act 1999 (1999 No 142).
 - Section 12(6): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 12(6): amended, on 14 December 1979, by section 4(5) of the Wild Animal Control Amendment Act 1979 (1979 No 146).
@@ -1415,7 +1417,7 @@ The enactments specified in the Schedule are hereby repealed.
 
 ### 1 General
 
-This is a reprint of the Wild Animal Control Act 1977. The reprint incorporates all the amendments to the Act as at 21 February 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Wild Animal Control Act 1977. The reprint incorporates all the amendments to the Act as at 25 February 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1455,6 +1457,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Wild Animal Control Amendment Act 2012](../2012/21-wild-animal-control-amendment-act-2012.md#DLM4015302) (2012 No 21)
 
 National Animal Identification and Tracing Act 2012 (2012 No 2): [section 75](../2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430572)
 
