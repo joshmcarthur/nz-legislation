@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Citizens Initiated Referenda Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/101-citizens-initiated-referenda-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/101-citizens-initiated-referenda-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/101-citizens-initiated-referenda-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/101/en/2011-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/101-citizens-initiated-referenda-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/101-citizens-initiated-referenda-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/101-citizens-initiated-referenda-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/101/en/2012-02-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2011
+**Version as at:** 25 February 2012
 
 **Assent:** 28 September 1993
 
@@ -633,15 +633,13 @@ The Speaker, on receiving from the Clerk of the House of Representatives an indi
 
 (5) The latest day for the return of the writ must be stated in the writ.
 
-(6) The latest day for the return of the writ is,—
-
-- (a) if the voting period for the indicative referendum ends on the polling day for a general election, the 60th day after the issue of the writ:
-- (b) if the voting period for the indicative referendum ends on another day, the 50th day after the issue of the writ.
+(6) The latest day for the return of the writ is the 60th day after the issue of the writ.
 
 <details><summary>Amendment history</summary>
 
 - Section 26A: substituted, on 28 February 2002, by [section 101(2)](../2002/1-electoral-amendment-act-2002.md#DLM131138) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 26A(2): amended, on 1 October 2010, by [section 32(1)(b)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Section 26A(6): replaced, on 25 February 2012, by [section 4](../2012/5-citizens-initiated-referenda-amendment-act-2012.md#DLM4013807) of the Citizens Initiated Referenda Amendment Act 2012 (2012 No 5).
 
 </details>
 
@@ -873,7 +871,11 @@ If the result of any indicative referendum in any electoral district is disputed
 
 (5) If, at any time before the expiry of the time for an application for a recount of the votes, it appears to the Electoral Commission that such an application may be made, the Electoral Commission may postpone the return of the writ until that expiry.
 
-(6) Subsections (4) and (5) prevail over subsections (1) to (3).
+(5A) If the voting period for an indicative referendum conducted by postal voting is extended under [section 37](../2000/48-referenda-postal-voting-act-2000.md#DLM74611) of the Referenda (Postal Voting) Act 2000, the Electoral Commission may postpone the return of the writ until as soon as practicable after noon on the fourth day after the last day of the extended voting period.
+
+(5B) Subsection (5A) applies whether the voting period is extended in relation to the whole or any area or areas of New Zealand, or any or all of Tokelau, Campbell Island, Raoul Island, or the Ross Dependency.
+
+(6) Subsections (4) to (5B) prevail over subsections (1) to (3).
 
 <details><summary>Amendment history</summary>
 
@@ -881,6 +883,9 @@ If the result of any indicative referendum in any electoral district is disputed
 - Section 39(1): amended, on 1 October 2010, by [section 32(2)(b)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Section 39(4): amended, on 1 October 2010, by [section 32(1)(b)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Section 39(5): amended, on 1 October 2010, by [section 32(1)(b)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Section 39(5A): inserted, on 25 February 2012, by [section 5(1)](../2012/5-citizens-initiated-referenda-amendment-act-2012.md#DLM4013808) of the Citizens Initiated Referenda Amendment Act 2012 (2012 No 5).
+- Section 39(5B): inserted, on 25 February 2012, by [section 5(1)](../2012/5-citizens-initiated-referenda-amendment-act-2012.md#DLM4013808) of the Citizens Initiated Referenda Amendment Act 2012 (2012 No 5).
+- Section 39(6): amended, on 25 February 2012, by [section 5(2)](../2012/5-citizens-initiated-referenda-amendment-act-2012.md#DLM4013808) of the Citizens Initiated Referenda Amendment Act 2012 (2012 No 5).
 
 </details>
 
@@ -1820,7 +1825,7 @@ In the matter of an indicative referendum held on \[*date*\] on \[*describe ques
 
 ### 1 General
 
-This is a reprint of the Citizens Initiated Referenda Act 1993. The reprint incorporates all the amendments to the Act as at 1 January 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Citizens Initiated Referenda Act 1993. The reprint incorporates all the amendments to the Act as at 25 February 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1860,6 +1865,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Citizens Initiated Referenda Amendment Act 2012](../2012/5-citizens-initiated-referenda-amendment-act-2012.md#DLM4013800) (2012 No 5)
 
 Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137): [sections 38](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926456), [39](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926457)
 
