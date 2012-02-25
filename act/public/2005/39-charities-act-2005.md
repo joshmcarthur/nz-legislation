@@ -9,9 +9,9 @@ assent: "2005-04-20"
 
 # Charities Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/39-charities-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/39-charities-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/39-charities-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/39/en/2008-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/39-charities-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/39-charities-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/39-charities-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/39/en/2012-02-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2008
+**Version as at:** 25 February 2012
 
 **Assent:** 20 April 2005
 
@@ -97,8 +97,8 @@ The purpose of this Act is to—
 
 - (a) means, in relation to the trustees of a trust, any of those trustees; and
 - (b) means, in relation to any other entity,—
-  - (i) a member of the board or governing body of the entity if it has a board or governing body; or
-  - (ii) in any other case, a person occupying a position in the entity that allows the person to exercise significant influence over the management or administration of the entity (for example, a treasurer or a chief executive); and
+  - (i) a member of the board or governing body of the entity if it has a board or governing body; and
+  - (ii) a person occupying a position in the entity that allows the person to exercise significant influence over the management or administration of the entity (for example, a treasurer or a chief executive); and
 - (c) includes any class or classes of persons that are declared by regulations to be officers for the purposes of this Act; but
 - (d) excludes any class or classes of persons that are declared by regulations not to be officers for the purposes of this Act
 
@@ -129,6 +129,13 @@ The purpose of this Act is to—
 - (a) the example is only illustrative of the provision to which it relates and does not limit the provision; and
 - (b) if the example and the provision to which it relates are inconsistent, the provision prevails.
 
+<details><summary>Amendment history</summary>
+
+- Section 4(1) **officer** paragraph (b)(i): amended, on 25 February 2012, by [section 4(2)](../2012/4-charities-amendment-act-2012.md#DLM4013607) of the Charities Amendment Act 2012 (2012 No 4).
+- Section 4(1) **officer** paragraph (b)(ii): amended, on 25 February 2012, by [section 4(3)](../2012/4-charities-amendment-act-2012.md#DLM4013607) of the Charities Amendment Act 2012 (2012 No 4).
+
+</details>
+
 <a id="DLM345006"></a>
 
 #### 5 Meaning of charitable purpose and effect of ancillary non-charitable purpose
@@ -142,12 +149,20 @@ The purpose of this Act is to—
   - (i) the administration and maintenance of the land and of the physical structure of the marae:
   - (ii) a purpose that is a charitable purpose other than under this paragraph.
 
+(2A) The promotion of amateur sport may be a charitable purpose if it is the means by which a charitable purpose referred to in subsection (1) is pursued.
+
 (3) To avoid doubt, if the purposes of a trust, society, or an institution include a non-charitable purpose (for example, advocacy) that is merely ancillary to a charitable purpose of the trust, society, or institution, the presence of that non-charitable purpose does not prevent the trustees of the trust, the society, or the institution from qualifying for registration as a charitable entity.
 
 (4) For the purposes of subsection (3), a non-charitable purpose is ancillary to a charitable purpose of the trust, society, or institution if the non-charitable purpose is—
 
 - (a) ancillary, secondary, subordinate, or incidental to a charitable purpose of the trust, society, or institution; and
 - (b) not an independent purpose of the trust, society, or institution.
+
+<details><summary>Amendment history</summary>
+
+- Section 5(2A): inserted, on 25 February 2012, by [section 5](../2012/4-charities-amendment-act-2012.md#DLM4013610) of the Charities Amendment Act 2012 (2012 No 4).
+
+</details>
 
 <a id="DLM345008"></a>
 
@@ -402,13 +417,22 @@ The name of an entity complies with this section if—
 
 (1) An application for registration of an entity as a charitable entity must be sent or delivered to the Commission and must—
 
-- (a) be in the prescribed form; and
-- (b) be accompanied by a document in the prescribed form, signed by, or on behalf of, every person who is an officer of the entity, that contains a certification that the person is not disqualified from being an officer of a charitable entity in relation to the entity under [section 16](#DLM345026); and
+- (a) be in the form prescribed by the Commission; and
+- (b) be accompanied by a document in the form prescribed by the Commission, signed by, or on behalf of, every person who is an officer of the entity, that contains a certification that the person is not disqualified from being an officer of a charitable entity in relation to the entity under [section 16](#DLM345026); and
 - (c) be accompanied by a copy of the rules of the entity; and
-- (d) be accompanied by the prescribed fee for the application (if any); and
-- (e) contain, or be accompanied by, any other prescribed information or documentation.
+- (d) be accompanied by the fee prescribed by regulations for the application (if any); and
+- (e) contain, or be accompanied by, any other information or documentation prescribed by the Commission.
 
 (2) If a request for a waiver under [section 16](#DLM345026) has been made in relation to an officer of an entity, the document referred to in subsection (1)(b) is not required to contain a certification referred to in that paragraph in relation to that officer.
+
+<details><summary>Amendment history</summary>
+
+- Section 17(1)(a): replaced, on 25 February 2012, by [section 6(1)](../2012/4-charities-amendment-act-2012.md#DLM4013611) of the Charities Amendment Act 2012 (2012 No 4).
+- Section 17(1)(b): amended, on 25 February 2012, by [section 6(2)](../2012/4-charities-amendment-act-2012.md#DLM4013611) of the Charities Amendment Act 2012 (2012 No 4).
+- Section 17(1)(d): amended, on 25 February 2012, by [section 6(3)](../2012/4-charities-amendment-act-2012.md#DLM4013611) of the Charities Amendment Act 2012 (2012 No 4).
+- Section 17(1)(e): amended, on 25 February 2012, by [section 6(4)](../2012/4-charities-amendment-act-2012.md#DLM4013611) of the Charities Amendment Act 2012 (2012 No 4).
+
+</details>
 
 <a id="DLM345030"></a>
 
@@ -522,9 +546,15 @@ The purpose of the register is—
 - (h) each notice of change sent or delivered under [section 40](#DLM345062); and
 - (i) the terms and conditions of any exemption granted under [section 43](#DLM345067) that is in force in relation to the entity.
 
-(2) The register must contain any other prescribed information or documents.
+(2) The register must contain any other information or documents prescribed by regulations.
 
 (3) This section is subject to [section 25](#DLM345039).
+
+<details><summary>Amendment history</summary>
+
+- Section 24(2): amended, on 25 February 2012, by [section 7](../2012/4-charities-amendment-act-2012.md#DLM4013612) of the Charities Amendment Act 2012 (2012 No 4).
+
+</details>
 
 <a id="DLM345039"></a>
 
@@ -565,7 +595,13 @@ The Commission may, at any time, make any amendments to the register that are ne
 - (a) the name of the charitable entity:
 - (b) the registration number of the charitable entity:
 - (c) the name of an officer of the charitable entity:
-- (d) any other prescribed criteria.
+- (d) any other criteria prescribed by regulations.
+
+<details><summary>Amendment history</summary>
+
+- Section 27(2)(d): amended, on 25 February 2012, by [section 8](../2012/4-charities-amendment-act-2012.md#DLM4013613) of the Charities Amendment Act 2012 (2012 No 4).
+
+</details>
 
 <a id="DLM345043"></a>
 
@@ -760,20 +796,29 @@ If a collector who acts on behalf of a charitable entity is requesting funds, ca
 - (a) a change to the name of the charitable entity:
 - (b) a change to the address for service of the charitable entity:
 - (c) a change in the officers of the charitable entity, whether as the result of an officer ceasing to hold office or the appointment of a new officer, or both:
+- (ca) a change that disqualifies an officer of the charitable entity from being an officer of the entity:
 - (d) a change in the balance date of the charitable entity:
 - (e) a change to the rules of the charitable entity:
 - (f) a change to the purposes of the charitable entity.
 
 (2) A notice under subsection (1) must—
 
-- (a) be in the prescribed form (if any); and
-- (b) contain, or be accompanied by, any other prescribed information or documentation; and
+- (a) be in the form prescribed by the Commission (if any); and
+- (b) contain, or be accompanied by, any other information or documentation prescribed by the Commission; and
 - (c) specify the effective date of the change; and
 - (d) be sent or delivered to the Commission within 3 months of the later of—
   - (i) the effective date of the change; or
   - (ii) the charitable entity first becoming aware of the change.
 
 (3) This section does not apply if the change has been notified in an annual return sent or delivered under [section 41](#DLM345064) before the change is required to be notified under subsection (2)(d).
+
+<details><summary>Amendment history</summary>
+
+- Section 40(1)(ca): inserted, on 25 February 2012, by [section 9(1)](../2012/4-charities-amendment-act-2012.md#DLM4013614) of the Charities Amendment Act 2012 (2012 No 4).
+- Section 40(2)(a): amended, on 25 February 2012, by [section 9(2)](../2012/4-charities-amendment-act-2012.md#DLM4013614) of the Charities Amendment Act 2012 (2012 No 4).
+- Section 40(2)(b): amended, on 25 February 2012, by [section 9(3)](../2012/4-charities-amendment-act-2012.md#DLM4013614) of the Charities Amendment Act 2012 (2012 No 4).
+
+</details>
 
 ### Duty to prepare annual returns
 
@@ -787,7 +832,7 @@ If a collector who acts on behalf of a charitable entity is requesting funds, ca
 - (b) dated and signed on behalf of the entity; and
 - (c) sent or delivered to the Commission.
 
-(2) The annual returns of charitable entities must be in the form, contain the particulars, and comply with the directions as to the preparation of those returns that are prescribed under [section 42](#DLM345065).
+(2) The annual returns of charitable entities must be in the form, contain the particulars, and comply with the directions as to the preparation of those returns that are prescribed by the Commission under [section 42](#DLM345065).
 
 (3) For the purposes of this Act,—
 
@@ -809,17 +854,34 @@ If a collector who acts on behalf of a charitable entity is requesting funds, ca
 
 (7) Subsection (3)(b) is subject to subsections (5) and (6).
 
+<details><summary>Amendment history</summary>
+
+- Section 41(2): amended, on 25 February 2012, by [section 10](../2012/4-charities-amendment-act-2012.md#DLM4013615) of the Charities Amendment Act 2012 (2012 No 4).
+
+</details>
+
 <a id="DLM345065"></a>
 
-#### 42 Regulations concerning content of annual returns
+#### 42 Commission must prescribe content of annual returns
 
-(1) The Governor-General may, on the recommendation of the Minister, by Order in Council, prescribe the following matters in relation to the annual returns of charitable entities:
+(1) The Commission must prescribe the following matters in relation to the annual returns of charitable entities:
 
 - (a) the form of the returns:
 - (b) the particulars to be contained in the returns:
 - (c) directions to be complied with in the preparation of the returns.
 
-(2) The order made under subsection (1) may prescribe different requirements for different types or classes of entities.
+(2) The Commission may prescribe different requirements for different types or classes of entities.
+
+(3) [Section 72A(2) and (5) to (7)](#DLM4320438) apply to a form or requirement to be prescribed under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 42 heading: amended, on 25 February 2012, by [section 11(1)](../2012/4-charities-amendment-act-2012.md#DLM4013616) of the Charities Amendment Act 2012 (2012 No 4).
+- Section 42(1): amended, on 25 February 2012, by [section 11(2)](../2012/4-charities-amendment-act-2012.md#DLM4013616) of the Charities Amendment Act 2012 (2012 No 4).
+- Section 42(2): amended, on 25 February 2012, by [section 11(3)](../2012/4-charities-amendment-act-2012.md#DLM4013616) of the Charities Amendment Act 2012 (2012 No 4).
+- Section 42(3): inserted, on 25 February 2012, by [section 11(4)](../2012/4-charities-amendment-act-2012.md#DLM4013616) of the Charities Amendment Act 2012 (2012 No 4).
+
+</details>
 
 ### Exemptions
 
@@ -855,7 +917,13 @@ If a collector who acts on behalf of a charitable entity is requesting funds, ca
 
 (2) In considering whether to act under subsection (1), the Commission must have regard to the extent to which the entities have similar charitable purposes.
 
-(3) A request made under this section must be in the prescribed form (if any).
+(3) A request made under this section must be in the form prescribed by the Commission (if any).
+
+<details><summary>Amendment history</summary>
+
+- Section 44(3): amended, on 25 February 2012, by [section 12](../2012/4-charities-amendment-act-2012.md#DLM4013617) of the Charities Amendment Act 2012 (2012 No 4).
+
+</details>
 
 <a id="DLM345072"></a>
 
@@ -870,9 +938,15 @@ If a collector who acts on behalf of a charitable entity is requesting funds, ca
   - (i) separately complied with by each entity that forms part of the single entity; or
   - (ii) complied with by the parent entity in relation to the single entity on behalf of the single entity and all of the entities that form part of the single entity.
 
-(2) A request made under this section must be in the prescribed form (if any).
+(2) A request made under this section must be in the form prescribed by the Commission (if any).
 
 (3) The Commission must have regard to a request made under this section when it is setting terms and conditions under [section 46](#DLM345073).
+
+<details><summary>Amendment history</summary>
+
+- Section 45(2): amended, on 25 February 2012, by [section 13](../2012/4-charities-amendment-act-2012.md#DLM4013618) of the Charities Amendment Act 2012 (2012 No 4).
+
+</details>
 
 <a id="DLM345073"></a>
 
@@ -1312,16 +1386,50 @@ OIC Estate 2008-07-01
 
 ### Subpart 5 Miscellaneous provisions
 
+<a id="DLM4320438"></a>
+
+#### 72A Forms and requirements prescribed by Commission
+
+(1) The Commission may do 1 or more of the following things:
+
+- (a) prescribe forms for the purposes of this Act:
+- (b) prescribe requirements for—
+  - (i) specified information or documents to be included in or attached to forms:
+  - (ii) forms to be signed by specified persons:
+- (c) prescribe requirements with which documents sent or delivered for registration must comply.
+
+(2) The Commission may prescribe a form or requirement only for the purpose of collecting information or documentation required for the Commission to perform its functions and duties under this Act.
+
+(3) However, a form prescribed under this section may require information or documents to be included in or attached to the form for the purpose of assisting any person—
+
+- (a) in the exercise of the person's powers in connection with [subpart LD](../2007/97-income-tax-act-2007.md#DLM1518015) of the Income Tax Act 2007; or
+- (b) in the performance of the person's functions in connection with that subpart.
+
+(4) Subsection (3) applies regardless of whether the information or documentation is collected for the purposes of this Act.
+
+(5) In order to prescribe a form or requirement, the Commission—
+
+- (a) must publish it on its Internet site; and
+- (b) may publish it in any other way.
+
+(6) In developing a form or requirement to be prescribed, the Commission must consult persons or organisations that the Commission considers to be representative of the interests of charitable entities.
+
+(7) A failure to comply with subsection (6) does not affect the validity of the prescribed form or requirement.
+
+<details><summary>Amendment history</summary>
+
+- Section 72A: inserted, on 25 February 2012, by [section 14](../2012/4-charities-amendment-act-2012.md#DLM4013619) of the Charities Amendment Act 2012 (2012 No 4).
+
+</details>
+
 <a id="DLM345517"></a>
 
 #### 73 Regulations
 
 (1) The Governor-General may, by Order in Council, make regulations for all or any of the following purposes:
 
-- (a) prescribing forms for the purposes of this Act, and prescribing—
-  - (i) the inclusion in, or attachment to, forms of specified information or documents:
-  - (ii) forms to be signed by specified persons:
-- (b) prescribing requirements with which documents sent or delivered for registration must comply:
+- (a) *\[Repealed\]*
+- (b) *\[Repealed\]*
 - (c) prescribing fees payable to the Commission in respect of any matter under this Act or the manner in which fees may be calculated:
 - (d) prescribing amounts payable to the Commission by way of penalty for the purposes of [section 58](#DLM345089) or the manner in which penalties may be calculated:
 - (e) prescribing procedures, requirements, and other matters for the register of charitable entities, including matters relating to—
@@ -1331,17 +1439,21 @@ OIC Estate 2008-07-01
 - (f) declaring any class or classes of persons to be, or not to be, officers for the purposes of this Act:
 - (g) providing for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
 
-(2) Without limiting subsection (1)(a), forms prescribed under this section may require the inclusion in, or attachment to, forms of information or documents for the purpose of assisting any person in the exercise of the person's powers in connection with [subpart LD](../2007/97-income-tax-act-2007.md#DLM1518015) of the Income Tax Act 2007 or in the performance of the person's functions in connection with that section (regardless of whether or not that information or documentation is collected for the purposes of this Act).
+(2) *\[Repealed\]*
 
-(3) The Commission may refuse to perform a function or exercise a power until the prescribed fee is paid.
+(3) The Commission may refuse to perform a function or exercise a power until the fee prescribed by regulations is paid.
 
-(4) Any Order in Council made under subsection (1) may authorise the Commission to refund or waive, in whole or in part and on any conditions as may be prescribed, payment of any fee or amount payable in relation to any person or class of persons.
+(4) Any Order in Council made under subsection (1) may authorise the Commission to refund or waive, in whole or in part and on any conditions as may be prescribed by regulations, payment of any fee or amount payable in relation to any person or class of persons.
 
 (5) Any fee or amount payable to the Commission is recoverable by the Commission in any court of competent jurisdiction as a debt due to the Commission.
 
 <details><summary>Amendment history</summary>
 
-- Section 73(2): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 73(1)(a): repealed, on 25 February 2012, by [section 15(1)](../2012/4-charities-amendment-act-2012.md#DLM4013621) of the Charities Amendment Act 2012 (2012 No 4).
+- Section 73(1)(b): repealed, on 25 February 2012, by [section 15(1)](../2012/4-charities-amendment-act-2012.md#DLM4013621) of the Charities Amendment Act 2012 (2012 No 4).
+- Section 73(2): repealed, on 25 February 2012, by [section 15(2)](../2012/4-charities-amendment-act-2012.md#DLM4013621) of the Charities Amendment Act 2012 (2012 No 4).
+- Section 73(3): amended, on 25 February 2012, by [section 15(3)](../2012/4-charities-amendment-act-2012.md#DLM4013621) of the Charities Amendment Act 2012 (2012 No 4).
+- Section 73(4): amended, on 25 February 2012, by [section 15(4)](../2012/4-charities-amendment-act-2012.md#DLM4013621) of the Charities Amendment Act 2012 (2012 No 4).
 
 </details>
 
@@ -1423,13 +1535,61 @@ This Act is the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM15123
 
 2004 No 35 [s A 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
+**Charities Amendment Act 2012**
+
+2012-02-24
+
+see section 2
+
+#### 1 Title
+
+This Act is the [Charities Amendment Act 2012](../2012/4-charities-amendment-act-2012.md#DLM4013602).
+
+#### 2 Commencement
+
+This Act comes into force on the day after the date on which it receives the Royal assent.
+
+<a id="DLM4320470"></a>
+
+#### 16 Transitional provision for officers
+
+(1) This section applies if a person becomes an officer of a charitable entity because of the amendments made to the definition of officer by section 4.
+
+(2) The charitable entity must ensure that it sends or delivers notice of the change to the Commission.
+
+(3) The notice must—
+
+- (a) be in the form prescribed by the Commission (if any); and
+- (b) be accompanied by a document in the form prescribed by the Commission that is signed by, or on behalf of, the person who became an officer and that contains a certification that the person is not disqualified under section 16 of the principal Act from being an officer of the entity; and
+- (c) contain, or be accompanied by, any other information or documentation prescribed by the Commission; and
+- (d) specify the date of commencement of this Act as the effective date of the change; and
+- (e) be sent or delivered to the Commission together with, or as part of, the first annual return to be provided by the charitable entity under section 41 of the principal Act after the commencement of this Act.
+
+(4) This section overrides section 40(1)(c) of the principal Act and, until the notice is sent or delivered, section 24(1)(d) of that Act.
+
+(5) A term or expression that is used in this section and is defined in the principal Act has the meaning given by that Act.
+
+<a id="DLM4320471"></a>
+
+#### 17 Transitional provision for information or documentation received
+
+(1) This section applies if, before the commencement of this Act, the Commission received any information or documentation that complied with the principal Act's requirements when it was received.
+
+(2) The Commission must deal with the information or documentation as if the principal Act had not been amended by this Act.
+
+<a id="DLM4320472"></a>
+
+#### 18 Transitional provision for Commission prescribing form or requirement
+
+The Commission may satisfy the requirement for consultation under section 42(3) or 72A(6) of the principal Act even if the consultation occurs before the commencement of this Act.
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Charities Act 2005. The reprint incorporates all the amendments to the Act as at 1 July 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Charities Act 2005. The reprint incorporates all the amendments to the Act as at 25 February 2012, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -1439,7 +1599,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -1467,6 +1627,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Charities Amendment Act 2012](../2012/4-charities-amendment-act-2012.md#DLM4013602) (2012 No 4)
 
 Terrorism Suppression Amendment Act 2007 (2007 No 102): [section 46](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034484)
 
