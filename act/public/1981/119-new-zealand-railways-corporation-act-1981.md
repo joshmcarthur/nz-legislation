@@ -9,9 +9,9 @@ assent: "1981-10-23"
 
 # New Zealand Railways Corporation Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/119-new-zealand-railways-corporation-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/119-new-zealand-railways-corporation-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/119-new-zealand-railways-corporation-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/119/en/2011-05-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/119-new-zealand-railways-corporation-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/119-new-zealand-railways-corporation-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/119-new-zealand-railways-corporation-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/119/en/2012-02-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 May 2011
+**Version as at:** 25 February 2012
 
 **Assent:** 23 October 1981
 
@@ -169,7 +169,7 @@ The Corporation shall not be an instrument of the Executive Government of New Ze
 
 (1) There shall be a Corporation to be called the New Zealand Railways Corporation, which shall be an instrument of the Executive Government of New Zealand.
 
-(2) The Corporation shall consist of not more than 7 directors appointed by the Minister.
+(2) The Corporation shall consist of not more than 9 directors appointed by the Minister.
 
 (3) The Minister shall appoint one of the directors to be chairperson of the Corporation, and may appoint any other director to be deputy chairperson of the Corporation.
 
@@ -192,6 +192,7 @@ The Corporation shall not be an instrument of the Executive Government of New Ze
 <details><summary>Amendment history</summary>
 
 - Section 4(2): substituted, on 28 August 1990, by [section 34](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223140) of the New Zealand Railways Corporation Restructuring Act 1990 (1990 No 105).
+- Section 4(2): amended, on 25 February 2012, by [section 4](../2012/15-new-zealand-railways-corporation-amendment-act-2012.md#DLM4014607) of the New Zealand Railways Corporation Amendment Act 2012 (2012 No 15).
 - Section 4(3): substituted, on 28 August 1990, by [section 34](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223140) of the New Zealand Railways Corporation Restructuring Act 1990 (1990 No 105).
 - Section 4(3): amended, on 6 August 2010, by [section 6(1)](../2010/100-new-zealand-railways-corporation-amendment-act-2010.md#DLM2925012) of the New Zealand Railways Corporation Amendment Act 2010 (2010 No 100).
 - Section 4(6): substituted, on 6 August 2010, by [section 6(2)](../2010/100-new-zealand-railways-corporation-amendment-act-2010.md#DLM2925012) of the New Zealand Railways Corporation Amendment Act 2010 (2010 No 100).
@@ -2613,7 +2614,7 @@ As the same are delineated on the plan marked MD 10168 deposited in the office o
 
 ### 1 General
 
-This is a reprint of the New Zealand Railways Corporation Act 1981. The reprint incorporates all the amendments to the Act as at 10 May 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the New Zealand Railways Corporation Act 1981. The reprint incorporates all the amendments to the Act as at 25 February 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2653,6 +2654,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[New Zealand Railways Corporation Amendment Act 2012](../2012/15-new-zealand-railways-corporation-amendment-act-2012.md#DLM4014600) (2012 No 15)
 
 Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293)
 
