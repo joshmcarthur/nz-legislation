@@ -9,9 +9,9 @@ assent: "1991-03-21"
 
 # Sugar Loaf Islands Marine Protected Area Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/8-sugar-loaf-islands-marine-protected-area-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/8-sugar-loaf-islands-marine-protected-area-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/8-sugar-loaf-islands-marine-protected-area-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/8/en/1996-05-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/8-sugar-loaf-islands-marine-protected-area-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/8-sugar-loaf-islands-marine-protected-area-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/8-sugar-loaf-islands-marine-protected-area-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/8/en/2012-02-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 May 1996
+**Version as at:** 25 February 2012
 
 **Assent:** 21 March 1991
 
@@ -120,7 +120,7 @@ in respect of the New Plymouth Power Station.
 
 (1) The Protected Area is hereby deemed to be a conservation area under the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609).
 
-(2) Moturoa Island, Motumahanga (Saddlebank Island), Waikaranga (Seal Rocks), and Whareumu (Lion Rock) are hereby deemed to be sanctuary areas under the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609); and each of those sanctuary areas shall be deemed to extend to the mean low water mark.
+(2) Moturoa Island, Motumahanga (Saddleback Island), Waikaranga (Seal Rocks), and Whareumu (Lion Rock) are hereby deemed to be sanctuary areas under the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609); and each of those sanctuary areas shall be deemed to extend to the mean low water mark.
 
 (3) The remainder of the Protected Area (being the parts not referred to in subsection (2)) is hereby deemed to be a conservation park under the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609).
 
@@ -129,6 +129,12 @@ in respect of the New Plymouth Power Station.
 (5) The provisions of the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) shall, with any necessary modifications, apply to the Protected Area accordingly.
 
 (6) The wildlife refuges declared in respect of Moturoa Island and Motumahanga (Saddleback Island) under [section 14](../1953/31-wildlife-act-1953.md#DLM277234) of the Wildlife Act 1953 are hereby revoked.
+
+<details><summary>Amendment history</summary>
+
+- Section 7(2): amended, on 25 February 2012, by [section 4](../2012/19-sugar-loaf-islands-marine-protected-area-amendment-act-2012.md#DLM4015107) of the Sugar Loaf Islands Marine Protected Area Amendment Act 2012 (2012 No 19).
+
+</details>
 
 <a id="DLM228913"></a>
 
@@ -203,7 +209,7 @@ in respect of the New Plymouth Power Station.
 
 ### 1 General
 
-This is a reprint of the Sugar Loaf Islands Marine Protected Area Act 1991. The reprint incorporates all the amendments to the Act as at 2 May 1996, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Sugar Loaf Islands Marine Protected Area Act 1991. The reprint incorporates all the amendments to the Act as at 25 February 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -243,6 +249,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Sugar Loaf Islands Marine Protected Area Amendment Act 2012](../2012/19-sugar-loaf-islands-marine-protected-area-amendment-act-2012.md#DLM4015102) (2012 No 19)
 
 Conservation Amendment Act (No 2) 1996 (1996 No 14): section 11
 
