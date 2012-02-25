@@ -10,9 +10,9 @@ gazetted: "1996-06-13"
 
 # Domestic Violence (General) Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/150-domestic-violence-general-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/150-domestic-violence-general-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/150-domestic-violence-general-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/150/en/2010-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/150-domestic-violence-general-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/150-domestic-violence-general-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/150-domestic-violence-general-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/150/en/2012-02-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2010
+**Version as at:** 25 February 2012
 
 Michael Hardie Boys, Governor-General
 
@@ -286,7 +286,7 @@ Place:
 
 Signature:
 
-(District Court Judge/Justice(s) of the Peace/Community Magistrate(s)\*)
+(District Court Judge/Justice(s) of the Peace/Community Magistrate(s)/Registrar/Deputy Registrar\*)
 
 |  |
 | --- |
@@ -295,6 +295,7 @@ Signature:
 <details><summary>Amendment history</summary>
 
 - Schedule form 2: added, on 1 July 2010, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/121-domestic-violence-general-amendment-regulations-2010.md) of the Domestic Violence (General) Amendment Regulations 2010 (SR 2010/121).
+- Schedule form 2: amended, on 25 February 2012, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/10-domestic-violence-amendment-act-2012.md) of the Domestic Violence Amendment Act 2012 (2012 No 10).
 
 </details>
 
@@ -405,7 +406,7 @@ Place:
 
 Signature:
 
-(District Court Judge/Justice(s) of the Peace/Community Magistrate(s)\*)
+(District Court Judge/Justice(s) of the Peace/Community Magistrate(s)/Registrar/Deputy Registrar\*)
 
 |  |
 | --- |
@@ -414,6 +415,7 @@ Signature:
 <details><summary>Amendment history</summary>
 
 - Schedule form 5: added, on 1 July 2010, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/121-domestic-violence-general-amendment-regulations-2010.md) of the Domestic Violence (General) Amendment Regulations 2010 (SR 2010/121).
+- Schedule form 5: amended, on 25 February 2012, by [section 8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/10-domestic-violence-amendment-act-2012.md) of the Domestic Violence Amendment Act 2012 (2012 No 10).
 
 </details>
 
@@ -448,7 +450,7 @@ Place:
 
 Signature:
 
-(District Court Judge/Justice(s) of the Peace/Community Magistrate(s)\*)
+(District Court Judge/Justice(s) of the Peace/Community Magistrate(s)/Registrar/Deputy Registrar\*)
 
 |  |
 | --- |
@@ -457,6 +459,7 @@ Signature:
 <details><summary>Amendment history</summary>
 
 - Schedule form 6: added, on 1 July 2010, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/121-domestic-violence-general-amendment-regulations-2010.md) of the Domestic Violence (General) Amendment Regulations 2010 (SR 2010/121).
+- Schedule form 6: amended, on 25 February 2012, by [section 8(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/10-domestic-violence-amendment-act-2012.md) of the Domestic Violence Amendment Act 2012 (2012 No 10).
 
 </details>
 
@@ -787,7 +790,7 @@ Date of notification in *Gazette*: 13 June 1996.
 
 ### 1 General
 
-This is a reprint of the Domestic Violence (General) Regulations 1996. The reprint incorporates all the amendments to the regulations as at 1 July 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Domestic Violence (General) Regulations 1996. The reprint incorporates all the amendments to the regulations as at 25 February 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -827,6 +830,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Domestic Violence Amendment Act 2012 (2012 No 10): [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/10-domestic-violence-amendment-act-2012.md)
 
 [Domestic Violence (General) Amendment Regulations 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/121-domestic-violence-general-amendment-regulations-2010.md) (SR 2010/121)
 
