@@ -9,9 +9,9 @@ assent: "2009-04-21"
 
 # Criminal Proceeds (Recovery) Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/8-criminal-proceeds-recovery-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/8-criminal-proceeds-recovery-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/8-criminal-proceeds-recovery-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/8/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/8-criminal-proceeds-recovery-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/8-criminal-proceeds-recovery-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/8-criminal-proceeds-recovery-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/8/en/2012-02-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2011
+**Version as at:** 25 February 2012
 
 **Assent:** 21 April 2009
 
@@ -163,11 +163,11 @@ This Act comes into force on 1 December 2009.
 
 **interim foreign restraining order** means an order applied for under [section 128](#DLM1451330)
 
-**lawyer** means a barrister or solicitor, as those terms are defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the Law Practitioners Act 1982
+**lawyer** means a lawyer within the meaning of [section 6](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Lawyers and Conveyancers Act 2006
 
 **Official Assignee** means the Official Assignee of New Zealand
 
-**organisation** means an organisation listed in Part 2 of [Schedule 1](../1975/9-ombudsmen-act-1975.md#DLM431204) of the Ombudsmen Act 1975
+**organisation** means an organisation listed in [Part 2](../1975/9-ombudsmen-act-1975.md#DLM431296) of Schedule 1 of the Ombudsmen Act 1975
 
 **profit forfeiture order** means an order made under [section 55](#DLM1451191)
 
@@ -231,6 +231,7 @@ This Act comes into force on 1 December 2009.
 <details><summary>Amendment history</summary>
 
 - Section 5(1) **financial institution**: substituted, on 17 October 2009, by [section 161(2)](35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
+- Section 5(1) **lawyer**: replaced, on 25 February 2012, by [section 4](../2012/9-criminal-proceeds-recovery-amendment-act-2012.md#DLM4014307) of the Criminal Proceeds (Recovery) Amendment Act 2012 (2012 No 9).
 
 </details>
 
@@ -473,7 +474,7 @@ An application for a restraining order must be made to,—
 - (b) specified parts of a respondent’s property:
 - (c) all of a respondent’s property (including property acquired after the making of the order) other than specifically excluded property.
 
-1991 No 120 ss [39(2)(b), (c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md), [42(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md)
+1991 No 120 [ss 39(2)(b), (c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md), [42(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md)
 
 <a id="DLM1451141"></a>
 
@@ -619,10 +620,12 @@ An application for a restraining order must be made to,—
 - (c) the Official Assignee; or
 - (d) with the leave of the court, any other person.
 
-(2) The application must be served on every person (other than the applicant) who is a party to the proceeding in which—
+(2) The applicant for the further order must serve a copy of the application on—
 
-- (a) the making of the associated restraining order is to be considered; or
-- (b) the associated restraining order was made.
+- (a) every person, or every other person (if the applicant is a party), who is a party to the proceeding in which—
+  - (i) the making of the associated restraining order is to be considered; or
+  - (ii) the associated restraining order was made; and
+- (b) the Official Assignee.
 
 (3) The following persons are entitled to appear and to adduce evidence at the hearing of an application for a further order:
 
@@ -632,6 +635,12 @@ An application for a restraining order must be made to,—
 - (d) with the leave of the court, any other person.
 
 1991 No 120 [s 47(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 33(2): replaced, on 25 February 2012, by [section 5](../2012/9-criminal-proceeds-recovery-amendment-act-2012.md#DLM4014310) of the Criminal Proceeds (Recovery) Amendment Act 2012 (2012 No 9).
+
+</details>
 
 <a id="DLM1451157"></a>
 
@@ -1279,12 +1288,12 @@ If, on any application for relief made under [section 142J](../2002/9-sentencing
 (2) For the purposes of subsection (1),—
 
 - (a) the provisions of [sections 115](../1957/87-summary-proceedings-act-1957.md#DLM312674) and [116 to 144B](../1957/87-summary-proceedings-act-1957.md#DLM312699) of the Summary Proceedings Act 1957 apply as if every reference to a defendant were a reference to a person referred to in subsection (1):
-- (b) the provisions of [sections 383, 383A](../1961/43-crimes-act-1961.md#DLM331956), and [385 to 399](../1961/43-crimes-act-1961.md#DLM331971) of the Crimes Act 1961 apply as if every reference to a person convicted on indictment were a reference to a person referred to in subsection (1):
+- (b) the provisions of [sections 383](../1961/43-crimes-act-1961.md#DLM331956), [383A](../1961/43-crimes-act-1961.md#DLM331965), and [385 to 399](../1961/43-crimes-act-1961.md#DLM331971) of the Crimes Act 1961 apply as if every reference to a person convicted on indictment were a reference to a person referred to in subsection (1):
 - (c) the court with jurisdiction to consider the appeal must determine—
   - (i) in the case where an application for relief was made and determined under [sections 142J to 142M](../2002/9-sentencing-act-2002.md#DLM136872) of the Sentencing Act 2002, whether the decision of the court was correct:
   - (ii) in the case where no application for relief was made before sentence was imposed, whether—
     - (A) there is any good reason why the appellant failed to make an application for relief before the instrument forfeiture order was made; and
-    - (B) if so, whether relief ought to be granted, having regard to the requirements set out in [section 142L or 142M](../2002/9-sentencing-act-2002.md#DLM136872) of the Sentencing Act 2002 (whichever is applicable):
+    - (B) if so, whether relief ought to be granted, having regard to the requirements set out in [section 142L](../2002/9-sentencing-act-2002.md#DLM136872) or [142M](../2002/9-sentencing-act-2002.md#DLM2601261) of the Sentencing Act 2002 (whichever is applicable):
 - (d) any notice or other document required to be given to either the prosecutor or the offender (whether under any provisions referred to in paragraph (a) or otherwise) must be given to both those persons.
 
 (3) Any appeal by an offender against sentence does not affect the right of any other person who claims to have an interest in the property that is the subject of the appeal to bring an appeal under this section.
@@ -1469,7 +1478,7 @@ If a court makes an instrument forfeiture order, the Official Assignee must, as 
 
 (1) The Official Assignee is entitled to recover, in respect of the exercise or performance by the Official Assignee or any delegate of the Official Assignee of functions or powers under this Act in respect of property, costs as may be prescribed or provided for in regulations made under this Act, if the Official Assignee—
 
-- (a) takes custody and control of property under a restraining order, forfeiture order, or foreign forfeiture order registered in New Zealand; and
+- (a) takes custody and control of property under a restraining order, foreign restraining order registered in New Zealand, forfeiture order, or foreign forfeiture order registered in New Zealand; and
 - (b) deals with or disposes of property under a forfeiture order, or foreign forfeiture order registered in New Zealand.
 
 (2) For the purposes of subsection (1), the costs that may be prescribed or provided for in regulations made under this Act include—
@@ -1478,6 +1487,12 @@ If a court makes an instrument forfeiture order, the Official Assignee must, as 
 - (b) proper remuneration for work undertaken by any person (being the Official Assignee or any delegate of the Official Assignee or any other member of the staff of the Official Assignee) in connection with the exercise or performance, by the Official Assignee or any delegate of the Official Assignee, of functions or powers under this Act in respect of the property.
 
 1991 No 120 [s 63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 87(1)(a): amended, on 25 February 2012, by [section 6](../2012/9-criminal-proceeds-recovery-amendment-act-2012.md#DLM4014311) of the Criminal Proceeds (Recovery) Amendment Act 2012 (2012 No 9).
+
+</details>
 
 ### Delegation by Official Assignee
 
@@ -1543,7 +1558,13 @@ If a court makes an instrument forfeiture order, the Official Assignee must, as 
 
 #### 91 Interpretation
 
-In this subpart, unless the context otherwise requires, **Commissioner** includes any member of the police to whom the functions and powers of the Commissioner under this Act are delegated.
+In this subpart, unless the context otherwise requires, **Commissioner** includes any member of the police to whom the powers, functions, or duties of the Commissioner under this Act are delegated.
+
+<details><summary>Amendment history</summary>
+
+- Section 91: amended, on 25 February 2012, by [section 7](../2012/9-criminal-proceeds-recovery-amendment-act-2012.md#DLM4014312) of the Criminal Proceeds (Recovery) Amendment Act 2012 (2012 No 9).
+
+</details>
 
 ### Functions of Commissioner of Police
 
@@ -1613,15 +1634,25 @@ In this subpart, unless the context otherwise requires, **Commissioner** include
 - (a) the purposes of this Act; and
 - (b) the overall interests of justice.
 
-### Delegation of functions or powers of Commissioner of Police
+### Delegation of powers, functions, or duties of Commissioner of Police
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 25 February 2012, by [section 8](../2012/9-criminal-proceeds-recovery-amendment-act-2012.md#DLM4014313) of the Criminal Proceeds (Recovery) Amendment Act 2012 (2012 No 9).
+
+</details>
 
 <a id="DLM1451266"></a>
 
-#### 96 Delegation of functions or powers of Commissioner of Police
+#### 96 Delegation of powers, functions, or duties of Commissioner of Police
 
-The provisions of the [Police Act 1958](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md) relating to the delegation of functions or powers of the Commissioner apply in all respects to the functions and powers of the Commissioner under this Act.
+The provisions of the [Policing Act 2008](../2008/72-policing-act-2008.md#DLM1102100) relating to the delegation of powers, functions, or duties of the Commissioner apply in all respects to the powers, functions, or duties of the Commissioner under this Act.
 
-1990 No 51 [s 33](../1990/51-serious-fraud-office-act-1990.md#DLM211468)
+<details><summary>Amendment history</summary>
+
+- Section 96: replaced, on 25 February 2012, by [section 9](../2012/9-criminal-proceeds-recovery-amendment-act-2012.md#DLM4014314) of the Criminal Proceeds (Recovery) Amendment Act 2012 (2012 No 9).
+
+</details>
 
 ### Outside investigators appointed by Commissioner
 
@@ -1771,8 +1802,8 @@ If any property is seized pursuant to a warrant issued under [section 101](#DLM1
 
 (1) If an application is made under [section 104](#DLM1451298), the Judge may, if satisfied that the Commissioner has reasonable grounds for applying for the order, make an order that the person—
 
-- (a) produce to the Commissioner or any member of the police any specified document or class of documents of the kind referred to in [section 104(1)](#DLM1451298) that are in the person’s possession or control while the order is in force; or
-- (b) make available to the Commissioner or any member of the police, for inspection, any specified document or class of documents of that kind that are in the person’s possession or control while the order is in force.
+- (a) produce to the Commissioner  any specified document or class of documents of the kind referred to in [section 104(1)](#DLM1451298) that are in the person’s possession or control while the order is in force; or
+- (b) make available to the Commissioner, for inspection, any specified document or class of documents of that kind that are in the person’s possession or control while the order is in force.
 
 (2) Every production order must contain the following particulars:
 
@@ -1794,6 +1825,21 @@ If any property is seized pursuant to a warrant issued under [section 101](#DLM1
 
 1991 No 120 [s 69](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 105(1)(a): amended, on 25 February 2012, by [section 10](../2012/9-criminal-proceeds-recovery-amendment-act-2012.md#DLM4014316) of the Criminal Proceeds (Recovery) Amendment Act 2012 (2012 No 9).
+- Section 105(1)(b): amended, on 25 February 2012, by [section 10](../2012/9-criminal-proceeds-recovery-amendment-act-2012.md#DLM4014316) of the Criminal Proceeds (Recovery) Amendment Act 2012 (2012 No 9).
+
+</details>
+
+### Examination orders
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 25 February 2012, by [section 11](../2012/9-criminal-proceeds-recovery-amendment-act-2012.md#DLM4014317) of the Criminal Proceeds (Recovery) Amendment Act 2012 (2012 No 9).
+
+</details>
+
 <a id="DLM1451300"></a>
 
 #### 106 Application for examination order
@@ -1812,6 +1858,12 @@ If any property is seized pursuant to a warrant issued under [section 101](#DLM1
 
 ### Examination order
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 25 February 2012, by [section 12](../2012/9-criminal-proceeds-recovery-amendment-act-2012.md#DLM4014319) of the Criminal Proceeds (Recovery) Amendment Act 2012 (2012 No 9).
+
+</details>
+
 <a id="DLM1451302"></a>
 
 #### 107 Power to require attendance before Commissioner, production of documents, etc
@@ -1829,8 +1881,8 @@ If any property is seized pursuant to a warrant issued under [section 101](#DLM1
 
 - (a) to attend before the Commissioner:
 - (b) to answer questions with respect to any matter that the Commissioner has reason to believe may be relevant to the investigation or to any proceedings under this Act:
-- (c) to supply any information specified in the notice with respect to any matter that the Commissioner has reason to believe may be relevant to the investigation or to any proceedings under this Act:
-- (d) to produce for inspection any documents that are specified in the notice and that the Commissioner has reason to believe are in the person’s possession or control and may be relevant to the investigation or to any proceedings under this Act.
+- (c) to supply any information specified in the order with respect to any matter that the Commissioner has reason to believe may be relevant to the investigation or to any proceedings under this Act:
+- (d) to produce for inspection any documents that are specified in the order and that the Commissioner has reason to believe are in the person’s possession or control and may be relevant to the investigation or to any proceedings under this Act.
 
 (4) If any document is produced under this section, the Commissioner may do any one or more of the following things:
 
@@ -1846,6 +1898,13 @@ If any property is seized pursuant to a warrant issued under [section 101](#DLM1
 (7) Any person who is required to attend before the Commissioner under this section must, before being required to comply with any requirements imposed under this section, be given a reasonable opportunity to arrange for a lawyer to accompany him or her.
 
 1990 No 51 [s 9](../1990/51-serious-fraud-office-act-1990.md#DLM211434)
+
+<details><summary>Amendment history</summary>
+
+- Section 107(3)(c): amended, on 25 February 2012, by [section 13(1)](../2012/9-criminal-proceeds-recovery-amendment-act-2012.md#DLM4014320) of the Criminal Proceeds (Recovery) Amendment Act 2012 (2012 No 9).
+- Section 107(3)(d): amended, on 25 February 2012, by [section 13(2)](../2012/9-criminal-proceeds-recovery-amendment-act-2012.md#DLM4014320) of the Criminal Proceeds (Recovery) Amendment Act 2012 (2012 No 9).
+
+</details>
 
 ### Non-compliance with production order or examination order
 
@@ -1982,7 +2041,7 @@ The provisions of [sections 115 to 122](#DLM1451313) apply in respect of every s
 (2) Every search warrant issued must be directed to,—
 
 - (a) in the case of a warrant issued under [section 101](#DLM1451289), every member of the police:
-- (b) in the case of a warrant issued under [section 102](#DLM1451292) or [108](#DLM1451304), the Commissioner and every member of the police:
+- (b) in the case of a warrant issued under [section 102](#DLM1451292) or [108](#DLM1451304), the Commissioner:
 - (c) in the case of a warrant issued under [section 110](#DLM1451307), the Official Assignee and every delegate of the Official Assignee.
 
 (3) A search warrant issued—
@@ -1999,6 +2058,12 @@ The provisions of [sections 115 to 122](#DLM1451313) apply in respect of every s
 - (d) the period during which the warrant may be executed, being a period not exceeding 14 days from the date of issue:
 - (e) any conditions specified by the Judge under subsection (3)(b):
 - (f) if the warrant may be executed on more than one occasion, the number of times or the period of time over which the warrant may be executed.
+
+<details><summary>Amendment history</summary>
+
+- Section 116(2)(b): amended, on 25 February 2012, by [section 14](../2012/9-criminal-proceeds-recovery-amendment-act-2012.md#DLM4014321) of the Criminal Proceeds (Recovery) Amendment Act 2012 (2012 No 9).
+
+</details>
 
 <a id="DLM1451315"></a>
 
@@ -2130,7 +2195,7 @@ A person executing a search warrant is not required to comply with [section 120(
 
 (4) Every order under this subpart that requires attendance before the Commissioner must inform the person to whom it is addressed that the person may, if that person so wishes, be accompanied by a lawyer.
 
-(5) Every order under this subpart must inform the person to whom it is addressed of the relevant offences set out in subpart 9.
+(5) Every order under this subpart must inform the person to whom it is addressed of the relevant offences set out in [subpart 9](#DLM1451359).
 
 ### Warrants and powers associated with foreign restraining orders and foreign forfeiture orders
 
@@ -2187,7 +2252,7 @@ The following provisions apply, with any necessary modifications, to an applicat
 
 (2) An application under subsection (1) is an application made without notice.
 
-(3) [Subpart 2 of Part 2](#DLM1451126) (except [sections 21](#DLM1451132), [22(1)](#DLM1451133), and [37 to 42](#DLM1451161)) applies to an application made under subsection (1)—
+(3) [Subpart 2](#DLM1451126) of Part 2 (except [sections 21](#DLM1451132), [22(1)](#DLM1451133), and [37 to 42](#DLM1451161)) applies to an application made under subsection (1)—
 
 - (a) with any necessary modifications:
 - (b) without limiting paragraph (a), with the following specific modifications:
@@ -2255,7 +2320,7 @@ If authorised to register a foreign restraining order in New Zealand under [sect
 
 #### 134 Provisions of subpart 2 of Part 2 applying to registering foreign restraining orders
 
-(1) The following sections of [subpart 2 of Part 2](#DLM1451126) apply, with all necessary modifications, if an application is made to register a foreign restraining order in New Zealand under [section 54](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM274473) of the Mutual Assistance in Criminal Matters Act 1992 or an application is made to register a restraining order under [section 112(2)](../2000/26-international-crimes-and-international-criminal-court-act-2000.md#DLM64916) of the International Crimes and International Criminal Court Act 2000:
+(1) The following sections of [subpart 2](#DLM1451126) of Part 2 apply, with all necessary modifications, if an application is made to register a foreign restraining order in New Zealand under [section 54](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM274473) of the Mutual Assistance in Criminal Matters Act 1992 or an application is made to register a restraining order under [section 112(2)](../2000/26-international-crimes-and-international-criminal-court-act-2000.md#DLM64916) of the International Crimes and International Criminal Court Act 2000:
 
 - (a) [section 19](#DLM1451129) (application to identify proposed restrained property, respondent (if any), and interest holders):
 - (b) [section 21](#DLM1451132) (application for restraining order on notice):
@@ -2267,7 +2332,7 @@ If authorised to register a foreign restraining order in New Zealand under [sect
 - (h) [section 34](#DLM1451157) (making further orders):
 - (i) [section 35](#DLM1451158) (types of further order):
 - (j) [section 36](#DLM1451159) (impact of certain further orders):
-- (k) any other provisions of [subpart 2 of Part 2](#DLM1451126) specified as applicable for the purposes of this subsection by regulations made under [section 173(d)](#DLM1451404).
+- (k) any other provisions of [subpart 2](#DLM1451126) of Part 2 specified as applicable for the purposes of this subsection by regulations made under [section 173(d)](#DLM1451404).
 
 (2) Without limiting subsection (1), a reference in any of the provisions listed in subsection (1) to a restraining order must be read as a reference to a foreign restraining order.
 
@@ -2336,9 +2401,15 @@ If authorised to register a foreign restraining order in New Zealand under [sect
 
 #### 138 Additional matters relating to extension of registration of foreign restraining order
 
-(1) On making any order of the kind referred to in [section 135](#DLM1451338), the High Court may vary the foreign restraining order in any way it considers fit, including, without limitation, by specifying whether all or part of the property is to remain subject to the foreign restraining order during the extended period of registration in New Zealand.
+(1) On making any order of the kind referred to in [section 137](#DLM1451344), the High Court may vary the foreign restraining order in any way it considers fit, including, without limitation, by specifying whether all or part of the property is to remain subject to the foreign restraining order during the extended period of registration in New Zealand.
 
 (2) An applicant for an order under subsection (1) must serve a copy of the application on any person who, to the knowledge of the applicant, has an interest in the property that is the subject of the application.
+
+<details><summary>Amendment history</summary>
+
+- Section 138(1): amended, on 25 February 2012, by [section 15](../2012/9-criminal-proceeds-recovery-amendment-act-2012.md#DLM4014322) of the Criminal Proceeds (Recovery) Amendment Act 2012 (2012 No 9).
+
+</details>
 
 <a id="DLM1451346"></a>
 
@@ -2356,7 +2427,7 @@ If authorised to register a foreign restraining order in New Zealand under [sect
 - (a) directing the Crown to transfer the interest to the applicant; or
 - (b) that the Crown pay to the applicant an amount equal to the value of the interest declared by the Court.
 
-(3) An order under subsection (1)  does not affect a restraining order, insofar as it applies to property that is not the subject of the order.
+(3) An order under subsection (1) does not affect a restraining order, insofar as it applies to property that is not the subject of the order.
 
 ### Registering foreign forfeiture orders
 
@@ -2384,10 +2455,10 @@ If authorised to apply to register a foreign forfeiture order in New Zealand und
 
 #### 143 Provisions of subpart 3 of Part 2 applying to registering foreign forfeiture orders
 
-(1) The following sections of [subpart 3 of Part 2](#DLM1451170) apply, with all necessary modifications, if an application is made to register a foreign forfeiture order in New Zealand under [section 55](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM274475) of the Mutual Assistance in Criminal Matters Act 1992:
+(1) The following sections of [subpart 3](#DLM1451170) of Part 2 apply, with all necessary modifications, if an application is made to register a foreign forfeiture order in New Zealand under [section 55](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM274475) of the Mutual Assistance in Criminal Matters Act 1992:
 
 - (a) [section 47](#DLM1451178) (amending application for civil forfeiture order):
-- (b) any other provision of [subpart 3 of Part 2](#DLM1451170) specified as applicable for the purposes of this subsection by regulations made under [section 173](#DLM1451404).
+- (b) any other provision of [subpart 3](#DLM1451170) of Part 2 specified as applicable for the purposes of this subsection by regulations made under [section 173](#DLM1451404).
 
 (2) [Section 148](#DLM1935402) (which relates to relief) applies in relation to a foreign forfeiture order registered in New Zealand only if the person applying for relief,—
 
@@ -2575,7 +2646,7 @@ A person who claims an interest in property sought to be forfeited under a forei
 
 #### 154 Offence to disclose existence or operation of search order
 
-Every person who knowingly contravenes any of [subsections (1) to (4) of section 153](#DLM1451364) commits an offence and is liable on indictment—
+Every person who knowingly contravenes any of subsections (1) to (4) of [section 153](#DLM1451364) commits an offence and is liable on indictment—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 1 year or a fine not exceeding $15,000, or both:
 - (b) in the case of a body corporate, to a fine not exceeding $40,000.
@@ -2646,9 +2717,15 @@ Nothing in this Act limits or restricts the operation of any other enactment pro
 
 (2) Compliance by any person with any of [sections 105](#DLM1451299) and [107](#DLM1451302) is not a breach of any relevant obligation of secrecy or non-disclosure or of the enactment or rule of law by which the obligation is imposed.
 
-(3) This section is subject to [sections 160](#DLM1451378) and [162](#DLM1451385).
+(3) This section is subject to [sections 160 to 162](#DLM1451378).
 
 1990 No 51 [s 23](../1990/51-serious-fraud-office-act-1990.md#DLM211454)
+
+<details><summary>Amendment history</summary>
+
+- Section 159(3): amended, on 25 February 2012, by [section 16](../2012/9-criminal-proceeds-recovery-amendment-act-2012.md#DLM4014323) of the Criminal Proceeds (Recovery) Amendment Act 2012 (2012 No 9).
+
+</details>
 
 <a id="DLM1451378"></a>
 
@@ -2668,16 +2745,23 @@ Nothing in this Act limits or restricts the operation of any other enactment pro
 
 (4) If the information or document consists wholly of payments, income, expenditure, or financial transactions of a specified person (whether a lawyer, his or her client, or any other person), it is not a privileged communication if it is contained in, or comprises the whole or part of, any book, account, statement or other record prepared or kept by the lawyer in connection with—
 
-- (a) a trust account of the lawyer within the meaning of [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the Law Practitioners Act 1982; or
+- (a) a trust account of the lawyer within the meaning of [section 6](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Lawyers and Conveyancers Act 2006; or
 - (b) the operation of a financial institution within the meaning of [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) of the Financial Transactions Reporting Act 1996.
 
 (5) If any person refuses to disclose any information or document on the ground that it is a privileged communication under this section, the Commissioner or that person may apply to a District Court Judge for an order determining whether or not the claim of privilege is valid.
 
 (6) For the purposes of determining any application under subsection (5), the District Court Judge may require the information or document to be produced to him or her.
 
-(7) For the purposes of this section, the term **lawyer** means a barrister or solicitor of the High Court, and references to a lawyer include a firm in which he or she is a partner or is held out to be a partner.
+(7) For the purposes of this section,  references to a lawyer include a firm in which he or she is a partner or is held out to be a partner.
 
 1990 No 51 [s 24](../1990/51-serious-fraud-office-act-1990.md#DLM211455)
+
+<details><summary>Amendment history</summary>
+
+- Section 160(4)(a): amended, on 25 February 2012, by [section 17(1)](../2012/9-criminal-proceeds-recovery-amendment-act-2012.md#DLM4014324) of the Criminal Proceeds (Recovery) Amendment Act 2012 (2012 No 9).
+- Section 160(7): amended, on 25 February 2012, by [section 17(2)](../2012/9-criminal-proceeds-recovery-amendment-act-2012.md#DLM4014324) of the Criminal Proceeds (Recovery) Amendment Act 2012 (2012 No 9).
+
+</details>
 
 <a id="DLM1451380"></a>
 
@@ -3214,7 +3298,13 @@ The Long Title is amended by omitting “**Proceeds of Crime Act 1991**” and s
 
 #### 207 Application of Part 4A
 
-Rule 458D(1)(a)(xvii) of [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) is amended by omitting “Proceeds of Crime Act 1991” and substituting “Criminal Proceeds (Recovery) Act 2009”.
+Rule 19.2(r) of [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) is amended by omitting “Proceeds of Crime Act 1991” and substituting “Criminal Proceeds (Recovery) Act 2009”.
+
+<details><summary>Amendment history</summary>
+
+- Section 207: amended, on 25 February 2012, by section 18 of the Criminal Proceeds (Recovery) Amendment Act 2012 (2012 No 9).
+
+</details>
 
 ### Amendments to Legal Services Act 2000
 
@@ -3421,7 +3511,7 @@ Rule 458D(1)(a)(xvii) of [Schedule 2](https://github.com/joshmcarthur/nz-legisla
 
 ### 1 General
 
-This is a reprint of the Criminal Proceeds (Recovery) Act 2009. The reprint incorporates all the amendments to the Act as at 1 July 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Criminal Proceeds (Recovery) Act 2009. The reprint incorporates all the amendments to the Act as at 25 February 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3461,6 +3551,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Criminal Proceeds (Recovery) Amendment Act 2012](../2012/9-criminal-proceeds-recovery-amendment-act-2012.md#DLM4014300) (2012 No 9)
 
 Legal Services Act 2011 (2011 No 4): [section 144](../2011/4-legal-services-act-2011.md#DLM3143015)
 
