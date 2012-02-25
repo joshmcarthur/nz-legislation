@@ -9,9 +9,9 @@ assent: "1908-08-04"
 
 # Judicature Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/89-judicature-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/89-judicature-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/89/en/2012-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/89-judicature-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/89-judicature-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/89/en/2012-02-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 February 2012
+**Version as at:** 25 February 2012
 
 **Assent:** 4 August 1908
 
@@ -1223,7 +1223,7 @@ For the purpose of providing a superannuation fund or retiring allowance for per
 (1) An Associate Judge shall have and may exercise all the jurisdiction and powers of the court in relation to the following matters:
 
 - (a) any application for summary judgment:
-- (b) any application to stay or dismiss an application for the appointment of a liquidator under the Companies Act 1955 or the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), as the case may be:
+- (b) *\[Repealed\]*
 - (c) any proceedings under which relief is claimed solely under any of the provisions of [sections 140](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), [143](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), [144](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), [145](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), [145A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), and [148](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952 (which provisions relate to caveats):
 - (d) the assessment of damages where liability has been determined, or the trial of proceedings in which only the amount of the debt or damages is disputed:
 - (e) the entry of any judgment by consent, or the making of any other order by consent:
@@ -1237,7 +1237,7 @@ For the purpose of providing a superannuation fund or retiring allowance for per
 - (b) sections 205 to 207 of the Companies Act 1955, as applied to compromises and arrangements by section 35 of the Companies Amendment Act 1993:
 - (c) sections 220 to 222, 226, 231(4), 233 to 237, 239, 240(1)(a), 246 to 249, 250 to 263, 265 to 267, 311A, 311B, 312, and 332 of the Companies Act 1955, as applied in relation to the winding up of a company by section 42(1) of the Companies Amendment Act 1993:
 - (d) sections 139, 168, 209N to 209P, 209R to 209T, 209X to 209ZA, 209ZF, 211, 213, 216 to 218, 220, 231(2), 235(5), 240, 243, 258, 260, 264, 265, 268 to 270, 281, 288, and 467 of the Companies Act 1955, as continued in force by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/126-companies-act-repeal-act-1993.md) of the Companies Act Repeal Act 1993:
-- (e) [sections 123](../1993/105-companies-act-1993.md#DLM320623), [154](../1993/105-companies-act-1993.md#DLM320697), [165 to 168](../1993/105-companies-act-1993.md#DLM320825), [173](../1993/105-companies-act-1993.md#DLM320834), [179](../1993/105-companies-act-1993.md#DLM320842), [232 to 234](../1993/105-companies-act-1993.md#DLM321175), [236 to 238](../1993/105-companies-act-1993.md#DLM321187), [Part 15A](../1993/105-companies-act-1993.md#DLM321191), and [Part 16](../1993/105-companies-act-1993.md#DLM321666) of the Companies Act 1993:
+- (e) [sections 123](../1993/105-companies-act-1993.md#DLM320623), [154](../1993/105-companies-act-1993.md#DLM320697), [165 to 168](../1993/105-companies-act-1993.md#DLM320825), [173](../1993/105-companies-act-1993.md#DLM320834), [179](../1993/105-companies-act-1993.md#DLM320842), [232 to 234](../1993/105-companies-act-1993.md#DLM321175), [236 to 238](../1993/105-companies-act-1993.md#DLM321187), [Part 15A](../1993/105-companies-act-1993.md#DLM321191), [Part 16](../1993/105-companies-act-1993.md#DLM321666), and [section 329](../1993/105-companies-act-1993.md#DLM322857) of the Companies Act 1993:
 - (f) rules 39, 41, 71, 87 to 89, 91, 94, 95, 96, 111, 125(3), 136, 137, 141 to 143, 190, and 191 of the Companies (Winding Up) Rules 1956, as continued in force by section 42(7) of the Companies Amendment Act 1993:
 - (g) [section 42(2)](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144948) of the Corporations (Investigation and Management) Act 1989:
 - (h) [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md), [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md), [section 119](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md), and [Part 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) of the Insolvency Act 1967:
@@ -1262,7 +1262,7 @@ For the purpose of providing a superannuation fund or retiring allowance for per
 - Section 26I: inserted, on 6 November 1986, by section 5 of the Judicature Amendment Act 1986 (1986 No 93).
 - Section 26I heading: amended, on 20 May 2004, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
 - Section 26I(1): amended, on 20 May 2004, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
-- Section 26I(1)(b): substituted, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 26I(1)(b): repealed, on 25 February 2012, by [section 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/11-judicature-amendment-act-2012.md) of the Judicature Amendment Act 2012 (2012 No 11).
 - Section 26I(1)(c): amended, on 17 May 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/57-judicature-amendment-act-2005.md) of the Judicature Amendment Act 2005 (2005 No 57).
 - Section 26I(1)(ea): inserted, on 1 February 2009, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/90-judicature-high-court-rules-amendment-act-2008.md) of the Judicature (High Court Rules) Amendment Act 2008 (2008 No 90).
 - Section 26I(1)(eb): inserted, on 1 February 2009, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/90-judicature-high-court-rules-amendment-act-2008.md) of the Judicature (High Court Rules) Amendment Act 2008 (2008 No 90).
@@ -1272,8 +1272,9 @@ For the purpose of providing a superannuation fund or retiring allowance for per
 - Section 26I(2)(a): substituted, on 1 July 1997, by [section 17](../1996/99-arbitration-act-1996.md#DLM405707) of the Arbitration Act 1996 (1996 No 99).
 - Section 26I(2)(c): amended, on 8 May 1999, by [section 2(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/36-judicature-amendment-act-1999.md) of the Judicature Amendment Act 1999 (1999 No 36).
 - Section 26I(2)(d): amended, on 8 May 1999, by [section 2(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/36-judicature-amendment-act-1999.md) of the Judicature Amendment Act 1999 (1999 No 36).
-- Section 26I(2)(d): amended, on 8 May 1999, by [section (2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/36-judicature-amendment-act-1999.md) of the Judicature Amendment Act 1999 (1999 No 36).
+- Section 26I(2)(d): amended, on 8 May 1999, by [section 2(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/36-judicature-amendment-act-1999.md) of the Judicature Amendment Act 1999 (1999 No 36).
 - Section 26I(2)(e): substituted, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
+- Section 26I(2)(e): amended, on 25 February 2012, by [section 4(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/11-judicature-amendment-act-2012.md) of the Judicature Amendment Act 2012 (2012 No 11).
 - Section 26I(2)(ha): inserted, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 - Section 26I(2)(hb): inserted, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 - Section 26I(2)(k): added, on 15 December 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/107-judicature-amendment-act-no-2-2005.md) of the Judicature Amendment Act (No 2) 2005 (2005 No 107).
@@ -29241,7 +29242,7 @@ Date of notification in *Gazette*: 4 November 2010.
 
 ### 1 General
 
-This is a reprint of the Judicature Act 1908. The reprint incorporates all the amendments to the Act as at 1 February 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Judicature Act 1908. The reprint incorporates all the amendments to the Act as at 25 February 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -29281,6 +29282,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Judicature Amendment Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/11-judicature-amendment-act-2012.md) (2012 No 11)
 
 [High Court Amendment Rules (No 2) 2011](../../../secondary-legislation/pco-drafted/2011/351-high-court-amendment-rules-no-2-2011.md#DLM4047940) (SR 2011/351)
 
