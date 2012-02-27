@@ -10,9 +10,9 @@ gazetted: "2006-03-02"
 
 # Commodity Levies (Nashi Asian Pears) Order 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/26-commodity-levies-nashi-asian-pears-order-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/26-commodity-levies-nashi-asian-pears-order-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/26-commodity-levies-nashi-asian-pears-order-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/26/en/2008-07-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/26-commodity-levies-nashi-asian-pears-order-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/26-commodity-levies-nashi-asian-pears-order-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/26-commodity-levies-nashi-asian-pears-order-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/26/en/2012-02-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 July 2008
+**Version as at:** 27 February 2012
 
 Silvia Cartwright, Governor-General
 
@@ -26,7 +26,13 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-The Commodity Levies (Nashi Asian Pears) Order 2006 is administered by the Ministry of Agriculture and Forestry.
+This order is administered by the Ministry of Agriculture and Forestry.
+
+<details><summary>Amendment history</summary>
+
+- Commodity Levies (Nashi Asian Pears) Order 2006: revoked, on 27 February 2012, by [section 13(1)](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227338) of the Commodity Levies Act 1990 (1990 No 127).
+
+</details>
 
 Pursuant to [section 4](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227326) of the Commodity Levies Act 1990, Her Excellency the Governor-General, acting on the recommendation of the Minister of Agriculture and on the advice and with the consent of the Executive Council, makes the following order.
 
@@ -49,6 +55,12 @@ This order comes into force on the 28th day after the date of its notification i
 [Commodity Levies (Nashi Asian Pears) Order 2006](#DLM368439)
 
 Expiry — see Explanatory note
+
+<details><summary>Amendment history</summary>
+
+- Order: confirmed, on 13 December 2006, by [section 8(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/80-subordinate-legislation-confirmation-and-validation-act-2006.md) of the Subordinate Legislation (Confirmation and Validation) Act 2006 (2006 No 80).
+
+</details>
 
 <a id="DLM368447"></a>
 
@@ -429,7 +441,7 @@ Date of notification in *Gazette*: 2 March 2006.
 
 ### 1 General
 
-This is a reprint of the Commodity Levies (Nashi Asian Pears) Order 2006. The reprint incorporates all the amendments to the Commodity Levies (Nashi Asian Pears) Order 2006 as at 29 July 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Commodity Levies (Nashi Asian Pears) Order 2006. The reprint incorporates all the amendments to the Commodity Levies (Nashi Asian Pears) Order 2006 as at 27 February 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -469,3 +481,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Commodity Levies Act 1990 (1990 No 127): [section 13](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227338)
+
+Subordinate Legislation (Confirmation and Validation) Act 2006 (2006 No 80): [section 8(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/80-subordinate-legislation-confirmation-and-validation-act-2006.md)
