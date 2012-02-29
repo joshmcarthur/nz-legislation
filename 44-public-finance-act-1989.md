@@ -9,9 +9,9 @@ assent: "1989-07-26"
 
 # Public Finance Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2012-02-25B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2012-02-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 February 2012
+**Version as at:** 29 February 2012
 
 **Assent:** 26 July 1989
 
@@ -4520,9 +4520,9 @@ Notwithstanding [section 14](../1957/87-summary-proceedings-act-1957.md#DLM31119
 Notwithstanding the repeal by [section 87](#DLM163176) of—
 
 - (a) *\[Repealed\]*
-- (b) Part 6A of the Reserve Bank of New Zealand Act 1964:
-- (c) section 4 of the Reserve Bank of New Zealand Amendment Act 1977 and so much of Schedule 3 as relates to section 109(2A) of the Local Authorities Loans Act 1951:
-- (d) section 4(5) of the Public Finance Amendment Act 1980,—
+- (b) *Amendment(s) incorporated in the Act(s)*:
+- (c) *Amendment(s) incorporated in the Act(s)*:
+- (d) *Amendment(s) incorporated in the Act(s)*,—
 
 those provisions shall continue to apply to—
 
@@ -5414,6 +5414,7 @@ provided that nothing in this subsection shall deem the money of Housing New Zea
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Agricultural and Marketing Research and Development Trust |  |  |  |  |  |  |  |  |
 | Asia New Zealand Foundation |  |  | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  |  |  |  |  |
+| Crown Asset Management Limited | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  |  | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  |
 | Crown Fibre Holdings Limited | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  |  |  |  |  |  |
 | Dispute Resolution Services Limited | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  |
 | Health Benefits Limited | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  |
@@ -5437,6 +5438,7 @@ provided that nothing in this subsection shall deem the money of Housing New Zea
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4: amended, on 29 February 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/15-public-finance-crown-asset-management-limited-order-2012.md#DLM4294104) of the Public Finance (Crown Asset Management Limited) Order 2012 (SR 2012/15).
 - Schedule 4: amended, on 1 July 2011, by [clause 3](../../../secondary-legislation/pco-drafted/2011/230-public-finance-dispute-resolution-services-limited-order-2011.md#DLM3823404) of the Public Finance (Dispute Resolution Services Limited) Order 2011 (SR 2011/230).
 - Schedule 4: amended, on 1 November 2010, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/13-local-government-tamaki-makaurau-reorganisation-act-2009.md) of the Local Government (Tamaki Makaurau Reorganisation) Act 2009 (2009 No 13).
 - Schedule 4: amended, on 30 July 2010, by [clause 3](../../../secondary-legislation/pco-drafted/2010/212-public-finance-health-benefits-limited-order-2010.md#DLM3109702) of the Public Finance (Health Benefits Limited) Order 2010 (SR 2010/212).
@@ -5576,7 +5578,7 @@ Every reference to section 25 of the principal Act that is in a trust deed at th
 
 ### 1 General
 
-This is a reprint of the Public Finance Act 1989. The reprint incorporates all the amendments to the Act as at 25 February 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Public Finance Act 1989. The reprint incorporates all the amendments to the Act as at 29 February 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -5616,6 +5618,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Public Finance (Crown Asset Management Limited) Order 2012 (SR 2012/15) [clause 3](../../../secondary-legislation/pco-drafted/2012/15-public-finance-crown-asset-management-limited-order-2012.md#DLM4294104)
 
 [Public Finance Amendment Act 2012](../2012/17-public-finance-amendment-act-2012.md#DLM4014902) (2012 No 17)
 
