@@ -10,11 +10,25 @@ gazetted: "2007-03-08"
 
 # Securities Act (Serenity Cove Development Limited) Exemption Notice 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/65-securities-act-serenity-cove-development-limited-exemption-notice-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/65-securities-act-serenity-cove-development-limited-exemption-notice-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/65-securities-act-serenity-cove-development-limited-exemption-notice-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/65/en/2007-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/65-securities-act-serenity-cove-development-limited-exemption-notice-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/65-securities-act-serenity-cove-development-limited-exemption-notice-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/65-securities-act-serenity-cove-development-limited-exemption-notice-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/65/en/2012-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 March 2012
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 This notice is administered by the Securities Commission.
 
+<details><summary>Amendment history</summary>
+
+- Securities Act (Serenity Cove Development Limited) Exemption Notice 2007: expired, on 1 March 2012, by [clause 3](#DLM428915).
+
+</details>
+
 Pursuant to the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), the Securities Commission gives the following notice (to which is appended a statement of reasons of the Securities Commission).
+
+**Notice**
 
 <a id="DLM428913"></a>
 
@@ -46,7 +60,7 @@ This notice expires on the close of 29 February 2012.
 
 **Act** means the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)
 
-**communal facilities** means the following facilities that are owned, leased, licensed, maintained, held, levied, or operated in whole or in part by the management company
+**communal facilities** means the following facilities that are owned, leased, licensed, maintained, held, levied, or operated in whole or in part by the management company:
 
 - (a) land, or a right over or interest in land, within the development (including public or private access roads), that is designated by the developer or the management company for use by the owners or occupiers of residential properties, by invitees, or by certain classes of those persons:
 - (b) chattels, fixtures, fittings, plant, equipment, and other amenities used, or intended, adopted, or designed for use, in connection with the use of the residential properties by owners, occupiers, or invitees:
@@ -80,7 +94,7 @@ This notice expires on the close of 29 February 2012.
 
 **specified equity security** means a share in the share capital of the management company
 
-**utilities** means the following utilities and services
+**utilities** means the following utilities and services:
 
 - (a) sealed vehicle access over all roading within the development, including roading that is accessible to the public and that connects to the adjoining State Highway:
 - (b) underground gas and drainage reticulation connecting 1 or more developed properties to any sewage treatment plant, disposal system, or gas supply:
@@ -95,15 +109,15 @@ This notice expires on the close of 29 February 2012.
 
 #### 5 Exemption for specified equity securities
 
-(1) The developer, the management company, and every person acting on behalf of either or both of them are exempted from section [37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act in respect of any specified equity security.
+(1) The developer, the management company, and every person acting on behalf of either or both of them are exempted from [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act in respect of any specified equity security.
 
-(2) The developer and every person acting on its behalf are exempted from sections [54A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) and [54B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act in respect of any specified equity security.
+(2) The developer and every person acting on its behalf are exempted from [sections 54A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) and [54B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act in respect of any specified equity security.
 
 <a id="DLM428946"></a>
 
 #### 6 Conditions of exemptions
 
-(1) The exemptions in clause [5](#DLM428945) are subject to the following conditions:
+(1) The exemptions in [clause 5](#DLM428945) are subject to the following conditions:
 
 - (a) the developer has supplied to each subscriber for a specified equity security a copy of each of the following documents:
   - (i) the constitution:
@@ -116,7 +130,7 @@ This notice expires on the close of 29 February 2012.
 - (c) it is a term of the sale agreement that the specified equity securities can be obtained only on the purchase of a residential property and, on resale, must be sold with that residential property:
 - (d) the investment statement relating to the offer contains, or is accompanied by,—
   - (i) forecast statements of financial position, cash flows, and financial performance of the management company for the period ending on 30 June 2007 and for the year ending on 30 June 2008; and
-  - (ii) a statement describing the developer's view of the long-term financial prospects of the management company and the operations and activities for which money is applied under paragraph [(j)](#DLM428946); and
+  - (ii) a statement describing the developer's view of the long-term financial prospects of the management company and the operations and activities for which money is applied under paragraph (j); and
   - (iii) a statement of who is to meet expenses of the management company in the event that all the specified equity securities are not subscribed for:
 - (e) the forecast financial statements include—
   - (i) an estimate of the contributions to be levied from each subscriber during the period covered by the statements; and
@@ -142,7 +156,7 @@ This notice expires on the close of 29 February 2012.
 - (l) it is a term of the offer that the constitution contains a provision to the effect that the management company may carry on business only if that business is necessary or expedient for the purpose of the continued operation of the communal facilities as a farm:
 - (m) it is a term of the offer that the constitution provides that an independent mediator must be appointed to act if at least 25% of shareholders (excluding the developer as controlling shareholder) vote to appoint a mediator in any dispute between the shareholders and the developer concerning the developer's exercise of its powers or performance of its duties, under the constitution, as controlling shareholder.
 
-(2) A condition mentioned in clause [(1)(j)](#DLM428946) or [(k)](#DLM428946) ceases to apply if—
+(2) A condition mentioned in clause (1)(j) or (k) ceases to apply if—
 
 - (a) an amendment to the constitution is approved by a special resolution passed by shareholders (excluding the developer as controlling shareholder); and
 - (b) the amendment results in the constitution no longer complying with the condition.
@@ -151,24 +165,69 @@ Dated at Wellington this 6th day of March 2007.
 
 The Common Seal of the Securities Commission was affixed in the presence of:
 
-J Diplock,
-
-Chairperson.
-
 \[Seal\]
+
+J Diplock,<br>Chairperson.
 
 <a id="DLM428948"></a>
 
 ## Statement of reasons
 
-This notice, which comes into force on the day after the date of its notification in the *Gazette* and expires on 29 February 2012, exempts Serenity Cove Development Limited and Serenity Cove Farm Limited from section [37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) (the **Act**) and exempts Serenity Cove Development Limited from sections [54A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) and [54B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act, subject to conditions.
+This notice, which comes into force on the day after the date of its notification in the *Gazette* and expires on 29 February 2012, exempts Serenity Cove Development Limited and Serenity Cove Farm Limited from [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978 (the **Act**) and exempts Serenity Cove Development Limited from [sections 54A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) and [54B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act, subject to conditions.
 
 The Securities Commission considers that it is appropriate to grant the exemptions because—
 
-- • section [5(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act exempts offers of land, or an interest in land, for which a separate certificate of title can be issued from compliance with Part [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act:
-- • the securities offered are equity securities, being shares in a company which will own, manage, or maintain communal facilities for the benefits of all members. These securities are ancillary to the ownership of land and are not intended for the purpose of investment, but rather confer ownership rights or rights to use the communal facilities in the development:
-- • the conditions of the exemption require that potential investors receive important additional information with the investment statement, including information on levies, and have access to a dispute resolution mechanism if necessary.
+- [section 5(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act exempts offers of land, or an interest in land, for which a separate certificate of title can be issued from compliance with [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act:
+- the securities offered are equity securities, being shares in a company which will own, manage, or maintain communal facilities for the benefits of all members. These securities are ancillary to the ownership of land and are not intended for the purpose of investment, but rather confer ownership rights or rights to use the communal facilities in the development:
+- the conditions of the exemption require that potential investors receive important additional information with the investment statement, including information on levies, and have access to a dispute resolution mechanism if necessary.
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 8 March 2007.
+
+**Notes**
+
+### 1 General
+
+This is a reprint of the Securities Act (Serenity Cove Development Limited) Exemption Notice 2007. The reprint incorporates all the amendments to the notice as at 1 March 2012, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Securities Act (Serenity Cove Development Limited) Exemption Notice 2007 (SR 2007/65): [clause 3](#DLM428915)
