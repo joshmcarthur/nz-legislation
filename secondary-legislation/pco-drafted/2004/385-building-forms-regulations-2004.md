@@ -10,9 +10,9 @@ gazetted: "2004-11-11"
 
 # Building (Forms) Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/385-building-forms-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/385-building-forms-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/385-building-forms-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/385/en/2005-07-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/385-building-forms-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/385-building-forms-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/385-building-forms-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/385/en/2012-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 July 2005
+**Version as at:** 1 March 2012
 
 Silvia Cartwright, Governor-General
 
@@ -341,6 +341,23 @@ List building consents previously issued for this project (if any):
 
 Estimated value of the building work on which the building levy will be calculated (including goods and services tax): $ \[*state estimated value as defined in [section 7](../../../act/public/2004/72-building-act-2004.md#DLM306054) of the Building Act 2004*\]
 
+###### Restricted building work
+
+Will the building work include any restricted building work?
+
+\*Yes/\*No
+
+\*If Yes, provide the following details of all licensed building practitioners who will be involved in carrying out or supervising the restricted building work \[*If these details are unknown at the time of the application, they must be supplied before the building work begins.*\]:
+
+|  |  |  |
+| --- | --- | --- |
+| **Name** | **Licensing class** | **Licensed building practitioner number (or registration number if treated as being licensed under section 291 of Act)** |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+
+**Note**: Continue on another page if necessary.
+
 ###### §Project information memorandum
 
 The following matters are involved in the project:
@@ -387,6 +404,8 @@ The following documents are attached to this application:
 
 †Plans and specifications \[*list*\]
 
+†Memoranda from licensed building practitioner(s) who carried out or supervised any design work that is restricted building work
+
 †Project information memorandum
 
 †Development contribution notice
@@ -407,8 +426,115 @@ The following documents are attached to this application:
 
 <details><summary>Amendment history</summary>
 
+- Schedule Part 2 form 2: amended, on 1 March 2012, by [regulation 4(1)](../2011/418-building-forms-amendment-regulations-2011.md#DLM4154528) of the Building (Forms) Amendment Regulations 2011 (SR 2011/418).
+- Schedule Part 2 form 2: amended, on 1 March 2012, by [regulation 4(2)](../2011/418-building-forms-amendment-regulations-2011.md#DLM4154528) of the Building (Forms) Amendment Regulations 2011 (SR 2011/418).
 - Schedule Part 2 form 2: amended, on 31 March 2005, by [regulation 4(1)(a)](../2005/31-building-forms-amendment-regulations-2005.md#DLM313959) of the Building (Forms) Amendment Regulations 2005 (SR 2005/31).
 - Schedule Part 2 form 2: amended, on 31 March 2005, by [regulation 4(1)(b)](../2005/31-building-forms-amendment-regulations-2005.md#DLM313959) of the Building (Forms) Amendment Regulations 2005 (SR 2005/31).
+
+</details>
+
+<a id="DLM4334504"></a>
+
+### 2A Memorandum from licensed building practitioner (certificate of design work)
+
+[Section 30C](../../../act/public/2004/72-building-act-2004.md#DLM2719419) or [45](../../../act/public/2004/72-building-act-2004.md#DLM306381), Building Act 2004
+
+###### The building
+
+Street address of building:
+
+###### The owner
+
+Name:
+
+Address:
+
+Telephone number:
+
+Email address:
+
+###### Identification of design work that is restricted building work
+
+I carried out/supervised the following design work that is restricted building work:
+
+|  | **Design work that is restricted building work** | **Description of restricted building work** | **Carried out/supervised** | **Reference to plans and specifications** |
+| --- | --- | --- | --- | --- |
+|  | \[*Tick*\] | \[*If appropriate, provide details of the restricted building work*\] | \[*Specify whether you carried out this design work or supervised someone else carrying out this design work*\] | \[*If appropriate, specify references*\] |
+| **Primary structure** |  |  |  |  |
+| Foundations and subfloor framing |  |  |  |  |
+| Walls |  |  |  |  |
+| Roof |  |  |  |  |
+| Columns and beams |  |  |  |  |
+| Bracing |  |  |  |  |
+| Other |  |  |  |  |
+| **External moisture management systems** |  |  |  |  |
+| Damp proofing |  |  |  |  |
+| Roof cladding or roof cladding system |  |  |  |  |
+| Ventilation system (for example, subfloor or cavity) |  |  |  |  |
+| Wall cladding or wall cladding system |  |  |  |  |
+| Waterproofing |  |  |  |  |
+| Other |  |  |  |  |
+| **Fire safety systems** |  |  |  |  |
+| Emergency warning systems, evacuation and fire service operation systems, suppression or control systems, or other |  |  |  |  |
+| **Note**: The design of fire safety systems is only restricted building work when it involves small-to-medium apartment buildings as defined by the Building (Definition of Restricted Building Work) Order 2011. |  |  |  |  |
+| **Note**: continue on another page if necessary. |  |  |  |  |
+
+Are waivers or modifications of the building code required?: Yes/No
+
+If yes, provide details of the waivers or modifications below:
+
+|  |  |
+| --- | --- |
+| **Clause** | **Waiver/modification required** |
+| \[*List relevant numbers of building code.*\] | \[*Specify nature of waiver or modification of building code.*\] |
+| **Note**: continue on another page if necessary. |  |
+
+###### Issued by
+
+\[*Name of licensed building practitioner who is licensed to carry out or supervise design work that is restricted building work*\]
+
+†Licensed building practitioner number \[*if applicable*\]:
+
+†Registered architect number \[*if applicable*\]:
+
+†Chartered professional engineer number \[*if applicable*\]:
+
+Mailing address:
+
+Street address or registered office:
+
+Telephone number:
+
+Mobile number:
+
+Daytime number:
+
+After hours number:
+
+Fax number:
+
+Email address:
+
+Internet site:
+
+|  |
+| --- |
+| †Delete if inapplicable. The completed form must provide 1 of these numbers. |
+
+###### Declaration
+
+I, \[*name of licensed building practitioner*\], certify that the design work that is restricted building work recorded on this form—
+
+- (a) complies with the building code; or
+- (b) complies with the building code subject to any waiver or modification of the building code recorded on this form.
+
+Date:
+
+Signature:
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 2 form 2A: inserted, on 1 March 2012, by [regulation 5](../2011/418-building-forms-amendment-regulations-2011.md#DLM4154511) of the Building (Forms) Amendment Regulations 2011 (SR 2011/418).
 
 </details>
 
@@ -631,9 +757,20 @@ First point of contact for communications with the building consent authority: \
 
 ###### Application
 
-All building work to be carried out under the above building consent was completed on \[*insert date*\]
+All building work to be carried out under the building consent specified on this form was completed on \[*insert date*\].
 
-The personnel who carried out the building work are as follows: \[*list names, addresses, phone numbers, and (where relevant) registration numbers*\]
+The licensed building practitioner(s) who carried out or supervised the restricted building work is/are as follows:
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **Name** | **Licensing class** | **Licensed building practitioner number (or registration number if treated as being licensed under section 291 of Act)** | **Particular work carried out or supervised** |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+
+The personnel who carried out building work other than restricted building work are as follows: \[*list names, addresses, telephone numbers, and (where relevant and if not provided above) licensed building practitioner numbers or Plumbers, Gasfitters, and Drainlayers Board registration numbers*\]
+
+**Note**: Continue on another page if necessary.
 
 The following specified systems are contained on the compliance schedule for the building and, in the opinion of the personnel who installed them, are capable of performing to the performance standards set out in the building consent:
 
@@ -653,7 +790,9 @@ Date:
 
 The following documents are attached to this application:
 
-¶Certificates from the personnel who carried out the work
+¶Other documents from the personnel who carried out the work
+
+†Memoranda from licensed building practitioner(s) stating what restricted building work they carried out or supervised
 
 ¶Certificates that relate to the energy work
 
@@ -670,6 +809,105 @@ The following documents are attached to this application:
 ║Contact details must be in New Zealand.
 
 ¶Delete if inapplicable.
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 2 form 6: amended, on 1 March 2012, by [regulation 6(1)](../2011/418-building-forms-amendment-regulations-2011.md#DLM4154530) of the Building (Forms) Amendment Regulations 2011 (SR 2011/418).
+- Schedule Part 2 form 6: amended, on 1 March 2012, by [regulation 6(2)](../2011/418-building-forms-amendment-regulations-2011.md#DLM4154530) of the Building (Forms) Amendment Regulations 2011 (SR 2011/418).
+- Schedule Part 2 form 6: amended, on 1 March 2012, by [regulation 6(3)](../2011/418-building-forms-amendment-regulations-2011.md#DLM4154530) of the Building (Forms) Amendment Regulations 2011 (SR 2011/418).
+
+</details>
+
+<a id="DLM4334510"></a>
+
+### 6A Memorandum from licensed building practitioner (record of building work)
+
+[Section 88](../../../act/public/2004/72-building-act-2004.md#DLM306841), Building Act 2004
+
+###### The building
+
+Street address of building:
+
+###### The project
+
+Building consent number:
+
+###### The owner
+
+Name:
+
+Address:
+
+Telephone number:
+
+Email address:
+
+###### Record of work that is restricted building work
+
+|  | **Work that is restricted building work** | **Description of restricted building work** | **State whether carried out or supervised** |
+| --- | --- | --- | --- |
+|  | \[*Tick*\] | \[*If necessary, describe the restricted building work*\] | \[*Specify whether you carried out the restricted building work or supervised someone else carrying out the restricted building work*\] |
+| **Primary structure** |  |  |  |
+| Foundations and subfloor framing |  |  |  |
+| Walls |  |  |  |
+| Roof |  |  |  |
+| Columns and beams |  |  |  |
+| Bracing |  |  |  |
+| Other |  |  |  |
+| **External moisture management systems** |  |  |  |
+| Damp proofing |  |  |  |
+| Roof cladding or roof cladding system |  |  |  |
+| Ventilation system (for example, subfloor or cavity) |  |  |  |
+| Wall cladding or wall cladding system |  |  |  |
+| Waterproofing |  |  |  |
+| Other |  |  |  |
+| **Note**: continue on another page if necessary. |  |  |  |
+
+###### Issued by
+
+\[*Name of licensed building practitioner who is licensed to carry out or supervise restricted building work*\]
+
+†Licensed building practitioner number \[*if applicable*\]:
+
+Class(es) licensed in:
+
+†Plumbers, Gasfitters, and Drainlayers Board registration number \[*if applicable*\]:
+
+Mailing address:
+
+Street address or registered office:
+
+Telephone number:
+
+Mobile number:
+
+Daytime number:
+
+After hours number:
+
+Fax number:
+
+Email address:
+
+Internet site:
+
+|  |
+| --- |
+| †Delete if inapplicable. The completed form must provide 1 of these numbers. |
+
+###### Declaration
+
+I, \[*name of licensed building practitioner*\], carried out or supervised the restricted building work recorded on this form.
+
+Date:
+
+Signature:
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 2 form 6A: inserted, on 1 March 2012, by [regulation 5](../2011/418-building-forms-amendment-regulations-2011.md#DLM4154511) of the Building (Forms) Amendment Regulations 2011 (SR 2011/418).
+
+</details>
 
 <a id="DLM1904110"></a>
 
@@ -1700,7 +1938,7 @@ Date of notification in *Gazette*: 11 November 2004.
 
 ### 1 General
 
-This is a reprint of the Building (Forms) Regulations 2004. The reprint incorporates all the amendments to the regulations as at 21 July 2005, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Building (Forms) Regulations 2004. The reprint incorporates all the amendments to the regulations as at 1 March 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -1740,6 +1978,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Building (Forms) Amendment Regulations 2011](../2011/418-building-forms-amendment-regulations-2011.md#DLM4154521) (SR 2011/418)
 
 [Building (Forms) Amendment Regulations (No 2) 2005](../2005/170-building-forms-amendment-regulations-no-2-2005.md#DLM334353) (SR 2005/170)
 
