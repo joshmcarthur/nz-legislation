@@ -9,9 +9,9 @@ assent: "1997-07-14"
 
 # Royal Society of New Zealand Act 1997
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/1997/2-royal-society-of-new-zealand-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1997/2-royal-society-of-new-zealand-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/1997/2-royal-society-of-new-zealand-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/private/1997/2/en/1997-07-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/1997/2-royal-society-of-new-zealand-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1997/2-royal-society-of-new-zealand-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/1997/2-royal-society-of-new-zealand-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/private/1997/2/en/2012-03-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 July 1997
+**Version as at:** 3 March 2012
 
 **Assent:** 14 July 1997
 
@@ -57,9 +57,9 @@ Whereas:
 
 In this Act, unless the context otherwise requires,—
 
-**Academy bylaws** means the bylaws of the Academy Council made under [section 39](#DLM118040) and for the time being in force
+**Academy bylaws** means the bylaws of the Academy Executive Committee made under [section 39](#DLM118040) and for the time being in force
 
-**Academy Council** means the Academy Council constituted under [section 37](#DLM118038)
+**Academy Executive Committee** means the Academy Executive Committee constituted under [section 37](#DLM118038)
 
 **Affiliate Organisation** means an organisation that holds affiliate status under [section 15](#DLM118011)
 
@@ -81,6 +81,8 @@ In this Act, unless the context otherwise requires,—
 
 **Honorary Member** means a person granted honorary membership of the Society in accordance with [section 16](#DLM118012)
 
+**humanities** includes languages, and in particular, te reo, history, religion, philosophy, law, classics, linguistics, literature, cultural studies, Māori studies, media studies, art history, film, and drama
+
 **member** means a member of the Society as defined in [section 9](#DLM118005)
 
 **Ordinary Member** means a person admitted as an Ordinary Member of the Society in accordance with [section 11](#DLM118007)
@@ -92,6 +94,15 @@ In this Act, unless the context otherwise requires,—
 **science and technology** includes the applied, biological, earth, engineering, information, mathematical, medical, physical, social, and technological sciences
 
 **Society** means the Royal Society of New Zealand continued by [section 3](#DLM117698).
+
+<details><summary>Amendment history</summary>
+
+- Section 2 **Academy bylaws**: replaced, on 3 March 2012, by [section 5(1)](../2012/1-royal-society-of-new-zealand-amendment-act-2012.md#DLM3223811) of the Royal Society of New Zealand Amendment Act 2012 (2012 No 1).
+- Section 2 **Academy Council**: repealed, on 3 March 2012, by [section 5(1)](../2012/1-royal-society-of-new-zealand-amendment-act-2012.md#DLM3223811) of the Royal Society of New Zealand Amendment Act 2012 (2012 No 1).
+- Section 2 **Academy Executive Committee**: inserted, on 3 March 2012, by [section 5(1)](../2012/1-royal-society-of-new-zealand-amendment-act-2012.md#DLM3223811) of the Royal Society of New Zealand Amendment Act 2012 (2012 No 1).
+- Section 2 **humanities**: inserted, on 3 March 2012, by [section 5(2)](../2012/1-royal-society-of-new-zealand-amendment-act-2012.md#DLM3223811) of the Royal Society of New Zealand Amendment Act 2012 (2012 No 1).
+
+</details>
 
 ### The Royal Society of New Zealand
 
@@ -117,26 +128,34 @@ The Governor-General is, during his or her pleasure, the Honorary Patron of the 
 
 #### 5 Object
 
-The object of the Society is the advancement and promotion of science and technology in New Zealand.
+The object of the Society is the advancement and promotion in New Zealand of science, technology, and the humanities.
 
-1965 No 38 s 8
+<details><summary>Amendment history</summary>
+
+- Section 5: replaced, on 3 March 2012, by [section 6](../2012/1-royal-society-of-new-zealand-amendment-act-2012.md#DLM3223820) of the Royal Society of New Zealand Amendment Act 2012 (2012 No 1).
+
+</details>
 
 <a id="DLM118001"></a>
 
 #### 6 Functions
 
-For the purpose of advancing and promoting science and technology in New Zealand, the functions of the Society are—
+For the purpose of the advancement and promotion in New Zealand of science, technology, and the humanities, the functions of the Society are—
 
-- (a) to foster in the New Zealand community a culture that supports science and technology, including (without limitation)—
-  - (i) the promotion of public awareness, knowledge, and understanding of science and technology; and
+- (a) to foster in the New Zealand community a culture that supports science, technology, and the humanities, including (without limitation)—
+  - (i) the promotion of public awareness, knowledge, and understanding of science, technology, and the humanities; and
   - (ii) the advancement of science and technology education:
-- (b) to encourage, promote, and recognise excellence in science and technology:
-- (c) to provide an infrastructure and other support for the professional needs and development of scientists and technologists:
-- (d) to establish and administer for members a code of professional standards and ethics in science and technology:
+- (b) to encourage, promote, and recognise excellence in science, technology, and the humanities:
+- (c) to provide infrastructure and other support for the professional needs and development of scientists, technologists, and humanities scholars:
+- (d) to establish and administer for members a code of professional standards and ethics in science, technology, and the humanities:
 - (e) to provide expert advice on important public issues to the Government and the community:
-- (f) to do all other lawful things which the Council considers conducive to the advancement and promotion of science and technology in New Zealand.
+- (f) to do all other lawful things that the Council considers conducive to the advancement and promotion in New Zealand of science, technology, and the humanities.
 
-1965 No 38 s 8
+<details><summary>Amendment history</summary>
+
+- Section 6: replaced, on 3 March 2012, by [section 7](../2012/1-royal-society-of-new-zealand-amendment-act-2012.md#DLM3223822) of the Royal Society of New Zealand Amendment Act 2012 (2012 No 1).
+
+</details>
 
 <a id="DLM118002"></a>
 
@@ -156,10 +175,17 @@ For the purposes of pursuing its object and carrying out its functions, the Soci
 - (b) the repayment of money borrowed or the payment of interest on money borrowed; or
 - (c) the payment of expenses incurred in the performance of office; or
 - (d) the grant of awards or prizes for—
-  - (i) achievement in scientific or technological research; or
-  - (ii) the advancement or promotion of science and technology in New Zealand.
+  - (i) achievement in research in science, technology, or the humanities; or
+  - (ii) the advancement or promotion of science, technology, and the humanities in New Zealand.
 
 1965 No 38 s 10
+
+<details><summary>Amendment history</summary>
+
+- Section 8(2)(d)(i): amended, on 3 March 2012, by [section 8(1)](../2012/1-royal-society-of-new-zealand-amendment-act-2012.md#DLM3223824) of the Royal Society of New Zealand Amendment Act 2012 (2012 No 1).
+- Section 8(2)(d)(ii): amended, on 3 March 2012, by [section 8(2)](../2012/1-royal-society-of-new-zealand-amendment-act-2012.md#DLM3223824) of the Royal Society of New Zealand Amendment Act 2012 (2012 No 1).
+
+</details>
 
 ### Membership of Society
 
@@ -184,16 +210,25 @@ The membership of the Society consists of the following:
 
 #### 10 Fellows
 
-(1) The Academy Council may from time to time, in accordance with the Academy bylaws, elect as a Fellow any person who in the opinion of the Academy Council has achieved distinction in research or the advancement of science or technology.
+(1) The Academy Executive Committee may from time to time, in accordance with the Academy bylaws, elect as a Fellow any person who in the opinion of the Academy Executive Committee has achieved distinction in research or the advancement of science, technology, or the humanities.
 
-(2) The number of Fellows is limited to such number as is agreed from time to time between the Academy Council and the Council.
+(2) The number of Fellows is limited to such number as is agreed from time to time between the Academy Executive Committee and the Council.
 
 (3) A Fellow is entitled to use, in connection with his or her name, either—
 
 - (a) the letters “FRSNZ”, which stand for Fellow of the Royal Society of New Zealand; or
-- (b) such other letters or title as is agreed from time to time between the Academy Council and the Council.
+- (b) such other letters or title as is agreed from time to time between the Academy Executive Committee and the Council.
 
 1965 No 38 s 6
+
+<details><summary>Amendment history</summary>
+
+- Section 10(1): amended, on 3 March 2012, by [section 9(1)](../2012/1-royal-society-of-new-zealand-amendment-act-2012.md#DLM3223825) of the Royal Society of New Zealand Amendment Act 2012 (2012 No 1).
+- Section 10(1): amended, on 3 March 2012, by [section 9(2)](../2012/1-royal-society-of-new-zealand-amendment-act-2012.md#DLM3223825) of the Royal Society of New Zealand Amendment Act 2012 (2012 No 1).
+- Section 10(2): amended, on 3 March 2012, by [section 9(1)](../2012/1-royal-society-of-new-zealand-amendment-act-2012.md#DLM3223825) of the Royal Society of New Zealand Amendment Act 2012 (2012 No 1).
+- Section 10(3)(b): amended, on 3 March 2012, by [section 9(1)](../2012/1-royal-society-of-new-zealand-amendment-act-2012.md#DLM3223825) of the Royal Society of New Zealand Amendment Act 2012 (2012 No 1).
+
+</details>
 
 <a id="DLM118007"></a>
 
@@ -215,12 +250,21 @@ The membership of the Society consists of the following:
 
 #### 12 Companions
 
-(1) The Council may from time to time elect, as a Companion, any person who, in the opinion of the Council, has achieved a high level of eminence in the promotion or encouragement of science or technology.
+(1) The Council may from time to time elect, as a Companion, any person who, in the opinion of the Council has—
+
+- (a) shown outstanding leadership in science, technology, or the humanities; or
+- (b) made eminent or sustained contributions to the promotion and advancement in New Zealand of science, technology, or the humanities.
 
 (2) A Companion is entitled to use, in connection with his or her name, either—
 
 - (a) the letters “CRSNZ”, which stand for Companion of the Royal Society of New Zealand; or
 - (b) such other letters or title as is decided from time to time by the Council.
+
+<details><summary>Amendment history</summary>
+
+- Section 12(1): replaced, on 3 March 2012, by [section 10](../2012/1-royal-society-of-new-zealand-amendment-act-2012.md#DLM3223826) of the Royal Society of New Zealand Amendment Act 2012 (2012 No 1).
+
+</details>
 
 <a id="DLM118009"></a>
 
@@ -260,25 +304,38 @@ The Council may from time to time, in accordance with the rules, declare any org
 
 #### 16 Honorary Members
 
-(1) The Council may, from time to time, grant Honorary Membership of the Society to any Ordinary Member who, in the opinion of the Council, has rendered eminent service to science or technology, or to the Society.
+(1) The Council may, from time to time, grant Honorary Membership of the Society to any Ordinary Member who, in the opinion of the Council, has rendered eminent service to science, technology, or the humanities, or to the Society.
 
 (2) Honorary Members are not required to pay any levies to the Society.
 
-1965 No 38 s 16
+<details><summary>Amendment history</summary>
+
+- Section 16(1): amended, on 3 March 2012, by [section 11](../2012/1-royal-society-of-new-zealand-amendment-act-2012.md#DLM3223827) of the Royal Society of New Zealand Amendment Act 2012 (2012 No 1).
+
+</details>
 
 <a id="DLM118013"></a>
 
 #### 17 Honorary Fellows
 
-(1) The Academy Council may, from time to time, in accordance with the Academy bylaws, admit as an Honorary Fellow any person who—
+(1) The Academy Executive Committee may, from time to time, in accordance with the Academy bylaws, admit as an Honorary Fellow any person who—
 
 - (a) is not normally resident in New Zealand; and
-- (b) has, in the opinion of the Academy Council, rendered eminent service to science or technology.
+- (b) has, in the opinion of the Academy Executive Committee, rendered eminent service to science, technology, or the humanities.
 
 (2) A person who is admitted as an Honorary Fellow—
 
 - (a) is not required to pay any levies to the Society; and
-- (b) is not entitled to vote in respect of any matters before the Academy Council or the Society or to hold office in the Academy Council or the Society.
+- (b) is not entitled to vote in respect of any matters before the Academy Executive Committee or the Society or to hold office in the Academy Executive Committee or the Society.
+
+<details><summary>Amendment history</summary>
+
+- Section 17(1): amended, on 3 March 2012, by [section 12(1)](../2012/1-royal-society-of-new-zealand-amendment-act-2012.md#DLM3223828) of the Royal Society of New Zealand Amendment Act 2012 (2012 No 1).
+- Section 17(1)(b): amended, on 3 March 2012, by [section 12(1)](../2012/1-royal-society-of-new-zealand-amendment-act-2012.md#DLM3223828) of the Royal Society of New Zealand Amendment Act 2012 (2012 No 1).
+- Section 17(1)(b): amended, on 3 March 2012, by [section 12(2)](../2012/1-royal-society-of-new-zealand-amendment-act-2012.md#DLM3223828) of the Royal Society of New Zealand Amendment Act 2012 (2012 No 1).
+- Section 17(2)(b): amended, on 3 March 2012, by [section 12(1)](../2012/1-royal-society-of-new-zealand-amendment-act-2012.md#DLM3223828) of the Royal Society of New Zealand Amendment Act 2012 (2012 No 1).
+
+</details>
 
 <a id="DLM118014"></a>
 
@@ -289,7 +346,13 @@ The Council may from time to time, in accordance with the rules, declare any org
 - (a) that person or organisation has not adhered to the code of professional standards and ethics; or
 - (b) that person or organisation has acted in a manner that is inconsistent with the Society’s object or functions as set out in [sections 5](#DLM118000) and [6](#DLM118001).
 
-(2) The Council may at any time, in accordance with the Academy bylaws and on the recommendation of the Academy Council, revoke the fellowship or honorary fellowship of a person.
+(2) The Council may at any time, in accordance with the Academy bylaws and on the recommendation of the Academy Executive Committee, revoke the fellowship or honorary fellowship of a person.
+
+<details><summary>Amendment history</summary>
+
+- Section 18(2): amended, on 3 March 2012, by [section 13](../2012/1-royal-society-of-new-zealand-amendment-act-2012.md#DLM3223829) of the Royal Society of New Zealand Amendment Act 2012 (2012 No 1).
+
+</details>
 
 <a id="DLM118015"></a>
 
@@ -339,23 +402,34 @@ The Council may from time to time, in accordance with the rules, declare any org
 
 (3) Every election of a Councillor or Councillors by an Electoral College must be conducted by the Council in accordance with the rules.
 
-(4) Every election must be held not earlier than 9 months and not later than 2 years and 3 months after the previous election.
+(4) No person may hold office as an elected Councillor for more than 6 consecutive years.
 
-(5) No person may hold office as an elected Councillor for more than 4 consecutive years.
+(5) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 22(4): replaced, on 3 March 2012, by [section 14](../2012/1-royal-society-of-new-zealand-amendment-act-2012.md#DLM3223830) of the Royal Society of New Zealand Amendment Act 2012 (2012 No 1).
+- Section 22(5): repealed, on 3 March 2012, by [section 14](../2012/1-royal-society-of-new-zealand-amendment-act-2012.md#DLM3223830) of the Royal Society of New Zealand Amendment Act 2012 (2012 No 1).
+
+</details>
 
 <a id="DLM118020"></a>
 
-#### 23 Appointed Councillors
+#### 23 Appointed Councillor
 
-(1) The Academy Council is entitled to appoint 3 Fellows to be Councillors.
+(1) The Regional Constituent Organisations are, between them, entitled to appoint 1 Councillor.
 
-(2) Subject to subsection (3), the Regional Constituent Organisations are, between them, entitled to appoint no fewer than 1 and no more than 2 Councillors.
+(2) In determining who should be appointed under subsection (1), each Regional Constituent Organisation has 1 vote and the matter is determined by a majority of votes cast by postal ballot or, at the option of the Council, by ballot conducted by electronic means.
 
-(3) The Council must determine how many Councillors may be appointed under subsection (2).
+(3) If there is an equality of votes between candidates under subsection (2) and the addition of 1 vote would entitle any of those candidates to be elected, the Chief Executive Officer of the Society appointed under clause 1 of the Schedule must determine by lot which candidate is to be appointed.
 
-(4) In determining who should be appointed under subsection (2), each Regional Constituent Organisation has 1 vote and the matter is determined by a majority of votes cast by postal ballot.
+(4) The appointed representative of the Regional Constituent Organisations is appointed for a term of 3 years.
 
-(5) A person who holds office as an appointed Councillor holds office for such period as is specified in the rules.
+<details><summary>Amendment history</summary>
+
+- Section 23: replaced, on 3 March 2012, by [section 15](../2012/1-royal-society-of-new-zealand-amendment-act-2012.md#DLM3223831) of the Royal Society of New Zealand Amendment Act 2012 (2012 No 1).
+
+</details>
 
 <a id="DLM118021"></a>
 
@@ -368,9 +442,15 @@ The Council may from time to time, in accordance with the rules, declare any org
 - (a) giving effect to the principles of the [Treaty of Waitangi](../../public/1975/114-treaty-of-waitangi-act-1975.md#DLM435834):
 - (b) giving effect to the principle of equal opportunity for Maori, ethnic or minority groups, women, and people with disabilities:
 - (c) providing representation for different geographic areas of New Zealand:
-- (d) providing representation for different areas of science and technology not otherwise represented on the Council.
+- (d) providing representation for different areas of science, technology, and the humanities not otherwise represented on the Council.
 
 (3) A person who holds office as a co-opted Councillor holds office until the elected Councillors next vacate office following elections to the Council.
+
+<details><summary>Amendment history</summary>
+
+- Section 24(2)(d): amended, on 3 March 2012, by [section 16](../2012/1-royal-society-of-new-zealand-amendment-act-2012.md#DLM3223833) of the Royal Society of New Zealand Amendment Act 2012 (2012 No 1).
+
+</details>
 
 <a id="DLM118022"></a>
 
@@ -505,11 +585,17 @@ Subject to the rules, the Council must regulate its own procedure.
 
 #### 34 Code of professional standards and ethics
 
-(1) The Council must issue for members a code of professional standards and ethics in science and technology.
+(1) The Council must issue for members a code of professional standards and ethics in science, technology, and the humanities.
 
 (2) The Council may from time to time issue amendments to a code of professional standards and ethics issued under subsection (1).
 
 (3) The Council must make the code of professional standards and ethics, and any amendments to it, publicly available.
+
+<details><summary>Amendment history</summary>
+
+- Section 34(1): amended, on 3 March 2012, by [section 17](../2012/1-royal-society-of-new-zealand-amendment-act-2012.md#DLM3223834) of the Royal Society of New Zealand Amendment Act 2012 (2012 No 1).
+
+</details>
 
 ### Further provisions relating to Society and Council
 
@@ -527,47 +613,71 @@ Subject to the rules, the Council must regulate its own procedure.
 
 The provisions set out in the [Schedule](#DLM118047) apply to the Society and the Council.
 
-### Academy Council
+### Academy Executive Committee
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 3 March 2012, by [section 18(1)](../2012/1-royal-society-of-new-zealand-amendment-act-2012.md#DLM3223835) of the Royal Society of New Zealand Amendment Act 2012 (2012 No 1).
+
+</details>
 
 <a id="DLM118038"></a>
 
-#### 37 Academy Council
+#### 37 Academy Executive Committee
 
-(1) There is a council of the Society called the Academy Council.
+(1) There is a council of the Society called the Academy Executive Committee.
 
-(2) The object of the Academy Council is to contribute to the achievement of the object of the Society.
+(2) The object of the Academy Executive Committee is to contribute to the achievement of the object of the Society.
 
-(3) Without limiting the generality of subsection (2), the Academy Council shall—
+(3) Without limiting the generality of subsection (2), the Academy Executive Committee shall—
 
-- (a) recognise and encourage excellence and outstanding achievements in science and technology; and
+- (a) recognise and encourage excellence and outstanding achievements in each of the areas of science, technology, and the humanities; and
 - (b) contribute to the intellectual leadership role of the Society.
 
-(4) Subject to this Act, to the rules, and any Academy bylaws, the Academy Council may regulate its procedure in such manner as it thinks fit.
+(4) Subject to this Act, to the rules, and any Academy bylaws, the Academy Executive Committee may regulate its procedure in such manner as it thinks fit.
+
+<details><summary>Amendment history</summary>
+
+- Section 37 heading: amended, on 3 March 2012, by [section 18(2)](../2012/1-royal-society-of-new-zealand-amendment-act-2012.md#DLM3223835) of the Royal Society of New Zealand Amendment Act 2012 (2012 No 1).
+- Section 37(1): amended, on 3 March 2012, by [section 18(3)](../2012/1-royal-society-of-new-zealand-amendment-act-2012.md#DLM3223835) of the Royal Society of New Zealand Amendment Act 2012 (2012 No 1).
+- Section 37(2): amended, on 3 March 2012, by [section 18(3)](../2012/1-royal-society-of-new-zealand-amendment-act-2012.md#DLM3223835) of the Royal Society of New Zealand Amendment Act 2012 (2012 No 1).
+- Section 37(3): amended, on 3 March 2012, by [section 18(3)](../2012/1-royal-society-of-new-zealand-amendment-act-2012.md#DLM3223835) of the Royal Society of New Zealand Amendment Act 2012 (2012 No 1).
+- Section 37(3)(a): amended, on 3 March 2012, by [section 18(4)](../2012/1-royal-society-of-new-zealand-amendment-act-2012.md#DLM3223835) of the Royal Society of New Zealand Amendment Act 2012 (2012 No 1).
+- Section 37(4): amended, on 3 March 2012, by [section 18(3)](../2012/1-royal-society-of-new-zealand-amendment-act-2012.md#DLM3223835) of the Royal Society of New Zealand Amendment Act 2012 (2012 No 1).
+
+</details>
 
 <a id="DLM118039"></a>
 
-#### 38 Membership of Academy Council
+#### 38 Membership of Academy Executive Committee
 
-The Academy Council consists of those Fellows who are, for the time being, elected to the Academy Council in accordance with the Academy bylaws, or if there are no such Academy bylaws in such manner as the Council thinks fit.
+The Academy Executive Committee consists of those Fellows who are, for the time being, elected to the Academy Executive Committee in accordance with the Academy bylaws, or if there are no such Academy bylaws in such manner as the Council thinks fit.
+
+<details><summary>Amendment history</summary>
+
+- Section 38 heading: amended, on 3 March 2012, by [section 19(1)](../2012/1-royal-society-of-new-zealand-amendment-act-2012.md#DLM3223836) of the Royal Society of New Zealand Amendment Act 2012 (2012 No 1).
+- Section 38: amended, on 3 March 2012, by [section 19(2)](../2012/1-royal-society-of-new-zealand-amendment-act-2012.md#DLM3223836) of the Royal Society of New Zealand Amendment Act 2012 (2012 No 1).
+
+</details>
 
 <a id="DLM118040"></a>
 
-#### 39 Bylaws of Academy Council
+#### 39 Bylaws of Academy Executive Committee
 
-(1) The Academy Council may from time to time, in accordance with this section, make bylaws for—
+(1) The Academy Executive Committee may from time to time, in accordance with this section, make bylaws for—
 
-- (a) the regulation, management, and advantage of the Academy Council, and for furthering the object of the Academy Council:
+- (a) the regulation, management, and advantage of the Academy Executive Committee, and for furthering the object of the Academy Executive Committee:
 - (b) governing the procedure for the nomination, election, admission, and expulsion of Fellows:
-- (c) governing the procedure for the election of the Academy Council and Academy Council officers:
-- (d) such other purposes as may be necessary or expedient for duly carrying out the work of the Academy Council—
+- (c) governing the procedure for the election of the Academy Executive Committee and Academy Executive Committee officers:
+- (d) such other purposes as may be necessary or expedient for duly carrying out the work of the Academy Executive Committee—
 
 and may, from time to time, amend or revoke such bylaws.
 
 (2) Without limiting the generality of subsection (1), the Academy bylaws may—
 
-- (a) impose, or provide for the imposition of, a levy on Fellows, for the purpose of providing funds to advance the objects of the Academy Council, which levy may be in addition to any levy imposed under [section 26(2)(b)](#DLM118023):
+- (a) impose, or provide for the imposition of, a levy on Fellows, for the purpose of providing funds to advance the objects of the Academy Executive Committee, which levy may be in addition to any levy imposed under [section 26(2)(b)](#DLM118023):
 - (b) provide for the appointment of Honorary Fellows:
-- (c) provide for the grant of awards, medals, and prizes to persons who, in the opinion of the Academy Council, are worthy of them by reason of any research, investigation, or other work in the area of science or technology.
+- (c) provide for the grant of awards, medals, and prizes to persons who, in the opinion of the Academy Executive Committee, are worthy of them by reason of any research, investigation, or other work in the area of science, technology, or the humanities.
 
 (3) An Academy bylaw does not come into force until it has been approved,—
 
@@ -579,6 +689,19 @@ and may, from time to time, amend or revoke such bylaws.
 (5) Subsections (3) and (4) apply in relation to any amendment or revocation of any Academy bylaw.
 
 (6) In the event that there is any conflict between the rules and the Academy bylaws, the rules prevail.
+
+<details><summary>Amendment history</summary>
+
+- Section 39 heading: amended, on 3 March 2012, by [section 20(1)](../2012/1-royal-society-of-new-zealand-amendment-act-2012.md#DLM3223837) of the Royal Society of New Zealand Amendment Act 2012 (2012 No 1).
+- Section 39(1): amended, on 3 March 2012, by [section 20(2)](../2012/1-royal-society-of-new-zealand-amendment-act-2012.md#DLM3223837) of the Royal Society of New Zealand Amendment Act 2012 (2012 No 1).
+- Section 39(1)(a): amended, on 3 March 2012, by [section 20(2)](../2012/1-royal-society-of-new-zealand-amendment-act-2012.md#DLM3223837) of the Royal Society of New Zealand Amendment Act 2012 (2012 No 1).
+- Section 39(1)(c): amended, on 3 March 2012, by [section 20(2)](../2012/1-royal-society-of-new-zealand-amendment-act-2012.md#DLM3223837) of the Royal Society of New Zealand Amendment Act 2012 (2012 No 1).
+- Section 39(1)(d): amended, on 3 March 2012, by [section 20(2)](../2012/1-royal-society-of-new-zealand-amendment-act-2012.md#DLM3223837) of the Royal Society of New Zealand Amendment Act 2012 (2012 No 1).
+- Section 39(2)(a): amended, on 3 March 2012, by [section 20(2)](../2012/1-royal-society-of-new-zealand-amendment-act-2012.md#DLM3223837) of the Royal Society of New Zealand Amendment Act 2012 (2012 No 1).
+- Section 39(2)(c): amended, on 3 March 2012, by [section 20(2)](../2012/1-royal-society-of-new-zealand-amendment-act-2012.md#DLM3223837) of the Royal Society of New Zealand Amendment Act 2012 (2012 No 1).
+- Section 39(2)(c): amended, on 3 March 2012, by [section 20(3)](../2012/1-royal-society-of-new-zealand-amendment-act-2012.md#DLM3223837) of the Royal Society of New Zealand Amendment Act 2012 (2012 No 1).
+
+</details>
 
 ### Miscellaneous provisions
 
@@ -602,23 +725,31 @@ This Act is a private Act.
 
 (1) Every person who, immediately before the commencement of this Act, is a Fellow or an Honorary Member of the Society pursuant to the Royal Society of New Zealand Act 1965 is, on the commencement of this Act, deemed to be a Fellow or an Honorary Fellow, as the case may be, of the Society.
 
-(2) Every person or organisation, other than a Fellow or Honorary Member of the Society, who, immediately before the commencement of this Act, was a member of the Society pursuant to the Royal Society of New Zealand Act 1965 is, upon payment of the appropriate levy, eligible to retain membership of the Society for 1 year after the commencement of this Act.
+(2) *\[Repealed\]*
 
 (3) Every person who, immediately before the commencement of this Act, was an officer or employee of the Society pursuant to the Royal Society of New Zealand Act 1965 is, on the commencement of this Act, deemed to be an officer or employee of the Society and is not entitled to any payment or other benefit for redundancy or otherwise.
 
+<details><summary>Amendment history</summary>
+
+- Section 42(2): repealed, on 3 March 2012, by [section 21](../2012/1-royal-society-of-new-zealand-amendment-act-2012.md#DLM3223838) of the Royal Society of New Zealand Amendment Act 2012 (2012 No 1).
+
+</details>
+
 <a id="DLM118046"></a>
 
-#### 43 Interim Council
+#### 43 Transitional provisions
 
-(1) An Interim Council must be in office on the day this Act comes into force, whose primary responsibility is to hold elections with the object of forming a Council pursuant to [section 20](#DLM118017).
+(1) Every person who, immediately before the commencement of the [Royal Society of New Zealand Amendment Act 2012](../2012/1-royal-society-of-new-zealand-amendment-act-2012.md#DLM3223800), is an elected Councillor under section 22 may hold office as an elected Councillor for a maximum of 6 consecutive years, starting from the most recent date that the person assumed office before the commencement of that Act.
 
-(2) The Interim Council for the purposes of this section is that body which, under delegated power from the Council of the Society, is governing the Society, immediately before the commencement of this Act, as the Interim Board.
+(2) Every person who, immediately before the commencement of the [Royal Society of New Zealand Amendment Act 2012](../2012/1-royal-society-of-new-zealand-amendment-act-2012.md#DLM3223800), is an appointed Councillor under [section 23](#DLM118020) is deemed to have been appointed for a term of 3 years.
 
-(3) The elections must be held by the Interim Council no later than 6 months after this Act comes into force in accordance with the relevant provisions of this Act and any interim rules that the Interim Council may make for the purpose of holding the elections.
+(3) The code of professional standards and ethics issued under [section 34](#DLM118033) that is in force immediately before the commencement of the [Royal Society of New Zealand Amendment Act 2012](../2012/1-royal-society-of-new-zealand-amendment-act-2012.md#DLM3223800) continues in force and applies to members of the Society as if references to science and technology were a reference to science, technology, and the humanities.
 
-(4) All acts of the Interim Council are as valid as if they were acts of the Council constituted under this Act.
+<details><summary>Amendment history</summary>
 
-(5) When the first Councillors have been elected pursuant to [section 22](#DLM118019), the Interim Council ceases to exist.
+- Section 43: replaced, on 3 March 2012, by [section 22](../2012/1-royal-society-of-new-zealand-amendment-act-2012.md#DLM3223839) of the Royal Society of New Zealand Amendment Act 2012 (2012 No 1).
+
+</details>
 
 <a id="DLM118047"></a>
 
@@ -691,12 +822,18 @@ The Society is deemed to be a local authority for the purposes of the National P
 
 #### 7 Meetings
 
-At any meeting of the Council, Academy Council, or any committee appointed under [section 28](#DLM118025), the quorum necessary for the transaction of business is,—
+At any meeting of the Council, Academy Executive Committee, or any committee appointed under [section 28](#DLM118025), the quorum necessary for the transaction of business is,—
 
 - (a) if the relevant body has an even number of members, half the number of members; or
 - (b) if the relevant body has an odd number of members, a majority of the number of members,—
 
 but in no case may the quorum be fewer than 3 members.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 7: amended, on 3 March 2012, by [section 23](../2012/1-royal-society-of-new-zealand-amendment-act-2012.md#DLM3223841) of the Royal Society of New Zealand Amendment Act 2012 (2012 No 1).
+
+</details>
 
 <a id="DLM118056"></a>
 
@@ -791,7 +928,7 @@ The common seal of the Society is to be judicially noticed in all courts and for
 
 ### 1 General
 
-This is a reprint of the Royal Society of New Zealand Act 1997. The reprint incorporates all the amendments to the Act as at 15 July 1997, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Royal Society of New Zealand Act 1997. The reprint incorporates all the amendments to the Act as at 3 March 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -803,7 +940,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -831,3 +968,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Royal Society of New Zealand Amendment Act 2012](../2012/1-royal-society-of-new-zealand-amendment-act-2012.md#DLM3223800) (2012 No 1)
