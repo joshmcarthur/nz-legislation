@@ -9,9 +9,9 @@ assent: "1971-11-12"
 
 # Armed Forces Discipline Act 1971
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/53-armed-forces-discipline-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/53-armed-forces-discipline-act-1971.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1971/53-armed-forces-discipline-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/53/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/53-armed-forces-discipline-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/53-armed-forces-discipline-act-1971.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1971/53-armed-forces-discipline-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/53/en/2012-03-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 July 2010
+**Version as at:** 5 March 2012
 
 **Assent:** 12 November 1971
 
@@ -5220,13 +5220,15 @@ Provision may be made by orders made by the Chief of Defence Force, or by regula
 
 <a id="DLM403637"></a>
 
-#### 145 Application of sections 139 to 141 of Criminal Justice Act 1985 to proceedings under this Act
+#### 145 Application of subpart 3 of Part 5 of the Criminal Procedure Act 2011 to proceedings under this Act
 
-[Sections 139 to 141](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985 apply, to the extent that they are applicable and with all necessary modifications, to proceedings under this Act and to proceedings on appeal from any decision under this Act.
+[Subpart 3](../2011/81-criminal-procedure-act-2011.md#DLM3360327) of Part 5 of the Criminal Procedure Act 2011 applies to the extent that it is applicable and with all necessary modifications, to proceedings under this Act and to proceedings on appeal from any decision under this Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 145: substituted, on 1 July 2009, by [section 40](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034250) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 145 heading: amended, on 5 March 2012 (applying in relation to a proceeding for an offence that was committed before that date in accordance with the provisions of sections 397 and 399–401 of the Criminal Procedure Act 2011), by [section 393](../2011/81-criminal-procedure-act-2011.md#DLM3865810) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 145: amended, on 5 March 2012 (applying in relation to a proceeding for an offence that was committed before that date in accordance with the provisions of sections 397 and 399–401 of the Criminal Procedure Act 2011), by [section 393](../2011/81-criminal-procedure-act-2011.md#DLM3865810) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -8103,7 +8105,7 @@ This Act comes into force on a date to be appointed by the Governor-General by O
 
 ### 1 General
 
-This is a reprint of the Armed Forces Discipline Act 1971. The reprint incorporates all the amendments to the Act as at 7 July 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Armed Forces Discipline Act 1971. The reprint incorporates all the amendments to the Act as at 5 March 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -8143,6 +8145,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 393](../2011/81-criminal-procedure-act-2011.md#DLM3865810)
 
 [Armed Forces Discipline Amendment Act 2010](../2010/48-armed-forces-discipline-amendment-act-2010.md#DLM3039900) (2010 No 48)
 
