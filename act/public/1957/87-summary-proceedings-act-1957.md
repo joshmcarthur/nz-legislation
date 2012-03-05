@@ -9,9 +9,9 @@ assent: "1957-10-24"
 
 # Summary Proceedings Act 1957
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2012-02-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2012-03-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 February 2012
+**Version as at:** 5 March 2012
 
 **Assent:** 24 October 1957
 
@@ -467,18 +467,21 @@ the plea of previous acquittal or, as the case may be, previous conviction, shal
 
 <a id="DLM311173"></a>
 
-#### 9E Ancillary powers under Criminal Justice Act 1985, Sentencing Act 2002, and Land Transport Act 1998
+#### 9E Ancillary powers under Criminal Justice Act 1985, Sentencing Act 2002, and Land Transport Act 1998, and Criminal Procedure Act 2011
 
 A Court presided over by 1 or more Community Magistrates has, in exercising any power conferred on it by [section 9C](#DLM311166) or [section 9D](#DLM311170),—
 
-- (a) power to make, under [section 138](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985 (which relates to the power to clear the Court and to forbid reports of proceedings), orders of any kind described in subsection (2) of that section:
-- (b) power to make orders under [section 140](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985 (which relates to the power to prohibit the publication of names and other particulars):
+- (a) power to make orders of any kind provided under [section 197](../2011/81-criminal-procedure-act-2011.md#DLM3360340) or [205](../2011/81-criminal-procedure-act-2011.md#DLM3360354) of the Criminal Procedure Act 2011, subject to [section 198](../2011/81-criminal-procedure-act-2011.md#DLM3360341) of that Act:
+- (b) power to make orders of any kind provided under [section 200](../2011/81-criminal-procedure-act-2011.md#DLM3360346) or [202](../2011/81-criminal-procedure-act-2011.md#DLM3360349) of the Criminal Procedure Act 2011:
 - (c) all the powers and processes that a court has under the [Criminal Justice Act 1985](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md), the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341), or the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612) for the purpose of perfecting, or giving full effect to, any sentence imposed or order made under any of the provisions of those Acts referred to in [section 9C](#DLM311166) or [section 9D](#DLM311170).
 
 <details><summary>Amendment history</summary>
 
 - Section 9E: substituted, on 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) of the Land Transport Act 1998 (1998 No 110).
+- Section 9E heading: amended, on 5 March 2012 (applying in relation to a proceeding for an offence that was committed before that date in accordance with the provisions of sections 397 and 399–401 of the Criminal Procedure Act 2011), by [section 393](../2011/81-criminal-procedure-act-2011.md#DLM3865810) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 9E heading: amended, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
+- Section 9E(a): replaced, on 5 March 2012 (applying in relation to a proceeding for an offence that was committed before that date in accordance with the provisions of sections 397 and 399–401 of the Criminal Procedure Act 2011), by [section 393](../2011/81-criminal-procedure-act-2011.md#DLM3865810) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 9E(b): replaced, on 5 March 2012 (applying in relation to a proceeding for an offence that was committed before that date in accordance with the provisions of sections 397 and 399–401 of the Criminal Procedure Act 2011), by [section 393](../2011/81-criminal-procedure-act-2011.md#DLM3865810) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 9E(c): amended, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
 
 </details>
@@ -1031,15 +1034,24 @@ provided that, if the constable executing the warrant is not in uniform and any 
 
 (1) Any warrant to arrest a defendant or warrant for the appearance of a person required as a witness may, by leave of a District Court Judge or the Justice or Community Magistrate or Registrar who issued it, be withdrawn at any time before it is executed.
 
-(2) A Registrar may withdraw a warrant to arrest a defendant or a warrant for the appearance of a person required as a witness, whether or not the warrant was issued by the Registrar, if—
+(2) A Registrar may, at any time before it is executed, withdraw a warrant to arrest a defendant or warrant to arrest a person required as a witness if—
 
-- (a) the warrant has not been executed; and
-- (b) the defendant or person (as the case may be) has appeared before the Court on the matter for which the warrant was issued.
+- (a) in the case of a warrant to arrest a defendant,—
+  - (i) the warrant was issued under this Act or [section 36](../2000/38-bail-act-2000.md#DLM68958) or [60](../2000/38-bail-act-2000.md#DLM69605) of the Bail Act 2000 because the defendant failed to appear at Court; and
+  - (ii) the defendant reports to the Court (whether or not the defendant actually makes an appearance in the court that day); and
+  - (iii) no breaches of bail by the defendant in relation to the charge have been recorded under [section 38](../2000/38-bail-act-2000.md#DLM68962) of the Bail Act 2000; and
+  - (iv) no other warrants for the arrest of the defendant in relation to the proceeding have been issued; and
+  - (v) the defendant is charged with an offence for which the maximum penalty is 10 or less years' imprisonment:
+- (b) in the case of a warrant to arrest a witness,—
+  - (i) the warrant was issued under this Act because the witness failed to appear at court; and
+  - (ii) the witness reports to the Court (whether or not the defendant actually makes an appearance in the Court that day); and
+  - (iii) no other warrants for the arrest of the witness in relation to the proceeding have been issued; and
+  - (iv) the defendant in the proceeding is charged with an offence for which the maximum penalty is 10 or less years' imprisonment.
 
 <details><summary>Amendment history</summary>
 
 - Section 23(1): amended, on 30 June 1998, by [section 7](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427939) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
-- Section 23(2): inserted, on 1 November 1998, by [section 4](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428846) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 23(2): replaced, on 5 March 2012, by [section 4](../2011/94-summary-proceedings-amendment-act-no-2-2011.md#DLM4059015) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
 
 </details>
 
@@ -1290,10 +1302,7 @@ Any statement taken under [section 164](#DLM313506) (which relates to statements
 
 (1A) A Registrar may exercise the power conferred by subsection (1) to grant leave if the informant is a sworn or non-sworn member of the Police and has notified the Registrar in writing that the defendant has successfully completed a programme of diversion (being a programme conducted by the Police).
 
-(1B) A Registrar may exercise the power conferred by [section 140](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the [Criminal Justice Act 1985](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) (which relates to orders prohibiting the publication of names) to make an order that has permanent effect if—
-
-- (a) the Registrar grants leave under subsection (1A); and
-- (b) the informant agrees to the making of that order.
+(1B) *\[Repealed\]*
 
 (2) *\[Repealed\]*
 
@@ -1304,7 +1313,7 @@ Any statement taken under [section 164](#DLM313506) (which relates to statements
 <details><summary>Amendment history</summary>
 
 - Section 36(1A): inserted, on 1 April 1996, by [section 3](../1995/64-summary-proceedings-amendment-act-1995.md#DLM371085) of the Summary Proceedings Amendment Act 1995 (1995 No 64).
-- Section 36(1B): inserted, on 1 November 1998, by [section 5](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428847) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 36(1B): repealed, on 5 March 2012 (applying in relation to a proceeding for an offence that was committed before that date in accordance with the provisions of sections 397 and 399–401 of the Criminal Procedure Act 2011), by [section 393](../2011/81-criminal-procedure-act-2011.md#DLM3865810) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 36(2): repealed, by [section 14(2)](../1967/129-costs-in-criminal-cases-act-1967.md#DLM385070) of the Costs in Criminal Cases Act 1967 (1967 No 129).
 
 </details>
@@ -1533,10 +1542,7 @@ the Court may, subject to subsections (3) to (6), make such amendments to the in
 - (a) the defendant is not in custody at the time of the application; and
 - (b) the application is made before the commencement of the hearing.
 
-(2) Where an adjournment is granted under subsection (1),—
-
-- (a) the present conditions of bail (if any) shall, subject to [section 34](../2000/38-bail-act-2000.md#DLM68956) of the Bail Act 2000, continue to the adjourned date of hearing; and
-- (b) any order made under [section 140](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985 in relation to the defendant or any other person connected with the proceedings and having effect only for a limited period that would expire before the adjourned date of hearing shall continue to have effect until the close of the adjourned date of hearing.
+(2) If an adjournment is granted under subsection (1), the present conditions of bail (if any) continue, subject to [section 34](../2000/38-bail-act-2000.md#DLM68956) of the Bail Act 2000, to the adjourned date of hearing.
 
 (3) Whenever the Registrar grants an adjournment under this section, the Registrar shall notify each party in writing.
 
@@ -1548,7 +1554,7 @@ the Court may, subject to subsections (3) to (6), make such amendments to the in
 <details><summary>Amendment history</summary>
 
 - Section 45A: inserted, by section 3 of the Summary Proceedings Amendment Act 1991 (1991 No 62).
-- Section 45A(2)(a): amended, on 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) of the Bail Act 2000 (2000 No 38).
+- Section 45A(2): replaced, on 5 March 2012 (applying in relation to a proceeding for an offence that was committed before that date in accordance with the provisions of sections 397 and 399–401 of the Criminal Procedure Act 2011), by [section 393](../2011/81-criminal-procedure-act-2011.md#DLM3865810) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 45A(4): inserted, on 1 April 1996, by [section 6(1)](../1995/64-summary-proceedings-amendment-act-1995.md#DLM371088) of the Summary Proceedings Amendment Act 1995 (1995 No 64)..
 - Section 45A(4)(a): amended, on 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) of the Bail Act 2000 (2000 No 38).
 
@@ -1584,27 +1590,13 @@ the Court may, subject to subsections (3) to (6), make such amendments to the in
 
 #### 46A Registrar may prohibit publication of names
 
-(1) A Registrar may exercise the power conferred by [section 140](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985 (which relates to orders prohibiting the publication of names) to make an order that has effect for a limited period if—
-
-- (a) the Registrar either—
-  - (i) adjourns the hearing of any charge under [section 45A](#DLM311657); or
-  - (ii) grants a defendant bail under [section 28](../2000/38-bail-act-2000.md#DLM68942) of the Bail Act 2000; or
-  - (iii) remands the defendant in custody under [section 46(2)](#DLM311662); and
-- (b) either,—
-  - (i) where the defendant asks for the making of the order, the informant agrees to that order being made; or
-  - (ii) where the informant asks for the making of the order, the defendant agrees to that order being made.
-
-(2) If a Registrar makes an order under [section 140](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985, the order may have effect for a limited period of up to 28 days from the date on which the order is made.
-
-(3) No Registrar may exercise the power under subsection (1) more than once in relation to any particular information.
-
 <details><summary>Amendment history</summary>
 
-- Section 46A: inserted, on 1 November 1998, by [section 7](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428849) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
-- Section 46A(1)(a)(ii): amended, on 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) of the Bail Act 2000 (2000 No 38).
-- Section 46A(1)(a)(iii): amended, on 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) of the Bail Act 2000 (2000 No 38).
+- Section 46A: repealed, on 5 March 2012 (applying in relation to a proceeding for an offence that was committed before that date in accordance with the provisions of sections 397 and 399–401 of the Criminal Procedure Act 2011), by [section 393](../2011/81-criminal-procedure-act-2011.md#DLM3865810) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM311677"></a>
 
@@ -5435,7 +5427,7 @@ Any person against whom an order (other than an order to the effect only that a 
 
 #### 115C Right of appeal against decisions relating to publication of reports of proceedings or identifying particulars
 
-(1) The applicant for an order under paragraph (a) or paragraph (b) of section 138(2), or under [section 140](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md), of the Criminal Justice Act 1985 forbidding publication of any report of the proceedings or of any identifying particulars, or the informant may appeal to the High Court against the District Court's decision in respect of the application.
+(1) The applicant for an order under [section 200](../2011/81-criminal-procedure-act-2011.md#DLM3360346), [202](../2011/81-criminal-procedure-act-2011.md#DLM3360349), or [205](../2011/81-criminal-procedure-act-2011.md#DLM3360354) of the Criminal Procedure Act 2011 forbidding publication of any report of the proceedings or of any identifying particulars, or the informant may appeal to the High Court against the District Court's decision in respect of the application.
 
 (2) Where the decision is to refuse to make the order sought, the District Court shall, on being satisfied that an appeal against that decision is to be brought under this section, make an interim order to the effect sought by the applicant; and that interim order shall continue in force—
 
@@ -5447,6 +5439,7 @@ Any person against whom an order (other than an order to the effect only that a 
 <details><summary>Amendment history</summary>
 
 - Section 115C: inserted, by section 2(1) of the Summary Proceedings Amendment Act 1985 (1985 No 191).
+- Section 115C(1): amended, on 5 March 2012 (applying in relation to a proceeding for an offence that was committed before that date in accordance with the provisions of sections 397 and 399–401 of the Criminal Procedure Act 2011), by [section 393](../2011/81-criminal-procedure-act-2011.md#DLM3865810) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -6454,10 +6447,7 @@ The following provisions of [Part 2](#DLM311185), as far as they are applicable 
 - (a) the defendant is not, at the time of the application, in custody (including if the defendant has been released on bail under [section 21](../2000/38-bail-act-2000.md#DLM68931) of the Bail Act 2000); and
 - (b) it is necessary or desirable to do so for any reasonable cause.
 
-(2) If an adjournment is granted under subsection (1),—
-
-- (a) the present conditions of bail (if any) continue, subject to [section 34](../2000/38-bail-act-2000.md#DLM68956) of the Bail Act 2000, to the adjourned date of hearing; and
-- (b) any order made under [section 140](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985 in relation to the defendant, or any other person connected with the proceedings, and having effect only for a limited period that would expire before the adjourned date of hearing, continues to have effect until the close of the adjourned date of hearing.
+(2) If an adjournment is granted under subsection (1), the present conditions of bail (if any) continue, subject to [section 34](../2000/38-bail-act-2000.md#DLM68956) of the Bail Act 2000, to the adjourned date of hearing.
 
 (3) Whenever the Registrar grants an adjournment under this section, the Registrar must notify each party in writing.
 
@@ -6466,6 +6456,7 @@ The following provisions of [Part 2](#DLM311185), as far as they are applicable 
 <details><summary>Amendment history</summary>
 
 - Section 156: substituted, on 29 June 2009, by [section 12](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1379721) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Section 156(2): replaced, on 5 March 2012 (applying in relation to a proceeding for an offence that was committed before that date in accordance with the provisions of sections 397 and 399–401 of the Criminal Procedure Act 2011), by [section 393](../2011/81-criminal-procedure-act-2011.md#DLM3865810) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -8064,25 +8055,24 @@ Every Court that hears the oral evidence of a complainant at a committal hearing
 
 #### 185E Power of Court to prohibit publication of certain details
 
-(1) If, at the time of the standard committal or in any committal hearing to which this Part applies, the Court is of the opinion that the interests of the complainant so require, it may make an order forbidding the publication of any report or account giving details of the criminal acts alleged to have been performed on the complainant, or of any acts that the complainant is alleged to have been compelled or induced to perform, to consent to, or to acquiesce in.
-
-(2) Every person commits an offence and is liable on summary conviction to a fine not exceeding $1,000 who commits a breach of any order made under subsection (1), or who evades, or attempts to evade, that order.
-
 <details><summary>Amendment history</summary>
 
-- Section 185E: substituted, on 29 June 2009, by [section 12](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1379721) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Section 185E: repealed, on 5 March 2012 (applying in relation to a proceeding for an offence that was committed before that date in accordance with the provisions of sections 397 and 399–401 of the Criminal Procedure Act 2011), by [section 393](../2011/81-criminal-procedure-act-2011.md#DLM3865810) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM2186630"></a>
 
 #### 185F Other powers of Court preserved
 
-Nothing in [section 185C(2)](#DLM313743) or [185D](#DLM313752) or [185E](#DLM313754) limits or affects the powers of the Court to exclude any person or forbid any report or account of any evidence under [section 206](#DLM314081), or under [section 138](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985, or under any other enactment.
+Nothing in [section 185C(2)](#DLM313743) or [185D](#DLM313752)  limits or affects the powers of the Court to exclude any person or forbid any report or account of any evidence under [section 206](#DLM314081) or under any other enactment.
 
 <details><summary>Amendment history</summary>
 
 - Section 185F: inserted, on 29 June 2009, by [section 12](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1379721) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Section 185F: amended, on 5 March 2012 (applying in relation to a proceeding for an offence that was committed before that date in accordance with the provisions of sections 397 and 399–401 of the Criminal Procedure Act 2011), by [section 393](../2011/81-criminal-procedure-act-2011.md#DLM3865810) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -10471,7 +10461,7 @@ This Act is the [Summary Proceedings Amendment Act 2011](../2011/32-summary-proc
 
 ### 1 General
 
-This is an eprint of the Summary Proceedings Act 1957. The eprint incorporates all the amendments to the Act as at 13 February 2012. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Summary Proceedings Act 1957. The eprint incorporates all the amendments to the Act as at 5 March 2012. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -10480,6 +10470,10 @@ Relevant provisions of any amending enactments that contain transitional, saving
 This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Summary Proceedings Amendment Act (No 2) 2011](../2011/94-summary-proceedings-amendment-act-no-2-2011.md#DLM4059011) (2011 No 94)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 393](../2011/81-criminal-procedure-act-2011.md#DLM3865810)
 
 [Summary Proceedings Amendment Act 2011 Commencement Order 2011](../../../secondary-legislation/pco-drafted/2011/394-summary-proceedings-amendment-act-2011-commencement-order-2011.md#DLM4118923) (SR 2011/394)
 
