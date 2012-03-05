@@ -9,9 +9,9 @@ assent: "2002-05-05"
 
 # Sentencing Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/9-sentencing-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/9-sentencing-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/9-sentencing-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/9/en/2012-02-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/9-sentencing-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/9-sentencing-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/9-sentencing-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/9/en/2012-03-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 February 2012
+**Version as at:** 5 March 2012
 
 **Assent:** 5 May 2002
 
@@ -4429,7 +4429,7 @@ A provision contained in [sections 86B to 86E](#DLM3023015) that is inconsistent
 - (h) if the offender has been convicted of 2 or more counts of murder, whether or not arising from the same circumstances; or
 - (i) in any other exceptional circumstances.
 
-(2) This section does not apply to an offender in respect of whom an order under [section 86E(2)(b) or (4)(a)](#DLM3023018) or [103(2A)](#DLM136499)  is made.
+(2) This section does not apply to an offender in respect of whom an order under [section 86E(2)(b) or (4)(a)](#DLM3023018) or [103(2A)](#DLM136499) is made.
 
 <details><summary>Amendment history</summary>
 
@@ -4786,9 +4786,15 @@ The court must not convict and discharge an offender unless it is satisfied that
 
 (5) The court must not make a non-association order if the offender is already detained under a sentence of imprisonment of more than 24 months imposed on an earlier occasion.
 
-(6) [Section 140](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985 applies to a person specified in a non-association order as if that person were connected with the proceedings.
+(6) [Section 202](../2011/81-criminal-procedure-act-2011.md#DLM3360349) of the Criminal Procedure Act 2011 applies to a person specified in a non-association order as if that person were connected with the proceedings.
 
 1985 No 120 [s 28A(1)–(3), (6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 112(6): amended, on 5 March 2012 (applying in relation to a proceeding for an offence that was committed before that date in accordance with the provisions of sections 397 and 399–401 of the Criminal Procedure Act 2011), by [section 393](../2011/81-criminal-procedure-act-2011.md#DLM3865810) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM136819"></a>
 
@@ -7151,13 +7157,9 @@ The enactments set out in [Schedule 2](#DLM137604) are repealed.
 
 see section 2
 
-<a id="DLM3049663"></a>
-
 #### 1 Title
 
 This Act is the [Sentencing Amendment Act 2007](../2007/27-sentencing-amendment-act-2007.md#DLM410228).
-
-<a id="DLM3049664"></a>
 
 #### 2 Commencement
 
@@ -7171,8 +7173,6 @@ This Act comes into force on a day to be appointed by the Governor-General by Or
 
 ### Transitional provisions
 
-<a id="DLM3061706"></a>
-
 #### 55 Transitional arrangements for intensive supervision
 
 If an offender is convicted of an offence committed before the commencement of section 54B, the court may sentence the offender to intensive supervision if—
@@ -7181,8 +7181,6 @@ If an offender is convicted of an offence committed before the commencement of s
 - (b) the requirements of sections 54B and 54C are satisfied; and
 - (c) the offender consents to the imposition of intensive supervision.
 
-<a id="DLM3061707"></a>
-
 #### 56 Transitional arrangements for community detention
 
 If an offender is convicted of an offence committed before the commencement of section 69B, the court may sentence the offender to community detention if—
@@ -7190,8 +7188,6 @@ If an offender is convicted of an offence committed before the commencement of s
 - (a) the court would have had the power to sentence the offender to a community-based sentence if it were dealing with the offence immediately before that date; and
 - (b) the requirements of sections 69B and 69C are satisfied; and
 - (c) the offender consents to the imposition of community detention.
-
-<a id="DLM3061708"></a>
 
 #### 57 Transitional arrangements for home detention
 
@@ -7207,25 +7203,17 @@ If an offender is convicted of an offence committed before the commencement of s
 
 see section 2
 
-<a id="DLM3061700"></a>
-
 #### 1 Title
 
 This Act is the [Sentencing Amendment Act 2009](../2009/10-sentencing-amendment-act-2009.md#DLM1936302).
-
-<a id="DLM3061701"></a>
 
 #### 2 Commencement
 
 This Act comes into force on 1 December 2009.
 
-<a id="DLM3061702"></a>
-
 #### 4 Purpose
 
 The purpose of this Act is to establish a regime for the forfeiture of instruments of crime as part of the sentencing process.
-
-<a id="DLM3061703"></a>
 
 #### 5 Application
 
@@ -7237,19 +7225,13 @@ The amendments made to the Sentencing Act 2002 by this Act apply in respect of q
 
 see section 2
 
-<a id="DLM2603048"></a>
-
 #### 1 Title
 
 This Act is the [Sentencing (Vehicle Confiscation) Amendment Act 2009](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2095700).
 
-<a id="DLM2603049"></a>
-
 #### 2 Commencement
 
 This Act comes into force on 1 December 2009.
-
-<a id="DLM3068301"></a>
 
 #### 4 Purpose
 
@@ -7257,8 +7239,6 @@ The purpose of this Act is to reduce traffic offending by—
 
 - (a) strengthening the powers of the courts to order the confiscation of motor vehicles:
 - (b) empowering the courts to order the destruction of motor vehicles used by persistent illegal street racing offenders.
-
-<a id="DLM2603051"></a>
 
 #### 21 Transitional provisions
 
@@ -7277,13 +7257,9 @@ The purpose of this Act is to reduce traffic offending by—
 
 see section 2
 
-<a id="DLM3024300"></a>
-
 #### 1 Title
 
 This Act is the [Sentencing and Parole Reform Act 2010](../2010/33-sentencing-and-parole-reform-act-2010.md#DLM1845300).
-
-<a id="DLM3024301"></a>
 
 #### 2 Commencement
 
@@ -7291,16 +7267,12 @@ This Act is the [Sentencing and Parole Reform Act 2010](../2010/33-sentencing-an
 
 (2) Despite subsection (1), section 17(2) comes into force on the commencement of section 49 of the Parole Amendment Act 2007.
 
-<a id="DLM3068302"></a>
-
 #### 3 Purpose
 
 The purpose of this Act is to—
 
 - (a) deny parole to certain repeat offenders and to offenders guilty of the worst murders:
 - (b) impose maximum terms of imprisonment on persistent repeat offenders who continue to commit serious violent offences.
-
-<a id="DLM3024305"></a>
 
 #### 12 Transitional provision
 
@@ -7312,7 +7284,7 @@ The purpose of this Act is to—
 
 ### 1 General
 
-This is a reprint of the Sentencing Act 2002. The reprint incorporates all the amendments to the Act as at 13 February 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Sentencing Act 2002. The reprint incorporates all the amendments to the Act as at 5 March 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -7324,7 +7296,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -7352,6 +7324,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 393](../2011/81-criminal-procedure-act-2011.md#DLM3865810)
 
 [Sentencing Amendment Act 2011](../2011/47-sentencing-amendment-act-2011.md#DLM3558554) (2011 No 47)
 
@@ -7383,7 +7357,7 @@ Policing Act 2008 (2008 No 72): [section 116(a)(ii), (iv)](../2008/72-policing-a
 
 Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
 
-Income Tax Act 2007 (2007 No 97): section ZA 2(1)
+Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176)
 
 Succession (Homicide) Act 2007 (2007 No 95): [section 17](../2007/95-succession-homicide-act-2007.md#DLM970309)
 
