@@ -9,9 +9,9 @@ assent: "1998-12-08"
 
 # Land Transport Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2011-11-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2012-03-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 November 2011
+**Version as at:** 5 March 2012
 
 **Assent:** 8 December 1998
 
@@ -4062,13 +4062,23 @@ A court may impose a fine for an infringement offence, other than an overloading
 
 ### Name suppression
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 5 March 2012, pursuant to [section 393](../2011/81-criminal-procedure-act-2011.md#DLM3865810) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
 <a id="DLM434823"></a>
 
 #### 66 Names of drivers convicted of alcohol or drug-related offences may not be suppressed
 
-Unless for special reasons the court thinks fit to order otherwise, the power of prohibiting the publication of the names of accused persons or of reports or accounts of their arrest, trial, conviction, or sentence conferred on a court by [section 138](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) or [section 140](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985, or by any other enactment, is not exercisable in the case of a person who is convicted of an offence against any of [sections 56 to 62](#DLM434692).
+<details><summary>Amendment history</summary>
 
-1962 No 135 [s 61](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
+- Section 66: repealed, on 5 March 2012 (applying in relation to a proceeding for an offence that was committed before that date in accordance with the provisions of sections 397 and 399–401 of the Criminal Procedure Act 2011), by [section 393](../2011/81-criminal-procedure-act-2011.md#DLM3865810) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
+*\[Repealed\]*
 
 ### Blood test fee
 
@@ -11589,7 +11599,7 @@ In the period commencing on the commencement of this section and ending immediat
 
 ### 1 General
 
-This is a reprint of the Land Transport Act 1998. The reprint incorporates all the amendments to the Act as at 5 November 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Land Transport Act 1998. The reprint incorporates all the amendments to the Act as at 5 March 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -11629,6 +11639,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 393](../2011/81-criminal-procedure-act-2011.md#DLM3865810)
 
 Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54): [section 12](../2011/54-misuse-of-drugs-amendment-act-no-2-2011.md#DLM2827723)
 
