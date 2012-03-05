@@ -9,9 +9,9 @@ assent: "2002-10-17"
 
 # Victims' Rights Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/39-victims-rights-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/39-victims-rights-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/39-victims-rights-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/39/en/2010-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/39-victims-rights-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/39-victims-rights-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/39-victims-rights-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/39/en/2012-03-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 November 2010
+**Version as at:** 5 March 2012
 
 **Assent:** 17 October 2002
 
@@ -346,11 +346,17 @@ Nothing in [section 16](#DLM157872) applies to a criminal proceeding if it is ne
 The prosecutor must make all reasonable efforts to ensure, before information is ascertained from a victim under [section 17](#DLM157874),—
 
 - (a) that the victim is informed—
-  - (i) that the information is being ascertained for submission to the judicial officer sentencing the offender; and
+  - (i) that the information is being ascertained for submission to the judicial officer sentencing the offender and may be used by a judicial officer for the purpose of giving the accused a sentence indication; and
   - (ii) that the victim must ensure that any information that he or she gives is true; and
   - (iii) that the information must be recorded, and may be verified in the way stated in [section 19(3) or (4)](#DLM157877); and
 - (b) that the victim is informed about who may properly see or make or keep copies of the information ascertained, and about the orders, directions, and conditions, relating to disclosure and distribution of it, that may be made under [sections 24(3)(b)](#DLM157884), [25](#DLM157886), and [27](#DLM157888); and
 - (c) that any views the victim has on whether the prosecutor should apply for orders, directions, or conditions of that kind, are ascertained.
+
+<details><summary>Amendment history</summary>
+
+- Section 18(a)(i): amended, on 5 March 2012, by [section 4](../2011/95-victims-rights-amendment-act-2011.md#DLM4059508) of the Victims' Rights Amendment Act 2011 (2011 No 95).
+
+</details>
 
 <a id="DLM157877"></a>
 
@@ -365,13 +371,24 @@ The prosecutor must make all reasonable efforts to ensure, before information is
 
 (3) The information may be verified by being submitted to the victim for signature or other approval, and signed or otherwise approved by the victim, after the prosecutor, or some other person on behalf of the prosecutor, has added to it statements—
 
-- (a) that the victim gave the information knowing that it was for submission to the judicial officer sentencing the offender, and knowing that he or she was required to ensure that any information that he or she gave is true; and
+- (a) that the victim gave the information knowing that it was for submission to the judicial officer sentencing the offender and might be used by a judicial officer for the purpose of giving the accused a sentence indication, and knowing that he or she was required to ensure that any information that he or she gave is true; and
 - (b) that the information is true to the best of the victim's knowledge and belief.
 
 (4) The information may also be verified by being signed or otherwise approved by the prosecutor, or some other person on behalf of the prosecutor, after the prosecutor or other person has added to it statements that he or she—
 
-- (a) advised the victim that it was for submission to the judicial officer sentencing the offender, and that the victim was required to ensure that any information that he or she gave is true; and
+- (a) advised the victim that—
+  - (i) it was for submission to the judicial officer sentencing the offender; and
+  - (ii) it might also be used by a judicial officer for the purpose of giving the accused a sentence indication; and
+- (ab) advised the victim that he or she was required to ensure that any information that he or she gave is true; and
 - (b) read it or replayed it or submitted it in another way to the victim, and is satisfied that the victim approves of it.
+
+<details><summary>Amendment history</summary>
+
+- Section 19(3)(a): amended, on 5 March 2012, by [section 5(1)](../2011/95-victims-rights-amendment-act-2011.md#DLM4059509) of the Victims' Rights Amendment Act 2011 (2011 No 95).
+- Section 19(4)(a): replaced, on 5 March 2012, by [section 5(2)](../2011/95-victims-rights-amendment-act-2011.md#DLM4059509) of the Victims' Rights Amendment Act 2011 (2011 No 95).
+- Section 19(4)(ab): inserted, on 5 March 2012, by [section 5(2)](../2011/95-victims-rights-amendment-act-2011.md#DLM4059509) of the Victims' Rights Amendment Act 2011 (2011 No 95).
+
+</details>
 
 <a id="DLM157878"></a>
 
@@ -399,6 +416,18 @@ The prosecutor must make all reasonable efforts to ensure, before information is
 (3) In determining the weight (if any) to give to the information, the judicial officer must have regard to whether or not it was verified in the way stated in [section 19(3) or (4)](#DLM157877).
 
 1987 No 173 s 8(2), (4)
+
+<a id="DLM4342203"></a>
+
+#### 21A Victim impact statement may be used for purpose of sentence indication
+
+A victim impact statement within the meaning of [section 22](#DLM157880) of this Act may be submitted to a judicial officer for the purpose of giving a sentence indication under [section 61](../2011/81-criminal-procedure-act-2011.md#DLM3360116) of the Criminal Procedure Act 2011.
+
+<details><summary>Amendment history</summary>
+
+- Section 21A: inserted, on 5 March 2012, by [section 6](../2011/95-victims-rights-amendment-act-2011.md#DLM4059510) of the Victims' Rights Amendment Act 2011 (2011 No 95).
+
+</details>
 
 <a id="DLM157880"></a>
 
@@ -486,7 +515,7 @@ A judicial officer must not take into account in sentencing the offender a part 
 
 #### 28 Victim's views on application for order prohibiting permanently publication of name of accused or offender
 
-(1) This section applies to a victim if the person accused of the offence or, as the case requires, the offender applies to a court under [section 140](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985 for an order or further order—
+(1) This section applies to a victim if the person accused of the offence or, as the case requires, the offender applies to a court under [section 200](../2011/81-criminal-procedure-act-2011.md#DLM3360346) of the Criminal Procedure Act 2011 for an order or further order—
 
 - (a) prohibiting the publication of his or her name, address, or occupation, or of any particulars likely to lead to his or her identification; and
 - (b) having effect permanently.
@@ -495,6 +524,12 @@ A judicial officer must not take into account in sentencing the offender a part 
 
 - (a) must make all reasonable efforts to ensure that any views the victim has on the application are ascertained; and
 - (b) must inform the court of any views ascertained under paragraph (a).
+
+<details><summary>Amendment history</summary>
+
+- Section 28(1): amended, on 5 March 2012 (applying in relation to a proceeding for an offence that was committed before that date in accordance with the provisions of sections 397 and 399–401 of the Criminal Procedure Act 2011), by [section 393](../2011/81-criminal-procedure-act-2011.md#DLM3865810) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM157891"></a>
 
@@ -1041,11 +1076,43 @@ The Victims of Offences Act 1987 (1987 No 173) is repealed.
 
 *Amendment(s) incorporated in the [Act(s)](9-sentencing-act-2002.md#DLM135350).*
 
+**Victims' Rights Amendment Act 2011**
+
+2011-10-17
+
+see section 2
+
+#### 1 Title
+
+This Act is the [Victims' Rights Amendment Act 2011](../2011/95-victims-rights-amendment-act-2011.md#DLM4059504).
+
+#### 2 Commencement
+
+(1) Sections 4 to 7 come into force on a date appointed by the Governor-General by Order in Council.
+
+(2) The rest of this Act comes into force on a date appointed by the Governor-General by Order in Council.
+
+(3) Any provision that has not earlier been brought into force comes into force on the day that is 2 years after the date on which this Act receives the Royal assent.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1): sections 4–7 brought into force, on 5 March 2012, by the [Victims' Rights Amendment Act 2011 Commencement Order 2011](../../../secondary-legislation/pco-drafted/2011/416-victims-rights-amendment-act-2011-commencement-order-2011.md#DLM4152905) (SR 2011/416).
+
+</details>
+
+#### 3 Principal Act amended
+
+This Act amends the Victims' Rights Act 2002.
+
+#### 7 Transitional provision regarding submitting victim impact statement for purpose of sentence indication
+
+A victim impact statement may be submitted under section 21A of the principal Act (as inserted by section 6 of this Act) even if it was prepared before the date on which section 6 came into force.
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Victims' Rights Act 2002. The reprint incorporates all the amendments to the Act as at 29 November 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Victims' Rights Act 2002. The reprint incorporates all the amendments to the Act as at 5 March 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1057,7 +1124,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -1085,6 +1152,10 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Victims' Rights Amendment Act 2011](../2011/95-victims-rights-amendment-act-2011.md#DLM4059504) (2011 No 95)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 393](../2011/81-criminal-procedure-act-2011.md#DLM3865810)
 
 Immigration Act 2009 (2009 No 51): [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347)
 
