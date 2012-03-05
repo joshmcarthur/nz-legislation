@@ -9,9 +9,9 @@ assent: "1985-08-20"
 
 # Criminal Justice Act 1985
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/120-criminal-justice-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/120-criminal-justice-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/120/en/2010-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/120-criminal-justice-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/120-criminal-justice-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/120/en/2012-03-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2010
+**Version as at:** 5 March 2012
 
 **Assent:** 20 August 1985
 
@@ -2392,6 +2392,12 @@ An Act to reform and revise the law relating to criminal justice, and to repeal 
 
 ## Part 8 Administration of Act
 
+<details><summary>Amendment history</summary>
+
+- Part 8: repealed, on 1 June 2005, pursuant to [section 208(1)](../2004/50-corrections-act-2004.md#DLM297138) of the Corrections Act 2004 (2004 No 50).
+
+</details>
+
 <a id="DLM78579"></a>
 
 #### 124 Probation officers
@@ -2604,155 +2610,61 @@ An Act to reform and revise the law relating to criminal justice, and to repeal 
 
 #### 138 Power to clear court and forbid report of proceedings
 
-(1) Subject to the provisions of subsections (2) and (3) and of any other enactment, every sitting of any court dealing with any proceedings in respect of an offence shall be open to the public.
-
-(2) Where a court is of the opinion that the interests of justice, or of public morality, or of the reputation of any victim of any alleged sexual offence or offence of extortion, or of the security or defence of New Zealand so require, it may make any 1 or more of the following orders:
-
-- (a) an order forbidding publication of any report or account of the whole or any part of—
-  - (i) the evidence adduced; or
-  - (ii) the submissions made:
-- (b) an order forbidding the publication of the name of any witness or witnesses, or any name or particulars likely to lead to the identification of the witness or witnesses:
-- (c) subject to subsection (3), an order excluding all or any persons other than the informant, any Police employee, the defendant, any counsel engaged in the proceedings, and any officer of the court from the whole or any part of the proceedings.
-
-(3) The power conferred by paragraph (c) of subsection (2) shall not, except where the interests of security or defence so require, be exercised so as to exclude any accredited news media reporter.
-
-(4) An order made under paragraph (a) or paragraph (b) of subsection (2)—
-
-- (a) may be made for a limited period or permanently; and
-- (b) if it is made for a limited period, may be renewed for a further period or periods by the court; and
-- (c) if it is made permanently, may be reviewed by the court at any time.
-
-(5) The powers conferred by this section to make orders of any kind described in subsection (2) are in substitution for any such powers that a court may have had under any inherent jurisdiction or any rule of law; and no court shall have power to make any order of any such kind except in accordance with this section or any other enactment.
-
-(6) Notwithstanding that an order is made under subsection (2)(c), the announcement of the verdict or decision of the court (including a decision to commit the defendant for trial or sentence) and the passing of sentence shall in every case take place in public; but, if the court is satisfied that exceptional circumstances so require, it may decline to state in public all or any of the facts, reasons, or other considerations that it has taken into account in reaching its decision or verdict or in determining the sentence passed by it on any defendant.
-
-(7) Every person commits an offence and is liable on summary conviction to a fine not exceeding $1,000 who commits a breach of any order made under paragraph (a) or paragraph (b) of subsection (2) or evades or attempts to evade any such order.
-
-(8) The breach of any order made under subsection (2)(c), or any evasion or attempted evasion of it, may be dealt with as contempt of court.
-
-(9) Nothing in this section shall limit the powers of the court under [sections 139](#DLM78863) and [140](#DLM78869) to prohibit the publication of any name.
-
-1957 No 87[ss 35](../1957/87-summary-proceedings-act-1957.md#DLM311626), [156](../1957/87-summary-proceedings-act-1957.md#DLM313179); 1961 No 43 [s 375](../1961/43-crimes-act-1961.md#DLM331774); 1973 No 117 s 20; 1976 No 169 [s 5](../1976/169-summary-proceedings-amendment-act-1976.md#DLM442146); 1980 No 84 s 24; 1982 No 157 s 4(1)
-
 <details><summary>Amendment history</summary>
 
-- Section 138(2)(c): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+- Section 138: repealed, on 5 March 2012 (applying in relation to a proceeding for an offence that was committed before that date in accordance with the provisions of sections 397 and 399–401 of the Criminal Procedure Act 2011), by [section 393](../2011/81-criminal-procedure-act-2011.md#DLM3865810) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM78863"></a>
 
 #### 139 Prohibition against publication of names in specified sexual cases
 
-(1AA) The purpose of this section is to protect persons upon or with whom an offence referred to in subsection (1) or subsection (2) has been, or is alleged to have been, committed.
-
-(1) No person shall publish, in any report or account relating to any proceedings commenced in any court in respect of an offence against any of [sections 128 to 142A](../1961/43-crimes-act-1961.md#DLM329051) of the Crimes Act 1961, or in respect of an offence against [section 144A](../1961/43-crimes-act-1961.md#DLM329264) of that Act, the name of any person upon or with whom the offence has been or is alleged to have been committed, or any name or particulars likely to lead to the identification of that person, unless—
-
-- (a) that person is of or over the age of 16 years; and
-- (b) the court, by order, permits such publication.
-
-(1A) However, the court must make an order referred to in subsection (1)(b), permitting any person to publish the name of a person upon or with whom any offence referred to in subsection (1) has been or is alleged to have been committed, or any name or particulars likely to lead to the identification of that person, if—
-
-- (a) that person—
-  - (i) is aged 16 years or older (whether or not he or she was aged 16 years or older when the offence was, or is alleged to have been, committed); and
-  - (ii) applies to the court for such an order; and
-- (b) the court is satisfied that that person understands the nature and effect of his or her decision to apply to the court for such an order.
-
-(2) No person shall publish, in any report or account relating to proceedings in respect of an offence against section [130](../1961/43-crimes-act-1961.md#DLM329081) or section [131](../1961/43-crimes-act-1961.md#DLM329085) of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381), the name of the person accused or convicted of the offence or any name or particulars likely to lead to the person's identification.
-
-(2A) However, a court must order that any person may publish the name of a person convicted of an offence against section [130](../1961/43-crimes-act-1961.md#DLM329081) or section [131](../1961/43-crimes-act-1961.md#DLM329085) of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381), or any name or particulars likely to lead to the person's identification, if—
-
-- (a) the victim (or, if there were 2 or more victims of the offence, each victim) of the offence—
-  - (i) is aged 16 years or older (whether or not he or she was aged 16 years or older when the offence was, or is alleged to have been, committed); and
-  - (ii) applies to the court for such an order; and
-- (b) the court is satisfied that the victim (or, as the case requires, each victim) of the offence understands the nature and effect of his or her decision to apply to the court for such an order; and
-- (c) no order or further order has been made under [section 140](#DLM78869) prohibiting the publication of the name, address, or occupation, of the person convicted of the offence, or of any particulars likely to lead to that person's identification.
-
-(2B) An order made under subsection (2A) in respect of the name of a person, or of any name or particulars likely to lead to the identification of a person, ceases to have effect if—
-
-- (a) the person applies to a court for an order or further order under [section 140](#DLM78869) prohibiting the publication of his or her name, address, or occupation, or of any particulars likely to lead to his or her identification; and
-- (b) the court makes the order or further order under [section 140](#DLM78869).
-
-(3) Every person commits an offence and is liable on summary conviction to a fine not exceeding $1,000 who publishes any name or particular in contravention of subsection (1) or subsection (2).
-
-1954 No 50 s 45C; 1975 No 47 s 17(1); 1976 No 4 s 2(2); 1980 No 2 s 23
-
 <details><summary>Amendment history</summary>
 
-- Section 139(1AA): inserted, on 17 December 2002, by [section 53](../2002/39-victims-rights-act-2002.md#DLM158562) of the Victims' Rights Act 2002 (2002 No 39).
-- Section 139(1): amended, on 1 September 1995, by section 12 of the Crimes Amendment Act 1995 (1995 No 49).
-- Section 139(1A): inserted, on 17 December 2002, by [section 53](../2002/39-victims-rights-act-2002.md#DLM158562) of the Victims' Rights Act 2002 (2002 No 39).
-- Section 139(2A): inserted, on 17 December 2002, by [section 53](../2002/39-victims-rights-act-2002.md#DLM158562) of the Victims' Rights Act 2002 (2002 No 39).
-- Section 139(2B): inserted, on 17 December 2002, by [section 53](../2002/39-victims-rights-act-2002.md#DLM158562) of the Victims' Rights Act 2002 (2002 No 39).
+- Section 139: repealed, on 5 March 2012 (applying in relation to a proceeding for an offence that was committed before that date in accordance with the provisions of sections 397 and 399–401 of the Criminal Procedure Act 2011), by [section 393](../2011/81-criminal-procedure-act-2011.md#DLM3865810) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM78867"></a>
 
 #### 139A Protection of identity of children called as witnesses in criminal proceedings
 
-(1) Subject to subsection (2), no person shall publish, in any report of any criminal proceedings in any court, the name of any person under the age of 17 years who is called as a witness in those proceedings or any particulars likely to lead to the identification of that person.
-
-(2) Nothing in subsection (1) prevents the publication of the name of the defendant or the nature of the charge.
-
-(3) Every person who acts in contravention of subsection (1) commits an offence and is liable on summary conviction,—
-
-- (a) in the case of an individual, to imprisonment for a term not exceeding 3 months or to a fine not exceeding $1,000:
-- (b) in the case of a body corporate, to a fine not exceeding $5,000.
-
-1974 No 72 s 97
-
 <details><summary>Amendment history</summary>
 
-- Section 139A: inserted, on 1 November 1989, by [section 454(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM155300) of the Children, Young Persons, and Their Families Act 1989 (1989 No 24).
+- Section 139A: repealed, on 5 March 2012 (applying in relation to a proceeding for an offence that was committed before that date in accordance with the provisions of sections 397 and 399–401 of the Criminal Procedure Act 2011), by [section 393](../2011/81-criminal-procedure-act-2011.md#DLM3865810) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM78869"></a>
 
 #### 140 Court may prohibit publication of names
 
-(1) Except as otherwise expressly provided in any enactment, a court may make an order prohibiting the publication, in any report or account relating to any proceedings in respect of an offence, of the name, address, or occupation of the person accused or convicted of the offence, or of any other person connected with the proceedings, or any particulars likely to lead to any such person's identification.
-
-(2) Any such order may be made to have effect only for a limited period, whether fixed in the order or to terminate in accordance with the order; or if it is not so made, it shall have effect permanently.
-
-(3) If any such order is expressed to have effect until the determination of an intended appeal, and no notice of appeal or of application for leave to appeal is filed or given within the time limited or allowed by or under the relevant enactment, the order shall cease to have effect on the expiry of that time; but if such a notice is given within that time, the order shall cease to have effect on the determination of the appeal or on the occurrence or non-occurrence of any event as a result of which the proceedings or prospective proceedings are brought to an end.
-
-(4) The making under this section of an order having effect only for a limited period shall not prevent any court from making under this section any further order having effect either for a limited period or permanently.
-
-(4A) When determining whether to make any such order or further order in respect of a person accused or convicted of an offence and having effect permanently, a court must take into account any views of a victim of the offence, or of a parent or legal guardian of a victim of the offence, conveyed in accordance with [section 28](../2002/39-victims-rights-act-2002.md#DLM157890) of the Victims' Rights Act 2002.
-
-(5) Every person commits an offence and is liable on summary conviction to a fine not exceeding $1,000 who commits a breach of any order made under this section or evades or attempts to evade any such order.
-
-1954 No 50 s 46; 1969 No 2 s 9(1); 1975 No 47 s 17(2); 1976 No 4 s 2(4)
-
 <details><summary>Amendment history</summary>
 
-- Section 140(4A): inserted, on 17 December 2002, by [section 53](../2002/39-victims-rights-act-2002.md#DLM158562) of the Victims' Rights Act 2002 (2002 No 39).
+- Section 140: repealed, on 5 March 2012 (applying in relation to a proceeding for an offence that was committed before that date in accordance with the provisions of sections 397 and 399–401 of the Criminal Procedure Act 2011), by [section 393](../2011/81-criminal-procedure-act-2011.md#DLM3865810) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM78871"></a>
 
 #### 141 Publication by or at request of Police, etc
 
-Nothing in [sections 138 to 140](#DLM78862) shall prevent—
-
-- (a) the publication by or at the request of any Police employee of the name, address, or occupation of any person who has escaped from lawful custody or has failed to attend any court when lawfully required to do so, or of any particulars likely to lead to that person's identification, if that publication is made for the purpose of facilitating that person's recapture or arrest:
-- (b) the publication of the name, address, or occupation of any person, or any particulars likely to lead to the identification of any person, or any details of the offences charged to—
-  - (i) any person assisting with the administration of the sentence imposed on the person or with the rehabilitation of the person; or
-  - (ii) any Police employee, or any officer or employee of the Department of Corrections or of the Ministry of Justice, who requires the information for the purposes of his or her official duties.
-
-1954 No 50 s 45D; 1975 No 47 s 17(1); 1976 No 4 s 2(3)
-
 <details><summary>Amendment history</summary>
 
-- Section 141(a): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
-- Section 141(b)(ii): substituted, on 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
-- Section 141(b)(ii): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
-- Section 141(b)(ii): amended, on 1 October 2003, pursuant to [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
+- Section 141: repealed, on 5 March 2012 (applying in relation to a proceeding for an offence that was committed before that date in accordance with the provisions of sections 397 and 399–401 of the Criminal Procedure Act 2011), by [section 393](../2011/81-criminal-procedure-act-2011.md#DLM3865810) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM78874"></a>
 
@@ -3177,7 +3089,7 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 ### 1 General
 
-This is a reprint of the Criminal Justice Act 1985. The reprint incorporates all the amendments to the Act as at 1 October 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Criminal Justice Act 1985. The reprint incorporates all the amendments to the Act as at 5 March 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3217,6 +3129,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 393](../2011/81-criminal-procedure-act-2011.md#DLM3865810)
 
 Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2): [section 56(2)](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1839118)
 
