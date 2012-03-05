@@ -9,9 +9,9 @@ assent: "1947-10-24"
 
 # District Courts Act 1947
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1947/16-magistrates-courts-act-1947.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1947/16-magistrates-courts-act-1947.md) · [Official version](https://www.legislation.govt.nz/act/public/1947/16/en/2012-02-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1947/16-magistrates-courts-act-1947.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1947/16-magistrates-courts-act-1947.md) · [Official version](https://www.legislation.govt.nz/act/public/1947/16/en/2012-03-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 February 2012
+**Version as at:** 5 March 2012
 
 **Assent:** 24 October 1947
 
@@ -1115,7 +1115,7 @@ provided that the days appointed for regular sittings shall be subject to the ap
 
 (2A) Where, by virtue of subsection (2) or of any of the provisions applied by that subsection, an accused person is granted or refused bail, or any District Court Judge varies or revokes or substitutes or imposes any condition of bail, or refuses to vary or revoke or substitute or impose any condition of bail, the provisions of [sections 41](../2000/38-bail-act-2000.md#DLM68973) and [42](../2000/38-bail-act-2000.md#DLM68975) of the Bail Act 2000, as far as they are applicable and with all necessary modifications, shall apply accordingly.
 
-(2B) Where a court makes an order under paragraph (a) or paragraph (b) of [section 138(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) or [section 140](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985 or refuses to make any such order, either the prosecutor or the applicant may appeal to the High Court against the making of that order or refusal; and the provisions of [section 115C](../1957/87-summary-proceedings-act-1957.md#DLM312687) of the Summary Proceedings Act 1957, as far as they are applicable and with all necessary modifications, shall apply accordingly.
+(2B) Where a court makes an order under [section 200](../2011/81-criminal-procedure-act-2011.md#DLM3360346), [202](../2011/81-criminal-procedure-act-2011.md#DLM3360349), or [205](../2011/81-criminal-procedure-act-2011.md#DLM3360354) of the Criminal Procedure Act 2011 or refuses to make any such order, either the prosecutor or the applicant may appeal to the High Court against the making of that order or refusal; and the provisions of [section 115C](../1957/87-summary-proceedings-act-1957.md#DLM312687) of the Summary Proceedings Act 1957, as far as they are applicable and with all necessary modifications, shall apply accordingly.
 
 (3) Any court exercising jurisdiction under this Part may grant leave to the defendant to withdraw a plea of guilty at any time before he has been sentenced or otherwise dealt with.
 
@@ -1127,6 +1127,7 @@ provided that the days appointed for regular sittings shall be subject to the ap
 - Section 28E(2A): inserted, on 1 December 1991, by section 2 of the District Courts Amendment Act (No 2) 1991 (1991 No 107).
 - Section 28E(2A): amended, on 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) of the Bail Act 2000 (2000 No 38).
 - Section 28E(2B): inserted, on 1 September 1993, by section 5(1) of the Crimes Amendment Act (No 2) 1993 (1993 No 46).
+- Section 28E(2B): amended, on 5 March 2012 (applying in relation to a proceeding for an offence that was committed before that date in accordance with the provisions of sections 397 and 399–401 of the Criminal Procedure Act 2011), by [section 393](../2011/81-criminal-procedure-act-2011.md#DLM3865810) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -4386,19 +4387,13 @@ Subsections (1) and (2) of section 74 and Schedule 2.
 
 see section 2
 
-<a id="DLM1404567"></a>
-
 #### 1 Title
 
 This Act is the [District Courts Amendment Act (No 2) 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/39-district-courts-amendment-act-no-2-2008.md).
 
-<a id="DLM1404568"></a>
-
 #### 2 Commencement
 
 This Act comes into force on the day after the date on which it receives the Royal assent.
-
-<a id="DLM1404569"></a>
 
 #### 9 Transitional provision
 
@@ -4429,19 +4424,13 @@ Pursuant to section 123 of the District Courts Act 1947, His Excellency the Gove
 
 **Regulations**
 
-<a id="DLM2118401"></a>
-
 #### 1 Title
 
 These regulations are the [District Courts (Categorisation of Offences) Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/211-district-courts-categorisation-of-offences-regulations-2008.md).
 
-<a id="DLM2118402"></a>
-
 #### 2 Commencement
 
 These regulations come into force on 18 July 2008.
-
-<a id="DLM2118403"></a>
 
 #### 4 Transitional provision
 
@@ -4489,7 +4478,7 @@ This Act is the [District Courts Amendment Act 2011](https://github.com/joshmcar
 
 ### 1 General
 
-This is a reprint of the District Courts Act 1947. The reprint incorporates all the amendments to the Act as at 13 February 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the District Courts Act 1947. The reprint incorporates all the amendments to the Act as at 5 March 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -4530,6 +4519,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
+Criminal Procedure Act 2011 (2011 No 81): [section 393](../2011/81-criminal-procedure-act-2011.md#DLM3865810)
+
 [District Courts Amendment Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) (2011 No 30)
 
 District Courts (Prescribed Rate of Interest) Order 2011 (SR 2011/176): [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/176-district-courts-prescribed-rate-of-interest-order-2011.md)
@@ -4542,9 +4533,9 @@ Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59): [s
 
 Judicature (High Court Rules) Amendment Act 2008 (2008 No 90): [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/90-judicature-high-court-rules-amendment-act-2008.md)
 
-Policing Act 2008 (2008 No 72):[sections 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349), [118](../2008/72-policing-act-2008.md#DLM1351225)
+Policing Act 2008 (2008 No 72): [sections 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349), [118](../2008/72-policing-act-2008.md#DLM1351225)
 
-[District Courts (Categorisation of Offences) Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/211-district-courts-categorisation-of-offences-regulations-2008.md) (SR 2008/211):[regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/211-district-courts-categorisation-of-offences-regulations-2008.md)
+[District Courts (Categorisation of Offences) Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/211-district-courts-categorisation-of-offences-regulations-2008.md) (SR 2008/211)
 
 Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41): [sections 16](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380048), [18](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050)
 
