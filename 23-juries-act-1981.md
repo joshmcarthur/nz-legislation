@@ -9,9 +9,9 @@ assent: "1981-09-03"
 
 # Juries Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/23-juries-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/23-juries-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/23-juries-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/23/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/23-juries-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/23-juries-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/23-juries-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/23/en/2012-03-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2011
+**Version as at:** 5 March 2012
 
 **Assent:** 3 September 1981
 
@@ -640,7 +640,9 @@ After the jury is constituted but before the case is opened or the accused given
 (1) When this subsection applies, the court, having regard to the interests of justice, may either—
 
 - (a) discharge the jury without the jury giving a verdict (whether unanimous or majority); or
-- (b) discharge the juror or jurors concerned from the panel and jury and proceed with the remaining jurors and take their verdict (whether unanimous or majority).
+- (b) discharge the juror or jurors concerned from the panel and jury and, subject to subsection (1A), proceed with the remaining jurors and take their verdict (whether unanimous or majority).
+
+(1A) The court may proceed with fewer than 10 jurors under subsection (1)(b) only if all parties consent to doing so and the court, having regard to the interests of justice, considers that it should do so.
 
 (2) Subsection (1) applies if, and only if, before or after the jury is constituted but before the jury’s verdict is taken, the court considers that—
 
@@ -665,6 +667,8 @@ After the jury is constituted but before the case is opened or the accused given
 <details><summary>Amendment history</summary>
 
 - Section 22: substituted, on 25 December 2008, by [section 15(1)](../2008/40-juries-amendment-act-2008.md#DLM1379232) of the Juries Amendment Act 2008 (2008 No 40).
+- Section 22(1)(b): amended, on 5 March 2012 (applying only to a trial for which a jury is constituted after that date), by [section 5(1)](../2011/90-juries-amendment-act-2011.md#DLM4058508) of the Juries Amendment Act 2011 (2011 No 90).
+- Section 22(1A): inserted, on 5 March 2012 (applying only to a trial for which a jury is constituted after that date), by [section 5(2)](../2011/90-juries-amendment-act-2011.md#DLM4058508) of the Juries Amendment Act 2011 (2011 No 90).
 
 </details>
 
@@ -679,12 +683,9 @@ After the jury is constituted but before the case is opened or the accused given
 - (c) the choice of a foreperson is not affected (even if 1 or more replacement jurors are selected and sworn under paragraph (b)) if that choice has already been made and the juror who was chosen as foreperson is not the juror discharged:
 - (d) if the juror has, by the time he or she is discharged, been chosen as foreperson, another foreperson must be chosen under [section 21](#DLM44821) from among the other jurors (including any 1 or more replacement jurors selected and sworn under paragraph (b)).
 
-(2) Despite [section 22(1)(b)](#DLM44822), the court may proceed with fewer than 11 jurors only if—
+(2) *\[Repealed\]*
 
-- (a) all parties consent and the court, having regard to the interests of justice, considers that the court should proceed in accordance with that consent; or
-- (b) the court considers that, because of exceptional circumstances relating to the trial (for example, the length or expected length of the trial), and having regard to the interests of justice, the court should proceed with fewer than 11 jurors; and in that case the court may proceed with 10 jurors but no fewer, even though all parties do not consent.
-
-(3) If the court proceeds with fewer than 12 jurors, their verdict (whether unanimous or majority) has, despite [section 17](#DLM44816), the same effect as a verdict of 12 jurors.
+(3) If the court proceeds with fewer than 12 jurors under [section 22(1)(b)](#DLM44822), their verdict (whether unanimous or majority) has, despite [section 17](#DLM44816), the same effect as a verdict of 12 jurors.
 
 (4) On discharging the jury under [section 22(1)(a) or (3)](#DLM44822), the court must either—
 
@@ -694,6 +695,8 @@ After the jury is constituted but before the case is opened or the accused given
 <details><summary>Amendment history</summary>
 
 - Section 22A: inserted, on 25 December 2008, by [section 15(1)](../2008/40-juries-amendment-act-2008.md#DLM1379232) of the Juries Amendment Act 2008 (2008 No 40).
+- Section 22A(2): repealed, on 5 March 2012 (applying only to a trial for which a jury is constituted after that date), by [section 6(1)](../2011/90-juries-amendment-act-2011.md#DLM4058509) of the Juries Amendment Act 2011 (2011 No 90).
+- Section 22A(3): amended, on 5 March 2012 (applying only to a trial for which a jury is constituted after that date), by [section 6(2)](../2011/90-juries-amendment-act-2011.md#DLM4058509) of the Juries Amendment Act 2011 (2011 No 90).
 
 </details>
 
@@ -1329,7 +1332,7 @@ This Act is the [Juries Amendment Act 2008](../2008/40-juries-amendment-act-2008
 
 ### 1 General
 
-This is a reprint of the Juries Act 1981. The reprint incorporates all the amendments to the Act as at 1 July 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Juries Act 1981. The reprint incorporates all the amendments to the Act as at 5 March 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1369,6 +1372,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Juries Amendment Act 2011](../2011/90-juries-amendment-act-2011.md#DLM4058503) (2011 No 90)
 
 Legal Services Act 2011 (2011 No 4): [section 144](../2011/4-legal-services-act-2011.md#DLM3143015)
 
