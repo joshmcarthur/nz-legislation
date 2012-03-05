@@ -9,9 +9,9 @@ assent: "1961-11-01"
 
 # Crimes Act 1961
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2012-02-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2012-03-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 February 2012
+**Version as at:** 5 March 2012
 
 **Assent:** 1 November 1961
 
@@ -8155,8 +8155,8 @@ Where any one is charged with any offence in respect of which the leave or conse
 
 (2) It is the duty of every one who arrests any other person pursuant to any process or warrant—
 
-- (a) if he has the process or warrant in his possession at the time of the arrest, to produce it if required by that person to do so:
-- (b) if he does not have the process or warrant in his possession at the time of the arrest, to show it to the arrested person as soon as practicable after the arrest, if that person so requires.
+- (a) if he or she has the process or warrant, or a copy of it, in his or her possession at the time of the arrest, to produce it if required by that person to do so:
+- (b) if he or she does not have the process or warrant, or a copy of it, in his or her possession at the time of the arrest, to show it to the arrested person as soon as practicable after the arrest, if that person so requires.
 
 (3) Where under any enactment any person other than a constable has, by virtue of his office, a power of arrest without warrant, he shall, whenever he arrests any other person pursuant to that power,—
 
@@ -8173,6 +8173,13 @@ Where any one is charged with any offence in respect of which the leave or conse
 - (b) any person having, by virtue of his office, a power of arrest without warrant is entitled, in any specified circumstances, to exercise that power without the production of evidence of his appointment to that office, or is required, in exercising the power, to comply with any specified conditions or restrictions in addition to or instead of producing evidence of his appointment.
 
 1908 No 32 s 61
+
+<details><summary>Amendment history</summary>
+
+- Section 316(2)(a): replaced, on 5 March 2012 (applying to the execution of any warrant of arrest on or after that date even if the warrant was issued before that date), by [section 4(1)](../2011/85-crimes-amendment-act-no-4-2011.md#DLM4057907) of the Crimes Amendment Act (No 4) 2011 (2011 No 85).
+- Section 316(2)(b): replaced, on 5 March 2012 (applying to the execution of any warrant of arrest on or after that date even if the warrant was issued before that date), by [section 4(1)](../2011/85-crimes-amendment-act-no-4-2011.md#DLM4057907) of the Crimes Amendment Act (No 4) 2011 (2011 No 85).
+
+</details>
 
 <a id="DLM331234"></a>
 
@@ -9864,50 +9871,13 @@ Nothing in this Act affects the powers of a court or Judge or Registrar to disch
 
 #### 375A Special provisions in cases of sexual nature
 
-(1) For the purposes of this section, **case of a sexual nature** means proceedings in which a person is charged with, or is to be sentenced for, any of the following offences:
-
-- (a) any offence against any of the provisions of [sections 128 to 142A](#DLM329051):
-- (aa) any offence against [section 144A](#DLM329264):
-- (b) any other offence against the person of a sexual nature:
-- (c) being a party to the commission of any offence referred to in paragraph (a) or paragraph (aa) or paragraph (b):
-- (d) conspiring with any person to commit any such offence.
-
-(2) While the complainant in a case of a sexual nature is giving oral evidence (whether in chief or under cross-examination or on re-examination), no person shall be present in the courtroom except the following:
-
-- (a) the Judge and jury:
-- (b) the accused and any person who is for the time being acting as custodian of the accused:
-- (c) any barrister or solicitor engaged in the proceedings:
-- (d) any officer of the court:
-- (e) any person who is for the time being responsible for recording the proceedings:
-- (f) the constable in charge of the case:
-- (g) any accredited news media reporter:
-- (h) any person whose presence is requested by the complainant:
-- (i) any person expressly permitted by the Judge to be present.
-
-(3) Before the complainant in a case of a sexual nature commences to give evidence, the Judge shall—
-
-- (a) ensure that no person other than one referred to in subsection (2) is present in the courtroom; and
-- (b) advise the complainant of the complainant's right to request the presence of any person under paragraph (h) of that subsection.
-
-(4) Where in a case of a sexual nature the court is of the opinion that the interests of the complainant so require, it may make an order forbidding publication of any report or account giving details of the criminal acts alleged to have been performed on the complainant or of any acts that the complainant is alleged to have been compelled or induced to perform or to consent to or acquiesce in.
-
-(5) The breach of any order made under subsection (4), or any evasion or attempted evasion of it, may be dealt with as contempt of court.
-
-(6) Nothing in this section shall limit or affect the powers of the court to exclude any person or forbid any report or account of any evidence under [section 138](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985 or [section 401](#DLM332173) of this Act or any other enactment.
-
 <details><summary>Amendment history</summary>
 
-- Section 375A: inserted, on 1 February 1986, by [section 5](../1985/160-crimes-amendment-act-no-3-1985.md#DLM87393) of the Crimes Amendment Act (No 3) 1985 (1985 No 160).
-- Section 375A heading: substituted, on 1 January 1990, by [section 2](../1989/103-crimes-amendment-act-no-2-1989.md#DLM192803) of the Crimes Amendment Act (No 2) 1989 (1989 No 103).
-- Section 375A(1): substituted, on 1 January 1990, by [section 2(1)](../1989/103-crimes-amendment-act-no-2-1989.md#DLM192803) of the Crimes Amendment Act (No 2) 1989 (1989 No 103).
-- Section 375A(1)(aa): inserted, on 1 September 1995, by section 7(1) of the Crimes Amendment Act 1995 (1995 No 49).
-- Section 375A(1)(c): amended, on 1 September 1995, by section 7(2) of the Crimes Amendment Act 1995 (1995 No 49).
-- Section 375A(2): amended, on 1 January 1990, by [section 2(2)](../1989/103-crimes-amendment-act-no-2-1989.md#DLM192803) of the Crimes Amendment Act (No 2) 1989 (1989 No 103).
-- Section 375A(2)(f): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 375A(3): amended, on 1 January 1990, by [section 2(2)](../1989/103-crimes-amendment-act-no-2-1989.md#DLM192803) of the Crimes Amendment Act (No 2) 1989 (1989 No 103).
-- Section 375A(4): amended, on 1 January 1990, by [section 2(2)](../1989/103-crimes-amendment-act-no-2-1989.md#DLM192803) of the Crimes Amendment Act (No 2) 1989 (1989 No 103).
+- Section 375A: repealed, on 5 March 2012 (applying in relation to a proceeding for an offence that was committed before that date in accordance with the provisions of sections 397 and 399–401 of the Criminal Procedure Act 2011), by [section 393](../2011/81-criminal-procedure-act-2011.md#DLM3865810) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM331785"></a>
 
@@ -10127,11 +10097,12 @@ The Attorney-General may at any time after any person has been committed for tri
 
 (2) A court may, if it considers that the interests of justice so require, exclude any person from the hearing of an application under [section 378A](#DLM1399224) or [378D](#DLM1399247), or forbid any report or account of any evidence given or referred to at such a hearing or prohibit the publication of the name of the acquitted person or of any other person connected with a retrial for which leave is sought or has been granted.
 
-(3) For the purposes of subsection (2), [sections 138](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) and [140](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985, so far as they are applicable, apply with all necessary modifications.
+(3) For the purposes of subsection (2), [subpart 3](../2011/81-criminal-procedure-act-2011.md#DLM3360327) of Part 5  of the Criminal Procedure Act 2011, so far as it is applicable, applies with the necessary modifications.
 
 <details><summary>Amendment history</summary>
 
 - Section 378E: inserted, on 26 June 2008, by [section 6](../2008/37-crimes-amendment-act-no-2-2008.md#DLM1378606) of the Crimes Amendment Act (No 2) 2008 (2008 No 37).
+- Section 378E(3): replaced, on 5 March 2012 (applying in relation to a proceeding for an offence that was committed before that date in accordance with the provisions of sections 397 and 399–401 of the Criminal Procedure Act 2011), by [section 393](../2011/81-criminal-procedure-act-2011.md#DLM3865810) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -10199,7 +10170,7 @@ In this Part, unless the context otherwise requires,—
 - (a) against a refusal to make an order under subsection (1) of [section 322](#DLM331291):
 - (aa) against the making of an order under [section 344A](#DLM331446), or against the refusal of a Judge to make such an order:
 - (b) against the making of an order under subsection (3) of [section 330](#DLM331413) or under subsection (3) of [section 340](#DLM331428), or against a refusal to make any such order:
-- (ba) against the making of an order under paragraph (a) or paragraph (b) of [section 138(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) or [section 140](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985, or the refusal to make any such order:
+- (ba) against the making of an order under [section 200](../2011/81-criminal-procedure-act-2011.md#DLM3360346), [202](../2011/81-criminal-procedure-act-2011.md#DLM3360349), or [205](../2011/81-criminal-procedure-act-2011.md#DLM3360354) of the Criminal Procedure Act 2011, or the refusal to make any such order:
 - (c) against the quashing or amendment of the indictment under subsection (2) of [section 342](#DLM331432), or against a refusal to quash or amend the indictment under that subsection:
 - (ca) against an order under [section 345B](#DLM331469) extending the period allowed for filing an indictment or refusing to do so:
 - (cb) against an order under [section 345C](#DLM331471) excusing the prosecution from the obligation to disclose certain information:
@@ -10235,6 +10206,7 @@ In this Part, unless the context otherwise requires,—
 - Section 379A(1)(aa): inserted, on 1 January 1981, by section 3(2) of the Crimes Amendment Act 1980 (1980 No 63).
 - Section 379A(1)(b): amended, on 1 May 1981, by section 15(b) of the Crimes Amendment Act (No 2) 1980 (1980 No 85).
 - Section 379A(1)(ba): inserted, on 1 September 1993, by section 4 of the Crimes Amendment Act (No 2) 1993 (1993 No 46).
+- Section 379A(1)(ba): amended, on 5 March 2012 (applying in relation to a proceeding for an offence that was committed before that date in accordance with the provisions of sections 397 and 399–401 of the Criminal Procedure Act 2011), by [section 393](../2011/81-criminal-procedure-act-2011.md#DLM3865810) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 379A(1)(c): amended, on 1 May 1981, by section 15(b) of the Crimes Amendment Act (No 2) 1980 (1980 No 85).
 - Section 379A(1)(ca): inserted, on 1 March 1996, by [section 4(1)](../1995/68-crimes-amendment-act-no-2-1995.md#DLM371234) of the Crimes Amendment Act (No 2) 1995 (1995 No 68).
 - Section 379A(1)(cb): inserted, on 1 March 1996, by [section 4(1)](../1995/68-crimes-amendment-act-no-2-1995.md#DLM371234) of the Crimes Amendment Act (No 2) 1995 (1995 No 68).
@@ -12666,7 +12638,7 @@ Despite section 384A of the Crimes Act 1961, every appeal filed before the comme
 
 ### 1 General
 
-This is a reprint of the Crimes Act 1961. The reprint incorporates all the amendments to the Act as at 25 February 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Crimes Act 1961. The reprint incorporates all the amendments to the Act as at 5 March 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -12708,6 +12680,10 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 [Crimes Amendment Act 2012](../2012/8-crimes-amendment-act-2012.md#DLM4014000) (2012 No 8)
+
+[Crimes Amendment Act (No 4) 2011](../2011/85-crimes-amendment-act-no-4-2011.md#DLM4057903) (2011 No 85)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 393](../2011/81-criminal-procedure-act-2011.md#DLM3865810)
 
 [Crimes Amendment Act (No 2) 2011](../2011/34-crimes-amendment-act-no-2-2011.md#DLM3556400) (2011 No 34)
 
