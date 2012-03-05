@@ -9,9 +9,9 @@ assent: "2007-11-13"
 
 # Court Martial Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/101-court-martial-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/101-court-martial-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/101-court-martial-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/101/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/101-court-martial-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/101-court-martial-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/101-court-martial-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/101/en/2012-03-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 July 2010
+**Version as at:** 5 March 2012
 
 **Assent:** 13 November 2007
 
@@ -87,7 +87,7 @@ The purpose of this Act is—
 
 **Deputy Chief Judge** means a Deputy Chief Judge of the Court Martial appointed under [section 13](#DLM1001940)
 
-**Director of Military Prosecutions** means the person appointed under section 101E of the 1971 Act
+**Director of Military Prosecutions** means the person appointed under [section 101E](../1971/53-armed-forces-discipline-act-1971.md#DLM2096077) of the 1971 Act
 
 **Discipline Committee** means the Armed Forces Discipline Committee established under [section 160](../1971/53-armed-forces-discipline-act-1971.md#DLM403684) of the 1971 Act
 
@@ -736,7 +736,7 @@ An order specified in [section 39(2)](#DLM1001979) limiting the scope of open co
 
 (2) At the beginning of the trial, the notice under subsection (1)(b) must—
 
-- (a) be accompanied by a copy of the charge sheet certified by the Director of Military Prosecutions in accordance with section 101F(c) of the 1971 Act and laid before the Registrar in accordance with section 101F(e) of that Act; and
+- (a) be accompanied by a copy of the charge sheet certified by the Director of Military Prosecutions in accordance with [section 101F(c)](../1971/53-armed-forces-discipline-act-1971.md#DLM2096078) of the 1971 Act and laid before the Registrar in accordance with section 101F(e) of that Act; and
 - (b) in the case of a notice to the accused, be accompanied by a copy of all documents submitted to the Judge by the Director of Military Prosecutions in relation to the charge; and
 - (c) in the case of a notice to the military members, be accompanied by an information sheet that—
   - (i) describes the functions and duties of military members; and
@@ -766,9 +766,15 @@ An order specified in [section 39(2)](#DLM1001979) limiting the scope of open co
 - (g) the admissibility of evidence:
 - (h) an application for a ruling referred to in [section 30(2)(a)](#DLM1001963):
 - (i) an application for an order specified in [section 39(2)](#DLM1001979):
-- (j) an order under any of [sections 139 to 141](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985 (as applied to proceedings under the 1971 Act by [section 145](../1971/53-armed-forces-discipline-act-1971.md#DLM403637) of the 1971 Act):
+- (j) an order under [subpart 3](../2011/81-criminal-procedure-act-2011.md#DLM3360327) of Part 5 of the Criminal Procedure Act 2011 (as applied to proceedings under the 1971 Act by [section 145](../1971/53-armed-forces-discipline-act-1971.md#DLM403637) of the 1971 Act):
 - (k) an application for discovery:
 - (l) the fitness of the accused to stand trial.
+
+<details><summary>Amendment history</summary>
+
+- Section 44(4)(j): amended, on 5 March 2012 (applying in relation to a proceeding for an offence that was commenced before that date), by [section 393](../2011/81-criminal-procedure-act-2011.md#DLM3865810) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM1001988"></a>
 
@@ -960,7 +966,7 @@ Any time during which an appellant is released from imprisonment or detention on
 
 - (a) must have the warrant with him or her; and
 - (b) must produce it on initial entry and, if requested, at any subsequent time; and
-- (c) if he or she is not in uniform, produce evidence that he or she is one of the persons referred to in subsection (2)(b).
+- (c) must if he or she is not in uniform, produce evidence that he or she is one of the persons referred to in subsection (2)(b).
 
 <a id="DLM1002002"></a>
 
@@ -1407,7 +1413,7 @@ Despite anything to the contrary in [section 12](#DLM1001939), the person holdin
 - (a) the charge must be referred to the Director of Military Prosecutions; and
 - (b) the accused may be remanded for trial in the Court Martial (as established by this Act); and
 - (c) the charge must then be dealt with in accordance with the 1971 Act (as amended by the [Armed Forces Discipline Amendment Act (No 2) 2007](98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034007)) and this Act; and
-- (d) sections 117ZF to 117ZI of the 1971 Act (as substituted by the [Armed Forces Discipline Amendment Act (No 2) 2007](98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034007)) apply with all necessary modifications for the purpose of giving effect to paragraphs (a) to (c).
+- (d) [sections 117ZF to 117ZI](../1971/53-armed-forces-discipline-act-1971.md#DLM2096982) of the 1971 Act (as substituted by the [Armed Forces Discipline Amendment Act (No 2) 2007](98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034007)) apply with all necessary modifications for the purpose of giving effect to paragraphs (a) to (c).
 
 <a id="DLM1002052"></a>
 
@@ -1685,7 +1691,7 @@ Definition of **New Zealand court** in [section 4](https://github.com/joshmcarth
 
 ### 1 General
 
-This is a reprint of the Court Martial Act 2007. The reprint incorporates all the amendments to the Act as at 7 July 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Court Martial Act 2007. The reprint incorporates all the amendments to the Act as at 5 March 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1725,6 +1731,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 393](../2011/81-criminal-procedure-act-2011.md#DLM3865810)
 
 [Court Martial Amendment Act 2010](../2010/57-court-martial-amendment-act-2010.md#DLM3041300) (2010 No 57)
 
