@@ -2,16 +2,16 @@
 title: "Court Martial Appeals Act 1953"
 work: "act/public/1953/100"
 number: "1953 No 100"
-assent: "1953-11-26"
+assent: "1953-11-25"
 ---
 
 <a id="DLM282966"></a>
 
 # Court Martial Appeals Act 1953
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/100-courts-martial-appeals-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/100-courts-martial-appeals-act-1953.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1953/100-courts-martial-appeals-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/100/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/100-courts-martial-appeals-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/100-courts-martial-appeals-act-1953.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1953/100-courts-martial-appeals-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/100/en/2012-03-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 July 2010
+**Version as at:** 5 March 2012
 
 **Assent:** 26 November 1953
 
@@ -292,12 +292,13 @@ Courts-Martial (Appeals) Act 1951 s 1(4) (UK)
 - (g) the admissibility of evidence:
 - (h) an application for a ruling referred to in [section 30(2)(a)](../2007/101-court-martial-act-2007.md#DLM1001963) of the Court Martial Act 2007:
 - (i) an application for an order specified in [section 39(2)](../2007/101-court-martial-act-2007.md#DLM1001979) of the Court Martial Act 2007:
-- (j) an order under any of [sections 139 to 141](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985 (as applied to proceedings under the [Armed Forces Discipline Act 1971](../1971/53-armed-forces-discipline-act-1971.md#DLM401062) by [section 145](../1971/53-armed-forces-discipline-act-1971.md#DLM403637) of that Act):
+- (j) an order under [subpart 3](../2011/81-criminal-procedure-act-2011.md#DLM3360327) of Part 5 of the Criminal Procedure Act 2011 (as applied to proceedings under the [Armed Forces Discipline Act 1971](../1971/53-armed-forces-discipline-act-1971.md#DLM401062) by [section 145](../1971/53-armed-forces-discipline-act-1971.md#DLM403637) of that Act):
 - (k) an application for discovery.
 
 <details><summary>Amendment history</summary>
 
 - Section 7: substituted, on 1 July 2009, by [section 10](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001819) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
+- Section 7(5)(j): amended, on 5 March 2012 (applying in relation to a proceeding for an offence that was commenced before that date), by [section 393](../2011/81-criminal-procedure-act-2011.md#DLM3865810) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -369,7 +370,7 @@ Courts-Martial (Appeals) Act 1951 s 1(4) (UK)
 
 (3) If the court allows an appeal, the court—
 
-- (a) may squash the conviction; and
+- (a) may quash the conviction; and
 - (b) may do any of the following:
   - (i) direct a judgment and finding of acquittal to be entered; or
   - (ii) direct a new trial; or
@@ -1081,7 +1082,7 @@ Courts-Martial (Appeals) Act 1951 s 27 (UK)
 
 ### 1 General
 
-This is a reprint of the Court Martial Appeals Act 1953. The reprint incorporates all the amendments to the Act as at 7 July 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Court Martial Appeals Act 1953. The reprint incorporates all the amendments to the Act as at 5 March 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1121,6 +1122,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 393](../2011/81-criminal-procedure-act-2011.md#DLM3865810)
 
 [Court Martial Appeals Amendment Act 2010](../2010/58-court-martial-appeals-amendment-act-2010.md#DLM3041500) (2010 No 58)
 
