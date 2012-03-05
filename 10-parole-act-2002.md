@@ -9,9 +9,9 @@ assent: "2002-05-05"
 
 # Parole Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/10-parole-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/10-parole-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/10-parole-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/10/en/2010-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/10-parole-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/10-parole-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/10-parole-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/10/en/2012-03-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 November 2010
+**Version as at:** 5 March 2012
 
 **Assent:** 5 May 2002
 
@@ -2905,7 +2905,7 @@ This Part—
 - (h) [section 131(3)](../1961/43-crimes-act-1961.md#DLM329085) (indecent act on dependent family member under 18), but only if the victim of the offence was under the age of 16 at the time of the offence:
 - (i) [section 131B(1)](../1961/43-crimes-act-1961.md#DLM329200) (meeting young person under 16 following sexual grooming, etc):
 - (j) [section 132(1)](../1961/43-crimes-act-1961.md#DLM329203) (sexual connection with child under 12):
-- (k) [section 130(2)](../1961/43-crimes-act-1961.md#DLM329081) (attempted sexual connection with child under 12):
+- (k) [section 132(2)](../1961/43-crimes-act-1961.md#DLM329203) (attempted sexual connection with child under 12):
 - (l) [section 132(3)](../1961/43-crimes-act-1961.md#DLM329081) (indecent act on child under 12):
 - (m) [section 134(1)](../1961/43-crimes-act-1961.md#DLM329212) (sexual connection with young person under 16):
 - (n) [section 134(2)](../1961/43-crimes-act-1961.md#DLM329212) (attempted sexual connection with young person under 16):
@@ -3077,7 +3077,7 @@ The chief executive must ensure that, before an eligible offender is released fr
 
 (9) Before the [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848) comes into force, section 26(2) of the Penal Institutions Act 1954 applies as if paragraph (a) of that subsection applies to an offender who is subject to an application for an extended supervision order.
 
-(10) [Sections 138 to 141](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985 (which relate generally to name suppression) apply, with all necessary modifications, to the hearing of an application for an extended supervision order as if the hearing were a proceeding in respect of an offence under any of [sections 128 to 142A](../1961/43-crimes-act-1961.md#DLM329051) of the Crimes Act 1961.
+(10) [Subpart 3](../2011/81-criminal-procedure-act-2011.md#DLM3360327) of Part 5 of the Criminal Procedure Act 2011 (which relates generally to name suppression) applies, with all necessary modifications, to the hearing of an application for an extended supervision order as if the hearing were a proceeding in respect of an offence under any of [sections 128 to 142A](../1961/43-crimes-act-1961.md#DLM329051) of the Crimes Act 1961.
 
 (11) The [Costs in Criminal Cases Act 1967](../1967/129-costs-in-criminal-cases-act-1967.md#DLM385031) applies, with all necessary modifications, to proceedings under this Part.
 
@@ -3085,6 +3085,7 @@ The chief executive must ensure that, before an eligible offender is released fr
 
 - Section 107G: inserted, on 7 July 2004, by [section 11](../2004/67-parole-extended-supervision-amendment-act-2004.md#DLM304079) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
 - Section 107G(5)(b): amended, on 1 October 2007, by [section 58](../2007/28-parole-amendment-act-2007.md#DLM411426) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 107G(10): amended, on 5 March 2012 (applying in relation to a proceeding for an offence that was committed before that date in accordance with the provisions of sections 397 and 399–401 of the Criminal Procedure Act 2011), by [section 393](../2011/81-criminal-procedure-act-2011.md#DLM3865810) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -4146,7 +4147,7 @@ Sections 44, 47, and 49 of the principal Act, as in force immediately before the
 
 ### 1 General
 
-This is a reprint of the Parole Act 2002. The reprint incorporates all the amendments to the Act as at 29 November 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Parole Act 2002. The reprint incorporates all the amendments to the Act as at 5 March 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -4186,6 +4187,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 393](../2011/81-criminal-procedure-act-2011.md#DLM3865810)
 
 Sentencing and Parole Reform Act 2010 (2010 No 33) [sections 15–17(1)](../2010/33-sentencing-and-parole-reform-act-2010.md#DLM1845346)
 
