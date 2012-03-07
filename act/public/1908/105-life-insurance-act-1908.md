@@ -9,9 +9,9 @@ assent: "1908-08-04"
 
 # Life Insurance Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/105-life-insurance-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/105-life-insurance-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/105-life-insurance-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/105/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/105-life-insurance-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/105-life-insurance-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/105-life-insurance-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/105/en/2012-03-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2011
+**Version as at:** 7 March 2012
 
 **Assent:** 4 August 1908
 
@@ -45,261 +45,155 @@ An Act to consolidate certain enactments of the General Assembly relating to lif
 
 ## Part 1 Life insurance companies
 
+<details><summary>Amendment history</summary>
+
+- Part 1: repealed, on 7 March 2012, by [section 239(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478610) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+
+</details>
+
 <a id="DLM169550"></a>
 
 #### 2 Interpretation
 
-In Parts [1](#DLM169549) and [1A](#DLM170036) of this Act, if not inconsistent with the context,—
-
-**Chairman** means the person for the time being presiding over the board of directors of the company
-
-**Company** means any person or association, corporate or unincorporate, not being established under any Act relating to friendly societies, which issues or is liable under policies of insurance upon human life in New Zealand, or which grants annuities upon human life in New Zealand, or which is liable under any contract of reinsurance in respect of the issue in New Zealand of policies of insurance upon human life, or of the granting in New Zealand of annuities upon human life: and includes companies established out of New Zealand as well as those established in New Zealand, and includes mutual associations as well as proprietary
-
 <details><summary>Amendment history</summary>
 
-- Company: amended, as from 8 November 1974, by section 2 Life Insurance Amendment Act 1974 (1974 No 146) by inserting the words “, or which is liable under any contract of reinsurance in respect of the issue in New Zealand of policies of insurance upon human life, or of the granting in New Zealand of annuities upon human life”.
+- Section 2: repealed, on 7 March 2012, by [section 239(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478610) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 
 </details>
 
-**Court** means the High Court
-
-<details><summary>Amendment history</summary>
-
-- Court: the words “High Court” were substituted, as from 1 April 1980, for the words “Supreme Court” pursuant to section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
-
-</details>
-
-**Financial year** means each period of 12 months at the end of which the balance of the accounts of the company is struck, or, if no such balance is struck, then each period of 12 months ending with the 31st day of December
-
-**Foreign company** means a company established out of New Zealand
-
-**Local company** means a company established in New Zealand
-
-**Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
-
-<details><summary>Amendment history</summary>
-
-- Minister: amended, as from 20 October 1972, by section 2(1) Life Insurance Amendment Act 1972 (1972 No 78) by substituting the words “Minister of Justice” for the words “Minister of Finance”.
-- Minister: substituted, as from 1 October 1995, by section [10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) Department of Justice (Restructuring) Act 1995 (1995 No 39).
-
-</details>
-
-**Policy** includes a contract for a policy for securing a life insurance, endowment, or annuity
-
-**Policyholder** means the person who for the time being is the legal holder of a policy for securing the life insurance, endowment, annuity, or other contract with the company.
-
-1873 No 18 s 3
-
-<details><summary>Amendment history</summary>
-
-- Section 2 was amended, as from 6 December 1983, by section [2](../1983/50-life-insurance-amendment-act-1983.md#DLM73384) Life Insurance Amendment Act 1983 (1983 No 50) by substituting the words “In Parts 1 and 1A of this Act” for the words “In this Part of this Act”.
-
-</details>
+*\[Repealed\]*
 
 <a id="DLM169574"></a>
 
 #### 3 Companies to make deposits
 
-(1) Every company that is, on the 26th day of July 1974, carrying on in New Zealand the business of insurance upon human life or the grant of annuities, or of reinsurance in respect of policies of insurance upon human life or the grant of annuities, shall, unless the company sooner ceases to carry on that business, deposit with Public Trust, by the respective dates shown in the first column of the table set out in Schedule [24](#DLM170777) to this Act, approved securities of an aggregate value equal to a sum which, when added to the aggregate value of any money and approved securities previously deposited by that company and not withdrawn, totals not less than the amount shown in the second column of that table:
-
-Provided that in any case where the Minister is satisfied that, having regard to the financial position of the company, and to the interests of the policyholders, he would be justified in doing so, he may, by notice in writing to the company, defer for any period not exceeding 5 years the date by which any sum specified in the table, or any part of any such sum, is to be deposited.
-
-(2) Every company that proposes to commence, after the 26th day of July 1974, to carry on in New Zealand the business of insurance upon human life or the grant of annuities, or of reinsurance in respect of policies of insurance upon human life or the grant of annuities, shall, before commencing to carry on that business, deposit with Public Trust approved securities of an aggregate value of not less than $500,000.
-
-(3) For the purposes of this section, the term **approved securities** means—
-
-- (a) Any debentures, stock, bonds, or other securities issued by the Government of New Zealand:
-- (b) any debentures, stock, bonds, or other securities issued by—
-  - (i) a local authority within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872); or
-  - (ii) any body that, immediately before the repeal of the Local Authorities Loans Act 1956 on 1 July 1998, was a local authority within the meaning of Part 6 of that Act, whether by virtue of section 2 of that Act, or any Order in Council under that Act, or by virtue of any other Act:
-- (c) Any debentures, stock, bonds, or other securities issued by any body or person, if payment of all money secured by the debentures, stock, bonds, or securities is, in case of default, guaranteed by the Government of New Zealand or is to be made out of the Crown Bank Account without further appropriation:
-- (d) Any deposit receipt given in the name of the Public Trustee by any bank approved for that purpose by him.
-
-(4) All deposits lawfully made by any company before the commencement of this subsection shall be deemed to be approved securities, and to have been lawfully made under this section.
-
 <details><summary>Amendment history</summary>
 
-- Subsection (2) and (3) were amended, as from 2 October 1958, by section 2 Life Insurance Amendment Act 1958 (1958 No 77).
-- Subsection (2A) was inserted, as from 2 October 1958, by section 2 Life Insurance Amendment Act 1958 (1958 No 77).
-- Subsection (2A)(b), (2A)(c), (2A)(d) and (2A)(e) were amended, as from 8 December 1971, by section 2 Life Insurance Amendment Act 1971 (1971 No 108).
-- Subsection (2) and (2A) were amended, as from 19 October 1965, by section [45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md) State Advances Corporation Act 1965 (1965 No 47).
-- Section 3 was amended, as from 14 October 1974, by section [50(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) Housing Corporation Act 1974 (1974 No 19) by substituting the words “Housing Corporation” for the words “State Advances Corporation”
-- Section 3 was substituted, as from 26 July 1974, by section 3(1) Life Insurance Amendment Act 1974 (1974 No 146).
-- Subsection (1) was amended, as from 26 July 1974, by section 2(3) Life Insurance Amendment Act 1975 (1975 No 85) by substituting the words “Schedule 24” for the words “Schedule 21”.
-- Section 3 was amended, as from 1 March 2002, by section [170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100), by substituting the words “Public Trust” for the words “the Public Trustee” wherever they occur. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109325) [Public Trust Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109320) (SR 2002/11).
-- Subsection (3)(b) was substituted, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
-- The words “Consolidated Account” in subsection (3)(c) were substituted, as from 1 April 1978, for the words “Consolidated Revenue Account” pursuant to section 114(6) Public Finance Act 1977 (1977 No 65). These words were in turn substituted by the words “Crown Bank Account”, as from 1 July 1989, pursuant to section [83(7)](../1989/44-public-finance-act-1989.md#DLM163167) Public Finance Act 1989 (1989 No 44).
-- Subsection (3)(c) was amended, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84), by substituting the word “any” for the words “the Auckland Harbour Bridge Authority or by the Christchurch-Lyttelton Road Tunnel Authority or by any other”. *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+- Section 3: repealed, on 7 March 2012, by [section 239(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478610) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM169587"></a>
 
 #### 3A Deposits by holding companies or subsidiaries in certain cases
 
-(1) Where any company has ceased to carry on in New Zealand the business of life insurance; and
-
-- (a) Another company, being its subsidiary or its holding company or another subsidiary of its holding company, proposes to carry on the same business as was previously carried on by the company that has so ceased; and
-- (b) The Minister approves for the time being of such arrangements as are entered into for the purpose of protecting the interests of the policyholders of the company that has so ceased,—
-
-then, until such time as the company that has so ceased, pursuant to section [12](#DLM169733) of this Act, withdraws its approved securities deposited with Public Trust under section [3](#DLM169574) of this Act, those approved securities shall for the purposes of sections [3(2)](#DLM169574), [6A](#DLM169707), and [10](#DLM169723) of this Act be deemed to have been made by the said other company.
-
-(2) So long as the deposits of the company that has so ceased are deemed by this section to have been made by the said other company, the company that has so ceased shall not recommence to carry on the business of life insurance in New Zealand unless the company that has so ceased deposits with Public Trust approved securities equal in value to the deposits required under section [3](#DLM169574) of this Act.
-
-(3) For the purposes of subsections [(1)](#DLM169587) and [(2)](#DLM169587) of this section, a company shall not be regarded as carrying on the business of life insurance by reason only that it receives premiums or other money or does other acts in respect of policies that have already been issued.
-
-(4) For the purposes of section [8](#DLM169713) of this Act, the deposits deemed by this section to have been made by the other company referred to in subsection [(1)](#DLM169587) of this section and any further deposits made by that other company under section [3](#DLM169574) of this Act shall be held by Public Trust in trust for the policyholders of both that other company and the company that has ceased to carry on in New Zealand the business of life insurance until such time as the deposits deemed to have been made by that other company are withdrawn by the company that has so ceased under section [12](#DLM169733) of this Act.
-
-(5) In this section—
-
-- (a) The **business of life insurance** means the carrying on of the business of insurance upon human life, or the grant of annuities, or of reinsurance in respect of policies of insurance upon human life or the grant of annuities; and
-- (b) **Holding company** and **subsidiary** have the same meaning as they have in sections 158 and 158A of the Companies Act 1955 or sections [5](../1993/105-companies-act-1993.md#DLM319999) and [6](../1993/105-companies-act-1993.md#DLM320101) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), as the case may be, and references in those sections to a company shall be deemed to include an overseas company as defined in section 2(1) of the Companies Act 1955 or section [2(1)](../1993/105-companies-act-1993.md#DLM319576) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569).
-
 <details><summary>Amendment history</summary>
 
-- Section 3A was inserted, as from 23 December 1977, by section 2 Life Insurance Amendment Act 1977 (1977 No 158).
-- Section 3A was amended, as from 1 March 2002, by section [170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100), by substituting the words “Public Trust” for the words “the Public Trustee”, or the words “The Public Trustee”, wherever they occur. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109325) [Public Trust Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109320) (SR 2002/11).
-- Subsection (5)(b) was substituted, as from 1 July 1994, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 3A: repealed, on 7 March 2012, by [section 239(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478610) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM169594"></a>
 
 #### 4 Voluntary deposits
 
-Any company may from time to time, as it thinks fit, deposit with Public Trust securities of such kinds as aforesaid, or any other securities, to any amount the company thinks fit, besides and beyond securities to the value of the said sums hereby required to be deposited.
-
-1873 No 18 s 5
-
 <details><summary>Amendment history</summary>
 
-- Section 4 was amended, as from 30 January 1922, by section 2(1)(c) Life Insurance Amendment Act 1921-22 (1921-22 No 41) by omitting the word “local”.
-- Section 4 was amended, as from 1 March 2002, by section [170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100), by substituting the words “Public Trust” for the words “the Public Trustee” wherever they occur. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109325) [Public Trust Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109320) (SR 2002/11).
+- Section 4: repealed, on 7 March 2012, by [section 239(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478610) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM169597"></a>
 
 #### 4A Compensation for lost deposits
 
-If any securities deposited under this Act with Public Trust are, while so deposited, lost, stolen, destroyed, or damaged, any loss suffered by the company making the deposit, or by any other person, shall be made good out of money to be appropriated for the purpose by Parliament.
-
 <details><summary>Amendment history</summary>
 
-- Section 4A was inserted, as from 8 November 1974, by section 4 Life Insurance Amendment Act 1974 (1974 No 146).
-- Section 4A was amended, as from 1 March 2002, by section [170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100), by substituting the words “Public Trust” for the words “the Public Trustee” wherever they occur. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109325) [Public Trust Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109320) (SR 2002/11).
+- Section 4A: repealed, on 7 March 2012, by [section 239(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478610) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM169700"></a>
 
 #### 5 Income from deposits
 
-Whether such deposit as aforesaid is compulsory or voluntary, the company shall be entitled to receive the income therefrom.
+<details><summary>Amendment history</summary>
 
-1873 No 18 s 6
+- Section 5: repealed, on 7 March 2012, by [section 239(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478610) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM169701"></a>
 
 #### 5A Securities may be disclosed in statement of financial position of company making deposit
 
-(1) The value of securities deposited under this Act may be shown in the statement of financial position of the company by which the deposit of such securities was made as an asset of the company.
-
-(2) Nothing in subsection [(1)](#DLM169701) of this section limits or affects section [8](#DLM169713) of this Act.
-
 <details><summary>Amendment history</summary>
 
-- Section 5A was inserted, as from 6 December 1983, by section [3](../1983/50-life-insurance-amendment-act-1983.md#DLM73385) Life Insurance Amendment Act 1983 (1983 No 50).
-- The words “statement of financial position” were substituted, as from 1 October 1997, for the words “balance sheet” pursuant to section [6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 5A: repealed, on 7 March 2012, by [section 239(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478610) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM169704"></a>
 
 #### 6 Deposits may be withdrawn and others substituted
 
-Any company may, on giving due notice to Public Trust, withdraw from his custody any securities so deposited, on depositing with him securities of an equal value; and, in the case of compulsory deposit of such kinds as aforesaid, and any substituted securities, they shall for all purposes be treated as securities originally deposited.
-
-1873 No 18 s 7
-
 <details><summary>Amendment history</summary>
 
-- Section 6 was amended, as from 30 January 1922, by section 2(1)(c) Life Insurance Amendment Act 1921-22 (1921-22 No 41) by omitting the word “local”.
-- Section 6 was amended, as from 1 March 2002, by section [170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100), by substituting the words “Public Trust” for the words “the Public Trustee” wherever they occur. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109325) [Public Trust Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109320) (SR 2002/11).
+- Section 6: repealed, on 7 March 2012, by [section 239(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478610) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM169707"></a>
 
 #### 6A Increase of deposits where securities have depreciated
 
-(1) If Public Trust is satisfied that by reason of depreciation in the value of securities or other cause the value of the approved securities together with the money (if any) deposited by any company under this Act falls short of the amount required by this Act, it may by notice in writing served on the company require the company to deposit with Public Trust, within such time as it may specify in the notice, approved securities to a value deemed by Public Trust to be sufficient to bring the amount of the deposit to the value required by this Act.
-
-(2) Public Trust shall not issue a notice under this section until it has given an opportunity to the company to be heard in connection with the matter.
-
-(3) If any company fails to deposit with Public Trust approved securities as required by Public Trust in any notice served under this section, that failure shall be deemed—
-
-- (a) For the purposes of section [28](#DLM169788) of this Act, to be a default in complying with a requirement of Part [1](#DLM169549) of this Act; and
-- (b) For the purposes of section [38](#DLM170026) of this Act, to be a default in complying with the provisions of this section.
-
 <details><summary>Amendment history</summary>
 
-- Section 6A was inserted, as from as from 8 November 1974, by section 5 Life Insurance Amendment Act 1974 (1974 No 146).
-- Section 6A was amended, as from 1 March 2002, by section [170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100), by substituting the words “Public Trust” for the words “the Public Trustee”, or the words “The Public Trustee” wherever they occur. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109325) [Public Trust Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109320) (SR 2002/11).
-- Subsections (1) and (2) were amended, as from 1 March 2002, by section [170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100), by substituting the word “it” for the word “he”. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109325) [Public Trust Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109320) (SR 2002/11).
+- Section 6A: repealed, on 7 March 2012, by [section 239(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478610) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM169711"></a>
 
 #### 7 Value of approved securities
 
-Public Trust (as constituted under the [Public Trust Act 2001](../2001/100-public-trust-act-2001.md#DLM122998)) is the sole judge of the value of approved securities for the purposes of this Act, and its decision is final and conclusive.
-
-1873 No 18 s 8
-
 <details><summary>Amendment history</summary>
 
-- Section 7 was substituted, as from 1 March 2002, by section [170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100). *See* clause [2](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109325) [Public Trust Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109320) (SR 2002/11).
+- Section 7: repealed, on 7 March 2012, by [section 239(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478610) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM169713"></a>
 
 #### 8 Securities to be held in trust for policyholders in New Zealand
 
-Subject to the provisions of this Act, all securities so deposited by a company shall be held by Public Trust in trust for policyholders, being such in respect of policies or other contracts issued, granted, or entered into in New Zealand by the company and for the time being in force.
-
 <details><summary>Amendment history</summary>
 
-- Section 8 was substituted, as from 13 December 1979, by section 2 Life Insurance Amendment Act 1979 (1979 No 96).
-- Section 8 was amended, as from 1 March 2002, by section [170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100), by substituting the words “Public Trust” for the words “the Public Trustee”. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109325) [Public Trust Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109320) (SR 2002/11).
+- Section 8: repealed, on 7 March 2012, by [section 239(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478610) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM169716"></a>
 
 #### 8A Application of Securities by Public Trust
 
-(1) Where a company is in liquidation in New Zealand, Public Trust shall either—
-
-- (a) Convert all the securities deposited by the company and held by Public Trust into money, and pay the aggregate amount of such money, together with any money previously deposited by the company and held by Public Trust, to the liquidator of the company; or
-- (b) Transfer to the liquidator of the company or any nominee of the liquidator all securities and any money deposited by the company and held by Public Trust.
-
-(2) Any money paid to the liquidator under subsection [(1)(a)](#DLM169716) of this section, or any securities (including the proceeds of conversion) and any money transferred to the liquidator under subsection [(1)(b)](#DLM169716) of this section, or the proceeds arising from any transfer of the securities to a nominee of the liquidator (as the case may be), shall, in the hands of the liquidator, be subject to the same trusts as the securities held by Public Trust were subject to under this Act.
-
-(3) The payment of any money to the liquidator of the company under subsection [(1)(a)](#DLM169716) of this section, or the transfer of any securities and any money to the liquidator of the company or any nominee of the liquidator under subsection [(1)(b)](#DLM169716) of this section (as the case may be), shall discharge Public Trust from the trusts respecting the securities and any money deposited by the company.
-
-(4) Nothing in this section shall authorise the payment of any money, or the transfer of any securities to any person outside New Zealand.
-
 <details><summary>Amendment history</summary>
 
-- Section 8A was inserted, as from 6 December 1983, by section [4](../1983/50-life-insurance-amendment-act-1983.md#DLM73386) Life Insurance Amendment Act 1983 (1983 No 50).
-- The heading to section 8A was amended, as from 1 March 2002, by section [170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100), by substituting the words “Public Trust” for the words “Public Trustee”. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109325) [Public Trust Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109320) (SR 2002/11).
-- Section 8A was amended, as from 1 March 2002, by section [170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100), by substituting the words “Public Trust” for the words “the Public Trustee” wherever they occur. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109325) [Public Trust Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109320) (SR 2002/11).
-- Subsection (1) was amended, as from 1 July 1994, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16) by substituting the words “in liquidation” for the words “being wound up”.
+- Section 8A: repealed, on 7 March 2012, by [section 239(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478610) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM169721"></a>
 
@@ -307,7 +201,7 @@ Subject to the provisions of this Act, all securities so deposited by a company 
 
 <details><summary>Amendment history</summary>
 
-- Section 9 was repealed, as from 16 September 1938, by section [34(2)](../1938/20-statutes-amendment-act-1938.md#DLM226372) Statutes Amendment Act 1938 (1938 No 20).
+- Section 9: repealed, on 16 September 1938, by [section 34(2)](../1938/20-statutes-amendment-act-1938.md#DLM226372) of the Statutes Amendment Act 1938 (1938 No 20).
 
 </details>
 
@@ -317,92 +211,61 @@ Subject to the provisions of this Act, all securities so deposited by a company 
 
 #### 10 Certificate of incorporation not to be given to companies till deposit made
 
-(1) The Registrar under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) shall not issue a certificate of incorporation to a company unless such compulsory deposit as aforesaid has been made.
-
-(2) Such deposit may be made by the person or persons named in the application for registration as a shareholder or shareholders of the company, or any of them in the name of the proposed company, and such deposit upon the incorporation of the company shall be deemed to have been made by and to be part of the assets of the company.
-
-1873 No 18 s 16
-
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 30 January 1922, by section 2(1)(c) Life Insurance Amendment Act 1921-22 (1921-22 No 41) by omitting the word “local”.
-- Subsection (1) was amended, as from 8 November 1974, by section 6 Life Insurance Amendment Act 1974 (1974 No 146) by omitting the words “to the extent of five thousand pounds”.
-- Subsection (1) was amended, as from 1 July 1994, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16) by substituting the words “Companies Act 1993” for the words “Companies Act 1955”.
-- Subsection (2) was amended, as from 1 July 1994, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16) by substituting the words “person or persons named in the application for registration as a shareholder or shareholders” for the words “subscribers of the memorandum of association”.
+- Section 10: repealed, on 7 March 2012, by [section 239(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478610) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM169728"></a>
 
 #### 11 Withdrawal of voluntary deposits
 
-(1) Any company which has made a voluntary deposit of securities under this Act may, on the following conditions being complied with, withdraw from such deposit any or all of the securities so deposited:
-
-- (a) On the expiration of a notice in writing which shall be given to Public Trust by the company at least 6 months before the intended withdrawal; and
-- (b) On satisfying Public Trust that, after the proposed withdrawal has been made, the remainder of the securities left on deposit would be equal in value, as estimated by Public Trust, to the amount of the money insured or contracted to be paid by the company in or by the policies and other contracts issued, granted, or entered into in New Zealand by the company and still in force at the time when such withdrawal is intended to be made.
-
-(2) Public Trust shall cause every notice given as aforesaid, and also its decision with regard to every proposed withdrawal, to be published at the cost of the company, in such manner as it thinks fit.
-
-1873 No 18 s 17
-
 <details><summary>Amendment history</summary>
 
-- Section 11 was amended, as from 1 March 2002, by section [170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100), by substituting the words “Public Trust” for the words “the Public Trustee” (or “The Public Trustee”), wherever they occur. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109325) [Public Trust Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109320) (SR 2002/11).
-- The original subsection (1)(b) was amended, as from 16 September 1938, by section [34(3)](../1938/20-statutes-amendment-act-1938.md#DLM226372) Statutes Amendment Act 1938 (1938 No 20) by substituting the words “policies and other contracts issued, granted, or entered into in New Zealand by the company and still in force” for the words “policies on the register”.
-- Subsection (1)(b) was substituted, as from 13 December 1979, by section 3(1) Life Insurance Amendment Act 1979 (1979 No 96).
-- Subsection (2) was amended, as from 1 March 2002, by section [170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100), by substituting the words “its” and “it” for the words “his” and “he” respectively. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109325) [Public Trust Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109320) (SR 2002/11).
+- Section 11: repealed, on 7 March 2012, by [section 239(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478610) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM169733"></a>
 
 #### 12 Withdrawal of compulsory deposits
 
-(1) Any company which has made a compulsory deposit of securities under this Act may, on ceasing to carry on the business of life insurance in New Zealand, and on the following conditions being complied with or performed, withdraw from such deposit any or all of the securities so deposited:
-
-- (a) On the expiration of a notice in writing which shall be given to Public Trust by the company at least 6 months before the intended withdrawal; and
-- (b) On satisfying Public Trust that, from the time of giving such notice until the date of the intended withdrawal, the company has not, except as to policies or contracts made before the giving of such notice, carried on the business of life insurance in New Zealand; and
-- (c) On satisfying Public Trust that, after the proposed withdrawal has been made, the remainder of the securities left on deposit would be equal in value, as estimated by Public Trust, to the amount of the money insured or contracted to be paid by the company in or by the policies and other contracts issued, granted, or entered into in New Zealand by the company and still in force at the time when such withdrawal is intended to be made.
-
-(2) Public Trust shall cause every notice given as provided in this section, and also its decision with regard to every such proposed withdrawal, to be published at the cost of the company, as it thinks fit.
-
-1873 No 18 s 18
-
 <details><summary>Amendment history</summary>
 
-- The original subsection (1)(c) was amended, as from 16 September 1938, by section [34(3)](../1938/20-statutes-amendment-act-1938.md#DLM226372) Statutes Amendment Act 1938 (1938 No 20) by substituting the words “policies and other contracts issued, granted, or entered into in New Zealand by the company and still in force” for the words “policies on the register”.
-- Section 12 was amended, as from 1 March 2002, by section [170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100), by substituting the words “Public Trust” for the words “the Public Trustee” (or “The Public Trustee”), wherever they occur. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109325) [Public Trust Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109320) (SR 2002/11).
-- Subsection (1)(c) was substituted, as from 13 December 1979, by section 3(1) Life Insurance Amendment Act 1979 (1979 No 96).
-- Subsection (2) was amended, as from 1 March 2002, by section [170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100), by substituting the words “its” and “it” for the words “his” and “he” respectively. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109325) [Public Trust Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109320) (SR 2002/11).
+- Section 12: repealed, on 7 March 2012, by [section 239(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478610) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM169738"></a>
 
 #### 13 After notice given of withdrawal of compulsory deposit, company not to carry on business
 
-A company having given any such notice as provided in the last preceding section shall not thereafter recommence to carry on the business of life insurance in New Zealand unless it first makes the compulsory deposit provided for in section 3 hereof as in the case of a company beginning to carry on such business; but such new deposit shall be treated as a separate deposit from any securities remaining deposited under the 2 last preceding sections:
+<details><summary>Amendment history</summary>
 
-Provided that the receipt of premiums or other money in respect of policies made before such notice, and the discharge of liabilities thereon, and the doing of other acts relating to such policies shall not be deemed to be a carrying on of business within the meaning of this section.
+- Section 13: repealed, on 7 March 2012, by [section 239(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478610) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 
-1873 No 18 s 19
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM169739"></a>
 
 #### 13A Remuneration of Public Trust
 
-Public Trust shall be entitled to such reasonable remuneration from any depositor as Public Trust may determine, or (if the depositor does not accept Public Trust's determination) as the Minister of Finance may determine, for Public Trust's services in respect of any approved securities deposited by any person (whether before or after the passing of this Act) under any of the provisions of this Act or of any enactment consolidated by this Act:
-
-Provided that Public Trust shall not be entitled under this section to remuneration for any services performed by him before the commencement of this section.
-
 <details><summary>Amendment history</summary>
 
-- Section 13A was inserted, as from 8 November 1974, by section 7 Life Insurance Amendment Act 1974 (1974 No 146).
-- The heading to section 13A was amended, as from 1 March 2002, by section [170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100), by substituting the words “Public Trust” for the words “Public Trustee”. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109325) [Public Trust Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109320) (SR 2002/11).
-- Section 13A was amended, as from 1 March 2002, by section [170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100) by substituting the words “Public Trust” for the words “the Public Trustee” (or “The Public Trustee”) wherever they occur.
-- Section 13A was amended, as from 1 March 2002, by section [170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100) by substituting the words “Public Trust's” for the words “the Public Trustee's”. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109325) [Public Trust Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109320) (SR 2002/11).
+- Section 13A: repealed, on 7 March 2012, by [section 239(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478610) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM169744"></a>
 
@@ -410,7 +273,7 @@ Provided that Public Trust shall not be entitled under this section to remunerat
 
 <details><summary>Amendment history</summary>
 
-- Section 14 was repealed, as from 30 January 1922 by section 2(1)(e) Life Insurance Amendment Act 1921-22 (1921-22 No 41).
+- Section 14: repealed, on 30 January 1922 by section 2(1)(e) of the Life Insurance Amendment Act 1921-22 (1921-22 No 41).
 
 </details>
 
@@ -420,520 +283,373 @@ Provided that Public Trust shall not be entitled under this section to remunerat
 
 #### 15 Life funds separate
 
-(1) In the case of a company established before or after the coming into operation of this Act transacting other business besides that of life insurance, a separate account shall be kept of all receipts in respect of the life insurance and annuity contracts of the company, and the said receipts shall be carried to and form a separate fund (to be called the Life Insurance Fund of the company); and such fund shall be as absolutely the security of the life policy and annuity holders as though it belonged to a company carrying on no other business than that of life insurance, and shall not be liable for any contracts of the company for which it would not have been liable had the business of the company been only that of life insurance.
-
-(2) In respect to all existing companies, the exemption of the Life Insurance Fund from liability for other obligations than those to its life policy holders shall have reference only to the contracts entered into on or after the date of the coming into operation of the Life Assurance Companies Act 1873, unless by the constitution of the company such exemption then already existed; but this Act shall not diminish the liability of any Life Insurance Fund for any contracts of a company entered into before that date:
-
-Provided that this section shall not apply to any contracts made by a company existing at that date by the terms of whose deed of settlement the whole of the profits of all the business are paid exclusively to the life policyholders, and on the face of which contracts the liability of the assured distinctly appears.
-
-1873 No 18 s 20
-
 <details><summary>Amendment history</summary>
 
-- The subheading originally preceding this section—“Accounts, etc, by Local and Foreign Companies”—was omitted, as from 30 January 1922, by section 2(1)(a) Life Insurance Amendment Act 1921-22 (1921-22 No 41).
+- Section 15: repealed, on 7 March 2012, by [section 239(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478610) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM169748"></a>
 
 #### 16 Statements to be made by companies
 
-Every company shall, at the expiration of each financial year of such company, prepare a statement of its Revenue Account for such year, and of its statement of financial position at the close of such year, in the forms respectively contained in Schedules [2](#DLM170722) and [3](#DLM170724) hereto.
-
-1873 No 18 s 21
-
 <details><summary>Amendment history</summary>
 
-- The words “statement of financial position” were substituted, as from 1 October 1997, for the words “balance sheet” pursuant to section [6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 16: repealed, on 7 March 2012, by [section 239(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478610) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM169750"></a>
 
 #### 17 Statements by company doing other than life business
 
-Every company which, concurrently with the granting of policies of insurance or annuities on human life, transacts any other kind of insurance or other business shall, at the expiration of each such financial year as aforesaid, prepare statements of its Revenue Account for such year, and of its statement of financial position at the close of such year, in the forms respectively contained in Schedules [4](#DLM170726) and [5](#DLM170730) hereto.
-
-1873 No 18 s 22
-
 <details><summary>Amendment history</summary>
 
-- The words “statement of financial position” were substituted, as from 1 October 1997, for the words “balance sheet” pursuant to [6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 17: repealed, on 7 March 2012, by [section 239(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478610) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM169752"></a>
 
 #### 17A Statements to be audited
 
-(1) Every statement prepared pursuant to sections [16](#DLM169748) and [17](#DLM169750) of this Act shall be accompanied by a written report prepared by an auditor who is qualified,—
-
-- (a) In the case of a company registered under the Companies Act 1955, in accordance with section 165 of that Act; or
-- (b) In the case of any other company, in accordance with section [199](../1993/105-companies-act-1993.md#DLM320887) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569).
-
-(2) For the purposes of this section, sections 163 to 166 of the Companies Act 1955 and sections [196 to 207](../1993/105-companies-act-1993.md#DLM320877) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), as the case may be, shall apply with such modifications as may be necessary.
-
 <details><summary>Amendment history</summary>
 
-- The original section 17A was inserted, as from 6 December 1983, by section [5](../1983/50-life-insurance-amendment-act-1983.md#DLM73387) Life Insurance Amendment Act 1983 (1983 No 50).
-- Section 17A was substituted, as from 1 July 1994, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 17A: repealed, on 7 March 2012, by [section 239(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478610) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM169755"></a>
 
 #### 18 Actuarial report and abstract
 
-(1) Every company shall, once in every year, cause an investigation to be made into its financial condition by an actuary, and shall cause an abstract of the actuary's report to be made in the form prescribed in Schedule [6](#DLM170732) hereto.
-
-(2) Notwithstanding anything in subsection [(1)](#DLM169755) of this section, in any case where the Minister is satisfied that, having regard to the financial position of the company, and to the interests of the company's policyholders, it is not necessary to require a company to comply with the requirements of that subsection, he may, by notice in the *Gazette*, exempt that company from those requirements:
-
-Provided that an exemption granted to a company under this subsection shall not release the company from, or in any way limit or affect, any obligation imposed on it by the instrument constituting the company, or by its regulations or bylaws.
-
-(3) A company that is, for the time being, exempt from the requirements of subsection [(1)](#DLM169755) of this section shall, notwithstanding that it is so exempt, once in every 5 years, or at such shorter intervals (being of not less than 12 months) as the Minister may from time to time require, cause an investigation to be made into its financial condition by an actuary, and shall cause an abstract of the actuary's report to be made in the form prescribed in Schedule [6](#DLM170732) hereto.
-
-(4) Where the Minister has exempted any company under subsection [(2)](#DLM169755) of this section, he may at any time thereafter, by notice in the *Gazette*, revoke that exemption if, having regard to the matters referred to in that subsection, he is of the opinion that he should do so.
-
 <details><summary>Amendment history</summary>
 
-- Section 18 was substituted, as from 8 November 1974, by section 8 Life Insurance Amendment Act 1974 (1974 No 146).
+- Section 18: repealed, on 7 March 2012, by [section 239(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478610) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM169757"></a>
 
 #### 19 Statement of life and annuity business
 
-(1) Every company shall, within 9 months after the date of each such investigation as aforesaid into its financial condition, prepare a statement of its life insurance and annuity business, in the form contained in Schedule [7](#DLM170736) hereto.
+<details><summary>Amendment history</summary>
 
-(2) Each of such statements shall be made up as at the date of the last investigation, whether such investigation was made before or after the coming into operation of this Act:
+- Section 19: repealed, on 7 March 2012, by [section 239(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478610) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 
-Provided that if such investigation is made annually by any company, such company may prepare such statement at any time so that it is made at least once in every 3 years.
+</details>
 
-(3) The expression **date of each such investigation** in this section means the date to which the accounts of each company are made up for the purposes of each such investigation.
-
-1873 No 18 s 24
+*\[Repealed\]*
 
 <a id="DLM169759"></a>
 
 #### 20 Forms may be altered
 
-(1) The Minister, on the application of or with the consent of a company, may alter the forms in Schedules [2 to 7](#DLM170722) to this Act, for the purpose of adapting them to the circumstances of such company, or of better carrying into effect the object of this Part of this Act.
-
-(2) Notwithstanding subsection [(1)](#DLM169759) of this section, the Governor-General may from time to time, by Order in Council, alter, add to, or substitute a new form for all or any of the forms in Schedules [2 to 5](#DLM170722) to this Act.
-
-(3) Notwithstanding subsection [(2)](#DLM169759) of this section, a company may in respect of any financial year commencing before the commencement of an Order in Council made under that subsection, deposit any statement required to be deposited under this Act in the form contained in any of Schedules [2](#DLM170722), [3](#DLM170724), [4](#DLM170726), or [5](#DLM170730) to this Act (as the case may be) immediately before the commencement of that Order.
-
-1873 No 18 s 25
-
 <details><summary>Amendment history</summary>
 
-- Section 20 was substituted, as from 6 December 1983, by section [6](../1983/50-life-insurance-amendment-act-1983.md#DLM73388) Life Insurance Amendment Act 1983 (1983 No 50).
+- Section 20: repealed, on 7 March 2012, by [section 239(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478610) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM169761"></a>
 
 #### 21 Requirements as to statements and abstracts
 
-(1) Each statement or abstract required under any of the foregoing provisions of this Act shall be made in writing and signed by the principal officer of the company managing the life insurance business in New Zealand. Such statement or abstract and the report of an auditor accompanying such statement shall be deposited, together with 2 copies thereof, with the chief executive of the Ministry of Economic Development within 9 months after the date prescribed by this Act as the date at which it is to be prepared.
-
-(2) On receiving any such statement, or abstract, or report, the chief executive of the Ministry of Economic Development may, by notice in writing served on the company depositing the statement, or abstract, or report, require that company, within such period (being not less than 14 days after the date of service) or extended period as he may allow, to supply him with such explanation of, or such further information relating to, the subject-matter of the statement or abstract or report as he may consider necessary for the purposes of this Act.
-
 <details><summary>Amendment history</summary>
 
-- Section 21 was substituted, as from 8 November 1974, by section 9(i) Life Insurance Amendment Act 1974 (1974 No 146).
-- Section 21 was substituted, as from 6 December 1983, by section [7](../1983/50-life-insurance-amendment-act-1983.md#DLM73389) Life Insurance Amendment Act 1983 (1983 No 50).
-- Subsections (1) and (2) were amended, as from 1 October 1995, by section [10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) Department of Justice (Restructuring) Act 1995 (1995 No 39) by substituting the words “Secretary of Commerce” for the words “Secretary for Justice”.
-- Section 21 was amended, as from 6 September 2000, by section [8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/28-ministry-of-economic-development-act-2000.md) Ministry of Economic Development Act 2000 (2000 No 28) by substituting the words “chief executive of the Ministry of Economic Development” for the words “Secretary of Commerce”.
+- Section 21: repealed, on 7 March 2012, by [section 239(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478610) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM169766"></a>
 
 #### 22 Statements and abstracts to be examined by chief executive
 
-(1) The chief executive of the Ministry of Economic Development must—
-
-- (a) consider each statement (and accompanying auditor’s report) or abstract received under [section 21](#DLM169761); and
-- (b) report on the statement, report, or abstract, as he or she thinks fit, to the Minister.
-
-(2) The chief executive of the Ministry of Economic Development must consider any further information relating to the statement, report, or abstract that he or she receives under [section 21(1)](#DLM169761) and may, if he or she thinks fit, report on that information to the Minister, either in a report under subsection (1) or in a separate report.
-
-(3) The Minister may publish, in the *Gazette*, any report that he or she receives under this section.
-
 <details><summary>Amendment history</summary>
 
-- Section 22: substituted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 22: repealed, on 7 March 2012, by [section 239(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478610) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM169771"></a>
 
 #### 23 Copy of statement to be given to shareholders, etc
 
-A printed copy of the last-deposited statement, abstract, or report of an auditor accompanying such statement or other document required by this Part of this Act to be printed shall be forwarded by the company, by post or otherwise, on application, to every shareholder and policyholder of the company.
-
-1873 No 18 s 28
-
 <details><summary>Amendment history</summary>
 
-- Section 23 was substituted, as from 6 December 1983, by section [9](../1983/50-life-insurance-amendment-act-1983.md#DLM73391) Life Insurance Amendment Act 1983 (1983 No 50).
+- Section 23: repealed, on 7 March 2012, by [section 239(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478610) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM169773"></a>
 
 #### 24 List of shareholders
 
-Every company not registered under the Companies Act 1955or the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), as the case may be, shall keep a register of shareholders in like form and containing like particulars in the manner provided by the Companies Act 1955or the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569); and shall furnish, on application, to every shareholder and policyholder of the company a copy of such book, on payment of a sum not exceeding 10 cents for every 100 words required to be copied for that purpose.
-
-1873 No 18 s 29
-
 <details><summary>Amendment history</summary>
 
-- References to the Companies Act 1933 were substituted, as from 1 April 1934, for a reference to the Companies Act 1908 by section 384(1) Companies Act 1933 (1933 No 29). Those references were in turn substituted, as from 1 January 1957, by a reference to the Companies Act 1955 by section 474(1) Companies Act 1955 (1955 No 63).
-- Section 24 was amended, as from 1 July 1994, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16) by inserting the words “or the Companies Act 1993, as the case may be”, and the words “or the Companies Act 1993”.
+- Section 24: repealed, on 7 March 2012, by [section 239(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478610) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM169776"></a>
 
 #### 25 Deed of settlement to be printed
 
-Every company not registered as aforesaid shall cause a sufficient number of copies of its deed of settlement, or other the Act, charter, or instrument constituting and regulating the mode of business of such company, to be printed; and shall furnish, on application, to every shareholder and policyholder of the company a copy of such deed of settlement, Act, charter, or instrument, on payment of a sum not exceeding 25 cents.
-
-1873 No 18 s 30
-
 <details><summary>Amendment history</summary>
 
-- The expression “25 cents” was substituted, as from 10 July 1967, for the expression “two shillings and sixpence” pursuant to section [7(1)](../1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
+- Section 25: repealed, on 7 March 2012, by [section 239(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478610) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM169778"></a>
 
 #### 26 Documents may be inspected
 
-Any printed or other documents required by this Part of this Act to be deposited with the chief executive of the Ministry of Economic Development, and any statements deposited with the chief executive of the Ministry of Economic Development under section [79](#DLM170708) of this Act, may, on payment of such fees as the Minister directs, be inspected by any person, who may also on payment of such fees as are directed, obtain copies thereof.
-
-1873 No 18 s 31
-
 <details><summary>Amendment history</summary>
 
-- The words “Secretary of Justice” were substituted in 3 places for the word “Minister”, as from 20 October 1972, by section 2(1) of the Life Insurance Amendment Act 1972 (1972 No 78).
-- Section 26 was substituted, as from 6 December 1983, by section [10](../1983/50-life-insurance-amendment-act-1983.md#DLM73392) Life Insurance Amendment Act 1983 (1983 No 50).
-- Section 26 was amended, as from 1 October 1995, by section [10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) Department of Justice (Restructuring) Act 1995 (1995 No 39) by substituting the words “Secretary of Commerce” for the words “Secretary for Justice”.
-- Section 26 was amended, as from 6 September 2000, by section [8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/28-ministry-of-economic-development-act-2000.md) Ministry of Economic Development Act 2000 (2000 No 28) by substituting the words “chief executive of the Ministry of Economic Development” for the words “Secretary of Commerce”.
+- Section 26: repealed, on 7 March 2012, by [section 239(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478610) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM169783"></a>
 
 #### 27 Documents to be received in evidence
 
-Every statement, and any report of an auditor accompanying such statement and every abstract, or other document deposited with the Secretary of Commerce shall be receivable in evidence, and every document purporting to be certified by the Secretary of Commerce to be such deposited document, and every document purporting to be similarly certified to be a copy of such deposited document, shall, if produced out of the custody of the Secretary of Commerce, be deemed to be such deposited document as aforesaid or a copy thereof, and shall be received in evidence as if it were the original document, unless some variation between it and the original document is proved.
-
-1873 No 18 s 32
-
 <details><summary>Amendment history</summary>
 
-- Section 27 was amended, as from 20 October 1972, by section 2(1) Life Insurance Amendment Act 1972 (1972 No 78) by substituting the words “Secretary for Justice” for the word “Minister”.
-- Section 27 was amended, as from 6 December 1983, by section [10](../1983/50-life-insurance-amendment-act-1983.md#DLM73392) Life Insurance Amendment Act 1983 (1983 No 50) by inserting the words “and any report of an auditor accompanying such statement and every”.
-- Section 27 was amended, as from 1 October 1995, by section [10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) Department of Justice (Restructuring) Act 1995 (1995 No 39) by substituting the words “Secretary of Commerce” for the words “Secretary for Justice”.
-- Section 27 was amended, as from 6 September 2000, by section [8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/28-ministry-of-economic-development-act-2000.md) Ministry of Economic Development Act 2000 (2000 No 28) by substituting the words “chief executive of the Ministry of Economic Development” for the words “Secretary of Commerce”.
+- Section 27: repealed, on 7 March 2012, by [section 239(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478610) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM169788"></a>
 
 #### 28 Non-compliance with this Part of Act
 
-(1) Every company which makes default in complying with any of the requirements of this Part of this Act, where no other penalties are expressly provided, is liable to a fine not exceeding $100 for every day during which the default continues; and in the case of a foreign company that has a general agent the general agent shall be liable to such fine as well as the company.
-
-(2) *\[Repealed\]*
-
-1873 No 18 s 33
-
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 15 April 2004, by section [3](../2004/29-life-insurance-amendment-act-2004.md#DLM244524) Life Insurance Amendment Act 2004 (2004 No 29) by inserting the words “that has a general agent” after the words “foreign company”.
-- Subsection (1) was amended, as from 10 July 1967, pursuant to section [7(1)](../1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27) by substituting the expression “$100” for the expression “fifty pounds”.
-- In subsection (2) the Companies Act 1955 was substituted for the repealed Companies Act 1908.
-- Subsection (2) was repealed, as from 6 December 1983, by section [12](../1993/50-housing-assets-transfer-act-1993.md#DLM302577) Life Insurance Amendment Act 1983 (1983 No 50).
+- Section 28: repealed, on 7 March 2012, by [section 239(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478610) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM169793"></a>
 
 #### 29 Falsifying statements, etc
 
-If any statement, abstract, or other document required by this Part of this Act is false in any particular to the knowledge of any person who signs or deposits the same, such person shall be liable, on conviction thereof on indictment, to fine and imprisonment, or, on summary conviction thereof, to a fine not exceeding $100.
+<details><summary>Amendment history</summary>
 
-1873 No 18 s 34
+- Section 29: repealed, on 7 March 2012, by [section 239(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478610) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM169794"></a>
 
 #### 30 Liquidation
 
-(1) A company may be put into liquidation by the Court in accordance with the Companies Act 1955, in the case of a company registered under that Act, or the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), in the case of any other company.
-
-(2) No company which is liable under any policy shall be put into liquidation by—
-
-- (a) Special resolution of those members or shareholders entitled to vote and voting on the question; or
-- (b) The board of the company on the occurrence of an event specified in the—
-  - (i) Memorandum of association, or articles of association, in the case of a company incorporated under the Companies Act 1955; or
-  - (ii) Constitution or equivalent document, in the case of any other company.
-
 <details><summary>Amendment history</summary>
 
-- Section 30 was substituted, as from 6 December 1983, by section [13](../1983/50-life-insurance-amendment-act-1983.md#DLM73395) Life Insurance Amendment Act 1983 (1983 No 50).
-- Section 30 was substituted, as from 1 July 1994, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 30: repealed, on 7 March 2012, by [section 239(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478610) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM169797"></a>
 
 #### 30AA Transitional provisions applying to winding up of companies
 
-(1) Nothing in section [30](#DLM169794) of this Act shall apply to or affect the winding up of a company commenced before the commencement of the [Company Law Reform (Transitional Provisions) Act 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) or anything done by or in relation to a company under Part 6 of the Companies Act 1955 before the commencement of that Act, and section [30](#DLM169794) of this Act and Part 6 of the Companies Act 1955, as in force before the commencement of that Act, shall continue in force in relation thereto as if that Act had not been passed.
-
-(2) In the liquidation of a company under Part 6 of the Companies Act 1955, nothing in any of sections 266 to 273 of that Act, and in the liquidation of a company under Part [16](../1993/105-companies-act-1993.md#DLM321666) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), nothing in any of sections [292 to 299](../1993/105-companies-act-1993.md#DLM321975) of that Act, as the case may be, shall apply in relation to any transaction entered into by a company, or any matter that arose, before the commencement of the [Company Law Reform (Transitional Provisions) Act 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md), but sections 309, 310, 311, 311A, 311B, and 311C of the Companies Act 1955, as in force before the commencement of that Act, shall continue to apply in respect of that transaction or matter as if that Act had not been passed.
-
-(3) For the purposes of this section, **company** has the same meaning as in section [2](#DLM169550) of this Act, except that it does not include companies registered under the Companies Act 1955 or the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569).
-
 <details><summary>Amendment history</summary>
 
-- Section 30AA was inserted, as from 1 July 1994, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 30AA: repealed, on 7 March 2012, by [section 239(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478610) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM170000"></a>
 
 #### 30A Liquidator to value policies in liquidation
 
-(1) In the liquidation of a company the liquidator shall determine the amount of the liability of the company to each policyholder under each policy of insurance issued, granted, or entered into in New Zealand by the company in such manner and upon such basis as the liquidator decides.
-
-(2) Notice in writing of the amount of such liability under each policy of insurance determined under subsection [(1)](#DLM170000) of this section shall be given by the liquidator to each policyholder by:
-
-- (a) Giving it personally to that person; or
-- (b) Sending it to that person by post addressed to that person either by name or office at that person's last known place of abode or business, or at any address given by that person.
-
-(3) Notice given under subsection [(2)](#DLM170000) of this section if by post, shall be deemed, in the absence of proof to the contrary, to be effected at the time when the notice would have been delivered in the ordinary course of post.
-
-(4) The amount of the liability of the company as determined by the liquidator under subsection [(1)](#DLM170000) of this section, shall be binding upon each policyholder to whom notice is given under subsection [(2)](#DLM170000) of this section, unless, within 2 months after the date such notice was given, that person appeals to the High Court against the liquidator's determination.
-
-(5) On an appeal to the High Court against the liquidator's determination, the High Court may confirm, reverse, or modify the determination appealed against and may make such other order as it thinks fit.
-
 <details><summary>Amendment history</summary>
 
-- Sections 30A and 30B were inserted, as from 6 December 1983, by section [13](../1993/50-housing-assets-transfer-act-1993.md#DLM302578) Life Insurance Amendment Act 1983 (1983 No 50).
-- Subsection (1) was amended, as from 1 July 1994, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16) by substituting the word “liquidation” for the words “winding up”.
+- Section 30A: repealed, on 7 March 2012, by [section 239(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478610) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM170003"></a>
 
 #### 30B Liquidator to make distribution to policyholders
 
-(1) The liquidator shall, in accordance with this section, distribute to each policyholder entitled thereto—
-
-- (a) The sum paid to the liquidator by Public Trust under section [8A(1)(a)](#DLM169716) of this Act; or
-- (b) The sum representing the proceeds of conversion into cash of any securities transferred by Public Trust to the liquidator together with any money so transferred or the proceeds arising from any transfer to a nominee of the liquidator (as the case may be).
-
-(2) The amount of such sum to which each policyholder is entitled on a distribution under this section shall be—
-
-- (a) An amount equal to the proportion that the liability of the company in respect of that policyholder determined under section [30A](#DLM170000) of this Act bears to the liability of the company to all policyholders so determined; or
-- (b) An amount equal to the value of the policy—
-
-whichever is the lesser.
-
-(3) Distributions under this section shall be made as soon as possible after—
-
-- (a) Payment to the liquidator by Public Trust under section [8A(1)(a)](#DLM169716) of this Act; or
-- (b) The conversion into cash of any of the securities referred to in subsection [(1)(b)](#DLM170003) of this section; or
-- (c) The receipt of the proceeds arising from any transfer to a nominee of the liquidator; or
-- (d) The determination of any appeal under section [30A](#DLM170000) of this Act, or if there is more than one such appeal, the determination of all such appeals,—
-
-whichever is later in time.
-
-(4) Every policyholder shall be entitled to prove in the liquidation of a company for any amount which remains owing by the company to that policyholder under a contract of insurance following a distribution under this section.
-
 <details><summary>Amendment history</summary>
 
-- Sections 30A and 30B were inserted, as from 6 December 1983, by section [13](../1983/50-life-insurance-amendment-act-1983.md#DLM73395) Life Insurance Amendment Act 1983 (1983 No 50).
-- Section 30B was amended, as from 1 March 2002, by section [170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100), by substituting the words “Public Trust” for the words “the Public Trustee” wherever they occur. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109325) [Public Trust Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109320) (SR 2002/11).
+- Section 30B: repealed, on 7 March 2012, by [section 239(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478610) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM170006"></a>
 
 #### 31 Power of Court to reduce contracts
 
-The Court, in the case of a company registered as aforesaid which has been proved to be insolvent as aforesaid, may, if it thinks fit, reduce the amount of the contracts of the company upon such terms and subject to such conditions as the Court thinks just, in place of putting the company into liquidation.
-
-1873 No 18 s 36
-
 <details><summary>Amendment history</summary>
 
-- Section 31 was amended, as from 1 July 1994, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16) by substituting the words “putting the company into liquidation” for the words “making a winding-up order”.
+- Section 31: repealed, on 7 March 2012, by [section 239(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478610) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM170008"></a>
 
 #### 32 Notices to policyholders
 
-Any notice which is required by this Part of this Act to be sent to any policyholder may be addressed and sent to the person to whom notices respecting such policy are usually sent; and any notice so addressed and sent shall be deemed and taken to be notice to the holder of such policy.
+<details><summary>Amendment history</summary>
 
-1873 No 18 s 37
+- Section 32: repealed, on 7 March 2012, by [section 239(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478610) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM170009"></a>
 
 #### 33 Statements, etc, to be laid before Parliament
 
-The Minister shall lay annually before Parliament the statements and abstracts of reports deposited with him under this Part of this Act during the preceding year, although the Minister may be of opinion that they are not such statements or abstracts as are required to be prepared by this Act.
+<details><summary>Amendment history</summary>
 
-1873 No 18 s 38
+- Section 33: repealed, on 7 March 2012, by [section 239(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478610) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM170010"></a>
 
 #### 34 General agent to be appointed
 
-(1) Every foreign company shall, before doing business in New Zealand, appoint in writing a person resident therein as general agent, on whom all lawful processes against the company may be served with like effect as if the company existed in New Zealand; and the said writing or power of attorney shall stipulate and agree, on the part of the company making the same, that any lawful process against the company which is served on the said general agent shall be of the same legal force and validity as if served on the company.
-
-(2) A copy of the writing, duly certified and authenticated, shall be filed with the chief executive of the Ministry of Economic Development, and copies certified by him shall be sufficient evidence.
-
-(3) The said agency shall be continued while any liability remains outstanding against the company in New Zealand, and the power shall not be revoked until the same power is given to another and a like copy filed as aforesaid.
-
-(4) Service of any process, notice, or otherwise on the said agent shall be deemed sufficient service on the principal.
-
-(5) This section is subject to section [34A](#DLM170016).
-
-1873 No 18 s 40
-
 <details><summary>Amendment history</summary>
 
-- The heading “General Agents of Foreign Companies” preceding section 34 was omitted, as from 30 January 1922, by section 2(1)(a) Life Insurance Amendment Act 1921-22 (1922 No 41).
-- Subsection (2) was amended, as from 20 October 1972, by section 2(1) Life Insurance Amendment Act 1972 (1972 No 78) by substituting the words “with the Secretary for Justice” for the words “in the office of the Minister”.
-- Subsection (2) was amended, as from 1 October 1995, by section [10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) Department of Justice (Restructuring) Act 1995 (1995 No 39) by substituting the words “Secretary of Commerce” for the words “Secretary for Justice”.
-- Subsection (2) was amended, as from 6 September 2000, by section [8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/28-ministry-of-economic-development-act-2000.md) Ministry of Economic Development Act 2000 (2000 No 28) by substituting the words “chief executive of the Ministry of Economic Development” for the words “Secretary of Commerce”.
-- Subsection (5) was inserted, as from 15 April 2004, by section [4](../2004/29-life-insurance-amendment-act-2004.md#DLM244525) Life Insurance Amendment Act 2004 (2004 No 29).
+- Section 34: repealed, on 7 March 2012, by [section 239(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478610) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM170016"></a>
 
 #### 34A Persons authorised to accept service on behalf of overseas companies
 
-(1) Section [34](#DLM170010) does not apply if the foreign company is an over-seas company that is registered, or deemed to be registered, under Part [18](../1993/105-companies-act-1993.md#DLM322860) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569).
-
-(2) However, in that case, that foreign company must immediately appoint, or ensure that it has appointed, in writing a person resident in New Zealand as general agent, on whom all lawful processes against the company may be served with like effect as if the company existed in New Zealand, if there is any liability remaining outstanding against the company in New Zealand and either or both of the following apply:
-
-- (a) the company fails to comply with section [339(1)(d)](../1993/105-companies-act-1993.md#DLM322872) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569):
-- (b) the company is removed from the overseas register under section [341](../1993/105-companies-act-1993.md#DLM322877) of that Act.
-
-(3) For the purposes of subsection [(2)](#DLM170016),—
-
-- (a) the writing or power of attorney must stipulate and agree, on the part of the overseas company making the writing or power of attorney, that any lawful process against the company which is served on the general agent is of the same legal force and validity as if served on the company; and
-- (b) section [34(2) to (4)](#DLM170010) applies to the agency; and
-- (c) the agency may be discontinued,—
-  - (i) in the case of a failure to comply with section [339(1)(d)](../1993/105-companies-act-1993.md#DLM322872) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), after the overseas company remedies the failure to comply (to the extent that it can be remedied); or
-  - (ii) in the case of the overseas company being removed from the overseas register under section [341](../1993/105-companies-act-1993.md#DLM322877) of that Act, if the overseas company is reregistered under Part [18](../1993/105-companies-act-1993.md#DLM322860) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569).
-
-(4) Subsection [(3)(b)](#DLM170016) is subject to subsection [(3)(c)](#DLM170016).
-
 <details><summary>Amendment history</summary>
 
-- Section 34A was inserted, as from 15 April 2004, by section [5](../2004/29-life-insurance-amendment-act-2004.md#DLM244526) Life Insurance Amendment Act 2004 (2004 No 29).
+- Section 34A: repealed, on 7 March 2012, by [section 239(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478610) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM170018"></a>
 
 #### 35 Policy to contain certain statements
 
-In every policy or other contract issued by any foreign company to persons resident in New Zealand, it shall be expressly stated that the company will abide by the decision of the Court.
+<details><summary>Amendment history</summary>
 
-1873 No 18 s 41
+- Section 35: repealed, on 7 March 2012, by [section 239(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478610) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM170019"></a>
 
 #### 36 Penalty for non-compliance
 
-No person shall act either as general or other agent of a foreign company until that company has complied with all the requirements of this Act; and every person who so acts without such compliance, or who knowingly procures payments or any obligation for the payment of any premium for insurance or endowment, or for sale of an annuity, by fraudulent representations is liable to a fine not exceeding $500 for each offence.
-
-1873 No 18 s 42
-
 <details><summary>Amendment history</summary>
 
-- Section 36 was amended, as from 10 July 1967, by section [7(1)](../1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27) by substituting the expression “$500” for the words “two hundred and fifty pounds”.
-- Section 36 was amended, as from 6 December 1983, by section [15](../1983/50-life-insurance-amendment-act-1983.md#DLM73397) Life Insurance Amendment Act 1983 (1983 No 50) by substituting the words “that company” for the word “he”.
+- Section 36: repealed, on 7 March 2012, by [section 239(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478610) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM170022"></a>
 
 #### 36A Overseas business
 
-Sections [22A to 22I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/50-insurance-companies-deposits-act-1953.md) and [26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/50-insurance-companies-deposits-act-1953.md) of the [Insurance Companies' Deposits Act 1953](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/50-insurance-companies-deposits-act-1953.md) apply to certain business in New Zealand and overseas.
-
 <details><summary>Amendment history</summary>
 
-- Section 36A was inserted, as from 22 November 2006, by section [9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/66-insurance-companies-deposits-amendment-act-2006.md) Insurance Companies' Deposits Amendment Act 2006 (2006 No 66).
+- Section 36A: repealed, on 7 March 2012, by [section 239(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478610) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM170024"></a>
 
 #### 37 When contracts valid
 
-Every contract of insurance or for an endowment or annuity made by a foreign company without complying with the provisions of sections [34 to 36](#DLM170010) hereof shall be valid and binding on the company, but the agent making the contract shall be liable to the fine provided in section [36](#DLM170019) hereof; and any such company that fails to comply with section [34](#DLM170010) or section [34A](#DLM170016) must not, during the period of non-compliance, recover any premium or other payment on any contract of insurance or for endowment or an annuity with a person resident in New Zealand.
-
-1873 No 18 s 43
-
 <details><summary>Amendment history</summary>
 
-- Section 37 was amended, as from 15 April 2004, by section [6](../2004/29-life-insurance-amendment-act-2004.md#DLM244528) Life Insurance Amendment Act 2004 (2004 No 29) by substituting the words “that fails to comply with section 34 or section 34A must not, during the period of non-compliance,” for the words “which neglects to appoint and keep appointed a general agent, agreeably to the provisions of this Act, shall not”.
+- Section 37: repealed, on 7 March 2012, by [section 239(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478610) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM170026"></a>
 
 #### 38 Companies may be prohibited from transacting business in certain cases
 
-(1) Every company which makes default in complying with the provisions of sections [3 to 32](#DLM169574) hereof shall not only be liable to the penalties set forth in section [28](#DLM169788) hereof, but may also, if it appears to the Minister that such default has continued for a period of 3 months, be prohibited by the Minister from transacting business in New Zealand, either absolutely or for a time, as the Minister thinks fit.
-
-(2) Such absolute or temporary prohibition shall be published in one or more newspapers, as the Minister directs; and if any such company, or any person as agent for any such company, or otherwise for or on behalf of any such company, after such absolute prohibition, or during any such temporary prohibition, and where there has been no publication of such temporary prohibition, with knowledge of the prohibition (as the case may be) receives any applications for any life insurance, or accepts any premium for any life insurance or endowment, or any money for the sale of an annuity, or otherwise carries on the business of life insurance in New Zealand, such company and person shall respectively be liable to a fine of $500 for each and every act done in breach of this provision.
-
-(3) Notwithstanding subsection [(2)](#DLM170026) of this section, notice of a temporary prohibition under this section shall not be published if the period during which the company is prohibited from transacting business does not exceed 3 months and the Minister considers publication to be unwarranted.
-
-(4) For the purposes of this section, a company shall not be regarded as transacting business in New Zealand by reason only that it receives premiums or other money or does any other acts in respect of policies that have already been issued.
-
-1873 No 18 s 44
-
 <details><summary>Amendment history</summary>
 
-- The subheading originally preceding this section—“Miscellaneous Provisions”—was omitted, as from 30 January 1922, by section 2(1)(a) Life Insurance Amendment Act 1921-22 (1921-22 No 41).
-- Subsection (1) was amended, as from 30 January 1922, by section 2(1)(a) Life Insurance Amendment Act 1921-22 (1921-22 No 41) by omitting the words “local” and “and every foreign company which makes default in complying with the provisions of sections fifteen to thirty-two hereof”.
-- Subsection (2) was amended, as from 6 December 1983, by section [16(1)](../1983/50-life-insurance-amendment-act-1983.md#DLM73398) Life Insurance Amendment Act 1983 (1983 No 50) by inserting the words “and where there has been no publication of such temporary prohibition, with knowledge of the prohibition (as the case may be)”.
-- Subsections (3) and (4) were inserted, as from 6 December 1983, by section [16(2)](../1983/50-life-insurance-amendment-act-1983.md#DLM73398) Life Insurance Amendment Act 1983 (1983 No 50).
+- Section 38: repealed, on 7 March 2012, by [section 239(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478610) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM170031"></a>
 
 #### 39 Fines, how to be recovered
 
-Every fine imposed by this Part of this Act shall, unless otherwise provided, be recovered only in a summary way, in the manner prescribed by the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742).
-
-1873 No 18 s 45
-
 <details><summary>Amendment history</summary>
 
-- A reference to the Justices of the Peace Act 1927 was substituted, as from 1 January 1928, by section 390 Justices of the Peace Act 1927 (1927 No 37). In turn that reference was substituted, as from 1 April 1958, by a reference to the Summary Proceedings Act 1957 by section [214(1)](../1957/87-summary-proceedings-act-1957.md#DLM314306) Summary Proceedings Act 1957 (1957 No 87).
+- Section 39: repealed, on 7 March 2012, by [section 239(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478610) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM170033"></a>
 
@@ -941,7 +657,6 @@ Every fine imposed by this Part of this Act shall, unless otherwise provided, be
 
 <details><summary>Amendment history</summary>
 
-- The Government Life Insurance Act 1953 was substituted, as from 1 January 1954, for the repealed Government Life Insurance Act 1908.
 - Section 40 was repealed, as from 1 October 1983, by section 33(1) Government Life Insurance Corporation Act 1983 (1983 No 15).
 
 </details>
@@ -954,7 +669,7 @@ Every fine imposed by this Part of this Act shall, unless otherwise provided, be
 
 <details><summary>Amendment history</summary>
 
-- Part 1A (sections 40A to 40Q) was inserted, as from 6 December 1983, by section [18](../1983/50-life-insurance-amendment-act-1983.md#DLM74000) Life Insurance Amendment Act 1983 (1983 No 50).
+- Part 1A: repealed, on 7 March 2012, by [section 239(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478610) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 
 </details>
 
@@ -962,322 +677,205 @@ Every fine imposed by this Part of this Act shall, unless otherwise provided, be
 
 #### 40A Court may appoint judicial manager
 
-(1) The Court may on an application made under this section make an order appointing a judicial manager of a company.
-
-(2) An order under subsection [(1)](#DLM170038) of this section may be made where it appears that there is a likelihood that the company is, or will be unable to meet any of its liabilities to policyholders.
-
-(3) In determining whether there is a likelihood that the company is, or will be unable to meet any such liability, the Court may have regard to—
-
-- (a) Any statement, or the report of any auditor accompanying such statement or abstract deposited with the chief executive of the Ministry of Economic Development under section [21](#DLM169761) of this Act:
-- (b) Any report made by the chief executive of the Ministry of Economic Development to the Minister under [section 22](#DLM169766) of this Act:
-- (c) Any report made by an inspector appointed under section 422 of the Companies Act 1955:
-- (d) Any other evidence.
-
-(4) An application under this section may be made by the Minister.
-
 <details><summary>Amendment history</summary>
 
-- Part 1A (sections 40A to 40Q) was inserted, as from 6 December 1983, by section [18](../1983/50-life-insurance-amendment-act-1983.md#DLM74000) Life Insurance Amendment Act 1983 (1983 No 50).
-- Subsection (3)(a) was amended, as from 1 October 1995, by section [10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) Department of Justice (Restructuring) Act 1995 (1995 No 39) by substituting the words “Secretary of Commerce” for the words “Secretary for Justice”.
-- Subsection (3)(a) was amended, as from 6 September 2000, by section [8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/28-ministry-of-economic-development-act-2000.md) Ministry of Economic Development Act 2000 (2000 No 28) by substituting the words “chief executive of the Ministry of Economic Development” for the words “Secretary of Commerce”.
-- Section 40A(3)(b): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 40A: repealed, on 7 March 2012, by [section 239(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478610) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM170042"></a>
 
 #### 40B Moratorium
 
-(1) This section applies to—
-
-- (a) A company in respect of which an application has been made to the Court under section [40A](#DLM170038) of this Act for the appointment of a judicial manager:
-- (b) A company in respect of which a judicial manager has been appointed under section [40A](#DLM170038) of this Act.
-
-(2) After an application has been made to the Court under section [40A](#DLM170038) of this Act for the appointment of a judicial manager and until that application has been dismissed, or, in the case of a company in respect of which a judicial manager has been appointed under section [40A](#DLM170038) of this Act, until the company ceases to be subject to judicial management under this Act (as the case may be) no person shall, without the leave of the Court,—
-
-- (a) Commence or continue any action or other proceedings against any company to which this section applies:
-- (b) Issue any execution, attach any debt, or otherwise enforce or seek to enforce any judgment or order obtained in respect of any company to which this section applies:
-- (c) Petition for the winding up of any company to which this section applies:
-- (d) enter into possession, sell, appoint a receiver, or take or continue any power or rights whatsoever under or in pursuance of any mortgage, charge, debenture, instrument, or other security over the property of any company to which this section applies:
-- (e) Determine or forfeit any tenancy, re-take, or re-enter any premises or take or continue any power or rights whatsoever under or in pursuance of any lease, tenancy, or agreement to let or lease, against any company to which this section applies.
-
-(3) Notwithstanding the provisions of subsection [(2)](#DLM170042) of this section, an action or any proceedings may be brought against any company to which this section applies for the purpose of determining whether any right or liability exists if the leave of the judicial manager of that company or of the Court has first been obtained.
-
-(4) Notwithstanding the provisions of subsection [(2)](#DLM170042) of this section, the judicial manager of any company to which this Act applies may waive the application of subsection [(2)](#DLM170042) of this section (except paragraph [(c)](#DLM170042) of that subsection) to both any secured creditor of that company and his security.
-
-(5) Subject to the provisions of this Act, nothing in subsection [(2)](#DLM170042) of this section shall affect the existence of any security over the property of any company to which this section applies or its priority in relation to other debts.
-
 <details><summary>Amendment history</summary>
 
-- Part 1A (sections 40A to 40Q) was inserted, as from 6 December 1983, by section [18](../1983/50-life-insurance-amendment-act-1983.md#DLM74000) Life Insurance Amendment Act 1983 (1983 No 50).
-- Section 40B(2)(d): amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
-- Section 40B(2)(e): amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+- Section 40B: repealed, on 7 March 2012, by [section 239(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478610) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM170044"></a>
 
 #### 40C Prohibition against removal of assets
 
-(1) After an application has been made to the Court for the appointment of a judicial manager under section [40A](#DLM170038) of this Act, no person shall transfer or remove from New Zealand any property or assets of the company in respect of which that application is made otherwise than in the ordinary course of carrying on the business of the company.
-
-(2) Any person who, after an application has been made to the Court for the appointment of a judicial manager under section [40A](#DLM170038) of this Act, transfers or removes from New Zealand any property or assets of the company in respect of which that application is made otherwise than in the ordinary course of carrying on the business of the company, commits an offence and is liable on conviction to a fine not exceeding $10,000.
-
-(3) Nothing in subsection [(2)](#DLM170044) of this section shall prevent the issue of an injunction or the making of any order to prevent such property or assets being removed from New Zealand.
-
 <details><summary>Amendment history</summary>
 
-- Part 1A (sections 40A to 40Q) was inserted, as from 6 December 1983, by section [18](../1983/50-life-insurance-amendment-act-1983.md#DLM74000) Life Insurance Amendment Act 1983 (1983 No 50).
+- Section 40C: repealed, on 7 March 2012, by [section 239(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478610) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM170046"></a>
 
 #### 40D Management of company to vest in judicial manager
 
-(1) Subject to this Part of this Act, where an order has been made under section [40A](#DLM170038) of this Act appointing a judicial manager in respect of the company named in the order, the management of the company shall, on and after the date specified in the order, vest in the judicial manager.
-
-(2) While any company to which this Part of this Act applies remains under the management of a judicial manager appointed under section [40A](#DLM170038) of this Act, it shall not be lawful or competent for any director, manager, or other person to be engaged in the management or conduct of the business of that company, or to act as an officer of or as the agent or servant of the company, except with the permission of the judicial manager and so far as that permission extends.
-
 <details><summary>Amendment history</summary>
 
-- Part 1A (sections 40A to 40Q) was inserted, as from 6 December 1983, by section [18](../1983/50-life-insurance-amendment-act-1983.md#DLM74000) Life Insurance Amendment Act 1983 (1983 No 50).
+- Section 40D: repealed, on 7 March 2012, by [section 239(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478610) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM170048"></a>
 
 #### 40E Revocation of order appointing judicial manager
 
-(1) The Court may, on the application of the Minister, or the judicial manager or a director of the company in respect of which a judicial manager has been appointed, or any other person interested, revoke an order appointing a judicial manager and the appointment of the judicial manager shall thereupon terminate.
-
-(2) Where the Court revokes an order appointing a judicial manager under subsection [(1)](#DLM170048) of this section, the Court shall make an order appointing any other person as a judicial manager and all the provisions of this Part of this Act shall apply with all necessary modifications as if the judicial manager so appointed had been appointed under section [40A](#DLM170038) of this Act.
-
 <details><summary>Amendment history</summary>
 
-- Part 1A (sections 40A to 40Q) was inserted, as from 6 December 1983, by section [18](../1983/50-life-insurance-amendment-act-1983.md#DLM74000) Life Insurance Amendment Act 1983 (1983 No 50).
+- Section 40E: repealed, on 7 March 2012, by [section 239(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478610) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM170050"></a>
 
 #### 40F Functions of judicial manager
 
-The functions of a judicial manager, which shall be exercised in relation to the company in respect of which that judicial manager has been appointed, shall be—
-
-- (a) To carry on the business of the company, in order to preserve and keep intact so far as practicable, the property and assets of the company:
-- (b) To make a report to the Court as to the state of the business and affairs of the company and to recommend therein as to—
-  - (i) The carrying on by the company of the business of the company:
-  - (ii) The transfer of the business of the company, or any part thereof to any other company pursuant to a scheme of transfer accompanying the report:
-  - (iii) The liquidation of the company:
-  - (iv) Any other course of action, matter, or thing in respect of the business of the company.
-
 <details><summary>Amendment history</summary>
 
-- Part 1A (sections 40A to 40Q) was inserted, as from 6 December 1983, by section [18](../1983/50-life-insurance-amendment-act-1983.md#DLM74000) Life Insurance Amendment Act 1983 (1983 No 50).
-- Paragraphs (b) to (d) were substituted, as from 17 December 1985, by section 2 Life Insurance Amendment Act 1985 (1985 No 184).
-- Paragraph (b)(iii) was amended, as from 1 July 1994, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16) by substituting the word “liquidation” for the words “winding up”.
+- Section 40F: repealed, on 7 March 2012, by [section 239(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478610) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM170054"></a>
 
 #### 40G Powers of judicial manager
 
-(1) Subject to subsection [(2)](#DLM170054) of this section, a judicial manager shall have, and may exercise in relation to the company in respect of which he is appointed, all such powers, rights and authorities as may be necessary to carry out his functions under this Act.
-
-(2) A judicial manager shall not, without the approval of the Court given in respect of any policy or class of policies, issue or grant policies of insurance.
-
 <details><summary>Amendment history</summary>
 
-- Part 1A (sections 40A to 40Q) was inserted, as from 6 December 1983, by section [18](../1983/50-life-insurance-amendment-act-1983.md#DLM74000) Life Insurance Amendment Act 1983 (1983 No 50).
+- Section 40G: repealed, on 7 March 2012, by [section 239(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478610) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM170056"></a>
 
 #### 40H Report of judicial manager to be filed
 
-(1) The report of a judicial manager under section [40F](#DLM170050) of this Act shall be filed with the Court within 12 months after the appointment of the judicial manager, or within such longer period as the Court may allow, on application made to it by the judicial manager.
-
-(2) A copy of the report or a summary of it shall be sent to the Minister, the chief executive of the Ministry of Economic Development, every policyholder of and shareholder in the company, and to every creditor and director of the company and to such other persons as the judicial manager considers it appropriate or desirable should receive such copy or summary.
-
-(3) Every person to whom a copy of the report or a summary of it is sent shall be entitled to make submissions in writing on the matters contained in the report to the judicial manager within such period not exceeding 3 months as may be specified.
-
-(4) The judicial manager shall forthwith make a supplementary report to the Court on any such submissions.
-
 <details><summary>Amendment history</summary>
 
-- Part 1A (sections 40A to 40Q) was inserted, as from 6 December 1983, by section [18](../1983/50-life-insurance-amendment-act-1983.md#DLM74000) Life Insurance Amendment Act 1983 (1983 No 50).
-- Section 40H(2): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Subsection (2) was amended, as from 1 October 1995, by section [10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) Department of Justice (Restructuring) Act 1995 (1995 No 39) by substituting the words “Secretary of Commerce” for the words “Secretary for Justice”.
-- Subsection (2) was amended, as from 6 September 2000, by section [8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/28-ministry-of-economic-development-act-2000.md) Ministry of Economic Development Act 2000 (2000 No 28) by substituting the words “chief executive of the Ministry of Economic Development” for the words “Secretary of Commerce”.
+- Section 40H: repealed, on 7 March 2012, by [section 239(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478610) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM170060"></a>
 
 #### 40I Transfer of business pursuant to scheme of transfer
 
-(1) If the report of the judicial manager contains a recommendation that the business of the company, or any part thereof, be transferred, the report shall be accompanied by a scheme of transfer which shall set out the terms of the scheme including:
-
-- (a) The policies in respect of which liability is to be assumed by the company to which it is proposed to transfer the business or any part thereof, and the amount of such liability in respect of each policy:
-- (b) The assets and the net value thereof to be transferred in consideration for the assumption of such liability:
-- (c) The terms of any agreement under which it is proposed to transfer the business or any part thereof.
-
-(2) The scheme of transfer shall be accompanied by a report thereon by an independent actuary.
-
-(3) The chief executive of the Ministry of Economic Development may report to the Court on any scheme of transfer, and shall do so if the Court directs.
-
-(4) The judicial manager may, at any time after the expiration of the time for the making of submissions under section [40H(3)](#DLM170056) of this Act, apply to the Court for an order approving the scheme of transfer.
-
-(5) Notice of the application shall be given to the persons entitled to receive copies or summaries of the report of the judicial manager under section [40H](#DLM170056) of this Act and may be given to such other persons as the judicial manager considers it desirable should receive it.
-
-(6) The following persons shall be entitled to appear and be represented at the hearing of an application under this section:
-
-- (a) Every person to whom notice of the application has been sent:
-- (b) A company to which it is proposed to transfer the business or any part thereof of any company pursuant to the scheme of transfer:
-- (c) Any policyholder, shareholder, or creditor (as the case may be) appointed to represent the policyholders, shareholders, or creditors of the company (as the case may be) or any class thereof:
-- (d) With the leave of the Court, any other person who appears to the Court to have a sufficient interest in the application.
-
-(7) On an application under this section for approval of a scheme of transfer, the Court may by order approve the scheme of transfer and, subject to the agreement of the judicial manager and the company to which it is proposed to transfer the business or part thereof, may approve any modification to the scheme of transfer.
-
-(8) An order approving a scheme of transfer shall be binding upon all persons and for all purposes notwithstanding anything contained in the—
-
-- (a) Memorandum or articles of association of any company registered under the Companies Act 1955; or
-- (b) Constitution of, or any other document constituting, any other company.
-
 <details><summary>Amendment history</summary>
 
-- Part 1A (sections 40A to 40Q) was inserted, as from 6 December 1983, by [section 18](../1983/50-life-insurance-amendment-act-1983.md#DLM74000) Life Insurance Amendment Act 1983 (1983 No 50).
-- Section 40I(3): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Subsection (8) was substituted, as from 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16)
+- Section 40I: repealed, on 7 March 2012, by [section 239(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478610) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM170063"></a>
 
 #### 40J Scheme of transfer may provide for reduction of policies
 
-Subject to this Part of this Act, a scheme of transfer may make provision for the reduction of policies of insurance proposed to be transferred pursuant to the scheme.
-
 <details><summary>Amendment history</summary>
 
-- Part 1A (sections 40A to 40Q) was inserted, as from 6 December 1983, by section [18](../1983/50-life-insurance-amendment-act-1983.md#DLM74000) Life Insurance Amendment Act 1983 (1983 No 50).
+- Section 40J: repealed, on 7 March 2012, by [section 239(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478610) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM170065"></a>
 
 #### 40K Public Trust to transfer securities on approval of scheme
 
-(1) Where the value of the Life Insurance Fund of the company whose business, or part thereof, is to be transferred pursuant to a scheme of transfer, is less than the aggregate amount of the liabilities under policies of insurance to be transferred pursuant to the scheme, the scheme of transfer may provide that Public Trust shall transfer to the company to which the policies are to be transferred, securities deposited by the company with and held by Public Trust equal in value to the amount by which the aggregate amount of the liabilities under the policies to be transferred pursuant to the scheme exceeds the value of the Life Insurance Fund (excluding the value of securities deposited by the company under this Act) or if the amount of that excess is greater than the value of the securities deposited by the company with and held by Public Trust, then those securities.
-
-(2) The transfer of securities by Public Trust under this section shall discharge Public Trust from the trusts respecting the securities transferred.
-
 <details><summary>Amendment history</summary>
 
-- Part 1A (sections 40A to 40Q) was inserted, as from 6 December 1983, by section [18](../1983/50-life-insurance-amendment-act-1983.md#DLM74000) Life Insurance Amendment Act 1983 (1983 No 50).
-- The heading to section 40K was amended, as from 1 March 2002, by section [170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100), by substituting the words “Public Trust” for the words “Public Trustee”. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109325) [Public Trust Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109320) (SR 2002/11).
-- Section 40K was amended, as from 1 March 2002, by section [170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100), by substituting the words “Public Trust” for the words “the Public Trustee” wherever they occur. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109325) [Public Trust Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109320) (SR 2002/11).
+- Section 40K: repealed, on 7 March 2012, by [section 239(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478610) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM170069"></a>
 
 #### 40L Judicial manager may apply to have company put into liquidation
 
-(1) The judicial manager may, with the leave of the Court, apply to have the company in respect of which the judicial manager has been appointed, put into liquidation under the Companies Act 1955, in the case of a company registered under that Act, or the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), in the case of any other company, where—
-
-- (a) The report of the judicial manager under section [40F](#DLM170050) of this Act contains a recommendation that the company be put into liquidation; or
-- (b) A scheme of transfer is not approved by the Court under section [40I](#DLM170060) of this Act; or
-- (c) A recommendation made by the judicial manager is not approved by the Court under section [40M](#DLM170072) of this Act.
-
-(2) The provisions of section [30AA](#DLM169797) of this Act shall apply with such modifications as may be necessary in relation to the liquidation of any such company.
-
 <details><summary>Amendment history</summary>
 
-- Part 1A (sections 40A to 40Q) was inserted, as from 6 December 1983, by section [18](../1983/50-life-insurance-amendment-act-1983.md#DLM74000) Life Insurance Amendment Act 1983 (1983 No 50).
-- Section 40L was substituted, as from 1 July 1994, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) 1994 (1994 No 16).
+- Section 40L: repealed, on 7 March 2012, by [section 239(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478610) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM170072"></a>
 
 #### 40M Provisions applying to recommendation by judicial manager that business of company be continued
 
-(1) Where the report of a judicial manager under section [40F](#DLM170050) of this Act contains a recommendation:
-
-- (a) That the business, or any part thereof, of the company in respect of which that judicial manager has been appointed continue to be carried on in a form different to the form in which that business, or part thereof, was being carried on when the judicial manager was appointed; or
-- (b) As to any other course of action, matter, or thing in respect of the business or any part thereof of the company (not being a recommendation either that the business of the company be transferred pursuant to a scheme of transfer, or that the company be wound up),—
-
-the judicial manager may, at any time after the expiration of the time for the making of submissions under section [40H(3)](#DLM170056) of this Act, apply to the Court for an order approving the recommendation.
-
-(2) On an application under this section for an order approving the recommendation the Court may by order approve the recommendation on such terms and conditions as it thinks fit.
-
-(3) An order approving a recommendation shall be binding on all persons and for all purposes notwithstanding anything contained in the memorandum or articles of the company or in any other document constituting the company.
-
-(4) Subsections [(3)](#DLM170060), [(5)](#DLM170060), and [(6)](#DLM170060) (except paragraph [(b)](#DLM170060) of subsection (6)) of section 40I of this Act shall apply to an application by a judicial manager under this section as if it were an application by a judicial manager for an order approving a scheme of transfer.
-
 <details><summary>Amendment history</summary>
 
-- Part 1A (sections 40A to 40Q) was inserted, as from 6 December 1983, by section [18](../1983/50-life-insurance-amendment-act-1983.md#DLM74000) Life Insurance Amendment Act 1983 (1983 No 50).
+- Section 40M: repealed, on 7 March 2012, by [section 239(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478610) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM170074"></a>
 
 #### 40N Judicial manager may apply to Court for directions
 
-(1) A judicial manager may apply to the Court for directions concerning the business or property of any company, or the management or administration of any such business or property, or the exercise of any functions or powers under this Act.
-
-(2) Every such application shall be served upon, and the hearing may be attended by, all persons interested in the application or such of them as the Court thinks fit.
-
 <details><summary>Amendment history</summary>
 
-- Part 1A (sections 40A to 40Q) was inserted, as from 6 December 1983, by section [18](../1983/50-life-insurance-amendment-act-1983.md#DLM74000) Life Insurance Amendment Act 1983 (1983 No 50).
+- Section 40N: repealed, on 7 March 2012, by [section 239(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478610) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM170076"></a>
 
 #### 40O Indemnity
 
-A judicial manager shall not be under any criminal or civil liability as a result of any act or omission in pursuance or intended pursuance of any of his functions or powers under this Act whether on the ground of mistake of law or fact, or any other ground, unless the act was done or omitted in bad faith.
-
 <details><summary>Amendment history</summary>
 
-- Part 1A (sections 40A to 40Q) was inserted, as from 6 December 1983, by section [18](../1983/50-life-insurance-amendment-act-1983.md#DLM74000) Life Insurance Amendment Act 1983 (1983 No 50).
+- Section 40O: repealed, on 7 March 2012, by [section 239(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478610) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM170078"></a>
 
 #### 40P Expenses of judicial management
 
-All costs, charges, and expenses properly incurred by a judicial manager in the exercise of his functions and powers under this Act (including such remuneration as may be approved by the Court) shall be payable out of the property of the company in respect of which the judicial manager is appointed in priority to all other claims.
-
 <details><summary>Amendment history</summary>
 
-- Part 1A (sections 40A to 40Q) was inserted, as from 6 December 1983, by section [18](../1983/50-life-insurance-amendment-act-1983.md#DLM74000) Life Insurance Amendment Act 1983 (1983 No 50).
+- Section 40P: repealed, on 7 March 2012, by [section 239(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478610) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM170080"></a>
 
 #### 40Q Termination of judicial management
 
-(1) The Minister, or any creditor, shareholder, or director of a company in respect of which an order has been made appointing a judicial manager, or the judicial manager of the company, may apply to the Court for an order revoking the appointment of the judicial manager.
-
-(2) The Court may, on the application of any person specified in subsection [(1)](#DLM170080) of this section, revoke the order appointing a judicial manager, where the Court is satisfied that for any reason the order should not continue in force.
-
-(3) Where the Court revokes an order appointing a judicial manager, the appointment of the judicial manager shall thereupon terminate and the company in respect of which the appointment was made shall cease to be subject to judicial management under this Act.
-
 <details><summary>Amendment history</summary>
 
-- Part 1A (sections 40A to 40Q) was inserted, as from 6 December 1983, by section [18](../1983/50-life-insurance-amendment-act-1983.md#DLM74000) Life Insurance Amendment Act 1983 (1983 No 50).
+- Section 40Q: repealed, on 7 March 2012, by [section 239(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478610) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM170082"></a>
 
@@ -2036,61 +1634,49 @@ The following provisions shall have effect as regards all policies issued under 
 
 #### 78 Company to furnish annual statements of all its policies
 
-Every company shall, at the expiration of each financial year of such company, prepare and deposit in like manner, and in addition to other statements required by Part [1](#DLM169549) of this Act, a statement of all its policies at the close of such year, in the form contained in Schedule [20](#DLM170762) hereto.
+<details><summary>Amendment history</summary>
 
-1884 No 31 s 45
+- Section 78: repealed, on 7 March 2012, by [section 239(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478610) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM170706"></a>
 
 #### 78A Minister may alter form
 
-The Minister, on application by or with the consent of a company, may alter the form in Schedule [20](#DLM170762) to this Act for the purposes of adapting it to the circumstances of the company, or for the better carrying into effect of the objects of this Act.
-
 <details><summary>Amendment history</summary>
 
-- Section 78A was inserted, as from 8 November 1974, by section 10 Life Insurance Amendment Act 1974 (1974 No 146).
+- Section 78A: repealed, on 7 March 2012, by [section 239(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478610) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM170708"></a>
 
 #### 79 Separate statements of New Zealand business
 
-(1) Every company shall keep a separate account of all its life insurance business transacted in New Zealand, and of the entire assets of the company in New Zealand; and shall, in addition to the annual statements of its whole business required under sections [16](#DLM169748), [17](#DLM169750), [21](#DLM169761), and [78](#DLM170705) hereof, prepare separate statements of its business transacted in New Zealand, in the forms in Schedules [2](#DLM170722), [3](#DLM170724), [4](#DLM170726), [5](#DLM170730), and [20](#DLM170762) hereto; and such statements shall be deposited with the chief executive of the Ministry of Economic Development within 9 months of the expiration of the financial year of the company.
-
-(2) Every statement deposited under subsection [(1)](#DLM170708) of this section (except a statement in the form set out in Schedule [20](#DLM170762) to this Act) shall be accompanied by a written report prepared by an auditor who is qualified,—
-
-- (a) In the case of a company registered under the Companies Act 1955, in accordance with section 165 of that Act; or
-- (b) In the case of any other company, in accordance with section [199](../1993/105-companies-act-1993.md#DLM320887) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569).
-
-(3) For the purposes of this section, sections 163 to 166 of the Companies Act 1955 and sections [196 to 207](../1993/105-companies-act-1993.md#DLM320877) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), as the case may be, shall apply with such modifications as may be necessary.
-
-1884 No 31 s 46
-
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 20 October 1972, by section 2(1) Life Insurance Amendment Act 1972 (1972 No 78) by substituting the words “Secretary for Justice” for the words “Minister of Finance”.
-- Subsection (1) was amended, as from 6 December 1983, by section 17 Life Insurance Amendment Act 1983 (1983 No 50) by substituting the words “within 9 months of” for the words “within 5 months of”.
-- Subsection (1) was amended, as from 1 October 1995, by section [10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) Department of Justice (Restructuring) Act 1995 (1995 No 39) by substituting the words “Secretary of Commerce” for the words “Secretary for Justice”.
-- Subsection (1) was amended, as from 6 September 2000, by section [8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/28-ministry-of-economic-development-act-2000.md) Ministry of Economic Development Act 2000 (2000 No 28) by substituting the words “chief executive of the Ministry of Economic Development” for the words “Secretary of Commerce”.
-- The original subsections (2) and (3) were inserted, as from 8 November 1974, by section 11 Life Insurance Amendment Act 1974 (1974 No 146).
-- Subsections (2) and (3) were substituted, as from 1 July 1994, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 79: repealed, on 7 March 2012, by [section 239(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478610) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM170715"></a>
 
 #### 79A Secretary of Commerce may require further information
 
-On receiving any statement required by section [78](#DLM170705) or section [79](#DLM170708) of this Act the chief executive of the Ministry of Economic Development may, by notice in writing served on the company depositing the statement, require that company, within such period (being not less than 14 days after the date of service) or extended period as he may allow, to supply him with such explanation of, or such further information relating to, the subject-matter of the statement as he may consider necessary for the purposes of this Act.
-
 <details><summary>Amendment history</summary>
 
-- Section 79A was inserted, as from 8 November 1974, by section 12 Life Insurance Amendment Act 1974 (1974 No 146).
-- Section 79A was amended, as from 1 October 1995, by section [10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) Department of Justice (Restructuring) Act 1995 (1995 No 39) by substituting the words “Secretary of Commerce” for the words “Secretary for Justice”.
-- Section 79A was amended, as from 6 September 2000, by section [8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/28-ministry-of-economic-development-act-2000.md) Ministry of Economic Development Act 2000 (2000 No 28) by substituting the words “chief executive of the Ministry of Economic Development” for the words “Secretary of Commerce”.
+- Section 79A: repealed, on 7 March 2012, by [section 239(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478610) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM170719"></a>
 
@@ -2124,87 +1710,73 @@ Section [1(2)](#DLM169547)
 
 ## Schedule 2
 
-Sections [16](#DLM169748), [79](#DLM170708)
+[ss 16](#DLM169748), [79](#DLM170708)
 
-![Image](105-life-insurance-act-1908/act_nzl_pub.1908_105_end_sch.second_gph.135_v1.jpg)
+<details><summary>Amendment history</summary>
+
+- Schedule 2: repealed, on 7 March 2012, by [section 239(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478610) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+
+</details>
 
 <a id="DLM170724"></a>
 
 ## Schedule 3
 
-Sections [16](#DLM169748), [79](#DLM170708)
+[ss 16](#DLM169748), [79](#DLM170708)
 
-![Image](105-life-insurance-act-1908/act_nzl_pub.1908_105_end_sch.third_gph.136_v1.jpg)
+<details><summary>Amendment history</summary>
+
+- Schedule 3: repealed, on 7 March 2012, by [section 239(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478610) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+
+</details>
 
 <a id="DLM170726"></a>
 
 ## Schedule 4
 
-Sections [17](#DLM169750), [79](#DLM170708)
+[ss 17](#DLM169750), [79](#DLM170708)
 
-![Image](105-life-insurance-act-1908/act_nzl_pub.1908_105_end_sch.fourth_gph.137_v1.jpg)
+<details><summary>Amendment history</summary>
 
-![Image](105-life-insurance-act-1908/act_nzl_pub.1908_105_end_sch.fourth_gph.138_v1.jpg)
+- Schedule 4: repealed, on 7 March 2012, by [section 239(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478610) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 
-![Image](105-life-insurance-act-1908/act_nzl_pub.1908_105_end_sch.fourth_gph.139_v1.jpg)
+</details>
 
 <a id="DLM170730"></a>
 
 ## Schedule 5
 
-Sections [17](#DLM169750), [79](#DLM170708)
+[ss 17](#DLM169750), [79](#DLM170708)
 
-![Image](105-life-insurance-act-1908/act_nzl_pub.1908_105_end_sch.fifth_gph.140_v1.jpg)
+<details><summary>Amendment history</summary>
+
+- Schedule 5: repealed, on 7 March 2012, by [section 239(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478610) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+
+</details>
 
 <a id="DLM170732"></a>
 
 ## Schedule 6 Statement respecting the valuation of the liabilities under life policies and annuities of the \_\_\_\_ , to be made by the actuary
 
-Section [18](#DLM169755)
+[s 18](#DLM169755)
 
-|  |
-| --- |
-| (*The answers should be numbered to accord with the numbers of the corresponding questions*) |
+<details><summary>Amendment history</summary>
 
-- (1) The date up to which the valuation is made.
-- (2) The principles upon which the valuation and distribution of profits among the policyholders are made, and whether these principles were determined by the instrument constituting the company, or by its regulations or bylaws, or otherwise.
-- (3) The table or tables of mortality used in the valuation.
-- (4) The rate or rates of interest assumed in the calculations.
-- (5) The proportion of the annual premium income (if any) reserved as a provision for future expenses and profits. (If none, state how this provision is made.)
-- (6) The Consolidated Revenue Account since the last valuation, or, in case of a company which has made no valuation, since the commencement of the business. (This return should be made in the form annexed.)
-- (7) The liabilities of the company under life policies and annuities at the date of the valuation, showing the number of policies, the amount assured, and the amount of premiums payable annually under each class of policies, both with and without participation in profits, and also the net liabilities and assets of the company, with the amount of surplus or deficiency. (These returns should be made in the forms annexed.)
-- (8) The time during which a policy must be in force in order to entitle it to share in the profits.
-- (9) The results of the valuation, showing—
-  - (1) The total amount of profit made by the company.
-  - (2) The amount of profit divided among the policyholders, and the number and amount of the policies which participated.
-  - (3) Specimens of bonuses allotted to policies for $200 effected at the respective ages of 20, 30, 40, and 50, and having been respectively in force for 5 years, 10 years, and upwards, at intervals of 5 years respectively, together with the amounts apportioned under the various modes in which the bonus might be received.
+- Schedule 6: repealed, on 7 March 2012, by [section 239(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478610) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 
-![Image](105-life-insurance-act-1908/act_nzl_pub.1908_105_end_sch.6_frm.179_gph.181_v1.jpg)
-
-![Image](105-life-insurance-act-1908/act_nzl_pub.1908_105_end_sch.6_frm.179_gph.182_v2.jpg) (Form referred to under heading No. 7 in Sixth Schedule) Summary and Valuation of the Policies of the, as at 19
+</details>
 
 <a id="DLM170736"></a>
 
 ## Schedule 7 Statement of the life assurance and annuity business of the \_\_\_\_ , on the \_\_\_\_ , 19 \_\_\_\_
 
-Sections [19](#DLM169757), [64](#DLM170336)
+[ss 19](#DLM169757), [64](#DLM170336)
 
-|  |
-| --- |
-| (*The answers should be numbered to accord with the numbers of the corresponding questions. Statements of reassurances, corresponding to the statements in respect of assurances under headings 2, 3, 4, 5, and 6, are to be given*) |
+<details><summary>Amendment history</summary>
 
-- (1) The published table or tables of premiums for assurances for the whole term of life which are in use at the date above-mentioned.
-- (2) The total amount assured on lives for the whole term of life which are in existence at the date above-mentioned, distinguishing the portions assured with and without profits, stating separately the total reversionary bonuses, and specifying the sums assured for each year of life from the youngest to the oldest ages.
-- (3) The amount of premiums receivable annually for each year of life, after deducting the abatements made by the application of bonuses in respect of the respective assurances mentioned under heading No 2, distinguishing ordinary from extra premiums.
-- (4) The total amount assured under classes of assurance business other than for the whole term of life, distinguishing the sums assured under each class, and stating separately the amount assured with and without profits, and the total amount of reversionary bonuses.
-- (5) The amount of premiums receivable annually in respect of each such special class of assurances mentioned under heading No 4, distinguishing ordinary from extra premiums.
-- (6) The total amount of premiums which has been received from the commencement upon all policies under each special class mentioned under heading No 4, which are in force at the date above-mentioned.
-- (7) The total amount of immediate annuities on lives, distinguishing the amounts for each year of life.
-- (8) The amount of all annuities other than those specified under heading No 7, distinguishing the amount of annuities payable under each class, the amount of premiums annually receivable, and the amount of consideration money receivable in respect of each such class, and the total amount of premiums received from the commencement upon all deferred annuities.
-- (9) The average rate of interest at which the Life Assurance Fund of the company was invested at the close of each year during the period since the last investigation.
-- (10) A table of minimum values (if any) allowed for the surrender of policies for the whole term of life, and for endowments and endowment assurances, or a statement of the method pursued in calculating such surrender values, with instances of its application to policies of different standing and taken out at various interval ages, from the youngest to the oldest.
+- Schedule 7: repealed, on 7 March 2012, by [section 239(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478610) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 
-Separate statements to be furnished for business at other than European rates, together with a statement as to the manner in which policies on unhealthy lives are dealt with.
+</details>
 
 <a id="DLM170738"></a>
 
@@ -2336,25 +1908,13 @@ Section [52](#DLM170320)
 
 ## Schedule 20 Statement of policies of \[*Name of company*\] as at year ended 19 \_\_\_\_
 
-Sections [78](#DLM170705), [79](#DLM170708)
+[ss 78](#DLM170705), [79](#DLM170708)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 20 was substituted, as from 6 December 1983, by section [19(1)](../1983/50-life-insurance-amendment-act-1983.md#DLM74001) Life Insurance Amendment Act 1983 (1983 No 50).
+- Schedule 20: repealed, on 7 March 2012, by [section 239(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478610) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 
 </details>
-
-<a id="DLM170764"></a>
-
-### 1
-
-![Image](105-life-insurance-act-1908/act_nzl_pub.1908_105_end_sch.twentieth_pt.i_gph.159_v1.jpg)
-
-<a id="DLM170766"></a>
-
-### 2 Particulars of policies issued during year ended 19 \_\_\_\_
-
-![Image](105-life-insurance-act-1908/act_nzl_pub.1908_105_end_sch.twentieth_pt.ii_gph.160_v1.jpg)
 
 <a id="DLM170768"></a>
 
@@ -2397,16 +1957,13 @@ Section [50(4)](#DLM170317)
 
 ## Schedule 24 Table of deposits required of companies carrying on business in New Zealand on 26 July 1974
 
-Section [3](#DLM169574)
+[s 3](#DLM169574)
 
 <details><summary>Amendment history</summary>
 
-- The original Schedule 24 was inserted, as from 8 November 1974, by section 13 Life Insurance Amendment Act 1974 (1974 No 146).
-- This Schedule was substituted, as from 9 October 1975, by section 2(2) Life Insurance Amendment Act 1975 (1975 No 85).
+- Schedule 24: repealed, on 7 March 2012, by [section 239(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478610) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 
 </details>
-
-![Image](105-life-insurance-act-1908/act_nzl_pub.1908_105_end_sch.twenty_fourth_gph.167_v1.jpg)
 
 **Public Finance Amendment Act 2004**
 
@@ -2505,7 +2062,7 @@ Every reference to section 25 of the principal Act that is in a trust deed at th
 
 ### 1 General
 
-This is an eprint of the Life Insurance Act 1908. The eprint incorporates all the amendments to the Act as at 1 May 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Life Insurance Act 1908. The eprint incorporates all the amendments to the Act as at 7 March 2012. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -2517,7 +2074,7 @@ This eprint has not been officialised. For more information about eprints and of
 
 Financial Markets Authority Act 2011 (2011 No 5): [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793)
 
-Insurance (Prudential Supervision) Act 2010 (2010 No 111): [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612)
+Insurance (Prudential Supervision) Act 2010 (2010 No 111): [sections 239(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478610), [241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612)
 
 Property Law Act 2007 (2007 No 91): [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644)
 
