@@ -9,9 +9,9 @@ assent: "1955-10-07"
 
 # Mutual Insurance Act 1955
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/23-mutual-insurance-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/23-mutual-insurance-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/23-mutual-insurance-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/23/en/2008-09-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/23-mutual-insurance-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/23-mutual-insurance-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/23-mutual-insurance-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/23/en/2012-03-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 September 2008
+**Version as at:** 7 March 2012
 
 **Assent:** 7 October 1955
 
@@ -19,7 +19,13 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
-This Act is administered in the Ministry of Commerce
+This Act is administered in the Ministry of Commerce.
+
+<details><summary>Amendment history</summary>
+
+- Mutual Insurance Act 1955: repealed, on 7 March 2012, by [section 240(c)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478611) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+
+</details>
 
 An Act to consolidate and amend certain enactments of the General Assembly relating to mutual insurance associations
 
@@ -35,30 +41,30 @@ This Act may be cited as the Mutual Insurance Act 1955.
 
 In this Act, unless the context otherwise requires,—
 
-**Agriculture** means the cultivation of the soil for the production of food products and other useful products of the soil; and includes the use of land for horticultural or pastoral purposes, or for the keeping of pigs, bees, or poultry
+**agriculture** means the cultivation of the soil for the production of food products and other useful products of the soil; and includes the use of land for horticultural or pastoral purposes, or for the keeping of pigs, bees, or poultry
 
-**Association** means one of the mutual insurance associations specified in Schedule [1](#DLM289303) to this Act, or a mutual insurance association incorporated under this Act
+**association** means one of the mutual insurance associations specified in [Schedule 1](#DLM289303) to this Act, or a mutual insurance association incorporated under this Act
 
-**Board**, in relation to any association, means the Board of Directors of that association
+**board**, in relation to any association, means the Board of Directors of that association
 
-**City or borough** includes that part of the district of a district council that before the constitution of the district was or formed part of a city or borough
+**city or borough** includes that part of the district of a district council that before the constitution of the district was or formed part of a city or borough
 
 <details><summary>Amendment history</summary>
 
-- City or borough: this definition was inserted, as from 1 April 1980, by section [8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) Local Government Amendment Act 1979 (1979 No 59).
+- City or borough: this definition was inserted, as from 1 April 1980, by [section 8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) Local Government Amendment Act 1979 (1979 No 59).
 
 </details>
 
-**Farm** means an area of not less than 5 acres of land which is in the occupation of one person or of more than one person jointly or as tenants in common and is used exclusively or principally for the purposes of agriculture
+**farm** means an area of not less than 5 acres of land which is in the occupation of one person or of more than one person jointly or as tenants in common and is used exclusively or principally for the purposes of agriculture
 
-**Financial year** means a period of 12 months ending with the 31st day of March
+**financial year** means a period of 12 months ending with the 31st day of March
 
-**Fully detached building** means—
+**fully detached building** means—
 
-- (a) A building the exterior walls of which are constructed principally of brick, concrete, stone, or other fire resistant material, and which is situated at a distance of not less than 10 feet from the nearest other building not owned by the same owner; or
-- (b) Any other building situated at a distance of not less than 30 feet from the nearest other building not owned by the same owner:
+- (a) a building the exterior walls of which are constructed principally of brick, concrete, stone, or other fire resistant material, and which is situated at a distance of not less than 10 feet from the nearest other building not owned by the same owner; or
+- (b) any other building situated at a distance of not less than 30 feet from the nearest other building not owned by the same owner
 
-**Isolated property** means property which is situated on a farm or which is a fully detached building not situated in a city or borough or which is usually kept in a fully detached building not situated in a city or borough; and includes the buildings, and property that is usually kept therein machinery, and plant of any co-operative dairy company registered as such under the Co-operative Dairy Companies Act 1949
+**isolated property** means property which is situated on a farm or which is a fully detached building not situated in a city or borough or which is usually kept in a fully detached building not situated in a city or borough; and includes the buildings, and property that is usually kept therein machinery, and plant of any co-operative dairy company registered as such under the Co-operative Dairy Companies Act 1949
 
 <details><summary>Amendment history</summary>
 
@@ -68,37 +74,35 @@ In this Act, unless the context otherwise requires,—
 
 **Life insurance** includes endowment and annuity contracts
 
-**Member**, in relation to any association, means a person whose name is for the time being entered in the association's register of members in accordance with section [9](#DLM288786) of this Act
+**member**, in relation to any association, means a person whose name is for the time being entered in the association's register of members in accordance with [section 9](#DLM288786) of this Act
 
 **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
 <details><summary>Amendment history</summary>
 
 - Minister: the original definition was substituted, as from 25 November 1977, by section 2 of the Mutual Insurance Amendment Act 1977 (1977 No 74).
-- Minister: this definition was substituted, as from 1 October 1995, by section [10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- Minister: this definition was substituted, as from 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) Department of Justice (Restructuring) Act 1995 (1995 No 39).
 
 </details>
 
-**Personal accident insurance** means insurance of a member of an association in respect of any accident which may happen to him, or any disease, disability, or change of physical or mental condition which he may contract or suffer
+**personal accident insurance** means insurance of a member of an association in respect of any accident which may happen to him, or any disease, disability, or change of physical or mental condition which he may contract or suffer
 
-**Premium note** means an undertaking in the form set out in Schedule [2](#DLM289304) to this Act
+**premium note** means an undertaking in the form set out in [Schedule 2](#DLM289304) to this Act
 
 **Registrar** means the Registrar of Companies; and, in relation to any association or proposed association, includes the Assistant Registrar of Companies for the district within which the principal place of business of the association is or will be situated
 
-**Subscriber**, in relation to any association or proposed association, means a person who has subscribed the declaration specified in paragraph [(a)](#DLM288773) of subsection (1) of section 4 of this Act in connection with the formation of the association
+**subscriber**, in relation to any association or proposed association, means a person who has subscribed the declaration specified in paragraph (a) of subsection (1) of section 4 of this Act in connection with the formation of the association
 
-**territorial authority** means a territorial authority within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)
+**territorial authority** means a territorial authority within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872).
 
 <details><summary>Amendment history</summary>
 
-- Territorial authority: this definition was inserted, as from 1 April 1980, by section [8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) Local Government Amendment Act 1979 (1979 No 59).
-- Territorial authority: this definition was substituted, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+- Territorial authority: this definition was inserted, as from 1 April 1980, by [section 8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) Local Government Amendment Act 1979 (1979 No 59).
+- Territorial authority: this definition was substituted, as from 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* [sections 273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
 
 </details>
 
-<a id="DLM288768"></a>
-
-## Part Constitution of associations
+### Constitution of associations
 
 <a id="DLM288769"></a>
 
@@ -106,17 +110,17 @@ In this Act, unless the context otherwise requires,—
 
 (1) The persons eligible for membership of an association shall comprise:
 
-- (a) Any owner or occupier of any farm:
-- (b) Any owner or occupier of any isolated property:
-- (c) Any co-operative dairy company registered as such under the Co-operative Dairy Companies Act 1949:
-- (d) Any employee of any such co-operative dairy company:
-- (e) Any body corporate or other organisation the principal object of which is to foster the social or economic welfare of persons living on farms or outside the boundaries of cities and boroughs:
-- (f) Any employee of any such body corporate or other organisation:
+- (a) any owner or occupier of any farm:
+- (b) any owner or occupier of any isolated property:
+- (c) any co-operative dairy company registered as such under the Co-operative Dairy Companies Act 1949:
+- (d) any employee of any such co-operative dairy company:
+- (e) any body corporate or other organisation the principal object of which is to foster the social or economic welfare of persons living on farms or outside the boundaries of cities and boroughs:
+- (f) any employee of any such body corporate or other organisation:
 - (g) the wife, husband, civil union partner, or de facto partner of any member of the association and the widow, widower, surviving civil union partner, or surviving de facto partner of any person who was a member of the association at his or her death.
 
 (2) For the purposes of this section the principal object of a body corporate or organisation means the principal business or activity for the time being carried on by the body corporate or organisation, notwithstanding that it may have authority to carry on any other activity or business.
 
-(3) Subject to the provisions of section [10](#DLM288787) of this Act, a person who has duly become a member of an association, whether before or after the commencement of this Act, may continue to be a member thereof notwithstanding that he has subsequently ceased to be eligible for membership thereof under the provisions of this section.
+(3) Subject to the provisions of [section 10](#DLM288787) of this Act, a person who has duly become a member of an association, whether before or after the commencement of this Act, may continue to be a member thereof notwithstanding that he has subsequently ceased to be eligible for membership thereof under the provisions of this section.
 
 (4) Unless express provision is made to the contrary in the memorandum of association or articles of association of any co-operative dairy company registered as such under the Co-operative Dairy Companies Act 1949, it shall have power to become a member of an association and to give any premium note which may be required in order to obtain any insurance cover from the association.
 
@@ -126,7 +130,7 @@ In this Act, unless the context otherwise requires,—
 
 - The original subsection (1)(f) was inserted, as from 16 October 1964, by section 2 Mutual Insurance Amendment Act 1964 (1964 No 14).
 - Subsection (1)(f) was substituted, and subsection (1)(g) was inserted, as from 21 October 1982, by section 3 Mutual Insurance Amendment Act 1982 (1982 No 30).
-- Subsection (1)(g) was substituted, as from 26 April 2005, by section [7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) Relationships (Statutory References) Act 2005 (2005 No 3).
+- Subsection (1)(g) was substituted, as from 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) Relationships (Statutory References) Act 2005 (2005 No 3).
 
 </details>
 
@@ -136,11 +140,11 @@ In this Act, unless the context otherwise requires,—
 
 (1) An application to the Governor-General for the grant of a warrant for the formation of an association may be made in any case where—
 
-- (a) Two hundred or more persons who are eligible for membership of the association have subscribed their names to a declaration which—
-  - (i) Declares that they have bound themselves to form an association for the purpose of mutual insurance against fire or lightning or explosion, and to effect insurance against those risks with the proposed association amounting to not less than the sum specified as regards each subscriber and not less than $400,000 in the aggregate; and
-  - (ii) States the proposed name of the association (of which name the words **Mutual Insurance Association** shall form part), the territorial authority district where its principal place of business will be situated, and the name of the interim secretary of the association; and
-- (b) That declaration has been filed with the Registrar, and a copy thereof has been served on Public Trust; and
-- (c) At the time of the filing of the last-mentioned declaration or subsequently, there has been filed with the Registrar a statutory declaration by a solicitor of the High Court engaged in the formation of the association, or by the said interim secretary, that he believes that all of the subscribers are eligible for membership of the proposed association, and that all of the requirements of this section have been complied with.
+- (a) two hundred or more persons who are eligible for membership of the association have subscribed their names to a declaration which—
+  - (i) declares that they have bound themselves to form an association for the purpose of mutual insurance against fire or lightning or explosion, and to effect insurance against those risks with the proposed association amounting to not less than the sum specified as regards each subscriber and not less than $400,000 in the aggregate; and
+  - (ii) states the proposed name of the association (of which name the words **Mutual Insurance Association** shall form part), the territorial authority district where its principal place of business will be situated, and the name of the interim secretary of the association; and
+- (b) that declaration has been filed with the Registrar, and a copy thereof has been served on Public Trust; and
+- (c) at the time of the filing of the last-mentioned declaration or subsequently, there has been filed with the Registrar a statutory declaration by a solicitor of the High Court engaged in the formation of the association, or by the said interim secretary, that he believes that all of the subscribers are eligible for membership of the proposed association, and that all of the requirements of this section have been complied with.
 
 (2) The declaration by the subscribers may also state the number and names of the subscribers selected as the first directors of the association.
 
@@ -150,8 +154,8 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(a)(ii) was amended, as from 1 April 1980, by section [8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) Local Government Amendment Act 1979 (1979 No 59) by substituting the words “territorial authority district” for the words “city, borough, or town district”.
-- Subsection (1)(b) was amended, as from 1 March 2002, by section [170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100) by substituting the words “Public Trust” for the words “the Public Trustee”. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109325) [Public Trust Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109320) (SR 2002/11).
+- Subsection (1)(a)(ii) was amended, as from 1 April 1980, by [section 8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) Local Government Amendment Act 1979 (1979 No 59) by substituting the words “territorial authority district” for the words “city, borough, or town district”.
+- Subsection (1)(b) was amended, as from 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100) by substituting the words “Public Trust” for the words “the Public Trustee”. *See* [clause 2](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109325) [Public Trust Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109320) (SR 2002/11).
 
 </details>
 
@@ -168,8 +172,8 @@ In this Act, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - The reference to the Companies Act 1955, in subsection (1) was substituted, as from 1 January 1957, for a reference to the Companies Act 1933 pursuant to section 474(1) Companies Act 1955 (1955 No 63).
-- Subsection (1) was amended, as from 1 July 1994, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16) by inserting the words “, the Companies Act 1993,”.
-- Subsection (2) was amended, as from 1 April 1980, by section [8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) Local Government Amendment Act 1979 (1979 No 59) by substituting the words “territorial authority district” for the words “city, borough, or town district”.
+- Subsection (1) was amended, as from 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16) by inserting the words “, the Companies Act 1993,”.
+- Subsection (2) was amended, as from 1 April 1980, by [section 8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) Local Government Amendment Act 1979 (1979 No 59) by substituting the words “territorial authority district” for the words “city, borough, or town district”.
 
 </details>
 
@@ -187,7 +191,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was amended, as from 1 April 1980, by section [8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) Local Government Amendment Act 1979 (1979 No 59) by substituting the words “territorial authority district” for the words “city, borough, or town district”.
+- Subsection (2) was amended, as from 1 April 1980, by [section 8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) Local Government Amendment Act 1979 (1979 No 59) by substituting the words “territorial authority district” for the words “city, borough, or town district”.
 
 </details>
 
@@ -203,7 +207,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 1 April 1980, by section [8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) Local Government Amendment Act 1979 (1979 No 59) by substituting the words “territorial authority district” for the words “city, borough, or town district”.
+- Subsection (1) was amended, as from 1 April 1980, by [section 8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) Local Government Amendment Act 1979 (1979 No 59) by substituting the words “territorial authority district” for the words “city, borough, or town district”.
 
 </details>
 
@@ -223,7 +227,7 @@ Provided that, where the name of the association is changed, the words **Mutual 
 
 <details><summary>Amendment history</summary>
 
-- Subsections (1) and (3) were amended, as from 1 April 1980, by section [8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) Local Government Amendment Act 1979 (1979 No 59) by substituting the words “territorial authority district” for the words “city, borough, or town district”.
+- Subsections (1) and (3) were amended, as from 1 April 1980, by [section 8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) Local Government Amendment Act 1979 (1979 No 59) by substituting the words “territorial authority district” for the words “city, borough, or town district”.
 
 </details>
 
@@ -257,11 +261,11 @@ Provided that, where the name of the association is changed, the words **Mutual 
 
 An association may from time to time, either solely or jointly with any other person or association,—
 
-- (a) Acquire by purchase, lease, sublease, or otherwise any land or interest in land with or without any building, or any building or structure or any part of any building or structure, or any interest therein:
-- (b) Dispose of by sale, lease, sublease, or otherwise any land or interest in land, or any building or structure or any part of any building or structure, or any interest therein:
-- (c) Erect, alter, or improve any building or structure on any land acquired by that association:
-- (d) Enter into arrangements concerning the management and occupation of any land or any interest in land, or any building or structure or part of any building or structure, or interest therein on such terms and conditions as shall be mutually agreed upon between the association and any other person or association:
-- (e) Mortgage or otherwise charge any land or any interest in land.
+- (a) acquire by purchase, lease, sublease, or otherwise any land or interest in land with or without any building, or any building or structure or any part of any building or structure, or any interest therein:
+- (b) dispose of by sale, lease, sublease, or otherwise any land or interest in land, or any building or structure or any part of any building or structure, or any interest therein:
+- (c) erect, alter, or improve any building or structure on any land acquired by that association:
+- (d) enter into arrangements concerning the management and occupation of any land or any interest in land, or any building or structure or part of any building or structure, or interest therein on such terms and conditions as shall be mutually agreed upon between the association and any other person or association:
+- (e) mortgage or otherwise charge any land or any interest in land.
 
 <details><summary>Amendment history</summary>
 
@@ -289,24 +293,24 @@ An association may from time to time, either solely or jointly with any other pe
 
 (1) An association shall also have power to be a member of and to hold shares in any one or more of the following companies:
 
-- (a) Any company which has as its principal business the business of writing, effecting, or arranging insurance relating to the primary industries of New Zealand:
-- (b) Any company if—
-  - (i) All members of that company, or all members thereof excepting one, are associations or trustees of associations; and
-  - (ii) The principal object of that company is to hold shares in any company which has as its principal business the business of writing, effecting, or arranging insurance relating to the primary industries of New Zealand:
-- (c) Any company which may hold land if—
-  - (i) The other member or members of the company are bodies corporate or other organisations whose principal business or activity is related to or connected with farms or persons living on farms or outside the boundaries of cities and boroughs; and
-  - (ii) The association and other member or members of the company have or propose to establish on land held by the company offices for the transaction of their respective businesses:
-- (d) Any company the principal business of which is the provision for the primary industries of New Zealand of any or all of the following:
-  - (i) Financial services:
-  - (ii) Services as a trustee:
-  - (iii) Services as a real estate agent.
+- (a) any company which has as its principal business the business of writing, effecting, or arranging insurance relating to the primary industries of New Zealand:
+- (b) any company if—
+  - (i) all members of that company, or all members thereof excepting one, are associations or trustees of associations; and
+  - (ii) the principal object of that company is to hold shares in any company which has as its principal business the business of writing, effecting, or arranging insurance relating to the primary industries of New Zealand:
+- (c) any company which may hold land if—
+  - (i) the other member or members of the company are bodies corporate or other organisations whose principal business or activity is related to or connected with farms or persons living on farms or outside the boundaries of cities and boroughs; and
+  - (ii) the association and other member or members of the company have or propose to establish on land held by the company offices for the transaction of their respective businesses:
+- (d) any company the principal business of which is the provision for the primary industries of New Zealand of any or all of the following:
+  - (i) financial services:
+  - (ii) services as a trustee:
+  - (iii) services as a real estate agent.
 
 (2) The Board, on behalf of the association, may from time to time—
 
-- (a) Sell or mortgage the association's shares in any such company:
-- (b) Subscribe for, accept, or take up any bonus shares or other rights or benefits issued or given by any such company:
-- (c) Agree to any amalgamation or reconstruction of any such company and take up shares in any such amalgamated or reconstructed company if the amalgamated or reconstructed company is a company in which the association is empowered to hold shares pursuant to subsection [(1)](#DLM288794) of this section:
-- (d) Appoint a representative or representatives to accept a seat or seats on the Board of Directors of any such company or any amalgamated or reconstructed company.
+- (a) sell or mortgage the association's shares in any such company:
+- (b) subscribe for, accept, or take up any bonus shares or other rights or benefits issued or given by any such company:
+- (c) agree to any amalgamation or reconstruction of any such company and take up shares in any such amalgamated or reconstructed company if the amalgamated or reconstructed company is a company in which the association is empowered to hold shares pursuant to subsection (1) of this section:
+- (d) appoint a representative or representatives to accept a seat or seats on the Board of Directors of any such company or any amalgamated or reconstructed company.
 
 <details><summary>Amendment history</summary>
 
@@ -317,9 +321,7 @@ An association may from time to time, either solely or jointly with any other pe
 
 </details>
 
-<a id="DLM288799"></a>
-
-## Part Insurance by associations
+### Insurance by associations
 
 <a id="DLM289000"></a>
 
@@ -337,7 +339,7 @@ An association may from time to time, either solely or jointly with any other pe
 
 The Governor-General may from time to time, by Order in Council, make regulations for the extension, subject to such conditions and restrictions as he thinks fit, of the powers of an association to grant to its members such other kinds of insurance (except life insurance) as shall be specified in the regulations.
 
-1913 No 39 s 2; [1948 No 77](../1948/77-statutes-amendment-act-1948.md#DLM255043) s [32](../1948/77-statutes-amendment-act-1948.md#DLM255081)
+1913 No 39 s 2; [1948 No 77](../1948/77-statutes-amendment-act-1948.md#DLM255043) [s 32](../1948/77-statutes-amendment-act-1948.md#DLM255081)
 
 <a id="DLM289002"></a>
 
@@ -351,26 +353,26 @@ Provided that nothing in this subsection shall authorise an association to grant
 
 (3) In determining whether an association has a reasonable margin of solvency within the meaning of this section, the Minister shall have regard to—
 
-- (a) The amount by which its realisable assets (other than goodwill and money due by its members) exceeds the total of its liabilities, other than contingent or prospective liabilities in respect of events that have not yet happened; and
-- (b) The total amount due under current premium notes which the association holds from its members.
+- (a) the amount by which its realisable assets (other than goodwill and money due by its members) exceeds the total of its liabilities, other than contingent or prospective liabilities in respect of events that have not yet happened; and
+- (b) the total amount due under current premium notes which the association holds from its members.
 
-(4) An association shall be deemed to have a reasonable margin of solvency within the meaning of this section if, in the opinion of the Minister, whose decision shall be final and binding on all persons, the total of the amounts specified in subsection [(3)](#DLM289002) of this section is not less than $150,000, and neither of those amounts is less than $50,000.
+(4) An association shall be deemed to have a reasonable margin of solvency within the meaning of this section if, in the opinion of the Minister, whose decision shall be final and binding on all persons, the total of the amounts specified in subsection (3) of this section is not less than $150,000, and neither of those amounts is less than $50,000.
 
 <a id="DLM289003"></a>
 
-#### 15 Additional powers when deposits made under [Insurance Companies' Deposits Act 1953](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/50-insurance-companies-deposits-act-1953.md)
+#### 15 Additional powers when deposits made under Insurance Companies' Deposits Act 1953
 
-(1) If an association has deposits with Public Trust under the [Insurance Companies' Deposits Act 1953](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/50-insurance-companies-deposits-act-1953.md) amounting to $45,000 in respect of the kind of insurance business described in Schedule [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/50-insurance-companies-deposits-act-1953.md) to that Act as class 1, and to $45,000 in respect of the kind of insurance business therein described as class 2, and amounting to $10,000 in respect of the kinds of insurance business therein described as class 4, and if the Minister has published in the *Gazette* a notice that he is satisfied that the association has realisable assets (including such deposits but not including goodwill or money due by its members) the value of which exceeds the total amount of its liabilities (other than contingent or prospective liabilities in respect of events that have not yet happened) by not less than $100,000 and that the association holds current premium notes from its members under which a total amount of not less than $50,000 is due, and if that notice has not been revoked, then the association shall have power to grant to its members insurance covers of all kinds except life insurance:
+(1) If an association has deposits with Public Trust under the [Insurance Companies' Deposits Act 1953](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/50-insurance-companies-deposits-act-1953.md) amounting to $45,000 in respect of the kind of insurance business described in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/50-insurance-companies-deposits-act-1953.md) to that Act as class 1, and to $45,000 in respect of the kind of insurance business therein described as class 2, and amounting to $10,000 in respect of the kinds of insurance business therein described as class 4, and if the Minister has published in the *Gazette* a notice that he is satisfied that the association has realisable assets (including such deposits but not including goodwill or money due by its members) the value of which exceeds the total amount of its liabilities (other than contingent or prospective liabilities in respect of events that have not yet happened) by not less than $100,000 and that the association holds current premium notes from its members under which a total amount of not less than $50,000 is due, and if that notice has not been revoked, then the association shall have power to grant to its members insurance covers of all kinds except life insurance:
 
-Provided that the association shall not undertake the kind of insurance business described in Schedule [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/50-insurance-companies-deposits-act-1953.md) to the [Insurance Companies' Deposits Act 1953](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/50-insurance-companies-deposits-act-1953.md) as class 3 unless it has made a further deposit with Public Trust under that Act amounting to $20,000.
+Provided that the association shall not undertake the kind of insurance business described in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/50-insurance-companies-deposits-act-1953.md) to the [Insurance Companies' Deposits Act 1953](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/50-insurance-companies-deposits-act-1953.md) as class 3 unless it has made a further deposit with Public Trust under that Act amounting to $20,000.
 
 (2) The insurance covers which may be granted under the power conferred by this section may relate to isolated property or other property or to risks not connected with property.
 
 (3) Notwithstanding anything to the contrary in the [Insurance Companies' Deposits Act 1953](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/50-insurance-companies-deposits-act-1953.md)—
 
-- (a) An association may make any such deposit with Public Trust:
+- (a) an association may make any such deposit with Public Trust:
 - (b) Public Trust shall accept any such deposit if it is offered to it:
-- (c) All the provisions of that Act, so far as they are applicable and with the necessary modifications, shall apply to any deposits made under this subsection.
+- (c) all the provisions of that Act, so far as they are applicable and with the necessary modifications, shall apply to any deposits made under this subsection.
 
 (4) Any such notice may at any time be revoked by the Minister by a further notice in the *Gazette* if in his opinion the circumstances are no longer such that publication of such a notice in respect of the association would be justified or for any other reason which seems to him sufficient; and thereupon no further insurances shall be granted by the association in reliance on the provisions of this section.
 
@@ -378,9 +380,9 @@ Provided that the association shall not undertake the kind of insurance business
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 1 March 2002, by section [170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100) by substituting the words “Public Trust” for the words “the Public Trustee” wherever they occur. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109325) [Public Trust Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109320) (SR 2002/11).
-- Subsection (3) was amended, as from 1 March 2002, by section [170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100) by substituting the words “Public Trust” for the words “the Public Trustee” (or “The Public Trustee”) wherever they occur.
-- Subsection (3)(b) was amended, as from 1 March 2002, by section [170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100) by substituting the word “it” for the word “him”.
+- Subsection (1) was amended, as from 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100) by substituting the words “Public Trust” for the words “the Public Trustee” wherever they occur. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109325) [Public Trust Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109320) (SR 2002/11).
+- Subsection (3) was amended, as from 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100) by substituting the words “Public Trust” for the words “the Public Trustee” (or “The Public Trustee”) wherever they occur.
+- Subsection (3)(b) was amended, as from 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100) by substituting the word “it” for the word “him”.
 
 </details>
 
@@ -408,17 +410,17 @@ Where, before the 30th day of June 1954, an association has granted an insurance
 
 #### 18 Premium note
 
-(1) Except as provided in subsection [(5)](#DLM289010) of this section, no insurance cover (other than provisional insurance cover for a term not exceeding 2 months) shall be granted by an association to a member unless the association holds a premium note signed by the member.
+(1) Except as provided in subsection (5) of this section, no insurance cover (other than provisional insurance cover for a term not exceeding 2 months) shall be granted by an association to a member unless the association holds a premium note signed by the member.
 
 (2) The amount of the premium note so required shall be as determined by the Board either generally or in any special case:
 
-Provided that, except as provided in subsections [(3)](#DLM289010) and [(4)](#DLM289010) of this section, the amount of the premium note in respect of each insurance cover granted by an association shall not be less than 5 times the amount of the cash premium payable in respect thereof for the first year of insurance or for the term of the policy if it is not more than a year; and the premium note, or the total of the current premium notes, required from each member to whom any insurance cover has been granted by an association shall be for not less than $40.
+Provided that, except as provided in subsections (3) and (4) of this section, the amount of the premium note in respect of each insurance cover granted by an association shall not be less than 5 times the amount of the cash premium payable in respect thereof for the first year of insurance or for the term of the policy if it is not more than a year; and the premium note, or the total of the current premium notes, required from each member to whom any insurance cover has been granted by an association shall be for not less than $40.
 
-(3) If a notice under section [14](#DLM289002) of this Act has been published in respect of any association and has not been revoked, the Board may determine that the amount of the premium note required from each member to whom an insurance cover is granted shall be such sum as is from time to time fixed by the Board (not being less than $20) and that only one such premium note need be current in respect of each such member, notwithstanding that more than one insurance cover may be granted to him.
+(3) If a notice under [section 14](#DLM289002) of this Act has been published in respect of any association and has not been revoked, the Board may determine that the amount of the premium note required from each member to whom an insurance cover is granted shall be such sum as is from time to time fixed by the Board (not being less than $20) and that only one such premium note need be current in respect of each such member, notwithstanding that more than one insurance cover may be granted to him.
 
-(4) While an association is authorised to exercise the extended powers mentioned in section [15](#DLM289003) of this Act, the Board may determine that the amount of the premium note required from each member to whom an insurance cover is granted shall be such sum as is from time to time fixed by the Board (not being less than $10) and that only one such premium note need be current in respect of each such member, notwithstanding that more than one insurance cover may be granted to him.
+(4) While an association is authorised to exercise the extended powers mentioned in [section 15](#DLM289003) of this Act, the Board may determine that the amount of the premium note required from each member to whom an insurance cover is granted shall be such sum as is from time to time fixed by the Board (not being less than $10) and that only one such premium note need be current in respect of each such member, notwithstanding that more than one insurance cover may be granted to him.
 
-(5) If any company or other body corporate or organisation which is a member of an association desires to obtain an insurance cover from the association but has no power to give the necessary premium note, then the Board may accept a premium note signed by a member or members of the company, body corporate, or organisation instead of a premium note from it; and for that purpose the necessary alterations shall be made in the form of the premium note as set out in Schedule [2](#DLM289304) to this Act.
+(5) If any company or other body corporate or organisation which is a member of an association desires to obtain an insurance cover from the association but has no power to give the necessary premium note, then the Board may accept a premium note signed by a member or members of the company, body corporate, or organisation instead of a premium note from it; and for that purpose the necessary alterations shall be made in the form of the premium note as set out in [Schedule 2](#DLM289304) to this Act.
 
 1908 No 125 s 32
 
@@ -432,19 +434,19 @@ Provided that, except as provided in subsections [(3)](#DLM289010) and [(4)](#DL
 
 #### 18A Transfer of insurance cover granted by a subsidiary
 
-(1) For the purposes of this section, a subsidiary of an association is a company that is a subsidiary of that association for the purpose of sections 158 and 158A of the Companies Act 1955 or sections [5](../1993/105-companies-act-1993.md#DLM319999) and [6](../1993/105-companies-act-1993.md#DLM320101) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), as the case may be.
+(1) For the purposes of this section, a subsidiary of an association is a company that is a subsidiary of that association for the purpose of sections 158 and 158A of the Companies Act 1955 or [sections 5](../1993/105-companies-act-1993.md#DLM319999) and [6](../1993/105-companies-act-1993.md#DLM320101) of the Companies Act 1993, as the case may be.
 
-(2) Where an insured under any insurance cover granted by a subsidiary of an association wishes to renew that cover in the name of the association as insurer, the association shall be deemed to hold the signed premium note required by section [18](#DLM289010) of this Act if (before or after the commencement of this section) the insured—
+(2) Where an insured under any insurance cover granted by a subsidiary of an association wishes to renew that cover in the name of the association as insurer, the association shall be deemed to hold the signed premium note required by [section 18](#DLM289010) of this Act if (before or after the commencement of this section) the insured—
 
-- (a) Has agreed to become a member of the association; and
-- (b) Has been given written notice—
-  - (i) Setting out the terms of the premium note which, but for this section, the association would have had to obtain from the insured before renewing the insurance cover in the name of the association as insurer; and
-  - (ii) Stating that, if the insured renews the insurance cover in the name of the association as insurer, the association will be deemed to hold a premium note in those terms signed by him.
+- (a) has agreed to become a member of the association; and
+- (b) has been given written notice—
+  - (i) setting out the terms of the premium note which, but for this section, the association would have had to obtain from the insured before renewing the insurance cover in the name of the association as insurer; and
+  - (ii) stating that, if the insured renews the insurance cover in the name of the association as insurer, the association will be deemed to hold a premium note in those terms signed by him.
 
 <details><summary>Amendment history</summary>
 
 - This section was inserted, as from 19 October 1978, by section 3 of the Mutual Insurance Amendment Act 1978 (1978 No 113).
-- Subsection (1) was substituted, as from 1 July 1994, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Subsection (1) was substituted, as from 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 
 </details>
 
@@ -454,11 +456,11 @@ Provided that, except as provided in subsections [(3)](#DLM289010) and [(4)](#DL
 
 (1) For the purposes of meeting the losses and other expenditure of the association, whether already incurred or anticipated, or for the purposes of forming or augmenting the association's reserve fund, the Board may from time to time make calls upon members in respect of any money unpaid on their premium notes.
 
-(2) Subject to the provisions of subsection [(2)](#DLM289070) of section 35 of this Act, any such call may relate either to the whole of the amounts unpaid under the premium notes or to a specified proportion of the amounts of the premium notes.
+(2) Subject to the provisions of subsection (2) of section 35 of this Act, any such call may relate either to the whole of the amounts unpaid under the premium notes or to a specified proportion of the amounts of the premium notes.
 
 (3) The amount of any such call shall be payable within 30 days after notice thereof has been posted to the person liable at his postal address as last known to the association.
 
-(4) If the amount of any call is not paid within that period of 30 days, the association may sue for and recover the amount in any Court of competent jurisdiction, together with costs and with interests upon the sum payable as from the expiration of that period of 30 days at the prescribed rate within the meaning of section [87](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) in force as at the commencement of the period for which such interest is payable.
+(4) If the amount of any call is not paid within that period of 30 days, the association may sue for and recover the amount in any Court of competent jurisdiction, together with costs and with interests upon the sum payable as from the expiration of that period of 30 days at the prescribed rate within the meaning of [section 87](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908 in force as at the commencement of the period for which such interest is payable.
 
 (5) In any proceedings for the recovery of the amount of any such call as aforesaid, a certificate by the association's secretary showing what call has been made, the amount thereby due to the association on any premium note specified in the certificate, and the date of posting of notice of the call to the person liable under the premium note as aforesaid shall, in the absence of proof to the contrary, be taken and received in any Court as sufficient evidence of the matters so certified.
 
@@ -492,8 +494,8 @@ Provided that, except as provided in subsections [(3)](#DLM289010) and [(4)](#DL
 
 Provided that:
 
-- (a) If the person liable under the premium note still has any policy or contract of insurance with the association, the premium note shall continue in force and the association may retain it unless the association holds some other sufficient premium note from that person:
-- (b) Nothing in this subsection shall release any person from liability for the amount of any call already made upon him.
+- (a) if the person liable under the premium note still has any policy or contract of insurance with the association, the premium note shall continue in force and the association may retain it unless the association holds some other sufficient premium note from that person:
+- (b) nothing in this subsection shall release any person from liability for the amount of any call already made upon him.
 
 (2) If an association holds a premium note from a member for a greater amount than is for the time being required, the Board may in its discretion authorise the return of that premium note to that member upon receiving from him such other premium note (if any) as may be required.
 
@@ -517,14 +519,14 @@ Provided that:
 
 (2) Any policy issued by the association and signed by one or more persons shall be valid in favour of any person acting in good faith, notwithstanding—
 
-- (a) Any defect in the appointment of any person who purports to have signed it as a director or employee of the association; or
-- (b) That any director or employee of the association who has signed it has not been authorised by the Board to do so.
+- (a) any defect in the appointment of any person who purports to have signed it as a director or employee of the association; or
+- (b) that any director or employee of the association who has signed it has not been authorised by the Board to do so.
 
-(3) The rights conferred by subsection [(2)](#DLM289020) of this section on a person acting in good faith do not restrict any other rights of that person.
+(3) The rights conferred by subsection (2) of this section on a person acting in good faith do not restrict any other rights of that person.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (3) of the original section 23 was repealed, as from 29 July 1977, by section [16](../1977/14-insurance-law-reform-act-1977.md#DLM442564) Insurance Law Reform Act 1977 (1977 No 14).
+- Subsection (3) of the original section 23 was repealed, as from 29 July 1977, by [section 16](../1977/14-insurance-law-reform-act-1977.md#DLM442564) Insurance Law Reform Act 1977 (1977 No 14).
 - This section was substituted, as from 21 October 1982, by section 6 Mutual Insurance Amendment Act 1982 (1982 No 30).
 
 </details>
@@ -561,9 +563,7 @@ Provided that:
 
 </details>
 
-<a id="DLM289026"></a>
-
-## Part General meetings
+### General meetings
 
 <a id="DLM289027"></a>
 
@@ -587,8 +587,8 @@ Provided that:
 
 (2) Such notice may be given either—
 
-- (a) By being posted to each member at his last known place of abode or business; or
-- (b) By being published in at least one newspaper or farming journal circulating in the district in which the business of the association is conducted.
+- (a) by being posted to each member at his last known place of abode or business; or
+- (b) by being published in at least one newspaper or farming journal circulating in the district in which the business of the association is conducted.
 
 (3) The accidental omission to give notice of a meeting to, or the non-receipt of notice by, any member of the association when notices are posted as aforesaid shall not invalidate the proceedings at any meeting.
 
@@ -600,12 +600,12 @@ Provided that:
 
 (1) All business shall be deemed special that is—
 
-- (a) Transacted at an annual general meeting, with the exception of declaring a rebate, the consideration of the accounts, balance sheets, and the reports of the Board and auditors, the election of directors in the place of those retiring, the fixing of the remuneration of directors, and the appointment of and the fixing of the remuneration of auditors; or
-- (b) Transacted at an extraordinary general meeting.
+- (a) transacted at an annual general meeting, with the exception of declaring a rebate, the consideration of the accounts, balance sheets, and the reports of the Board and auditors, the election of directors in the place of those retiring, the fixing of the remuneration of directors, and the appointment of and the fixing of the remuneration of auditors; or
+- (b) transacted at an extraordinary general meeting.
 
 (2) No business shall be transacted at any general meeting unless a quorum of members is present at the time when the meeting proceeds to business.
 
-(3) Except as provided in subsection [(4)](#DLM289029) of this section, at any general meeting 10 members present in person shall form a quorum.
+(3) Except as provided in subsection (4) of this section, at any general meeting 10 members present in person shall form a quorum.
 
 (4) If within half an hour from the time appointed for the meeting a quorum is not present, the meeting, if convened upon the requisition of members, shall be dissolved; but in any other case it shall stand adjourned to the same day of the next week at the same time and place, or such other day and at such other time and place as the Board may determine, and if at the adjourned meeting a quorum is not present within half an hour from the time appointed for the meeting the members present shall be a quorum.
 
@@ -613,8 +613,8 @@ Provided that:
 
 (6) At any general meeting a resolution put to the vote of the meeting shall be decided on the voices, or on a show of hands if requested by one member, unless a poll is (before or on the declaration of the result of the show of hands) demanded—
 
-- (a) By the chairman; or
-- (b) By at least 2 members present in person or by proxy.
+- (a) by the chairman; or
+- (b) by at least 2 members present in person or by proxy.
 
 (7) Unless a poll is so demanded, a declaration by the chairman that a resolution has been carried or lost, and an entry to that effect in the book containing the minutes of proceedings at general meetings of members, shall be conclusive evidence of the fact without proof of the number or proportion of the votes recorded in favour of or against the resolution.
 
@@ -633,7 +633,7 @@ Provided that:
 
 #### 29 Votes of members
 
-(1) Every member present at a general meeting shall have one vote, except as provided in subsection [(2)](#DLM289008) of section 17 of this Act as regards trustees, and in subsection [(8)](#DLM289029) of section 28 of this Act as regards the chairman of a meeting.
+(1) Every member present at a general meeting shall have one vote, except as provided in subsection (2) of section 17 of this Act as regards trustees, and in subsection (8) of section 28 of this Act as regards the chairman of a meeting.
 
 (2) No member shall be entitled to vote at any general meeting unless all money presently payable by him to the association has been paid.
 
@@ -648,9 +648,9 @@ Provided that:
 <details><summary>Amendment history</summary>
 
 - In the original subsection (4) the Mental Health Act 1969, being the corresponding enactment in force, was substituted for the repealed Mental Health Act 1911, and the reference to the manager was substituted for a reference to the committee by section 129(7) of the Mental Health Act 1969.
-- In subsections (4) and (5) the reference to the Protection of Personal and Property Rights Act 1988 replaced the reference to the Mental Health Act 1969 pursuant to section [113](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM128103) Protection of Personal and Property Rights Act 1988 (1988 No 4).
-- In subsection (5) the reference to the Protection of Personal and Property Rights Act 1988 replaced the reference to the Aged and Infirm Persons Protection Act 1912 pursuant to section [113](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM128103) Protection of Personal and Property Rights Act 1988 (1988 No 4).
-- In subsection (5) the reference to property order was substituted for a reference to protection order pursuant to section [117(3)](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM128108) Protection of Personal and Property Rights Act 1988 (1988 No 4).
+- In subsections (4) and (5) the reference to the Protection of Personal and Property Rights Act 1988 replaced the reference to the Mental Health Act 1969 pursuant to [section 113](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM128103) Protection of Personal and Property Rights Act 1988 (1988 No 4).
+- In subsection (5) the reference to the Protection of Personal and Property Rights Act 1988 replaced the reference to the Aged and Infirm Persons Protection Act 1912 pursuant to [section 113](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM128103) Protection of Personal and Property Rights Act 1988 (1988 No 4).
+- In subsection (5) the reference to property order was substituted for a reference to protection order pursuant to [section 117(3)](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM128108) Protection of Personal and Property Rights Act 1988 (1988 No 4).
 
 </details>
 
@@ -658,7 +658,7 @@ Provided that:
 
 #### 29A Association may authorise proxy voting
 
-An association may, by special resolution passed in the manner prescribed by section [8(2)](#DLM288784) of this Act, authorise proxy voting at meetings of the association.
+An association may, by special resolution passed in the manner prescribed by [section 8(2)](#DLM288784) of this Act, authorise proxy voting at meetings of the association.
 
 <details><summary>Amendment history</summary>
 
@@ -670,7 +670,7 @@ An association may, by special resolution passed in the manner prescribed by sec
 
 #### 29B Provisions applying to proxy voting
 
-(1) This section applies where proxy voting at a meeting of the association is authorised by a special resolution passed under section [29A](#DLM289037) of this Act.
+(1) This section applies where proxy voting at a meeting of the association is authorised by a special resolution passed under [section 29A](#DLM289037) of this Act.
 
 (2) Any member of an association entitled to attend and vote at a meeting of the association shall be entitled to appoint another person (whether a member or not) as his proxy to attend and vote instead of him, and a proxy appointed to attend and vote shall also have the same right as the member to speak at the meeting.
 
@@ -690,9 +690,9 @@ Provided that an officer shall not be liable under this subsection by reason onl
 
 (9) The instrument appointing a proxy and the power of attorney or other authority, if any, under which it is signed or a notarially certified copy of that power or authority shall be deposited at the principal place of business of the association or such other place within New Zealand as is specified for that purpose in the notice convening the meeting, not less than 48 hours before the time for holding the meeting or adjourned meeting at which the person named in the instrument proposes to vote, and in default the instrument of proxy shall not be treated as valid.
 
-(10) An instrument appointing a proxy shall be in the form 1 set out in Schedule [4](#DLM289308) to this Act or a form as near thereto as circumstances admit.
+(10) An instrument appointing a proxy shall be in the form 1 set out in [Schedule 4](#DLM289308) to this Act or a form as near thereto as circumstances admit.
 
-(11) Where it is desired to afford members an opportunity of voting for or against a resolution the instrument appointing a proxy shall be in the form 2 set out in Schedule [4](#DLM289308) to this Act or a form as near thereto as circumstances admit.
+(11) Where it is desired to afford members an opportunity of voting for or against a resolution the instrument appointing a proxy shall be in the form 2 set out in [Schedule 4](#DLM289308) to this Act or a form as near thereto as circumstances admit.
 
 (12) A vote given in accordance with the terms of an instrument of proxy shall be valid notwithstanding the previous death or insanity of the principal or revocation of the proxy or of the authority under which the proxy was executed, if no intimation in writing of such death, insanity, or revocation as aforesaid has been received by the association at the principal place of business of the association before the commencement of the meeting or adjourned meeting at which the proxy is used.
 
@@ -702,9 +702,7 @@ Provided that an officer shall not be liable under this subsection by reason onl
 
 </details>
 
-<a id="DLM289041"></a>
-
-## Part Board of Directors
+### Board of Directors
 
 <a id="DLM289042"></a>
 
@@ -712,7 +710,7 @@ Provided that an officer shall not be liable under this subsection by reason onl
 
 (1) The Board of Directors shall consist of not fewer than 6 nor more than 14 members of the association.
 
-(2) If the number and names of the first directors are not stated in the declaration filed with the Registrar in accordance with section [4](#DLM288773) of this Act, these shall be determined at the first general meeting held in accordance with section [6](#DLM288780) of this Act.
+(2) If the number and names of the first directors are not stated in the declaration filed with the Registrar in accordance with [section 4](#DLM288773) of this Act, these shall be determined at the first general meeting held in accordance with [section 6](#DLM288780) of this Act.
 
 (3) No person shall be qualified to become a director at any time after the holding of the said first general meeting unless he is a member of the association and has property insured against fire with the association to the amount of $1,000 at least.
 
@@ -724,19 +722,19 @@ Provided that an officer shall not be liable under this subsection by reason onl
 
 (7) The association, at the meeting at which a director retires in manner aforesaid, may fill the vacated office by electing a member thereto, and in default the retiring director shall, if offering himself for re-election, be deemed to have been re-elected unless at the meeting it is resolved not to fill the vacated office.
 
-(8) The association may from time to time by ordinary resolution increase or reduce the number of directors within the limits specified in subsection [(1)](#DLM289042) of this section, and may also determine in what rotation the increased or reduced number is to go out of office.
+(8) The association may from time to time by ordinary resolution increase or reduce the number of directors within the limits specified in subsection (1) of this section, and may also determine in what rotation the increased or reduced number is to go out of office.
 
 (9) The Board shall have power at any time, and from time to time, to appoint any member to be a director, either to fill a casual vacancy or as an addition to the existing directors, but so that the total number of directors shall not at any time exceed the number fixed in accordance with this section. Any director so appointed shall hold office only until the next following annual general meeting, and shall then be eligible for re-election, but shall not be taken into account in determining the directors who are to retire by rotation at that meeting.
 
 (10) The office of director shall be vacated if the director,—
 
-- (a) Ceases to be a member of the association or to have property insured against fire with the association to the amount of $1,000 at least; or
-- (b) Without the consent of the association in general meeting, holds any other office of profit under the association; or
-- (c) Becomes bankrupt or makes any arrangement or composition with his creditors generally; or
-- (d) Becomes a person subject to a property order within the meaning of the [Protection of Personal and Property Rights Act 1988](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527) (other than an order under [section 30](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127009) of that Act); or
-- (e) Resigns his office by notice in writing to the association; or
-- (f) Fails to declare, in accordance with section [30B](#DLM289052) of this Act, the nature of his interest in a contract or proposed contract with the association.
-- (g) Absents himself from 3 consecutive regular meetings of the Board without leave being granted by resolution recorded in the minutes.
+- (a) ceases to be a member of the association or to have property insured against fire with the association to the amount of $1,000 at least; or
+- (b) without the consent of the association in general meeting, holds any other office of profit under the association; or
+- (c) becomes bankrupt or makes any arrangement or composition with his creditors generally; or
+- (d) becomes a person subject to a property order within the meaning of the [Protection of Personal and Property Rights Act 1988](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527) (other than an order under [section 30](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127009) of that Act); or
+- (e) resigns his office by notice in writing to the association; or
+- (f) fails to declare, in accordance with [section 30B](#DLM289052) of this Act, the nature of his interest in a contract or proposed contract with the association.
+- (g) absents himself from 3 consecutive regular meetings of the Board without leave being granted by resolution recorded in the minutes.
 
 (10A) A person's office as director is suspended while the director is subject to a property order made under [section 30](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127009) of the Protection of Personal and Property Rights Act 1988 (which relates to temporary orders) and, during that period,—
 
@@ -750,10 +748,10 @@ Provided that an officer shall not be liable under this subsection by reason onl
 (13) The Board may appoint advisory directors under the following conditions:
 
 - (a) *\[Repealed\]*
-- (b) They shall continue in office until the appointment is terminated by the Board:
-- (c) They shall attend meetings of the Board by invitation only:
-- (d) They shall have no voting powers at meetings:
-- (e) They shall receive such fee for their services as may be determined by the Board.
+- (b) they shall continue in office until the appointment is terminated by the Board:
+- (c) they shall attend meetings of the Board by invitation only:
+- (d) they shall have no voting powers at meetings:
+- (e) they shall receive such fee for their services as may be determined by the Board.
 
 1908 No 125 ss 5, 14, 15, 18
 
@@ -763,8 +761,8 @@ Provided that an officer shall not be liable under this subsection by reason onl
 - Section 30(10)(d): amended, on 10 September 2008, by [section 11(2)(a)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404048) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 - Section 30(10)(d): amended, on 10 September 2008, by [section 11(2)(b)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404048) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 - The words “mentally disordered person within the meaning of the Mental Health Act 1969” in subsection (10)(d) were substituted for the words “mentally defective person within the meaning of the Mental Health Act 1911”, as from 1 April 1970, pursuant to section 129(4) Mental Health Act 1969 (1969 No 16) by substituting the reference to a “mentally disordered person” for a reference to a “mentally defective person”.
-- A reference to the Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46) in subsection (10)(d) was substituted for a reference to the Mental Health Act 1969 pursuant to section [137(1)](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM264250) Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46).
-- The words “a person subject to a property order within the meaning of the Protection of Personal and Property Rights Act 1988” in section 10(d) were substituted, as from 1 October 1988, for the words “a protected person under the Aged and Infirm Persons Protection Act” pursuant to section [117(3)](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM128108) Protection of Personal and Property Rights Act 1988 (1988 No 4).
+- A reference to the Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46) in subsection (10)(d) was substituted for a reference to the Mental Health Act 1969 pursuant to [section 137(1)](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM264250) Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46).
+- The words “a person subject to a property order within the meaning of the Protection of Personal and Property Rights Act 1988” in section 10(d) were substituted, as from 1 October 1988, for the words “a protected person under the Aged and Infirm Persons Protection Act” pursuant to [section 117(3)](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM128108) Protection of Personal and Property Rights Act 1988 (1988 No 4).
 - Subsection (10)(f) was substituted, as from 21 October 1982, by section 9(1) Mutual Insurance Amendment Act 1982 (1982 No 30).
 - Section 30(10A): inserted, on 10 September 2008, by [section 11(3)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404048) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 - Subsections (11) and (13)(a) were repealed, as from 21 October 1982, by section 9(2) Mutual Insurance Amendment Act 1982 (1982 No 30).
@@ -775,9 +773,9 @@ Provided that an officer shall not be liable under this subsection by reason onl
 
 #### 30A Regional representation on Board of Directors
 
-(1) Notwithstanding anything to the contrary in this Act except subsections [(1)](#DLM289042), [(3)](#DLM289042), [(4)](#DLM289042), [(5)](#DLM289042), [(6)](#DLM289042), [(9)](#DLM289042), [(10)](#DLM289042), and [(13)](#DLM289042) of section 30, an association may from time to time, by special resolution passed in the manner prescribed by section [8(2)](#DLM288784) of this Act, whether passed before or after the commencement of this section, adopt rules providing for the division of New Zealand into specified regions, and for the election and removal in every specified region of a director or specified number of directors of the Board of Directors of the association.
+(1) Notwithstanding anything to the contrary in this Act except subsections (1), (3), (4), (5), (6), (9), (10), and (13) of section 30, an association may from time to time, by special resolution passed in the manner prescribed by [section 8(2)](#DLM288784) of this Act, whether passed before or after the commencement of this section, adopt rules providing for the division of New Zealand into specified regions, and for the election and removal in every specified region of a director or specified number of directors of the Board of Directors of the association.
 
-(2) An association may in like manner amend or revoke any rules adopted under subsection [(1)](#DLM289049) of this section.
+(2) An association may in like manner amend or revoke any rules adopted under subsection (1) of this section.
 
 (3) No rules adopted under this section, and no amendment or revocation of any such rules, shall take effect until approved by the Governor-General by Order in Council.
 
@@ -820,9 +818,9 @@ Provided that no such notice shall be of effect unless either it is given at a m
 
 A director shall not vote in respect of any contract or arrangement in which he is interested, and if he does so his vote shall not be counted, nor shall he be counted in the quorum present at the meeting, but neither of these prohibitions shall apply to—
 
-- (a) Any arrangement for giving any director any security or indemnity in respect of money lent by him to or obligations undertaken by him for the benefit of the association; or
-- (b) Any arrangement for the giving by the association of any security to a third party in respect of a debt or obligation of the association for which the director himself has assumed responsibility in whole or in part under a guarantee or indemnity or by the deposit of a security; or
-- (c) Any contract or arrangement with any company or other association in which he is interested only as an officer of the company or other association or as a holder of shares or other securities,—
+- (a) any arrangement for giving any director any security or indemnity in respect of money lent by him to or obligations undertaken by him for the benefit of the association; or
+- (b) any arrangement for the giving by the association of any security to a third party in respect of a debt or obligation of the association for which the director himself has assumed responsibility in whole or in part under a guarantee or indemnity or by the deposit of a security; or
+- (c) any contract or arrangement with any company or other association in which he is interested only as an officer of the company or other association or as a holder of shares or other securities,—
 
 and these prohibitions may at any time be suspended or relaxed to any extent in respect of any particular contract, arrangement, or transaction, by the association in general meeting.
 
@@ -862,21 +860,21 @@ and these prohibitions may at any time be suspended or relaxed to any extent in 
 
 (4) The Board shall cause minutes to be made in the books provided for the purpose—
 
-- (a) Of all appointments of executive officers made by the Board:
-- (b) Of the names of the directors present at each meeting of the Board, and of any committee of the directors:
-- (c) Of all resolutions and proceedings at all meetings of the association, and of the Board, and of any committee of directors.
+- (a) of all appointments of executive officers made by the Board:
+- (b) of the names of the directors present at each meeting of the Board, and of any committee of the directors:
+- (c) of all resolutions and proceedings at all meetings of the association, and of the Board, and of any committee of directors.
 
 (5) Subject to such regulations as may be made by the association in general meeting, the Board shall have the following powers in particular, but without limiting the powers elsewhere in this Act conferred on it:
 
-- (a) To appoint and dismiss executive officers and agents of the association and arrange and subsidise schemes of superannuation for employed officers:
-- (b) To purchase or acquire or take on lease property or premises required for the fulfilment of the objects of the association and to sell or grant leases of any property held by the association:
-- (bb) To exercise any of the powers conferred on an association by section [11](#DLM288788) of this Act:
-- (bbb) To purchase, take up, subscribe for, or otherwise acquire shares in any company, being shares which the association is empowered to hold pursuant to section [11B](#DLM288794) of this Act:
-- (c) To arrange for the issue of policies of insurance for terms not exceeding 5 years in duration, upon such conditions as the Board considers fit and for the renewal of such policies whether by the issue of renewal receipts or of new policies:
-- (d) To enter into agreements with any insurance company or underwriters or with the State Insurance General Manager or with another association for one party to the agreement to act as agent for the other for such purposes and to such extent as may be specified in the agreement:
-- (e) To adopt a tariff of rates for insurance and vary the tariff from time to time and to grant rebates in respect of cash premiums:
-- (f) To subscribe to any public, general, or useful object:
-- (g) To do all such things as are incidental or conducive to the attainment of the objects and the exercise of the powers of the association.
+- (a) to appoint and dismiss executive officers and agents of the association and arrange and subsidise schemes of superannuation for employed officers:
+- (b) to purchase or acquire or take on lease property or premises required for the fulfilment of the objects of the association and to sell or grant leases of any property held by the association:
+- (bb) to exercise any of the powers conferred on an association by [section 11](#DLM288788) of this Act:
+- (bbb) to purchase, take up, subscribe for, or otherwise acquire shares in any company, being shares which the association is empowered to hold pursuant to [section 11B](#DLM288794) of this Act:
+- (c) to arrange for the issue of policies of insurance for terms not exceeding 5 years in duration, upon such conditions as the Board considers fit and for the renewal of such policies whether by the issue of renewal receipts or of new policies:
+- (d) to enter into agreements with any insurance company or underwriters or with the State Insurance General Manager or with another association for one party to the agreement to act as agent for the other for such purposes and to such extent as may be specified in the agreement:
+- (e) to adopt a tariff of rates for insurance and vary the tariff from time to time and to grant rebates in respect of cash premiums:
+- (f) to subscribe to any public, general, or useful object:
+- (g) to do all such things as are incidental or conducive to the attainment of the objects and the exercise of the powers of the association.
 
 1908 No 125 ss 21, 22, 24, 26
 
@@ -893,21 +891,21 @@ and these prohibitions may at any time be suspended or relaxed to any extent in 
 
 #### 31A Merger of associations
 
-(1) Notwithstanding section [43](#DLM289095) of this Act, the Board of Directors of any association shall have power to merge their association with another association, and to implement the merger by—
+(1) Notwithstanding [section 43](#DLM289095) of this Act, the Board of Directors of any association shall have power to merge their association with another association, and to implement the merger by—
 
-- (a) Causing their association to—
-  - (i) Transfer all the business, assets, property, premium notes, and policies of their association to the other association: or
-  - (ii) Accept the transfer of all the business, assets, property, premium notes, and policies of the other association; and
-- (b) Executing and performing such acts, deeds, documents, and things as may be necessary or convenient to make or accept the said transfer and to put the merger into full force and effect,—
+- (a) causing their association to—
+  - (i) transfer all the business, assets, property, premium notes, and policies of their association to the other association: or
+  - (ii) accept the transfer of all the business, assets, property, premium notes, and policies of the other association; and
+- (b) executing and performing such acts, deeds, documents, and things as may be necessary or convenient to make or accept the said transfer and to put the merger into full force and effect,—
 
 if at a general meeting of the association, whether held before or after the commencement of this section, three-quarters of the association's members present and voting pass a resolution authorising the merger.
 
 (2) In the event of any such merger and transfer—
 
-- (a) The business, assets, property, premium notes, and policies transferred from one association to another association shall pass to the transferee thereof subject to all charges, encumbrances, estates, and interests affecting the same; and
-- (b) All liabilities of the transferor in respect of the business, assets, property, premium notes, and policies transferred under this section shall be deemed to be liabilities of the transferee thereof; and
-- (c) All premium notes transferred from one association to another association shall have effect, from the time of their transfer, as if they had been made out in favour of the association to which they are transferred; and
-- (d) All members of the association whose business is transferred to another association shall, upon the transfer, become members of the association to which the business is transferred.
+- (a) the business, assets, property, premium notes, and policies transferred from one association to another association shall pass to the transferee thereof subject to all charges, encumbrances, estates, and interests affecting the same; and
+- (b) all liabilities of the transferor in respect of the business, assets, property, premium notes, and policies transferred under this section shall be deemed to be liabilities of the transferee thereof; and
+- (c) all premium notes transferred from one association to another association shall have effect, from the time of their transfer, as if they had been made out in favour of the association to which they are transferred; and
+- (d) all members of the association whose business is transferred to another association shall, upon the transfer, become members of the association to which the business is transferred.
 
 <details><summary>Amendment history</summary>
 
@@ -921,7 +919,7 @@ if at a general meeting of the association, whether held before or after the com
 
 (1) The Board may meet for the despatch of business, adjourn, and otherwise regulate its meetings as it may decide. Questions arising at any meeting shall be decided by a majority of votes. The chairman shall have a deliberative vote and, in the case of an equality of votes, the chairman shall also have a casting vote. The chairman may, and the secretary on the requisition of 3 directors shall, at any time summon a meeting of the Board. It shall not be necessary to give notice of a meeting of the Board to any directors for the time being absent from New Zealand.
 
-(2) The quorum necessary for the transaction of the business of the Board shall be such number of the directors of the Board (not being advisory directors appointed under section [30(13)](#DLM289042) of this Act) as may be fixed by the Board, and unless so fixed shall be four of such directors.
+(2) The quorum necessary for the transaction of the business of the Board shall be such number of the directors of the Board (not being advisory directors appointed under [section 30(13)](#DLM289042) of this Act) as may be fixed by the Board, and unless so fixed shall be four of such directors.
 
 (3) The Board may elect a chairman of its meetings and determine the period for which he is to hold office; but, if no such chairman is elected, or if at any meeting the chairman is not present within 5 minutes after the time appointed for holding the meeting, the directors present may choose one of their number to be chairman of the meeting.
 
@@ -943,9 +941,7 @@ if at a general meeting of the association, whether held before or after the com
 
 The Board shall provide for the safe custody of the seal, which shall only be used by the authority of the directors, and every instrument (not being a policy) to which the seal is affixed shall be signed by a director and shall be countersigned by the secretary or by a second director or by some other person appointed by the Board for the purpose.
 
-<a id="DLM289068"></a>
-
-## Part Financial provisions
+### Financial provisions
 
 <a id="DLM289069"></a>
 
@@ -971,11 +967,11 @@ Provided that only one such call may be made in any financial year and no such c
 
 (4) Money forming part of the reserve fund may be invested in any securities authorised by or under the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) or any other Act for the investment of trust funds, or may remain in a bank on fixed deposit or in a current account.
 
-(5) Without restricting the provisions of subsection [(4)](#DLM289070) of this section it is hereby declared that money forming part of the reserve fund may from time to time be invested in stock or shares or debentures or notes, whether the notes are registered or unregistered, and whether or not they convey the right to conversion to shares, of any company, whether incorporated in New Zealand or elsewhere, if—
+(5) Without restricting the provisions of subsection (4) of this section it is hereby declared that money forming part of the reserve fund may from time to time be invested in stock or shares or debentures or notes, whether the notes are registered or unregistered, and whether or not they convey the right to conversion to shares, of any company, whether incorporated in New Zealand or elsewhere, if—
 
-- (a) The exercise of the power of investment conferred by this subsection has been authorised by an unrevoked special resolution (as defined in subsection [(2)](#DLM288784) of section 8 of this Act) of the association; and
-- (b) The stock or shares or debentures or notes are quoted on the official list of a registered exchange (within the meaning of section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md); and
-- (c) The total of the money invested under the authority of this subsection does not exceed one-quarter of the amount of the reserve fund.
+- (a) the exercise of the power of investment conferred by this subsection has been authorised by an unrevoked special resolution (as defined in subsection (2) of section 8 of this Act) of the association; and
+- (b) the stock or shares or debentures or notes are quoted on the official list of a registered exchange (within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988; and
+- (c) the total of the money invested under the authority of this subsection does not exceed one-quarter of the amount of the reserve fund.
 
 1908 No 125 ss 29, 52
 
@@ -983,7 +979,7 @@ Provided that only one such call may be made in any financial year and no such c
 
 - In subsection (4) the Trustee Act 1956, being the corresponding enactment in force, has been substituted for the repealed Trustee Act 1908.
 - Subsection (5) was inserted, as from 16 October 1964, by section 3 Mutual Insurance Amendment Act 1964 (1964 No 14).
-- Subsection (5)(b) was amended, as from 1 December 2002, by section [30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) Securities Markets Amendment Act 2002 (2002 No 44) by substituting the words “a registered exchange (within the meaning of section 2(1) of the Securities Markets Act 1988” for the words “any stock exchange in New Zealand”.
+- Subsection (5)(b) was amended, as from 1 December 2002, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) Securities Markets Amendment Act 2002 (2002 No 44) by substituting the words “a registered exchange (within the meaning of section 2(1) of the Securities Markets Act 1988” for the words “any stock exchange in New Zealand”.
 
 </details>
 
@@ -993,7 +989,7 @@ Provided that only one such call may be made in any financial year and no such c
 
 (1) The association may borrow money for such period and upon such conditions as may be agreed upon, and may give security for any money so borrowed over the whole or any part of its assets, including premium notes.
 
-(2) Money shall not be so borrowed except for the purpose of paying ascertained liabilities under policies or contracts of insurance and the ordinary expenses incidental to the running of the association's business or for the purpose, either solely or jointly with any other person or association, of acquiring land or any interest in land or of erecting or altering or improving a building or structure or part of a building or structure, or for the purpose of purchasing, taking up, subscribing for, or otherwise acquiring shares which the association is empowered to hold pursuant to section [11B](#DLM288794) of this Act; and the amount for the time being owing by an association in respect of money borrowed by it for purposes other than acquiring such land or any interest in such land or erecting or altering or improving any such building or structure or any part thereof as aforesaid or purchasing, taking up, subscribing for, or otherwise acquiring any such shares, shall not exceed half of the amount remaining unpaid upon the premium notes of the association:
+(2) Money shall not be so borrowed except for the purpose of paying ascertained liabilities under policies or contracts of insurance and the ordinary expenses incidental to the running of the association's business or for the purpose, either solely or jointly with any other person or association, of acquiring land or any interest in land or of erecting or altering or improving a building or structure or part of a building or structure, or for the purpose of purchasing, taking up, subscribing for, or otherwise acquiring shares which the association is empowered to hold pursuant to [section 11B](#DLM288794) of this Act; and the amount for the time being owing by an association in respect of money borrowed by it for purposes other than acquiring such land or any interest in such land or erecting or altering or improving any such building or structure or any part thereof as aforesaid or purchasing, taking up, subscribing for, or otherwise acquiring any such shares, shall not exceed half of the amount remaining unpaid upon the premium notes of the association:
 
 Provided that no person from whom the association proposes to borrow money shall be concerned to see that the provisions of this subsection are complied with, and the rights of any person lending money to the association without actual notice of any infringement of those provisions shall be determined without regard to those provisions.
 
@@ -1027,12 +1023,12 @@ Provided that no person from whom the association proposes to borrow money shall
 
 (1) The association shall at each annual general meeting appoint an auditor or auditors to hold office until the next annual general meeting.
 
-(2) The provisions of sections [196 to 207](../1993/105-companies-act-1993.md#DLM320877) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) shall apply to each association as if it were a company registered under that Act.
+(2) The provisions of [sections 196 to 207](../1993/105-companies-act-1993.md#DLM320877) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) shall apply to each association as if it were a company registered under that Act.
 
 <details><summary>Amendment history</summary>
 
 - A reference to “sections 163, 165, and 166 of the Companies Act 1955” in the original subsection (2) was substituted, as from 1 January 1957, for a reference to “sections 139, 140, and 141 of the Companies Act 1933” pursuant to section 474(1) Companies Act 1955 (1955 No 63).
-- Subsection (2) was substituted, as from 1 July 1994, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Subsection (2) was substituted, as from 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 
 </details>
 
@@ -1051,7 +1047,7 @@ Provided that no person from whom the association proposes to borrow money shall
 <details><summary>Amendment history</summary>
 
 - Section 39 was amended, as from 25 November 1977, by section 7 Mutual Insurance Amendment Act 1977 (1977 No 74) by substituting the words “Secretary for Justice” for the words “Public Trustee”.
-- Section 39 was further amended, as from 1 October 1995, by section [10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) Department of Justice (Restructuring) Act 1995 (1995 No 39) by substituting the words “chief executive of the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act” for the words “Secretary for Justice”.
+- Section 39 was further amended, as from 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) Department of Justice (Restructuring) Act 1995 (1995 No 39) by substituting the words “chief executive of the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act” for the words “Secretary for Justice”.
 
 </details>
 
@@ -1061,10 +1057,10 @@ Provided that no person from whom the association proposes to borrow money shall
 
 (1) The manager and secretary of any association shall each commit an offence against this section if, at any time while he is the holder of that office,—
 
-- (a) A statement of the business of the association in any financial year is not prepared and forwarded to the chief executive of the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act as required by section [39](#DLM289082) of this Act; or
-- (b) Prompt and explicit answer is not made in reply to any inquiries made by the chief executive of the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act under section [39](#DLM289082) of this Act; or
-- (c) Any person who is not eligible for membership of the association under section [3](#DLM288769) of this Act is admitted as a member of the association after the commencement of this Act; or
-- (d) The association grants after the commencement of this Act any insurance cover which it is not for the time being authorised to grant.
+- (a) a statement of the business of the association in any financial year is not prepared and forwarded to the chief executive of the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act as required by [section 39](#DLM289082) of this Act; or
+- (b) prompt and explicit answer is not made in reply to any inquiries made by the chief executive of the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act under [section 39](#DLM289082) of this Act; or
+- (c) any person who is not eligible for membership of the association under [section 3](#DLM288769) of this Act is admitted as a member of the association after the commencement of this Act; or
+- (d) the association grants after the commencement of this Act any insurance cover which it is not for the time being authorised to grant.
 
 (2) Every person who commits an offence against this section shall be liable on summary conviction to a fine not exceeding $40.
 
@@ -1073,13 +1069,11 @@ Provided that no person from whom the association proposes to borrow money shall
 <details><summary>Amendment history</summary>
 
 - Subsection (1)(a) and (b) was amended, as from 25 November 1977, by section 7 Mutual Insurance Amendment Act 1977 (1977 No 74) by substituting the words “Secretary for Justice” for the words “Public Trustee”.
-- Subsection (1)(a) and (b) was further amended, as from 1 October 1995, by section [10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) Department of Justice (Restructuring) Act 1995 (1995 No 39) by substituting the words “chief executive of the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act” for the words “Secretary for Justice”.
+- Subsection (1)(a) and (b) was further amended, as from 1 October 1995, by [section10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) Department of Justice (Restructuring) Act 1995 (1995 No 39) by substituting the words “chief executive of the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act” for the words “Secretary for Justice”.
 
 </details>
 
-<a id="DLM289088"></a>
-
-## Part Miscellaneous
+### Miscellaneous
 
 <a id="DLM289089"></a>
 
@@ -1092,7 +1086,7 @@ The chief executive of the department of State that, with the authority of the P
 <details><summary>Amendment history</summary>
 
 - Section 41 was amended, as from 25 November 1977, by section 7 Mutual Insurance Amendment Act 1977 (1977 No 74) by substituting the words “Secretary for Justice” for the words “Public Trustee”.
-- Section 41 was further amended, as from 1 October 1995, by section [10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) Department of Justice (Restructuring) Act 1995 (1995 No 39) by substituting the words “chief executive of the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act” for the words “Secretary for Justice”.
+- Section 41 was further amended, as from 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) Department of Justice (Restructuring) Act 1995 (1995 No 39) by substituting the words “chief executive of the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act” for the words “Secretary for Justice”.
 
 </details>
 
@@ -1100,7 +1094,7 @@ The chief executive of the department of State that, with the authority of the P
 
 #### 42 Costs incurred by chief executive of the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act and his remuneration
 
-(1) Any costs incurred by the chief executive of the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act in giving effect to the provisions of sections [40](#DLM289085) and [41](#DLM289089) of this Act, and reasonable remuneration for his services in doing so, shall be defrayed by the association concerned.
+(1) Any costs incurred by the chief executive of the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act in giving effect to the provisions of [sections 40](#DLM289085) and [41](#DLM289089) of this Act, and reasonable remuneration for his services in doing so, shall be defrayed by the association concerned.
 
 (2) The amount of the remuneration payable to the chief executive of the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act under this section shall be as may be agreed upon between the chief executive of the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act and the association, or (failing agreement) as shall be fixed by the Minister either generally or in any particular case.
 
@@ -1109,7 +1103,7 @@ The chief executive of the department of State that, with the authority of the P
 <details><summary>Amendment history</summary>
 
 - Subsections (1) and (2) were amended, as from 25 November 1977, by section 7 Mutual Insurance Amendment Act 1977 (1977 No 74) by substituting the words “Secretary for Justice” for the words “Public Trustee”.
-- Subsections (1) and (2) were further amended, as from 1 October 1995, by section [10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) Department of Justice (Restructuring) Act 1995 (1995 No 39) by substituting the words “chief executive of the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act” for the words “Secretary for Justice”.
+- Subsections (1) and (2) were further amended, as from 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) Department of Justice (Restructuring) Act 1995 (1995 No 39) by substituting the words “chief executive of the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act” for the words “Secretary for Justice”.
 
 </details>
 
@@ -1117,14 +1111,14 @@ The chief executive of the department of State that, with the authority of the P
 
 #### 43 Liquidation
 
-Parts [16](../1993/105-companies-act-1993.md#DLM321666) and [17](../1993/105-companies-act-1993.md#DLM322825) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) shall apply with such modifications as may be necessary to associations as if they were companies formed and registered under that Act.
+[Parts 16](../1993/105-companies-act-1993.md#DLM321666) and [17](../1993/105-companies-act-1993.md#DLM322825) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) shall apply with such modifications as may be necessary to associations as if they were companies formed and registered under that Act.
 
 1908 No 125 s 60
 
 <details><summary>Amendment history</summary>
 
 - A reference to “Part 6 of the Companies Act 1955” in the original section 43 was substituted, as from 1 January 1957, for a reference to “Part 6 of the Companies Act 1933” pursuant to section 474(1) Companies Act 1955 (1955 No 63).
-- Section 43 was substituted, as from 1 July 1994, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 43 was substituted, as from 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 
 </details>
 
@@ -1132,11 +1126,11 @@ Parts [16](../1993/105-companies-act-1993.md#DLM321666) and [17](../1993/105-com
 
 #### 43A Overseas business
 
-Sections [22A to 22I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/50-insurance-companies-deposits-act-1953.md) and [26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/50-insurance-companies-deposits-act-1953.md) of the [Insurance Companies' Deposits Act 1953](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/50-insurance-companies-deposits-act-1953.md) apply to certain business in New Zealand and overseas.
+[Sections 22A to 22I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/50-insurance-companies-deposits-act-1953.md) and [26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/50-insurance-companies-deposits-act-1953.md) of the Insurance Companies' Deposits Act 1953 apply to certain business in New Zealand and overseas.
 
 <details><summary>Amendment history</summary>
 
-- Section 43A was inserted, as from 22 November 2006, by section [10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/66-insurance-companies-deposits-amendment-act-2006.md) Insurance Companies' Deposits Amendment Act 2006 (2006 No 66).
+- Section 43A was inserted, as from 22 November 2006, by [section 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/66-insurance-companies-deposits-amendment-act-2006.md) Insurance Companies' Deposits Amendment Act 2006 (2006 No 66).
 
 </details>
 
@@ -1146,14 +1140,14 @@ Sections [22A to 22I](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 
 (1) The Governor-General may from time to time, by Order in Council, make all such regulations as may in his opinion be necessary or expedient for giving full effect to the provisions of this Act and for the due administration thereof.
 
-(2) Without limiting the general power to make regulations conferred by subsection [(1)](#DLM289300) of this section, regulations may be made under that subsection for all or any of the following purposes:
+(2) Without limiting the general power to make regulations conferred by subsection (1) of this section, regulations may be made under that subsection for all or any of the following purposes:
 
-- (a) Providing for the establishment of special divisions of an association to deal with particular classes of insurance business:
-- (b) Providing that all premiums and other money received on account of a special division shall be deposited in or credited to a separate account:
-- (c) Prescribing the matters in respect of which payments may be made from any separate account:
-- (d) Authorising the creation of a separate reserve fund in respect of any such special division:
-- (e) Providing that the assets of a special division (including any reserve fund in respect thereof) shall not be available except for the purpose of the business of that division:
-- (f) Authorising payments or advances from the association's general reserve fund if the assets of a special division are not sufficient to provide for all lawful claims and expenses payable by the association in respect of that division.
+- (a) providing for the establishment of special divisions of an association to deal with particular classes of insurance business:
+- (b) providing that all premiums and other money received on account of a special division shall be deposited in or credited to a separate account:
+- (c) prescribing the matters in respect of which payments may be made from any separate account:
+- (d) authorising the creation of a separate reserve fund in respect of any such special division:
+- (e) providing that the assets of a special division (including any reserve fund in respect thereof) shall not be available except for the purpose of the business of that division:
+- (f) authorising payments or advances from the association's general reserve fund if the assets of a special division are not sufficient to provide for all lawful claims and expenses payable by the association in respect of that division.
 
 (3) Any regulations made under this Act may apply generally in respect of all associations or may apply only to any specified association or associations, or may apply to all associations except any specified association or associations.
 
@@ -1161,7 +1155,7 @@ Sections [22A to 22I](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 
 <details><summary>Amendment history</summary>
 
-- Subsection (4) was repealed, as from 19 December 1989, by section [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) Regulations (Disallowance) Act 1989 (1989 No 143).
+- Subsection (4) was repealed, as from 19 December 1989, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) Regulations (Disallowance) Act 1989 (1989 No 143).
 
 </details>
 
@@ -1169,9 +1163,9 @@ Sections [22A to 22I](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 
 #### 45 Repeals, amendments, and savings
 
-(1) The enactments specified in Schedule [3](#DLM289307) to this Act are hereby repealed.
+(1) The enactments specified in [Schedule 3](#DLM289307) to this Act are hereby repealed.
 
-(2) This subsection amended clause [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/50-insurance-companies-deposits-act-1953.md) of Schedule 1 to the [Insurance Companies' Deposits Act 1953](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/50-insurance-companies-deposits-act-1953.md).
+(2) This subsection amended [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/50-insurance-companies-deposits-act-1953.md) of Schedule 1 to the Insurance Companies' Deposits Act 1953.
 
 (3) Every reference in the [Insurance Companies' Deposits Act 1953](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/50-insurance-companies-deposits-act-1953.md) and in any other enactment or document to a mutual fire insurance association shall be read as a reference to a mutual insurance association.
 
@@ -1181,7 +1175,7 @@ Sections [22A to 22I](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 
 ## Schedule 1 Existing associations
 
-Section [2](#DLM288729)
+[s 2](#DLM288729)
 
 - The Taranaki Farmers' Mutual Fire Insurance Association.
 - The Wellington Farmers' Union Mutual Fire Insurance Association.
@@ -1191,28 +1185,53 @@ Section [2](#DLM288729)
 
 ## Schedule 2 Premium note
 
-Sections [2](#DLM288729), [18(5)](#DLM289010)
+[ss 2](#DLM288729), [18(5)](#DLM289010)
 
-![Image](23-mutual-insurance-act-1955/act_nzl_pub.1955_023_end_sch.second_frm.84_gph.85_v1.jpg) I HEREBY undertake to pay to the Mutual Insurance Association, if and in so far as I may be called upon so to do before this note becomes void in accordance with the provisions of the Mutual Insurance Act 1955, the sum of . I understand that, in addition to making myself liable for such calls as may be made upon me under this note, I shall have to pay cash premiums for any insurance covers granted to me by the Association. Signature:..............Address:..............Date:............... 19.....
+I hereby undertake to pay to the Mutual Insurance Association, if and in so far as I may be called upon so to do before this note becomes void in accordance with the provisions of the Mutual Insurance Act 1955, the sum of  \_\_\_\_ .
+
+I understand that, in addition to making myself liable for such calls as may be made upon me under this note, I shall have to pay cash premiums for any insurance covers granted to me by the Association.
+
+Signature:
+
+Address:
+
+Date:
 
 <a id="DLM289307"></a>
 
 ## Schedule 3 Enactments repealed
 
-Section [45(1)](#DLM289302)
+[s 45(1)](#DLM289302)
 
-- 1908, No 125—The Mutual Fire Insurance Act 1908. (1931 Reprint, Vol IV, p 22.)
-- 1913, No 39—The Mutual Fire Insurance Amendment Act 1913. (1931 Reprint, Vol IV, p 35.)
-- 1925, No 29—The Mutual Fire Insurance Amendment Act 1925.
-- 1934, No 9—The Mutual Fire Insurance Amendment Act 1934.
-- 1943, No 9—The Finance Act (No 2) 1943: Section 16.
-- 1948, No 77—The [Statutes Amendment Act 1948](../1948/77-statutes-amendment-act-1948.md#DLM255043): Section [32](../1948/77-statutes-amendment-act-1948.md#DLM255081).
+<a id="DLM3863707"></a>
+
+#### The Mutual Fire Insurance Act 1908 (1908, No 125)
+
+<a id="DLM3863708"></a>
+
+#### The Mutual Fire Insurance Amendment Act 1913 (1913 No 39)
+
+<a id="DLM3863709"></a>
+
+#### The Mutual Fire Insurance Amendment Act 1925 (1925 No 29)
+
+<a id="DLM3863710"></a>
+
+#### The Mutual Fire Insurance Amendment Act 1934 (1934 No 9)
+
+<a id="DLM3863711"></a>
+
+#### The Finance Act (No 2) 1943 (1943, No 9)
+
+<a id="DLM3863712"></a>
+
+#### The Statutes Amendment Act 1948 (1948 No 77)
 
 <a id="DLM289308"></a>
 
 ## Schedule 4 Forms of proxy
 
-Section [29B](#DLM289039)
+[s 29B](#DLM289039)
 
 <details><summary>Amendment history</summary>
 
@@ -1224,24 +1243,42 @@ Section [29B](#DLM289039)
 
 ### 1 General form
 
-![Image](23-mutual-insurance-act-1955/act_nzl_pub.1955_023_end_sch.fourth_frm.1_gph.87_v1.jpg) \[Name of Association\] I/We, ............, of ............, ..........., being a member/members of the above-named association, hereby appoint ............, of ............, as my/our proxy to vote for me/us on my/our behalf at the \[annual or extraordinary, as the case may be\] general meeting of the association to be held on the ............ day of ............ 19 ......, and at any adjournment thereof. Signed this ............ day of ............ 19......
+\[*Name of Association*\]
+
+I/we,  \_\_\_\_ , of  \_\_\_\_ ,  \_\_\_\_ , being a member/members of the above-named association, hereby appoint  \_\_\_\_ , of  \_\_\_\_  as my/our proxy to vote for me/us on my/our behalf at the \[*annual or extraordinary, as the case may be*\] general meeting of the association to be held on the  \_\_\_\_  day of  \_\_\_\_  19 \_\_\_\_ , and at any adjournment thereof.
+
+Signature:
 
 <a id="DLM289312"></a>
 
 ### 2 Form in relation to a resolution
 
-![Image](23-mutual-insurance-act-1955/act_nzl_pub.1955_023_end_sch.fourth_frm.2_gph.88_v1.jpg) \[Name of Association\] I/We, ............, of ............, ............, being a member/members of the above-named association, hereby appoint ............, of............, ............, or failing him, ............, of ............, ............, as my/our proxy to vote for me/us on my/our behalf at the \[annual or extraordinary, as the case may be\] general meeting of the association to be held on the ............ day of ............ 19....., and at any adjournment thereof. Signed this ............ day of ............ 19...... \*This form is to be used †in favour of/against the resolution. \*Unless otherwise instructed, the proxy will vote as he thinks fit. †Strike out whichever is not desired.
+\[*Name of Association*\]
+
+I/we,  \_\_\_\_ , of  \_\_\_\_ ,  \_\_\_\_ , being a member/members of the above-named association, hereby appoint  \_\_\_\_ , of \_\_\_\_ ,  \_\_\_\_ , or failing him,  \_\_\_\_ , of  \_\_\_\_ ,  \_\_\_\_ , as my/our proxy to vote for me/us on my/our behalf at the \[*annual or extraordinary, as the case may be*\] general meeting of the association to be held on the  \_\_\_\_  day of  \_\_\_\_  19 \_\_\_\_ , and at any adjournment thereof.
+
+Signature:
+
+|  |
+| --- |
+| \*\*This form is to be used †in favour of/against the resolution. |
+| \*Unless otherwise instructed, the proxy will vote as he thinks fit. |
+| †Strike out whichever is not desired. |
 
 **Notes**
 
 ### 1 General
 
-This is an eprint of the Mutual Insurance Act 1955. It incorporates all the amendments to the Mutual Insurance Act 1955 as at 10 September 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Mutual Insurance Act 1955. The eprint incorporates all the amendments to the Act as at 7 March 2012. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Insurance (Prudential Supervision) Act 2010 (2010 No 111): [section 240(c)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478611)
 
 Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64): [section 11](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404048)
