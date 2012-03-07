@@ -9,11 +9,23 @@ assent: "1974-11-08"
 
 # Insurance Companies' Deposits Amendment Act 1974
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/145-insurance-companies-deposits-amendment-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/145-insurance-companies-deposits-amendment-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1974/145-insurance-companies-deposits-amendment-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/145/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/145-insurance-companies-deposits-amendment-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/145-insurance-companies-deposits-amendment-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1974/145-insurance-companies-deposits-amendment-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/145/en/2012-03-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 7 March 2012
 
 **Assent:** 8 November 1974
 
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
 This Act is administered in the Department of Justice.
+
+<details><summary>Amendment history</summary>
+
+- Insurance Companies' Deposits Amendment Act 1974: repealed, on 7 March 2012, by [section 240(a)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478611) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+
+</details>
 
 An Act to amend the [Insurance Companies' Deposits Act 1953](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/50-insurance-companies-deposits-act-1953.md)
 
@@ -81,3 +93,19 @@ An Act to amend the [Insurance Companies' Deposits Act 1953](https://github.com/
 <a id="DLM430461"></a>
 
 #### 11
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Insurance Companies' Deposits Amendment Act 1974. The eprint incorporates all the amendments to the Act as at 7 March 2012. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Insurance (Prudential Supervision) Act 2010 (2010 No 111): [section 240(a)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478611)
