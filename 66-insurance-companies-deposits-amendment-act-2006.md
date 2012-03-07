@@ -9,11 +9,23 @@ assent: "2006-11-21"
 
 # Insurance Companies' Deposits Amendment Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/66-insurance-companies-deposits-amendment-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/66-insurance-companies-deposits-amendment-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/66-insurance-companies-deposits-amendment-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/66/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/66-insurance-companies-deposits-amendment-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/66-insurance-companies-deposits-amendment-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/66-insurance-companies-deposits-amendment-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/66/en/2012-03-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 7 March 2012
 
 **Assent:** 21 November 2006
 
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
 This Act is administered by the Ministry of Economic Development.
+
+<details><summary>Amendment history</summary>
+
+- Insurance Companies' Deposits Amendment Act 2006: repealed, on 7 March 2012, pursuant to [section 240(a)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478611) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -256,8 +268,18 @@ The following section is added:
 >
 > Sections 22A to 22I and 26 of the Insurance Companies' Deposits Act 1953 apply to certain business in New Zealand and overseas.
 
-**Legislative history**
+**Notes**
 
-14 November 2006 Divided from Business Law Reform Bill (Bill 64-2) as Bill 64-3E
+### 1 General
 
-15 November 2006 Third reading
+This is an eprint of the Insurance Companies' Deposits Amendment Act 2006. The eprint incorporates all the amendments to the Act as at 7 March 2012. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Insurance (Prudential Supervision) Act 2010 (2010 No 111): [section 240(a)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478611)
