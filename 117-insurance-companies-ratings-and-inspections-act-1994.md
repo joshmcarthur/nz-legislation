@@ -9,9 +9,9 @@ assent: "1994-11-25"
 
 # Insurance Companies (Ratings and Inspections) Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/117-insurance-companies-ratings-and-inspections-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/117-insurance-companies-ratings-and-inspections-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/117-insurance-companies-ratings-and-inspections-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/117/en/2008-05-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/117-insurance-companies-ratings-and-inspections-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/117-insurance-companies-ratings-and-inspections-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/117-insurance-companies-ratings-and-inspections-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/117/en/2012-03-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 May 2008
+**Version as at:** 7 March 2012
 
 **Assent:** 25 November 1994
 
@@ -22,6 +22,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 This Act is administered by the Ministry of Economic Development.
+
+<details><summary>Amendment history</summary>
+
+- Insurance Companies (Ratings and Inspections) Act 1994: repealed, on 7 March 2012, by [section 240(b)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478611) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+
+</details>
 
 An Act to provide for—
 
@@ -676,7 +682,7 @@ must not disclose that document, information, or report except—
 
 ### 1 General
 
-This is a reprint of the Insurance Companies (Ratings and Inspections) Act 1994. It incorporates all the amendments to the Act as at 2 May 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Insurance Companies (Ratings and Inspections) Act 1994. It incorporates all the amendments to the Act as at 7 March 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -716,6 +722,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Insurance (Prudential Supervision) Act 2010 (2010 No 111): [section 240(b)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478611)
 
 Limited Partnerships Act 2008 (2008 No 1): [section 121(2)](../2008/1-limited-partnerships-act-2008.md#DLM1183103)
 
