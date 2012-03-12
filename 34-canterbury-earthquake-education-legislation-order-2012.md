@@ -1,0 +1,218 @@
+---
+title: "Canterbury Earthquake (Education Legislation) Order 2012"
+work: "secondary-legislation/pco-drafted/2012/34"
+number: "SR 2012/34"
+made: "2012-03-12"
+gazetted: "2012-03-15"
+---
+
+<a id="DLM4343200"></a>
+
+# Canterbury Earthquake (Education Legislation) Order 2012
+
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/34-canterbury-earthquake-education-legislation-order-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/34-canterbury-earthquake-education-legislation-order-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/34-canterbury-earthquake-education-legislation-order-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/34/en/2012-03-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+Jerry Mateparae, Governor-General
+
+**Order in Council**
+
+At Wellington this 12th day of March 2012
+
+Present:<br>His Excellency the Governor-General in Council
+
+Pursuant to [section 71](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) of the Canterbury Earthquake Recovery Act 2011, His Excellency the Governor-General makes the following order, acting—
+
+- (a) on the advice and with the consent of the Executive Council; and
+- (b) on the recommendation of the relevant Minister made following the Canterbury Earthquake Recovery Review Panel's review of a draft of the order.
+
+**Order**
+
+<a id="DLM4343204"></a>
+
+#### 1 Title
+
+This order is the Canterbury Earthquake (Education Legislation) Order 2012.
+
+<a id="DLM4343205"></a>
+
+#### 2 Commencement
+
+This order comes into force on 2 April 2012.
+
+<a id="DLM4343206"></a>
+
+#### 3 Expiry
+
+This order expires on the close of 1 April 2013.
+
+2013-04-02
+
+[Canterbury Earthquake (Education Legislation) Order 2012](#DLM4343200)
+
+On the expiry of this Act, Orders in Council made under section 71 or continued by section 89, and in force immediately before that expiry, are revoked. s. 93(2) — Canterbury Earthquake Recovery Act 2011
+
+<a id="DLM4343207"></a>
+
+#### 4 Interpretation
+
+(1) In this order, unless the context otherwise requires,—
+
+**Act** means the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+**specified area** means the districts of the following territorial authorities:
+
+- (a) Christchurch City Council:
+- (b) Selwyn District Council:
+- (c) Waimakariri District Council.
+
+(2) Any term or expression that is not defined in this order but that is defined in the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) or the [Education Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) or the [Canterbury Earthquake Recovery Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) has, in this order, the meaning given to it by that Act.
+
+(3) Any modifications and extensions to the [Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) or to the [Education (Early Childhood Services) Regulations 2008](../2008/204-education-early-childhood-services-regulations-2008.md#DLM1412500) made by this order do not affect the text of the Act or the regulations but require the Act or the regulations to be read as if the Act or the regulations had been amended in the manner indicated in the order.
+
+<a id="DLM4290715"></a>
+
+#### 5 Modification of enrolment scheme
+
+While this order is in force, a student who was enrolled at a school in the specified area on 22 February 2011 continues to be regarded as living in the home zone of the school for the purposes of that school's enrolment scheme.
+
+<a id="DLM4343212"></a>
+
+#### 6 New section 11AA
+
+While this order is in force, the [Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) must be read as if the following section were inserted after [section 11A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act:
+
+> #### 11AA Purpose of special enrolment scheme for school in specified area
+>
+> The purpose of a special enrolment scheme under section 11CA is to manage risk that may occur as a result of the Canterbury earthquakes to the network of schools and to the education and welfare of students both within and beyond the specified area.
+
+<a id="DLM4343214"></a>
+
+#### 7 New section 11CA
+
+While this order is in force, the [Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) must be read as if the following section were inserted after [section 11C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act:
+
+> #### 11CA Special enrolment scheme
+>
+> (1) The Secretary may, for the purpose set out in section 11AA, approve a special enrolment scheme for a school in the specified area, by written notice to the school's board.
+>
+> (2) A special enrolment scheme approved under subsection (1) may include (without limitation) any 1 or more of the following in relation to the school:
+>
+> - (a) a definition of its home zone:
+> - (b) categories or descriptions of students who are to be treated as if they live in the home zone for the purpose of section 11D(1):
+> - (c) a method for selecting applicants who live outside the home zone:
+> - (d) procedures and instructions for the operation of the scheme.
+>
+> (3) The school's board must comply with any procedures or instructions for the operation of the scheme that are set out in the scheme.
+>
+> (4) A special enrolment scheme approved under subsection (1)—
+>
+> - (a) commences on the date specified in the notice; and
+> - (b) overrides, until further notice, any other enrolment scheme that the school has; and
+> - (c) may be amended or revoked by the Secretary, by written notice to the board.
+>
+> (5) Sections 11C, 11E to 11N, and 11PA do not apply to a special enrolment scheme or to a school that has a special enrolment scheme.
+
+<a id="DLM4343216"></a>
+
+#### 8 New section 65DA
+
+While this order is in force, the [Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) must be read as if the following section were inserted after [section 65D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act:
+
+> #### 65DA Minister may vary meaning of half-day immediately
+>
+> (1) The Minister may, by written notice to a school's board, authorise the board to apply a meaning of half-day that differs from the meaning it has in section 65B(3), if the Minister is satisfied that the varied meaning is appropriate in the circumstances.
+>
+> (2) An authorisation under subsection (1) may be given either unconditionally or subject to any conditions that the Minister considers appropriate.
+>
+> (3) The Minister may, by written notice to a school's board, require the board to operate the school in accordance with a meaning of half-day that differs from the meaning it has in section 65B(3), if the Minister is satisfied that the varied meaning and operation are appropriate in the circumstances.
+>
+> (4) A student enrolled at a state school must comply with section 25 even if the meaning of half-day is varied under subsection (1) or (3).
+>
+> (5) Subsection (1) or (3) (as the case may be) overrides the provisions in section 77 of the Education Act 1964 concerning the times at which state primary schools are to be kept open.
+
+<a id="DLM4343218"></a>
+
+#### 9 New section 78HA
+
+While this order is in force, the [Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) must be read as if the following section were inserted after [section 78H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act:
+
+> #### 78HA Further purpose of Part in relation to managing risk resulting from Canterbury earthquakes
+>
+> A further purpose of this Part is to provide for interventions to manage risk that may occur as a result of the Canterbury earthquakes to the network of schools and to the education and welfare of students both within and beyond the specified area.
+
+<a id="DLM4343220"></a>
+
+#### 10 New section 78IA
+
+While this order is in force, the [Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) must be read as if the following section were inserted after [section 78I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act:
+
+> #### 78IA Further application of interventions to manage risk resulting from Canterbury earthquakes
+>
+> (1) In addition to the reasons for interventions set out in section 78I, the Minister or Secretary (as the case may be) may apply any of the interventions described in section 78I(1)(b) to (e) to a school if he or she has reasonable grounds to believe that the intervention is needed to manage risk that may occur as a result of the Canterbury earthquakes to the network of schools and to the education and welfare of students both within and beyond the specified area.
+>
+> (2) When applying an intervention for the reasons set out in subsection (1), the Minister or Secretary (as the case may be) must apply whichever intervention he or she considers is reasonable to manage the risk without intervening more than necessary in the affairs of the school.
+>
+> (3) The application of an intervention under this section does not preclude the application of any other intervention, either simultaneously or at any other time.
+
+<a id="DLM4343222"></a>
+
+#### 11 Exemption with respect to annual report, audit, financial statement, etc
+
+(1) If the Secretary is satisfied that a board of a school in the specified area,—
+
+- (a) in respect of the financial year ending on 31 December 2010, is unable to access or locate the records that it needs to comply with [section 87](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [87A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), or [87C(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act, the board is exempt from requirements of those sections (which relate to the preparation of annual reports, annual financial statements and their audit, and the provision of audited annual financial statements to the Secretary) until it is reasonably practicable for the board to comply with those requirements:
+- (b) in respect of the financial year ending on 31 December 2011, is unable to comply with the requirements of [section 87](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [87A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), or [87C(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act, the board must comply with those requirements as soon as is reasonably practicable but no later than 30 November 2012.
+
+(2) While this order is in force, the Minister may omit from any report prepared and presented under [section 87B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act any information that is not available as a result of subsection (1).
+
+(3) While this order is in force, the Minister is exempt from providing, under [section 87C(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act, copies of statements that are not available as a result of subsection (1).
+
+<a id="DLM4343223"></a>
+
+#### 12 Modification of section 146 of Act
+
+(1) While this order is in force, [section 146](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act must be read as if the following subsection were inserted after subsection (1):
+
+> (1A) After consultation with the board of the relevant school and subject to subsection (2), the Minister may, by notice in the *Gazette*, re-establish a school established in the specified area under subsection (1) if the Minister has reasonable grounds to believe that the temporary or permanent relocation of the school would contribute to the efficient, effective, and economic rebuilding of the part of the school network damaged in the Canterbury earthquakes.
+
+(2) [Section 146(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) and (4) of the Act apply with all necessary modifications if notice is given under [section 146(1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act.
+
+<a id="DLM4343224"></a>
+
+#### 13 Modification of Education (Early Childhood Services) Regulations 2008
+
+While this order is in force, the Secretary may waive the licensing fee for a service required under [regulation 25](../2008/204-education-early-childhood-services-regulations-2008.md#DLM1412586) of the Education (Early Childhood Services) Regulations 2008 if—
+
+- (a) the Secretary is satisfied that the service—
+  - (i) was closed as a result of damage caused by the Canterbury earthquakes; and
+  - (ii) was, immediately before being closed, a licensed service; and
+- (b) the service—
+  - (i) is unable to reopen at the premises where it operated before it was closed owing to damage caused by the Canterbury earthquakes; and
+  - (ii) applies for a licence to operate in different premises.
+
+Rebecca Kitteridge,<br>Clerk of the Executive Council.
+
+<a id="DLM4343226"></a>
+
+## Explanatory note
+
+*This note is not part of the order, but is intended to indicate its general effect.*
+
+This Order in Council, which comes into force on 2 April 2012 and expires on 1 April 2013, modifies the operation of the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) (the **Act**) by—
+
+- allowing students who were attending schools on 22 February 2011 in Christchurch or the Selwyn or Waimakariri Districts (the **specified area**) and who have to relocate temporarily to other places because of the Canterbury earthquakes to have a right to enrol at those schools (*see [clause 5](#DLM4290715)*):
+- providing for special enrolment schemes for schools in the specified area to manage risk to the school network and students' education and welfare (*see [clauses 6](#DLM4343212) and [7](#DLM4343214)*):
+- allowing the meaning of “half-day” to be varied immediately by the Minister, without consultation requirements, and require school boards to apply the varied meaning, so as to accommodate necessary variations in the opening and operating hours of schools (*see [clause 8](#DLM4343216)*):
+- extending the circumstances in which interventions can be made in schools under [Part 7A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act to include managing risk to the school network and students' education and welfare that may occur as a result of the Canterbury earthquakes (*see [clauses 9](#DLM4343218) and [10](#DLM4343220)*):
+- providing temporary exemptions from some financial reporting requirements in [Part 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act (*see [clause 11](#DLM4343222)*):
+- allowing the Minister to re-establish a school if its relocation would contribute to the rebuilding of the part of the school network damaged in the Canterbury earthquakes (*see [clause 12](#DLM4343223)*).
+
+This Order in Council also modifies the [Education (Early Childhood Services) Regulations 2008](../2008/204-education-early-childhood-services-regulations-2008.md#DLM1412500) by allowing the Secretary to waive, in certain circumstances, the licensing fee for a licensed service that was closed by the Canterbury earthquakes (*see [clause 13](#DLM4343224)*).
+
+This Order in Council is made under the [Canterbury Earthquake Recovery Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) and its effect is temporary.
+
+Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+
+Date of notification in *Gazette*: 15 March 2012.
+
+This order is administered by the Ministry of Education.
