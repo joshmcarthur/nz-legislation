@@ -9,9 +9,9 @@ assent: "2004-08-24"
 
 # Building Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/72-building-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/72-building-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/72-building-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/72/en/2011-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/72-building-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/72-building-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/72-building-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/72/en/2012-03-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2011
+**Version as at:** 13 March 2012
 
 **Assent:** 24 August 2004
 
@@ -67,16 +67,22 @@ This Act is the Building Act 2004.
 
 <a id="DLM306045"></a>
 
-#### 3 Purpose
+#### 3 Purposes
 
-The purpose of this Act is to provide for the regulation of building work, the establishment of a licensing regime for building practitioners, and the setting of performance standards for buildings, to ensure that—
+This Act has the following purposes:
 
-- (a) people who use buildings can do so safely and without endangering their health; and
-- (b) buildings have attributes that contribute appropriately to the health, physical independence, and well-being of the people who use them; and
-- (c) people who use a building can escape from the building if it is on fire; and
-- (d) buildings are designed, constructed, and able to be used in ways that promote sustainable development.
+- (a) to provide for the regulation of building work, the establishment of a licensing regime for building practitioners, and the setting of performance standards for buildings to ensure that—
+  - (i) people who use buildings can do so safely and without endangering their health; and
+  - (ii) buildings have attributes that contribute appropriately to the health, physical independence, and well-being of the people who use them; and
+  - (iii) people who use a building can escape from the building if it is on fire; and
+  - (iv) buildings are designed, constructed, and able to be used in ways that promote sustainable development:
+- (b) to promote the accountability of owners, designers, builders, and building consent authorities who have responsibilities for ensuring that building work complies with the building code.
 
-1991 No 150 s 6(1)
+<details><summary>Amendment history</summary>
+
+- Section 3: replaced, on 13 March 2012, by [section 4](../2012/23-building-amendment-act-2012.md#DLM3387716) of the Building Amendment Act 2012 (2012 No 23).
+
+</details>
 
 <a id="DLM306046"></a>
 
@@ -115,12 +121,18 @@ The purpose of this Act is to provide for the regulation of building work, the e
   - (ii) material conservation:
 - (o) the need to facilitate the efficient use of water and water conservation in buildings:
 - (p) the need to facilitate the reduction in the generation of waste during the construction process.
+- (q) the need to ensure that owners, designers, builders, and building consent authorities are each accountable for their role in ensuring that—
+  - (i) the necessary building consents and other approvals are obtained for proposed building work; and
+  - (ii) plans and specifications are sufficient to result in building work that (if built to those plans and specifications) complies with the building code; and
+  - (iii) building work for which a building consent is issued complies with that building consent; and
+  - (iv) building work for which a building consent is not required complies with the building code.
 
 1991 No 150 s 6(2)
 
 <details><summary>Amendment history</summary>
 
 - Section 4(2)(k): amended, on 15 March 2008, by [section 5](../2008/4-building-amendment-act-2008.md#DLM1149748) of the Building Amendment Act 2008 (2008 No 4).
+- Section 4(2)(q): inserted, on 13 March 2012, by [section 5](../2012/23-building-amendment-act-2012.md#DLM3387718) of the Building Amendment Act 2012 (2012 No 23).
 
 </details>
 
@@ -319,6 +331,13 @@ In this Act, unless the context otherwise requires,—
   - (ii) occupied, or intended to be occupied, exclusively as the home or residence of not more than 1 household; but
 - (b) does not include a hostel, boardinghouse, or other specialised accommodation
 
+**independently qualified person** means a person—
+
+- (a) who is accepted by a territorial authority as being qualified to—
+  - (i) carry out or supervise all or some of the inspection, maintenance, and reporting procedures required for a specified system stated in a compliance schedule; and
+  - (ii) certify that those procedures have been fully complied with; and
+- (b) whose acceptance under paragraph (a) has not been withdrawn by the territorial authority
+
 **intended use**, in relation to a building,—
 
 - (a) includes any or all of the following:
@@ -376,7 +395,13 @@ In this Act, unless the context otherwise requires,—
   - (ii) would be so entitled if the land were let to a tenant at a rack rent; and
 - (b) includes—
   - (i) the owner of the fee simple of the land; and
-  - (ii) for the purposes of [sections 32](#DLM306363), [44](#DLM306380), [92](#DLM306849), [96](#DLM306854), and [97](#DLM306856), any person who has agreed in writing, whether conditionally or unconditionally, to purchase the land or any leasehold estate or interest in the land, or to take a lease of the land, and who is bound by the agreement because the agreement is still in force
+  - (ii) for the purposes of [sections 32](#DLM306363), [44](#DLM306380), [92](#DLM306849), [96](#DLM306854), [97](#DLM306856), and [176(c)](#DLM307373), any person who has agreed in writing, whether conditionally or unconditionally, to purchase the land or any leasehold estate or interest in the land, or to take a lease of the land, and who is bound by the agreement because the agreement is still in force
+
+**owner-builder** has the meaning given to it by [section 90B](#DLM4357112)
+
+**owner-builder exemption** means the exemption for owner-builders set out in [section 90D](#DLM4357117)
+
+**owner-builder status** means the status of a person as an owner-builder
 
 **performance criteria**, in relation to a building, means qualitative or quantitative criteria that the building is required to satisfy in performing its functional requirements
 
@@ -398,7 +423,9 @@ In this Act, unless the context otherwise requires,—
 - (c) in the case of the construction or alteration of a building, also includes—
   - (i) the intended use of the building; and
   - (ii) the specified systems that the applicant for building consent considers will be required to be included in a compliance schedule required under [section 100](#DLM306860); and
-  - (iii) the proposed procedures for inspection and routine maintenance for the purposes of the compliance schedule for those specified systems
+  - (iii) the proposed inspection, maintenance, and reporting procedures for the purposes of the compliance schedule for those specified systems
+
+**prescribed** means prescribed by regulations made under this Act
 
 **prescribed electrical work** has the meaning given to it by [section 2(1)](../1992/122-electricity-act-1992.md#DLM281866) of the Electricity Act 1992
 
@@ -436,13 +463,10 @@ In this Act, unless the context otherwise requires,—
 - (b) arranges for the household unit to be built; or
 - (c) acquires the household unit from a person who built it or arranged for it to be built
 
-**restricted building work**—
+**restricted building work** means any building work that is—
 
-- (a) means building work that is—
-  - (i) critical to the integrity of a building, for example, its envelope and structure; and
-  - (ii) of a kind declared by the Governor-General by Order in Council to be building work that must be carried out or supervised by a licensed building practitioner who is licensed to carry out or supervise that work; and that Order in Council may relate, without limitation, to certain types or categories of buildings, or parts of buildings specified in the Order in Council; and
-- (b) includes design work (relating to building work) that is design work of a kind declared by the Governor-General by Order in Council to be restricted building work for the purposes of this Act; and
-- (c) does not include any building work for which, in accordance with [section 41](#DLM306377), a building consent is not required
+- (a) building work of a kind declared by the Governor-General by Order in Council to be restricted building work; or
+- (b) design work of a kind declared by the Governor-General by Order in Council to be restricted building work
 
 **rules** means any rules made under [section 353](#DLM308684)
 
@@ -464,7 +488,7 @@ In this Act, unless the context otherwise requires,—
 **specified system**—
 
 - (a) means a system or feature that—
-  - (i) is contained in a building; and
+  - (i) is contained in, or attached to, a building; and
   - (ii) contributes to the proper functioning of the building (for example, an automatic sprinkler system); and
   - (iii) is declared by the Governor-General, by Order in Council, to be a specified system for the purposes of this Act; and
 - (b) includes a cable car
@@ -476,10 +500,12 @@ In this Act, unless the context otherwise requires,—
 - (a) is performed competently; and
 - (b) complies with the building consent under which it is carried out
 
-**territorial authority** means a city council or district council named in [Part 2](../2002/84-local-government-act-2002.md#DLM174261) of Schedule 2 of the Local Government Act 2002; and—
+**territorial authority**—
 
-- (a) in relation to land within the district of a territorial authority, or a building on or proposed to be built on any such land, means that territorial authority; and
-- (b) in relation to any part of a coastal marine area (within the meaning of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)) that is not within the district of a territorial authority, or a building on or proposed to be built on any such part, means the territorial authority whose district is adjacent to that part
+- (a) means a city council or district council named in [Part 2](../2002/84-local-government-act-2002.md#DLM174261) of Schedule 2 of the Local Government Act 2002; and,—
+  - (i) in relation to land within the district of a territorial authority, or a building on or proposed to be built on any such land, means that territorial authority; and
+  - (ii) in relation to any part of a coastal marine area (within the meaning of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)) that is not within the district of a territorial authority, or a building on or proposed to be built on any such part, means the territorial authority whose district is adjacent to that part; and
+- (b) includes the Minister of Conservation or the Minister of Local Government, as the case may be, in any case in which the Minister of Conservation or the Minister of Local Government is the territorial authority under [section 22](../2002/84-local-government-act-2002.md#DLM3419232) of the Local Government Act 2002
 
 **trade** means any trade, business, industry, profession, occupation, activity of commerce, or undertaking relating to—
 
@@ -508,15 +534,23 @@ In this Act, unless the context otherwise requires,—
 - Section 7 **employee** paragraph (a): amended, on 25 January 2005, by [section 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
 - Section 7 **estimated value**: amended, on 15 March 2008, by [section 6(2)](../2008/4-building-amendment-act-2008.md#DLM1149749) of the Building Amendment Act 2008 (2008 No 4).
 - Section 7 **gasfitting**: amended, on 1 April 2010, by [section 185](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397798) of the Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74).
+- Section 7 **independently qualified person**: inserted, on 13 March 2012, by [section 6(4)](../2012/23-building-amendment-act-2012.md#DLM3387719) of the Building Amendment Act 2012 (2012 No 23).
 - Section 7 **large dam**: inserted, on 15 March 2008, by [section 6(5)](../2008/4-building-amendment-act-2008.md#DLM1149749) of the Building Amendment Act 2008 (2008 No 4).
 - Section 7 **minor customisation**: inserted, on 1 February 2010, by [section 5](../2009/25-building-amendment-act-2009.md#DLM1524719) of the Building Amendment Act 2009 (2009 No 25).
 - Section 7 **minor variation**: inserted, on 1 February 2010, by [section 5](../2009/25-building-amendment-act-2009.md#DLM1524719) of the Building Amendment Act 2009 (2009 No 25).
 - Section 7 **national multiple-use approval**: inserted, on 1 February 2010, by [section 5](../2009/25-building-amendment-act-2009.md#DLM1524719) of the Building Amendment Act 2009 (2009 No 25).
 - Section 7 **network utility operator** paragraph (a): amended, on 1 October 2008, by [section 17](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382846) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
 - Section 7 **owner** paragraph (b)(ii): substituted, on 15 March 2008, by [section 6(3)](../2008/4-building-amendment-act-2008.md#DLM1149749) of the Building Amendment Act 2008 (2008 No 4).
+- Section 7 **owner** paragraph (b)(ii): amended, on 13 March 2012, by [section 6(9)](../2012/23-building-amendment-act-2012.md#DLM3387719) of the Building Amendment Act 2012 (2012 No 23).
+- Section 7 **owner-builder**: inserted, on 13 March 2012, by [section 6(4)](../2012/23-building-amendment-act-2012.md#DLM3387719) of the Building Amendment Act 2012 (2012 No 23).
+- Section 7 **owner-builder exemption**: inserted, on 13 March 2012, by [section 6(4)](../2012/23-building-amendment-act-2012.md#DLM3387719) of the Building Amendment Act 2012 (2012 No 23).
+- Section 7 **owner-builder status**: inserted, on 13 March 2012, by [section 6(4)](../2012/23-building-amendment-act-2012.md#DLM3387719) of the Building Amendment Act 2012 (2012 No 23).
+- Section 7 **plans and specifications** paragraph (c)(iii): amended, on 13 March 2012, by [section 6(10)](../2012/23-building-amendment-act-2012.md#DLM3387719) of the Building Amendment Act 2012 (2012 No 23).
+- Section 7 **prescribed**: inserted, on 13 March 2012, by [section 6(4)](../2012/23-building-amendment-act-2012.md#DLM3387719) of the Building Amendment Act 2012 (2012 No 23).
 - Section 7 **prescribed fee**: inserted, on 15 March 2008, by [section 6(5)](../2008/4-building-amendment-act-2008.md#DLM1149749) of the Building Amendment Act 2008 (2008 No 4).
-- Section 7 **restricted building work**: substituted, on 15 March 2008, by [section 6(4)](../2008/4-building-amendment-act-2008.md#DLM1149749) of the Building Amendment Act 2008 (2008 No 4).
-- Section 7 **territorial authority**: substituted, on 14 April 2005, by [section 3(3)](../2005/31-building-amendment-act-2005.md#DLM340844) of the Building Amendment Act 2005 (2005 No 31).
+- Section 7 **restricted building work**: replaced, on 13 March 2012, by [section 6(5)](../2012/23-building-amendment-act-2012.md#DLM3387719) of the Building Amendment Act 2012 (2012 No 23).
+- Section 7 **specified system** paragraph (a)(i): replaced, on 13 March 2012, by [section 6(11)](../2012/23-building-amendment-act-2012.md#DLM3387719) of the Building Amendment Act 2012 (2012 No 23).
+- Section 7 **territorial authority**: replaced, on 13 March 2012, by [section 6(6)](../2012/23-building-amendment-act-2012.md#DLM3387719) of the Building Amendment Act 2012 (2012 No 23).
 
 </details>
 
@@ -575,6 +609,7 @@ In this Act, **building** does not include—
   - (ii) is connected to, or is intended to be connected to, the building to provide for the successful functioning of the NUO system in accordance with the system's intended design and purpose; and
   - (iii) is not a mast pole or a telecommunication aerial that is on, or forms part of, a building; or
 - (ab) a pylon, free-standing communication tower, power pole, or telephone pole that is a NUO system or part of a NUO system; or
+- (ac) security fences, oil interception and containment systems, wind turbines, gantries, and similar machinery and other structures (excluding dams) not intended to be occupied that are part of, or related to, a NUO system; or
 - (b) cranes (including any cranes as defined in regulations made under the [Health and Safety in Employment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md)); or
 - (c) any of the following, whether or not incorporated within another structure:
   - (i) ski tows:
@@ -594,6 +629,7 @@ In this Act, **building** does not include—
 <details><summary>Amendment history</summary>
 
 - Section 9(ab): inserted, on 15 March 2008, by [section 7](../2008/4-building-amendment-act-2008.md#DLM1149766) of the Building Amendment Act 2008 (2008 No 4).
+- Section 9(ac): inserted, on 13 March 2012, by [section 8](../2012/23-building-amendment-act-2012.md#DLM3387765) of the Building Amendment Act 2012 (2012 No 23).
 
 </details>
 
@@ -634,6 +670,7 @@ Under this Act, the chief executive—
 - (b) warns against, or bans the use of, particular building methods or products; and
 - (ba) determines applications for national multiple-use approvals; and
 - (c) specifies the kinds of applications for a building consent that must be copied to the New Zealand Fire Service Commission under [section 46](#DLM306382); and
+- (ca) has the functions set out in [section 168A](#DLM4357170) in relation to the implementation, administration, and review of this Act; and
 - (d) monitors and reports annually to the Minister in accordance with [section 169](#DLM307366); and
 - (e) publishes guidance information on the requirements of this Act and the building code; and
 - (f) registers building consent authorities that have been accredited to allow them to perform functions under [Parts 2](#DLM306332) and [3](#DLM307363); and
@@ -657,6 +694,7 @@ Under this Act, the chief executive—
 <details><summary>Amendment history</summary>
 
 - Section 11(ba): inserted, on 1 February 2010, by [section 6](../2009/25-building-amendment-act-2009.md#DLM1524724) of the Building Amendment Act 2009 (2009 No 25).
+- Section 11(ca): inserted, on 13 March 2012, by [section 9](../2012/23-building-amendment-act-2012.md#DLM3387766) of the Building Amendment Act 2012 (2012 No 23).
 - Section 11(f): amended, on 14 April 2005, by [section 16(2)(a)](../2005/31-building-amendment-act-2005.md#DLM340868) of the Building Amendment Act 2005 (2005 No 31).
 - Section 11(h): amended, on 14 April 2005, by [section 3(4)](../2005/31-building-amendment-act-2005.md#DLM340844) of the Building Amendment Act 2005 (2005 No 31).
 
@@ -737,6 +775,113 @@ Under this Act, a regional authority—
 - Section 14: substituted, on 14 April 2005, by [section 5](../2005/31-building-amendment-act-2005.md#DLM340850) of the Building Amendment Act 2005 (2005 No 31).
 - Section 14(3)(b): amended, on 15 March 2008, by [section 8(1)](../2008/4-building-amendment-act-2008.md#DLM1149767) of the Building Amendment Act 2008 (2008 No 4).
 - Section 14(4): amended, on 15 March 2008, by [section 8(2)](../2008/4-building-amendment-act-2008.md#DLM1149767) of the Building Amendment Act 2008 (2008 No 4).
+
+</details>
+
+<a id="DLM4356447"></a>
+
+### Subpart 4 Outline of responsibilities under this Act
+
+<details><summary>Amendment history</summary>
+
+- Subpart 4: inserted, on 13 March 2012, by [section 10](../2012/23-building-amendment-act-2012.md#DLM3387767) of the Building Amendment Act 2012 (2012 No 23).
+
+</details>
+
+<a id="DLM4356448"></a>
+
+#### 14A Outline of responsibilities under this Act
+
+[Sections 14B to 14F](#DLM4356449)—
+
+- (a) are not a definitive and exhaustive statement of the responsibilities of the parties but are an outline only:
+- (b) are for guidance only, and in the event of any conflict between any of those sections and any other provision of this Act, the latter prevails:
+- (c) do not reflect the responsibilities of the parties under any other law or enactment or any contract that may be entered into between them.
+
+<details><summary>Amendment history</summary>
+
+- Section 14A: inserted, on 13 March 2012, by [section 10](../2012/23-building-amendment-act-2012.md#DLM3387767) of the Building Amendment Act 2012 (2012 No 23).
+
+</details>
+
+<a id="DLM4356449"></a>
+
+#### 14B Responsibilities of owner
+
+An owner is responsible for—
+
+- (a) obtaining any necessary consents, approvals, and certificates:
+- (b) ensuring that building work carried out by the owner complies with the building consent or, if there is no building consent, with the building code:
+- (c) ensuring compliance with any notices to fix.
+
+<details><summary>Amendment history</summary>
+
+- Section 14B: inserted, on 13 March 2012, by [section 10](../2012/23-building-amendment-act-2012.md#DLM3387767) of the Building Amendment Act 2012 (2012 No 23).
+
+</details>
+
+<a id="DLM4356450"></a>
+
+#### 14C Responsibilities of owner-builder
+
+An owner-builder is responsible for ensuring that restricted building work carried out under the owner-builder exemption complies with the building consent and the plans and specifications to which the building consent relates.
+
+<details><summary>Amendment history</summary>
+
+- Section 14C: inserted, on 13 March 2012, by [section 10](../2012/23-building-amendment-act-2012.md#DLM3387767) of the Building Amendment Act 2012 (2012 No 23).
+
+</details>
+
+<a id="DLM4356451"></a>
+
+#### 14D Responsibilities of designer
+
+(1) In subsection (2), **designer** means a person who prepares plans and specifications for building work or who gives advice on the compliance of building work with the building code.
+
+(2) A designer is responsible for ensuring that the plans and specifications or the advice in question are sufficient to result in the building work complying with the building code, if the building work were properly completed in accordance with those plans and specifications or that advice.
+
+<details><summary>Amendment history</summary>
+
+- Section 14D: inserted, on 13 March 2012, by [section 10](../2012/23-building-amendment-act-2012.md#DLM3387767) of the Building Amendment Act 2012 (2012 No 23).
+
+</details>
+
+<a id="DLM4356453"></a>
+
+#### 14E Responsibilities of builder
+
+(1) In subsection (2), **builder** means any person who carries out building work, whether in trade or not.
+
+(2) A builder is responsible for—
+
+- (a) ensuring that the building work complies with the building consent and the plans and specifications to which the building consent relates:
+- (b) ensuring that building work not covered by a building consent complies with the building code.
+
+(3) A licensed building practitioner who carries out or supervises restricted building work is responsible for—
+
+- (a) ensuring that the restricted building work is carried out or supervised in accordance with the requirements of this Act; and
+- (b) ensuring that he or she is licensed in a class for carrying out or supervising that restricted building work.
+
+<details><summary>Amendment history</summary>
+
+- Section 14E: inserted, on 13 March 2012, by [section 10](../2012/23-building-amendment-act-2012.md#DLM3387767) of the Building Amendment Act 2012 (2012 No 23).
+
+</details>
+
+<a id="DLM4356455"></a>
+
+#### 14F Responsibilities of building consent authority
+
+A building consent authority is responsible for—
+
+- (a) checking, in accordance with the requirements of this Act for each type of building consent, to ensure that—
+  - (i) an application for a building consent complies with the building code:
+  - (ii) building work has been carried out in accordance with the building consent for that work:
+- (b) issuing building consents and certificates in accordance with the requirements of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 14F: inserted, on 13 March 2012, by [section 10](../2012/23-building-amendment-act-2012.md#DLM3387767) of the Building Amendment Act 2012 (2012 No 23).
 
 </details>
 
@@ -1114,7 +1259,7 @@ A person may comply with a compliance document in order to comply with the provi
 
 (2) The design work referred to in subsection (1) must be carried out or supervised by 1 or more licensed building practitioners who are licensed to carry out or supervise that work.
 
-(3) The plans and specifications that contain the design work referred to in subsection (1) must be accompanied by a memorandum—
+(3) The plans and specifications that contain the design work referred to in subsection (1) must be accompanied by a certificate of work—
 
 - (a) provided by 1 or more licensed building practitioners who carried out or supervised that design work; and
 - (b) that identifies that design work; and
@@ -1125,6 +1270,7 @@ A person may comply with a compliance document in order to comply with the provi
 <details><summary>Amendment history</summary>
 
 - Section 30C: inserted, on 1 February 2010, by [section 9](../2009/25-building-amendment-act-2009.md#DLM1524727) of the Building Amendment Act 2009 (2009 No 25).
+- Section 30C(3): amended, on 13 March 2012, by [section 13](../2012/23-building-amendment-act-2012.md#DLM3841809) of the Building Amendment Act 2012 (2012 No 23).
 
 </details>
 
@@ -1290,7 +1436,7 @@ An owner may apply to a territorial authority for a project information memorand
 
 (1) An application for a project information memorandum must be in the prescribed form and be accompanied by—
 
-- (a) the application charge fixed by the territorial authority; and
+- (a) any fees and charges imposed by the territorial authority under [section 219](#DLM307862); and
 - (b) any information that the territorial authority reasonably requires in relation to authorisations or requirements (if any) that—
   - (i) the territorial authority is authorised to refuse or impose under any Act (except this Act); and
   - (ii) are likely to be relevant to the design and construction of the proposed building; and
@@ -1309,6 +1455,12 @@ An owner may apply to a territorial authority for a project information memorand
 - (d) precautions to be taken if building work is carried out over any existing drains or sewers or in close proximity to wells or water mains.
 
 1991 No 150 s 30(3)
+
+<details><summary>Amendment history</summary>
+
+- Section 33(1)(a): replaced, on 13 March 2012, by [section 14](../2012/23-building-amendment-act-2012.md#DLM4330804) of the Building Amendment Act 2012 (2012 No 23).
+
+</details>
 
 <a id="DLM306365"></a>
 
@@ -1537,7 +1689,7 @@ If a project information memorandum contains information previously supplied to 
   - (i) a copy of that national multiple-use approval; and
   - (ii) details of any proposed minor customisations; and
 - (c) contain or be accompanied by any other information that the building consent authority reasonably requires; and
-- (d) be accompanied by the charge fixed by the building consent authority; and
+- (d) be accompanied by any fees and charges imposed by the building consent authority under [section 240](#DLM307894); and
 - (e) in the case of an application for a building consent that relates to restricted building work, state the name of each licensed building practitioner who, as far as the applicant is aware at the time the application is made, will be involved in carrying out or supervising the restricted building work that is the subject of the application; and
 - (f) if the owner applies for a project information memorandum for the building work under [section 32](#DLM306363) and the project information memorandum is then issued, be accompanied by—
   - (i) the project information memorandum; and
@@ -1565,17 +1717,21 @@ If a project information memorandum contains information previously supplied to 
 - (a) in the case of a minor variation, be made in accordance with [section 45A](#DLM2719457); and
 - (b) in all other cases, be made as if it were an application for a building consent, and this section, and [sections 48 to 51](#DLM306384) apply with any necessary modifications.
 
-(5) *\[Repealed\]*
+(5) The application must be accompanied by a statutory declaration, in the prescribed form, as to owner-builder status—
+
+- (a) if the building work includes restricted building work to be carried out by the owner-builder; or
+- (b) if any accompanying plans or specifications contain design work that is restricted building work and that has been carried out by the owner-builder.
 
 1991 No 150 s 33(2), (4)
 
 <details><summary>Amendment history</summary>
 
 - Section 45(1)(ba): inserted, on 1 February 2010, by [section 15(1)](../2009/25-building-amendment-act-2009.md#DLM1524745) of the Building Amendment Act 2009 (2009 No 25).
+- Section 45(1)(d): replaced, on 13 March 2012, by [section 18(2)](../2012/23-building-amendment-act-2012.md#DLM3841812) of the Building Amendment Act 2012 (2012 No 23).
 - Section 45(2): substituted, on 1 February 2010, by [section 15(2)](../2009/25-building-amendment-act-2009.md#DLM1524745) of the Building Amendment Act 2009 (2009 No 25).
 - Section 45(3): substituted, on 1 February 2010, by [section 15(2)](../2009/25-building-amendment-act-2009.md#DLM1524745) of the Building Amendment Act 2009 (2009 No 25).
 - Section 45(4): substituted, on 1 February 2010, by [section 15(2)](../2009/25-building-amendment-act-2009.md#DLM1524745) of the Building Amendment Act 2009 (2009 No 25).
-- Section 45(5): repealed, on 1 February 2010, by [section 15(2)](../2009/25-building-amendment-act-2009.md#DLM1524745) of the Building Amendment Act 2009 (2009 No 25).
+- Section 45(5): replaced, on 13 March 2012, by [section 18(1)](../2012/23-building-amendment-act-2012.md#DLM3841812) of the Building Amendment Act 2012 (2012 No 23).
 
 </details>
 
@@ -1682,7 +1838,7 @@ If a project information memorandum contains information previously supplied to 
 
 (2) However, a building consent authority is not required to grant a building consent until it receives—
 
-- (a) any charge fixed by it in relation to the consent; and
+- (a) any charge or fee fixed by it in relation to the consent; and
 - (b) any levy payable under [section 53](#DLM306390).
 - (c) *\[Repealed\]*
 
@@ -1690,6 +1846,7 @@ If a project information memorandum contains information previously supplied to 
 
 <details><summary>Amendment history</summary>
 
+- Section 49(2)(a): amended, on 13 March 2012, by [section 19](../2012/23-building-amendment-act-2012.md#DLM4330805) of the Building Amendment Act 2012 (2012 No 23).
 - Section 49(2)(b): amended, on 6 August 2010, by [section 4(2)(a)](../2010/101-affordable-housing-enabling-territorial-authorities-act-repeal-act-2010.md#DLM2925108) of the Affordable Housing: Enabling Territorial Authorities Act Repeal Act 2010 (2010 No 101).
 - Section 49(2)(c): repealed, on 6 August 2010, by [section 4(2)(b)](../2010/101-affordable-housing-enabling-territorial-authorities-act-repeal-act-2010.md#DLM2925108) of the Affordable Housing: Enabling Territorial Authorities Act Repeal Act 2010 (2010 No 101).
 
@@ -1775,12 +1932,15 @@ A building consent lapses and is of no effect if the building work to which it r
 
 (3) Subsection (2)(a)(ii) is subject to [section 431](#DLM309314).
 
+(4) The chief executive may, in his or her discretion, refund all or part of the levy if the building consent lapses by paying the refund to the applicant or to the relevant building consent authority.
+
 1991 No 150 s 23B(1), (2)
 
 <details><summary>Amendment history</summary>
 
 - Section 53(1): substituted, on 14 April 2005, by [section 7(1)](../2005/31-building-amendment-act-2005.md#DLM340854) Building Amendment Act 2005 (2005 No 31).
 - Section 53(2)(b)(ii): amended, on 14 April 2005, by [section 7(2)(a)](../2005/31-building-amendment-act-2005.md#DLM340854) of the Building Amendment Act 2005 (2005 No 31).
+- Section 53(4): inserted, on 13 March 2012, by [section 20](../2012/23-building-amendment-act-2012.md#DLM3387823) of the Building Amendment Act 2012 (2012 No 23).
 
 </details>
 
@@ -2335,21 +2495,18 @@ All restricted building work must be carried out or supervised by a licensed bui
 
 (1) A person who is not a licensed building practitioner commits an offence if he or she carries out restricted building work while not supervised by a licensed building practitioner who is licensed to carry out or supervise the carrying out of restricted building work of that kind.
 
-(1A) A licensed building practitioner commits an offence if he or she—
+(2) A person who is a licensed building practitioner commits an offence if he or she—
 
-- (a) carries out restricted building work of a kind that he or she is not licensed to carry out or supervise the carrying out of; or
-- (b) supervises the carrying out of restricted building work of a kind that he or she is not licensed to carry out or supervise the carrying out of.
+- (a) carries out restricted building work and is not licensed to carry out restricted building work of that kind; or
+- (b) supervises restricted building work and is not licensed to carry out or supervise the carrying out of restricted building work of that kind.
 
-(2) A person who commits an offence under this section is liable to a fine not exceeding $20,000.
+(3) Subsection (1) and (2)(a) do not apply to a person to whom the owner-builder exemption applies in respect of the restricted building work in question.
+
+(4) A person who commits an offence under this section is liable to a fine not exceeding $20,000.
 
 <details><summary>Amendment history</summary>
 
-- Section 85 heading: substituted, on 14 April 2005, by [section 9(1)](../2005/31-building-amendment-act-2005.md#DLM340856) of the Building Amendment Act 2005 (2005 No 31).
-- Section 85(1): substituted, on 14 April 2005, by [section 9(2)](../2005/31-building-amendment-act-2005.md#DLM340856) of the Building Amendment Act 2005 (2005 No 31).
-- Section 85(1): amended, on 15 March 2008, by [section 16(1)](../2008/4-building-amendment-act-2008.md#DLM1149776) of the Building Amendment Act 2008 (2008 No 4).
-- Section 85(1A): inserted, on 14 April 2005, by [section 9(2)](../2005/31-building-amendment-act-2005.md#DLM340856) of the Building Amendment Act 2005 (2005 No 31).
-- Section 85(1A)(a): amended, on 15 March 2008, by [section 16(2)](../2008/4-building-amendment-act-2008.md#DLM1149776) of the Building Amendment Act 2008 (2008 No 4).
-- Section 85(1A)(b): amended, on 15 March 2008, by [section 16(2)](../2008/4-building-amendment-act-2008.md#DLM1149776) of the Building Amendment Act 2008 (2008 No 4).
+- Section 85: replaced, on 13 March 2012, by [section 23](../2012/23-building-amendment-act-2012.md#DLM3387837) of the Building Amendment Act 2012 (2012 No 23).
 
 </details>
 
@@ -2357,18 +2514,29 @@ All restricted building work must be carried out or supervised by a licensed bui
 
 #### 86 Offence to engage another person to carry out or supervise restricted building work if person is not licensed building practitioner
 
-(1) A person commits an offence if the person—
+(1) A person commits an offence if that person—
 
-- (a) engages another person to carry out or supervise restricted building work; and
+- (a) engages another person to carry out restricted building work; and
 - (b) knows that the other person is not—
   - (i) a licensed building practitioner; or
-  - (ii) a licensed building practitioner who is licensed to carry out or supervise the restricted building work.
+  - (ii) a licensed building practitioner who is licensed to carry out the restricted building work.
+
+(1A) A person commits an offence if that person—
+
+- (a) engages another person to supervise the carrying out of restricted building work; and
+- (b) knows that the other person is not—
+  - (i) a licensed building practitioner; or
+  - (ii) a licensed building practitioner who is licensed to carry out or supervise the carrying out of the restricted building work.
+
+(1B) This section does not apply in the case of any unpaid friend or family member of an owner-builder who is engaged to assist the owner-builder in carrying out restricted building work.
 
 (2) A person who commits an offence under this section is liable to a fine not exceeding $20,000.
 
 <details><summary>Amendment history</summary>
 
-- Section 86(1)(b)(ii): amended, on 15 March 2008, by [section 17](../2008/4-building-amendment-act-2008.md#DLM1149777) of the Building Amendment Act 2008 (2008 No 4).
+- Section 86(1): replaced, on 13 March 2012, by [section 24](../2012/23-building-amendment-act-2012.md#DLM3387839) of the Building Amendment Act 2012 (2012 No 23).
+- Section 86(1A): inserted, on 13 March 2012, by [section 24](../2012/23-building-amendment-act-2012.md#DLM3387839) of the Building Amendment Act 2012 (2012 No 23).
+- Section 86(1B): inserted, on 13 March 2012, by [section 24](../2012/23-building-amendment-act-2012.md#DLM3387839) of the Building Amendment Act 2012 (2012 No 23).
 
 </details>
 
@@ -2392,36 +2560,69 @@ All restricted building work must be carried out or supervised by a licensed bui
 - (b) be given as soon as practicable; and
 - (c) name the other licensed building practitioner concerned (if any).
 
+(4) This section does not apply in the case of a licensed building practitioner who, as an unpaid friend or family member of an owner-builder, is engaged to assist the owner-builder in carrying out restricted building work.
+
+<details><summary>Amendment history</summary>
+
+- Section 87(4): inserted, on 13 March 2012, by [section 25](../2012/23-building-amendment-act-2012.md#DLM3387840) of the Building Amendment Act 2012 (2012 No 23).
+
+</details>
+
+<a id="DLM4356499"></a>
+
+#### 87A Notices to building consent authority when owner-builder carries out restricted building work
+
+(1) This section applies when, under the owner-builder exemption, an owner-builder carries out restricted building work under a building consent.
+
+(2) If the building consent application was not accompanied by a statutory declaration as to owner-builder status, the owner must give the building consent authority a notice that the owner-builder is to carry out restricted building work.
+
+(3) The owner must give the building consent authority a notice—
+
+- (a) if there is a change in the owner-builder carrying out the restricted building work; or
+- (b) when the owner-builder ceases to carry out the restricted building work.
+
+(4) A notice under this section must—
+
+- (a) be in the prescribed form; and
+- (b) if it is a notice required under subsection (2) or (3)(a), be accompanied by a statutory declaration as to owner-builder status; and
+- (c) be given—
+  - (i) before the building work begins, if it is a notice required by subsection (2):
+  - (ii) as soon as practicable, if it is a notice required by subsection (3).
+
+(5) A person who contravenes this section commits an offence and is liable to a fine not exceeding $20,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 87A: inserted, on 13 March 2012, by [section 26](../2012/23-building-amendment-act-2012.md#DLM3387841) of the Building Amendment Act 2012 (2012 No 23).
+
+</details>
+
 <a id="DLM306841"></a>
 
-#### 88 Licensed building practitioner to certify or provide memorandum about restricted building work
+#### 88 Licensed building practitioner to provide record of work in respect of restricted building work
 
-(1) Each licensed building practitioner who carries out or supervises restricted building work under a building consent must, on completion of the restricted building work,—
-
-- (a) provide the persons specified in subsection (2) with a memorandum, in the prescribed form, stating what restricted building work the licensed building practitioner carried out or supervised; and
-- (b) if applicable, give to the persons specified in subsection (2) a certificate, in the prescribed form, stating that any specified systems in the building to which the restricted building work relates are capable of performing to the performance standards set out in the building consent.
+(1) Each licensed building practitioner who carries out (other than as an owner-builder) or supervises restricted building work under a building consent must, on completion of the restricted building work, provide the persons specified in subsection (2) with a record of work, in the prescribed form, stating what restricted building work the licensed building practitioner carried out or supervised.
 
 (2) The persons are—
 
 - (a) the owner; and
 - (b) the territorial authority for the district in which the restricted building work is situated.
 
-(3) A licensed building practitioner who carries out or supervises restricted building work that relates only to part of a specified system may give a certificate under subsection (1) that is qualified to the effect that the restricted building work on the other parts of the specified system must meet the requirements in subsection (1)(a) and (b).
+(3) *\[Repealed\]*
 
-(4) A memorandum provided or certificate given under subsection (1) does not, of itself,—
+(4) A record of work given under subsection (1) does not, of itself,—
 
-- (a) create any liability in relation to any matter to which the memorandum or certificate relates; or
-- (b) give rise to any civil liability to the owner that would not otherwise exist if the licensed building practitioner was not required to provide the memorandum or certificate.
+- (a) create any liability in relation to any matter to which the record of work relates; or
+- (b) give rise to any civil liability to the owner that would not otherwise exist if the licensed building practitioner were not required to provide the record of work.
 
 (5) Subsection (4) does not limit [section 397(c)](#DLM309062).
 
 <details><summary>Amendment history</summary>
 
-- Section 88 heading: amended, on 15 March 2008, by [section 18(1)](../2008/4-building-amendment-act-2008.md#DLM1149778) of the Building Amendment Act 2008 (2008 No 4).
-- Section 88(1): substituted, on 15 March 2008, by [section 18(2)](../2008/4-building-amendment-act-2008.md#DLM1149778) of the Building Amendment Act 2008 (2008 No 4).
-- Section 88(4): amended, on 15 March 2008, by [section 18(3)(a)](../2008/4-building-amendment-act-2008.md#DLM1149778) of the Building Amendment Act 2008 (2008 No 4).
-- Section 88(4)(a): amended, on 15 March 2008, by [section 18(3)(b)](../2008/4-building-amendment-act-2008.md#DLM1149778) of the Building Amendment Act 2008 (2008 No 4).
-- Section 88(4)(b): amended, on 15 March 2008, by [section 18(3)(b)](../2008/4-building-amendment-act-2008.md#DLM1149778) of the Building Amendment Act 2008 (2008 No 4).
+- Section 88 heading: amended, on 13 March 2012, by [section 27(1)](../2012/23-building-amendment-act-2012.md#DLM3387843) of the Building Amendment Act 2012 (2012 No 23).
+- Section 88(1): replaced, on 13 March 2012, by [section 27(2)](../2012/23-building-amendment-act-2012.md#DLM3387843) of the Building Amendment Act 2012 (2012 No 23).
+- Section 88(3): repealed, on 13 March 2012, by [section 27(3)](../2012/23-building-amendment-act-2012.md#DLM3387843) of the Building Amendment Act 2012 (2012 No 23).
+- Section 88(4): replaced, on 13 March 2012, by [section 27(4)](../2012/23-building-amendment-act-2012.md#DLM3387843) of the Building Amendment Act 2012 (2012 No 23).
 
 </details>
 
@@ -2457,6 +2658,76 @@ All restricted building work must be carried out or supervised by a licensed bui
 (3) In this section, **inspection** means the taking of all reasonable steps to ensure that building work is being carried out in accordance with a building consent.
 
 1991 No 150 s 76(1), (2), (3)
+
+<a id="DLM4357110"></a>
+
+### Subpart 4A Restricted building work carried out by owner-builders
+
+<details><summary>Amendment history</summary>
+
+- Subpart 4A: inserted, on 13 March 2012, by [section 29](../2012/23-building-amendment-act-2012.md#DLM3387846) of the Building Amendment Act 2012 (2012 No 23).
+
+</details>
+
+<a id="DLM4357111"></a>
+
+#### 90A Purpose of this subpart
+
+The purpose of this subpart is to enable homeowners to build and alter their own homes.
+
+<details><summary>Amendment history</summary>
+
+- Section 90A: inserted, on 13 March 2012, by [section 29](../2012/23-building-amendment-act-2012.md#DLM3387846) of the Building Amendment Act 2012 (2012 No 23).
+
+</details>
+
+<a id="DLM4357112"></a>
+
+#### 90B Meaning of owner-builder
+
+(1) An **owner-builder**, in relation to restricted building work, means a natural person who—
+
+- (a) has a relevant interest in the land or the building on which the restricted building work is carried out; and
+- (b) resides, or intends to reside, in the household unit in relation to which the restricted building work is carried out; and
+- (c) carries out the restricted building work himself or herself or with the assistance of his or her unpaid friends and family members; and
+- (d) has not, under the owner-builder exemption, carried out restricted building work in relation to a different household unit within the previous 3 years.
+
+(2) For the purposes of subsection (1)(b), **reside** includes temporarily reside.
+
+<details><summary>Amendment history</summary>
+
+- Section 90B: inserted, on 13 March 2012, by [section 29](../2012/23-building-amendment-act-2012.md#DLM3387846) of the Building Amendment Act 2012 (2012 No 23).
+
+</details>
+
+<a id="DLM4357115"></a>
+
+#### 90C Meaning of relevant interest
+
+For the purposes of [section 90B(1)(a)](#DLM4357112), **relevant interest**, in relation to the land or the building on which restricted building work is carried out, means a legal or equitable interest in the land or building; and includes—
+
+- (a) a right of occupancy of the land or building or part of the building; or
+- (b) a right, power, or privilege over, or in connection with, the land or building.
+
+<details><summary>Amendment history</summary>
+
+- Section 90C: inserted, on 13 March 2012, by [section 29](../2012/23-building-amendment-act-2012.md#DLM3387846) of the Building Amendment Act 2012 (2012 No 23).
+
+</details>
+
+<a id="DLM4357117"></a>
+
+#### 90D Owner-builder exemption
+
+(1) A person who is an owner-builder in relation to restricted building work may carry out that restricted building work without being supervised by a licensed building practitioner.
+
+(2) Subsection (1) does not apply if the restricted building work in question is low-risk building work under a low-risk building consent, simple residential building work under a simple residential building consent, or commercial building work under a commercial building consent.
+
+<details><summary>Amendment history</summary>
+
+- Section 90D: inserted, on 13 March 2012, by [section 29](../2012/23-building-amendment-act-2012.md#DLM3387846) of the Building Amendment Act 2012 (2012 No 23).
+
+</details>
 
 <a id="DLM306845"></a>
 
@@ -2571,9 +2842,15 @@ A code compliance certificate must be issued—
 
 - (a) by a building consent authority; and
 - (b) in the prescribed form; and
-- (c) on payment of any charge fixed by the building consent authority.
+- (c) on payment of any fees and charges imposed by the building consent authority under [section 240](#DLM307894).
 
 1991 No 150 s 43(3)
+
+<details><summary>Amendment history</summary>
+
+- Section 95(c): replaced, on 13 March 2012, by [section 36(3)](../2012/23-building-amendment-act-2012.md#DLM3387867) of the Building Amendment Act 2012 (2012 No 23).
+
+</details>
 
 <a id="DLM1220564"></a>
 
@@ -2633,7 +2910,7 @@ An application for a certificate of acceptance must—
   - (i) required by regulations made under [section 402](#DLM309069); or
   - (ii) if the regulations do not so require, required by the territorial authority; and
 - (c) contain or be accompanied by any other information that the territorial authority reasonably requires; and
-- (d) be accompanied by the charge fixed by the territorial authority; and
+- (d) be accompanied by any fees and charges imposed by the territorial authority under [section 219](#DLM307862); and
 - (e) in the case of an application under [section 96(1)(a)](#DLM306854), be accompanied by any fees, charges, or levies that would have been payable had the owner, or the owner's predecessor in title, applied for a building consent before carrying out the building work; and
 - (f) if a project information memorandum for the building work has been issued under [section 34](#DLM306365), be accompanied by the project information memorandum; and
 - (g) if a compliance schedule is required as a result of the building work, have attached to it a list of all specified systems for the building; or
@@ -2641,6 +2918,12 @@ An application for a certificate of acceptance must—
   - (i) altered in the course of the building work:
   - (ii) added to the building in the course of the building work:
   - (iii) removed from the building in the course of the building work.
+
+<details><summary>Amendment history</summary>
+
+- Section 97(d): replaced, on 13 March 2012, by [section 39](../2012/23-building-amendment-act-2012.md#DLM4330806) of the Building Amendment Act 2012 (2012 No 23).
+
+</details>
 
 <a id="DLM306857"></a>
 
@@ -2708,9 +2991,15 @@ If a territorial authority refuses to grant an application for a certificate of 
   - (ii) does not require a compliance schedule for any cable car attached to it or servicing it; and
 - (b) a building used wholly as a single household unit does not require a compliance schedule.
 
+(4) The requirement in subsections (1) and (2) that a building have a compliance schedule if it has a cable car attached to it or servicing it is satisfied, in the case of a cable car that is attached to or services more than 1 building, if any of the buildings in question have a compliance schedule for the cable car.
+
+(5) Except to the extent that it provides, subsection (4) does not relieve an owner of any of the obligations under [sections 105 to 110](#DLM306866).
+
 <details><summary>Amendment history</summary>
 
 - Section 100: substituted, on 14 April 2005, by [section 11](../2005/31-building-amendment-act-2005.md#DLM340858) of the Building Amendment Act 2005 (2005 No 31).
+- Section 100(4): inserted, on 13 March 2012, by [section 40](../2012/23-building-amendment-act-2012.md#DLM3387870) of the Building Amendment Act 2012 (2012 No 23).
+- Section 100(5): inserted, on 13 March 2012, by [section 40](../2012/23-building-amendment-act-2012.md#DLM3387870) of the Building Amendment Act 2012 (2012 No 23).
 
 </details>
 
@@ -2726,29 +3015,49 @@ If a territorial authority refuses to grant an application for a certificate of 
 
 <a id="DLM306863"></a>
 
-#### 102 Compliance schedule must be issued with code compliance certificate in certain cases
+#### 102 When compliance schedule must be issued
 
-(1) A building consent authority must issue a compliance schedule with a code compliance certificate if the compliance schedule, or an amended compliance schedule, is required as a result of building work.
+(1) A building consent authority must issue a compliance schedule if—
 
-(2) A building consent authority may charge a fee for the issue of a compliance schedule.
+- (a) the compliance schedule, or an amended compliance schedule, is required as a result of building work; and
+- (b) the building consent authority is satisfied, on reasonable grounds, that the specified systems for the building are capable of performing to the performance standards for those systems.
 
-1991 No 150 s 43(3)
+(2) A compliance schedule that is issued under subsection (1) must be issued with the relevant code compliance certificate or consent completion certificate.
+
+(3) A territorial authority must issue a compliance schedule on an application under [section 102A](#DLM4357139) if the territorial authority is satisfied, on reasonable grounds, that the specified systems for the building are capable of performing to the performance standards for those systems.
+
+<details><summary>Amendment history</summary>
+
+- Section 102: replaced, on 13 March 2012, by [section 41](../2012/23-building-amendment-act-2012.md#DLM3387871) of the Building Amendment Act 2012 (2012 No 23).
+
+</details>
+
+<a id="DLM4357139"></a>
+
+#### 102A Procedure for obtaining compliance schedule where building consent not required
+
+(1) This section applies when an owner of a building for which a compliance schedule is required under [section 100](#DLM306860) must obtain a compliance schedule but is not required to apply for a building consent in relation to the building because, for example, no building work is being carried out.
+
+(2) The owner must apply in the prescribed form (if any) to the appropriate territorial authority for the issue of a compliance schedule by providing the authority with—
+
+- (a) a description of all specified systems for the building and the performance standards for each of them; and
+- (b) the proposed inspection, maintenance, and reporting procedures for the specified systems.
+
+<details><summary>Amendment history</summary>
+
+- Section 102A: inserted, on 13 March 2012, by [section 42](../2012/23-building-amendment-act-2012.md#DLM3387873) of the Building Amendment Act 2012 (2012 No 23).
+
+</details>
 
 <a id="DLM306864"></a>
 
 #### 103 Content of compliance schedule
 
-(1) A compliance schedule must state—
+(1) A compliance schedule must—
 
-- (a) the specified systems that are covered by the compliance schedule; and
-- (b) the performance standards for the specified systems; and
-- (c) the inspection, maintenance, and reporting procedures to be followed by licensed building practitioners or other persons in respect of the specified systems to ensure that those systems are capable of, and are, performing to the performance standards; and
-- (d) if applicable, the specified systems that relate to—
-  - (i) means of escape from fire; and
-  - (ii) safety barriers; and
-  - (iii) means of access, and facilities for use, by persons with disabilities that meet the requirements of [section 118](#DLM306890); and
-  - (iv) handheld hose reels for fire-fighting; and
-  - (v) any signs that are required by the building code or by [section 120](#DLM306893).
+- (a) state and describe each of the specified systems covered by the compliance schedule, including a statement of the type and (if known) make of each specified system; and
+- (b) state the performance standards for the specified systems; and
+- (c) describe the inspection, maintenance, and reporting procedures to be followed by independently qualified persons or other persons in respect of the specified systems to ensure that those systems are capable of, and are, performing to the performance standards.
 
 (2) For the purposes of subsection (1)(c), the inspection, maintenance, and reporting procedures of the compliance schedule may be identified—
 
@@ -2762,7 +3071,7 @@ If a territorial authority refuses to grant an application for a certificate of 
 
 <details><summary>Amendment history</summary>
 
-- Section 103(1)(c): amended, on 15 March 2008, by [section 22](../2008/4-building-amendment-act-2008.md#DLM1149784) of the Building Amendment Act 2008 (2008 No 4).
+- Section 103(1): replaced, on 13 March 2012, by [section 43](../2012/23-building-amendment-act-2012.md#DLM3387875) of the Building Amendment Act 2012 (2012 No 23).
 
 </details>
 
@@ -2797,11 +3106,18 @@ An owner of a building for which a compliance schedule has been issued must ensu
   - (ii) in another building in the district of the territorial authority; or
   - (iii) in some other place agreed on by the owner and the territorial authority; and
 - (d) that the compliance schedule is available for inspection by any person or organisation who or that has a right to inspect the building under any Act; and
-- (e) that, for the first 12 months of the period of the compliance schedule, there is displayed publicly in a place in the building so that users of the building can have access to it a statement by the territorial authority in the prescribed form stating—
+- (e) that, for the first 12 months of the period of the compliance schedule, there is displayed publicly in the building so that users of the building can have access to it a statement by the territorial authority in the prescribed form that contains the following information:
   - (i) the specified systems covered by the compliance schedule; and
-  - (ii) the place where the compliance schedule is held.
+  - (ii) the place where the compliance schedule is held; and
+  - (iii) any other prescribed information.
 
 1991 No 150 s 44(4)
+
+<details><summary>Amendment history</summary>
+
+- Section 105(e): replaced, on 13 March 2012, by [section 44](../2012/23-building-amendment-act-2012.md#DLM3387876) of the Building Amendment Act 2012 (2012 No 23).
+
+</details>
 
 <a id="DLM306867"></a>
 
@@ -2809,13 +3125,20 @@ An owner of a building for which a compliance schedule has been issued must ensu
 
 (1) An owner of a building that has 1 or more specified systems may, at any time and entirely at the owner's discretion, apply to the territorial authority of the district in which the building is situated for an amendment to a compliance schedule for the building.
 
-(2) However, the owner must apply to the territorial authority for an amendment to a compliance schedule for the building if the owner considers that the amendment is required to ensure that the specified systems are performing, and will continue to perform, to the performance standards for those systems.
+(2) However, the owner must apply to the territorial authority for an amendment to a compliance schedule for the building if—
+
+- (a) the owner considers that the amendment is required to ensure that the specified systems are performing, and will continue to perform, to the performance standards for those systems; or
+- (b) as a result of an amendment to this Act or any regulation made under it, the compliance schedule—
+  - (i) no longer complies with the requirements of this Act or any regulations made under it; or
+  - (ii) contains information that is no longer required under this Act or any regulations made under it.
+
+(2A) An application under subsection (2)(b) must be made before the next anniversary of the issue of the compliance schedule following the amendment of the Act or regulation that results in the compliance schedule becoming non-compliant or containing information that is no longer required.
 
 (3) The owner must—
 
 - (a) apply for the amendment in the prescribed form; and
 - (b) provide any information that the territorial authority reasonably requires in relation to the application; and
-- (c) pay any charge fixed by the territorial authority in relation to the application.
+- (c) pay any fees and charges imposed by the territorial authority under [section 219](#DLM307862).
 
 (4) The territorial authority must, as soon as practicable after receiving the application, decide whether to amend the compliance schedule.
 
@@ -2825,6 +3148,14 @@ An owner of a building for which a compliance schedule has been issued must ensu
 - (b) attach a copy of the amended compliance schedule to the notice.
 
 (6) If the territorial authority refuses to amend the compliance schedule, the territorial authority must give written notice of, and the reasons for, the refusal to the owner.
+
+<details><summary>Amendment history</summary>
+
+- Section 106(2): replaced, on 13 March 2012, by [section 45(1)](../2012/23-building-amendment-act-2012.md#DLM3387877) of the Building Amendment Act 2012 (2012 No 23).
+- Section 106(2A): inserted, on 13 March 2012, by [section 45(1)](../2012/23-building-amendment-act-2012.md#DLM3387877) of the Building Amendment Act 2012 (2012 No 23).
+- Section 106(3)(c): replaced, on 13 March 2012, by [section 45(2)](../2012/23-building-amendment-act-2012.md#DLM3387877) of the Building Amendment Act 2012 (2012 No 23).
+
+</details>
 
 <a id="DLM306868"></a>
 
@@ -2848,7 +3179,13 @@ An owner of a building for which a compliance schedule has been issued must ensu
 - (a) give written notice of the amendment to the owner; and
 - (b) attach a copy of the amended compliance schedule to the notice.
 
-(5) The territorial authority may charge a fee for the issue of an amended compliance schedule under this section.
+(5) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 107(5): repealed, on 13 March 2012, by [section 46](../2012/23-building-amendment-act-2012.md#DLM4330807) of the Building Amendment Act 2012 (2012 No 23).
+
+</details>
 
 ### Annual building warrant of fitness
 
@@ -2864,12 +3201,12 @@ An owner of a building for which a compliance schedule has been issued must ensu
 
 - (a) be supplied on each anniversary of the issue of the compliance schedule; and
 - (b) state that the inspection, maintenance, and reporting procedures of the compliance schedule have been fully complied with during the previous 12 months; and
-- (c) have attached to it all certificates, in the prescribed form, issued by a licensed building practitioner that, when those certificates are considered together, certify that the inspection, maintenance, and reporting procedures stated in the compliance schedule have been fully complied with during the previous 12 months; and
-- (d) have attached to it any recommendation made by a licensed building practitioner that the compliance schedule should be amended to ensure that the specified systems stated in the compliance schedule are performing, and will continue to perform, to the performance standards for those systems; and
+- (c) have attached to it all certificates, in the prescribed form, issued by an independently qualified person that, when those certificates are considered together, certify that the inspection, maintenance, and reporting procedures stated in the compliance schedule have been fully complied with during the previous 12 months; and
+- (d) have attached to it any recommendation made by an independently qualified person that the compliance schedule should be amended to ensure that the specified systems stated in the compliance schedule are performing, and will continue to perform, to the performance standards for those systems; and
 - (e) be in the prescribed form; and
 - (f) contain the prescribed information.
 
-(4) The owner must publicly display a copy of the building warrant of fitness in a place in the building to which users of the building have ready access.
+(4) The owner must publicly display a copy of the building warrant of fitness in a place in the building to which users of the building have ready access or, if the compliance schedule relates only to a cable car, publicly display the copy of the building warrant of fitness in or near the cable car.
 
 (5) A person commits an offence if the person—
 
@@ -2880,13 +3217,17 @@ An owner of a building for which a compliance schedule has been issued must ensu
 
 (6) A person who commits an offence under this section is liable to a fine not exceeding $20,000.
 
-(7) In subsection (3)(d), a reference to a licensed building practitioner is a reference to the licensed building practitioner or licensed building practitioners who carried out the inspection, maintenance, and reporting procedures stated in a compliance schedule during the previous 12 months.
+(7) In subsection (3)(d), a reference to an independently qualified person is a reference to the independently qualified person or independently qualified persons who carried out or supervised the inspection, maintenance, and reporting procedures stated in the compliance schedule during the previous 12 months.
 
 1991 No 150 s 45(1), (2)
 
 <details><summary>Amendment history</summary>
 
+- Section 108(3)(c): amended, on 13 March 2012, by [section 47(1)](../2012/23-building-amendment-act-2012.md#DLM3387878) of the Building Amendment Act 2012 (2012 No 23).
+- Section 108(3)(d): amended, on 13 March 2012, by [section 47(1)](../2012/23-building-amendment-act-2012.md#DLM3387878) of the Building Amendment Act 2012 (2012 No 23).
+- Section 108(4): amended, on 13 March 2012, by [section 47(2)](../2012/23-building-amendment-act-2012.md#DLM3387878) of the Building Amendment Act 2012 (2012 No 23).
 - Section 108(5)(aa): inserted, on 15 March 2008, by [section 24](../2008/4-building-amendment-act-2008.md#DLM1149787) of the Building Amendment Act 2008 (2008 No 4).
+- Section 108(7): replaced, on 13 March 2012, by [section 47(3)](../2012/23-building-amendment-act-2012.md#DLM3387878) of the Building Amendment Act 2012 (2012 No 23).
 
 </details>
 
@@ -2894,7 +3235,7 @@ An owner of a building for which a compliance schedule has been issued must ensu
 
 #### 109 Territorial authority must consider recommendation to amend compliance schedule
 
-A territorial authority must, in relation to a recommendation made by a licensed building practitioner under [section 108(3)(d)](#DLM306870) for a compliance schedule to be amended,—
+A territorial authority must, in relation to a recommendation made by an independently qualified person under [section 108(3)(d)](#DLM306870) for a compliance schedule to be amended,—
 
 - (a) give the owner of the building concerned a reasonable opportunity to make written submissions on the recommendation; and
 - (b) consider those submissions (if any); and
@@ -2903,13 +3244,19 @@ A territorial authority must, in relation to a recommendation made by a licensed
   - (ii) refuse to accept the recommendation; and
 - (d) if it decides to accept the recommendation, amend the compliance schedule and give written notice to the owner accordingly.
 
+<details><summary>Amendment history</summary>
+
+- Section 109: amended, on 13 March 2012, by [section 48](../2012/23-building-amendment-act-2012.md#DLM3387879) of the Building Amendment Act 2012 (2012 No 23).
+
+</details>
+
 <a id="DLM306872"></a>
 
 #### 110 Owner must obtain reports on compliance schedule
 
 An owner of a building for which a compliance schedule has been issued must—
 
-- (a) obtain annual written reports relating to the inspection, maintenance, and reporting procedures of the compliance schedule signed by each licensed building practitioner or other person who carried out 1 or more of those procedures; and
+- (a) obtain annual written reports relating to the inspection, maintenance, and reporting procedures of the compliance schedule signed by each independently qualified person or other person who carried out 1 or more of those procedures; and
 - (b) keep those reports, together with the compliance schedule, for a period of 2 years; and
 - (c) produce those reports for inspection, when required, by—
   - (i) the territorial authority; and
@@ -2920,6 +3267,7 @@ An owner of a building for which a compliance schedule has been issued must—
 
 <details><summary>Amendment history</summary>
 
+- Section 110(a): amended, on 13 March 2012, by [section 49](../2012/23-building-amendment-act-2012.md#DLM3387880) of the Building Amendment Act 2012 (2012 No 23).
 - Section 110(a): amended, on 15 March 2008, by [section 25](../2008/4-building-amendment-act-2008.md#DLM1149788) of the Building Amendment Act 2008 (2008 No 4).
 
 </details>
@@ -2933,12 +3281,18 @@ An owner of a building for which a compliance schedule has been issued must—
 - (a) a building for which a compliance schedule has been issued; and
 - (b) the specified systems in the building.
 
-(2) The territorial authority may charge a fee for an inspection under this section.
+(2) *\[Repealed\]*
 
 (3) In this section, **inspection** means the taking of all reasonable steps to ensure that—
 
 - (a) an annual building warrant of fitness supplied under [section 108](#DLM306870) is correct; and
 - (b) every report under [section 110](#DLM306872) is correct.
+
+<details><summary>Amendment history</summary>
+
+- Section 111(2): repealed, on 13 March 2012, by [section 50](../2012/23-building-amendment-act-2012.md#DLM4330808) of the Building Amendment Act 2012 (2012 No 23).
+
+</details>
 
 ### Alterations to existing buildings
 
@@ -3171,7 +3525,7 @@ If any provision required by [section 118](#DLM306890) is made at a building in 
 - (a) in the ordinary course of events (excluding the occurrence of an earthquake), the building is likely to cause—
   - (i) injury or death (whether by collapse or otherwise) to any persons in it or to persons on other property; or
   - (ii) damage to other property; or
-- (b) in the event of fire, injury or death to any persons in the building or to persons on other property is likely because of fire hazard or the occupancy of the building.
+- (b) in the event of fire, injury or death to any persons in the building or to persons on other property is likely.
 
 (2) For the purpose of determining whether a building is dangerous in terms of subsection (1)(b), a territorial authority—
 
@@ -3179,6 +3533,12 @@ If any provision required by [section 118](#DLM306890) is made at a building in 
 - (b) if the advice is sought, must have due regard to the advice.
 
 1991 No 150 s 64(1), (2), (3)
+
+<details><summary>Amendment history</summary>
+
+- Section 121(1)(b): amended, on 13 March 2012, by [section 51](../2012/23-building-amendment-act-2012.md#DLM3387881) of the Building Amendment Act 2012 (2012 No 23).
+
+</details>
 
 <a id="DLM306897"></a>
 
@@ -4048,6 +4408,21 @@ In this subpart, unless the context otherwise requires,—
 
 ### Functions, duties, and powers of chief executive generally
 
+<a id="DLM4357170"></a>
+
+#### 168A Chief executive's functions in relation to this Act
+
+The chief executive must—
+
+- (a) take all necessary steps for the implementation and administration of this Act; and
+- (b) review the Act as necessary.
+
+<details><summary>Amendment history</summary>
+
+- Section 168A: inserted, on 13 March 2012, by [section 53](../2012/23-building-amendment-act-2012.md#DLM3387883) of the Building Amendment Act 2012 (2012 No 23).
+
+</details>
+
 <a id="DLM307366"></a>
 
 #### 169 Chief executive must monitor current and emerging trends in building design, etc, and must report annually to Minister
@@ -4173,8 +4548,9 @@ In [sections 177 to 190](#DLM307374), **party**, in relation to a determination,
 
 - (a) the territorial authority:
 - (b) the building consent authority:
-- (c) the owner:
+- (c) the owner or, if there is more than 1 owner, any of the owners:
 - (d) the licensed building practitioner concerned with the relevant building work:
+- (da) any person to whom a notice to fix relating to the relevant building work has been issued under [section 164](#DLM307354):
 - (e) if the matter for determination relates to—
   - (i) a provision in the building code that has the purpose of protecting other property, the owner of the other property:
   - (ii) a dam, the regional authority:
@@ -4184,6 +4560,13 @@ In [sections 177 to 190](#DLM307374), **party**, in relation to a determination,
 - (g) any person or organisation who or that has a right or an obligation under any other Act to give written notice to a territorial authority in respect of matters to which this Act relates.
 
 1991 No 150 s 16
+
+<details><summary>Amendment history</summary>
+
+- Section 176(c): replaced, on 13 March 2012, by [section 54(1)](../2012/23-building-amendment-act-2012.md#DLM3387885) of the Building Amendment Act 2012 (2012 No 23).
+- Section 176(da): inserted, on 13 March 2012, by [section 54(2)](../2012/23-building-amendment-act-2012.md#DLM3387885) of the Building Amendment Act 2012 (2012 No 23).
+
+</details>
 
 <a id="DLM307374"></a>
 
@@ -4808,7 +5191,7 @@ An authorised person supplied with a warrant under [section 206](#DLM307844)—
 (1) The persons referred to in subsection (2) may appeal to a District Court against—
 
 - (a) a determination by the chief executive under [section 188](#DLM307386); or
-- (aa) a written direction given by the chief executive under [section 190](#DLM307388) to the applicant or another party, and requiring that person to meet some or all of the other party's costs in respect of, or in respect of an application for, a determination against which all or any of the persons referred to in subsection (2) have made an appeal under paragraph (a) (whether or not that appeal has been determined); or
+- (aa) a direction as to costs given under [section 190(2)](#DLM307388); or
 - (b) the chief executive's decision to—
   - (i) decline to register the person as a building consent authority; or
   - (ii) take any action referred to in [section 203](#DLM307830); or
@@ -4825,7 +5208,7 @@ An authorised person supplied with a warrant under [section 206](#DLM307844)—
 
 <details><summary>Amendment history</summary>
 
-- Section 208(1)(aa): inserted, on 7 July 2010, by [section 5(1)](../2010/50-building-amendment-act-2010.md#DLM3040007) of the Building Amendment Act 2010 (2010 No 50).
+- Section 208(1)(aa): replaced, on 13 March 2012, by [section 56](../2012/23-building-amendment-act-2012.md#DLM3387887) of the Building Amendment Act 2012 (2012 No 23).
 - Section 208(1)(b)(i): amended, on 15 March 2008, by [section 39(1)](../2008/4-building-amendment-act-2008.md#DLM1149806) of the Building Amendment Act 2008 (2008 No 4).
 - Section 208(1)(b)(ii): amended, on 1 February 2010, by [section 25(1)](../2009/25-building-amendment-act-2009.md#DLM1524757) of the Building Amendment Act 2009 (2009 No 25).
 - Section 208(1)(b)(iii): added, on 1 February 2010, by [section 25(1)](../2009/25-building-amendment-act-2009.md#DLM1524757) of the Building Amendment Act 2009 (2009 No 25).
@@ -4989,7 +5372,9 @@ A territorial authority must, for the purpose of ensuring that it complies with 
   - (ii) building consents:
   - (iii) if applicable, the specified intended life of the building:
   - (iv) code compliance certificates:
-  - (iva) memoranda provided by licensed building practitioners under [section 45(2)](#DLM306381) or [88(1)(a)](#DLM306841):
+  - (iva) records of work and certificates of work provided by licensed building practitioners under [section 45(2)](#DLM306381) or [88(1)(a)](#DLM306841):
+  - (ivb) statutory declarations provided by owner-builders:
+  - (ivc) if applicable, the specified intended life of the building:
   - (v) compliance schedules:
   - (vi) building warrants of fitness:
   - (vii) energy work certificates relating to building work:
@@ -5010,6 +5395,9 @@ A territorial authority must, for the purpose of ensuring that it complies with 
 <details><summary>Amendment history</summary>
 
 - Section 216(2)(b)(iva): inserted, on 15 March 2008, by [section 40](../2008/4-building-amendment-act-2008.md#DLM1149807) of the Building Amendment Act 2008 (2008 No 4).
+- Section 216(2)(b)(iva): amended, on 13 March 2012, by [section 57(1)](../2012/23-building-amendment-act-2012.md#DLM3387888) of the Building Amendment Act 2012 (2012 No 23).
+- Section 216(2)(b)(ivb): inserted, on 13 March 2012, by [section 57(2)](../2012/23-building-amendment-act-2012.md#DLM3387888) of the Building Amendment Act 2012 (2012 No 23).
+- Section 216(2)(b)(ivc): inserted, on 13 March 2012, by [section 57(2)](../2012/23-building-amendment-act-2012.md#DLM3387888) of the Building Amendment Act 2012 (2012 No 23).
 
 </details>
 
@@ -5056,12 +5444,18 @@ A territorial authority must, for the purpose of ensuring that it complies with 
 
 (1) A territorial authority—
 
-- (a) may impose a fee or charge—
+- (a) may impose a fee or charge (or both)—
   - (i) in relation to a building consent; and
   - (ii) for the performance of any other function or service under this Act; and
 - (b) must collect the levy which an applicant is liable to pay to the chief executive under [section 53](#DLM306390).
 
 (2) If a fee, charge, or levy is payable to a territorial authority for the performance of a function or service under this Act, the territorial authority may refuse to perform the function or service, unless the fee, charge, or levy is paid.
+
+<details><summary>Amendment history</summary>
+
+- Section 219(1)(a): amended, on 13 March 2012, by [section 59](../2012/23-building-amendment-act-2012.md#DLM4330809) of the Building Amendment Act 2012 (2012 No 23).
+
+</details>
 
 ### Power of territorial authority to carry out building work on default
 
@@ -5168,9 +5562,15 @@ A territorial authority must, for the purpose of ensuring that it complies with 
 
 - (a) the owner of the building; and
 - (b) an occupier of the building; and
-- (c) any person engaged in the building work.
+- (c) any person engaged in the building work, including an owner-builder and any unpaid friend or family member of the owner-builder engaged to assist him or her in the building work.
 
 1991 No 150 s 76(4)
+
+<details><summary>Amendment history</summary>
+
+- Section 223(2)(c): replaced, on 13 March 2012, by [section 61](../2012/23-building-amendment-act-2012.md#DLM3387891) of the Building Amendment Act 2012 (2012 No 23).
+
+</details>
 
 <a id="DLM307873"></a>
 
@@ -5373,6 +5773,9 @@ This subpart applies to a building consent authority that—
   - (ii) building consents:
   - (iii) code compliance certificates:
   - (iv) compliance schedules:
+  - (iva) if applicable, the intended life of the building:
+  - (ivb) statutory declarations provided by an owner-builder:
+  - (ivc) records of work and certificates of work provided by licensed building practitioners under [section 45(2)](#DLM306381) or [88(1)(a)](#DLM306841):
   - (v) building warrants of fitness:
   - (vi) energy work certificates:
   - (vii) notices to fix:
@@ -5390,6 +5793,14 @@ This subpart applies to a building consent authority that—
 
 (5) A building consent authority that commits an offence under this section is liable to a fine not exceeding $5,000 and, in the case of a continuing offence, to a further fine not exceeding $500 for every day or part of a day during which the offence has continued.
 
+<details><summary>Amendment history</summary>
+
+- Section 223(2)(b)(iva): inserted, on 13 March 2012, by [section 62(2)](../2012/23-building-amendment-act-2012.md#DLM3387892) of the Building Amendment Act 2012 (2012 No 23).
+- Section 223(2)(b)(ivb): inserted, on 13 March 2012, by [section 62(2)](../2012/23-building-amendment-act-2012.md#DLM3387892) of the Building Amendment Act 2012 (2012 No 23).
+- Section 223(2)(b)(ivc): inserted, on 13 March 2012, by [section 62(2)](../2012/23-building-amendment-act-2012.md#DLM3387892) of the Building Amendment Act 2012 (2012 No 23).
+
+</details>
+
 <a id="DLM307893"></a>
 
 #### 239 Building consent authority must provide information to chief executive
@@ -5402,7 +5813,7 @@ A building consent authority must provide information to the chief executive in 
 
 (1) A building consent authority—
 
-- (a) may impose a fee or charge payable by a member of the public—
+- (a) may impose a fee or charge (or both) payable by a member of the public—
   - (i) in relation to a building consent; and
   - (ii) for the performance of any other function or service under this Act; and
 - (b) must collect the levy for which an applicant is liable to pay to the chief executive under [section 53](#DLM306390).
@@ -5410,6 +5821,12 @@ A building consent authority must provide information to the chief executive in 
 (2) If a fee, charge, or levy is payable to a building consent authority for the performance of a function or service under this Act, the building consent authority may refuse to perform the function or service, unless the fee, charge, or levy is paid.
 
 (3) A failure by a person to pay a fee, charge, or levy does not affect the duty of a building consent authority under [section 238](#DLM307892) to provide copies of certain information to the territorial authority.
+
+<details><summary>Amendment history</summary>
+
+- Section 240(1)(a): amended, on 13 March 2012, by [section 63](../2012/23-building-amendment-act-2012.md#DLM4330810) of the Building Amendment Act 2012 (2012 No 23).
+
+</details>
 
 <a id="DLM307895"></a>
 
@@ -5450,7 +5867,7 @@ A regional authority must provide information to the chief executive in accordan
 
 (1) A regional authority—
 
-- (a) may impose a fee or charge—
+- (a) may impose a fee or charge (or both)—
   - (i) for issuing a project information memorandum under [section 34](#DLM306365); or
   - (ii) for performing any other function or service under this Act; and
 - (b) may recover its costs from the owner if it carries out building work under [section 156](#DLM307340); and
@@ -5462,6 +5879,7 @@ A regional authority must provide information to the chief executive in accordan
 
 - Section 243 heading: amended, on 14 April 2005, by [section 19(1)](../2005/31-building-amendment-act-2005.md#DLM340872) of the Building Amendment Act 2005 (2005 No 31).
 - Section 243(1): substituted, on 14 April 2005, by [section 19(2)](../2005/31-building-amendment-act-2005.md#DLM340872) of the Building Amendment Act 2005 (2005 No 31).
+- Section 243(1)(a): amended, on 13 March 2012, by [section 64](../2012/23-building-amendment-act-2012.md#DLM4330811) of the Building Amendment Act 2012 (2012 No 23).
 
 </details>
 
@@ -6192,6 +6610,79 @@ If a person is appointed under [section 277](#DLM308263),—
 
 1991 No 150 s 29(2), (5), (6)
 
+<a id="DLM4357803"></a>
+
+### Subpart 9 Fees, charges, and additional costs
+
+<details><summary>Amendment history</summary>
+
+- Subpart 9: inserted, on 13 March 2012, by [section 65](../2012/23-building-amendment-act-2012.md#DLM4330812) of the Building Amendment Act 2012 (2012 No 23).
+
+</details>
+
+<a id="DLM4357804"></a>
+
+#### 281A What fees and charges may be imposed
+
+(1) This section applies when a territorial authority, building consent authority, or a regional authority (in this section and in [sections 281B to 281D](#DLM4357805) called the **authority**) imposes a fee or charge (or both) under [section 219](#DLM307862), [240](#DLM307894), or [243](#DLM308200) for a function or service performed by the authority under this Act.
+
+(2) Each authority has a discretion as to how the fee or charge is charged or set and how it may be paid or collected, and may (by way of example and without limiting an authority's discretion)—
+
+- (a) charge a fixed or variable fee:
+- (b) require a deposit and then further payment:
+- (c) require full payment at the outset:
+- (d) charge on the basis of an hourly rate or any other rate or method of charging.
+
+(3) An authority may impose a fee or charge whether or not the function or service in question is performed on the application of another person or on the initiative of the authority itself.
+
+<details><summary>Amendment history</summary>
+
+- Section 281A: inserted, on 13 March 2012, by [section 65](../2012/23-building-amendment-act-2012.md#DLM4330812) of the Building Amendment Act 2012 (2012 No 23).
+
+</details>
+
+<a id="DLM4357805"></a>
+
+#### 281B Authority may increase fee or charge to meet additional cost
+
+(1) If a fee or a charge imposed by an authority for a function or service performed by the authority under this Act is, in any particular case, inadequate to meet the authority’s actual and reasonable costs in performing that function or service, the authority may increase the amount of the fee or charge to meet the additional cost.
+
+(2) The authority must, on request by the person liable to pay the increased fee or charge, provide an estimate of the increase in the fee or charge.
+
+<details><summary>Amendment history</summary>
+
+- Section 281B: inserted, on 13 March 2012, by [section 65](../2012/23-building-amendment-act-2012.md#DLM4330812) of the Building Amendment Act 2012 (2012 No 23).
+
+</details>
+
+<a id="DLM4357806"></a>
+
+#### 281C Authority may waive or refund fee or charge
+
+An authority may, in its discretion, waive or refund, in whole or in part, any fee or charge imposed by it for a function or service performed by it under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 281C: inserted, on 13 March 2012, by [section 65](../2012/23-building-amendment-act-2012.md#DLM4330812) of the Building Amendment Act 2012 (2012 No 23).
+
+</details>
+
+<a id="DLM4357807"></a>
+
+#### 281D Validity of previous fees, charges, and additional costs
+
+(1) This section applies to a fee, charge, or additional cost that was imposed by, paid to, or collected by an authority before the commencement of this section.
+
+(2) Any question relating to the validity of the fee, charge, or additional cost must be determined as if [sections 281A](#DLM4357804) and [281B](#DLM4357805) were in force at the time of the imposition, payment, or collection of the fee, charge, or additional cost.
+
+(3) Nothing in this section affects the validity of a fee, charge, or additional cost that is the subject of a proceeding that was commenced before the commencement of this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 281D: inserted, on 13 March 2012, by [section 65](../2012/23-building-amendment-act-2012.md#DLM4330812) of the Building Amendment Act 2012 (2012 No 23).
+
+</details>
+
 <a id="DLM308268"></a>
 
 ## Part 4 Regulation of building practitioners
@@ -6312,14 +6803,17 @@ Except as otherwise provided in this Act, the Board and the Registrar may regula
 
 #### 285 Licensing classes may be designated by regulations
 
-The Governor-General may, by Order in Council made on the recommendation of the Minister, designate a licensing class or classes for carrying out or supervising particular types of—
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, designate a licensing class or classes for carrying out or supervising particular types of—
 
 - (a) building work:
 - (b) building inspection work.
 
+(2) An order made under subsection (1) may designate a licensing class or classes for carrying out the work, or for supervising the work, or for carrying out or supervising the work.
+
 <details><summary>Amendment history</summary>
 
 - Section 285: substituted, on 15 March 2008, by [section 56](../2008/4-building-amendment-act-2008.md#DLM1149835) of the Building Amendment Act 2008 (2008 No 4).
+- Section 285(2): inserted, on 13 March 2012, by [section 67](../2012/23-building-amendment-act-2012.md#DLM3387894) of the Building Amendment Act 2012 (2012 No 23).
 
 </details>
 
@@ -6710,11 +7204,14 @@ The purpose of the register is—
 - (a) cancel the person's licensing; and
 - (b) remove the person's name from the register.
 
+(6) The levy may be applied to costs and other expenses incurred in the licensing and disciplining of building practitioners under this Act, including the costs of the operation and administration of the Board.
+
 <details><summary>Amendment history</summary>
 
 - Section 303(3): amended, on 15 March 2008, by [section 75(1)](../2008/4-building-amendment-act-2008.md#DLM1149857) of the Building Amendment Act 2008 (2008 No 4).
 - Section 303(4)(a): amended, on 15 March 2008, by [section 75(2)](../2008/4-building-amendment-act-2008.md#DLM1149857) of the Building Amendment Act 2008 (2008 No 4).
 - Section 303(5)(a): amended, on 15 March 2008, by [section 75(3)](../2008/4-building-amendment-act-2008.md#DLM1149857) of the Building Amendment Act 2008 (2008 No 4).
+- Section 303(6): inserted, on 13 March 2012, by [section 68](../2012/23-building-amendment-act-2012.md#DLM3387895) of the Building Amendment Act 2012 (2012 No 23).
 
 </details>
 
@@ -6850,6 +7347,41 @@ The functions of the Registrar are—
 
 </details>
 
+### Code of ethics and competence
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 13 March 2012, by [section 69](../2012/23-building-amendment-act-2012.md#DLM3387896) of the Building Amendment Act 2012 (2012 No 23).
+
+</details>
+
+<a id="DLM4358305"></a>
+
+#### 314A Code of ethics for licensed building practitioners
+
+The Governor-General may, by Order in Council made on the recommendation of the Minister, prescribe a code or codes of minimum standards of ethical conduct for licensed building practitioners or classes of licensed building practitioners.
+
+<details><summary>Amendment history</summary>
+
+- Section 314A: inserted, on 13 March 2012, by [section 69](../2012/23-building-amendment-act-2012.md#DLM3387896) of the Building Amendment Act 2012 (2012 No 23).
+
+</details>
+
+<a id="DLM4358306"></a>
+
+#### 314B Licensed building practitioner must work within competence
+
+A licensed building practitioner must—
+
+- (a) not misrepresent his or her competence:
+- (b) carry out or supervise building work only within his or her competence.
+
+<details><summary>Amendment history</summary>
+
+- Section 314B: inserted, on 13 March 2012, by [section 69](../2012/23-building-amendment-act-2012.md#DLM3387896) of the Building Amendment Act 2012 (2012 No 23).
+
+</details>
+
 ### Discipline
 
 <a id="DLM308640"></a>
@@ -6891,16 +7423,20 @@ The functions of the Registrar are—
   - (i) a licensed building practitioner has been convicted, whether before or after he or she is licensed, by any court in New Zealand or elsewhere of any offence punishable by imprisonment for a term of 6 months or more; and
   - (ii) the commission of the offence reflects adversely on the person's fitness to carry out or supervise building work or building inspection work; or
 - (b) a licensed building practitioner has carried out or supervised building work or building inspection work in a negligent or incompetent manner; or
-- (c) a licensed building practitioner has carried out or supervised restricted building work or building inspection work of a type that he or she is not licensed to carry out or supervise; or
+- (c) a licensed building practitioner has carried out (other than as an owner-builder) or supervised restricted building work or building inspection work of a type that he or she is not licensed to carry out or supervise; or
 - (d) a licensed building practitioner has carried out or supervised building work or building inspection work that does not comply with a building consent; or
-- (da) a licensed building practitioner has failed, without good reason, in respect of a building consent that relates to restricted building work that he or she is to carry out or supervise, or has carried out or supervised, (as the case may be),—
-  - (i) to provide a memorandum, in accordance with [section 45(2)(b)](#DLM306381), about any plans and specifications required to accompany the building consent application; or
-  - (ii) to provide the persons specified in [section 88(2)](#DLM306841) with a memorandum, on completion of the restricted building work, in accordance with section 88(1); or
+- (da) a licensed building practitioner has failed, without good reason, in respect of a building consent that relates to restricted building work that he or she is to carry out (other than as an owner-builder) or supervise, or has carried out (other than as an owner-builder) or supervised, (as the case may be),—
+  - (i) to provide a certificate of work about any plans and specifications required to accompany the building consent application; or
+  - (ii) to provide the persons specified in [section 88(2)](#DLM306841) with a record of work, on completion of the restricted building work, in accordance with section 88(1); or
 - (db) a licensed building practitioner has held himself or herself out as being licensed to carry out or supervise building work or building inspection work of a type that, at that time, he or she was not licensed to carry out or supervise; or
 - (e) a licensed building practitioner has, for the purpose of becoming licensed himself or herself, or for the purpose of any other person becoming licensed,—
   - (i) either orally or in writing, made any declaration or representation, knowing it to be false or misleading in a material particular; or
   - (ii) produced to the Registrar or made use of any document, knowing it to contain a declaration or representation referred to in subparagraph (i); or
-  - (iii) produced to the Registrar or made use of any document, knowing that it was not genuine.
+  - (iii) produced to the Registrar or made use of any document, knowing that it was not genuine; or
+- (f) a licensed building practitioner has failed, without good reason, to provide to the owner the record of work referred to in clause 1(b) of Schedule 1E or clause 1(b) of Schedule 1F; or
+- (g) a licensed building practitioner has breached the code of ethics prescribed under [section 314A](#DLM4358305); or
+- (h) a licensed building practitioner has breached [section 314B](#DLM4358306); or
+- (i) a licensed building practitioner has conducted himself or herself in a manner that brings, or is likely to bring, the regime under this Act for licensed building practitioners into disrepute.
 
 (2) The Board may take the action whether or not the person is still a licensed building practitioner.
 
@@ -6909,9 +7445,19 @@ The functions of the Registrar are—
 <details><summary>Amendment history</summary>
 
 - Section 317(1)(c): substituted, on 15 March 2008, by [section 80(1)](../2008/4-building-amendment-act-2008.md#DLM1149862) of the Building Amendment Act 2008 (2008 No 4).
+- Section 317(1)(c): amended, on 13 March 2012, by [section 70(1)](../2012/23-building-amendment-act-2012.md#DLM3387900) of the Building Amendment Act 2012 (2012 No 23).
 - Section 317(1)(da): inserted, on 15 March 2008, by [section 80(2)](../2008/4-building-amendment-act-2008.md#DLM1149862) of the Building Amendment Act 2008 (2008 No 4).
+- Section 317(1)(da): amended, on 13 March 2012, by [section 70(2)(a)](../2012/23-building-amendment-act-2012.md#DLM3387900) of the Building Amendment Act 2012 (2012 No 23).
+- Section 317(1)(da): amended, on 13 March 2012, by [section 70(2)(b)](../2012/23-building-amendment-act-2012.md#DLM3387900) of the Building Amendment Act 2012 (2012 No 23).
+- Section 317(1)(da)(i): amended, on 13 March 2012, by [section 70(3)](../2012/23-building-amendment-act-2012.md#DLM3387900) of the Building Amendment Act 2012 (2012 No 23).
+- Section 317(1)(da)(ii): amended, on 13 March 2012, by [section 70(4)](../2012/23-building-amendment-act-2012.md#DLM3387900) of the Building Amendment Act 2012 (2012 No 23).
 - Section 317(1)(db): inserted, on 15 March 2008, by [section 80(2)](../2008/4-building-amendment-act-2008.md#DLM1149862) of the Building Amendment Act 2008 (2008 No 4).
 - Section 317(1)(e): amended, on 15 March 2008, by [section 80(3)](../2008/4-building-amendment-act-2008.md#DLM1149862) of the Building Amendment Act 2008 (2008 No 4).
+- Section 317(1)(e)(iii): amended, on 13 March 2012, by [section 70(5)](../2012/23-building-amendment-act-2012.md#DLM3387900) of the Building Amendment Act 2012 (2012 No 23).
+- Section 317(1)(f): inserted, on 13 March 2012, by [section 70(6)](../2012/23-building-amendment-act-2012.md#DLM3387900) of the Building Amendment Act 2012 (2012 No 23).
+- Section 317(1)(g): inserted, on 13 March 2012, by [section 70(6)](../2012/23-building-amendment-act-2012.md#DLM3387900) of the Building Amendment Act 2012 (2012 No 23).
+- Section 317(1)(h): inserted, on 13 March 2012, by [section 70(6)](../2012/23-building-amendment-act-2012.md#DLM3387900) of the Building Amendment Act 2012 (2012 No 23).
+- Section 317(1)(i): inserted, on 13 March 2012, by [section 70(6)](../2012/23-building-amendment-act-2012.md#DLM3387900) of the Building Amendment Act 2012 (2012 No 23).
 
 </details>
 
@@ -7251,12 +7797,20 @@ The Building Practitioners Board is established.
 
 #### 343 Board's functions
 
-The Board's functions are—
+(1) The Board's functions are—
 
 - (a) to approve rules relating to licensed building practitioners that are prepared in accordance with this subpart; and
 - (b) to receive, investigate, and hear complaints about, and to inquire into the conduct of, and discipline, licensed building practitioners in accordance with [subpart 2](#DLM308295); and
 - (c) to hear appeals against certain decisions of the Registrar in accordance with [subpart 2](#DLM308295); and
 - (d) to review and report to the Minister on the performance of the functions and duties, and the exercise of the powers, of the Board under this Act in accordance with this subpart.
+
+(2) The Board may, in accordance with [clause 34](#DLM4358366) of Schedule 3, delegate any or all of its functions under subsection (1)(b) or (c) to a subcommittee of the Board appointed under that clause.
+
+<details><summary>Amendment history</summary>
+
+- Section 343(2): inserted, on 13 March 2012, by [section 71](../2012/23-building-amendment-act-2012.md#DLM3387901) of the Building Amendment Act 2012 (2012 No 23).
+
+</details>
 
 <a id="DLM308673"></a>
 
@@ -7558,32 +8112,25 @@ The rules are deemed to be regulations for the purpose of the [Regulations (Disa
 
 #### 363B Application of section 363 to building work where consent granted, or work begun, before 31 March 2005
 
-(1) This section applies to building work if it affects premises to which [section 362A](#DLM308697) applies, and—
-
-- (a) a building consent was granted for it before 31 March 2005; or
-- (b) it began before 31 March 2005.
-
-(2) Before 31 March 2010, [section 363(1)](#DLM308699) does not apply to building work to which this section applies.
-
-(3) On and after 31 March 2010, [section 363(1)](#DLM308699) does not apply to building work to which this section applies if a certificate of acceptance has been issued for it under [section 96(1)](#DLM306854) before 31 March 2010.
-
 <details><summary>Amendment history</summary>
 
-- Section 363B: inserted, on 14 April 2005, by [section 22(1)](../2005/31-building-amendment-act-2005.md#DLM340875) of the Building Amendment Act 2005 (2005 No 31).
+- Section 363B: repealed, on 13 March 2012, by section 74 of the Building Amendment Act 2012 (2012 No 23).
 
 </details>
 
+*\[Repealed\]*
+
 <a id="DLM309005"></a>
 
-#### 363C Section 363 does not apply to building work commenced before commencement of Building Act 1991
+#### 363C Section 363 does not apply to building work commenced before 31 March 2005
 
-(1) [Section 363(1)](#DLM308699) does not apply to building work commenced before 1 July 1992.
+(1) [Section 363(1)](#DLM308699) does not apply to building work commenced before 31 March 2005.
 
-(2) Subsection (1) applies whether the work was completed before, on, or after 1 July 1992.
+(2) Subsection (1) applies whether or not the work was completed before, on, or after 31 March 2005.
 
 <details><summary>Amendment history</summary>
 
-- Section 363C: inserted, on 14 April 2005, by [section 22(1)](../2005/31-building-amendment-act-2005.md#DLM340875) of the Building Amendment Act 2005 (2005 No 31).
+- Section 363C: replaced, on 13 March 2012, by [section 75](../2012/23-building-amendment-act-2012.md#DLM3387905) of the Building Amendment Act 2012 (2012 No 23).
 
 </details>
 
@@ -8187,6 +8734,49 @@ A provision of an agreement or instrument that purports to restrict or remove th
 
 (2) Any regulations made under subsection (1) must state whether those regulations apply to building work for which a building consent has been issued, but for which a code compliance certificate has not been issued.
 
+<a id="DLM4358341"></a>
+
+#### 401A Regulations: building consents and consent completion certificates
+
+The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations that—
+
+- (a) define low-risk building work including by specifying any or all of the following: the nature of the building work, the circumstances in which it may be carried out, or the conditions for carrying it out:
+- (b) define simple residential building work:
+- (c) define commercial building work:
+- (d) prescribe types or categories of commercial building work for which a commercial building consent is required:
+- (e) prescribe types or categories of commercial building work for which an application for either a commercial building consent or a standard building consent may be made:
+- (f) prescribe those aspects of plans and specifications accompanying an application for a simple residential building consent that must be considered by a building consent authority when deciding whether to grant the consent:
+- (g) for the purpose of a determination by a building consent authority whether to issue a consent completion certificate in respect of simple residential building work, prescribe—
+  - (i) the maximum inspections that are required; and
+  - (ii) the nature of those inspections:
+- (h) prescribe the criteria for determining the risk profile of a commercial building:
+- (i) prescribe the matters that must be included in a quality assurance system, including prescribing different matters for different types or categories of commercial building work:
+- (j) define safety system.
+
+<details><summary>Amendment history</summary>
+
+- Section 401A: inserted, on 13 March 2012, by [section 81](../2012/23-building-amendment-act-2012.md#DLM3387912) of the Building Amendment Act 2012 (2012 No 23).
+
+</details>
+
+<a id="DLM4358344"></a>
+
+#### 401B Order in Council declaring work to be restricted building work
+
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, declare any kind of building work (other than building work for which a building consent is not required) or any kind of design work to be restricted building work.
+
+(2) An order under subsection (1) may apply to any kind of building work or design work generally, or may apply to building work or design work in relation to particular types or categories of buildings or to particular parts of buildings.
+
+(3) The Minister may recommend the making of an order under this section only if the Minister is satisfied that the kind of building work or design work in question is (or is likely to be) critical to the integrity of a building or part of a building.
+
+(4) Building work or design work is not restricted building work if it relates to an application for a building consent made before the commencement of an order under subsection (1) declaring building work or design work of the same kind to be restricted building work.
+
+<details><summary>Amendment history</summary>
+
+- Section 401B: inserted, on 13 March 2012, by [section 82](../2012/23-building-amendment-act-2012.md#DLM4330818) of the Building Amendment Act 2012 (2012 No 23).
+
+</details>
+
 <a id="DLM309069"></a>
 
 #### 402 Regulations: general
@@ -8201,11 +8791,12 @@ A provision of an agreement or instrument that purports to restrict or remove th
 
 **Licensing:**
 
-- (d) prescribing the fees or charges payable in respect of the performance of the Registrar's functions under [Part 4](#DLM308268), including the fees and charges for—
+- (d) prescribing the fees or charges payable in respect of the licensing, disciplining, and registration of building practitioners under [Part 4](#DLM308268), including the fees and charges for—
   - (i) an application to be licensed as a building practitioner; and
   - (ii) the issue of that evidence of being licensed; and
   - (iii) the renewal of that evidence of being licensed:
-- (e) providing for the following matters relating to the levy payable by licensed building practitioners under [section 303](#DLM308622) for, or in connection with, the costs of the operation and administration of the Board:
+- (da) providing for waivers and refunds of the whole or any part of a fee or charge referred to in paragraph (d):
+- (e) providing for the following matters relating to the levy payable by licensed building practitioners under [section 303](#DLM308622):
   - (i) different levies for different classes of licensed building practitioners; and
   - (ii) the amount of the levy; and
   - (iii) the method by which the levy will be calculated; and
@@ -8238,11 +8829,11 @@ A provision of an agreement or instrument that purports to restrict or remove th
   - (i) territorial authorities and building consent authorities in relation to buildings and building work; and
   - (ii) regional authorities and owners of dams in relation to dams:
 - (m) prescribing time limits for the purposes of this Act:
-- (n) prescribing building work that amounts to restricted building work:
+- (n) *\[Repealed\]*
 - (na) designating a licensing class or classes for carrying out or supervising particular types of—
   - (i) building work; or
   - (ii) building inspection work:
-- (o) prescribing systems that amount to specified systems for the purposes of this Act:
+- (o) prescribing systems or parts of systems that amount to specified systems for the purposes of this Act:
 - (p) defining moderate earthquake for the purposes of [sections 122](#DLM306897) and [153](#DLM307337):
 - (q) defining moderate flood for the purposes of [section 153](#DLM307337):
 - (qa) defining earthquake threshold event for the purposes of [section 153A](#DLM1220589):
@@ -8275,13 +8866,18 @@ A provision of an agreement or instrument that purports to restrict or remove th
 
 <details><summary>Amendment history</summary>
 
+- Section 402(1)(d): amended, on 13 March 2012, by [section 83(1)](../2012/23-building-amendment-act-2012.md#DLM3387914) of the Building Amendment Act 2012 (2012 No 23).
 - Section 402(1)(d)(ii): amended, on 15 March 2008, by [section 87(1)](../2008/4-building-amendment-act-2008.md#DLM1149869) of the Building Amendment Act 2008 (2008 No 4).
 - Section 402(1)(d)(iii): amended, on 15 March 2008, by [section 87(1)](../2008/4-building-amendment-act-2008.md#DLM1149869) of the Building Amendment Act 2008 (2008 No 4).
+- Section 402(1)(da): inserted, on 13 March 2012, by [section 83(2)](../2012/23-building-amendment-act-2012.md#DLM3387914) of the Building Amendment Act 2012 (2012 No 23).
+- Section 402(1)(e): amended, on 13 March 2012, by [section 83(3)](../2012/23-building-amendment-act-2012.md#DLM3387914) of the Building Amendment Act 2012 (2012 No 23).
 - Section 402(1)(ka): inserted, on 1 August 2009, by [section 30](../2009/25-building-amendment-act-2009.md#DLM1524762) of the Building Amendment Act 2009 (2009 No 25).
 - Section 402(1)(kb): inserted, on 1 August 2009, by [section 30](../2009/25-building-amendment-act-2009.md#DLM1524762) of the Building Amendment Act 2009 (2009 No 25).
 - Section 402(1)(kc): inserted, on 1 August 2009, by [section 30](../2009/25-building-amendment-act-2009.md#DLM1524762) of the Building Amendment Act 2009 (2009 No 25).
 - Section 402(1)(kd): inserted, on 1 August 2009, by [section 30](../2009/25-building-amendment-act-2009.md#DLM1524762) of the Building Amendment Act 2009 (2009 No 25).
+- Section 402(1)(n): repealed, on 13 March 2012, by [section 83(4)](../2012/23-building-amendment-act-2012.md#DLM3387914) of the Building Amendment Act 2012 (2012 No 23).
 - Section 402(1)(na): inserted, on 15 March 2008, by [section 87(2)](../2008/4-building-amendment-act-2008.md#DLM1149869) of the Building Amendment Act 2008 (2008 No 4).
+- Section 402(1)(o): replaced, on 13 March 2012, by [section 83(5)](../2012/23-building-amendment-act-2012.md#DLM3387914) of the Building Amendment Act 2012 (2012 No 23).
 - Section 402(1)(qa): inserted, on 15 March 2008, by [section 87(3)](../2008/4-building-amendment-act-2008.md#DLM1149869) of the Building Amendment Act 2008 (2008 No 4).
 - Section 402(1)(qb): inserted, on 15 March 2008, by [section 87(3)](../2008/4-building-amendment-act-2008.md#DLM1149869) of the Building Amendment Act 2008 (2008 No 4).
 - Section 402(1)(t)(ii): repealed, on 14 April 2005, by [section 20(2)](../2005/31-building-amendment-act-2005.md#DLM340873) of the Building Amendment Act 2005 (2005 No 31).
@@ -8828,29 +9424,20 @@ If, before the commencement of this section, a person is liable to pay a levy un
 - (a) a code compliance certificate issued under section 43 of the former Act has effect as if it had been issued under [section 95](#DLM306852) of this Act; and
 - (b) a compliance schedule issued under section 44 of the former Act has effect as if it had been issued under [section 102](#DLM306863) of this Act.
 
-(2) Before 30 November 2010,—
-
-- (a) the reference in [sections 103(1)(c)](#DLM306864) and [108(7)](#DLM306870) to licensed building practitioners, in relation to a territorial authority, includes a reference to independently qualified people accepted by the authority as being qualified to carry out the inspection, maintenance, and reporting procedures required for a specified system stated in a compliance schedule:
-- (b) the references in [sections 108(3)(c)](#DLM306870), 108(3)(d), 108(7), [109](#DLM306871), and [110(a)](#DLM306872) to a licensed building practitioner, in relation to a territorial authority, include references to an independently qualified person accepted by the authority as being qualified to carry out the inspection, maintenance, and reporting procedures required for a specified system stated in a compliance schedule.
+(2) *\[Repealed\]*
 
 (3) A person who immediately before the commencement of this section was accepted by a territorial authority as being qualified to carry out the inspection, maintenance, and reporting procedures required for a specified system stated in a compliance schedule continues to be accepted until the authority withdraws its acceptance.
 
-(4) Before 30 November 2010, a territorial authority—
+(4) *\[Repealed\]*
 
-- (a) may accept any person as being qualified to carry out the inspection, maintenance, and reporting procedures required for a specified system stated in a compliance schedule:
-- (b) may withdraw its acceptance of any person as being qualified to carry out the inspection, maintenance, and reporting procedures required for a specified system stated in a compliance schedule (whether the acceptance occurred before or after the commencement of this section).
-
-(5) If not earlier withdrawn, a territorial authority's acceptance of a person as being qualified to carry out the inspection, maintenance, and reporting procedures required for a specified system stated in a compliance schedule expires on 30 November 2010.
+(5) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
-- Section 438(2): substituted, on 14 April 2005, by [section 26](../2005/31-building-amendment-act-2005.md#DLM340884) of the Building Amendment Act 2005 (2005 No 31).
-- Section 438(2): amended, on 15 March 2008, by [section 90](../2008/4-building-amendment-act-2008.md#DLM1149873) of the Building Amendment Act 2008 (2008 No 4).
+- Section 438(2): repealed, on 13 March 2012, by [section 87](../2012/23-building-amendment-act-2012.md#DLM3387918) of the Building Amendment Act 2012 (2012 No 23).
 - Section 438(3): substituted, on 14 April 2005, by [section 26](../2005/31-building-amendment-act-2005.md#DLM340884) of the Building Amendment Act 2005 (2005 No 31).
-- Section 438(4): added, on 14 April 2005, by [section 26](../2005/31-building-amendment-act-2005.md#DLM340884) of the Building Amendment Act 2005 (2005 No 31).
-- Section 438(4): amended, on 15 March 2008, by [section 90](../2008/4-building-amendment-act-2008.md#DLM1149873) of the Building Amendment Act 2008 (2008 No 4).
-- Section 438(5): added, on 14 April 2005, by [section 26](../2005/31-building-amendment-act-2005.md#DLM340884) of the Building Amendment Act 2005 (2005 No 31).
-- Section 438(5): amended, on 15 March 2008, by [section 90](../2008/4-building-amendment-act-2008.md#DLM1149873) of the Building Amendment Act 2008 (2008 No 4).
+- Section 438(4): repealed, on 13 March 2012, by [section 87](../2012/23-building-amendment-act-2012.md#DLM3387918) of the Building Amendment Act 2012 (2012 No 23).
+- Section 438(5): repealed, on 13 March 2012, by [section 87](../2012/23-building-amendment-act-2012.md#DLM3387918) of the Building Amendment Act 2012 (2012 No 23).
 
 </details>
 
@@ -9051,7 +9638,7 @@ A territorial authority or a regional authority must, by 31 May 2006, apply to b
     - (i) is of a minor nature (for example, shifting a gully trap); and
     - (ii) does not include making any new connection to a service provided by a network utility operator; and
     - (iii) is carried out in accordance with the [Plumbers, Gasfitters, and Drainlayers Act 2006](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM396777):
-  - (ad) the alteration to existing sanitary plumbing (as defined in [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/69-plumbers-gasfitters-and-drainlayers-act-1976.md) of the Plumbers, Gasfitters, and Drainlayers Act 1976) in a dwelling (for example, replacing a bath with a shower or moving a toilet) carried out in accordance with the [Plumbers, Gasfitters, and Drainlayers Act 2006](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM396777) and that is not repair or replacement to which paragraph (a)(iv) (other than subsubparagraph (A) or (B)) applies:
+  - (ad) the alteration to existing sanitary plumbing (as defined in [section 6](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397072) of the Plumbers, Gasfitters, and Drainlayers Act 2006) in a dwelling (for example, replacing a bath with a shower or moving a toilet) carried out in accordance with the [Plumbers, Gasfitters, and Drainlayers Act 2006](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM396777) and that is not repair or replacement to which paragraph (a)(iv) (other than subsubparagraph (A) or (B)) applies:
   - (ae) the installation, replacement, or removal in any existing building of a window (including a roof window) or an exterior doorway if—
     - (i) compliance with the provisions of the building code relating to structural stability is not reduced; and
     - (ii) in the case of replacement, the window or doorway being replaced satisfied the provisions of the building code for durability:
@@ -9162,8 +9749,8 @@ A territorial authority or a regional authority must, by 31 May 2006, apply to b
 - Schedule 1 clause 1(ac): inserted, on 16 October 2008, by [clause 3(1)](../../../secondary-legislation/pco-drafted/2008/318-building-schedule-1-order-2008.md#DLM1592406) of the Building (Schedule 1) Order 2008 (SR 2008/318).
 - Schedule 1 clause 1(ac)(iii): amended, on 1 April 2010, by [section 185](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397798) of the Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74).
 - Schedule 1 clause 1(ad): inserted, on 16 October 2008, by [clause 3(1)](../../../secondary-legislation/pco-drafted/2008/318-building-schedule-1-order-2008.md#DLM1592406) of the Building (Schedule 1) Order 2008 (SR 2008/318).
+- Schedule 1 clause 1(ad): amended, on 13 March 2012, by [section 88(2)](../2012/23-building-amendment-act-2012.md#DLM3387919) of the Building Amendment Act 2012 (2012 No 23).
 - Schedule 1 clause 1(ad): amended, on 7 July 2010, by [section 11(2)](../2010/50-building-amendment-act-2010.md#DLM3040013) of the Building Amendment Act 2010 (2010 No 50).
-- Schedule 1 clause 1(ad): amended, on 1 April 2010, by [section 185](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397798) of the Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74).
 - Schedule 1 clause 1(ae): inserted, on 16 October 2008, by [clause 3(1)](../../../secondary-legislation/pco-drafted/2008/318-building-schedule-1-order-2008.md#DLM1592406) of the Building (Schedule 1) Order 2008 (SR 2008/318).
 - Schedule 1 clause 1(af): inserted, on 16 October 2008, by [clause 3(1)](../../../secondary-legislation/pco-drafted/2008/318-building-schedule-1-order-2008.md#DLM1592406) of the Building (Schedule 1) Order 2008 (SR 2008/318).
 - Schedule 1 clause 1(ag): inserted, on 16 October 2008, by [clause 3(1)](../../../secondary-legislation/pco-drafted/2008/318-building-schedule-1-order-2008.md#DLM1592406) of the Building (Schedule 1) Order 2008 (SR 2008/318).
@@ -9624,6 +10211,26 @@ A meeting of the Board may be held—
 
 (2) The resolution may consist of several documents containing the same resolution, each signed or assented to in writing by 1 or more members.
 
+<a id="DLM4358366"></a>
+
+#### 34 Appointment of subcommittee to deal with complaints and licensing appeals
+
+(1) The Board may appoint 1 or more subcommittees of the Board and by written notice may delegate to a subcommittee any or all of its functions under [section 343(b)](#DLM308672) and (c).
+
+(2) A subcommittee must have no fewer than 3 members.
+
+(3) The members of a subcommittee must be members of the Board, and the Board must nominate 1 of the members as the chairperson of the subcommittee.
+
+(4) The Board must regulate the procedure of its subcommittees as it thinks fit, and may at any time discharge, alter, or reconstitute a subcommittee.
+
+(5) A delegation under this clause may be revoked at any time, and the delegation of a function of the Board does not prevent the Board from exercising that function itself.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 34: inserted, on 13 March 2012, by [section 90](../2012/23-building-amendment-act-2012.md#DLM3387921) of the Building Amendment Act 2012 (2012 No 23).
+
+</details>
+
 <a id="DLM309388"></a>
 
 ## Schedule 4 Enactments amended
@@ -10021,7 +10628,7 @@ Date of notification in *Gazette*: 19 May 2011.
 
 ### 1 General
 
-This is a reprint of the Building Act 2004. The reprint incorporates all the amendments to the Act as at 1 January 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Building Act 2004. The reprint incorporates all the amendments to the Act as at 13 March 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -10061,6 +10668,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Building Amendment Act 2012](../2012/23-building-amendment-act-2012.md#DLM3387706) (2012 No 23)
 
 Limitation Act 2010 (2010 No 110): [section 58](../2010/110-limitation-act-2010.md#DLM2033287)
 
