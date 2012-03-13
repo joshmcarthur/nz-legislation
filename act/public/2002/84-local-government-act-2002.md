@@ -9,9 +9,9 @@ assent: "2002-12-24"
 
 # Local Government Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2012-03-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2011
+**Version as at:** 13 March 2012
 
 **Assent:** 24 December 2002
 
@@ -713,12 +713,27 @@ This Part—
 
 (1) The Minister is the territorial authority for any part of New Zealand that does not form part of the district of a territorial authority.
 
-(2) Subsection (1) does not apply in relation to—
+(2) Subsection (1)—
 
-- (a) the territorial sea; or
-- (b) the Kermadec Islands, the Snares Islands, the Bounty Islands, the Antipodes Islands, the Auckland Islands, Campbell Island, and the islands adjacent to Campbell Island.
+- (a) does not apply at all in relation to any of the following:
+  - (i) the territorial sea; or
+  - (ii) the Kermadec Islands; or
+  - (iii) the Sub-Antarctic Islands (which include the Antipodes Islands, the Auckland Islands, the Bounty Islands, Campbell Island and the islands adjacent to Campbell Island, and the Snares Islands); and
+- (b) does not apply in relation to the Three Kings Islands (which include Great Island, South West Island, West Island, North East Island, and several islets and rock stacks) for the purposes of the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035).
+
+(3) For the purposes of the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035),—
+
+- (a) the Minister of Local Government is the territorial authority for any part of New Zealand referred to in subsection (1); and
+- (b) the Minister of Conservation is the territorial authority for the islands referred to in subsection (2).
 
 1974 No 66 [s 37R](../1974/66-local-government-act-1974.md#DLM416481)
+
+<details><summary>Amendment history</summary>
+
+- Section 22(2): replaced, on 13 March 2012, by [section 91(2)](../2012/23-building-amendment-act-2012.md#DLM4330820) of the Building Amendment Act 2012 (2012 No 23).
+- Section 22(3): inserted, on 13 March 2012, by [section 91(2)](../2012/23-building-amendment-act-2012.md#DLM4330820) of the Building Amendment Act 2012 (2012 No 23).
+
+</details>
 
 <a id="DLM171831"></a>
 
@@ -2181,7 +2196,7 @@ A summary of the information contained in a statement of proposal must—
 
 #### 99 Audit of information in annual report and summary
 
-(1) In addition to the information required by [Part 3](#DLM3419233) of Schedule 10, the annual report must contain the auditor's report on—
+(1) In addition to the information required by [Part 3 of Schedule 10](#DLM3419233), the annual report must contain the auditor's report on—
 
 - (a) the financial statements referred to in [clause 29](#DLM3419240) of Schedule 10; and
 - (b) the statement about budgeted and actual capital expenditure referred to in [clause 24](#DLM3419235)of Schedule 10; and
@@ -15539,11 +15554,70 @@ A local authority is not required to comply with, or complete the compliance wit
 
 (2) A policy specified in subsection (1) is to be treated as having been last reviewed on the date that the local authority adopted its long-term plan for the period beginning on 1 July 2009.
 
+**Building Amendment Act 2012**
+
+2012-03-12
+
+see section 2
+
+#### 1 Title
+
+This Act is the [Building Amendment Act 2012](../2012/23-building-amendment-act-2012.md#DLM3387706).
+
+#### 2 Commencement
+
+(1) The following provisions come into force on the day after the date of Royal assent:
+
+- (a) sections 1 to 5:
+- (b) section 6(4) to (6), and (9) to (11):
+- (c) sections 8 to 10:
+- (d) sections 13 and 14:
+- (e) sections 18 to 20:
+- (f) sections 23 to 27:
+- (g) section 29:
+- (h) sections 36(3) and 39 to 51:
+- (i) sections 53 and 54:
+- (j) section 56:
+- (k) section 57(1) and (2):
+- (l) sections 59, 61, 62(2), and 63 to 65:
+- (m) sections 67 to 71:
+- (n) sections 74 and 75:
+- (o) sections 81 to 83:
+- (p) sections 87 and 88(2):
+- (q) sections 90 to 92, 93(5), and 94.
+
+(2) The rest of this Act comes into force on a date appointed by the Governor-General by Order in Council, and 1 or more orders may be made bringing different provisions into force on different dates.
+
+#### 3 Principal Act amended
+
+This Act amends the Building Act 2004.
+
+## Part 2 Miscellaneous provisions
+
+#### 92 Transitional provisions for section 91
+
+(1) In this section, **transition period** means—
+
+- (a) the period of 18 months from the commencement of this section; or
+- (b) a shorter period than 18 months from the commencement of this section ending on a date determined by the Minister of Conservation (the **Minister**) and notified in the *Gazette*.
+
+(2) During the transition period, the following provisions of the Building Act 2004 do not apply to the Minister in his or her capacity as a territorial authority under section 22 of the Local Government Act 2002:
+
+- (a) section 212:
+- (b) section 215.
+
+(3) During the transition period, none of the following persons is liable, and no proceeding may be brought against any of them, for any thing done or omitted to be done under the Building Act 2004 from the commencement of that Act until the close of the transition period on or in relation to the islands referred to in section 22(2) of the Local Government Act 2002 after amendment by this Act:
+
+- (a) the Minister:
+- (b) the Minister of Local Government:
+- (c) the Department of Conservation:
+- (d) any employee or agent of the Department of Conservation.
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Local Government Act 2002. The reprint incorporates all the amendments to the Act as at 1 July 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Local Government Act 2002. The reprint incorporates all the amendments to the Act as at 13 March 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -15583,6 +15657,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Building Amendment Act 2012 (2012 No 23): [section 91](../2012/23-building-amendment-act-2012.md#DLM4330820)
 
 Financial Reporting Amendment Act 2011 (2011 No 22): [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759)
 
