@@ -9,9 +9,9 @@ assent: "1993-05-17"
 
 # Historic Places Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/38-historic-places-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/38-historic-places-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/38/en/2011-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/38-historic-places-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/38-historic-places-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/38/en/2012-03-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2011
+**Version as at:** 13 March 2012
 
 **Assent:** 17 May 1993
 
@@ -583,8 +583,8 @@ and the owner or applicant or occupier shall not obstruct the carrying out of an
 (3) The register shall consist of the following:
 
 - (a) a part relating to historic places, comprising the following categories:
-  - (i) Category I: places of special or outstanding historical or cultural heritage significance or value:
-  - (ii) Category II: places of historical or cultural heritage significance or value:
+  - (i) Category 1: places of special or outstanding historical or cultural heritage significance or value:
+  - (ii) Category 2: places of historical or cultural heritage significance or value:
 - (b) a part relating to historic areas:
 - (c) a part relating to wahi tapu:
 - (d) a part relating to wahi tapu areas.
@@ -603,7 +603,7 @@ and the owner or applicant or occupier shall not obstruct the carrying out of an
 
 (1) The Trust may enter any historic place or historic area in the register if the place or area possesses aesthetic, archaeological, architectural, cultural, historical, scientific, social, spiritual, technological, or traditional significance or value.
 
-(2) The Trust may assign Category I status or Category II status to any historic place, having regard to any of the following criteria:
+(2) The Trust may assign Category 1 status or Category 2 status to any historic place, having regard to any of the following criteria:
 
 - (a) the extent to which the place reflects important or representative aspects of New Zealand history:
 - (b) the association of the place with events, persons, or ideas of importance in New Zealand history:
@@ -617,7 +617,7 @@ and the owner or applicant or occupier shall not obstruct the carrying out of an
 - (j) the importance of identifying rare types of historic places:
 - (k) the extent to which the place forms part of a wider historical and cultural complex or historical and cultural landscape:
 - (l) such additional criteria for registration of wahi tapu, wahi tapu areas, historic places, and historic areas of Maori interest as may be prescribed in regulations made under this Act:
-- (m) such additional criteria not inconsistent with those in paragraphs (a) to (k) for the purpose of assigning Category I or Category II status to any historic place, and for the purpose of registration of any historic area, as may be prescribed in regulations made under this Act.
+- (m) such additional criteria not inconsistent with those in paragraphs (a) to (k) for the purpose of assigning Category 1 or Category 2 status to any historic place, and for the purpose of registration of any historic area, as may be prescribed in regulations made under this Act.
 
 <a id="DLM300637"></a>
 
@@ -983,10 +983,11 @@ the Trust shall refer the application or proposal to the Maori Heritage Council 
 - (a) pursuant to [section 24(3)(b)](#DLM300637) of a proposal for interim registration or removal from the register; and
 - (b) pursuant to [section 32C(2)(b)](#DLM300663) or [section 37(7)](#DLM300675) or [section 37A(b)](#DLM300677) of registration or removal from the register—
 
-of any historic place, historic area, wahi tapu, or wahi tapu area (but no other notification) shall, for the purposes of [section 34(1)(b)](../2004/72-building-act-2004.md#DLM306365) of the Building Act 2004 and [section 44A(2)(g)](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123065) of the Local Government Official Information and Meetings Act 1987, constitute information which has in terms of this Act been notified to the territorial authority by a statutory organisation having the power to classify land or buildings for any purpose.
+of any historic place, historic area, wahi tapu, or wahi tapu area (but no other notification) shall, for the purposes of [section 35(1)(b)](../2004/72-building-act-2004.md#DLM306366) of the Building Act 2004 and [section 44A(2)(g)](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123065) of the Local Government Official Information and Meetings Act 1987, constitute information which has in terms of this Act been notified to the territorial authority by a statutory organisation having the power to classify land or buildings for any purpose.
 
 <details><summary>Amendment history</summary>
 
+- Section 34(2): amended, on 13 March 2012, by [section 93(5)](../2012/23-building-amendment-act-2012.md#DLM3387924) of the Building Amendment Act 2012 (2012 No 23).
 - Section 34(2): amended, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
 - Section 34(2)(b): amended, on 1 August 2006, by [section 16](../2006/33-historic-places-amendment-act-2006.md#DLM374654) of the Historic Places Amendment Act 2006 (2006 No 33).
 
@@ -1047,7 +1048,7 @@ The register shall be open for public inspection during usual business hours at 
 - (c) confirm the registration; or
 - (d) in the case of an historic place, change or confirm the category of registration.
 
-(9) If the Trust has, as part of its review, publicly notified a proposal to change the category of a registered historic place to Category I,—
+(9) If the Trust has, as part of its review, publicly notified a proposal to change the category of a registered historic place to Category 1,—
 
 - (a) the Trust may apply [section 194](../1991/69-resource-management-act-1991.md#DLM236736) of the Resource Management Act 1991 until the Trust has finally dealt with the application, as if the application were a notice of a requirement for a heritage order; and
 - (b) if the Trust applies [section 194](../1991/69-resource-management-act-1991.md#DLM236736) of the Resource Management Act 1991, [section 195](../1991/69-resource-management-act-1991.md#DLM236739) of that Act applies.
@@ -2315,11 +2316,11 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 #### 114 Registration or classification under former Act
 
-(1) All buildings classified under paragraph (a) or paragraph (b) of section 35(1) of the Historic Places Act 1980, and all places recorded under section 51 of that Act, shall, notwithstanding subsection (8), be deemed to have final registration in Category I of the register.
+(1) All buildings classified under paragraph (a) or paragraph (b) of section 35(1) of the Historic Places Act 1980, and all places recorded under section 51 of that Act, shall, notwithstanding subsection (8), be deemed to have final registration in Category 1 of the register.
 
 (2) Where a proposal for classification made under section 35 or section 49 of the Historic Places Act 1980, or an application made under section 50(1) of that Act, has not been finally dealt with before the commencement of this Act, those proposals or applications shall be dealt with and completed after that date in accordance with the provisions of that Act as if this Act had not been enacted.
 
-(3) The following shall be deemed to have final registration in Category II of the register:
+(3) The following shall be deemed to have final registration in Category 2 of the register:
 
 - (a) all buildings classified under paragraph (c) or paragraph (d) of section 35(1) of the Historic Places Act 1980:
 - (b) all archaeological sites registered under section 43(1) of that Act.
@@ -2477,7 +2478,7 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 ### 1 General
 
-This is a reprint of the Historic Places Act 1993. The reprint incorporates all the amendments to the Act as at 1 April 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Historic Places Act 1993. The reprint incorporates all the amendments to the Act as at 13 March 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2489,7 +2490,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -2517,6 +2518,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Building Amendment Act 2012 (2012 No 23): [section 93(5)](../2012/23-building-amendment-act-2012.md#DLM3387924)
 
 Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3): [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476)
 
