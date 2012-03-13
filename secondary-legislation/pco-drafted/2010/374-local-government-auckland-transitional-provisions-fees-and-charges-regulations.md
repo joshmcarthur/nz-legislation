@@ -10,7 +10,9 @@ gazetted: "2010-10-27"
 
 # Local Government (Auckland Transitional Provisions) Fees and Charges Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/374-local-government-auckland-transitional-provisions-fees-and-charges-regulations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/374-local-government-auckland-transitional-provisions-fees-and-charges-regulations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/374-local-government-auckland-transitional-provisions-fees-and-charges-regulations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/374/en/2010-10-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/374-local-government-auckland-transitional-provisions-fees-and-charges-regulations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/374-local-government-auckland-transitional-provisions-fees-and-charges-regulations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/374-local-government-auckland-transitional-provisions-fees-and-charges-regulations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/374/en/2012-03-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 13 March 2012
 
 Anand Satyanand, Governor-General
 
@@ -19,6 +21,12 @@ Anand Satyanand, Governor-General
 At Wellington this 26th day of October 2010
 
 Present:<br>His Excellency the Governor-General in Council
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+These regulations are administered by the Department of Internal Affairs.
 
 Pursuant to [section 5(1)(a)](../../../act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016613) and (b) of the Local Government (Auckland Transitional Provisions) Act 2010, His Excellency the Governor-General makes the following regulations acting—
 
@@ -83,9 +91,16 @@ In these regulations, unless the context requires another meaning,—
 
 (1) On and from 1 November 2010, the fees and charges set out in the second column of [Schedule 2](#DLM3314408) are the fees and charges for the matters described in the first column of that schedule.
 
-(2) The fees and charges prescribed in subclause (1) are deemed to be imposed by the Auckland Council under [section 219(1)](../../../act/public/2004/72-building-act-2004.md#DLM307862) of the Building Act 2004 and, subject to subclause (3), that section (as amended by [regulation 14](#DLM3314411)) and the rest of that Act apply accordingly with any necessary modification.
+(2) The fees and charges prescribed in subclause (1) are deemed to be imposed by the Auckland Council under [section 219(1)](../../../act/public/2004/72-building-act-2004.md#DLM307862) of the Building Act 2004 and, subject to subclause (3), that section  and the rest of that Act apply accordingly with any necessary modification.
 
-(3) If the costs of the time spent by an officer of the Council are required to be determined for the purposes of calculating any additional costs in a particular case under [section 219(1A)](../../../act/public/2004/72-building-act-2004.md#DLM307862) or (1B) of that Act (as inserted by [regulation 14](#DLM3314411)), the appropriate hourly rate set out in [Schedule 5](#DLM3314406) must be used in the calculation.
+(3) *\[Revoked\]*
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6(2): amended, on 13 March 2012, by [section 94(2)](../../../act/public/2012/23-building-amendment-act-2012.md#DLM4330823) of the Building Amendment Act 2012 (2012 No 23).
+- Regulation 6(3): revoked, on 13 March 2012, by [section 94(3)](../../../act/public/2012/23-building-amendment-act-2012.md#DLM4330823) of the Building Amendment Act 2012 (2012 No 23).
+
+</details>
 
 <a id="DLM3314451"></a>
 
@@ -132,7 +147,13 @@ In these regulations, unless the context requires another meaning,—
 - (a) revoke a fee or charge prescribed by these regulations and replace it with a new one (using the required process under the enactment for which the fee or charge is deemed to be fixed, imposed, prescribed, or set); or
 - (b) revoke a fee or charge prescribed by these regulations without replacing it.
 
-(2) If the Council replaces a fee to which [regulation 6(1)](#DLM3314430) applies before the close of 31 October 2013, [section 219](../../../act/public/2004/72-building-act-2004.md#DLM307862) of the Building Act 2004 (as amended by [regulation 14](#DLM3314411)) applies to the new fee.
+(2) *\[Revoked\]*
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10(2): revoked, on 13 March 2012, by [section 94(4)](../../../act/public/2012/23-building-amendment-act-2012.md#DLM4330823) of the Building Amendment Act 2012 (2012 No 23).
+
+</details>
 
 <a id="DLM3314700"></a>
 
@@ -140,7 +161,13 @@ In these regulations, unless the context requires another meaning,—
 
 (1) To avoid doubt, nothing in these regulations prevents the Auckland Council from fixing, imposing, prescribing, or setting a fee or charge for the carrying out or exercise of a function, duty, or power if a fee or charge for the particular function, duty, or power is not prescribed in these regulations.
 
-(2) If the Council imposes a fee or charge under [section 219(1)](../../../act/public/2004/72-building-act-2004.md#DLM307862) of the Building Act 2004 before the close of 31 October 2013 that is not prescribed by [regulation 6(1)](#DLM3314430), that section (as amended by [regulation 14](#DLM3314411)) applies to the fee or charge.
+(2) *\[Revoked\]*
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11(2): revoked, on 13 March 2012, by [section 94(5)](../../../act/public/2012/23-building-amendment-act-2012.md#DLM4330823) of the Building Amendment Act 2012 (2012 No 23).
+
+</details>
 
 <a id="DLM3314701"></a>
 
@@ -152,8 +179,14 @@ In these regulations, unless the context requires another meaning,—
 
 (3) For the purposes of this regulation,—
 
-- (a) [section 219](../../../act/public/2004/72-building-act-2004.md#DLM307862) of the Building Act 2004 (as amended by [regulation 14](#DLM3314411)) must be treated as an enactment that authorises the Council to recover further and reasonable costs, but only if the Council acts before the close of 31 October 2013; and
+- (a) *\[Revoked\]*
 - (b) if the costs of the time spent by an officer of the Council are required to be determined for the purposes of recovering any of those further actual and reasonable costs, the appropriate hourly rate set out in [Schedule 5](#DLM3314406) must be used in the calculation (instead of any hourly rate that the relevant local authority may have used in such a determination were the local authority still in existence).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 12(3)(a): revoked, on 13 March 2012, by [section 94(6)](../../../act/public/2012/23-building-amendment-act-2012.md#DLM4330823) of the Building Amendment Act 2012 (2012 No 23).
+
+</details>
 
 <a id="DLM3314702"></a>
 
@@ -169,11 +202,13 @@ The fees and charges prescribed by these regulations are inclusive of goods and 
 
 #### 14 Modification of section 219 of Building Act 2004
 
-[Section 219](../../../act/public/2004/72-building-act-2004.md#DLM307862) of the Building Act 2004 must be read as if the following subsections were inserted after subsection (1):
+<details><summary>Amendment history</summary>
 
-> (1A) If a fee or charge imposed in accordance with subsection (1) is, in any particular case, inadequate for the Auckland Council to recover its actual and reasonable costs in respect of the matter concerned, the Council may recover the additional costs from the person who is liable to pay the fee or charge.
->
-> (1B) The Auckland Council must, upon request by any person liable to pay a fee or charge under this section, provide an estimate of any costs likely to be payable under subsection (1A).
+- Regulation 14: revoked, on 13 March 2012, by [section 94(7)](../../../act/public/2012/23-building-amendment-act-2012.md#DLM4330823) of the Building Amendment Act 2012 (2012 No 23).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM3314704"></a>
 
@@ -381,32 +416,53 @@ The fees and charges prescribed by these regulations are inclusive of goods and 
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-<a id="DLM3314712"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations are part of the suite of legislation relating to the reorganisation of local government in Auckland and the establishment of the Auckland Council on 1 November 2010. These regulations come into force on 1 November 2010, and expire on the close of 31 October 2013.
-
-The regulations prescribe fees and charges for the carrying out by Auckland Council of certain matters listed in [Schedules 1 to 4](#DLM3314401) under the following enactments:
-
-- the [Building Act 2004](../../../act/public/2004/72-building-act-2004.md#DLM306035):
-- the [Dog Control Act 1996](../../../act/public/1996/13-dog-control-act-1996.md#DLM374409):
-- the [Impounding Act 1955](../../../act/public/1955/108-impounding-act-1955.md#DLM293863):
-- the [Local Government Act 2002](../../../act/public/2002/84-local-government-act-2002.md#DLM170872):
-- the [Local Government Act 1974](../../../act/public/1974/66-local-government-act-1974.md#DLM415531):
-- the [Local Government Official Information and Meetings Act 1987](../../../act/public/1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241):
-- the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264).
-
-The prescribed fees and charges will apply across Auckland and replace those fees and charges to which [section 68](../../../act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016758) of the Local Government (Auckland Transitional Provisions) Act 2010 applies, but only to the extent that there is an equivalent fee or charge to which both that section and these regulations apply. Section 68 continues different fees and charges prescribed or set by the existing local authorities that are to be dissolved on 1 November 2010 (that is, the Auckland Regional Council, the Auckland, Manukau, North Shore, and Waitakere City Councils, and the Franklin, Papakura, and Rodney District Councils) across their former region or districts.
-
-Accordingly, to the extent that the fees and charges prescribed in these regulations replace those prescribed by the existing local authorities, standardised fees and charges will apply to all areas within Auckland.
-
-The regulations also clarify certain matters relating to the revocation and replacement of the fees prescribed by these regulations and the making of new fees and charges by the Auckland Council while these regulations are in force.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 27 October 2010.
 
-These regulations are administered by the Department of Internal Affairs.
+**Notes**
+
+### 1 General
+
+This is a reprint of the Local Government (Auckland Transitional Provisions) Fees and Charges Regulations 2010. The reprint incorporates all the amendments to the regulations as at 13 March 2012, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Building Amendment Act 2012 (2012 No 23): [section 94](../../../act/public/2012/23-building-amendment-act-2012.md#DLM4330823)
