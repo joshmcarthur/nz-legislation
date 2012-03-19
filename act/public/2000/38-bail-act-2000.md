@@ -9,9 +9,9 @@ assent: "2000-10-10"
 
 # Bail Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/38-bail-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/38-bail-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/38-bail-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/38/en/2012-03-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/38-bail-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/38-bail-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/38-bail-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/38/en/2012-03-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 March 2012
+**Version as at:** 19 March 2012
 
 **Assent:** 10 October 2000
 
@@ -97,8 +97,8 @@ Unless expressly stated otherwise in this or in any other enactment, any decisio
 (3) A defendant is bailable as of right who is charged with an offence against any of the following provisions of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381), namely:
 
 - (a) [section 111](../1961/43-crimes-act-1961.md#DLM328799) (false statements or declarations):
-- (b) [section 151](../1961/43-crimes-act-1961.md#DLM329292) (duty to provide the necessaries of life):
-- (c) [section 152](../1961/43-crimes-act-1961.md#DLM329293) (duty of parent or guardian to provide necessaries):
+- (b) [section 151](../1961/43-crimes-act-1961.md#DLM329292) (duty to provide necessaries and protect from injury):
+- (c) [section 152](../1961/43-crimes-act-1961.md#DLM329293) (duty of parent or guardian to provide necessaries and protect from injury):
 - (d) [section 153](../1961/43-crimes-act-1961.md#DLM329294) (duty of employers to provide necessaries):
 - (e) [section 154](../1961/43-crimes-act-1961.md#DLM329295) (abandoning child under 6):
 - (f) [section 190](../1961/43-crimes-act-1961.md#DLM329377) (injuring by unlawful act):
@@ -117,6 +117,8 @@ Unless expressly stated otherwise in this or in any other enactment, any decisio
 <details><summary>Amendment history</summary>
 
 - Section 7(2): amended, on 28 October 2009, by [section 4](../2009/45-bail-amendment-act-2009.md#DLM2473207) of the Bail Amendment Act 2009 (2009 No 45).
+- Section 7(3)(b): replaced, on 19 March 2012, by [section 9(2)](../2011/79-crimes-amendment-act-no-3-2011.md#DLM3650032) of the Crimes Amendment Act (No 3) 2011 (2011 No 79).
+- Section 7(3)(c): replaced, on 19 March 2012, by [section 9(2)](../2011/79-crimes-amendment-act-no-3-2011.md#DLM3650032) of the Crimes Amendment Act (No 3) 2011 (2011 No 79).
 
 </details>
 
@@ -1958,13 +1960,37 @@ Insert, after the word “Justice” wherever it occurs, the words “or Communi
 
 *Amendment(s) incorporated in the [Act(s)](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427945).*
 
+**Crimes Amendment Act (No 3) 2011**
+
+2011-09-19
+
+see section 2
+
+#### 1 Title
+
+This Act is the [Crimes Amendment Act (No 3) 2011](../2011/79-crimes-amendment-act-no-3-2011.md#DLM3650002).
+
+#### 2 Commencement
+
+This Act comes into force 6 months after the date on which it receives the Royal assent.
+
+#### 3 Principal Act amended
+
+This Act amends the Crimes Act 1961.
+
+## Part 2 Amendments to other enactments and transitional provision
+
+#### 12 Transitional provision
+
+(1) The amendments and repeals made by this Act do not apply to any offence committed or alleged to have been committed (in whole or in part) before the commencement of this Act and the principal Act as in force before the commencement of this Act continues to apply to any such offence.
+
+(2) Section 414 of the principal Act has effect (with any necessary modifications) if the date on which the offence was committed cannot be established with sufficient certainty.
+
 **Bail Amendment Act 2011**
 
 2011-10-17
 
 see section 2
-
-<a id="DLM4340611"></a>
 
 #### 1 Title
 
@@ -2018,7 +2044,7 @@ Sections 36(4) and 60(4) of the principal Act (as amended by sections 8 and 9) a
 
 ### 1 General
 
-This is a reprint of the Bail Act 2000. The reprint incorporates all the amendments to the Act as at 5 March 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Bail Act 2000. The reprint incorporates all the amendments to the Act as at 19 March 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2060,6 +2086,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 [Bail Amendment Act 2011](../2011/82-bail-amendment-act-2011.md#DLM4057400) (2011 No 82)
+
+Crimes Amendment Act (No 3) 2011 (2011 No 79): [section 9](../2011/79-crimes-amendment-act-no-3-2011.md#DLM3650032)
 
 [Bail Amendment Act 2009](../2009/45-bail-amendment-act-2009.md#DLM2473202) (2009 No 45)
 
