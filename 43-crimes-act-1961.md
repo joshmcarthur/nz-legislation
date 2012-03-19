@@ -9,9 +9,9 @@ assent: "1961-11-01"
 
 # Crimes Act 1961
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2012-03-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2012-03-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 March 2012
+**Version as at:** 19 March 2012
 
 **Assent:** 1 November 1961
 
@@ -93,7 +93,7 @@ An Act to consolidate and amend the Crimes Act 1908 and certain other enactments
 
 **assault** means the act of intentionally applying or attempting to apply force to the person of another, directly or indirectly, or threatening by any act or gesture to apply such force to the person of another, if the person making the threat has, or causes the other to believe on reasonable grounds that he has, present ability to effect his purpose; and **to assault** has a corresponding meaning
 
-**claim of right**, in relation to any act, means a belief that the act is lawful, although that belief may be based on ignorance or mistake of fact or of any matter of law other than the enactment against which the offence is alleged to have been committed
+**claim of right**, in relation to any act, means a belief at the time of the act in a proprietary or possessory right in property in relation to which the offence is alleged to have been committed, although that belief may be based on ignorance or mistake of fact or of any matter of law other than the enactment against which the offence is alleged to have been committed
 
 **Commonwealth country** means a country that is a member of the Commonwealth of Nations; and includes every territory for whose international relations the government of any such country is responsible
 
@@ -184,7 +184,11 @@ An Act to consolidate and amend the Crimes Act 1908 and certain other enactments
 **trial Judge** means,—
 
 - (a) if the accused has been committed to the High Court for trial and the case has not been transferred to the District Court for trial under [section 184Q](../1957/87-summary-proceedings-act-1957.md#DLM2185871) of the Summary Proceedings Act 1957, a High Court Judge:
-- (b) if the accused has been committed to the District Court for trial or the case has been transferred to that court for trial under [section 184Q](../1957/87-summary-proceedings-act-1957.md#DLM2185871) of the Summary Proceedings Act 1957, and the court has jurisdiction in the matter under [section 28A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, a District Court Judge.
+- (b) if the accused has been committed to the District Court for trial or the case has been transferred to that court for trial under [section 184Q](../1957/87-summary-proceedings-act-1957.md#DLM2185871) of the Summary Proceedings Act 1957, and the court has jurisdiction in the matter under [section 28A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, a District Court Judge
+
+**unlawful act** means a breach of any Act, regulation, rule, or bylaw
+
+**vulnerable adult**, for the purposes of [sections 151](#DLM329292), [195](#DLM329384), and [195A](#DLM4360818), means a person unable, by reason of detention, age, sickness, mental impairment, or any other cause, to withdraw himself or herself from the care or charge of another person.
 
 (1A) For the purposes of paragraph (a) of the definition in subsection (1) of sexual connection, introduction to the slightest degree is enough to effect a connection.
 
@@ -202,6 +206,7 @@ An Act to consolidate and amend the Crimes Act 1908 and certain other enactments
 - Section 2(1) **aerodrome**: amended, on 1 September 1990, pursuant to [section 101(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990 (1990 No 98).
 - Section 2(1) **aircraft**: amended, on 1 September 1990, pursuant to [section 101(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990 (1990 No 98).
 - Section 2(1) **claim of right**: inserted, on 1 October 2003, by [section 4(1)](../2003/39-crimes-amendment-act-2003.md#DLM199774) of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 2(1) **claim of right**: amended, on 19 March 2012, by [section 4(2)](../2011/79-crimes-amendment-act-no-3-2011.md#DLM3650013) of the Crimes Amendment Act (No 3) 2011 (2011 No 79).
 - Section 2(1) **colour of right**: repealed, on 1 October 2003, by [section 4(1)](../2003/39-crimes-amendment-act-2003.md#DLM199774) of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 2(1) **constable**: substituted, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 - Section 2(1) **crime involving dishonesty**: substituted, on 1 October 2003, by [section 4(2)](../2003/39-crimes-amendment-act-2003.md#DLM199774) of the Crimes Amendment Act 2003 (2003 No 39).
@@ -230,6 +235,8 @@ An Act to consolidate and amend the Crimes Act 1908 and certain other enactments
 - Section 2(1) **trial Judge** paragraph (b): amended, on 29 June 2009, by [section 18](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 - Section 2(1) **trial Judge** paragraph (b): amended, on 22 November 1997, by [section 3](../1997/88-crimes-amendment-act-1997.md#DLM415482) of the Crimes Amendment Act 1997 (1997 No 88).
 - Section 2(1) **valuable security**: repealed, on 1 October 2003, by [section 4(4)](../2003/39-crimes-amendment-act-2003.md#DLM199774) of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 2(1) **unlawful act**: inserted, on 19 March 2012, by [section 4(1)](../2011/79-crimes-amendment-act-no-3-2011.md#DLM3650013) of the Crimes Amendment Act (No 3) 2011 (2011 No 79).
+- Section 2(1) **vulnerable adult**: inserted, on 19 March 2012, by [section 4(1)](../2011/79-crimes-amendment-act-no-3-2011.md#DLM3650013) of the Crimes Amendment Act (No 3) 2011 (2011 No 79).
 - Section 2(1A): inserted, on 20 May 2005, by [section 3(2)](../2005/41-crimes-amendment-act-2005.md#DLM346161) of the Crimes Amendment Act 2005 (2005 No 41).
 - Section 2(1B): inserted, on 20 May 2005, by [section 3(2)](../2005/41-crimes-amendment-act-2005.md#DLM346161) of the Crimes Amendment Act 2005 (2005 No 41).
 
@@ -3231,7 +3238,7 @@ There is no presumption of law that a person is incapable of sexual connection b
 
 <a id="DLM329200"></a>
 
-#### 131B Meeting young person under 16 following sexual grooming, etc
+#### 131B Meeting young person following sexual grooming, etc
 
 (1) Every person is liable to imprisonment for a term not exceeding 7 years if,—
 
@@ -3243,6 +3250,8 @@ There is no presumption of law that a person is incapable of sexual connection b
   - (i) to take in respect of the young person an action that, if taken in New Zealand, would be an offence against this Part, or against any of paragraphs (a)(i), (d)(i), (e)(i), (f)(i), of [section 98AA(1)](#DLM328588); or
   - (ii) that the young person should do on him or her an act the doing of which would, if he or she permitted it to be done in New Zealand, be an offence against this Part on his or her part.
 
+(1A) A reference in this section to a young person under the age of 16 years or the young person includes a reference to a constable who pretends to be a young person under the age of 16 years (the **fictitious young person**) if the offender, when taking any of the actions described in subsection (1), believed that the fictitious young person was a young person under the age of 16 years.
+
 (2) It is a defence to a charge under subsection (1) if the person charged proves that,—
 
 - (a) before the time he or she took the action concerned, he or she had taken reasonable steps to find out whether the young person was of or over the age of 16 years; and
@@ -3251,6 +3260,8 @@ There is no presumption of law that a person is incapable of sexual connection b
 <details><summary>Amendment history</summary>
 
 - Section 131B: inserted, on 20 May 2005, by [section 7](../2005/41-crimes-amendment-act-2005.md#DLM346175) of the Crimes Amendment Act 2005 (2005 No 41).
+- Section 131B heading: amended, on 19 March 2012, by [section 5(1)](../2011/79-crimes-amendment-act-no-3-2011.md#DLM3650018) of the Crimes Amendment Act (No 3) 2011 (2011 No 79).
+- Section 131B(1A): inserted, on 19 March 2012, by [section 5(2)](../2011/79-crimes-amendment-act-no-3-2011.md#DLM3650018) of the Crimes Amendment Act (No 3) 2011 (2011 No 79).
 
 </details>
 
@@ -3678,42 +3689,50 @@ Every one is liable to imprisonment for a term not exceeding 2 years who—
 
 <a id="DLM329290"></a>
 
-#### 150A Standard of care required of persons under legal duties
+#### 150A Standard of care applicable to persons under legal duties or performing unlawful acts
 
-(1) This section applies in respect of the legal duties specified in any of [sections 151](#DLM329292), [152](#DLM329293), [153](#DLM329294), [155](#DLM329296), [156](#DLM329297), and [157](#DLM329298).
+(1) This section applies in respect of—
 
-(2) For the purposes of this Part, a person is criminally responsible for—
+- (a) the legal duties specified in any of [sections 151](#DLM329292), [152](#DLM329293), [153](#DLM329294), [155](#DLM329296), [156](#DLM329297), and [157](#DLM329298); and
+- (b) an unlawful act referred to in [section 160](#DLM329302) where the unlawful act relied on requires proof of negligence or is a strict or absolute liability offence.
 
-- (a) omitting to discharge or perform a legal duty to which this section applies; or
-- (b) neglecting a legal duty to which this section applies—
-
-only if, in the circumstances of the particular case, the omission or neglect is a major departure from the standard of care expected of a reasonable person to whom that legal duty applies in those circumstances.
+(2) For the purposes of this Part, a person is criminally responsible for omitting to discharge or perform a legal duty, or performing an unlawful act, to which this section applies only if, in the circumstances, the omission or unlawful act is a major departure from the standard of care expected of a reasonable person to whom that legal duty applies or who performs that unlawful act.
 
 <details><summary>Amendment history</summary>
 
-- Section 150A: inserted, on 22 November 1997, by [section 2(1)](../1997/88-crimes-amendment-act-1997.md#DLM415481) of the Crimes Amendment Act 1997 (1997 No 88).
+- Section 150A: replaced, on 19 March 2012, by [section 6](../2011/79-crimes-amendment-act-no-3-2011.md#DLM3650020) of the Crimes Amendment Act (No 3) 2011 (2011 No 79).
 
 </details>
 
 <a id="DLM329292"></a>
 
-#### 151 Duty to provide the necessaries of life
+#### 151 Duty to provide necessaries and protect from injury
 
-(1) Every one who has charge of any other person unable, by reason of detention, age, sickness, insanity, or any other cause, to withdraw himself from such charge, and unable to provide himself with the necessaries of life, is (whether such charge is undertaken by him under any contract or is imposed upon him by law or by reason of his unlawful act or otherwise howsoever) under a legal duty to supply that person with the necessaries of life, and is criminally responsible for omitting without lawful excuse to perform such duty if the death of that person is caused, or if his life is endangered or his health permanently injured, by such omission.
+Every one who has actual care or charge of a person who is a vulnerable adult and who is unable to provide himself or herself with necessaries is under a legal duty—
 
-(2) Every one is liable to imprisonment for a term not exceeding 7 years who, without lawful excuse, neglects the duty specified in this section so that the life of the person under his charge is endangered or his health permanently injured by such neglect.
+- (a) to provide that person with necessaries; and
+- (b) to take reasonable steps to protect that person from injury.
 
-1908 No 32 s 166
+<details><summary>Amendment history</summary>
+
+- Section 151: replaced, on 19 March 2012, by [section 6](../2011/79-crimes-amendment-act-no-3-2011.md#DLM3650020) of the Crimes Amendment Act (No 3) 2011 (2011 No 79).
+
+</details>
 
 <a id="DLM329293"></a>
 
-#### 152 Duty of parent or guardian to provide necessaries
+#### 152 Duty of parent or guardian to provide necessaries and protect from injury
 
-(1) Every one who as a parent or person in place of a parent is under a legal duty to provide necessaries for any child under the age of 16 years, being a child in his actual custody, is criminally responsible for omitting without lawful excuse to do so, whether the child is helpless or not, if the death of the child is caused, or if his life is endangered or his health permanently injured, by such omission.
+Every one who is a parent, or is a person in place of a parent, who has actual care or charge of a child under the age of 18 years is under a legal duty—
 
-(2) Every one is liable to imprisonment for a term not exceeding 7 years who, without lawful excuse, neglects the duty specified in this section so that the life of the child is endangered or his health permanently injured by such neglect.
+- (a) to provide that child with necessaries; and
+- (b) to take reasonable steps to protect that child from injury.
 
-1908 No 32 s 167
+<details><summary>Amendment history</summary>
+
+- Section 152: replaced, on 19 March 2012, by [section 6](../2011/79-crimes-amendment-act-no-3-2011.md#DLM3650020) of the Crimes Amendment Act (No 3) 2011 (2011 No 79).
+
+</details>
 
 <a id="DLM329294"></a>
 
@@ -4311,11 +4330,53 @@ Every one is liable to imprisonment for a term not exceeding 2 years who—
 
 <a id="DLM329384"></a>
 
-#### 195 Cruelty to a child
+#### 195 Ill-treatment or neglect of child or vulnerable adult
 
-Every one is liable to imprisonment for a term not exceeding 5 years who, having the custody, control, or charge of any child under the age of 16 years, wilfully ill-treats or neglects the child, or wilfully causes or permits the child to be ill-treated, in a manner likely to cause him unnecessary suffering, actual bodily harm, injury to health, or any mental disorder or disability.
+(1) Every one is liable to imprisonment for a term not exceeding 10 years who, being a person described in subsection (2), intentionally engages in conduct that, or omits to discharge or perform any legal duty the omission of which, is likely to cause suffering, injury, adverse effects to health, or any mental disorder or disability to a child or vulnerable adult (the **victim**) if the conduct engaged in, or the omission to perform the legal duty, is a major departure from the standard of care to be expected of a reasonable person.
 
-Children and Young Persons Act 1933 s 1 (UK)
+(2) The persons are—
+
+- (a) a person who has actual care or charge of the victim; or
+- (b) a person who is a staff member of any hospital, institution, or residence where the victim resides.
+
+(3) For the purposes of this section and [section 195A](#DLM4360818), a **child** is a person under the age of 18 years.
+
+<details><summary>Amendment history</summary>
+
+- Section 195: replaced, on 19 March 2012, by [section 7](../2011/79-crimes-amendment-act-no-3-2011.md#DLM3650024) of the Crimes Amendment Act (No 3) 2011 (2011 No 79).
+
+</details>
+
+<a id="DLM4360818"></a>
+
+#### 195A Failure to protect child or vulnerable adult
+
+(1) Every one is liable to imprisonment for a term not exceeding 10 years who, being a person described in subsection (2), has frequent contact with a child or vulnerable adult (the **victim**) and—
+
+- (a) knows that the victim is at risk of death, grievous bodily harm, or sexual assault as the result of—
+  - (i) an unlawful act by another person; or
+  - (ii) an omission by another person to discharge or perform a legal duty if, in the circumstances, that omission is a major departure from the standard of care expected of a reasonable person to whom that legal duty applies; and
+- (b) fails to take reasonable steps to protect the victim from that risk.
+
+(2) The persons are—
+
+- (a) a member of the same household as the victim; or
+- (b) a person who is a staff member of any hospital, institution, or residence where the victim resides.
+
+(3) A person may not be charged with an offence under this section if he or she was under the age of 18 at the time of the act or omission.
+
+(4) For the purposes of this section,—
+
+- (a) a person is to be regarded as a member of a particular household, even if he or she does not live in that household, if that person is so closely connected with the household that it is reasonable, in the circumstances, to regard him or her as a member of the household:
+- (b) where the victim lives in different households at different times, **the same household** refers to the household in which the victim was living at the time of the act or omission giving rise to the risk of death, grievous bodily harm, or sexual assault.
+
+(5) In determining whether a person is so closely connected with a particular household as to be regarded as a member of that household, regard must be had to the frequency and duration of visits to the household and whether the person has a familial relationship with the victim and any other matters that may be relevant in the circumstances.
+
+<details><summary>Amendment history</summary>
+
+- Section 195A: inserted, on 19 March 2012, by [section 7](../2011/79-crimes-amendment-act-no-3-2011.md#DLM3650024) of the Crimes Amendment Act (No 3) 2011 (2011 No 79).
+
+</details>
 
 <a id="DLM329385"></a>
 
@@ -4470,7 +4531,7 @@ Every one is liable to imprisonment for a term not exceeding 1 year who assaults
 
 (3) In this section **disabling substance** means any anaesthetising or other substance produced for use for disabling persons, or intended by any person having it with him for such use.
 
-(4) Every one is liable to imprisonment for a term not exceeding 2 years—
+(4) Every one is liable to imprisonment for a term not exceeding 3 years—
 
 - (a) who, without lawful authority or reasonable excuse, has with him in any public place any knife or offensive weapon or disabling substance; or
 - (b) who has in his possession in any place any offensive weapon or disabling substance in circumstances that prima facie show an intention to use it to commit an offence involving bodily injury or the threat or fear of violence.
@@ -4482,7 +4543,7 @@ Every one is liable to imprisonment for a term not exceeding 1 year who assaults
 <details><summary>Amendment history</summary>
 
 - Section 202A: inserted, on 1 February 1982, by [section 48(1)](../1981/113-summary-offences-act-1981.md#DLM53746) of the Summary Offences Act 1981 (1981 No 113).
-- Section 202A(4): amended, on 28 October 1986, by section 4 of the Crimes Amendment Act (No 2) 1986 (1986 No 71).
+- Section 202A(4): amended, on 19 March 2012, by [section 8](../2011/79-crimes-amendment-act-no-3-2011.md#DLM3650030) of the Crimes Amendment Act (No 3) 2011 (2011 No 79).
 - Section 202A(4)(a): amended, on 1 August 1987, by section 2(1) of the Crimes Amendment Act (No 2) 1987 (1987 No 167).
 
 </details>
@@ -12121,13 +12182,9 @@ Sections 1 and 3.
 
 14 December 1979
 
-<a id="DLM2046013"></a>
-
 #### 1 Short Title
 
 This Act may be cited as the [Crimes Amendment Act (No 2) 1979](../1979/127-crimes-amendment-act-no-2-1979.md#DLM35088), and shall be read together with and deemed part of the Crimes Act 1961 (hereinafter referred to as “the principal Act”).
-
-<a id="DLM2046015"></a>
 
 #### 2 New sections inserted
 
@@ -12141,15 +12198,11 @@ This Act may be cited as the [Crimes Amendment Act (No 2) 1979](../1979/127-crim
 
 see section 1(2)
 
-<a id="DLM2046021"></a>
-
 #### 1 Short Title and commencement
 
 (1) This Act may be cited as the [Crimes Amendment Act (No 3) 1985](../1985/160-crimes-amendment-act-no-3-1985.md#DLM87383), and shall be read together with and deemed part of the Crimes Act 1961 (hereinafter referred to as “the principal Act”).
 
 (2) This Act shall come into force on 1 February 1986.
-
-<a id="DLM2046023"></a>
 
 #### 6 Transitional provisions
 
@@ -12183,8 +12236,6 @@ in respect of any act done before 1 February 1986.
 
 see section 1(2)
 
-<a id="DLM2179600"></a>
-
 #### 1 Short Title and commencement
 
 (1) This Act may be cited as the [Homosexual Law Reform Act 1986](../1986/33-homosexual-law-reform-act-1986.md#DLM93150).
@@ -12193,13 +12244,9 @@ see section 1(2)
 
 ### Amendments of Crimes Act 1961
 
-<a id="DLM2179602"></a>
-
 #### 2 Act to be read with Crimes Act 1961
 
 This Act shall be read together with and deemed part of the Crimes Act 1961 (hereinafter referred to as “the principal Act”).
-
-<a id="DLM2179605"></a>
 
 #### 7 Past offences
 
@@ -12216,15 +12263,11 @@ This Act shall be read together with and deemed part of the Crimes Act 1961 (her
 
 see section 1(2)
 
-<a id="DLM2046037"></a>
-
 #### 1 Short Title and commencement
 
 (1) This Act may be cited as the [Crimes Amendment Act (No 2) 1989](../1989/103-crimes-amendment-act-no-2-1989.md#DLM192397), and shall be read together with and deemed part of the Crimes Act 1961 (hereinafter referred to as “the principal Act”).
 
 (2) This Act shall come into force on 1 January 1990.
-
-<a id="DLM2046039"></a>
 
 #### 3 Transitional provision
 
@@ -12235,8 +12278,6 @@ Section 2 shall not apply in respect of any hearing or trial that has commenced 
 1995-12-12
 
 see section 1(2)
-
-<a id="DLM2046061"></a>
 
 #### 1 Short Title and commencement
 
@@ -12250,13 +12291,9 @@ see section 1(2)
 
 </details>
 
-<a id="DLM2046063"></a>
-
 #### 5 Savings provision relating to indictments
 
 Nothing in section 3 applies to any indictment in respect of an accused committed for trial before the commencement of that section.
-
-<a id="DLM2046064"></a>
 
 #### 6 Transitional and savings provisions relating to power of District Court to order trial by trial Judge alone
 
@@ -12270,29 +12307,21 @@ Nothing in section 3 applies to any indictment in respect of an accused committe
 
 see section 2
 
-<a id="DLM2046078"></a>
-
 #### 1 Title
 
 (1) This Act may be cited as the [Crimes (Bribery of Foreign Public Officials) Amendment Act 2001](../2001/28-crimes-bribery-of-foreign-public-officials-amendment-act-2001.md#DLM91241).
 
 (2) In this Act, the Crimes Act 1961 is called “the principal Act”.
 
-<a id="DLM2046079"></a>
-
 #### 2 Commencement
 
 This Act comes into force on the day after the date on which it receives the Royal assent.
-
-<a id="DLM3461800"></a>
 
 #### 3 Purpose
 
 The purpose of this Act is to implement the Convention on Combating Bribery of Foreign Public Officials in International Business Transactions.
 
 ### Extradition of offenders
-
-<a id="DLM2046082"></a>
 
 #### 10 Crimes against sections 105C and 105D deemed to be included in extradition treaties
 
@@ -12316,15 +12345,11 @@ The purpose of this Act is to implement the Convention on Combating Bribery of F
 
 see section 2
 
-<a id="DLM2046096"></a>
-
 #### 1 Title
 
 (1) This Act is the [Crimes (Criminal Appeals) Amendment Act 2001](../2001/92-crimes-criminal-appeals-amendment-act-2001.md#DLM119947).
 
 (2) In this Act, the Crimes Act 1961 is called “the principal Act”.
-
-<a id="DLM2046097"></a>
 
 #### 2 Commencement
 
@@ -12336,11 +12361,7 @@ This Act comes into force on a date to be appointed by the Governor-General by O
 
 </details>
 
-<a id="DLM2047222"></a>
-
 ## Part 1 Amendments to principal Act
-
-<a id="DLM2047201"></a>
 
 #### 12 Transitional provisions
 
@@ -12348,11 +12369,7 @@ This Act comes into force on a date to be appointed by the Governor-General by O
 
 (2) Any other appeal or application made before the commencement of this Act must be dealt with as if it had been made after the commencement of this Act, and the principal Act and the Court of Appeal (Criminal) Rules 1997 (as the Act and those rules (or any replacement of them) read immediately after the commencement of this Act) apply to the appeal or application.
 
-<a id="DLM2047202"></a>
-
 ## Part 2 Validation of determinations
-
-<a id="DLM2047203"></a>
 
 #### 13 Validation of determinations made before Act commences
 
@@ -12368,8 +12385,6 @@ This Act comes into force on a date to be appointed by the Governor-General by O
 - (b) *James McLeod Bennett and 11 Others v Attorney-General and 2 Others* (CP 108/00).
 
 (3) Nothing in this section affects the right of any person to apply for the exercise of the prerogative of mercy.
-
-<a id="DLM2047204"></a>
 
 #### 14 Application for leave for rehearing
 
@@ -12392,8 +12407,6 @@ This Act comes into force on a date to be appointed by the Governor-General by O
 - (a) *Fa'afete Taito v The Queen*:
 - (b) *James McLeod Bennett and 11 Others v The Queen*.
 
-<a id="DLM2047205"></a>
-
 #### 15 Decision on application for leave for rehearing
 
 (1) The decision on an application for leave for a rehearing must be made by a Judge of the Court of Appeal, acting alone, on the basis of—
@@ -12412,8 +12425,6 @@ This Act comes into force on a date to be appointed by the Governor-General by O
 - (a) a failure of the sort described in any of paragraphs (a), (b), or (c) of section 13(1) occurred in relation to the original appeal or application; and
 - (b) there is an arguable case that a miscarriage of justice has occurred.
 
-<a id="DLM2047206"></a>
-
 #### 16 Rehearing of appeals and applications
 
 (1) The Court of Appeal may rehear any appeal, or application for leave to appeal, for which leave has been granted under section 15.
@@ -12426,25 +12437,17 @@ This Act comes into force on a date to be appointed by the Governor-General by O
 
 see section 2
 
-<a id="DLM2089419"></a>
-
 #### 1 Title
 
 This Act is the [Prostitution Reform Act 2003](../2003/28-prostitution-reform-act-2003.md#DLM197814).
 
-<a id="DLM2047224"></a>
-
 ## Part 1 Preliminary provisions
-
-<a id="DLM2047225"></a>
 
 #### 2 Commencement
 
 (1) This Act (other than the provisions referred to in subsection (2)) comes into force on the day after the date on which it receives the Royal assent.
 
 (2) Part 3 and sections 49 and 50(2) come into force 6 months after the date on which this Act receives the Royal assent.
-
-<a id="DLM3461801"></a>
 
 #### 3 Purpose
 
@@ -12456,13 +12459,9 @@ The purpose of this Act is to decriminalise prostitution (while not endorsing or
 - (d) prohibits the use in prostitution of persons under 18 years of age:
 - (e) implements certain other related reforms.
 
-<a id="DLM2047260"></a>
-
 ## Part 4 Miscellaneous provisions
 
 ### Repeals, amendments, and transitional provisions
-
-<a id="DLM2047273"></a>
 
 #### 51 Transitional provisions for past offences
 
@@ -12479,8 +12478,6 @@ The purpose of this Act is to decriminalise prostitution (while not endorsing or
 2005-04-20
 
 see section 2
-
-<a id="DLM2047289"></a>
 
 #### 1 Title
 
@@ -12504,11 +12501,7 @@ see section 2
 
 </details>
 
-<a id="DLM2047298"></a>
-
 ## Part 2 Amendments, repeals, and transitional matters
-
-<a id="DLM2047901"></a>
 
 #### 12 Acts done before commencement of amending provisions
 
@@ -12524,8 +12517,6 @@ see section 2
 
 </details>
 
-<a id="DLM2047903"></a>
-
 #### 13 Availability of new defences
 
 To the extent (if any) that, with or without modification, a provision of the principal Act substituted by a section of this Act replaces or corresponds to a provision of the principal Act repealed by that section, there are available to a person charged after the commencement of that section with an offence against the repealed provision, so far as they are applicable,—
@@ -12539,31 +12530,21 @@ To the extent (if any) that, with or without modification, a provision of the pr
 
 see section 2
 
-<a id="DLM2089420"></a>
-
 #### 1 Title
 
 This Act is the [Crimes (Substituted Section 59) Amendment Act 2007](../2007/18-crimes-substituted-section-59-amendment-act-2007.md#DLM407663).
-
-<a id="DLM2089421"></a>
 
 #### 2 Commencement
 
 This Act comes into force 1 month after the date on which it receives the Royal assent.
 
-<a id="DLM3461802"></a>
-
 #### 3 Principal Act amended
 
 This Act amends the Crimes Act 1961.
 
-<a id="DLM3461803"></a>
-
 #### 4 Purpose
 
 The purpose of this Act is to amend the principal Act to make better provision for children to live in a safe and secure environment free from violence by abolishing the use of parental force for the purpose of correction.
-
-<a id="DLM2089422"></a>
 
 #### 7 Chief executive to monitor effects of this Act
 
@@ -12584,13 +12565,9 @@ The purpose of this Act is to amend the principal Act to make better provision f
 
 see section 2
 
-<a id="DLM2106100"></a>
-
 #### 1 Title
 
 This Act is the [Crimes Amendment Act (No 2) 2008](../2008/37-crimes-amendment-act-no-2-2008.md#DLM999000).
-
-<a id="DLM2106101"></a>
 
 #### 2 Commencement
 
@@ -12598,13 +12575,9 @@ This Act is the [Crimes Amendment Act (No 2) 2008](../2008/37-crimes-amendment-a
 
 (2) The rest of this Act comes into force on the day after the date on which this Act receives the Royal assent.
 
-<a id="DLM3461805"></a>
-
 #### 3 Principal Act amended
 
 This Act amends the Crimes Act 1961.
-
-<a id="DLM2176100"></a>
 
 #### 4 New sections 361D and 361E inserted
 
@@ -12614,8 +12587,6 @@ This Act amends the Crimes Act 1961.
 
 - (a) the accused person is committed for trial on or after the date on which this section comes into force; or
 - (b) the accused person is committed for trial before the date on which this section comes into force and the trial has not commenced before that date.
-
-<a id="DLM2176103"></a>
 
 #### 5 Evidence and addresses
 
@@ -12628,17 +12599,41 @@ This Act amends the Crimes Act 1961.
 
 ### Amendment to Crimes Amendment Act 2005
 
-<a id="DLM2106109"></a>
-
 #### 19 Transitional provision
 
 Despite section 384A of the Crimes Act 1961, every appeal filed before the commencement of that section must be heard and determined as if section 384A had not been enacted.
+
+**Crimes Amendment Act (No 3) 2011**
+
+2011-09-19
+
+see section 2
+
+#### 1 Title
+
+This Act is the [Crimes Amendment Act (No 3) 2011](../2011/79-crimes-amendment-act-no-3-2011.md#DLM3650002).
+
+#### 2 Commencement
+
+This Act comes into force 6 months after the date on which it receives the Royal assent.
+
+#### 3 Principal Act amended
+
+This Act amends the Crimes Act 1961.
+
+## Part 2 Amendments to other enactments and transitional provision
+
+#### 12 Transitional provision
+
+(1) The amendments and repeals made by this Act do not apply to any offence committed or alleged to have been committed (in whole or in part) before the commencement of this Act and the principal Act as in force before the commencement of this Act continues to apply to any such offence.
+
+(2) Section 414 of the principal Act has effect (with any necessary modifications) if the date on which the offence was committed cannot be established with sufficient certainty.
 
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Crimes Act 1961. The reprint incorporates all the amendments to the Act as at 5 March 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Crimes Act 1961. The reprint incorporates all the amendments to the Act as at 19 March 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -12650,7 +12645,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -12684,6 +12679,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 [Crimes Amendment Act (No 4) 2011](../2011/85-crimes-amendment-act-no-4-2011.md#DLM4057903) (2011 No 85)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 393](../2011/81-criminal-procedure-act-2011.md#DLM3865810)
+
+[Crimes Amendment Act (No 3) 2011](../2011/79-crimes-amendment-act-no-3-2011.md#DLM3650002) (2011 No 79)
 
 [Crimes Amendment Act (No 2) 2011](../2011/34-crimes-amendment-act-no-2-2011.md#DLM3556400) (2011 No 34)
 
