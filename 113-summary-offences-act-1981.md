@@ -9,9 +9,9 @@ assent: "1981-10-23"
 
 # Summary Offences Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/113-summary-offences-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/113-summary-offences-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/113-summary-offences-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/113/en/2009-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/113-summary-offences-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/113-summary-offences-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/113-summary-offences-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/113/en/2012-03-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 February 2009
+**Version as at:** 19 March 2012
 
 **Assent:** 23 October 1981
 
@@ -370,19 +370,13 @@ Every person is liable to imprisonment for a term not exceeding 6 months or a fi
 
 #### 10A Ill-treatment or wilful neglect of child
 
-Every person is liable to imprisonment for a term not exceeding 6 months or to a fine not exceeding $4,000 who,—
-
-- (a) being a paid or unpaid staff member of a residence under the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087), ill-treats or wilfully neglects any child under the age of 17 years who resides in that residence; or
-- (b) being a person to whom the care or custody of a child under the age of 17 years has been lawfully entrusted, ill-treats or wilfully neglects that child.
-
-1974 No 72 s 103(1)
-
 <details><summary>Amendment history</summary>
 
-- Section 10A: inserted, on 1 November 1989, by [section 453](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM155097) of the Children, Young Persons, and Their Families Act 1989 (1989 No 24).
-- Section 10A: amended, on 1 January 1998, by [section 7](../1997/97-summary-offences-amendment-act-1997.md#DLM418080) of the Summary Offences Amendment Act 1997 (1997 No 97).
+- Section 10A: repealed, on 19 March 2012, by [section 10(2)](../2011/79-crimes-amendment-act-no-3-2011.md#DLM3650033) of the Crimes Amendment Act (No 3) 2011 (2011 No 79).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM53535"></a>
 
@@ -1578,11 +1572,37 @@ An employer who defaults in complying with an attachment order made in the High 
 | 11 | Theft, etc, of controlled drugs |
 | 12 | Use of premises or vehicle |
 
+**Crimes Amendment Act (No 3) 2011**
+
+2011-09-19
+
+see section 2
+
+#### 1 Title
+
+This Act is the [Crimes Amendment Act (No 3) 2011](../2011/79-crimes-amendment-act-no-3-2011.md#DLM3650002).
+
+#### 2 Commencement
+
+This Act comes into force 6 months after the date on which it receives the Royal assent.
+
+#### 3 Principal Act amended
+
+This Act amends the Crimes Act 1961.
+
+## Part 2 Amendments to other enactments and transitional provision
+
+#### 12 Transitional provision
+
+(1) The amendments and repeals made by this Act do not apply to any offence committed or alleged to have been committed (in whole or in part) before the commencement of this Act and the principal Act as in force before the commencement of this Act continues to apply to any such offence.
+
+(2) Section 414 of the principal Act has effect (with any necessary modifications) if the date on which the offence was committed cannot be established with sufficient certainty.
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Summary Offences Act 1981. The reprint incorporates all the amendments to the Act as at 1 February 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Summary Offences Act 1981. The reprint incorporates all the amendments to the Act as at 19 March 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1622,6 +1642,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Crimes Amendment Act (No 3) 2011 (2011 No 79): [section 10](../2011/79-crimes-amendment-act-no-3-2011.md#DLM3650033)
 
 Judicature (High Court Rules) Amendment Act 2008 (2008 No 90): [section 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/90-judicature-high-court-rules-amendment-act-2008.md)
 
