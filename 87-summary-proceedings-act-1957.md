@@ -9,9 +9,9 @@ assent: "1957-10-24"
 
 # Summary Proceedings Act 1957
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2012-03-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2012-03-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 March 2012
+**Version as at:** 19 March 2012
 
 **Assent:** 24 October 1957
 
@@ -9184,7 +9184,7 @@ The enactments specified in [Schedule 3](#DLM314549) are hereby amended in the m
 | 149A | Repealed |
 | 150 | Misconduct in respect of human remains |
 | *Part 8—Crimes Against the Person* |  |
-| 151, 152, 153 | Neglect to provide necessaries of life |
+| 153 | Duty of employers to provide necessaries |
 | 154 | Abandoning child under 6 |
 | 181 | Concealing dead body of child |
 | 185 | Procuring own miscarriage |
@@ -9194,7 +9194,8 @@ The enactments specified in [Schedule 3](#DLM314549) are hereby amended in the m
 | 192 | Aggravated assault |
 | 193 | Assault with intent to injure |
 | 194 | Assault on a child, or by a male on a female |
-| 195 | Cruelty to a child |
+| 195 | Ill-treatment or neglect of child or vulnerable adult |
+| 195A | Failure to protect child or vulnerable adult |
 | 196 | Common assault |
 | 198A(2) | Using any firearm to resist arrest |
 | 198B | Commission of Crime with firearm |
@@ -9263,6 +9264,11 @@ The enactments specified in [Schedule 3](#DLM314549) are hereby amended in the m
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Part 1 section 151: item repealed, on 19 March 2012, by [section 11(2)](../2011/79-crimes-amendment-act-no-3-2011.md#DLM3944701) of the Crimes Amendment Act (No 3) 2011 (2011 No 79).
+- Schedule 1 Part 1 section 152: item repealed, on 19 March 2012, by [section 11(2)](../2011/79-crimes-amendment-act-no-3-2011.md#DLM3944701) of the Crimes Amendment Act (No 3) 2011 (2011 No 79).
+- Schedule 1 Part 1 section 153: item replaced, on 19 March 2012, by [section 11(2)](../2011/79-crimes-amendment-act-no-3-2011.md#DLM3944701) of the Crimes Amendment Act (No 3) 2011 (2011 No 79).
+- Schedule 1 Part 1 section 195: item replaced, on 19 March 2012, by [section 11(3)](../2011/79-crimes-amendment-act-no-3-2011.md#DLM3944701) of the Crimes Amendment Act (No 3) 2011 (2011 No 79).
+- Schedule 1 Part 1 section 195A: item inserted, on 19 March 2012, by [section 11(3)](../2011/79-crimes-amendment-act-no-3-2011.md#DLM3944701) of the Crimes Amendment Act (No 3) 2011 (2011 No 79).
 - Schedule 1 Part 1 section 223: item amended, on 30 October 2010, by [section 4(a)](../2010/121-summary-proceedings-amendment-act-no-2-2010.md#DLM3327109) of the Summary Proceedings Amendment Act (No 2) 2010 (2010 No 121).
 - Schedule 1 Part 1 section 241: item amended, on 30 October 2010, by [section 4(b)](../2010/121-summary-proceedings-amendment-act-no-2-2010.md#DLM3327109) of the Summary Proceedings Amendment Act (No 2) 2010 (2010 No 121).
 - Schedule 1 Part 1 section 247: item amended, on 30 October 2010, by [section 4(c)](../2010/121-summary-proceedings-amendment-act-no-2-2010.md#DLM3327109) of the Summary Proceedings Amendment Act (No 2) 2010 (2010 No 121).
@@ -10457,11 +10463,37 @@ This Act is the [Summary Proceedings Amendment Act 2011](../2011/32-summary-proc
 
 (2) *Amendment(s) incorporated in the Act(s).*
 
+**Crimes Amendment Act (No 3) 2011**
+
+2011-09-19
+
+see section 2
+
+#### 1 Title
+
+This Act is the [Crimes Amendment Act (No 3) 2011](../2011/79-crimes-amendment-act-no-3-2011.md#DLM3650002).
+
+#### 2 Commencement
+
+This Act comes into force 6 months after the date on which it receives the Royal assent.
+
+#### 3 Principal Act amended
+
+This Act amends the Crimes Act 1961.
+
+## Part 2 Amendments to other enactments and transitional provision
+
+#### 12 Transitional provision
+
+(1) The amendments and repeals made by this Act do not apply to any offence committed or alleged to have been committed (in whole or in part) before the commencement of this Act and the principal Act as in force before the commencement of this Act continues to apply to any such offence.
+
+(2) Section 414 of the principal Act has effect (with any necessary modifications) if the date on which the offence was committed cannot be established with sufficient certainty.
+
 **Notes**
 
 ### 1 General
 
-This is an eprint of the Summary Proceedings Act 1957. The eprint incorporates all the amendments to the Act as at 5 March 2012. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Summary Proceedings Act 1957. The eprint incorporates all the amendments to the Act as at 12 March 2012. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -10474,6 +10506,8 @@ This eprint has not been officialised. For more information about eprints and of
 [Summary Proceedings Amendment Act (No 2) 2011](../2011/94-summary-proceedings-amendment-act-no-2-2011.md#DLM4059011) (2011 No 94)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 393](../2011/81-criminal-procedure-act-2011.md#DLM3865810)
+
+Crimes Amendment Act (No 3) 2011 (2011 No 79): [section 11](../2011/79-crimes-amendment-act-no-3-2011.md#DLM3944701)
 
 [Summary Proceedings Amendment Act 2011 Commencement Order 2011](../../../secondary-legislation/pco-drafted/2011/394-summary-proceedings-amendment-act-2011-commencement-order-2011.md#DLM4118923) (SR 2011/394)
 
