@@ -10,9 +10,9 @@ gazetted: "2004-12-16"
 
 # Land Transport (Road User) Rule 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/427/en/2011-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/427/en/2012-03-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2011
+**Version as at:** 25 March 2012
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
@@ -884,7 +884,7 @@ SR 1976/227 [r 18(1), (3), (6)](../1976/227-traffic-regulations-1976.md#DLM50879
   - (i) proceed with due regard to the safety of other road users; and
   - (ii) give way to pedestrians, riders of mobility devices, and riders of wheeled recreational devices lawfully crossing or about to cross the roadway; and
   - (iii) give way to motor vehicles and cycles lawfully proceeding straight ahead:
-- (c) a driver facing the signal and turning left must give way to vehicles approaching from the opposite direction and lawfully turning or about to turn right.
+- (c) a driver facing the signal and turning right must give way to vehicles approaching from the opposite direction and lawfully turning or about to turn left.
 
 (2) While a green signal in the form of a disc is the only signal displayed, pedestrians, riders of mobility devices, and riders of wheeled recreational devices facing the signal may proceed across the roadway unless a special signal for pedestrians indicates a flashing or steady red standing human figure symbol.
 
@@ -905,6 +905,8 @@ SR 1976/227 [r 18(5)(a), (c), (e)](../1976/227-traffic-regulations-1976.md#DLM50
 <details><summary>Amendment history</summary>
 
 - Clause 3.2(1)(b)(ii): substituted, on 1 November 2009, by [clause 10(1)](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255772) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
+- Clause 3.2(1)(c): amended, at 5 am on 25 March 2012, by [clause 7(a)](../2011/307-land-transport-road-user-amendment-rule-2011.md#DLM3972703) of the Land Transport (Road User) Amendment Rule 2011 (SR 2011/307).
+- Clause 3.2(1)(c): amended, at 5 am on 25 March 2012, by [clause 7(b)](../2011/307-land-transport-road-user-amendment-rule-2011.md#DLM3972703) of the Land Transport (Road User) Amendment Rule 2011 (SR 2011/307).
 - Clause 3.2(2): substituted, on 1 November 2009, by [clause 10(2)](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255772) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
 - Clause 3.2(3): substituted, on 1 November 2009, by [clause 10(3)](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255772) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
 - Clause 3.2(4)(b): substituted, on 1 November 2009, by [clause 10(4)](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255772) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
@@ -1137,31 +1139,40 @@ SR 1976/227 [r 9(1), (2)](../1976/227-traffic-regulations-1976.md#DLM50848)
 
 #### 4.2 Giving way where vehicles are controlled by same type of sign or in absence of signs
 
-(1) This clause applies if—
+(1) This clause applies if both the vehicles moving in the direction in which a driver is travelling and the vehicles approaching from another direction—
 
-- (a) neither the vehicles moving in the direction in which a driver is travelling, nor the vehicles approaching from another direction, are controlled by a stop sign or a give-way sign; or
-- (b) both the vehicles moving in the direction in which a driver is travelling, and the vehicles approaching from another direction, are controlled by a stop sign at or near an intersection; or
-- (c) both the vehicles moving in the direction in which a driver is travelling, and the vehicles approaching from another direction, are controlled by a give-way sign at or near an intersection.
+- (a) are not controlled by a stop sign or a give-way sign; or
+- (b) are controlled by a stop sign at or near an intersection; or
+- (c) are controlled by a give-way sign at or near an intersection.
 
 (2) A driver changing lanes or about to change lanes, or turning or about to turn, must give way to any vehicle not changing lanes, or not making a turn.
 
-(2A) A driver turning or about to turn to his or her left must give way to any vehicle approaching from the opposite direction and lawfully turning or about to turn to its right.
+(2A) A driver turning or about to turn to his or her right must give way to any vehicle approaching from the opposite direction and lawfully turning or about to turn to its left.
 
-(3) A driver approaching or crossing an intersection must give way to any vehicle approaching or crossing the intersection from his or her right.
+(3) A driver approaching or crossing an intersection must give way to any vehicle approaching or crossing the intersection from his or her right unless subclause (2) or (4) applies.
+
+(4) A driver on a terminating road who is approaching or crossing a T-intersection must give way to a vehicle on the continuing road, including a vehicle turning or about to turn right into the terminating road.
+
+(5) In subclause (4),—
+
+**continuing road** means a road that a terminating road intersects with and ends at
+
+**terminating road** means a road that intersects with 1 side of a continuing road and from which no road continues on the other side of the continuing road
+
+**T-intersection** means the intersection of a terminating road with a continuing road.
 
 SR 1976/227 [r 9(3), (4)](../1976/227-traffic-regulations-1976.md#DLM50848)
 
 <details><summary>Amendment history</summary>
 
-- Clause 4.2(1): amended, on 1 October 2007, by [clause 7(1)](../2007/240-land-transport-road-user-amendment-rule-2007.md#DLM971937) of the Land Transport (Road User) Amendment Rule 2007 (SR 2007/240).
-- Clause 4.2(1)(a): amended, on 1 October 2007, by [clause 7(2)](../2007/240-land-transport-road-user-amendment-rule-2007.md#DLM971937) of the Land Transport (Road User) Amendment Rule 2007 (SR 2007/240).
-- Clause 4.2(1)(a): amended, on 1 October 2007, by [clause 7(3)](../2007/240-land-transport-road-user-amendment-rule-2007.md#DLM971937) of the Land Transport (Road User) Amendment Rule 2007 (SR 2007/240).
-- Clause 4.2(1)(b): amended, on 1 October 2007, by [clause 7(4)](../2007/240-land-transport-road-user-amendment-rule-2007.md#DLM971937) of the Land Transport (Road User) Amendment Rule 2007 (SR 2007/240).
-- Clause 4.2(1)(b): amended, on 1 October 2007, by [clause 7(5)](../2007/240-land-transport-road-user-amendment-rule-2007.md#DLM971937) of the Land Transport (Road User) Amendment Rule 2007 (SR 2007/240).
-- Clause 4.2(1)(c): amended, on 1 October 2007, by [clause 7(6)](../2007/240-land-transport-road-user-amendment-rule-2007.md#DLM971937) of the Land Transport (Road User) Amendment Rule 2007 (SR 2007/240).
-- Clause 4.2(1)(c): amended, on 1 October 2007, by [clause 7(7)](../2007/240-land-transport-road-user-amendment-rule-2007.md#DLM971937) of the Land Transport (Road User) Amendment Rule 2007 (SR 2007/240).
+- Clause 4.2(1): replaced, at 5 am on 25 March 2012, by [clause 10(1)](../2011/307-land-transport-road-user-amendment-rule-2011.md#DLM3972705) of the Land Transport (Road User) Amendment Rule 2011 (SR 2011/307).
 - Clause 4.2(2): substituted, on 1 October 2007, by [clause 7(8)](../2007/240-land-transport-road-user-amendment-rule-2007.md#DLM971937) of the Land Transport (Road User) Amendment Rule 2007 (SR 2007/240).
 - Clause 4.2(2A): inserted, on 1 October 2007, by [clause 7(8)](../2007/240-land-transport-road-user-amendment-rule-2007.md#DLM971937) of the Land Transport (Road User) Amendment Rule 2007 (SR 2007/240).
+- Clause 4.2(2A): amended, at 5 am on 25 March 2012, by [clause 10(2)(a)](../2011/307-land-transport-road-user-amendment-rule-2011.md#DLM3972705) of the Land Transport (Road User) Amendment Rule 2011 (SR 2011/307).
+- Clause 4.2(2A): amended, at 5 am on 25 March 2012, by [clause 10(2)(b)](../2011/307-land-transport-road-user-amendment-rule-2011.md#DLM3972705) of the Land Transport (Road User) Amendment Rule 2011 (SR 2011/307).
+- Clause 4.2(3): amended, at 5 am on 25 March 2012, by [clause 10(3)](../2011/307-land-transport-road-user-amendment-rule-2011.md#DLM3972705) of the Land Transport (Road User) Amendment Rule 2011 (SR 2011/307).
+- Clause 4.2(4): inserted, at 5 am on 25 March 2012, by [clause 10(4)](../2011/307-land-transport-road-user-amendment-rule-2011.md#DLM3972705) of the Land Transport (Road User) Amendment Rule 2011 (SR 2011/307).
+- Clause 4.2(5): inserted, at 5 am on 25 March 2012, by [clause 10(4)](../2011/307-land-transport-road-user-amendment-rule-2011.md#DLM3972705) of the Land Transport (Road User) Amendment Rule 2011 (SR 2011/307).
 
 </details>
 
@@ -1184,7 +1195,16 @@ SR 1976/227 [r 9(6)](../1976/227-traffic-regulations-1976.md#DLM50848)
 
 #### 4.4 Giving way when entering or exiting driveway
 
-A driver entering or exiting a driveway must give way to a road user on a footpath.
+(1) A driver entering or exiting a driveway must give way to a road user on a footpath, cycle path, or shared path (as described by [clause 11.1A(1)](#DLM2510854)).
+
+(2) A driver exiting a driveway must give way to a vehicle on a roadway, including a vehicle turning or about to turn right into the driveway.
+
+<details><summary>Amendment history</summary>
+
+- Clause 4.4(1): amended, at 5 am on 25 March 2012, by [clause 11(1)](../2011/307-land-transport-road-user-amendment-rule-2011.md#DLM3972707) of the Land Transport (Road User) Amendment Rule 2011 (SR 2011/307).
+- Clause 4.4(2): inserted, at 5 am on 25 March 2012, by [clause 11(2)](../2011/307-land-transport-road-user-amendment-rule-2011.md#DLM3972707) of the Land Transport (Road User) Amendment Rule 2011 (SR 2011/307).
+
+</details>
 
 <a id="DLM303079"></a>
 
@@ -2904,7 +2924,7 @@ Date of notification in *Gazette*: 16 December 2004.
 
 ### 1 General
 
-This is a reprint of the Land Transport (Road User) Rule 2004. The reprint incorporates all the amendments to the rule as at 1 October 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Land Transport (Road User) Rule 2004. The reprint incorporates all the amendments to the rule as at 25 March 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
