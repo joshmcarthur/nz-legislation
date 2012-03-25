@@ -10,9 +10,9 @@ gazetted: "1999-04-01"
 
 # Land Transport (Offences and Penalties) Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/99/en/2011-10-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/99/en/2012-03-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 October 2011
+**Version as at:** 25 March 2012
 
 Michael Hardie Boys, Governor-General
 
@@ -500,7 +500,7 @@ For the purpose of  [section 167(1)(i)](../../../act/public/1998/110-land-transp
 | [3.2(1)(b)(i)](../2004/427-land-transport-road-user-rule-2004.md#DLM303062) | Driver facing green disc signal fails to proceed with due regard for safety | 1,000 | — | 150 | — |
 | [3.2(1)(b)(ii)](../2004/427-land-transport-road-user-rule-2004.md#DLM303062) | Driver facing green disc signal fails to give way to pedestrians, riders of mobility devices, and riders of wheeled recreational devices lawfully crossing roadway | 1,000 | — | 150 | — |
 | [3.2(1)(b)(iii)](../2004/427-land-transport-road-user-rule-2004.md#DLM303062) | Driver turning at green disc signal fails to give way to motor vehicles and cycles lawfully proceeding straight ahead | 1,000 | — | 150 | — |
-| [3.2(1)(c)](../2004/427-land-transport-road-user-rule-2004.md#DLM303062) | Driver facing green disc signal and turning left fails to give way to traffic approaching from the opposite direction and turning right | 1,000 | — | 150 | — |
+| [3.2(1)(c)](../2004/427-land-transport-road-user-rule-2004.md#DLM303062) | Driver facing green disc signal and turning right fails to give way to traffic approaching from the opposite direction and turning left | 1,000 | — | 150 | — |
 | [3.2(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303062) | Pedestrian, rider of mobility device, or rider of wheeled recreational device proceeds across roadway when special signal is red | 10 | — | — | — |
 | [3.2(4)(a)](../2004/427-land-transport-road-user-rule-2004.md#DLM303062) | Driver enters controlled area when yellow signal displayed | 1,000 | — | 150 | — |
 | [3.2(4)(b)](../2004/427-land-transport-road-user-rule-2004.md#DLM303062) | Pedestrian, rider of mobility device, or rider of wheeled recreational device enters roadway when yellow signal displayed unless special signal displayed | 10 | — | — | — |
@@ -535,9 +535,11 @@ For the purpose of  [section 167(1)(i)](../../../act/public/1998/110-land-transp
 | [4.1(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303075) | Driver fails to give way at give-way sign | 1,000 | — | 150 | — |
 | [4.1(3)](../2004/427-land-transport-road-user-rule-2004.md#DLM303075) | Driver fails to give way at give-way sign controlling a one-way section of road | 1,000 | — | 100 | — |
 | [4.2(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303076) | Driver of vehicle changing lanes or turning fails to give way to vehicle not changing lanes or turning | 1,000 | — | 150 | — |
-| [4.2(2A)](../2004/427-land-transport-road-user-rule-2004.md#DLM303076) | Driver of left-turning vehicle fails to give way to an approaching right-turning vehicle | 1,000 | — | 150 | — |
+| [4.2(2A)](../2004/427-land-transport-road-user-rule-2004.md#DLM303076) | Driver of right-turning vehicle fails to give way to an approaching left-turning vehicle | 1,000 | — | 150 | — |
 | [4.2(3)](../2004/427-land-transport-road-user-rule-2004.md#DLM303076) | Driver at intersection fails to give way to vehicle approaching or crossing from right | 1,000 | — | 150 | — |
-| [4.4](../2004/427-land-transport-road-user-rule-2004.md#DLM303078) | Driver fails to give way to road user on footpath when entering/exiting driveway | 1,000 | — | 150 | — |
+| 4.2(4) | Driver on terminating road approaching or crossing T-intersection fails to give way to vehicle on continuing road | 1,000 | — | 150 | — |
+| [4.4(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303078) | Driver fails to give way to road user on footpath, cycle path, or shared path when entering/exiting driveway | 1,000 | — | 150 | — |
+| [4.4(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303078) | Driver fails to give way to vehicle on roadway when exiting driveway | 1,000 | — | 150 | — |
 | [4.5(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303079) | Increase speed when approaching intersection | 1,000 | — | 150 | — |
 | [4.5(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303079) | Enter intersection when passage blocked | 1,000 | — | 150 | — |
 | [4.6(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303080) | Driver entering roundabout fails to give way | 1,000 | — | 150 | — |
@@ -996,6 +998,12 @@ For the purpose of  [section 167(1)(i)](../../../act/public/1998/110-land-transp
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, at 5 am on 25 March 2012, by [regulation 5(2)](../2011/324-land-transport-offences-and-penalties-amendment-regulations-no-2-2011.md#DLM4001157) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2011 (SR 2011/324).
+- Schedule 1: amended, at 5 am on 25 March 2012, by [regulation 5(3)](../2011/324-land-transport-offences-and-penalties-amendment-regulations-no-2-2011.md#DLM4001157) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2011 (SR 2011/324).
+- Schedule 1: amended, at 5 am on 25 March 2012, by [regulation 5(4)](../2011/324-land-transport-offences-and-penalties-amendment-regulations-no-2-2011.md#DLM4001157) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2011 (SR 2011/324).
+- Schedule 1: amended, at 5 am on 25 March 2012, by [regulation 5(5)(a)](../2011/324-land-transport-offences-and-penalties-amendment-regulations-no-2-2011.md#DLM4001157) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2011 (SR 2011/324).
+- Schedule 1: amended, at 5 am on 25 March 2012, by [regulation 5(5)(b)](../2011/324-land-transport-offences-and-penalties-amendment-regulations-no-2-2011.md#DLM4001157) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2011 (SR 2011/324).
+- Schedule 1: amended, at 5 am on 25 March 2012, by [regulation 5(6)](../2011/324-land-transport-offences-and-penalties-amendment-regulations-no-2-2011.md#DLM4001157) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2011 (SR 2011/324).
 - Schedule 1: amended, on 20 October 2011, by [regulation 4(2)](../2011/324-land-transport-offences-and-penalties-amendment-regulations-no-2-2011.md#DLM4001155) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2011 (SR 2011/324).
 - Schedule 1: amended, on 20 October 2011, by [regulation 4(3)](../2011/324-land-transport-offences-and-penalties-amendment-regulations-no-2-2011.md#DLM4001155) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2011 (SR 2011/324).
 - Schedule 1: amended, on 20 October 2011, by [regulation 4(4)](../2011/324-land-transport-offences-and-penalties-amendment-regulations-no-2-2011.md#DLM4001155) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2011 (SR 2011/324).
@@ -1319,9 +1327,11 @@ The axle weight recorded or calculated or, in the case of an offence referred to
 |  |  | [4.1(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303075) |  | Driver fails to give way at give-way sign | 20 |
 |  |  | [4.1(3)](../2004/427-land-transport-road-user-rule-2004.md#DLM303075) |  | Driver fails to give way at give-way sign controlling a one-way section of road | 25 |
 |  |  | [4.2(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303076) |  | Driver of vehicle changing lanes or turning fails to give way to vehicle not changing lanes or turning | 20 |
-|  |  | [4.2(2A)](../2004/427-land-transport-road-user-rule-2004.md#DLM303076) |  | Driver of left-turning vehicle fails to give way to an approaching right-turning vehicle | 20 |
+|  |  | [4.2(2A)](../2004/427-land-transport-road-user-rule-2004.md#DLM303076) |  | Driver of right-turning vehicle fails to give way to an approaching left-turning vehicle | 20 |
 |  |  | [4.2(3)](../2004/427-land-transport-road-user-rule-2004.md#DLM303076) |  | Driver at intersection fails to give way to vehicle approaching from right | 20 |
-|  |  | [4.4](../2004/427-land-transport-road-user-rule-2004.md#DLM303078) |  | Driver fails to give way to road user on footpath when entering/exiting driveway | 20 |
+|  |  | [4.2(4)](../2004/427-land-transport-road-user-rule-2004.md#DLM303076) |  | Driver on terminating road approaching or crossing T-intersection fails to give way to vehicle on continuing road | 20 |
+|  |  | [4.4(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303078) |  | Driver fails to give way to road user on footpath, cycle path, or shared path when entering/exiting driveway | 20 |
+|  |  | [4.4(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303078) |  | Driver fails to give way to vehicle on roadway when exiting driveway | 20 |
 |  |  | [4.6(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303080) |  | Driver entering roundabout fails to give way | 20 |
 |  |  | [5.9(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303092) |  | Exceed speed for stopping distance | 20 |
 |  |  | [5.9(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303092) |  | Exceed speed for stopping distance on road not marked in lanes | 20 |
@@ -1356,6 +1366,11 @@ The axle weight recorded or calculated or, in the case of an offence referred to
 - Schedule 2 Part 1 item 1: amended, on 1 October 2007, by [regulation 8(1)](../2007/265-land-transport-offences-and-penalties-amendment-regulations-no-2-2007.md#DLM972674) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2007 (SR 2007/265).
 - Schedule 2 Part 1 item 1A: inserted, on 1 December 2009, by [section 40(1)](../../../act/public/2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095564) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Schedule 2 Part 1 item 1B: inserted, on 1 December 2009, by [section 40(1)](../../../act/public/2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095564) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Schedule 2 Part 1 item 2: amended, at 5 am on 25 March 2012, by [regulation 6(2)](../2011/324-land-transport-offences-and-penalties-amendment-regulations-no-2-2011.md#DLM4001159) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2011 (SR 2011/324).
+- Schedule 2 Part 1 item 2: amended, at 5 am on 25 March 2012, by [regulation 6(3)](../2011/324-land-transport-offences-and-penalties-amendment-regulations-no-2-2011.md#DLM4001159) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2011 (SR 2011/324).
+- Schedule 2 Part 1 item 2: amended, at 5 am on 25 March 2012, by [regulation 6(4)(a)](../2011/324-land-transport-offences-and-penalties-amendment-regulations-no-2-2011.md#DLM4001159) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2011 (SR 2011/324).
+- Schedule 2 Part 1 item 2: amended, at 5 am on 25 March 2012, by [regulation 6(4)(b)](../2011/324-land-transport-offences-and-penalties-amendment-regulations-no-2-2011.md#DLM4001159) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2011 (SR 2011/324).
+- Schedule 2 Part 1 item 2: amended, at 5 am on 25 March 2012, by [regulation 6(5)](../2011/324-land-transport-offences-and-penalties-amendment-regulations-no-2-2011.md#DLM4001159) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2011 (SR 2011/324).
 - Schedule 2 Part 1 item 2: substituted, on 27 February 2005, by [regulation 10](../2004/448-land-transport-offences-and-penalties-amendment-regulations-2004.md#DLM306124) of the Land Transport (Offences and Penalties) Amendment Regulations 2004 (SR 2004/448).
 - Schedule 2 Part 1 item 2: amended, on 1 August 2011, by [regulation 8](../2011/233-land-transport-offences-and-penalties-amendment-regulations-2011.md#DLM3825813) of the Land Transport (Offences and Penalties) Amendment Regulations 2011 (SR 2011/233).
 - Schedule 2 Part 1 item 2: amended, on 1 November 2009, by [regulation 5](../2009/290-land-transport-offences-and-penalties-amendment-regulations-2009.md#DLM2379442) of the Land Transport (Offences and Penalties) Amendment Regulations 2009 (SR 2009/290).
@@ -2170,7 +2185,7 @@ Date of notification in *Gazette*: 1 April 1999.
 
 ### 1 General
 
-This is a reprint of the Land Transport (Offences and Penalties) Regulations 1999. The reprint incorporates all the amendments to the regulations as at 20 October 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Land Transport (Offences and Penalties) Regulations 1999. The reprint incorporates all the amendments to the regulations as at 25 March 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
