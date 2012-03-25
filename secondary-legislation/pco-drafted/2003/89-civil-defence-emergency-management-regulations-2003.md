@@ -10,9 +10,9 @@ gazetted: "2003-05-02"
 
 # Civil Defence Emergency Management Regulations 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/89-civil-defence-emergency-management-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/89-civil-defence-emergency-management-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/89-civil-defence-emergency-management-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/89/en/2010-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/89-civil-defence-emergency-management-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/89-civil-defence-emergency-management-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/89-civil-defence-emergency-management-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/89/en/2012-03-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2010
+**Version as at:** 25 March 2012
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -243,9 +243,9 @@ Issued at \[*place*\], \[*date*\].
 
 I, \[*full name*\], declare that a state of national emergency exists over the whole of New Zealand/exists in \[*specify names of Civil Defence Emergency Management Group areas or districts*\]\* owing to \[*describe emergency*\].
 
-The state of national emergency comes into force immediately on the making of this declaration/into force at \[*specify later time and date*\]\*.
+The state of national emergency comes into force immediately on the making of this declaration.
 
-The state of national emergency expires with the commencement of the seventh day after the date on which this declaration is made/expires at \[*specify time and date, which must not be later than the commencement of the seventh day after the date on which this declaration is made*\]\*.
+The state of national emergency expires 7 days after the time and date on which the state of emergency comes into force.
 
 Declared by: \[*signature*\]
 
@@ -263,11 +263,14 @@ Time and date of declaration:
 - (2) This declaration must also be—
   - (a) notified to the public immediately by any means of communication that are reasonably practicable in the circumstances; and
   - (b) published in the *Gazette* as soon as practicable. It is recommended that publication in the *Gazette* occur within 20 working days after the state of emergency is terminated.
-- (3) Calculating “the commencement of the seventh day after the date on which this declaration is made”: If the declaration is made at any time on 1 January, it will expire at the beginning of 8 January. If the declaration is made at any time on a Friday, it will expire at the beginning of the following Friday.
+- (3) Calculating “7 days after the time and date on which the state of emergency comes into force”: If the state of emergency came into force at 9.35 am on 1 January, it would expire at 9.35 am on 8 January. If the state of emergency came into force at 9.35 am on a Friday, it would expire at 9.35 am on the following Friday.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 2 form 2: substituted, on 1 August 2010, by [regulation 6](../2010/176-civil-defence-emergency-management-amendment-regulations-2010.md#DLM3014708) of the Civil Defence Emergency Management Amendment Regulations 2010 (SR 2010/176).
+- Schedule 2 form 2: amended, on 25 March 2012, by [section 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/6-civil-defence-emergency-management-amendment-act-2012.md) of the Civil Defence Emergency Management Amendment Act 2012 (2012 No 6).
+- Schedule 2 form 2: amended, on 25 March 2012, by [section 11(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/6-civil-defence-emergency-management-amendment-act-2012.md) of the Civil Defence Emergency Management Amendment Act 2012 (2012 No 6).
+- Schedule 2 form 2: amended, on 25 March 2012, by [section 11(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/6-civil-defence-emergency-management-amendment-act-2012.md) of the Civil Defence Emergency Management Amendment Act 2012 (2012 No 6).
 
 </details>
 
@@ -279,7 +282,7 @@ Time and date of declaration:
 
 I, \[*full name*\], extend the state of national emergency declared at \[*specify time and date*\]<sup>†</sup> over the whole of New Zealand/for \[*specify names of Civil Defence Emergency Management Group areas or districts*\]\* owing to \[*describe emergency*\].
 
-The state of national emergency expires with the commencement of the seventh day after the date on which this declaration is made/expires at \[*specify time and date, which must not be later than the commencement of the seventh day after the date on which this declaration is made*\]\*.
+The state of national emergency is extended for 7 days immediately before the expiry of the original declaration/the last extension\*.
 
 Declared by: \[*signature*\]
 
@@ -287,7 +290,7 @@ Designation: Minister of Civil Defence/\[*specify other Minister of the Crown*\]
 
 |  |
 | --- |
-| <sup>†</sup>Include times and dates of any previous extensions. |
+| †Include times and dates when any extensions took effect. |
 | \*Select one. |
 
 Time and date of declaration:
@@ -298,12 +301,16 @@ Time and date of declaration:
 - (2) This declaration must also be—
   - (a) notified to the public immediately by any means of communication that are reasonably practicable in the circumstances; and
   - (b) published in the *Gazette* as soon as practicable. It is recommended that publication in the *Gazette* occur within 20 working days after the state of emergency is terminated.
-- (3) Calculating “the commencement of the seventh day after the date on which this declaration is made”: If the declaration is made at any time on 1 January, it will expire at the beginning of 8 January. If the declaration is made at any time on a Friday, it will expire at the beginning of the following Friday.
-- (4) If this is a second or subsequent extension of a state of emergency, specify the time and date each previous extension was made, as well as the time and date the state of emergency was first declared.
+- (3) Calculating the extension of “7 days” for a declaration extending the state of emergency: If the extension came into force at 9.35 am on 1 January, it would expire at 9.35 am on 8 January. If the extension came into force at 9.35 am on a Friday, it would expire at 9.35 am on the following Friday.
+- (4) If this is a second or subsequent extension of a state of emergency, specify the time and date when each previous extension took effect and the time and date when the state of emergency was first declared.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 2 form 3: substituted, on 1 August 2010, by [regulation 6](../2010/176-civil-defence-emergency-management-amendment-regulations-2010.md#DLM3014708) of the Civil Defence Emergency Management Amendment Regulations 2010 (SR 2010/176).
+- Schedule 2 form 3: amended, on 25 March 2012, by [section 11(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/6-civil-defence-emergency-management-amendment-act-2012.md) of the Civil Defence Emergency Management Amendment Act 2012 (2012 No 6).
+- Schedule 2 form 3: amended, on 25 March 2012, by [section 11(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/6-civil-defence-emergency-management-amendment-act-2012.md) of the Civil Defence Emergency Management Amendment Act 2012 (2012 No 6).
+- Schedule 2 form 3: amended, on 25 March 2012, by [section 11(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/6-civil-defence-emergency-management-amendment-act-2012.md) of the Civil Defence Emergency Management Amendment Act 2012 (2012 No 6).
+- Schedule 2 form 3: amended, on 25 March 2012, by [section 11(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/6-civil-defence-emergency-management-amendment-act-2012.md) of the Civil Defence Emergency Management Amendment Act 2012 (2012 No 6).
 
 </details>
 
@@ -315,7 +322,7 @@ Time and date of declaration:
 
 I, \[*full name*\], terminate the state of national emergency declared at \[*specify time and date*\]<sup>†</sup> over the whole of New Zealand/for \[*specify names of Civil Defence Emergency Management Group areas or districts*\]\* owing to \[*describe emergency*\].
 
-The termination of the state of national emergency takes effect from the time and date of this declaration/from \[*specify time and date, which must not be later than the commencement of the seventh day after the date on which the state of national emergency was declared or last extended*\]\*.
+The termination of the state of national emergency takes effect from the time and date this declaration is made.
 
 Declared by: \[*signature*\]
 
@@ -323,7 +330,7 @@ Designation: Minister of Civil Defence/\[*specify other Minister of the Crown*\]
 
 |  |
 | --- |
-| <sup>†</sup>Include times and dates of any extensions. |
+| †Include times and dates when any extensions took effect. |
 | \*Select one. |
 
 Time and date of declaration:
@@ -333,12 +340,15 @@ Time and date of declaration:
 - (1) This declaration must be—
   - (a) notified to the public immediately by any means of communication that are reasonably practicable in the circumstances; and
   - (b) published in the *Gazette* as soon as practicable. It is recommended that publication in the *Gazette* occur within 20 working days after the state of emergency is terminated.
-- (2) Calculating “the commencement of the seventh day after the date on which the state of national emergency was declared”: If the declaration was made at any time on 1 January, it would expire at the beginning of 8 January. If the declaration was made at any time on a Friday, it would expire at the beginning of the following Friday.
-- (3) If any extension of the state of emergency was made, specify the time and date each extension was made, as well as the time and date the state of emergency was first declared.
+- (2) If any extension of the state of emergency was made, specify the time and date when each extension took effect, as well as the time and date when the state of emergency was first declared.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 2 form 4: substituted, on 1 August 2010, by [regulation 6](../2010/176-civil-defence-emergency-management-amendment-regulations-2010.md#DLM3014708) of the Civil Defence Emergency Management Amendment Regulations 2010 (SR 2010/176).
+- Schedule 2 form 4: amended, on 25 March 2012, by [section 11(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/6-civil-defence-emergency-management-amendment-act-2012.md) of the Civil Defence Emergency Management Amendment Act 2012 (2012 No 6).
+- Schedule 2 form 4: amended, on 25 March 2012, by [section 11(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/6-civil-defence-emergency-management-amendment-act-2012.md) of the Civil Defence Emergency Management Amendment Act 2012 (2012 No 6).
+- Schedule 2 form 4: amended, on 25 March 2012, by [section 11(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/6-civil-defence-emergency-management-amendment-act-2012.md) of the Civil Defence Emergency Management Amendment Act 2012 (2012 No 6).
+- Schedule 2 form 4: amended, on 25 March 2012, by [section 11(12)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/6-civil-defence-emergency-management-amendment-act-2012.md) of the Civil Defence Emergency Management Amendment Act 2012 (2012 No 6).
 
 </details>
 
@@ -360,9 +370,9 @@ Time and date of declaration:
 
 I, \[*full name*\], declare that a state of local emergency exists in \[*specify names of Civil Defence Emergency Management Group area, districts, or wards*\] owing to \[*describe emergency*\].
 
-The state of local emergency comes into force immediately on the making of this declaration/into force at \[*specify later time and date*\]\*.
+The state of local emergency comes into force immediately on the making of this declaration.
 
-The state of local emergency expires with the commencement of the seventh day after the date on which this declaration is made/expires at \[*specify time and date, which must not be later than the commencement of the seventh day after the date on which this declaration is made*\]\*.
+The state of local emergency expires 7 days after the time and date on which the state of emergency comes into force.
 
 Declared by: \[*signature*\]
 
@@ -379,11 +389,14 @@ Time and date of declaration:
 - (1) This declaration must be—
   - (a) notified to the public immediately by any means of communication that are reasonably practicable in the circumstances; and
   - (b) published in the *Gazette* as soon as practicable. It is recommended that publication in the *Gazette* occur within 20 working days after the state of emergency is terminated.
-- (2) Calculating “the commencement of the seventh day after the date on which this declaration is made”: If the declaration is made at any time on 1 January, it will expire at the beginning of 8 January. If the declaration is made at any time on a Friday, it will expire at the beginning of the following Friday.
+- (2) Calculating “7 days after the time and date on which the state of emergency comes into force”: If the state of emergency came into force at 9.35 am on 1 January, it would expire at 9.35 am on 8 January. If the state of emergency came into force at 9.35 am on a Friday, it would expire at 9.35 am on the following Friday.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 2 form 5: substituted, on 1 August 2010, by [regulation 6](../2010/176-civil-defence-emergency-management-amendment-regulations-2010.md#DLM3014708) of the Civil Defence Emergency Management Amendment Regulations 2010 (SR 2010/176).
+- Schedule 2 form 5: amended, on 25 March 2012, by [section 11(13)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/6-civil-defence-emergency-management-amendment-act-2012.md) of the Civil Defence Emergency Management Amendment Act 2012 (2012 No 6).
+- Schedule 2 form 5: amended, on 25 March 2012, by [section 11(14)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/6-civil-defence-emergency-management-amendment-act-2012.md) of the Civil Defence Emergency Management Amendment Act 2012 (2012 No 6).
+- Schedule 2 form 5: amended, on 25 March 2012, by [section 11(15)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/6-civil-defence-emergency-management-amendment-act-2012.md) of the Civil Defence Emergency Management Amendment Act 2012 (2012 No 6).
 
 </details>
 
@@ -395,7 +408,7 @@ Time and date of declaration:
 
 I, \[*full name*\], extend the state of local emergency declared at \[*specify time and date*\]<sup>†</sup> for \[*specify names of Civil Defence Emergency Management Group area, districts, or wards*\] owing to \[*describe emergency*\].
 
-The state of local emergency expires with the commencement of the seventh day after the date on which this declaration is made/expires at \[*specify time and date, which must not be later than the commencement of the seventh day after the date on which this declaration is made*\]\*.
+The state of local emergency is extended for 7 days immediately before the expiry of the original declaration/the last extension\*.
 
 Declared by: \[*signature*\]
 
@@ -403,7 +416,7 @@ Designation: Minister of Civil Defence/\[*specify other Minister of the Crown*\]
 
 |  |
 | --- |
-| <sup>†</sup>Include times and dates of any previous extensions. |
+| †Include times and dates when any extensions took effect. |
 | \*Select one. |
 
 Time and date of declaration:
@@ -413,12 +426,16 @@ Time and date of declaration:
 - (1) This declaration must be—
   - (a) notified to the public immediately by any means of communication that are reasonably practicable in the circumstances; and
   - (b) published in the *Gazette* as soon as practicable. It is recommended that publication in the *Gazette* occur within 20 working days after the state of emergency is terminated.
-- (2) Calculating “the commencement of the seventh day after the date on which this declaration is made”: If the declaration is made at any time on 1 January, it will expire at the beginning of 8 January. If the declaration is made at any time on a Friday, it will expire at the beginning of the following Friday.
-- (3) If this is a second or subsequent extension of a state of emergency, specify the time and date each previous extension was made, as well as the time and date the state of emergency was first declared.
+- (2) Calculating the extension of “7 days” for a declaration extending the state of emergency: If the extension came into force at 9.35 am on 1 January, it would expire at 9.35 am on 8 January. If the extension came into force at 9.35 am on a Friday, it would expire at 9.35 am on the following Friday.
+- (3) If this is a second or subsequent extension of a state of emergency, specify the time and date when each previous extension took effect and the time and date when the state of emergency was first declared.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 2 form 6: added, on 1 August 2010, by [regulation 6](../2010/176-civil-defence-emergency-management-amendment-regulations-2010.md#DLM3014708) of the Civil Defence Emergency Management Amendment Regulations 2010 (SR 2010/176).
+- Schedule 2 form 6: amended, on 25 March 2012, by [section 11(16)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/6-civil-defence-emergency-management-amendment-act-2012.md) of the Civil Defence Emergency Management Amendment Act 2012 (2012 No 6).
+- Schedule 2 form 6: amended, on 25 March 2012, by [section 11(17)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/6-civil-defence-emergency-management-amendment-act-2012.md) of the Civil Defence Emergency Management Amendment Act 2012 (2012 No 6).
+- Schedule 2 form 6: amended, on 25 March 2012, by [section 11(18)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/6-civil-defence-emergency-management-amendment-act-2012.md) of the Civil Defence Emergency Management Amendment Act 2012 (2012 No 6).
+- Schedule 2 form 6: amended, on 25 March 2012, by [section 11(19)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/6-civil-defence-emergency-management-amendment-act-2012.md) of the Civil Defence Emergency Management Amendment Act 2012 (2012 No 6).
 
 </details>
 
@@ -430,7 +447,7 @@ Time and date of declaration:
 
 I, \[*full name*\], terminate the state of local emergency declared at \[*specify time and date*\]<sup>†</sup> for \[*specify names of Civil Defence Emergency Management Group area, districts, or wards*\] owing to \[*describe emergency*\].
 
-The termination of the state of local emergency takes effect from the time and date of this declaration/from \[*specify time and date, which must not be later than the commencement of the seventh day after the date on which the state of local emergency was declared or last extended*\]\*.
+The termination of the state of local emergency takes effect from the time and date when this declaration is made.
 
 Declared by: \[*signature*\]
 
@@ -438,7 +455,7 @@ Designation: Minister of Civil Defence/\[*specify other Minister of the Crown*\]
 
 |  |
 | --- |
-| <sup>†</sup>Include times and dates of any extensions. |
+| †Include times and dates when any extensions took effect. |
 | \*Select one. |
 
 Time and date of declaration:
@@ -448,12 +465,15 @@ Time and date of declaration:
 - (1) This declaration must be—
   - (a) notified to the public immediately by any means of communication that are reasonably practicable in the circumstances; and
   - (b) published in the *Gazette* as soon as practicable. It is recommended that publication in the *Gazette* occur within 20 working days after the state of emergency is terminated.
-- (2) Calculating “the commencement of the seventh day after the date on which the state of local emergency was declared”: If the declaration was declared at any time on 1 January, it would expire at the beginning of 8 January. If the declaration was made at any time on a Friday, it would expire at the beginning of the following Friday.
-- (3) If any extension of the state of emergency was made, specify the time and date each extension was made, as well as the time and date the state of emergency was first declared.
+- (2) If any extension of the state of emergency was made, specify the time and date when each extension took effect, as well as the time and date when the state of emergency was first declared.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 2 form 7: added, on 1 August 2010, by [regulation 6](../2010/176-civil-defence-emergency-management-amendment-regulations-2010.md#DLM3014708) of the Civil Defence Emergency Management Amendment Regulations 2010 (SR 2010/176).
+- Schedule 2 form 7: amended, on 25 March 2012, by [section 11(20)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/6-civil-defence-emergency-management-amendment-act-2012.md) of the Civil Defence Emergency Management Amendment Act 2012 (2012 No 6).
+- Schedule 2 form 7: amended, on 25 March 2012, by [section 11(21)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/6-civil-defence-emergency-management-amendment-act-2012.md) of the Civil Defence Emergency Management Amendment Act 2012 (2012 No 6).
+- Schedule 2 form 7: amended, on 25 March 2012, by [section 11(22)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/6-civil-defence-emergency-management-amendment-act-2012.md) of the Civil Defence Emergency Management Amendment Act 2012 (2012 No 6).
+- Schedule 2 form 7: amended, on 25 March 2012, by [section 11(23)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/6-civil-defence-emergency-management-amendment-act-2012.md) of the Civil Defence Emergency Management Amendment Act 2012 (2012 No 6).
 
 </details>
 
@@ -475,13 +495,9 @@ Time and date of declaration:
 
 I, \[*full name*\], declare that a state of local emergency exists in \[*specify names of Civil Defence Emergency Management Group area, districts, or wards*\] owing to \[*describe emergency*\].
 
-The state of local emergency comes into force immediately on the making of this declaration/into force at \[*specify later time and date*\]\*.
+The state of local emergency comes into force immediately on the making of this declaration.
 
-The state of local emergency expires with the commencement of the seventh day after the date on which this declaration is made/expires at \[*specify time and date, which must not be later than the commencement of the seventh day after the date on which this declaration is made*\]\*.
-
-|  |
-| --- |
-| \*Select one. |
+The state of local emergency expires 7 days after the time and date on which the state of emergency comes into force.
 
 Declared by: \[*signature*\]
 
@@ -501,11 +517,14 @@ Time and date of declaration:
 - (1) This declaration must be—
   - (a) notified to the public immediately by any means of communication that are reasonably practicable in the circumstances; and
   - (b) published in the *Gazette* as soon as practicable. It is recommended that publication in the *Gazette* occur within 20 working days after the state of emergency is terminated.
-- (2) Calculating “the commencement of the seventh day after the date on which this declaration is made”: If the declaration is made at any time on 1 January, it will expire at the beginning of 8 January. If the declaration is made at any time on a Friday, it will expire at the beginning of the following Friday.
+- (2) Calculating “7 days after the time and date on which the state of emergency comes into force”: If the state of emergency came into force at 9.35 am on 1 January, it would expire at 9.35 am on 8 January. If the state of emergency came into force at 9.35 am on a Friday, it would expire at 9.35 am on the following Friday.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 2 form 8: added, on 1 August 2010, by [regulation 6](../2010/176-civil-defence-emergency-management-amendment-regulations-2010.md#DLM3014708) of the Civil Defence Emergency Management Amendment Regulations 2010 (SR 2010/176).
+- Schedule 2 form 8: amended, on 25 March 2012, by [section 11(24)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/6-civil-defence-emergency-management-amendment-act-2012.md) of the Civil Defence Emergency Management Amendment Act 2012 (2012 No 6).
+- Schedule 2 form 8: amended, on 25 March 2012, by [section 11(25)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/6-civil-defence-emergency-management-amendment-act-2012.md) of the Civil Defence Emergency Management Amendment Act 2012 (2012 No 6).
+- Schedule 2 form 8: amended, on 25 March 2012, by [section 11(26)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/6-civil-defence-emergency-management-amendment-act-2012.md) of the Civil Defence Emergency Management Amendment Act 2012 (2012 No 6).
 
 </details>
 
@@ -517,11 +536,11 @@ Time and date of declaration:
 
 I, \[*full name*\], extend the state of local emergency declared at \[*specify time and date*\]<sup>†</sup> for \[*specify names of Civil Defence Emergency Management Group area, districts, or wards*\] owing to \[*describe emergency*\].
 
-The state of local emergency expires with the commencement of the seventh day after the date on which this declaration is made/expires at \[*specify time and date, which must not be later than the commencement of the seventh day after the date on which this declaration is made*\]\*.
+The state of local emergency is extended for 7 days immediately before the expiry of the original declaration/the last extension\*.
 
 |  |
 | --- |
-| <sup>†</sup>Include times and dates of any previous extensions. |
+| †Include times and dates when any extensions took effect. |
 | \*Select one. |
 
 Declared by: \[*signature*\]
@@ -542,12 +561,16 @@ Time and date of declaration:
 - (1) This declaration must be—
   - (a) notified to the public immediately by any means of communication that are reasonably practicable in the circumstances; and
   - (b) published in the *Gazette* as soon as practicable. It is recommended that publication in the *Gazette* occur within 20 working days after the state of emergency is terminated.
-- (2) Calculating “the commencement of the seventh day after the date on which this declaration is made”: If the declaration is made at any time on 1 January, it will expire at the beginning of 8 January. If the declaration is made at any time on a Friday, it will expire at the beginning of the following Friday.
-- (3) If this is a second or subsequent extension of a state of emergency, specify the time and date each previous extension was made, as well as the time and date the state of emergency was first declared.
+- (2) Calculating the extension of “7 days” for a declaration extending the state of emergency: If the extension came into force at 9.35 am on 1 January, it would expire at 9.35 am on 8 January. If the extension came into force at 9.35 am on a Friday, it would expire at 9.35 am on the following Friday.
+- (3) If this is a second or subsequent extension of a state of emergency, specify the time and date when each previous extension took effect and the time and date when the state of emergency was first declared.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 2 form 9: added, on 1 August 2010, by [regulation 6](../2010/176-civil-defence-emergency-management-amendment-regulations-2010.md#DLM3014708) of the Civil Defence Emergency Management Amendment Regulations 2010 (SR 2010/176).
+- Schedule 2 form 9: amended, on 25 March 2012, by [section 11(27)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/6-civil-defence-emergency-management-amendment-act-2012.md) of the Civil Defence Emergency Management Amendment Act 2012 (2012 No 6).
+- Schedule 2 form 9: amended, on 25 March 2012, by [section 11(28)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/6-civil-defence-emergency-management-amendment-act-2012.md) of the Civil Defence Emergency Management Amendment Act 2012 (2012 No 6).
+- Schedule 2 form 9: amended, on 25 March 2012, by [section 11(29)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/6-civil-defence-emergency-management-amendment-act-2012.md) of the Civil Defence Emergency Management Amendment Act 2012 (2012 No 6).
+- Schedule 2 form 9: amended, on 25 March 2012, by [section 11(30)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/6-civil-defence-emergency-management-amendment-act-2012.md) of the Civil Defence Emergency Management Amendment Act 2012 (2012 No 6).
 
 </details>
 
@@ -559,12 +582,11 @@ Time and date of declaration:
 
 I, \[*full name*\], terminate the state of local emergency declared at \[*specify time and date*\]<sup>†</sup> for \[*specify names of Civil Defence Emergency Management Group area, districts, or wards*\] owing to \[*describe emergency*\].
 
-The termination of the state of local emergency takes effect from the time and date of this declaration/from \[*specify time and date, which must not be later than the commencement of the seventh day after the date on which the state of local emergency was declared or last extended*\]\*.
+The termination of the state of local emergency takes effect from the time and date when this declaration is made.
 
 |  |
 | --- |
-| <sup>†</sup>Include times and dates of any extensions. |
-| \*Select one. |
+| †Include times and dates when any extensions took effect. |
 
 Declared by: \[*signature*\]
 
@@ -584,12 +606,15 @@ Time and date of declaration:
 - (1) This declaration must be—
   - (a) notified to the public immediately by any means of communication that are reasonably practicable in the circumstances; and
   - (b) published in the *Gazette* as soon as practicable. It is recommended publication in the *Gazette* occur within 20 working days after the state of emergency is terminated.
-- (2) Calculating “the commencement of the seventh day after the date on which the state of local emergency was declared”: If the declaration was declared at any time on 1 January, it would expire at the beginning of 8 January. If the declaration was made at any time on a Friday, it would expire at the beginning of the following Friday.
-- (3) If any extension of the state of emergency was made, specify the time and date each extension was made, as well as the time and date the state of emergency was first declared.
+- (2) If any extension of the state of emergency was made, specify the time and date when each extension took effect, as well as the time and date when the state of emergency was first declared.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 2 form 10: added, on 1 August 2010, by [regulation 6](../2010/176-civil-defence-emergency-management-amendment-regulations-2010.md#DLM3014708) of the Civil Defence Emergency Management Amendment Regulations 2010 (SR 2010/176).
+- Schedule 2 form 10: amended, on 25 March 2012, by [section 11(31)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/6-civil-defence-emergency-management-amendment-act-2012.md) of the Civil Defence Emergency Management Amendment Act 2012 (2012 No 6).
+- Schedule 2 form 10: amended, on 25 March 2012, by [section 11(32)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/6-civil-defence-emergency-management-amendment-act-2012.md) of the Civil Defence Emergency Management Amendment Act 2012 (2012 No 6).
+- Schedule 2 form 10: amended, on 25 March 2012, by [section 11(33)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/6-civil-defence-emergency-management-amendment-act-2012.md) of the Civil Defence Emergency Management Amendment Act 2012 (2012 No 6).
+- Schedule 2 form 10: amended, on 25 March 2012, by [section 11(34)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/6-civil-defence-emergency-management-amendment-act-2012.md) of the Civil Defence Emergency Management Amendment Act 2012 (2012 No 6).
 
 </details>
 
@@ -603,7 +628,7 @@ Date of notification in *Gazette*: 2 May 2003.
 
 ### 1 General
 
-This is a reprint of the Civil Defence Emergency Management Regulations 2003. The reprint incorporates all the amendments to the regulations as at 1 August 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Civil Defence Emergency Management Regulations 2003. The reprint incorporates all the amendments to the regulations as at 25 March 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -615,7 +640,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -643,6 +668,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Civil Defence Emergency Management Amendment Act 2012 (2012 No 6): [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/6-civil-defence-emergency-management-amendment-act-2012.md)
 
 [Civil Defence Emergency Management Amendment Regulations 2010](../2010/176-civil-defence-emergency-management-amendment-regulations-2010.md#DLM3014712) (SR 2010/176)
 
