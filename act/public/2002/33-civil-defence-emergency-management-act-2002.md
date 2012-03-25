@@ -9,9 +9,9 @@ assent: "2002-10-17"
 
 # Civil Defence Emergency Management Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/33/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/33/en/2012-03-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 25 March 2012
 
 **Assent:** 17 October 2002
 
@@ -305,7 +305,7 @@ All persons exercising functions in relation to the development and implementati
 - (b) subject to paragraph (c), a unitary authority must establish a Civil Defence Emergency Management Group for the purposes of this Act for the district of that unitary authority alone:
 - (c) instead of establishing a Civil Defence Emergency Management Group in accordance with paragraph (b), a unitary authority may unite with a unitary authority or unitary authorities that border it, or a regional council that borders it, or all or any of them, to establish a Civil Defence Emergency Management Group for the purposes of this Act as a joint standing committee under [clause 30(1)(b)](84-local-government-act-2002.md#DLM175699) of Schedule 7 of the Local Government Act 2002.
 
-(2) [Clause 30(5)](84-local-government-act-2002.md#DLM175699) of Schedule 7 of the Local Government Act 2002 must not be read as permitting, during a term of local government or as a consequence of a local government election, the discharge or reconstitution of a Civil Defence Emergency Management Group established for the purposes of this Act.
+(2) [Clause 30(5) or (7)](84-local-government-act-2002.md#DLM175699) of Schedule 7 of the Local Government Act 2002 must not be read as permitting, during a term of local government or as a consequence of a local government election, the discharge or reconstitution of a Civil Defence Emergency Management Group established for the purposes of this Act.
 
 (3) Nothing in this section requires the Minister of Local Government to be a member of a Civil Defence Emergency Management Group.
 
@@ -313,6 +313,7 @@ All persons exercising functions in relation to the development and implementati
 
 - Section 12(1)(a): amended, on 1 July 2003, by [section 262](84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 12(1)(c): amended, on 1 July 2003, by [section 262](84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 12(2): amended, on 25 March 2012, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/6-civil-defence-emergency-management-amendment-act-2012.md) of the Civil Defence Emergency Management Amendment Act 2012 (2012 No 6).
 - Section 12(2): amended, on 1 July 2003, by [section 262](84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 
 </details>
@@ -1121,6 +1122,11 @@ Emergency services must—
 
 (2) A person who is authorised to declare a state of local emergency may declare that the state of local emergency exists in respect of the whole area of the Civil Defence Emergency Management Group concerned or 1 or more districts or wards within the area.
 
+(2A) If an authorised person declares a state of local emergency for—
+
+- (a) the whole area of a Civil Defence Emergency Management Group, then any other state of local emergency already in force for 1 or more districts or wards within the area ceases to have effect:
+- (b) a district within the area of a Civil Defence Emergency Management Group, then any other state of local emergency already in force for 1 or more wards within the district ceases to have effect.
+
 (3) A state of local emergency may be declared in respect of an area that is not affected by an emergency if, in the opinion of any person authorised to declare a state of local emergency in respect of that area, the resources of that area are needed to assist any other area where a state of local emergency is in force.
 
 (4) The fact that a person purporting to be authorised by [section 25](#DLM150719) declares a state of local emergency is, in the absence of proof to the contrary, conclusive evidence that the person is a person authorised under that section to do so.
@@ -1129,13 +1135,30 @@ Emergency services must—
 
 1983 No 46 ss 51, 52
 
+<details><summary>Amendment history</summary>
+
+- Section 68(2A): inserted, on 25 March 2012, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/6-civil-defence-emergency-management-amendment-act-2012.md) of the Civil Defence Emergency Management Amendment Act 2012 (2012 No 6).
+
+</details>
+
 <a id="DLM150780"></a>
 
 #### 69 Minister may declare state of local emergency in certain cases
 
 (1) If at any time it appears to the Minister that an emergency has occurred or may occur in the area of any Civil Defence Emergency Management Group and a state of local emergency has not been declared under [section 68](#DLM150779), the Minister may declare a state of local emergency for that area.
 
+(1A) If the Minister declares a state of local emergency for—
+
+- (a) the whole area of a Civil Defence Emergency Management Group, then any other state of local emergency already in force for 1 or more districts or wards within the area ceases to have effect:
+- (b) a district within the area of a Civil Defence Emergency Management Group, then any other state of local emergency already in force for 1 or more wards within the district ceases to have effect.
+
 (2) Nothing in this section authorises the Minister to declare a state of local emergency for any part of New Zealand while a state of national emergency is in force in respect of that part.
+
+<details><summary>Amendment history</summary>
+
+- Section 69(1A): inserted, on 25 March 2012, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/6-civil-defence-emergency-management-amendment-act-2012.md) of the Civil Defence Emergency Management Amendment Act 2012 (2012 No 6).
+
+</details>
 
 ### General provisions applying to declaration of state of national emergency or state of local emergency
 
@@ -1143,27 +1166,64 @@ Emergency services must—
 
 #### 70 Commencement and duration of state of emergency
 
-(1) A state of emergency comes into force immediately on the making of the declaration declaring it, or at a later time and date stated in that declaration.
+(1) A declaration of a state of emergency must specify the time and date on which the declaration is made.
 
-(2) A state of emergency expires with the commencement of the seventh day after the date on which it was declared, or any earlier time and date that may be stated in the declaration of the state of emergency.
+(2) A state of emergency comes into force at the time and on the date that a declaration of the state of emergency is made.
 
-(3) Nothing in this section prevents the extension or termination of a state of emergency under [section 71](#DLM150783) or [section 72](#DLM150784).
+(3) A state of emergency expires 7 days after the time and date on which the state of emergency comes into force.
 
-1983 No 46 s 54
+(4) Nothing in this section prevents—
+
+- (a) the extension of a state of emergency under [section 71](#DLM150783); or
+- (b) the termination of a state of emergency under [section 72](#DLM150784).
+
+(5) For the purposes of this section, **7 days after the time and date on which the state of emergency comes into force** means immediately after a period that—
+
+- (a) begins immediately after the time of the day on which the state of emergency comes into force; and
+- (b) ends immediately before the same time of the day on the date that is 7 days after the day on which the state of emergency comes into force.
+
+**Example**
+
+**Example**
+
+If a state of emergency came into force at 9.35 am on 1 January, it would expire at 9.35 am on 8 January. If the state of emergency came into force at 9.35 am on a Friday, it would expire at 9.35 am on the following Friday.
+
+<details><summary>Amendment history</summary>
+
+- Section 70: replaced, on 25 March 2012, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/6-civil-defence-emergency-management-amendment-act-2012.md) of the Civil Defence Emergency Management Amendment Act 2012 (2012 No 6).
+
+</details>
 
 <a id="DLM150783"></a>
 
 #### 71 Extension of duration of state of emergency
 
-(1) The duration of a state of national emergency may be extended by declaration made by the Minister.
+(1) Before a state of national emergency expires, the Minister may, by declaration, extend the state of national emergency.
 
-(2) The duration of a state of local emergency may be extended by declaration by a person authorised to declare a state of local emergency for the area concerned.
+(2) Before a state of local emergency expires, a person authorised to declare a state of local emergency for an area may, by declaration, extend the state of local emergency.
 
-(3) Every extension of a state of emergency expires with the commencement of the seventh day after the date on which it was declared, or at any earlier time and date that may be stated in the declaration of the extension of the duration of the state of emergency.
+(3) An extension of a state of emergency comes into force—
 
-(4) Nothing in this section prevents the termination of a state of emergency under [section 72](#DLM150784), or the making of another declaration under this section, before the expiration of the state of emergency (as extended), further extending the state of emergency.
+- (a) immediately before the state of emergency would have expired under [section 70(3)](#DLM150782); or
+- (b) if the state of emergency was previously extended under this section, immediately before that extension would have expired under subsection (4).
 
-1983 No 46 s 55
+(4) An extension of a state of emergency expires 7 days after the time and date on which the extension of the state of emergency comes into force.
+
+(5) Nothing in this section prevents—
+
+- (a) the further extension of a state of emergency that has been extended under this section; or
+- (b) the termination of a state of emergency under [section 72](#DLM150784).
+
+(6) For the purposes of this section, **7 days after the time and date on which the extension of the state of emergency comes into force** means a period that—
+
+- (a) begins immediately after the time of the day on which the extension comes into force; and
+- (b) ends immediately before the same time of the day on the date that is 7 days after the day on which the extension comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Section 71: replaced, on 25 March 2012, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/6-civil-defence-emergency-management-amendment-act-2012.md) of the Civil Defence Emergency Management Amendment Act 2012 (2012 No 6).
+
+</details>
 
 <a id="DLM150784"></a>
 
@@ -1171,9 +1231,18 @@ Emergency services must—
 
 (1) A person who is authorised to declare a state of emergency may, by declaration, terminate that state of emergency, whether or not the declaration of the state of emergency or any extension of it was made by that person.
 
-(2) Every declaration made under subsection (1) takes effect from the time and date of the declaration, or any later time and date that may be stated in the declaration.
+(2) A declaration made under subsection (1)—
+
+- (a) must specify the time and date on which it is made; and
+- (b) terminates the state of emergency when made.
 
 1983 No 46 s 56
+
+<details><summary>Amendment history</summary>
+
+- Section 72(2): replaced, on 25 March 2012, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/6-civil-defence-emergency-management-amendment-act-2012.md) of the Civil Defence Emergency Management Amendment Act 2012 (2012 No 6).
+
+</details>
 
 <a id="DLM150785"></a>
 
@@ -1990,7 +2059,13 @@ The entity (being an airport authority as defined in [section 2](../1966/51-airp
 
 #### 6
 
-The port company (as defined in [section 2(1)](../1988/91-port-companies-act-1988.md#DLM131688) of the Port Companies Act 1988) that carries out port-related commercial activities at Auckland, Bluff, Port Chalmers, Gisborne, Lyttleton, Napier, Nelson, Picton, Port Taranaki, Tauranga, Timaru, Wellington, Westport, or Whangarei.
+The port company (as defined in [section 2(1)](../1988/91-port-companies-act-1988.md#DLM131688) of the Port Companies Act 1988) that carries out port-related commercial activities at Auckland, Bluff, Port Chalmers, Gisborne, Lyttelton, Napier, Nelson, Picton, Port Taranaki, Tauranga, Timaru, Wellington, Westport, or Whangarei.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part A clause 6: amended, on 25 March 2012, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/6-civil-defence-emergency-management-amendment-act-2012.md) of the Civil Defence Emergency Management Amendment Act 2012 (2012 No 6).
+
+</details>
 
 <a id="DLM151451"></a>
 
@@ -2192,9 +2267,9 @@ An entity that provides a rail network or service.
 
 ### 1 General
 
-This is a reprint of the Civil Defence Emergency Management Act 2002. The reprint incorporates all the amendments to the Act as at 1 October 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Civil Defence Emergency Management Act 2002. The reprint incorporates all the amendments to the Act as at 25 March 2012, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -2204,7 +2279,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -2232,6 +2307,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Civil Defence Emergency Management Amendment Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/6-civil-defence-emergency-management-amendment-act-2012.md) (2012 No 6)
 
 Policing Act 2008 (2008 No 72): [sections 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349), [130(1)](../2008/72-policing-act-2008.md#DLM1102383)
 
