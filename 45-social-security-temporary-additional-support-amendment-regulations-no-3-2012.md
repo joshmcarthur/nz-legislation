@@ -1,0 +1,90 @@
+---
+title: "Social Security (Temporary Additional Support) Amendment Regulations (No 3) 2012"
+work: "secondary-legislation/pco-drafted/2012/45"
+number: "SR 2012/45"
+made: "2012-03-26"
+gazetted: "2012-03-29"
+---
+
+<a id="DLM4369500"></a>
+
+# Social Security (Temporary Additional Support) Amendment Regulations (No 3) 2012
+
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/45-social-security-temporary-additional-support-amendment-regulations-no-3-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/45-social-security-temporary-additional-support-amendment-regulations-no-3-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/45-social-security-temporary-additional-support-amendment-regulations-no-3-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/45/en/2012-03-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+Jerry Mateparae, Governor-General
+
+**Order in Council**
+
+At Wellington this 26th day of March 2012
+
+Present:<br>His Excellency the Governor-General in Council
+
+Pursuant to [section 132AB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+
+**Regulations**
+
+<a id="DLM4369504"></a>
+
+#### 1 Title
+
+These regulations are the Social Security (Temporary Additional Support) Amendment Regulations (No 3) 2012.
+
+<a id="DLM4369505"></a>
+
+#### 2 Commencement
+
+These regulations come into force on 30 March 2012.
+
+<a id="DLM4369506"></a>
+
+#### 3 Principal regulations
+
+These regulations amend the [Social Security (Temporary Additional Support) Regulations 2005](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) (the **principal regulations**).
+
+2012-03-30
+
+[Social Security (Temporary Additional Support) Regulations 2005](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md)
+
+<a id="DLM4369508"></a>
+
+#### 4 Regulation 8 amended (Cash assets defined)
+
+(1) In [regulation 8(3)(ka)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md), replace “first 12 months” with “specified period”.
+
+(2) After [regulation 8(3)(ka)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md), insert:
+
+> - (kb) for the first 24 months after the payment concerned is made, any payment made on or after 23 June 2011 by or on behalf of the Crown as a payment or part payment of the purchase price for any property or land in the red zone under a Government offer that has been accepted by the person to whom it was made, if the chief executive is satisfied that the person intends to use the payment to repair or rebuild any existing residential premises or to purchase any replacement residential premises; or
+
+.
+
+(3) In [regulation 8(3B)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md), replace “**cash assets**” with “**cash assets**, for the specified period after the payment is made,”.
+
+(4) After [regulation 8(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md), insert:
+
+> (5) For the purposes of subclauses (3)(ka) and (3B), **specified period** means—
+>
+> - (a) 24 months if the chief executive is satisfied that the person intends to use the payment to repair or rebuild any existing residential premises or to purchase any replacement residential premises; or
+> - (b) 12 months in any other case.
+>
+> (6) If any payments to which subclause (3)(kb) or (3B) applies are paid in instalments, or 1 or more payments are made, the date that the payments are made under subclause (3)(kb) or (3B) is the date on which the final instalment is paid or the last payment is made.
+
+Rebecca Kitteridge,<br>Clerk of the Executive Council.
+
+<a id="DLM4369513"></a>
+
+## Explanatory note
+
+*This note is not part of the regulations, but is intended to indicate their general effect.*
+
+These regulations, which come into force on 30 March 2012, amend the [Social Security (Temporary Additional Support) Regulations 2005](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) (the **principal regulations**). The amendments—
+
+- ensure that certain payments made by or on behalf of the Crown in relation to property or land in the red zone under a Government offer that has been accepted by the person to whom it was made are not cash assets for the purposes of the principal regulations for 24 months after the payment is made if the chief executive is satisfied that the person intends to use the payment to repair or rebuild any existing residential premises or to purchase any replacement residential premises; and
+- increase certain exemption periods to 24 months, but only if the chief executive is satisfied that the person to whom a payment is to be or has been made intends to use or has used the payment to repair or rebuild any existing residential premises, or to purchase any replacement residential premises; and
+- clarify that if certain payments are paid in instalments, or 1 or more payments are made, the date that the payments are made is the date on which the final instalment is paid or the last payment is made.
+
+Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+
+Date of notification in *Gazette*: 29 March 2012.
+
+These regulations are administered by the Ministry of Social Development.
