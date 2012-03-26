@@ -10,9 +10,9 @@ gazetted: "2009-10-15"
 
 # Deposit Takers (Payment Facility Providers) Exemption Notice 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/307-deposit-takers-payment-facility-providers-exemption-notice-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/307-deposit-takers-payment-facility-providers-exemption-notice-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/307-deposit-takers-payment-facility-providers-exemption-notice-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/307/en/2011-06-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/307-deposit-takers-payment-facility-providers-exemption-notice-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/307-deposit-takers-payment-facility-providers-exemption-notice-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/307-deposit-takers-payment-facility-providers-exemption-notice-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/307/en/2012-03-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 June 2011
+**Version as at:** 26 March 2012
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
@@ -195,6 +195,27 @@ A payment facility provider is exempted from [section 157M](../../../act/public/
 
 </details>
 
+<a id="DLM4372201"></a>
+
+#### 13 Individual conditions of exemptions in clauses 5 to 10 in respect of Fundzi Limited
+
+(1) The exemptions in [clauses 5 to 10](#DLM2439109) are subject, in the case of Fundzi Limited, to the further conditions that Fundzi Limited—
+
+- (a) must maintain a trust account with a registered bank; and
+- (b) must hold an amount that equals or exceeds the net amount in that trust account on trust for security holders.
+
+(2) In this clause,—
+
+**Fundzi Limited's terms and conditions** means the terms and conditions available on Fundzi Limited's Internet site relating to the specified securities
+
+**net amount** means, in relation to specified securities issued by Fundzi Limited, an amount equal to the face value of all specified securities less any amounts that have been cancelled, redeemed, or forfeited in accordance with Fundzi Limited's terms and conditions.
+
+<details><summary>Amendment history</summary>
+
+- Clause 13: inserted, on 26 March 2012, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/39-deposit-takers-payment-facility-providers-exemption-amendment-notice-2012.md) of the Deposit Takers (Payment Facility Providers) Exemption Amendment Notice 2012 (SR 2012/39).
+
+</details>
+
 <a id="DLM2439104"></a>
 
 ## Schedule Payment facility providers to which this notice applies
@@ -204,11 +225,13 @@ A payment facility provider is exempted from [section 157M](../../../act/public/
 |  |  |
 | --- | --- |
 | **Name of payment facility provider** | **Specified securities** |
+| Fundzi Limited, a company incorporated in New Zealand | Call debt securities (as defined in [regulation 46(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) of the Securities Regulations 2009) in the form of pre-paid instruments issued by the company in New Zealand in favour of security holders |
 | Interpayment Services Limited, a company incorporated in England | Call debt securities (as defined in [regulation 46(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) of the Securities Regulations 2009) in the form of pre-paid instruments issued by the company in New Zealand in favour of security holders |
 | Travelex Card Services Limited, a company incorporated in Hong Kong | Call debt securities (as defined in [regulation 46(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) of the Securities Regulations 2009) in the form of pre-paid instruments issued by the company in New Zealand in favour of security holders |
 
 <details><summary>Amendment history</summary>
 
+- Schedule: amended, on 26 March 2012, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/39-deposit-takers-payment-facility-providers-exemption-amendment-notice-2012.md) of the Deposit Takers (Payment Facility Providers) Exemption Amendment Notice 2012 (SR 2012/39).
 - Schedule: amended, on 3 June 2011, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/203-deposit-takers-payment-facility-providers-exemption-amendment-notice-2011.md) of the Deposit Takers (Payment Facility Providers) Exemption Amendment Notice 2011 (SR 2011/203).
 - Schedule: amended, on 1 December 2010, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/437-deposit-takers-payment-facility-providers-exemption-amendment-notice-2010.md) of the Deposit Takers (Payment Facility Providers) Exemption Amendment Notice 2010 (SR 2010/437).
 
@@ -224,6 +247,7 @@ Grant Spencer,<br>Deputy Governor.
 
 **Note: The following statement of reasons should be read in conjunction with the statement(s) of reasons appended to the:**
 
+- Deposit Takers (Payment Facility Providers) Exemption Amendment Notice 2012
 - Deposit Takers (Payment Facility Providers) Exemption Amendment Notice 2011
 - Deposit Takers (Payment Facility Providers) Exemption Amendment Notice 2010
 
@@ -241,6 +265,7 @@ The Bank, after taking into account the principles set out in [section 157F](../
 
 **Note: The preceding statement of reasons should be read in conjunction with the statement(s) of reasons appended to the:**
 
+- Deposit Takers (Payment Facility Providers) Exemption Amendment Notice 2012
 - Deposit Takers (Payment Facility Providers) Exemption Amendment Notice 2011
 - Deposit Takers (Payment Facility Providers) Exemption Amendment Notice 2010
 
@@ -252,7 +277,7 @@ Date of notification in *Gazette*: 15 October 2009.
 
 ### 1 General
 
-This is a reprint of the Deposit Takers (Payment Facility Providers) Exemption Notice 2009. The reprint incorporates all the amendments to the notice as at 3 June 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Deposit Takers (Payment Facility Providers) Exemption Notice 2009. The reprint incorporates all the amendments to the notice as at 26 March 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -292,6 +317,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Deposit Takers (Payment Facility Providers) Exemption Amendment Notice 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/39-deposit-takers-payment-facility-providers-exemption-amendment-notice-2012.md) (SR 2012/39)
 
 Deposit Takers (Payment Facility Providers) Exemption Amendment Notice 2011 (SR 2011/203)
 
