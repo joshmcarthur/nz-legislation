@@ -10,9 +10,9 @@ gazetted: "2004-11-11"
 
 # Building (Forms) Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/385-building-forms-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/385-building-forms-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/385-building-forms-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/385/en/2012-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/385-building-forms-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/385-building-forms-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/385-building-forms-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/385/en/2012-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2012
+**Version as at:** 30 March 2012
 
 Silvia Cartwright, Governor-General
 
@@ -192,9 +192,7 @@ The parties wish to enter into this agreement under [section 364(2)](../../../ac
 
 |  |  |  |
 | --- | --- | --- |
-| Signed by the residential<br>property developer in the<br>presence of | ) <br>)<br>) | \_\_\_\_ |
-| Signature of residential<br>property developer |  |  |
-|  |  |  |
+| Signed by the residential<br>property developer in the<br>presence of | ) <br>)<br>) | \_\_\_\_ <br>Signature of residential<br>property developer |
 | \_\_\_\_ |  |  |
 | Witness signature |  |  |
 | \_\_\_\_ |  |  |
@@ -203,9 +201,7 @@ The parties wish to enter into this agreement under [section 364(2)](../../../ac
 | Address |  |  |
 | \_\_\_\_ |  |  |
 | Occupation |  |  |
-| Signed by the purchaser<br>in the presence of | ) <br>) | \_\_\_\_ |
-| Signature of purchaser |  |  |
-|  |  |  |
+| Signed by the purchaser<br>in the presence of | ) <br>) | \_\_\_\_ <br>Signature of purchaser |
 | \_\_\_\_ |  |  |
 | Witness signature |  |  |
 | \_\_\_\_ |  |  |
@@ -535,6 +531,235 @@ Signature:
 <details><summary>Amendment history</summary>
 
 - Schedule Part 2 form 2A: inserted, on 1 March 2012, by [regulation 5](../2011/418-building-forms-amendment-regulations-2011.md#DLM4154511) of the Building (Forms) Amendment Regulations 2011 (SR 2011/418).
+
+</details>
+
+<a id="DLM4384300"></a>
+
+### 2B Statutory declaration as to owner-builder status
+
+[Sections 45](../../../act/public/2004/72-building-act-2004.md#DLM306381), [87A](../../../act/public/2004/72-building-act-2004.md#DLM4356499), and [90D](../../../act/public/2004/72-building-act-2004.md#DLM4357117), Building Act 2004
+
+###### The building
+
+Street address of building:
+
+###### The owner
+
+Name:
+
+Address:
+
+Telephone number:
+
+Email address:
+
+###### Identification of design work that is restricted building work that has been carried out by owner-builder
+
+**Note**: Complete the following section if this form is attached to an application for a building consent that is accompanied by plans or specifications containing design work that is restricted building work that has been carried out by the owner-builder ([section 45(5)(b)](../../../act/public/2004/72-building-act-2004.md#DLM306381) of the Building Act 2004).
+
+The design work that is restricted building work that I, \[*name, place of abode, occupation*\], carried out as an owner-builder is—
+
+\*all of the design work that is restricted building work described in the attached application for a building consent; or
+
+\*the design work that is restricted building work as set out below:
+
+|  |
+| --- |
+| \*Strike out words which do not apply. |
+
+|  | **Description of restricted building work**<br>\[*If appropriate, provide details of restricted building work*\] | **Reference to plans and specifications**<br>\[*If appropriate, specify references*\] |
+| --- | --- | --- |
+| **Primary structure** |  |  |
+| Foundations and subfloor framing |  |  |
+| Walls |  |  |
+| Roof |  |  |
+| Columns and beams |  |  |
+| Bracing |  |  |
+| Other |  |  |
+| **External moisture management systems** |  |  |
+| Damp proofing |  |  |
+| Roof cladding or roof cladding system |  |  |
+| Ventilation system (for example, sub-floor or cavity) |  |  |
+| Wall cladding or wall cladding system |  |  |
+| Waterproofing |  |  |
+| Other |  |  |
+| **Fire safety systems** |  |  |
+| Emergency warning systems, evacuation and fire service operation systems, suppression or control systems, other |  |  |
+| **Note**:<br>- (1) The design of fire safety systems is only restricted building work when it involves small-to-medium apartment buildings as defined by the [Building (Definition of Restricted Building Work) Order 2011](../2011/317-building-definition-of-restricted-building-work-order-2011.md#DLM3985413).<br>- (2) Continue on another page if necessary. |  |  |
+
+###### Identification of building work that is restricted building work intended to be carried out under owner-builder exemption
+
+**Note**: The following section is to be completed if—
+
+- (a) this form is accompanying an application for a building consent and the owner intends to carry out building work that is restricted building work ([section 45(5)(a)](../../../act/public/2004/72-building-act-2004.md#DLM306381) of the Building Act 2004); or
+- (b) the application for a building consent was not accompanied by a statutory declaration in this form and the owner intends to carry out building work that is restricted building work ([section 87A(2)](../../../act/public/2004/72-building-act-2004.md#DLM4356499) of the Building Act 2004); or
+- (c) under a building consent, there has been a change in the owner-builder carrying out the restricted building work and the new owner-builder has not already submitted to the building consent authority a statutory declaration in this form to that effect ([section 87A(3)(a)](../../../act/public/2004/72-building-act-2004.md#DLM4356499) of the Building Act 2004).
+
+The building work that is restricted building work that I, \[*name, place of abode, occupation*\], intend to carry out as an owner-builder is—
+
+\*all of the building work that is restricted building work described in the attached application for a building consent
+
+*or*
+
+\*the building work that is restricted building work as set out below:
+
+|  |
+| --- |
+| \*Strike out words which do not apply. |
+
+|  | **Description of restricted building work**<br>\[*If necessary, describe the restricted building work*\] |
+| --- | --- |
+| **Primary structure** |  |
+| Foundations and sub-floor framing |  |
+| Walls |  |
+| Roof |  |
+| Columns and beams |  |
+| Bracing |  |
+| Other |  |
+| **External moisture management systems** |  |
+| Damp proofing |  |
+| Roof cladding or roof cladding system |  |
+| Ventilation system (for example, sub-floor or cavity) |  |
+| Wall cladding or wall cladding system |  |
+| Waterproofing |  |
+| Other |  |
+| **Note**: continue on another page if necessary. |  |
+
+###### Status as owner-builder
+
+I, \[*name, place of abode, occupation*\], am an owner-builder for the purposes of the [Building Act 2004](../../../act/public/2004/72-building-act-2004.md#DLM306035) as I—
+
+- (a) have a relevant interest in the land or the building on which the restricted building work is carried out; and
+- (b) reside or intend to reside in the household unit in relation to which the restricted building work is carried out; and
+- (c) \*have carried out the design work that is restricted building work myself or with the assistance of my unpaid friends and family members; and
+- (d) \*will carry out the restricted building work myself or with the assistance of my unpaid friends and family members; and
+- (e) have not, under the owner-builder exemption, carried out restricted building work in relation to a different household unit within the previous 3 years.
+
+|  |
+| --- |
+| \*Delete if the paragraph does not apply. |
+
+**Defined terms**
+
+**relevant interest**, in relation to the land or the building on which restricted building work is to be carried out, means a legal or equitable interest in the land or building and includes—
+
+- (a) a right of occupancy of the land or building or part of the building; or
+- (b) a right, power, or privilege over, or in connection with, the land or building
+
+**reside** includes temporarily reside.
+
+###### Statutory declaration
+
+I, \[*name, place of abode, occupation*\], solemnly and sincerely declare that the statements contained in this form are true, and I make this solemn declaration conscientiously believing the same to be true and by virtue of the [Oaths and Declarations Act 1957](../../../act/public/1957/88-oaths-and-declarations-act-1957.md#DLM314552).
+
+Declared at \[*place, date*\]
+
+Before me
+
+(Justice of the Peace, barrister and solicitor of the High Court, or other person authorised by law to take statutory declarations\*)
+
+Signature:
+
+|  |
+| --- |
+| \*Select one. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 2 form 2B: inserted, on 30 March 2012, by [regulation 4](../2012/58-building-forms-amendment-regulations-2012.md#DLM4362707) of the Building (Forms) Amendment Regulations 2012 (SR 2012/58).
+
+</details>
+
+<a id="DLM4384301"></a>
+
+### 2C Notice of owner-builder
+
+[Sections 87A](../../../act/public/2004/72-building-act-2004.md#DLM4356499) and [90D](../../../act/public/2004/72-building-act-2004.md#DLM4357117), Building Act 2004
+
+###### The building consent
+
+Building consent number:
+
+Issued by: \[*name of building consent authority that granted building consent*\]
+
+###### The owner
+
+Name:
+
+Address:
+
+Telephone number:
+
+Email address:
+
+###### \*Agent
+
+Name of agent: \[*only required if notification is being given on behalf of the owner*\]
+
+†Contact person:
+
+Mailing address:
+
+Street address/registered office:
+
+Telephone number:
+
+Mobile number:
+
+Daytime number:
+
+After hours number:
+
+Fax number:
+
+Email address:
+
+Internet site:
+
+Relationship to owner: \[*Specify details of authorisation from the owner to give the notification on the owner's behalf*\]
+
+First point of contact for communications with the building consent authority: \[*full name, mailing address, telephone number(s), fax number(s) and email address(es)*‡\]
+
+|  |
+| --- |
+| \*Delete this section if the notification is not being given on behalf of the owner. |
+| †Delete if the agent is an individual. |
+| ‡Contact details must be in New Zealand. |
+
+###### Notice
+
+I, \[*name, place of abode, occupation*\], give notice under [section 87A](../../../act/public/2004/72-building-act-2004.md#DLM4356499) of the Building Act 2004 that—
+
+\*I intend to carry out restricted building work under the owner-builder exemption, but did not include a statutory declaration to that effect with my application for a building consent.
+
+*or*
+
+\*There has been a change in the owner-builder carrying out the restricted building work. I intend to carry out restricted building work under the owner-builder exemption, and attach a statutory declaration to that effect.
+
+*or*
+
+\*I have ceased to carry out some or all of the restricted building work under the owner-builder exemption.
+
+\_\_\_\_
+
+|  |
+| --- |
+| \*Select the statement that applies. |
+
+###### Date change is effective from:
+
+\_\_\_\_
+
+If the notice affects some but not all of the restricted building work identified in the application for the building consent, please include details on a separate page.
+
+###### Attachments
+
+Statutory declaration as to owner-builder status ([form 2B](#DLM4384300)).
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 2 form 2C: inserted, on 30 March 2012, by [regulation 4](../2012/58-building-forms-amendment-regulations-2012.md#DLM4362707) of the Building (Forms) Amendment Regulations 2012 (SR 2012/58).
 
 </details>
 
@@ -1712,7 +1937,7 @@ I apply for a determination in relation to the following matter/s: \[*include, f
   - (†(i) †grant/†refuse an application for a waiver or modification of the [building code](../1992/150-building-regulations-1992.md#DLM162576) for the following building work: \[*state details of the building work*\]
   - (†(ii) †issue/†refuse to issue a certificate of acceptance for the following building work: \[*state details of the building work*\]
   - (†(iii) amend the compliance schedule for the building in the following manner: \[*state details of the building work*\]
-  - (†(iiia) †issue/†refuse to issue/a certificate for public use for the following †premises/†part of premises \[*state details of the premises or part of premises*\]
+  - (†(iiia) †issue/†refuse to issue a certificate for public use for the following †premises/†part of premises \[*state details of the premises or part of premises*\]
   - (†(iv) †issue/†amend/†impose a condition on a notice to fix for the following building work: \[*state details of the building work*\]
 - (†(d) \[*Name of territorial authority*\]’s exercise of its power to require the following building work as the result of an alteration to or change of use of the building: \[*state details of the building work*\]
 - (†(e) The issue of a certificate under [section 224(f)](../../../act/public/1991/69-resource-management-act-1991.md#DLM237221) of the Resource Management Act 1991 by the \[*name of territorial authority*\] that the building complies or will comply with the [building code](../1992/150-building-regulations-1992.md#DLM162576): \[*state details of the subdivision and the effect it will have on the building*\]
@@ -1938,9 +2163,9 @@ Date of notification in *Gazette*: 11 November 2004.
 
 ### 1 General
 
-This is a reprint of the Building (Forms) Regulations 2004. The reprint incorporates all the amendments to the regulations as at 1 March 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Building (Forms) Regulations 2004. The reprint incorporates all the amendments to the regulations as at 30 March 2012, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -1950,7 +2175,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -1978,6 +2203,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Building (Forms) Amendment Regulations 2012](../2012/58-building-forms-amendment-regulations-2012.md#DLM4362700) (SR 2012/58)
 
 [Building (Forms) Amendment Regulations 2011](../2011/418-building-forms-amendment-regulations-2011.md#DLM4154521) (SR 2011/418)
 
