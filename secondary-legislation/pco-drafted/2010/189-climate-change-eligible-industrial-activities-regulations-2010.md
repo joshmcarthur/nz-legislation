@@ -10,9 +10,9 @@ gazetted: "2010-07-08"
 
 # Climate Change (Eligible Industrial Activities) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/189/en/2011-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/189/en/2012-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 June 2011
+**Version as at:** 30 March 2012
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -130,13 +130,13 @@ The allocation factor for electricity used to determine—
 (4) Despite anything in these regulations, the allocative baselines for the product specified in subclause (2) that is produced by New Zealand Aluminium Smelters Limited (company number 156735) are as follows:
 
 - (a) 2.645, which is the allocative baseline for any 2010 final allocation:
-- (b) 2.733, which is the allocative baseline for any 2011 provisional allocation:
-- (c) 2.733, which is the allocative baseline for any 2011 final allocation:
-- (d) 2.645, which is the allocative baseline for any 2012 provisional allocation.
+- (b) 2.726, which is the allocative baseline for any 2011 final allocation:
+- (c) 3.318, which is the allocative baseline for any 2012 provisional allocation:
+- (d) 3.318, which is the allocative baseline for any 2012 final allocation.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 7(4): substituted, on 17 March 2011, by [regulation 4](../2011/48-climate-change-eligible-industrial-activities-amendment-regulations-2011.md#DLM3584507) of the Climate Change (Eligible Industrial Activities) Amendment Regulations 2011 (SR 2011/48).
+- Regulation 7(4): replaced, on 30 March 2012, by [regulation 4](../2012/57-climate-change-eligible-industrial-activities-amendment-regulations-2012.md#DLM4361537) of the Climate Change (Eligible Industrial Activities) Amendment Regulations 2012 (SR 2012/57).
 
 </details>
 
@@ -722,7 +722,7 @@ Date of notification in *Gazette*: 8 July 2010.
 
 ### 1 General
 
-This is a reprint of the Climate Change (Eligible Industrial Activities) Regulations 2010. The reprint incorporates all the amendments to the regulations as at 30 June 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Climate Change (Eligible Industrial Activities) Regulations 2010. The reprint incorporates all the amendments to the regulations as at 30 March 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -762,6 +762,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Climate Change (Eligible Industrial Activities) Amendment Regulations 2012](../2012/57-climate-change-eligible-industrial-activities-amendment-regulations-2012.md#DLM4361530) (SR 2012/57)
 
 [Climate Change (Eligible Industrial Activities) Amendment Regulations (No 3) 2011](../2011/228-climate-change-eligible-industrial-activities-amendment-regulations-no-3-2011.md#DLM3685300) (SR 2011/228)
 
