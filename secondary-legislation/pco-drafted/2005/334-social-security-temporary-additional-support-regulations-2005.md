@@ -10,9 +10,9 @@ gazetted: "2005-12-15"
 
 # Social Security (Temporary Additional Support) Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/334/en/2012-02-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/334/en/2012-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 February 2012
+**Version as at:** 30 March 2012
 
 Silvia Cartwright, Governor-General
 
@@ -237,14 +237,15 @@ In these regulations, unless the context otherwise requires,—
 - (k) for the first 12 months after the payment concerned is made, any payment made to the person—
   - (i) by the trust established under the trust deed dated 4 December 1993 and known, on that date, as the EVSA Youth Development Trust, but known immediately before the commencement of this paragraph as the EVSA (Neville Wallace Memorial) Children's & Grandchildren's Trust; and
   - (ii) on or after 17 August 2007; or
-- (ka) for the first 12 months after the payment concerned is made, any payment made in relation to the effects of the Canterbury earthquake to a person on or after 13 September 2010 by the Canterbury Earthquake Commission (a body set up by the National Board of New Zealand Red Cross Incorporated in consultation with the Mayors of Christchurch City, the Waimakariri District, and the Selwyn District, and proposed to be incorporated as a charitable trust under the [Charitable Trusts Act 1957](../../../act/public/1957/18-charitable-trusts-act-1957.md#DLM308795)) out of the fund created by donations made to the Canterbury Earthquake Appeal of New Zealand Red Cross Incorporated (and by money from other sources); or
+- (ka) for the specified period after the payment concerned is made, any payment made in relation to the effects of the Canterbury earthquake to a person on or after 13 September 2010 by the Canterbury Earthquake Commission (a body set up by the National Board of New Zealand Red Cross Incorporated in consultation with the Mayors of Christchurch City, the Waimakariri District, and the Selwyn District, and proposed to be incorporated as a charitable trust under the [Charitable Trusts Act 1957](../../../act/public/1957/18-charitable-trusts-act-1957.md#DLM308795)) out of the fund created by donations made to the Canterbury Earthquake Appeal of New Zealand Red Cross Incorporated (and by money from other sources); or
+- (kb) for the first 24 months after the payment concerned is made, any payment made on or after 23 June 2011 by or on behalf of the Crown as a payment or part payment of the purchase price for any property or land in the red zone under a Government offer that has been accepted by the person to whom it was made, if the chief executive is satisfied that the person intends to use the payment to repair or rebuild any existing residential premises or to purchase any replacement residential premises; or
 - (l) for the first 12 months after any payment of a kind referred to in paragraph (k) is made, any amount of income derived from that payment; or
 - (m) for the first 12 months after the payment concerned is made, any payment made by or on behalf of the Crown to the person because the person is a victim; or
 - (n) for the first 12 months after any payment of a kind referred to in paragraph (m) is made, any amount of income derived by the person from that payment.
 
 (3A) *\[Revoked\]*
 
-(3B) Also, **cash assets** does not include any money paid to a person by the Earthquake Commission continued in existence by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/84-earthquake-commission-act-1993.md) of the Earthquake Commission Act 1993, or by an insurance company,—
+(3B) Also, **cash assets**, for the specified period after the payment is made, does not include any money paid to a person by the Earthquake Commission continued in existence by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/84-earthquake-commission-act-1993.md) of the Earthquake Commission Act 1993, or by an insurance company,—
 
 - (a) in respect of the destruction of or any damage to any property caused by the Canterbury earthquake; or
 - (b) for or towards the costs of renting accommodation in place of residential premises destroyed or made uninhabitable by the Canterbury earthquake.
@@ -252,6 +253,13 @@ In these regulations, unless the context otherwise requires,—
 (3C) *\[Revoked\]*
 
 (4) Subclause (2) does not limit the generality of subclause (1); but subclauses (3) and (3B) override subclauses (1) and (2).
+
+(5) For the purposes of subclauses (3)(ka) and (3B), **specified period** means—
+
+- (a) 24 months if the chief executive is satisfied that the person intends to use the payment to repair or rebuild any existing residential premises or to purchase any replacement residential premises; or
+- (b) 12 months in any other case.
+
+(6) If any payments to which subclause (3)(kb) or (3B) applies are paid in instalments, or 1 or more payments are made, the date that the payments are made under subclause (3)(kb) or (3B) is the date on which the final instalment is paid or the last payment is made.
 
 <details><summary>Amendment history</summary>
 
@@ -270,14 +278,19 @@ In these regulations, unless the context otherwise requires,—
 - Regulation 8(3)(j): amended, on 1 January 2010, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/406-social-security-temporary-additional-support-amendment-regulations-no-2-2009.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 2) 2009 (SR 2009/406).
 - Regulation 8(3)(k): added, on 1 January 2010, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/406-social-security-temporary-additional-support-amendment-regulations-no-2-2009.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 2) 2009 (SR 2009/406).
 - Regulation 8(3)(ka): inserted, on 16 September 2010, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/320-social-security-temporary-additional-support-amendment-regulations-no-3-2010.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 3) 2010 (SR 2010/320).
+- Regulation 8(3)(ka): amended, on 30 March 2012, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/45-social-security-temporary-additional-support-amendment-regulations-no-3-2012.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 3) 2012 (SR 2012/45).
 - Regulation 8(3)(ka): amended, on 11 March 2011, by [regulation 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/41-social-security-temporary-additional-support-amendment-regulations-no-3-2011.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 3) 2011 (SR 2011/41).
+- Regulation 8(3)(kb): inserted, on 30 March 2012, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/45-social-security-temporary-additional-support-amendment-regulations-no-3-2012.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 3) 2012 (SR 2012/45).
 - Regulation 8(3)(l): added, on 1 January 2010, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/406-social-security-temporary-additional-support-amendment-regulations-no-2-2009.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 2) 2009 (SR 2009/406).
 - Regulation 8(3)(m): added, on 1 January 2010, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/406-social-security-temporary-additional-support-amendment-regulations-no-2-2009.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 2) 2009 (SR 2009/406).
 - Regulation 8(3)(n): added, on 1 January 2010, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/406-social-security-temporary-additional-support-amendment-regulations-no-2-2009.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 2) 2009 (SR 2009/406).
 - Regulation 8(3A): revoked, on 29 June 2007, by [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/177-social-security-temporary-additional-support-amendment-regulations-no-3-2007.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 3) 2007 (SR 2007/177).
 - Regulation 8(3B): inserted, on 11 February 2011, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/5-social-security-temporary-additional-support-amendment-regulations-2011.md) of the Social Security (Temporary Additional Support) Amendment Regulations 2011 (SR 2011/5).
+- Regulation 8(3B): amended, on 30 March 2012, by [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/45-social-security-temporary-additional-support-amendment-regulations-no-3-2012.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 3) 2012 (SR 2012/45).
 - Regulation 8(3C): revoked, on 11 March 2011, by [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/41-social-security-temporary-additional-support-amendment-regulations-no-3-2011.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 3) 2011 (SR 2011/41).
 - Regulation 8(4): substituted, on 11 February 2011, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/5-social-security-temporary-additional-support-amendment-regulations-2011.md) of the Social Security (Temporary Additional Support) Amendment Regulations 2011 (SR 2011/5).
+- Regulation 8(5): inserted, on 30 March 2012, by [regulation 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/45-social-security-temporary-additional-support-amendment-regulations-no-3-2012.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 3) 2012 (SR 2012/45).
+- Regulation 8(6): inserted, on 30 March 2012, by [regulation 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/45-social-security-temporary-additional-support-amendment-regulations-no-3-2012.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 3) 2012 (SR 2012/45).
 
 </details>
 
@@ -1025,7 +1038,7 @@ Date of notification in *Gazette*: 15 December 2005.
 
 ### 1 General
 
-This is a reprint of the Social Security (Temporary Additional Support) Regulations 2005. The reprint incorporates all the amendments to the regulations as at 17 February 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Social Security (Temporary Additional Support) Regulations 2005. The reprint incorporates all the amendments to the regulations as at 30 March 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1065,6 +1078,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Social Security (Temporary Additional Support) Amendment Regulations (No 3) 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/45-social-security-temporary-additional-support-amendment-regulations-no-3-2012.md) (SR 2012/45)
 
 [Social Security (Temporary Additional Support) Amendment Regulations 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/6-social-security-temporary-additional-support-amendment-regulations-2012.md) (SR 2012/6)
 
