@@ -10,9 +10,9 @@ gazetted: "2011-08-25"
 
 # Social Security (Income and Cash Assets Exemptions) Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/287-social-security-income-and-cash-assets-exemptions-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/287-social-security-income-and-cash-assets-exemptions-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/287-social-security-income-and-cash-assets-exemptions-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/287/en/2012-02-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/287-social-security-income-and-cash-assets-exemptions-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/287-social-security-income-and-cash-assets-exemptions-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/287-social-security-income-and-cash-assets-exemptions-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/287/en/2012-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 February 2012
+**Version as at:** 30 March 2012
 
 Anand Satyanand, Governor-General
 
@@ -104,7 +104,9 @@ SR 2011/15 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 (2) This subclause applies to every amount that is—
 
 - (a) an amount of related interest on a payment to which subclause (1) applies; and
-- (b) acquired on or after 13 September 2010 and before the expiry of 12 months starting on the day when that payment was made.
+- (b) acquired on or after 13 September 2010 and before,—
+  - (i) if the person intends to use the payment to repair or rebuild any existing premises or to purchase any replacement residential premises, the expiry of 24 months starting from the day when that payment was made; or
+  - (ii) in any other case, the expiry of 12 months starting on the day the payment was made.
 
 (3) This subclause applies to every payment made on or after 24 December 2010—
 
@@ -114,13 +116,32 @@ SR 2011/15 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 (4) This subclause applies to every amount that is—
 
 - (a) an amount of related interest on a payment to which subclause (3) applies; and
-- (b) acquired on or after 24 December 2010 and before the close of 31 March 2012.
+- (b) acquired on or after 24 December 2010 and before,—
+  - (i) if the person intends to use the payment to repair or rebuild any existing premises or to purchase any replacement residential premises, the expiry of 24 months starting from the day when that payment was made; or
+  - (ii) in any other case, the close of 31 March 2012.
 
 (5) This subclause applies to every payment made on or after 23 June 2011 by the Crown as a payment or part payment of the purchase price for any property or land in the red zone under a Government offer that has been accepted by the person to whom it was made.
 
-(6) This subclause applies to every amount of related interest derived on a payment to which subclause (5) applies in the period of 12 months after that payment is made.
+(6) This subclause applies to every amount of related interest derived on a payment to which subclause (5) applies,—
+
+- (a) if the person intends to use the payment to repair or rebuild any existing premises or to purchase any replacement residential premises, in the period of 24 months after that payment is made; or
+- (b) in any other case, in the period of 12 months after that payment is made.
+
+(7) For the purposes of subclauses (4)(b) and (6) and [regulation 7(1)](#DLM3923676),—
+
+- (a) if any payments to which subclause (3) or (5) applies are paid in instalments, or 1 or more payments are made under subclause (3) or (5), the date that the payments are made is the date on which the final instalment is paid or the last payment is made:
+- (b) if any payments to which subclause (3) or (5) applies are paid in instalments for different purposes, or 1 or more payments are made under subclause (3) or (5) for different purposes, but in either case are part of a single compensation package, the date that the payments are made is the date on which the final instalment is paid or the last payment is made.
 
 SR 2011/15 [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/15-social-security-income-and-cash-assets-exemptionscanterbury-earthquake.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5(2)(b): replaced, on 30 March 2012, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/43-social-security-income-and-cash-assets-exemptions-amendment-regulations-no-3.md) of the Social Security (Income and Cash Assets Exemptions) Amendment Regulations (No 3) 2012 (SR 2012/43).
+- Regulation 5(4)(b): replaced, on 30 March 2012, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/43-social-security-income-and-cash-assets-exemptions-amendment-regulations-no-3.md) of the Social Security (Income and Cash Assets Exemptions) Amendment Regulations (No 3) 2012 (SR 2012/43).
+- Regulation 5(6): replaced, on 30 March 2012, by [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/43-social-security-income-and-cash-assets-exemptions-amendment-regulations-no-3.md) of the Social Security (Income and Cash Assets Exemptions) Amendment Regulations (No 3) 2012 (SR 2012/43).
+- Regulation 5(7): inserted, on 30 March 2012, by [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/43-social-security-income-and-cash-assets-exemptions-amendment-regulations-no-3.md) of the Social Security (Income and Cash Assets Exemptions) Amendment Regulations (No 3) 2012 (SR 2012/43).
+
+</details>
 
 <a id="DLM3923675"></a>
 
@@ -134,9 +155,20 @@ SR 2011/15 [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 
 #### 7 Payments declared not to be cash assets
 
-On any day, any payment to which [regulation 5(1) or (5)](#DLM3923007) applies that was made less than 12 months before that day is not cash assets for the purposes of the Act in relation to the person to whom the payment is made.
+(1) On any day, any payment to which [regulation 5(3)](#DLM3923007) applies that was made less than 24 months before that day is not cash assets for the purpose of the Act in relation to the person to whom the payment was made.
 
-SR 2011/15 [r 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/15-social-security-income-and-cash-assets-exemptionscanterbury-earthquake.md)
+(2) On any day, any payment to which [regulation 5(1)](#DLM3923007) or (5) applies that was made less than the specified time before that day is not cash assets for the purpose of the Act in relation to the person to whom the payment was made.
+
+(3) In subclause (2), **specified time**, in relation to a person and a payment, means,—
+
+- (a) if the person intends to use the payment to repair or rebuild any existing premises or to purchase any replacement residential premises, 24 months; or
+- (b) in any other case, 12 months.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7: replaced, on 30 March 2012, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/43-social-security-income-and-cash-assets-exemptions-amendment-regulations-no-3.md) of the Social Security (Income and Cash Assets Exemptions) Amendment Regulations (No 3) 2012 (SR 2012/43).
+
+</details>
 
 <a id="DLM3923677"></a>
 
@@ -927,7 +959,7 @@ Date of notification in *Gazette*: 25 August 2011.
 
 ### 1 General
 
-This is a reprint of the Social Security (Income and Cash Assets Exemptions) Regulations 2011. The reprint incorporates all the amendments to the regulations as at 17 February 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Social Security (Income and Cash Assets Exemptions) Regulations 2011. The reprint incorporates all the amendments to the regulations as at 30 March 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -967,5 +999,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Social Security (Income and Cash Assets Exemptions) Amendment Regulations (No 3) 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/43-social-security-income-and-cash-assets-exemptions-amendment-regulations-no-3.md) (SR 2012/43)
 
 [Social Security (Income and Cash Assets Exemptions) Amendment Regulations 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/4-social-security-income-and-cash-assets-exemptions-amendment-regulations-2012.md) (SR 2012/4)
