@@ -10,9 +10,9 @@ gazetted: "1999-03-25"
 
 # Fisheries (Rock Lobster Total Allowable Commercial Catches) Notice 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/79-fisheries-rock-lobster-total-allowable-commercial-catches-notice-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/79-fisheries-rock-lobster-total-allowable-commercial-catches-notice-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/79-fisheries-rock-lobster-total-allowable-commercial-catches-notice-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/79/en/2011-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/79-fisheries-rock-lobster-total-allowable-commercial-catches-notice-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/79-fisheries-rock-lobster-total-allowable-commercial-catches-notice-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/79-fisheries-rock-lobster-total-allowable-commercial-catches-notice-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/79/en/2012-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 March 2011
+**Version as at:** 31 March 2012
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
@@ -64,11 +64,11 @@ The following enactments are consequentially revoked:
 | --- | --- | --- | --- |
 | Spiny rock lobster | Northland | CRA 1 | 130.496 |
 |  | Bay of Plenty | CRA 2 | 236.083 |
-|  | Gisborne | CRA 3 | 164.000 |
+|  | Gisborne | CRA 3 | 193.300 |
 |  | Wellington/<br>Hawkes Bay | CRA 4 | 466.900 |
 |  | Canterbury/<br>Marlborough | CRA 5 | 350.000 |
 |  | Chatham Islands | CRA 6 | 360.000 |
-|  | Otago | CRA 7 | 75.700 |
+|  | Otago | CRA 7 | 63.900 |
 |  | Southern | CRA 8 | 962.000 |
 |  | Westland/<br>Taranaki | CRA 9 | 47.008 |
 |  | Kermadec | CRA 10 | 0.086 |
@@ -76,10 +76,10 @@ The following enactments are consequentially revoked:
 
 <details><summary>Amendment history</summary>
 
+- Schedule: amended, on 31 March 2012 (applying on and from the fishing year commencing on 1 April 2012), by [clause 5(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/61-fisheries-rock-lobster-total-allowable-commercial-catches-amendment-notice-2012.md) of the Fisheries (Rock Lobster Total Allowable Commercial Catches) Amendment Notice 2012 (SR 2012/61).
+- Schedule: amended, on 31 March 2012 (applying on and from the fishing year commencing on 1 April 2012), by [clause 5(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/61-fisheries-rock-lobster-total-allowable-commercial-catches-amendment-notice-2012.md) of the Fisheries (Rock Lobster Total Allowable Commercial Catches) Amendment Notice 2012 (SR 2012/61).
 - Schedule: amended, on 31 March 2011 (applying on and from the fishing year commencing on 1 April 2011), by [clause 5(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/70-fisheries-rock-lobster-total-allowable-commercial-catches-amendment-notice-2011.md) of the Fisheries (Rock Lobster Total Allowable Commercial Catches) Amendment Notice 2011 (SR 2011/70).
-- Schedule: amended, on 31 March 2011 (applying on and from the fishing year commencing on 1 April 2011), by [clause 5(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/70-fisheries-rock-lobster-total-allowable-commercial-catches-amendment-notice-2011.md) of the Fisheries (Rock Lobster Total Allowable Commercial Catches) Amendment Notice 2011 (SR 2011/70).
 - Schedule: amended, on 31 March 2011 (applying on and from the fishing year commencing on 1 April 2011), by [clause 5(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/70-fisheries-rock-lobster-total-allowable-commercial-catches-amendment-notice-2011.md) of the Fisheries (Rock Lobster Total Allowable Commercial Catches) Amendment Notice 2011 (SR 2011/70).
-- Schedule: amended, on 31 March 2009 (applying on and from the fishing year commencing on 1 April 2009), by [clause 5(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/45-fisheries-rock-lobster-total-allowable-commercial-catches-amendment-notice-2009.md) of the Fisheries (Rock Lobster Total Allowable Commercial Catches) Amendment Notice 2009 (SR 2009/45).
 
 </details>
 
@@ -95,7 +95,7 @@ Date of notification in *Gazette*: 25 March 1999.
 
 ### 1 General
 
-This is a reprint of the Fisheries (Rock Lobster Total Allowable Commercial Catches) Notice 1999. The reprint incorporates all the amendments to the notice as at 31 March 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Fisheries (Rock Lobster Total Allowable Commercial Catches) Notice 1999. The reprint incorporates all the amendments to the notice as at 31 March 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -136,6 +136,6 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-[Fisheries (Rock Lobster Total Allowable Commercial Catches) Amendment Notice 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/70-fisheries-rock-lobster-total-allowable-commercial-catches-amendment-notice-2011.md) (SR 2011/70)
+[Fisheries (Rock Lobster Total Allowable Commercial Catches) Amendment Notice 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/61-fisheries-rock-lobster-total-allowable-commercial-catches-amendment-notice-2012.md) (SR 2012/61)
 
-[Fisheries (Rock Lobster Total Allowable Commercial Catches) Amendment Notice 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/45-fisheries-rock-lobster-total-allowable-commercial-catches-amendment-notice-2009.md) (SR 2009/45)
+[Fisheries (Rock Lobster Total Allowable Commercial Catches) Amendment Notice 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/70-fisheries-rock-lobster-total-allowable-commercial-catches-amendment-notice-2011.md) (SR 2011/70)
