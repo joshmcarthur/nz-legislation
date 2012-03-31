@@ -10,9 +10,9 @@ gazetted: "2006-11-30"
 
 # KiwiSaver Regulations 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/358-kiwisaver-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/358-kiwisaver-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/358-kiwisaver-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/358/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/358-kiwisaver-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/358-kiwisaver-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/358-kiwisaver-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/358/en/2012-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2011
+**Version as at:** 31 March 2012
 
 Anand Satyanand, Governor-General
 
@@ -82,6 +82,32 @@ The documents provided in the application must—
 - (b) contain, or have attached, a statement that provides cross-references, for each rule in [section 25](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM378858), to the relevant page or provisions of the supporting evidence that demonstrates compliance with that rule.
 
 ### Requirements for annual report and annual return on KiwiSaver scheme
+
+<a id="DLM4376400"></a>
+
+#### 5A Purpose of regulation on requirements for annual report
+
+The purpose of [regulation 5B](#DLM4376401) is to prescribe the information, statements, certificates, and documents that must be contained in, or attached to, the annual report required under [section 123](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379134) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5A: inserted, on 31 March 2012, by [regulation 4](../2012/32-kiwisaver-amendment-regulations-2012.md#DLM4310207) of the KiwiSaver Amendment Regulations 2012 (SR 2012/32).
+
+</details>
+
+<a id="DLM4376401"></a>
+
+#### 5B What is required in annual report
+
+(1) The information, statements, certificates, and documents specified in [Schedule 1A](#DLM4376402) are prescribed for the purposes of [section 123(3)](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379134) of the Act.
+
+(2) The annual report must contain or, if that is impractical, have attached to it the information, statements, certificates, and documents specified in [Schedule 1A](#DLM4376402) that are applicable.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5B: inserted, on 31 March 2012, by [regulation 4](../2012/32-kiwisaver-amendment-regulations-2012.md#DLM4310207) of the KiwiSaver Amendment Regulations 2012 (SR 2012/32).
+
+</details>
 
 <a id="DLM418397"></a>
 
@@ -591,6 +617,123 @@ For the purposes of [regulation 30](#DLM1141414), a notice complies with this re
 
 *\[Expired\]*
 
+<a id="DLM4376402"></a>
+
+## Schedule 1A Information, statements, certificates, and documents to be contained in, or attached to, annual report
+
+[r 5B](#DLM4376401)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A: inserted, on 31 March 2012, by [regulation 5](../2012/32-kiwisaver-amendment-regulations-2012.md#DLM4310210) of the KiwiSaver Amendment Regulations 2012 (SR 2012/32).
+
+</details>
+
+<a id="DLM4376403"></a>
+
+#### 1 Description of scheme
+
+(1) The following details, as are applicable, relating to the scheme as at the end of the period covered by the annual report:
+
+- (a) the name of the scheme:
+- (b) the name of the manager of the scheme:
+- (c) the name of the trustee of the scheme:
+- (d) the name of every promoter of the scheme:
+- (e) the name of every administration manager of the scheme:
+- (f) the name of every investment manager of the scheme:
+- (g) the names of every registrar, custodian, and auditor of the scheme.
+
+(2) The registration date of the most recent prospectus for the scheme that has been registered under the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md).
+
+<a id="DLM4376404"></a>
+
+#### 2 Key information
+
+(1) A brief description of the investment performance of the scheme (or, if the scheme has more than 1 fund, for each fund in the scheme) for the financial year covered by the annual report, and the basis upon which the performance information has been calculated.
+
+(2) The total amount of fees (specifying direct and indirect fees separately) that were charged by each of the persons or class of persons specified in clause 2 of the KiwiSaver scheme rules during the financial year covered by the annual report.
+
+(3) A statement of the numerical changes in the membership of the scheme during the financial year covered by the annual report, specifying the totals required at letters A, B, C, I, and M in table 2 of [form 1](#DLM418845) of Schedule 1.
+
+(4) The number of members of the scheme who during the financial year covered by the annual report made a withdrawal and, in each case, the total amount withdrawn by those members—
+
+- (a) for the purchase of a first home under clause 8 of the KiwiSaver scheme rules:
+- (b) on the grounds of significant financial hardship under clause 10 of the KiwiSaver scheme rules:
+- (c) on the grounds of serious illness under clause 12 of the KiwiSaver scheme rules:
+- (d) on the grounds of permanent emigration under clause 14 of the KiwiSaver scheme rules.
+
+(5) The total amount of each type of contribution received by the provider for the financial year covered by the annual report, and the number of members credited with each type.
+
+(6) The total amount of members’ accumulations at the end of the financial year covered by the annual report, and the number of members with accumulations.
+
+(7) The number of members of the scheme who during the financial year covered by the annual report transferred money from an Australian complying superannuation scheme, and the total amount transferred in by all those members.
+
+<a id="DLM4376405"></a>
+
+#### 3 Changes relating to scheme
+
+(1) A summary of all changes that were made during the period covered by the annual report to—
+
+- (a) the trust deed:
+- (b) the terms of the offer of interests in the scheme:
+- (c) the investment objectives and policy for the scheme or, if the scheme has more than 1 fund, for each fund of the scheme.
+
+(2) Details, as are applicable, of any changes during the period covered by the annual report in relation to—
+
+- (a) the manager and any directors of the manager:
+- (b) the trustee or, in the case of a corporate trustee, any directors of the trustee:
+- (c) the promoter of the scheme:
+- (d) the administration manager or investment manager of the scheme:
+- (e) the registrar, custodian, or auditor of the scheme.
+
+<a id="DLM4376406"></a>
+
+#### 4 Financial statements and auditorʼs report
+
+(1) A reference to the financial statements for the scheme that comply with, and have been registered under, the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) for the period covered by the annual report, and the date of registration.
+
+(2) The date of the auditor’s report on those financial statements, and a statement as to whether or not the report referred to a fundamental uncertainty or was qualified in any respect and, if so, an explanation of that uncertainty or qualification.
+
+(3) Either—
+
+- (a) a reference to the summary financial statements that have been included in the prospectus for the scheme for the period covered by the annual report; or
+- (b) summary financial statements that meet,—
+  - (i) in the case of a restricted scheme, the requirements specified in clause 5 of [Schedule 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) of the Securities Regulations 2009:
+  - (ii) in any other case, the requirements of clause 7 of [Schedule 5A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) of the Securities Regulations 2009.
+
+(4) A statement to the effect that the most recent prospectus, and financial statements and other documents of, or relating to, the scheme, are filed on a public register at the Companies Office of the Ministry of Economic Development and available for public inspection (including at http://www.business.govt.nz/companies).
+
+(5) A statement describing member’s rights to receive, on request, a copy of the most recent financial statements, auditor’s report, an estimate of the member’s benefits, or a copy of the most recent registered prospectus relating to the scheme.
+
+<a id="DLM4376407"></a>
+
+#### 5 Statement by trustee or manager
+
+(1) A statement by the trustee (in the case of a restricted scheme) or the manager (in the case of any other KiwiSaver scheme)—
+
+- (a) as to whether or not—
+  - (i) all the benefits required to be paid from the scheme in accordance with the terms of the trust deed and the KiwiSaver scheme rules have been paid:
+  - (ii) the market value of the assets of the scheme at the close of the financial year equalled or exceeded the total value of benefits that would have been payable had all members of the scheme ceased to be members at that date and had provision been made for the continued payment of all benefits being paid to members and other beneficiaries as at the close of the financial year:
+  - (iii) there is a scheme provider agreement between the Commissioner and the provider of the scheme that remained in force throughout the period covered by the annual report:
+- (b) that, if there has been an increase in a fee referred to in clause 2 of the KiwiSaver scheme rules during the year, the fee as increased is not unreasonable in the trustee’s or manager’s opinion (as the case may be), having regard to any matters prescribed under [section 228(1)(p)](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379479) of the Act and any guidelines published by the FMA under [section 127](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379139) of the Act:
+- (c) that contributions received in respect of each member, including contributions paid by way of the Commissioner in respect of that member, have been applied in accordance with the trust deed and the [Act](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM378371).
+
+(2) In the case of a restricted scheme, a statement by the trustee as to whether or not more than 10% of the market value of the assets of the scheme is invested directly or indirectly (in a way it would be reasonable for the trustees to be aware of) in any employer who is a party to the scheme or in any company or entity associated with any such employer and if so, details of all such investments held during the year.
+
+(3) In the case of any KiwiSaver scheme not referred to in subclause (2), a statement by the trustee as to whether or not, in respect of the relevant financial year, the trustee is satisfied that the manager has not breached an issuer obligation (as defined in [section 4(1)](../../../act/public/2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651125) of the Securities Trustees and Statutory Supervisors Act 2011) in a material respect.
+
+<a id="DLM4376408"></a>
+
+#### 6 Inquiries and complaints
+
+(1) The names, or descriptions, and contact details (which must include an address and a business telephone number) of the officers, employees, or agents of the trustee (in the case of a restricted scheme) or manager (in the case of any other KiwiSaver scheme) to whom inquiries about the scheme may be made.
+
+(2) The names, or descriptions, and contact details (which must include an address and a business telephone number) of the officers, employees, or agents of the trustee or manager (as the case may be) to whom complaints regarding the scheme may be made.
+
+(3) A statement explaining how to make a complaint about the trustee or manager (as the case may be), and the names and contact details (which must include an address and a business telephone number) of the persons to whom such a complaint may be made.
+
+(4) A statement explaining how to make a complaint to an approved dispute resolution scheme about the manager or the trustee, and the name and contact details (which must include an address and a business telephone number) of the relevant dispute resolution scheme.
+
 <a id="DLM418844"></a>
 
 ## Schedule 1 Annual return
@@ -624,6 +767,7 @@ Annual return for year ended 31 March \[*year*\]
 | Crown contributions ([section 226](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379476)) and fee subsidies | \[*number*\] | \[*amount*\] |  |
 | Transfers of members’ accumulations into scheme from other KiwiSaver schemes | \[*number*\] | \[*amount*\] |  |
 | Transfers of members’ accummulations into scheme from registered superannuation schemes | \[*number*\] | \[*amount*\] |  |
+| Transfers of members’ accumulations into scheme from Australian superannuation schemes | \[*number*\] | \[*amount*\] |  |
 | Lump sum contributions | \[*number*\] | \[*amount*\] |  |
 | Other voluntary contributions over [section 64](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379037) contribution rate | \[*number*\] | \[*amount*\] |  |
 | Income from investment of scheme assets |  | \[*amount*\] |  |
@@ -638,16 +782,25 @@ Annual return for year ended 31 March \[*year*\]
 | Withdrawals or transfers on permanent emigration | \[*number*\] | \[*amount*\] |  |
 | Significant financial hardship withdrawals | \[*number*\] | \[*amount*\] |  |
 | Transfers of members’ accumulations out of scheme into other KiwiSaver schemes | \[*number*\] | \[*amount*\] |  |
+| Transfers of members’ accumulations out of scheme into Australian superannuation schemes | \[*number*\] | \[*amount*\] |  |
 | Amounts required to be paid under other enactments | \[*number*\] | \[*amount*\] |  |
+| Invalid enrolment withdrawals | \[*number*\] | \[*amount*\] |  |
 | Administration fees |  | \[*amount*\] |  |
 | Investment management fees |  | \[*amount*\] |  |
 | Trustee fees |  | \[*amount*\] |  |
 | Insurance premiums |  | \[*amount*\] |  |
 | Other scheme expenses |  | \[*amount*\] |  |
+| Taxation |  | \[*amount*\] |  |
 | *Total expenditure for annual return year* |  |  | \[***C:*** *total expenditure amount*\] |
 |  |  |  |  |
 | *Closing balance of scheme assets at end of annual return year* |  |  | \[A + B − C\] |
-| **Notes:** In this table—<br>- income should be gross of deductions for direct fees, etc:<br>- income and expenditure should be entered on a cash basis. |  |  |  |
+| **Notes:** In this table—<br>- income should be gross of deductions for direct fees, etc:<br>- income and expenditure should be entered on an accruals basis:<br>- closing balance should equal schemeʼs net assets. |  |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 1 table 1: amended, on 31 March 2012, by [regulation 6](../2012/32-kiwisaver-amendment-regulations-2012.md#DLM4310211) of the KiwiSaver Amendment Regulations 2012 (SR 2012/32).
+
+</details>
 
 **Table 2 Membership summary**
 
@@ -659,6 +812,7 @@ Annual return for year ended 31 March \[*year*\]
 | Members restarting contributions at end of [section 104](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379106) contribution holidays | \[*number*\] |  |
 | Members restarting contributions after stopping contributions for any other reason | \[*number*\] |  |
 | Members transferring into scheme from other KiwiSaver schemes | \[*number*\] |  |
+| Members transferring into scheme from Australian superannuation schemes | \[*number*\] |  |
 | Members transferring into scheme from registered superannuation schemes | \[*number*\] |  |
 | *Total entries for annual return year* |  | \[***B:*** *total entries*\] |
 | **Categories of membership exits for annual return year** |  |  |
@@ -666,7 +820,9 @@ Annual return for year ended 31 March \[*year*\]
 | Deaths | \[*number*\] |  |
 | Permanent emigration exits | \[*number*\] |  |
 | Transfers out of scheme into other KiwiSaver schemes | \[*number*\] |  |
+| Transfers out of scheme into Australian superannuation schemes | \[*number*\] |  |
 | Other permanent exits | \[*number*\] |  |
+| Invalid enrolment withdrawals | \[*number*\] |  |
 | Members starting [section 104](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379106) contribution holidays | \[*number*\] |  |
 | Members stopping contributions for other reasons | \[*number*\] |  |
 | *Total temporary and permanent exits for annual return year* |  | \[***C:*** *total exits*\] |
@@ -685,6 +841,12 @@ Annual return for year ended 31 March \[*year*\]
 | *Number of other non-contributing members (not on [section 104](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379106) contribution holidays) at end of annual return year* |  | \[*J + K − L =* ***M***\] |
 | *Total number of members at end of annual return year* |  | \[*D + I + M*\] |
 |  |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 1 table 2: amended, on 31 March 2012, by [regulation 6](../2012/32-kiwisaver-amendment-regulations-2012.md#DLM4310211) of the KiwiSaver Amendment Regulations 2012 (SR 2012/32).
+
+</details>
 
 **Table 3 Age and gender profile of members**
 
@@ -795,6 +957,7 @@ Annual return for year ended 31 March \[*year*\]
 | Crown contributions ([section 226](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379476)) and fee subsidies | \[*number*\] | \[*amount*\] |  | \[*number*\] | \[*amount*\] |  |
 | Transfers of members’ accumulations into scheme from other KiwiSaver schemes |  |  |  | \[*number*\] | \[*amount*\] |  |
 | Transfers of members’ accumulations into scheme from registered superannuation schemes | \[*number*\] | \[*amount*\] |  | \[*number*\] | \[*amount*\] |  |
+| Transfers of members’ accumulations into scheme from Australian superannuation schemes | \[*number*\] | \[*amount*\] |  | \[*number*\] | \[*amount*\] |  |
 | Lump sum contributions | \[*number*\] | \[*amount*\] |  | \[*number*\] | \[*amount*\] |  |
 | Other voluntary contributions over [section 64](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379037) contribution rate | \[*number*\] | \[*amount*\] |  | \[*number*\] | \[*amount*\] |  |
 | Income from investment of scheme assets |  | \[*amount*\] |  |  | \[*amount*\] |  |
@@ -809,16 +972,25 @@ Annual return for year ended 31 March \[*year*\]
 | Serious illness withdrawals | \[*number*\] | \[*amount*\] |  | \[*number*\] | \[*amount*\] |  |
 | Withdrawals or transfers on permanent emigration | \[*number*\] | \[*amount*\] |  | \[*number*\] | \[*amount*\] |  |
 | Significant financial hardship withdrawals | \[*number*\] | \[*amount*\] |  | \[*number*\] | \[*amount*\] |  |
+| Transfers of members’ accumulations out of scheme into Australian superannuation schemes | \[*number*\] | \[*amount*\] |  | \[*number*\] | \[*amount*\] |  |
 | Transfers of members’ accumulations out of scheme into other KiwiSaver schemes | \[*number*\] | \[*amount*\] |  | \[*number*\] | \[*amount*\] |  |
 | Amounts required to be paid under other enactments | \[*number*\] | \[*amount*\] |  | \[*number*\] | \[*amount*\] |  |
+| Invalid enrolment withdrawals and late opt-outs | \[*number*\] | \[*amount*\] |  | \[*number*\] | \[*amount*\] |  |
 | Administration fees |  | \[*amount*\] |  |  | \[*amount*\] |  |
 | Investment management fees |  | \[*amount*\] |  |  | \[*amount*\] |  |
 | Trustee fees |  | \[*amount*\] |  |  | \[*amount*\] |  |
 | Insurance premiums |  | \[*amount*\] |  |  | \[*amount*\] |  |
+| Taxation |  | \[*amount*\] |  |  | \[*amount*\] |  |
 | Other scheme expenses |  | \[*amount*\] |  |  | \[*amount*\] |  |
 | *Total expenditure for annual return year* |  |  | \[***C:*** *total expenditure amount*\] |  |  | \[***C2:*** *total expenditure amount*\] |
 | *Closing balance of scheme assets at end of annual return year* |  |  | \[*A + B − C*\] |  |  | \[*A2 + B2 − C2*\] |
-| **Notes:** In this table—<br>- income should be gross of deductions for direct fees, etc:<br>- income and expenditure should be entered on a cash basis. |  |  |  |  |  |  |
+| **Notes:** In this table—<br>- income should be gross of deductions for direct fees, etc:<br>- income and expenditure should be entered on an accruals basis:<br>- closing balance should equal schemeʼs net assets. |  |  |  |  |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 2 table 1: amended, on 31 March 2012, by [regulation 6](../2012/32-kiwisaver-amendment-regulations-2012.md#DLM4310211) of the KiwiSaver Amendment Regulations 2012 (SR 2012/32).
+
+</details>
 
 **Table 2 Membership summary**
 
@@ -830,6 +1002,7 @@ Annual return for year ended 31 March \[*year*\]
 | Members restarting contributions at end of [section 104](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379106) contribution holidays | \[*number*\] |  | \[*number*\] |  |
 | Members restarting contributions after stopping contributions for any other reason | \[*number*\] |  | \[*number*\] |  |
 | Members transferring into scheme from other KiwiSaver schemes |  |  | \[*number*\] |  |
+| Members transferring into scheme from Australian superannuation schemes | \[*number*\] |  | \[*number*\] |  |
 | Members transferring into scheme from registered superannuation schemes |  |  | \[*number*\] |  |
 | *Total entries for annual return year* |  | \[***B:*** *total entries*\] |  | \[***B2:*** *total entries*\] |
 | **Categories of membership exits for annual return year** |  |  |  |  |
@@ -837,7 +1010,9 @@ Annual return for year ended 31 March \[*year*\]
 | Deaths | \[*number*\] |  | \[*number*\] |  |
 | Permanent emigration exits | \[*number*\] |  | \[*number*\] |  |
 | Transfers out of scheme into other KiwiSaver schemes | \[*number*\] |  | \[*number*\] |  |
+| Transfers out of scheme into Australian superannuation schemes | \[*number*\] |  | \[*number*\] |  |
 | Other permanent exits | \[*number*\] |  | \[*number*\] |  |
+| Invalid enrolment withdrawals | \[*number*\] |  | \[*number*\] |  |
 | Members starting [section 104](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379106) contribution holidays | \[*number*\] |  | \[*number*\] |  |
 | Members stopping contributions for other reasons | \[*number*\] |  | \[*number*\] |  |
 | *Total temporary and permanent exits for annual return year* |  | \[***C:*** *total exits*\] |  | \[***C2:*** *total exits*\] |
@@ -857,6 +1032,12 @@ Annual return for year ended 31 March \[*year*\]
 | *Number of other non-contributing members (not on [section 104](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379106) contribution holidays) at end of annual return year* |  | \[*J + K − L =* ***M***\] |  | \[*J2 + K2 − L2 =* ***M2***\] |
 | *Total number of members at end of annual return year* |  | \[*D + I + M*\] |  | \[*D2 + I2 + M2*\] |
 |  |  |  |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 2 table 2: amended, on 31 March 2012, by [regulation 6](../2012/32-kiwisaver-amendment-regulations-2012.md#DLM4310211) of the KiwiSaver Amendment Regulations 2012 (SR 2012/32).
+
+</details>
 
 **Table 3 Profile of new default and other members**
 
@@ -995,7 +1176,7 @@ Date of notification in *Gazette*: 30 November 2006.
 
 ### 1 General
 
-This is a reprint of the KiwiSaver Regulations 2006. The reprint incorporates all the amendments to the regulations as at 1 May 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the KiwiSaver Regulations 2006. The reprint incorporates all the amendments to the regulations as at 31 March 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1035,6 +1216,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[KiwiSaver Amendment Regulations 2012](../2012/32-kiwisaver-amendment-regulations-2012.md#DLM4310200) (SR 2012/32)
 
 KiwiSaver Amendment Act 2011 (2011 No 8): [section 56](../../../act/public/2011/8-kiwisaver-amendment-act-2011.md#DLM3638451)
 
