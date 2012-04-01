@@ -9,9 +9,23 @@ assent: "2000-09-18"
 
 # Student Loan Scheme Amendment Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/33-student-loan-scheme-amendment-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/33-student-loan-scheme-amendment-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/33-student-loan-scheme-amendment-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/33/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/33-student-loan-scheme-amendment-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/33-student-loan-scheme-amendment-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/33-student-loan-scheme-amendment-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/33/en/2012-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 April 2012
 
 **Assent:** 18 September 2000
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+This Act is administered by the Inland Revenue Department.
+
+<details><summary>Amendment history</summary>
+
+- Student Loan Scheme Amendment Act 2000: repealed, on 1 April 2012, pursuant to [section 225](../2011/62-student-loan-scheme-act-2011.md#DLM3180448) of the Student Loan Scheme Act 2011 (2011 No 62).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -126,12 +140,18 @@ Section [62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/publi
 - (a) entered into on or before 31 December 1999; and
 - (b) under which money is first advanced to the borrower on or before 31 December 1999.
 
-**Legislative history**
+**Notes**
 
-5 October 1999 Introduction, first and second reading, and referral to Social Services Committee (Bill 327-1)
+### 1 General
 
-29 May 2000 Reported from Social Services Committee (Bill 327-2)
+This is an eprint of the Student Loan Scheme Amendment Act 2000. The eprint incorporates all the amendments to the Act as at 1 April 2012. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
-26 July 2000 Committee of the whole House
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
-14 September 2000 Third reading
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Student Loan Scheme Act 2011 (2011 No 62): [section 225](../2011/62-student-loan-scheme-act-2011.md#DLM3180448)
