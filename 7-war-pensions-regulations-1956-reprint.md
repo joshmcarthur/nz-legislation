@@ -10,17 +10,27 @@ gazetted: "1956-02-02"
 
 # War Pensions Regulations 1956
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1956/7-war-pensions-regulations-1956-reprint.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1956/7-war-pensions-regulations-1956-reprint.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1956/7-war-pensions-regulations-1956-reprint.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1956/7/en/2011-06-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1956/7-war-pensions-regulations-1956-reprint.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1956/7-war-pensions-regulations-1956-reprint.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1956/7-war-pensions-regulations-1956-reprint.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1956/7/en/2012-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 9 June 2011
+**Version as at:** 1 April 2012
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+C W M Norrie, Governor-General
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+**Order in Council**
 
-These regulations are administered in the Social Welfare Department.
+At the Government Buildings at Wellington this 31st day of January 1956
+
+Present:<br>The Right Hon S G Holland presiding in Council
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+These regulations are administered by the New Zealand Defence Force.
 
 Pursuant to the [War Pensions Act 1954](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
+
+**Regulations**
 
 <a id="DLM60015"></a>
 
@@ -36,17 +46,34 @@ Pursuant to the [War Pensions Act 1954](https://github.com/joshmcarthur/nz-legis
 
 (3) These regulations are divided into Parts as follows:
 
-- [Part 1](#DLM60015)—Preliminary. ([regulations 1](#DLM60016) and [2](#DLM60017).)
-- [Part 2](#DLM60053)—General. ([regulations 3 to 8](#DLM60054).)
-- [Part 3](#DLM60069)—War Pensions. ([regulations 9 to 25](#DLM60071).)
-- [Part 4](#DLM60416)—Appeals. ([regulations 26 to 33](#DLM60418).)
-- [Part 5](#DLM60436)—Medical and Surgical Treatment and Other Benefits. ([regulations 34 to 39](#DLM60438).)
-- [Part 5A](#DLM60451)—Allowances and Annuities for Decorations. ([regulations 39A to 39D](#DLM60452).)
-- [Part 6](#DLM60464)—Travelling Allowances and Other Concessions. ([regulations 40 to 44](#DLM60466).)
-- [Part 7](#DLM60702)—Funeral Expenses. ([regulation 45](#DLM60703).)
-- [Part 8](#DLM60708)—War Bursaries. ([regulations 46 to 54](#DLM60709).)
-- [Part 9](#DLM60731)—Financial Assistance for Purchase of Motor Vehicles. ([regulations 55 to 62](#DLM60737).)
-- [Part 10](#DLM60754)—Revocations and Savings. ([regulation 63](#DLM60755).)
+Part 1—Preliminary. (Regulations 1 and [2](#DLM60017).)
+
+[Part 2](#DLM60053)—General. ([Regulations 3 to 8](#DLM60054).)
+
+[Part 3](#DLM60069)—War pensions. ([Regulations 9 to 25](#DLM60071).)
+
+[Part 4](#DLM60416)—Appeals. ([Regulations 26 to 33](#DLM60418).)
+
+[Part 5](#DLM60436)—Medical and surgical treatment and other benefits. ([Regulations 34 to 39](#DLM60438).)
+
+[Part 5A](#DLM60451)—Allowances and annuities for decorations. ([Regulations 39A to 39D](#DLM60452).)
+
+[Part 6](#DLM60464)—Travelling allowances and other concessions. ([Regulations 40 to 44](#DLM60466).)
+
+[Part 7](#DLM60702)—Funeral expenses. ([Regulation 45](#DLM60703).)
+
+[Part 8](#DLM60708)—War bursaries. ([Regulations 46 to 54](#DLM60709).)
+
+[Part 9](#DLM60731)—Financial assistance for purchase of motor vehicles. ([Regulations 54A to 62](#DLM60732).)
+
+[Part 10](#DLM60754)—Revocations and savings. ([Regulation 63](#DLM60755).)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 1(3): amended, on 1 June 1989, pursuant to regulation 10 of the War Pensions Regulations 1956, Amendment No 29 (SR 1989/99).
+- Regulation 1(3): amended (with effect on 1 July 1966), on 28 March 1967, pursuant to regulation 2 of the War Pensions Regulations 1956, Amendment No 8 (SR 1967/66).
+
+</details>
 
 <a id="DLM60017"></a>
 
@@ -54,71 +81,25 @@ Pursuant to the [War Pensions Act 1954](https://github.com/joshmcarthur/nz-legis
 
 (1) In these regulations, unless the context otherwise requires,—
 
-**the Act** means the [War Pensions Act 1954](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md)
+**Act** means the [War Pensions Act 1954](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md)
 
 **Appeal Board** means a War Pensions Appeal Board established under the Act
-
-**Board**
-
-<details><summary>Amendment history</summary>
-
-- Board: this definition was revoked, as from 1 June 1989, by regulation 4(1) War Pensions Regulations 1956, Amendment No 29 (SR 1989/99).
-
-</details>
 
 **claim**, in relation to a pension or allowance, includes an application for any such pension or allowance
 
 **claimant**, where the circumstances so require, includes a person to whom a pension under the Act has been granted
 
-**claims panel** means a district panel established under the Act
+**claims panel** means a district claims panel established under the Act
 
-<details><summary>Amendment history</summary>
-
-- Claims panel: this definition was inserted, as from 1 June 1989, by regulation 4(2) War Pensions Regulations 1956, Amendment No 29 (SR 1989/99).
-
-</details>
-
-**Department** means the Department of Social Welfare established under the [Department of Social Welfare Act 1971](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/60-department-of-social-welfare-act-1971.md)
-
-<details><summary>Amendment history</summary>
-
-- Department: this definition was amended, as from 25 November 1971, by section 30(b) Department of Social Welfare Act 1971 (1971 No 60), by substituting the reference to the Department of Social Welfare for a reference to the Social Security Department.
-
-</details>
+**Department** means the New Zealand Defence Force
 
 **national review officer** means a national review officer appointed under the Act
 
-<details><summary>Amendment history</summary>
-
-- National review officer this definition was inserted, as from 1 June 1989, by regulation 4(2) War Pensions Regulations 1956, Amendment No 29 (SR 1989/99).
-
-</details>
-
 **order book** means a book of pension orders
-
-<details><summary>Amendment history</summary>
-
-- Order book: this definition was inserted, as from 11 August 1966, by regulation 2 War Pensions Regulations 1956, Amendment No 7 (SR 1966/135).
-
-</details>
 
 **pension** means any pension or allowance under the Act
 
 **pension order** means an order issued by the Department for the payment of an instalment of a pension
-
-<details><summary>Amendment history</summary>
-
-- Pension order: this definition was inserted, as from 11 August 1966, by regulation 2 War Pensions Regulations 1956, Amendment No 7 (SR 1966/135).
-
-</details>
-
-**Registrar**
-
-<details><summary>Amendment history</summary>
-
-- Registrar: this definition was revoked, as from 1 June 1989, by regulation 4(1) War Pensions Regulations 1956, Amendment No 29 (1989/99).
-
-</details>
 
 **Secretary** means the Secretary for War Pensions; and includes any person for the time being authorised to exercise or perform any of the powers, duties, or functions of the Secretary.
 
@@ -128,8 +109,14 @@ Pursuant to the [War Pensions Act 1954](https://github.com/joshmcarthur/nz-legis
 
 <details><summary>Amendment history</summary>
 
-- The Department of Social Welfare Act 1971, being the corresponding enactment in force at the date of the reprint, was substituted for the former reference to the Social Security Act 1964, to accord with the definition in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954 (1954 No 54), as substituted, as from 25 November 1971, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/60-department-of-social-welfare-act-1971.md) of the Department of Social Welfare Act 1971 (1971 No 60).
-- Regulation 2(3) was inserted, as from 1 April 1993, by regulation 2 War Pensions Regulations 1956, Amendment No 33 (SR 1993/69).
+- Regulation 2(1) **Board**: revoked, on 1 June 1989, by regulation 4(1) of the War Pensions Regulations 1956, Amendment No 29 (SR 1989/99).
+- Regulation 2(1) **claims panel**: inserted, on 1 June 1989, by regulation 4(2) of the War Pensions Regulations 1956, Amendment No 29 (SR 1989/99).
+- Regulation 2(1) **Department**: amended, on 1 July 1999, pursuant to [section 11(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/76-veterans-affairs-act-1999.md) of the Veterans' Affairs Act 1999 (1999 No 76).
+- Regulation 2(1) **national review officer**: inserted, on 1 June 1989, by regulation 4(2) of the War Pensions Regulations 1956, Amendment No 29 (SR 1989/99).
+- Regulation 2(1) **order book**: inserted, on 10 August 1966, by regulation 2 of the War Pensions Regulations 1956, Amendment No 7 (SR 1966/135).
+- Regulation 2(1) **pension order**: inserted, on 10 August 1966, by regulation 2 of the War Pensions Regulations 1956, Amendment No 7 (SR 1966/135).
+- Regulation 2(1) **Registrar**: revoked, on 1 June 1989, by regulation 4(1) of the War Pensions Regulations 1956, Amendment No 29 (SR 1989/99).
+- Regulation 2(3): inserted, on 1 April 1993, by regulation 2 of the War Pensions Regulations 1956, Amendment No 33 (SR 1993/69).
 
 </details>
 
@@ -139,15 +126,15 @@ Pursuant to the [War Pensions Act 1954](https://github.com/joshmcarthur/nz-legis
 
 <a id="DLM60054"></a>
 
-#### 3 Authority to exercise the powers of a Commission of Inquiry
+#### 3 Authority to exercise the powers of a commission of inquiry
 
-(1) The authority to exercise the powers of a Commission under the [Commissions of Inquiry Act 1908](../../../act/public/1908/25-commissions-of-inquiry-act-1908.md#DLM139130), conferred on an Appeal Board and the Secretary respectively by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the Act, shall not be exercised for any purpose that is not directly related to the investigation of claims or to other matters arising under the Act or these regulations.
+(1) The authority to exercise the powers of a commission under the [Commissions of Inquiry Act 1908](../../../act/public/1908/25-commissions-of-inquiry-act-1908.md#DLM139130), conferred on an Appeal Board and the Secretary respectively by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the Act, shall not be exercised for any purpose that is not directly related to the investigation of claims or to other matters arising under the Act or these regulations.
 
-(2) Without purporting to exercise the powers of a Commission of Inquiry an Appeal Board, the Secretary, or any person acting with the authority of an Appeal Board or the Secretary, shall, for the purpose of investigating any claim or for any other purpose in relation to the Act or these regulations, have the right, without payment of any fee, to demand the production of any relevant records, books, or documents in the custody or control of any Department of State or of any corporation or other body or person whomsoever, and may make copies of or extracts from any such records, books, or documents:
+(2) Without purporting to exercise the powers of a commission of inquiry, an Appeal Board, the Secretary, or any person acting with the authority of an Appeal Board or the Secretary, shall, for the purpose of investigating any claim or for any other purpose in relation to the Act or these regulations, have the right, without payment of any fee, to demand the production of any relevant records, books, or documents in the custody or control of any department of State or of any corporation or other body or person whomsoever, and may make copies of or extracts from any such records, books, or documents:
 
-Provided that nothing in this subclause shall apply with respect to returns of land or income made to the Commissioner of Inland Revenue.
+provided that nothing in this subclause shall apply with respect to returns of land or income made to the Commissioner of Inland Revenue.
 
-(3) It shall be the duty of all officers employed in any Government Department, or in any bank, insurance company, or other corporation carrying on business in New Zealand, and of all other persons whomsoever, to furnish all such information as they may be reasonably required to furnish to an Appeal Board or the Secretary, or to any other person acting under the authority of subclause (2).
+(3) It shall be the duty of all officers employed in any government department, or in any bank, insurance company, or other corporation carrying on business in New Zealand, and of all other persons whomsoever, to furnish all such information as they may be reasonably required to furnish to an Appeal Board or the Secretary, or to any other person acting under the authority of subclause (2).
 
 (4) If any person obstructs an Appeal Board or the Secretary or any other person in the exercise of its or his powers under this regulation, or refuses or fails to produce any books or documents or to furnish any information required of him or furnishes any information that to his knowledge is false or misleading in any material respect, he shall be guilty of an offence against these regulations and shall be liable accordingly.
 
@@ -155,10 +142,12 @@ Provided that nothing in this subclause shall apply with respect to returns of l
 
 <details><summary>Amendment history</summary>
 
-- Regulation 3(1) was amended, as from 1 June 1989, by regulation 5(a) War Pensions Regulations 1956, Amendment No 29 (SR 1998/99) by omitting the words “, a War Pensions Board,”.
-- Regulation 3(2) was amended, as from 1 June 1989, by regulation 5(a) War Pensions Regulations 1956, Amendment No 29 (SR 1989/99) by omitting the words “, a War Pensions Board,”, and further amended, as from 1 June 1989, by regulation 5(b) War Pensions Regulations 1956, Amendment No 29 (SR 1989/99) by substituting the words “an Appeal Board” for the words “any such board”.
-- Regulations 3(3) and (4) were amended, as from 1 June 1989, by regulation 5(b) War Pensions Regulations 1956, Amendment No 29 (SR 1989/99) by substituting the words “an Appeal Board” for the words “any such board”.
-- Subclause (5) was revoked, as from 1 April 1987, by [section 26](../../../act/public/1987/8-official-information-amendment-act-1987.md#DLM101354) Official Information Amendment Act 1987 (1987 No 8).
+- Regulation 3(1): amended, on 1 June 1989, by regulation 5(a) of the War Pensions Regulations 1956, Amendment No 29 (SR 1989/99).
+- Regulation 3(2): amended, on 1 June 1989, by regulation 5(a) of the War Pensions Regulations 1956, Amendment No 29 (SR 1989/99).
+- Regulation 3(2): amended, on 1 June 1989, by regulation 5(b) of the War Pensions Regulations 1956, Amendment No 29 (SR 1989/99).
+- Regulation 3(3): amended, on 1 June 1989, by regulation 5(b) of the War Pensions Regulations 1956, Amendment No 29 (SR 1989/99).
+- Regulation 3(4): amended, on 1 June 1989, by regulation 5(b) of the War Pensions Regulations 1956, Amendment No 29 (SR 1989/99).
+- Regulation 3(5): revoked, on 1 April 1987, by [section 26(1)](../../../act/public/1987/8-official-information-amendment-act-1987.md#DLM101354) of the Official Information Amendment Act 1987 (1987 No 8).
 
 </details>
 
@@ -169,13 +158,15 @@ Provided that nothing in this subclause shall apply with respect to returns of l
 Any declaration that may be required for the purposes of the Act or these regulations may be made before—
 
 - (a) any person authorised to take a statutory declaration; or
-- (b) the Secretary, the Deputy Secretary for War Pensions, any member of a Board, any Registrar (within the meaning of [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995), any constable, any minister of religion, any member of the New Zealand Society of Accountants, any member of the Practising Accountants Association of New Zealand (Incorporated), or any Postmaster, or before any officer of the Department of Social Welfare or the Post Office approved for the purpose by the Secretary.
+- (b) the Secretary, the Deputy Secretary for War Pensions, any member of a Board, any Registrar (within the meaning of [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995), any constable, any minister of religion, any member of the New Zealand Institute of Chartered Accountants, any member of the Practising Accountants Association of New Zealand (Incorporated), or any Postmaster, or before any officer of the New Zealand Defence Force or the Post Office approved for the purpose by the Secretary.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 4 was amended, as from 24 August 1961, by regulation 2 War Pensions Regulations 1956, Amendment No 3 (SR 1961/98), and substituted, as from 11 August 1966, by regulation 3(1) War Pensions Regulations 1956, Amendment No 7 (SR 1966/135).
-- Regulation 4(b): amended, on 24 January 2009, by [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Para (b) was amended, as from 21 March 1975, by regulation 2 War Pensions Regulations 1956, Amendment No 15 (SR 1975/50) by inserting the words “any member of the Practising Accountants Association of New Zealand (Incorporated)”. Para (b) was amended, as from 1 April 1972, by [regulation 30(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/60-department-of-social-welfare-act-1971.md) Department of Social Welfare Act 1971 (1971 No 60) by substituting the reference to the Department of Social Welfare for a reference to the Social Security Department.
+- Regulation 4: replaced, on 10 August 1966, by regulation 3(1) of the War Pensions Regulations 1956, Amendment No 7 (SR 1966/135).
+- Regulation 4(b): amended, on 7 July 2010, pursuant to [section 18A](../../../act/public/1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM3106812) of the New Zealand Institute of Chartered Accountants Act 1996 (1996 No 39).
+- Regulation 4(b): amended, on 24 January 2009, by [section 49(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Regulation 4(b): amended, on 1 July 1999, pursuant to [section 11(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/76-veterans-affairs-act-1999.md) of the Veterans' Affairs Act 1999 (1999 No 76).
+- Regulation 4(b): amended, on 21 March 1975, by regulation 2 of the War Pensions Regulations 1956, Amendment No 15 (SR 1975/50).
 
 </details>
 
@@ -185,12 +176,13 @@ Any declaration that may be required for the purposes of the Act or these regula
 
 (1) It shall be the duty of every Registrar (within the meaning of [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995) to notify the Secretary in writing of the death of every person whom he believes to have been a pensioner under the Act.
 
-(2) It shall be the duty of members of the Police to render such services as may, with the concurrence of the Commissioner of Police, be required by the Secretary in connection with the investigation of any claim or an inquiry under the Act. Prior authority to incur expenditure by any such officer on any occasion must be obtained from the Secretary.
+(2) It shall be the duty of constables to render such services as may, with the concurrence of the Commissioner of Police, be required by the Secretary in connection with the investigation of any claim or an inquiry under the Act. Prior authority to incur expenditure by any such officer on any occasion must be obtained from the Secretary.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 5(1): amended, on 24 January 2009, by [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Regulation 5(2) was amended, as from 1 December 1958, by [section 66(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md) Police Act 1958 (1958 No 109) by substituting the expression “the Police” for the expression “the Police Force”, and was amended, as from 1 June 1989, by regulation 6(a) War Pensions Regulations 1956, Amendment No 29 by omitting the words “, either direct or through any Registrar”.
+- Regulation 5(1): amended, on 24 January 2009, by [section 49(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Regulation 5(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Regulation 5(2): amended, on 1 June 1989, by regulation 6(a) of the War Pensions Regulations 1956, Amendment No 29 (SR 1989/99).
 
 </details>
 
@@ -198,13 +190,7 @@ Any declaration that may be required for the purposes of the Act or these regula
 
 #### 6 Penalty for breach of regulations
 
-Every person commits an offence and shall be liable on summary conviction to a fine not exceeding $10 who refuses or fails, without lawful justification or excuse, to comply with any obligation imposed on him by these regulations or who commits a breach of any of these regulations.
-
-<details><summary>Amendment history</summary>
-
-- Regulation 6 was amended, as from 10 July 1968, by [section 7](../../../act/public/1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27) by substituting the sum of “$10” for the sum of “£5”.
-
-</details>
+Every person commits an offence and shall be liable on summary conviction to a fine not exceeding £5 who refuses or fails, without lawful justification or excuse, to comply with any obligation imposed on him by these regulations or who commits a breach of any of these regulations.
 
 <a id="DLM60066"></a>
 
@@ -212,7 +198,7 @@ Every person commits an offence and shall be liable on summary conviction to a f
 
 <details><summary>Amendment history</summary>
 
-- Regulation 7 was revoked, as from 22 August 1963, by regulation 3 War Pensions Regulations 1956, Amendment No 6 (SR 1963/153).
+- Regulation 7: revoked, on 21 August 1963, by regulation 3 of the War Pensions Regulations 1956, Amendment No 6 (SR 1963/153).
 
 </details>
 
@@ -234,23 +220,23 @@ Fees in respect of the medical examination of claimants for pensions under the A
 
 #### 9 Claims for pensions
 
-(1) All claims for pensions shall be made on appropriate forms provided for the purpose by the Secretary.
+(1) All claims for pensions shall be made on appropriate forms to be provided for the purpose by the Secretary.
 
 (2) Claims when completed by the applicant may be delivered or posted to the office of the Department of the district wherein the claimant resides.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 9 was amended, as from 1 June 1989, by regulation 6(b) War Pensions Regulations 1956, Amendment No 29 (SR 1989/99), by substituting the words “office of the Department” for the words “Registrar of War Pensions or War Pensions Officer”.
+- Regulation 9(2): amended, on 1 June 1989, by regulation 6(b) of the War Pensions Regulations 1956, Amendment No 29 (SR 1989/99).
 
 </details>
 
 <a id="DLM60073"></a>
 
-#### 10
+#### 10 Relationship of child to claimant
 
 <details><summary>Amendment history</summary>
 
-- Regulation 10(1) was amended, as from 1 June 1989, by regulation 5(1)(d) War Pensions Regulations 1956, Amendment No 29 (SR 1989/99) by substituting the words “the Secretary” for the words “the Board” and then revoked by regulation 7 of the same regulation.
+- Regulation 10: revoked, on 1 June 1989, by regulation 7 of the War Pensions Regulations 1956, Amendment No 29 (SR 1989/99).
 
 </details>
 
@@ -258,11 +244,11 @@ Fees in respect of the medical examination of claimants for pensions under the A
 
 <a id="DLM60075"></a>
 
-#### 11
+#### 11 Effect of determination of paternity or maternity
 
 <details><summary>Amendment history</summary>
 
-- Regulation 11 was revoked, as from 1 June 1989, by regulation 7 War Pensions Regulations 1956, Amendment No 29 (SR 1989/99).
+- Regulation 11: revoked, on 1 June 1989, by regulation 7 of the War Pensions Regulations 1956, Amendment No 29 (SR 1989/99).
 
 </details>
 
@@ -276,7 +262,7 @@ On the grant of a pension, the Secretary shall forthwith notify the claimant of 
 
 <details><summary>Amendment history</summary>
 
-- Regulation 12 was amended, as from 1 June 1989, by regulation 6(c) War Pensions Regulations 1956, Amendment No 29 (SR 1989/99), by omitting the words “or a Registrar”.
+- Regulation 12: amended, on 1 June 1989, by regulation 6(c) of the War Pensions Regulations 1956, Amendment No 29 (SR 1989/99).
 
 </details>
 
@@ -288,7 +274,7 @@ If any claim for a pension is rejected, the Secretary shall forthwith notify the
 
 <details><summary>Amendment history</summary>
 
-- Regulation 13 was amended, as from 1 June 1989, by regulation 6(c) War Pensions Regulations 1956, Amendment No 29 (SR 1989/99) by omitting the words “or a Registrar”.
+- Regulation 13: amended, on 1 June 1989, by regulation 6(c) of the War Pensions Regulations 1956, Amendment No 29 (SR 1989/99).
 
 </details>
 
@@ -300,16 +286,16 @@ If any claim for a pension is rejected, the Secretary shall forthwith notify the
 
 (1) *\[Revoked\]*
 
-(2) Every instalment of a pension shall be deemed to accrue from day to day during the period for which it is payable and shall be due on the last day of the period'.
+(2) Every instalment of a pension shall be deemed to accrue from day to day during the period for which it is payable and shall be due on the last day of the period.
 
 (3) Payment of any instalment may be made at any time within or after the expiry of the period for which it is payable, in accordance with any general or specific instructions given by the Secretary:
 
-Provided that any instalment which falls due or which will fall due during the absence of the pensioner from New Zealand may be paid in advance on any date or within any period authorised in that behalf by the Secretary.
+provided that any instalment which falls due or which will fall due during the absence of the pensioner from New Zealand may be paid in advance on any date or within any period authorised in that behalf by the Secretary.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 14(1) was revoked, as from 1 February 1961, by regulation 2(1)(a) War Pensions Regulations 1956, Amendment No 2 (SR 1960/170).
-- Regulation 14(2) was amended, as from 1 February 1961, by regulation 2(1)(b) War Pensions Regulations 1956, Amendment No 2 (SR 1960/170) by substituting the words “instalment of a pension” for the words “such instalment”.
+- Regulation 14(1): revoked, on 1 February 1961, by regulation 2(1)(a) of the War Pensions Regulations 1956, Amendment No 2 (SR 1960/170).
+- Regulation 14(2): amended, on 1 February 1961, by regulation 2(1)(b) of the War Pensions Regulations 1956, Amendment No 2 (SR 1960/170).
 
 </details>
 
@@ -323,7 +309,7 @@ Provided that any instalment which falls due or which will fall due during the a
 
 (3) For the purpose of identification, a pensioner shall sign the order book with his usual signature:
 
-Provided that, where an agent is appointed by the Secretary under [regulation 17(2)](#DLM60090) hereof to receive payment of the pension, the agent shall sign the order book with his usual signature.
+provided that, where an agent is appointed by the Secretary under [regulation 17(2)](#DLM60090) to receive payment of the pension, the agent shall sign the order book with his usual signature.
 
 (4) When receiving payment of an instalment of a pension, the payee shall give a receipt in such manner and form as the Secretary may require. Payment may be refused if—
 
@@ -332,13 +318,13 @@ Provided that, where an agent is appointed by the Secretary under [regulation 17
 
 (5) Any person who receives a pension order shall acquire no better title to it than that of the person from whom he received it.
 
-(6) If the sum mentioned in an order has been received by a person not entitled thereto, the amount may be recovered from that person in any Court of competent jurisdiction as a debt due to the Crown, at the suit of the Secretary or the Deputy Secretary for War Pensions.
+(6) If the sum mentioned in an order has been received by a person not entitled thereto, the amount may be recovered from that person in any court of competent jurisdiction as a debt due to the Crown, at the suit of the Secretary or the Deputy Secretary for War Pensions.
 
 (7) If a pension order or an order book has been lost, destroyed, or mutilated, the pensioner to whom the order or order book was issued, or his duly authorised agent, may apply for a duplicate order or order book. Every such application shall be in writing and the circumstances under which the order or order book became lost, destroyed, or mutilated, shall be declared by the applicant.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 15 was substituted, as from 11 August 1966, by regulation 4 War Pensions Regulations 1956, Amendment No 7 (SR 1966/135).
+- Regulation 15: replaced, on 10 August 1966, by regulation 4 of the War Pensions Regulations 1956, Amendment No 7 (SR 1966/135).
 
 </details>
 
@@ -348,11 +334,11 @@ Provided that, where an agent is appointed by the Secretary under [regulation 17
 
 If any instalment of a pension is not collected within such time as the Secretary may allow in that behalf, being not more than 1 month after the end of the month in which the authority to collect the instalment is given, the authority to collect the instalment shall lapse and the amount of the pension payable for the period shall be forfeited:
 
-Provided that in any case where the Secretary is satisfied that there were good and sufficient reasons for the failure to collect the instalment within the time so allowed, the Secretary or any other officer of the Department authorised by the Secretary may determine that the authority to collect the instalment shall be deemed not to have lapsed, and thereupon the pension payable for the period shall be deemed not to have been forfeited.
+provided that in any case where the Secretary is satisfied that there were good and sufficient reasons for the failure to collect the instalment within the time so allowed, the Secretary or any other officer of the Department authorised by the Secretary may determine that the authority to collect the instalment shall be deemed not to have lapsed, and thereupon the pension payable for the period shall be deemed not to have been forfeited.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 16 was substituted, as from 11 August 1966, by regulation 5 War Pensions Regulations 1956, Amendment No 7 (SR 1966/135).
+- Regulation 16: replaced, on 10 August 1966, by regulation 5 of the War Pensions Regulations 1956, Amendment No 7 (SR 1966/135).
 
 </details>
 
@@ -370,7 +356,7 @@ Provided that in any case where the Secretary is satisfied that there were good 
 
 <details><summary>Amendment history</summary>
 
-- Regulation 17(2) was amended, as from 1 June 1989, by regulation 5(c) War Pensions Regulations 1956, Amendment No 29 (SR 1989/99), by substituting the words “the Secretary” for the words “a Board”.
+- Regulation 17(2): amended, on 1 June 1989, by regulation 5(c) of the War Pensions Regulations 1956, Amendment No 29 (SR 1989/99).
 
 </details>
 
@@ -392,18 +378,20 @@ Provided that in any case where the Secretary is satisfied that there were good 
 
 (2) If any person who is required to submit himself for examination in accordance with subclause (1) fails without reasonable excuse to attend for examination at the time and place specified in a notice given to him in that behalf, the Secretary may forfeit, in whole or in part, any instalment or instalments becoming payable to the pensioner while his default continues.
 
-(3) If the Secretary after inquiry is satisfied with respect to any person who is in receipt of a pension in respect of his own disablement that, while undergoing treatment as an in-patient or an out-patient of any hospital or other institution, he has wilfully committed a serious breach of the rules of the institution or has wilfully behaved in a manner likely to prejudice his recovery, the Secretary may forfeit, in whole or in part, any instalment or instalments of the pension that become payable while the person concerned remains a patient of the institution or that become payable at any time within 1 month after he has ceased to be a patient of the institution.
+(3) If the Secretary after inquiry is satisfied with respect to any person who is in receipt of a pension in respect of his own disablement that, while undergoing treatment as an inpatient or an outpatient of any hospital or other institution, he has wilfully committed a serious breach of the rules of the institution or has wilfully behaved in a manner likely to prejudice his recovery, the Secretary may forfeit, in whole or in part, any instalment or instalments of the pension that become payable while the person concerned remains a patient of the institution or that become payable at any time within 1 month after he has ceased to be a patient of the institution.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 19, subcls (1), (2) and (3) were amended, as from 1 June 1989, by regulation 5(1)(c) War Pensions Regulations 1956, Amendment No 29 (SR 1989/99), by substituting the words “the Secretary” for the words “a Board” wherever they occur.
-- Regulation 19(3) was amended, as from 1 June 1989, by regulation 5(1)(m) War Pensions Regulations 1956, Amendment No 29 (SR 1989/99), by substituting the words “the Secretary may forfeit” for the words “it may forfeit”.
+- Regulation 19(1): amended, on 1 June 1989, by regulation 5(1)(c) of the War Pensions Regulations 1956, Amendment No 29 (SR 1989/99).
+- Regulation 19(2): amended, on 1 June 1989, by regulation 5(1)(c) of the War Pensions Regulations 1956, Amendment No 29 (SR 1989/99).
+- Regulation 19(3): amended, on 1 June 1989, by regulation 5(1)(c) of the War Pensions Regulations 1956, Amendment No 29 (SR 1989/99).
+- Regulation 19(3): amended, on 1 June 1989, by regulation 5(1)(m) of the War Pensions Regulations 1956, Amendment No 29 (SR 1989/99).
 
 </details>
 
 <a id="DLM60097"></a>
 
-#### 20 Secretary may reduce or terminate means tested benefit
+#### 20 Secretary may reduce or terminate means tested pension
 
 (1) Any pension in respect of which the Secretary is required or is authorised by the Act to take into account the income or property or economic circumstances of the claimant or of any other person may be at any time reduced or terminated by the Secretary if the pensioner or any other person refuses or fails at any time, when so required by the Secretary, to furnish returns or particulars as to any or all of such matters or furnishes any returns or particulars that are found by the Secretary to be false or misleading in any material respect.
 
@@ -411,9 +399,10 @@ Provided that in any case where the Secretary is satisfied that there were good 
 
 <details><summary>Amendment history</summary>
 
-- Regulation 20, the heading was amended, as from 1 June 1989, by regulation 5(k) War Pensions Regulations 1956, Amendment No 29 (SR 1989/99), by substituting the word “Secretary” for the word “Board”.
-- Regulation 20(1) and (2) was amended, as from 1 June 1989, by regulation 5(1)(c) War Pensions Regulations 1956, Amendment No 29 (SR 1989/99), by substituting the words “the Secretary” for the words “a Board” wherever they occur.
-- Regulation 20(1) was amended, as from 1 June 1989, by regulation 5(1)(d) War Pensions Regulations 1956, Amendment No 29 (SR 1989/99), by substituting the words “the Secretary” for the words “the Board” wherever they occur.
+- Regulation 20 heading: amended, on 1 June 1989, by regulation 5(1)(k) of the War Pensions Regulations 1956, Amendment No 29 (SR 1989/99).
+- Regulation 20(1): amended, on 1 June 1989, by regulation 5(1)(c) of the War Pensions Regulations 1956, Amendment No 29 (SR 1989/99).
+- Regulation 20(1): amended, on 1 June 1989, by regulation 5(1)(d) of the War Pensions Regulations 1956, Amendment No 29 (SR 1989/99).
+- Regulation 20(2): amended, on 1 June 1989, by regulation 5(1)(c) of the War Pensions Regulations 1956, Amendment No 29 (SR 1989/99).
 
 </details>
 
@@ -423,7 +412,7 @@ Provided that in any case where the Secretary is satisfied that there were good 
 
 #### 21 Secretary to determine maximum pension for pensioner in hospital
 
-(1) The maximum amount of the pension, not being a war veteran's allowance, or a war service pension, that may be paid to any pensioner in respect of any period during which he is maintained in any public hospital, or in any hospital or other institution under the Mental Health Act 1969, shall be determined by the Secretary.
+(1) The maximum amount of the pension, not being a war veteran's allowance or a war service pension, that may be paid to any pensioner in respect of any period during which he is maintained in any public hospital, or in any hospital or other institution under the Mental Health Act 1911, shall be determined by the Secretary.
 
 (2) The residue (if any) of the pension payable in respect of any period as aforesaid may, in accordance with the general or special direction of the Secretary, be paid in whole or in part to the wife of the pensioner or to any other person approved by the Secretary.
 
@@ -435,11 +424,13 @@ Provided that in any case where the Secretary is satisfied that there were good 
 
 <details><summary>Amendment history</summary>
 
-- Regulation 21, the heading was amended, as from 1 June 1989, by regulation 5(k) War Pensions Regulations 1956, Amendment No 29 (SR 1989/99), by substituting the word “Secretary” for the word “Board”.
-- Regulation 21 was substituted, as from 11 August 1966, by regulation 6 War Pensions Regulations 1956, Amendment No 7 (SR 1966/135), and amended by regulation 5(1)(c) War Pensions Regulations 1956, Amendment No 29 (SR 1989/99), by substituting the words “the Secretary” for the words “a Board” wherever they occur.
-- In subclause (1) the Mental Health Act 1969, being the corresponding enactment in force at the date of the reprint, has been substituted for the repealed Mental Health Act 1911.
-- Subclause (1) was amended, as from 1 April 1971, by regulation 2 War Pensions Regulations 1956, Amendment No 12 (SR 1971/81) by inserting the words “or a war service pension”.
-- Subclause (5) was amended, as from 1 January 2001, by [section 111(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) New Zealand Public Health and Disability Act 2000 (2000 No 91) by substituting the words “district health board established by or under the New Zealand Public Health and Disability Act 2000” for the words “Hospital Board under the Hospitals Act 1957”.
+- Regulation 21: replaced, on 10 August 1966, by regulation 6 of the War Pensions Regulations 1956, Amendment No 7 (SR 1966/135).
+- Regulation 21 heading: amended, on 1 June 1989, by regulation 5(1)(k) of the War Pensions Regulations 1956, Amendment No 29 (SR 1989/99).
+- Regulation 21(1): amended, on 1 June 1989, by regulation 5(c) of the War Pensions Regulations 1956, Amendment No 29 (SR 1989/99).
+- Regulation 21(1): amended, on 1 April 1971, by regulation 2 of the War Pensions Regulations 1956, Amendment No 12 (SR 1971/81).
+- Regulation 21(2): amended, on 1 June 1989, by regulation 5(c) of the War Pensions Regulations 1956, Amendment No 29 (SR 1989/99).
+- Regulation 21(3): amended, on 1 June 1989, by regulation 5(c) of the War Pensions Regulations 1956, Amendment No 29 (SR 1989/99).
+- Regulation 21(5): amended, on 1 January 2001, by [section 111(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 
 </details>
 
@@ -462,7 +453,7 @@ Where the rate of the pension payable to any person in respect of the death of a
 
 <details><summary>Amendment history</summary>
 
-- Section 23 was substituted, as from 15 December 2001, by [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/97-war-pensions-amendment-act-2001.md) War Pensions Amendment Act 2001 (2001 No 97).
+- Regulation 23: replaced, on 15 December 2001, by [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/97-war-pensions-amendment-act-2001.md) of the War Pensions Amendment Act 2001 (2001 No 97).
 
 </details>
 
@@ -482,8 +473,7 @@ Where an allowance is payable to or in respect of the services of an attendant, 
 
 <details><summary>Amendment history</summary>
 
-- Regulation 25 was amended, as from 1 June 1989, by regulation 5(1)(c) War Pensions Regulations 1956, Amendment No 29 (SR 1989/99) by substituting the words “the Secretary” for the words “a Board”, and further amended, by regulation 5(1)(d) of the same amendment regulation by substituting the words “the Secretary” for the words “the Board”, and also amended, by regulation 8 of the same amendment regulation, by substituting the words “surviving spouse” for the word “widow”.
-- Section 25 was substituted, as from 15 December 2001, by [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/97-war-pensions-amendment-act-2001.md) War Pensions Amendment Act 2001 (2001 No 97).
+- Regulation 25: replaced, on 15 December 2001, by [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/97-war-pensions-amendment-act-2001.md) of the War Pensions Amendment Act 2001 (2001 No 97).
 
 </details>
 
@@ -495,7 +485,7 @@ Where an allowance is payable to or in respect of the services of an attendant, 
 
 <a id="DLM60418"></a>
 
-#### 26 Method of Appeal
+#### 26 Method of appeal
 
 (1) Every appeal to a War Pensions Appeal Board from a decision of the Secretary or a national review officer shall be made on the appropriate form provided for the purpose by the Secretary.
 
@@ -509,10 +499,10 @@ Where an allowance is payable to or in respect of the services of an attendant, 
 
 <details><summary>Amendment history</summary>
 
-- Regulation 26(1) was amended, as from 1 June 1989, by regulation 5(1)(e) War Pensions Regulations 1956, Amendment No 29 (SR 1989/99) by substituting the words “the Secretary or a national review officer” for the words “a War Pensions Board”.
-- Regulation 26(2) was amended, as from 1 June 1989, by regulation 6(d) War Pensions Regulations 1956, Amendment No 29 (SR 1989/99) by substituting the words “office of the Department” for the words “Registrar or the War Pensions Officer”.
-- Regulation 26(4) was amended, as from 1 June 1989, by regulation 6(e) War Pensions Regulations 1956, Amendment No 29 (SR 1989/99) by substituting the words “relevant district office of the Department” for the words “Registrar or the War Pensions Officer”.
-- Regulation 26(5) was amended, as from 1 June 1989, by regulation 5(1)(f) War Pensions Regulations 1956, Amendment No 29 (SR 1989/99) by substituting the words “the Secretary or a national review officer” for the words “the War Pensions Board”.
+- Regulation 26(1): amended, on 1 June 1989, by regulation 5(1)(e) of the War Pensions Regulations 1956, Amendment No 29 (SR 1989/99).
+- Regulation 26(2): amended, on 1 June 1989, by regulation 6(d) of the War Pensions Regulations 1956, Amendment No 29 (SR 1989/99).
+- Regulation 26(4): amended, on 1 June 1989, by regulation 6(e) of the War Pensions Regulations 1956, Amendment No 29 (SR 1989/99).
+- Regulation 26(5): amended, on 1 June 1989, by regulation 5(1)(f) of the War Pensions Regulations 1956, Amendment No 29 (SR 1989/99).
 
 </details>
 
@@ -540,8 +530,9 @@ Every Appeal Board shall sit at such times and places as the Secretary from time
 
 <details><summary>Amendment history</summary>
 
-- Regulation 29(1) was amended, as from 1 June 1989, by regulation 5(1)(f) War Pensions Regulations 1956, Amendment No 29 (SR 1989/99) by substituting the words “the Secretary or a national review officer” for the words “the War Pensions Board”, and by regulation 5(1)(l) War Pensions Regulations 1956, Amendment No 29 (SR 1989/99) by substituting the words “Secretary or a national review officer” for the words “War Pensions Board”
-- Regulation 29(2) was amended, as from 1 June 1989, by regulation 5(1)(f) War Pensions Regulations 1956, Amendment No 29 (SR 1989/99) by substituting the words “the Secretary or a national review officer” for the words “the War Pensions Board”.
+- Regulation 29 heading: amended, on 1 June 1989, by regulation 5(1)(l) of the War Pensions Regulations 1956, Amendment No 29 (SR 1989/99).
+- Regulation 29(1): amended, on 1 June 1989, by regulation 5(1)(f) of the War Pensions Regulations 1956, Amendment No 29 (SR 1989/99).
+- Regulation 29(2): amended, on 1 June 1989, by regulation 5(1)(f) of the War Pensions Regulations 1956, Amendment No 29 (SR 1989/99).
 
 </details>
 
@@ -551,14 +542,14 @@ Every Appeal Board shall sit at such times and places as the Secretary from time
 
 (1) At the hearing of any appeal the Secretary or national review officer may be represented by any person appointed in that behalf by the Secretary.
 
-(2) At any such hearing the appellant may appear in person and, with the consent of the Chairman, but not otherwise, may be represented by counsel or by any other person:
+(2) At any such hearing the appellant may appear in person and, with the consent of the chairman, but not otherwise, may be represented by counsel or by any other person:
 
 provided that where the Appeal Board is satisfied that the appellant is unable to be present by reason of his physical disability or for any other sufficient reason, the appellant shall be entitled to be represented by any person whom the Board deems suitable in the circumstances.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 30, the heading was amended, as from 1 June 1989, by regulation 5(2)(a) War Pensions Regulations 1956, Amendment No 29 (SR 1989/99) by substituting the words “Secretary or a national review officer” for the words “War Pension Board”.
-- Subcl (1) was amended, as from 1 June 1989, by regulation 5(2)(b) of the same amendment by substituting the words “the Secretary or national review officer may be represented by any” for the words “the War Pension Board may be represented by the Secretary or any other”.
+- Regulation 30 heading: amended, on 1 June 1989, by regulation 5(2)(a) of the War Pensions Regulations 1956, Amendment No 29 (SR 1989/99).
+- Regulation 30(1): amended, on 1 June 1989, by regulation 5(2)(b) of the War Pensions Regulations 1956, Amendment No 29 (SR 1989/99).
 
 </details>
 
@@ -578,15 +569,21 @@ If an appellant dies before his appeal has been determined by an Appeal Board, t
 
 (3) In giving its decision on any appeal the Appeal Board may include any recommendations it thinks fit to make with respect to the medical or other treatment of the appellant, but, except by direction of the Appeal Board, it shall not be necessary for the Secretary to communicate any such recommendations to the appellant.
 
-### Appeals to stipendiary magistrate
-
-<a id="DLM60434"></a>
-
-#### 33
+### Appeals to Stipendiary Magistrate
 
 <details><summary>Amendment history</summary>
 
-- Regulation 33 was amended, as from 1 June 1989, by regulation 5(1)(d) War Pensions Regulations 1956, Amendment No 29 (SR 1989/99), and revoked by regulation 9 of the same amending regulation.
+- Heading: revoked, on 1 June 1989, pursuant to regulation 9 of the War Pensions Regulations 1956, Amendment No 29 (SR 1989/99).
+
+</details>
+
+<a id="DLM60434"></a>
+
+#### 33 Refusal or termination of pension under section 87 of Act
+
+<details><summary>Amendment history</summary>
+
+- Regulation 33: revoked, on 1 June 1989, by regulation 9 of the War Pensions Regulations 1956, Amendment No 29 (SR 1989/99).
 
 </details>
 
@@ -622,8 +619,9 @@ If an appellant dies before his appeal has been determined by an Appeal Board, t
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1) was amended, as from 1 June 1989, by regulation 6(f) War Pensions Regulations 1956, Amendment No 29 (SR 1989/99), by substituting the words “office of the Department” for the words “Registrar of War Pensions or the War Pensions Officer”, and also amended by regulation 6(g) of the same amendment by substituting the words “relevant district office of the Department” for the words “Registrar or War Pensions Officer”.
-- Subclause (3) was amended, as from 1 January 2001, by [section 111(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) New Zealand Public Health and Disability Act 2000 (2000 No 91) by substituting the words “district health board established by or under the New Zealand Public Health and Disability Act 2000” for the words “Hospital Board”.
+- Regulation 35(1): amended, on 1 June 1989, by regulation 6(f) of the War Pensions Regulations 1956, Amendment No 29 (SR 1989/99).
+- Regulation 35(1): amended, on 1 June 1989, by regulation 6(g) of the War Pensions Regulations 1956, Amendment No 29 (SR 1989/99).
+- Regulation 35(3): amended, on 1 January 2001, by [section 111(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 
 </details>
 
@@ -673,7 +671,7 @@ If an appellant dies before his appeal has been determined by an Appeal Board, t
 
 (6) Elastic stockings and bandages (suspensory or other) shall be supplied where considered necessary.
 
-(7) Other aids for relieving or alleviating disabilities such as knee caps, splints, spectacles, lenses, artificial eyes, and hearing aids, and necessary accessories) shall be supplied where considered necessary or desirable.
+(7) Other aids for relieving or alleviating disabilities (such as knee caps, splints, spectacles, lenses, artificial eyes, and hearing aids, and necessary accessories) shall be supplied where considered necessary or desirable.
 
 ### Special accommodation for members suffering from pulmonary tuberculosis
 
@@ -691,6 +689,12 @@ If an appellant dies before his appeal has been determined by an Appeal Board, t
 
 ## Part 5A Allowances and annuities for decorations
 
+<details><summary>Amendment history</summary>
+
+- Part 5A: inserted (with effect on 1 July 1966), on 28 March 1967, by regulation 2 of the War Pensions Regulations 1956, Amendment No 8 (SR 1967/66).
+
+</details>
+
 <a id="DLM60452"></a>
 
 #### 39A Decorations
@@ -699,25 +703,26 @@ The awards for gallantry specified in the first column of [Schedule 10](#DLM6101
 
 <details><summary>Amendment history</summary>
 
-- Part 5A (regulations 39A to 39D) was inserted, as from 1 July 1966, by regulation 2 War Pensions Regulations 1956, Amendment No 8 (SR 1967/66).
-- Regulation 39A was amended, as from 1 April 2000, by regulation 3 War Pensions Amendment Regulations 2000 (SR 2000/45) by substituting the expression “Schedule 10” for the words “the Tenth Schedule”.
+- Regulation 39A: inserted (with effect on 1 July 1966), on 28 March 1967, by regulation 2 of the War Pensions Regulations 1956, Amendment No 8 (SR 1967/66).
+- Regulation 39A: amended, on 1 April 2000, by regulation 3 of the War Pensions Amendment Regulations 2000 (SR 2000/45).
 
 </details>
 
 <a id="DLM60455"></a>
 
-#### 39B Eligibility for Allowance
+#### 39B Eligibility for allowance
 
-(1) Any member of the forces, who, in respect of any period of service. which commenced on or after 3 September 1939, has been awarded a decoration and who is receiving a pension under [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the Act for disablement which occurred during that period while on active service in connection with any war in which the Sovereign was engaged or in connection with any emergency, whether arising out of the obligations of New Zealand under the United Nations Charter or otherwise, or while on active service against any armed force operating against New Zealand or allied force, may, at the discretion of the Secretary and from such date being not earlier than 1 July 1966 as the Secretary determines, be paid in addition to that pension an allowance at the rate specified in relation to that decoration in the second column of [Schedule 10](#DLM61012). In determining whether an allowance should be paid under this regulation, the Secretary may take into account any gratuity, grant, or other pecuniary benefit that has been or is being paid in respect of the decoration in question.
+(1) Any member of the forces who, in respect of any period of service which commenced on or after 3 September 1939, has been awarded a decoration and who is receiving a pension under [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the Act for disablement which occurred during that period while on active service in connection with any war in which the Sovereign was engaged or in connection with any emergency, whether arising out of the obligations of New Zealand under the United Nations Charter or otherwise, or while on active service against any armed force operating against any New Zealand or allied force, may, at the discretion of the Secretary and from such date being not earlier than 1 July 1966 as the Secretary determines, be paid in addition to that pension an allowance at the rate specified in relation to that decoration in the second column of [Schedule 10](#DLM61012). In determining whether an allowance should be paid under this regulation, the Secretary may take into account any gratuity, grant, or other pecuniary benefit that has been or is being paid in respect of the decoration in question.
 
 (2) No person shall receive an allowance under this regulation in respect of more than 1 decoration or bar thereto.
 
 <details><summary>Amendment history</summary>
 
-- Part 5A (regulations 39A to 39D) was inserted, as from 1 July 1966, by regulation 2 War Pensions Regulations 1956, Amendment No 8 (SR 1967/66).
-- Subclause (1) was amended, as from 1 June 1989, by regulation 5(1)(d) and (h) War Pensions Regulations 1956, Amendment No 29 (SR 1989/99), by substituting the words “the Secretary” for the words “the Board” and the words “a War Pensions Board”.
-- Subclause (1) was amended, as from 24 May 1996, by regulation 2 War Pensions Regulations 1956, Amendment No 38 (SR 1996/104), by omitting the words “as a warrant officer, petty officer, non-commissioned officer, rating, soldier, or airman”.
-- Subclause (1) was amended, as from 1 April 2000, by regulation 4 War Pensions Amendment Regulations 2000 (SR 2000/45) by substituting the expression “Schedule 10” for the words “the Tenth Schedule”.
+- Regulation 39B: inserted (with effect on 1 July 1966), on 28 March 1967, by regulation 2 of the War Pensions Regulations 1956, Amendment No 8 (SR 1967/66).
+- Regulation 39B(1): amended, on 1 April 2000, by regulation 4 of the War Pensions Amendment Regulations 2000 (SR 2000/45).
+- Regulation 39B(1): amended, on 20 May 1996, by regulation 2 of the War Pensions Regulations 1956, Amendment No 38 (SR 1996/104).
+- Regulation 39B(1): amended, on 1 June 1989, by regulation 5(1)(d) of the War Pensions Regulations 1956, Amendment No 29 (SR 1989/99).
+- Regulation 39B(1): amended, on 1 June 1989, by regulation 5(1)(h) of the War Pensions Regulations 1956, Amendment No 29 (SR 1989/99).
 
 </details>
 
@@ -729,7 +734,7 @@ There shall be paid to every member of the forces who has been awarded the Victo
 
 <details><summary>Amendment history</summary>
 
-- Part 5A (regulations 39A to 39D) was inserted, as from 1 July 1966, by regulation 2 War Pensions Regulations 1956, Amendment No 8 (SR 1967/66).
+- Regulation 39C: inserted (with effect on 1 July 1966), on 28 March 1967, by regulation 2 of the War Pensions Regulations 1956, Amendment No 8 (SR 1967/66).
 
 </details>
 
@@ -741,7 +746,7 @@ Where the Government of the United Kingdom has paid or is paying or has agreed t
 
 <details><summary>Amendment history</summary>
 
-- Part 5A (regulations 39A to 39D) was inserted, as from 1 July 1966, by regulation 2 War Pensions Regulations 1956, Amendment No 8 (SR 1967/66).
+- Regulation 39D: inserted (with effect on 1 July 1966), on 28 March 1967, by regulation 2 of the War Pensions Regulations 1956, Amendment No 8 (SR 1967/66).
 
 </details>
 
@@ -761,7 +766,7 @@ Where the Government of the United Kingdom has paid or is paying or has agreed t
 
 (3) The Secretary may authorise payment of a reasonable amount by way of compensation for loss of earnings where any person is required to report for medical examination or treatment, or for attendance before an Appeal Board or a claims panel. Where any claim under this subclause relates to wages, it must be accompanied by a certificate from the claimant's employer.
 
-(4) A claim for any item of out of pocket expenses in excess of $1 (other than train fares) must be supported by a receipt furnished by the person to whom payment was made.
+(4) A claim for any item of out of pocket expenses in excess of 10s (other than train fares) must be supported by a receipt furnished by the person to whom payment was made.
 
 (5) No claim for expenses shall be recognised unless it is lodged within 1 month after the date on which the expenses were incurred or within such extended time as the Secretary in any special circumstances may deem reasonable.
 
@@ -769,10 +774,9 @@ Where the Government of the United Kingdom has paid or is paying or has agreed t
 
 <details><summary>Amendment history</summary>
 
-- Regulation 40 was substituted, as from 11 August 1966, by regulation 7 War Pensions Regulations 1956, Amendment No 7 (SR 1966/135).
-- Subcl (1) was amended, as from 1 June 1989, by regulation 5(1)(e) War Pensions Regulations 1956, Amendment No 29 (SR 1989/99), by substituting the words “the Secretary or a national review officer” for the words “a War Pensions Board”.
-- Subcl (3) was amended, as from 1 June 1989, by regulation 5(1)(i) War Pensions Regulations 1956, Amendment No 29 (SR 1989/99), by substituting the words “a claims panel” for the words “a War Pensions Board”.
-- Subcl (4) was amended, as from 10 July 1967, by regulation 7 Decimal Currency Act 1964 (1964 No 27), by substituting the sum of $1 for the sum of 10s.
+- Regulation 40: replaced, on 10 August 1966, by regulation 7 of the War Pensions Regulations 1956, Amendment No 7 (SR 1966/135).
+- Regulation 40(1): amended, on 1 June 1989, by regulation 5(1)(e) of the War Pensions Regulations 1956, Amendment No 29 (SR 1989/99).
+- Regulation 40(3): amended, on 1 June 1989, by regulation 5(1)(i) of the War Pensions Regulations 1956, Amendment No 29 (SR 1989/99).
 
 </details>
 
@@ -780,9 +784,16 @@ Where the Government of the United Kingdom has paid or is paying or has agreed t
 
 #### 41 Travelling allowance for hospital patients, to visit home
 
-(1) For the purpose of enabling service patients in hospitals to visit their homes, a free railway return ticket may, on the recommendation of the Medical Superintendent of the institution, be granted to such patients as have been receiving medical treatment for not less than 1 month, and thereafter 1 free railway return ticket may be granted every 3 months. If travel by railway is not readily available, a free ticket for travel by any other service operated by the New Zealand Government Railways Department may be issued.
+(1) For the purpose of enabling service patients in hospitals to visit their homes, a free railway return ticket may, on the recommendation of the Medical Superintendent of the institution, be granted to such patients as have been receiving medical treatment for not less than 1 month, and thereafter 1 free railway return ticket may be granted every 3 months. If travel by railway is not readily available, a free ticket for travel by any other service operated by the New Zealand Railways Corporation may be issued.
 
-(2) In the event of a service patient in hospital being medically unfit to travel, a free railway return ticket or a free ticket for travel by any other service operated by the New Zealand Railways Department may be issued to permit his next of kin or other person nominated by the patient to visit him in hospital.
+(2) In the event of a service patient in hospital being medically unfit to travel, a free railway return ticket or a free ticket for travel by any other service operated by the New Zealand Railways Corporation may be issued to permit his next of kin or other person nominated by the patient to visit him in hospital.
+
+<details><summary>Amendment history</summary>
+
+- Section 41(1): amended, on 1 April 1982, pursuant to [section 120(4)](../../../act/public/1981/119-new-zealand-railways-corporation-act-1981.md#DLM58277) of the New Zealand Railways Corporation Act 1981 (1981 No 119).
+- Section 41(2): amended, on 1 April 1982, pursuant to [section 120(4)](../../../act/public/1981/119-new-zealand-railways-corporation-act-1981.md#DLM58277) of the New Zealand Railways Corporation Act 1981 (1981 No 119).
+
+</details>
 
 <a id="DLM60472"></a>
 
@@ -802,7 +813,7 @@ In the case of a service patient who is certified by a medical practitioner or b
 
 <details><summary>Amendment history</summary>
 
-- Regulation 43: substituted, on 13 May 2010, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/86-war-pensions-amendment-regulations-no-2-2010.md) of the War Pensions Amendment Regulations (No 2) 2010 (SR 2010/86).
+- Regulation 43: replaced, on 13 May 2010, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/86-war-pensions-amendment-regulations-no-2-2010.md) of the War Pensions Amendment Regulations (No 2) 2010 (SR 2010/86).
 
 </details>
 
@@ -828,7 +839,7 @@ In the case of a service patient who is certified by a medical practitioner or b
 
 <details><summary>Amendment history</summary>
 
-- Regulation 43A: substituted, on 13 May 2010, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/86-war-pensions-amendment-regulations-no-2-2010.md) of the War Pensions Amendment Regulations (No 2) 2010 (SR 2010/86).
+- Regulation 43A: replaced, on 13 May 2010, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/86-war-pensions-amendment-regulations-no-2-2010.md) of the War Pensions Amendment Regulations (No 2) 2010 (SR 2010/86).
 
 </details>
 
@@ -847,7 +858,7 @@ The journeys for which refunds are available to people entitled to, or granted, 
 
 <details><summary>Amendment history</summary>
 
-- Regulation 43B: substituted, on 13 May 2010, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/86-war-pensions-amendment-regulations-no-2-2010.md) of the War Pensions Amendment Regulations (No 2) 2010 (SR 2010/86).
+- Regulation 43B: replaced, on 13 May 2010, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/86-war-pensions-amendment-regulations-no-2-2010.md) of the War Pensions Amendment Regulations (No 2) 2010 (SR 2010/86).
 
 </details>
 
@@ -922,7 +933,7 @@ The journeys for which refunds are available to people entitled to, or granted, 
 
 <a id="DLM60482"></a>
 
-#### 44 Travelling Allowances
+#### 44 Travelling allowances
 
 Any person who is in receipt of—
 
@@ -935,28 +946,12 @@ and who in either case—
 - (d) receives all or part of his disablement pension in respect of the amputation of all or part of a limb; or
 - (e) is otherwise unfit to travel alone—
 
-may, at the Secretary's discretion, be granted a travelling allowance or allowances in respect of the combined personal expenses of himself and his escort (if any) not exceeding $24.08 a week.
+may, at the Secretary's discretion, be granted a travelling allowance or allowances in respect of the combined personal expenses of himself and his escort (if any) not exceeding $24.51 a week.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 44: amended, on 1 April 2011, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/10-war-pensions-amendment-regulations-2011.md) of the War Pensions Amendment Regulations 2011 (SR 2011/10).
-- Regulation 44: amended, on 1 April 2010, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/37-war-pensions-amendment-regulations-2010.md) of the War Pensions Amendment Regulations 2010 (SR 2010/37).
-- Regulation 44: amended, on 1 April 2009, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/20-war-pensions-amendment-regulations-2009.md) of the War Pensions Amendment Regulations 2009 (SR 2009/20).
-- Regulation 44: amended, on 1 April 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/57-war-pensions-amendment-regulations-2008.md) of the War Pensions Amendment Regulations 2008 (SR 2008/57).
-- Regulation 44 was substituted, as from 1 April 1984, by regulation 5(1) War Pensions Regulations 1956, Amendment No 25 (SR 1986/43)
-- Regulation 44 was amended, as from 1 April 1994, by regulation 2 War Pensions Regulations 1956, Amendment No 34 (SR 1994/37), by substituting “$16.10” for “$15.88”.
-- Regulation 44 was amended, as from 1 April 1996, by regulation 2 War Pensions Regulations 1956, Amendment No 37 (SR 1996/47), by substituting “$17.03” for “$16.55”.
-- Regulation 44 was amended, as from 1 April 1997, by regulation 2 War Pensions Amendment Regulations 1997 (SR 1997/32) by substituting “$17.46” for “$17.03”.
-- Regulation 44 was amended, as from 1 April 1998, by regulation 2 War Pensions Amendment Regulations 1998 (SR 1998/36) by substituting “$17.60” for “$17.46”.
-- Regulation 44 was amended, as from 1 April 1999, by regulation 2 War Pensions Amendment Regulations 1999 (SR 1999/62) by substituting “$17.67” for “$17.60”.
-- Regulation 44 was amended, as from 1 April 2000, by regulation 5 War Pensions Amendment Regulations 2000 (SR 2000/45) by substituting “$17.76” for “$17.67”.
-- Regulation 44 was amended, as from 1 April 2001, by regulation 3 War Pensions Amendment Regulations 2001 (SR 2001/30) by substituting “$18.47” for “$17.76”.
-- Regulation 44 was amended, as from 1 April 2002, by regulation 3 War Pensions Amendment Regulations 2002 (SR 2002/58) by substituting “$18.81” for “$18.47”.
-- Regulation 44 was amended, as from 1 April 2003, by regulation 3 War Pensions Amendment Regulations 2002 (SR 2003/62) by substituting “$19.32” for “$18.81”.
-- Regulation 44 was amended, as from 1 April 2004, by clause 3 War Pensions Amendment Regulations 2004 (SR 2004/59) by substituting “$19.62” for “$19.32”.
-- Regulation 44 was amended, as from 1 April 2005, by regulation 3 War Pensions Amendment Regulations 2005 (SR 2005/51) by substituting “$20.15” for “$19.62”.
-- Regulation 44 was amended, as from 1 April 2006, by regulation 3 War Pensions Amendment Regulations 2006 (SR 2006/42) by substituting “$20.79” for “$20.15”.
-- Regulation 44 was amended, as from 1 April 2007, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/54-war-pensions-amendment-regulations-2007.md) War Pensions Amendment Regulations 2007 (SR 2007/54) by substituting “$21.34” for “$20.79”.
+- Regulation 44: replaced (with effect on 1 April 1984), on 17 March 1986, by regulation 5(1) of the War Pensions Regulations 1956, Amendment No 25 (SR 1986/43).
+- Regulation 44: amended, on 1 April 2012, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/25-war-pensions-amendment-regulations-2012.md) of the War Pensions Amendment Regulations 2012 (SR 2012/25).
 
 </details>
 
@@ -975,14 +970,14 @@ may, at the Secretary's discretion, be granted a travelling allowance or allowan
 (3) The Secretary may authorise payment of a reasonable amount in respect of the funeral of any ex-serviceman whose death has not been accepted as attributable to service if—
 
 - (a) the deceased ex-serviceman was, at the time of his death, in receipt of an economic pension, a war service pension, a war veteran's allowance, or an invalid's benefit or national superannuation payable under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) if, in the case of national superannuation, the income of the ex-serviceman immediately before his death was such that it would not have prevented the payment of an invalid's benefit under that Act; and
-- (b) the deceased ex-serviceman leaves a widow, or a dependant child or children, who will; in the opinion of the Secretary, be entitled to a pension in terms of [section 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the Act.
+- (b) the deceased ex-serviceman leaves a widow, or a dependent child or children, who will, in the opinion of the Secretary, be entitled to a pension in terms of [section 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the Act.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 45(1) was amended, as from 1 June 1989, by regulation 5(1)(h) War Pensions Regulations 1956, Amendment No 29 (SR 1989/99), by substituting the words “the Secretary” for the words “a War Pensions Board”.
-- Regulation 45(3) was inserted, as from 1 July 1973, by regulation 3 War Pensions Regulations 1956, Amendment No 14 (SR 1973/212).
-- Regulation 45(3)(a) was substituted, as from 9 February 1977, by regulation 4 War Pensions Regulations 1956, Amendment No 19 (SR 1979/57).
-- Regulation 45(3)(b) was amended, as from 1 June 1977, by regulation 5(1)(j) War Pensions Regulations 1956, Amendment No 29 (SR 1989/99), by substituting the words “the Secretary” for the words “the War Pensions Board”.
+- Regulation 45(1): amended, on 1 June 1989, by regulation 5(1)(h) of the War Pensions Regulations 1956, Amendment No 29 (SR 1989/99).
+- Regulation 45(3): inserted (with effect on 1 July 1973), on 27 August 1973, by regulation 3 of the War Pensions Regulations 1956, Amendment No 14 (SR 1973/212).
+- Regulation 45(3)(a): replaced (with effect on 9 February 1977), on 26 March 1979, by regulation 4 of the War Pensions Regulations 1956, Amendment No 19 (SR 1979/57).
+- Regulation 45(3)(b): amended, on 1 June 1989, by regulation 5(1)(j) of the War Pensions Regulations 1956, Amendment No 29 (SR 1989/99).
 
 </details>
 
@@ -1003,7 +998,7 @@ may, at the Secretary's discretion, be granted a travelling allowance or allowan
 - (e) any deceased veteran who, at the time of his death, was in receipt of a war veteran's allowance under the Act;
 - (f) any person who has at any time served in any forces established in any country of the Commonwealth (other than New Zealand) and in respect of whose death or permanent disablement a pension could be granted at a rate of not less than 70% of the rate that would be payable in respect of total disablement if a pension equivalent to the maximum amount payable under the Act had not already been granted by the Government of any country within the Commonwealth;
 - (g) servicemen in receipt of a war service pension under the Act; or
-- (h) any deceased serviceman who, at the time of his death, was in receipt of a war service pension under the Act;
+- (h) any deceased serviceman who, at the time of his death, was in receipt of a war service pension under the Act.
 
 (2) No child of a member or a veteran or a serviceman shall be deemed to be ineligible for a bursary by reason only of his or her adoption by any other person after the death of the member or veteran or serviceman as the case may be.
 
@@ -1011,11 +1006,13 @@ may, at the Secretary's discretion, be granted a travelling allowance or allowan
 
 <details><summary>Amendment history</summary>
 
-- Regulation 46(1) was substituted, as from 1 January 1969, by regulation 2(1) War Pensions Regulations 1956, Amendment No 10 (SR 1968/243).
-- Subclause (1)(e) was amended, as from 1 April 1971, by regulation 3(1) War Pensions Regulations 1956, Amendment No 12 (SR 1971/81), by omitting the word “or”.
-- Subclause (1)(g) and (h) were inserted, as from 1 April 1971, by regulation 3(2) War Pensions Regulations 1956, Amendment No 12 (SR 1971/81).
-- Subclause (2) was amended, as from 1 April 1971, by regulation 3(3)(a) and (b) War Pensions Regulations 1956, Amendment No 12 (SR 1971/81) by inserting the words “or a serviceman” and “or serviceman” respectively.
-- Subclause (3) was inserted, as from 1 April 1971, by regulation 3(4) War Pensions Regulations 1956, Amendment No 12 (SR 1971/81).
+- Regulation 46(1): replaced, on 1 January 1969, by regulation 2(1) of the War Pensions Regulations 1956, Amendment No 10 (SR 1968/243).
+- Regulation 46(1)(e): amended, on 1 April 1971, by regulation 3(1) of the War Pensions Regulations 1956, Amendment No 12 (SR 1971/81).
+- Regulation 46(1)(g): inserted, on 1 April 1971, by regulation 3(2) of the War Pensions Regulations 1956, Amendment No 12 (SR 1971/81).
+- Regulation 46(1)(h): inserted, on 1 April 1971, by regulation 3(2) of the War Pensions Regulations 1956, Amendment No 12 (SR 1971/81).
+- Regulation 46(2): amended, on 1 April 1971, by regulation 3(3)(a) of the War Pensions Regulations 1956, Amendment No 12 (SR 1971/81).
+- Regulation 46(2): amended, on 1 April 1971, by regulation 3(3)(b) of the War Pensions Regulations 1956, Amendment No 12 (SR 1971/81).
+- Regulation 46(3): inserted, on 1 April 1971, by regulation 3(4) of the War Pensions Regulations 1956, Amendment No 12 (SR 1971/81).
 
 </details>
 
@@ -1026,17 +1023,16 @@ may, at the Secretary's discretion, be granted a travelling allowance or allowan
 Any child who is qualified in accordance with [regulation 46](#DLM60709) to receive a war bursary may apply for and be granted a war bursary under these regulations if—
 
 - (a) he is enrolled as a pupil at a school regarded by the Secretary for the purposes of these regulations as a secondary school and is receiving at the school a full-time course of instruction of a standard higher than the standard prescribed for Form II in the Syllabus of Instruction for Public Schools; or
-- (b) he is enrolled as a pupil and is receiving instruction at any technical class recognised as such in accordance with the [Education Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md); or
-- (c) he is enrolled as a student of any constituent college of the University of New Zealand or of a University agricultural college; or
+- (b) he is enrolled as a pupil and is receiving instruction at any technical class recognised as such in accordance with the Education Act 1914; or
+- (c) he is enrolled as a student of any constituent college of the University of New Zealand or of a university college of agriculture:
 - (d) he is enrolled as a student of a teachers college and has chosen to receive a tertiary bursary under the Tertiary Bursaries Regulations 1976:
 
 provided that the Secretary may in his discretion refuse to grant a bursary under these regulations in any case where the student is entitled to a grant for educational purposes under the Rehabilitation Act 1941 or any regulations thereunder.
 
 <details><summary>Amendment history</summary>
 
-- Paragraph (b) was amended by substituting the Education Act 1964, which was the corresponding Act in Force at the time of the reprint, for the repealed Education Act 1914.
-- Paragraph (c), refer to sections 51 and 59(2) University Act 1961 (1961 No 54) as to the dissolution of the University of New Zealand and the renaming of agricultural colleges as University Colleges of Agriculture.
-- Paragraph (d) was inserted, as from 1 January 1978, by regulation 3(1) War Pensions Regulations 1956, Amendment No 18 (SR 1977/261).
+- Regulation 47(c): amended, on 1 January 1962, pursuant to section 59(2) of the Universities Act 1961 (1961 No 54).
+- Regulation 47(d): inserted, on 1 January 1978, by regulation 3(1) of the War Pensions Regulations 1956, Amendment No 18 (SR 1977/261).
 
 </details>
 
@@ -1048,7 +1044,7 @@ Applications for war bursaries shall be made on forms provided for the purpose a
 
 <details><summary>Amendment history</summary>
 
-- Regulation 48 was amended, as from 1 June 1989, by regulation 6(b) War Pensions Regulations 1956, Amendment No 29 (SR 1989/99), by substituting the words “office of the Department” for the words “Registrar of War Pensions or War Pensions Officer”.
+- Regulation 48: amended, on 1 June 1989, by regulation 6(b) of the War Pensions Regulations 1956, Amendment No 29 (SR 1989/99).
 
 </details>
 
@@ -1074,8 +1070,9 @@ The rate of any war bursary granted under these regulations shall not exceed—
 
 <details><summary>Amendment history</summary>
 
-- Paragraph (a) was amended, as from 1 April 1971, by regulation 4 War Pensions Regulations 1956, Amendment No 12 (SR 1971/81), by inserting the words “or a war service pension”.
-- Paragraphs (a) and (b) were amended, as from 1 April 2000, by regulation 6 War Pensions Amendment Regulations 2000 (SR 2000/45) by substituting the expression “Schedule 6” for the words “Schedule 6”.
+- Regulation 50(a): amended, on 1 April 2000, by regulation 6 of the War Pensions Amendment Regulations 2000 (SR 2000/45).
+- Regulation 50(a): amended, on 1 April 1971, by regulation 4 of the War Pensions Regulations 1956, Amendment No 12 (SR 1971/81).
+- Regulation 50(b): amended, on 1 April 2000, by regulation 6 of the War Pensions Amendment Regulations 2000 (SR 2000/45).
 
 </details>
 
@@ -1083,13 +1080,14 @@ The rate of any war bursary granted under these regulations shall not exceed—
 
 #### 51 Tuition fees at university
 
-(1) Where any child to whom these regulations apply is a full time student at a university college there may be paid on behalf of that student tuition fees for a course approved by the Director-General of Education.
+(1) Where any child to whom these regulations apply is a full-time student at a university college there may be paid on behalf of that student tuition fees for a course approved by the Secretary of Education.
 
-(2) All fees under this regulation shall be awarded by the Director-General of Education in his discretion.
+(2) All fees under this regulation shall be awarded by the Secretary of Education  in his discretion.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 51 was amended, as from 15 October 1965, by section 2(2)(a) Education Act 1964 (1964 No 135), by substituting references to the Director-General of Education for references to the Director of Education.
+- Regulation 51(1): amended, on 1 October 1989, pursuant to [section 144(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
+- Regulation 51(1): amended, on 1 October 1989, pursuant to [section 144(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
@@ -1099,7 +1097,7 @@ The rate of any war bursary granted under these regulations shall not exceed—
 
 (1) Allowances payable in respect of war bursaries under these regulations shall be paid in such instalments in arrear or in advance as the Secretary thinks fit.
 
-(2) Every such allowance may in the discretion of the Secretary be paid to the holder of the bursary or his or her parent or guardian or to the controlling authority of the school or the Registrar of the college at which the holder is enrolled or to any other person or organisation for the benefit of the holder of the bursary.
+(2) Every such allowance may in the discretion of the Secretary be paid to the holder of the bursary or his or her parent or guardian or to the controlling authority of the school or the Registrar of the college at which the holder is enrolled or to any other person or organization for the benefit of the holder of the bursary.
 
 <a id="DLM60728"></a>
 
@@ -1113,15 +1111,18 @@ The rate of any war bursary granted under these regulations shall not exceed—
 
 #### 54 Boarding allowances
 
-(1) If, in the opinion of the Director-General of Education, any student who has been granted a war bursary under the provisions of these regulations is obliged to live away from home for the purpose of pursuing his studies, there may, in the discretion of the Director-General, be paid in respect of that student a boarding allowance at a rate not exceeding that specified in the regulations administered by the Department of Education governing the payment of boarding allowances in respect of students attending secondary school, university, or a technical institute:
+(1) If, in the opinion of the Secretary of Education, any student who has been granted a war bursary under the provisions of these regulations is obliged to live away from home for the purpose of pursuing his studies, there may, in the discretion of the Secretary of Education, be paid in respect of that student a boarding allowance at a rate not exceeding that specified in the regulations administered by the Ministry of Education governing the payment of boarding allowances in respect of students attending secondary school, university, or a technical institute:
 
-Provided that the Director-General may, in his discretion, withhold payment of a boarding allowance granted under this regulation in respect of any period during which the student is in regular employment.
+provided that the Secretary of Education may, in his discretion, withhold payment of a boarding allowance granted under this regulation in respect of any period during which the student is in regular employment.
 
-(2) Applications for boarding allowances under this regulation shall be made to the Director-General of Education.
+(2) Applications for boarding allowances under this regulation shall be made to the Secretary of Education.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 54 was substituted, as from 21 March 1975, by regulation 6 War Pensions Regulations 1956, Amendment No 15 (SR 1975 50).
+- Regulation 54: replaced, on 21 March 1975, by regulation 6(1) of the War Pensions Regulations 1956, Amendment No 15 (SR 1975/50).
+- Regulation 54(1): amended, on 1 October 1989, pursuant to [section 144(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
+- Regulation 54(1) proviso: amended, on 1 October 1989, pursuant to [section 144(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
+- Regulation 54(2): amended, on 1 October 1989, pursuant to [section 144(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
@@ -1140,8 +1141,7 @@ In this Part, **motor vehicle**—
 
 <details><summary>Amendment history</summary>
 
-- Regulation 54A was inserted, as from 1 June 1989, by regulation 10 War Pensions Regulations 1956, Amendment No 29 (SR 1989/99).
-- Regulation 54A was substituted, as from 22 June 2005, by [section 95(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) Land Transport Amendment Act 2005 (2005 No 77). *See* [sections 96 to 100](../../../act/public/1998/110-land-transport-act-1998.md#DLM353503) of that Act as to the transitional and savings provisions.
+- Regulation 54A: replaced, on 22 June 2005, by [section 95(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
 
 </details>
 
@@ -1149,7 +1149,7 @@ In this Part, **motor vehicle**—
 
 #### 55 General conditions of eligibility for financial assistance
 
-This Part shall apply to any person who is in receipt of a pension under the Act in respect of a permanent locomotive disability assessed at not less than 85 percent of total disablement.
+This Part shall apply to any person who is in receipt of a pension under the Act in respect of a permanent locomotive disability assessed at not less than 85% of total disablement.
 
 <a id="DLM60738"></a>
 
@@ -1161,11 +1161,11 @@ Any person to whom this Part applies may, in the discretion of the Secretary, be
 
 #### 57 Applications for assistance
 
-All applications for financial assistance under this Part shall be made on forms provided for this purpose and may be lodged with the office of the Department of the district in which the applicant resides.
+All applications for financial assistance under this Part shall be made on forms provided for the purpose and may be lodged with the office of the Department of the district in which the applicant resides.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 57 was amended, as from 1 June 1977, by regulation 6(b) War Pensions Regulations 1956, Amendment No 29 (SR 1989/99) by substituting the words “office of the Department” for the words “Registrar of War Pensions or War Pensions Officer”.
+- Regulation 57: amended, on 1 June 1989, by regulation 6(b) of the War Pensions Regulations 1956, Amendment No 29 (SR 1989/99).
 
 </details>
 
@@ -1178,9 +1178,9 @@ All applications for financial assistance under this Part shall be made on forms
 - (a) a loan on the security of the motor vehicle as hereinafter provided; and
 - (b) where it is necessary to fit special controls to the motor vehicle to enable the applicant to drive the vehicle, a grant towards the cost of fitting those controls.
 
-(2) In the case of an applicant to whom paragraph 1 of [Schedule 8](#DLM60794) applies, a loan may be granted under these regulations whenever in the opinion of the Secretary it is necessary for the applicant to purchase a motor vehicle for his personal transport:
+(2) In the case of an applicant to whom paragraph 1 of [Schedule 8](#DLM60794) applies, a loan may be granted under these regulations whenever in the opinion of the Secretary it is necessary for the applicant to purchase a motor vehicle for his personal transport.
 
-(3) In the case of an applicant to whom paragraph 2 of [Schedule 8](#DLM60794) applies, a loan may be granted in respect of the purchase of 1 vehicle only, but if the applicant receives by way of loan less than the appropriate maximum amount specified in that Schedule, the balance of that amount may be made available by way of loan on the purchase of another vehicle.
+(3) In the case of an applicant to whom paragraph 2 of [Schedule 8](#DLM60794) applies, a loan may be granted in respect of the purchase of 1 vehicle only, but if the applicant receives by way of loan less than the appropriate maximum amount specified in that schedule, the balance of that amount may be made available by way of loan on the purchase of another vehicle.
 
 (4) In the case of any applicant, a grant may be made towards the cost of fitting special controls to any motor vehicle (other than one with automatic transmission) purchased by the applicant at any time.
 
@@ -1188,11 +1188,13 @@ All applications for financial assistance under this Part shall be made on forms
 
 <details><summary>Amendment history</summary>
 
-- Subclauses (2) and (3) were inserted, as from 6 December 1956, by regulation 2 War Pensions Regulations 1956, Amendment No 1 (SR 1956/206).
-- Subclause (2) proviso was revoked, as from 17 March 1983, by regulation 4 War Pensions Regulations 1956, Amendment No 22 (SR 1983/26).
-- Subclauses (2) and (3) were amended, as from 1 April 2000, by regulation 7 War Pensions Amendment Regulations 2000 (SR 2000/45) by substituting the expression “Schedule 8” for the words “Schedule 8”.
-- Subclause (4) was inserted, as from 6 December 1956, by regulation 2 War Pensions Regulations 1956, Amendment No 1 (SR 1956/206).
-- Subclause (4) was substituted and subclause (5) was inserted, as from 1 July 1972, by regulation 3 War Pensions Regulations 1956, Amendment No 13 (SR 1973/61).
+- Regulation 58(2): inserted, on 5 December 1956, by regulation 2 of the War Pensions Regulations 1956, Amendment No 1 (SR 1956/206).
+- Regulation 58(2): amended, on 1 April 2000, by regulation 7 of the War Pensions Amendment Regulations 2000 (SR 2000/45).
+- Regulation 58(2) proviso: revoked, on 17 March 1983, by regulation 4 of the War Pensions Regulations 1956, Amendment No 22 (SR 1983/26).
+- Regulation 58(3): inserted, on 5 December 1956, by regulation 2 of the War Pensions Regulations 1956, Amendment No 1 (SR 1956/206).
+- Regulation 58(3): amended, on 1 April 2000, by regulation 7 of the War Pensions Amendment Regulations 2000 (SR 2000/45).
+- Regulation 58(4): replaced (with effect on 1 July 1972), on 12 March 1973, by regulation 3 of the War Pensions Regulations 1956, Amendment No 13 (SR 1973/61).
+- Regulation 58(5): inserted (with effect on 1 July 1972), on 12 March 1973, by regulation 3 of the War Pensions Regulations 1956, Amendment No 13 (SR 1973/61).
 
 </details>
 
@@ -1200,14 +1202,14 @@ All applications for financial assistance under this Part shall be made on forms
 
 #### 59 Value of assistance
 
-The value of any assistance granted to any person under this Part of these regulations shall not exceed—
+The value of any assistance granted to any person under this Part shall not exceed—
 
 - (a) in respect of any loan, the appropriate amount specified in [Schedule 8](#DLM60794):
 - (b) in respect of the cost of fitting special controls to a motor vehicle, the reasonable cost of fitting such controls as may be necessary to enable the pensioner to drive the vehicle.
 
 <details><summary>Amendment history</summary>
 
-- Paragraph (a) was amended, as from 1 April 2000, by regulation 8 War Pensions Amendment Regulations 2000 (SR 2000/45) by substituting the expression “Schedule 8” for the words “Schedule 8”.
+- Regulation 59(a): amended, on 1 April 2000, by regulation 8 of the War Pensions Amendment Regulations 2000 (SR 2000/45).
 
 </details>
 
@@ -1217,14 +1219,14 @@ The value of any assistance granted to any person under this Part of these regul
 
 Every applicant who is granted financial assistance by way of a loan shall execute an instrument by way of security over the motor vehicle in favour of the Crown and containing such covenants and stipulations as the Secretary thinks fit:
 
-Provided that no interest shall be payable on the loan while in the opinion of the Secretary the grantor of the instrument remains the legal and equitable owner of the vehicle and faithfully carries out all the covenants and stipulations in the instrument:
+provided that no interest shall be payable on the loan while in the opinion of the Secretary the grantor of the instrument remains the legal and equitable owner of the vehicle and faithfully carries out all the covenants and stipulations in the instrument:
 
-Provided also that on the death of the grantor, or on the sale of the motor vehicle, or at the expiration of the appropriate period set out in [Schedule 8](#DLM60794) calculated from the date of the execution of the instrument, the Secretary may in his discretion waive repayment in whole or in part of the principal money secured by the instrument and deliver to the grantor, or his personal representative in the case of his death, a memorandum of satisfaction of the instrument signed by the Secretary on behalf of the Crown.
+provided also that on the death of the grantor, or on the sale of the motor vehicle, or at the expiration of the appropriate period set out in [Schedule 8](#DLM60794) calculated from the date of the execution of the instrument, the Secretary may in his discretion waive repayment in whole or in part of the principal money secured by the instrument and deliver to the grantor, or his personal representative in the case of his death, a memorandum of satisfaction of the instrument signed by the Secretary on behalf of the Crown.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 60, second proviso was substituted, as from 6 December 1956, by regulation 3 War Pensions Regulations 1956, Amendment No 1 (SR 1956/206).
-- Regulation 60 was amended, as from 1 April 2000, by regulation 9 War Pensions Amendment Regulations 2000 (SR 2000/45) by substituting the expression “Schedule 8” for the words “Schedule 8”.
+- Regulation 60 second proviso: replaced, on 5 December 1956, by regulation 3 of the War Pensions Regulations 1956, Amendment No 1 (SR 1956/206).
+- Regulation 60 second proviso: amended, on 1 April 2000, by regulation 9 of the War Pensions Amendment Regulations 2000 (SR 2000/45).
 
 </details>
 
@@ -1254,13 +1256,13 @@ Any notice, notification, demand, direction, or consent pursuant to or arising o
 
 <a id="DLM60756"></a>
 
-## Schedule 1
+## Schedule 1 Fees for medical members of War Pensions Appeal Boards
 
 [r 7](#DLM60066)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 was revoked, as from 22 August 1963, by regulation 3 War Pensions Regulations 1956, Amendment No 6 (SR 1963/153).
+- Schedule 1: revoked, on 21 August 1963, by regulation 3 of the War Pensions Regulations 1956, Amendment No 6 (SR 1963/153).
 
 </details>
 
@@ -1272,42 +1274,44 @@ Any notice, notification, demand, direction, or consent pursuant to or arising o
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 was substituted, as from 1 May 1985, by regulation 6(1) War Pensions Regulations 1956, Amendment No 25 (SR 1986/43) and was substituted, as from 1 August 1994, by regulation 2 War Pensions Regulations 1956, Amendment No 35 (SR 1994/310).
+- Schedule 2: replaced (with effect on 1 August 1994), on 19 December 1994, by regulation 2(1) of the War Pensions Regulations 1956, Amendment No 35 (SR 1994/310).
 
 </details>
 
 |  |  |  | **$** |
 | --- | --- | --- | --- |
-| 1. | Initial consultation or treatment— |  |  |
+| 1 | Initial consultation or treatment— |  |  |
 |  | (a) | for consultation in surgery | 26.00 |
 |  | (b) | for each visit to a patient between the hours of 8 am and 6 pm | 39.00 |
 |  | (c) | for each visit to a patient on a public holiday, or between the hours of 6 pm and 8 am | 52.00 |
-|  | (d) | medical travel fee—(Per kilometre travelled from surgery or residence) | 0.82 |
-| 2. | Assessments and reports— |  |  |
+|  | (d) | medical travel fee (per kilometre travelled from surgery or residence) | 0.82 |
+| 2 | Assessments and reports— |  |  |
 |  | (a) | completion of War 12 forms by general medical practitioners | 19.50 |
 |  | (b) | specialist consultation with a physician, psychiatrist, neurologist, or neurosurgeon |  |
-|  |  | for first visit | 114.75 |
-|  |  | subsequent visits | 45.00 |
+|  |  | - for first visit | 114.75 |
+|  |  | - subsequent visits | 45.00 |
 |  | (c) | other specialist consultation |  |
-|  |  | for first visit | 90.00 |
-|  |  | subsequent visits | 45.00 |
-|  | (d) | completion of a medical report form (on form War 11) by a specialist physician, psychiatrist, neurologist, or neurosurgeon, whether or not the report includes an opinion as to attributability of any disability to service. |  |
-|  |  | (a complete examination is required) | 200.00 |
-|  | (e) | completion of a medical report form (on form War 11) by other specialists, whether or not the report includes an opinion as to attributability of any disability to service. |  |
-|  |  | (a complete examination is required) | 150.00 |
-| 3. | Additional fees— |  |  |
-| Additional fee for the use of such special methods or tests as the Secretary considers would justify payment of an additional fee (In the event of a disagreement between any medical practitioner and the Secretary as to whether any method or test justifies the payment of the additional fee, the Secretary shall refer the matter to the appropriate Divisional Medical Practitioners Disciplinary Committee for its opinion.) |  |  | No specified fee |
-| In this Schedule the term **public holiday** means Christmas Day, Boxing Day, New Year's Day, the 2nd day of January, Waitangi Day, Good Friday, Easter Monday, Anzac Day, Sovereign's Birthday, Labour Day, and the holiday observed in the locality concerned as Anniversary Day; and includes, when any of the above-named public holidays (other than Waitangi Day and Anzac Day) that can fall on a Saturday or Sunday so falls, the day that is observed in the locality concerned as a substituted public holiday; and also includes, when Boxing Day falls on a Monday, the day following Boxing Day. |  |  |  |
+|  |  | - for first visit | 90.00 |
+|  |  | - subsequent visits | 45.00 |
+|  | (d) | completion of a medical report form (on form War 11) by a specialist physician, psychiatrist, neurologist, or neurosurgeon, whether or not the report includes an opinion as to attributability of any disability to service | 200.00 |
+|  |  | (A complete examination is required.) |  |
+|  | (e) | completion of a medical report form (on form War 11) by other specialists, whether or not the report includes an opinion as to attributability of any disability to service | 150.00 |
+|  |  | (A complete examination is required.) |  |
+| 3 | Additional fees— |  |  |
+|  |  | Additional fee for the use of such special methods or tests as the Secretary considers would justify payment of an additional fee | no specified fee |
+|  |  | (In the event of a disagreement between any medical practitioner and the Secretary as to whether any method or test justifies the payment of the additional fee, the Secretary shall refer the matter to the appropriate Divisional Medical Practitioners Disciplinary Committee for its opinion.) |  |
+
+In this schedule the term **public holiday** means Christmas Day, Boxing Day, New Year's Day, 2 January, Waitangi Day, Good Friday, Easter Monday, Anzac Day, Sovereign's birthday, Labour Day, and the holiday observed in the locality concerned as Anniversary Day; and includes, when any of the above-named public holidays (other than Waitangi Day and Anzac Day) that can fall on a Saturday or Sunday so falls, the day that is observed in the locality concerned as a substituted public holiday; and also includes, when Boxing Day falls on a Monday, the day following Boxing Day.
 
 <a id="DLM60762"></a>
 
-## Schedule 3
+## Schedule 3 Minimum rate of pension payable to a service patient while in hospital or other institution
 
 [r 21(2)](#DLM60402)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3 was revoked, as from 11 August 1966, by regulation 8 War Pensions Regulations 1956, Amendment No 7 (SR 1966/135).
+- Schedule 3: revoked, on 10 August 1966, by regulation 8 of the War Pensions Regulations 1956, Amendment No 7 (SR 1966/135).
 
 </details>
 
@@ -1317,26 +1321,20 @@ Any notice, notification, demand, direction, or consent pursuant to or arising o
 
 [r 39](#DLM60450)
 
-|  |  | **$** |
-| --- | --- | --- |
-| 1. | For structural alterations to a home | 200 |
-| 2. | For provision of furniture | 50 |
-
-<details><summary>Amendment history</summary>
-
-- Schedule 4 was amended, as from 10 July 1967, by section [7](../../../act/public/1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27) by substituting the amounts of $200 and $50 for the amounts £100 and £25.
-
-</details>
+|  | **£** |
+| --- | --- |
+| - (1) For structural alterations to a home | 100 |
+| - (2) For provision of furniture | 25 |
 
 <a id="DLM60767"></a>
 
-## Schedule 5
+## Schedule 5 Maximum rates of out of pocket expenses refundable to service patients required to report for medical examination or treatment or appear before a War Pensions Board or an Appeal Board
 
 [r 40(3), (4)](#DLM60466)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 5 was revoked, as from 11 August 1966, by regulation 8 War Pensions Regulations 1956, Amendment No 7 (SR 1966/135).
+- Schedule 5: revoked, on 10 August 1966, by regulation 8 of the War Pensions Regulations 1956, Amendment No 7 (SR 1966/135).
 
 </details>
 
@@ -1348,67 +1346,31 @@ Any notice, notification, demand, direction, or consent pursuant to or arising o
 
 <details><summary>Amendment history</summary>
 
-- Schedule 6: substituted, on 1 April 2000, by regulation 10 of the War Pensions Amendment Regulations 2000 (SR 2000/45).
+- Schedule 6: replaced, on 1 April 2000, by regulation 10 of the War Pensions Amendment Regulations 2000 (SR 2000/45).
 
 </details>
 
-|  |  |  | **Per Year**<br>**$** |
+|  |  |  | **Per year**<br>**($)** |
 | --- | --- | --- | --- |
-| 1. | Rates for orphan children and children of veteran's pensioners |  |  |
-|  | (a) | secondary school students | $872.56 |
-|  | (b) | full-time students of institutions as defined in [section 159(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 | $1,035.39 |
-|  | (c) | part-time students of such institutions | $218.12 |
-| 2. | Rates in other cases |  |  |
-|  | (a) | secondary school students | $436.25 |
-|  | (b) | full-time students of such institutions | $517.68 |
-|  | (c) | part-time students of such institutions | $218.12 |
+| 1 | Rates for orphan children and children of veteran's pensioners— |  |  |
+|  | (a) | secondary school students | 888.00 |
+|  | (b) | full-time students of institutions as defined in [section 159(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 | 1,053.72 |
+|  | (c) | part-time students of such institutions | 221.98 |
+| 2 | Rates in other cases— |  |  |
+|  | (a) | secondary school students | 443.97 |
+|  | (b) | full-time students of such institutions | 526.84 |
+|  | (c) | part-time students of such institutions | 221.98 |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 6 clause 1(a): amended, on 1 April 2011, by [regulation 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/10-war-pensions-amendment-regulations-2011.md) of the War Pensions Amendment Regulations 2011 (SR 2011/10).
-- Schedule 6 clause 1(a): amended, on 1 April 2010, by [regulation 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/37-war-pensions-amendment-regulations-2010.md) of the War Pensions Amendment Regulations 2010 (SR 2010/37).
-- Schedule 6 clause 1(a): amended, on 1 April 2009, by [regulation 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/20-war-pensions-amendment-regulations-2009.md) of the War Pensions Amendment Regulations 2009 (SR 2009/20).
-- Schedule 6 clause 1(a): amended, on 1 April 2008, by [regulation 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/57-war-pensions-amendment-regulations-2008.md) of the War Pensions Amendment Regulations 2008 (SR 2008/57).
-- Schedule 6 clause 1(b): amended, on 1 April 2011, by [regulation 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/10-war-pensions-amendment-regulations-2011.md) of the War Pensions Amendment Regulations 2011 (SR 2011/10).
-- Schedule 6 clause 1(b): amended, on 1 April 2010, by [regulation 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/37-war-pensions-amendment-regulations-2010.md) of the War Pensions Amendment Regulations 2010 (SR 2010/37).
-- Schedule 6 clause 1(b): amended, on 1 April 2009, by [regulation 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/20-war-pensions-amendment-regulations-2009.md) of the War Pensions Amendment Regulations 2009 (SR 2009/20).
-- Schedule 6 clause 1(b): amended, on 1 April 2008, by [regulation 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/57-war-pensions-amendment-regulations-2008.md) of the War Pensions Amendment Regulations 2008 (SR 2008/57).
-- Schedule 6 clause 1(c): amended, on 1 April 2011, by [regulation 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/10-war-pensions-amendment-regulations-2011.md) of the War Pensions Amendment Regulations 2011 (SR 2011/10).
-- Schedule 6 clause 1(c): amended, on 1 April 2010, by [regulation 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/37-war-pensions-amendment-regulations-2010.md) of the War Pensions Amendment Regulations 2010 (SR 2010/37).
-- Schedule 6 clause 1(c): amended, on 1 April 2009, by [regulation 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/20-war-pensions-amendment-regulations-2009.md) of the War Pensions Amendment Regulations 2009 (SR 2009/20).
-- Schedule 6 clause 1(c): amended, on 1 April 2008, by [regulation 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/57-war-pensions-amendment-regulations-2008.md) of the War Pensions Amendment Regulations 2008 (SR 2008/57).
-- Clause 1 was amended, as from 1 April 2001, by regulation 4(1) War Pensions Amendment Regulations 2001 (SR 2001/30) by substituting “$669.60”, “$794.57” and “$167.39” for “$643.97”, “$764.16” and “$160.98”.
-- Clause 1 was amended, as from 1 April 2002, by regulation 4(1) War Pensions Amendment Regulations 2002 (SR 2002/58), by substituting “$681.79”, “$809.03”, and “$170.44” for “$669.60”, “$794.57”, and “$167.39”.
-- Clause 1 was amended, as from 1 April 2003, by regulation 4(1) War Pensions Amendment Regulations 2002 (SR 2003/62) by substituting “$700.33”, “$831.04”, and “$175.08” for “$681.79”, “$809.03”, and “$170.44”.
-- Clause 1 was amended, as from 1 April 2004, by clause 4(1) War Pensions Amendment Regulations 2004 (SR 2004/59) by substituting “$711.19”, “$843.92”, and “$177.79” for “$700.33”, “$831.04”, and “$175.08”.
-- Clause 1 was amended, as from 1 April 2005, by clause 4(1) War Pensions Amendment Regulations 2005 (SR 2005/51) by substituting “$730.39”, “$866.71” and “$182.59” for “$711.19”, “$843.92”, and “$177.79”.
-- Clause 1 was amended, as from 1 April 2006, by regulation 4(1) War Pensions Amendment Regulations 2006 (SR 2006/42) by substituting “$753.47”, “$894.10” and “$188.36” for “$730.39”, “$866.71”, and “$182.59”.
-- Clause 1 was amended, as from 1 April 2007, by [regulation 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/54-war-pensions-amendment-regulations-2007.md) War Pensions Amendment Regulations 2007 (SR 2007/54) by substituting “$773.29”, “$917.61” and “$193.31” for “$753.47”, “$894.10”, and “$188.36”.
-- Schedule 6 clause 2(a): amended, on 1 April 2011, by [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/10-war-pensions-amendment-regulations-2011.md) of the War Pensions Amendment Regulations 2011 (SR 2011/10).
-- Schedule 6 clause 2(a): amended, on 1 April 2010, by [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/37-war-pensions-amendment-regulations-2010.md) of the War Pensions Amendment Regulations 2010 (SR 2010/37).
-- Schedule 6 clause 2(a): amended, on 1 April 2009, by [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/20-war-pensions-amendment-regulations-2009.md) of the War Pensions Amendment Regulations 2009 (SR 2009/20).
-- Schedule 6 clause 2(a): amended, on 1 April 2008, by [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/57-war-pensions-amendment-regulations-2008.md) of the War Pensions Amendment Regulations 2008 (SR 2008/57).
-- Schedule 6 clause 2(b): amended, on 1 April 2011, by [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/10-war-pensions-amendment-regulations-2011.md) of the War Pensions Amendment Regulations 2011 (SR 2011/10).
-- Schedule 6 clause 2(b): amended, on 1 April 2010, by [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/37-war-pensions-amendment-regulations-2010.md) of the War Pensions Amendment Regulations 2010 (SR 2010/37).
-- Schedule 6 clause 2(b): amended, on 1 April 2009, by [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/20-war-pensions-amendment-regulations-2009.md) of the War Pensions Amendment Regulations 2009 (SR 2009/20).
-- Schedule 6 clause 2(b): amended, on 1 April 2008, by [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/57-war-pensions-amendment-regulations-2008.md) of the War Pensions Amendment Regulations 2008 (SR 2008/57).
-- Schedule 6 clause 2(c): amended, on 1 April 2011, by [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/10-war-pensions-amendment-regulations-2011.md) of the War Pensions Amendment Regulations 2011 (SR 2011/10).
-- Schedule 6 clause 2(c): amended, on 1 April 2010, by [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/37-war-pensions-amendment-regulations-2010.md) of the War Pensions Amendment Regulations 2010 (SR 2010/37).
-- Schedule 6 clause 2(c): amended, on 1 April 2009, by [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/20-war-pensions-amendment-regulations-2009.md) of the War Pensions Amendment Regulations 2009 (SR 2009/20).
-- Schedule 6 clause 2(c): amended, on 1 April 2008, by [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/57-war-pensions-amendment-regulations-2008.md) of the War Pensions Amendment Regulations 2008 (SR 2008/57).
-- Clause 2 was amended, as from 1 April 2001, by regulation 4(2) War Pensions Amendment Regulations 2001 (SR 2001/30) by substituting “$334.79”, “$397.28” and “$167.39” for “$321.98”, “$382.07” and “$160.98”.
-- Clause 2 was amended, as from 1 April 2002, by regulation 4(2) War Pensions Amendment Regulations 2002 (SR 2002/58), by substituting “$340.88”, “$404.51”, and “$170.44” for “$334.79”, “$397.28”, and “$167.39”.
-- Clause 2 was amended, as from 1 April 2003, by regulation 4(2) War Pensions Amendment Regulations 2002 (SR 2003/62) by substituting “$350.15”, “$415.51”, and “$175.08” for “$340.88”, “$404.51”, and “$170.44”.
-- Clause 2 was amended, as from 1 April 2004, by clause 4(2) War Pensions Amendment Regulations 2004 (SR 2004/59) by substituting “$355.58”, “$421.95”, and “$177.79” for “$350.15”, “$415.51”, and “$175.08”.
-- Clause 2 was amended, as from 1 April 2005, by clause 4(2) War Pensions Amendment Regulations 2005 (SR 2005/51) by substituting “$365.18”, “$433.34” and “$182.59” for “$355.58”, “$421.95”, and “$177.79”.
-- Clause 2 was amended, as from 1 April 2006, by regulation 4(2) War Pensions Amendment Regulations 2006 (SR 2006/42) by substituting “$376.72”, “$447.03” and “$188.36” for “$365.18”, “$433.34”, and “$182.59”.
-- Clause 2 was amended, as from 1 April 2007, by [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/54-war-pensions-amendment-regulations-2007.md) War Pensions Amendment Regulations 2007 (SR 2007/54) by substituting “$386.63”, “$458.79” and “$193.31” for “$376.72”“$447.03”, and “$188.36”.
+- Schedule 6 paragraph 1: amended, on 1 April 2012, by [regulation 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/25-war-pensions-amendment-regulations-2012.md) of the War Pensions Amendment Regulations 2012 (SR 2012/25).
+- Schedule 6 paragraph 2: amended, on 1 April 2012, by [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/25-war-pensions-amendment-regulations-2012.md) of the War Pensions Amendment Regulations 2012 (SR 2012/25).
 
 </details>
 
 <a id="DLM60792"></a>
 
-## Schedule 7
+## Schedule 7 Maximum rates of boarding allowances
 
 [r 54](#DLM60729)
 
@@ -1426,35 +1388,19 @@ Any notice, notification, demand, direction, or consent pursuant to or arising o
 
 <details><summary>Amendment history</summary>
 
-- Schedule 8: substituted, on 1 April 2000, by regulation 11 of the War Pensions Amendment Regulations 2000 (SR 2000/45).
+- Schedule 8: replaced, on 1 April 2000, by regulation 11 of the War Pensions Amendment Regulations 2000 (SR 2000/45).
 
 </details>
 
-| Class of applicant |  |  | **Amount** | **Period after which loan may be written off** |
-| --- | --- | --- | --- | --- |
-|  |  |  | **$** | **Years** |
-| 1. | Any applicant who is in receipt of a war pension for permanent disablement in respect of— |  |  |  |
-|  | (a) | amputation of both legs; or |  |  |
-|  | (b) | paraplegia or other equivalent loss of function of both legs | 17,899.86 | 5 |
-| 2. | In any other case where the applicant is in receipt of a war pension in respect of a permanent locomotive disability assessed at 85% or more of total disablement |  | 8055.46 | 2 |
+| **Class of applicant** | **Amount**<br> **($)** | **Period after which loan may be written off**<br> **(Years)** |
+| --- | --- | --- |
+| - (1) Any applicant who is in receipt of a war pension for permanent disablement in respect of—<br>- (a) amputation of both legs; or<br>- (b) paraplegia or other equivalent loss of function of both legs | 18,216.69 | 5 |
+| - (2) In any other case where the applicant is in receipt of a war pension in respect of a permanent locomotive disability assessed at 85% or more of total disablement | 8,198.04 | 2 |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 8 was amended, as from 1 April 2001, by regulation 5 War Pensions Amendment Regulations 2001 (SR 2001/30) by substituting “$13,736.48”, and “$6,181.81” for “$13,210.69”, and “$5,945.19”.
-- Schedule 8 was amended, as from 1 April 2002, by regulation 5 War Pensions Amendment Regulations 2002 (SR 2002/58), by substituting “$13,986.48” and “$6,294.32” for “$13,736.48” and “$6,181.81”.
-- Schedule 8 was amended, as from 1 April 2003, by regulation 5 War Pensions Amendment Regulations 2002 (SR 2003/62) by substituting “$14,366.91” and “$6,465.53” for “$13,986.48” and “$6,294.32”.
-- Schedule 8 was amended, as from 1 April 2004, by clause 5 War Pensions Amendment Regulations 2004 (SR 2004/59) by substituting “$14,589.60” and “$6,565.75” for “$14,366.91” and “$6,465.53”.
-- Schedule 8 was amended, as from 1 April 2005, by clause 5 War Pensions Amendment Regulations 2005 (SR 2005/51) by substituting “$14,983.52” and “$6,743.03” for “$14,589.60” and “$6,565.75”.
-- Schedule 8 was amended, as from 1 April 2006, by regulation 5 War Pensions Amendment Regulations 2006 (SR 2006/42) by substituting “$15,457” and “$6,956.11” for “$14,983.52” and “$6,743.03”.
-- Schedule 8 was amended, as from 1 April 2007, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/54-war-pensions-amendment-regulations-2007.md) War Pensions Amendment Regulations 2007 (SR 2007/54) by substituting “$15,863.52” and “$7,139.06” for “$15,457” and “$6,956.11”.
-- Schedule 8 clause 1: amended, on 1 April 2011, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/10-war-pensions-amendment-regulations-2011.md) of the War Pensions Amendment Regulations 2011 (SR 2011/10).
-- Schedule 8 clause 1: amended, on 1 April 2010, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/37-war-pensions-amendment-regulations-2010.md) of the War Pensions Amendment Regulations 2010 (SR 2010/37).
-- Schedule 8 clause 1: amended, on 1 April 2009, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/20-war-pensions-amendment-regulations-2009.md) of the War Pensions Amendment Regulations 2009 (SR 2009/20).
-- Schedule 8 clause 1: amended, on 1 April 2008, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/57-war-pensions-amendment-regulations-2008.md) of the War Pensions Amendment Regulations 2008 (SR 2008/57).
-- Schedule 8 clause 2: amended, on 1 April 2011, by [regulation 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/10-war-pensions-amendment-regulations-2011.md) of the War Pensions Amendment Regulations 2011 (SR 2011/10).
-- Schedule 8 clause 2: amended, on 1 April 2010, by [regulation 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/37-war-pensions-amendment-regulations-2010.md) of the War Pensions Amendment Regulations 2010 (SR 2010/37).
-- Schedule 8 clause 2: amended, on 1 April 2009, by [regulation 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/20-war-pensions-amendment-regulations-2009.md) of the War Pensions Amendment Regulations 2009 (SR 2009/20).
-- Schedule 8 clause 2: amended, on 1 April 2008, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/57-war-pensions-amendment-regulations-2008.md) of the War Pensions Amendment Regulations 2008 (SR 2008/57).
+- Schedule 8 paragraph 1: amended, on 1 April 2012, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/25-war-pensions-amendment-regulations-2012.md) of the War Pensions Amendment Regulations 2012 (SR 2012/25).
+- Schedule 8 paragraph 2: amended, on 1 April 2012, by [regulation 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/25-war-pensions-amendment-regulations-2012.md) of the War Pensions Amendment Regulations 2012 (SR 2012/25).
 
 </details>
 
@@ -1468,13 +1414,13 @@ Any notice, notification, demand, direction, or consent pursuant to or arising o
 
 #### Education Amending Regulations 1946 (SR 1946/190)
 
-*Amendment(s) incorporated in the regulation(s).*
+*Amendment(s) incorporated in the regulations.*
 
 <a id="DLM3536601"></a>
 
 #### Education Amending Regulations 1950 (SR 1950/182)
 
-*Amendment(s) incorporated in the regulation(s).*
+*Amendment(s) incorporated in the regulations.*
 
 <a id="DLM3536602"></a>
 
@@ -1504,38 +1450,27 @@ Any notice, notification, demand, direction, or consent pursuant to or arising o
 
 <details><summary>Amendment history</summary>
 
-- Schedule 10: substituted, on 1 April 2000, by regulation 12 of the War Pensions Amendment Regulations 2000 (SR 2000/45).
+- Schedule 10: replaced, on 1 April 2000, by regulation 12 of the War Pensions Amendment Regulations 2000 (SR 2000/45).
 
 </details>
 
-| **Decorations** | **Allowances (per week)**<br>**$** |
+| **Decorations** | **Allowances (per week)**<br>**($)** |
 | --- | --- |
-| The Conspicuous Gallantry Medal (Flying) | 30.00 |
-| The Conspicuous Gallantry Medal (Navy) | 30.00 |
-| The Distinguished Conduct Medal | 30.00 |
-| The Distinguished Flying Cross | 30.00 |
-| The Distinguished Flying Medal | 30.00 |
-| The Distinguished Service Cross | 30.00 |
-| The Distinguished Service Medal | 30.00 |
-| The Distinguished Service Order | 30.00 |
-| The Military Cross | 30.00 |
-| The Military Medal | 30.00 |
-| The Victoria Cross | 30.00 |
+| The Conspicuous Gallantry Medal (Flying) | 30.53 |
+| The Conspicuous Gallantry Medal (Navy) | 30.53 |
+| The Distinguished Conduct Medal | 30.53 |
+| The Distinguished Flying Cross | 30.53 |
+| The Distinguished Flying Medal | 30.53 |
+| The Distinguished Service Cross | 30.53 |
+| The Distinguished Service Medal | 30.53 |
+| The Distinguished Service Order | 30.53 |
+| The Military Cross | 30.53 |
+| The Military Medal | 30.53 |
+| The Victoria Cross | 30.53 |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 10: amended, on 9 June 2011, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/120-war-pensions-amendment-regulations-no-2-2011.md) of the War Pensions Amendment Regulations (No 2) 2011 (SR 2011/120).
-- Schedule 10: amended, on 1 April 2011, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/10-war-pensions-amendment-regulations-2011.md) of the War Pensions Amendment Regulations 2011 (SR 2011/10).
-- Schedule 10: amended, on 1 April 2010, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/37-war-pensions-amendment-regulations-2010.md) of the War Pensions Amendment Regulations 2010 (SR 2010/37).
-- Schedule 10: amended, on 1 April 2009, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/20-war-pensions-amendment-regulations-2009.md) of the War Pensions Amendment Regulations 2009 (SR 2009/20).
-- Schedule 10: amended, on 1 April 2008, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/57-war-pensions-amendment-regulations-2008.md) of the War Pensions Amendment Regulations 2008 (SR 2008/57).
-- Schedule 10: amended, on 1 April 2001, by regulation 6 of the War Pensions Amendment Regulations 2001 (SR 2001/30) .
-- Schedule 10 was amended, as from 1 April 2002, by regulation 6 War Pensions Amendment Regulations 2002 (SR 2002/58), by substituting “$8.20” for each occurrence of “$8.05”.
-- Schedule 10 was amended, as from 1 April 2003, by regulation 6 War Pensions Amendment Regulations 2002 (SR 2003/62) by substituting “$8.42” for “$8.20” in each place where it occurs.
-- Schedule 10 was amended, as from 1 April 2004, by clause 6 War Pensions Amendment Regulations 2004 (SR 2004/59) by substituting “$8.55” for “$8.42” in each place it appears.
-- Schedule 10 was amended, as from 1 April 2005, by clause 6 War Pensions Amendment Regulations 2005 (SR 2005/51) by substituting “$8.78” for “$8.55” in each place it appears.
-- Schedule 10 was amended, as from 1 April 2006, by regulation 6 War Pensions Amendment Regulations 2006 (SR 2006/42) by substituting “$9.06” for “$8.78” in each place where it appears.
-- Schedule 10 was amended, as from 1 April 2007, by regulation [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/54-war-pensions-amendment-regulations-2007.md) War Pensions Amendment Regulations 2007 (SR 2007/54) by substituting “$9.30” for “$9.06” in each place where it appears.
+- Schedule 10: amended, on 1 April 2012, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/25-war-pensions-amendment-regulations-2012.md) of the War Pensions Amendment Regulations 2012 (SR 2012/25).
 
 </details>
 
@@ -1547,31 +1482,15 @@ Any notice, notification, demand, direction, or consent pursuant to or arising o
 
 <details><summary>Amendment history</summary>
 
-- Schedules 10 and 11 were inserted, as from 1 July 1966, by regulation 3 War Pensions Regulations 1956, Amendment No 8 (SR 1967/66) and amended, as from 10 July 1967, by section 7 Decimal Currency Act 1964 (1964 No 27).
-- Schedules 10 and 11 were substituted, as from 1 April 1994, by regulation 4 War Pensions Regulations 1956, Amendment No 34 (SR 1994/37).
-- Schedules 10 and 11 were substituted, as from 1 April 1996, by regulation 5 War Pensions Regulations 1956, Amendment No 37 (SR 1996/47).
-- Schedules 10 and 11 were substituted, as from 1 April 1997, by regulation 5 War Pensions Amendment Regulations 1997 (SR 1997/32).
-- Schedules 10 and 11 were substituted, as from 1 April 1998, by regulation 4 War Pensions Amendment Regulations 1998 (SR 1998/36).
-- Schedules 10 and 11 were substituted, as from 1 April 1999, by regulation 5 War Pensions Amendment Regulations 1999 (SR 1999/62).
-- Schedules 10 and 11 were substituted, as from 1 April 2000, by regulation 12 War Pensions Amendment Regulations 2000 (SR 2000/45).
+- Schedule 11: replaced, on 1 April 2000, by regulation 12 of the War Pensions Amendment Regulations 2000 (SR 2000/45).
 
 </details>
 
-In every case, $2098.45.
+In every case, $2,135.59.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 11: amended, on 1 April 2011, by [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/10-war-pensions-amendment-regulations-2011.md) of the War Pensions Amendment Regulations 2011 (SR 2011/10).
-- Schedule 11: amended, on 1 April 2010, by [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/37-war-pensions-amendment-regulations-2010.md) of the War Pensions Amendment Regulations 2010 (SR 2010/37).
-- Schedule 11: amended, on 1 April 2009, by [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/20-war-pensions-amendment-regulations-2009.md) of the War Pensions Amendment Regulations 2009 (SR 2009/20).
-- Schedule 11: amended, on 1 April 2008, by [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/57-war-pensions-amendment-regulations-2008.md) of the War Pensions Amendment Regulations 2008 (SR 2008/57).
-- Schedule 11 was amended, as from 1 April 2001, by regulation 7 War Pensions Amendment Regulations 2001 (SR 2001/30) by substituting “$1,610.35” for “$1,548.71” in each place where it occurred.
-- Schedule 11 was amended, as from 1 April 2002, by regulation 7 War Pensions Amendment Regulations 2002 (SR 2002/58), by substituting “$1,639.66” for “$1,610.35”.
-- Schedule 11 was amended, as from 1 April 2003, by regulation 7 War Pensions Amendment Regulations 2002 (SR 2003/62) by substituting “$1,684.26” for “$1,639.66”.
-- Schedule 11 was amended, as from 1 April 2004, by clause 7 War Pensions Amendment Regulations 2004 (SR 2004/59) by substituting “$1,710.37” for “$1,684.26”.
-- Schedule 11 was amended, as from 1 April 2005, by clause 7 War Pensions Amendment Regulations 2005 (SR 2005/51) by substituting “$1,756.55” for “$1,710.37”.
-- Schedule 11 was amended, as from 1 April 2006, by regulation 7 War Pensions Amendment Regulations 2006 (SR 2006/42) by substituting “$1,812.06” for “$1,756.55”.
-- Schedule 11 was amended, as from 1 April 2007, by [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/54-war-pensions-amendment-regulations-2007.md) War Pensions Amendment Regulations 2007 (SR 2007/54) by substituting “$1,859.72” for “$1,812.06”.
+- Schedule 11: amended, on 1 April 2012, by [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/25-war-pensions-amendment-regulations-2012.md) of the War Pensions Amendment Regulations 2012 (SR 2012/25).
 
 </details>
 
@@ -1579,32 +1498,113 @@ T J Sherrard,<br>Clerk of the Executive Council.
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
-Date of notification of principal regulations in *Gazette*: 2 February 1956. Date of notification of this reprint in *Gazette*: 16 February 1978.
+Date of notification in *Gazette*: 2 February 1956.
 
 **Notes**
 
 ### 1 General
 
-This is an eprint of the War Pensions Regulations 1956. The eprint incorporates all the amendments to the regulations as at 9 June 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is a reprint of the War Pensions Regulations 1956. The reprint incorporates all the amendments to the regulations as at 1 April 2012, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
-### 2 About this eprint
+### 2 Status of reprints
 
-This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
 
-[War Pensions Amendment Regulations (No 2) 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/120-war-pensions-amendment-regulations-no-2-2011.md) (SR 2011/120)
+### 3 How reprints are prepared
 
-[War Pensions Amendment Regulations 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/10-war-pensions-amendment-regulations-2011.md) (SR 2011/10)
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+[War Pensions Amendment Regulations 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/25-war-pensions-amendment-regulations-2012.md) (SR 2012/25)
 
 [War Pensions Amendment Regulations (No 2) 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/86-war-pensions-amendment-regulations-no-2-2010.md) (SR 2010/86)
 
-[War Pensions Amendment Regulations 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/37-war-pensions-amendment-regulations-2010.md) (SR 2010/37)
+Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349)
 
-[War Pensions Amendment Regulations 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/20-war-pensions-amendment-regulations-2009.md) (SR 2009/20)
+Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): [section 49(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md)
 
-Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md)
+Land Transport Amendment Act 2005 (2005 No 77): [section 95(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
 
-[War Pensions Amendment Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/57-war-pensions-amendment-regulations-2008.md) (SR 2008/57)
+War Pensions Amendment Act 2001 (2001 No 97): [sections 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/97-war-pensions-amendment-act-2001.md), [36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/97-war-pensions-amendment-act-2001.md)
+
+New Zealand Public Health and Disability Act 2000 (2000 No 91): [section 111(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md)
+
+War Pensions Amendment Regulations 2000 (SR 2000/45)
+
+Veterans' Affairs Act 1999 (1999 No 76): [section 11(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/76-veterans-affairs-act-1999.md)
+
+New Zealand Institute of Chartered Accountants Act 1996 (1996 No 39): [section 18A](../../../act/public/1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM3106812)
+
+War Pensions Regulations 1956, Amendment No 38 (SR 1996/104)
+
+War Pensions Regulations 1956, Amendment No 35 (SR 1994/310)
+
+War Pensions Regulations 1956, Amendment No 33 (SR 1993/69)
+
+Education Act 1989 (1989 No 80): [section 144(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+War Pensions Regulations 1956, Amendment No 29 (SR 1989/99)
+
+Official Information Amendment Act 1987 (1987 No 8): [section 26(1)](../../../act/public/1987/8-official-information-amendment-act-1987.md#DLM101354)
+
+War Pensions Regulations 1956, Amendment No 25 (SR 1986/43)
+
+War Pensions Regulations 1956, Amendment No 22 (SR 1983/26)
+
+New Zealand Railways Corporation Act 1981 (1981 No 119): [section 120(4)](../../../act/public/1981/119-new-zealand-railways-corporation-act-1981.md#DLM58277)
+
+War Pensions Regulations 1956, Amendment No 19 (SR 1979/57)
+
+War Pensions Regulations 1956, Amendment No 18 (SR 1977/261)
+
+War Pensions Regulations 1956, Amendment No 15 (SR 1975/50)
+
+War Pensions Regulations 1956, Amendment No 14 (SR 1973/212)
+
+War Pensions Regulations 1956, Amendment No 13 (SR 1973/61)
+
+War Pensions Regulations 1956, Amendment No 12 (SR 1971/81)
+
+War Pensions Regulations 1956, Amendment No 10 (SR 1968/243)
+
+War Pensions Regulations 1956, Amendment No 8 (SR 1967/66)
+
+War Pensions Regulations 1956, Amendment No 7 (SR 1966/135)
+
+War Pensions Regulations 1956, Amendment No 6 (SR 1963/153)
+
+Universities Act 1961 (1961 No 54): section 59(2)
+
+War Pensions Regulations 1956, Amendment No 2 (SR 1960/170)
+
+War Pensions Regulations 1956, Amendment No 1 (SR 1956/206)
