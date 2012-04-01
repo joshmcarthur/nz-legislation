@@ -10,9 +10,9 @@ gazetted: "1995-12-07"
 
 # Inland Revenue Department (Drafting) Order 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/286-inland-revenue-department-drafting-order-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/286-inland-revenue-department-drafting-order-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/286-inland-revenue-department-drafting-order-1995.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/286/en/1995-12-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/286-inland-revenue-department-drafting-order-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/286-inland-revenue-department-drafting-order-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/286-inland-revenue-department-drafting-order-1995.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/286/en/2012-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 December 1995
+**Version as at:** 1 April 2012
 
 Catherine A Tizard, Governor-General
 
@@ -46,25 +46,16 @@ This order may be cited as the Inland Revenue Department (Drafting) Order 1995.
 
 (2) The authority conferred by subclause (1) does not apply in relation to any Government Bill to the extent that any such Bill amends, or consolidates and amends,—
 
-- (a) the [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150) or the [Student Loan Scheme Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) or any Act passed in substitution for either of those Acts; or
+- (a) the [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150) or the [Student Loan Scheme Act 2011](../../../act/public/2011/62-student-loan-scheme-act-2011.md#DLM3179903) or any Act passed in substitution for either of those Acts; or
 - (b) any Act not administered by the Inland Revenue Department.
+
+<details><summary>Amendment history</summary>
+
+- Clause 2(2)(a): amended, on 1 April 2012, by [section 224](../../../act/public/2011/62-student-loan-scheme-act-2011.md#DLM3180447) of the Student Loan Scheme Act 2011 (2011 No 62).
+
+</details>
 
 Marie Shroff,<br>Clerk of the Executive Council.
-
-<a id="DLM207341"></a>
-
-## Explanatory note
-
-*This note is not part of the order, but is intended to indicate its general effect.*
-
-This order authorises the Inland Revenue Department to draft such Government Bills as are intended to become Acts administered by that Department and such amendments to such Bills as may from time to time be required by the Minister responsible for that Department during the passage of such Bills in Parliament.
-
-As a result of the authority conferred by this order in relation to drafting, the Inland Revenue Department will also become responsible for supervising the printing of the Bills, and the amendments to Bills, drafted by that Department.
-
-The authority conferred by this order does not apply in relation to any Government Bill to the extent that any such Bill amends, or consolidates and amends,—
-
-- (a) the [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150) or the [Student Loan Scheme Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) or any Act passed in substitution for either of those Acts; or
-- (b) any Act not administered by the Inland Revenue Department.
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
@@ -74,7 +65,7 @@ Date of notification in *Gazette*: 7 December 1995.
 
 ### 1 General
 
-This is a reprint of the Inland Revenue Department (Drafting) Order 1995. The reprint incorporates all the amendments to the order as at 8 December 1995, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Inland Revenue Department (Drafting) Order 1995. The reprint incorporates all the amendments to the order as at 1 April 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -86,7 +77,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -114,3 +105,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Student Loan Scheme Act 2011 (2011 No 62): [section 224](../../../act/public/2011/62-student-loan-scheme-act-2011.md#DLM3180447)
