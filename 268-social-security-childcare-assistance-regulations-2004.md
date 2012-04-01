@@ -10,9 +10,9 @@ gazetted: "2004-09-02"
 
 # Social Security (Childcare Assistance) Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/268-social-security-childcare-assistance-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/268-social-security-childcare-assistance-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/268-social-security-childcare-assistance-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/268/en/2011-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/268-social-security-childcare-assistance-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/268-social-security-childcare-assistance-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/268-social-security-childcare-assistance-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/268/en/2012-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2011
+**Version as at:** 1 April 2012
 
 Silvia Cartwright, Governor-General
 
@@ -613,23 +613,23 @@ The approval of an out-of-school programme or proposed out of school programme b
 |  |  |  |  |
 | --- | --- | --- | --- |
 | 1 | For a principal caregiver with 1 dependent child where household income before the deduction of income tax is— |  |  |
-|  | (a) | less than $1,200 a week | $3.84 per hour |
-|  | (b) | $1,200 or more but less than $1,300 a week | $2.67 per hour |
-|  | (c) | $1,300 or more but less than $1,400 a week | $1.48 per hour |
+|  | (a) | less than $1,200 a week | $3.91 per hour |
+|  | (b) | $1,200 or more but less than $1,300 a week | $2.72 per hour |
+|  | (c) | $1,300 or more but less than $1,400 a week | $1.51 per hour |
 |  | (d) | $1,400 or more a week | Nil |
-|  | <details><summary>Amendment history</summary><br>- Schedule 1 clause 1: amended, on 1 April 2011, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/13-social-security-childcare-assistance-amendment-regulations-2011.md) of the Social Security (Childcare Assistance) Amendment Regulations 2011 (SR 2011/13).<br></details> |  |  |
+|  | <details><summary>Amendment history</summary><br>- Schedule 1 clause 1: amended, on 1 April 2012, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/19-social-security-childcare-assistance-amendment-regulations-2012.md) of the Social Security (Childcare Assistance) Amendment Regulations 2012 (SR 2012/19).<br></details> |  |  |
 | 2 | For a principal caregiver with 2 dependent children where household income before the deduction of income tax is— |  |  |
-|  | (a) | less than $1,380 a week | $3.84 per hour |
-|  | (b) | $1,380 or more but less than $1,490 a week | $2.67 per hour |
-|  | (c) | $1,490 or more but less than $1,600 a week | $1.48 per hour |
+|  | (a) | less than $1,380 a week | $3.91 per hour |
+|  | (b) | $1,380 or more but less than $1,490 a week | $2.72 per hour |
+|  | (c) | $1,490 or more but less than $1,600 a week | $1.51 per hour |
 |  | (d) | $1,600 or more a week | Nil |
-|  | <details><summary>Amendment history</summary><br>- Schedule 1 clause 2: amended, on 1 April 2011, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/13-social-security-childcare-assistance-amendment-regulations-2011.md) of the Social Security (Childcare Assistance) Amendment Regulations 2011 (SR 2011/13).<br></details> |  |  |
+|  | <details><summary>Amendment history</summary><br>- Schedule 1 clause 2: amended, on 1 April 2012, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/19-social-security-childcare-assistance-amendment-regulations-2012.md) of the Social Security (Childcare Assistance) Amendment Regulations 2012 (SR 2012/19).<br></details> |  |  |
 | 3 | For a principal caregiver with 3 or more dependent children where household income before the deduction of income tax is— |  |  |
-|  | (a) | less than $1,540 a week | $3.84 per hour |
-|  | (b) | $1,540 or more but less than $1,670 a week | $2.67 per hour |
-|  | (c) | $1,670 or more but less than $1,800 a week | $1.48 per hour |
+|  | (a) | less than $1,540 a week | $3.91 per hour |
+|  | (b) | $1,540 or more but less than $1,670 a week | $2.72 per hour |
+|  | (c) | $1,670 or more but less than $1,800 a week | $1.51 per hour |
 |  | (d) | $1,800 or more a week | Nil |
-|  | <details><summary>Amendment history</summary><br>- Schedule 1 clause 3: amended, on 1 April 2011, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/13-social-security-childcare-assistance-amendment-regulations-2011.md) of the Social Security (Childcare Assistance) Amendment Regulations 2011 (SR 2011/13).<br></details> |  |  |
+|  | <details><summary>Amendment history</summary><br>- Schedule 1 clause 3: amended, on 1 April 2012, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/19-social-security-childcare-assistance-amendment-regulations-2012.md) of the Social Security (Childcare Assistance) Amendment Regulations 2012 (SR 2012/19).<br></details> |  |  |
 | 4 | The rates in clauses 1 to 3 as amended by the [Social Security (Childcare Assistance) Amendment Regulations (No 2) 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/288-social-security-childcare-assistance-amendment-regulations-no-2-2010.md) must be used for every payment made after 1 October 2010 and arising from an eligible child's participation in an approved early-childhood programme or OSCAR programme in a week beginning on or after 27 September 2010. |  |  |
 |  | <details><summary>Amendment history</summary><br>- Schedule 1 clause 4: added, on 1 October 2010, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/288-social-security-childcare-assistance-amendment-regulations-no-2-2010.md) of the Social Security (Childcare Assistance) Amendment Regulations (No 2) 2010 (SR 2010/288).<br></details> |  |  |
 
@@ -648,23 +648,23 @@ The approval of an out-of-school programme or proposed out of school programme b
 |  |  |  |  |
 | --- | --- | --- | --- |
 | 1 | For a principal caregiver with 1 dependent child where household income before the deduction of income tax is— |  |  |
-|  | (a) | less than $1,274 a week | $3.84 per hour |
-|  | (b) | $1,274 or more but less than $1,380 a week | $2.67 per hour |
-|  | (c) | $1,380 or more but less than $1,486 a week | $1.48 per hour |
+|  | (a) | less than $1,274 a week | $3.91 per hour |
+|  | (b) | $1,274 or more but less than $1,380 a week | $2.72 per hour |
+|  | (c) | $1,380 or more but less than $1,486 a week | $1.51 per hour |
 |  | (d) | $1,486 or more a week | Nil |
-|  | <details><summary>Amendment history</summary><br>- Schedule 2 clause 1: amended, on 1 April 2011, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/13-social-security-childcare-assistance-amendment-regulations-2011.md) of the Social Security (Childcare Assistance) Amendment Regulations 2011 (SR 2011/13).<br></details> |  |  |
+|  | <details><summary>Amendment history</summary><br>- Schedule 2 clause 1: amended, on 1 April 2012, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/19-social-security-childcare-assistance-amendment-regulations-2012.md) of the Social Security (Childcare Assistance) Amendment Regulations 2012 (SR 2012/19).<br></details> |  |  |
 | 2 | For a principal caregiver with 2 dependent children where household income before the deduction of income tax is— |  |  |
-|  | (a) | less than $1,465 a week | $3.84 per hour |
-|  | (b) | $1,465 or more but less than $1,581 a week | $2.67 per hour |
-|  | (c) | $1,581 or more but less than $1,698 a week | $1.48 per hour |
+|  | (a) | less than $1,465 a week | $3.91 per hour |
+|  | (b) | $1,465 or more but less than $1,581 a week | $2.72 per hour |
+|  | (c) | $1,581 or more but less than $1,698 a week | $1.51 per hour |
 |  | (d) | $1,698 or more a week | Nil |
-|  | <details><summary>Amendment history</summary><br>- Schedule 2 clause 2: amended, on 1 April 2011, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/13-social-security-childcare-assistance-amendment-regulations-2011.md) of the Social Security (Childcare Assistance) Amendment Regulations 2011 (SR 2011/13).<br></details> |  |  |
+|  | <details><summary>Amendment history</summary><br>- Schedule 2 clause 2: amended, on 1 April 2012, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/19-social-security-childcare-assistance-amendment-regulations-2012.md) of the Social Security (Childcare Assistance) Amendment Regulations 2012 (SR 2012/19).<br></details> |  |  |
 | 3 | For a principal caregiver with 3 or more dependent children where household income before the deduction of income tax is— |  |  |
-|  | (a) | less than $1,634 a week | $3.84 per hour |
-|  | (b) | $1,634 or more but less than $1,772 a week | $2.67 per hour |
-|  | (c) | $1,772 or more but less than $1,910 a week | $1.48 per hour |
+|  | (a) | less than $1,634 a week | $3.91 per hour |
+|  | (b) | $1,634 or more but less than $1,772 a week | $2.72 per hour |
+|  | (c) | $1,772 or more but less than $1,910 a week | $1.51 per hour |
 |  | (d) | $1,910 or more a week | Nil |
-|  | <details><summary>Amendment history</summary><br>- Schedule 2 clause 3: amended, on 1 April 2011, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/13-social-security-childcare-assistance-amendment-regulations-2011.md) of the Social Security (Childcare Assistance) Amendment Regulations 2011 (SR 2011/13).<br></details> |  |  |
+|  | <details><summary>Amendment history</summary><br>- Schedule 2 clause 3: amended, on 1 April 2012, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/19-social-security-childcare-assistance-amendment-regulations-2012.md) of the Social Security (Childcare Assistance) Amendment Regulations 2012 (SR 2012/19).<br></details> |  |  |
 | 4 | The rates in clauses 1 to 3 as amended by the [Social Security (Childcare Assistance) Amendment Regulations (No 2) 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/288-social-security-childcare-assistance-amendment-regulations-no-2-2010.md) must be used for every payment made after 1 October 2010 and arising from an eligible child's participation in an approved early-childhood programme or OSCAR programme in a week beginning on or after 27 September 2010. |  |  |
 |  | <details><summary>Amendment history</summary><br>- Schedule 2 clause 4: added, on 1 October 2010, by [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/288-social-security-childcare-assistance-amendment-regulations-no-2-2010.md) of the Social Security (Childcare Assistance) Amendment Regulations (No 2) 2010 (SR 2010/288).<br></details> |  |  |
 
@@ -678,7 +678,7 @@ Date of notification in *Gazette*: 2 September 2004.
 
 ### 1 General
 
-This is a reprint of the Social Security (Childcare Assistance) Regulations 2004. The reprint incorporates all the amendments to the regulations as at 1 April 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Social Security (Childcare Assistance) Regulations 2004. The reprint incorporates all the amendments to the regulations as at 1 April 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -690,7 +690,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -719,13 +719,11 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-[Social Security (Childcare Assistance) Amendment Regulations 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/13-social-security-childcare-assistance-amendment-regulations-2011.md) (SR 2011/13)
+[Social Security (Childcare Assistance) Amendment Regulations 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/19-social-security-childcare-assistance-amendment-regulations-2012.md) (SR 2012/19)
 
 [Social Security (Childcare Assistance) Amendment Regulations (No 2) 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/288-social-security-childcare-assistance-amendment-regulations-no-2-2010.md) (SR 2010/288)
 
 Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105): [sections 35(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md), [41–43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md)
-
-[Social Security (Childcare Assistance) Amendment Regulations 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/25-social-security-childcare-assistance-amendment-regulations-2010.md) (SR 2010/25)
 
 [Social Security (Childcare Assistance) Amendment Regulations (No 2) 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/206-social-security-childcare-assistance-amendment-regulations-no-2-2008.md) (SR 2008/206)
 
