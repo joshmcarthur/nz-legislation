@@ -9,11 +9,23 @@ assent: "2007-03-27"
 
 # Student Loan Scheme Amendment Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/13/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/13/en/2012-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 April 2012
 
 **Assent:** 27 March 2007
 
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
 This Act is administered by the Inland Revenue Department.
+
+<details><summary>Amendment history</summary>
+
+- Student Loan Scheme Amendment Act 2007: repealed, on 1 April 2012, pursuant to [section 225](../2011/62-student-loan-scheme-act-2011.md#DLM3180448) of the Student Loan Scheme Act 2011 (2011 No 62).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -1174,16 +1186,18 @@ The [Student Loan Scheme (Interest Rates Formulas) Regulations 2006](https://git
 
 Regulation [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/36-student-loan-scheme-interest-rates-formulas-regulations-2006.md) Regulation [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/36-student-loan-scheme-interest-rates-formulas-regulations-2006.md)
 
-**Legislative history**
+**Notes**
 
-13 November 2006 Introduction (Bill 92-1)
+### 1 General
 
-16 November 2006 First reading and referral to Education and Science Committee
+This is an eprint of the Student Loan Scheme Amendment Act 2007. The eprint incorporates all the amendments to the Act as at 1 April 2012. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
-26 February 2007 Reported from Education and Science Committee (Bill 92-2)
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
-20 March 2007 Second reading
+### 2 About this eprint
 
-21 March 2007 Committee of the whole House
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
-22 March 2007 Third reading
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Student Loan Scheme Act 2011 (2011 No 62): [section 225](../2011/62-student-loan-scheme-act-2011.md#DLM3180448)
