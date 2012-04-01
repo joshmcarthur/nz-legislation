@@ -9,9 +9,9 @@ assent: "1908-08-04"
 
 # Judicature Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/89-judicature-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/89-judicature-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/89/en/2012-02-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/89-judicature-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/89-judicature-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/89/en/2012-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 February 2012
+**Version as at:** 1 April 2012
 
 **Assent:** 4 August 1908
 
@@ -13702,7 +13702,7 @@ In this subpart, unless the context otherwise requires,—
 - (a) a charge created by an attachment order or deduction notice made under the [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722):
 - (b) a charge created by an attachment order made under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742):
 - (c) a deduction notice issued under the [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150):
-- (d) a deduction notice issued under [section 157](../1994/166-tax-administration-act-1994.md#DLM356984) of the Tax Administration Act 1994 (as applied by [section 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the Student Loan Scheme Act 1992):
+- (d) a deduction notice issued under [section 157](../1994/166-tax-administration-act-1994.md#DLM356984) of the Tax Administration Act 1994 (as applied by [section 193](../2011/62-student-loan-scheme-act-2011.md#DLM3180387) of the Student Loan Scheme Act 2011):
 - (e) a deduction from or adjustment to a benefit under [section 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964.
 
 (2) Subclause (3) applies if the liable party assigns or charges the liable party’s salary or wages before or after the making of the attachment order.
@@ -13712,6 +13712,12 @@ In this subpart, unless the context otherwise requires,—
 (4) [Section 84](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 does not apply to an attachment order under this rule.
 
 1947 No 16 [ss 84G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md), [84I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 17.35(1)(d): amended, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
+
+</details>
 
 <a id="DLM1819396"></a>
 
@@ -29242,7 +29248,7 @@ Date of notification in *Gazette*: 4 November 2010.
 
 ### 1 General
 
-This is a reprint of the Judicature Act 1908. The reprint incorporates all the amendments to the Act as at 25 February 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Judicature Act 1908. The reprint incorporates all the amendments to the Act as at 1 April 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -29254,7 +29260,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -29288,6 +29294,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 [High Court Amendment Rules (No 2) 2011](../../../secondary-legislation/pco-drafted/2011/351-high-court-amendment-rules-no-2-2011.md#DLM4047940) (SR 2011/351)
 
 [High Court Amendment Rules 2011](../../../secondary-legislation/pco-drafted/2011/350-high-court-amendment-rules-2011.md#DLM4048011) (SR 2011/350)
+
+Student Loan Scheme Act 2011 (2011 No 62): [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446)
 
 Judicature (Prescribed Rate of Interest) Order 2011 (SR 2011/177): [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/177-judicature-prescribed-rate-of-interest-order-2011.md)
 
