@@ -10,9 +10,9 @@ gazetted: "2011-08-25"
 
 # Social Security (Income and Cash Assets Exemptions) Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/287-social-security-income-and-cash-assets-exemptions-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/287-social-security-income-and-cash-assets-exemptions-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/287-social-security-income-and-cash-assets-exemptions-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/287/en/2012-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/287-social-security-income-and-cash-assets-exemptions-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/287-social-security-income-and-cash-assets-exemptions-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/287-social-security-income-and-cash-assets-exemptions-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/287/en/2012-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 March 2012
+**Version as at:** 1 April 2012
 
 Anand Satyanand, Governor-General
 
@@ -375,13 +375,13 @@ SR 2004/363 [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (1) This Part applies to payments for home-based education and care received by a caregiver on or after 18 November 2004.
 
-(2) Despite subclause (1), [regulation 21(2)(a)](#DLM3923810) (as amended on 17 February 2012 by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/4-social-security-income-and-cash-assets-exemptions-amendment-regulations-2012.md) of the Social Security (Income and Cash Assets Exemptions) Amendment Regulations 2012) applies only to payments for home-based education and care received by a caregiver on or after 22 September 2011.
+(2) *\[Revoked\]*
 
 SR 2004/363 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/363-social-security-income-exemption-home-based-care-regulations-2004.md)
 
 <details><summary>Amendment history</summary>
 
-- Regulation 20(2): inserted, on 17 February 2012, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/4-social-security-income-and-cash-assets-exemptions-amendment-regulations-2012.md) of the Social Security (Income and Cash Assets Exemptions) Amendment Regulations 2012 (SR 2012/4).
+- Regulation 20(2): revoked, on 1 April 2012, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/20-social-security-income-and-cash-assets-exemptions-amendment-regulations-no-2.md) of the Social Security (Income and Cash Assets Exemptions) Amendment Regulations (No 2) 2012 (SR 2012/20).
 
 </details>
 
@@ -393,7 +393,7 @@ SR 2004/363 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (2) For the purposes of subclause (1), the payment in respect of each child is the greater of—
 
-- (a) $3.27 per hour:
+- (a) $3.15 for payments received on or after 18 November 2004 but before the close of 31 March 2011, $3.27 per hour for payments received on or after 1 April 2011 but before the close of 31 March 2012, and $3.33 for payments received on or after 1 April 2012:
 - (b) the caregiver’s actual expenses per hour of providing home-based education and care to that child in accordance with the code of practice, verified by receipts and supporting documents needed to calculate those expenses provided by the caregiver in a form acceptable to the chief executive.
 
 (3) Any payment to which subclause (1) applies is not income for the purposes of the [Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md).
@@ -402,7 +402,7 @@ SR 2004/363 [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 <details><summary>Amendment history</summary>
 
-- Regulation 21(2)(a): amended, on 17 February 2012, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/4-social-security-income-and-cash-assets-exemptions-amendment-regulations-2012.md) of the Social Security (Income and Cash Assets Exemptions) Amendment Regulations 2012 (SR 2012/4).
+- Regulation 21(2)(a): replaced, on 1 April 2012, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/20-social-security-income-and-cash-assets-exemptions-amendment-regulations-no-2.md) of the Social Security (Income and Cash Assets Exemptions) Amendment Regulations (No 2) 2012 (SR 2012/20).
 
 </details>
 
@@ -959,7 +959,7 @@ Date of notification in *Gazette*: 25 August 2011.
 
 ### 1 General
 
-This is a reprint of the Social Security (Income and Cash Assets Exemptions) Regulations 2011. The reprint incorporates all the amendments to the regulations as at 30 March 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Social Security (Income and Cash Assets Exemptions) Regulations 2011. The reprint incorporates all the amendments to the regulations as at 1 April 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1001,5 +1001,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 [Social Security (Income and Cash Assets Exemptions) Amendment Regulations (No 3) 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/43-social-security-income-and-cash-assets-exemptions-amendment-regulations-no-3.md) (SR 2012/43)
+
+[Social Security (Income and Cash Assets Exemptions) Amendment Regulations (No 2) 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/20-social-security-income-and-cash-assets-exemptions-amendment-regulations-no-2.md) (SR 2012/20)
 
 [Social Security (Income and Cash Assets Exemptions) Amendment Regulations 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/4-social-security-income-and-cash-assets-exemptions-amendment-regulations-2012.md) (SR 2012/4)
