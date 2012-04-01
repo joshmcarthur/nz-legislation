@@ -9,9 +9,9 @@ assent: "1989-09-29"
 
 # Education Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2012-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2012-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2012
+**Version as at:** 1 April 2012
 
 **Assent:** 29 September 1989
 
@@ -14023,7 +14023,9 @@ The Registrar or other appropriate officer of an institution shall, if so requir
 
 **specified period** means any period specified in a notice under subsection (3)
 
-**student loan** and **student loan scheme** have the same meaning as they have in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the Student Loan Scheme Act 1992.
+**student loan** has the same meaning as in [section 4(1)](../2011/62-student-loan-scheme-act-2011.md#DLM3179936) of the Student Loan Scheme Act 2011
+
+**student loan scheme** has the same meaning as in [section 4(1)](../2011/62-student-loan-scheme-act-2011.md#DLM3179936) of the Student Loan Scheme Act 2011.
 
 (2) The purpose of this section is to facilitate the disclosure of information by institutions to the department, in order to verify—
 
@@ -14067,7 +14069,8 @@ The Registrar or other appropriate officer of an institution shall, if so requir
 - Section 226A: substituted, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 226A(1) **allowance**: amended, on 17 May 2006, by [section 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 - Section 226A(1) **benefit**: amended, on 1 July 2001, by [section 45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 226A(1) **student loan** and **student loan scheme**: added, on 1 November 1999, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/107-education-amendment-act-1999.md) of the Education Amendment Act 1999 (1999 No 107).
+- Section 226A(1) **student loan**: replaced, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
+- Section 226A(1) **student loan scheme**: replaced, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 226A(2)(a): amended, on 1 November 1999, by [section 2(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/107-education-amendment-act-1999.md) of the Education Amendment Act 1999 (1999 No 107).
 - Section 226A(2)(b): amended, on 1 November 1999, by [section 2(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/107-education-amendment-act-1999.md) of the Education Amendment Act 1999 (1999 No 107).
 - Section 226A(3)(a): amended, on 1 November 1999, by [section 2(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/107-education-amendment-act-1999.md) of the Education Amendment Act 1999 (1999 No 107).
@@ -15348,7 +15351,9 @@ Any fees paid by or on behalf of any student who withdraws from a programme or t
 
 **specified period** means any period specified in a notice under subsection (3)
 
-**student loan** and **student loan scheme** have the same meanings as they have in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the Student Loan Scheme Act 1992.
+**student loan** has the same meaning as in [section 4(1)](../2011/62-student-loan-scheme-act-2011.md#DLM3179936) of the Student Loan Scheme Act 2011
+
+**student loan scheme** has the same meaning as in [section 4(1)](../2011/62-student-loan-scheme-act-2011.md#DLM3179936) of the Student Loan Scheme Act 2011.
 
 (2) The purpose of this section is to facilitate the disclosure of information by governing bodies of private training establishments to the department, in order to verify—
 
@@ -15392,6 +15397,8 @@ Any fees paid by or on behalf of any student who withdraws from a programme or t
 <details><summary>Amendment history</summary>
 
 - Section 235F: inserted, on 30 August 2011, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 235F(1) **student loan**: replaced, on 1 April 2012, pursuant to [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
+- Section 235F(1) **student loan scheme**: replaced, on 1 April 2012, pursuant to [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 
 </details>
 
@@ -18667,9 +18674,9 @@ In this Part of this Act, unless the context otherwise requires,—
 
 **Secretary** means the chief executive of the Ministry
 
-**student loan** has the same meaning as it has in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the Student Loan Scheme Act 1992
+**student loan** has the same meaning as in [section 4(1)](../2011/62-student-loan-scheme-act-2011.md#DLM3179936) of the Student Loan Scheme Act 2011
 
-**student loan information** means information held by the Ministry for the purposes of the administration of the student loan scheme under the [Student Loan Scheme Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md).
+**student loan information** means information held by the Ministry for the purposes of the administration of the student loan scheme under the [Student Loan Scheme Act 2011](../2011/62-student-loan-scheme-act-2011.md#DLM3179903).
 
 <details><summary>Amendment history</summary>
 
@@ -18677,8 +18684,9 @@ In this Part of this Act, unless the context otherwise requires,—
 - Section 302 **Minister**: added, on 1 January 1992, by [section 2(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
 - Section 302 **Ministry**: added, on 1 January 1992, by [section 2(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
 - Section 302 **Secretary**: added, on 1 January 1992, by [section 2(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
-- Section 302 **student loan**: added, on 1 November 1999, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/107-education-amendment-act-1999.md) of the Education Amendment Act 1999 (1999 No 107).
+- Section 302 **student loan**: replaced, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 302 **student loan information**: added, on 1 November 1999, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/107-education-amendment-act-1999.md) of the Education Amendment Act 1999 (1999 No 107).
+- Section 302 **student loan information**: amended, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 
 </details>
 
@@ -19014,12 +19022,13 @@ The provisions of [section 226A](#DLM185127) apply to any secondary school as if
 
 (1) The Minister may, by notice in the *Gazette*, declare that any allowance to which [section 307AB](#DLM187003) applies is a bonded scholarship.
 
-(2) The effect of declaring an allowance to be a bonded scholarship is that, under [section 2A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the Student Loan Scheme Act 1992, the [Student Loan Scheme Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) applies to enable the recovery of money in accordance with the terms of the scholarship.
+(2) The effect of declaring an allowance to be a bonded scholarship is that, under [section 7](../2011/62-student-loan-scheme-act-2011.md#DLM3180068) of the Student Loan Scheme Act 2011, the [Student Loan Scheme Act 2011](../2011/62-student-loan-scheme-act-2011.md#DLM3179903) applies to enable the recovery of money in accordance with the terms of the scholarship.
 
 <details><summary>Amendment history</summary>
 
 - Section 307AC: inserted, on 17 May 2006, by [section 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 - Section 307AC(1): substituted, on 20 September 2007, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/52-education-amendment-act-2007.md) of the Education Amendment Act 2007 (2007 No 52).
+- Section 307AC(2): amended, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 307AC(2): amended, on 20 September 2007, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/52-education-amendment-act-2007.md) of the Education Amendment Act 2007 (2007 No 52).
 
 </details>
@@ -22933,7 +22942,7 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 ### Transitional provision in relation to Police vetting
 
-<a id="DLM6619302"></a>
+<a id="DLM6620002"></a>
 
 #### 75 Transitional provision in relation to Police vetting
 
@@ -22946,7 +22955,7 @@ Despite sections 78C, 78CA, 319D, and 319E of the Education Act 1989 (as substit
 
 ### Validations
 
-<a id="DLM6619304"></a>
+<a id="DLM6620004"></a>
 
 #### 76 Validation in respect of Part 20
 
@@ -22957,7 +22966,7 @@ The validity of any action of the Authority must be determined as if at all mate
   - (ii) did not contain the definition of **secondary school**, as repealed by section 52 of this Act; and
 - (b) every other reference in Part 20 of the Education Act 1989 to a **secondary school** were a reference to a **relevant school**, within the meaning of that term as inserted in section 246 of that Act by section 52 of this Act.
 
-<a id="DLM6619305"></a>
+<a id="DLM6620005"></a>
 
 #### 77 Validation in respect of change of proprietor of integrated school
 
@@ -23122,6 +23131,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 [Education (Freedom of Association) Amendment Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/80-education-freedom-of-association-amendment-act-2011.md) (2011 No 80)
 
 [Education Amendment Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) (2011 No 66)
+
+Student Loan Scheme Act 2011 (2011 No 62): [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446)
 
 [Education Amendment Act (No 3) 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) (2010 No 134)
 
