@@ -9,9 +9,9 @@ assent: "2006-11-07"
 
 # Insolvency Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/55-insolvency-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/55-insolvency-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/55-insolvency-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/55/en/2010-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/55-insolvency-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/55-insolvency-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/55-insolvency-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/55/en/2012-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2010
+**Version as at:** 1 April 2012
 
 **Assent:** 7 November 2006
 
@@ -117,11 +117,17 @@ In this Part and [Parts 2 to 7](#DLM385864), unless the context otherwise requir
 
 **spouse**, in relation to a person (**A**), includes a person with whom A has a de facto relationship (whether that person is of the same or a different sex as A) and a civil union partner
 
-**student loan balance** means a loan balance under the student loan scheme established by the [Student Loan Scheme Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
+**student loan balance** means a consolidated loan balance, as that term is defined in [section 4(1)](../2011/62-student-loan-scheme-act-2011.md#DLM3179936) of the Student Loan Scheme Act 2011
 
 **supervisor** means a person who is appointed under [section 345](#DLM387589).
 
 1967 No 54 [s 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 3 **student loan balance**: replaced, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
+
+</details>
 
 <a id="DLM385861"></a>
 
@@ -3859,7 +3865,7 @@ A person who obtained an order for costs against the bankrupt before adjudicatio
 - (aa) subject to [section 276(1)](#DLM387294), all untransferred amounts of an employee's payroll donations by an employer or PAYE intermediary under [section 24Q](../1994/166-tax-administration-act-1994.md#DLM2687906) of the Tax Administration Act 1994 during the 4 months before the adjudication:
 - (b) subject to [section 276(1)](#DLM387294), any holiday pay payable to an employee on the termination of his or her employment before, or because of, the adjudication:
 - (c) subject to [section 276(1)](#DLM387294), any compensation for redundancy owed to an employee that accrues before, or because of, the adjudication:
-- (d) subject to [section 276(1)](#DLM387294), amounts deducted by the bankrupt from the wages or salary of an employee in order to satisfy obligations of the employee (including amounts payable to the Commissioner of Inland Revenue in accordance with [section 163(1)](../1991/142-child-support-act-1991.md#DLM256575) of the Child Support Act 1991 and [section 167(2)](../1994/166-tax-administration-act-1994.md#DLM357456) of the Tax Administration Act 1994 as applied by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the Student Loan Scheme Act 1992):
+- (d) subject to [section 276(1)](#DLM387294), amounts deducted by the bankrupt from the wages or salary of an employee in order to satisfy obligations of the employee (including amounts payable to the Commissioner of Inland Revenue in accordance with [section 163(1)](../1991/142-child-support-act-1991.md#DLM256575) of the Child Support Act 1991 and [section 167(2)](../1994/166-tax-administration-act-1994.md#DLM357456) of the Tax Administration Act 1994 as applied by [section 70](../2011/62-student-loan-scheme-act-2011.md#DLM3180159) of the Student Loan Scheme Act 2011):
 - (e) subject to [section 276(1)](#DLM387294), any reimbursement or payment provided for, or ordered by, the Employment Relations Authority, the Employment Court, or the Court of Appeal under [section 123(1)(b)](../2000/24-employment-relations-act-2000.md#DLM60364) or [section 128](../2000/24-employment-relations-act-2000.md#DLM60371) of the Employment Relations Act 2000, to the extent that the reimbursement or payment does not relate to any matter set out in section 123(1)(c) of the Employment Relations Act 2000, in respect of wages or other money or remuneration lost during the 4 months before the adjudication:
 - (f) amounts that are preferential claims under [section 172(2) and (3)](#DLM386914):
 - (g) all amounts payable to the Commissioner of Inland Revenue in accordance with [section 167(2)](../1994/166-tax-administration-act-1994.md#DLM357456) of the Tax Administration Act 1994 as applied by [section 67](40-kiwisaver-act-2006.md#DLM379041) of the KiwiSaver Act 2006:
@@ -3885,6 +3891,7 @@ A person who obtained an order for costs against the bankrupt before adjudicatio
 <details><summary>Amendment history</summary>
 
 - Section 274(2)(aa): inserted, on 7 January 2010, by [section 863](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2179069) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 274(2)(d): amended, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 274(5)(b): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 274(5)(c): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 274(5)(d): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -7326,7 +7333,7 @@ The principal Act applies to any debtor who is admitted to the no asset procedur
 
 ### 1 General
 
-This is a reprint of the Insolvency Act 2006. The reprint incorporates all the amendments to the Act as at 1 November 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Insolvency Act 2006. The reprint incorporates all the amendments to the Act as at 1 April 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -7366,6 +7373,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Student Loan Scheme Act 2011 (2011 No 62): [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446)
 
 [Insolvency Amendment Act 2010](../2010/69-insolvency-amendment-act-2010.md#DLM3042600) (2010 No 69)
 
