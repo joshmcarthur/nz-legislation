@@ -10,9 +10,9 @@ gazetted: "2005-06-30"
 
 # Social Security (Long-term Residential Care) Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/183/en/2012-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/183/en/2012-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 March 2012
+**Version as at:** 1 April 2012
 
 Silvia Cartwright, Governor-General
 
@@ -165,11 +165,11 @@ For the purposes of [Part 4](https://github.com/joshmcarthur/nz-legislation/blob
 
 (1) A clothing allowance is payable on, or as soon as is practicable after, 1 April each year to both classes of persons specified in [section 154(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act.
 
-(2) The clothing allowance is $261.19.
+(2) The clothing allowance is $265.81.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 7(2): amended, on 1 April 2011, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/9-social-security-long-term-residential-care-amendment-regulations-2011.md) of the Social Security (Long-term Residential Care) Amendment Regulations 2011 (SR 2011/9).
+- Regulation 7(2): amended, on 1 April 2012, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/17-social-security-long-term-residential-care-amendment-regulations-no-2-2012.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2012 (SR 2012/17).
 
 </details>
 
@@ -562,12 +562,12 @@ For the purpose of paragraph (k) of the definition of income in [clause 5](https
 
 #### 12 Personal allowance
 
-The personal allowance defined in [section 136](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 is $41.64 per week.
+The personal allowance defined in [section 136](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 is $42.38 per week.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 12: substituted, on 1 April 2007, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/56-social-security-long-term-residential-care-amendment-regulations-2007.md) of the Social Security (Long-term Residential Care) Amendment Regulations 2007 (SR 2007/56).
-- Regulation 12: amended, on 1 April 2011, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/447-social-security-long-term-residential-care-amendment-regulations-no-4-2010.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 4) 2010 (SR 2010/447).
+- Regulation 12: amended, on 1 April 2012, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/17-social-security-long-term-residential-care-amendment-regulations-no-2-2012.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2012 (SR 2012/17).
 
 </details>
 
@@ -625,7 +625,7 @@ Date of notification in *Gazette*: 30 June 2005.
 
 ### 1 General
 
-This is a reprint of the Social Security (Long-term Residential Care) Regulations 2005. The reprint incorporates all the amendments to the regulations as at 30 March 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Social Security (Long-term Residential Care) Regulations 2005. The reprint incorporates all the amendments to the regulations as at 1 April 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -668,13 +668,11 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 [Social Security (Long-term Residential Care) Amendment Regulations (No 3) 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/44-social-security-long-term-residential-care-amendment-regulations-no-3-2012.md) (SR 2012/44)
 
+[Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/17-social-security-long-term-residential-care-amendment-regulations-no-2-2012.md) (SR 2012/17)
+
 [Social Security (Long-term Residential Care) Amendment Regulations 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/5-social-security-long-term-residential-care-amendment-regulations-2012.md) (SR 2012/5)
 
 [Social Security (Long-term Residential Care) Amendment Regulations (No 3) 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/180-social-security-long-term-residential-care-amendment-regulations-no-3-2011.md) (SR 2011/180)
-
-[Social Security (Long-term Residential Care) Amendment Regulations 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/9-social-security-long-term-residential-care-amendment-regulations-2011.md) (SR 2011/9)
-
-[Social Security (Long-term Residential Care) Amendment Regulations (No 4) 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/447-social-security-long-term-residential-care-amendment-regulations-no-4-2010.md) (SR 2010/447)
 
 [Social Security (Long-term Residential Care) Amendment Regulations (No 5) 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/485-social-security-long-term-residential-care-amendment-regulations-no-5-2010.md) (SR 2010/485)
 
