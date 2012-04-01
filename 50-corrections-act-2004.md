@@ -9,9 +9,9 @@ assent: "2004-06-03"
 
 # Corrections Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/50-corrections-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/50-corrections-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/50-corrections-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/50/en/2011-09-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/50-corrections-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/50-corrections-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/50-corrections-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/50/en/2012-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 September 2011
+**Version as at:** 1 April 2012
 
 **Assent:** 3 June 2004
 
@@ -4410,7 +4410,7 @@ The information referred to in [section 180A(1)](#DLM1275302) is, for each priso
 
 **discrepancy** has the same meaning as in [section 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993
 
-**student loan** has the meaning given to it by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the Student Loan Scheme Act 1992
+**student loan** has the meaning given to it by [section 4(1)](../2011/62-student-loan-scheme-act-2011.md#DLM3179936) of the Student Loan Scheme Act 2011
 
 **working day** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993.
 
@@ -4423,6 +4423,7 @@ The information referred to in [section 180A(1)](#DLM1275302) is, for each priso
 <details><summary>Amendment history</summary>
 
 - Section 180C: inserted, on 9 April 2008, by [section 5](../2008/24-corrections-social-assistance-amendment-act-2008.md#DLM1149894) of the Corrections (Social Assistance) Amendment Act 2008 (2008 No 24).
+- Section 180C(2) **student loan**: amended, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 
 </details>
 
@@ -6473,7 +6474,7 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 ### 1 General
 
-This is a reprint of the Corrections Act 2004. The reprint incorporates all the amendments to the Act as at 19 September 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Corrections Act 2004. The reprint incorporates all the amendments to the Act as at 1 April 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -6513,6 +6514,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Student Loan Scheme Act 2011 (2011 No 62): [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446)
 
 [Corrections (Use of Court Cells) Amendment Act 2009](../2009/60-corrections-use-of-court-cells-amendment-act-2009.md#DLM2581000) (2009 No 60)
 
