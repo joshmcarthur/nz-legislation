@@ -10,9 +10,9 @@ gazetted: "2006-06-01"
 
 # Commodity Levies (Navel Oranges) Order 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/133-commodity-levies-navel-oranges-order-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/133-commodity-levies-navel-oranges-order-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/133-commodity-levies-navel-oranges-order-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/133/en/2008-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/133-commodity-levies-navel-oranges-order-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/133-commodity-levies-navel-oranges-order-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/133-commodity-levies-navel-oranges-order-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/133/en/2012-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 September 2008
+**Version as at:** 1 April 2012
 
 Dame Sian Elias, Administrator of the Government
 
@@ -27,6 +27,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 The Commodity Levies (Navel Oranges) Order 2006 is administered by the Ministry of Agriculture and Forestry.
+
+<details><summary>Amendment history</summary>
+
+- Commodity Levies (Navel Oranges) Order 2006: revoked, on 1 April 2012, by [clause 31(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/12-commodity-levies-navel-oranges-order-2012.md) of the Commodity Levies (Navel Oranges) Order 2012 (SR 2012/12).
+
+</details>
 
 Pursuant to [section 4](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227326) of the Commodity Levies Act 1990, Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council, makes the following order.
 
@@ -517,13 +523,51 @@ Issued under the authority of the [Acts and Regulations Publication Act 1989](ht
 
 Date of notification in *Gazette*: 1 June 2006.
 
+**Commodity Levies (Navel Oranges) Order 2012**
+
+Jerry Mateparae, Governor-General
+
+**Order in Council**
+
+At Wellington this 20th day of February 2012
+
+Present:<br>His Excellency the Governor-General in Council
+
+Pursuant to section 4 of the Commodity Levies Act 1990, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister for Primary Industries given in accordance with sections 5 and 6 of that Act, makes the following order.
+
+**Order**
+
+<a id="DLM4409403"></a>
+
+#### 1 Title
+
+This order is the [Commodity Levies (Navel Oranges) Order 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/12-commodity-levies-navel-oranges-order-2012.md).
+
+#### 2 Commencement
+
+This order comes into force on 1 April 2012.
+
+### Mediation of disputes
+
+<a id="DLM4409406"></a>
+
+#### 31 Revocation and savings
+
+(1) The Commodity Levies (Navel Oranges) Order 2006 (SR 2006/133) is revoked.
+
+(2) Subclause (1) does not affect any liability for levies that arose under that order, and the liabilities continue to be enforceable as if that order had not been revoked.
+
+Michael Webster,<br>for Clerk of the Executive Council.
+
+Date of notification in *Gazette*: 23 February 2012.
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Commodity Levies (Navel Oranges) Order 2006. The reprint incorporates all the amendments to the Commodity Levies (Navel Oranges) Order 2006 as at 3 September 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Commodity Levies (Navel Oranges) Order 2006. The reprint incorporates all the amendments to the order as at 1 April 2012, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -533,7 +577,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -561,3 +605,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Commodity Levies (Navel Oranges) Order 2012 (SR 2012/12): [clause 31(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/12-commodity-levies-navel-oranges-order-2012.md)
