@@ -9,9 +9,9 @@ assent: "2001-09-19"
 
 # Accident Compensation Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2012-02-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2012-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 February 2012
+**Version as at:** 1 April 2012
 
 **Former title:** Injury Prevention, Rehabilitation, and Compensation Act 2001
 
@@ -3282,7 +3282,7 @@ If the Corporation determines under [section 107](#DLM101466) that a claimant ha
 - (f) [section 27Y](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 (as saved by [section 256(1)](../1991/142-child-support-act-1991.md#DLM257729) of the Child Support Act 1991) or [sections 71](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and [86A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964; or
 - (g) [sections 105](../1980/94-family-proceedings-act-1980.md#DLM41253), [110](../1980/94-family-proceedings-act-1980.md#DLM41263), [118](../1980/94-family-proceedings-act-1980.md#DLM41281), and [121](../1980/94-family-proceedings-act-1980.md#DLM41287) of the Family Proceedings Act 1980 (as saved by [section 259(1)](../1991/142-child-support-act-1991.md#DLM257735) of the Child Support Act 1991); or
 - (h) the [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150); or
-- (i) [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) or [section 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the Student Loan Scheme Act 1992; or
+- (i) [subparts 1 to 3](../2011/62-student-loan-scheme-act-2011.md#DLM3180098) and [5](../2011/62-student-loan-scheme-act-2011.md#DLM3180259) of Part 2 or [section 193](../2011/62-student-loan-scheme-act-2011.md#DLM3180387) of the Student Loan Scheme Act 2011; or
 - (ia) [subpart 1](../2006/40-kiwisaver-act-2006.md#DLM379030) of Part 3 of the KiwiSaver Act 2006; or
 - (j) [section 157](../1994/166-tax-administration-act-1994.md#DLM356984) of the Tax Administration Act 1994.
 
@@ -3293,6 +3293,7 @@ If the Corporation determines under [section 107](#DLM101466) that a claimant ha
 - Section 123(2)(ia): inserted, on 1 December 2006, by [section 231](../2006/40-kiwisaver-act-2006.md#DLM379482) of the KiwiSaver Act 2006 (2006 No 40).
 - Section 123(2)(b)(ii): repealed, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 - Section 123(2)(e): amended, on 13 February 2012, by [section 26](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3556289) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 123(2)(i): replaced, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 
 </details>
 
@@ -12367,8 +12368,6 @@ Despite [section 73(1)(d)](../2004/115-crown-entities-act-2004.md#DLM330308) of 
 
 see section 2
 
-<a id="DLM2728500"></a>
-
 #### 1 Title
 
 (1) This Act is the [Injury Prevention, Rehabilitation, and Compensation Amendment Act 2003](../2003/29-injury-prevention-rehabilitation-and-compensation-amendment-act-2003.md#DLM198324).
@@ -12376,8 +12375,6 @@ see section 2
 (2) In this Act, the Injury Prevention, Rehabilitation, and Compensation Act 2001 is called “the principal Act”.
 
 ## Part 1 Preliminary provisions
-
-<a id="DLM2728503"></a>
 
 #### 2 Commencement
 
@@ -12397,8 +12394,6 @@ The purpose of this Act is to—
 
 ## Part 2 Amendments to Injury Prevention, Rehabilitation, and Compensation Act 2001
 
-<a id="DLM2728507"></a>
-
 #### 4 New section 162 substituted
 
 (1) *Amendment(s) incorporated in the Act(s).*
@@ -12413,15 +12408,11 @@ The purpose of this Act is to—
 
 see section 2
 
-<a id="DLM2728516"></a>
-
 #### 1 Title
 
 (1) This Act is the [Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005](#DLM99493).
 
 (2) In this Act, the Injury Prevention, Rehabilitation, and Compensation Act 2001 is called “the principal Act”.
-
-<a id="DLM2728519"></a>
 
 #### 2 Commencement
 
@@ -12435,15 +12426,11 @@ see section 2
 
 ## Part 1 Substantive amendments to principal Act
 
-<a id="DLM2728549"></a>
-
 #### 20 New section 68 substituted
 
 (1) *Amendment(s) incorporated in the Act(s).*
 
 (2) To avoid doubt, the discretion under section 68(3) (as substituted by subsection (1)) applies only to the provision of entitlements for periods starting on or after the date on which this section comes into force.
-
-<a id="DLM2728555"></a>
 
 #### 36 Effect of agreement
 
@@ -12455,8 +12442,6 @@ see section 2
 - (b) immediately before the commencement of this section, were receiving weekly compensation for that incapacity or subsequent incapacity.
 
 (3) Persons to whom this section applies are entitled to continue receiving weekly compensation as if subsection (1) had not been enacted.
-
-<a id="DLM2728561"></a>
 
 #### 52 Regulations relating to definitions
 
@@ -12482,8 +12467,6 @@ see section 2
 
 (6) On the commencement of subsection (1), any regulations then in force under subsection (3) continue to have effect as if they were made under section 322(1) of the principal Act.
 
-<a id="DLM2728574"></a>
-
 #### 60 Further amendments to principal Act
 
 (1) *Amendment(s) incorporated in the Act(s).*
@@ -12498,13 +12481,9 @@ see section 2
 
 see section 2
 
-<a id="DLM2728591"></a>
-
 #### 1 Title
 
-This Act is the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007.
-
-<a id="DLM2728592"></a>
+This Act is the [Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405280).
 
 #### 2 Commencement
 
@@ -12516,19 +12495,13 @@ This Act amends the Injury Prevention, Rehabilitation, and Compensation Act 2001
 
 ## Part 2 Transitional provisions
 
-<a id="DLM2728593"></a>
-
 #### 14 Transfer of assets and liabilities to Work Account
 
 All assets and liabilities of the Employers' Account and the Self-Employed Work Account (as they were immediately before the commencement of this Act) are, on the commencement of this Act, transferred to the Work Account.
 
-<a id="DLM2728594"></a>
-
 #### 15 Sections 330 and 331 do not apply to making of regulations for Work Account for 2007–08 tax year
 
 Sections 330 and 331 do not apply to the making of regulations in relation to the Work Account for the 2007–08 tax year.
-
-<a id="DLM2728595"></a>
 
 #### 16 Payment of levies payable before 1 April 2007
 
@@ -12543,13 +12516,9 @@ Amounts of levy that were, or become, payable to the Employers' Account and the 
 
 see section 2
 
-<a id="DLM2728598"></a>
-
 #### 1 Title
 
-This Act is the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008.
-
-<a id="DLM2728599"></a>
+This Act is the [Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1106382).
 
 #### 2 Commencement
 
@@ -12570,8 +12539,6 @@ This Act amends the Injury Prevention, Rehabilitation, and Compensation Act 2001
 
 ## Part 1 Amendments to principal Act
 
-<a id="DLM2729512"></a>
-
 #### 10 Personal injury caused by work-related gradual process, disease, or infection
 
 (1)–(6) *Amendment(s) incorporated in the Act(s).*
@@ -12583,8 +12550,6 @@ This Act amends the Injury Prevention, Rehabilitation, and Compensation Act 2001
 
 (8) Claims referred to in subsection (7) must be determined in accordance with section 30 as it was immediately before the commencement of this section.
 
-<a id="DLM2729519"></a>
-
 #### 20 Disentitlement for wilfully self-inflicted personal injuries and suicide
 
 (1) *Amendment(s) incorporated in the Act(s).*
@@ -12592,8 +12557,6 @@ This Act amends the Injury Prevention, Rehabilitation, and Compensation Act 2001
 (2) To avoid doubt, any claimant who was, at any time before this section came into force, disentitled under section 119(1) remains disentitled.
 
 ## Part 2 Further amendment to principal Act and regulations, and additional transitional provision
-
-<a id="DLM2729522"></a>
 
 #### 33 Schedule 1 amended
 
@@ -12606,8 +12569,6 @@ This Act amends the Injury Prevention, Rehabilitation, and Compensation Act 2001
 - (a) claimants who are entitled to the relevant weekly compensation on or after the commencement of this section; and
 - (b) weekly compensation payable for a period beginning on or after the commencement of this section.
 
-<a id="DLM2729533"></a>
-
 #### 35 Transitional provision for payment of levies and payment of penalties and interest due for unpaid levies
 
 The amendments in sections 21 to 23, 25, and 34 of this Act apply only in respect of an invoice or other appropriate document that is given to a person by the Corporation or an agent of the Corporation on or after 1 August 2008 in respect of any levy payable under the principal Act.
@@ -12618,13 +12579,9 @@ The amendments in sections 21 to 23, 25, and 34 of this Act apply only in respec
 
 see section 2
 
-<a id="DLM2795361"></a>
-
 #### 1 Title
 
 This Act is the [Accident Compensation Amendment Act 2010](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417500).
-
-<a id="DLM2795362"></a>
 
 #### 2 Commencement
 
@@ -12649,8 +12606,6 @@ This Act amends the Act that was previously called the Injury Prevention, Rehabi
 
 ### Validation
 
-<a id="DLM2798301"></a>
-
 #### 48 Validation of disclosure of information for assessment of levies
 
 (1) Every disclosure of the information specified in subsection (2) by the Commissioner of Inland Revenue to the Accident Compensation Corporation under section 85E of the Tax Administration Act 1994 that was made before the commencement of this section must be taken to be, and always to have been, lawful.
@@ -12666,13 +12621,9 @@ This Act amends the Act that was previously called the Injury Prevention, Rehabi
 
 ### Transitional provisions for levies
 
-<a id="DLM2795373"></a>
-
 #### 50 Transfer of assets and liabilities to Work Account
 
 All assets and liabilities of the Residual Claims Account as it was immediately before the commencement of this section are, on that commencement, transferred to the Work Account.
-
-<a id="DLM2795374"></a>
 
 #### 51 Sections 330 and 331 of principal Act do not apply to making of regulations for Earners' Account, Motor Vehicle Account, or Work Account
 
@@ -12680,8 +12631,6 @@ Sections 330 and 331 of the principal Act do not apply to the making of regulati
 
 - (a) the Earners' Account or the Work Account for the 2010–11 tax year:
 - (b) the Motor Vehicle Account (including the Motorcycle Safety levy) for the period that starts on 1 July 2010 and ends on 30 June 2011.
-
-<a id="DLM2795375"></a>
 
 #### 52 Levies continue to be payable
 
@@ -12697,21 +12646,15 @@ Sections 330 and 331 of the principal Act do not apply to the making of regulati
 
 ### Transitional provisions for other matters
 
-<a id="DLM3073861"></a>
-
 #### 53 Transitional provision for disentitlement for wilfully self-inflicted personal injuries and suicide
 
 To avoid doubt, this Act applies to disentitle a claimant for a wilfully self-inflicted personal injury, death, or suicide described in section 119 of the principal Act (as inserted by this Act) only if the personal injury was suffered or, as the case may be, the death or suicide occurred on or after the commencement of this section.
-
-<a id="DLM3073862"></a>
 
 #### 54 Transitional provision for disentitlement for certain imprisoned offenders
 
 (1) To avoid doubt, this Act applies to disentitle a claimant who suffers a personal injury in the circumstances described in section 122 of the principal Act (as substituted by this Act) only if the personal injury was suffered on or after the commencement of this section.
 
 (2) To avoid doubt, despite the amendment of section 122 of the principal Act by section 13 of this Act, section 122 of the principal Act (as it read immediately before the commencement of this section) continues to apply to a claimant who, before the commencement of this section, suffered a personal injury in the circumstances described in section 122 (as it so read).
-
-<a id="DLM3073863"></a>
 
 #### 55 Claims for personal injury including hearing loss that have been lodged but not decided
 
@@ -12723,8 +12666,6 @@ To avoid doubt, this Act applies to disentitle a claimant for a wilfully self-in
 
 (2) On or after the commencement of this section, the Corporation must make a decision on the claim in all respects as if section 8 of this Act had not been enacted.
 
-<a id="DLM3073864"></a>
-
 #### 56 Claims for work-related gradual process, disease, or infection that have been lodged but not decided
 
 (1) This section applies if, before the commencement of this section,—
@@ -12735,19 +12676,13 @@ To avoid doubt, this Act applies to disentitle a claimant for a wilfully self-in
 
 (2) On or after the commencement of this section, the Corporation must make a decision on the claim in all respects as if section 9 of this Act had not been enacted.
 
-<a id="DLM3073865"></a>
-
 #### 57 Assessment of vocational independence
 
 An assessment of a claimant's vocational independence that has been commenced, but not determined, before the commencement of this section must, on or after that commencement, be considered and determined in all respects as if sections 6(2), 11, and 47 (to the extent that it relates to clause 25 of Schedule 1 of the principal Act) of this Act had not been enacted.
 
-<a id="DLM3073866"></a>
-
 #### 58 Calculations of weekly earnings for weekly compensation
 
 To avoid doubt, sections 223(3)(c)(i) and clauses 33, 34, 35, 36, 38, 39, 41, and 42 of Schedule 1 of the principal Act (as amended by this Act) apply to the calculation of weekly earnings for the purposes of weekly compensation that is payable in respect of a period of incapacity that commences only on or after the commencement of this section.
-
-<a id="DLM3073867"></a>
 
 #### 59 Calculations of weekly compensation for loss of potential earning capacity
 
@@ -12758,8 +12693,6 @@ To avoid doubt, sections 223(3)(c)(i) and clauses 33, 34, 35, 36, 38, 39, 41, an
 
 (2) To avoid doubt, clause 47 of Schedule 1 of the principal Act (as amended by this Act) applies to the calculation of weekly compensation for loss of potential earning capacity in respect of a claimant to whom this section applies.
 
-<a id="DLM3073868"></a>
-
 #### 60 Special provision for claimant already entitled to receive weekly compensation for loss of potential earning capacity
 
 (1) This section applies to a claimant who is incapacitated before the commencement of this section and who is entitled to weekly compensation for loss of potential earning capacity immediately before that commencement.
@@ -12768,13 +12701,9 @@ To avoid doubt, sections 223(3)(c)(i) and clauses 33, 34, 35, 36, 38, 39, 41, an
 
 (3) However, if the calculation of weekly compensation for loss of potential earning capacity in respect of the claimant is, but for subsection (2) and section 59, more favourable to the claimant under clause 47(4) of Schedule 1 of the principal Act (as amended by this Act), then clause 47(4) applies despite subsection (2) and section 59.
 
-<a id="DLM3073869"></a>
-
 #### 61 Abatement of weekly compensation
 
 To avoid doubt, clause 49 of Schedule 1 of the principal Act (as amended by this Act) applies to the abatement of a claimant's weekly compensation in accordance with that clause and clause 51 of Schedule 1 of the principal Act in respect of a period of incapacity that commences only on or after the commencement of this section.
-
-<a id="DLM2795378"></a>
 
 #### 62 Members of ministerial advisory panels not entitled to compensation
 
@@ -12786,7 +12715,7 @@ To avoid doubt, clause 49 of Schedule 1 of the principal Act (as amended by this
 
 ### 1 General
 
-This is a reprint of the Accident Compensation Act 2001. The reprint incorporates all the amendments to the Act as at 13 February 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Accident Compensation Act 2001. The reprint incorporates all the amendments to the Act as at 1 April 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -12826,6 +12755,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Student Loan Scheme Act 2011 (2011 No 62): [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446)
 
 Summary Proceedings Amendment Act 2011 (2011 No 32): [section 26](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3556289)
 
