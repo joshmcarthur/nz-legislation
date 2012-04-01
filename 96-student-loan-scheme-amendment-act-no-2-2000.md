@@ -9,11 +9,23 @@ assent: "2000-12-14"
 
 # Student Loan Scheme Amendment Act (No 2) 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/96-student-loan-scheme-amendment-act-no-2-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/96-student-loan-scheme-amendment-act-no-2-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/96-student-loan-scheme-amendment-act-no-2-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/96/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/96-student-loan-scheme-amendment-act-no-2-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/96-student-loan-scheme-amendment-act-no-2-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/96-student-loan-scheme-amendment-act-no-2-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/96/en/2012-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 April 2012
 
 **Assent:** 14 December 2000
 
-This Act is administered in the Inland Revenue Department.
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+This Act is administered by the Inland Revenue Department.
+
+<details><summary>Amendment history</summary>
+
+- Student Loan Scheme Amendment Act (No 2) 2000: repealed, on 1 April 2012, pursuant to [section 225](../2011/62-student-loan-scheme-act-2011.md#DLM3180448) of the Student Loan Scheme Act 2011 (2011 No 62).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -49,18 +61,18 @@ Sections [4 to 12](#DLM84948) and [15](#DLM84980) apply in respect of the income
 
 > **collection** includes administration of a zero loan balance by the Commissioner for the purposes of determining whether the borrower is entitled to an interest write-off or interest reduction or refund under this Act.
 
-(2) Section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the principal Act is amended by omitting from paragraph [(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the definition of IRD loan balance the word “administration”, and substituting the word “collection”.
+(2) Section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the principal Act is amended by omitting from paragraph (b) of the definition of IRD loan balance the word “administration”, and substituting the word “collection”.
 
 <a id="DLM84951"></a>
 
 #### 5 Repayment obligation for borrowers who are non-resident for part of income year
 
-Section [35(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the principal Act is amended by repealing paragraph [(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), and substituting the following paragraphs:
+Section [35(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the principal Act is amended by repealing paragraph (b), and substituting the following paragraphs:
 
 > - (b) interest may be written off under sections 38A to 40 only if the interest is chargeable for a period when the borrower is or was a resident; and
 > - (c) for the purpose of calculating an interest write-off under section 38B, the reference in section 38B(1)(b) to $24,596 must be read as a reference to the following amount:
 >
->   ![Image](96-student-loan-scheme-amendment-act-no-2-2000/act_nzl_pub.2000_096_bdy_pt.1_s.5_gph.4_v2.jpg) $24,596 x d \_\_\_ 365.
+>   ![Image](96-student-loan-scheme-amendment-act-no-2-2000/act_nzl_pub.2000_096_bdy_pt.1_s.5_gph.4_v2.jpg) $24,596 × d/365
 >
 >   where d is the number of days in the period that the borrower is or was a resident.
 
@@ -209,25 +221,25 @@ The principal Act is amended by repealing section [59](https://github.com/joshmc
 
 #### 10 Changes in balance dates producing income year other than 12 months
 
-Section [61](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the principal Act is amended by inserting, after the formula in paragraph [(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), the expression “; and” and the following paragraph:
+Section [61](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the principal Act is amended by inserting, after the formula in paragraph (b), the expression “; and” and the following paragraph:
 
 > - (c) for the purpose of calculating an interest write-off under section 38B, the reference in section 38B(1)(b) to $24,596 must be read as a reference to the following amount:
 >
->   ![Image](96-student-loan-scheme-amendment-act-no-2-2000/act_nzl_pub.2000_096_bdy_pt.1_s.10_gph.5_v1.jpg) $24,596 x b \_\_\_ 365.
+>   ![Image](96-student-loan-scheme-amendment-act-no-2-2000/act_nzl_pub.2000_096_bdy_pt.1_s.10_gph.5_v1.jpg) $24,596 × b/365
 
 <a id="DLM84974"></a>
 
 #### 11 Disclosure of information
 
-(1) Section [62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the principal Act is amended by inserting, after subsection [(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), the following subsection:
+(1) Section [62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the principal Act is amended by inserting, after subsection (1), the following subsection:
 
 > (1A) For the purposes of subsection (2)(ab) and section 81(4)(g) of the Tax Administration Act 1994, **authorised person** includes the Secretary of Education, or any officer of the Ministry of Education who is authorised by the Secretary of Education to disclose or receive information under this section.
 
-(2) Section [62(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the principal Act is amended by inserting, after paragraph [(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), the following paragraph:
+(2) Section [62(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the principal Act is amended by inserting, after paragraph (a), the following paragraph:
 
 > - (ab) an authorised person from disclosing to another authorised person the information specified in subsection (2AA) for the purpose of enabling the Commissioner to determine a borrower's entitlement to a full interest write-off under section 38A or section 38B; or.
 
-(3) Section [62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the principal Act is amended by inserting, after subsection [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), the following subsection:
+(3) Section [62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the principal Act is amended by inserting, after subsection (2), the following subsection:
 
 > (2AA) For the purposes of subsection (2)(ab), the information that may be disclosed is—
 >
@@ -242,7 +254,7 @@ Section [61](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/publi
 
 #### 12 Regulations
 
-(1) Section [87(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the principal Act is amended by inserting, after paragraph [(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), the following paragraph:
+(1) Section [87(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the principal Act is amended by inserting, after paragraph (b), the following paragraph:
 
 > - (ba) amending the income amount used in sections 35(2), 38B(1)(b), and 61(c) for calculating the full interest write-off:
 
@@ -275,7 +287,7 @@ In sections [15 to 17](#DLM84980), the [Tax Administration Act 1994](../1994/166
 
 #### 15 Annual income tax returns not required
 
-Section [33A(1)](../1994/166-tax-administration-act-1994.md#DLM351039) of the principal Act is amended by repealing paragraphs [(g)](../1994/166-tax-administration-act-1994.md#DLM351039) and [(h)](../1994/166-tax-administration-act-1994.md#DLM351039), and substituting the following paragraphs:
+Section [33A(1)](../1994/166-tax-administration-act-1994.md#DLM351039) of the principal Act is amended by repealing paragraphs (g) and (h), and substituting the following paragraphs:
 
 > - (g) is a person who, in an income year, has a nil IRD loan balance on the last day of the year; and
 > - (h) is not eligible to receive a full interest write-off under section 38B of the Student Loan Scheme Act 1992; and
@@ -327,22 +339,22 @@ The principal Act is amended by inserting, before section [86](../1994/166-tax-a
 
 <a id="DLM84991"></a>
 
-#### 18 Schedule [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) amended
+#### 18 Schedule 3 of Privacy Act 1993 amended
 
 Schedule [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) is amended by adding, to the second column of the item relating to the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342), the expression “, and 85D”.
 
-**Legislative history**
+**Notes**
 
-13 June 2000 Introduction (Bill 38-1)
+### 1 General
 
-25 July 2000 First reading and referral to Social Services Committee
+This is an eprint of the Student Loan Scheme Amendment Act (No 2) 2000. The eprint incorporates all the amendments to the Act as at 1 April 2012. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
-20 October 2000 Reported from Social Services Committee (Bill 38-2)
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
-9 November 2000 Second reading
+### 2 About this eprint
 
-14 November, 12 December 2000 Committee of the whole House (Bill 38-3)
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
-13 December 2000 Third reading
+### 3 List of amendments incorporated in this eprint (most recent first)
 
-14 December 2000 Royal assent
+Student Loan Scheme Act 2011 (2011 No 62): [section 225](../2011/62-student-loan-scheme-act-2011.md#DLM3180448)
