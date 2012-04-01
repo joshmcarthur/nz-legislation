@@ -10,9 +10,9 @@ gazetted: "2011-02-24"
 
 # War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/11-war-pensions-rates-of-pensions-lump-sum-payments-and-allowances-order-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/11-war-pensions-rates-of-pensions-lump-sum-payments-and-allowances-order-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/11-war-pensions-rates-of-pensions-lump-sum-payments-and-allowances-order-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/11/en/2011-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/11-war-pensions-rates-of-pensions-lump-sum-payments-and-allowances-order-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/11-war-pensions-rates-of-pensions-lump-sum-payments-and-allowances-order-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/11-war-pensions-rates-of-pensions-lump-sum-payments-and-allowances-order-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/11/en/2012-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 October 2011
+**Version as at:** 1 April 2012
 
 Anand Satyanand, Governor-General
 
@@ -27,6 +27,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 This order is administered by the New Zealand Defence Force.
+
+<details><summary>Amendment history</summary>
+
+- War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2011: revoked, on 1 April 2012, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/26-war-pensions-rates-of-pensions-lump-sum-payments-and-allowances-order-2012.md) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2012 (SR 2012/26).
+
+</details>
 
 Pursuant to [sections 74C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) and [75C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following order.
 
@@ -181,7 +187,7 @@ Date of notification in *Gazette*: 24 February 2011.
 
 ### 1 General
 
-This is a reprint of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2011. The reprint incorporates all the amendments to the order as at 18 October 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2011. The reprint incorporates all the amendments to the order as at 1 April 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -221,5 +227,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2012 (SR 2012/26): [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/26-war-pensions-rates-of-pensions-lump-sum-payments-and-allowances-order-2012.md)
 
 Subordinate Legislation (Confirmation and Validation) Act 2011 (2011 No 96): [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/96-subordinate-legislation-confirmation-and-validation-act-2011.md)
