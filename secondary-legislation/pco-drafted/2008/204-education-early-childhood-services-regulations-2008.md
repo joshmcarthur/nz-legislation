@@ -10,9 +10,9 @@ gazetted: "2008-07-10"
 
 # Education (Early Childhood Services) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/204/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/204/en/2012-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2011
+**Version as at:** 1 April 2012
 
 Anand Satyanand, Governor-General
 
@@ -181,7 +181,7 @@ Every application must be accompanied by a declaration made by the applicant set
 - (b) any history of health problems that may affect the service provider’s ability to comply with—
   - (i) any conditions of a licence that is issued; or
   - (ii) any obligations under these regulations:
-- (c) any sum of money (other than a student loan within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the Student Loan Scheme Act 1992) owed, or previously owed, to the Crown by—
+- (c) any sum of money (other than a student loan, as defined in [section 4(1)](../../../act/public/2011/62-student-loan-scheme-act-2011.md#DLM3179936) of the Student Loan Scheme Act 2011) owed, or previously owed, to the Crown by—
   - (i) each of those persons, in connection with the provision or receipt of educational services; or
   - (ii) any body corporate in which any of those persons were involved in the management, in connection with the provision or receipt of educational services:
 - (d) any adjudication of bankruptcy under the [Insolvency Act 2006](../../../act/public/2006/55-insolvency-act-2006.md#DLM385298):
@@ -190,6 +190,12 @@ Every application must be accompanied by a declaration made by the applicant set
   - (i) an application for a licence under these regulations or any of the regulations referred to in [section 319N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act has been refused; or
   - (ii) a licence issued under any of those regulations has been suspended or cancelled:
 - (g) any other matter the Secretary considers relevant and in respect of which the Secretary requires a declaration.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7(c): amended, on 1 April 2012, by [section 224](../../../act/public/2011/62-student-loan-scheme-act-2011.md#DLM3180447) of the Student Loan Scheme Act 2011 (2011 No 62).
+
+</details>
 
 <a id="DLM1412562"></a>
 
@@ -201,7 +207,7 @@ For the purpose of determining whether the individual who is the applicant and e
 - (b) any history of health problems that may affect the service provider’s ability to comply with—
   - (i) any conditions of a licence that is issued; or
   - (ii) any obligations under these regulations:
-- (c) any sum of money (other than a student loan within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the Student Loan Scheme Act 1992) owed, or previously owed, to the Crown by—
+- (c) any sum of money (other than a student loan, as defined in [section 4(1)](../../../act/public/2011/62-student-loan-scheme-act-2011.md#DLM3179936) of the Student Loan Scheme Act 2011) owed, or previously owed, to the Crown by—
   - (i) each of those persons, in connection with the provision or receipt of educational services; or
   - (ii) any body corporate in which any of those persons were involved in the management, in connection with the provision or receipt of educational services:
 - (d) any adjudication of bankruptcy under the [Insolvency Act 2006](../../../act/public/2006/55-insolvency-act-2006.md#DLM385298):
@@ -210,6 +216,12 @@ For the purpose of determining whether the individual who is the applicant and e
   - (i) an application for a licence under these regulations or any of the regulations referred to in [section 319N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act has been refused; or
   - (ii) a licence issued under any of these regulations has been suspended or cancelled:
 - (g) any other matter that the Secretary considers relevant.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8(c) amended, on 1 April 2012, by [section 224](../../../act/public/2011/62-student-loan-scheme-act-2011.md#DLM3180447) of the Student Loan Scheme Act 2011 (2011 No 62).
+
+</details>
 
 ### Additional requirements where application relates to certain kinds of licence
 
@@ -1487,7 +1499,7 @@ Date of notification in *Gazette*: 29 January 2009.
 
 ### 1 General
 
-This is a reprint of the Education (Early Childhood Services) Regulations 2008. The reprint incorporates all the amendments to the regulations as at 1 July 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Education (Early Childhood Services) Regulations 2008. The reprint incorporates all the amendments to the regulations as at 1 April 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1527,6 +1539,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Student Loan Scheme Act 2011 (2011 No 62): [section 224](../../../act/public/2011/62-student-loan-scheme-act-2011.md#DLM3180447)
 
 [Education (Early Childhood Services) Amendment Regulations 2011](../2011/198-education-early-childhood-services-amendment-regulations-2011.md#DLM3773545) (SR 2011/198)
 
