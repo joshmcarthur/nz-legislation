@@ -10,9 +10,9 @@ gazetted: "2011-02-24"
 
 # Social Security (Rates of Benefits and Allowances) Order 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/16-social-security-rates-of-benefits-and-allowances-order-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/16-social-security-rates-of-benefits-and-allowances-order-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/16-social-security-rates-of-benefits-and-allowances-order-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/16/en/2011-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/16-social-security-rates-of-benefits-and-allowances-order-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/16-social-security-rates-of-benefits-and-allowances-order-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/16-social-security-rates-of-benefits-and-allowances-order-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/16/en/2012-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 October 2011
+**Version as at:** 1 April 2012
 
 Anand Satyanand, Governor-General
 
@@ -27,6 +27,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 This order is administered by the Ministry of Social Development.
+
+<details><summary>Amendment history</summary>
+
+- Social Security (Rates of Benefits and Allowances) Order 2011: revoked, on 1 April 2012, by [clause 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
+
+</details>
 
 Pursuant to [sections 61H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and [61HA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 and [section 15](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM114207) of the New Zealand Superannuation and Retirement Income Act 2001, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following order.
 
@@ -266,7 +272,7 @@ Date of notification in *Gazette*: 24 February 2011.
 
 ### 1 General
 
-This is a reprint of the Social Security (Rates of Benefits and Allowances) Order 2011. The reprint incorporates all the amendments to the order as at 18 October 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Social Security (Rates of Benefits and Allowances) Order 2011. The reprint incorporates all the amendments to the order as at 1 April 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -278,7 +284,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -306,5 +312,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21): [clause 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md)
 
 Subordinate Legislation (Confirmation and Validation) Act 2011 (2011 No 96): [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/96-subordinate-legislation-confirmation-and-validation-act-2011.md)
