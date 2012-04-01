@@ -9,9 +9,23 @@ assent: "2003-11-25"
 
 # Student Loan Scheme Amendment Act (No 2) 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/124-student-loan-scheme-amendment-act-no-2-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/124-student-loan-scheme-amendment-act-no-2-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/124-student-loan-scheme-amendment-act-no-2-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/124/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/124-student-loan-scheme-amendment-act-no-2-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/124-student-loan-scheme-amendment-act-no-2-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/124-student-loan-scheme-amendment-act-no-2-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/124/en/2012-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 April 2012
 
 **Assent:** 25 November 2003
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+This Act is administered by the Inland Revenue Department.
+
+<details><summary>Amendment history</summary>
+
+- Student Loan Scheme Amendment Act (No 2) 2003: repealed, on 1 April 2012, pursuant to [section 225](../2011/62-student-loan-scheme-act-2011.md#DLM3180448) of the Student Loan Scheme Act 2011 (2011 No 62).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -27,13 +41,13 @@ This Act is the Student Loan Scheme Amendment Act (No 2) 2003.
 
 (1) This Act comes into force on the day on which it receives the Royal assent, except as provided in this section.
 
-(2) Section [8(1)](#DLM233700) and [(4)](#DLM232992) are treated as coming into force on 1 April 1997.
+(2) Section [8(1) and (4)](#DLM233700) are treated as coming into force on 1 April 1997.
 
 (3) Section [8(3)](#DLM233700) is treated as coming into force on 26 March 2003.
 
 <a id="DLM232991"></a>
 
-#### 3 [Student Loan Scheme Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
+#### 3 Student Loan Scheme Act 1992
 
 Sections [4 to 9](#DLM232992) amend the [Student Loan Scheme Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md).
 
@@ -47,7 +61,7 @@ Sections [4 to 9](#DLM232992) amend the [Student Loan Scheme Act 1992](https://g
 
 .
 
-(2) Subsection [(1)](#DLM232992) applies for pay periods ending on and after the date on which this Act receives the Royal assent.
+(2) Subsection (1) applies for pay periods ending on and after the date on which this Act receives the Royal assent.
 
 <a id="DLM232995"></a>
 
@@ -55,11 +69,11 @@ Sections [4 to 9](#DLM232992) amend the [Student Loan Scheme Act 1992](https://g
 
 (1) In section [17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), “Sections 18 to 25” is replaced by “Sections 17B to 25”.
 
-(2) Subsection [(1)](#DLM232995) applies for pay periods ending on and after the date on which this Act receives the Royal assent.
+(2) Subsection (1) applies for pay periods ending on and after the date on which this Act receives the Royal assent.
 
 <a id="DLM232996"></a>
 
-#### 6 New section [17B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) inserted
+#### 6 New section 17B inserted
 
 (1) After section [17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), the following is inserted:
 
@@ -67,11 +81,11 @@ Sections [4 to 9](#DLM232992) amend the [Student Loan Scheme Act 1992](https://g
 >
 > For the purpose of the application of the PAYE rules of the Income Tax Act 1994 under section 25 of this Act, the repayment code of any borrower in relation to any salary or wages is “SL”.
 
-(2) Subsection [(1)](#DLM232996) applies for pay periods ending on and after the date on which this Act receives the Royal assent.
+(2) Subsection (1) applies for pay periods ending on and after the date on which this Act receives the Royal assent.
 
 <a id="DLM232998"></a>
 
-#### 7 Section [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) replaced
+#### 7 Section 18 replaced
 
 (1) Section [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) is replaced by the following:
 
@@ -87,7 +101,7 @@ Sections [4 to 9](#DLM232992) amend the [Student Loan Scheme Act 1992](https://g
 > - (a) the borrower is required to have repayment deductions made under this Part from any amount paid to the borrower by way of salary or wages; and
 > - (b) the tax code prescribed by section NC 8(1) of the Income Tax Act 1994 for the borrower should be followed by the repayment code “SL” for the purpose of making a repayment deduction from salary or wages paid to the borrower.
 
-(2) Subsection [(1)](#DLM232998) applies for pay periods ending on and after the date on which this Act receives the Royal assent.
+(2) Subsection (1) applies for pay periods ending on and after the date on which this Act receives the Royal assent.
 
 <a id="DLM233700"></a>
 
@@ -105,9 +119,9 @@ Sections [4 to 9](#DLM232992) amend the [Student Loan Scheme Act 1992](https://g
 
 (4) In section [25(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), “and sections 143A(1)(d) and (e) and 143B(1)(d), and Part 9 (except section 146) of the Tax Administration Act 1994” is omitted.
 
-(5) Subsection [(2)](#DLM233700) applies for pay periods ending on and after the date on which this Act receives the Royal assent.
+(5) Subsection (2) applies for pay periods ending on and after the date on which this Act receives the Royal assent.
 
-(6) Subsection [(3)](#DLM233700) applies for the 2002-03 and subsequent income years.
+(6) Subsection (3) applies for the 2002-03 and subsequent income years.
 
 <a id="DLM233701"></a>
 
@@ -115,17 +129,27 @@ Sections [4 to 9](#DLM232992) amend the [Student Loan Scheme Act 1992](https://g
 
 (1) In section [44A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)—
 
-- (a) in the words preceding paragraph [(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), “interim” is inserted before “repayment”:
-- (b) in paragraph [(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), “residual” is inserted before “repayment”, where it first appears:
-- (c) in paragraph [(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), “interim” is inserted before “repayment”, where it second appears:
-- (d) in paragraph [(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), “residual” is inserted before “repayment”.
+- (a) in the words preceding paragraph (a), “interim” is inserted before “repayment”:
+- (b) in paragraph (a), “residual” is inserted before “repayment”, where it first appears:
+- (c) in paragraph (a), “interim” is inserted before “repayment”, where it second appears:
+- (d) in paragraph (b), “residual” is inserted before “repayment”.
 
 (2) In the definition of item “a” in section [44A(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), “residual” is inserted before “repayment”.
 
-(3) Subsections [(1)](#DLM233701) and [(2)](#DLM233701) apply to estimated interim repayment obligations arising in respect of the 1998-99 and subsequent income years.
+(3) Subsections (1) and (2) apply to estimated interim repayment obligations arising in respect of the 1998-99 and subsequent income years.
 
-**Legislative history**
+**Notes**
 
-18 November 2003 Divided from Taxation (Annual Rates, GST, Trans Tasman Imputation and Miscellaneous Provisions) Bill (Bill 60-2) as Bill 60-3C
+### 1 General
 
-19 November 2003 Third reading
+This is an eprint of the Student Loan Scheme Amendment Act (No 2) 2003. The eprint incorporates all the amendments to the Act as at 1 April 2012. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Student Loan Scheme Act 2011 (2011 No 62): [section 225](../2011/62-student-loan-scheme-act-2011.md#DLM3180448)
