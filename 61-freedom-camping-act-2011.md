@@ -9,11 +9,19 @@ assent: "2011-08-29"
 
 # Freedom Camping Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/61-freedom-camping-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/61-freedom-camping-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/61-freedom-camping-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/61/en/2011-08-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/61-freedom-camping-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/61-freedom-camping-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/61-freedom-camping-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/61/en/2012-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 April 2012
 
 **Assent:** 29 August 2011
 
 **Commencement:** see section 2
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Department of Conservation and the Department of Internal Affairs.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -281,34 +289,27 @@ Freedom camping is permitted in any local authority area unless it is restricted
 
 Freedom camping is permitted on any conservation land unless freedom camping is restricted or prohibited on the land—
 
-- (a) in accordance with 1 or more signs posted under [section 16](#DLM3742869); or
+- (a) *\[Repealed\]*
 - (b) in accordance with a freedom camping notice made under [section 17](#DLM3742870); or
 - (c) under a conservation Act or any other enactment.
+
+<details><summary>Amendment history</summary>
+
+- Section 15(a): repealed, on 1 April 2012, by [section 8](#DLM3742859).
+
+</details>
 
 <a id="DLM3742869"></a>
 
 #### 16 Freedom camping restriction and prohibition signs
 
-(1) The Director-General may, by erecting a sign, restrict or prohibit freedom camping on conservation land within 200 m of the sign.
+<details><summary>Amendment history</summary>
 
-(2) The sign must clearly describe, whether by words or symbols or both,—
+- Section 16: repealed, on 1 April 2012, by [section 8](#DLM3742859).
 
-- (a) that freedom camping is restricted within 200 m of the sign and the restrictions that apply; or
-- (b) that freedom camping is prohibited within 200 m of the sign.
+</details>
 
-(3) A sign must be clearly identified as a sign erected with the authority of the Director-General.
-
-(4) The Director-General may erect a sign under subsection (1) only if the Director-General is satisfied that restricting or prohibiting camping on the land is not inconsistent with—
-
-- (a) the purpose of any conservation Act relevant to the land; or
-- (b) any general policy, management strategy, or management plan made under a conservation Act relevant to the land.
-
-(5) Freedom camping on conservation land is also restricted or prohibited within 200 m of a sign that was erected before the commencement of this Act, but only if—
-
-- (a) the sign clearly describes, whether by words or symbols or both,—
-  - (i) that freedom camping is restricted and the restrictions that apply; or
-  - (ii) that freedom camping is prohibited; and
-- (b) the sign is clearly identified as a sign erected with the authority of the Director-General.
+*\[Repealed\]*
 
 <a id="DLM3742870"></a>
 
@@ -387,16 +388,12 @@ The Director-General must exercise the powers conferred on him or her under this
 - (c) makes preparations to freedom camp in a local authority area in breach of any prohibition or restriction in a bylaw made under [section 11](#DLM3742864) that applies to the area; or
 - (d) deposits waste, generated while freedom camping, in or on a local authority area other than into an appropriate waste receptacle; or
 - (e) fails or refuses to leave a local authority area when required to do so by an enforcement officer acting under [section 36](#DLM3742895); or
-- (f) freedom camps on conservation land within 200 m of a sign to which [section 16](#DLM3742869) applies—
-  - (i) that prohibits freedom camping; or
-  - (ii) in breach of any restrictions set out on the sign; or
+- (f) *\[Repealed\]*
 - (g) freedom camps on conservation land in breach of any prohibition or restriction in a freedom camping notice that applies to the land; or
 - (h) while freedom camping on conservation land,—
   - (i) interferes with or damages the land, its flora or fauna, or any structure on the land; or
   - (ii) deposits waste in or on the land (other than into an appropriate waste receptacle); or
-- (i) makes preparations to freedom camp on conservation land within 200 m of a sign to which [section 16](#DLM3742869) applies—
-  - (i) in breach of any restrictions set out on the sign; or
-  - (ii) where the sign prohibits freedom camping; or
+- (i) *\[Repealed\]*
 - (j) makes preparations to freedom camp on conservation land in breach of any prohibition or restriction in a freedom camping notice that applies to the land; or
 - (k) deposits waste, generated while freedom camping, in or on conservation land other than into an appropriate waste receptacle; or
 - (l) refuses to give information when required to do so by an enforcement officer under [section 35](#DLM3742894) or gives false or misleading information; or
@@ -418,6 +415,13 @@ The Director-General must exercise the powers conferred on him or her under this
 - (b) who incites any other person to do any act referred to in paragraph (a).
 
 (4) In this section, **waste receptacle** means a receptacle or facility that is provided by a local authority or the Department for the purposes of disposing of waste (for example, a rubbish bin, public toilet, or bulk waste disposal unit).
+
+<details><summary>Amendment history</summary>
+
+- Section 20(1)(f): repealed, on 1 April 2012, by [section 8](#DLM3742859).
+- Section 20(1)(i): repealed, on 1 April 2012, by [section 8](#DLM3742859).
+
+</details>
 
 <a id="DLM3742877"></a>
 
@@ -1332,18 +1336,49 @@ Name:
 | Whakatane District Council | Consolidated Bylaw 2007: Part 3—Public Places |  | 3.9.1(h) |  | Camps in public place other than in designated area or without permission or in breach of conditions |
 | Whangarei District Council | Public Places Bylaw 2005 |  | 19(b) |  | Camps in any public place without permission |
 
-**Legislative history**
+**Notes**
 
-2011-05-18 Introduction (Bill 306–1)
+### 1 General
 
-2011-06-09 First reading and referral to Local Government and Environment Committee
+This is a reprint of the Freedom Camping Act 2011. The reprint incorporates all the amendments to the Act as at 1 April 2012, as specified in the list of amendments at the end of these notes.
 
-2011-07-21 Reported from Local Government and Environment Committee (Bill 306–2)
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
-2011-08-11 Second reading
+### 2 Status of reprints
 
-2011-08-16 Committee of the whole House, third reading
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
 
-2011-08-29 Royal assent
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
 
-This Act is administered by the Department of Conservation and the Department of Internal Affairs.
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Freedom Camping Act 2011 (2011 No 61): [section 8](#DLM3742859)
