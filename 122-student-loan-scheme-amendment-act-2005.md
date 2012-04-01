@@ -9,9 +9,23 @@ assent: "2005-12-21"
 
 # Student Loan Scheme Amendment Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/122/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/122/en/2012-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 April 2012
 
 **Assent:** 21 December 2005
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+This Act is administered by the Inland Revenue Department.
+
+<details><summary>Amendment history</summary>
+
+- Student Loan Scheme Amendment Act 2005: repealed, on 1 April 2012, pursuant to [section 225](../2011/62-student-loan-scheme-act-2011.md#DLM3180448) of the Student Loan Scheme Act 2011 (2011 No 62).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -463,6 +477,18 @@ The principal Act is amended by repealing section [69](https://github.com/joshmc
 - (b) any secondary employment earnings paid to the borrower; and
 - (c) any extra emolument paid to the borrower.
 
-**Legislative history**
+**Notes**
 
-13 December 2005 Divided from Taxation (Annual Rates and Urgent Measures) Bill (Bill 1-2), third reading
+### 1 General
+
+This is an eprint of the Student Loan Scheme Amendment Act 2005. The eprint incorporates all the amendments to the Act as at 1 April 2012. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Student Loan Scheme Act 2011 (2011 No 62): [section 225](../2011/62-student-loan-scheme-act-2011.md#DLM3180448)
