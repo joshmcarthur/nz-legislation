@@ -9,11 +9,19 @@ assent: "2011-08-29"
 
 # Student Loan Scheme Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/62-student-loan-scheme-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/62/en/2011-08-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/62-student-loan-scheme-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/62/en/2012-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 April 2012
 
 **Assent:** 29 August 2011
 
 **Commencement:** see section 2
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Inland Revenue Department.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -3895,15 +3903,19 @@ Regulations made under [section 215](#DLM3180437) or [216](#DLM3180438) are regu
 
 #### 218 Transitional provisions concerning loan manager and loan advances
 
-(1) This Act and the [Student Loan Scheme Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) are subject to the transitional provisions set out in [Schedule 5](#DLM3180471).
-
-(2) This section and [Schedule 5](#DLM3180471) are repealed on 1 April 2012.
-
 2012-04-01
 
 [Student Loan Scheme Act 2011](#DLM3179903)
 
 see 218(2) above
+
+<details><summary>Amendment history</summary>
+
+- Section 218: repealed, on 1 April 2012, by section 218(2).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM3180442"></a>
 
@@ -3943,10 +3955,6 @@ This Act is subject to the savings and transitional provisions set out in [Sched
 #### 221 Amendments to this Act
 
 This Act is amended in the manner set out in [Schedule 7](#DLM3885577).
-
-2012-04-01
-
-[Student Loan Scheme Act 2011](#DLM3179903)
 
 2013-04-01
 
@@ -4265,33 +4273,11 @@ A borrower who makes an application under [section 25(1)(j)](#DLM3180088) must�
 
 [s 218](#DLM3180441)
 
-<a id="DLM3180472"></a>
+<details><summary>Amendment history</summary>
 
-#### 1 Provisions of this Act apply in place of Part 1 of Student Loan Scheme Act 1992
+- Schedule 5: repealed, on 1 April 2012, by [section 218(2)](#DLM3180441).
 
-(1) [Subpart 2 of Part 1](#DLM3180071), [subpart 4 of Part 4](#DLM3180354), [sections 173 to 175](#DLM3180364), [187](#DLM3180377), [188](#DLM3180378), [201](#DLM3180410), and [210 to 214](#DLM3180426), and this schedule apply, and [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the Student Loan Scheme Act 1992 does not apply, if—
-
-- (a) a person applies for a student loan between 31 December 2011 and 1 April 2012; or
-- (b) a person becomes a borrower between 31 December 2011 and 1 April 2012; or
-- (c) a loan advance is made or charged to a borrower between 31 December 2011 and 1 April 2012.
-
-(2) The [Student Loan Scheme Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) must be interpreted to give effect to subclause (1).
-
-<a id="DLM3180473"></a>
-
-#### 2 No interest charged by loan manager
-
-(1) The loan manager must not charge interest in relation to any loan advance made by the loan manager in accordance with this schedule.
-
-(2) Subclause (1) applies despite anything to the contrary in the [Student Loan Scheme Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md).
-
-<a id="DLM3180474"></a>
-
-#### 3 Borrower liable to repay
-
-(1) A borrower is liable to repay the total amount outstanding under a student loan in accordance with the [Student Loan Scheme Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) and the loan contract (*see* [section 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the Student Loan Scheme Act 1992).
-
-(2) Subclause (1) applies despite anything to the contrary in this schedule.
+</details>
 
 <a id="DLM3180475"></a>
 
@@ -5315,16 +5301,49 @@ Paragraph (c)(vii) of the definition of **personal income** in [regulation 2(1)]
 
 Paragraph (c)(v) of the definition of **spousal or partner's income** in [regulation 2(1)](../../../secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md#DLM259355): omit “within the meaning of section 2 of the Student Loan Scheme Act 1992” and substitute “as defined in section 4(1) of the Student Loan Scheme Act 2011”.
 
-**Legislative history**
+**Notes**
 
-2010-08-27 Introduction (Bill 198–1)
+### 1 General
 
-2010-10-14 First reading and referral to Finance and Expenditure Committee
+This is a reprint of the Student Loan Scheme Act 2011. The reprint incorporates all the amendments to the Act as at 1 April 2012, as specified in the list of amendments at the end of these notes.
 
-2011-07-20 Reported from Finance and Expenditure Committee (Bill 198–2)
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
-2011-08-16 Second reading, committee of the whole House, and third reading
+### 2 Status of reprints
 
-2011-08-29 Royal assent
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
 
-This Act is administered by the Inland Revenue Department.
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Student Loan Scheme Act 2011 (2011 No 62): [section 218(2)](#DLM3180441)
