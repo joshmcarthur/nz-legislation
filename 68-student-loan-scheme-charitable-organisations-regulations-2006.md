@@ -10,9 +10,9 @@ gazetted: "2006-03-30"
 
 # Student Loan Scheme (Charitable Organisations) Regulations 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/68-student-loan-scheme-charitable-organisations-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/68-student-loan-scheme-charitable-organisations-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/68-student-loan-scheme-charitable-organisations-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/68/en/2010-12-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/68-student-loan-scheme-charitable-organisations-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/68-student-loan-scheme-charitable-organisations-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/68-student-loan-scheme-charitable-organisations-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/68/en/2012-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 December 2010
+**Version as at:** 1 April 2012
 
 Silvia Cartwright, Governor-General
 
@@ -27,6 +27,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 These regulations are administered by the Inland Revenue Department.
+
+<details><summary>Amendment history</summary>
+
+- Student Loan Scheme (Charitable Organisations) Regulations 2006: revoked, on 1 April 2012, by [section 226(2)](../../../act/public/2011/62-student-loan-scheme-act-2011.md#DLM3180449) of the Student Loan Scheme Act 2011 (2011 No 62).
+
+</details>
 
 Pursuant to [section 87](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the Student Loan Scheme Act 1992, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -156,7 +162,7 @@ Date of notification in *Gazette*: 30 March 2006.
 
 ### 1 General
 
-This is a reprint of the Student Loan Scheme (Charitable Organisations) Regulations 2006. The reprint incorporates all the amendments to the regulations as at 21 December 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Student Loan Scheme (Charitable Organisations) Regulations 2006. The reprint incorporates all the amendments to the regulations as at 1 April 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -196,6 +202,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Student Loan Scheme Act 2011 (2011 No 62): [section 226(2)](../../../act/public/2011/62-student-loan-scheme-act-2011.md#DLM3180449)
 
 Taxation (GST and Remedial Matters) Act 2010 (2010 No 130): [section 187](../../../act/public/2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123609)
 
