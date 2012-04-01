@@ -10,9 +10,9 @@ gazetted: "1999-04-01"
 
 # Land Transport (Driver Licensing) Rule 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/100/en/2011-10-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/100/en/2012-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 October 2011
+**Version as at:** 1 April 2012
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
@@ -50,7 +50,7 @@ Pursuant to the [Land Transport Act 1998](../../../act/public/1998/110-land-tran
 - (b) the overseas issuing authority; or
 - (c) a translation service acceptable to the Agency
 
-**the Act** means the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612)
+**Act** means the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612)
 
 **Agency** means the New Zealand Transport Agency established under [section 93](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM228044) of the Land Transport Management Act 2003
 
@@ -73,7 +73,7 @@ Pursuant to the [Land Transport Act 1998](../../../act/public/1998/110-land-tran
 
 **Authority** means the Agency established by [section 66](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM227581) of the Land Transport Management Act 2003
 
-**class**, in relation to a driver licence, means a class of licence specified in [Schedule 3](#DLM282246)
+**class**, in relation to a driver licence, means a class of licence specified in [Schedule 3](#DLM4391100)
 
 **combination vehicle** means any motor vehicle (other than a special-type vehicle) with a trailer attached or that has any pivot points to allow any part of the chassis of the vehicle to move or rotate in relation to any other part of the chassis of the vehicle
 
@@ -114,7 +114,7 @@ Pursuant to the [Land Transport Act 1998](../../../act/public/1998/110-land-tran
 
 **guardian** has the same meaning as in [section 15](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317411) of the Care of Children Act 2004
 
-**highest class**, in relation to a driver licence, means the licence class with the highest number, other than Class 6, as set out in [Schedule 3](#DLM282246)
+**highest class**, in relation to a driver licence, means the licence class with the highest number, other than Class 6, as set out in [Schedule 3](#DLM4391100)
 
 **L**, when following a licence class number, is an abbreviation for a learner licence
 
@@ -243,7 +243,7 @@ but does not include any service specified as an exempt service in the Act or in
   - (v) a pedestrian-controlled lawnmower:
   - (vi) a pedestrian-controlled agricultural machine not propelled by mechanical power:
   - (vii) an article of furniture:
-  - (viii) an invalid wheel-chair not propelled by mechanical power:
+  - (viii) an invalid wheelchair not propelled by mechanical power:
   - (ix) any other contrivance specified by any other rule made under the Act not to be a vehicle for the purposes of this definition
 
 **vehicle recovery service** means the towing or carrying on any road of a motor vehicle, irrespective of the size or design of the towing or carrying vehicle, and whether or not the towing or carrying of the vehicle is carried out by a person intending to carry out repairs on the vehicle; but does not include—
@@ -383,9 +383,9 @@ The statement of the extent of the consultation that has been carried out in rel
 
 #### 7 Classes of licences
 
-(1) The classes of driver licences that may be issued are set out in column 1 of [Schedule 3](#DLM282246).
+(1) The classes of driver licences that may be issued are set out in column 1 of [Schedule 3](#DLM4391100).
 
-(2) The holder of a licence of a class specified in column 1 of [Schedule 3](#DLM282246) is authorised to drive a vehicle described in relation to that class of licence in column 2 of Schedule 3, and any other vehicle authorised in accordance with subclauses (3) to (6), in accordance with the conditions imposed by or under this rule.
+(2) The holder of a licence of a class specified in column 1 of [Schedule 3](#DLM4391100) is authorised to drive a vehicle described in relation to that class of licence in column 2 of Schedule 3, and any other vehicle authorised in accordance with subclauses (3) to (6), in accordance with the conditions imposed by or under this rule.
 
 (3) The holder of a Class 2 licence is authorised to drive a vehicle to which Class 1 relates.
 
@@ -666,7 +666,7 @@ A person is entitled to be issued with a restricted licence of the class specifi
   - (i) ride between the hours of 10 pm and 5 am; or
   - (ii) ride a motorcycle that has a total piston displacement exceeding 250 cm<sup>3</sup>; or
   - (iii) use the motorcycle to tow another vehicle; or
-  - (iv) carry another person on the motorcycle or in a sidecar attached to the motorcycle.
+  - (iv) carry another person on the motorcycle or in a sidecar attached to the motorcycle:
 - (c) in the case of a Class 6R licence, where the holder is riding a moped, the holder must not—
   - (i) ride between the hours of 10 pm and 5 am; or
   - (ii) carry another person on the moped or in a sidecar attached to the moped.
@@ -1386,7 +1386,7 @@ A theory test must be conducted by a licensing agent or a testing officer.
 
 (3) An applicant for a Class 1, 2, 3, 4, 5, or 6 licence must take the appropriate full licence test approved by the Agency in relation to the class of licence sought.
 
-(4) Except as provided in subclause (5) or [clause 53](#DLM281558), the applicant must, in accordance with [Schedule 3](#DLM282246), take the practical driving test in a vehicle to which the class of licence sought relates.
+(4) Except as provided in subclause (5) or [clause 53](#DLM281558), the applicant must, in accordance with [Schedule 3](#DLM4391100), take the practical driving test in a vehicle to which the class of licence sought relates.
 
 (5) An applicant may take the practical driving test in an appropriately configured or loaded vehicle of a class other than that to which the class of licence sought relates if the Agency approves the use of that other vehicle for the test.
 
@@ -1402,7 +1402,7 @@ A theory test must be conducted by a licensing agent or a testing officer.
 
 (1) An applicant for a Class 1 or Class 6 licence must pass the on-road safety test if he or she is referred for the test under [clause 44B](#DLM281527).
 
-(2) The applicant must take the test in a vehicle to which the class of licence sought relates in accordance with [Schedule 3](#DLM282246).
+(2) The applicant must take the test in a vehicle to which the class of licence sought relates in accordance with [Schedule 3](#DLM4391100).
 
 (3) If the applicant fails the test and his or her driver licence has expired or been revoked, a temporary driver licence issued under [section 24(3)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434553) of the Act may be made subject to the condition specified in [clause 16(1)(a)](#DLM281347).
 
@@ -1513,7 +1513,7 @@ A testing officer may terminate a practical driving test at any time during the 
 - (b) applying for a replacement licence under [clause 86](#DLM281961); or
 - (c) applying for a New Zealand driver licence of more than 1 class under [clause 89](#DLM281980),—
 
-is only required to complete 1 practical driving test if the applicant completes the appropriate practical driving test in a vehicle to which the highest class of licence sought relates in accordance with [Schedule 3](#DLM282246).
+is only required to complete 1 practical driving test if the applicant completes the appropriate practical driving test in a vehicle to which the highest class of licence sought relates in accordance with [Schedule 3](#DLM4391100).
 
 (2) A person who is applying for a Class 6 licence in addition to any other class or classes of licence must complete the appropriate practical driving test on a motorcycle, in addition to completing the appropriate practical driving test in relation to the other class or classes of licence sought.
 
@@ -1759,7 +1759,7 @@ A driver licence (other than a temporary driver licence) must have the following
 (4) An endorsement must be indicated on a driver licence in the following way:
 
 - (a) for all endorsements other than a driving instructor endorsement, by the appropriate single letter specified in [Schedule 4](#DLM282250):
-- (b) for a driving instructor endorsement, by the single letter specified in [Schedule 4](#DLM282250) followed by the appropriate driver licence class number specified in [Schedule 3](#DLM282246).
+- (b) for a driving instructor endorsement, by the single letter specified in [Schedule 4](#DLM282250) followed by the appropriate driver licence class number specified in [Schedule 3](#DLM4391100).
 
 <details><summary>Amendment history</summary>
 
@@ -2898,7 +2898,7 @@ An applicant for approval as a course provider must—
 
 A person must not drive, on a road, a motor vehicle that displays an “L” plate as specified in [clause 66](#DLM281586) unless that person—
 
-- (a) holds a learner licence of the class that relates to that vehicle in accordance with [Schedule 3](#DLM282246); or
+- (a) holds a learner licence of the class that relates to that vehicle in accordance with [Schedule 3](#DLM4391100); or
 - (b) immediately prior to driving has been, or is about to be, accompanying the person in paragraph (a) in accordance with [clause 16(1)(a)](#DLM281347); or
 - (c) holds a driving instructor or testing officer endorsement and is driving a vehicle used for purposes connected with that endorsement.
 
@@ -3224,7 +3224,7 @@ The green draft rule was released for selected industry consultation, focussing 
 
 Overseas best practice and New Zealand's international obligations have been taken into account in developing the rule, and the rule has been subjected to overseas peer review. Privacy, civil liberty, and human rights have also been addressed and both privacy and human rights impact assessments have been prepared and made available to the public.
 
-<a id="DLM282246"></a>
+<a id="DLM4391100"></a>
 
 ## Schedule 3 Classes of driver licence
 
@@ -3232,35 +3232,21 @@ Overseas best practice and New Zealand's international obligations have been tak
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3: substituted, on 1 June 2006, by [clause 40](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376139) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
+- Schedule 3: replaced, on 1 April 2012, by [clause 44](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956523) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
 
 </details>
 
 | **Licence classes** | **Motor vehicle to which licence relates** |
 | --- | --- |
-| Classes 1, 1L, and 1R | - (a) a motor vehicle (including a tractor but excluding a motorcycle) that has a gross laden weight of not more than 4 500 kg, or a combination vehicle that has a gross combined weight of not more than 4 500 kg<br>- (b) a motorised mobile home or self-propelled caravan that has a gross laden weight of not more than 6 000 kg, provided its on-road weight does not exceed 4 500 kg<br>- (c) a tradeperson's vehicle that has a gross laden weight of not more than 6 000 kg, provided its on-road weight does not exceed 4 500 kg |
-| Class 1 | - (a) a special-type vehicle that is a forklift or runs on rollers or self-laying tracks and has a gross laden weight of not more than 18 000 kg<br>- (b) a special-type vehicle that runs on wheels and has a gross laden weight of—<br>- (i) not more than 4 500 kg; or<br>- (ii) more than 4 500 kg but not more than 18 000 kg, if driven at a speed not exceeding 30 kph<br>- (c) any tractor with a gross laden weight of more than 4 500 kg but not more than 18 000 kg, if driven at a speed not exceeding 30 kph<br>- (d) a combination vehicle, consisting of a tractor towing a trailer, with a gross combined weight of not more than 25 000 kg, if it is being used in agricultural or land management operations and is driven at a speed not exceeding 30 kph |
-| Classes 2 and 2L | - (a) a rigid vehicle with a gross laden weight of more than 4 500 kg but not more than 18 000 kg<br>- (b) a combination vehicle (other than a combination vehicle that comes within paragraph (d) of the definition of Class 1 licence) that has a gross combined weight of not more than 12 000 kg<br>- (c) a combination vehicle (other than a combination vehicle that comes within paragraph (d) of the definition of Class 1 licence or paragraph (b) of this definition) consisting of a rigid vehicle (with a gross laden weight of not more than 18 000 kg) towing a light trailer<br>- (d) a rigid vehicle with a gross laden weight of more than 18 000 kg with not more than 2 axles<br>- (e) a tractor with a gross laden weight of more than 4 500 kg but not more than 18 000 kg, if driven at a speed exceeding 30 kph |
-| Class 2 | - (a) a special-type vehicle that is a forklift or runs on rollers or self-laying tracks and has a gross laden weight of more than 18 000 kg<br>- (b) a special-type vehicle that runs on wheels and has a gross laden weight of more than 4 500 kg but not more than 18 000 kg, if driven at a speed exceeding 30 kph<br>- (c) a special-type vehicle that runs on wheels and has a gross laden weight of more than 18 000 kg, if driven at a speed not exceeding 30 kph |
+| Classes 1L and 1R | - (a) a motor vehicle (including a tractor but excluding a motorcycle) that has a gross laden weight of not more than 4 500 kg, or a combination vehicle that has a gross combined weight of not more than 4 500 kg<br>- (b) a motorised mobile home or self-propelled caravan that has a gross laden weight of not more than 6 000 kg, provided its on-road weight does not exceed 4 500 kg<br>- (c) a tradeperson's vehicle that has a gross laden weight of not more than 6 000 kg, provided its on-road weight does not exceed 4 500 kg |
+| Class 1 | - (a) a special-type vehicle that is a forklift or runs on rollers or self-laying tracks and has a gross laden weight of not more than 18 000 kg<br>- (b) a special-type vehicle that runs on wheels and has a gross laden weight of—<br>- (i) not more than 6 000 kg; or<br>- (ii) more than 6 000 kg but not more than 18 000 kg, if driven at a speed not exceeding 30 kph<br>- (c) any tractor with a gross laden weight of not more than 6 000 kg<br>- (d) any tractor with a gross laden weight of more than 6 000 kg but not more than 18 000 kg, if driven at a speed not exceeding 30 kph<br>- (e) a combination vehicle, consisting of a tractor towing a trailer, with a gross combined weight of not more than 25 000 kg, if it is being used in agricultural or land management operations and is driven at a speed not exceeding 30 kph<br>- (f) a rigid vehicle with a gross laden weight of not more than 6 000 kg<br>- (g) a combination vehicle (other than a combination vehicle that comes within paragraph (d) of this definition) with a gross combined weight of not more than 6 000 kg |
+| Classes 2 and 2L | - (a) a rigid vehicle with a gross laden weight of more than 6 000 kg but not more than 18 000 kg<br>- (b) a combination vehicle (other than a combination vehicle that comes within paragraph (d) of the definition of Class 1 licence) that has a gross combined weight of more than 6 000 kg but not more than 12 000 kg<br>- (c) a combination vehicle (other than a combination vehicle that comes within paragraphs (d) or (f) of the definition of Class 1 licence or paragraph (b) of this definition) consisting of a rigid vehicle (with a gross laden weight of not more than 18 000 kg) towing a light trailer<br>- (d) a rigid vehicle with a gross laden weight of more than 18 000 kg with not more than 2 axles<br>- (e) a tractor with a gross laden weight of more than 6 000 kg but not more than 18 000 kg, if driven at a speed exceeding 30 kph |
+| Class 2 | - (a) a special-type vehicle that is a forklift or runs on rollers or self-laying tracks and has a gross laden weight of more than 18 000 kg<br>- (b) a special-type vehicle that runs on wheels and has a gross laden weight of more than 6 000 kg but not more than 18 000 kg, if driven at a speed exceeding 30 kph<br>- (c) a special-type vehicle that runs on wheels and has a gross laden weight of more than 18 000 kg, if driven at a speed not exceeding 30 kph |
 | Classes 3 and 3L | a combination vehicle (other than a combination vehicle that comes within paragraph (d) of the definition of Class 1 licence or paragraph (c) of the definition of Classes 2 and 2L licences) that has a gross combined weight of more than 12 000 kg but not more than 25 000 kg |
 | Classes 4 and 4L | - (a) a rigid vehicle (including a tractor) with a gross laden weight of more than 18 000 kg<br>- (b) a combination vehicle consisting of a rigid vehicle (with a gross laden weight of more than 18 000 kg) towing a light trailer |
-| Class 4 | a special-type vehicle that runs on wheels and has a gross laden weight of more than 18 000 kg if driven at a speed exceeding 30 kph |
+| Class 4 | a special-type vehicle that runs on wheels and has a gross laden weight of more than 18 000 kg, if driven at a speed exceeding 30 kph |
 | Classes 5 and 5L | a combination vehicle with a gross combined weight of more than 25 000 kg |
 | Classes 6, 6L, and 6R | a motorcycle, moped, or all-terrain vehicle |
-
-<details><summary>Amendment history</summary>
-
-- Schedule 3: amended, on 1 April 2010, by [clause 6(1)](../2010/51-land-transport-driver-licensing-amendment-rule-2010.md#DLM2740179) of the Land Transport (Driver Licensing) Amendment Rule 2010 (SR 2010/51).
-- Schedule 3: amended, on 1 April 2010, by [clause 6(2)](../2010/51-land-transport-driver-licensing-amendment-rule-2010.md#DLM2740179) of the Land Transport (Driver Licensing) Amendment Rule 2010 (SR 2010/51).
-- Schedule 3: amended, on 1 April 2010, by [clause 6(3)](../2010/51-land-transport-driver-licensing-amendment-rule-2010.md#DLM2740179) of the Land Transport (Driver Licensing) Amendment Rule 2010 (SR 2010/51).
-- Schedule 3: amended, on 1 April 2010, by [clause 6(4)](../2010/51-land-transport-driver-licensing-amendment-rule-2010.md#DLM2740179) of the Land Transport (Driver Licensing) Amendment Rule 2010 (SR 2010/51).
-- Schedule 3: amended, on 1 April 2010, by [clause 6(5)](../2010/51-land-transport-driver-licensing-amendment-rule-2010.md#DLM2740179) of the Land Transport (Driver Licensing) Amendment Rule 2010 (SR 2010/51).
-- Schedule 3: amended, on 1 April 2010, by [clause 6(6)](../2010/51-land-transport-driver-licensing-amendment-rule-2010.md#DLM2740179) of the Land Transport (Driver Licensing) Amendment Rule 2010 (SR 2010/51).
-- Schedule 3: amended, on 15 January 2009, by [clause 6(1)](../2009/1-land-transport-driver-licensing-amendment-rule-no-2-2008.md#DLM1783609) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2008 (SR 2009/1).
-- Schedule 3: amended, on 15 January 2009, by [clause 6(2)](../2009/1-land-transport-driver-licensing-amendment-rule-no-2-2008.md#DLM1783609) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2008 (SR 2009/1).
-- Schedule 3: amended, on 15 January 2009, by [clause 6(3)](../2009/1-land-transport-driver-licensing-amendment-rule-no-2-2008.md#DLM1783609) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2008 (SR 2009/1).
-
-</details>
 
 <a id="DLM282250"></a>
 
@@ -3486,7 +3472,7 @@ This rule is the [Land Transport (Driver Licensing) Amendment Rule 2011](../2011
 
 #### 45 Transitional provision
 
-A photographic driver licence issued by the Agency before the commencement of [clause 28](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956732) of this rule remains valid until the licence is renewed even if that format of the licence does not comply with the requirements of [clause 63](#DLM281581) of the principal rule (as amended by this rule).
+A photographic driver licence issued by the Agency before the commencement of clause 28 of this rule remains valid until the licence is renewed even if that format of the licence does not comply with the requirements of clause 63 of the principal rule (as amended by this rule).
 
 Dated at Wellington this 26th day of August 2011.
 
@@ -3498,7 +3484,7 @@ Date of notification in *Gazette*: 1 September 2011.
 
 ### 1 General
 
-This is a reprint of the Land Transport (Driver Licensing) Rule 1999. The reprint incorporates all the amendments to the rule as at 7 October 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Land Transport (Driver Licensing) Rule 1999. The reprint incorporates all the amendments to the rule as at 1 April 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
