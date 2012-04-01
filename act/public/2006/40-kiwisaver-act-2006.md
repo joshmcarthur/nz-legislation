@@ -9,9 +9,9 @@ assent: "2006-09-06"
 
 # KiwiSaver Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2011-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2012-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2011
+**Version as at:** 1 April 2012
 
 **Assent:** 6 September 2006
 
@@ -2327,7 +2327,7 @@ A person other than an employer (including a member of a KiwiSaver scheme) may m
 
 - (a) the total amount of combined tax and earner-related payments (within the meaning of the Income Tax Act 2007); and
 - (b) the total child support deductions; and
-- (c) the total student loan deductions; and
+- (c) the total salary or wage deductions made under the [Student Loan Scheme Act 2011](../2011/62-student-loan-scheme-act-2011.md#DLM3179903); and
 - (d) the total contributions deducted under [subpart 1](#DLM379030); and
 - (e) employer contributions that are not compulsory employer contributions.
 
@@ -2335,6 +2335,7 @@ A person other than an employer (including a member of a KiwiSaver scheme) may m
 
 - Section 98(2): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1512819) of the Income Tax Act 2007 (2007 No 97).
 - Section 98(3)(a): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1512819) of the Income Tax Act 2007 (2007 No 97).
+- Section 98(3)(c): replaced, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 98(3)(d): amended, on 1 April 2008, by [section 61](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107261) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 98(3)(e): added, on 1 April 2008, by [section 61](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107261) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
@@ -7000,7 +7001,7 @@ Unless the context otherwise requires, a reference (express or implied) to the d
 
 ### 1 General
 
-This is a reprint of the KiwiSaver Act 2006. The reprint incorporates all the amendments to the Act as at 1 October 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the KiwiSaver Act 2006. The reprint incorporates all the amendments to the Act as at 1 April 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -7040,6 +7041,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Student Loan Scheme Act 2011 (2011 No 62): [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446)
 
 Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63): [sections 210](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819777), [211](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389054)
 
