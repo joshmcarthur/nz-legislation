@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2012-02-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2012-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 February 2012
+**Version as at:** 1 April 2012
 
 **Assent:** 20 December 1994
 
@@ -611,7 +611,7 @@ for the purposes of 1 or more return periods; and, where the context permits, an
     - (CB) an amount required to be deducted under subpart 1 of [Part 3](../2006/40-kiwisaver-act-2006.md#DLM379029) of the KiwiSaver Act 2006:
     - (CC) an amount of short payment under [Part 3](../2006/40-kiwisaver-act-2006.md#DLM379029), subpart 3 of the KiwiSaver Act 2006 that relates to a compulsory employer contribution:
     - (CD) an amount of compulsory employer contributions unpaid, specified in a notice under [section 101I(5)](../2006/40-kiwisaver-act-2006.md#DLM1953601) of the KiwiSaver Act 2006:
-    - (D) a repayment deduction (as defined in section 2 of the Student Loan Scheme Act 1992), or an amount required to be deducted in accordance with [section 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the Student Loan Scheme Act 1992:
+    - (D) a salary or wage deduction (as defined in [section 4(1)](../2011/62-student-loan-scheme-act-2011.md#DLM3179936) of the Student Loan Scheme Act 2011), or an amount recovered in accordance with [section 193](../2011/62-student-loan-scheme-act-2011.md#DLM3180387) of that Act:
   - (iv) a credit of tax under a tax law:
   - (v) a tax of the general character described in any of paragraphs (i) to (iv)—
     - (A) that is imposed on or payable by a taxpayer in a country or territory other than New Zealand; or
@@ -623,17 +623,20 @@ for the purposes of 1 or more return periods; and, where the context permits, an
   - (vii) subject to paragraph (b), a civil penalty:
   - (viii) an amount of short payment under [Part 3](../2006/40-kiwisaver-act-2006.md#DLM379029), subpart 3 of the KiwiSaver Act 2006 that does not relate to a compulsory employer contribution:
   - (ix) financial support (as defined in section 2(1) of the Child Support Act 1991):
-  - (x) a repayment obligation (as defined in section 2 of the Student Loan Scheme Act 1992):
+  - (x) a pre-taxed repayment obligation, an other income repayment obligation, or an overseas-based repayment obligation (as those terms are defined in [section 4(1)](../2011/62-student-loan-scheme-act-2011.md#DLM3179936) of the Student Loan Scheme Act 2011):
   - (xi) a tax credit under [section 41A](#DLM351302):
   - (xii) is a tax prescribed in [section 173D](#DLM357939):
   - (xiii) the amount of a subsidy payable under [section RP 4](../2007/97-income-tax-act-2007.md#DLM1520507) of the Income Tax Act 2007 to a listed PAYE intermediary:
   - (xiv) a fee described in [section 226C](#DLM3997080):
 - (ab) for the purposes of the application of this Act in relation to a regulation made under [section CV 8](../2007/97-income-tax-act-2007.md#DLM1513101) of the Income Tax Act 2007, includes an Australian wine producer rebate:
 - (b) for the purposes of [section 4A](#DLM350116) and [Parts 7](#DLM354985), [8](#DLM355624), [8A](#DLM355922), [9](#DLM356110), [10](#DLM356976), and [11](#DLM358317), also includes a civil penalty:
-- (c) for the purpose of [sections 6](#DLM350134), [6A](#DLM350137) and [6B](#DLM350139), includes any revenue collected under, entitlements arising from or repayment obligations required by, the Inland Revenue Acts, any interest charged on a loan balance (as that term is defined in the [Student Loan Scheme Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)), and any contributions administered by the Commissioner under the [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371):
+- (c) for the purposes of [sections 6](#DLM350134), [6A](#DLM350137), and [6B](#DLM350139), includes—
+  - (i) revenue collected under, entitlements arising from, or amounts paid or payable under the Inland Revenue Acts; and
+  - (ii) loan interest charged on a loan balance (as those terms are defined in [section 4(1)](../2011/62-student-loan-scheme-act-2011.md#DLM3179936) of the Student Loan Scheme Act 2011); and
+  - (iii) contributions administered by the Commissioner under the [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371):
 - (ca) for the purpose of [Part 10B](#DLM357953), includes—
   - (i) financial support, as defined in [section 2(1)](../1991/142-child-support-act-1991.md#DLM253157) of the Child Support Act 1991; and
-  - (ii) a repayment obligation, as defined in section 2 of the Student Loan Scheme Act 1992; and
+  - (ii) a repayment obligation, as defined in [section 4(1)](../2011/62-student-loan-scheme-act-2011.md#DLM3179936) of the Student Loan Scheme Act 2011; and
   - (iii) a tax credit referred to in [section 41A](#DLM351302):
 - (cb) for the purposes of [sections 156 to 165](#DLM356978), includes a combined tax and earner-related payment:
 - (d) for the purpose of [sections 176](#DLM358332), [177](#DLM358340), and [177A to 177D](#DLM358350), means—
@@ -645,7 +648,7 @@ for the purposes of 1 or more return periods; and, where the context permits, an
     - (C) an amount payable by a payer, as defined in [section 153](../1991/142-child-support-act-1991.md#DLM256551) of the Child Support Act 1991, under [Part 10](../1991/142-child-support-act-1991.md#DLM256550) of that Act:
     - (CB) an amount of short payment under [Part 3](../2006/40-kiwisaver-act-2006.md#DLM379029), subpart 3 of the KiwiSaver Act 2006 that relates to a compulsory employer contribution:
     - (CC) an amount of compulsory employer contributions unpaid, specified in a notice under [section 101I(5)](../2006/40-kiwisaver-act-2006.md#DLM1953601) of the KiwiSaver Act 2006:
-    - (D) a repayment deduction, as defined in section 2 of the Student Loan Scheme Act 1992, or an amount required to be deducted in accordance with [section 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of that Act:
+    - (D) a salary or wage deduction (as defined in [section 4(1)](../2011/62-student-loan-scheme-act-2011.md#DLM3179936) of the Student Loan Scheme Act 2011) or an amount recovered in accordance with [section 193](../2011/62-student-loan-scheme-act-2011.md#DLM3180387) of that Act:
   - (iv) a tax prescribed in [section 173D](#DLM357939):
   - (v) interest imposed under [Part 7](#DLM354985):
   - (vi) a civil penalty:
@@ -655,7 +658,7 @@ for the purposes of 1 or more return periods; and, where the context permits, an
   - (vii) *\[Repealed\]*
   - (viii) financial support, as defined in [section 2(1)](../1991/142-child-support-act-1991.md#DLM253157) of the Child Support Act 1991:
   - (viiib) an amount of short payment under [Part 3](../2006/40-kiwisaver-act-2006.md#DLM379029), subpart 3 of the KiwiSaver Act 2006 that does not relate to a compulsory employer contribution:
-  - (ix) a repayment obligation, as defined in section 2 of the Student Loan Scheme Act 1992
+  - (ix) a pre-taxed repayment obligation, an other income repayment obligation, or an overseas-based repayment obligation (as those terms are defined in [section 4(1)](../2011/62-student-loan-scheme-act-2011.md#DLM3179936) of the Student Loan Scheme Act 2011)
 
 **tax advice document** is defined in [section 20B(3)](#DLM350419)
 
@@ -1022,8 +1025,10 @@ under the tax law
 - Section 3(1) **tax** paragraph (a)(iii)(CB): inserted, on 1 December 2006, by [section 231](../2006/40-kiwisaver-act-2006.md#DLM379482) of the KiwiSaver Act 2006 (2006 No 40).
 - Section 3(1) **tax** paragraph (a)(iii)(CC): inserted, on 1 April 2008, by [section 14(a)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107177) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 3(1) **tax** paragraph (a)(iii)(CD): inserted, on 1 April 2008, by [section 14(a)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107177) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 3(1) **tax** paragraph (a)(iii)(D): replaced, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 3(1) **tax** paragraph (a)(v)(A): substituted, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 430(g) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 3(1) **tax** paragraph (a)(viii): substituted, on 1 April 2008, by [section 14(b)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107177) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 3(1) **tax** paragraph (a)(x): replaced, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 3(1) **tax** paragraph (a)(xi): added, on 7 October 1998 (applying to 1999–2000 and subsequent income years), by [section 3(1)(c)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431922) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 3(1) **tax** paragraph (a)(xi): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **tax** paragraph (a)(xii): added, on 8 September 1999 (applying on or after 20 May 1999), by [section 58(1)](../1999/98-taxation-remedial-matters-act-1999.md#DLM39075) of the Taxation (Remedial Matters) Act 1999 (1999 No 98).
@@ -1032,10 +1037,9 @@ under the tax law
 - Section 3(1) **tax** paragraph (a)(xiv): added, on 29 August 2011, by [section 142(10)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388880) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 3(1) **tax** paragraph (ab): inserted, on 21 December 2005, by [section 9](../2005/121-taxation-urgent-measures-act-2005.md#DLM363018) of the Taxation (Urgent Measures) Act 2005 (2005 No 121).
 - Section 3(1) **tax** paragraph (ab): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 3(1) **tax** paragraph (c): added, on 10 October 2000 (applying on or after 1 October 1996), by [section 60(4)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70818) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 3(1) **tax** paragraph (c): amended, on 28 March 2007, by [section 44(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
-- Section 3(1) **tax** paragraph (c): amended, on 1 December 2006, by [section 231](../2006/40-kiwisaver-act-2006.md#DLM379482) of the KiwiSaver Act 2006 (2006 No 40).
+- Section 3(1) **tax** paragraph (c): replaced, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 3(1) **tax** paragraph (ca): inserted, on 17 October 2002 (applying to 2002–03 and subsequent income years), by [section 73(7)(a)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149586) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 3(1) **tax** paragraph (ca)(ii): amended, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 3(1) **tax** paragraph (ca)(iii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **tax** paragraph (cb): inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **tax** paragraph (d): added, on 10 October 2000 (applying to 2001–2002 and subsequent income years), by [section 60(4)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70818) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
@@ -1043,8 +1047,10 @@ under the tax law
 - Section 3(1) **tax** paragraph (d)(iii)(A): repealed (with effect on 30 June 2009 and applying for all income years beginning on or after 1 July 2009), on 6 October 2009, by [section 596(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401564) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 3(1) **tax** paragraph (d)(iii)(CB): inserted, on 1 April 2008, by [section 14(c)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107177) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 3(1) **tax** paragraph (d)(iii)(CC): inserted, on 1 April 2008, by [section 14(c)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107177) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 3(1) **tax** paragraph (d)(iii)(D): replaced, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 3(1) **tax** paragraph (d)(vii): repealed, on 27 March 2001 (applying on first day of 2001–02 income year), by [section 44(5)(b)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86442) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
 - Section 3(1) **tax** paragraph (d)(viiib): inserted, on 1 April 2008, by [section 14(d)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107177) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 3(1) **tax** paragraph (d)(ix): replaced, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 3(1) **tax advice document**: inserted, on 21 June 2005, by [section 120(5)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356020) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 3(1) **tax advisor**: inserted, on 21 June 2005, by [section 120(5)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356020) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 3(1) **tax agent**: substituted, on 19 December 2007, by [section 188(6)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172141) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -1148,7 +1154,7 @@ For example, a reference to paragraph (f) is to be construed as a reference to p
 - (b) deductions under the [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150); or
 - (bb) deductions under the [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371); or
 - (bc) amounts of compulsory employer contributions that must be paid under [Part 3](../2006/40-kiwisaver-act-2006.md#DLM379029), subpart 3A of the KiwiSaver Act 2006 to the Commissioner, including an amount of compulsory employer contributions unpaid, specified in a notice under [section 101I(5)](../2006/40-kiwisaver-act-2006.md#DLM1953601) of that Act; or
-- (c) repayment deductions or other deductions under the [Student Loan Scheme Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md),—
+- (c) salary or wage deductions under the [Student Loan Scheme Act 2011](../2011/62-student-loan-scheme-act-2011.md#DLM3179903),—
 
 where the relevant liabilities arise or are to be performed at the same time as the tax liabilities under the PAYE rules.
 
@@ -1193,6 +1199,7 @@ the relevant provision is to be read as if it referred with respect to both obje
 - Section 4A(3)(aa): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 4A(3)(bb): inserted, on 1 December 2006, by [section 231](../2006/40-kiwisaver-act-2006.md#DLM379482) of the KiwiSaver Act 2006 (2006 No 40).
 - Section 4A(3)(bc): inserted, on 1 April 2008, by [section 16](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107179) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 4A(3)(c): replaced, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 4A(4): substituted (with effect on 1 April 1997), on 23 September 1997, by [section 69(3)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412688) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 4A(4): amended (with effect on 30 June 2009), on 6 October 2009 (applying for all income years beginning on or after 1 July 2009), by [section 597(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401572) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 4A(4): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -4395,7 +4402,7 @@ For the purposes of [section 32E(2)(i)](#DLM1258114), when the person is part of
   - (iv) a source or sources other than those listed in subparagraphs (i) to (iiic) and the total amount derived is $200 or less; and
 - (b) derives a total of $200 or less of—
   - (i) income that is subject to the PAYE rules in relation to which the person's obligations under those rules are not met; and
-  - (ii) income that is subject to the PAYE rules and to a student loan repayment deduction under [sections 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) and [20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the Student Loan Scheme Act 1992, in relation to which the person's obligations under those rules are not met; and
+  - (ii) *\[Repealed\]*
   - (iii) income from employment from which the earner premium or earner levy is not withheld or deducted correctly; and
   - (iv) interest or a dividend that is resident passive income to which [section RE 3(1)(c)](../2007/97-income-tax-act-2007.md#DLM1520198) of the Income Tax Act 2007 applies (other than interest for which an RWT withholding certificate did not have to be prepared under [section 25(7)](#DLM350728)), from which RWT has been withheld at a rate other than that specified in—
     - (AA) *\[Repealed\]*
@@ -4418,7 +4425,7 @@ For the purposes of [section 32E(2)(i)](#DLM1258114), when the person is part of
   - (via) dividends if that person's annual gross income is more than $70,000; and
   - (vib) taxable Maori authority distributions if the person's annual gross income is more than $48,000; and
   - (vii) interest, dividends, or taxable Maori authority distributions, if the person is required to pay financial support in the tax year under the [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150); and
-  - (viii) interest, dividends, or taxable Maori authority distributions, if the person has an IRD loan balance (as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the Student Loan Scheme Act 1992), other than a balance of nil on the last day of the tax year, and income that is more than the student loan repayment threshold (as defined in section 2 of the Student Loan Scheme Act 1992) for that tax year; and
+  - (viii) *\[Repealed\]*
   - (ix) salary or wages from employment as an election day worker, if the worker has used the “EDW” tax code; and
   - (ixa) salary or wages from employment as a casual agricultural employee, if the employee has used the “CAE” tax code; and
   - (ixb) *\[Repealed\]*
@@ -4431,7 +4438,7 @@ For the purposes of [section 32E(2)(i)](#DLM1258114), when the person is part of
 - (d) is not issued a family notice of entitlement for any part of the tax year; and
 - (e) is not living in a marriage, civil union, or de facto relationship, with a person who is issued with a family notice of entitlement for any part of the tax year; and
 - (f) or the person with whom the natural person lives in a marriage, civil union, or de facto relationship, is not paid by the chief executive of the administering department a family assistance credit for which the amount of family credit abatement under [section MD 13](../2007/97-income-tax-act-2007.md#DLM1518553) of the Income Tax Act 2007 is greater than zero; and
-- (g) is a person who has a nil IRD loan balance on the last day of the tax year.
+- (g) *\[Repealed\]*
 - (h) *\[Repealed\]*
 - (i) *\[Repealed\]*
 - (j) *\[Repealed\]*
@@ -4492,7 +4499,7 @@ For the purposes of [section 32E(2)(i)](#DLM1258114), when the person is part of
 - Section 33A(1)(a)(iv): amended, on 1 July 2008, by [section 197(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172156) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 33A(1)(a)(iv): amended (with effect on 26 March 2003), on 25 November 2003 (applying for 2004–05 and subsequent income years), by [section 107(3)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232674) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 33A(1)(b)(i): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 33A(1)(b)(ii): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 33A(1)(b)(ii): repealed, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 33A(1)(b)(iii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 33A(1)(b)(iii): amended, on 1 April 2002, by [section 338](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104118) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
 - Section 33A(1)(b)(iv): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -4529,8 +4536,7 @@ For the purposes of [section 32E(2)(i)](#DLM1258114), when the person is part of
 - Section 33A(1)(b)(vib): amended, on 1 April 2009 (applying for 2009–10 income year and later income years), by [section 17(1)(j)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764945) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 33A(1)(b)(vii): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 33A(1)(b)(vii): amended, on 26 March 2003 (applying for 2004–05 and subsequent income years), by [section 90(3)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186703) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 33A(1)(b)(viii): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 33A(1)(b)(viii): amended, on 26 March 2003 (applying for 2004–05 and subsequent income years), by [section 90(3)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186703) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 33A(1)(b)(viii): repealed, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 33A(1)(b)(ixa): inserted, on 10 October 2000 (applying on and after 1 April 1999), by [section 61(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70820) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 33A(1)(b)(ixb): repealed (with effect on 1 April 2009), on 21 December 2010 (applying for 2009–10 and later income years), by [section 146(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3353326) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 33A(1)(b)(ixc): repealed (with effect on 1 April 2008), on 21 December 2010 (applying for 2008–09 and later income years), by [section 146(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3353326) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
@@ -4547,8 +4553,7 @@ For the purposes of [section 32E(2)(i)](#DLM1258114), when the person is part of
 - Section 33A(1)(f): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 33A(1)(f): amended, on 1 April 2007, by [section 3(2)](../2005/22-tax-administration-amendment-act-2005.md#DLM337734) of the Tax Administration Amendment Act 2005 (2005 No 22).
 - Section 33A(1)(f): amended, on 26 April 2005, by [section 3(1)](../2005/22-tax-administration-amendment-act-2005.md#DLM337734) of the Tax Administration Amendment Act 2005 (2005 No 22).
-- Section 33A(1)(g): substituted, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 33A(1)(g): amended, on 7 March 2010, by [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/3-student-loan-scheme-exemptions-and-miscellaneous-provisions-amendment-act-2010.md) of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).
+- Section 33A(1)(g): repealed, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 33A(1)(h): repealed, on 7 March 2010, by [section 28(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/3-student-loan-scheme-exemptions-and-miscellaneous-provisions-amendment-act-2010.md) of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).
 - Section 33A(1)(i): repealed, on 7 March 2010, by [section 28(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/3-student-loan-scheme-exemptions-and-miscellaneous-provisions-amendment-act-2010.md) of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).
 - Section 33A(1)(j): repealed (with effect on 1 April 2008), on 21 December 2010 (applying for 2008–09 and later income years), by [section 146(4)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3353326) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
@@ -5563,7 +5568,7 @@ An employer that is not required to furnish an employer monthly schedule electro
 
 (5A) The employer must furnish the Commissioner with the consolidated employer monthly schedule on or before 5 April 2000.
 
-(5B) The particulars required under subsection (4) do not include the name, tax file number, or any other particular relating to child support or student loan deductions made.
+(5B) The particulars required under subsection (4) do not include the name, tax file number, or any other particular relating to child support deductions made, or salary or wage deductions made under the [Student Loan Scheme Act 2011](../2011/62-student-loan-scheme-act-2011.md#DLM3179903).
 
 (6) Nothing in the employer monthly schedule requires information in relation to—
 
@@ -5593,6 +5598,7 @@ An employer that is not required to furnish an employer monthly schedule electro
 - Section 46(5)(f): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 46(5A): inserted, on 7 October 1998 (applying on and after 1 April 1999), by [section 19(2)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431950) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 46(5B): inserted, on 7 October 1998 (applying on and after 1 April 1999), by [section 19(2)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431950) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 46(5B): amended, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 46(6): amended, on 7 October 1998 (applying on and after 1 April 1999), by [section 19(3)(a)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431950) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 46(6)(c): repealed, on 7 October 1998 (applying on and after 1 April 1999), by [section 19(3)(b)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431950) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 46(7): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -8145,8 +8151,8 @@ tax credit + ((final instalment − parental tax credit) × 13 ÷ 14).
   - (i) the person is authorised by the New Zealand Customs Service to receive; and
   - (ii) relates to a person who is liable to pay financial support under the [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150); and
   - (iii) the Commissioner considers is not undesirable to disclose and is reasonably necessary for the purposes specified in [sections 280K](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) and [280L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996:
-- (g) communicating to any authorised person under [section 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the Student Loan Scheme Act 1992 any information required for the purpose specified in subsection (2) or (2A) of that section:
-- (gb) communicating to the chief executive of the New Zealand Customs Service under [section 62A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the Student Loan Scheme Act 1992 any information specified in subsection (2) of that section for the purpose set out in subsection (1) of that section:
+- (g) communicating to an authorised person under [section 207](../2011/62-student-loan-scheme-act-2011.md#DLM3180418) of the Student Loan Scheme Act 2011 any information specified in subsection (1) or (2) of that section in accordance with subsection (1) of that section:
+- (gb) communicating to the chief executive of the New Zealand Customs Service under [section 208](../2011/62-student-loan-scheme-act-2011.md#DLM3180423) of the Student Loan Scheme Act 2011 any information specified in subsection (2) of that section for the purpose set out in subsection (1) of that section:
 - (gc) communicating to any authorised person (as defined in [section 98(1)](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451274) of the Criminal Proceeds (Recovery) Act 2009) any information required for the purpose specified in subsection (2)(b) of that section:
 - (h) communicating to any officer or employee or agent of any of the State Services any information in relation to the processing of information, data, documents, or any other matter necessary for the effective administration of the Inland Revenue Acts (including all Acts at any time administered by or in the department) or any other function that may from time to time be lawfully conferred on the Commissioner:
 - (i) communicating to any person, or employee of that person, being a person engaged by the Commissioner for the performance of services necessary for the effective administration of the Inland Revenue Acts (including all Acts at any time administered by or in the department) or any other function that may from time to time be lawfully conferred on the Commissioner, such information as the Commissioner considers necessary for the performance of those services:
@@ -8192,7 +8198,7 @@ tax credit + ((final instalment − parental tax credit) × 13 ÷ 14).
 - (b) any person who by order of court has been appointed as guardian or manager of the estate of any person:
 - (c) any other person who by order of court administers the estate of any person.
 
-(7) In this section **tax or duty**, **taxes or duties**, and **tax and duty** include any financial support within the meaning of the [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150) and any amount payable under the [Student Loan Scheme Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md).
+(7) In this section **tax or duty**, **taxes or duties**, and **tax and duty** include any financial support within the meaning of the [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150) and any amount payable under the [Student Loan Scheme Act 2011](../2011/62-student-loan-scheme-act-2011.md#DLM3179903).
 
 (8) In this section,—
 
@@ -8235,9 +8241,8 @@ tax credit + ((final instalment − parental tax credit) × 13 ÷ 14).
 - Section 81(4)(fa): inserted, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
 - Section 81(4)(fb): inserted, on 1 November 2006, by [section 71](../2005/39-charities-act-2005.md#DLM345513) of the Charities Act 2005 (2005 No 39).
 - Section 81(4)(fc): inserted, on 8 August 2008, by [section 220(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172188) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 81(4)(g): amended, on 7 March 2010, by [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/3-student-loan-scheme-exemptions-and-miscellaneous-provisions-amendment-act-2010.md) of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).
-- Section 81(4)(g): amended, on 26 November 1998, by [section 27](../1998/107-taxation-tax-credits-trading-stock-and-other-remedial-matters-act-1998.md#DLM433492) of the Taxation (Tax Credits, Trading Stock, and Other Remedial Matters) Act 1998 (1998 No 107).
-- Section 81(4)(gb): inserted, on 28 March 2007, by [section 44(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 81(4)(g): replaced, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
+- Section 81(4)(gb): replaced, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 81(4)(gc): inserted, on 1 December 2009, by [section 216](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451473) of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
 - Section 81(4)(l): amended, on 29 August 2011, by [section 162(4)(c)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389011) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 81(4)(l): amended, on 7 October 1998 (applying on and after 1 April 1999), by [section 23(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431964) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
@@ -8259,6 +8264,7 @@ tax credit + ((final instalment − parental tax credit) × 13 ÷ 14).
 - Section 81(4)(t): added (with effect on 19 December 2007), on 6 October 2009, by [section 638(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401638) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 81(4)(u): added, on 21 December 2010, by [section 150](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123569) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 81(7): added (with effect on 1 April 1997), on 23 September 1997, by [section 71](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412690) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 81(7): amended, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 81(8): added, on 29 August 2011, by [section 162(5)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389011) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
 </details>
@@ -13395,12 +13401,13 @@ Nothing in this Part applies to—
 - (a) a person (other than an employer and the Commissioner) specified in [section 157A](#DLM357421) in relation to the person's obligations under a tax law specified in that section:
 - (b) a liable person in relation to child support (both as defined in the [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150)):
 - (bb) an employer in relation to amounts of compulsory employer contributions that must be paid under Part 3, [subpart 3A](../2006/40-kiwisaver-act-2006.md#DLM1233468) of the KiwiSaver Act 2006 to the Commissioner, including an amount of compulsory employer contributions unpaid, specified in a notice under [section 101I(5)](../2006/40-kiwisaver-act-2006.md#DLM1953601) of that Act:
-- (c) a borrower in relation to repayment obligation (both as defined in the [Student Loan Scheme Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)).
+- (c) a borrower in relation to repayment obligation (both as defined in the [Student Loan Scheme Act 2011](../2011/62-student-loan-scheme-act-2011.md#DLM3179903)).
 
 <details><summary>Amendment history</summary>
 
 - Section 120B: inserted, on 26 July 1996, by [section 36(1)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392989) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 120B(bb): inserted, on 1 April 2008, by [section 19](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107182) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 120B(c): amended, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 
 </details>
 
@@ -15243,7 +15250,7 @@ that is issued by the Commissioner in relation to an amount of tax withheld on t
 
 (1) A challenge to a disputable decision made by the Commissioner under—
 
-- (a) the [Student Loan Scheme Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), or any provision of this Act that applies in relation to an employer's obligation under the Student Loan Scheme Act 1992; and
+- (a) the [Student Loan Scheme Act 2011](../2011/62-student-loan-scheme-act-2011.md#DLM3179903), or any provision of this Act that applies in relation to an employer's obligation under the Student Loan Scheme Act 2011; and
 - (b) the [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150), or any provision of this Act that applies in relation to an employer's obligation under the Child Support Act 1991; and
 - (c) any other tax law, where that tax law or another tax law specifies that the disputable decision is to be determined by a Taxation Review Authority,—
 
@@ -15254,6 +15261,7 @@ is to be commenced, heard, and finally determined by a Taxation Review Authority
 <details><summary>Amendment history</summary>
 
 - Section 138S: inserted, on 1 October 1996, by [section 42](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392995) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 138S(1)(a): amended, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 
 </details>
 
@@ -16854,7 +16862,7 @@ A non-electronic filing penalty under [section 139AA](#DLM356131) is due and pay
   - (ii) non-resident passive income:
   - (iii) an employer’s superannuation contribution:
 - (d) a deduction of contribution that was payable under Part 3, [subpart 1](../2006/40-kiwisaver-act-2006.md#DLM379030) of the KiwiSaver Act 2006:
-- (e) *\[Repealed\]*
+- (e) a salary or wage deduction made under the [Student Loan Scheme Act 2011](../2011/62-student-loan-scheme-act-2011.md#DLM3179903):
 - (f) *\[Repealed\]*
 - (g) an amount of RSCT withheld:
 - (h) amounts of compulsory employer contributions that must be paid under Part 3, [subpart 3A](../2006/40-kiwisaver-act-2006.md#DLM1233468) of the KiwiSaver Act 2006 to the Commissioner, including an amount of compulsory employer contributions unpaid, specified in a notice under [section 101I(5)](../2006/40-kiwisaver-act-2006.md#DLM1953601) of that Act.
@@ -16890,7 +16898,7 @@ is liable on each occasion the person is convicted of that type of offence to—
 - Section 143A(5)(b): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 143A(5)(c): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 143A(5)(d): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 143A(5)(e): repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 143A(5)(e): replaced, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 143A(5)(f): repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 143A(5)(g): substituted, on 1 April 2008, by [section 262(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172254) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 143A(5)(h): added, on 1 April 2009, by [section 21](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107184) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
@@ -16918,7 +16926,7 @@ and does so—
 
 (2) A person who evades or attempts to evade the assessment or payment of tax by the person or another person under a tax law commits an offence against this Act.
 
-(3) *\[Repealed\]*
+(3) In this section, **tax** includes a repayment obligation as defined in [section 4(1)](../2011/62-student-loan-scheme-act-2011.md#DLM3179936) of the Student Loan Scheme Act 2011.
 
 (4) A person who is convicted of an offence against subsection (1) or subsection (2) is liable to—
 
@@ -16930,7 +16938,7 @@ and does so—
 
 - Section 143B: inserted, on 26 July 1996, by [section 43](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392996) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 143B(1)(a): amended, on 29 August 2011, by [section 184](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389032) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section 143B(3): repealed (with effect on 30 June 2009), on 6 October 2009 (applying for all income years beginning on or after 1 July 2009), by [section 688(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401685) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 143B(3): replaced, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 
 </details>
 
@@ -17221,13 +17229,17 @@ A natural person who is resident in New Zealand commits an offence against this 
 
 (4) The Commissioner may assess and impose civil penalties after a taxpayer has been prosecuted for an offence under this Act, whether or not the prosecution is successful.
 
-(5) If a shortfall penalty, other than under [section 141ED](#DLM1191236), has been imposed on a taxpayer for taking an incorrect tax position, the Commissioner may not subsequently prosecute the taxpayer for taking the incorrect tax position.
+(5) If a shortfall penalty, other than under [section 141ED](#DLM1191236), has been imposed on a taxpayer for taking an incorrect tax position, the Commissioner may not subsequently prosecute the taxpayer—
+
+- (a) under this Act for taking the incorrect tax position; or
+- (b) under the [Student Loan Scheme Act 2011](../2011/62-student-loan-scheme-act-2011.md#DLM3179903) for taking the incorrect tax position; or
+- (c) in relation to an obligation arising under the [Student Loan Scheme Act 2011](../2011/62-student-loan-scheme-act-2011.md#DLM3179903) for taking the incorrect tax position.
 
 <details><summary>Amendment history</summary>
 
 - Section 149: substituted, on 26 July 1996, by [section 43](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392996) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 149(2): amended, on 1 April 2008 (applying for tax positions taken on or after 1 April 2008), by [section 263(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172255) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 149(5): amended, on 1 April 2008 (applying for tax positions taken on or after 1 April 2008), by [section 263(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172255) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 149(5): replaced, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 
 </details>
 
@@ -17716,7 +17728,7 @@ but does not include money deposited in any account that is—
   - (i) [section 157](#DLM358330) of this Act; or
   - (ii) [section 43](../1985/141-goods-and-services-tax-act-1985.md#DLM84542) of the Goods and Services Tax Act 1985; or
   - (iii) [section 154](../1991/142-child-support-act-1991.md#DLM256562) of the Child Support Act 1991; or
-  - (iv) [section 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the Student Loan Scheme Act 1992; or
+  - (iv) [section 193](../2011/62-student-loan-scheme-act-2011.md#DLM3180387) of the Student Loan Scheme Act 2011; or
   - (v) another tax law specifying obligations in relation to withholdings or deductions of tax that operates by incorporating, or by reference to, [section 157](#DLM358330); and
 - (b) fails to comply with the Commissioner's notice,—
 
@@ -17730,6 +17742,7 @@ is liable to prosecution for an offence under [Part 9](#DLM356110) but is not li
 <details><summary>Amendment history</summary>
 
 - Section 157A: inserted, on 26 July 1996, by [section 46](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392999) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 157A(1)(a)(iv): replaced, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 
 </details>
 
@@ -19545,7 +19558,7 @@ If a double tax agreement exempts from tax any income derived before the date of
 - (c) *\[Repealed\]*
 - (d) cheque duty, as provided for in [section 77](../1971/51-stamp-and-cheque-duties-act-1971.md#DLM400676) of the Stamp and Cheque Duties Act 1971:
 - (e) financial support, as defined in section 2 of the Child Support Act 1991:
-- (f) a repayment obligation, as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the Student Loan Scheme Act 1992, if the borrower has elected a refund under [section 56(1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of that Act.
+- (f) a repayment obligation, as defined in [section 4(1)](../2011/62-student-loan-scheme-act-2011.md#DLM3179936) of the Student Loan Scheme Act 2011, if the borrower has chosen to receive a refund under [section 132](../2011/62-student-loan-scheme-act-2011.md#DLM3885563) of that Act.
 
 (6) This section applies to the direct crediting of a type of tax once an Order in Council has been promulgated specifying the date from which the type of tax may be refunded by direct credit.
 
@@ -19554,6 +19567,7 @@ If a double tax agreement exempts from tax any income derived before the date of
 - Section 184A: inserted, on 7 October 1998 (applying on and after 1 April 2000), by [section 41(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431994) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 184A(5): substituted, on 10 October 2000 (applying to 1999–2000 and subsequent income years), by [section 80(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70846) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 184A(5)(c): repealed, on 27 March 2001 (applying on 27 March 2001), by [section 56(1)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86455) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
+- Section 184A(5)(f): replaced, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 184A(6): added, on 8 September 1999 (applying on and after 8 September 1999), by [section 75(1)](../1999/98-taxation-remedial-matters-act-1999.md#DLM39094) of the Taxation (Remedial Matters) Act 1999 (1999 No 98).
 
 </details>
@@ -20515,7 +20529,7 @@ shall, unless the context otherwise requires, be deemed to be references to an o
 
 [Stamp Duty Abolition Act 1999](../1999/61-stamp-duty-abolition-act-1999.md#DLM29365)
 
-[Student Loan Scheme Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
+[Student Loan Scheme Act 2011](../2011/62-student-loan-scheme-act-2011.md#DLM3179903)
 
 Tax Administration Act 1994
 
@@ -20523,6 +20537,7 @@ Tax Administration Act 1994
 
 <details><summary>Amendment history</summary>
 
+- Schedule: amended, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 - Schedule: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Schedule: amended, on 1 December 2006, by [section 231](../2006/40-kiwisaver-act-2006.md#DLM379482) of the KiwiSaver Act 2006 (2006 No 40).
 - Schedule: amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
@@ -21316,6 +21331,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63): [sections 141–190](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388879)
+
+Student Loan Scheme Act 2011 (2011 No 62): [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446)
 
 [Tax Administration Amendment Act 2011](../2011/49-tax-administration-amendment-act-2011.md#DLM3558805) (2011 No 49)
 
