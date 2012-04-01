@@ -10,9 +10,9 @@ gazetted: "2003-12-18"
 
 # Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Regulations 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/388-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/388-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/388-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/388/en/2011-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/388-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/388-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/388-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/388/en/2012-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2011
+**Version as at:** 1 April 2012
 
 Dame Sian Elias, Administrator of the Government
 
@@ -278,13 +278,13 @@ In these regulations, unless the context otherwise requires,—
 - (a) a claimant visits or is visited by a medical practitioner who—
   - (i) is not a specialist; or
   - (ii) is a specialist but during the visit is not practising within a recognised branch of medicine included in his or her scope of practice; and
-- (b) any treatment received by the claimant during the visit is specified in the [Schedule](#DLM236570) under the heading “Medical practitioners' and nurses' costs”.
+- (b) any treatment received by the claimant during the visit is specified in the [Schedule](#DLM236570) under the heading “Medical practitioners', nurses', and nurse practitioners' costs”.
 
 (2) For each visit the Corporation is liable to pay—
 
 - (a) either—
-  - (i) $36.67, if the claimant is under 6 years old when the visit takes place; or
-  - (ii) $33.53, if the claimant is 6 years old or over when the visit takes place; plus
+  - (i) $37.40, if the claimant is under 6 years old when the visit takes place; or
+  - (ii) $34.20, if the claimant is 6 years old or over when the visit takes place; plus
 - (b) the amount specified for any treatment the claimant receives.
 
 (3) If the claimant receives 2 or more treatments at the same visit, for different injuries, the Corporation is liable to pay—
@@ -311,9 +311,10 @@ In these regulations, unless the context otherwise requires,—
 - Regulation 13(1)(a)(i): amended, on 19 September 2004, by [regulation 5(2)](../2004/318-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM287590) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2004 (SR 2004/318).
 - Regulation 13(1)(a)(ii): amended, on 19 September 2004, by [regulation 5(2)](../2004/318-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM287590) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2004 (SR 2004/318).
 - Regulation 13(1)(a)(ii): amended, on 19 September 2004, by [regulation 5(3)](../2004/318-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM287590) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2004 (SR 2004/318).
+- Regulation 13(1)(b): amended, on 1 April 2012, by [regulation 4(1)](../2012/11-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM4300660) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2012 (SR 2012/11).
 - Regulation 13(1)(b): amended, on 19 September 2004, by [regulation 5(4)](../2004/318-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM287590) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2004 (SR 2004/318).
-- Regulation 13(2)(a)(i): amended, on 1 October 2010, by [regulation 6(1)](../2010/329-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM3236133) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2010 (SR 2010/329).
-- Regulation 13(2)(a)(ii): amended, on 1 October 2010, by [regulation 6(2)](../2010/329-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM3236133) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2010 (SR 2010/329).
+- Regulation 13(2)(a)(i): amended, on 1 April 2012, by [regulation 4(2)](../2012/11-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM4300660) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2012 (SR 2012/11).
+- Regulation 13(2)(a)(ii): amended, on 1 April 2012, by [regulation 4(3)](../2012/11-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM4300660) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2012 (SR 2012/11).
 - Regulation 13(5)(a): amended, on 1 October 2010, by [regulation 6(3)](../2010/329-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM3236133) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2010 (SR 2010/329).
 - Regulation 13(5)(b): amended, on 1 October 2010, by [regulation 6(4)](../2010/329-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM3236133) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2010 (SR 2010/329).
 
@@ -326,11 +327,11 @@ In these regulations, unless the context otherwise requires,—
 (1) This regulation applies if—
 
 - (a) a claimant visits or is visited by a nurse; and
-- (b) any treatment received by the claimant during the visit is specified in the [Schedule](#DLM236570) under the heading “Medical practitioners' and nurses' costs”.
+- (b) any treatment received by the claimant during the visit is specified in the [Schedule](#DLM236570) under the heading “Medical practitioners', nurses', and nurse practitioners' costs”.
 
 (2) For each visit the Corporation is liable to pay—
 
-- (a) $15.72; plus
+- (a) $16.03; plus
 - (b) the amount specified for any treatment the claimant receives.
 
 (3) If the claimant receives 2 or more treatments at the same visit, for different injuries, the Corporation is liable to pay—
@@ -346,8 +347,9 @@ In these regulations, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Regulation 14(1)(b): amended, on 1 April 2012, by [regulation 5(1)](../2012/11-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM4300661) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2012 (SR 2012/11).
 - Regulation 14(1)(b): amended, on 19 September 2004, by [regulation 6](../2004/318-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM287591) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2004 (SR 2004/318).
-- Regulation 14(2)(a): amended, on 1 October 2010, by [regulation 7](../2010/329-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM3236134) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2010 (SR 2010/329).
+- Regulation 14(2)(a): amended, on 1 April 2012, by [regulation 5(2)](../2012/11-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM4300661) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2012 (SR 2012/11).
 
 </details>
 
@@ -360,13 +362,13 @@ In these regulations, unless the context otherwise requires,—
 - (a) a claimant visits or is visited by—
   - (i) a nurse; and
   - (ii) a medical practitioner described in [regulation 13(1)(a)](#DLM236530); and
-- (b) any treatment received by the claimant during the visit is specified in the [Schedule](#DLM236570) under the heading “Medical practitioners' and nurses' costs”.
+- (b) any treatment received by the claimant during the visit is specified in the [Schedule](#DLM236570) under the heading “Medical practitioners', nurses', and nurse practitioners' costs”.
 
 (2) For each combined visit the Corporation is liable to pay—
 
 - (a) either—
-  - (i) $39.81, if the claimant is under 6 years old when the visit takes place; or
-  - (ii) $36.67, if the claimant is 6 years old or over when the visit takes place; plus
+  - (i) $40.61, if the claimant is under 6 years old when the visit takes place; or
+  - (ii) $37.40, if the claimant is 6 years old or over when the visit takes place; plus
 - (b) the amount specified for any treatment the claimant receives.
 
 (3) If the claimant receives 2 or more treatments at the same combined visit, for different injuries, and the nurse and the medical practitioner worked together on each treatment, the Corporation is liable to pay—
@@ -396,9 +398,10 @@ In these regulations, unless the context otherwise requires,—
 
 - Regulation 15 heading: amended, on 19 September 2004, by [regulation 7(1)](../2006/18-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM367901) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2004 (SR 2004/318).
 - Regulation 15(1)(a)(ii): amended, on 19 September 2004, by [regulation 7(2)](../2004/318-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM287592) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2004 (SR 2004/318).
+- Regulation 15(1)(b): amended, on 1 April 2012, by [regulation 6(1)](../2012/11-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM4300662) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2012 (SR 2012/11).
 - Regulation 15(1)(b): amended, on 19 September 2004, by [regulation 7(3)](../2004/318-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM287592) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2004 (SR 2004/318).
-- Regulation 15(2)(a)(i): amended, on 1 October 2010, by [regulation 8(1)](../2010/329-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM3236135) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2010 (SR 2010/329).
-- Regulation 15(2)(a)(ii): amended, on 1 October 2010, by [regulation 8(2)](../2010/329-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM3236135) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2010 (SR 2010/329).
+- Regulation 15(2)(a)(i): amended, on 1 April 2012, by [regulation 6(2)](../2012/11-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM4300662) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2012 (SR 2012/11).
+- Regulation 15(2)(a)(ii): amended, on 1 April 2012, by [regulation 6(3)](../2012/11-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM4300662) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2012 (SR 2012/11).
 - Regulation 15(3): amended, on 19 September 2004, by [regulation 7(4)](../2004/318-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM287592) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2004 (SR 2004/318).
 - Regulation 15(4): amended, on 19 September 2004, by [regulation 7(5)](../2004/318-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM287592) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2004 (SR 2004/318).
 - Regulation 15(4)(b): amended, on 19 September 2004, by [regulation 7(5)](../2004/318-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM287592) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2004 (SR 2004/318).
@@ -406,6 +409,35 @@ In these regulations, unless the context otherwise requires,—
 - Regulation 15(4)(b)(ii): amended, on 19 September 2004, by [regulation 7(5)](../2004/318-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM287592) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2004 (SR 2004/318).
 - Regulation 15(6): amended, on 19 September 2004, by [regulation 7(6)](../2004/318-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM287592) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2004 (SR 2004/318).
 - Regulation 15(7): amended, on 19 September 2004, by [regulation 7(7)](../2004/318-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM287592) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2004 (SR 2004/318).
+
+</details>
+
+<a id="DLM4409102"></a>
+
+#### 15A Nurse practitioners' costs
+
+(1) This regulation applies if—
+
+- (a) a claimant visits or is visited by a nurse practitioner; and
+- (b) any treatment received by the claimant during the visit is specified in the Schedule under the heading “**Medical practitioners', nurses', and nurse practitioners' costs**”.
+
+(2) For each visit the Corporation is liable to pay—
+
+- (a) $29.34; plus
+- (b) the amount specified for any treatment the claimant receives.
+
+(3) If the claimant receives 2 or more treatments at the same visit, for different injuries, the Corporation is liable to pay—
+
+- (a) the amount specified for the most expensive treatment the claimant receives; plus
+- (b) 50% of the amount specified for each other treatment the claimant receives.
+
+(4) However, if at the same visit the claimant receives a treatment and a more comprehensive treatment for the same injury, the Corporation is liable to pay only the amount specified for the more comprehensive treatment.
+
+(5) The amount that the Corporation is liable to pay for the treatment under this regulation includes a contribution to the cost of the nurse practitioner using the most effective treatment materials available to the nurse practitioner having regard to the nature of the claimant's personal injury.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15A: inserted, on 1 April 2012, by [regulation 7](../2012/11-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM4300663) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2012 (SR 2012/11).
 
 </details>
 
@@ -590,6 +622,7 @@ All amounts specified or referred to in these regulations are inclusive of goods
 | DR6 | Non-metallic simple fillings | 63.58 |
 | DR7 | Non-metallic filling (more than 1 surface per tooth) | 125.73 |
 | DR8 | Rebonding tooth fragment | 96.19 |
+| DR9 | Complex reconstruction in complex resin, direct | 178.89 |
 |  | ***Prosthodontics*** |  |
 | DP1 | Partial denture (1 tooth) | 403.78 |
 | DP2 | Each additional tooth (all dentures) | 21.26 |
@@ -620,7 +653,6 @@ All amounts specified or referred to in these regulations are inclusive of goods
 | DC10 | Amalgam core | 63.58 |
 | DC11 | Cast post and core (metal or ceramic) | 204.45 |
 |  | *Crowns* |  |
-| DC12 | Complex reconstruction in composite resin, direct | 178.89 |
 | DC13 | Stainless steel crown | 81.47 |
 | DC14 | Acrylic jacket crown | 391.00 |
 | DC15 | All ceramic crown | 817.78 |
@@ -689,12 +721,13 @@ All amounts specified or referred to in these regulations are inclusive of goods
 | DY19 | Bleaching, 1 non-vital tooth (per treatment) | 184.00 |
 | DY20 | Pulp capping | 40.89 |
 | DY21 | Surgical decoronation | 429.33 |
+|  |  |  |
 | **Hyperbaric oxygen treatment costs** |  |  |
 | H1 | Neurological assay before recompression | 97.77 |
 | H2 | Neurological assay after recompression | 87.96 |
 | H3 | In-chamber treatment supervision, per hour | 102.21 |
 | H4 | Out-of-chamber treatment supervision, per hour | 50.09 |
-| **Medical practitioners' and nurses' costs** |  |  |
+| **Medical practitioners', nurses', and nurse practitioners' costs** |  |  |
 |  | ***Burn/abrasion*** |  |
 | MB1 | Treatment of burn less than 4 cm² | 34.22 |
 | MB2 | Treatment of burn at a single site greater than 4 cm² | 67.39 |
@@ -790,6 +823,7 @@ All amounts specified or referred to in these regulations are inclusive of goods
 | RB34 | Temporo-mandibular joints | 68.91 |
 | RB35 | Salivary gland | 59.72 |
 | RB37 | Pharynx | 59.72 |
+|  |  |  |
 |  | ***Chest, including breast*** |  |
 | RC05 | Thoracic inlet | 59.72 |
 | RC06 | Chest (1 view) | 59.72 |
@@ -815,7 +849,7 @@ All amounts specified or referred to in these regulations are inclusive of goods
 | RD10 | Contrast swallow (oesophagus only) | 468.58 |
 | RD11 | Contrast study upper GI tract | 468.58 |
 | RD13 | Small bowel meal | 468.58 |
-| RD14 | Small bowel enema (enteroclysis) | 788.54 |
+| RD14 | Small bowel enema (enteroclysis) | 785.54 |
 | RD15 | Contrast enema | 468.58 |
 | RD20 | Dynamic proctogram | 468.58 |
 | RD30 | ERCP | 468.58 |
@@ -934,11 +968,15 @@ All amounts specified or referred to in these regulations are inclusive of goods
 | SM3 | Extensor tendon, primary repair | 342.14 |
 | SM4 | Nail, simple removal of | 97.77 |
 | **Specified treatment providers' costs** |  |  |
+| POD3 | Abscess or haematoma: drainage with incision (with or without local anaesthetic agent) | 30.88 |
+| POD4 | Nail, simple removal of | 24.73 |
+| POD5 | Nail, wedge resection/removal of—requiring the use of digital anaesthesia | 102.91 |
 | TMT | All treatment | 25.02 |
 | X-RAY | X-ray services provided by chiropractor (maximum of 2 films per claimant per personal injury) | 15.64 |
 
 <details><summary>Amendment history</summary>
 
+- Schedule: amended, on 1 April 2012, by [regulation 8](../2012/11-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM4300639) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2012 (SR 2012/11).
 - Schedule: amended, on 1 January 2011, by [regulation 12](../2010/424-accident-compensation-apportioning-entitlements-for-hearing-loss-regulations.md#DLM3344637) of the Accident Compensation (Apportioning Entitlements for Hearing Loss) Regulations 2010 (SR 2010/424).
 
 </details>
@@ -953,7 +991,7 @@ Date of notification in *Gazette*: 18 December 2003.
 
 ### 1 General
 
-This is a reprint of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Regulations 2003. The reprint incorporates all the amendments to the regulations as at 1 January 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Regulations 2003. The reprint incorporates all the amendments to the regulations as at 1 April 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -993,6 +1031,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations](../2012/11-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM4300653) 2012 (SR 2012/11)
 
 Accident Compensation (Apportioning Entitlements for Hearing Loss) Regulations 2010 (SR 2010/424): [regulation 12](../2010/424-accident-compensation-apportioning-entitlements-for-hearing-loss-regulations.md#DLM3344637)
 
