@@ -9,9 +9,9 @@ assent: "1947-10-24"
 
 # District Courts Act 1947
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1947/16-magistrates-courts-act-1947.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1947/16-magistrates-courts-act-1947.md) · [Official version](https://www.legislation.govt.nz/act/public/1947/16/en/2012-03-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1947/16-magistrates-courts-act-1947.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1947/16-magistrates-courts-act-1947.md) · [Official version](https://www.legislation.govt.nz/act/public/1947/16/en/2012-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 March 2012
+**Version as at:** 1 April 2012
 
 **Assent:** 24 October 1947
 
@@ -2826,7 +2826,7 @@ the net earnings or any benefit of the judgment debtor are reduced below the pro
   - (i) any charge created by any attachment order or deduction notice made under the [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722):
   - (ii) any charge created by any attachment order made under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742):
   - (iii) any deduction notice issued under the [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150):
-  - (iiia) any deduction notice issued under [section 157](../1994/166-tax-administration-act-1994.md#DLM356984) of the Tax Administration Act 1994 (as applied by [section 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the Student Loan Scheme Act 1992):
+  - (iiia) any deduction notice issued under [section 157](../1994/166-tax-administration-act-1994.md#DLM356984) of the Tax Administration Act 1994 (as applied by [section 193](../2011/62-student-loan-scheme-act-2011.md#DLM3180387) of the Student Loan Scheme Act 2011):
   - (iv) in the case of an attachment order against a benefit within the meaning of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), any deduction from or adjustment to that benefit under [section 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act,—
 
   (whether the charge was created or the adjustment or deduction was authorised before or after the making of the attachment order under this Act); but
@@ -2840,6 +2840,7 @@ the net earnings or any benefit of the judgment debtor are reduced below the pro
 - Section 84I: inserted, on 1 January 1990, by section 9 of the District Courts Amendment Act 1989 (1989 No 107).
 - Section 84I(2)(c)(iii): substituted, on 1 July 1992, by [section 246(1)](../1991/142-child-support-act-1991.md#DLM257707) of the Child Support Act 1991 (1991 No 142).
 - Section 84I(2)(c)(iiia): inserted, on 21 December 1992, by [section 88](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the Student Loan Scheme Act 1992 (1992 No 141).
+- Section 84I(2)(c)(iiia): amended, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 84I(2)(c)(iiia): amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
 - Section 84I(2)(c)(iv): amended, on 1 October 1998, by [section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 84I(2)(c)(iv): amended, on 1 July 1992, by [section 246(2)](../1991/142-child-support-act-1991.md#DLM257707) of the Child Support Act 1991 (1991 No 142).
@@ -4478,7 +4479,7 @@ This Act is the [District Courts Amendment Act 2011](https://github.com/joshmcar
 
 ### 1 General
 
-This is a reprint of the District Courts Act 1947. The reprint incorporates all the amendments to the Act as at 5 March 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the District Courts Act 1947. The reprint incorporates all the amendments to the Act as at 1 April 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -4520,6 +4521,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 393](../2011/81-criminal-procedure-act-2011.md#DLM3865810)
+
+Student Loan Scheme Act 2011 (2011 No 62): [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446)
 
 [District Courts Amendment Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) (2011 No 30)
 
