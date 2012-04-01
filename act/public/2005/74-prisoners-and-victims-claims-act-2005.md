@@ -9,9 +9,9 @@ assent: "2005-06-03"
 
 # Prisoners' and Victims' Claims Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/74/en/2012-02-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/74/en/2012-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 February 2012
+**Version as at:** 1 April 2012
 
 **Assent:** 3 June 2005
 
@@ -454,7 +454,7 @@ This subpart expires with the close of 30 June 2012.
 - (a) required to be paid to a creditor of the accused or the offender; or
 - (b) liable to be attached or taken in execution at the instance of a creditor of the accused or the offender.
 
-(5) In subsection (4), a **creditor** includes the Commissioner of Inland Revenue or any other person or body to whom any taxes, duties, fines, levies, or other charges, deductions, or amounts (for example, under the [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150) or the [Student Loan Scheme Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)) are payable.
+(5) In subsection (4), a **creditor** includes the Commissioner of Inland Revenue or any other person or body to whom any taxes, duties, fines, levies, or other charges, deductions, or amounts (for example, under the [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150) or the [Student Loan Scheme Act 2011](../2011/62-student-loan-scheme-act-2011.md#DLM3179903)) are payable.
 
 (6) No person has a right of action against the Crown, an agent of the Crown, or any other person, in respect of any investment or payment of money permitted or required by this subpart or by regulations made under [section 57](#DLM351494).
 
@@ -462,6 +462,7 @@ This subpart expires with the close of 30 June 2012.
 
 - Section 17(1)(a): substituted, on 1 July 2010, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/44-prisoners-and-victims-claims-expiry-and-application-dates-amendment-act-2010.md) of the Prisoners' and Victims' Claims (Expiry and Application Dates) Amendment Act 2010 (2010 No 44).
 - Section 17(1)(b): substituted, on 1 July 2010, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/44-prisoners-and-victims-claims-expiry-and-application-dates-amendment-act-2010.md) of the Prisoners' and Victims' Claims (Expiry and Application Dates) Amendment Act 2010 (2010 No 44).
+- Section 17(5): amended, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 
 </details>
 
@@ -522,11 +523,17 @@ This subpart expires with the close of 30 June 2012.
 - (a) not available for the payment of a creditor of the accused or the offender; and
 - (b) not liable to be attached or taken in execution at the instance of a creditor of the accused or the offender.
 
-(3) In subsection (2), a **creditor** includes the Commissioner of Inland Revenue or any other person or body to whom any taxes, duties, fines, levies, or other charges, deductions, or amounts (for example, under the [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150) or the [Student Loan Scheme Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)) are payable.
+(3) In subsection (2), a **creditor** includes the Commissioner of Inland Revenue or any other person or body to whom any taxes, duties, fines, levies, or other charges, deductions, or amounts (for example, under the [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150) or the [Student Loan Scheme Act 2011](../2011/62-student-loan-scheme-act-2011.md#DLM3179903)) are payable.
 
 (4) Money paid into the account, in accordance with this subpart, is money paid to the Crown in trust for the accused or the offender.
 
 (5) Nothing in [Part 7](../1989/44-public-finance-act-1989.md#DLM162980) of the Public Finance Act 1989 (which relates to trust money) applies to money that, in accordance with this section, is paid to the Crown in trust for the accused or the offender.
+
+<details><summary>Amendment history</summary>
+
+- Section 19(3): amended, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
+
+</details>
 
 <a id="DLM351447"></a>
 
@@ -1409,7 +1416,7 @@ Despite [section 16](#DLM351432) of the principal Act (as in force immediately b
 
 ### 1 General
 
-This is a reprint of the Prisoners’ and Victims’ Claims Act 2005. The reprint incorporates all the amendments to the Act as at 13 February 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Prisoners’ and Victims’ Claims Act 2005. The reprint incorporates all the amendments to the Act as at 1 April 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1449,6 +1456,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Student Loan Scheme Act 2011 (2011 No 62): [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446)
 
 [Prisoners’ and Victims’ Claims Amendment Act 2011](../2011/43-prisoners-and-victims-claims-amendment-act-2011.md#DLM3557502) (2011 No 43)
 
