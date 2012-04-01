@@ -10,9 +10,9 @@ gazetted: "2010-03-11"
 
 # Deposit Takers (Funding Conduits) Exemption Notice 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/53-deposit-takers-funding-conduits-exemption-notice-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/53-deposit-takers-funding-conduits-exemption-notice-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/53-deposit-takers-funding-conduits-exemption-notice-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/53/en/2011-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/53-deposit-takers-funding-conduits-exemption-notice-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/53-deposit-takers-funding-conduits-exemption-notice-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/53-deposit-takers-funding-conduits-exemption-notice-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/53/en/2012-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2011
+**Version as at:** 1 April 2012
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
@@ -252,20 +252,17 @@ see cl 10A(2) previously
 
 #### 11 Further temporary exemption from requirement to have current credit rating
 
-(1) GPG Finance plc is exempted from [section 157I](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM2778800) of the Act.
-
-(2) This clause expires on the close of 31 March 2012.
-
 2012-04-01
 
 [Deposit Takers (Funding Conduits) Exemption Notice 2010](#DLM2795875)
 
 <details><summary>Amendment history</summary>
 
-- Clause 11: added, on 23 July 2010, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/200-deposit-takers-funding-conduits-exemption-amendment-notice-2010.md) of the Deposit Takers (Funding Conduits) Exemption Amendment Notice 2010 (SR 2010/200).
-- Clause 11(2): amended, on 23 December 2011, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/432-deposit-takers-funding-conduits-exemption-amendment-notice-no-3-2011.md) of the Deposit Takers (Funding Conduits) Exemption Amendment Notice (No 3) 2011 (SR 2011/432).
+- Clause 11: revoked, on 1 April 2012, by [clause 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/432-deposit-takers-funding-conduits-exemption-amendment-notice-no-3-2011.md) of the Deposit Takers (Funding Conduits) Exemption Amendment Notice (No 3) 2011 (SR 2011/432).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM2797305"></a>
 
@@ -275,13 +272,13 @@ see cl 10A(2) previously
 
 | **Specified funding conduit** | **Specified parent** |
 | --- | --- |
-| GPG Finance plc, a company incorporated in England and Wales | Guinness Peat Group plc, a company incorporated in England and Wales |
 | TCNZ Finance Limited | Telecom Corporation of New Zealand Limited |
 | Transpower Finance Limited | Transpower New Zealand Limited |
 | Works Finance (NZ) Limited | Downer EDI Limited, a company incorporated in Australia |
 
 <details><summary>Amendment history</summary>
 
+- Schedule: amended, on 1 April 2012, by [clause 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/432-deposit-takers-funding-conduits-exemption-amendment-notice-no-3-2011.md) of the Deposit Takers (Funding Conduits) Exemption Amendment Notice (No 3) 2011 (SR 2011/432).
 - Schedule: amended, on 1 December 2010, by [clause 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/435-deposit-takers-funding-conduits-exemption-amendment-notice-no-3-2010.md) of the Deposit Takers (Funding Conduits) Exemption Amendment Notice (No 3) 2010 (SR 2010/435).
 - Schedule: amended, on 23 July 2010, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/200-deposit-takers-funding-conduits-exemption-amendment-notice-2010.md) of the Deposit Takers (Funding Conduits) Exemption Amendment Notice 2010 (SR 2010/200).
 
@@ -329,7 +326,7 @@ Date of notification in *Gazette*: 11 March 2010.
 
 ### 1 General
 
-This is a reprint of the Deposit Takers (Funding Conduits) Exemption Notice 2010. The reprint incorporates all the amendments to the notice as at 23 December 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Deposit Takers (Funding Conduits) Exemption Notice 2010. The reprint incorporates all the amendments to the notice as at 1 April 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -341,7 +338,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
