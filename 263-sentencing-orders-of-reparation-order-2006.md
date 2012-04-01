@@ -10,9 +10,9 @@ gazetted: "2006-08-31"
 
 # Sentencing (Orders of Reparation) Order 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/263-sentencing-orders-of-reparation-order-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/263-sentencing-orders-of-reparation-order-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/263-sentencing-orders-of-reparation-order-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/263/en/2012-02-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/263-sentencing-orders-of-reparation-order-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/263-sentencing-orders-of-reparation-order-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/263-sentencing-orders-of-reparation-order-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/263/en/2012-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 February 2012
+**Version as at:** 1 April 2012
 
 Anand Satyanand, Governor-General
 
@@ -198,9 +198,9 @@ An order made under any of the enactments listed in the [Schedule](#DLM406640) i
 
 <a id="DLM406664"></a>
 
-###### Student Loan Scheme Act 1992 (1992 No 141)
+###### Student Loan Scheme Act 2011 (2011 No 62)
 
-[Section 81(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md).
+[Section 163(3)](../../../act/public/2011/62-student-loan-scheme-act-2011.md#DLM3180350).
 
 <a id="DLM406665"></a>
 
@@ -222,6 +222,7 @@ An order made under any of the enactments listed in the [Schedule](#DLM406640) i
 
 <details><summary>Amendment history</summary>
 
+- Schedule: amended, on 1 April 2012, by [section 224](../../../act/public/2011/62-student-loan-scheme-act-2011.md#DLM3180447) of the Student Loan Scheme Act 2011 (2011 No 62).
 - Schedule: amended, on 1 November 2010, by [section 113(1)](../../../act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 
 </details>
@@ -236,7 +237,7 @@ Date of notification in *Gazette*: 31 August 2006.
 
 ### 1 General
 
-This is a reprint of the Sentencing (Orders of Reparation) Order 2006. The reprint incorporates all the amendments to the Sentencing (Orders of Reparation) Order 2006 as at 13 February 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Sentencing (Orders of Reparation) Order 2006. The reprint incorporates all the amendments to the order as at 1 April 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -276,6 +277,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Student Loan Scheme Act 2011 (2011 No 62): [section 224](../../../act/public/2011/62-student-loan-scheme-act-2011.md#DLM3180447)
 
 [Summary Proceedings (Orders of Reparation) Order 2011](../2011/401-summary-proceedings-orders-of-reparation-order-2011.md#DLM4124449) (SR 2011/401)
 
