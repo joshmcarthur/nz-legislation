@@ -9,9 +9,9 @@ assent: "1996-06-04"
 
 # Customs and Excise Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/27/en/2012-02-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/27/en/2012-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 February 2012
+**Version as at:** 1 April 2012
 
 **Assent:** 4 June 1996
 
@@ -2410,6 +2410,12 @@ if, in the opinion of the Governor-General, the prohibition is necessary in the 
 
 1966 No 19 s 48(2), (3)(a), (4), (5), (6), (12)
 
+2013-01-01
+
+[Customs Import Prohibition (Toothfish) Amendment Order 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/65-customs-import-prohibition-toothfish-amendment-order-2012.md)
+
+This order deemed expired on the close of 31 December 2012 unless confirmed prior to that date. Once confirmed, change the above date to the extended date of expiring on the close of 10 May 2015
+
 <details><summary>Amendment history</summary>
 
 - Section 54(1)(aa): substituted, on 22 February 2005, by [section 40](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333749) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
@@ -2514,6 +2520,12 @@ if, in the opinion of the Governor-General, the prohibition is necessary in the 
 (8) Unless otherwise specified in the order, an Order in Council under this section prohibiting the exportation of goods extends to and applies to the shipment of the goods for use as stores by a craft.
 
 1966 No 19 s 70(2)–(4), (8), (9)
+
+2013-01-01
+
+[Customs Export Prohibition (Toothfish) Amendment Order 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/64-customs-export-prohibition-toothfish-amendment-order-2012.md)
+
+This order deemed expired on the close of 31 December 2012 unless confirmed prior to that date. Once confirmed, change the above date to the extended date of expiring on the close of 10 May 2015
 
 <details><summary>Amendment history</summary>
 
@@ -8556,31 +8568,33 @@ In [sections 280D](#DLM380121) and [280E](#DLM380123), unless the context otherw
 
 In [sections 280H](#DLM380144) and [280I](#DLM380146), unless the context otherwise requires,—
 
-**borrower** has the meaning given to it by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the Student Loan Scheme Act 1992
+**borrower** has the meaning given to it by [section 4(1)](../2011/62-student-loan-scheme-act-2011.md#DLM3179936) of the Student Loan Scheme Act 2011
 
 **Commissioner** means the Commissioner of Inland Revenue as defined in [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994
 
 **Department** means the Inland Revenue Department
 
-**identifying information** means the information set out in [section 62A(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the Student Loan Scheme Act 1992 that identifies a borrower
+**identifying information** means the information set out in [section 208(2)](../2011/62-student-loan-scheme-act-2011.md#DLM3180423) of the Student Loan Scheme Act 2011 that identifies a borrower
 
 **officer of the Department** has the meaning given to it by [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994.
 
 <details><summary>Amendment history</summary>
 
 - Section 280G: inserted, on 28 March 2007, by [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 280G **borrower**: amended, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
+- Section 280G **identifying information**: amended, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 
 </details>
 
 <a id="DLM380144"></a>
 
-#### 280H Disclosure of arrival and departure information for purposes of Student Loan Scheme Act 1992
+#### 280H Disclosure of arrival and departure information for purposes of Student Loan Scheme Act 2011
 
 (1) The purpose of this section is to facilitate the exchange of information between the Customs and the Department for the purpose of assisting the Commissioner to verify—
 
-- (a) borrowers' entitlements to a full interest write-off under [section 38AA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the Student Loan Scheme Act 1992:
-- (b) whether borrowers are New Zealand based or overseas based for the purposes of that Act:
-- (c) whether borrowers are resident or non-resident for the purposes of that Act.
+- (a) whether borrowers are New Zealand-based or overseas-based for the purposes of the [Student Loan Scheme Act 2011](../2011/62-student-loan-scheme-act-2011.md#DLM3179903):
+- (b) whether borrowers are New Zealand residents for the purposes of that Act.
+- (c) *\[Repealed\]*
 
 (2) For the purpose of this section, the Commissioner may supply any identifying information to the chief executive.
 
@@ -8602,19 +8616,23 @@ In [sections 280H](#DLM380144) and [280I](#DLM380146), unless the context otherw
 <details><summary>Amendment history</summary>
 
 - Section 280H: inserted, on 28 March 2007, by [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 280H heading: amended, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
+- Section 280H(1)(a): replaced, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
+- Section 280H(1)(b): replaced, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
+- Section 280H(1)(c): repealed, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 
 </details>
 
 <a id="DLM380146"></a>
 
-#### 280I Direct access to arrival and departure information for purposes of Student Loan Scheme Act 1992
+#### 280I Direct access to arrival and departure information for purposes of Student Loan Scheme Act 2011
 
 (1) The purpose of this section is to facilitate the Department's access to information stored in a database for the purpose of assisting the Commissioner to verify—
 
-- (a) borrowers' entitlements to a full interest write-off under [section 38AA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the Student Loan Scheme Act 1992:
-- (b) whether borrowers are New Zealand based or overseas based for the purposes of that Act:
-- (c) whether borrowers are resident or non-resident for the purposes of that Act:
-- (d) for the purposes of that Act, whether borrowers are in New Zealand.
+- (a) whether borrowers are New Zealand-based or overseas-based for the purposes of the [Student Loan Scheme Act 2011](../2011/62-student-loan-scheme-act-2011.md#DLM3179903):
+- (b) whether borrowers are New Zealand residents for the purposes of that Act:
+- (c) for the purposes of that Act, whether borrowers are in New Zealand.
+- (d) *\[Repealed\]*
 
 (2) The chief executive may, for the purpose of this section, allow the Commissioner to access a database in accordance with a written agreement entered into by the chief executive and the Commissioner.
 
@@ -8645,6 +8663,11 @@ In [sections 280H](#DLM380144) and [280I](#DLM380146), unless the context otherw
 <details><summary>Amendment history</summary>
 
 - Section 280I: inserted, on 28 March 2007, by [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 280I heading: amended, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
+- Section 280I(a): replaced, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
+- Section 280I(b): replaced, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
+- Section 280I(c): replaced, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
+- Section 280I(d): repealed, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 
 </details>
 
@@ -11104,7 +11127,7 @@ Sections 231 to 235 of the principal Act, as in force before the commencement of
 
 ### 1 General
 
-This is a reprint of the Customs and Excise Act 1996. The reprint incorporates all the amendments to the Act as at 13 February 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Customs and Excise Act 1996. The reprint incorporates all the amendments to the Act as at 1 April 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -11144,6 +11167,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Student Loan Scheme Act 2011 (2011 No 62): [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446)
 
 Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54): [section 13(2)](../2011/54-misuse-of-drugs-amendment-act-no-2-2011.md#DLM2827725)
 
