@@ -10,9 +10,9 @@ gazetted: "1985-10-03"
 
 # Maori Trust Boards Regulations 1985
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1985/258-maori-trust-boards-regulations-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1985/258-maori-trust-boards-regulations-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1985/258-maori-trust-boards-regulations-1985.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1985/258/en/2008-05-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1985/258-maori-trust-boards-regulations-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1985/258-maori-trust-boards-regulations-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1985/258-maori-trust-boards-regulations-1985.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1985/258/en/2012-04-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 May 2008
+**Version as at:** 6 April 2012
 
 David Beattie, Governor-General
 
@@ -78,29 +78,13 @@ In the case of each board specified in the first column of [Schedule 2](#DLM1030
 
 #### 5A Majority of members of Te Runanga o Ngati Porou to be nga nohokainga
 
-(1) In respect of each division of the beneficiaries of Te Runanga o Ngati Porou, at least 3 of the 5 members elected or appointed to represent that division shall be nga nohokainga.
-
-(2) For the purposes of giving full effect to subclause (1), the following provisions shall apply in respect of the election of members to represent any division of the beneficiaries:
-
-- (a) where no more than 5 qualified persons are duly nominated for election to represent that division, and the number so nominated includes at least 3 nga nohokainga, all persons so nominated for election shall be deemed to have been duly elected as members of the board in accordance with their nominations:
-- (b) where no more than 5 qualified persons are duly nominated for election to represent that division, and the number so nominated includes less than 3 nga nohokainga and no more than 2 who are not nga nohokainga, all persons so nominated for election shall be deemed to have been duly elected as members of the board in accordance with their nominations:
-- (c) where no more than 5 qualified persons are duly nominated for election to represent that division, and the number so elected includes at least 3 who are not nga nohokainga,—
-  - (i) those who are nga nohokainga shall be deemed to have been duly elected as members of the board in accordance with their nominations; and
-  - (ii) an election shall be held between those who are not nga nohokainga, and, of those, the 2 who receive the highest number of valid votes shall be deemed to be elected:
-- (d) where more than 5 qualified persons are duly nominated for election to represent that division, and the number so nominated includes no more than 3 nga nohokainga,—
-  - (i) those who are nga nohokainga shall be deemed to have been duly elected as members of the board in accordance with their nominations; and
-  - (ii) an election shall be held between those who are not nga nohokainga, and, of those, the 2 who receive the highest number of valid votes shall be deemed to be elected:
-- (e) where more than 5 qualified persons are duly nominated for election to represent that division, and the number so nominated includes more than 3 nga nohokainga, an election shall be held and the following persons shall be deemed to be elected:
-  - (i) the 3 persons who, as between those who are nga nohokainga, receive the highest number of valid votes; and
-  - (ii) the 2 persons (whether they are or are not nga nohokainga) who, as between the candidates who are not deemed to be elected under subparagraph (i), receive the highest number of valid votes.
-
-(3) In this regulation **nga nohokainga**, in relation to any division of the beneficiaries of Te Runanga o Ngati Porou, means beneficiaries who are resident in the area to which that division relates.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 5A: inserted, on 1 September 1987, by regulation 2 of the Maori Trust Boards Regulations 1985, Amendment No 1 (SR 1987/264).
+- Regulation 5A: revoked, on 6 April 2012, by [section 156(1)](../../../act/public/2012/31-ngati-porou-claims-settlement-act-2012.md#DLM3549167) of the Ngati Porou Claims Settlement Act 2012 (2012 No 31).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM103036"></a>
 
@@ -348,7 +332,6 @@ The regulations specified in [Schedule 11](#DLM103327) are hereby revoked.
 | Taitokerau Maori Trust Board | 8 |
 | Taranaki Maori Trust Board | 8 |
 | Tauranga Moana Maori Trust Board | 15 |
-| Te Runanga o Ngati Porou | 20 |
 | Te Runanga o Ngati Whatua | 11 |
 | Tuhoe-Waikaremoana Maori Trust Board | 15 |
 | Tuwharetoa Maori Trust Board | 10 |
@@ -358,6 +341,7 @@ The regulations specified in [Schedule 11](#DLM103327) are hereby revoked.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 6 April 2012, by [section 156(2)](../../../act/public/2012/31-ngati-porou-claims-settlement-act-2012.md#DLM3549167) of the Ngati Porou Claims Settlement Act 2012 (2012 No 31).
 - Schedule 1: amended, on 26 September 2006, by [section 100(1)](../../../act/public/2006/43-te-arawa-lakes-settlement-act-2006.md#DLM382170) of the Te Arawa Lakes Settlement Act 2006 (2006 No 43).
 - Schedule 1: amended, on 25 March 2005, by [section 13(2)](../../../act/private/2005/1-te-runanga-o-ngati-awa-act-2005.md#DLM122742) of the Te Runanga o Ngati Awa Act 2005 (2005 No 1 (P)).
 - Schedule 1: amended, on 30 April 1999, pursuant to [clause 3](../1999/110-waikato-raupatu-claims-settlement-act-commencement-order-1999.md#DLM284259)of the Waikato Raupatu Claims Settlement Act Commencement Order 1999 (SR 1999/110).
@@ -366,7 +350,6 @@ The regulations specified in [Schedule 11](#DLM103327) are hereby revoked.
 - Schedule 1: amended, on 9 December 1991, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/122-orakei-act-1991.md) of the Orakei Act 1991 (1991 No 122).
 - Schedule 1: amended, on 28 September 1990, by regulation 2 of the Maori Trust Boards Regulations 1985, Amendment No 4 (SR 1990/257).
 - Schedule 1: amended, on 16 August 1990, by regulation 2 of the Maori Trust Boards Regulations 1985, Amendment No 3 (SR 1990/167).
-- Schedule 1: amended, on 1 September 1987, by regulation 3 of the Maori Trust Boards Regulations 1985, Amendment No 1 (SR 1987/264).
 
 </details>
 
@@ -482,11 +465,6 @@ The regulations specified in [Schedule 11](#DLM103327) are hereby revoked.
 |  | 1 | Ngai Tamarawaho hapu |
 |  | 1 | Ngati Ruahine hapu |
 |  | 1 | Pirirakau hapu |
-| Te Runanga o Ngati Porou | 5 | The Potikirua ki Waiapu division, comprising all beneficiaries who are members of hapu whose affiliations are principally located in the district of Potikirua, Wharekahika, Kawakawa, Waiapu, and Mangaoporo |
-|  |  |  |
-|  | 5 | The Pohautea ki Tawhiti division, comprising all beneficiaries who are members of hapu whose affiliations are principally located in the district of Tikapa, Ruatoria, Repoura, Whareponga, and Waipiro Bay |
-|  | 5 | The Tawhiti ki Rototahe division, comprising all beneficiaries who are members of hapu whose affiliations are principally located in the district of Te Puia, Tokomaru Bay, Mangatuna, and Uawa |
-|  | 5 | The Rototahe ki Toka-a-Taiau division, comprising all beneficiaries who are members of hapu whose affiliations are principally located in the district of Whangara, Waimata, Wainui, and Kaiti |
 | Te Runanga o Ngati Whatua | 1 | Orakei Takiwa, comprising Ngati Whatua iwi, wherever residing, who belong to Orakei marae by direct descent |
 |  | 2 | South Kaipara Takiwa, comprising Ngati Whatua iwi, wherever residing, who belong to Haranui, Puatahi, Reweti Te Aroha Pa, and Te Kia Ora marae by direct descent |
 |  | 3 | Otamatea Takiwa, comprising Ngati Whatua iwi, wherever residing, who belong to Te Kiri, Te Pounga, Oruawharo, Otamatea, Arapaoa, Pouto, Waiotea, Nga Tai Whakarongorua, Te Kowhai, and Parirau marae by direct descent |
@@ -529,6 +507,7 @@ The regulations specified in [Schedule 11](#DLM103327) are hereby revoked.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2: amended, on 6 April 2012, by [section 156(3)](../../../act/public/2012/31-ngati-porou-claims-settlement-act-2012.md#DLM3549167) of the Ngati Porou Claims Settlement Act 2012 (2012 No 31).
 - Schedule 2: amended, on 23 May 2008, by [section 7](../../../act/public/2008/33-maori-trust-boards-amendment-act-2008.md#DLM1297516) of the Maori Trust Boards Amendment Act 2008 (2008 No 33).
 - Schedule 2: amended, on 26 September 2006, by [section 100(1)](../../../act/public/2006/43-te-arawa-lakes-settlement-act-2006.md#DLM382170) of the Te Arawa Lakes Settlement Act 2006 (2006 No 43).
 - Schedule 2: amended, on 25 March 2005, by [section 13(2)](../../../act/private/2005/1-te-runanga-o-ngati-awa-act-2005.md#DLM122742) of the Te Runanga o Ngati Awa Act 2005 (2005 No 1 (P)).
@@ -539,7 +518,6 @@ The regulations specified in [Schedule 11](#DLM103327) are hereby revoked.
 - Schedule 2: amended, on 27 August 1993, by regulation 3 of the Maori Trust Boards Regulations 1985, Amendment No 6 (SR 1993/249).
 - Schedule 2: amended, on 28 September 1990, by regulation 3 of the Maori Trust Boards Regulations 1985, Amendment No 4 (SR 1990/257).
 - Schedule 2: amended, on 16 August 1990, by regulation 3 of the Maori Trust Boards Regulations 1985, Amendment No 3 (SR 1990/167).
-- Schedule 2: amended, on 1 September 1987, by regulation 4 of the Maori Trust Boards Regulations 1985, Amendment No 1 (SR 1987/264).
 
 </details>
 
@@ -770,7 +748,7 @@ E
 
 F
 
-Only \[*number*\] members are/is required. Electors desiring to record their votes must cross out the name(s) of the candidate(s) for whom they do **not** wish to vote, leaving only the name(s) of the candidate(s) for whom wish to vote. Any vote for more than the number of members required will be disallowed.
+Only \[*number*\] members are/is required. Electors desiring to record their votes must cross out the name(s) of the candidate(s) for whom they do **not** wish to vote, leaving only the name(s) of the candidate(s) for whom they wish to vote. Any vote for more than the number of members required will be disallowed.
 
 This paper must be completed and forwarded with the attached declaration to the Returning Officer whose name and address is as follows: \[*name and address of Returning Officer*\] and must reach the Returning Officer not later than \[*date*\].
 
@@ -880,7 +858,7 @@ Date of notification in *Gazette*: 3 October 1985.
 
 ### 1 General
 
-This is a reprint of the Maori Trust Boards Regulations 1985. The reprint incorporates all the amendments to the regulations as at 23 May 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Maori Trust Boards Regulations 1985. The reprint incorporates all the amendments to the regulations as at 6 April 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -892,7 +870,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -921,6 +899,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
+Ngati Porou Claims Settlement Act 2012 (2012 No 31): [section 156](../../../act/public/2012/31-ngati-porou-claims-settlement-act-2012.md#DLM3549167)
+
 Maori Trust Boards Amendment Act 2008 (2008 No 33): [section 7](../../../act/public/2008/33-maori-trust-boards-amendment-act-2008.md#DLM1297516)
 
 Te Arawa Lakes Settlement Act 2006 (2006 No 43): [section 100(1)](../../../act/public/2006/43-te-arawa-lakes-settlement-act-2006.md#DLM382170)
@@ -931,18 +911,16 @@ Maniapoto Maori Trust Board Order 2002 (SR 2002/354): [clause 11](https://github
 
 Whanganui River Maori Trust Board Order 2001 (SR 2001/236): [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/236-whanganui-river-maori-trust-board-order-2001.md)
 
+Waikato Raupatu Claims Settlement Act Commencement Order 1999 (SR 1999/110): [clause 3](../1999/110-waikato-raupatu-claims-settlement-act-commencement-order-1999.md#DLM284259)
+
 Maori Trust Boards Amendment Regulations 1999 (SR 1999/275)
 
 Te Runanga o Ngai Tahu Act 1996 (1996 No 1 (P)): [section 36(1)](../../../act/private/1996/1-te-runanga-o-ngai-tahu-act-1996.md#DLM117271)
 
 Maori Trust Boards Regulations 1985, Amendment No 6 (SR 1993/249)
 
-Waikato Raupatu Claims Settlement Act Commencement Order 1999 (SR 1999/110): [clause 3](../1999/110-waikato-raupatu-claims-settlement-act-commencement-order-1999.md#DLM284259)
-
 Orakei Act 1991 (1991 No 122): [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/122-orakei-act-1991.md)
 
 Maori Trust Boards Regulations 1985, Amendment No 4 (SR 1990/257)
 
 Maori Trust Boards Regulations 1985, Amendment No 3 (SR 1990/167)
-
-Maori Trust Boards Regulations 1985, Amendment No 1 (SR 1987/264)
