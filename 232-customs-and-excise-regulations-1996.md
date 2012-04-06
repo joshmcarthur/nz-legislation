@@ -10,9 +10,9 @@ gazetted: "1996-08-22"
 
 # Customs and Excise Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2012-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2012-04-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2012
+**Version as at:** 6 April 2012
 
 Michael Hardie Boys, Governor General
 
@@ -3347,9 +3347,18 @@ In this regulation and [regulation 51ZZ](#DLM3516513), unless the context otherw
 
 (4) In this regulation, **specified alcoholic products** means goods specified in items 99.10 to 99.50 of [Part A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Excise and Excise-equivalent Duties Table.
 
+- (d) in the case of biofuel and biofuel blends specified in item 99.75 of Part A of the Excise and Excise-Equivalent Duties Table,—
+  - (i) if revenue liability in the period from 1 January to 30 June or from 1 July to 31 December in any one year is more than $30 but less than $60, by the 15th working day of July in each year for goods removed during the most recent 6-month period from 1 January to 30 June and by the 15th working day of January in each year for goods removed during the most recent 6-month period from 1 July to 31 December; or
+  - (ii) if revenue liability in the period from 1 July to 30 June is $30 or less, by the 15th working day of July in each year for goods removed during the most recent 12-month period from 1 July to 30 June:
+- (e) in the case of ethanol and petrol blends specified in item 99.75 of Part A of the Excise and Excise-Equivalent Duties Table,—
+  - (i) if revenue liability in the period from 1 January to 30 June or from 1 July to 31 December in any one year is more than $5,000 but less than $10,000, by the 15th working day of July in each year for goods removed during the most recent 6-month period from 1 January to 30 June and by the 15th working day of January in each year for goods removed during the most recent 6-month period from 1 July to 31 December; or
+  - (ii) if revenue liability in the period from 1 July to 30 June is $5,000 or less, by the 15th working day of July in each year for goods removed during the most recent 12-month period from 1 July to 30 June.
+
 <details><summary>Amendment history</summary>
 
 - Regulation 52: substituted, on 1 July 2011, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/201-customs-and-excise-excise-dutytime-for-entry-and-payment-amendment-regulations.md) of the Customs and Excise (Excise Duty—Time for Entry and Payment) Amendment Regulations 2011 (SR 2011/201).
+- Regulation 52(4)(d): inserted, on 6 April 2012, by [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md) of the Customs and Excise Amendment Act 2012 (2012 No 25).
+- Regulation 52(4)(e): inserted, on 6 April 2012, by [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md) of the Customs and Excise Amendment Act 2012 (2012 No 25).
 
 </details>
 
@@ -12513,7 +12522,7 @@ Date of notification in *Gazette*: 18 August 2011.
 
 ### 1 General
 
-This is a reprint of the Customs and Excise Regulations 1996. The reprint incorporates all the amendments to the regulations as at 1 January 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Customs and Excise Regulations 1996. The reprint incorporates all the amendments to the regulations as at 6 April 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -12553,6 +12562,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Customs and Excise Amendment Act 2012 (2012 No 25): [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md)
 
 [Customs and Excise (Rules of Origin—Harmonised System) Amendment Regulations 2011 (SR 2011/353)](../2011/353-customs-and-excise-rules-of-originharmonised-system-amendment-regulations-2011.md#DLM4051730)
 
