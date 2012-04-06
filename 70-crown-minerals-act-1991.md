@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Crown Minerals Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/70-crown-minerals-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/70-crown-minerals-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/70-crown-minerals-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/70/en/2011-10-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/70-crown-minerals-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/70-crown-minerals-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/70-crown-minerals-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/70/en/2012-04-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 October 2011
+**Version as at:** 6 April 2012
 
 **Assent:** 22 July 1991
 
@@ -1243,12 +1243,27 @@ for the purpose of carrying out a minimum impact activity.
 - (a) the land were Maori land; and
 - (b) the Ngāti Awa governance entity were the local iwi authority of the land.
 
+(7) No person may, for the purpose of carrying out a minimum impact activity, enter on any land without the consent of the trustees of Te Rūnanga o Ngāti Whare and the trustees of Te Rūnanga o Ngāti Manawa (as those terms are defined in [section 10](../2012/28-ngati-whare-claims-settlement-act-2012.md#DLM4339919) of the Ngāti Whare Claims Settlement Act 2012 and [section 10](../2012/27-ngati-manawa-claims-settlement-act-2012.md#DLM3276821) of the Ngāti Manawa Claims Settlement Act 2012), if the land is registered in the names of Wharepakau and Tangiharuru as tenants in common.
+
+(8) Subsection (1)(b) applies in relation to land registered in the names of Wharepakau and Tangiharuru as tenants in common under [section 104](../2012/28-ngati-whare-claims-settlement-act-2012.md#DLM4340188) of the Ngāti Whare Claims Settlement Act 2012 and [section 88](../2012/27-ngati-manawa-claims-settlement-act-2012.md#DLM3277063) of the Ngāti Manawa Claims Settlement Act 2012 as if that land were Māori land and as if the trustees of Te Rūnanga o Ngāti Whare and the trustees of Te Rūnanga o Ngāti Manawa (as those terms are defined in [section 10](../2012/28-ngati-whare-claims-settlement-act-2012.md#DLM4339919) of the Ngāti Whare Claims Settlement Act 2012 and [section 10](../2012/27-ngati-manawa-claims-settlement-act-2012.md#DLM3276821) of the Ngāti Manawa Claims Settlement Act 2012) were jointly the local iwi authority of that land.
+
+(9) No person may, for the purpose of carrying out a minimum impact activity enter on any land without the consent of the trustees of Te Rūnanga o Ngāti Whare (as defined in [section 10](../2012/28-ngati-whare-claims-settlement-act-2012.md#DLM4339919) of the Ngāti Whare Claims Settlement Act 2012), if the land is—
+
+- (a) registered in the name of Wharepakau as protected land under [section 104](../2012/28-ngati-whare-claims-settlement-act-2012.md#DLM4340188) of that Act; and
+- (b) regarded as wāhi tapu by the trustees.
+
+(10) Subsection (1)(b) applies in relation to land registered in the name of Wharepakau as protected land under [section 104](../2012/28-ngati-whare-claims-settlement-act-2012.md#DLM4340188) of the Ngāti Whare Claims Settlement Act 2012 as if that land were Māori land and as if the trustees were the local iwi authority of that land.
+
 <details><summary>Amendment history</summary>
 
 - Section 51(3): added, on 15 November 1995, by [section 35](../1995/58-waikato-raupatu-claims-settlement-act-1995.md#DLM370618) of the Waikato Raupatu Claims Settlement Act 1995 (1995 No 58).
 - Section 51(4): added, on 15 November 1995, by [section 35](../1995/58-waikato-raupatu-claims-settlement-act-1995.md#DLM370618) of the Waikato Raupatu Claims Settlement Act 1995 (1995 No 58).
 - Section 51(5): added, on 25 March 2005, by [section 160](../2005/28-ngati-awa-claims-settlement-act-2005.md#DLM340143) of the Ngāti Awa Claims Settlement Act 2005 (2005 No 28).
 - Section 51(6): added, on 25 March 2005, by [section 160](../2005/28-ngati-awa-claims-settlement-act-2005.md#DLM340143) of the Ngāti Awa Claims Settlement Act 2005 (2005 No 28).
+- Section 51(7): inserted, on 6 April 2012, by [section 90(5)](../2012/28-ngati-whare-claims-settlement-act-2012.md#DLM4340169) of the Ngāti Whare Claims Settlement Act 2012 (2012 No 28).
+- Section 51(8): inserted, on 6 April 2012, by [section 90(5)](../2012/28-ngati-whare-claims-settlement-act-2012.md#DLM4340169) of the Ngāti Whare Claims Settlement Act 2012 (2012 No 28).
+- Section 51(9): inserted, on 6 April 2012, by [section 105(6)](../2012/28-ngati-whare-claims-settlement-act-2012.md#DLM4340189) of the Ngāti Whare Claims Settlement Act 2012 (2012 No 28).
+- Section 51(10): inserted, on 6 April 2012, by [section 105(6)](../2012/28-ngati-whare-claims-settlement-act-2012.md#DLM4340189) of the Ngāti Whare Claims Settlement Act 2012 (2012 No 28).
 
 </details>
 
@@ -2105,7 +2120,7 @@ Except as otherwise provided in this Act or in regulations, no person holding an
 
 #### 99 Arbitration
 
-(1) A reference of a matter to arbitration under section 44 shall be deemed to be a submission within the meaning of the Arbitration Act 1908 and that Act shall apply accordingly.
+(1) A reference of a matter to arbitration under [section 44](#DLM246378) shall be deemed to be a submission within the meaning of the Arbitration Act 1908 and that Act shall apply accordingly.
 
 (2) Where a dispute is referred to arbitration under this Part, the decision of the arbitrator or arbitrators or umpire shall be final and binding on the parties to the arbitration and the Minister shall take such steps as may be necessary to ensure that effect is given to the decision.
 
@@ -2970,7 +2985,7 @@ Nothing in this Act shall affect the rights of any party to any proceedings comm
 
 ### 1 General
 
-This is a reprint of the Crown Minerals Act 1991. The reprint incorporates all the amendments to the Act as at 6 October 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Crown Minerals Act 1991. The reprint incorporates all the amendments to the Act as at 6 April 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3010,6 +3025,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Ngāti Whare Claims Settlement Act 2012 (2012 No 28): [sections 90(5)](../2012/28-ngati-whare-claims-settlement-act-2012.md#DLM4340169), [105(6)](../2012/28-ngati-whare-claims-settlement-act-2012.md#DLM4340189)
 
 [Crown Minerals Act (Schedule 4) Order 2011](../../../secondary-legislation/pco-drafted/2011/310-crown-minerals-act-schedule-4-order-2011.md#DLM3327034) (SR 2011/310)
 
