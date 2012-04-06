@@ -9,9 +9,9 @@ assent: "1975-10-10"
 
 # Treaty of Waitangi Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/114/en/2010-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/114/en/2012-04-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 December 2010
+**Version as at:** 6 April 2012
 
 **Assent:** 10 October 1975
 
@@ -1463,7 +1463,13 @@ Ngāti Apa (North Island) Claims Settlement Act 2010, [section 13(3)](../2010/12
 
 Ngāti Awa Claims Settlement Act 2005, [section 15(3)](../2005/28-ngati-awa-claims-settlement-act-2005.md#DLM339353) and (4)
 
+Ngāti Manawa Claims Settlement Act 2012, [section 13(3) to (6)](../2012/27-ngati-manawa-claims-settlement-act-2012.md#DLM4339800)
+
 Ngāti Mutunga Claims Settlement Act 2006, [section 15(2)](../2006/61-ngati-mutunga-claims-settlement-act-2006.md#DLM391599) and (3)
+
+Ngāti Pāhauwera Treaty Claims Settlement Act 2012, [section 14(4) and (5)](../2012/30-ngati-pahauwera-treaty-claims-settlement-act-2012.md#DLM3562645)
+
+Ngati Porou Claims Settlement Act 2012, [section 13(4) and (5)](../2012/31-ngati-porou-claims-settlement-act-2012.md#DLM3548914)
 
 Ngati Ruanui Claims Settlement Act 2003, [section 15(3)](../2003/20-ngati-ruanui-claims-settlement-act-2003.md#DLM193042) and (4)
 
@@ -1472,6 +1478,8 @@ Ngati Tama Claims Settlement Act 2003, [section 12(3)](../2003/126-ngati-tama-cl
 Ngāti Tūrangitukua Claims Settlement Act 1999, [section 9(3)](../1999/118-ngati-turangitukua-claims-settlement-act-1999.md#DLM44475) and (4)
 
 Ngāti Tuwharetoa (Bay of Plenty) Claims Settlement Act 2005, [section 15(3)](../2005/72-ngati-tuwharetoa-bay-of-plenty-claims-settlement-act-2005.md#DLM350064) and (4)
+
+Ngāti Whare Claims Settlement Act 2012, [section 13(3) to (6)](../2012/28-ngati-whare-claims-settlement-act-2012.md#DLM4339900)
 
 Port Nicholson Block (Taranaki Whānui ki Te Upoko o Te Ika) Claims Settlement Act 2009, [section 10(4) and (5)](../2009/26-port-nicholson-block-taranaki-whanui-ki-te-upoko-o-te-ika-claims-settlement-act.md#DLM1525860)
 
@@ -1489,6 +1497,10 @@ Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010, [section 90(2
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3: amended, on 6 April 2012, by [section 14(2)](../2012/31-ngati-porou-claims-settlement-act-2012.md#DLM3548916) of the Ngati Porou Claims Settlement Act 2012 (2012 No 31).
+- Schedule 3: amended, on 6 April 2012, by [section 15(2)](../2012/30-ngati-pahauwera-treaty-claims-settlement-act-2012.md#DLM3562647) of the Ngāti Pāhauwera Treaty Claims Settlement Act 2012 (2012 No 30).
+- Schedule 3: amended, on 6 April 2012, by [section 14(2)](../2012/28-ngati-whare-claims-settlement-act-2012.md#DLM4340066) of the Ngāti Whare Claims Settlement Act 2012 (2012 No 28).
+- Schedule 3: amended, on 6 April 2012, by [section 14(2)](../2012/27-ngati-manawa-claims-settlement-act-2012.md#DLM3276964) of the Ngāti Manawa Claims Settlement Act 2012 (2012 No 27).
 - Schedule 3: amended, on 16 December 2010, by [section 14(2)](../2010/129-ngati-apa-north-island-claims-settlement-act-2010.md#DLM2274874) of the Ngāti Apa (North Island) Claims Settlement Act 2010 (2010 No 129).
 - Schedule 3: amended, on 25 November 2010, by [section 96](../2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md#DLM1630172) of the Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010 (2010 No 24).
 - Schedule 3: amended, on 5 August 2009, by [section 11(2)](../2009/26-port-nicholson-block-taranaki-whanui-ki-te-upoko-o-te-ika-claims-settlement-act.md#DLM1525862) of the Port Nicholson Block (Taranaki Whānui ki Te Upoko o Te Ika) Claims Settlement Act 2009 (2009 No 26).
@@ -1502,7 +1514,7 @@ Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010, [section 90(2
 
 ### 1 General
 
-This is a reprint of the Treaty of Waitangi Act 1975. The reprint incorporates all the amendments to the Act as at 16 December 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Treaty of Waitangi Act 1975. The reprint incorporates all the amendments to the Act as at 6 April 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1514,7 +1526,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -1542,6 +1554,14 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Ngati Porou Claims Settlement Act 2012 (2012 No 31): [section 14](../2012/31-ngati-porou-claims-settlement-act-2012.md#DLM3548916)
+
+Ngāti Pāhauwera Treaty Claims Settlement Act 2012 (2012 No 30): [section 15](../2012/30-ngati-pahauwera-treaty-claims-settlement-act-2012.md#DLM3562647)
+
+Ngāti Whare Claims Settlement Act 2012 (2012 No 28): [section 14](../2012/28-ngati-whare-claims-settlement-act-2012.md#DLM4340066)
+
+Ngāti Manawa Claims Settlement Act 2012 (2012 No 27): [section 14](../2012/27-ngati-manawa-claims-settlement-act-2012.md#DLM3276964)
 
 Ngāti Apa (North Island) Claims Settlement Act 2010 (2010 No 129): [section 14](../2010/129-ngati-apa-north-island-claims-settlement-act-2010.md#DLM2274874)
 
