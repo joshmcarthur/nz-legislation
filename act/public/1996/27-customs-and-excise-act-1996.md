@@ -9,9 +9,9 @@ assent: "1996-06-04"
 
 # Customs and Excise Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/27/en/2012-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/27/en/2012-04-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2012
+**Version as at:** 6 April 2012
 
 **Assent:** 4 June 1996
 
@@ -42,7 +42,7 @@ An Act to—
 
 <details><summary>Amendment history</summary>
 
-- Section 1(2): Customs and Excise Act 1996 brought into force, on 1 October 1996, by the [Customs and Excise Act Commencement Order 1996](../../../secondary-legislation/pco-drafted/1996/229-customs-and-excise-act-commencement-order-1996.md#DLM220011) (SR 1996/229).
+- Section 1(2): this Act brought into force, on 1 October 1996, by the [Customs and Excise Act Commencement Order 1996](../../../secondary-legislation/pco-drafted/1996/229-customs-and-excise-act-commencement-order-1996.md#DLM220011) (SR 1996/229).
 
 </details>
 
@@ -70,6 +70,10 @@ and **arriving** and **arrived** have corresponding meanings
 **authorised person** means a person authorised under [section 6](#DLM378151)
 
 **beer** means the product of the alcoholic fermentation by yeast of liquid derived from a mash of drinking water and malt grains with hops or their extract
+
+**biofuel** means any gaseous or liquid fuel produced from biomass that can be used as a fuel for engines
+
+**biofuel blend** means a product that results from blending biofuel with petrol, diesel, or other substances
 
 **boat** means a vessel other than a ship
 
@@ -117,6 +121,8 @@ and **arriving** and **arrived** have corresponding meanings
 **Customs controlled area** means an area that is required, for 1 or more of the purposes described in [section 10](#DLM378162), to be licensed and that is so licensed
 
 **Customs direction** means a lawful request, order, command, or instruction given by a Customs officer to any person to do or to refrain from doing an act or to submit to a procedure for the purposes of this Act; and includes any notice, poster, or sign publicly displayed in a Customs place or Customs controlled area; and includes a direction contained in a form prescribed under this Act
+
+**Customs dog** means a dog that is being used or intended for use by the Customs
 
 **Customs officer** or **officer**,—
 
@@ -344,10 +350,13 @@ are within that Customs controlled area or are being carried on such a craft fro
 
 - Section 2(1) **2010 Excise and Excise-equivalent Document**: inserted, on 1 January 2010, by [section 11(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 2(1) **authorised person**: amended, on 8 December 2009, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 2(1) **biofuel**: inserted, on 6 April 2012, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md) of the Customs and Excise Amendment Act 2012 (2012 No 25).
+- Section 2(1) **biofuel blend**: inserted, on 6 April 2012, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md) of the Customs and Excise Amendment Act 2012 (2012 No 25).
 - Section 2(1) **Customs-approved area for storing exports** or **CASE**: inserted, on 2 July 2004, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 - Section 2(1) **Customs-approved secure exports scheme**: inserted, on 2 July 2004, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 - Section 2(1) **Customs-approved secure exports scheme** paragraph (a): amended, on 8 December 2009, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 2(1) **Customs-approved secure package**: inserted, on 2 July 2004, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 2(1) **Customs dog**: inserted, on 6 April 2012, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md) of the Customs and Excise Amendment Act 2012 (2012 No 25).
 - Section 2(1) **Customs officer** or **officer**: substituted, on 8 December 2009, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 2(1) **Customs seal**: inserted, on 2 July 2004, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 - Section 2(1) **Customs seal**: amended, on 8 December 2009, by [section 4(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
@@ -539,7 +548,7 @@ The Customs flag shall be the New Zealand Ensign with the addition in the fly of
 
 #### 10 Customs controlled areas
 
-Subject to such exemptions as may be prescribed and to [sections 12(4)](#DLM378164), [68A](#DLM1658263), and [68B](#DLM2642605), no area shall be used for—
+Subject to such exemptions as may be prescribed and to [sections 12(4)](#DLM378164), [68A](#DLM1658263), [68B](#DLM2642605), and 68C, no area shall be used for—
 
 - (a) the manufacture of goods specified in Part A of the Excise and Excise-equivalent Duties Table; or
 - (b) the deposit, keeping, or securing of imported or excisable goods, without payment of duty on the goods, pending the export of those goods; or
@@ -552,6 +561,7 @@ unless that area is licensed as a Customs controlled area.
 
 <details><summary>Amendment history</summary>
 
+- Section 10: amended, on 6 April 2012, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md) of the Customs and Excise Amendment Act 2012 (2012 No 25).
 - Section 10: amended, on 8 December 2009, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 10(a): substituted, on 1 January 2010, by [section 11(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 
@@ -1901,6 +1911,25 @@ duty becomes due and payable on the goods, and the goods may be sold or otherwis
 
 </details>
 
+<a id="DLM4415811"></a>
+
+#### 39A Entry of imported goods in multiple or split shipments
+
+(1) This section applies if the chief executive considers, after taking into account any criteria prescribed by regulations made under [section 40](#DLM378410), that goods cannot reasonably be imported into New Zealand in 1 shipment.
+
+(2) The chief executive may, on application by an importer, allow the goods to be—
+
+- (a) imported in multiple or split shipments; and
+- (b) entered by the importer under the same Tariff classification that they would have been entered under if they had been imported in 1 shipment.
+
+(3) In exercising the power conferred by subsection (2), the chief executive may impose any conditions on the importer that he or she considers to be reasonably necessary.
+
+<details><summary>Amendment history</summary>
+
+- Section 39A: inserted, on 6 April 2012, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md) of the Customs and Excise Amendment Act 2012 (2012 No 25).
+
+</details>
+
 <a id="DLM378410"></a>
 
 #### 40 Regulations relating to entry of imported goods
@@ -1910,9 +1939,17 @@ Without limiting the power to make regulations under [section 286](#DLM380168), 
 - (a) prescribing when an entry is deemed to have been made for the purposes of this Act; and
 - (b) prescribing the conditions under which an entry is deemed to have been passed for the purposes of this Act; and
 - (c) exempting specified goods or goods of a specified class from the requirements of [section 39(1)](#DLM378408), subject to such conditions as may be prescribed; and
-- (d) prescribing goods or classes of goods that shall be deemed to have been entered under [section 39(1)](#DLM378408) and the circumstances in which and the conditions subject to which those goods shall be so deemed.
+- (d) prescribing goods or classes of goods that shall be deemed to have been entered under [section 39(1)](#DLM378408) and the circumstances in which and the conditions subject to which those goods shall be so deemed; and
+- (e) for the purposes of [section 39A(1)](#DLM4415811), prescribing criteria for determining whether goods cannot reasonably be imported in 1 shipment.
 
 1966 No 19 s 22; 1990 No 89 s 5
+
+<details><summary>Amendment history</summary>
+
+- Section 40(d): amended, on 6 April 2012, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md) of the Customs and Excise Amendment Act 2012 (2012 No 25).
+- Section 40(e): inserted, on 6 April 2012, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md) of the Customs and Excise Amendment Act 2012 (2012 No 25).
+
+</details>
 
 <a id="DLM378411"></a>
 
@@ -2075,12 +2112,14 @@ Except as otherwise permitted by the chief executive, no goods subject to the co
 
 Without limiting the power to make regulations under [section 286](#DLM380168), the Governor-General may from time to time, by Order in Council, make regulations—
 
+- (aaa) specifying when an entry of goods for export is deemed to have been made; and
 - (aa) prescribing the conditions under which an entry is deemed to have been passed for the purposes of this Act; and
 - (a) exempting specified goods or goods of a specified class from the requirements of [section 49(1)](#DLM378425), subject to such conditions as may be prescribed; and
 - (b) prescribing goods or classes of goods that shall be deemed to have been entered under section 49(1) and the circumstances in which and the conditions subject to which those goods shall be so deemed.
 
 <details><summary>Amendment history</summary>
 
+- Section 50(aaa): inserted, on 6 April 2012, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md) of the Customs and Excise Amendment Act 2012 (2012 No 25).
 - Section 50(aa): inserted, on 1 October 2004, by [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 </details>
@@ -2415,6 +2454,12 @@ if, in the opinion of the Governor-General, the prohibition is necessary in the 
 [Customs Import Prohibition (Toothfish) Amendment Order 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/65-customs-import-prohibition-toothfish-amendment-order-2012.md)
 
 This order deemed expired on the close of 31 December 2012 unless confirmed prior to that date. Once confirmed, change the above date to the extended date of expiring on the close of 10 May 2015
+
+2014-01-01
+
+[Customs Import Prohibition (Trout) Amendment Order 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/311-customs-import-prohibition-trout-amendment-order-2012.md)
+
+This order deemed expired on close of 31 December 2013 unless confirmed prior to that date. Once confirmed, change the above date to the extended date of expiring on the close of 7 November 2015
 
 <details><summary>Amendment history</summary>
 
@@ -2855,16 +2900,50 @@ Without limiting the power to make regulations conferred by [section 286](#DLM38
 
 </details>
 
+<a id="DLM4415818"></a>
+
+#### 68C Exemption for biofuel and biofuel blends manufactured for personal use
+
+[Section 68](#DLM378608) does not apply to the manufacture of biofuel or biofuel blends on land where the private house or dwelling of the individual who is undertaking the manufacture is located, but only if and as long as the biofuel or biofuel blends are manufactured exclusively for the individual's personal use and not for sale or other disposition to any other person.
+
+<details><summary>Amendment history</summary>
+
+- Section 68C: inserted, on 6 April 2012, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md) of the Customs and Excise Amendment Act 2012 (2012 No 25).
+
+</details>
+
 <a id="DLM378609"></a>
 
 #### 69 Goods deemed to have been manufactured
 
-For the purposes of this Act,—
+(1) For the purposes of this Act,—
 
 - (a) compressed natural gas is deemed to have been manufactured by a licensee of a manufacturing area when natural gas supplied by the licensee to a compressed natural gas fuelling facility is compressed for use as a motor vehicle fuel:
-- (b) goods on which work has been done by a contractor shall be deemed to have been manufactured by the contractor.
+- (b) goods on which work has been done by a contractor shall be deemed to have been manufactured by the contractor:
+- (c) biofuel is deemed to have been manufactured by a licensee of a manufacturing area when biofuel supplied by the licensee to a biofuel fuelling facility is blended at the biofuel fuelling facility.
+
+(2) A licensee of a manufacturing area who supplies biofuel under subsection (1)(c) will be liable for duty under this Act for the biofuel blend that results from blending at a biofuel fuelling facility the biofuel supplied by the licensee.
+
+(3) The biofuel blend that results from blending at a biofuel fuelling facility under subsection (2) is, for the purposes of this Part, deemed to be removed for home consumption when the blending is undertaken.
+
+(4) In this section, **biofuel fuelling facility**—
+
+- (a) means any installation, facility, or other place that—
+  - (i) is used for fuelling any craft, vehicle, or other conveyance; and
+  - (ii) is not, for the time being, licensed under [section 12(1)](#DLM378164) or exempted under section 12(4); and
+- (b) includes any vehicle designed for the storage and transport of fuel in which a process of blending occurs; but
+- (c) does not include land to which an exemption under [section 68C](#DLM4415818) relates.
 
 1966 No 19 s 113(1); 1986 No 44 s 11
+
+<details><summary>Amendment history</summary>
+
+- Section 69(1)(c): inserted, on 6 April 2012, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md) of the Customs and Excise Amendment Act 2012 (2012 No 25).
+- Section 69(2): inserted, on 6 April 2012, by [section 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md) of the Customs and Excise Amendment Act 2012 (2012 No 25).
+- Section 69(3): inserted, on 6 April 2012, by [section 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md) of the Customs and Excise Amendment Act 2012 (2012 No 25).
+- Section 69(4): inserted, on 6 April 2012, by [section 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md) of the Customs and Excise Amendment Act 2012 (2012 No 25).
+
+</details>
 
 <a id="DLM378610"></a>
 
@@ -2977,7 +3056,7 @@ For the purposes of this Part, goods are deemed to be removed for home consumpti
 
 - (a) that are manufactured in an area that pursuant to a direction of the chief executive under [section 12(4)](#DLM378164) is not required to be licensed; or
 - (b) that are covered by an exemption prescribed under [section 10](#DLM378162); or
-- (c) that are manufactured in accordance with the conditions specified by [section 68A](#DLM1658263) or [68B](#DLM2642605).
+- (c) that are manufactured in accordance with the conditions specified by [section 68A](#DLM1658263), [68B](#DLM2642605), or [68C](#DLM4415818).
 
 <details><summary>Amendment history</summary>
 
@@ -2985,7 +3064,7 @@ For the purposes of this Part, goods are deemed to be removed for home consumpti
 - Section 74(1): substituted, on 1 January 2010, by [section 11(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 74(2)(b): amended, on 1 October 2008, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/68-customs-and-excise-amendment-act-no-3-2008.md) of the Customs and Excise Amendment Act (No 3) 2008 (2008 No 68).
 - Section 74(2)(c): added, on 1 October 2008, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/68-customs-and-excise-amendment-act-no-3-2008.md) of the Customs and Excise Amendment Act (No 3) 2008 (2008 No 68).
-- Section 74(2)(c): amended, on 8 December 2009, by [section 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 74(2)(c): amended, on 6 April 2012, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md) of the Customs and Excise Amendment Act 2012 (2012 No 25).
 
 </details>
 
@@ -3354,6 +3433,12 @@ where—
 
 (4) The repeal of any Act of Parliament that expressly confirms pursuant to subsection (1A) any Orders in Council does not, unless there is any express provision to the contrary, affect the validity or confirmation of those Orders in Council.
 
+2013-01-01
+
+[Excise and Excise-equivalent Duties Table (Motor Spirits) Amendment Order 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/135-excise-and-excise-equivalent-duties-table-motor-spirits-amendment-order-2012.md)
+
+This Order deemed expired on close of 31 December 2012 unless confirmed prior to that date
+
 <details><summary>Amendment history</summary>
 
 - Section 80(1): substituted, on 1 August 2008, by [section 49(3)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313616) of the Land Transport Management Amendment Act 2008 (2008 No 47).
@@ -3637,7 +3722,13 @@ where—
 
 #### 95 Keeping of business records
 
-(1) Every licensee, importer, exporter, and body authorised to issue a New Zealand certificate of origin under [section 64B](#DLM1465503) must keep or cause to be kept in New Zealand such records, for such period of time not exceeding 7 years, as may be prescribed.
+(1) The following must keep or cause to be kept in New Zealand any prescribed records for the prescribed period of time, which must not exceed 7 years:
+
+- (a) a licensee:
+- (b) an importer:
+- (c) an exporter:
+- (d) a person who acts as an agent of any person referred to in paragraphs (a) to (c):
+- (e) a body authorised to issue a New Zealand certificate of origin under [section 64B](#DLM1465503).
 
 (2) Every such person must, as and when required by a Customs officer,—
 
@@ -3651,7 +3742,7 @@ where—
 
 <details><summary>Amendment history</summary>
 
-- Section 95(1): amended, on 29 July 2008, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/50-customs-and-excise-amendment-act-2008.md) of the Customs and Excise Amendment Act 2008 (2008 No 50).
+- Section 95(1): replaced, on 6 April 2012, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md) of the Customs and Excise Amendment Act 2012 (2012 No 25).
 
 </details>
 
@@ -4098,6 +4189,12 @@ Money refunded by the Customs in error of fact or law is recoverable by action a
 
 (3) Where in any case goods temporarily imported are used for industrial or commercial purposes or such other purposes as the chief executive may consider applicable, duty shall be payable in respect of the goods on the amount by which their value for duty, as determined by the chief executive at the time that he or she is satisfied pursuant to subsection (2) that the goods have been dealt with under any of paragraphs (a) to (e) of that subsection, is less than their value for duty, as ascertained in accordance with this Act, at the time of their importation.
 
+(3A) For the purposes of subsection (3), the chief executive must determine the value for duty of goods that have been dealt with under any of subsection (2)(a) to (e) by using—
+
+- (a) the straight-line method of calculating an amount of depreciation loss described in [section EE 12(2)(b)](../2007/97-income-tax-act-2007.md#DLM1514526) of the Income Tax Act 2007; and
+- (b) the depreciation rate for that method determined by the Commissioner of Inland Revenue under [section 91AAF](../1994/166-tax-administration-act-1994.md#DLM353642) or [91AAG](../1994/166-tax-administration-act-1994.md#DLM353648) of the Tax Administration Act 1994 or the rate specified in the table appended to the General Depreciation Rates published by the Commissioner of Inland Revenue; and
+- (c) for duty calculation purposes, the depreciation rate applicable on the date the goods are imported.
+
 (4) Where an amount of duty is payable in accordance with subsection (3), that duty may be deducted from any deposit of money given as security under subsection (1).
 
 (5) Notwithstanding subsection (3), but subject to such conditions as the chief executive may impose, duty is not payable on goods temporarily imported in accordance with any treaty, agreement, or arrangement concluded by the Government of New Zealand.
@@ -4115,6 +4212,7 @@ Money refunded by the Customs in error of fact or law is recoverable by action a
 
 <details><summary>Amendment history</summary>
 
+- Section 116(3A): inserted, on 6 April 2012, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md) of the Customs and Excise Amendment Act 2012 (2012 No 25).
 - Section 116(7): amended, on 7 September 2000, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/28-ministry-of-economic-development-act-2000.md) of the Ministry of Economic Development Act 2000 (2000 No 28).
 
 </details>
@@ -4350,12 +4448,19 @@ An applicant who is dissatisfied with a Customs ruling, or a decision to decline
 (1) Where an applicant has relied on a Customs ruling in relation to specific goods or a specific matter, and, as a result,—
 
 - (a) the applicant has not paid the amount of duty that, but for this section, is payable on the goods; or
-- (b) the applicant would, but for this section, be liable to the imposition of a penalty under [section 128](#DLM378923); or
+- (b) the applicant would, but for this section, be liable to the imposition of a penalty under [section 128A](#DLM4415845); or
 - (c) goods, but for this section, would be liable to seizure under this Act,—
 
-the amount of the duty otherwise payable is not recoverable as a debt due to the Crown and no penalty shall be imposed under [section 128](#DLM378923) and the goods shall not be liable to seizure under this Act, as the case may be.
+the amount of the duty otherwise payable is not recoverable as a debt due to the Crown and no penalty shall be imposed under [section 128A](#DLM4415845) and the goods shall not be liable to seizure under this Act, as the case may be.
 
 (2) Subsection (1) applies only in relation to a matter on which the Customs ruling was given and where the Customs ruling has not ceased under [section 125](#DLM378919), and in accordance with any amendment to a Customs ruling that the applicant has received notice of under [section 124](#DLM378918).
+
+<details><summary>Amendment history</summary>
+
+- Section 127(1): amended, on 6 April 2012, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md) of the Customs and Excise Amendment Act 2012 (2012 No 25).
+- Section 127(1)(b): amended, on 6 April 2012, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md) of the Customs and Excise Amendment Act 2012 (2012 No 25).
+
+</details>
 
 <a id="DLM378922"></a>
 
@@ -4363,103 +4468,166 @@ the amount of the duty otherwise payable is not recoverable as a debt due to the
 
 <a id="DLM378923"></a>
 
-#### 128 Imposition of penalty
+#### 128 Definitions for Part
 
-(1AA) In this Part, **entry** means an entry required under this Act, including, without limitation,—
+In this Part,—
 
-- (a) every declaration, invoice, certificate, written statement, or other document required or authorised by or under this Act to be made or produced by a person making the entry; and
-- (b) every amendment of the entry; and
-- (c) in relation to any goods or class of goods deemed by regulations made under [section 40(d)](#DLM378410) to have been entered under [section 39(1)](#DLM378408), a document that, under those regulations, the chief executive requires to be lodged with the Customs before the goods or class of goods will be deemed to be entered; and
-- (d) in relation to any goods or class of goods deemed by regulations made under [section 50(b)](#DLM378427) to have been entered under [section 49(1)](#DLM378425), a document that, under those regulations, the chief executive requires to be lodged with the Customs before the goods or class of goods will be deemed to be entered.
+**entry** includes—
 
-(1) Subject to [section 130](#DLM378932), where the chief executive is satisfied that an entry of goods contains an error or omission and that as a result—
+- (a) an entry required under this Act; and
+- (b) every declaration, invoice, certificate, written statement, or other document required or authorised by or under this Act to be made or produced by a person making the entry; and
+- (c) every amendment of the entry; and
+- (d) for any goods or class of goods deemed by regulations made under [section 40(d)](#DLM378410) to have been entered under [section 39(1)](#DLM378408), a document that, under those regulations, the chief executive requires to be lodged with the Customs before the goods or class of goods will be deemed to be entered; and
+- (e) for any goods or class of goods deemed by regulations made under [section 50(b)](#DLM378427) to have been entered under [section 49(1)](#DLM378425), a document that, under those regulations, the chief executive requires to be lodged with the Customs before the goods or class of goods will be deemed to be entered
 
-- (a) an amount of duty payable under this Act has not been paid or declared for payment or would not have been paid or declared for payment; or
-- (b) the entry is otherwise materially incorrect,—
+**materially incorrect** means,—
 
-the chief executive may give notice in writing to the person who made the entry stating that unless, within 20 working days after the date on which notice is given, that person satisfies the chief executive that the person is entitled to be exempted from the imposition of a penalty under [section 130](#DLM378932), the chief executive will issue a penalty notice under subsection (2).
-
-(2) Where a person to whom a notice is given under subsection (1) does not, within the period referred to in that subsection, satisfy the chief executive that the person is entitled to be exempted under [section 130](#DLM378932) from the imposition of a penalty under this section, the chief executive shall issue a notice to that person requiring that person to pay to the chief executive by way of penalty and in addition to the duty, if any, payable under this Act,—
-
-- (a) in any case where, as a result of the error or omission, an amount of duty payable under this Act (not consisting solely of goods and services tax) has not been paid or declared for payment,—
-  - (i) $50; or
-  - (ii) an amount equal to 20% of the duty unpaid or not declared, up to a maximum amount of $10,000,—
-
-  whichever is the greater:
-
-- (b) in any case (to which paragraph (a) does not apply) where the error or omission has resulted in the entry being materially incorrect or, as a result of the error or omission, an amount of goods and services tax was not paid or declared for payment, as the case may be, $50 in respect of each such entry.
-
-(3) The due date for the payment of any penalty imposed under this section is the date that is 20 working days after the date on which notice of the penalty is given by the chief executive.
-
-(4) The amount of the penalty constitutes a debt due to the Crown and is recoverable by action at the suit of the chief executive.
-
-(5) No person by or on whose behalf the amount of the penalty is paid is liable to prosecution for an offence in relation to the error or omission and the goods in relation to which the error or omission occurred are not liable to seizure under this Act.
-
-(6) Nothing in subsection (5) applies to a prosecution or seizure in relation to goods that have been forfeited to the Crown by reason of the importation or exportation of the goods being prohibited or unlawful.
-
-(7) For the purposes of this section, **materially incorrect**, in relation to an entry pursuant to [section 39](#DLM378408), means that the entry contains an error or omission in relation to any of the following matters:
-
-- (a) the identity of the overseas supplier:
-- (b) the identity of the importer:
-- (c) the identity of the person making the entry:
-- (d) the identification of the importing craft or its voyage number:
-- (e) the Bill of Lading, Air Waybill, or container identification details:
-- (f) the supplier's invoice number:
-- (g) any permit number or code:
-- (h) the Tariff item in which the goods are classified under the [Tariff Act 1988](../1988/155-tariff-act-1988.md#DLM136767):
-- (i) the statistical quantity of the goods:
-- (j) the currency code for the currency in which the goods are traded:
-- (k) the value for duty expressed in the currency in which the goods are traded:
-- (l) the value for duty expressed in New Zealand currency:
-- (m) the country of origin of the goods:
-- (n) the country from which the goods have been exported:
-- (o) the amount paid or payable to transport the goods to New Zealand from the country of exportation, including any amount paid or payable for internal transportation of the goods in that country:
-- (p) the insurance costs associated with transporting the goods to New Zealand, inclusive of any insurance costs in the country of exportation.
-
-(7A) For the purposes of this section, **materially incorrect**, in relation to an entry that is not an entry pursuant to [section 39](#DLM378408), means that the entry contains a material error or omission in relation to a matter that the entry is required by or under this Act to address.
-
-(8) Where any penalty imposed under this section remains unpaid by the due date for payment, there shall be imposed—
-
-- (a) an additional penalty of 5% of the amount of the penalty unpaid by the due date; and
-- (b) an additional penalty of 2% of the amount of the penalty, including any additional penalty, unpaid at the end of the period of 1 month after the due date; and
-- (c) an additional penalty of 2% of the amount of the penalty, including additional penalty, unpaid at the end of each succeeding period of 1 month.
-
-(9) Notwithstanding subsection (8), the chief executive may, in his or her discretion, remit or refund the whole or any part of any additional penalty imposed by that subsection.
-
-(10) Where the goods referred to in subsection (1) and entered pursuant to [section 39](#DLM378408) become free of duty or subject to a lower rate of duty under Part 1 or Part 2 of the Tariff after the entry is made, then the penalty must be calculated according to subsection (2)(a) as if the duty liability had not so changed.
-
-(11) A person who is dissatisfied with a decision of the chief executive under this section may, within 20 working days after the date on which notice of the decision is given, appeal to a Customs Appeal Authority against that decision.
+- (a) for an entry under [section 39](#DLM378408), that the entry contains an error or omission in relation to any of the following matters:
+  - (i) the overseas supplier's identity:
+  - (ii) the importer's identity:
+  - (iii) the identity of the person making the entry:
+  - (iv) the identification of the importing craft or its voyage number:
+  - (v) the bill of lading, air waybill, or container identification details:
+  - (vi) the supplier's invoice number:
+  - (vii) any permit number or code:
+  - (viii) the Tariff item in which the goods are classified under the [Tariff Act 1988](../1988/155-tariff-act-1988.md#DLM136767):
+  - (ix) the statistical quantity of the goods:
+  - (x) the currency code for the currency in which the goods are traded:
+  - (xi) the value for duty expressed in the currency in which the goods are traded:
+  - (xii) the value for duty expressed in New Zealand currency:
+  - (xiii) the country of origin of the goods:
+  - (xiv) the country from which the goods have been exported:
+  - (xv) the amount paid or payable to transport the goods to New Zealand from the country of exportation, including any amount paid or payable for internal transportation of the goods in that country:
+  - (xvi) the insurance costs associated with transporting the goods to New Zealand, inclusive of any insurance costs in the country of exportation:
+- (b) for an entry under [section 49](#DLM378425) in respect of goods for which drawbacks of duty may be allowed under [section 117](#DLM378909), that the entry contains a material error or omission in relation to a matter that the entry is required by or under this Act to address:
+- (c) for an entry that is not an entry under [section 39](#DLM378408) or [49](#DLM378425), that the entry contains a material error or omission in relation to a matter that the entry is required by or under this Act to address.
 
 <details><summary>Amendment history</summary>
 
-- Section 128(1AA): substituted, on 8 December 2009, by [section 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
-- Section 128(1): amended, on 8 December 2009, by [section 16(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
-- Section 128(6): amended, on 8 December 2009, by [section 16(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
-- Section 128(7): amended, on 8 December 2009, by [section 16(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
-- Section 128(7)(f): amended, on 3 June 1998, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/38-customs-and-excise-amendment-act-no-2-1998.md) of the Customs and Excise Amendment Act (No 2) 1998 (1998 No 38).
-- Section 128(7)(j): substituted, on 3 June 1998, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/38-customs-and-excise-amendment-act-no-2-1998.md) of the Customs and Excise Amendment Act (No 2) 1998 (1998 No 38).
-- Section 128(7)(o): substituted, on 3 June 1998, by [section 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/38-customs-and-excise-amendment-act-no-2-1998.md) of the Customs and Excise Amendment Act (No 2) 1998 (1998 No 38).
-- Section 128(7)(p): added, on 3 June 1998, by [section 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/38-customs-and-excise-amendment-act-no-2-1998.md) of the Customs and Excise Amendment Act (No 2) 1998 (1998 No 38).
-- Section 128(7A): inserted, on 8 December 2009, by [section 16(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
-- Section 128(10): substituted, on 1 January 2010, by [section 9(6)](../2009/62-tariff-amendment-act-2009.md#DLM2584133) of the Tariff Amendment Act 2009 (2009 No 62).
+- Section 128: replaced, on 6 April 2012, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md) of the Customs and Excise Amendment Act 2012 (2012 No 25).
+
+</details>
+
+<a id="DLM4415845"></a>
+
+#### 128A Imposition of penalty
+
+(1) The chief executive may issue a penalty notice to a person if the chief executive is satisfied that—
+
+- (a) an entry of goods made by the person contains an error or omission; and
+- (b) either of the following applies:
+  - (i) as a result of the error or omission, an amount of duty payable under this Act has not been paid or declared for payment or would not have been paid or declared for payment; or
+  - (ii) the entry is otherwise materially incorrect.
+
+(2) The penalty notice may require the person to pay to the chief executive by way of penalty and in addition to the duty payable under this Act (if any) the amount referred to in [section 128B(1)](#DLM378923).
+
+(3) Within 20 working days after the date on which the penalty notice is issued by the chief executive under subsection (1) (the **due date**), the person to whom it was issued—
+
+- (a) must pay the penalty:
+- (b) may request the chief executive to review the decision to issue the notice.
+
+(4) However, [section 129(2)](#DLM378931) applies if the person to whom the penalty notice was issued requests the chief executive to review the decision to issue the notice under subsection (3)(b).
+
+(5) The amount of the penalty, including any additional penalty imposed under [section 128C](#DLM378923), constitutes a debt due to the Crown and is recoverable by the chief executive in a court of competent jurisdiction.
+
+(6) A person who pays the amount of the penalty, or for whom that amount is paid, is not liable to prosecution for an offence in relation to the error or omission and the goods in relation to which the error or omission occurred are not liable to seizure under this Act.
+
+(7) Subsection (6) does not apply to a prosecution or seizure in relation to goods that have been forfeited to the Crown because the importation or exportation of the goods is prohibited or unlawful.
+
+(8) This section is subject to [section 130](#DLM378932).
+
+<details><summary>Amendment history</summary>
+
+- Section 128A: inserted, on 6 April 2012, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md) of the Customs and Excise Amendment Act 2012 (2012 No 25).
+
+</details>
+
+<a id="DLM4415847"></a>
+
+#### 128B Calculation of amount of penalty
+
+(1) The amount of the penalty imposed under [section 128A(2)](#DLM4415845) is the amount specified under subsection (2) or (3), as the case may be.
+
+(2) If the error or omission has resulted in an amount of duty payable under this Act (including any liability for goods and services tax) not being paid or declared for payment, the amount is the greater of—
+
+- (a) $200; or
+- (b) an amount (up to a maximum of $50,000) that is equal to whichever one of the following applies:
+  - (i) 20% of the duty unpaid or undeclared, if the chief executive is satisfied that the error or omission occurred because the person did not take reasonable care; or
+  - (ii) 40% of the duty unpaid or undeclared, if the chief executive is satisfied that the error or omission occurred because the person was grossly careless; or
+  - (iii) 100% of the duty unpaid or undeclared, if the chief executive is satisfied that the error or omission was made knowingly.
+
+(3) If the error or omission has resulted in the entry being materially incorrect, the amount is the greater of—
+
+- (a) $200 for each entry; or
+- (b) an amount (up to a maximum of $50,000) that is equal to whichever one of the following applies:
+  - (i) 20% of the excess drawback paid or claimed, if the chief executive is satisfied that the error or omission occurred because the person did not take reasonable care; or
+  - (ii) 40% of the excess drawback paid or claimed, if the chief executive is satisfied that the error or omission occurred because the person was grossly careless; or
+  - (iii) 100% of the excess drawback paid or claimed, if the chief executive is satisfied that the error or omission was made knowingly.
+
+(4) If the goods referred to in [section 128A(1)](#DLM4415845) and entered under [section 39](#DLM378408) become free of duty or subject to a lower rate of duty under Part 1 or Part 2 of the Tariff after the entry is made, the amount of the penalty must be calculated under subsection (2)(b) as if the duty liability had not changed.
+
+<details><summary>Amendment history</summary>
+
+- Section 128B: inserted, on 6 April 2012, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md) of the Customs and Excise Amendment Act 2012 (2012 No 25).
+
+</details>
+
+<a id="DLM4415848"></a>
+
+#### 128C Additional penalty may be imposed
+
+(1) The additional penalties specified in subsection (2) are imposed (as the case may be) on a person to whom a penalty notice is issued under [section 128A(1)](#DLM4415845) if the penalty remains unpaid by the due date referred to in section 128A(3), unless the chief executive decides that the notice should not have been issued following a request for review under section 128A(3)(b).
+
+(2) The additional penalties are—
+
+- (a) 5% of the amount of the penalty unpaid by the due date; and
+- (b) 2% of the amount of the penalty, including any additional penalty, unpaid at the end of the period of 1 month after the due date; and
+- (c) 2% of the amount of the penalty, including any additional penalty, unpaid at the end of each succeeding period of 1 month.
+
+(3) However, the chief executive may, in his or her discretion, remit or refund the whole or any part of any additional penalty imposed under subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 128C: inserted, on 6 April 2012, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md) of the Customs and Excise Amendment Act 2012 (2012 No 25).
+
+</details>
+
+<a id="DLM4415849"></a>
+
+#### 128D Right of appeal to Customs Appeal Authority
+
+A person who is dissatisfied with a decision of the chief executive under [section 128A](#DLM4415845), [128B](#DLM4415847), or [128C](#DLM4415848) may, within 20 working days after the date on which notice of the decision is given, appeal to a Customs Appeal Authority against that decision.
+
+<details><summary>Amendment history</summary>
+
+- Section 128D: inserted, on 6 April 2012, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md) of the Customs and Excise Amendment Act 2012 (2012 No 25).
 
 </details>
 
 <a id="DLM378931"></a>
 
-#### 129 Obligation to pay penalty not suspended by appeal
+#### 129 Obligation to pay penalty not suspended by review or appeal
 
-(1) The obligation to pay and the right to receive and recover any penalty imposed under [section 128](#DLM378923) are not suspended by any appeal or legal proceedings.
+(1) The obligation to pay and the right to receive and recover any penalty imposed under [section 128A](#DLM4415845) are not suspended by any request for review under section 128A(3)(b) or by any appeal or legal proceedings.
 
-(2) Subject to the provisions of subsection (3), if the appellant is successful in the appeal, the amount of the penalty imposed under this section shall forthwith be refunded to the appellant by the chief executive.
+(2) Subject to the provisions of subsection (3), if the person who requested the review, or the appellant, is successful, the amount of the penalty imposed under this section shall forthwith be refunded to the person or the appellant by the chief executive.
 
 (3) The provisions of [section 92(3)](#DLM378670) and [section 93](#DLM378671) shall, with all necessary modifications, apply to an administrative penalty required to be refunded under this section as if such penalty were duty.
+
+<details><summary>Amendment history</summary>
+
+- Section 129 heading: amended, on 6 April 2012, by [section 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md) of the Customs and Excise Amendment Act 2012 (2012 No 25).
+- Section 129(1): amended, on 6 April 2012, by [section 16(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md) of the Customs and Excise Amendment Act 2012 (2012 No 25).
+- Section 129(2): amended, on 6 April 2012, by [section 16(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md) of the Customs and Excise Amendment Act 2012 (2012 No 25).
+- Section 129(2): amended, on 6 April 2012, by [section 16(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md) of the Customs and Excise Amendment Act 2012 (2012 No 25).
+
+</details>
 
 <a id="DLM378932"></a>
 
 #### 130 No penalty in certain cases
 
-A person is not liable to the imposition of a penalty under [section 128](#DLM378923), if—
+A person is not liable to the imposition of a penalty under [section 128A](#DLM4415845), if—
 
 - (a) that person has voluntarily disclosed the error or omission to the Customs before the Customs has notified the person that—
   - (i) the goods to which the entry relates have been selected for examination by the Customs:
@@ -4467,14 +4635,16 @@ A person is not liable to the imposition of a penalty under [section 128](#DLM37
   - (iii) the Customs intends to conduct an audit or investigation in relation to a selection of entries that includes that entry, or in relation to entries made over a period of time that includes the time the entry was made; or
 - (b) that person satisfies the chief executive that the person formed a view as to the relevant facts pertaining to the entry which, while incorrect, was reasonable having regard to the information available to that person when the entry was prepared; or
 - (c) that person satisfies the chief executive that he or she acted in good faith on information provided by the importer, exporter, or supplier of the goods to which the entry relates, and reliance on the accuracy or completeness of the information so provided was reasonable in the circumstances; or
-- (d) the total correct value for duty of the goods to which the error on the entry relates is less than $1,000; or
+- (d) *\[Repealed\]*
 - (e) an information for an offence against this Act has been laid in relation to the error or omission; or
 - (f) the period between the date of lodgement of the entry of the goods and the date on which the error or omission was first identified exceeds 4 years; or
 - (g) the provisions of [section 127](#DLM378921) apply.
 
 <details><summary>Amendment history</summary>
 
+- Section 130: amended, on 6 April 2012, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md) of the Customs and Excise Amendment Act 2012 (2012 No 25).
 - Section 130(c): amended, on 8 December 2009, by [section 16(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 130(d): repealed, on 6 April 2012, by [section 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md) of the Customs and Excise Amendment Act 2012 (2012 No 25).
 
 </details>
 
@@ -5148,6 +5318,28 @@ and the officer has reasonable cause to suspect that an offence has been, is bei
 
 </details>
 
+<a id="DLM4415883"></a>
+
+#### 149AA Powers in relation to unauthorised persons remaining in certain Customs controlled areas
+
+(1) This section applies to a person who remains in a Customs controlled area licensed for any of the purposes described in [section 10(c) to (e)](#DLM378162) when directed to leave that area by a Customs officer.
+
+(2) A Customs officer may detain a person to whom this section applies for a reasonable period, for the purpose of questioning the person about 1 or more of the following matters:
+
+- (a) the person's identity:
+- (b) the person's residential address:
+- (c) the person's reason or purpose for entering, or remaining in, the Customs controlled area.
+
+(3) A Customs officer may remove a person to whom this section applies from the Customs controlled area.
+
+(4) A Customs officer may use reasonable force, if necessary, when exercising any of the powers conferred by subsections (2) and (3).
+
+<details><summary>Amendment history</summary>
+
+- Section 149AA: inserted, on 6 April 2012, by [section 18](#DLM378170) of the Customs and Excise Amendment Act 2012 (2012 No 25).
+
+</details>
+
 <a id="DLM379201"></a>
 
 #### 149A Preliminary search of persons by use of aids
@@ -5157,7 +5349,7 @@ and the officer has reasonable cause to suspect that an offence has been, is bei
 (2) A **preliminary search** is a search that—
 
 - (a) involves little or no physical contact between the person conducting the search and the person being searched; and
-- (b) is conducted by using an aid or aids such as a dog, or a chemical substance, or x-ray or imaging equipment, or some other mechanical, electrical, or electronic device, or other similar aid, but not by any more invasive means.
+- (b) is conducted by using an aid or aids such as a Customs dog, or a chemical substance, or x-ray or imaging equipment, or some other mechanical, electrical, or electronic device, or other similar aid, but not by any more invasive means.
 
 (3) If, after a preliminary search under subsection (1), a Customs officer or constable has reasonable cause to suspect that a person has hidden on or about his or her person any thing described in [section 149B(1)(a), (b), or (c)](#DLM379205), [sections 149B to 149D](#DLM379205) apply.
 
@@ -5165,6 +5357,7 @@ and the officer has reasonable cause to suspect that an offence has been, is bei
 
 - Section 149A: inserted, on 9 October 2002, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/31-customs-and-excise-amendment-act-no-2-2002.md) of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
 - Section 149A(1): amended, on 8 December 2009, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 149A(2)(b): amended, on 6 April 2012, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md) of the Customs and Excise Amendment Act 2012 (2012 No 25).
 - Section 149A(2)(b): amended, on 2 July 2004, by [section 34(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 - Section 149A(3): amended, on 8 December 2009, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 
@@ -5323,7 +5516,7 @@ Subject to [section 173](#DLM379278), the Customs may, at any time of the day or
 (4) The examination—
 
 - (a) may include the physical or chemical testing of, or the drilling into, or the dismantling of, the goods; and
-- (b) may be facilitated by any means whatever (for example, by a dog, a chemical substance, x-ray or imaging equipment, or some other mechanical, electrical, or electronic device).
+- (b) may be facilitated by any means whatever (for example, by a Customs dog, a chemical substance, x-ray or imaging equipment, or some other mechanical, electrical, or electronic device).
 
 (5) Samples of goods subject to the control of the Customs or suspected to be subject to the control of the Customs may be taken and used by the Customs for the purposes of this section, and disposed of in the prescribed manner.
 
@@ -5341,6 +5534,7 @@ Subject to [section 173](#DLM379278), the Customs may, at any time of the day or
 <details><summary>Amendment history</summary>
 
 - Section 151(4): substituted, on 2 July 2004, by [section 34(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 151(4)(b): amended, on 6 April 2012, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md) of the Customs and Excise Amendment Act 2012 (2012 No 25).
 - Section 151(6): added, on 27 September 2001, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/61-customs-and-excise-amendment-act-2001.md) of the Customs and Excise Amendment Act 2001 (2001 No 61).
 - Section 151(7): added, on 2 July 2004, by [section 34(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 - Section 151(7)(b): amended, on 8 December 2009, by [section 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
@@ -5997,7 +6191,7 @@ A Customs officer may, without warrant, seize and detain goods if—
 
 #### 172 Use of aids by Customs officer
 
-(1) In exercising any power of boarding, entry, or search conferred by this Act, a Customs officer or any constable may have with him or her, and use for the purposes of searching, a dog, a chemical substance, x-ray or imaging equipment, or some other mechanical, electrical, or electronic device.
+(1) In exercising any power of boarding, entry, or search conferred by this Act, a Customs officer or any constable may have with him or her, and use for the purposes of searching, a Customs dog, a chemical substance, x-ray or imaging equipment, or some other mechanical, electrical, or electronic device.
 
 (2) Nothing in this section applies to a search carried out on residential premises except pursuant to a warrant issued under [section 167](#DLM379259) or [171](#DLM379274).
 
@@ -6005,6 +6199,7 @@ A Customs officer may, without warrant, seize and detain goods if—
 
 <details><summary>Amendment history</summary>
 
+- Section 172(1): amended, on 6 April 2012, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md) of the Customs and Excise Amendment Act 2012 (2012 No 25).
 - Section 172(1): amended, on 8 December 2009, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 172(1): amended, on 2 July 2004, by [section 34(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
@@ -6198,8 +6393,8 @@ any Customs officer in the execution of his or her duties or a person acting in 
 (1) Every person commits an offence who,—
 
 - (a) otherwise than by force, intentionally obstructs any Customs officer acting in the execution of his or her duties; or
-- (b) intentionally interferes with any equipment, vehicle, craft, dog, communications system, or other aid used, or intended for use, by the Customs; or
-- (c) does any act with the intention of impairing the effectiveness of any equipment, vehicle, craft, dog, communications system, or other aid used, or intended for use, by the Customs.
+- (b) intentionally interferes with a Customs dog, or any equipment, vehicle, craft, communications system, or other aid used, or intended for use, by the Customs; or
+- (c) does any act with the intention of impairing the effectiveness of a Customs dog, or any equipment, vehicle, craft, communications system, or other aid used, or intended for use, by the Customs.
 
 (2) Every person who commits an offence against this section is liable on conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $1,000.
 
@@ -6208,6 +6403,22 @@ any Customs officer in the execution of his or her duties or a person acting in 
 <details><summary>Amendment history</summary>
 
 - Section 177(1)(a): amended, on 8 December 2009, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 177(1)(b): replaced, on 6 April 2012, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md) of the Customs and Excise Amendment Act 2012 (2012 No 25).
+- Section 177(1)(c): replaced, on 6 April 2012, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md) of the Customs and Excise Amendment Act 2012 (2012 No 25).
+
+</details>
+
+<a id="DLM4421600"></a>
+
+#### 177AA Killing or injuring Customs dog
+
+(1) Every person who intentionally kills, maims, wounds, or otherwise injures a Customs dog without lawful authority or reasonable excuse commits an offence.
+
+(2) Every person who commits an offence against this section is liable on conviction to imprisonment for a term not exceeding 24 months, to a fine not exceeding $15,000, or to both.
+
+<details><summary>Amendment history</summary>
+
+- Section 177AA: inserted, on 6 April 2012, by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md) of the Customs and Excise Amendment Act 2012 (2012 No 25).
 
 </details>
 
@@ -7227,7 +7438,7 @@ For the purposes of this Act,—
 - (b) refuses to be sworn or to give evidence, or having been sworn refuses to answer any question that the person is lawfully required by the Authority to answer concerning the subject of the proceedings; or
 - (c) fails to produce any paper, document, record, or thing.
 
-(4) No person summoned to attend proceedings before an Authority shall be convicted of an offence against subsection (3) of this section unless at the time of the service of the summons, or at some other reasonable time before the date on which that person was required to attend, there was made to that person a payment or tender of the amount fixed under [section 265(2)](#DLM379970).
+(4) No person summoned to attend proceedings before an Authority shall be convicted of an offence against subsection (3) unless at the time of the service of the summons, or at some other reasonable time before the date on which that person was required to attend, there was made to that person a payment or tender of the amount fixed under [section 265(2)](#DLM379970).
 
 (5) Every person commits an offence who—
 
@@ -7329,17 +7540,24 @@ Except where this Act otherwise provides, every offence against this Act, or aga
 
 #### 223 Power of chief executive to deal with petty offences
 
-(1) Subsection (2) applies to the following offences:
+(1) This section applies to the following offences:
 
-- (a) an offence against this Act that is committed in relation to goods—
-  - (i) the Customs value of which does not exceed $1,000; or
-  - (ii) on which duty payable under this Act does not exceed $1,000; or
-  - (iii) on which the duty evaded or attempted to be evaded does not exceed $1,000:
-- (b) an offence against any of [sections 180](#DLM379512), [181](#DLM379514), [186](#DLM379520), and [194A](#DLM379541).
+- (a) an offence against this Act that is committed—
+  - (i) in relation to goods; and
+  - (ii) in circumstances that the chief executive is satisfied would not amount to more than minor offending:
+- (b) an offence against this Act that is not punishable by imprisonment.
 
-(2) If a person admits in writing that he or she has committed an offence to which this subsection applies and requests that the offence be dealt with summarily by the chief executive, the chief executive may, at any time before an information has been laid in respect of the offence, accept from that person payment of any sum, not exceeding $500, that the chief executive thinks just in the circumstances of the case in full satisfaction of any fine or other penalty to which the person would otherwise be liable under this Act.
+(2) At any time before an information is laid against a person for an offence to which this section applies, the chief executive may accept from the person—
 
-(3) If the chief executive accepts any sum under subsection (2), the offender is not liable to be prosecuted for the offence in respect of which the payment was made.
+- (a) a written admission that he or she committed the offence; and
+- (b) a request that the offence be dealt with summarily by the chief executive; and
+- (c) payment of an amount, not exceeding the limit specified in subsection (2B), that the chief executive thinks just in the circumstances of the case in full satisfaction of any fine or other penalty to which the person would otherwise be liable under this Act.
+
+(2A) For the purposes of subsection (2), the chief executive may indicate to the person at the time of the commission of the alleged offence or as soon as practicable after that whether the chief executive considers that the offence is an offence to which this section applies.
+
+(2B) The amount referred to in subsection (2)(c) must not exceed one-third of the maximum total monetary penalty to which the person would be liable if the person were convicted of the offence by a court.
+
+(3) If the chief executive accepts payment of an amount under subsection (2)(c), the offender is not liable to be prosecuted for the offence in respect of which the payment was made.
 
 (4) If the chief executive declines to exercise his or her power under subsection (2), the admission in writing made by the offender is not admissible as evidence in any prosecution for that offence.
 
@@ -7348,7 +7566,11 @@ Except where this Act otherwise provides, every offence against this Act, or aga
 <details><summary>Amendment history</summary>
 
 - Section 223: substituted, on 9 October 2002, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/31-customs-and-excise-amendment-act-no-2-2002.md) of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
-- Section 223(1)(b): amended, on 6 March 2007, by [section 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 223(1): replaced, on 6 April 2012, by [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md) of the Customs and Excise Amendment Act 2012 (2012 No 25).
+- Section 223(2): replaced, on 6 April 2012, by [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md) of the Customs and Excise Amendment Act 2012 (2012 No 25).
+- Section 223(2A): inserted, on 6 April 2012, by [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md) of the Customs and Excise Amendment Act 2012 (2012 No 25).
+- Section 223(2B): inserted, on 6 April 2012, by [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md) of the Customs and Excise Amendment Act 2012 (2012 No 25).
+- Section 223(3): amended, on 6 April 2012, by [section 24(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md) of the Customs and Excise Amendment Act 2012 (2012 No 25).
 
 </details>
 
@@ -8276,11 +8498,14 @@ Subject to any limitations imposed in regulations made under this Act, the chief
 - (a) providing that any separate postal articles and goods contained in them, whether addressed to the same or to different persons, may be treated for the purposes of this Act as a single postal article consigned to a single person:
 - (b) prescribing the persons who are to be deemed for the purposes of this Act to be the importers or exporters of such postal articles or goods.
 
+(4) For the purposes of this Act, a postal article is deemed to have been produced or delivered to a Customs officer when it is brought within a Customs controlled area.
+
 1966 No 19 s 305(1), (2)(e), (f), (3)
 
 <details><summary>Amendment history</summary>
 
 - Section 276(2): substituted, on 1 April 1998, by [section 62(1)](../1998/2-postal-services-act-1998.md#DLM423785) of the Postal Services Act 1998 (1998 No 2).
+- Section 276(4): inserted, on 6 April 2012, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md) of the Customs and Excise Amendment Act 2012 (2012 No 25).
 
 </details>
 
@@ -8911,6 +9136,311 @@ In [sections 280K](#DLM1507313) and [280L](#DLM1507314), unless the context othe
 
 </details>
 
+<a id="DLM4421608"></a>
+
+#### 282B Access by accessing agency to border information
+
+(1) The purpose of this section is to facilitate the exchange of information between agencies at the border to enable them to co-ordinate their border protection functions.
+
+(2) An accessing agency may, for the purpose of this section, access any border information held by a holder agency if the access is authorised by regulations made under this Act.
+
+(3) In this section,—
+
+**accessing agency** means any agency or any class of agencies for the time being specified in regulations made under this Act as an agency or a class of agencies to which border information is available
+
+**border information**—
+
+- (a) means any information or class of information that is—
+  - (i) held by a holder agency; and
+  - (ii) specified in regulations made under this Act; and
+- (b) includes, without limitation, information about—
+  - (i) goods, persons, or craft:
+  - (ii) import or export transactions:
+  - (iii) importers or exporters
+
+**holder agency** means any agency or any class of agencies for the time being specified in regulations made under this Act as an agency or a class of agencies whose border information is available to an accessing agency.
+
+<details><summary>Amendment history</summary>
+
+- Section 282B: inserted, on 6 April 2012, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md) of the Customs and Excise Amendment Act 2012 (2012 No 25).
+
+</details>
+
+<a id="DLM4421615"></a>
+
+#### 282C Chief executive must review operation of section 282B
+
+(1) After the expiry of 5 years, but before the expiry of 6 years, after the commencement of [section 282B](#DLM4421608), the chief executive must—
+
+- (a) review the operation of that section; and
+- (b) assess the impact of that section on the privacy of individuals, in consultation with the Privacy Commissioner; and
+- (c) consider whether any amendments to the law are necessary or desirable and, in particular, whether there is a need to retain this section and [sections 282B](#DLM4421608), [286A](#DLM4421696), and [286B](#DLM4421697); and
+- (d) report his or her findings to the Minister.
+
+(2) The Minister must present a copy of a report provided under this section to the House of Representatives as soon as practicable after receiving it.
+
+<details><summary>Amendment history</summary>
+
+- Section 282C: inserted, on 6 April 2012, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md) of the Customs and Excise Amendment Act 2012 (2012 No 25).
+
+</details>
+
+### Definitions for information-sharing provisions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 6 April 2012, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md) of the Customs and Excise Amendment Act 2012 (2012 No 25).
+
+</details>
+
+<a id="DLM4421617"></a>
+
+#### 282D Definitions
+
+In this section and [sections 282E to 282L](#DLM4421640), unless the context otherwise requires,—
+
+**access**, in relation to any information, means search, inspect, copy, process, analyse, manipulate, receive, or otherwise make use of the information in a way that is consistent with the purpose for which access has been allowed
+
+**biosecurity-related border management function** means—
+
+- (a) any function, duty, or power imposed or conferred on the Ministry by or under [Part 3](../1993/95-biosecurity-act-1993.md#DLM315267) of the Biosecurity Act 1993:
+- (b) any other function, duty, or power imposed or conferred on the Ministry by or under the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622) that is necessary—
+  - (i) to achieve the purpose of [Part 3](../1993/95-biosecurity-act-1993.md#DLM315267) of that Act; or
+  - (ii) for the administration of [Part 3](../1993/95-biosecurity-act-1993.md#DLM315267) of that Act:
+- (c) any function, duty, or power imposed or conferred on the Ministry by or under any of the following Acts in relation to the effective management of risks associated with the movement of goods, persons, or craft into or out of New Zealand:
+  - (i) the [Food Act 1981](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md):
+  - (ii) the [Hazardous Substances and New Organisms Act 1996](30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221):
+  - (iii) the [Agricultural Compounds and Veterinary Medicines Act 1997](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM414576):
+  - (iv) the [Animal Products Act 1999](../1999/93-animal-products-act-1999.md#DLM33501):
+  - (v) the [Wine Act 2003](../2003/114-wine-act-2003.md#DLM222446):
+  - (vi) any other Act specified by Order in Council made under section 165A of the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM4417036)
+
+**border information**—
+
+- (a) means information—
+  - (i) that is required to be supplied to the Ministry or the Customs by or under this Act or [Part 3](../1993/95-biosecurity-act-1993.md#DLM315267) of the Biosecurity Act 1993, or both, for a border protection purpose; or
+  - (ii) that is otherwise lawfully supplied or collected for a border protection purpose; and
+- (b) includes, without limitation, information about—
+  - (i) goods, persons, or craft:
+  - (ii) import or export transactions:
+  - (iii) importers or exporters; and
+- (c) also includes data or information that is derived from, or related to, any information referred to in paragraphs (a) and (b) or any analysis of that information
+
+**border protection purpose** means any lawful purpose relating to, or connected with, the performance or exercise of either or both of the following, as the case may be:
+
+- (a) a biosecurity-related border management function:
+- (b) a customs-related border management function
+
+**computer system**—
+
+- (a) means—
+  - (i) a computer; or
+  - (ii) 2 or more interconnected computers; or
+  - (iii) any communication links between computers or from computers to remote terminals or other devices; or
+  - (iv) 2 or more interconnected computers combined with any communication links between computers or from computers to remote terminals or other devices; and
+- (b) includes any part of the items described in paragraph (a) and all related input, output, processing, storage, software, or communication facilities, and stored information
+
+**Customs** includes the chief executive and any Customs officer
+
+**customs-related border management function** means any function, duty, or power imposed or conferred on the Customs by or under this Act that is necessary—
+
+- (a) to achieve the purpose of this Act; or
+- (b) for the administration of this Act
+
+**Director-General** means the chief executive of the Ministry
+
+**Joint Border Management System** or **JBMS** means an integrated border management computer system that—
+
+- (a) is designed for the collection, storage, and use of border information by the Ministry and the Customs; and
+- (b) is administered by, and under the control of, the Customs
+
+**Ministry**—
+
+- (a) means the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622); and
+- (b) includes—
+  - (i) the Director-General; and
+  - (ii) any inspector appointed under [section 103](../1993/95-biosecurity-act-1993.md#DLM316059) of the Biosecurity Act 1993.
+
+<details><summary>Amendment history</summary>
+
+- Section 282D: inserted, on 6 April 2012, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md) of the Customs and Excise Amendment Act 2012 (2012 No 25).
+
+</details>
+
+### Interim arrangements for information sharing
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 6 April 2012, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md) of the Customs and Excise Amendment Act 2012 (2012 No 25).
+
+</details>
+
+<a id="DLM4421640"></a>
+
+#### 282E Purpose of sections 282F to 282H
+
+The purpose of [sections 282F to 282H](#DLM4421641) is to support certain interim information-sharing measures (relating to joint border management initiatives between the Ministry and the Customs) that are required to be in place until the JBMS becomes operational by allowing—
+
+- (a) the Customs to collect or store any border information:
+- (b) the Ministry to access that border information for a biosecurity-related border management function.
+
+<details><summary>Amendment history</summary>
+
+- Section 282E: inserted, on 6 April 2012, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md) of the Customs and Excise Amendment Act 2012 (2012 No 25).
+
+</details>
+
+<a id="DLM4421641"></a>
+
+#### 282F Interim collection of border information
+
+(1) The Customs may—
+
+- (a) collect any border information:
+- (b) store any border information.
+
+(2) If the border information is personal information, subsection (1) applies despite anything in information privacy [principle 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) or [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993.
+
+<details><summary>Amendment history</summary>
+
+- Section 282F: inserted, on 6 April 2012, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md) of the Customs and Excise Amendment Act 2012 (2012 No 25).
+
+</details>
+
+<a id="DLM4421642"></a>
+
+#### 282G Requirement by or under this Act to supply border information is complied with if information is supplied to Ministry or other agency
+
+(1) A person must be taken to have complied with a requirement by or under this Act to supply any border information to the Customs if, instead of to the Customs, the person supplies the border information to—
+
+- (a) the Ministry, for the purposes of, and in accordance with, section 41C(1) of the Biosecurity Act 1993:
+- (b) an agency appointed under [section 41C(3)](../1993/95-biosecurity-act-1993.md#DLM4417028) of the Biosecurity Act 1993, for the purposes of, and in accordance with, section 41C(1) of that Act.
+
+(2) However, subsection (1) does not apply if the chief executive has given the person a written notice requiring the border information to be supplied to the Customs instead of to the Ministry or an agency appointed under [section 41C(3)](../1993/95-biosecurity-act-1993.md#DLM4417028) of the Biosecurity Act 1993.
+
+<details><summary>Amendment history</summary>
+
+- Section 282G: inserted, on 6 April 2012, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md) of the Customs and Excise Amendment Act 2012 (2012 No 25).
+
+</details>
+
+<a id="DLM4421643"></a>
+
+#### 282H Interim access to border information
+
+(1) The chief executive may, in accordance with a written agreement entered into by the chief executive and the Director-General, allow the Ministry to access any border information that was or is collected or stored by the Customs before, on, or after the commencement of this section.
+
+(2) If the border information is personal information, subsection (1) applies despite anything in information privacy [principle 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) or [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993.
+
+(3) An agreement must state—
+
+- (a) the purpose of the agreement; and
+- (b) the border information that can be accessed; and
+- (c) the conditions subject to which the border information will be accessed; and
+- (d) how the Ministry will use the border information (including the limits on any further disclosure by the Ministry); and
+- (e) the method and form of access.
+
+(4) An agreement may be varied by the chief executive and the Director-General in writing.
+
+(5) The chief executive and the Director-General must consult the Privacy Commissioner before entering into or varying an agreement.
+
+(6) To avoid doubt, nothing in subsection (1) limits or prevents the Ministry from carrying out an analysis of any border information to which it has access under that subsection for the purpose of examining risk patterns or risk profiles in relation to any or all of the following:
+
+- (a) goods, persons, or craft:
+- (b) import or export transactions:
+- (c) importers or exporters.
+
+<details><summary>Amendment history</summary>
+
+- Section 282H: inserted, on 6 April 2012, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md) of the Customs and Excise Amendment Act 2012 (2012 No 25).
+
+</details>
+
+<a id="DLM4421644"></a>
+
+#### 282I Expiry of sections 282E to 282H and agreements made under section 282H
+
+(1) The following expire, or must be taken to have expired, on 1 July 2015 or on a later date appointed by the Governor-General by Order in Council made on the recommendation of the Minister:
+
+- (a) [sections 282E to 282H](#DLM4421640):
+- (b) any agreement made under [section 282H](#DLM4421643).
+
+(2) The Minister may recommend the making of an Order in Council under subsection (1) only if he or she is satisfied, after consulting the Minister for Biosecurity, that a later date is necessary because of a delay in the implementation of the JBMS.
+
+2015-07-01
+
+[Customs and Excise Act 1996](#DLM377336)
+
+Sections 282E to 282H expire, or must be taken to have expired, on 1 July 2015 or on a later date appointed by the Governor-General by Order in Council made on the recommendation of the Minister —Also Section 41F of the Biosecurity Act expires Sections 41B to 41E of the Biosecurity Act 1993 when Sections 282E to 282H of the Customs and Excise Act 1996 expire
+
+<details><summary>Amendment history</summary>
+
+- Section 282I: inserted, on 6 April 2012, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md) of the Customs and Excise Amendment Act 2012 (2012 No 25).
+
+</details>
+
+### Information sharing for joint border management
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 6 April 2012, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md) of the Customs and Excise Amendment Act 2012 (2012 No 25).
+
+</details>
+
+<a id="DLM4421646"></a>
+
+#### 282J Collection of border information
+
+(1) The Customs may—
+
+- (a) collect any border information:
+- (b) store any border information in the JBMS.
+
+(2) If the border information is personal information, subsection (1) applies despite anything in information privacy [principle 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) or [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993.
+
+<details><summary>Amendment history</summary>
+
+- Section 282J: inserted, on 6 April 2012, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md) of the Customs and Excise Amendment Act 2012 (2012 No 25).
+
+</details>
+
+<a id="DLM4421647"></a>
+
+#### 282K Requirement by or under this Act to supply border information is complied with if information is supplied to Ministry or other agency
+
+A person must be taken to have complied with a requirement by or under this Act to supply any border information to the Customs if, instead of to the Customs, the person supplies the border information to—
+
+- (a) the Ministry, for the purposes of, and in accordance with, [section 41G(1)](../1993/95-biosecurity-act-1993.md#DLM4417033) of the Biosecurity Act 1993:
+- (b) an agency appointed under [section 41G(3)](../1993/95-biosecurity-act-1993.md#DLM4417033) of the Biosecurity Act 1993, for the purposes of, and in accordance with, section 41G(1) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 282K: inserted, on 6 April 2012, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md) of the Customs and Excise Amendment Act 2012 (2012 No 25).
+
+</details>
+
+<a id="DLM4421648"></a>
+
+#### 282L Customs may access border information
+
+(1) The Customs may access any border information stored in the JBMS that is needed for, or relevant to, a customs-related border management function.
+
+(2) If the border information is personal information, subsection (1) applies despite anything in information privacy [principle 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993.
+
+(3) Subsections (1) and (2) apply to any border information stored in the JBMS, whether the border information was or is collected before, on, or after the commencement of this section.
+
+(4) To avoid doubt, nothing in subsection (1) limits or prevents the Customs from carrying out an analysis of any border information to which it has access under that subsection for the purpose of examining risk patterns or risk profiles in relation to any or all of the following:
+
+- (a) goods, persons, or craft:
+- (b) import or export transactions:
+- (c) importers or exporters.
+
+<details><summary>Amendment history</summary>
+
+- Section 282L: inserted, on 6 April 2012, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md) of the Customs and Excise Amendment Act 2012 (2012 No 25).
+
+</details>
+
 <a id="DLM380158"></a>
 
 #### 283 Chief executive to give written reasons for decisions open to appeal to Customs Appeal Authority
@@ -9070,6 +9600,60 @@ Without limiting any other obligation imposed on the chief executive to give not
 - Section 286(1)(pa): inserted, on 1 October 2004, by [section 44(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 - Section 286(1)(xa): inserted, on 2 July 2004, by [section 44(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 - Section 286(1A): inserted, on 24 September 2009, by [section 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/68-customs-and-excise-amendment-act-no-3-2008.md) of the Customs and Excise Amendment Act (No 3) 2008 (2008 No 68).
+
+</details>
+
+<a id="DLM4421696"></a>
+
+#### 286A Regulations relating to information sharing
+
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations for the purpose of [section 282B](#DLM4421608)—
+
+- (a) specifying any agency or any class of agencies as an accessing agency:
+- (b) specifying any information or any class of information held by a holder agency as border information available to an accessing agency:
+- (c) specifying any agency or any class of agencies as a holder agency:
+- (d) authorising an accessing agency to access border information held by a holder agency:
+- (e) prescribing the conditions under which an accessing agency may access border information held by a holder agency.
+
+(2) Before recommending the making of regulations under this section, the Minister must consider the following matters and consult on them in accordance with subsection (3):
+
+- (a) whether the proposed regulations are consistent with the purpose of [section 282B](#DLM4421608) and how they are consistent with that purpose:
+- (b) whether the border information to be made available to an accessing agency under the proposed regulations includes personal information:
+- (c) if the border information to be made available to an accessing agency under the proposed regulations includes personal information,—
+  - (i) the amount of personal information to be made available:
+  - (ii) whether that personal information represents a significant or negligible proportion of the border information:
+  - (iii) the sensitivity of that personal information:
+  - (iv) the level of accuracy of that personal information:
+  - (v) whether the proposed regulations will be consistent with, or will detract from, the information privacy principles of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md):
+  - (vi) whether there are alternative ways to achieve the purpose of [section 282B](#DLM4421608) besides making personal information available under the proposed regulations.
+
+(3) The Minister must—
+
+- (a) consult with the following:
+  - (i) the Privacy Commissioner:
+  - (ii) the agencies that may be affected by the proposed regulations:
+  - (iii) those organisations considered by the Minister to be representative of interests likely to be substantially affected by the proposed regulations:
+  - (iv) members of the public; and
+- (b) give public notice of the consultation being undertaken; and
+- (c) take the results of the consultation into account.
+
+<details><summary>Amendment history</summary>
+
+- Section 286A: inserted, on 6 April 2012, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md) of the Customs and Excise Amendment Act 2012 (2012 No 25).
+
+</details>
+
+<a id="DLM4421697"></a>
+
+#### 286B Regulations made under section 286A to be confirmed
+
+(1) Any regulations made under [section 286A](#DLM4421696) and laid before the House of Representatives in accordance with the Regulations (Disallowance) Act 1989 expire on the close of 31 December in the calendar year following the calendar year during which they were laid, except to the extent that they are expressly validated and confirmed by an Act of Parliament passed before that date.
+
+(2) The validity of any regulations made under [section 286A](#DLM4421696) is not affected merely because of the repeal of an Act of Parliament validating and confirming them.
+
+<details><summary>Amendment history</summary>
+
+- Section 286B: inserted, on 6 April 2012, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md) of the Customs and Excise Amendment Act 2012 (2012 No 25).
 
 </details>
 
@@ -9541,8 +10125,16 @@ Every article whose sale in New Zealand would be an offence against the [Food Ac
 
 Every pipe, other utensil, or identifiable component of a pipe or other utensil whose importation into New Zealand is absolutely prohibited by a notice issued under [section 22(1A)](../1975/116-misuse-of-drugs-act-1975.md#DLM436453) of the Misuse of Drugs Act 1975.
 
+Goods that are designed, manufactured, or adapted with intent to facilitate the commission of a crime involving dishonesty (as defined in [section 2(1)](../1961/43-crimes-act-1961.md#DLM327394) of the Crimes Act 1961).
+
+Goods that, having regard to all relevant circumstances, it would be reasonable to believe—
+
+- (a) are part of, or involved in, an attempt, to which [section 72](../1961/43-crimes-act-1961.md#DLM328517) of the Crimes Act 1961 applies, to commit a crime involving dishonesty (as defined in [section 2(1)](../1961/43-crimes-act-1961.md#DLM327394) of that Act); or
+- (b) relate to a conspiracy, to which [section 310](../1961/43-crimes-act-1961.md#DLM330794) of the Crimes Act 1961 applies, to commit a crime involving dishonesty (as defined in [section 2(1)](../1961/43-crimes-act-1961.md#DLM327394) of that Act).
+
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 6 April 2012, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md) of the Customs and Excise Amendment Act 2012 (2012 No 25).
 - Schedule 1: amended, on 9 August 2011, by [section 13(2)](../2011/54-misuse-of-drugs-amendment-act-no-2-2011.md#DLM2827725) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
 - Schedule 1: amended, on 6 March 2007, by [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
 - Schedule 1: amended, on 22 February 2005, by [section 44](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333754) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
@@ -11127,7 +11719,7 @@ Sections 231 to 235 of the principal Act, as in force before the commencement of
 
 ### 1 General
 
-This is a reprint of the Customs and Excise Act 1996. The reprint incorporates all the amendments to the Act as at 1 April 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Customs and Excise Act 1996. The reprint incorporates all the amendments to the Act as at 6 April 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -11167,6 +11759,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Customs and Excise Amendment Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md) (2012 No 25)
 
 Student Loan Scheme Act 2011 (2011 No 62): [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446)
 
