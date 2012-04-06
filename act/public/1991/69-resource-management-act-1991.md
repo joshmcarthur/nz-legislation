@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Resource Management Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2011-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2012-04-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2011
+**Version as at:** 6 April 2012
 
 **Assent:** 22 July 1991
 
@@ -651,31 +651,31 @@ and **production** has a corresponding meaning
 - Section 2(1) **aircraft**: inserted, on 7 July 1993, by [section 2(1)](../1993/65-resource-management-amendment-act-1993.md#DLM302699) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 2(1) **airport**: inserted, on 7 July 1993, by [section 2(1)](../1993/65-resource-management-amendment-act-1993.md#DLM302699) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 2(1) **amendment**: repealed, on 1 October 2009, by [section 4(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 2(1) **applicant**: substituted, on 1 October 2009, by [section 4(4)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 2(1) **aquaculture activities**: substituted, on 1 January 2005, by [section 4(2)](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323789) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
+- Section 2(1) **applicant**: replaced, on 1 October 2009, by [section 4(4)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 2(1) **aquaculture activities**: replaced, on 1 January 2005, by [section 4(2)](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323789) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
 - Section 2(1) **aquaculture activities** paragraph (a): amended, on 1 October 2011, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/70-fisheries-rock-lobster-total-allowable-commercial-catches-amendment-notice-2011.md) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 - Section 2(1) **aquaculture activities** paragraph (c): amended, on 1 October 2011, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/70-fisheries-rock-lobster-total-allowable-commercial-catches-amendment-notice-2011.md) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
-- Section 2(1) **aquaculture activities** paragraph (d): added, on 1 October 2011, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/70-fisheries-rock-lobster-total-allowable-commercial-catches-amendment-notice-2011.md) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 2(1) **aquaculture activities** paragraph (d): inserted, on 1 October 2011, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/70-fisheries-rock-lobster-total-allowable-commercial-catches-amendment-notice-2011.md) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 - Section 2(1) **aquaculture management area**: repealed, on 1 October 2011, by [section 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/70-fisheries-rock-lobster-total-allowable-commercial-catches-amendment-notice-2011.md) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 - Section 2(1) **aquatic life**: inserted, on 1 January 2005, by [section 4(3)](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323789) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
-- Section 2(1) **bed**: substituted, on 7 July 1993, by [section 2(3)](../1993/65-resource-management-amendment-act-1993.md#DLM302699) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 2(1) **bed**: replaced, on 7 July 1993, by [section 2(3)](../1993/65-resource-management-amendment-act-1993.md#DLM302699) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 2(1) **benefits and costs**: inserted, on 7 July 1993, by [section 2(3)](../1993/65-resource-management-amendment-act-1993.md#DLM302699) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 2(1) **biological diversity**: inserted, on 1 August 2003, by [section 3(1)](../2003/23-resource-management-amendment-act-2003.md#DLM195904) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 2(1) **board**: repealed, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2(1) **board of inquiry**: repealed, on 1 October 2009, by [section 4(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 2(1) **certificate of compliance**: amended, on 1 October 2009, by [section 4(5)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 2(1) **change**: substituted, on 1 October 2009, by [section 4(6)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 2(1) **change**: replaced, on 1 October 2009, by [section 4(6)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 2(1) **climate change**: inserted, on 2 March 2004, by [section 4](../2004/2-resource-management-energy-and-climate-change-amendment-act-2004.md#DLM237591) of the Resource Management (Energy and Climate Change) Amendment Act 2004 (2004 No 2).
 - Section 2(1) **coastal marine area**: amended, on 7 July 1993, by [section 2(6)](../1993/65-resource-management-amendment-act-1993.md#DLM302699) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 2(1) **commercial fishing**: inserted, on 1 January 2005, by [section 4(3)](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323789) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
 - Section 2(1) **common marine and coastal area**: inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2(1) **company lease**: amended, on 1 July 1994, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/124-land-transfer-amendment-act-1993.md) of the Land Transfer Amendment Act 1993 (1993 No 124).
-- Section 2(1) **consent authority**: substituted, on 7 July 1993, by [section 2(7)](../1993/65-resource-management-amendment-act-1993.md#DLM302699) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 2(1) **consent authority**: replaced, on 7 July 1993, by [section 2(7)](../1993/65-resource-management-amendment-act-1993.md#DLM302699) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 2(1) **consent authority**: amended, on 1 October 2009, by [section 4(7)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 2(1) **constable**: substituted, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+- Section 2(1) **constable**: replaced, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 - Section 2(1) **contaminant**: amended, on 1 August 2003, by [section 3(3)](../2003/23-resource-management-amendment-act-2003.md#DLM195904) of the Resource Management Amendment Act 2003 (2003 No 23).
-- Section 2(1) **contaminated land**: substituted, on 1 October 2009, by [section 4(8)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 2(1) **controlled activity**: substituted, on 1 August 2003, by [section 3(4)](../2003/23-resource-management-amendment-act-2003.md#DLM195904) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 2(1) **contaminated land**: replaced, on 1 October 2009, by [section 4(8)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 2(1) **controlled activity**: replaced, on 1 August 2003, by [section 3(4)](../2003/23-resource-management-amendment-act-2003.md#DLM195904) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 2(1) **controlled activity**: amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 2(1) **costs and benefits**: repealed, on 7 July 1993, by [section 2(9)](../1993/65-resource-management-amendment-act-1993.md#DLM302699) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 2(1) **Crown organisation**: inserted, on 1 October 2009, by [section 4(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
@@ -685,17 +685,17 @@ and **production** has a corresponding meaning
 - Section 2(1) **customary rights order**: repealed, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2(1) **declaration**: repealed, on 1 October 2009, by [section 4(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 2(1) **determination**: inserted, on 1 January 2005, by [section 4(3)](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323789) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
-- Section 2(1) **Director of Maritime New Zealand** or **Director**: substituted, on 1 July 2005, by [section 11(3)](../2004/98-maritime-transport-amendment-act-2004.md#DLM322600) of the Maritime Transport Amendment Act 2004 (2004 No 98).
-- Section 2(1) **discretionary activity**: substituted, on 1 August 2003, by [section 3(5)](../2003/23-resource-management-amendment-act-2003.md#DLM195904) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 2(1) **Director of Maritime New Zealand** or **Director**: replaced, on 1 July 2005, by [section 11(3)](../2004/98-maritime-transport-amendment-act-2004.md#DLM322600) of the Maritime Transport Amendment Act 2004 (2004 No 98).
+- Section 2(1) **discretionary activity**: replaced, on 1 August 2003, by [section 3(5)](../2003/23-resource-management-amendment-act-2003.md#DLM195904) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 2(1) **discretionary activity**: amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 2(1) **district**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
-- Section 2(1) **district plan**: substituted, on 1 October 2009, by [section 4(9)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 2(1) **district rule**: substituted, on 1 October 2009, by [section 4(10)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 2(1) **dumping**: substituted, on 17 December 1997, by [section 2(9)](../1997/104-resource-management-amendment-act-1997.md#DLM419398) of the Resource Management Amendment Act 1997 (1997 No 104).
+- Section 2(1) **district**: replaced, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 2(1) **district plan**: replaced, on 1 October 2009, by [section 4(9)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 2(1) **district rule**: replaced, on 1 October 2009, by [section 4(10)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 2(1) **dumping**: replaced, on 17 December 1997, by [section 2(9)](../1997/104-resource-management-amendment-act-1997.md#DLM419398) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 2(1) **employee**: inserted, on 1 October 2009, by [section 4(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 2(1) **Environment Court** and **court**: inserted, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 2(1) **Environmental Protection Authority** or **EPA**: substituted, on 1 July 2011, by [section 4](../2011/19-resource-management-amendment-act-2011.md#DLM3719706) of the Resource Management Amendment Act 2011 (2011 No 19).
-- Section 2(1) **esplanade reserve**: substituted, on 7 July 1993, by [section 2(11)](../1993/65-resource-management-amendment-act-1993.md#DLM302699) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 2(1) **Environmental Protection Authority** or **EPA**: replaced, on 1 July 2011, by [section 4](../2011/19-resource-management-amendment-act-2011.md#DLM3719706) of the Resource Management Amendment Act 2011 (2011 No 19).
+- Section 2(1) **esplanade reserve**: replaced, on 7 July 1993, by [section 2(11)](../1993/65-resource-management-amendment-act-1993.md#DLM302699) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 2(1) **esplanade strip**: inserted, on 7 July 1993, by [section 2(11)](../1993/65-resource-management-amendment-act-1993.md#DLM302699) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 2(1) **existing use certificate**: inserted, on 10 August 2005, by [section 4(1)](../2005/87-resource-management-amendment-act-2005.md#DLM359908) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 2(1) **exploration**: inserted, on 26 November 1997, by [section 4(2)](../1997/91-crown-minerals-amendment-act-no-2-1997.md#DLM417074) of the Crown Minerals Amendment Act (No 2) 1997 (1997 No 91).
@@ -716,22 +716,22 @@ and **production** has a corresponding meaning
 - Section 2(1) **infrastructure** paragraph (a): amended, on 1 October 2008, by [section 17](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382846) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
 - Section 2(1) **internal waters**: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
 - Section 2(1) **joint management agreement**: inserted, on 10 August 2005, by [section 4(1)](../2005/87-resource-management-amendment-act-2005.md#DLM359908) of the Resource Management Amendment Act 2005 (2005 No 87).
-- Section 2(1) **kaitiakitanga**: substituted, on 17 December 1997, by [section 2(4)](../1997/104-resource-management-amendment-act-1997.md#DLM419398) of the Resource Management Amendment Act 1997 (1997 No 104).
+- Section 2(1) **kaitiakitanga**: replaced, on 17 December 1997, by [section 2(4)](../1997/104-resource-management-amendment-act-1997.md#DLM419398) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 2(1) **lake**: amended, on 7 July 1993, by [section 2(12)](../1993/65-resource-management-amendment-act-1993.md#DLM302699) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 2(1) **land**: substituted, on 1 October 2009, by [section 4(11)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 2(1) **land**: replaced, on 1 October 2009, by [section 4(11)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 2(1) **management plan**: repealed, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2(1) **marine and coastal area**: inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2(1) **marine farming**: repealed, on 1 January 2005, by [section 4(1)](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323789) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
 - Section 2(1) **marine incineration facility**: inserted, on 1 February 1995, by [section 2(2)](../1994/105-resource-management-amendment-act-1994.md#DLM341401) of the Resource Management Amendment Act 1994 (1994 No 105).
-- Section 2(1) **Maritime New Zealand**: substituted, on 1 July 2005, by [section 11(3)](../2004/98-maritime-transport-amendment-act-2004.md#DLM322600) of the Maritime Transport Amendment Act 2004 (2004 No 98).
+- Section 2(1) **Maritime New Zealand**: replaced, on 1 July 2005, by [section 11(3)](../2004/98-maritime-transport-amendment-act-2004.md#DLM322600) of the Maritime Transport Amendment Act 2004 (2004 No 98).
 - Section 2(1) **master**: inserted, on 1 February 1995, by [section 2(2)](../1994/105-resource-management-amendment-act-1994.md#DLM341401) of the Resource Management Amendment Act 1994 (1994 No 105).
-- Section 2(1) **mineral**: substituted, on 7 July 1993, by [section 2(13)](../1993/65-resource-management-amendment-act-1993.md#DLM302699) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 2(1) **mineral**: replaced, on 7 July 1993, by [section 2(13)](../1993/65-resource-management-amendment-act-1993.md#DLM302699) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 2(1) **mining**: inserted, on 26 November 1997, by [section 4(2)](../1997/91-crown-minerals-amendment-act-no-2-1997.md#DLM417074) of the Crown Minerals Amendment Act (No 2) 1997 (1997 No 91).
 - Section 2(1) **Minister of Aquaculture**: inserted, on 1 October 2011, by [section 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/70-fisheries-rock-lobster-total-allowable-commercial-catches-amendment-notice-2011.md) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 - Section 2(1) **Minister of Fisheries**: inserted, on 1 October 2011, by [section 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/70-fisheries-rock-lobster-total-allowable-commercial-catches-amendment-notice-2011.md) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 - Section 2(1) **mouth**: amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 2(1) **national environmental standard**: inserted, on 10 August 2005, by [section 4(1)](../2005/87-resource-management-amendment-act-2005.md#DLM359908) of the Resource Management Amendment Act 2005 (2005 No 87).
-- Section 2(1) **non-complying activity**: substituted, on 1 August 2003, by [section 3(8)](../2003/23-resource-management-amendment-act-2003.md#DLM195904) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 2(1) **non-complying activity**: replaced, on 1 August 2003, by [section 3(8)](../2003/23-resource-management-amendment-act-2003.md#DLM195904) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 2(1) **non-complying activity**: amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 2(1) **notice of decision**: inserted, on 1 August 2003, by [section 3(8)](../2003/23-resource-management-amendment-act-2003.md#DLM195904) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 2(1) **occupier** paragraph (b): repealed, on 1 July 2003, by [section 138(1)](../2002/6-local-government-rating-act-2002.md#DLM133501) of the Local Government (Rating) Act 2002 (2002 No 6).
@@ -739,18 +739,18 @@ and **production** has a corresponding meaning
 - Section 2(1) **offshore installation**: inserted, on 1 February 1995, by [section 2(2)](../1994/105-resource-management-amendment-act-1994.md#DLM341401) of the Resource Management Amendment Act 1994 (1994 No 105).
 - Section 2(1) **oil transfer site**: inserted, on 1 February 1995, by [section 2(2)](../1994/105-resource-management-amendment-act-1994.md#DLM341401) of the Resource Management Amendment Act 1994 (1994 No 105).
 - Section 2(1) **on-scene commander**: inserted, on 1 February 1995, by [section 2(2)](../1994/105-resource-management-amendment-act-1994.md#DLM341401) of the Resource Management Amendment Act 1994 (1994 No 105).
-- Section 2(1) **operative**: substituted, on 1 October 2009, by [section 4(12)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 2(1) **owner**: substituted, on 1 February 1995, by [section 2(1)](../1994/105-resource-management-amendment-act-1994.md#DLM341401) of the Resource Management Amendment Act 1994 (1994 No 105).
-- Section 2(1) **permitted activity**: substituted, on 1 August 2003, by [section 3(9)](../2003/23-resource-management-amendment-act-2003.md#DLM195904) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 2(1) **operative**: replaced, on 1 October 2009, by [section 4(12)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 2(1) **owner**: replaced, on 1 February 1995, by [section 2(1)](../1994/105-resource-management-amendment-act-1994.md#DLM341401) of the Resource Management Amendment Act 1994 (1994 No 105).
+- Section 2(1) **permitted activity**: replaced, on 1 August 2003, by [section 3(9)](../2003/23-resource-management-amendment-act-2003.md#DLM195904) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 2(1) **permitted activity**: amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 2(1) **plan**: substituted, on 1 October 2009, by [section 4(13)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 2(1) **plan**: replaced, on 1 October 2009, by [section 4(13)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 2(1) **planning document**: inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2(1) **Planning Tribunal** and **Tribunal**: repealed, on 17 December 1997, by [section 2(6)](../1997/104-resource-management-amendment-act-1997.md#DLM419398) of the Resource Management Amendment Act 1997 (1997 No 104).
-- Section 2(1) **policy statement**: substituted, on 1 October 2009, by [section 4(14)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 2(1) **policy statement**: replaced, on 1 October 2009, by [section 4(14)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 2(1) **production land** paragraph (b): amended, on 17 December 1997, by [section 2(7)](../1997/104-resource-management-amendment-act-1997.md#DLM419398) of the Resource Management Amendment Act 1997 (1997 No 104).
-- Section 2(1) **prohibited activity**: substituted, on 1 August 2003, by [section 3(10)](../2003/23-resource-management-amendment-act-2003.md#DLM195904) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 2(1) **prohibited activity**: replaced, on 1 August 2003, by [section 3(10)](../2003/23-resource-management-amendment-act-2003.md#DLM195904) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 2(1) **prohibited activity**: amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 2(1) **proposed plan**: substituted, on 1 October 2009, by [section 4(15)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 2(1) **proposed plan**: replaced, on 1 October 2009, by [section 4(15)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 2(1) **proposed policy statement**: inserted, on 1 October 2009, by [section 4(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 2(1) **prospecting**: inserted, on 26 November 1997, by [section 4(2)](../1997/91-crown-minerals-amendment-act-no-2-1997.md#DLM417074) of the Crown Minerals Amendment Act (No 2) 1997 (1997 No 91).
 - Section 2(1) **protected customary right**: inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
@@ -759,26 +759,26 @@ and **production** has a corresponding meaning
 - Section 2(1) **protected customary rights order**: inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2(1) **public authority**: inserted, on 10 August 2005, by [section 4(1)](../2005/87-resource-management-amendment-act-2005.md#DLM359908) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 2(1) **public foreshore and seabed**: repealed, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
-- Section 2(1) **public notice**: substituted, on 1 October 2009, by [section 4(16)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 2(1) **public notice**: replaced, on 1 October 2009, by [section 4(16)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 2(1) **raft**: inserted, on 7 July 1993, by [section 2(15)](../1993/65-resource-management-amendment-act-1993.md#DLM302699) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 2(1) **recognised customary activity**: repealed, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
-- Section 2(1) **region**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
-- Section 2(1) **regional coastal plan**: substituted, on 1 October 2009, by [section 4(17)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 2(1) **regional council**: substituted, on 25 November 2004, by [section 3(2)](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320717) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
-- Section 2(1) **regional plan**: substituted, on 1 October 2009, by [section 4(18)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 2(1) **regional policy statement**: substituted, on 1 October 2009, by [section 4(19)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 2(1) **region**: replaced, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 2(1) **regional coastal plan**: replaced, on 1 October 2009, by [section 4(17)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 2(1) **regional council**: replaced, on 25 November 2004, by [section 3(2)](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320717) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
+- Section 2(1) **regional plan**: replaced, on 1 October 2009, by [section 4(18)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 2(1) **regional policy statement**: replaced, on 1 October 2009, by [section 4(19)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 2(1) **regional road**: repealed, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
-- Section 2(1) **regional rule**: substituted, on 1 October 2009, by [section 4(20)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 2(1) **regional rule**: replaced, on 1 October 2009, by [section 4(20)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 2(1) **renewable energy**: inserted, on 2 March 2004, by [section 4](../2004/2-resource-management-energy-and-climate-change-amendment-act-2004.md#DLM237591) of the Resource Management (Energy and Climate Change) Amendment Act 2004 (2004 No 2).
 - Section 2(1) **reservation**: inserted, on 1 January 2005, by [section 4(3)](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323789) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
-- Section 2(1) **restricted coastal activity**: substituted, on 1 October 2009, by [section 4(21)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 2(1) **restricted coastal activity**: replaced, on 1 October 2009, by [section 4(21)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 2(1) **restricted discretionary activity**: inserted, on 1 August 2003, by [section 3(13)](../2003/23-resource-management-amendment-act-2003.md#DLM195904) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 2(1) **restricted discretionary activity**: amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 2(1) **river**: substituted, on 7 July 1993, by [section 2(16)](../1993/65-resource-management-amendment-act-1993.md#DLM302699) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 2(1) **river**: replaced, on 7 July 1993, by [section 2(16)](../1993/65-resource-management-amendment-act-1993.md#DLM302699) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 2(1) **RMA permission right**: inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2(1) **road**: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) **road**: amended, on 7 July 1993, by [section 2(17)](../1993/65-resource-management-amendment-act-1993.md#DLM302699) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 2(1) **rule**: substituted, on 1 October 2009, by [section 4(22)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 2(1) **rule**: replaced, on 1 October 2009, by [section 4(22)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 2(1) **seaweed**: inserted, on 1 January 2005, by [section 4(3)](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323789) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
 - Section 2(1) **ship**: inserted, on 1 February 1995, by [section 2(2)](../1994/105-resource-management-amendment-act-1994.md#DLM341401) of the Resource Management Amendment Act 1994 (1994 No 105).
 - Section 2(1) **soil conservation**: inserted, on 1 August 2003, by [section 3(14)](../2003/23-resource-management-amendment-act-2003.md#DLM195904) of the Resource Management Amendment Act 2003 (2003 No 23).
@@ -787,17 +787,17 @@ and **production** has a corresponding meaning
 - Section 2(1) **spat catching**: repealed, on 1 January 2005, by [section 4(1)](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323789) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
 - Section 2(2)  **State highway**: amended, on 1 August 2008 , by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) **structure**: amended, on 7 July 1993, by [section 2(18)](../1993/65-resource-management-amendment-act-1993.md#DLM302699) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 2(1) **submission**: substituted, on 1 October 2009, by [section 4(23)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 2(1) **survey plan**: substituted, on 1 October 2009, by [section 4(24)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 2(1) **submission**: replaced, on 1 October 2009, by [section 4(23)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 2(1) **survey plan**: replaced, on 1 October 2009, by [section 4(24)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 2(1) **taking**: repealed, on 1 January 2005, by [section 4(1)](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323789) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
-- Section 2(1) **territorial authority**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 2(1) **territorial authority**: replaced, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) **territorial sea**: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
 - Section 2(1) **unit**: amended, on 20 June 2011, by [section 233(1)](../2010/22-unit-titles-act-2010.md#DLM1160866) of the Unit Titles Act 2010 (2010 No 22).
-- Section 2(1) **unit plan**: substituted, on 20 June 2011, by [section 233(1)](../2010/22-unit-titles-act-2010.md#DLM1160866) of the Unit Titles Act 2010 (2010 No 22).
+- Section 2(1) **unit plan**: replaced, on 20 June 2011, by [section 233(1)](../2010/22-unit-titles-act-2010.md#DLM1160866) of the Unit Titles Act 2010 (2010 No 22).
 - Section 2(1) **use**: inserted, on 1 October 2009, by [section 4(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 2(1) **variation**: substituted, on 1 October 2009, by [section 4(25)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 2(1) **variation**: replaced, on 1 October 2009, by [section 4(25)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 2(1) **waste or other matter**: inserted, on 1 February 1995, by [section 2(2)](../1994/105-resource-management-amendment-act-1994.md#DLM341401) of the Resource Management Amendment Act 1994 (1994 No 105).
-- Section 2(1) **working day**: substituted, on 1 August 2003, by [section 3(15)](../2003/23-resource-management-amendment-act-2003.md#DLM195904) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 2(1) **working day**: replaced, on 1 August 2003, by [section 3(15)](../2003/23-resource-management-amendment-act-2003.md#DLM195904) of the Resource Management Amendment Act 2003 (2003 No 23).
 
 </details>
 
@@ -950,19 +950,19 @@ Subject to [section 134](#DLM235262) and any specific conditions included in the
 
 <details><summary>Amendment history</summary>
 
-- Section 4(1): substituted, on 1 October 2009, by [section 6(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218485) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 4(3): substituted, on 7 July 1993, by [section 5](../1993/65-resource-management-amendment-act-1993.md#DLM303303) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 4(1): replaced, on 1 October 2009, by [section 6(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218485) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 4(3): replaced, on 7 July 1993, by [section 5](../1993/65-resource-management-amendment-act-1993.md#DLM303303) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 4(3): amended, on 1 October 2009, by [section 6(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218485) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 4(3A): inserted, on 8 December 2009, by [section 5](../2009/60-corrections-use-of-court-cells-amendment-act-2009.md#DLM2581010) of the Corrections (Use of Court Cells) Amendment Act 2009 (2009 No 60).
 - Section 4(4): repealed, on 7 July 1993, by [section 5](../1993/65-resource-management-amendment-act-1993.md#DLM303303) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 4(5): substituted, on 1 October 2009, by [section 6(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218485) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 4(6): added, on 1 October 2009, by [section 6(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218485) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 4(7): added, on 1 October 2009, by [section 6(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218485) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 4(8): added, on 1 October 2009, by [section 6(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218485) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 4(9): added, on 1 October 2009, by [section 6(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218485) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 4(10): added, on 1 October 2009, by [section 6(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218485) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 4(11): added, on 1 October 2009, by [section 6(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218485) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 4(12): added, on 1 October 2009, by [section 6(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218485) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 4(5): replaced, on 1 October 2009, by [section 6(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218485) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 4(6): inserted, on 1 October 2009, by [section 6(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218485) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 4(7): inserted, on 1 October 2009, by [section 6(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218485) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 4(8): inserted, on 1 October 2009, by [section 6(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218485) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 4(9): inserted, on 1 October 2009, by [section 6(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218485) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 4(10): inserted, on 1 October 2009, by [section 6(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218485) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 4(11): inserted, on 1 October 2009, by [section 6(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218485) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 4(12): inserted, on 1 October 2009, by [section 6(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218485) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
 
@@ -1015,8 +1015,8 @@ In achieving the purpose of this Act, all persons exercising functions and power
 
 <details><summary>Amendment history</summary>
 
-- Section 6(f): added, on 1 August 2003, by [section 4](../2003/23-resource-management-amendment-act-2003.md#DLM195930) of the Resource Management Amendment Act 2003 (2003 No 23).
-- Section 6(g): substituted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 6(f): inserted, on 1 August 2003, by [section 4](../2003/23-resource-management-amendment-act-2003.md#DLM195930) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 6(g): replaced, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 
 </details>
 
@@ -1044,8 +1044,8 @@ In achieving the purpose of this Act, all persons exercising functions and power
 - Section 7(aa): inserted, on 17 December 1997, by [section 3](../1997/104-resource-management-amendment-act-1997.md#DLM421701) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 7(ba): inserted, on 2 March 2004, by [section 5(1)](../2004/2-resource-management-energy-and-climate-change-amendment-act-2004.md#DLM237599) of the Resource Management (Energy and Climate Change) Amendment Act 2004 (2004 No 2).
 - Section 7(e): repealed, on 1 August 2003, by [section 5](../2003/23-resource-management-amendment-act-2003.md#DLM195931) of the Resource Management Amendment Act 2003 (2003 No 23).
-- Section 7(i): added, on 2 March 2004, by [section 5(2)](../2004/2-resource-management-energy-and-climate-change-amendment-act-2004.md#DLM237599) of the Resource Management (Energy and Climate Change) Amendment Act 2004 (2004 No 2).
-- Section 7(j): added, on 2 March 2004, by [section 5(2)](../2004/2-resource-management-energy-and-climate-change-amendment-act-2004.md#DLM237599) of the Resource Management (Energy and Climate Change) Amendment Act 2004 (2004 No 2).
+- Section 7(i): inserted, on 2 March 2004, by [section 5(2)](../2004/2-resource-management-energy-and-climate-change-amendment-act-2004.md#DLM237599) of the Resource Management (Energy and Climate Change) Amendment Act 2004 (2004 No 2).
+- Section 7(j): inserted, on 2 March 2004, by [section 5(2)](../2004/2-resource-management-energy-and-climate-change-amendment-act-2004.md#DLM237599) of the Resource Management (Energy and Climate Change) Amendment Act 2004 (2004 No 2).
 
 </details>
 
@@ -1091,7 +1091,7 @@ In achieving the purpose of this Act, all persons exercising functions and power
 
 <details><summary>Amendment history</summary>
 
-- Section 9: substituted, on 1 October 2009, by [section 7](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218486) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 9: replaced, on 1 October 2009, by [section 7](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218486) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
 
@@ -1129,7 +1129,7 @@ In achieving the purpose of this Act, all persons exercising functions and power
 
 <details><summary>Amendment history</summary>
 
-- Section 10(1): substituted, on 7 July 1993, by [section 7(1)](../1993/65-resource-management-amendment-act-1993.md#DLM303306) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 10(1): replaced, on 7 July 1993, by [section 7(1)](../1993/65-resource-management-amendment-act-1993.md#DLM303306) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 10(2): amended, on 10 August 2005, by [section 5](../2005/87-resource-management-amendment-act-2005.md#DLM359926) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 10(2)(b)(i): amended, on 7 July 1993, by [section 7(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303306) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 10(3): amended, on 7 July 1993, by [section 7(3)](../1993/65-resource-management-amendment-act-1993.md#DLM303306) of the Resource Management Amendment Act 1993 (1993 No 65).
@@ -1191,7 +1191,7 @@ In achieving the purpose of this Act, all persons exercising functions and power
 - Section 10B(3)(b): amended, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
 - Section 10B(3)(c): amended, on 1 October 2009, by [section 10(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218489) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 10B(3)(c): amended, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
-- Section 10B(4): substituted, on 1 October 2009, by [section 10(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218489) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 10B(4): replaced, on 1 October 2009, by [section 10(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218489) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
 
@@ -1216,7 +1216,7 @@ In achieving the purpose of this Act, all persons exercising functions and power
 
 <details><summary>Amendment history</summary>
 
-- Section 11(1)(a): substituted, on 1 October 2009, by [section 11](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218490) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 11(1)(a): replaced, on 1 October 2009, by [section 11](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218490) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 11(1)(c): amended, on 7 July 1993, by [section 9(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303308) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 11(1)(c): amended, on 1 July 1993, pursuant to [section 362(2)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293026) of Te Ture Whenua Maori Act 1993 (1993 No 4).
 - Section 11(1)(ca): inserted, on 7 July 1993, by [section 9(3)](../1993/65-resource-management-amendment-act-1993.md#DLM303308) of the Resource Management Amendment Act 1993 (1993 No 65).
@@ -1272,8 +1272,8 @@ in a manner that contravenes a national environmental standard, a rule in a regi
 - Section 12(1): amended, on 7 July 1993, by [section 10(1)(a)](../1993/65-resource-management-amendment-act-1993.md#DLM303309) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 12(1): amended, on 7 July 1993, by [section 10(1)(b)](../1993/65-resource-management-amendment-act-1993.md#DLM303309) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 12(1)(f): amended, on 1 August 2003, by [section 6](../2003/23-resource-management-amendment-act-2003.md#DLM195933) of the Resource Management Amendment Act 2003 (2003 No 23).
-- Section 12(1)(g): added, on 1 August 2003, by [section 6](../2003/23-resource-management-amendment-act-2003.md#DLM195933) of the Resource Management Amendment Act 2003 (2003 No 23).
-- Section 12(2): substituted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 12(1)(g): inserted, on 1 August 2003, by [section 6](../2003/23-resource-management-amendment-act-2003.md#DLM195933) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 12(2): replaced, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 12(3): amended, on 1 October 2009, by [section 12(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218494) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 12(3): amended, on 1 August 2003, by [section 95](../2003/23-resource-management-amendment-act-2003.md#DLM196396) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 12(4): amended, on 17 December 1997, by [section 4(2)](../1997/104-resource-management-amendment-act-1997.md#DLM421703) of the Resource Management Amendment Act 1997 (1997 No 104).
@@ -1281,8 +1281,8 @@ in a manner that contravenes a national environmental standard, a rule in a regi
 - Section 12(4)(a): repealed, on 1 January 2005, by [section 5](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323916) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
 - Section 12(4)(b): amended, on 1 October 2009, by [section 12(4)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218494) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 12(4)(b): amended, on 7 July 1993, by [section 10(5)](../1993/65-resource-management-amendment-act-1993.md#DLM303309) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 12(5): substituted, on 1 October 2009, by [section 12(5)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218494) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 12(6): added, on 20 August 1998, by [section 4](../1994/105-resource-management-amendment-act-1994.md#DLM341403) of the Resource Management Amendment Act 1994 (1994 No 105).
+- Section 12(5): replaced, on 1 October 2009, by [section 12(5)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218494) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 12(6): inserted, on 20 August 1998, by [section 4](../1994/105-resource-management-amendment-act-1994.md#DLM341403) of the Resource Management Amendment Act 1994 (1994 No 105).
 - Section 12(6): amended, on 20 August 1998, by [section 4(4)](../1997/104-resource-management-amendment-act-1997.md#DLM421703) of the Resource Management Amendment Act 1997 (1997 No 104).
 
 </details>
@@ -1346,9 +1346,9 @@ unless expressly allowed by a national environmental standard, a rule in a regio
 <details><summary>Amendment history</summary>
 
 - Section 13 heading: amended, on 7 July 1993, by [section 11](../1993/65-resource-management-amendment-act-1993.md#DLM303311) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 13(1): substituted, on 7 July 1993, by [section 11](../1993/65-resource-management-amendment-act-1993.md#DLM303311) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 13(1): replaced, on 7 July 1993, by [section 11](../1993/65-resource-management-amendment-act-1993.md#DLM303311) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 13(1): amended, on 1 October 2009, by [section 13(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218495) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 13(2): substituted, on 1 October 2009, by [section 13(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218495) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 13(2): replaced, on 1 October 2009, by [section 13(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218495) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 13(2A): inserted, on 1 October 2009, by [section 13(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218495) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
@@ -1385,8 +1385,8 @@ unless expressly allowed by a national environmental standard, a rule in a regio
 
 <details><summary>Amendment history</summary>
 
-- Section 14(1): substituted, on 1 October 2009, by [section 14(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218496) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 14(2): substituted, on 1 October 2009, by [section 14(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218496) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 14(1): replaced, on 1 October 2009, by [section 14(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218496) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 14(2): replaced, on 1 October 2009, by [section 14(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218496) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 14(3): amended, on 1 October 2009, by [section 14(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218496) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 14(3)(a): amended, on 1 October 2009, by [section 14(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218496) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
@@ -1424,9 +1424,9 @@ unless the discharge is expressly allowed by a national environmental standard o
 <details><summary>Amendment history</summary>
 
 - Section 15(1): amended, on 1 October 2009, by [section 15(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218497) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 15(2): substituted, on 1 October 2009, by [section 15(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218497) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 15(2): replaced, on 1 October 2009, by [section 15(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218497) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 15(2A): inserted, on 1 October 2009, by [section 15(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218497) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 15(3): added, on 20 August 1998, by [section 5](../1994/105-resource-management-amendment-act-1994.md#DLM341404) of the Resource Management Amendment Act 1994 (1994 No 105).
+- Section 15(3): inserted, on 20 August 1998, by [section 5](../1994/105-resource-management-amendment-act-1994.md#DLM341404) of the Resource Management Amendment Act 1994 (1994 No 105).
 
 </details>
 
@@ -1478,7 +1478,7 @@ unless the dumping or incineration is expressly allowed by a resource consent.
 
 <details><summary>Amendment history</summary>
 
-- Section 15B: substituted, on 20 August 1998, by [section 6](../1997/104-resource-management-amendment-act-1997.md#DLM421705) of the Resource Management Amendment Act 1997 (1997 No 104).
+- Section 15B: replaced, on 20 August 1998, by [section 6](../1997/104-resource-management-amendment-act-1997.md#DLM421705) of the Resource Management Amendment Act 1997 (1997 No 104).
 
 </details>
 
@@ -1516,7 +1516,7 @@ unless the dumping or incineration is expressly allowed by a resource consent.
 <details><summary>Amendment history</summary>
 
 - Section 16(1): amended, on 7 July 1993, by [section 14](../1993/65-resource-management-amendment-act-1993.md#DLM303314) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 16(2): substituted, on 1 October 2009, by [section 16](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218498) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 16(2): replaced, on 1 October 2009, by [section 16](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218498) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
 
@@ -1542,10 +1542,10 @@ unless the dumping or incineration is expressly allowed by a resource consent.
 
 <details><summary>Amendment history</summary>
 
-- Section 17(1): substituted, on 1 October 2009, by [section 17](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218499) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 17(1): replaced, on 1 October 2009, by [section 17](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218499) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 17(3)(a): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 17(3)(b): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 17(4): added, on 7 July 1993, by [section 15(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303315) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 17(4): inserted, on 7 July 1993, by [section 15(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303315) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 17(4): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 
 </details>
@@ -1594,7 +1594,7 @@ unless the dumping or incineration is expressly allowed by a resource consent.
 
 <details><summary>Amendment history</summary>
 
-- Section 18(1): substituted, on 20 August 1998, by [section 8](../1994/105-resource-management-amendment-act-1994.md#DLM341407) of the Resource Management Amendment Act 1994 (1994 No 105).
+- Section 18(1): replaced, on 20 August 1998, by [section 8](../1994/105-resource-management-amendment-act-1994.md#DLM341407) of the Resource Management Amendment Act 1994 (1994 No 105).
 
 </details>
 
@@ -1660,7 +1660,7 @@ unless the dumping or incineration is expressly allowed by a resource consent.
 
 <details><summary>Amendment history</summary>
 
-- Section 20A: substituted, on 1 August 2003, by [section 8](../2003/23-resource-management-amendment-act-2003.md#DLM195935) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 20A: replaced, on 1 August 2003, by [section 8](../2003/23-resource-management-amendment-act-2003.md#DLM195935) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 20A(1): amended, on 1 October 2009, by [section 20(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2349101) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 20A(1)(a): amended, on 1 October 2009, by [section 20(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2349101) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 20A(1)(b): amended, on 1 October 2009, by [section 20(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2349101) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
@@ -1694,7 +1694,7 @@ Every person who exercises or carries out functions, powers, or duties, or is re
 
 <details><summary>Amendment history</summary>
 
-- Section 22: substituted, on 1 October 2009, by [section 21](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218503) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 22: replaced, on 1 October 2009, by [section 21](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218503) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
 
@@ -1734,7 +1734,7 @@ The Minister for the Environment shall have the following functions under this A
 <details><summary>Amendment history</summary>
 
 - Section 24(b): amended, on 10 August 2005, by [section 6(1)](../2005/87-resource-management-amendment-act-2005.md#DLM359927) of the Resource Management Amendment Act 2005 (2005 No 87).
-- Section 24(c): substituted, on 1 October 2009, by [section 22](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285924) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 24(c): replaced, on 1 October 2009, by [section 22](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285924) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 24(g): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 24(ga): inserted, on 7 July 1993, by [section 17](../1993/65-resource-management-amendment-act-1993.md#DLM303320) of the Resource Management Amendment Act 1993 (1993 No 65).
 
@@ -1867,7 +1867,7 @@ The Minister for the Environment may—
 
 <details><summary>Amendment history</summary>
 
-- Section 27: substituted, on 10 August 2005, by [section 9](../2005/87-resource-management-amendment-act-2005.md#DLM359932) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 27: replaced, on 10 August 2005, by [section 9](../2005/87-resource-management-amendment-act-2005.md#DLM359932) of the Resource Management Amendment Act 2005 (2005 No 87).
 
 </details>
 
@@ -1887,11 +1887,11 @@ The Minister of Conservation shall have the following functions under this Act:
 <details><summary>Amendment history</summary>
 
 - Section 28(c): repealed, on 1 October 2009, by [section 25(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218509) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 28(d): substituted, on 7 July 1993, by [section 19(1)](../1993/65-resource-management-amendment-act-1993.md#DLM303322) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 28(d): replaced, on 7 July 1993, by [section 19(1)](../1993/65-resource-management-amendment-act-1993.md#DLM303322) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 28(d): amended, on 1 October 2009, by [section 25(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218509) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 -
 - Section 28(e): repealed, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
-- Section 28(f): added, on 1 October 2011, by [section 7](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959728) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 28(f): inserted, on 1 October 2011, by [section 7](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959728) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
@@ -1916,7 +1916,7 @@ The Minister of Conservation shall have the following functions under this Act:
 
 <details><summary>Amendment history</summary>
 
-- Section 28A: substituted, on 1 October 2009, by [section 26](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285926) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 28A: replaced, on 1 October 2009, by [section 26](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285926) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 28A(1)(c): amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 
 </details>
@@ -1986,27 +1986,27 @@ The Minister of Aquaculture has the following functions under this Act:
 
 <details><summary>Amendment history</summary>
 
-- Section 29(1)(a): substituted, on 1 October 2009, by [section 27(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218510) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 29(1)(b): substituted, on 1 October 2009, by [section 27(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218510) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 29(1)(c): substituted, on 1 October 2009, by [section 27(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218510) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 29(1)(d): substituted, on 1 October 2009, by [section 27(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218510) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 29(1)(e): substituted, on 1 October 2009, by [section 27(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218510) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 29(1)(f): substituted, on 1 October 2009, by [section 27(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218510) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 29(1)(g): substituted, on 1 October 2009, by [section 27(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218510) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 29(1)(a): replaced, on 1 October 2009, by [section 27(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218510) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 29(1)(b): replaced, on 1 October 2009, by [section 27(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218510) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 29(1)(c): replaced, on 1 October 2009, by [section 27(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218510) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 29(1)(d): replaced, on 1 October 2009, by [section 27(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218510) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 29(1)(e): replaced, on 1 October 2009, by [section 27(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218510) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 29(1)(f): replaced, on 1 October 2009, by [section 27(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218510) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 29(1)(g): replaced, on 1 October 2009, by [section 27(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218510) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 29(1)(ga): repealed, on 1 October 2009, by [section 27(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218510) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 29(1)(h): substituted, on 1 October 2009, by [section 27(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218510) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 29(1)(i): added, on 1 October 2009, by [section 27(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218510) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 29(1)(j): added, on 1 October 2009, by [section 27(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218510) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 29(1)(k): added, on 1 October 2009, by [section 27(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218510) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 29(1)(l): added, on 1 October 2009, by [section 27(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218510) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 29(1)(m): added, on 1 October 2009, by [section 27(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218510) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 29(1)(n): added, on 1 October 2009, by [section 27(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218510) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 29(1)(o): added, on 1 October 2009, by [section 27(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218510) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 29(1)(h): replaced, on 1 October 2009, by [section 27(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218510) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 29(1)(i): inserted, on 1 October 2009, by [section 27(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218510) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 29(1)(j): inserted, on 1 October 2009, by [section 27(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218510) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 29(1)(k): inserted, on 1 October 2009, by [section 27(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218510) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 29(1)(l): inserted, on 1 October 2009, by [section 27(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218510) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 29(1)(m): inserted, on 1 October 2009, by [section 27(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218510) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 29(1)(n): inserted, on 1 October 2009, by [section 27(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218510) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 29(1)(o): inserted, on 1 October 2009, by [section 27(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218510) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 29(1)(p): repealed, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
-- Section 29(1)(q): added, on 1 October 2009, by [section 27(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218510) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 29(4): added, on 1 October 2009, by [section 27(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218510) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 29(1)(q): inserted, on 1 October 2009, by [section 27(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218510) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 29(4): inserted, on 1 October 2009, by [section 27(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218510) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 29(4): amended, on 1 July 2011, by [section 5](../2011/19-resource-management-amendment-act-2011.md#DLM3719712) of the Resource Management Amendment Act 2011 (2011 No 19).
-- Section 29(5): added, on 1 October 2009, by [section 27(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218510) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 29(5): inserted, on 1 October 2009, by [section 27(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218510) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
 
@@ -2091,15 +2091,15 @@ The Minister may not give a direction under [section 103](../2004/115-crown-enti
 - Section 30 heading: amended, on 20 August 1998, by [section 9](../1994/105-resource-management-amendment-act-1994.md#DLM341408) of the Resource Management Amendment Act 1994 (1994 No 105).
 - Section 30(1)(c)(iiia): inserted, on 1 August 2003, by [section 9(1)](../2003/23-resource-management-amendment-act-2003.md#DLM195940) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 30(1)(ca): inserted, on 10 August 2005, by [section 11(1)](../2005/87-resource-management-amendment-act-2005.md#DLM359935) of the Resource Management Amendment Act 2005 (2005 No 87).
-- Section 30(1)(d)(ii): substituted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 30(1)(d)(ii): replaced, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 30(1)(d)(iva): inserted, on 20 August 1998, by [section 9](../1994/105-resource-management-amendment-act-1994.md#DLM341408) of the Resource Management Amendment Act 1994 (1994 No 105).
 - Section 30(1)(fa): inserted, on 10 August 2005, by [section 11(2)](../2005/87-resource-management-amendment-act-2005.md#DLM359935) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 30(1)(fb): inserted, on 10 August 2005, by [section 11(2)](../2005/87-resource-management-amendment-act-2005.md#DLM359935) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 30(1)(ga): inserted, on 1 August 2003, by [section 9(2)](../2003/23-resource-management-amendment-act-2003.md#DLM195940) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 30(1)(gb): inserted, on 10 August 2005, by [section 11(3)](../2005/87-resource-management-amendment-act-2005.md#DLM359935) of the Resource Management Amendment Act 2005 (2005 No 87).
-- Section 30(2): substituted, on 1 October 2011, by [section 9](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959731) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
-- Section 30(3): substituted, on 1 October 2011, by [section 9](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959731) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
-- Section 30(4): added, on 10 August 2005, by [section 11(4)](../2005/87-resource-management-amendment-act-2005.md#DLM359935) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 30(2): replaced, on 1 October 2011, by [section 9](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959731) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 30(3): replaced, on 1 October 2011, by [section 9](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959731) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 30(4): inserted, on 10 August 2005, by [section 11(4)](../2005/87-resource-management-amendment-act-2005.md#DLM359935) of the Resource Management Amendment Act 2005 (2005 No 87).
 
 </details>
 
@@ -2125,10 +2125,10 @@ The Minister may not give a direction under [section 103](../2004/115-crown-enti
 <details><summary>Amendment history</summary>
 
 - Section 31 heading: amended, on 7 July 1993, by [section 22](../1993/65-resource-management-amendment-act-1993.md#DLM303325) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 31(1)(b): substituted, on 1 August 2003, by [section 10(1)](../2003/23-resource-management-amendment-act-2003.md#DLM195941) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 31(1)(b): replaced, on 1 August 2003, by [section 10(1)](../2003/23-resource-management-amendment-act-2003.md#DLM195941) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 31(1)(b)(iia): inserted, on 10 August 2005, by [section 12](../2005/87-resource-management-amendment-act-2005.md#DLM359936) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 31(1)(c): repealed, on 1 August 2003, by [section 10(1)](../2003/23-resource-management-amendment-act-2003.md#DLM195941) of the Resource Management Amendment Act 2003 (2003 No 23).
-- Section 31(2): added, on 1 August 2003, by [section 10(2)](../2003/23-resource-management-amendment-act-2003.md#DLM195941) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 31(2): inserted, on 1 August 2003, by [section 10(2)](../2003/23-resource-management-amendment-act-2003.md#DLM195941) of the Resource Management Amendment Act 2003 (2003 No 23).
 
 </details>
 
@@ -2189,7 +2189,7 @@ The Minister may not give a direction under [section 103](../2004/115-crown-enti
 
 <details><summary>Amendment history</summary>
 
-- Section 32: substituted, on 1 August 2003, by [section 11](../2003/23-resource-management-amendment-act-2003.md#DLM195942) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 32: replaced, on 1 August 2003, by [section 11](../2003/23-resource-management-amendment-act-2003.md#DLM195942) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 32(1)(a): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 32(1)(ba): inserted, on 1 October 2011, by [section 10](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959732) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 - Section 32(1)(c): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
@@ -2252,11 +2252,11 @@ The Minister may not give a direction under [section 103](../2004/115-crown-enti
 
 <details><summary>Amendment history</summary>
 
-- Section 33(1): substituted, on 1 August 2003, by [section 12(1)](../2003/23-resource-management-amendment-act-2003.md#DLM195945) of the Resource Management Amendment Act 2003 (2003 No 23).
-- Section 33(2): substituted, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 33(1): replaced, on 1 August 2003, by [section 12(1)](../2003/23-resource-management-amendment-act-2003.md#DLM195945) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 33(2): replaced, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 33(2)(c): repealed, on 1 October 2011, by [section 11](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959733) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 - Section 33(3): repealed, on 1 August 2003, by [section 12(2)](../2003/23-resource-management-amendment-act-2003.md#DLM195945) of the Resource Management Amendment Act 2003 (2003 No 23).
-- Section 33(4)(a): substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 33(4)(a): replaced, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 33(5): repealed, on 1 August 2003, by [section 12(2)](../2003/23-resource-management-amendment-act-2003.md#DLM195945) of the Resource Management Amendment Act 2003 (2003 No 23).
 
 </details>
@@ -2295,13 +2295,13 @@ The Minister may not give a direction under [section 103](../2004/115-crown-enti
 
 - Section 34(1): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 34(2): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
-- Section 34(3): substituted, on 1 August 2003, by [section 13](../2003/23-resource-management-amendment-act-2003.md#DLM195946) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 34(3): replaced, on 1 August 2003, by [section 13](../2003/23-resource-management-amendment-act-2003.md#DLM195946) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 34(3A): inserted, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 34(3B): inserted, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 34(4): repealed, on 1 August 2003, by [section 13](../2003/23-resource-management-amendment-act-2003.md#DLM195946) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 34(5): repealed, on 1 August 2003, by [section 13](../2003/23-resource-management-amendment-act-2003.md#DLM195946) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 34(6): repealed, on 1 August 2003, by [section 13](../2003/23-resource-management-amendment-act-2003.md#DLM195946) of the Resource Management Amendment Act 2003 (2003 No 23).
-- Section 34(11): added, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 34(11): inserted, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 
 </details>
 
@@ -2329,7 +2329,7 @@ The Minister may not give a direction under [section 103](../2004/115-crown-enti
 <details><summary>Amendment history</summary>
 
 - Section 34A: inserted, on 1 August 2003, by [section 14](../2003/23-resource-management-amendment-act-2003.md#DLM195947) of the Resource Management Amendment Act 2003 (2003 No 23).
-- Section 34A(1)(a): substituted, on 1 October 2009, by [section 28](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218511) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 34A(1)(a): replaced, on 1 October 2009, by [section 28](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218511) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 34A(3): repealed, on 10 August 2005, by [section 14](../2005/87-resource-management-amendment-act-2005.md#DLM359938) of the Resource Management Amendment Act 2005 (2005 No 87).
 
 </details>
@@ -2384,21 +2384,21 @@ and take appropriate action (having regard to the methods available to it under 
 <details><summary>Amendment history</summary>
 
 - Section 35(1): amended, on 1 October 2009, by [section 29(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218512) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 35(2)(b): substituted, on 1 August 2003, by [section 15(1)](../2003/23-resource-management-amendment-act-2003.md#DLM195949) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 35(2)(b): replaced, on 1 August 2003, by [section 15(1)](../2003/23-resource-management-amendment-act-2003.md#DLM195949) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 35(2)(d): amended, on 17 January 2005, by [section 10(1)](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320750) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
-- Section 35(2)(e): substituted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 35(2)(e): replaced, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 35(2A): inserted, on 1 August 2003, by [section 15(2)](../2003/23-resource-management-amendment-act-2003.md#DLM195949) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 35(5)(aa): inserted, on 10 August 2005, by [section 15](../2005/87-resource-management-amendment-act-2005.md#DLM359939) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 35(5)(f): amended, on 1 October 2009, by [section 29(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218512) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 35(5)(g): substituted, on 1 August 2003, by [section 15(3)](../2003/23-resource-management-amendment-act-2003.md#DLM195949) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 35(5)(g): replaced, on 1 August 2003, by [section 15(3)](../2003/23-resource-management-amendment-act-2003.md#DLM195949) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 35(5)(ga): inserted, on 1 August 2003, by [section 15(3)](../2003/23-resource-management-amendment-act-2003.md#DLM195949) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 35(5)(ga): amended, on 1 October 2009, by [section 29(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218512) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 35(5)(gb): inserted, on 1 August 2003, by [section 15(3)](../2003/23-resource-management-amendment-act-2003.md#DLM195949) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 35(5)(gc): inserted, on 1 August 2003, by [section 15(3)](../2003/23-resource-management-amendment-act-2003.md#DLM195949) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 35(5)(h): repealed, on 1 October 2009, by [section 29(4)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218512) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 35(5)(ja): inserted, on 7 July 1993, by [section 24](../1993/65-resource-management-amendment-act-1993.md#DLM303328) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 35(5)(jb): substituted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
-- Section 35(6): added, on 17 January 2005, by [section 10(3)](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320750) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
+- Section 35(5)(jb): replaced, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 35(6): inserted, on 17 January 2005, by [section 10(3)](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320750) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
 
 </details>
 
@@ -2521,12 +2521,12 @@ and the local authority may fix different charges for different costs it incurs 
 - Section 36(1)(cb): inserted, on 10 August 2005, by [section 17(3)](../2005/87-resource-management-amendment-act-2005.md#DLM359942) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 36(1)(cb): amended, on 1 October 2009, by [section 31(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218513) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 36(1)(cb)(iii): amended, on 1 October 2009, by [section 31(4)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218513) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 36(1)(cb)(iv): added, on 1 October 2009, by [section 31(4)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218513) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 36(1)(cb)(iv): inserted, on 1 October 2009, by [section 31(4)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218513) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 36(1)(d): amended, on 1 October 2009, by [section 31(5)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218513) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 36(2): substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 36(2): replaced, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 36(3A): inserted, on 1 August 2003, by [section 16](../2003/23-resource-management-amendment-act-2003.md#DLM195950) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 36(6): amended, on 10 August 2005, by [section 17(4)](../2005/87-resource-management-amendment-act-2005.md#DLM359942) of the Resource Management Amendment Act 2005 (2005 No 87).
-- Section 36(8): added, on 1 October 2009, by [section 31(6)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218513) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 36(8): inserted, on 1 October 2009, by [section 31(6)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218513) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
 
@@ -2558,7 +2558,7 @@ and the local authority may fix different charges for different costs it incurs 
 <details><summary>Amendment history</summary>
 
 - Section 36AA: inserted, on 1 October 2009, by [section 32](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218514) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 36AA(1): substituted, on 1 October 2011, by [section 12(1)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959734) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 36AA(1): replaced, on 1 October 2011, by [section 12(1)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959734) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 - Section 36AA(2A): inserted, on 1 October 2011, by [section 12(2)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959734) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 - Section 36AA(5): repealed, on 1 October 2011, by [section 12(3)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959734) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
@@ -2684,7 +2684,7 @@ Any party to a joint management agreement may terminate that agreement by giving
 
 <details><summary>Amendment history</summary>
 
-- Section 37: substituted, on 1 August 2003, by [section 17](../2003/23-resource-management-amendment-act-2003.md#DLM195951) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 37: replaced, on 1 August 2003, by [section 17](../2003/23-resource-management-amendment-act-2003.md#DLM195951) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 37(1A): inserted, on 1 October 2011, by [section 13](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959735) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
@@ -2728,10 +2728,10 @@ Any party to a joint management agreement may terminate that agreement by giving
 <details><summary>Amendment history</summary>
 
 - Section 37A: inserted, on 1 August 2003, by [section 17](../2003/23-resource-management-amendment-act-2003.md#DLM195951) of the Resource Management Amendment Act 2003 (2003 No 23).
-- Section 37A(3): substituted, on 1 October 2009, by [section 33](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285929) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 37A(4): added, on 1 October 2009, by [section 33](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285929) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 37A(5): added, on 1 October 2009, by [section 33](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285929) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 37A(6): added, on 1 October 2009, by [section 33](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285929) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 37A(3): replaced, on 1 October 2009, by [section 33](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285929) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 37A(4): inserted, on 1 October 2009, by [section 33](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285929) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 37A(5): inserted, on 1 October 2009, by [section 33](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285929) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 37A(6): inserted, on 1 October 2009, by [section 33](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285929) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
 
@@ -2750,8 +2750,8 @@ The following bodies have the powers of a consent authority under [sections 37](
 <details><summary>Amendment history</summary>
 
 - Section 37B: inserted, on 1 August 2003, by [section 17](../2003/23-resource-management-amendment-act-2003.md#DLM195951) of the Resource Management Amendment Act 2003 (2003 No 23).
-- Section 37B(a): substituted, on 1 October 2009, by [section 34](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218517) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 37B(b): substituted, on 1 October 2009, by [section 34](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218517) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 37B(a): replaced, on 1 October 2009, by [section 34](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218517) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 37B(b): replaced, on 1 October 2009, by [section 34](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218517) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 37B(ba): inserted, on 1 October 2009, by [section 34](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218517) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 37B(d): repealed, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 
@@ -2799,10 +2799,10 @@ to exercise or carry out all or any of the functions and powers of an enforcemen
 - Section 38(1)(b): amended, on 1 March 1998, pursuant to [section 5(1)(c)](../1997/100-ministries-of-agriculture-and-forestry-restructuring-act-1997.md#DLM418619) of the Ministries of Agriculture and Forestry (Restructuring) Act 1997  (1997 No 100).
 - Section 38(1)(b): amended, on 17 December 1997, by [section 9(1)](../1997/104-resource-management-amendment-act-1997.md#DLM421710) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 38(2): amended, on 7 July 1993, by [section 26](../1993/65-resource-management-amendment-act-1993.md#DLM303331) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 38(2)(a): substituted, on 1 April 2011, by [section 121(1)](../2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594656) of the Private Security Personnel and Private Investigators Act 2010 (2010 No 115).
-- Section 38(2)(b): substituted, on 17 December 1997, by [section 9(2)](../1997/104-resource-management-amendment-act-1997.md#DLM421710) of the Resource Management Amendment Act 1997 (1997 No 104).
+- Section 38(2)(a): replaced, on 1 April 2011, by [section 121(1)](../2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594656) of the Private Security Personnel and Private Investigators Act 2010 (2010 No 115).
+- Section 38(2)(b): replaced, on 17 December 1997, by [section 9(2)](../1997/104-resource-management-amendment-act-1997.md#DLM421710) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 38(3): amended, on 17 January 2005, by [section 12(1)](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320753) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
-- Section 38(3)(a): substituted, on 1 October 2009, by [section 35(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218518) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 38(3)(a): replaced, on 1 October 2009, by [section 35(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218518) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 38(3)(b): repealed, on 1 October 2009, by [section 35(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218518) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 38(3)(c): repealed, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 
@@ -2843,7 +2843,7 @@ the authority shall hold the hearing in public (unless permitted to do otherwise
 - Section 39(1)(a): amended, on 1 October 2009, by [section 36(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285930) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 39(1)(c): amended, on 1 October 2009, by [section 36(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285930) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 39(1)(d): amended, on 1 October 2009, by [section 36(4)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285930) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 39(1)(e): substituted, on 1 October 2009, by [section 36(5)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285930) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 39(1)(e): replaced, on 1 October 2009, by [section 36(5)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285930) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 39(1)(fa): inserted, on 1 October 2009, by [section 36(6)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285930) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
@@ -2883,7 +2883,7 @@ The Minister must—
 
 - Section 39B: inserted, on 9 August 2006, by [section 22(1)](../2005/87-resource-management-amendment-act-2005.md#DLM359955) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 39B(1)(a): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 39B(4): added, on 9 August 2007, by [section 22(2)](../2005/87-resource-management-amendment-act-2005.md#DLM359955) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 39B(4): inserted, on 9 August 2007, by [section 22(2)](../2005/87-resource-management-amendment-act-2005.md#DLM359955) of the Resource Management Amendment Act 2005 (2005 No 87).
 
 </details>
 
@@ -2919,7 +2919,7 @@ fails to appear at the hearing, the authority may nevertheless proceed with the 
 <details><summary>Amendment history</summary>
 
 - Section 40 heading: amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 40(3): added, on 7 July 1993, by [section 28](../1993/65-resource-management-amendment-act-1993.md#DLM303333) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 40(3): inserted, on 7 July 1993, by [section 28](../1993/65-resource-management-amendment-act-1993.md#DLM303333) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 40(3): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
@@ -2947,7 +2947,7 @@ fails to appear at the hearing, the authority may nevertheless proceed with the 
 
 - Section 41(1): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 41(1): amended, on 10 August 2005, by [section 24](../2005/87-resource-management-amendment-act-2005.md#DLM359959) of the Resource Management Amendment Act 2005 (2005 No 87).
-- Section 41(4): added, on 7 July 1993, by [section 29](../1993/65-resource-management-amendment-act-1993.md#DLM303334) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 41(4): inserted, on 7 July 1993, by [section 29](../1993/65-resource-management-amendment-act-1993.md#DLM303334) of the Resource Management Amendment Act 1993 (1993 No 65).
 
 </details>
 
@@ -2984,9 +2984,9 @@ An authority conducting a hearing on a matter described in [section 39(1)](#DLM2
 <details><summary>Amendment history</summary>
 
 - Section 41B: inserted, on 10 August 2005, by [section 25(1)](../2005/87-resource-management-amendment-act-2005.md#DLM359960) of the Resource Management Amendment Act 2005 (2005 No 87).
-- Section 41B(5): substituted, on 1 October 2009, by [section 37](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285931) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 41B(6): added, on 1 October 2009, by [section 37](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285931) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 41B(7): added, on 1 October 2009, by [section 37](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285931) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 41B(5): replaced, on 1 October 2009, by [section 37](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285931) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 41B(6): inserted, on 1 October 2009, by [section 37](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285931) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 41B(7): inserted, on 1 October 2009, by [section 37](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285931) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
 
@@ -3049,13 +3049,13 @@ An authority conducting a hearing on a matter described in [section 39(1)](#DLM2
 <details><summary>Amendment history</summary>
 
 - Section 41C: inserted, on 10 August 2005, by [section 25(1)](../2005/87-resource-management-amendment-act-2005.md#DLM359960) of the Resource Management Amendment Act 2005 (2005 No 87).
-- Section 41C(5): substituted, on 1 October 2009, by [section 38](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218525) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 41C(5): replaced, on 1 October 2009, by [section 38](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218525) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 41C(5A): inserted, on 1 October 2009, by [section 38](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218525) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 41C(5B): inserted, on 1 October 2009, by [section 38](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218525) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 41C(5C): inserted, on 1 October 2009, by [section 38](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218525) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 41C(7): added, on 9 August 2007, by [section 25(2)](../2005/87-resource-management-amendment-act-2005.md#DLM359960) of the Resource Management Amendment Act 2005 (2005 No 87).
-- Section 41C(8): added, on 9 August 2007, by [section 25(2)](../2005/87-resource-management-amendment-act-2005.md#DLM359960) of the Resource Management Amendment Act 2005 (2005 No 87).
-- Section 41C(9): added, on 9 August 2007, by [section 25(2)](../2005/87-resource-management-amendment-act-2005.md#DLM359960) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 41C(7): inserted, on 9 August 2007, by [section 25(2)](../2005/87-resource-management-amendment-act-2005.md#DLM359960) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 41C(8): inserted, on 9 August 2007, by [section 25(2)](../2005/87-resource-management-amendment-act-2005.md#DLM359960) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 41C(9): inserted, on 9 August 2007, by [section 25(2)](../2005/87-resource-management-amendment-act-2005.md#DLM359960) of the Resource Management Amendment Act 2005 (2005 No 87).
 
 </details>
 
@@ -3100,7 +3100,7 @@ and upon the date that such order ceases to have effect, the provisions of the [
 
 - Section 42(4): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 42(5): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 42(6)(b): substituted, on 1 October 2009, by [section 39](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218528) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 42(6)(b): replaced, on 1 October 2009, by [section 39](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218528) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
 
@@ -3145,13 +3145,13 @@ and upon the date that such order ceases to have effect, the provisions of the [
 <details><summary>Amendment history</summary>
 
 - Section 42A: inserted, on 7 July 1993, by [section 30](../1993/65-resource-management-amendment-act-1993.md#DLM303335) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 42A(1): substituted, on 10 August 2005, by [section 26(1)](../2005/87-resource-management-amendment-act-2005.md#DLM359964) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 42A(1): replaced, on 10 August 2005, by [section 26(1)](../2005/87-resource-management-amendment-act-2005.md#DLM359964) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 42A(1): amended, on 1 October 2009, by [section 40(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285932) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 42A(1A): inserted, on 1 October 2009, by [section 40(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285932) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 42A(1B): inserted, on 1 October 2009, by [section 40(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285932) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 42A(3): substituted, on 1 October 2009, by [section 40(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285932) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 42A(4): substituted, on 1 October 2009, by [section 40(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285932) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 42A(5): added, on 1 October 2009, by [section 40(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285932) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 42A(3): replaced, on 1 October 2009, by [section 40(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285932) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 42A(4): replaced, on 1 October 2009, by [section 40(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285932) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 42A(5): inserted, on 1 October 2009, by [section 40(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285932) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
 
@@ -3342,7 +3342,7 @@ In this Act, unless the context requires another meaning,—
 
 <details><summary>Amendment history</summary>
 
-- Section 43: substituted, on 20 May 2003, by [section 18](../2003/23-resource-management-amendment-act-2003.md#DLM195956) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 43: replaced, on 20 May 2003, by [section 18](../2003/23-resource-management-amendment-act-2003.md#DLM195956) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 43(1)(a): amended, on 10 August 2005, by [section 27](../2005/87-resource-management-amendment-act-2005.md#DLM359965) of the Resource Management Amendment Act 2005 (2005 No 87).
 
 </details>
@@ -3407,21 +3407,21 @@ In this Act, unless the context requires another meaning,—
 <details><summary>Amendment history</summary>
 
 - Section 43A: inserted, on 20 May 2003, by [section 18](../2003/23-resource-management-amendment-act-2003.md#DLM195956) of the Resource Management Amendment Act 2003 (2003 No 23).
-- Section 43A heading: substituted, on 1 October 2009, by [section 43(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218566) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 43A heading: replaced, on 1 October 2009, by [section 43(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218566) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 43A(1): amended, on 10 August 2005, by [section 28(1)](../2005/87-resource-management-amendment-act-2005.md#DLM359966) of the Resource Management Amendment Act 2005 (2005 No 87).
-- Section 43A(1)(b): substituted, on 10 August 2005, by [section 28(2)](../2005/87-resource-management-amendment-act-2005.md#DLM359966) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 43A(1)(b): replaced, on 10 August 2005, by [section 28(2)](../2005/87-resource-management-amendment-act-2005.md#DLM359966) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 43A(1)(c): amended, on 10 August 2005, by [section 28(3)](../2005/87-resource-management-amendment-act-2005.md#DLM359966) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 43A(1)(d): amended, on 10 August 2005, by [section 28(3)](../2005/87-resource-management-amendment-act-2005.md#DLM359966) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 43A(1)(e): amended, on 10 August 2005, by [section 28(4)(a)](../2005/87-resource-management-amendment-act-2005.md#DLM359966) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 43A(1)(e)(i): amended, on 10 August 2005, by [section 28(4)(b)](../2005/87-resource-management-amendment-act-2005.md#DLM359966) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 43A(1)(e)(ii): amended, on 10 August 2005, by [section 28(4)(b)](../2005/87-resource-management-amendment-act-2005.md#DLM359966) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 43A(1)(f): amended, on 10 August 2005, by [section 28(5)](../2005/87-resource-management-amendment-act-2005.md#DLM359966) of the Resource Management Amendment Act 2005 (2005 No 87).
-- Section 43A(2): substituted, on 10 August 2005, by [section 28(6)](../2005/87-resource-management-amendment-act-2005.md#DLM359966) of the Resource Management Amendment Act 2005 (2005 No 87).
-- Section 43A(3): added, on 10 August 2005, by [section 28(6)](../2005/87-resource-management-amendment-act-2005.md#DLM359966) of the Resource Management Amendment Act 2005 (2005 No 87).
-- Section 43A(4): added, on 10 August 2005, by [section 28(6)](../2005/87-resource-management-amendment-act-2005.md#DLM359966) of the Resource Management Amendment Act 2005 (2005 No 87).
-- Section 43A(5): added, on 10 August 2005, by [section 28(6)](../2005/87-resource-management-amendment-act-2005.md#DLM359966) of the Resource Management Amendment Act 2005 (2005 No 87).
-- Section 43A(6): added, on 10 August 2005, by [section 28(6)](../2005/87-resource-management-amendment-act-2005.md#DLM359966) of the Resource Management Amendment Act 2005 (2005 No 87).
-- Section 43A(7): added, on 1 October 2009, by [section 43(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218566) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 43A(2): replaced, on 10 August 2005, by [section 28(6)](../2005/87-resource-management-amendment-act-2005.md#DLM359966) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 43A(3): inserted, on 10 August 2005, by [section 28(6)](../2005/87-resource-management-amendment-act-2005.md#DLM359966) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 43A(4): inserted, on 10 August 2005, by [section 28(6)](../2005/87-resource-management-amendment-act-2005.md#DLM359966) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 43A(5): inserted, on 10 August 2005, by [section 28(6)](../2005/87-resource-management-amendment-act-2005.md#DLM359966) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 43A(6): inserted, on 10 August 2005, by [section 28(6)](../2005/87-resource-management-amendment-act-2005.md#DLM359966) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 43A(7): inserted, on 1 October 2009, by [section 43(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218566) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
 
@@ -3452,10 +3452,10 @@ In this Act, unless the context requires another meaning,—
 
 <details><summary>Amendment history</summary>
 
-- Section 43B: substituted, on 10 August 2005, by [section 29](../2005/87-resource-management-amendment-act-2005.md#DLM359967) of the Resource Management Amendment Act 2005 (2005 No 87).
-- Section 43B(5): substituted, on 1 October 2009, by [section 44](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218567) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 43B(6): substituted, on 1 October 2009, by [section 44](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218567) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 43B(7): substituted, on 1 October 2009, by [section 44](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218567) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 43B: replaced, on 10 August 2005, by [section 29](../2005/87-resource-management-amendment-act-2005.md#DLM359967) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 43B(5): replaced, on 1 October 2009, by [section 44](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218567) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 43B(6): replaced, on 1 October 2009, by [section 44](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218567) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 43B(7): replaced, on 1 October 2009, by [section 44](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218567) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 43B(8): repealed, on 1 October 2009, by [section 44](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218567) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
@@ -3470,7 +3470,7 @@ In this Act, unless the context requires another meaning,—
 
 <details><summary>Amendment history</summary>
 
-- Section 43C: substituted, on 10 August 2005, by [section 29](../2005/87-resource-management-amendment-act-2005.md#DLM359967) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 43C: replaced, on 10 August 2005, by [section 29](../2005/87-resource-management-amendment-act-2005.md#DLM359967) of the Resource Management Amendment Act 2005 (2005 No 87).
 
 </details>
 
@@ -3513,7 +3513,7 @@ In this Act, unless the context requires another meaning,—
 
 <details><summary>Amendment history</summary>
 
-- Section 43D: substituted, on 10 August 2005, by [section 29](../2005/87-resource-management-amendment-act-2005.md#DLM359967) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 43D: replaced, on 10 August 2005, by [section 29](../2005/87-resource-management-amendment-act-2005.md#DLM359967) of the Resource Management Amendment Act 2005 (2005 No 87).
 
 </details>
 
@@ -3533,7 +3533,7 @@ In this Act, unless the context requires another meaning,—
 
 <details><summary>Amendment history</summary>
 
-- Section 43E: substituted, on 10 August 2005, by [section 29](../2005/87-resource-management-amendment-act-2005.md#DLM359967) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 43E: replaced, on 10 August 2005, by [section 29](../2005/87-resource-management-amendment-act-2005.md#DLM359967) of the Resource Management Amendment Act 2005 (2005 No 87).
 
 </details>
 
@@ -3587,7 +3587,7 @@ A national environmental standard may incorporate material by reference under [S
 
 <details><summary>Amendment history</summary>
 
-- Section 44: substituted, on 1 October 2009, by [section 45](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218568) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 44: replaced, on 1 October 2009, by [section 45](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218568) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
 
@@ -3672,7 +3672,7 @@ If the Minister considers it desirable to issue a national policy statement, the
 
 <details><summary>Amendment history</summary>
 
-- Section 46: substituted, on 20 May 2003, by [section 20](../2003/23-resource-management-amendment-act-2003.md#DLM195965) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 46: replaced, on 20 May 2003, by [section 20](../2003/23-resource-management-amendment-act-2003.md#DLM195965) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 46(a): amended, on 10 August 2005, by [section 31](../2005/87-resource-management-amendment-act-2005.md#DLM359977) of the Resource Management Amendment Act 2005 (2005 No 87).
 
 </details>
@@ -3707,7 +3707,7 @@ If the Minister considers it desirable to issue a national policy statement, the
 <details><summary>Amendment history</summary>
 
 - Section 46A: inserted, on 10 August 2005, by [section 32](../2005/87-resource-management-amendment-act-2005.md#DLM359978) of the Resource Management Amendment Act 2005 (2005 No 87).
-- Section 46A(2)(b)(i): substituted, on 1 October 2009, by [section 46(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218572) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 46A(2)(b)(i): replaced, on 1 October 2009, by [section 46(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218572) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 46A(2)(b)(ia): inserted, on 1 October 2009, by [section 46(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218572) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 46A(3): repealed, on 1 October 2009, by [section 46(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218572) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
@@ -3740,8 +3740,8 @@ A national policy statement may incorporate material by reference under [Schedul
 
 <details><summary>Amendment history</summary>
 
-- Section 47: substituted, on 20 May 2003, by [section 20](../2003/23-resource-management-amendment-act-2003.md#DLM195965) of the Resource Management Amendment Act 2003 (2003 No 23).
-- Section 47(3): added, on 1 October 2009, by [section 47](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218573) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 47: replaced, on 20 May 2003, by [section 20](../2003/23-resource-management-amendment-act-2003.md#DLM195965) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 47(3): inserted, on 1 October 2009, by [section 47](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218573) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
 
@@ -3815,9 +3815,9 @@ A national policy statement may incorporate material by reference under [Schedul
 
 <details><summary>Amendment history</summary>
 
-- Section 50: substituted, on 20 May 2003, by [section 22](../2003/23-resource-management-amendment-act-2003.md#DLM195969) of the Resource Management Amendment Act 2003 (2003 No 23).
-- Section 50(3): substituted, on 1 October 2009, by [section 49](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218576) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 50(4): added, on 1 October 2009, by [section 49](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218576) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 50: replaced, on 20 May 2003, by [section 22](../2003/23-resource-management-amendment-act-2003.md#DLM195969) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 50(3): replaced, on 1 October 2009, by [section 49](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218576) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 50(4): inserted, on 1 October 2009, by [section 49](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218576) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
 
@@ -3838,7 +3838,7 @@ A national policy statement may incorporate material by reference under [Schedul
 
 <details><summary>Amendment history</summary>
 
-- Section 51: substituted, on 20 May 2003, by [section 22](../2003/23-resource-management-amendment-act-2003.md#DLM195969) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 51: replaced, on 20 May 2003, by [section 22](../2003/23-resource-management-amendment-act-2003.md#DLM195969) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 51(1)(ca): inserted, on 1 October 2009, by [section 50](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218577) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
@@ -3882,10 +3882,10 @@ A national policy statement may incorporate material by reference under [Schedul
 
 <details><summary>Amendment history</summary>
 
-- Section 52: substituted, on 20 May 2003, by [section 22](../2003/23-resource-management-amendment-act-2003.md#DLM195969) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 52: replaced, on 20 May 2003, by [section 22](../2003/23-resource-management-amendment-act-2003.md#DLM195969) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 52 heading: amended, on 1 October 2009, by [section 52(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218580) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 52(1): substituted, on 1 October 2009, by [section 52(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218580) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 52(3)(c): substituted, on 1 October 2009, by [section 52(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218580) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 52(1): replaced, on 1 October 2009, by [section 52(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218580) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 52(3)(c): replaced, on 1 October 2009, by [section 52(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218580) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
 
@@ -3949,10 +3949,10 @@ When a national policy statement is issued, reviewed, changed, or revoked, the M
 
 <details><summary>Amendment history</summary>
 
-- Section 55: substituted, on 20 May 2003, by [section 23](../2003/23-resource-management-amendment-act-2003.md#DLM195973) of the Resource Management Amendment Act 2003 (2003 No 23).
-- Section 55(1): substituted, on 10 August 2005, by [section 35](../2005/87-resource-management-amendment-act-2005.md#DLM359983) of the Resource Management Amendment Act 2005 (2005 No 87).
-- Section 55(2): substituted, on 1 October 2009, by [section 53](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218581) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 55(2A): substituted, on 1 October 2009, by [section 53](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218581) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 55: replaced, on 20 May 2003, by [section 23](../2003/23-resource-management-amendment-act-2003.md#DLM195973) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 55(1): replaced, on 10 August 2005, by [section 35](../2005/87-resource-management-amendment-act-2005.md#DLM359983) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 55(2): replaced, on 1 October 2009, by [section 53](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218581) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 55(2A): replaced, on 1 October 2009, by [section 53](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218581) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 55(2B): inserted, on 1 October 2009, by [section 53](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218581) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 55(2C): inserted, on 1 October 2009, by [section 53](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218581) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 55(2D): inserted, on 1 October 2009, by [section 53](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218581) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
@@ -4004,7 +4004,7 @@ A New Zealand coastal policy statement may state objectives and policies about a
 
 - Section 58: amended, on 10 August 2005, by [section 37](../2005/87-resource-management-amendment-act-2005.md#DLM359986) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 58(d): amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
-- Section 58(e): substituted, on 1 October 2009, by [section 54](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285935) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 58(e): replaced, on 1 October 2009, by [section 54](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285935) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 58(ga): inserted, on 25 November 2004, by [section 13](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320754) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
 - Section 58(gb): inserted, on 25 November 2004, by [section 13](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320754) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
 - Section 58(gb): amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
@@ -4072,10 +4072,10 @@ The purpose of a regional policy statement is to achieve the purpose of the Act 
 - Section 61 heading: amended, on 17 December 1997, by [section 11](../1997/104-resource-management-amendment-act-1997.md#DLM421713) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 61(2)(a)(ii): repealed, on 1 August 2003, by [section 24(1)](../2003/23-resource-management-amendment-act-2003.md#DLM195975) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 61(2)(a)(iia): inserted, on 1 July 1993, by [section 118(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Historic Places Act 1993 (1993 No 38).
-- Section 61(2)(a)(iii): substituted, on 1 October 1996, by [section 316(1)](../1996/88-fisheries-act-1996.md#DLM399975) of the Fisheries Act 1996 (1996 No 88).
+- Section 61(2)(a)(iii): replaced, on 1 October 1996, by [section 316(1)](../1996/88-fisheries-act-1996.md#DLM399975) of the Fisheries Act 1996 (1996 No 88).
 - Section 61(2)(a)(iv): repealed, on 1 August 2003, by [section 24(1)](../2003/23-resource-management-amendment-act-2003.md#DLM195975) of the Resource Management Amendment Act 2003 (2003 No 23).
-- Section 61(2A): substituted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
-- Section 61(3): added, on 17 December 1997, by [section 11](../1997/104-resource-management-amendment-act-1997.md#DLM421713) of the Resource Management Amendment Act 1997 (1997 No 104).
+- Section 61(2A): replaced, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 61(3): inserted, on 17 December 1997, by [section 11](../1997/104-resource-management-amendment-act-1997.md#DLM421713) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 61(3): amended, on 1 October 2009, by [section 55](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218582) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
@@ -4107,8 +4107,8 @@ The purpose of a regional policy statement is to achieve the purpose of the Act 
 
 <details><summary>Amendment history</summary>
 
-- Section 62: substituted, on 1 August 2003, by [section 25](../2003/23-resource-management-amendment-act-2003.md#DLM195976) of the Resource Management Amendment Act 2003 (2003 No 23).
-- Section 62(1)(b): substituted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 62: replaced, on 1 August 2003, by [section 25](../2003/23-resource-management-amendment-act-2003.md#DLM195976) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 62(1)(b): replaced, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 
 </details>
 
@@ -4136,7 +4136,7 @@ The purpose of a regional policy statement is to achieve the purpose of the Act 
 
 <details><summary>Amendment history</summary>
 
-- Section 64(1): substituted, on 7 July 1993, by [section 35](../1993/65-resource-management-amendment-act-1993.md#DLM303345) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 64(1): replaced, on 7 July 1993, by [section 35](../1993/65-resource-management-amendment-act-1993.md#DLM303345) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 64(1): amended, on 1 October 2011, by [section 15](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959738) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 - Section 64(4): amended, on 1 October 2011, by [section 15](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959738) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
@@ -4172,7 +4172,7 @@ whether or not a coastal occupation charging regime applying to persons who occu
 
 - Section 64A: inserted, on 17 December 1997, by [section 12](../1997/104-resource-management-amendment-act-1997.md#DLM421714) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 64A(1): amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
-- Section 64A(4A): substituted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 64A(4A): replaced, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 
 </details>
 
@@ -4221,13 +4221,13 @@ whether or not a coastal occupation charging regime applying to persons who occu
 
 <details><summary>Amendment history</summary>
 
-- Section 65(1): substituted, on 1 August 2003, by [section 26](../2003/23-resource-management-amendment-act-2003.md#DLM195978) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 65(1): replaced, on 1 August 2003, by [section 26](../2003/23-resource-management-amendment-act-2003.md#DLM195978) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 65(1): amended, on 10 August 2005, by [section 39(1)](../2005/87-resource-management-amendment-act-2005.md#DLM359989) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 65(1A): inserted, on 10 August 2005, by [section 39(2)](../2005/87-resource-management-amendment-act-2005.md#DLM359989) of the Resource Management Amendment Act 2005 (2005 No 87).
-- Section 65(2): substituted, on 1 August 2003, by [section 26](../2003/23-resource-management-amendment-act-2003.md#DLM195978) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 65(2): replaced, on 1 August 2003, by [section 26](../2003/23-resource-management-amendment-act-2003.md#DLM195978) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 65(5): amended, on 7 July 1993, by [section 36](../1993/65-resource-management-amendment-act-1993.md#DLM303346) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 65(6): added, on 10 August 2005, by [section 39(3)](../2005/87-resource-management-amendment-act-2005.md#DLM359989) of the Resource Management Amendment Act 2005 (2005 No 87).
-- Section 65(7): added, on 10 August 2005, by [section 39(3)](../2005/87-resource-management-amendment-act-2005.md#DLM359989) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 65(6): inserted, on 10 August 2005, by [section 39(3)](../2005/87-resource-management-amendment-act-2005.md#DLM359989) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 65(7): inserted, on 10 August 2005, by [section 39(3)](../2005/87-resource-management-amendment-act-2005.md#DLM359989) of the Resource Management Amendment Act 2005 (2005 No 87).
 
 </details>
 
@@ -4269,10 +4269,10 @@ whether or not a coastal occupation charging regime applying to persons who occu
 - Section 66(2)(b): amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 66(2)(c)(ii): repealed, on 1 August 2003, by [section 27(1)](../2003/23-resource-management-amendment-act-2003.md#DLM195979) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Subsection (2)(c)(iia): inserted, on 1 July 1993, by [section 118(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Historic Places Act 1993 (1993 No 38).
-- Section 66(2)(c)(iii): substituted, on 1 October 1996, by [section 316(1)](../1996/88-fisheries-act-1996.md#DLM399975) of the Fisheries Act 1996 (1996 No 88).
+- Section 66(2)(c)(iii): replaced, on 1 October 1996, by [section 316(1)](../1996/88-fisheries-act-1996.md#DLM399975) of the Fisheries Act 1996 (1996 No 88).
 - Section 66(2)(c)(iv): repealed, on 1 August 2003, by [section 27(1)](../2003/23-resource-management-amendment-act-2003.md#DLM195979) of the Resource Management Amendment Act 2003 (2003 No 23).
-- Section 66(2A): substituted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
-- Section 66(3): added, on 17 December 1997, by [section 13](../1997/104-resource-management-amendment-act-1997.md#DLM421715) of the Resource Management Amendment Act 1997 (1997 No 104).
+- Section 66(2A): replaced, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 66(3): inserted, on 17 December 1997, by [section 13](../1997/104-resource-management-amendment-act-1997.md#DLM421715) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 66(3): amended, on 1 October 2009, by [section 56](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218583) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
@@ -4319,7 +4319,7 @@ whether or not a coastal occupation charging regime applying to persons who occu
 
 <details><summary>Amendment history</summary>
 
-- Section 67: substituted, on 10 August 2005, by [section 41](../2005/87-resource-management-amendment-act-2005.md#DLM359991) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 67: replaced, on 10 August 2005, by [section 41](../2005/87-resource-management-amendment-act-2005.md#DLM359991) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 67(4)(c): repealed, on 1 October 2011, by [section 16](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959739) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
@@ -4389,18 +4389,18 @@ include rules in a regional plan.
 <details><summary>Amendment history</summary>
 
 - Section 68(1): amended, on 1 August 2003, by [section 29(1)](../2003/23-resource-management-amendment-act-2003.md#DLM195982) of the Resource Management Amendment Act 2003 (2003 No 23).
-- Section 68(2A): substituted, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
+- Section 68(2A): replaced, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
 - Section 68(3): amended, on 1 August 2003, by [section 29(2)](../2003/23-resource-management-amendment-act-2003.md#DLM195982) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 68(3A): repealed, on 1 August 2003, by [section 29(3)](../2003/23-resource-management-amendment-act-2003.md#DLM195982) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 68(3B): repealed, on 1 August 2003, by [section 29(3)](../2003/23-resource-management-amendment-act-2003.md#DLM195982) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 68(4): amended, on 1 August 2003, by [section 29(4)](../2003/23-resource-management-amendment-act-2003.md#DLM195982) of the Resource Management Amendment Act 2003 (2003 No 23).
-- Section 68(5)(e): substituted, on 1 August 2003, by [section 29(5)](../2003/23-resource-management-amendment-act-2003.md#DLM195982) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 68(5)(e): replaced, on 1 August 2003, by [section 29(5)](../2003/23-resource-management-amendment-act-2003.md#DLM195982) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 68(6): repealed, on 17 December 1997, by [section 14](../1997/104-resource-management-amendment-act-1997.md#DLM421716) of the Resource Management Amendment Act 1997 (1997 No 104).
-- Section 68(7): added, on 7 July 1993, by [section 37(4)](../1993/65-resource-management-amendment-act-1993.md#DLM303347) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 68(8): added, on 20 August 1998, by [section 10](../1994/105-resource-management-amendment-act-1994.md#DLM341409) of the Resource Management Amendment Act 1994 (1994 No 105).
-- Section 68(9): added, on 20 August 1998, by [section 10](../1994/105-resource-management-amendment-act-1994.md#DLM341409) of the Resource Management Amendment Act 1994 (1994 No 105).
-- Section 68(10): added, on 20 August 1998, by [section 10](../1994/105-resource-management-amendment-act-1994.md#DLM341409) of the Resource Management Amendment Act 1994 (1994 No 105).
-- Section 68(11): added, on 10 August 2005, by [section 42](../2005/87-resource-management-amendment-act-2005.md#DLM359993) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 68(7): inserted, on 7 July 1993, by [section 37(4)](../1993/65-resource-management-amendment-act-1993.md#DLM303347) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 68(8): inserted, on 20 August 1998, by [section 10](../1994/105-resource-management-amendment-act-1994.md#DLM341409) of the Resource Management Amendment Act 1994 (1994 No 105).
+- Section 68(9): inserted, on 20 August 1998, by [section 10](../1994/105-resource-management-amendment-act-1994.md#DLM341409) of the Resource Management Amendment Act 1994 (1994 No 105).
+- Section 68(10): inserted, on 20 August 1998, by [section 10](../1994/105-resource-management-amendment-act-1994.md#DLM341409) of the Resource Management Amendment Act 1994 (1994 No 105).
+- Section 68(11): inserted, on 10 August 2005, by [section 42](../2005/87-resource-management-amendment-act-2005.md#DLM359993) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 68(11): amended, on 1 October 2009, by [section 57](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285936) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
@@ -4418,7 +4418,7 @@ include rules in a regional plan.
 
 <details><summary>Amendment history</summary>
 
-- Section 68A: substituted, on 1 October 2011, by [section 17](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959740) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 68A: replaced, on 1 October 2011, by [section 17](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959740) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
@@ -4550,8 +4550,8 @@ The purpose of the preparation, implementation, and administration of district p
 
 - Section 73(1A): inserted, on 7 July 1993, by [section 39](../1993/65-resource-management-amendment-act-1993.md#DLM303350) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 73(1B): inserted, on 10 August 2005, by [section 44(1)](../2005/87-resource-management-amendment-act-2005.md#DLM359996) of the Resource Management Amendment Act 2005 (2005 No 87).
-- Section 73(4): added, on 10 August 2005, by [section 44(2)](../2005/87-resource-management-amendment-act-2005.md#DLM359996) of the Resource Management Amendment Act 2005 (2005 No 87).
-- Section 73(5): added, on 10 August 2005, by [section 44(2)](../2005/87-resource-management-amendment-act-2005.md#DLM359996) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 73(4): inserted, on 10 August 2005, by [section 44(2)](../2005/87-resource-management-amendment-act-2005.md#DLM359996) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 73(5): inserted, on 10 August 2005, by [section 44(2)](../2005/87-resource-management-amendment-act-2005.md#DLM359996) of the Resource Management Amendment Act 2005 (2005 No 87).
 
 </details>
 
@@ -4584,12 +4584,12 @@ The purpose of the preparation, implementation, and administration of district p
 
 - Section 74(1): amended, on 10 August 2005, by [section 45(1)](../2005/87-resource-management-amendment-act-2005.md#DLM359997) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 74(2): amended, on 10 August 2005, by [section 45(2)](../2005/87-resource-management-amendment-act-2005.md#DLM359997) of the Resource Management Amendment Act 2005 (2005 No 87).
-- Section 74(2)(a): substituted, on 17 December 1997, by [section 15(1)](../1997/104-resource-management-amendment-act-1997.md#DLM421717) of the Resource Management Amendment Act 1997 (1997 No 104).
+- Section 74(2)(a): replaced, on 17 December 1997, by [section 15(1)](../1997/104-resource-management-amendment-act-1997.md#DLM421717) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 74(2)(b)(ii): repealed, on 1 August 2003, by [section 31(1)](../2003/23-resource-management-amendment-act-2003.md#DLM195985) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 74(2)(b)(iia): inserted, on 1 July 1993, by [section 118(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Historic Places Act 1993 (1993 No 38).
-- Section 74(2)(b)(iii): substituted, on 1 October 1996, by [section 316(1)](../1996/88-fisheries-act-1996.md#DLM399975) of the Fisheries Act 1996 (1996 No 88).
-- Section 74(2A): substituted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
-- Section 74(3): added, on 17 December 1997, by [section 15(2)](../1997/104-resource-management-amendment-act-1997.md#DLM421717) of the Resource Management Amendment Act 1997 (1997 No 104).
+- Section 74(2)(b)(iii): replaced, on 1 October 1996, by [section 316(1)](../1996/88-fisheries-act-1996.md#DLM399975) of the Fisheries Act 1996 (1996 No 88).
+- Section 74(2A): replaced, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 74(3): inserted, on 17 December 1997, by [section 15(2)](../1997/104-resource-management-amendment-act-1997.md#DLM421717) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 74(3): amended, on 1 October 2009, by [section 58](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218584) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
@@ -4630,7 +4630,7 @@ The purpose of the preparation, implementation, and administration of district p
 
 <details><summary>Amendment history</summary>
 
-- Section 75: substituted, on 10 August 2005, by [section 46](../2005/87-resource-management-amendment-act-2005.md#DLM359998) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 75: replaced, on 10 August 2005, by [section 46](../2005/87-resource-management-amendment-act-2005.md#DLM359998) of the Resource Management Amendment Act 2005 (2005 No 87).
 
 </details>
 
@@ -4686,14 +4686,14 @@ include rules in a district plan.
 <details><summary>Amendment history</summary>
 
 - Section 76(1): amended, on 1 August 2003, by [section 33(1)](../2003/23-resource-management-amendment-act-2003.md#DLM195988) of the Resource Management Amendment Act 2003 (2003 No 23).
-- Section 76(2A): substituted, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
+- Section 76(2A): replaced, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
 - Section 76(3): amended, on 1 August 2003, by [section 33(2)](../2003/23-resource-management-amendment-act-2003.md#DLM195988) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 76(3A): repealed, on 1 August 2003, by [section 33(3)](../2003/23-resource-management-amendment-act-2003.md#DLM195988) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 76(3B): repealed, on 1 August 2003, by [section 33(3)](../2003/23-resource-management-amendment-act-2003.md#DLM195988) of the Resource Management Amendment Act 2003 (2003 No 23).
-- Section 76(4)(e): substituted, on 1 August 2003, by [section 33(4)](../2003/23-resource-management-amendment-act-2003.md#DLM195988) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 76(4)(e): replaced, on 1 August 2003, by [section 33(4)](../2003/23-resource-management-amendment-act-2003.md#DLM195988) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 76(4A): inserted, on 1 October 2009, by [section 59(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218585) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 76(4B): inserted, on 1 October 2009, by [section 59(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218585) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 76(5): added, on 10 August 2005, by [section 47](../2005/87-resource-management-amendment-act-2005.md#DLM360100) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 76(5): inserted, on 10 August 2005, by [section 47](../2005/87-resource-management-amendment-act-2005.md#DLM360100) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 76(5): amended, on 1 October 2009, by [section 59(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218585) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
@@ -4723,7 +4723,7 @@ include rules in a district plan.
 
 <details><summary>Amendment history</summary>
 
-- Section 77: substituted, on 7 July 1993, by [section 41](../1993/65-resource-management-amendment-act-1993.md#DLM303353) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 77: replaced, on 7 July 1993, by [section 41](../1993/65-resource-management-amendment-act-1993.md#DLM303353) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 77(4): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
@@ -4761,7 +4761,7 @@ include rules in a district plan.
 
 <details><summary>Amendment history</summary>
 
-- Section 77A: substituted, on 1 October 2009, by [section 60](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218586) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 77A: replaced, on 1 October 2009, by [section 60](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218586) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
 
@@ -4779,7 +4779,7 @@ include rules in a district plan.
 
 <details><summary>Amendment history</summary>
 
-- Section 77B: substituted, on 1 October 2009, by [section 60](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218586) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 77B: replaced, on 1 October 2009, by [section 60](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218586) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
 
@@ -4807,7 +4807,7 @@ A local authority may make a rule specifying the activities for which the consen
 
 <details><summary>Amendment history</summary>
 
-- Section 77D: substituted, on 1 October 2009, by [section 62](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285939) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 77D: replaced, on 1 October 2009, by [section 62](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285939) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
 
@@ -4875,7 +4875,7 @@ A local authority may make a rule specifying the activities for which the consen
 
 <details><summary>Amendment history</summary>
 
-- Section 79: substituted, on 1 October 2009, by [section 64](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285940) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 79: replaced, on 1 October 2009, by [section 64](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285940) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
 
@@ -4952,7 +4952,7 @@ A local authority may make a rule specifying the activities for which the consen
 
 <details><summary>Amendment history</summary>
 
-- Section 80: substituted, on 1 October 2009, by [section 66](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218593) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 80: replaced, on 1 October 2009, by [section 66](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218593) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
 
@@ -4998,11 +4998,11 @@ A local authority may make a rule specifying the activities for which the consen
 
 <details><summary>Amendment history</summary>
 
-- Section 82: substituted, on 1 August 2003, by [section 36](../2003/23-resource-management-amendment-act-2003.md#DLM195997) of the Resource Management Amendment Act 2003 (2003 No 23).
-- Section 82(3): substituted, on 1 October 2009, by [section 67](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218595) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 82(4): added, on 1 October 2009, by [section 67](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218595) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 82(5): added, on 1 October 2009, by [section 67](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218595) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 82(6): added, on 1 October 2009, by [section 67](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218595) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 82: replaced, on 1 August 2003, by [section 36](../2003/23-resource-management-amendment-act-2003.md#DLM195997) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 82(3): replaced, on 1 October 2009, by [section 67](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218595) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 82(4): inserted, on 1 October 2009, by [section 67](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218595) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 82(5): inserted, on 1 October 2009, by [section 67](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218595) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 82(6): inserted, on 1 October 2009, by [section 67](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218595) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
 
@@ -5113,7 +5113,7 @@ A plan or proposed plan must not include a rule that describes an activity as a 
 - Section 85B: inserted, on 17 January 2005, by [section 21](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320765) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
 - Section 85B(1): amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 85B(1)(a): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 85B(2)(a): substituted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 85B(2)(a): replaced, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 85B(2)(b): amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 85B(2)(d): amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 85B(2)(e): amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
@@ -5191,7 +5191,7 @@ A plan or proposed plan must not include a rule that describes an activity as a 
 <details><summary>Amendment history</summary>
 
 - Section 86B: inserted, on 1 October 2009, by [section 68](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218596) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 86B(3)(e): substituted, on 1 October 2011, by [section 18(1)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959742) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 86B(3)(e): replaced, on 1 October 2011, by [section 18(1)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959742) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 - Section 86B(6): repealed, on 1 October 2011, by [section 18(2)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959742) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
@@ -5364,9 +5364,9 @@ In this Act, the term **resource consent** means any of the following:
 <details><summary>Amendment history</summary>
 
 - Section 87A: inserted, on 1 October 2009, by [section 69](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218601) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 87A(2)(a): substituted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 87A(2)(a): replaced, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 87A(6): amended, on 1 October 2011, by [section 19(1)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959743) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
-- Section 87A(7): added, on 1 October 2011, by [section 19(2)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959743) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 87A(7): inserted, on 1 October 2011, by [section 19(2)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959743) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
@@ -5533,7 +5533,7 @@ In this Act, the term **resource consent** means any of the following:
 <details><summary>Amendment history</summary>
 
 - Section 87G: inserted, on 1 October 2009, by [section 69](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218601) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 87G(8): added, on 1 October 2011, by [section 20](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3958902) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 87G(8): inserted, on 1 October 2011, by [section 20](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3958902) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
@@ -5592,7 +5592,7 @@ The consent authority that would have determined the application had the Environ
 
 <details><summary>Amendment history</summary>
 
-- Section 88: substituted, on 1 August 2003, by [section 37](../2003/23-resource-management-amendment-act-2003.md#DLM196300) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 88: replaced, on 1 August 2003, by [section 37](../2003/23-resource-management-amendment-act-2003.md#DLM196300) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 88(1): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 88(2A): inserted, on 1 October 2011, by [section 21](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959744) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 - Section 88(3): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
@@ -5622,7 +5622,7 @@ The consent authority that would have determined the application had the Environ
 <details><summary>Amendment history</summary>
 
 - Section 88A: inserted, on 17 December 1997, by [section 18](../1997/104-resource-management-amendment-act-1997.md#DLM421722) of the Resource Management Amendment Act 1997 (1997 No 104).
-- Section 88A(1): substituted, on 1 August 2003, by [section 38(1)](../2003/23-resource-management-amendment-act-2003.md#DLM196302) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 88A(1): replaced, on 1 August 2003, by [section 38(1)](../2003/23-resource-management-amendment-act-2003.md#DLM196302) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 88A(1)(a): amended, on 1 October 2009, by [section 70(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218611) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 88A(1)(b): amended, on 1 October 2009, by [section 70(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218611) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 88A(1)(b)(ii): amended, on 1 October 2009, by [section 70(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218611) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
@@ -5659,7 +5659,7 @@ The consent authority that would have determined the application had the Environ
 
 <details><summary>Amendment history</summary>
 
-- Section 88B: substituted, on 1 October 2009, by [section 71](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218614) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 88B: replaced, on 1 October 2009, by [section 71](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218614) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
 
@@ -5708,7 +5708,7 @@ The consent authority that would have determined the application had the Environ
 
 <details><summary>Amendment history</summary>
 
-- Section 88C: substituted, on 1 October 2009, by [section 71](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218614) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 88C: replaced, on 1 October 2009, by [section 71](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218614) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
 
@@ -5957,11 +5957,11 @@ then the authority may hear and decide the application as if the application rel
 
 <details><summary>Amendment history</summary>
 
-- Section 92: substituted, on 1 August 2003, by [section 41](../2003/23-resource-management-amendment-act-2003.md#DLM196306) of the Resource Management Amendment Act 2003 (2003 No 23).
-- Section 92 heading: substituted, on 10 August 2005, by [section 52(1)](../2005/87-resource-management-amendment-act-2005.md#DLM360107) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 92: replaced, on 1 August 2003, by [section 41](../2003/23-resource-management-amendment-act-2003.md#DLM196306) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 92 heading: replaced, on 10 August 2005, by [section 52(1)](../2005/87-resource-management-amendment-act-2005.md#DLM360107) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 92(1): amended, on 10 August 2005, by [section 52(2)](../2005/87-resource-management-amendment-act-2005.md#DLM360107) of the Resource Management Amendment Act 2005 (2005 No 87).
-- Section 92(2): substituted, on 10 August 2005, by [section 52(3)](../2005/87-resource-management-amendment-act-2005.md#DLM360107) of the Resource Management Amendment Act 2005 (2005 No 87).
-- Section 92(3): substituted, on 10 August 2005, by [section 52(3)](../2005/87-resource-management-amendment-act-2005.md#DLM360107) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 92(2): replaced, on 10 August 2005, by [section 52(3)](../2005/87-resource-management-amendment-act-2005.md#DLM360107) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 92(3): replaced, on 10 August 2005, by [section 52(3)](../2005/87-resource-management-amendment-act-2005.md#DLM360107) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 92(3A): inserted, on 10 August 2005, by [section 52(3)](../2005/87-resource-management-amendment-act-2005.md#DLM360107) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 92(3B): inserted, on 1 October 2009, by [section 73(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2231300) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 92(5): repealed, on 1 October 2009, by [section 73(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2231300) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
@@ -5998,7 +5998,7 @@ then the authority may hear and decide the application as if the application rel
 <details><summary>Amendment history</summary>
 
 - Section 92A: inserted, on 10 August 2005, by [section 53](../2005/87-resource-management-amendment-act-2005.md#DLM360108) of the Resource Management Amendment Act 2005 (2005 No 87).
-- Section 92A(3): substituted, on 1 October 2009, by [section 74](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218617) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 92A(3): replaced, on 1 October 2009, by [section 74](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218617) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 92A(4): repealed, on 1 October 2009, by [section 74](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218617) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 92A(5): repealed, on 1 October 2009, by [section 74](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218617) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 92A(6): repealed, on 1 October 2009, by [section 74](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218617) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
@@ -6025,7 +6025,7 @@ then the authority may hear and decide the application as if the application rel
 <details><summary>Amendment history</summary>
 
 - Section 92B: inserted, on 10 August 2005, by [section 53](../2005/87-resource-management-amendment-act-2005.md#DLM360108) of the Resource Management Amendment Act 2005 (2005 No 87).
-- Section 92B(2): substituted, on 1 October 2009, by [section 75](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218620) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 92B(2): replaced, on 1 October 2009, by [section 75](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218620) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 92B(3): repealed, on 1 October 2009, by [section 75](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218620) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 92B(4): repealed, on 1 October 2009, by [section 75](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218620) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 92B(5): repealed, on 1 October 2009, by [section 75](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218620) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
@@ -6131,7 +6131,7 @@ A consent authority must, within 10 working days after the day an application fo
 
 <details><summary>Amendment history</summary>
 
-- Section 95: substituted, on 1 October 2009, by [section 76](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218638) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 95: replaced, on 1 October 2009, by [section 76](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218638) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
 
@@ -6177,7 +6177,7 @@ A consent authority must, within 10 working days after the day an application fo
 - Section 95B: inserted, on 1 October 2009, by [section 76](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218638) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 95B(1): amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 95B(3): amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
-- Section 95B(4): added, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 95B(4): inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 
 </details>
 
@@ -6262,7 +6262,7 @@ A consent authority must decide that a protected customary rights group is an af
 
 <details><summary>Amendment history</summary>
 
-- Section 95F: substituted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 95F: replaced, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 
 </details>
 
@@ -6310,7 +6310,7 @@ A consent authority must decide that a customary marine title group is an affect
 
 <details><summary>Amendment history</summary>
 
-- Section 96: substituted, on 1 October 2009, by [section 77](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218646) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 96: replaced, on 1 October 2009, by [section 77](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218646) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
 
@@ -6401,7 +6401,7 @@ As soon as reasonably practicable after the closing date for submissions, the co
 
 <details><summary>Amendment history</summary>
 
-- Section 99: substituted, on 10 August 2005, by [section 57(2)](../2005/87-resource-management-amendment-act-2005.md#DLM360114) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 99: replaced, on 10 August 2005, by [section 57(2)](../2005/87-resource-management-amendment-act-2005.md#DLM360114) of the Resource Management Amendment Act 2005 (2005 No 87).
 
 </details>
 
@@ -6493,7 +6493,7 @@ A hearing need not be held in accordance with this Act in respect of an applicat
 
 <details><summary>Amendment history</summary>
 
-- Section 101(2): substituted, on 1 October 2009, by [section 79](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285963) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 101(2): replaced, on 1 October 2009, by [section 79](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285963) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 101(2A): repealed, on 1 October 2009, by [section 79](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285963) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 101(4): amended, on 7 July 1993, by [section 51(3)](../1993/65-resource-management-amendment-act-1993.md#DLM303369) of the Resource Management Amendment Act 1993 (1993 No 65).
 
@@ -6533,8 +6533,8 @@ and any consent shall be issued by the relevant consent authority accordingly.
 <details><summary>Amendment history</summary>
 
 - Section 102(4A): inserted, on 7 July 1993, by [section 52(1)](../1993/65-resource-management-amendment-act-1993.md#DLM303370) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 102(6): added, on 7 July 1993, by [section 52(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303370) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 102(7): added, on 1 October 2009, by [section 80](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218650) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 102(6): inserted, on 7 July 1993, by [section 52(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303370) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 102(7): inserted, on 1 October 2009, by [section 80](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218650) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
 
@@ -6553,8 +6553,8 @@ and any consent shall be issued by the relevant consent authority accordingly.
 
 <details><summary>Amendment history</summary>
 
-- Section 103(2): added, on 7 July 1993, by [section 53](../1993/65-resource-management-amendment-act-1993.md#DLM303371) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 103(3): added, on 1 October 2009, by [section 81](#DLM233822) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 103(2): inserted, on 7 July 1993, by [section 53](../1993/65-resource-management-amendment-act-1993.md#DLM303371) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 103(3): inserted, on 1 October 2009, by [section 81](#DLM233822) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
 
@@ -6625,25 +6625,25 @@ and any consent shall be issued by the relevant consent authority accordingly.
 
 <details><summary>Amendment history</summary>
 
-- Section 104: substituted, on 1 August 2003, by [section 44](../2003/23-resource-management-amendment-act-2003.md#DLM196317) of the Resource Management Amendment Act 2003 (2003 No 23).
-- Section 104(1)(b): substituted, on 1 October 2009, by [section 83(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218654) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 104: replaced, on 1 August 2003, by [section 44](../2003/23-resource-management-amendment-act-2003.md#DLM196317) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 104(1)(b): replaced, on 1 October 2009, by [section 83(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218654) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 104(2): amended, on 1 October 2009, by [section 83(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218654) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 104(2A): inserted, on 10 August 2005, by [section 59](../2005/87-resource-management-amendment-act-2005.md#DLM360118) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 104(2A): amended, on 1 October 2011, by [section 23(1)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959747) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 - Section 104(2B): inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the  Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 104(2C): inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the  Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 104(3): amended, on 1 October 2009, by [section 83(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218654) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 104(3)(a): substituted, on 1 October 2009, by [section 83(4)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218654) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 104(3)(a): replaced, on 1 October 2009, by [section 83(4)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218654) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 104(3)(b): repealed, on 1 October 2009, by [section 83(4)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218654) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 104(3)(c): substituted, on 17 January 2005, by [section 24](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320771) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
-- Section 104(3)(c)(i): substituted, on 28 September 2008, by [section 6](../2008/95-resource-management-amendment-act-2008.md#DLM1629421) of the Resource Management Amendment Act 2008 (2008 No 95).
+- Section 104(3)(c): replaced, on 17 January 2005, by [section 24](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320771) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
+- Section 104(3)(c)(i): replaced, on 28 September 2008, by [section 6](../2008/95-resource-management-amendment-act-2008.md#DLM1629421) of the Resource Management Amendment Act 2008 (2008 No 95).
 - Section 104(3)(c)(i): amended, on 1 October 2011, by [section 23(2)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959747) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
-- Section 104(3)(c)(iv): substituted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
-- Section 104(3)(c)(v): added, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 104(3)(c)(iv): replaced, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 104(3)(c)(v): inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 104(3)(d): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 104(4): substituted, on 1 October 2009, by [section 83(5)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218654) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 104(6): added, on 1 October 2009, by [section 83(6)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218654) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 104(7): added, on 1 October 2009, by [section 83(6)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218654) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 104(4): replaced, on 1 October 2009, by [section 83(5)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218654) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 104(6): inserted, on 1 October 2009, by [section 83(6)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218654) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 104(7): inserted, on 1 October 2009, by [section 83(6)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218654) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
 
@@ -6661,8 +6661,8 @@ After considering an application for a resource consent for a controlled activit
 <details><summary>Amendment history</summary>
 
 - Section 104A: inserted, on 1 August 2003, by [section 44](../2003/23-resource-management-amendment-act-2003.md#DLM196317) of the Resource Management Amendment Act 2003 (2003 No 23).
-- Section 104A(a): substituted, on 10 August 2005, by [section 60](../2005/87-resource-management-amendment-act-2005.md#DLM360119) of the Resource Management Amendment Act 2005 (2005 No 87).
-- Section 104A(b): substituted, on 1 October 2009, by [section 84](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218655) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 104A(a): replaced, on 10 August 2005, by [section 60](../2005/87-resource-management-amendment-act-2005.md#DLM360119) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 104A(b): replaced, on 1 October 2009, by [section 84](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218655) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
 
@@ -6699,7 +6699,7 @@ After considering an application for a resource consent for a discretionary acti
 
 <details><summary>Amendment history</summary>
 
-- Section 104C: substituted, on 1 October 2009, by [section 85](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218656) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 104C: replaced, on 1 October 2009, by [section 85](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218656) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
 
@@ -6781,7 +6781,7 @@ If a national environmental standard is made to control the effects on climate c
 
 <details><summary>Amendment history</summary>
 
-- Section 105: substituted, on 1 August 2003, by [section 44](../2003/23-resource-management-amendment-act-2003.md#DLM196317) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 105: replaced, on 1 August 2003, by [section 44](../2003/23-resource-management-amendment-act-2003.md#DLM196317) of the Resource Management Amendment Act 2003 (2003 No 23).
 
 </details>
 
@@ -6802,7 +6802,7 @@ If a national environmental standard is made to control the effects on climate c
 
 <details><summary>Amendment history</summary>
 
-- Section 106: substituted, on 1 August 2003, by [section 44](../2003/23-resource-management-amendment-act-2003.md#DLM196317) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 106: replaced, on 1 August 2003, by [section 44](../2003/23-resource-management-amendment-act-2003.md#DLM196317) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 106(1): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
@@ -6839,11 +6839,11 @@ and that it is consistent with the purpose of this Act to do so.
 
 - Section 107(1): amended, on 20 August 1998, by [section 14(2)](../1994/105-resource-management-amendment-act-1994.md#DLM341415) of the Resource Management Amendment Act 1994 (1994 No 105).
 - Section 107(1): amended, on 7 July 1993, by [section 57(1)](../1993/65-resource-management-amendment-act-1993.md#DLM303375) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 107(1)(b): substituted, on 20 August 1998, by [section 14(1)](../1994/105-resource-management-amendment-act-1994.md#DLM341415) of the Resource Management Amendment Act 1994 (1994 No 105).
+- Section 107(1)(b): replaced, on 20 August 1998, by [section 14(1)](../1994/105-resource-management-amendment-act-1994.md#DLM341415) of the Resource Management Amendment Act 1994 (1994 No 105).
 - Section 107(1)(ba): inserted, on 20 August 1998, by [section 14(1)](../1994/105-resource-management-amendment-act-1994.md#DLM341415) of the Resource Management Amendment Act 1994 (1994 No 105).
-- Section 107(2): substituted, on 17 December 1997, by [section 23(1)](../1997/104-resource-management-amendment-act-1997.md#DLM421729) of the Resource Management Amendment Act 1997 (1997 No 104).
+- Section 107(2): replaced, on 17 December 1997, by [section 23(1)](../1997/104-resource-management-amendment-act-1997.md#DLM421729) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 107(2): amended, on 20 August 1998, by [section 14(2)](../1994/105-resource-management-amendment-act-1994.md#DLM341415) of the Resource Management Amendment Act 1994 (1994 No 105).
-- Section 107(3): substituted, on 7 July 1993, by [section 57(4)](../1993/65-resource-management-amendment-act-1993.md#DLM303375) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 107(3): replaced, on 7 July 1993, by [section 57(4)](../1993/65-resource-management-amendment-act-1993.md#DLM303375) of the Resource Management Amendment Act 1993 (1993 No 65).
 
 </details>
 
@@ -7000,20 +7000,20 @@ the inclusion of that condition is the most efficient and effective means of pre
 
 <details><summary>Amendment history</summary>
 
-- Section 108(1): substituted, on 17 December 1997, by [section 24(1)](../1997/104-resource-management-amendment-act-1997.md#DLM421730) of the Resource Management Amendment Act 1997 (1997 No 104).
-- Section 108(2): substituted, on 17 December 1997, by [section 24(1)](../1997/104-resource-management-amendment-act-1997.md#DLM421730) of the Resource Management Amendment Act 1997 (1997 No 104).
-- Section 108(2)(b): substituted, on 1 August 2003, by [section 45(1)](../2003/23-resource-management-amendment-act-2003.md#DLM196325) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 108(1): replaced, on 17 December 1997, by [section 24(1)](../1997/104-resource-management-amendment-act-1997.md#DLM421730) of the Resource Management Amendment Act 1997 (1997 No 104).
+- Section 108(2): replaced, on 17 December 1997, by [section 24(1)](../1997/104-resource-management-amendment-act-1997.md#DLM421730) of the Resource Management Amendment Act 1997 (1997 No 104).
+- Section 108(2)(b): replaced, on 1 August 2003, by [section 45(1)](../2003/23-resource-management-amendment-act-2003.md#DLM196325) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 108(2)(f): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 108(2)(h): amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
-- Section 108(3): substituted, on 7 July 1993, by [section 58(6)](../1993/65-resource-management-amendment-act-1993.md#DLM303377) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 108(4): substituted, on 7 July 1993, by [section 58(6)](../1993/65-resource-management-amendment-act-1993.md#DLM303377) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 108(5): substituted, on 7 July 1993, by [section 58(6)](../1993/65-resource-management-amendment-act-1993.md#DLM303377) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 108(3): replaced, on 7 July 1993, by [section 58(6)](../1993/65-resource-management-amendment-act-1993.md#DLM303377) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 108(4): replaced, on 7 July 1993, by [section 58(6)](../1993/65-resource-management-amendment-act-1993.md#DLM303377) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 108(5): replaced, on 7 July 1993, by [section 58(6)](../1993/65-resource-management-amendment-act-1993.md#DLM303377) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 108(6): repealed, on 1 August 2003, by [section 45(3)](../2003/23-resource-management-amendment-act-2003.md#DLM196325) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 108(7): amended, on 17 December 1997, by [section 24(3)](../1997/104-resource-management-amendment-act-1997.md#DLM421730) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 108(8): amended, on 20 August 1998, by [section 24(4)(a)](../1997/104-resource-management-amendment-act-1997.md#DLM421730) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 108(8): amended, on 17 December 1997, by [section 24(4)(b)](../1997/104-resource-management-amendment-act-1997.md#DLM421730) of the Resource Management Amendment Act 1997 (1997 No 104).
-- Section 108(9): substituted, on 17 December 1997, by [section 24(5)](../1997/104-resource-management-amendment-act-1997.md#DLM421730) of the Resource Management Amendment Act 1997 (1997 No 104).
-- Section 108(10): added, on 17 December 1997, by [section 24(5)](../1997/104-resource-management-amendment-act-1997.md#DLM421730) of the Resource Management Amendment Act 1997 (1997 No 104).
+- Section 108(9): replaced, on 17 December 1997, by [section 24(5)](../1997/104-resource-management-amendment-act-1997.md#DLM421730) of the Resource Management Amendment Act 1997 (1997 No 104).
+- Section 108(10): inserted, on 17 December 1997, by [section 24(5)](../1997/104-resource-management-amendment-act-1997.md#DLM421730) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 108(10)(a): amended, on 1 August 2003, by [section 45(4)](../2003/23-resource-management-amendment-act-2003.md#DLM196325) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 108(10)(b): amended, on 1 August 2003, by [section 45(5)](../2003/23-resource-management-amendment-act-2003.md#DLM196325) of the Resource Management Amendment Act 2003 (2003 No 23).
 
@@ -7140,7 +7140,7 @@ there shall be implied a condition that the holder shall at all times throughout
 - Section 112(1)(a): repealed, on 17 December 1997, by [section 28](../1997/104-resource-management-amendment-act-1997.md#DLM421734) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 112(1)(b): amended, on 7 July 1993, by [section 61(1)](../1993/65-resource-management-amendment-act-1993.md#DLM303381) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 112(2): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 112(3): added, on 7 July 1993, by [section 61(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303381) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 112(3): inserted, on 7 July 1993, by [section 61(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303381) of the Resource Management Amendment Act 1993 (1993 No 65).
 
 </details>
 
@@ -7181,15 +7181,15 @@ there shall be implied a condition that the holder shall at all times throughout
 - Section 113(1): amended, on 1 October 2009, by [section 86(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218659) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 113(1)(aa): inserted, on 10 August 2005, by [section 62](../2005/87-resource-management-amendment-act-2005.md#DLM360121) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 113(1)(ab): inserted, on 10 August 2005, by [section 62](../2005/87-resource-management-amendment-act-2005.md#DLM360121) of the Resource Management Amendment Act 2005 (2005 No 87).
-- Section 113(1)(ab)(i): substituted, on 1 October 2009, by [section 86(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218659) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 113(1)(ab)(i): replaced, on 1 October 2009, by [section 86(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218659) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 113(1)(ab)(ia): inserted, on 1 October 2009, by [section 86(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218659) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 113(1)(ac): inserted, on 10 August 2005, by [section 62](../2005/87-resource-management-amendment-act-2005.md#DLM360121) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 113(1)(ad): inserted, on 10 August 2005, by [section 62](../2005/87-resource-management-amendment-act-2005.md#DLM360121) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 113(1)(ae): inserted, on 10 August 2005, by [section 62](../2005/87-resource-management-amendment-act-2005.md#DLM360121) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 113(1)(ae): amended, on 1 October 2009, by [section 86(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218659) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 113(2): added, on 7 July 1993, by [section 62](../1993/65-resource-management-amendment-act-1993.md#DLM303382) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 113(3): added, on 1 October 2009, by [section 86(4)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218659) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 113(4): added, on 1 October 2009, by [section 86(4)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218659) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 113(2): inserted, on 7 July 1993, by [section 62](../1993/65-resource-management-amendment-act-1993.md#DLM303382) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 113(3): inserted, on 1 October 2009, by [section 86(4)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218659) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 113(4): inserted, on 1 October 2009, by [section 86(4)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218659) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
 
@@ -7234,11 +7234,11 @@ there shall be implied a condition that the holder shall at all times throughout
 
 <details><summary>Amendment history</summary>
 
-- Section 114: substituted, on 1 August 2003, by [section 48](../2003/23-resource-management-amendment-act-2003.md#DLM196329) of the Resource Management Amendment Act 2003 (2003 No 23).
-- Section 114(4): added, on 1 October 2011, by [section 27](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959752) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
-- Section 114(5): added, on 1 October 2011, by [section 27](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959752) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
-- Section 114(6): added, on 1 October 2011, by [section 27](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959752) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
-- Section 114(7): added, on 1 October 2011, by [section 27](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959752) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 114: replaced, on 1 August 2003, by [section 48](../2003/23-resource-management-amendment-act-2003.md#DLM196329) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 114(4): inserted, on 1 October 2011, by [section 27](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959752) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 114(5): inserted, on 1 October 2011, by [section 27](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959752) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 114(6): inserted, on 1 October 2011, by [section 27](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959752) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 114(7): inserted, on 1 October 2011, by [section 27](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959752) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
@@ -7258,7 +7258,7 @@ there shall be implied a condition that the holder shall at all times throughout
 
 <details><summary>Amendment history</summary>
 
-- Section 115: substituted, on 1 October 2009, by [section 87](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285964) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 115: replaced, on 1 October 2009, by [section 87](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285964) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
 
@@ -7312,9 +7312,9 @@ commences on the date on which the decision on the application is notified under
 - Section 116(1AB): inserted, on 1 August 2003, by [section 50(2)](../2003/23-resource-management-amendment-act-2003.md#DLM196333) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 116(1AB): amended, on 10 August 2005, by [section 63](../2005/87-resource-management-amendment-act-2005.md#DLM360122) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 116(3): repealed, on 1 October 2009, by [section 88(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285966) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 116(4): added, on 1 October 2009, by [section 88(4)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285966) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 116(5): added, on 1 October 2009, by [section 88(4)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285966) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 116(6): added, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 116(4): inserted, on 1 October 2009, by [section 88(4)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285966) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 116(5): inserted, on 1 October 2009, by [section 88(4)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285966) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 116(6): inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 
 </details>
 
@@ -7393,7 +7393,7 @@ commences on the date on which the decision on the application is notified under
 
 <details><summary>Amendment history</summary>
 
-- Section 117: substituted, on 1 October 2009, by [section 89](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218661) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 117: replaced, on 1 October 2009, by [section 89](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218661) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
 
@@ -7439,7 +7439,7 @@ commences on the date on which the decision on the application is notified under
 
 <details><summary>Amendment history</summary>
 
-- Section 119A: substituted, on 1 October 2009, by [section 91](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285967) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 119A: replaced, on 1 October 2009, by [section 91](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285967) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
 
@@ -7461,8 +7461,8 @@ commences on the date on which the decision on the application is notified under
 
 - Section 120(1): amended, on 1 October 2009, by [section 92(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218664) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 120(1): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 120(1)(c): added, on 1 October 2009, by [section 92(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218664) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 120(2): added, on 7 July 1993, by [section 68(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303388) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 120(1)(c): inserted, on 1 October 2009, by [section 92(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218664) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 120(2): inserted, on 7 July 1993, by [section 68(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303388) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 120(2): amended, on 10 August 2005, by [section 65](../2005/87-resource-management-amendment-act-2005.md#DLM360124) of the Resource Management Amendment Act 2005 (2005 No 87).
 
 </details>
@@ -7529,7 +7529,7 @@ no coastal permit shall be regarded as an authority for the holder to remove san
 
 <details><summary>Amendment history</summary>
 
-- Section 122(4): substituted, on 1 May 2002, by [section 191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639) of the Personal Property Securities Act 1999 (1999 No 126).
+- Section 122(4): replaced, on 1 May 2002, by [section 191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639) of the Personal Property Securities Act 1999 (1999 No 126).
 - Section 122(5)(c): amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 122(6): amended, on 7 July 1993, by [section 70](../1993/65-resource-management-amendment-act-1993.md#DLM303390) of the Resource Management Amendment Act 1993 (1993 No 65).
 
@@ -7605,8 +7605,8 @@ Except as provided in [section 123A](#DLM4119047) or [125](#DLM235211),—
 
 <details><summary>Amendment history</summary>
 
-- Section 124: substituted, on 10 August 2005, by [section 66](../2005/87-resource-management-amendment-act-2005.md#DLM360125) of the Resource Management Amendment Act 2005 (2005 No 87).
-- Section 124(4): added, on 1 October 2011, by [section 32](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3958903) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 124: replaced, on 10 August 2005, by [section 66](../2005/87-resource-management-amendment-act-2005.md#DLM360125) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 124(4): inserted, on 1 October 2011, by [section 32](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3958903) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
@@ -7722,11 +7722,11 @@ Except as provided in [section 123A](#DLM4119047) or [125](#DLM235211),—
 <details><summary>Amendment history</summary>
 
 - Section 125 heading: amended, on 7 July 1993, by [section 71](../1993/65-resource-management-amendment-act-1993.md#DLM303391) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 125(1): substituted, on 1 October 2011, by [section 33](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959761) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
-- Section 125(1A): substituted, on 1 October 2011, by [section 33](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959761) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 125(1): replaced, on 1 October 2011, by [section 33](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959761) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 125(1A): replaced, on 1 October 2011, by [section 33](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959761) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 - Section 125(1B): inserted, on 1 October 2011, by [section 33](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959761) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
-- Section 125(2): added, on 7 July 1993, by [section 71](../1993/65-resource-management-amendment-act-1993.md#DLM303391) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 125(3): added, on 19 March 2004, by [section 4](../2004/5-resource-management-aquaculture-moratorium-extension-amendment-act-2004.md#DLM238650) of the Resource Management (Aquaculture Moratorium Extension) Amendment Act 2004 (2004 No 5).
+- Section 125(2): inserted, on 7 July 1993, by [section 71](../1993/65-resource-management-amendment-act-1993.md#DLM303391) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 125(3): inserted, on 19 March 2004, by [section 4](../2004/5-resource-management-aquaculture-moratorium-extension-amendment-act-2004.md#DLM238650) of the Resource Management (Aquaculture Moratorium Extension) Amendment Act 2004 (2004 No 5).
 
 </details>
 
@@ -7747,7 +7747,7 @@ Except as provided in [section 123A](#DLM4119047) or [125](#DLM235211),—
 
 <details><summary>Amendment history</summary>
 
-- Section 126: substituted, on 1 August 2003, by [section 52](../2003/23-resource-management-amendment-act-2003.md#DLM196335) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 126: replaced, on 1 August 2003, by [section 52](../2003/23-resource-management-amendment-act-2003.md#DLM196335) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 126(3): amended, on 10 August 2005, by [section 69](../2005/87-resource-management-amendment-act-2005.md#DLM360132) of the Resource Management Amendment Act 2005 (2005 No 87).
 
 </details>
@@ -7777,11 +7777,11 @@ Except as provided in [section 123A](#DLM4119047) or [125](#DLM235211),—
 
 <details><summary>Amendment history</summary>
 
-- Section 127(1): substituted, on 10 August 2005, by [section 70](../2005/87-resource-management-amendment-act-2005.md#DLM360133) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 127(1): replaced, on 10 August 2005, by [section 70](../2005/87-resource-management-amendment-act-2005.md#DLM360133) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 127(2): repealed, on 10 August 2005, by [section 70](../2005/87-resource-management-amendment-act-2005.md#DLM360133) of the Resource Management Amendment Act 2005 (2005 No 87).
-- Section 127(3): substituted, on 1 August 2003, by [section 53(2)](../2003/23-resource-management-amendment-act-2003.md#DLM196337) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 127(3): replaced, on 1 August 2003, by [section 53(2)](../2003/23-resource-management-amendment-act-2003.md#DLM196337) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 127(3A): inserted, on 1 October 2011, by [section 34](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959762) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
-- Section 127(4): substituted, on 1 August 2003, by [section 53(2)](../2003/23-resource-management-amendment-act-2003.md#DLM196337) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 127(4): replaced, on 1 August 2003, by [section 53(2)](../2003/23-resource-management-amendment-act-2003.md#DLM196337) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 127(4): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
@@ -7811,13 +7811,13 @@ Except as provided in [section 123A](#DLM4119047) or [125](#DLM235211),—
 - Section 128(1)(a): amended, on 7 July 1993, by [section 73(1)(a)](../1993/65-resource-management-amendment-act-1993.md#DLM303393) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 128(1)(a)(ii): amended, on 20 August 1998, by [section 30](../1997/104-resource-management-amendment-act-1997.md#DLM421736) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 128(1)(a)(ii): amended, on 7 July 1993, by [section 73(1)(b)](../1993/65-resource-management-amendment-act-1993.md#DLM303393) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 128(1)(b): substituted, on 7 July 1993, by [section 73(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303393) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 128(1)(b): replaced, on 7 July 1993, by [section 73(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303393) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 128(1)(b): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 128(1)(ba): inserted, on 1 August 2003, by [section 54](../2003/23-resource-management-amendment-act-2003.md#DLM196338) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 128(1)(ba): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 128(1)(ba): amended, on 10 August 2005, by [section 71(1)](../2005/87-resource-management-amendment-act-2005.md#DLM360134) of the Resource Management Amendment Act 2005 (2005 No 87).
-- Section 128(2): substituted, on 1 October 2009, by [section 94](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218666) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 128(3): added, on 1 October 2011, by [section 35](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959763) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 128(2): replaced, on 1 October 2009, by [section 94](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218666) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 128(3): inserted, on 1 October 2011, by [section 35](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959763) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
@@ -7845,8 +7845,8 @@ Except as provided in [section 123A](#DLM4119047) or [125](#DLM235211),—
 - Section 129(1)(c): amended, on 1 October 2009, by [section 95](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285969) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 129(1)(c): amended, on 1 August 2003, by [section 55(1)](../2003/23-resource-management-amendment-act-2003.md#DLM196339) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 129(1)(d): amended, on 10 August 2005, by [section 72(1)](../2005/87-resource-management-amendment-act-2005.md#DLM360135) of the Resource Management Amendment Act 2005 (2005 No 87).
-- Section 129(1)(e): added, on 10 August 2005, by [section 72(2)](../2005/87-resource-management-amendment-act-2005.md#DLM360135) of the Resource Management Amendment Act 2005 (2005 No 87).
-- Section 129(2): substituted, on 1 August 2003, by [section 55(2)](../2003/23-resource-management-amendment-act-2003.md#DLM196339) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 129(1)(e): inserted, on 10 August 2005, by [section 72(2)](../2005/87-resource-management-amendment-act-2005.md#DLM360135) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 129(2): replaced, on 1 August 2003, by [section 55(2)](../2003/23-resource-management-amendment-act-2003.md#DLM196339) of the Resource Management Amendment Act 2003 (2003 No 23).
 
 </details>
 
@@ -7887,16 +7887,16 @@ Except as provided in [section 123A](#DLM4119047) or [125](#DLM235211),—
 
 <details><summary>Amendment history</summary>
 
-- Section 130(2): substituted, on 1 October 2009, by [section 96(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218667) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 130(3): substituted, on 1 August 2003, by [section 56(1)](../2003/23-resource-management-amendment-act-2003.md#DLM196340) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 130(2): replaced, on 1 October 2009, by [section 96(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218667) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 130(3): replaced, on 1 August 2003, by [section 56(1)](../2003/23-resource-management-amendment-act-2003.md#DLM196340) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 130(3): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 130(4): repealed, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 130(5): substituted, on 1 August 2003, by [section 56(3)](../2003/23-resource-management-amendment-act-2003.md#DLM196340) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 130(5): replaced, on 1 August 2003, by [section 56(3)](../2003/23-resource-management-amendment-act-2003.md#DLM196340) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 130(5)(a): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 130(6): added, on 7 July 1993, by [section 75(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303395) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 130(6): inserted, on 7 July 1993, by [section 75(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303395) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 130(6): amended, on 1 October 2009, by [section 96(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218667) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 130(7): added, on 7 July 1993, by [section 75(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303395) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 130(8): added, on 1 August 2003, by [section 56(4)](../2003/23-resource-management-amendment-act-2003.md#DLM196340) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 130(7): inserted, on 7 July 1993, by [section 75(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303395) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 130(8): inserted, on 1 August 2003, by [section 56(4)](../2003/23-resource-management-amendment-act-2003.md#DLM196340) of the Resource Management Amendment Act 2003 (2003 No 23).
 
 </details>
 
@@ -7956,8 +7956,8 @@ that including that condition is the most efficient and effective means of remov
 - Section 132(1): amended, on 7 July 1993, by [section 76(1)(b)](../1993/65-resource-management-amendment-act-1993.md#DLM303396) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 132(1A): inserted, on 1 October 2011, by [section 36](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959764) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 - Section 132(2): amended, on 1 October 2009, by [section 98(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218669) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 132(3): substituted, on 1 October 2009, by [section 98(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218669) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 132(4): substituted, on 1 October 2009, by [section 98(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218669) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 132(3): replaced, on 1 October 2009, by [section 98(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218669) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 132(4): replaced, on 1 October 2009, by [section 98(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218669) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
 
@@ -8014,7 +8014,7 @@ unless the consent or a rule in a regional coastal plan expressly provides other
 
 <details><summary>Amendment history</summary>
 
-- Section 135(1): substituted, on 7 July 1993, by [section 77](../1993/65-resource-management-amendment-act-1993.md#DLM303397) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 135(1): replaced, on 7 July 1993, by [section 77](../1993/65-resource-management-amendment-act-1993.md#DLM303397) of the Resource Management Amendment Act 1993 (1993 No 65).
 
 </details>
 
@@ -8103,7 +8103,7 @@ unless the consent or a rule in a regional coastal plan expressly provides other
 
 <details><summary>Amendment history</summary>
 
-- Section 137: substituted, on 10 August 2005, by [section 75](../2005/87-resource-management-amendment-act-2005.md#DLM360139) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 137: replaced, on 10 August 2005, by [section 75](../2005/87-resource-management-amendment-act-2005.md#DLM360139) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 137(5)(c): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
@@ -8170,7 +8170,7 @@ that including a condition in the permit requiring the holder to adopt the best 
 
 <details><summary>Amendment history</summary>
 
-- Heading: substituted, on 10 August 2005, by [section 76](../2005/87-resource-management-amendment-act-2005.md#DLM360141) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Heading: replaced, on 10 August 2005, by [section 76](../2005/87-resource-management-amendment-act-2005.md#DLM360141) of the Resource Management Amendment Act 2005 (2005 No 87).
 
 </details>
 
@@ -8227,7 +8227,7 @@ that including a condition in the permit requiring the holder to adopt the best 
 
 <details><summary>Amendment history</summary>
 
-- Section 139: substituted, on 1 October 2009, by [section 99](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285970) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 139: replaced, on 1 October 2009, by [section 99](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285970) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
 
@@ -8314,7 +8314,7 @@ that including a condition in the permit requiring the holder to adopt the best 
 
 <details><summary>Amendment history</summary>
 
-- Section 140: substituted, on 1 October 2009, by [section 100](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2349300) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 140: replaced, on 1 October 2009, by [section 100](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2349300) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
 
@@ -8363,7 +8363,7 @@ In this Part, unless the context requires another meaning,—
 
 <details><summary>Amendment history</summary>
 
-- Section 141: substituted, on 1 October 2009, by [section 100](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2349300) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 141: replaced, on 1 October 2009, by [section 100](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2349300) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
 
@@ -8467,11 +8467,11 @@ In this Part, unless the context requires another meaning,—
 
 <details><summary>Amendment history</summary>
 
-- Section 142: substituted, on 1 October 2009, by [section 100](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2349300) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 142(3): substituted, on 1 July 2011, by [section 10(1)](../2011/19-resource-management-amendment-act-2011.md#DLM3719718) of the Resource Management Amendment Act 2011 (2011 No 19).
+- Section 142: replaced, on 1 October 2009, by [section 100](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2349300) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 142(3): replaced, on 1 July 2011, by [section 10(1)](../2011/19-resource-management-amendment-act-2011.md#DLM3719718) of the Resource Management Amendment Act 2011 (2011 No 19).
 - Section 142(4)(b): amended, on 1 July 2011, by [section 10(2)](../2011/19-resource-management-amendment-act-2011.md#DLM3719718) of the Resource Management Amendment Act 2011 (2011 No 19).
-- Section 142(4)(c): added, on 1 July 2011, by [section 10(2)](../2011/19-resource-management-amendment-act-2011.md#DLM3719718) of the Resource Management Amendment Act 2011 (2011 No 19).
-- Section 142(7): added, on 1 July 2011, by [section 10(3)](../2011/19-resource-management-amendment-act-2011.md#DLM3719718) of the Resource Management Amendment Act 2011 (2011 No 19).
+- Section 142(4)(c): inserted, on 1 July 2011, by [section 10(2)](../2011/19-resource-management-amendment-act-2011.md#DLM3719718) of the Resource Management Amendment Act 2011 (2011 No 19).
+- Section 142(7): inserted, on 1 July 2011, by [section 10(3)](../2011/19-resource-management-amendment-act-2011.md#DLM3719718) of the Resource Management Amendment Act 2011 (2011 No 19).
 
 </details>
 
@@ -8486,7 +8486,7 @@ A local authority (whether acting as an applicant or a local authority) may not 
 
 <details><summary>Amendment history</summary>
 
-- Section 143: substituted, on 1 October 2009, by [section 100](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2349300) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 143: replaced, on 1 October 2009, by [section 100](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2349300) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
 
@@ -8501,7 +8501,7 @@ The Minister must not call in a matter (by making a direction under [section 142
 
 <details><summary>Amendment history</summary>
 
-- Section 144: substituted, on 1 October 2009, by [section 100](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2349300) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 144: replaced, on 1 October 2009, by [section 100](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2349300) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
 
@@ -8587,7 +8587,7 @@ The Minister must not call in a matter (by making a direction under [section 142
 
 <details><summary>Amendment history</summary>
 
-- Section 145: substituted, on 1 October 2009, by [section 100](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2349300) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 145: replaced, on 1 October 2009, by [section 100](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2349300) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 145(1A): inserted, on 1 October 2011, by [section 37(1)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3958904) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 - Section 145(9A): inserted, on 1 October 2011, by [section 37(2)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3958904) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
@@ -8623,8 +8623,8 @@ The Minister must not call in a matter (by making a direction under [section 142
 
 <details><summary>Amendment history</summary>
 
-- Section 146: substituted, on 1 October 2009, by [section 100](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2349300) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 146(5): added, on 1 October 2011, by [section 38](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3958905) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 146: replaced, on 1 October 2009, by [section 100](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2349300) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 146(5): inserted, on 1 October 2011, by [section 38](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3958905) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
@@ -8659,8 +8659,8 @@ The Minister must not call in a matter (by making a direction under [section 142
 
 <details><summary>Amendment history</summary>
 
-- Section 147: substituted, on 1 October 2009, by [section 100](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2349300) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 147(7): added, on 1 October 2011, by [section 39](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3958906) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 147: replaced, on 1 October 2009, by [section 100](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2349300) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 147(7): inserted, on 1 October 2011, by [section 39](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3958906) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
@@ -8688,7 +8688,7 @@ The Minister must not call in a matter (by making a direction under [section 142
 
 <details><summary>Amendment history</summary>
 
-- Section 148: substituted, on 1 October 2009, by [section 100](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2349300) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 148: replaced, on 1 October 2009, by [section 100](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2349300) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
 
@@ -8732,7 +8732,7 @@ The Minister must not call in a matter (by making a direction under [section 142
 
 <details><summary>Amendment history</summary>
 
-- Section 149: substituted, on 1 October 2009, by [section 100](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2349300) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 149: replaced, on 1 October 2009, by [section 100](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2349300) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 149(5): amended, on 1 July 2011, by [section 12(1)(a)](../2011/19-resource-management-amendment-act-2011.md#DLM3719721) of the Resource Management Amendment Act 2011 (2011 No 19).
 - Section 149(5): amended, on 1 July 2011, by [section 12(1)(b)](../2011/19-resource-management-amendment-act-2011.md#DLM3719721) of the Resource Management Amendment Act 2011 (2011 No 19).
 - Section 149(6): amended, on 1 July 2011, by [section 12(2)(a)](../2011/19-resource-management-amendment-act-2011.md#DLM3719721) of the Resource Management Amendment Act 2011 (2011 No 19).
@@ -8759,7 +8759,7 @@ As soon as practicable after the Minister makes a direction under [section 142(2
 
 <details><summary>Amendment history</summary>
 
-- Section 149A: substituted, on 1 October 2009, by [section 100](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2349300) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 149A: replaced, on 1 October 2009, by [section 100](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2349300) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
 
@@ -8780,7 +8780,7 @@ As soon as practicable after the Minister makes a direction under [section 142(2
 
 <details><summary>Amendment history</summary>
 
-- Section 149B: substituted, on 1 October 2009, by [section 100](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2349300) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 149B: replaced, on 1 October 2009, by [section 100](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2349300) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
 
@@ -8820,7 +8820,7 @@ As soon as practicable after the Minister makes a direction under [section 142(2
 
 - Section 149C: inserted, on 1 October 2009, by [section 100](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2349300) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 149C(2)(d): amended, on 1 October 2011, by [section 40(1)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3958907) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
-- Section 149C(2)(e): added, on 1 October 2011, by [section 40(2)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3958907) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 149C(2)(e): inserted, on 1 October 2011, by [section 40(2)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3958907) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
@@ -8936,8 +8936,8 @@ As soon as practicable after the Minister makes a direction under [section 142(2
 <details><summary>Amendment history</summary>
 
 - Section 149F: inserted, on 1 October 2009, by [section 100](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2349300) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 149F(4): substituted, on 1 October 2011, by [section 41(1)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3958908) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
-- Section 149F(8): added, on 1 October 2011, by [section 41(2)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3958908) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 149F(4): replaced, on 1 October 2011, by [section 41(1)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3958908) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 149F(8): inserted, on 1 October 2011, by [section 41(2)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3958908) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
@@ -9000,7 +9000,7 @@ If the Minister makes a direction under [section 142(2)](#DLM235402) or [147(1)(
 <details><summary>Amendment history</summary>
 
 - Section 149I: inserted, on 1 October 2009, by [section 100](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2349300) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 149I(3): added, on 1 October 2011, by [section 42](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3958910) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 149I(3): inserted, on 1 October 2011, by [section 42](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3958910) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
@@ -9182,7 +9182,7 @@ If the Minister makes a direction under [section 142(2)](#DLM235402) or [147(1)(
 
 - Section 149N: inserted, on 1 October 2009, by [section 100](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2349300) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 149N(4): amended, on 1 October 2011, by [section 45(1)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959765) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
-- Section 149N(8): substituted, on 1 October 2011, by [section 45(2)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959765) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 149N(8): replaced, on 1 October 2011, by [section 45(2)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959765) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 - Section 149N(9): repealed, on 1 October 2011, by [section 45(2)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959765) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
@@ -9219,7 +9219,7 @@ If the Minister makes a direction under [section 142(2)](#DLM235402) or [147(1)(
 <details><summary>Amendment history</summary>
 
 - Section 149O: inserted, on 1 October 2009, by [section 100](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2349300) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 149O(3): substituted, on 1 October 2011, by [section 46](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3958913) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 149O(3): replaced, on 1 October 2011, by [section 46](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3958913) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
@@ -9282,9 +9282,9 @@ If the Minister makes a direction under [section 142(2)](#DLM235402) or [147(1)(
 
 - Section 149P: inserted, on 1 October 2009, by [section 100](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2349300) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 149P(1)(c): amended, on 1 October 2011, by [section 47(1)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3958914) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
-- Section 149P(8): added, on 1 October 2011, by [section 47(2)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3958914) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
-- Section 149P(9): added, on 1 October 2011, by [section 47(2)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3958914) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
-- Section 149P(10): added, on 1 October 2011, by [section 47(2)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3958914) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 149P(8): inserted, on 1 October 2011, by [section 47(2)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3958914) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 149P(9): inserted, on 1 October 2011, by [section 47(2)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3958914) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 149P(10): inserted, on 1 October 2011, by [section 47(2)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3958914) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
@@ -9373,7 +9373,7 @@ If the Minister makes a direction under [section 142(2)](#DLM235402) or [147(1)(
 <details><summary>Amendment history</summary>
 
 - Section 149R: inserted, on 1 October 2009, by [section 100](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2349300) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 149R(7): added, on 1 October 2011, by [section 44](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3958912) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 149R(7): inserted, on 1 October 2011, by [section 44](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3958912) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
@@ -9874,7 +9874,7 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 150A: inserted, on 26 March 2002, by [section 9](../2002/5-resource-management-aquaculture-moratorium-amendment-act-2002.md#DLM131369) of the Resource Management (Aquaculture Moratorium) Amendment Act 2002 (2002 No 5).
-- Section 150A **moratorium** paragraph (b)(i): substituted, on 19 March 2004, by [section 5](../2004/5-resource-management-aquaculture-moratorium-extension-amendment-act-2004.md#DLM238651) of the Resource Management (Aquaculture Moratorium Extension) Amendment Act 2004 (2004 No 5).
+- Section 150A **moratorium** paragraph (b)(i): replaced, on 19 March 2004, by [section 5](../2004/5-resource-management-aquaculture-moratorium-extension-amendment-act-2004.md#DLM238651) of the Resource Management (Aquaculture Moratorium Extension) Amendment Act 2004 (2004 No 5).
 
 </details>
 
@@ -10072,7 +10072,7 @@ unless the applicant for the coastal permit is the holder of an authorisation au
 - Section 152(1)(a): repealed, on 1 January 2005, by [section 14(1)(a)](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323928) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
 - Section 152(1)(b): amended, on 7 July 1993, by [section 80](../1993/65-resource-management-amendment-act-1993.md#DLM303501) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 152(3): amended, on 1 January 2005, by [section 14(2)](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323928) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
-- Section 152(4): substituted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 152(4): replaced, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 
 </details>
 
@@ -10096,12 +10096,12 @@ An Order in Council shall not apply to or affect—
 
 <details><summary>Amendment history</summary>
 
-- Section 153(b)(i): substituted, on 1 August 2003, by [section 59](../2003/23-resource-management-amendment-act-2003.md#DLM196344) of the Resource Management Amendment Act 2003 (2003 No 23).
-- Section 153(b)(ii): substituted, on 1 August 2003, by [section 59](../2003/23-resource-management-amendment-act-2003.md#DLM196344) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 153(b)(i): replaced, on 1 August 2003, by [section 59](../2003/23-resource-management-amendment-act-2003.md#DLM196344) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 153(b)(ii): replaced, on 1 August 2003, by [section 59](../2003/23-resource-management-amendment-act-2003.md#DLM196344) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 153(b)(ii): amended, on 1 January 2005, by [section 15(1)](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323929) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
 - Section 153(c): amended, on 1 January 2005, by [section 15(2)](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323929) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
 - Section 153(c): amended, on 7 July 1993, by [section 81](../1993/65-resource-management-amendment-act-1993.md#DLM303502) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 153(d): substituted, on 17 December 1997, by [section 33(2)](../1997/104-resource-management-amendment-act-1997.md#DLM421740) of the Resource Management Amendment Act 1997 (1997 No 104).
+- Section 153(d): replaced, on 17 December 1997, by [section 33(2)](../1997/104-resource-management-amendment-act-1997.md#DLM421740) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 153(e)(ii): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
@@ -10264,8 +10264,8 @@ the Minister may in the Minister's discretion—
 
 <details><summary>Amendment history</summary>
 
-- Section 162(2)(a): substituted, on 1 January 2005, by [section 19](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323933) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
-- Section 162(2)(b): substituted, on 1 January 2005, by [section 19](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323933) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
+- Section 162(2)(a): replaced, on 1 January 2005, by [section 19](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323933) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
+- Section 162(2)(b): replaced, on 1 January 2005, by [section 19](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323933) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
 - Section 162(2)(c): repealed, on 1 January 2005, by [section 19](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323933) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
 
 </details>
@@ -10353,7 +10353,7 @@ the authorisation shall not lapse until the time for lodging an appeal in respec
 
 <details><summary>Amendment history</summary>
 
-- Section 165A: substituted, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 165A: replaced, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
@@ -10377,7 +10377,7 @@ The provisions of this Act that relate to applications for, and the granting of,
 
 <details><summary>Amendment history</summary>
 
-- Section 165B: substituted, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 165B: replaced, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
@@ -10411,7 +10411,7 @@ The provisions of this Act that relate to applications for, and the granting of,
 
 <details><summary>Amendment history</summary>
 
-- Subpart 1: substituted, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Subpart 1: replaced, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
@@ -10435,7 +10435,7 @@ In this subpart, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 165C: substituted, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 165C: replaced, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
@@ -10449,7 +10449,7 @@ For the purposes of this subpart, a consent authority may refuse to receive an a
 
 <details><summary>Amendment history</summary>
 
-- Section 165D: substituted, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 165D: replaced, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
@@ -10476,7 +10476,7 @@ For the purposes of this subpart, a consent authority may refuse to receive an a
 
 <details><summary>Amendment history</summary>
 
-- Section 165E: substituted, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 165E: replaced, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
@@ -10511,7 +10511,7 @@ For the purposes of this subpart, a consent authority may refuse to receive an a
 
 <details><summary>Amendment history</summary>
 
-- Section 165F: substituted, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 165F: replaced, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
@@ -10525,7 +10525,7 @@ A regional coastal plan or proposed regional coastal plan may provide for a rule
 
 <details><summary>Amendment history</summary>
 
-- Section 165G: substituted, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 165G: replaced, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
@@ -10559,7 +10559,7 @@ A regional coastal plan or proposed regional coastal plan may provide for a rule
 
 <details><summary>Amendment history</summary>
 
-- Section 165H: substituted, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 165H: replaced, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
@@ -10580,7 +10580,7 @@ A regional coastal plan or proposed regional coastal plan may provide for a rule
 
 <details><summary>Amendment history</summary>
 
-- Section 165I: substituted, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 165I: replaced, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
@@ -10606,7 +10606,7 @@ A regional coastal plan or proposed regional coastal plan may provide for a rule
 
 <details><summary>Amendment history</summary>
 
-- Section 165J: substituted, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 165J: replaced, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
@@ -10653,7 +10653,7 @@ A regional coastal plan or proposed regional coastal plan may provide for a rule
 
 <details><summary>Amendment history</summary>
 
-- Section 165K: substituted, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 165K: replaced, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
@@ -10703,7 +10703,7 @@ A regional coastal plan or proposed regional coastal plan may provide for a rule
 
 <details><summary>Amendment history</summary>
 
-- Section 165L: substituted, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 165L: replaced, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
@@ -10724,7 +10724,7 @@ A regional coastal plan or proposed regional coastal plan may provide for a rule
 
 <details><summary>Amendment history</summary>
 
-- Section 165M: substituted, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 165M: replaced, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
@@ -10793,7 +10793,7 @@ A regional coastal plan or proposed regional coastal plan may provide for a rule
 
 <details><summary>Amendment history</summary>
 
-- Section 165N: substituted, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 165N: replaced, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
@@ -10823,7 +10823,7 @@ A regional coastal plan or proposed regional coastal plan may provide for a rule
 
 <details><summary>Amendment history</summary>
 
-- Section 165O: substituted, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 165O: replaced, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
@@ -10842,7 +10842,7 @@ A regional coastal plan or proposed regional coastal plan may provide for a rule
 
 <details><summary>Amendment history</summary>
 
-- Section 165P: substituted, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 165P: replaced, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
@@ -10856,7 +10856,7 @@ A regional coastal plan or proposed regional coastal plan may provide for a rule
 
 <details><summary>Amendment history</summary>
 
-- Section 165Q: substituted, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 165Q: replaced, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
@@ -10880,7 +10880,7 @@ A regional coastal plan or proposed regional coastal plan may provide for a rule
 
 <details><summary>Amendment history</summary>
 
-- Section 165R: substituted, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 165R: replaced, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
@@ -10899,7 +10899,7 @@ A regional coastal plan or proposed regional coastal plan may provide for a rule
 
 <details><summary>Amendment history</summary>
 
-- Section 165S: substituted, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 165S: replaced, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
@@ -10931,7 +10931,7 @@ A regional coastal plan or proposed regional coastal plan may provide for a rule
 
 <details><summary>Amendment history</summary>
 
-- Section 165T: substituted, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 165T: replaced, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
@@ -10967,7 +10967,7 @@ A regional coastal plan or proposed regional coastal plan may provide for a rule
 
 <details><summary>Amendment history</summary>
 
-- Section 165U: substituted, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 165U: replaced, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
@@ -10998,7 +10998,7 @@ A regional coastal plan or proposed regional coastal plan may provide for a rule
 
 <details><summary>Amendment history</summary>
 
-- Section 165V: substituted, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 165V: replaced, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
@@ -11023,7 +11023,7 @@ A regional coastal plan or proposed regional coastal plan may provide for a rule
 
 <details><summary>Amendment history</summary>
 
-- Section 165W: substituted, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 165W: replaced, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
@@ -11048,7 +11048,7 @@ A regional coastal plan or proposed regional coastal plan may provide for a rule
 
 <details><summary>Amendment history</summary>
 
-- Section 165X: substituted, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 165X: replaced, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
@@ -11062,7 +11062,7 @@ If the regional council accepts an offer or reaches an agreement with a person w
 
 <details><summary>Amendment history</summary>
 
-- Section 165Y: substituted, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 165Y: replaced, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
@@ -11082,7 +11082,7 @@ If the regional council accepts an offer or reaches an agreement with a person w
 
 <details><summary>Amendment history</summary>
 
-- Section 165Z: substituted, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 165Z: replaced, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
@@ -11096,7 +11096,7 @@ The regional council must apply its share of the remuneration to achieving the p
 
 <details><summary>Amendment history</summary>
 
-- Section 165ZA: substituted, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 165ZA: replaced, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
@@ -11144,7 +11144,7 @@ The regional council must apply its share of the remuneration to achieving the p
 
 <details><summary>Amendment history</summary>
 
-- Section 165ZB: substituted, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 165ZB: replaced, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
@@ -11167,7 +11167,7 @@ The regional council must apply its share of the remuneration to achieving the p
 
 <details><summary>Amendment history</summary>
 
-- Section 165ZC: substituted, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 165ZC: replaced, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
@@ -11214,7 +11214,7 @@ The regional council must apply its share of the remuneration to achieving the p
 
 <details><summary>Amendment history</summary>
 
-- Section 165ZD: substituted, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 165ZD: replaced, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
@@ -11234,7 +11234,7 @@ The regional council must apply its share of the remuneration to achieving the p
 
 <details><summary>Amendment history</summary>
 
-- Section 165ZE: substituted, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 165ZE: replaced, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
@@ -11267,7 +11267,7 @@ The regional council must apply its share of the remuneration to achieving the p
 
 <details><summary>Amendment history</summary>
 
-- Section 165ZF: substituted, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 165ZF: replaced, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
@@ -11532,8 +11532,8 @@ On and from the date on which the relevant PHT requirement comes into force, no 
 <details><summary>Amendment history</summary>
 
 - Section 165ZG: inserted, on 1 January 2005, by [section 20](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323934) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
-- Section 165ZG(1)(a): substituted, on 1 October 2011, by [section 51(1)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959929) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
-- Section 165ZG(2): substituted, on 1 October 2011, by [section 51(2)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959929) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 165ZG(1)(a): replaced, on 1 October 2011, by [section 51(1)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959929) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 165ZG(2): replaced, on 1 October 2011, by [section 51(2)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959929) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
@@ -11569,7 +11569,7 @@ On and from the date on which the relevant PHT requirement comes into force, no 
 
 <details><summary>Amendment history</summary>
 
-- Section 165ZH: substituted, on 1 October 2011, by [section 52](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3931501) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 165ZH: replaced, on 1 October 2011, by [section 52](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3931501) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
@@ -11977,8 +11977,8 @@ and the words **network utility operation** have a corresponding meaning
 
 - Section 166 **designation**: amended, on 7 July 1993, by [section 83(1)](../1993/65-resource-management-amendment-act-1993.md#DLM303505) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 166 **network utility operator** paragraph (a): amended, on 1 October 2008, by [section 17](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382846) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
-- Section 166 **network utility operator** paragraph (b): substituted, on 20 December 2001, by [section 158](../2001/103-telecommunications-act-2001.md#DLM127740) of the Telecommunications Act 2001 (2001 No 103).
-- Section 166 **network utility operator** paragraph (c): substituted, on 7 July 1993, by [section 83(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303505) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 166 **network utility operator** paragraph (b): replaced, on 20 December 2001, by [section 158](../2001/103-telecommunications-act-2001.md#DLM127740) of the Telecommunications Act 2001 (2001 No 103).
+- Section 166 **network utility operator** paragraph (c): replaced, on 7 July 1993, by [section 83(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303505) of the Resource Management Amendment Act 1993 (1993 No 65).
 
 </details>
 
@@ -12014,7 +12014,7 @@ the Minister shall, by notice in the *Gazette*, revoke the relevant approval giv
 
 <details><summary>Amendment history</summary>
 
-- Section 167: substituted, on 7 July 1993, by [section 84](../1993/65-resource-management-amendment-act-1993.md#DLM303506) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 167: replaced, on 7 July 1993, by [section 84](../1993/65-resource-management-amendment-act-1993.md#DLM303506) of the Resource Management Amendment Act 1993 (1993 No 65).
 
 </details>
 
@@ -12046,7 +12046,7 @@ the Minister shall, by notice in the *Gazette*, revoke the relevant approval giv
 - Section 168(1): amended, on 1 August 2003, by [section 60(1)](../2003/23-resource-management-amendment-act-2003.md#DLM196346) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 168(2): amended, on 1 August 2003, by [section 60(2)](../2003/23-resource-management-amendment-act-2003.md#DLM196346) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 168(2): amended, on 7 July 1993, by [section 85(a)](../1993/65-resource-management-amendment-act-1993.md#DLM303507) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 168(2)(a): substituted, on 7 July 1993, by [section 85(b)](../1993/65-resource-management-amendment-act-1993.md#DLM303507) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 168(2)(a): replaced, on 7 July 1993, by [section 85(b)](../1993/65-resource-management-amendment-act-1993.md#DLM303507) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 168(3): repealed, on 1 August 2003, by [section 60(3)](../2003/23-resource-management-amendment-act-2003.md#DLM196346) of the Resource Management Amendment Act 2003 (2003 No 23).
 
 </details>
@@ -12098,14 +12098,14 @@ the Minister shall, by notice in the *Gazette*, revoke the relevant approval giv
 <details><summary>Amendment history</summary>
 
 - Section 168A: inserted, on 7 July 1993, by [section 86](../1993/65-resource-management-amendment-act-1993.md#DLM303508) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 168A(1): substituted, on 1 October 2009, by [section 102](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218725) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 168A(1): replaced, on 1 October 2009, by [section 102](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218725) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 168A(1A): inserted, on 1 October 2009, by [section 102](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218725) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 168A(1B): inserted, on 1 October 2009, by [section 102](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218725) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 168A(2): substituted, on 1 October 2009, by [section 102](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218725) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 168A(2): replaced, on 1 October 2009, by [section 102](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218725) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 168A(2A): inserted, on 1 October 2009, by [section 102](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218725) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 168A(3): substituted, on 1 August 2003, by [section 61(3)](../2003/23-resource-management-amendment-act-2003.md#DLM196347) of the Resource Management Amendment Act 2003 (2003 No 23).
-- Section 168A(4): substituted, on 1 August 2003, by [section 61(3)](../2003/23-resource-management-amendment-act-2003.md#DLM196347) of the Resource Management Amendment Act 2003 (2003 No 23).
-- Section 168A(5): added, on 1 August 2003, by [section 61(3)](../2003/23-resource-management-amendment-act-2003.md#DLM196347) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 168A(3): replaced, on 1 August 2003, by [section 61(3)](../2003/23-resource-management-amendment-act-2003.md#DLM196347) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 168A(4): replaced, on 1 August 2003, by [section 61(3)](../2003/23-resource-management-amendment-act-2003.md#DLM196347) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 168A(5): inserted, on 1 August 2003, by [section 61(3)](../2003/23-resource-management-amendment-act-2003.md#DLM196347) of the Resource Management Amendment Act 2003 (2003 No 23).
 
 </details>
 
@@ -12128,7 +12128,7 @@ the Minister shall, by notice in the *Gazette*, revoke the relevant approval giv
 
 <details><summary>Amendment history</summary>
 
-- Section 169: substituted, on 1 October 2009, by [section 103](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2286120) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 169: replaced, on 1 October 2009, by [section 103](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2286120) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
 
@@ -12168,7 +12168,7 @@ If a territorial authority is given notice of a requirement under [section 168](
 
 <details><summary>Amendment history</summary>
 
-- Section 171: substituted, on 1 August 2003, by [section 63](../2003/23-resource-management-amendment-act-2003.md#DLM196350) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 171: replaced, on 1 August 2003, by [section 63](../2003/23-resource-management-amendment-act-2003.md#DLM196350) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 171(1A): inserted, on 1 October 2009, by [section 104](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218728) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
@@ -12200,7 +12200,7 @@ If a territorial authority is given notice of a requirement under [section 168](
 
 <details><summary>Amendment history</summary>
 
-- Section 173: substituted, on 1 August 2003, by [section 64](../2003/23-resource-management-amendment-act-2003.md#DLM196352) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 173: replaced, on 1 August 2003, by [section 64](../2003/23-resource-management-amendment-act-2003.md#DLM196352) of the Resource Management Amendment Act 2003 (2003 No 23).
 
 </details>
 
@@ -12232,7 +12232,7 @@ If a territorial authority is given notice of a requirement under [section 168](
 - Section 174(1): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 174(2)(c): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 174(3): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 174(4): substituted, on 1 October 2009, by [section 105](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2349364) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 174(4): replaced, on 1 October 2009, by [section 105](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2349364) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
 
@@ -12256,7 +12256,7 @@ If a territorial authority is given notice of a requirement under [section 168](
 
 <details><summary>Amendment history</summary>
 
-- Section 175: substituted, on 1 October 2009, by [section 106](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2286122) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 175: replaced, on 1 October 2009, by [section 106](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2286122) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
 
@@ -12278,7 +12278,7 @@ If a territorial authority is given notice of a requirement under [section 168](
 
 <details><summary>Amendment history</summary>
 
-- Section 176(1): substituted, on 1 August 2003, by [section 65](../2003/23-resource-management-amendment-act-2003.md#DLM196354) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 176(1): replaced, on 1 August 2003, by [section 65](../2003/23-resource-management-amendment-act-2003.md#DLM196354) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 176(1)(a): amended, on 1 October 2009, by [section 107(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218733) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 176(1)(b)(i): amended, on 1 October 2009, by [section 107(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218733) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 176(2): amended, on 17 December 1997, by [section 37(2)](../1997/104-resource-management-amendment-act-1997.md#DLM421745) of the Resource Management Amendment Act 1997 (1997 No 104).
@@ -12379,7 +12379,7 @@ If a territorial authority is given notice of a requirement under [section 168](
 
 <details><summary>Amendment history</summary>
 
-- Section 178: substituted, on 1 October 2009, by [section 109](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2286124) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 178: replaced, on 1 October 2009, by [section 109](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2286124) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
 
@@ -12409,7 +12409,7 @@ and may confirm or reverse the decision appealed against or modify the decision 
 - Section 179(1): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 179(2)(c): amended, on 1 October 2009, by [section 110(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2286126) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 179(2)(c): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 179(3): substituted, on 7 July 1993, by [section 93](../1993/65-resource-management-amendment-act-1993.md#DLM303516) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 179(3): replaced, on 7 July 1993, by [section 93](../1993/65-resource-management-amendment-act-1993.md#DLM303516) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 179(3): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 
 </details>
@@ -12424,7 +12424,7 @@ and may confirm or reverse the decision appealed against or modify the decision 
 
 <details><summary>Amendment history</summary>
 
-- Section 180: substituted, on 7 July 1993, by [section 94](../1993/65-resource-management-amendment-act-1993.md#DLM303517) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 180: replaced, on 7 July 1993, by [section 94](../1993/65-resource-management-amendment-act-1993.md#DLM303517) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 180(2): amended, on 1 October 2009, by [section 111](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2349365) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 180(2): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
@@ -12455,7 +12455,7 @@ and [sections 168 to 179](#DLM236221) shall not apply to any such alteration.
 - Section 181(3): amended, on 1 August 2003, by [section 66(1)](../2003/23-resource-management-amendment-act-2003.md#DLM196355) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 181(3): amended, on 1 August 2003, by [section 66(3)](../2003/23-resource-management-amendment-act-2003.md#DLM196355) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 181(3)(a)(ii): amended, on 1 August 2003, by [section 66(2)](../2003/23-resource-management-amendment-act-2003.md#DLM196355) of the Resource Management Amendment Act 2003 (2003 No 23).
-- Section 181(4): added, on 7 July 1993, by [section 95](../1993/65-resource-management-amendment-act-1993.md#DLM303518) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 181(4): inserted, on 7 July 1993, by [section 95](../1993/65-resource-management-amendment-act-1993.md#DLM303518) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 181(4): amended, on 1 August 2003, by [section 66(4)](../2003/23-resource-management-amendment-act-2003.md#DLM196355) of the Resource Management Amendment Act 2003 (2003 No 23).
 
 </details>
@@ -12482,7 +12482,7 @@ and [sections 168 to 179](#DLM236221) shall not apply to any such alteration.
 
 <details><summary>Amendment history</summary>
 
-- Section 182: substituted, on 7 July 1993, by [section 96](../1993/65-resource-management-amendment-act-1993.md#DLM303519) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 182: replaced, on 7 July 1993, by [section 96](../1993/65-resource-management-amendment-act-1993.md#DLM303519) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 182(2): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
@@ -12519,7 +12519,7 @@ and [sections 168 to 179](#DLM236221) shall not apply to any such alteration.
 <details><summary>Amendment history</summary>
 
 - Section 184(1): amended, on 7 July 1993, by [section 98](../1993/65-resource-management-amendment-act-1993.md#DLM303521) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 184(3): added, on 10 August 2005, by [section 90](../2005/87-resource-management-amendment-act-2005.md#DLM360177) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 184(3): inserted, on 10 August 2005, by [section 90](../2005/87-resource-management-amendment-act-2005.md#DLM360177) of the Resource Management Amendment Act 2005 (2005 No 87).
 
 </details>
 
@@ -12605,7 +12605,7 @@ and [sections 168 to 179](#DLM236221) shall not apply to any such alteration.
 
 <details><summary>Amendment history</summary>
 
-- Section 186(1): substituted, on 1 August 2003, by [section 67](../2003/23-resource-management-amendment-act-2003.md#DLM196356) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 186(1): replaced, on 1 August 2003, by [section 67](../2003/23-resource-management-amendment-act-2003.md#DLM196356) of the Resource Management Amendment Act 2003 (2003 No 23).
 
 </details>
 
@@ -12672,11 +12672,11 @@ all functions, powers, and duties of the body corporate under this Act in relati
 <details><summary>Amendment history</summary>
 
 - Section 188 heading: amended, on 7 July 1993, by [section 101](../1993/65-resource-management-amendment-act-1993.md#DLM303524) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 188(3): substituted, on 7 July 1993, by [section 101](../1993/65-resource-management-amendment-act-1993.md#DLM303524) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 188(4): substituted, on 7 July 1993, by [section 101](../1993/65-resource-management-amendment-act-1993.md#DLM303524) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 188(5): substituted, on 7 July 1993, by [section 101](../1993/65-resource-management-amendment-act-1993.md#DLM303524) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 188(6): substituted, on 7 July 1993, by [section 101](../1993/65-resource-management-amendment-act-1993.md#DLM303524) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 188(7): substituted, on 7 July 1993, by [section 101](../1993/65-resource-management-amendment-act-1993.md#DLM303524) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 188(3): replaced, on 7 July 1993, by [section 101](../1993/65-resource-management-amendment-act-1993.md#DLM303524) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 188(4): replaced, on 7 July 1993, by [section 101](../1993/65-resource-management-amendment-act-1993.md#DLM303524) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 188(5): replaced, on 7 July 1993, by [section 101](../1993/65-resource-management-amendment-act-1993.md#DLM303524) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 188(6): replaced, on 7 July 1993, by [section 101](../1993/65-resource-management-amendment-act-1993.md#DLM303524) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 188(7): replaced, on 7 July 1993, by [section 101](../1993/65-resource-management-amendment-act-1993.md#DLM303524) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 188(8): repealed, on 7 July 1993, by [section 101](../1993/65-resource-management-amendment-act-1993.md#DLM303524) of the Resource Management Amendment Act 1993 (1993 No 65).
 
 </details>
@@ -12752,7 +12752,7 @@ all functions, powers, and duties of the body corporate under this Act in relati
 
 <details><summary>Amendment history</summary>
 
-- Section 189A: substituted, on 1 October 2009, by [section 112](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218737) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 189A: replaced, on 1 October 2009, by [section 112](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218737) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
 
@@ -12789,7 +12789,7 @@ all functions, powers, and duties of the body corporate under this Act in relati
 
 <details><summary>Amendment history</summary>
 
-- Section 190: substituted, on 1 October 2009, by [section 113](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2286128) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 190: replaced, on 1 October 2009, by [section 113](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2286128) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
 
@@ -12917,7 +12917,7 @@ that would wholly or partly nullify the effect of the heritage order.
 
 <details><summary>Amendment history</summary>
 
-- Section 194: substituted, on 1 October 2009, by [section 117](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2286131) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 194: replaced, on 1 October 2009, by [section 117](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2286131) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
 
@@ -13439,7 +13439,7 @@ and the provisions of that Act apply accordingly.
 
 <details><summary>Amendment history</summary>
 
-- Section 203(3): added, on 1 October 2009, by [section 120](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218752) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 203(3): inserted, on 1 October 2009, by [section 120](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218752) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
 
@@ -13509,7 +13509,7 @@ shall endeavour, in his or her submission,—
 
 - Section 205(2): amended, on 1 October 2009, by [section 121(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218753) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 205(2)(b): amended, on 1 October 2009, by [section 121(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218753) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 205(2)(c): added, on 1 October 2009, by [section 121(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218753) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 205(2)(c): inserted, on 1 October 2009, by [section 121(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218753) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
 
@@ -13634,7 +13634,7 @@ In conducting its inquiry, the Environment Court shall have particular regard to
 
 <details><summary>Amendment history</summary>
 
-- Section 212: substituted, on 7 July 1993, by [section 111](../1993/65-resource-management-amendment-act-1993.md#DLM303535) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 212: replaced, on 7 July 1993, by [section 111](../1993/65-resource-management-amendment-act-1993.md#DLM303535) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 212 heading: amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 212: amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 212(d): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
@@ -13655,7 +13655,7 @@ In conducting its inquiry, the Environment Court shall have particular regard to
 
 <details><summary>Amendment history</summary>
 
-- Section 213: substituted, on 7 July 1993, by [section 112](../1993/65-resource-management-amendment-act-1993.md#DLM303536) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 213: replaced, on 7 July 1993, by [section 112](../1993/65-resource-management-amendment-act-1993.md#DLM303536) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 213 heading: amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 213(1): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 213(2): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
@@ -13785,12 +13785,12 @@ shall be deemed to be a continuous area of land notwithstanding that part of it 
 <details><summary>Amendment history</summary>
 
 - Section 218(1)(a)(i): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 218(1)(a)(iii): substituted, on 1 August 2003, by [section 69](../2003/23-resource-management-amendment-act-2003.md#DLM196359) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 218(1)(a)(iii): replaced, on 1 August 2003, by [section 69](../2003/23-resource-management-amendment-act-2003.md#DLM196359) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 218(1)(a)(v): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 218(1)(a)(v): amended, on 7 July 1993, by [section 114(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303539) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 218(1)(b): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 218(2)(b)(ii): amended, on 1 July 1994, pursuant to [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/124-land-transfer-amendment-act-1993.md) of the Land Transfer Amendment Act 1993 (1993 No 124).
-- Section 218(4): added, on 17 December 1997, by [section 39](../1997/104-resource-management-amendment-act-1997.md#DLM421748) of the Resource Management Amendment Act 1997 (1997 No 104).
+- Section 218(4): inserted, on 17 December 1997, by [section 39](../1997/104-resource-management-amendment-act-1997.md#DLM421748) of the Resource Management Amendment Act 1997 (1997 No 104).
 
 </details>
 
@@ -13836,7 +13836,7 @@ shall be deemed to be a continuous area of land notwithstanding that part of it 
 
 <details><summary>Amendment history</summary>
 
-- Section 220(1)(a): substituted, on 7 July 1993, by [section 116](../1993/65-resource-management-amendment-act-1993.md#DLM303541) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 220(1)(a): replaced, on 7 July 1993, by [section 116](../1993/65-resource-management-amendment-act-1993.md#DLM303541) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 220(1)(aa): inserted, on 7 July 1993, by [section 116](../1993/65-resource-management-amendment-act-1993.md#DLM303541) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 220(1)(ab): inserted, on 7 July 1993, by [section 116](../1993/65-resource-management-amendment-act-1993.md#DLM303541) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 220(1)(ac): inserted, on 7 July 1993, by [section 116](../1993/65-resource-management-amendment-act-1993.md#DLM303541) of the Resource Management Amendment Act 1993 (1993 No 65).
@@ -13868,8 +13868,8 @@ shall be deemed to be a continuous area of land notwithstanding that part of it 
 
 <details><summary>Amendment history</summary>
 
-- Section 221(2): substituted, on 1 October 2009, by [section 123](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218755) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 221(3): substituted, on 10 August 2005, by [section 92(1)](../2005/87-resource-management-amendment-act-2005.md#DLM360179) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 221(2): replaced, on 1 October 2009, by [section 123](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218755) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 221(3): replaced, on 10 August 2005, by [section 92(1)](../2005/87-resource-management-amendment-act-2005.md#DLM360179) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 221(3A): inserted, on 10 August 2005, by [section 92(1)](../2005/87-resource-management-amendment-act-2005.md#DLM360179) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 221(5): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 221(5): amended, on 10 August 2005, by [section 92(2)](../2005/87-resource-management-amendment-act-2005.md#DLM360179) of the Resource Management Amendment Act 2005 (2005 No 87).
@@ -13937,11 +13937,11 @@ shall be deemed to be a continuous area of land notwithstanding that part of it 
 
 - Section 223(1A): inserted, on 1 August 2003, by [section 71](../2003/23-resource-management-amendment-act-2003.md#DLM196361) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 223(2): amended, on 7 July 1993, by [section 118](../1993/65-resource-management-amendment-act-1993.md#DLM303543) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 223(3): substituted, on 1 June 2002, by [section 65(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) of the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 (2002 No 11).
+- Section 223(3): replaced, on 1 June 2002, by [section 65(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) of the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 (2002 No 11).
 - Section 223(3): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
-- Section 223(4): substituted, on 1 June 2002, by [section 65(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) of the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 (2002 No 11).
-- Section 223(5): added, on 1 June 2002, by [section 65(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) of the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 (2002 No 11).
-- Section 223(6): added, on 1 June 2002, by [section 65(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) of the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 (2002 No 11).
+- Section 223(4): replaced, on 1 June 2002, by [section 65(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) of the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 (2002 No 11).
+- Section 223(5): inserted, on 1 June 2002, by [section 65(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) of the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 (2002 No 11).
+- Section 223(6): inserted, on 1 June 2002, by [section 65(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) of the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 (2002 No 11).
 
 </details>
 
@@ -13981,15 +13981,15 @@ No survey plan shall be deposited for the purposes of [section 11(1)(a)(i) or (i
 - Section 224(d): amended, on 7 July 1993, by [section 119(2)(b)](../1993/65-resource-management-amendment-act-1993.md#DLM303544) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 224(e): amended, on 20 June 2011, by [section 233(1)](../2010/22-unit-titles-act-2010.md#DLM1160866) of the Unit Titles Act 2010 (2010 No 22).
 - Section 224(e): amended, on 7 July 1993, by [section 119(2)(b)](../1993/65-resource-management-amendment-act-1993.md#DLM303544) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 224(f): substituted, on 7 July 1993, by [section 119(3)](../1993/65-resource-management-amendment-act-1993.md#DLM303544) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 224(f): replaced, on 7 July 1993, by [section 119(3)](../1993/65-resource-management-amendment-act-1993.md#DLM303544) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 224(f): amended, on 1 October 2009, by [section 124(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218756) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 224(f): amended, on 14 April 2005, by [section 14(2)](../2005/31-building-amendment-act-2005.md#DLM340862) of the Building Amendment Act 2005 (2005 No 31).
 - Section 224(f): amended, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
 - Section 224(f): amended, on 17 December 1997, by [section 42(2)](../1997/104-resource-management-amendment-act-1997.md#DLM421751) of the Resource Management Amendment Act 1997 (1997 No 104).
-- Section 224(g): added, on 7 July 1993, by [section 119(3)](../1993/65-resource-management-amendment-act-1993.md#DLM303544) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 224(g): inserted, on 7 July 1993, by [section 119(3)](../1993/65-resource-management-amendment-act-1993.md#DLM303544) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 224(g): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 224(g): amended, on 1 June 2002, by [section 65(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) of the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 (2002 No 11).
-- Section 224(h): added, on 1 June 2002, by [section 65(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) of the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 (2002 No 11).
+- Section 224(h): inserted, on 1 June 2002, by [section 65(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) of the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 (2002 No 11).
 
 </details>
 
@@ -14058,7 +14058,7 @@ No survey plan shall be deposited for the purposes of [section 11(1)(a)(i) or (i
 
 - Section 226A: inserted, on 7 July 1993, by [section 121](../1993/65-resource-management-amendment-act-1993.md#DLM303546) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 226A(1)(b): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 226A(1)(c): added, on 1 August 2003, by [section 73](../2003/23-resource-management-amendment-act-2003.md#DLM196363) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 226A(1)(c): inserted, on 1 August 2003, by [section 73](../2003/23-resource-management-amendment-act-2003.md#DLM196363) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 226A(2): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
@@ -14082,7 +14082,7 @@ the approval given to the first-mentioned survey plan on or before the date of d
 <details><summary>Amendment history</summary>
 
 - Section 227(1): amended, on 17 December 1997, by [section 43](../1997/104-resource-management-amendment-act-1997.md#DLM421752) of the Resource Management Amendment Act 1997 (1997 No 104).
-- Section 227(2): added, on 7 July 1993, by [section 122](../1993/65-resource-management-amendment-act-1993.md#DLM303547) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 227(2): inserted, on 7 July 1993, by [section 122](../1993/65-resource-management-amendment-act-1993.md#DLM303547) of the Resource Management Amendment Act 1993 (1993 No 65).
 
 </details>
 
@@ -14131,7 +14131,7 @@ An esplanade reserve or an esplanade strip has 1 or more of the following purpos
 
 <details><summary>Amendment history</summary>
 
-- Section 229: substituted, on 7 July 1993, by [section 124](../1993/65-resource-management-amendment-act-1993.md#DLM303549) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 229: replaced, on 7 July 1993, by [section 124](../1993/65-resource-management-amendment-act-1993.md#DLM303549) of the Resource Management Amendment Act 1993 (1993 No 65).
 
 </details>
 
@@ -14151,7 +14151,7 @@ An esplanade reserve or an esplanade strip has 1 or more of the following purpos
 
 <details><summary>Amendment history</summary>
 
-- Section 230: substituted, on 7 July 1993, by [section 124](../1993/65-resource-management-amendment-act-1993.md#DLM303549) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 230: replaced, on 7 July 1993, by [section 124](../1993/65-resource-management-amendment-act-1993.md#DLM303549) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 230(1): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
@@ -14171,7 +14171,7 @@ An esplanade reserve or an esplanade strip has 1 or more of the following purpos
 
 <details><summary>Amendment history</summary>
 
-- Section 231: substituted, on 7 July 1993, by [section 124](../1993/65-resource-management-amendment-act-1993.md#DLM303549) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 231: replaced, on 7 July 1993, by [section 124](../1993/65-resource-management-amendment-act-1993.md#DLM303549) of the Resource Management Amendment Act 1993 (1993 No 65).
 
 </details>
 
@@ -14208,7 +14208,7 @@ An esplanade reserve or an esplanade strip has 1 or more of the following purpos
 
 <details><summary>Amendment history</summary>
 
-- Section 232: substituted, on 7 July 1993, by [section 124](../1993/65-resource-management-amendment-act-1993.md#DLM303549) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 232: replaced, on 7 July 1993, by [section 124](../1993/65-resource-management-amendment-act-1993.md#DLM303549) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 232(2)(e): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
@@ -14229,7 +14229,7 @@ An esplanade reserve or an esplanade strip has 1 or more of the following purpos
 
 <details><summary>Amendment history</summary>
 
-- Section 233: substituted, on 7 July 1993, by [section 124](../1993/65-resource-management-amendment-act-1993.md#DLM303549) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 233: replaced, on 7 July 1993, by [section 124](../1993/65-resource-management-amendment-act-1993.md#DLM303549) of the Resource Management Amendment Act 1993 (1993 No 65).
 
 </details>
 
@@ -14265,7 +14265,7 @@ An esplanade reserve or an esplanade strip has 1 or more of the following purpos
 
 <details><summary>Amendment history</summary>
 
-- Section 234: substituted, on 7 July 1993, by [section 124](../1993/65-resource-management-amendment-act-1993.md#DLM303549) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 234: replaced, on 7 July 1993, by [section 124](../1993/65-resource-management-amendment-act-1993.md#DLM303549) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 234(7): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 234(7): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 234(8): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
@@ -14282,7 +14282,7 @@ An esplanade reserve or an esplanade strip has 1 or more of the following purpos
 
 <details><summary>Amendment history</summary>
 
-- Section 235: substituted, on 7 July 1993, by [section 124](../1993/65-resource-management-amendment-act-1993.md#DLM303549) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 235: replaced, on 7 July 1993, by [section 124](../1993/65-resource-management-amendment-act-1993.md#DLM303549) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 235(1): amended, on 1 August 2003, by [section 74](../2003/23-resource-management-amendment-act-2003.md#DLM196364) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 235(1): amended, on 17 December 1997, by [section 44](../1997/104-resource-management-amendment-act-1997.md#DLM421753) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 235(2): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
@@ -14310,7 +14310,7 @@ then, notwithstanding that any land of the kind referred to in paragraph [(a)](#
 
 <details><summary>Amendment history</summary>
 
-- Section 236: substituted, on 7 July 1993, by [section 124](../1993/65-resource-management-amendment-act-1993.md#DLM303549) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 236: replaced, on 7 July 1993, by [section 124](../1993/65-resource-management-amendment-act-1993.md#DLM303549) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 236: amended, on 17 December 1997, by [section 45](../1997/104-resource-management-amendment-act-1997.md#DLM421754) of the Resource Management Amendment Act 1997 (1997 No 104).
 
 </details>
@@ -14339,7 +14339,7 @@ the territorial authority, after consultation with the Registrar-General of Land
 
 <details><summary>Amendment history</summary>
 
-- Section 237: substituted, on 7 July 1993, by [section 124](../1993/65-resource-management-amendment-act-1993.md#DLM303549) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 237: replaced, on 7 July 1993, by [section 124](../1993/65-resource-management-amendment-act-1993.md#DLM303549) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 237(3): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 237(4)(b): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
@@ -14361,8 +14361,8 @@ the territorial authority, after consultation with the Registrar-General of Land
 <details><summary>Amendment history</summary>
 
 - Section 237A: inserted, on 7 July 1993, by [section 124](../1993/65-resource-management-amendment-act-1993.md#DLM303549) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 237A heading: substituted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
-- Section 237A(1)(b): substituted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 237A heading: replaced, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 237A(1)(b): replaced, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 237A(2): amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 
 </details>
@@ -14491,7 +14491,7 @@ Where any esplanade reserve or esplanade strip of any width is required to be se
 
 <details><summary>Amendment history</summary>
 
-- Section 237G: substituted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 237G: replaced, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 
 </details>
 
@@ -14520,8 +14520,8 @@ and any additional survey costs incurred by reason of the esplanade reserve or e
 
 - Section 237H: inserted, on 7 July 1993, by [section 124](../1993/65-resource-management-amendment-act-1993.md#DLM303549) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 237H(1): amended, on 1 July 1998, by [section 54(1)](../1998/69-rating-valuations-act-1998.md#DLM427717) of the Ratings Valuations Act 1998 (1998 No 69).
-- Section 237H(2): substituted, on 1 July 1998, by [section 54(1)](../1998/69-rating-valuations-act-1998.md#DLM427717) of the Ratings Valuations Act 1998 (1998 No 69).
-- Section 237H(3): substituted, on 1 July 1998, by [section 54(1)](../1998/69-rating-valuations-act-1998.md#DLM427717) of the Ratings Valuations Act 1998 (1998 No 69).
+- Section 237H(2): replaced, on 1 July 1998, by [section 54(1)](../1998/69-rating-valuations-act-1998.md#DLM427717) of the Ratings Valuations Act 1998 (1998 No 69).
+- Section 237H(3): replaced, on 1 July 1998, by [section 54(1)](../1998/69-rating-valuations-act-1998.md#DLM427717) of the Ratings Valuations Act 1998 (1998 No 69).
 
 </details>
 
@@ -14568,10 +14568,10 @@ and any additional survey costs incurred by reason of the esplanade reserve or e
 - Section 239(1)(a): amended, on 7 July 1993, by [section 126(1)(a)](../1993/65-resource-management-amendment-act-1993.md#DLM303551) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 239(1)(b): amended, on 7 July 1993, by [section 126(1)(b)](../1993/65-resource-management-amendment-act-1993.md#DLM303551) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 239(1)(b): amended, on 7 July 1993, by [section 126(1)(c)](../1993/65-resource-management-amendment-act-1993.md#DLM303551) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 239(1)(c): substituted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
-- Section 239(1)(d): added, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the  Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
-- Section 239(2): added, on 7 July 1993, by [section 126(3)](../1993/65-resource-management-amendment-act-1993.md#DLM303551) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 239(3): substituted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 239(1)(c): replaced, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 239(1)(d): inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the  Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 239(2): inserted, on 7 July 1993, by [section 126(3)](../1993/65-resource-management-amendment-act-1993.md#DLM303551) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 239(3): replaced, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 
 </details>
 
@@ -14611,9 +14611,9 @@ unless the covenant referred to in the certificate has been lodged for registrat
 - Section 240(2)(b): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 240(3): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 240(3): amended, on 17 December 1997, by [section 46(1)](../1997/104-resource-management-amendment-act-1997.md#DLM421755) of the Resource Management Amendment Act 1997 (1997 No 104).
-- Section 240(4): added, on 7 July 1993, by [section 127](../1993/65-resource-management-amendment-act-1993.md#DLM303552) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 240(5): added, on 7 July 1993, by [section 127](../1993/65-resource-management-amendment-act-1993.md#DLM303552) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 240(5)(b): substituted, on 17 December 1997, by [section 46(2)](../1997/104-resource-management-amendment-act-1997.md#DLM421755) of the Resource Management Amendment Act 1997 (1997 No 104).
+- Section 240(4): inserted, on 7 July 1993, by [section 127](../1993/65-resource-management-amendment-act-1993.md#DLM303552) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 240(5): inserted, on 7 July 1993, by [section 127](../1993/65-resource-management-amendment-act-1993.md#DLM303552) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 240(5)(b): replaced, on 17 December 1997, by [section 46(2)](../1997/104-resource-management-amendment-act-1997.md#DLM421755) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 240(5)(b): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 240(5)(b): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 
@@ -14650,9 +14650,9 @@ until he or she is satisfied that the condition has been complied with as fully 
 - Section 241(1)(c): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 241(2): amended, on 7 July 1993, by [section 128(1)](../1993/65-resource-management-amendment-act-1993.md#DLM303553) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 241(2)(b): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 241(3): added, on 7 July 1993, by [section 128(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303553) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 241(4): added, on 7 July 1993, by [section 128(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303553) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 241(4)(b): substituted, on 17 December 1997, by [section 47](../1997/104-resource-management-amendment-act-1997.md#DLM421756) of the Resource Management Amendment Act 1997 (1997 No 104).
+- Section 241(3): inserted, on 7 July 1993, by [section 128(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303553) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 241(4): inserted, on 7 July 1993, by [section 128(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303553) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 241(4)(b): replaced, on 17 December 1997, by [section 47](../1997/104-resource-management-amendment-act-1997.md#DLM421756) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 241(4)(b): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 241(4)(b): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 
@@ -14680,7 +14680,7 @@ the specified land shall be deemed to be and always to have been part of the oth
 
 - Section 242(1): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 242(2): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 242(3): added, on 7 July 1993, by [section 129](../1993/65-resource-management-amendment-act-1993.md#DLM303554) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 242(3): inserted, on 7 July 1993, by [section 129](../1993/65-resource-management-amendment-act-1993.md#DLM303554) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 242(3): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
@@ -14715,8 +14715,8 @@ Where a subdivision consent is granted or any certificate of title is issued sub
 - Section 243(a)(iii): amended, on 7 July 1993, by [section 130(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303555) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 243(c): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 243(d): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 243(f): substituted, on 7 July 1993, by [section 130(3)](../1993/65-resource-management-amendment-act-1993.md#DLM303555) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 243(f)(ii): substituted, on 17 December 1997, by [section 48](../1997/104-resource-management-amendment-act-1997.md#DLM421757) of the Resource Management Amendment Act 1997 (1997 No 104).
+- Section 243(f): replaced, on 7 July 1993, by [section 130(3)](../1993/65-resource-management-amendment-act-1993.md#DLM303555) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 243(f)(ii): replaced, on 17 December 1997, by [section 48](../1997/104-resource-management-amendment-act-1997.md#DLM421757) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 243(f)(ii): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 243(f)(ii): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 
@@ -14777,11 +14777,11 @@ Where a subdivision consent is granted or any certificate of title is issued sub
 <details><summary>Amendment history</summary>
 
 - Section 245(2): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 245(2)(b): substituted, on 7 July 1993, by [section 131(1)](../1993/65-resource-management-amendment-act-1993.md#DLM303556) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 245(2)(b): replaced, on 7 July 1993, by [section 131(1)](../1993/65-resource-management-amendment-act-1993.md#DLM303556) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 245(3): repealed, on 7 July 1993, by [section 131(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303556) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 245(4)(c)(i): amended, on 17 December 1997, by [section 49(a)](../1997/104-resource-management-amendment-act-1997.md#DLM421758) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 245(4)(c)(ii): amended, on 17 December 1997, by [section 49(b)](../1997/104-resource-management-amendment-act-1997.md#DLM421758) of the Resource Management Amendment Act 1997 (1997 No 104).
-- Section 245(5): substituted, on 1 October 2009, by [section 125(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218757) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 245(5): replaced, on 1 October 2009, by [section 125(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218757) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 245(6): amended, on 1 October 2009, by [section 125(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218757) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
@@ -14830,7 +14830,7 @@ There shall continue to be a court of record called the Environment Court which 
 
 <details><summary>Amendment history</summary>
 
-- Section 247: substituted, on 2 September 1996, by [section 6(1)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 247: replaced, on 2 September 1996, by [section 6(1)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 
 </details>
 
@@ -14904,7 +14904,7 @@ The Environment Court shall consist of the following members:
 - Section 250(3)(a): amended, on 1 October 2009, by [section 127](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218759) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 250(3)(a): amended, on 2 September 1996, pursuant to [section 6(2)(b)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 250(3)(b): amended, on 2 September 1996, pursuant to [section 6(2)(b)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 250(4): added, on 20 May 2004, by [section 3(2)](../2004/46-resource-management-amendment-act-2004.md#DLM294356) of the Resource Management Amendment Act 2004 (2004 No 46).
+- Section 250(4): inserted, on 20 May 2004, by [section 3(2)](../2004/46-resource-management-amendment-act-2004.md#DLM294356) of the Resource Management Amendment Act 2004 (2004 No 46).
 
 </details>
 
@@ -15015,8 +15015,8 @@ When considering whether a person is suitable to be appointed as an Environment 
 - Section 254(1): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 254(1): amended, on 2 September 1996, pursuant to [section 6(2)(c)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 254(2): amended, on 2 September 1996, pursuant to [section 6(2)(c)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 254(3): substituted, on 2 September 1996, by [section 9](../1996/160-resource-management-amendment-act-1996.md#DLM407468) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 254(4): added, on 2 September 1996, by [section 9](../1996/160-resource-management-amendment-act-1996.md#DLM407468) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 254(3): replaced, on 2 September 1996, by [section 9](../1996/160-resource-management-amendment-act-1996.md#DLM407468) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 254(4): inserted, on 2 September 1996, by [section 9](../1996/160-resource-management-amendment-act-1996.md#DLM407468) of the Resource Management Amendment Act 1996 (1996 No 160).
 
 </details>
 
@@ -15167,8 +15167,8 @@ An Environment Judge, alternate Environment Judge, Environment Commissioner, or 
 <details><summary>Amendment history</summary>
 
 - Section 261(1): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 261(2): added, on 20 May 2004, by [section 7](../2004/46-resource-management-amendment-act-2004.md#DLM294360) of the Resource Management Amendment Act 2004 (2004 No 46).
-- Section 261(3): added, on 10 August 2005, by [section 97](../2005/87-resource-management-amendment-act-2005.md#DLM360185) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 261(2): inserted, on 20 May 2004, by [section 7](../2004/46-resource-management-amendment-act-2004.md#DLM294360) of the Resource Management Amendment Act 2004 (2004 No 46).
+- Section 261(3): inserted, on 10 August 2005, by [section 97](../2005/87-resource-management-amendment-act-2005.md#DLM360185) of the Resource Management Amendment Act 2005 (2005 No 87).
 
 </details>
 
@@ -15485,11 +15485,11 @@ The Environment Court shall conduct any conference or hearing at a place as near
 
 <details><summary>Amendment history</summary>
 
-- Section 274: substituted, on 1 August 2003, by [section 76](../2003/23-resource-management-amendment-act-2003.md#DLM196367) of the Resource Management Amendment Act 2003 (2003 No 23).
-- Section 274(1): substituted, on 1 October 2009, by [section 128(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218760) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 274(2): substituted, on 1 October 2009, by [section 128(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218760) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 274: replaced, on 1 August 2003, by [section 76](../2003/23-resource-management-amendment-act-2003.md#DLM196367) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 274(1): replaced, on 1 October 2009, by [section 128(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218760) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 274(2): replaced, on 1 October 2009, by [section 128(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218760) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 274(3)(b): amended, on 1 October 2009, by [section 128(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218760) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 274(4): substituted, on 10 August 2005, by [section 99](../2005/87-resource-management-amendment-act-2005.md#DLM360187) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 274(4): replaced, on 10 August 2005, by [section 99](../2005/87-resource-management-amendment-act-2005.md#DLM360187) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 274(4A): inserted, on 10 August 2005, by [section 99](../2005/87-resource-management-amendment-act-2005.md#DLM360187) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 274(4B): inserted, on 10 August 2005, by [section 99](../2005/87-resource-management-amendment-act-2005.md#DLM360187) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 274(4B): amended, on 1 October 2009, by [section 128(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218760) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
@@ -15592,13 +15592,13 @@ if it considers that the reasons for doing so outweigh the public interest in a 
 <details><summary>Amendment history</summary>
 
 - Section 278 heading: amended, on 2 September 1996, by [section 14](../1996/160-resource-management-amendment-act-1996.md#DLM407473) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 278(1): substituted, on 2 September 1996, by [section 14](../1996/160-resource-management-amendment-act-1996.md#DLM407473) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 278(1): replaced, on 2 September 1996, by [section 14](../1996/160-resource-management-amendment-act-1996.md#DLM407473) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 278(1): amended, on 10 August 2005, by [section 101(1)](../2005/87-resource-management-amendment-act-2005.md#DLM360189) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 278(1A): inserted, on 10 August 2005, by [section 101(2)](../2005/87-resource-management-amendment-act-2005.md#DLM360189) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 278(2): amended, on 2 September 1996, pursuant to [section 6(2)(b)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 278(3): substituted, on 10 August 2005, by [section 101(3)](../2005/87-resource-management-amendment-act-2005.md#DLM360189) of the Resource Management Amendment Act 2005 (2005 No 87).
-- Section 278(4): added, on 10 August 2005, by [section 101(3)](../2005/87-resource-management-amendment-act-2005.md#DLM360189) of the Resource Management Amendment Act 2005 (2005 No 87).
-- Section 278(5): added, on 10 August 2005, by [section 101(3)](../2005/87-resource-management-amendment-act-2005.md#DLM360189) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 278(3): replaced, on 10 August 2005, by [section 101(3)](../2005/87-resource-management-amendment-act-2005.md#DLM360189) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 278(4): inserted, on 10 August 2005, by [section 101(3)](../2005/87-resource-management-amendment-act-2005.md#DLM360189) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 278(5): inserted, on 10 August 2005, by [section 101(3)](../2005/87-resource-management-amendment-act-2005.md#DLM360189) of the Resource Management Amendment Act 2005 (2005 No 87).
 
 </details>
 
@@ -15683,8 +15683,8 @@ or may decline to make any such order.
 
 - Section 280 heading: amended, on 2 September 1996, pursuant to [section 6(2)(b)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 280 heading: amended, on 2 September 1996, pursuant to [section 6(2)(c)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 280(1): substituted, on 10 August 2005, by [section 102](../2005/87-resource-management-amendment-act-2005.md#DLM360190) of the Resource Management Amendment Act 2005 (2005 No 87).
-- Section 280(1A): substituted, on 10 August 2005, by [section 102](../2005/87-resource-management-amendment-act-2005.md#DLM360190) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 280(1): replaced, on 10 August 2005, by [section 102](../2005/87-resource-management-amendment-act-2005.md#DLM360190) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 280(1A): replaced, on 10 August 2005, by [section 102](../2005/87-resource-management-amendment-act-2005.md#DLM360190) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 280(1B): inserted, on 10 August 2005, by [section 102](../2005/87-resource-management-amendment-act-2005.md#DLM360190) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 280(2): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 280(2): amended, on 2 September 1996, by [section 15(3)](../1996/160-resource-management-amendment-act-1996.md#DLM407474) of the Resource Management Amendment Act 1996 (1996 No 160).
@@ -15728,12 +15728,12 @@ or may decline to make any such order.
 <details><summary>Amendment history</summary>
 
 - Section 281(1): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 281(1)(a)(ii): substituted, on 1 August 2003, by [section 79](../2003/23-resource-management-amendment-act-2003.md#DLM196372) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 281(1)(a)(ii): replaced, on 1 August 2003, by [section 79](../2003/23-resource-management-amendment-act-2003.md#DLM196372) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 281(1)(a)(iia): inserted, on 1 August 2003, by [section 79](../2003/23-resource-management-amendment-act-2003.md#DLM196372) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 281(2): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 281(3): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 281(4): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 281(5): added, on 10 August 2005, by [section 103](../2005/87-resource-management-amendment-act-2005.md#DLM360191) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 281(5): inserted, on 10 August 2005, by [section 103](../2005/87-resource-management-amendment-act-2005.md#DLM360191) of the Resource Management Amendment Act 2005 (2005 No 87).
 
 </details>
 
@@ -15874,7 +15874,7 @@ any officer of the court, with or without the assistance of any constable or oth
 
 <details><summary>Amendment history</summary>
 
-- Section 285: substituted, on 1 October 2009, by [section 130](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218764) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 285: replaced, on 1 October 2009, by [section 130](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218764) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
 
@@ -15914,7 +15914,7 @@ An order for costs made by the Environment Court may be filed in the District Co
 - Section 287(3): amended, on 2 September 1996, pursuant to [section 6(2)(b)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 287(4): amended, on 10 August 2005, by [section 105(2)](../2005/87-resource-management-amendment-act-2005.md#DLM360195) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 287(4): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 287(5): substituted, on 10 August 2005, by [section 105(3)](../2005/87-resource-management-amendment-act-2005.md#DLM360195) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 287(5): replaced, on 10 August 2005, by [section 105(3)](../2005/87-resource-management-amendment-act-2005.md#DLM360195) of the Resource Management Amendment Act 2005 (2005 No 87).
 
 </details>
 
@@ -16074,7 +16074,7 @@ In determining an appeal or inquiry, the Environment Court must have regard to t
 
 <details><summary>Amendment history</summary>
 
-- Section 293: substituted, on 10 August 2005, by [section 107](../2005/87-resource-management-amendment-act-2005.md#DLM360198) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 293: replaced, on 10 August 2005, by [section 107](../2005/87-resource-management-amendment-act-2005.md#DLM360198) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 293 heading: amended, on 1 October 2009, by [section 133(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218769) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 293(1): amended, on 1 October 2009, by [section 133(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218769) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 293(1)(a): amended, on 1 October 2009, by [section 133(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218769) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
@@ -16108,7 +16108,7 @@ In determining an appeal or inquiry, the Environment Court must have regard to t
 <details><summary>Amendment history</summary>
 
 - Section 293A: inserted, on 17 January 2005, by [section 29](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320781) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
-- Section 293A heading: substituted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 293A heading: replaced, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 
 </details>
 
@@ -16212,7 +16212,7 @@ The Environment Court shall continue to have a seal, and a document to which the
 
 <details><summary>Amendment history</summary>
 
-- Section 299: substituted, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
+- Section 299: replaced, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 - Section 299(1): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
@@ -16250,7 +16250,7 @@ The Environment Court shall continue to have a seal, and a document to which the
 - Section 300(4)(a): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 300(4)(b): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 300(5)(d): amended, on 2 September 1996, by [section 17(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407476) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 300(5)(e): added, on 2 September 1996, by [section 17(b)](../1996/160-resource-management-amendment-act-1996.md#DLM407476) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 300(5)(e): inserted, on 2 September 1996, by [section 17(b)](../1996/160-resource-management-amendment-act-1996.md#DLM407476) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 300(6): amended, on 10 August 2005, by [section 109(2)](../2005/87-resource-management-amendment-act-2005.md#DLM360603) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 300(6): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 
@@ -16387,7 +16387,7 @@ the appeal is ready for hearing and the Registrar shall arrange a hearing date a
 
 <details><summary>Amendment history</summary>
 
-- Section 308(2): added, on 1 October 2009, by [section 134](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218770) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 308(2): inserted, on 1 October 2009, by [section 134](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218770) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
 
@@ -16599,9 +16599,9 @@ Person C must tell the court if person C—
 - Section 309(2): amended, on 2 September 1996, pursuant to [section 6(2)(b)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 309(2)(b): amended, on 2 September 1996, pursuant to [section 6(2)(b)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 309(3)(b): amended, on 2 September 1996, pursuant to [section 6(2)(b)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 309(4): added, on 17 January 2005, by [section 30](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320783) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
+- Section 309(4): inserted, on 17 January 2005, by [section 30](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320783) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
 - Section 309(4): amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
-- Section 309(5): added, on 17 January 2005, by [section 30](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320783) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
+- Section 309(5): inserted, on 17 January 2005, by [section 30](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320783) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
 - Section 309(5): amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 
 </details>
@@ -16636,16 +16636,16 @@ A declaration may declare—
 <details><summary>Amendment history</summary>
 
 - Section 310(a): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 310(b): substituted, on 10 August 2005, by [section 115(1)](../2005/87-resource-management-amendment-act-2005.md#DLM360609) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 310(b): replaced, on 10 August 2005, by [section 115(1)](../2005/87-resource-management-amendment-act-2005.md#DLM360609) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 310(ba): inserted, on 10 August 2005, by [section 115(1)](../2005/87-resource-management-amendment-act-2005.md#DLM360609) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 310(bb): inserted, on 10 August 2005, by [section 115(1)](../2005/87-resource-management-amendment-act-2005.md#DLM360609) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 310(c): amended, on 1 August 2003, by [section 82(2)](../2003/23-resource-management-amendment-act-2003.md#DLM196377) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 310(d): amended, on 1 August 2003, by [section 95](../2003/23-resource-management-amendment-act-2003.md#DLM196396) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 310(e): amended, on 7 July 1993, by [section 138(1)](../1993/65-resource-management-amendment-act-1993.md#DLM303565) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 310(f): added, on 7 July 1993, by [section 138(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303565) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 310(g): added, on 7 July 1993, by [section 138(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303565) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 310(f): inserted, on 7 July 1993, by [section 138(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303565) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 310(g): inserted, on 7 July 1993, by [section 138(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303565) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 310(g): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 310(h): added, on 1 August 2003, by [section 82(3)](../2003/23-resource-management-amendment-act-2003.md#DLM196377) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 310(h): inserted, on 1 August 2003, by [section 82(3)](../2003/23-resource-management-amendment-act-2003.md#DLM196377) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 310(h): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
@@ -16752,7 +16752,7 @@ After hearing the applicant, and any person served with notice of the applicatio
 - Section 314(1)(da): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 314(1)(e): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 314(1)(f): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 314(2): substituted, on 7 July 1993, by [section 141(5)](../1993/65-resource-management-amendment-act-1993.md#DLM303569) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 314(2): replaced, on 7 July 1993, by [section 141(5)](../1993/65-resource-management-amendment-act-1993.md#DLM303569) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 314(3): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 314(5): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 
@@ -16779,7 +16779,7 @@ After hearing the applicant, and any person served with notice of the applicatio
 
 <details><summary>Amendment history</summary>
 
-- Section 315(1): substituted, on 7 July 1993, by [section 142](../1993/65-resource-management-amendment-act-1993.md#DLM303570) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 315(1): replaced, on 7 July 1993, by [section 142](../1993/65-resource-management-amendment-act-1993.md#DLM303570) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 315(2): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 
 </details>
@@ -16864,8 +16864,8 @@ Except as provided in [section 320](#DLM238555) (which relates to interim enforc
 <details><summary>Amendment history</summary>
 
 - Section 319(1): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 319(2): substituted, on 1 August 2003, by [section 83](../2003/23-resource-management-amendment-act-2003.md#DLM196378) of the Resource Management Amendment Act 2003 (2003 No 23).
-- Section 319(3): added, on 1 August 2003, by [section 83](../2003/23-resource-management-amendment-act-2003.md#DLM196378) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 319(2): replaced, on 1 August 2003, by [section 83](../2003/23-resource-management-amendment-act-2003.md#DLM196378) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 319(3): inserted, on 1 August 2003, by [section 83](../2003/23-resource-management-amendment-act-2003.md#DLM196378) of the Resource Management Amendment Act 2003 (2003 No 23).
 
 </details>
 
@@ -16895,7 +16895,7 @@ Except as provided in [section 320](#DLM238555) (which relates to interim enforc
 
 <details><summary>Amendment history</summary>
 
-- Section 320: substituted, on 7 July 1993, by [section 145](../1993/65-resource-management-amendment-act-1993.md#DLM303573) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 320: replaced, on 7 July 1993, by [section 145](../1993/65-resource-management-amendment-act-1993.md#DLM303573) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 320(2): amended, on 2 September 1996, pursuant to [section 6(2)(b)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 320(3): amended, on 2 September 1996, pursuant to [section 6(2)(b)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 320(5): amended, on 2 September 1996, pursuant to [section 6(2)(b)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
@@ -16949,7 +16949,7 @@ Except as provided in [section 320](#DLM238555) (which relates to interim enforc
 
 <details><summary>Amendment history</summary>
 
-- Section 322(1)(b): substituted, on 7 July 1993, by [section 146(1)](../1993/65-resource-management-amendment-act-1993.md#DLM303574) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 322(1)(b): replaced, on 7 July 1993, by [section 146(1)](../1993/65-resource-management-amendment-act-1993.md#DLM303574) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 322(1)(c)(ii): amended, on 7 July 1993, by [section 146(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303574) of the Resource Management Amendment Act 1993 (1993 No 65).
 
 </details>
@@ -16985,7 +16985,7 @@ Every abatement notice shall be in the prescribed form and shall state—
 
 <details><summary>Amendment history</summary>
 
-- Section 324(d): substituted, on 17 December 1997, by [section 51(1)](../1997/104-resource-management-amendment-act-1997.md#DLM421761) of the Resource Management Amendment Act 1997 (1997 No 104).
+- Section 324(d): replaced, on 17 December 1997, by [section 51(1)](../1997/104-resource-management-amendment-act-1997.md#DLM421761) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 324(f): amended, on 17 December 1997, by [section 51(2)](../1997/104-resource-management-amendment-act-1997.md#DLM421761) of the Resource Management Amendment Act 1997 (1997 No 104).
 
 </details>
@@ -17051,7 +17051,7 @@ Every abatement notice shall be in the prescribed form and shall state—
 - Section 325(1): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 325(2)(c): amended, on 17 December 1997, by [section 52(1)](../1997/104-resource-management-amendment-act-1997.md#DLM421762) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 325(2)(c): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 325(3): substituted, on 17 December 1997, by [section 52(2)](../1997/104-resource-management-amendment-act-1997.md#DLM421762) of the Resource Management Amendment Act 1997 (1997 No 104).
+- Section 325(3): replaced, on 17 December 1997, by [section 52(2)](../1997/104-resource-management-amendment-act-1997.md#DLM421762) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 325(3A): inserted, on 17 December 1997, by [section 52(2)](../1997/104-resource-management-amendment-act-1997.md#DLM421762) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 325(3B): inserted, on 17 December 1997, by [section 52(2)](../1997/104-resource-management-amendment-act-1997.md#DLM421762) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 325(3C): inserted, on 17 December 1997, by [section 52(2)](../1997/104-resource-management-amendment-act-1997.md#DLM421762) of the Resource Management Amendment Act 1997 (1997 No 104).
@@ -17062,8 +17062,8 @@ Every abatement notice shall be in the prescribed form and shall state—
 - Section 325(3G): inserted, on 17 December 1997, by [section 52(2)](../1997/104-resource-management-amendment-act-1997.md#DLM421762) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 325(3H): inserted, on 17 December 1997, by [section 52(2)](../1997/104-resource-management-amendment-act-1997.md#DLM421762) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 325(4): repealed, on 1 October 2009, by [section 136(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218784) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 325(5): substituted, on 1 August 2003, by [section 84](../2003/23-resource-management-amendment-act-2003.md#DLM196379) of the Resource Management Amendment Act 2003 (2003 No 23).
-- Section 325(6): added, on 1 August 2003, by [section 84](../2003/23-resource-management-amendment-act-2003.md#DLM196379) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 325(5): replaced, on 1 August 2003, by [section 84](../2003/23-resource-management-amendment-act-2003.md#DLM196379) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 325(6): inserted, on 1 August 2003, by [section 84](../2003/23-resource-management-amendment-act-2003.md#DLM196379) of the Resource Management Amendment Act 2003 (2003 No 23).
 
 </details>
 
@@ -17115,7 +17115,7 @@ Every abatement notice shall be in the prescribed form and shall state—
 - Section 325B(1)(a): amended, on 1 July 2005, by [section 11(3)](../2004/98-maritime-transport-amendment-act-2004.md#DLM322600) of the Maritime Transport Amendment Act 2004 (2004 No 98).
 - Section 325B(2): amended, on 1 July 2005, by [section 11(3)](../2004/98-maritime-transport-amendment-act-2004.md#DLM322600) of the Maritime Transport Amendment Act 2004 (2004 No 98).
 - Section 325B(2): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 325B(3): substituted, on 17 December 1997, by [section 53](../1997/104-resource-management-amendment-act-1997.md#DLM421763) of the Resource Management Amendment Act 1997 (1997 No 104).
+- Section 325B(3): replaced, on 17 December 1997, by [section 53](../1997/104-resource-management-amendment-act-1997.md#DLM421763) of the Resource Management Amendment Act 1997 (1997 No 104).
 
 </details>
 
@@ -17144,8 +17144,8 @@ Every abatement notice shall be in the prescribed form and shall state—
 <details><summary>Amendment history</summary>
 
 - Section 326(1)(b): amended, on 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) of the Land Transport Act 1998 (1998 No 110).
-- Section 326(1)(c): substituted, on 17 December 1997, by [section 54](../1997/104-resource-management-amendment-act-1997.md#DLM421764) of the Resource Management Amendment Act 1997 (1997 No 104).
-- Section 326(2): substituted, on 1 August 2003, by [section 85](../2003/23-resource-management-amendment-act-2003.md#DLM196380) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 326(1)(c): replaced, on 17 December 1997, by [section 54](../1997/104-resource-management-amendment-act-1997.md#DLM421764) of the Resource Management Amendment Act 1997 (1997 No 104).
+- Section 326(2): replaced, on 1 August 2003, by [section 85](../2003/23-resource-management-amendment-act-2003.md#DLM196380) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 326(2)(a): amended, on 10 August 2005, by [section 119](../2005/87-resource-management-amendment-act-2005.md#DLM360613) of the Resource Management Amendment Act 2005 (2005 No 87).
 
 </details>
@@ -17207,10 +17207,10 @@ any instrument, appliance, vehicle, aircraft, train, or machine that is producin
 <details><summary>Amendment history</summary>
 
 - Section 328 heading: amended, on 7 July 1993, by [section 149](../1993/65-resource-management-amendment-act-1993.md#DLM303577) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 328(4): substituted, on 17 December 1997, by [section 55](../1997/104-resource-management-amendment-act-1997.md#DLM421765) of the Resource Management Amendment Act 1997 (1997 No 104).
-- Section 328(5): substituted, on 17 December 1997, by [section 55](../1997/104-resource-management-amendment-act-1997.md#DLM421765) of the Resource Management Amendment Act 1997 (1997 No 104).
-- Section 328(6): added, on 7 July 1993, by [section 149](../1993/65-resource-management-amendment-act-1993.md#DLM303577) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 328(7): added, on 7 July 1993, by [section 149](../1993/65-resource-management-amendment-act-1993.md#DLM303577) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 328(4): replaced, on 17 December 1997, by [section 55](../1997/104-resource-management-amendment-act-1997.md#DLM421765) of the Resource Management Amendment Act 1997 (1997 No 104).
+- Section 328(5): replaced, on 17 December 1997, by [section 55](../1997/104-resource-management-amendment-act-1997.md#DLM421765) of the Resource Management Amendment Act 1997 (1997 No 104).
+- Section 328(6): inserted, on 7 July 1993, by [section 149](../1993/65-resource-management-amendment-act-1993.md#DLM303577) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 328(7): inserted, on 7 July 1993, by [section 149](../1993/65-resource-management-amendment-act-1993.md#DLM303577) of the Resource Management Amendment Act 1993 (1993 No 65).
 
 </details>
 
@@ -17284,7 +17284,7 @@ which is, in the reasonable opinion of that local authority or consent authority
 - Section 330(1)(f): amended, on 7 July 1993, by [section 150(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303578) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 330(1A): inserted, on 10 August 2005, by [section 120(1)](../2005/87-resource-management-amendment-act-2005.md#DLM360614) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 330(2A): inserted, on 10 August 2005, by [section 120(2)](../2005/87-resource-management-amendment-act-2005.md#DLM360614) of the Resource Management Amendment Act 2005 (2005 No 87).
-- Section 330(4): added, on 20 August 1998, by [section 18](../1994/105-resource-management-amendment-act-1994.md#DLM341419) of the Resource Management Amendment Act 1994 (1994 No 105).
+- Section 330(4): inserted, on 20 August 1998, by [section 18](../1994/105-resource-management-amendment-act-1994.md#DLM341419) of the Resource Management Amendment Act 1994 (1994 No 105).
 
 </details>
 
@@ -17594,7 +17594,7 @@ the local authority, consent authority, or the Police may dispose of the propert
 - Section 338(1B): inserted, on 20 August 1998, by [section 19](../1994/105-resource-management-amendment-act-1994.md#DLM341420) of the Resource Management Amendment Act 1994 (1994 No 105).
 - Section 338(2)(e): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 338(3)(b)(i): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 338(3)(c): added, on 7 July 1993, by [section 155](../1993/65-resource-management-amendment-act-1993.md#DLM303583) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 338(3)(c): inserted, on 7 July 1993, by [section 155](../1993/65-resource-management-amendment-act-1993.md#DLM303583) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 338(4): amended, on 1 October 2009, by [section 138](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2286141) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
@@ -17625,10 +17625,10 @@ the local authority, consent authority, or the Police may dispose of the propert
 
 <details><summary>Amendment history</summary>
 
-- Section 339(1): substituted, on 1 October 2009, by [section 139(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218785) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 339(1): replaced, on 1 October 2009, by [section 139(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218785) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 339(1A): inserted, on 1 October 2009, by [section 139(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218785) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 339(4): substituted, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
-- Section 339(5): substituted, on 1 October 2009, by [section 139(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218785) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 339(4): replaced, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
+- Section 339(5): replaced, on 1 October 2009, by [section 139(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218785) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
 
@@ -17722,10 +17722,10 @@ the agent of the ship shall be civilly liable to pay to the Crown or, where a lo
 
 <details><summary>Amendment history</summary>
 
-- Section 340(1): substituted, on 20 August 1998, by [section 22](../1994/105-resource-management-amendment-act-1994.md#DLM341423) of the Resource Management Amendment Act 1994 (1994 No 105).
+- Section 340(1): replaced, on 20 August 1998, by [section 22](../1994/105-resource-management-amendment-act-1994.md#DLM341423) of the Resource Management Amendment Act 1994 (1994 No 105).
 - Section 340(1)(a): amended, on 17 December 1997, by [section 57(1)](../1997/104-resource-management-amendment-act-1997.md#DLM421767) of the Resource Management Amendment Act 1997 (1997 No 104).
-- Section 340(2): substituted, on 1 October 2009, by [section 140](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2286142) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 340(3): substituted, on 1 October 2009, by [section 140](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2286142) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 340(2): replaced, on 1 October 2009, by [section 140](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2286142) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 340(3): replaced, on 1 October 2009, by [section 140](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2286142) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
 
@@ -17893,7 +17893,7 @@ Where any person is alleged to have committed an infringement offence, that pers
 <details><summary>Amendment history</summary>
 
 - Section 343C: inserted, on 2 September 1996, by [section 18](../1996/160-resource-management-amendment-act-1996.md#DLM407477) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 343C(4): substituted, on 9 October 2006, by [section 36(1)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372700) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 343C(4): replaced, on 9 October 2006, by [section 36(1)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372700) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 
 </details>
 
@@ -18053,11 +18053,11 @@ A local authority shall be entitled to retain all infringement fees received by 
 
 - Section 352(1)(b): amended, on 1 October 2009, by [section 141(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218786) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 352(1)(ca): repealed, on 1 October 2009, by [section 141(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218786) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 352(1)(d): substituted, on 1 October 2009, by [section 141(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218786) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 352(1)(e): added, on 1 October 2009, by [section 141(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218786) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 352(1)(f): added, on 1 October 2009, by [section 141(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218786) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 352(1)(g): added, on 1 October 2009, by [section 141(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218786) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 352(1)(h): added, on 1 October 2009, by [section 141(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218786) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 352(1)(d): replaced, on 1 October 2009, by [section 141(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218786) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 352(1)(e): inserted, on 1 October 2009, by [section 141(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218786) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 352(1)(f): inserted, on 1 October 2009, by [section 141(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218786) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 352(1)(g): inserted, on 1 October 2009, by [section 141(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218786) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 352(1)(h): inserted, on 1 October 2009, by [section 141(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218786) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 352(4A): inserted, on 1 October 2009, by [section 141(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218786) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 352(5): amended, on 1 October 2009, by [section 141(4)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218786) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 352(5): amended, on 7 July 1993, by [section 157(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303586) of the Resource Management Amendment Act 1993 (1993 No 65).
@@ -18093,11 +18093,11 @@ A local authority shall be entitled to retain all infringement fees received by 
 <details><summary>Amendment history</summary>
 
 - Section 352A: inserted, on 20 August 1998, by [section 25](../1994/105-resource-management-amendment-act-1994.md#DLM341426) of the Resource Management Amendment Act 1994 (1994 No 105).
-- Section 352A(1): substituted, on 10 August 2005, by [section 122(1)](../2005/87-resource-management-amendment-act-2005.md#DLM360616) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 352A(1): replaced, on 10 August 2005, by [section 122(1)](../2005/87-resource-management-amendment-act-2005.md#DLM360616) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 352A(1A): inserted, on 10 August 2005, by [section 122(1)](../2005/87-resource-management-amendment-act-2005.md#DLM360616) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 352A(2): amended, on 10 August 2005, by [section 122(2)](../2005/87-resource-management-amendment-act-2005.md#DLM360616) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 352A(2): amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
-- Section 352A(4): substituted, on 10 August 2005, by [section 122(3)](../2005/87-resource-management-amendment-act-2005.md#DLM360616) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 352A(4): replaced, on 10 August 2005, by [section 122(3)](../2005/87-resource-management-amendment-act-2005.md#DLM360616) of the Resource Management Amendment Act 2005 (2005 No 87).
 
 </details>
 
@@ -18109,7 +18109,7 @@ A local authority shall be entitled to retain all infringement fees received by 
 
 <details><summary>Amendment history</summary>
 
-- Section 353: substituted, on 7 July 1993, by [section 158](../1993/65-resource-management-amendment-act-1993.md#DLM303587) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 353: replaced, on 7 July 1993, by [section 158](../1993/65-resource-management-amendment-act-1993.md#DLM303587) of the Resource Management Amendment Act 1993 (1993 No 65).
 
 </details>
 
@@ -18136,8 +18136,8 @@ shall not affect any right, interest, or title, to any land or water acquired, a
 <details><summary>Amendment history</summary>
 
 - Section 354(1): amended, on 1 November 1999, pursuant to [section 38(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md)of the Interpretation Act 1999 (1999 No 85).
-- Section 354(2): substituted, on 7 July 1993, by [section 159](../1993/65-resource-management-amendment-act-1993.md#DLM303588) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 354(3): substituted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 354(2): replaced, on 7 July 1993, by [section 159](../1993/65-resource-management-amendment-act-1993.md#DLM303588) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 354(3): replaced, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 
 </details>
 
@@ -18180,7 +18180,7 @@ to be vested in that person.
 - Section 355(4)(c): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 355(4)(d): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 355(5): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 355(6): substituted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 355(6): replaced, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 
 </details>
 
@@ -18308,7 +18308,7 @@ any of those persons may apply to the Environment Court for an order authorising
 
 <details><summary>Amendment history</summary>
 
-- Section 357: substituted, on 1 October 2009, by [section 142](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2286143) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 357: replaced, on 1 October 2009, by [section 142](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2286143) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
 
@@ -18347,13 +18347,13 @@ any of those persons may apply to the Environment Court for an order authorising
 - Section 357A(1)(a)(ii): amended, on 1 October 2011, by [section 56](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959933) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 - Section 357A(1)(b): repealed, on 1 October 2009, by [section 143(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218787) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 357A(1)(c): repealed, on 1 October 2009, by [section 143(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218787) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 357A(1)(e): substituted, on 1 October 2009, by [section 143(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218787) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 357A(1)(f): added, on 1 October 2009, by [section 143(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218787) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 357A(1)(g): added, on 1 October 2009, by [section 143(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218787) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 357A(2): substituted, on 1 October 2009, by [section 143(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218787) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 357A(3): substituted, on 1 October 2009, by [section 143(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218787) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 357A(4): added, on 1 October 2009, by [section 143(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218787) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 357A(5): added, on 1 October 2009, by [section 143(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218787) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 357A(1)(e): replaced, on 1 October 2009, by [section 143(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218787) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 357A(1)(f): inserted, on 1 October 2009, by [section 143(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218787) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 357A(1)(g): inserted, on 1 October 2009, by [section 143(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218787) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 357A(2): replaced, on 1 October 2009, by [section 143(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218787) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 357A(3): replaced, on 1 October 2009, by [section 143(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218787) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 357A(4): inserted, on 1 October 2009, by [section 143(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218787) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 357A(5): inserted, on 1 October 2009, by [section 143(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218787) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
 
@@ -18397,7 +18397,7 @@ There is a right of objection,—
 <details><summary>Amendment history</summary>
 
 - Section 357C: inserted, on 10 August 2005, by [section 124](../2005/87-resource-management-amendment-act-2005.md#DLM360624) of the Resource Management Amendment Act 2005 (2005 No 87).
-- Section 357C(1): substituted, on 1 October 2009, by [section 144(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2349367) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 357C(1): replaced, on 1 October 2009, by [section 144(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2349367) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 357C(3): amended, on 1 October 2009, by [section 144(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2349367) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 357C(4): amended, on 1 October 2009, by [section 144(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2349367) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
@@ -18421,7 +18421,7 @@ There is a right of objection,—
 
 - Section 357D: inserted, on 10 August 2005, by [section 124](../2005/87-resource-management-amendment-act-2005.md#DLM360624) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 357D(1): amended, on 1 October 2009, by [section 145(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2349368) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 357D(2): substituted, on 1 October 2009, by [section 145(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2349368) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 357D(2): replaced, on 1 October 2009, by [section 145(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2349368) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
 
@@ -18439,7 +18439,7 @@ There is a right of objection,—
 
 <details><summary>Amendment history</summary>
 
-- Section 358(1): substituted, on 7 July 1993, by [section 162](../1993/65-resource-management-amendment-act-1993.md#DLM303591) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 358(1): replaced, on 7 July 1993, by [section 162](../1993/65-resource-management-amendment-act-1993.md#DLM303591) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 358(1): amended, on 1 October 2009, by [section 146(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218788) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 358(1): amended, on 1 October 2009, by [section 146(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218788) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 358(1): amended, on 10 August 2005, by [section 125(1)](../2005/87-resource-management-amendment-act-2005.md#DLM360631) of the Resource Management Amendment Act 2005 (2005 No 87).
@@ -18535,7 +18535,7 @@ All rents, royalties, and other sums of money which the holders of resource cons
 - Section 360(1)(ba): inserted, on 2 September 1996, by [section 19](../1996/160-resource-management-amendment-act-1996.md#DLM407478) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 360(1)(bb): inserted, on 2 September 1996, by [section 19](../1996/160-resource-management-amendment-act-1996.md#DLM407478) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 360(1)(bc): inserted, on 9 October 2006, by [section 36(2)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372700) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
-- Section 360(1)(c): substituted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 360(1)(c): replaced, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 360(1)(f): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 360(1)(h): amended, on 7 July 1993, by [section 163(3)(a)](../1993/65-resource-management-amendment-act-1993.md#DLM303592) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 360(1)(h): amended, on 7 July 1993, by [section 163(3)(b)](../1993/65-resource-management-amendment-act-1993.md#DLM303592) of the Resource Management Amendment Act 1993 (1993 No 65).
@@ -18556,7 +18556,7 @@ All rents, royalties, and other sums of money which the holders of resource cons
 - Section 360(2B): inserted, on 1 February 1995, by [section 26(3)](../1994/105-resource-management-amendment-act-1994.md#DLM341427) of the Resource Management Amendment Act 1994 (1994 No 105).
 - Section 360(2C): inserted, on 17 December 1997, by [section 60(3)](../1997/104-resource-management-amendment-act-1997.md#DLM421771) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 360(2D): inserted, on 17 December 1997, by [section 60(3)](../1997/104-resource-management-amendment-act-1997.md#DLM421771) of the Resource Management Amendment Act 1997 (1997 No 104).
-- Section 360(4): added, on 1 October 2009, by [section 147(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218789) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 360(4): inserted, on 1 October 2009, by [section 147(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218789) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
 
@@ -18817,17 +18817,17 @@ provided that, if the regional council considers special circumstances exist, it
 
 <details><summary>Amendment history</summary>
 
-- Section 369(4): substituted, on 7 July 1993, by [section 166](../1993/65-resource-management-amendment-act-1993.md#DLM303596) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 369(4): replaced, on 7 July 1993, by [section 166](../1993/65-resource-management-amendment-act-1993.md#DLM303596) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 369(4): amended, on 17 December 1997, by [section 61](../1997/104-resource-management-amendment-act-1997.md#DLM421773) of the Resource Management Amendment Act 1997 (1997 No 104).
-- Section 369(5): substituted, on 7 July 1993, by [section 166](../1993/65-resource-management-amendment-act-1993.md#DLM303596) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 369(6): substituted, on 7 July 1993, by [section 166](../1993/65-resource-management-amendment-act-1993.md#DLM303596) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 369(7): substituted, on 7 July 1993, by [section 166](../1993/65-resource-management-amendment-act-1993.md#DLM303596) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 369(8): added, on 7 July 1993, by [section 166](../1993/65-resource-management-amendment-act-1993.md#DLM303596) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 369(9): added, on 7 July 1993, by [section 166](../1993/65-resource-management-amendment-act-1993.md#DLM303596) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 369(10): added, on 7 July 1993, by [section 166](../1993/65-resource-management-amendment-act-1993.md#DLM303596) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 369(11): added, on 7 July 1993, by [section 166](../1993/65-resource-management-amendment-act-1993.md#DLM303596) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 369(12): added, on 7 July 1993, by [section 166](../1993/65-resource-management-amendment-act-1993.md#DLM303596) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 369(13): added, on 1 August 2003, by [section 89](../2003/23-resource-management-amendment-act-2003.md#DLM196387) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 369(5): replaced, on 7 July 1993, by [section 166](../1993/65-resource-management-amendment-act-1993.md#DLM303596) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 369(6): replaced, on 7 July 1993, by [section 166](../1993/65-resource-management-amendment-act-1993.md#DLM303596) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 369(7): replaced, on 7 July 1993, by [section 166](../1993/65-resource-management-amendment-act-1993.md#DLM303596) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 369(8): inserted, on 7 July 1993, by [section 166](../1993/65-resource-management-amendment-act-1993.md#DLM303596) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 369(9): inserted, on 7 July 1993, by [section 166](../1993/65-resource-management-amendment-act-1993.md#DLM303596) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 369(10): inserted, on 7 July 1993, by [section 166](../1993/65-resource-management-amendment-act-1993.md#DLM303596) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 369(11): inserted, on 7 July 1993, by [section 166](../1993/65-resource-management-amendment-act-1993.md#DLM303596) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 369(12): inserted, on 7 July 1993, by [section 166](../1993/65-resource-management-amendment-act-1993.md#DLM303596) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 369(13): inserted, on 1 August 2003, by [section 89](../2003/23-resource-management-amendment-act-2003.md#DLM196387) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 369(13): amended, on 10 August 2005, by [section 126](../2005/87-resource-management-amendment-act-2005.md#DLM360632) of the Resource Management Amendment Act 2005 (2005 No 87).
 
 </details>
@@ -18862,10 +18862,10 @@ provided that, if the regional council considers special circumstances exist, it
 
 <details><summary>Amendment history</summary>
 
-- Section 370(2)(d): added, on 7 July 1993, by [section 167(1)](../1993/65-resource-management-amendment-act-1993.md#DLM303597) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 370(2)(d): inserted, on 7 July 1993, by [section 167(1)](../1993/65-resource-management-amendment-act-1993.md#DLM303597) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 370(3): amended, on 7 July 1993, by [section 167(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303597) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 370(4): substituted, on 7 July 1993, by [section 167(3)](../1993/65-resource-management-amendment-act-1993.md#DLM303597) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 370(5): added, on 1 October 2011, by [section 58](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3958945) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 370(4): replaced, on 7 July 1993, by [section 167(3)](../1993/65-resource-management-amendment-act-1993.md#DLM303597) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 370(5): inserted, on 1 October 2011, by [section 58](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3958945) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
@@ -18902,11 +18902,11 @@ and the provisions of this Act shall apply accordingly.
 <details><summary>Amendment history</summary>
 
 - Section 371 heading: amended, on 7 July 1993, by [section 168](../1993/65-resource-management-amendment-act-1993.md#DLM303598) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 371(1)(c): substituted, on 7 July 1993, by [section 168(1)](../1993/65-resource-management-amendment-act-1993.md#DLM303598) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 371(1)(c): replaced, on 7 July 1993, by [section 168(1)](../1993/65-resource-management-amendment-act-1993.md#DLM303598) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 371(2A): inserted, on 7 July 1993, by [section 168(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303598) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 371(3)(c): substituted, on 7 July 1993, by [section 168(3)](../1993/65-resource-management-amendment-act-1993.md#DLM303598) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 371(3)(d): added, on 7 July 1993, by [section 168(3)](../1993/65-resource-management-amendment-act-1993.md#DLM303598) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 371(5): added, on 7 July 1993, by [section 168(4)](../1993/65-resource-management-amendment-act-1993.md#DLM303598) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 371(3)(c): replaced, on 7 July 1993, by [section 168(3)](../1993/65-resource-management-amendment-act-1993.md#DLM303598) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 371(3)(d): inserted, on 7 July 1993, by [section 168(3)](../1993/65-resource-management-amendment-act-1993.md#DLM303598) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 371(5): inserted, on 7 July 1993, by [section 168(4)](../1993/65-resource-management-amendment-act-1993.md#DLM303598) of the Resource Management Amendment Act 1993 (1993 No 65).
 
 </details>
 
@@ -18981,7 +18981,7 @@ in respect of any district, then, for the purposes of this Act every use of land
 
 <details><summary>Amendment history</summary>
 
-- Section 373(2): substituted, on 7 July 1993, by [section 169(1)](../1993/65-resource-management-amendment-act-1993.md#DLM303599) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 373(2): replaced, on 7 July 1993, by [section 169(1)](../1993/65-resource-management-amendment-act-1993.md#DLM303599) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 373(3): repealed, on 7 July 1993, by [section 169(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303599) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 373(4): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 373(4): amended, on 7 July 1993, by [section 169(3)](../1993/65-resource-management-amendment-act-1993.md#DLM303599) of the Resource Management Amendment Act 1993 (1993 No 65).
@@ -19025,9 +19025,9 @@ is a non-complying activity.
 
 <details><summary>Amendment history</summary>
 
-- Section 374(1)(c): substituted, on 7 July 1993, by [section 170(1)](../1993/65-resource-management-amendment-act-1993.md#DLM303700) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 374(4): substituted, on 7 July 1993, by [section 170(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303700) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 374(5): added, on 7 July 1993, by [section 170(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303700) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 374(1)(c): replaced, on 7 July 1993, by [section 170(1)](../1993/65-resource-management-amendment-act-1993.md#DLM303700) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 374(4): replaced, on 7 July 1993, by [section 170(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303700) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 374(5): inserted, on 7 July 1993, by [section 170(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303700) of the Resource Management Amendment Act 1993 (1993 No 65).
 
 </details>
 
@@ -19056,9 +19056,9 @@ is a non-complying activity.
 <details><summary>Amendment history</summary>
 
 - Section 375(1): amended, on 7 July 1993, by [section 171(1)](../1993/65-resource-management-amendment-act-1993.md#DLM303701) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 375(1)(a)(iv): substituted, on 10 August 2005, by [section 128](../2005/87-resource-management-amendment-act-2005.md#DLM360634) of the Resource Management Amendment Act 2005 (2005 No 87).
-- Section 375(2): substituted, on 7 July 1993, by [section 171(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303701) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 375(3): substituted, on 7 July 1993, by [section 171(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303701) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 375(1)(a)(iv): replaced, on 10 August 2005, by [section 128](../2005/87-resource-management-amendment-act-2005.md#DLM360634) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 375(2): replaced, on 7 July 1993, by [section 171(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303701) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 375(3): replaced, on 7 July 1993, by [section 171(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303701) of the Resource Management Amendment Act 1993 (1993 No 65).
 
 </details>
 
@@ -19118,7 +19118,7 @@ in respect of any proceedings to which subsection (1) or (2) applies shall conti
 
 <details><summary>Amendment history</summary>
 
-- Section 378(1): substituted, on 7 July 1993, by [section 172](../1993/65-resource-management-amendment-act-1993.md#DLM303702) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 378(1): replaced, on 7 July 1993, by [section 172](../1993/65-resource-management-amendment-act-1993.md#DLM303702) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 378(1A): inserted, on 7 July 1993, by [section 172](../1993/65-resource-management-amendment-act-1993.md#DLM303702) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 378(1B): inserted, on 7 July 1993, by [section 172](../1993/65-resource-management-amendment-act-1993.md#DLM303702) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 378(1C): inserted, on 7 July 1993, by [section 172](../1993/65-resource-management-amendment-act-1993.md#DLM303702) of the Resource Management Amendment Act 1993 (1993 No 65).
@@ -19241,8 +19241,8 @@ shall not thereby be authorised to carry out any activity referred to in [sectio
 
 <details><summary>Amendment history</summary>
 
-- Section 384: substituted, on 7 July 1993, by [section 176](../1993/65-resource-management-amendment-act-1993.md#DLM303706) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 384(5): added, on 1 January 2005, by [section 21](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323993) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
+- Section 384: replaced, on 7 July 1993, by [section 176](../1993/65-resource-management-amendment-act-1993.md#DLM303706) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 384(5): inserted, on 1 January 2005, by [section 21](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323993) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
 
 </details>
 
@@ -19301,7 +19301,7 @@ provided that, where the application is made by a person who owns or has an inte
 
 - Section 384A: inserted, on 7 July 1993, by [section 177](../1993/65-resource-management-amendment-act-1993.md#DLM303707) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 384A(11) **occupy**: repealed, on 1 January 2005, by [section 22](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323994) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
-- Section 384A(12): added, on 2 September 1996, by [section 20](../1996/160-resource-management-amendment-act-1996.md#DLM407479) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 384A(12): inserted, on 2 September 1996, by [section 20](../1996/160-resource-management-amendment-act-1996.md#DLM407479) of the Resource Management Amendment Act 1996 (1996 No 160).
 
 </details>
 
@@ -19333,7 +19333,7 @@ provided that, where the application is made by a person who owns or has an inte
 
 <details><summary>Amendment history</summary>
 
-- Section 385(2): substituted, on 7 July 1993, by [section 178(1)](../1993/65-resource-management-amendment-act-1993.md#DLM303708) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 385(2): replaced, on 7 July 1993, by [section 178(1)](../1993/65-resource-management-amendment-act-1993.md#DLM303708) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 385(3)(a)(i): amended, on 7 July 1993, by [section 178(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303708) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 385(3)(b)(i): amended, on 7 July 1993, by [section 178(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303708) of the Resource Management Amendment Act 1993 (1993 No 65).
 
@@ -19393,9 +19393,9 @@ granted under this Act on the same conditions (including those set out in any en
 
 - Section 386(1)(a)(iii): amended, on 7 July 1993, by [section 179(1)](../1993/65-resource-management-amendment-act-1993.md#DLM303709) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 386(1)(c)(iii): amended, on 7 July 1993, by [section 179(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303709) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 386(1)(c)(iv): added, on 7 July 1993, by [section 179(3)](../1993/65-resource-management-amendment-act-1993.md#DLM303709) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 386(2): substituted, on 7 July 1993, by [section 179(4)](../1993/65-resource-management-amendment-act-1993.md#DLM303709) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 386(3): substituted, on 7 July 1993, by [section 179(4)](../1993/65-resource-management-amendment-act-1993.md#DLM303709) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 386(1)(c)(iv): inserted, on 7 July 1993, by [section 179(3)](../1993/65-resource-management-amendment-act-1993.md#DLM303709) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 386(2): replaced, on 7 July 1993, by [section 179(4)](../1993/65-resource-management-amendment-act-1993.md#DLM303709) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 386(3): replaced, on 7 July 1993, by [section 179(4)](../1993/65-resource-management-amendment-act-1993.md#DLM303709) of the Resource Management Amendment Act 1993 (1993 No 65).
 
 </details>
 
@@ -19435,9 +19435,9 @@ then the total amount of geothermal water which the holder of those permits shal
 
 - Section 387(1): amended, on 7 July 1993, by [section 180(1)](../1993/65-resource-management-amendment-act-1993.md#DLM303710) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 387(4)(aa): inserted, on 2 September 1996, by [section 21](../1996/160-resource-management-amendment-act-1996.md#DLM407480) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 387(5): substituted, on 1 October 1991, by section 2(2) of the Crown Minerals Amendment Act 1991 (1991 No 102).
-- Section 387(6): added, on 7 July 1993, by [section 180(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303710) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 387(7): added, on 7 July 1993, by [section 180(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303710) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 387(5): replaced, on 1 October 1991, by section 2(2) of the Crown Minerals Amendment Act 1991 (1991 No 102).
+- Section 387(6): inserted, on 7 July 1993, by [section 180(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303710) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 387(7): inserted, on 7 July 1993, by [section 180(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303710) of the Resource Management Amendment Act 1993 (1993 No 65).
 
 </details>
 
@@ -19472,7 +19472,7 @@ the application shall be deemed, for the purposes of [section 88](#DLM233858), t
 
 <details><summary>Amendment history</summary>
 
-- Section 389: substituted, on 7 July 1993, by [section 181](../1993/65-resource-management-amendment-act-1993.md#DLM303711) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 389: replaced, on 7 July 1993, by [section 181](../1993/65-resource-management-amendment-act-1993.md#DLM303711) of the Resource Management Amendment Act 1993 (1993 No 65).
 
 </details>
 
@@ -19486,7 +19486,7 @@ the application shall be deemed, for the purposes of [section 88](#DLM233858), t
 
 <details><summary>Amendment history</summary>
 
-- Section 390: substituted, on 7 July 1993, by [section 181](../1993/65-resource-management-amendment-act-1993.md#DLM303711) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 390: replaced, on 7 July 1993, by [section 181](../1993/65-resource-management-amendment-act-1993.md#DLM303711) of the Resource Management Amendment Act 1993 (1993 No 65).
 
 </details>
 
@@ -19714,10 +19714,10 @@ then, notwithstanding anything in this Act, the Governor-General may vest the la
 <details><summary>Amendment history</summary>
 
 - Section 393(1)(b): amended, on 7 July 1993, by [section 184(1)](../1993/65-resource-management-amendment-act-1993.md#DLM303714) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 393(1)(e): substituted, on 7 July 1993, by [section 184(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303714) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 393(1)(e): replaced, on 7 July 1993, by [section 184(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303714) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 393(1)(e): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 393(1)(f): added, on 7 July 1993, by [section 184(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303714) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 393(4): added, on 7 July 1993, by [section 184(3)](../1993/65-resource-management-amendment-act-1993.md#DLM303714) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 393(1)(f): inserted, on 7 July 1993, by [section 184(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303714) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 393(4): inserted, on 7 July 1993, by [section 184(3)](../1993/65-resource-management-amendment-act-1993.md#DLM303714) of the Resource Management Amendment Act 1993 (1993 No 65).
 
 </details>
 
@@ -19863,7 +19863,7 @@ Where the conditions of any permission that is deemed to be a resource consent b
 - Section 401A(3): amended, on 1 October 2011, by [section 59(1)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959939) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 - Section 401A(4): amended, on 1 October 2011, by [section 59(2)(a)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959939) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 - Section 401A(4): amended, on 1 October 2011, by [section 59(2)(b)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959939) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
-- Section 401A(5): added, on 1 October 2011, by [section 59(3)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959939) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 401A(5): inserted, on 1 October 2011, by [section 59(3)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959939) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
@@ -19951,7 +19951,7 @@ Where an application for approval of a scheme plan of subdivision has been made 
 
 <details><summary>Amendment history</summary>
 
-- Section 405: substituted, on 7 July 1993, by [section 191](../1993/65-resource-management-amendment-act-1993.md#DLM303721) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 405: replaced, on 7 July 1993, by [section 191](../1993/65-resource-management-amendment-act-1993.md#DLM303721) of the Resource Management Amendment Act 1993 (1993 No 65).
 
 </details>
 
@@ -20011,7 +20011,7 @@ Where an application for approval of a scheme plan of subdivision has been made 
 <details><summary>Amendment history</summary>
 
 - Section 406(1)(a): amended, on 1 August 2003, by [section 91](../2003/23-resource-management-amendment-act-2003.md#DLM196389) of the Resource Management Amendment Act 2003 (2003 No 23).
-- Section 406(2): added, on 7 July 1993, by [section 192](../1993/65-resource-management-amendment-act-1993.md#DLM303722) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 406(2): inserted, on 7 July 1993, by [section 192](../1993/65-resource-management-amendment-act-1993.md#DLM303722) of the Resource Management Amendment Act 1993 (1993 No 65).
 
 </details>
 
@@ -20035,9 +20035,9 @@ Where an application for approval of a scheme plan of subdivision has been made 
 <details><summary>Amendment history</summary>
 
 - Section 407(1): amended, on 17 December 1997, by [section 64](../1997/104-resource-management-amendment-act-1997.md#DLM421776) of the Resource Management Amendment Act 1997 (1997 No 104).
-- Section 407(3): added, on 7 July 1993, by [section 193](../1993/65-resource-management-amendment-act-1993.md#DLM303723) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 407(4): added, on 7 July 1993, by [section 193](../1993/65-resource-management-amendment-act-1993.md#DLM303723) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 407(5): added, on 7 July 1993, by [section 193](../1993/65-resource-management-amendment-act-1993.md#DLM303723) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 407(3): inserted, on 7 July 1993, by [section 193](../1993/65-resource-management-amendment-act-1993.md#DLM303723) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 407(4): inserted, on 7 July 1993, by [section 193](../1993/65-resource-management-amendment-act-1993.md#DLM303723) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 407(5): inserted, on 7 July 1993, by [section 193](../1993/65-resource-management-amendment-act-1993.md#DLM303723) of the Resource Management Amendment Act 1993 (1993 No 65).
 
 </details>
 
@@ -20056,7 +20056,7 @@ Where an application for approval of a scheme plan of subdivision has been made 
 <details><summary>Amendment history</summary>
 
 - Section 408(1)(a): amended, on 20 June 2011, by [section 233(1)](../2010/22-unit-titles-act-2010.md#DLM1160866) of the Unit Titles Act 2010 (2010 No 22).
-- Section 408(2): added, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).
+- Section 408(2): inserted, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).
 
 </details>
 
@@ -20088,9 +20088,9 @@ Where an application for approval of a scheme plan of subdivision has been made 
 
 - Section 409(1): amended, on 17 December 1997, by [section 65](../1997/104-resource-management-amendment-act-1997.md#DLM421777) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 409(2A): inserted, on 7 July 1993, by [section 194(1)](../1993/65-resource-management-amendment-act-1993.md#DLM303724) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 409(4): added, on 7 July 1993, by [section 194(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303724) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 409(4): inserted, on 7 July 1993, by [section 194(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303724) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 409(4): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 409(5): added, on 7 July 1993, by [section 194(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303724) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 409(5): inserted, on 7 July 1993, by [section 194(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303724) of the Resource Management Amendment Act 1993 (1993 No 65).
 
 </details>
 
@@ -20111,7 +20111,7 @@ Where an application for approval of a scheme plan of subdivision has been made 
 <details><summary>Amendment history</summary>
 
 - Section 411(1): amended, on 17 December 1997, by [section 66](../1997/104-resource-management-amendment-act-1997.md#DLM421778) of the Resource Management Amendment Act 1997 (1997 No 104).
-- Section 411(2): added, on 7 July 1993, by [section 195](../1993/65-resource-management-amendment-act-1993.md#DLM303725) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 411(2): inserted, on 7 July 1993, by [section 195](../1993/65-resource-management-amendment-act-1993.md#DLM303725) of the Resource Management Amendment Act 1993 (1993 No 65).
 
 </details>
 
@@ -20187,13 +20187,13 @@ granted by the appropriate consent authority under this Act on the same conditio
 <details><summary>Amendment history</summary>
 
 - Section 413(1)(d): amended, on 7 July 1993, by [section 197(1)](../1993/65-resource-management-amendment-act-1993.md#DLM303727) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 413(1)(e): added, on 7 July 1993, by [section 197(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303727) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 413(1)(e): inserted, on 7 July 1993, by [section 197(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303727) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 413(2): amended, on 7 July 1993, by [section 197(3)(a)](../1993/65-resource-management-amendment-act-1993.md#DLM303727) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 413(2): amended, on 7 July 1993, by [section 197(3)(b)](../1993/65-resource-management-amendment-act-1993.md#DLM303727) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 413(3): amended, on 7 July 1993, by [section 197(4)](../1993/65-resource-management-amendment-act-1993.md#DLM303727) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 413(3A): inserted, on 7 July 1993, by [section 197(5)](../1993/65-resource-management-amendment-act-1993.md#DLM303727) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 413(9)(c): substituted, on 7 July 1993, by [section 197(6)](../1993/65-resource-management-amendment-act-1993.md#DLM303727) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 413(9)(d): added, on 7 July 1993, by [section 197(6)](../1993/65-resource-management-amendment-act-1993.md#DLM303727) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 413(9)(c): replaced, on 7 July 1993, by [section 197(6)](../1993/65-resource-management-amendment-act-1993.md#DLM303727) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 413(9)(d): inserted, on 7 July 1993, by [section 197(6)](../1993/65-resource-management-amendment-act-1993.md#DLM303727) of the Resource Management Amendment Act 1993 (1993 No 65).
 
 </details>
 
@@ -20305,10 +20305,10 @@ shall be entitled to compensation from the regional council for such taking, acq
 <details><summary>Amendment history</summary>
 
 - Section 417(1): amended, on 7 July 1993, by [section 198(1)](../1993/65-resource-management-amendment-act-1993.md#DLM303728) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 417(5): substituted, on 7 July 1993, by [section 198(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303728) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 417(5): replaced, on 7 July 1993, by [section 198(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303728) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 417(6): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 417(7): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 417(8): added, on 7 July 1993, by [section 198(3)](../1993/65-resource-management-amendment-act-1993.md#DLM303728) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 417(8): inserted, on 7 July 1993, by [section 198(3)](../1993/65-resource-management-amendment-act-1993.md#DLM303728) of the Resource Management Amendment Act 1993 (1993 No 65).
 
 </details>
 
@@ -20339,7 +20339,7 @@ shall be entitled to compensation from the regional council for such taking, acq
 <details><summary>Amendment history</summary>
 
 - Section 417A: inserted, on 7 July 1993, by [section 199](../1993/65-resource-management-amendment-act-1993.md#DLM303729) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 417A(1): substituted, on 2 September 1996, by [section 22(1)](../1996/160-resource-management-amendment-act-1996.md#DLM407481) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 417A(1): replaced, on 2 September 1996, by [section 22(1)](../1996/160-resource-management-amendment-act-1996.md#DLM407481) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 417A(1): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 417A(1A): inserted, on 2 September 1996, by [section 22(1)](../1996/160-resource-management-amendment-act-1996.md#DLM407481) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 417A(1B): inserted, on 2 September 1996, by [section 22(1)](../1996/160-resource-management-amendment-act-1996.md#DLM407481) of the Resource Management Amendment Act 1996 (1996 No 160).
@@ -20428,12 +20428,12 @@ whichever occurs last.
 
 <details><summary>Amendment history</summary>
 
-- Section 418(1): substituted, on 2 September 1996, by [section 23(1)](../1996/160-resource-management-amendment-act-1996.md#DLM407482) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 418(1A): substituted, on 2 September 1996, by [section 23(1)](../1996/160-resource-management-amendment-act-1996.md#DLM407482) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 418(1B): substituted, on 17 December 1997, by [section 67(1)](../1997/104-resource-management-amendment-act-1997.md#DLM421779) of the Resource Management Amendment Act 1997 (1997 No 104).
-- Section 418(1C): substituted, on 2 September 1996, by [section 23(1)](../1996/160-resource-management-amendment-act-1996.md#DLM407482) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 418(1): replaced, on 2 September 1996, by [section 23(1)](../1996/160-resource-management-amendment-act-1996.md#DLM407482) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 418(1A): replaced, on 2 September 1996, by [section 23(1)](../1996/160-resource-management-amendment-act-1996.md#DLM407482) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 418(1B): replaced, on 17 December 1997, by [section 67(1)](../1997/104-resource-management-amendment-act-1997.md#DLM421779) of the Resource Management Amendment Act 1997 (1997 No 104).
+- Section 418(1C): replaced, on 2 September 1996, by [section 23(1)](../1996/160-resource-management-amendment-act-1996.md#DLM407482) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 418(2): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 418(3): substituted, on 7 July 1993, by [section 200(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303730) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 418(3): replaced, on 7 July 1993, by [section 200(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303730) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 418(3A): inserted, on 7 July 1993, by [section 200(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303730) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 418(3B): inserted, on 7 July 1993, by [section 200(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303730) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 418(3C): inserted, on 7 July 1993, by [section 200(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303730) of the Resource Management Amendment Act 1993 (1993 No 65).
@@ -20449,9 +20449,9 @@ whichever occurs last.
 - Section 418(6B): inserted, on 7 July 1993, by [section 200(5)](../1993/65-resource-management-amendment-act-1993.md#DLM303730) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 418(6C): inserted, on 7 July 1993, by [section 200(5)](../1993/65-resource-management-amendment-act-1993.md#DLM303730) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 418(7): amended, on 1 August 2003, by [section 95](../2003/23-resource-management-amendment-act-2003.md#DLM196396) of the Resource Management Amendment Act 2003 (2003 No 23).
-- Section 418(8): added, on 7 July 1993, by [section 200(6)](../1993/65-resource-management-amendment-act-1993.md#DLM303730) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 418(8): inserted, on 7 July 1993, by [section 200(6)](../1993/65-resource-management-amendment-act-1993.md#DLM303730) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 418(8): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 418(9): added, on 7 July 1993, by [section 200(6)](../1993/65-resource-management-amendment-act-1993.md#DLM303730) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 418(9): inserted, on 7 July 1993, by [section 200(6)](../1993/65-resource-management-amendment-act-1993.md#DLM303730) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 418(9): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
@@ -20512,7 +20512,7 @@ and the person responsible for the designation shall be deemed to be a requiring
 - Section 420(2)(b): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 420(3): amended, on 17 December 1997, by [section 68(1)](../1997/104-resource-management-amendment-act-1997.md#DLM421781) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 420(4): repealed, on 17 December 1997, by [section 68(2)](../1997/104-resource-management-amendment-act-1997.md#DLM421781) of the Resource Management Amendment Act 1997 (1997 No 104).
-- Section 420(5): substituted, on 7 July 1993, by [section 201(3)](../1993/65-resource-management-amendment-act-1993.md#DLM303731) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 420(5): replaced, on 7 July 1993, by [section 201(3)](../1993/65-resource-management-amendment-act-1993.md#DLM303731) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 420(5A): inserted, on 7 July 1993, by [section 201(3)](../1993/65-resource-management-amendment-act-1993.md#DLM303731) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 420(8): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 
@@ -20680,10 +20680,10 @@ for the region or area to which the bylaw relates, in the manner provided in [se
 - Section 424(2): amended, on 2 September 1996, by [section 24(1)](../1996/160-resource-management-amendment-act-1996.md#DLM407483) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 424(3): amended, on 2 September 1996, by [section 24(1)](../1996/160-resource-management-amendment-act-1996.md#DLM407483) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 424(4): amended, on 2 September 1996, by [section 24(1)](../1996/160-resource-management-amendment-act-1996.md#DLM407483) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 424(8): added, on 7 July 1993, by [section 202(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303732) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 424(9): added, on 7 July 1993, by [section 202(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303732) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 424(10): added, on 7 July 1993, by [section 202(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303732) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 424(11): added, on 7 July 1993, by [section 202(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303732) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 424(8): inserted, on 7 July 1993, by [section 202(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303732) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 424(9): inserted, on 7 July 1993, by [section 202(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303732) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 424(10): inserted, on 7 July 1993, by [section 202(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303732) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 424(11): inserted, on 7 July 1993, by [section 202(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303732) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 424(11): amended, on 2 September 1996, by [section 24(2)](../1996/160-resource-management-amendment-act-1996.md#DLM407483) of the Resource Management Amendment Act 1996 (1996 No 160).
 
 </details>
@@ -20709,7 +20709,7 @@ shall, notwithstanding the amendment of that Act by this Act, continue in force 
 <details><summary>Amendment history</summary>
 
 - Section 425(3)(c): amended, on 7 July 1993, by [section 203](../1993/65-resource-management-amendment-act-1993.md#DLM303734) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 425(4): added, on 1 January 2005, by [section 31](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM324103) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
+- Section 425(4): inserted, on 1 January 2005, by [section 31](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM324103) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
 
 </details>
 
@@ -20853,7 +20853,7 @@ as if the transfer was made under [section 33](#DLM232593).
 
 <details><summary>Amendment history</summary>
 
-- Section 428 heading: substituted, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 428 heading: replaced, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 428(1): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 428(1): amended, on 2 September 1996, pursuant to [section 6(2)(b)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 428(2): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
@@ -20903,7 +20903,7 @@ Except as expressly provided in this Act, nothing in this Act shall affect the r
 
 <details><summary>Amendment history</summary>
 
-- Section 432(1): substituted, on 7 July 1993, by [section 208](../1993/65-resource-management-amendment-act-1993.md#DLM303739) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 432(1): replaced, on 7 July 1993, by [section 208](../1993/65-resource-management-amendment-act-1993.md#DLM303739) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 432(1A): inserted, on 7 July 1993, by [section 208](../1993/65-resource-management-amendment-act-1993.md#DLM303739) of the Resource Management Amendment Act 1993 (1993 No 65).
 
 </details>
@@ -20940,7 +20940,7 @@ All charges fixed by special order made under section 24K of the Water and Soil 
 
 - Schedule 1 clause 1 heading: amended, on 1 October 2009, by [section 149(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218792) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Schedule 1 clause 1(1): repealed, on 1 October 2009, by [section 149(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218792) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Schedule 1 clause 1(4): added, on 7 July 1993, by [section 209](../1993/65-resource-management-amendment-act-1993.md#DLM303741) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Schedule 1 clause 1(4): inserted, on 7 July 1993, by [section 209](../1993/65-resource-management-amendment-act-1993.md#DLM303741) of the Resource Management Amendment Act 1993 (1993 No 65).
 
 </details>
 
@@ -20958,8 +20958,8 @@ All charges fixed by special order made under section 24K of the Water and Soil 
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 2(2): substituted, on 17 January 2005, by [section 36(1)](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320791) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
-- Schedule 1 clause 2(2)(c): substituted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Schedule 1 clause 2(2): replaced, on 17 January 2005, by [section 36(1)](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320791) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
+- Schedule 1 clause 2(2)(c): replaced, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 
 </details>
 
@@ -20989,9 +20989,9 @@ All charges fixed by special order made under section 24K of the Water and Soil 
 
 - Schedule 1 clause 3(1)(d): amended, on 10 August 2005, by [section 129(1)](../2005/87-resource-management-amendment-act-2005.md#DLM360635) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Schedule 1 clause 3(1)(d): amended, on 17 January 2005, by [section 36(2)](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320791) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
-- Schedule 1 clause 3(1)(e): substituted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Schedule 1 clause 3(1)(e): replaced, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Schedule 1 clause 3(3)(b): amended, on 20 August 1998, by [section 27](../1994/105-resource-management-amendment-act-1994.md#DLM341428) of the Resource Management Amendment Act 1994 (1994 No 105).
-- Schedule 1 clause 3(4): added, on 10 August 2005, by [section 129(1)](../2005/87-resource-management-amendment-act-2005.md#DLM360635) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Schedule 1 clause 3(4): inserted, on 10 August 2005, by [section 129(1)](../2005/87-resource-management-amendment-act-2005.md#DLM360635) of the Resource Management Amendment Act 2005 (2005 No 87).
 
 </details>
 
@@ -21100,12 +21100,12 @@ A local authority is not required to comply with [clause 3](#DLM240695) to the e
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 4: substituted, on 7 July 1993, by [section 210](../1993/65-resource-management-amendment-act-1993.md#DLM303742) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Schedule 1 clause 4: replaced, on 7 July 1993, by [section 210](../1993/65-resource-management-amendment-act-1993.md#DLM303742) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Schedule 1 clause 4(3): amended, on 10 August 2005, by [section 129(1)](../2005/87-resource-management-amendment-act-2005.md#DLM360635) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Schedule 1 clause 4(4): amended, on 1 October 2009, by [section 149(5)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218792) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Schedule 1 clause 4(7): substituted, on 1 October 2009, by [section 149(6)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218792) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Schedule 1 clause 4(9): added, on 1 August 2003, by [section 92(1)](../2003/23-resource-management-amendment-act-2003.md#DLM196391) of the Resource Management Amendment Act 2003 (2003 No 23).
-- Schedule 1 clause 4(10): added, on 1 August 2003, by [section 92(1)](../2003/23-resource-management-amendment-act-2003.md#DLM196391) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Schedule 1 clause 4(7): replaced, on 1 October 2009, by [section 149(6)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218792) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Schedule 1 clause 4(9): inserted, on 1 August 2003, by [section 92(1)](../2003/23-resource-management-amendment-act-2003.md#DLM196391) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Schedule 1 clause 4(10): inserted, on 1 August 2003, by [section 92(1)](../2003/23-resource-management-amendment-act-2003.md#DLM196391) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Schedule 1 clause 4(10): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
@@ -21156,7 +21156,7 @@ and shall send a copy of the public notice to any other person who, in the terri
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 5(1): substituted, on 7 July 1993, by [section 211(1)](../1993/65-resource-management-amendment-act-1993.md#DLM303744) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Schedule 1 clause 5(1): replaced, on 7 July 1993, by [section 211(1)](../1993/65-resource-management-amendment-act-1993.md#DLM303744) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Schedule 1 clause 5(1A): inserted, on 7 July 1993, by [section 211(1)](../1993/65-resource-management-amendment-act-1993.md#DLM303744) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Schedule 1 clause 5(1A)(a): amended, on 1 October 2009, by [section 149(7)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218792) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Schedule 1 clause 5(1A)(a): amended, on 7 July 2004, by [section 13](../2004/66-local-government-rating-amendment-act-2004.md#DLM304049) of the Local Government (Rating) Amendment Act 2004 (2004 No 66).
@@ -21189,7 +21189,7 @@ and shall send a copy of the public notice to any other person who, in the terri
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 6: substituted, on 1 October 2009, by [section 149(8)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218792) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Schedule 1 clause 6: replaced, on 1 October 2009, by [section 149(8)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218792) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
 
@@ -21209,7 +21209,7 @@ and shall send a copy of the public notice to any other person who, in the terri
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 7: substituted, on 1 October 2009, by [section 149(8)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218792) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Schedule 1 clause 7: replaced, on 1 October 2009, by [section 149(8)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218792) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
 
@@ -21227,7 +21227,7 @@ and shall send a copy of the public notice to any other person who, in the terri
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 8: substituted, on 1 October 2009, by [section 149(8)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218792) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Schedule 1 clause 8: replaced, on 1 October 2009, by [section 149(8)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218792) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
 
@@ -21244,7 +21244,7 @@ and shall send a copy of the public notice to any other person who, in the terri
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 8A: substituted, on 1 October 2009, by [section 149(8)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218792) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Schedule 1 clause 8A: replaced, on 1 October 2009, by [section 149(8)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218792) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
 
@@ -21320,8 +21320,8 @@ Where submissions are made but no person indicates they wish to be heard, or the
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 8D: inserted, on 7 July 1993, by [section 212](../1993/65-resource-management-amendment-act-1993.md#DLM303745) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Schedule 1 clause 8D(1)(a): substituted, on 1 August 2003, by [section 92(2)](../2003/23-resource-management-amendment-act-2003.md#DLM196391) of the Resource Management Amendment Act 2003 (2003 No 23).
-- Schedule 1 clause 8D(1)(b): substituted, on 1 August 2003, by [section 92(2)](../2003/23-resource-management-amendment-act-2003.md#DLM196391) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Schedule 1 clause 8D(1)(a): replaced, on 1 August 2003, by [section 92(2)](../2003/23-resource-management-amendment-act-2003.md#DLM196391) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Schedule 1 clause 8D(1)(b): replaced, on 1 August 2003, by [section 92(2)](../2003/23-resource-management-amendment-act-2003.md#DLM196391) of the Resource Management Amendment Act 2003 (2003 No 23).
 
 </details>
 
@@ -21337,7 +21337,7 @@ Where submissions are made but no person indicates they wish to be heard, or the
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 9: substituted, on 7 July 1993, by [section 213](../1993/65-resource-management-amendment-act-1993.md#DLM303746) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Schedule 1 clause 9: replaced, on 7 July 1993, by [section 213](../1993/65-resource-management-amendment-act-1993.md#DLM303746) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Schedule 1 clause 9(3): amended, on 1 August 2003, by [section 92(3)](../2003/23-resource-management-amendment-act-2003.md#DLM196391) of the Resource Management Amendment Act 2003 (2003 No 23).
 
 </details>
@@ -21368,7 +21368,7 @@ Where submissions are made but no person indicates they wish to be heard, or the
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 10: substituted, on 1 October 2009, by [section 149(9)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218792) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Schedule 1 clause 10: replaced, on 1 October 2009, by [section 149(9)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218792) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
 
@@ -21391,10 +21391,10 @@ Where submissions are made but no person indicates they wish to be heard, or the
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 11: substituted, on 7 July 1993, by [section 214(1)](../1993/65-resource-management-amendment-act-1993.md#DLM303747) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Schedule 1 clause 11(1): substituted, on 1 October 2009, by [section 149(10)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218792) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Schedule 1 clause 11(2): substituted, on 1 October 2009, by [section 149(10)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218792) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Schedule 1 clause 11(3): added, on 1 August 2003, by [section 92(6)](../2003/23-resource-management-amendment-act-2003.md#DLM196391) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Schedule 1 clause 11: replaced, on 7 July 1993, by [section 214(1)](../1993/65-resource-management-amendment-act-1993.md#DLM303747) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Schedule 1 clause 11(1): replaced, on 1 October 2009, by [section 149(10)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218792) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Schedule 1 clause 11(2): replaced, on 1 October 2009, by [section 149(10)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218792) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Schedule 1 clause 11(3): inserted, on 1 August 2003, by [section 92(6)](../2003/23-resource-management-amendment-act-2003.md#DLM196391) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Schedule 1 clause 11(3): amended, on 1 October 2009, by [section 149(11)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218792) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
@@ -21434,10 +21434,10 @@ Where submissions are made but no person indicates they wish to be heard, or the
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 13(1): amended, on 7 July 1993, by [section 214(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303747) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Schedule 1 clause 13(4): substituted, on 7 July 1993, by [section 214(3)](../1993/65-resource-management-amendment-act-1993.md#DLM303747) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Schedule 1 clause 13(4): replaced, on 7 July 1993, by [section 214(3)](../1993/65-resource-management-amendment-act-1993.md#DLM303747) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Schedule 1 clause 13(4): amended, on 1 August 2003, by [section 92(7)](../2003/23-resource-management-amendment-act-2003.md#DLM196391) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Schedule 1 clause 13(5): repealed, on 7 July 1993, by [section 214(3)](../1993/65-resource-management-amendment-act-1993.md#DLM303747) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Schedule 1 clause 13(6): added, on 1 August 2003, by [section 92(8)](../2003/23-resource-management-amendment-act-2003.md#DLM196391) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Schedule 1 clause 13(6): inserted, on 1 August 2003, by [section 92(8)](../2003/23-resource-management-amendment-act-2003.md#DLM196391) of the Resource Management Amendment Act 2003 (2003 No 23).
 
 </details>
 
@@ -21470,8 +21470,8 @@ Where submissions are made but no person indicates they wish to be heard, or the
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 14: substituted, on 1 August 2003, by [section 92(9)](../2003/23-resource-management-amendment-act-2003.md#DLM196391) of the Resource Management Amendment Act 2003 (2003 No 23).
-- Schedule 1 clause 14(2): substituted, on 1 October 2009, by [section 149(12)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218792) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Schedule 1 clause 14: replaced, on 1 August 2003, by [section 92(9)](../2003/23-resource-management-amendment-act-2003.md#DLM196391) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Schedule 1 clause 14(2): replaced, on 1 October 2009, by [section 149(12)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218792) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Schedule 1 clause 14(2A): inserted, on 1 October 2009, by [section 149(12)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218792) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
@@ -21493,7 +21493,7 @@ Where submissions are made but no person indicates they wish to be heard, or the
 
 - Schedule 1 clause 15 heading: amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Schedule 1 clause 15(1): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Schedule 1 clause 15(2): substituted, on 10 August 2005, by [section 129(1)](../2005/87-resource-management-amendment-act-2005.md#DLM360635) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Schedule 1 clause 15(2): replaced, on 10 August 2005, by [section 129(1)](../2005/87-resource-management-amendment-act-2005.md#DLM360635) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Schedule 1 clause 15(3): amended, on 10 August 2005, by [section 129(1)](../2005/87-resource-management-amendment-act-2005.md#DLM360635) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Schedule 1 clause 15(3): amended, on 1 August 2003, by [section 92(11)](../2003/23-resource-management-amendment-act-2003.md#DLM196391) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Schedule 1 clause 15(3): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
@@ -21514,8 +21514,8 @@ Where submissions are made but no person indicates they wish to be heard, or the
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 16: substituted, on 7 July 1993, by [section 215](../1993/65-resource-management-amendment-act-1993.md#DLM303748) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Schedule 1 clause 16(1): substituted, on 1 October 2009, by [section 149(13)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218792) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Schedule 1 clause 16: replaced, on 7 July 1993, by [section 215](../1993/65-resource-management-amendment-act-1993.md#DLM303748) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Schedule 1 clause 16(1): replaced, on 1 October 2009, by [section 149(13)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218792) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Schedule 1 clause 16(2): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Schedule 1 clause 16(3): repealed, on 1 October 2009, by [section 149(14)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218792) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
@@ -21548,8 +21548,8 @@ Where submissions are made but no person indicates they wish to be heard, or the
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 16B: inserted, on 7 July 1993, by [section 215](../1993/65-resource-management-amendment-act-1993.md#DLM303748) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Schedule 1 clause 16B(2): added, on 2 September 1996, by [section 27](../1996/160-resource-management-amendment-act-1996.md#DLM407486) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Schedule 1 clause 16B(3): added, on 10 August 2005, by [section 129(1)](../2005/87-resource-management-amendment-act-2005.md#DLM360635) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Schedule 1 clause 16B(2): inserted, on 2 September 1996, by [section 27](../1996/160-resource-management-amendment-act-1996.md#DLM407486) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Schedule 1 clause 16B(3): inserted, on 10 August 2005, by [section 129(1)](../2005/87-resource-management-amendment-act-2005.md#DLM360635) of the Resource Management Amendment Act 2005 (2005 No 87).
 
 </details>
 
@@ -21574,7 +21574,7 @@ Where submissions are made but no person indicates they wish to be heard, or the
 - Schedule 1 clause 17(1B): inserted, on 10 August 2005, by [section 129(1)](../2005/87-resource-management-amendment-act-2005.md#DLM360635) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Schedule 1 clause 17(2): amended, on 10 August 2005, by [section 129(1)](../2005/87-resource-management-amendment-act-2005.md#DLM360635) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Schedule 1 clause 17(2): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Schedule 1 clause 17(3): substituted, on 7 July 1993, by [section 216(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303749) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Schedule 1 clause 17(3): replaced, on 7 July 1993, by [section 216(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303749) of the Resource Management Amendment Act 1993 (1993 No 65).
 
 </details>
 
@@ -21593,9 +21593,9 @@ Where submissions are made but no person indicates they wish to be heard, or the
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 18(1): amended, on 7 July 1993, by [section 217(1)](../1993/65-resource-management-amendment-act-1993.md#DLM303750) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Schedule 1 clause 18(2): substituted, on 7 July 1993, by [section 217(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303750) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Schedule 1 clause 18(2): replaced, on 7 July 1993, by [section 217(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303750) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Schedule 1 clause 18(3): amended, on 7 July 1993, by [section 217(3)](../1993/65-resource-management-amendment-act-1993.md#DLM303750) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Schedule 1 clause 18(4): added, on 7 July 1993, by [section 217(4)](../1993/65-resource-management-amendment-act-1993.md#DLM303750) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Schedule 1 clause 18(4): inserted, on 7 July 1993, by [section 217(4)](../1993/65-resource-management-amendment-act-1993.md#DLM303750) of the Resource Management Amendment Act 1993 (1993 No 65).
 
 </details>
 
@@ -21646,8 +21646,8 @@ Where submissions are made but no person indicates they wish to be heard, or the
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 20(1): substituted, on 7 July 1993, by [section 219](../1993/65-resource-management-amendment-act-1993.md#DLM303752) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Schedule 1 clause 20(2): substituted, on 7 July 1993, by [section 219](../1993/65-resource-management-amendment-act-1993.md#DLM303752) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Schedule 1 clause 20(1): replaced, on 7 July 1993, by [section 219](../1993/65-resource-management-amendment-act-1993.md#DLM303752) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Schedule 1 clause 20(2): replaced, on 7 July 1993, by [section 219](../1993/65-resource-management-amendment-act-1993.md#DLM303752) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Schedule 1 clause 20(3): repealed, on 7 July 1993, by [section 219](../1993/65-resource-management-amendment-act-1993.md#DLM303752) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Schedule 1 clause 20(4)(b): repealed, on 1 October 2009, by [section 149(15)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218792) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Schedule 1 clause 20(4)(f): amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
@@ -21675,7 +21675,7 @@ A local authority may amend, without using the process in this schedule, an oper
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 Part 2: substituted, on 7 July 1993, by [section 220](../1993/65-resource-management-amendment-act-1993.md#DLM303753) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Schedule 1 Part 2: replaced, on 7 July 1993, by [section 220](../1993/65-resource-management-amendment-act-1993.md#DLM303753) of the Resource Management Amendment Act 1993 (1993 No 65).
 
 </details>
 
@@ -21693,7 +21693,7 @@ A local authority may amend, without using the process in this schedule, an oper
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 21: substituted, on 7 July 1993, by [section 220](../1993/65-resource-management-amendment-act-1993.md#DLM303753) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Schedule 1 clause 21: replaced, on 7 July 1993, by [section 220](../1993/65-resource-management-amendment-act-1993.md#DLM303753) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Schedule 1 clause 21(3): amended, on 10 August 2005, by [section 129(1)](../2005/87-resource-management-amendment-act-2005.md#DLM360635) of the Resource Management Amendment Act 2005 (2005 No 87).
 
 </details>
@@ -21708,7 +21708,7 @@ A local authority may amend, without using the process in this schedule, an oper
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 22: substituted, on 7 July 1993, by [section 220](../1993/65-resource-management-amendment-act-1993.md#DLM303753) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Schedule 1 clause 22: replaced, on 7 July 1993, by [section 220](../1993/65-resource-management-amendment-act-1993.md#DLM303753) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Schedule 1 clause 22(1): amended, on 1 August 2003, by [section 92(13)](../2003/23-resource-management-amendment-act-2003.md#DLM196391) of the Resource Management Amendment Act 2003 (2003 No 23).
 
 </details>
@@ -21741,10 +21741,10 @@ if such information is appropriate to the scale and significance of the actual o
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 23: substituted, on 7 July 1993, by [section 220](../1993/65-resource-management-amendment-act-1993.md#DLM303753) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Schedule 1 clause 23(4): added, on 10 August 2005, by [section 129(1)](../2005/87-resource-management-amendment-act-2005.md#DLM360635) of the Resource Management Amendment Act 2005 (2005 No 87).
-- Schedule 1 clause 23(5): added, on 10 August 2005, by [section 129(1)](../2005/87-resource-management-amendment-act-2005.md#DLM360635) of the Resource Management Amendment Act 2005 (2005 No 87).
-- Schedule 1 clause 23(6): added, on 10 August 2005, by [section 129(1)](../2005/87-resource-management-amendment-act-2005.md#DLM360635) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Schedule 1 clause 23: replaced, on 7 July 1993, by [section 220](../1993/65-resource-management-amendment-act-1993.md#DLM303753) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Schedule 1 clause 23(4): inserted, on 10 August 2005, by [section 129(1)](../2005/87-resource-management-amendment-act-2005.md#DLM360635) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Schedule 1 clause 23(5): inserted, on 10 August 2005, by [section 129(1)](../2005/87-resource-management-amendment-act-2005.md#DLM360635) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Schedule 1 clause 23(6): inserted, on 10 August 2005, by [section 129(1)](../2005/87-resource-management-amendment-act-2005.md#DLM360635) of the Resource Management Amendment Act 2005 (2005 No 87).
 
 </details>
 
@@ -21756,7 +21756,7 @@ As a result of further or additional information, commissioned reports, or other
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 24: substituted, on 7 July 1993, by [section 220](../1993/65-resource-management-amendment-act-1993.md#DLM303753) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Schedule 1 clause 24: replaced, on 7 July 1993, by [section 220](../1993/65-resource-management-amendment-act-1993.md#DLM303753) of the Resource Management Amendment Act 1993 (1993 No 65).
 
 </details>
 
@@ -21798,11 +21798,11 @@ whichever is the latest, decide under which of subclauses (2), (3), and (4), or 
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 25: substituted, on 7 July 1993, by [section 220](../1993/65-resource-management-amendment-act-1993.md#DLM303753) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Schedule 1 clause 25(2): substituted, on 17 December 1997, by [section 72](../1997/104-resource-management-amendment-act-1997.md#DLM421787) of the Resource Management Amendment Act 1997 (1997 No 104).
+- Schedule 1 clause 25: replaced, on 7 July 1993, by [section 220](../1993/65-resource-management-amendment-act-1993.md#DLM303753) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Schedule 1 clause 25(2): replaced, on 17 December 1997, by [section 72](../1997/104-resource-management-amendment-act-1997.md#DLM421787) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Schedule 1 clause 25(2)(a)(iii): amended, on 1 October 2009, by [section 149(16)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218792) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Schedule 1 clause 25(2A): inserted, on 1 October 2009, by [section 149(17)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218792) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Schedule 1 clause 25(4)(b): substituted, on 1 October 2011, by [section 60](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959941) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Schedule 1 clause 25(4)(b): replaced, on 1 October 2011, by [section 60](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959941) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
 
@@ -21819,7 +21819,7 @@ Where a local authority accepts the request or part of the request under [clause
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 26: substituted, on 7 July 1993, by [section 220](../1993/65-resource-management-amendment-act-1993.md#DLM303753) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Schedule 1 clause 26: replaced, on 7 July 1993, by [section 220](../1993/65-resource-management-amendment-act-1993.md#DLM303753) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Schedule 1 clause 26(b)(i): amended, on 17 December 1997, by [section 73](../1997/104-resource-management-amendment-act-1997.md#DLM421788) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Schedule 1 clause 26(b)(ii): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 
@@ -21842,8 +21842,8 @@ Where a local authority accepts the request or part of the request under [clause
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 27: substituted, on 7 July 1993, by [section 220](../1993/65-resource-management-amendment-act-1993.md#DLM303753) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Schedule 1 clause 27(1): substituted, on 10 August 2005, by [section 129(1)](../2005/87-resource-management-amendment-act-2005.md#DLM360635) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Schedule 1 clause 27: replaced, on 7 July 1993, by [section 220](../1993/65-resource-management-amendment-act-1993.md#DLM303753) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Schedule 1 clause 27(1): replaced, on 10 August 2005, by [section 129(1)](../2005/87-resource-management-amendment-act-2005.md#DLM360635) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Schedule 1 clause 27(1A): inserted, on 10 August 2005, by [section 129(1)](../2005/87-resource-management-amendment-act-2005.md#DLM360635) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Schedule 1 clause 27(2): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 
@@ -21867,7 +21867,7 @@ Where a local authority accepts the request or part of the request under [clause
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 28: substituted, on 7 July 1993, by [section 220](../1993/65-resource-management-amendment-act-1993.md#DLM303753) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Schedule 1 clause 28: replaced, on 7 July 1993, by [section 220](../1993/65-resource-management-amendment-act-1993.md#DLM303753) of the Resource Management Amendment Act 1993 (1993 No 65).
 
 </details>
 
@@ -21902,7 +21902,7 @@ Where a local authority accepts the request or part of the request under [clause
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 29: added, on 7 July 1993, by [section 220](../1993/65-resource-management-amendment-act-1993.md#DLM303753) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Schedule 1 clause 29: inserted, on 7 July 1993, by [section 220](../1993/65-resource-management-amendment-act-1993.md#DLM303753) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Schedule 1 clause 29(1): amended, on 1 October 2009, by [section 149(18)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218792) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Schedule 1 clause 29(1A): inserted, on 1 October 2009, by [section 149(19)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218792) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Schedule 1 clause 29(1B): inserted, on 1 October 2009, by [section 149(19)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218792) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
@@ -21921,7 +21921,7 @@ Where a local authority accepts the request or part of the request under [clause
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 Part 3: added, on 10 August 2005, by [section 129(1)](../2005/87-resource-management-amendment-act-2005.md#DLM360635) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Schedule 1 Part 3: inserted, on 10 August 2005, by [section 129(1)](../2005/87-resource-management-amendment-act-2005.md#DLM360635) of the Resource Management Amendment Act 2005 (2005 No 87).
 
 </details>
 
@@ -21944,7 +21944,7 @@ Where a local authority accepts the request or part of the request under [clause
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 30: added, on 10 August 2005, by [section 129(1)](../2005/87-resource-management-amendment-act-2005.md#DLM360635) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Schedule 1 clause 30: inserted, on 10 August 2005, by [section 129(1)](../2005/87-resource-management-amendment-act-2005.md#DLM360635) of the Resource Management Amendment Act 2005 (2005 No 87).
 
 </details>
 
@@ -21959,7 +21959,7 @@ An amendment to, or replacement of, material incorporated by reference in a plan
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 31: added, on 10 August 2005, by [section 129(1)](../2005/87-resource-management-amendment-act-2005.md#DLM360635) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Schedule 1 clause 31: inserted, on 10 August 2005, by [section 129(1)](../2005/87-resource-management-amendment-act-2005.md#DLM360635) of the Resource Management Amendment Act 2005 (2005 No 87).
 
 </details>
 
@@ -21976,7 +21976,7 @@ An amendment to, or replacement of, material incorporated by reference in a plan
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 32: added, on 10 August 2005, by [section 129(1)](../2005/87-resource-management-amendment-act-2005.md#DLM360635) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Schedule 1 clause 32: inserted, on 10 August 2005, by [section 129(1)](../2005/87-resource-management-amendment-act-2005.md#DLM360635) of the Resource Management Amendment Act 2005 (2005 No 87).
 
 </details>
 
@@ -21991,7 +21991,7 @@ Material incorporated by reference in a plan or proposed plan that expires or th
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 33: added, on 10 August 2005, by [section 129(1)](../2005/87-resource-management-amendment-act-2005.md#DLM360635) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Schedule 1 clause 33: inserted, on 10 August 2005, by [section 129(1)](../2005/87-resource-management-amendment-act-2005.md#DLM360635) of the Resource Management Amendment Act 2005 (2005 No 87).
 
 </details>
 
@@ -22023,7 +22023,7 @@ Material incorporated by reference in a plan or proposed plan that expires or th
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 34: added, on 10 August 2005, by [section 129(1)](../2005/87-resource-management-amendment-act-2005.md#DLM360635) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Schedule 1 clause 34: inserted, on 10 August 2005, by [section 129(1)](../2005/87-resource-management-amendment-act-2005.md#DLM360635) of the Resource Management Amendment Act 2005 (2005 No 87).
 
 </details>
 
@@ -22050,7 +22050,7 @@ Material incorporated by reference in a plan or proposed plan that expires or th
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 35: added, on 10 August 2005, by [section 129(1)](../2005/87-resource-management-amendment-act-2005.md#DLM360635) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Schedule 1 clause 35: inserted, on 10 August 2005, by [section 129(1)](../2005/87-resource-management-amendment-act-2005.md#DLM360635) of the Resource Management Amendment Act 2005 (2005 No 87).
 
 </details>
 
@@ -22344,7 +22344,7 @@ Subject to the provisions of any policy statement or plan, an assessment of effe
 
 - Schedule 4 clause 1: amended, on 1 August 2003, by [section 94(a)](../2003/23-resource-management-amendment-act-2003.md#DLM196394) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Schedule 4 clause 1(c): repealed, on 7 July 1993, by [section 225](../1993/65-resource-management-amendment-act-1993.md#DLM303758) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Schedule 4 clause 1(h): substituted, on 10 August 2005, by [section 129(2)](../2005/87-resource-management-amendment-act-2005.md#DLM360635) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Schedule 4 clause 1(h): replaced, on 10 August 2005, by [section 129(2)](../2005/87-resource-management-amendment-act-2005.md#DLM360635) of the Resource Management Amendment Act 2005 (2005 No 87).
 
 </details>
 
@@ -22371,7 +22371,7 @@ An assessment of effects on the environment for the purposes of [section 88](#DL
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4 clause 1A: substituted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Schedule 4 clause 1A: replaced, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 
 </details>
 
@@ -23254,7 +23254,7 @@ Subject to the provisions of any policy statement or plan, any person preparing 
 
 <details><summary>Amendment history</summary>
 
-- Schedule 10: added, on 7 July 1993, by [section 228](../1993/65-resource-management-amendment-act-1993.md#DLM303762) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Schedule 10: inserted, on 7 July 1993, by [section 228](../1993/65-resource-management-amendment-act-1993.md#DLM303762) of the Resource Management Amendment Act 1993 (1993 No 65).
 
 </details>
 
@@ -23274,7 +23274,7 @@ Subject to the provisions of any policy statement or plan, any person preparing 
 
 <details><summary>Amendment history</summary>
 
-- Schedule 10 clause 1: added, on 7 July 1993, by [section 228](../1993/65-resource-management-amendment-act-1993.md#DLM303762) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Schedule 10 clause 1: inserted, on 7 July 1993, by [section 228](../1993/65-resource-management-amendment-act-1993.md#DLM303762) of the Resource Management Amendment Act 1993 (1993 No 65).
 
 </details>
 
@@ -23295,7 +23295,7 @@ Subject to [sections 232(4)](#DLM237259) and [237B(3)](#DLM237280), every instru
 
 <details><summary>Amendment history</summary>
 
-- Schedule 10 clause 2: added, on 7 July 1993, by [section 228](../1993/65-resource-management-amendment-act-1993.md#DLM303762) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Schedule 10 clause 2: inserted, on 7 July 1993, by [section 228](../1993/65-resource-management-amendment-act-1993.md#DLM303762) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Schedule 10 clause 2(g): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Schedule 10 clause 2(h): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
@@ -23309,7 +23309,7 @@ The instrument or easement may include any fencing requirements, including gates
 
 <details><summary>Amendment history</summary>
 
-- Schedule 10 clause 3: added, on 7 July 1993, by [section 228](../1993/65-resource-management-amendment-act-1993.md#DLM303762) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Schedule 10 clause 3: inserted, on 7 July 1993, by [section 228](../1993/65-resource-management-amendment-act-1993.md#DLM303762) of the Resource Management Amendment Act 1993 (1993 No 65).
 
 </details>
 
@@ -23328,7 +23328,7 @@ subject to any other provisions of the instrument.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 10 clause 4: added, on 7 July 1993, by [section 228](../1993/65-resource-management-amendment-act-1993.md#DLM303762) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Schedule 10 clause 4: inserted, on 7 July 1993, by [section 228](../1993/65-resource-management-amendment-act-1993.md#DLM303762) of the Resource Management Amendment Act 1993 (1993 No 65).
 
 </details>
 
@@ -23340,7 +23340,7 @@ Where an easement for an access strip or an esplanade strip for access purposes 
 
 <details><summary>Amendment history</summary>
 
-- Schedule 10 clause 5: added, on 7 July 1993, by [section 228](../1993/65-resource-management-amendment-act-1993.md#DLM303762) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Schedule 10 clause 5: inserted, on 7 July 1993, by [section 228](../1993/65-resource-management-amendment-act-1993.md#DLM303762) of the Resource Management Amendment Act 1993 (1993 No 65).
 
 </details>
 
@@ -23352,7 +23352,7 @@ Where an esplanade strip is created for public recreational use, the instrument 
 
 <details><summary>Amendment history</summary>
 
-- Schedule 10 clause 6: added, on 7 July 1993, by [section 228](../1993/65-resource-management-amendment-act-1993.md#DLM303762) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Schedule 10 clause 6: inserted, on 7 July 1993, by [section 228](../1993/65-resource-management-amendment-act-1993.md#DLM303762) of the Resource Management Amendment Act 1993 (1993 No 65).
 
 </details>
 
@@ -23366,7 +23366,7 @@ Where an esplanade strip is created for public recreational use, the instrument 
 
 <details><summary>Amendment history</summary>
 
-- Schedule 10 clause 7: added, on 7 July 1993, by [section 228](../1993/65-resource-management-amendment-act-1993.md#DLM303762) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Schedule 10 clause 7: inserted, on 7 July 1993, by [section 228](../1993/65-resource-management-amendment-act-1993.md#DLM303762) of the Resource Management Amendment Act 1993 (1993 No 65).
 
 </details>
 
@@ -23378,7 +23378,7 @@ Where an esplanade strip is created for public recreational use, the instrument 
 
 <details><summary>Amendment history</summary>
 
-- Schedule 11: added, on 1 October 1998, by [section 226](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM430068) of the Ngāi Tahu Claims Settlement Act 1998 (1998 No 97).
+- Schedule 11: inserted, on 1 October 1998, by [section 226](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM430068) of the Ngāi Tahu Claims Settlement Act 1998 (1998 No 97).
 - Schedule 11 heading: amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
@@ -23393,13 +23393,21 @@ Ngāti Apa (North Island) Claims Settlement Act 2010
 
 Ngāti Awa Claims Settlement Act 2005
 
+Ngāti Manawa Claims Settlement Act 2012
+
 Ngāti Mutunga Claims Settlement Act 2006
+
+Ngāti Pāhauwera Treaty Claims Settlement Act 2012
+
+Ngati Porou Claims Settlement Act 2012
 
 Ngati Ruanui Claims Settlement Act 2003
 
 Ngati Tama Claims Settlement Act 2003
 
 Ngāti Tuwharetoa (Bay of Plenty) Claims Settlement Act 2005
+
+Ngāti Whare Claims Settlement Act 2012
 
 Port Nicholson Block (Taranaki Whānui ki Te Upoko o Te Ika) Claims Settlement Act 2009
 
@@ -23415,17 +23423,21 @@ Te Uri o Hau Claims Settlement Act 2002
 
 - Schedule 11 Affiliate Te Arawa Iwi and Hapu Claims Settlement Act 2008: inserted, on 4 June 2009, by [section 48](../2008/98-affiliate-te-arawa-iwi-and-hapu-claims-settlement-act-2008.md#DLM1375785) of the Affiliate Te Arawa Iwi and Hapu Claims Settlement Act 2008 (2008 No 98).
 - Schedule 11 Ngaa Rauru Kiitahi Claims Settlement Act 2005: inserted, on 28 June 2005, by [section 57](../2005/84-ngaa-rauru-kiitahi-claims-settlement-act-2005.md#DLM359653) of the Ngaa Rauru Kiitahi Claims Settlement Act 2005 (2005 No 84).
-- Schedule 11 Ngāti Apa (North Island) Claims Settlement Act 2010: inserted, on 16 December 2010, by [section 41(2)](../2010/129-ngati-apa-north-island-claims-settlement-act-2010.md#DLM2274922) of the Ngāti Apa (North Island) Claims Settlement Act 2010 (2010 No 129).
+- Schedule 11 Ngāti Apa (North Island) Claims Settlement Act 2010: inserted, on 16 December 2010, by [section 41](../2010/129-ngati-apa-north-island-claims-settlement-act-2010.md#DLM2274922) of the Ngāti Apa (North Island) Claims Settlement Act 2010 (2010 No 129).
 - Schedule 11 Ngāti Awa Claims Settlement Act 2005: inserted, on 25 March 2005, by [section 58](../2005/28-ngati-awa-claims-settlement-act-2005.md#DLM339735) of the Ngāti Awa Claims Settlement Act 2005 (2005 No 28).
+- Schedule 11 Ngāti Manawa Claims Settlement Act 2012: inserted, on 6 April 2012, by [section 54](../2012/27-ngati-manawa-claims-settlement-act-2012.md#DLM3277018) of the Ngāti Manawa Claims Settlement Act 2012 (2012 No 27).
 - Schedule 11 Ngāti Mutunga Claims Settlement Act 2006: inserted, on 22 November 2006, by [section 62](../2006/61-ngati-mutunga-claims-settlement-act-2006.md#DLM391771) of the Ngāti Mutunga Claims Settlement Act 2006 (2006 No 61).
+- Schedule 11 Ngāti Pāhauwera Treaty Claims Settlement Act 2012: inserted, on 6 April 2012, by [section 79](../2012/30-ngati-pahauwera-treaty-claims-settlement-act-2012.md#DLM3562785) of the Ngāti Pāhauwera Treaty Claims Settlement Act 2012 (2012 No 30).
+- Schedule 11 Ngati Porou Claims Settlement Act 2012: inserted, on 6 April 2012, by [section 56](../2012/31-ngati-porou-claims-settlement-act-2012.md#DLM3548996) of the Ngati Porou Claims Settlement Act 2012 (2012 No 31).
 - Schedule 11 Ngati Ruanui Claims Settlement Act 2003: inserted, on 6 May 2003, by [section 107](../2003/20-ngati-ruanui-claims-settlement-act-2003.md#DLM193390) of the Ngati Ruanui Claims Settlement Act 2003 (2003 No 20).
 - Schedule 11 Ngati Tama Claims Settlement Act 2003: inserted, on 26 November 2003, by [section 71](../2003/126-ngati-tama-claims-settlement-act-2003.md#DLM234287) of the Ngati Tama Claims Settlement Act 2003 (2003 No 126).
 - Schedule 11 Ngāti Tuwharetoa (Bay of Plenty) Claims Settlement Act 2005: inserted, on 24 May 2005, by [section 63](../2005/72-ngati-tuwharetoa-bay-of-plenty-claims-settlement-act-2005.md#DLM350255) of the Ngāti Tuwharetoa (Bay of Plenty) Claims Settlement Act 2005 (2005 No 72).
-- Schedule 11 Port Nicholson Block (Taranaki Whānui ki Te Upoko o Te Ika) Claims Settlement Act 2009: inserted, on 5 August 2009, by [section 36(2)](../2009/26-port-nicholson-block-taranaki-whanui-ki-te-upoko-o-te-ika-claims-settlement-act.md#DLM1525909) of the Port Nicholson Block (Taranaki Whānui ki Te Upoko o Te Ika) Claims Settlement Act 2009 (2009 No 26).
-- Schedule 11 Pouakani Claims Settlement Act 2000: added, on 1 March 2001, by [section 51](../2000/90-pouakani-claims-settlement-act-2000.md#DLM80024) of the Pouakani Claims Settlement Act 2000 (2000 No 90).
+- Schedule 11 Ngāti Whare Claims Settlement Act 2012: inserted, on 6 April 2012, by [section 62](../2012/28-ngati-whare-claims-settlement-act-2012.md#DLM4340130) of the Ngāti Whare Claims Settlement Act 2012 (2012 No 28).
+- Schedule 11 Port Nicholson Block (Taranaki Whānui ki Te Upoko o Te Ika) Claims Settlement Act 2009: inserted, on 5 August 2009, by [section 36](../2009/26-port-nicholson-block-taranaki-whanui-ki-te-upoko-o-te-ika-claims-settlement-act.md#DLM1525909) of the Port Nicholson Block (Taranaki Whānui ki Te Upoko o Te Ika) Claims Settlement Act 2009 (2009 No 26).
+- Schedule 11 Pouakani Claims Settlement Act 2000: inserted, on 1 March 2001, by [section 51](../2000/90-pouakani-claims-settlement-act-2000.md#DLM80024) of the Pouakani Claims Settlement Act 2000 (2000 No 90).
 - Schedule 11 Te Arawa Lakes Settlement Act 2006: inserted, on 26 September 2006, by [section 70](../2006/43-te-arawa-lakes-settlement-act-2006.md#DLM381993) of the Te Arawa Lakes Settlement Act 2006 (2006 No 43).
 - Schedule 11 Te Roroa Claims Settlement Act 2008: inserted, on 30 September 2008, by [section 81](../2008/100-te-roroa-claims-settlement-act-2008.md#DLM1132566) of the Te Roroa Claims Settlement Act 2008 (2008 No 100).
-- Schedule 11 Te Uri o Hau Claims Settlement Act 2002: added, on 18 October 2002, by [section 74](../2000/90-pouakani-claims-settlement-act-2000.md#DLM80024) of Te Uri o Hau Claims Settlement Act 2002 (2002 No 36).
+- Schedule 11 Te Uri o Hau Claims Settlement Act 2002: inserted, on 18 October 2002, by [section 74](../2000/90-pouakani-claims-settlement-act-2000.md#DLM80024) of Te Uri o Hau Claims Settlement Act 2002 (2002 No 36).
 
 </details>
 
@@ -23647,468 +23659,6 @@ see section 2
 
 If an activity that involves an occupation of land in, or the removal of sand, shingle, shell, or other natural material from, the public foreshore and seabed is being carried out without an authorisation granted by the relevant local authority, as the land owner, section 12(2) of the principal Act does not apply until 1 January 2008.
 
-**Aquaculture Reform (Repeals and Transitional Provisions) Act 2004**
-
-2004-12-21
-
-see section 2
-
-<a id="DLM2614832"></a>
-
-#### 1 Title
-
-This Act is the [Aquaculture Reform (Repeals and Transitional Provisions) Act 2004](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM324737).
-
-<a id="DLM2614833"></a>
-
-#### 2 Commencement
-
-(1) Section 33 comes into force on a date to be appointed by the Governor-General by Order in Council.
-
-(2) The rest of this Act come into force on 1 January 2005.
-
-### Transitional provisions relating to end of moratorium under Resource Management Act 1991
-
-<a id="DLM2614836"></a>
-
-#### 34 Resource Management Act 1991 called principal Act in sections 35 to 54
-
-In sections 35 to 54, the Resource Management Act 1991 is called “the principal Act”.
-
-### Interim aquaculture management areas
-
-<a id="DLM2614838"></a>
-
-#### 35 Interpretation
-
-In sections 36 to 54,—
-
-**aquaculture decision** means a determination or reservation
-
-**chief executive** means the chief executive of the Ministry of Fisheries
-
-**determination**, in relation to an interim aquaculture management area, means a decision by the chief executive that he or she is satisfied that the interim aquaculture management area will not have an undue adverse effect on fishing or on the sustainability of fisheries resources
-
-**interim aquaculture management area**—
-
-- (a) means a coastal marine area described in an Order in Council made under section 150C of the principal Act or section 36 of this Act; but
-- (b) does not include a coastal marine area described in paragraph (a) if the area is an aquaculture management area under section 44 of this Act
-
-**reservation**, in relation to an interim aquaculture management area, means a decision by the chief executive that he or she is not satisfied that the interim aquaculture management area will not have an undue adverse effect on fishing or on the sustainability of fisheries resources.
-
-<a id="DLM2614849"></a>
-
-#### 36 Interim aquaculture management areas declared by Order in Council
-
-(1) The Governor-General may, by Order in Council made on the recommendation of the Minister of Conservation, declare a coastal marine area described in the order to be an interim aquaculture management area.
-
-(2) The Minister must not make a recommendation unless—
-
-- (a) the regional council concerned has requested the Minister to make the recommendation; and
-- (b) a regional coastal plan or proposed regional coastal plan—
-  - (i) has, before the commencement of this Act, been notified under clause 5 of Schedule 1 of the principal Act; and
-  - (ii) applies to the coastal marine area to be described in the Order in Council; and
-- (c) the Minister is satisfied that he or she has received adequate information to base a recommendation on; and
-- (d) the Minister is satisfied that—
-  - (i) the regional coastal plan or the proposed regional coastal plan provides for aquaculture activities as a controlled or restricted discretionary or discretionary or non-complying activity in the area that the request relates to; and
-  - (ii) the provisions of the plan or proposed plan adequately address the adverse effects (including cumulative effects) on the environment (other than fisheries resources) of the occupation of a coastal area and of aquaculture activities.
-
-(3) The Minister must make a recommendation under subsection (1) within 3 months after receiving a request if the Minister is not prevented by subsection (2) from making the recommendation.
-
-(4) For the purposes of subsection (3), section 37 of the principal Act applies, with all necessary modifications, as if the Minister were acting as a consent authority.
-
-<a id="DLM2614850"></a>
-
-#### 37 Application for aquaculture decision in relation to interim aquaculture management area
-
-(1) A regional council may request the chief executive to make an aquaculture decision in relation to an interim aquaculture management area.
-
-(2) However, a regional council must not make a request in relation to an area to which section 39(a), (b), or (c) applies.
-
-<a id="DLM2614851"></a>
-
-#### 38 Chief executive to make aquaculture decision
-
-(1) Within 6 months after receiving a request for an aquaculture decision under section 37, the chief executive must—
-
-- (a) make a determination; or
-- (b) make a reservation; or
-- (c) make 1 or more determinations or reservations or both in relation to different parts of the area.
-
-(2) The chief executive may request the regional council that requested the aquaculture decision and any person whose interests may be affected to provide him or her with further information about the effects that the interim aquaculture management area would have on access to or displacement of fishing or the sustainability of fisheries resources.
-
-(3) For the purposes of subsection (1), the period beginning on the day when a request for further information is made and ending on the day when the information is provided is excluded from the 6-month period referred to in subsection (1).
-
-(4) Before making an aquaculture decision, the chief executive must—
-
-- (a) consult the persons and organisations that the chief executive considers represent the classes of persons having a customary, commercial, or recreational fishing interest in the interim aquaculture management area; and
-- (b) consider any submissions made by those persons and organisations.
-
-<a id="DLM2614852"></a>
-
-#### 39 Aquaculture decisions must not be made in relation to certain areas
-
-(1) The chief executive must not make an aquaculture decision if the decision would apply to an area for which—
-
-- (a) a coastal permit under the principal Act authorises occupation for the purposes of an aquaculture activity; or
-- (b) a deemed coastal permit under section 10 or section 20 or section 21 is in force; or
-- (c) an application for a coastal permit under the principal Act to occupy a coastal marine area for the purpose of an aquaculture activity has been made but not determined.
-
-(2) However, subsection (1)(c) does not apply to the following applications:
-
-- (a) applications to which section 150B(2) of the principal Act applies:
-- (b) applications made in the period beginning on 1 January 2005 and ending with the close of 9 May 2006.
-
-<details><summary>Amendment history</summary>
-
-- Section 39(1)(c): amended, on 28 September 2008, by [section 4(1)](../2008/92-aquaculture-reform-repeals-and-transitional-provisions-amendment-act-2008.md#DLM1441815) of the Aquaculture Reform (Repeals and Transitional Provisions) Amendment Act 2008 (2008 No 92).
-- Section 39(2): added, on 28 September 2008, by [section 4(2)](../2008/92-aquaculture-reform-repeals-and-transitional-provisions-amendment-act-2008.md#DLM1441815) of the Aquaculture Reform (Repeals and Transitional Provisions) Amendment Act 2008 (2008 No 92).
-
-</details>
-
-<a id="DLM2614855"></a>
-
-#### 40 Matters to be considered by chief executive
-
-In deciding whether to make a determination or reservation, the chief executive must have regard only to the following matters:
-
-- (a) the effect of the interim aquaculture management area on—
-  - (i) the biological diversity of the aquatic environment:
-  - (ii) the productivity and biological abundance of fisheries resources:
-  - (iii) habitats of known significance for fisheries management:
-- (b) the location of the interim aquaculture management area in relation to areas in which fishing is carried out:
-- (c) the effect of the interim aquaculture management area on fishing of any fishery, including the proportion of any fishery likely to become affected:
-- (d) the degree to which aquaculture activities within the interim aquaculture management area will lead to the exclusion of fishing:
-- (e) the extent to which fishing for a species in the interim aquaculture management area can be carried out in other areas:
-- (f) the extent to which the interim aquaculture management area will increase the cost of fishing:
-- (g) the cumulative effect on fishing of any previous aquaculture activities.
-
-<a id="DLM2614856"></a>
-
-#### 41 Requirements for aquaculture decision
-
-(1) An aquaculture decision must—
-
-- (a) be in writing; and
-- (b) define the areas that are subject to the decision; and
-- (c) provide reasons for the decision; and
-- (d) if the decision is a determination based on a rule in a regional coastal plan or proposed regional coastal plan that relates to the character, intensity, or scale of occupation of the interim aquaculture management area by aquaculture activities,—
-  - (i) specify the rule; and
-  - (ii) state that the rule may not be revoked or amended until the chief executive makes a further aquaculture decision in relation to the area affected by the revocation or amendment; and
-- (e) be notified to the regional council.
-
-(2) If the chief executive makes a reservation, the reservation must also include—
-
-- (a) whether the reservation relates to customary, recreational, or commercial fishing or a combination of them; and
-- (b) if the reservation relates only to commercial fishing, the stocks and areas concerned, specifying any stocks subject to the quota management system, any stocks or species specified in Schedules 4C and 4D, and any stocks for species not subject to the quota management system; and
-- (c) any other matters required by regulations to be included.
-
-(3) The chief executive must—
-
-- (a) publicly notify the fact that he or she has made a determination or reservation; and
-- (b) in the notice published for that purpose, include—
-  - (i) the information specified in subsections (1) and (2); and
-  - (ii) information about where a copy of the determination or reservation can be obtained.
-
-<a id="DLM2614857"></a>
-
-#### 42 Appeal against aquaculture decision
-
-(1) The following persons may appeal to the High Court against an aquaculture decision:
-
-- (a) the regional council that requested the aquaculture decision:
-- (b) any person consulted or who ought to have been consulted under section 38(4):
-- (c) any person who has an interest in the decision greater than the public generally.
-
-(2) An appeal must be filed within 3 months after public notification of the aquaculture decision.
-
-(3) The High Court may confirm or modify the aquaculture decision appealed against or substitute a different aquaculture decision.
-
-<a id="DLM2614858"></a>
-
-#### 43 Judicial review of aquaculture decision
-
-Any person wishing to seek, under Part 1 of the Judicature Amendment Act 1972, judicial review of an aquaculture decision must do so within 3 months after the public notification of the decision.
-
-<a id="DLM2614859"></a>
-
-#### 44 Interim aquaculture management area becomes aquaculture management area following aquaculture decision
-
-(1) If the chief executive makes an aquaculture decision under section 38, the regional council must amend the regional coastal plan and any proposed regional coastal plan as follows:
-
-- (a) in the case of a determination, by noting on the plan the details of the determination:
-- (b) in the case of a reservation,—
-  - (i) by noting on the plan the details of the reservation; and
-  - (ii) if the reservation relates to the sustainability of fisheries resources or effects on customary or recreational fishing, by deleting from the plan the area or areas that the reservation relates to.
-
-(2) However, if, when the aquaculture decision is made under section 38, an interim aquaculture management area is in a regional coastal plan, the regional council must comply with sections 9 to 12 of the Maori Commercial Aquaculture Claims Settlement Act 2004 before it complies with subsection (1).
-
-(3) Schedules 1 and 1A and of the principal Act do not apply to an amendment made under subsection (1).
-
-(4) On and from the date on which the regional council complies with subsection (1), the interim aquaculture management area becomes an aquaculture management area.
-
-### Deemed aquaculture management areas
-
-<a id="DLM2614861"></a>
-
-#### 45 Existing coastal permits deemed to be aquaculture management areas
-
-(1) This section applies—
-
-- (a) to a coastal permit—
-  - (i) that has been deemed to be a coastal permit under any of sections 10, 20, or 21; but
-  - (ii) only to the extent contemplated by section 28; and
-- (b) subject to section 53.
-
-(2) This section does not apply in respect of any space identified in a regional coastal plan or proposed regional coastal plan at the commencement of this Act as space in which aquaculture activities authorised by the coastal permit are prohibited.
-
-(3) The area to which a coastal permit that this section applies to is deemed to be an aquaculture management area for the purposes of the principal Act and, if the relevant plan is not operative, the relevant plan must be treated as if it were operative.
-
-(4) The deemed aquaculture management area is subject to the provisions of the regional coastal plan or proposed regional coastal plan that apply to the area.
-
-(5) An area that is deemed to be an aquaculture management area by this section ceases to be an aquaculture management area if a plan that applies to the area becomes operative after the commencement of this Act and does not provide for the area to continue to be an aquaculture management area.
-
-### Existing applications and coastal permits
-
-<a id="DLM2614863"></a>
-
-#### 46 Pending applications where moratorium ends before 31 December 2004
-
-(1) This section applies to an application—
-
-- (a) that section 150B(2) of the principal Act applies to; but
-- (b) only to the extent that it relates to an area that an Order in Council made under section 150C(1) of the principal Act applies to.
-
-(2) At the end of the moratorium, a consent authority must—
-
-- (a) resume processing an application; and
-- (b) process and determine the application under rules in the regional coastal plan, and in any proposed regional coastal plan, as at the end of the moratorium.
-
-(3) For the purposes of subsection (1), rules in a proposed regional coastal plan include any rule prohibiting an activity if the plan has been notified under clause 5 of Schedule 1 of the principal Act.
-
-(4) Subsection (3) applies subject to section 20 of the principal Act.
-
-<a id="DLM2614864"></a>
-
-#### 47 Pending applications where moratorium ends on close of 31 December 2004
-
-(1) This section applies to an application—
-
-- (a) that section 150B(2) of the principal Act applies to; but
-- (b) only to the extent that it relates to an area for which the moratorium expires on the close of 31 December 2004.
-
-(2) After the end of the moratorium, a consent authority must resume processing an application; but only if and to the extent that the application relates to a regional coastal plan that provides for an aquaculture management area and the application relates to the aquaculture management area.
-
-(3) An application referred to in subsection (2) must be processed and determined under the rules in the regional coastal plan and any proposed regional coastal plan at the time the consent authority resumes processing the application.
-
-(4) However, a consent authority must not grant a coastal permit to occupy space for aquaculture activities in an aquaculture management area that is subject to a reservation relating to commercial fishing, except to a person specified in a notice given by the chief executive under section 186ZK of the Fisheries Act 1996 as the holder of an aquaculture agreement under that Act.
-
-(5) An application is deemed to be cancelled on and from the date on which a proposed regional coastal plan is notified under clause 5 of Schedule 1 of the principal Act after the commencement of this Act if and to the extent that the application relates to an area covered by the plan and the plan provides for aquaculture management areas, but it does not include the area that the application relates to.
-
-(6) An application is deemed to be cancelled on and from 31 December 2014 to the extent that, by that date,—
-
-- (a) no proposed regional coastal plan covering the area that the application relates to has been notified under clause 5 of Schedule 1 of the principal Act; or
-- (b) a proposed regional coastal plan covering the area that the application relates to has been notified under clause 5 of Schedule 1 of the principal Act, but the plan contains no aquaculture management areas.
-
-(7) This section—
-
-- (a) prevails over Part 7 of the principal Act; but
-- (b) applies subject to the Maori Commercial Aquaculture Claims Settlement Act 2004.
-
-(8) In this section, **aquaculture management area** does not include an area that is deemed to be an aquaculture management area under section 45.
-
-<a id="DLM2614866"></a>
-
-#### 48 Certain coastal permits granted during moratorium not to be exercised until end of moratorium
-
-(1) This section applies to a coastal permit if—
-
-- (a) the application for the permit was notified during the moratorium but before the commencement of the Resource Management (Aquaculture Moratorium) Amendment Act 2002; or
-- (b) the consent authority decided, during the moratorium but before the commencement of the Resource Management (Aquaculture Moratorium) Amendment Act 2002, not to notify the application for the permit.
-
-(2) However, this section does not apply to a coastal permit for aquaculture activities that relates to a coastal marine area that, immediately before the moratorium, was subject to—
-
-- (a) a coastal permit; or
-- (b) a marine farming lease or licence under the Marine Farming Act 1971.
-
-(3) No person may do anything under a coastal permit until the moratorium has expired in relation to the area that the permit relates to.
-
-(4) At the end of the moratorium, a regional council may—
-
-- (a) review the conditions in a coastal permit; and
-- (b) amend the conditions so that they comply with the rules in the regional coastal plan and any proposed regional coastal plan that apply at the end of the moratorium.
-
-(5) If a coastal permit relates to a restricted coastal activity, section 119A of the principal Act applies in relation to the amendment of conditions under subsection (4)(b).
-
-(6) At the end of the moratorium,—
-
-- (a) no person may carry on any aquaculture activities under a coastal permit in any area in which aquaculture is prohibited; and
-- (b) the coastal permit ceases to have any effect and is deemed to be cancelled.
-
-(7) For the purposes of section 125 of the principal Act, the commencement date of a coastal permit is the later of—
-
-- (a) the day after the date on which the moratorium ceases to apply to the coastal permit; or
-- (b) the day after the date on which the regional council notifies the holder of the permit of the result of a review under subsection (4).
-
-(8) Sections 357 and 358 of the principal Act apply to a decision by a regional council to amend conditions under subsection (4).
-
-<a id="DLM2614867"></a>
-
-#### 49 Preferential right for deemed permit holder to apply for coastal permit for occupation
-
-(1) Subsection (2) applies if—
-
-- (a) a person holds a lease or licence that is deemed to be a coastal permit by section 10; and
-- (b) the deemed coastal permit relates to an area in an aquaculture management area; and
-- (c) the person is giving effect to the deemed coastal permit.
-
-(2) No person, other than the permit holder, may apply for a coastal permit to occupy the area that the deemed coastal permit relates to.
-
-(3) However, subsection (2) does not apply if—
-
-- (a) the permit holder consents in writing to the application; or
-- (b) the coastal permit has expired and—
-  - (i) the holder of the permit has not applied for a new coastal permit to occupy the same area to undertake an aquaculture activity; or
-  - (ii) the holder of the permit has applied for a new coastal permit for the same area and the application has been refused and all appeals against the refusal have been withdrawn or dismissed; or
-- (c) the coastal permit has lapsed under section 125 of the principal Act; or
-- (d) the coastal permit has been cancelled under section 126 of the principal Act; or
-- (e) the coastal permit has been surrendered under section 138 of the principal Act.
-
-(4) This section does not limit or affect section 124 of the principal Act.
-
-### Pre-moratorium and pre-commencement applications for coastal permits
-
-<a id="DLM2614869"></a>
-
-#### 50 Pre-moratorium and pre-commencement applications for coastal permits not subject to moratorium
-
-(1) Subsection (2) applies to an application for a coastal permit under the principal Act to occupy a coastal marine area for aquaculture activities if the application—
-
-- (a) was made before the commencement of this Act; and
-- (b) is not subject to section 150B(2) of the principal Act; and
-- (c) has not been determined or withdrawn before the commencement of this Act.
-
-(2) An application to which this subsection applies must be determined under the principal Act as if the Resource Management Amendment Act (No 2) 2004 had not been passed.
-
-(3) A person who has made an application that subsection (2) applies to may apply, or continue with an application, for a marine farming permit under section 67J of the Fisheries Act 1983 or a spat catching permit under section 67Q(2) of that Act if the application under that Act relates to all or part of the area, and 1 or more of the species of fish, aquatic life, or seaweed, that the application that subsection (2) applies to relates to.
-
-(4) An application under subsection (3) lapses if the application to which subsection (2) applies is—
-
-- (a) withdrawn; or
-- (b) declined and any appeal in relation to the declined application has been unsuccessful or withdrawn.
-
-(5) If an application that subsection (2) applies to is granted, the application under subsection (3) must be determined under the Fisheries Act 1983 as if this Act had not been passed.
-
-(6) If the application is for a marine farming permit and the application is granted, section 20 applies to the permit as if every reference in that section to the commencement of this Act were a reference to the date on which the application was granted.
-
-(7) If the application is for a spat catching permit and the application is granted, section 21 applies to the permit as if every reference in that section to the commencement of this Act were a reference to the date on which the application was granted.
-
-<a id="DLM2614870"></a>
-
-#### 51 Regional council must request aquaculture decision if application for coastal permit declined or withdrawn
-
-(1) This section applies to—
-
-- (a) an application for a coastal permit to occupy a coastal marine area for aquaculture activities if the application—
-  - (i) is made before the commencement of this Act; and
-  - (ii) is not subject to section 150B(2) of the principal Act; and
-  - (iii) relates to part of an interim aquaculture management area; and
-  - (iv) has been declined or withdrawn:
-- (b) a coastal permit if—
-  - (i) it was granted under an application to which paragraph (a)(i) to (iii) applies; and
-  - (ii) no marine farming permit or spat catching permit has been issued in relation to the coastal permit; and
-  - (iii) the coastal permit—
-    - (A) lapses under section 125 of the principal Act; or
-    - (B) expires and the holder of the permit is not entitled under section 124 of the principal Act to continue to operate under the coastal permit; or
-    - (C) is cancelled under section 126 of the principal Act; or
-    - (D) is surrendered under section 138 of the principal Act.
-
-(2) The regional council to which the application was made or which granted the coastal permit must request an aquaculture decision for the part of the interim aquaculture management area concerned.
-
-(3) Sections 38 to 44 apply to the request.
-
-<details><summary>Amendment history</summary>
-
-- Section 51(1)(a)(iii): amended, on 28 September 2008, by [section 5(1)](../2008/92-aquaculture-reform-repeals-and-transitional-provisions-amendment-act-2008.md#DLM1441816) of the Aquaculture Reform (Repeals and Transitional Provisions) Amendment Act 2008 (2008 No 92).
-- Section 51(2): amended, on 28 September 2008, by [section 5(2)(a)](../2008/92-aquaculture-reform-repeals-and-transitional-provisions-amendment-act-2008.md#DLM1441816) of the Aquaculture Reform (Repeals and Transitional Provisions) Amendment Act 2008 (2008 No 92).
-- Section 51(2): amended, on 28 September 2008, by [section 5(2)(b)](../2008/92-aquaculture-reform-repeals-and-transitional-provisions-amendment-act-2008.md#DLM1441816) of the Aquaculture Reform (Repeals and Transitional Provisions) Amendment Act 2008 (2008 No 92).
-- Section 51(3): substituted, on 28 September 2008, by [section 5(3)](../2008/92-aquaculture-reform-repeals-and-transitional-provisions-amendment-act-2008.md#DLM1441816) of the Aquaculture Reform (Repeals and Transitional Provisions) Amendment Act 2008 (2008 No 92).
-
-</details>
-
-<a id="DLM2614875"></a>
-
-#### 52 Areas excluded from interim aquaculture management area
-
-(1) This section applies to an application for—
-
-- (a) a marine farming permit under section 67J of the Fisheries Act 1983:
-- (b) a spat catching permit under section 67Q(2) of the Fisheries Act 1983.
-
-(2) If the chief executive of the Ministry of Fisheries has declined an application to which this section applies, whether before or after the commencement of this Act, the regional council must delete from an interim aquaculture management area any area to which the application applies.
-
-(3) If the chief executive of the Ministry of Fisheries has granted an application to which this section applies, whether before or after the commencement of this Act, the area to which the application relates is to be treated as if the chief executive had made a determination under section 38 of this Act in relation to it and section 44 applies accordingly.
-
-<details><summary>Amendment history</summary>
-
-- Section 52 heading: amended, on 28 September 2008, by [section 6(1)](../2008/92-aquaculture-reform-repeals-and-transitional-provisions-amendment-act-2008.md#DLM1441817) of the Aquaculture Reform (Repeals and Transitional Provisions) Amendment Act 2008 (2008 No 92).
-- Section 52(2): substituted, on 28 September 2008, by [section 6(2)](../2008/92-aquaculture-reform-repeals-and-transitional-provisions-amendment-act-2008.md#DLM1441817) of the Aquaculture Reform (Repeals and Transitional Provisions) Amendment Act 2008 (2008 No 92).
-- Section 52(3): substituted, on 28 September 2008, by [section 6(2)](../2008/92-aquaculture-reform-repeals-and-transitional-provisions-amendment-act-2008.md#DLM1441817) of the Aquaculture Reform (Repeals and Transitional Provisions) Amendment Act 2008 (2008 No 92).
-
-</details>
-
-### Review of off-site farms
-
-<a id="DLM2614880"></a>
-
-#### 53 Off-site farms
-
-(1) This section applies to a deemed coastal permit under any of sections 10, 20, or 21 for which the actual space is not the authorised space.
-
-(2) The holder of a deemed coastal permit may, within 2 years after the commencement of this Act, apply in writing to the consent authority to amend the permit to reflect the actual space.
-
-(3) An application under this section must include—
-
-- (a) the description, to a standard approved by the consent authority, of the actual space; and
-- (b) the description of the authorised space; and
-- (c) an assessment of the adverse effects on the environment of the activity in the actual space, and of moving the activity to the authorised space (including the effects of moving the activity and the effects of the activity in the authorised space); and
-- (d) the reasons for and against amending the permit to reflect the actual space.
-
-(4) Section 92 of the principal Act applies, with all necessary modifications, to an application under this section as if it were an application for a resource consent.
-
-(5) After considering an application under this section and consulting the chief executive about it, the consent authority must—
-
-- (a) amend the deemed coastal permit as requested by the consent holder; or
-- (b) decline to amend the permit and require the consent holder to move the activity to the authorised space.
-
-(6) Section 120 of the principal Act applies to a decision of the consent authority under subsection (5) as if the decision were a decision on a review of consent conditions.
-
-(7) A deemed coastal permit amended under this section must not authorise the holder of the permit to occupy a space greater than the authorised space.
-
-(8) A consent authority must advise the chief executive of its decision under subsection (5).
-
-(9) As soon as practicable after receiving the advice under subsection (8), the chief executive must amend the fish farmer registration that the advice relates to.
-
-(10) Sections 357(5) to (8) and 358 and of the principal Act apply to a decision of the consent authority under subsection (5).
-
-(11) Section 36 of the principal Act applies to the functions of the consent authority under this section as if an application to amend a deemed coastal permit were an application for resource consent.
-
-(12) In this section,—
-
-**actual space** means the space in relation to which the deemed coastal permit is being exercised
-
-**authorised space** means the space specified in the deemed coastal permit.
-
-<a id="DLM2614885"></a>
-
-#### 54 Consent authority may initiate review of off-site farms
-
-(1) This section applies to deemed coastal permits to which [section 53](#DLM2614880) applies.
-
-(2) A consent authority may review a deemed coastal permit to the same extent and within the same time as if the holder of the permit had applied under section 53(2).
-
-(3) For the purposes of subsection (2), section 53(5) to (12) applies with all necessary modifications.
-
 **Resource Management Amendment Act 2005**
 
 2005-08-09
@@ -24143,6 +23693,21 @@ see section 2
 - (a) section 108:
 - (b) section 115(2) to (4):
 - (c) section 117.
+
+<a id="DLM4546886"></a>
+
+#### 3 Purpose
+
+The purpose of this Act is to amend the Resource Management Act 1991
+
+- (a) to improve the operation of the Act, in particular in relation to—
+  - (i) the achievement of nationally consistent standards through national environmental standards and national policy statements; and
+  - (ii) the making of decisions by consent authorities and the Environment Court; and
+  - (iii) the power of the Minister for the Environment to call in applications for resource consents; and
+  - (iv) the development of policy statements and plans by local authorities; and
+  - (v) consultation with iwi and resource planning by iwi; and
+  - (vi) the allocation of natural resources; and
+- (b) to make related and other amendments of a minor or technical nature.
 
 <a id="DLM2616821"></a>
 
@@ -24228,6 +23793,10 @@ This Act is the [Resource Management (Simplifying and Streamlining) Amendment Ac
 #### 2 Commencement
 
 This Act comes into force on 1 October 2009.
+
+#### 3 Principal Act amended
+
+This Act amends the Resource Management Act 1991.
 
 ## Part 2 Transitional provisions and amendments to other enactments
 
@@ -24391,50 +23960,11 @@ The amendments made by this Act apply to a national policy statement whether the
 
 (2) The proposed policy statement or plan or change must be determined as if the amendments made by this Act had not been made.
 
-**Local Government (Auckland Transitional Provisions) Act 2010**
-
-2010-06-14
-
-see section 2
-
-<a id="DLM3368300"></a>
-
-#### 1 Title
-
-This Act is the Local Government (Auckland Transitional Provisions) Act 2010.
-
-<a id="DLM3368301"></a>
-
-#### 2 Commencement
-
-(1) Parts 1 and 3 (except section 113(2)) come into force on 1 November 2010.
-
-(2) Section 113(2) comes into force on 1 July 2012.
-
-(3) The rest of this Act comes into force on the day after the date on which it receives the Royal assent.
-
-## Part 1 Savings, transitional provisions, and related matters (except employment)
-
-### Subpart 2 Savings and transitional provisions relating to Auckland Council and its subsidiaries
-
-### Other planning matters
-
-<a id="DLM3368306"></a>
-
-#### 81 Appeals against change or variation under Local Government (Auckland) Amendment Act 2004
-
-(1) This section applies to an appeal under the Resource Management Act 1991, lodged before the commencement of this section, against a change or variation to an Auckland planning document prepared and publicly notified under sections 39 and 40 of the Local Government (Auckland) Amendment Act 2004.
-
-(2) The appeal must be determined as if—
-
-- (a) sections 38 to 43 of the Local Government (Auckland) Amendment Act 2004 had not been repealed by this Act; and
-- (b) the Auckland Council had not adopted a spatial plan under Part 6 of the Local Government (Auckland Council) Act 2009 (so that section 80(2)(a) to (d) of this Act applies).
-
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Resource Management Act 1991. The reprint incorporates all the amendments to the Act as at 1 October 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Resource Management Act 1991. The reprint incorporates all the amendments to the Act as at 6 April 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -24475,13 +24005,21 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
+Ngati Porou Claims Settlement Act 2012 (2012 No 31): [section 56](../2012/31-ngati-porou-claims-settlement-act-2012.md#DLM3548996)
+
+Ngāti Pāhauwera Treaty Claims Settlement Act 2012 (2012 No 30): [section 79](../2012/30-ngati-pahauwera-treaty-claims-settlement-act-2012.md#DLM3562785)
+
+Ngāti Whare Claims Settlement Act 2012 (2012 No 28): [section 62](../2012/28-ngati-whare-claims-settlement-act-2012.md#DLM4340130)
+
+Ngāti Manawa Claims Settlement Act 2012 (2012 No 27): [section 54](../2012/27-ngati-manawa-claims-settlement-act-2012.md#DLM3277018)
+
 [Resource Management Amendment Act (No 2) 2011](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959714) (2011 No 70)
 
 [Resource Management Amendment Act 2011](../2011/19-resource-management-amendment-act-2011.md#DLM3719702) (2011 No 19)
 
 Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3): [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476)
 
-Ngāti Apa (North Island) Claims Settlement Act 2010 (2010 No 129): [section 41(2)](../2010/129-ngati-apa-north-island-claims-settlement-act-2010.md#DLM2274922)
+Ngāti Apa (North Island) Claims Settlement Act 2010 (2010 No 129): [section 41](../2010/129-ngati-apa-north-island-claims-settlement-act-2010.md#DLM2274922)
 
 Private Security Personnel and Private Investigators Act 2010 (2010 No 115): [section 121(1)](../2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594656)
 
@@ -24493,7 +24031,7 @@ Corrections (Use of Court Cells) Amendment Act 2009 (2009 No 60): [section 5](..
 
 [Resource Management (Simplifying and Streamlining) Amendment Act 2009](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218400) (2009 No 31)
 
-Port Nicholson Block (Taranaki Whānui ki Te Upoko o Te Ika) Claims Settlement Act 2009 (2009 No 26): [section 36(2)](../2009/26-port-nicholson-block-taranaki-whanui-ki-te-upoko-o-te-ika-claims-settlement-act.md#DLM1525909)
+Port Nicholson Block (Taranaki Whānui ki Te Upoko o Te Ika) Claims Settlement Act 2009 (2009 No 26): [section 36](../2009/26-port-nicholson-block-taranaki-whanui-ki-te-upoko-o-te-ika-claims-settlement-act.md#DLM1525909)
 
 Te Roroa Claims Settlement Act 2008 (2008 No 100): [section 81](../2008/100-te-roroa-claims-settlement-act-2008.md#DLM1132566)
 
