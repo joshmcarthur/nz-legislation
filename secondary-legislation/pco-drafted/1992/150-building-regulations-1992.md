@@ -10,9 +10,9 @@ gazetted: "1992-06-11"
 
 # Building Regulations 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/150/en/2009-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/150/en/2012-04-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 February 2009
+**Version as at:** 10 April 2012
 
 Catherine A Tizard, Governor-General
 
@@ -182,52 +182,55 @@ Pursuant to the Building Act 1991, Her Excellency the Governor-General, acting b
 | --- | --- |
 | **Table of Contents** |  |
 | **General provisions** |  |
-| A1 | Classified uses |
-| A2 | Interpretation |
+| [A1](#DLM6632400) | [Classified uses](#DLM6632400) |
+| [A2](#DLM162580) | [Interpretation](#DLM162580) |
+| [A3](#DLM4417717) | [Building importance levels](#DLM4417717) |
 | **Stability** |  |
-| B1 | Structure |
-| B2 | Durability |
+| [B1](#DLM164788) | [Structure](#DLM164788) |
+| [B2](#DLM164790) | [Durability](#DLM164790) |
 | **Fire safety** |  |
-| C1 | Outbreak of fire |
-| C2 | Means of escape |
-| C3 | Spread of fire |
-| C4 | Structural stability during fire |
+| [C1](#DLM164793) | [Objectives of clauses C2 to C6 (protection from fire)](#DLM164793) |
+| [C2](#DLM164795) | [Prevention of fire occurring](#DLM164795) |
+| [C3](#DLM164900) | [Fire affecting areas beyond the fire source](#DLM164900) |
+| [C4](#DLM164906) | [Movement to place of safety](#DLM164906) |
+| [C5](#DLM4417718) | [Access and safety for firefighting operations](#DLM4417718) |
+| [C6](#DLM4417719) | [Structural stability](#DLM4417719) |
 | **Access** |  |
-| D1 | Access routes |
-| D2 | Mechanical installations for access |
+| [D1](#DLM164908) | [Access routes](#DLM164908) |
+| [D2](#DLM164911) | [Mechanical installations for access](#DLM164911) |
 | **Moisture** |  |
-| E1 | Surface water |
-| E2 | External moisture |
-| E3 | Internal moisture |
+| [E1](#DLM164914) | [Surface water](#DLM164914) |
+| [E2](#DLM164919) | [External moisture](#DLM164919) |
+| [E3](#DLM164922) | [Internal moisture](#DLM164922) |
 | **Safety of users** |  |
-| F1 | Hazardous agents on site |
-| F2 | Hazardous building materials |
-| F3 | Hazardous substances and processes |
-| F4 | Safety from falling |
-| F5 | Construction and demolition hazards |
-| F6 | Visibility in escape routes |
-| F7 | Warning systems |
-| F8 | Signs |
+| [F1](#DLM164925) | [Hazardous agents on site](#DLM164925) |
+| [F2](#DLM164927) | [Hazardous building materials](#DLM164927) |
+| [F3](#DLM164929) | [Hazardous substances and processes](#DLM164929) |
+| [F4](#DLM164931) | [Safety from falling](#DLM164931) |
+| [F5](#DLM164938) | [Construction and demolition hazards](#DLM164938) |
+| [F6](#DLM164941) | [Visibility in escape routes](#DLM164941) |
+| [F7](#DLM164946) | [Warning systems](#DLM164946) |
+| [F8](#DLM164951) | [Signs](#DLM164951) |
 | **Services and facilities** |  |
-| G1 | Personal hygiene |
-| G2 | Laundering |
-| G3 | Food preparation and prevention of contamination |
-| G4 | Ventilation |
-| G5 | Interior environment |
-| G6 | Airborne and impact sound |
-| G7 | Natural light |
-| G8 | Artificial light |
-| G9 | Electricity |
-| G10 | Piped services |
-| G11 | Gas as an energy source |
-| G12 | Water supplies |
-| G13 | Foul water |
-| G14 | Industrial liquid waste |
-| G15 | Solid waste |
+| [G1](#DLM164955) | [Personal hygiene](#DLM164955) |
+| [G2](#DLM164958) | [Laundering](#DLM164958) |
+| [G3](#DLM164961) | [Food preparation and prevention of contamination](#DLM164961) |
+| [G4](#DLM164965) | [Ventilation](#DLM164965) |
+| [G5](#DLM164969) | [Interior environment](#DLM164969) |
+| [G6](#DLM164973) | [Airborne and impact sound](#DLM164973) |
+| [G7](#DLM164975) | [Natural light](#DLM164975) |
+| [G8](#DLM164977) | [Artificial light](#DLM164977) |
+| [G9](#DLM164980) | [Electricity](#DLM164980) |
+| [G10](#DLM164983) | [Piped services](#DLM164983) |
+| [G11](#DLM164985) | [Gas as an energy source](#DLM164985) |
+| [G12](#DLM164987) | [Water supplies](#DLM164987) |
+| [G13](#DLM164992) | [Foul water](#DLM164992) |
+| [G14](#DLM164996) | [Industrial liquid waste](#DLM164996) |
+| [G15](#DLM165400) | [Solid waste](#DLM165400) |
 | **Energy efficiency** |  |
-| H1 | Energy efficiency |
+| [H1](#DLM165403) | [Energy efficiency](#DLM165403) |
 
-<a id="DLM162579"></a>
+<a id="DLM6632400"></a>
 
 #### Clause A1—Classified Uses
 
@@ -383,12 +386,14 @@ In this building code unless the context otherwise requires, words shall have th
   - (ii) no more than 40 people in total; and
 - (f) does not contain any connection, except by *radiocommunications*, to a *network utility operator*
 
-**backcountry hut sleeping area**  means the area of a *backcountry hut* that contains sleeping platforms, bunks, or beds that are—
+**backcountry hut sleeping area** means the area of a *backcountry hut* that contains sleeping platforms, bunks, or beds that are—
 
 - (a) within the same room as a food preparation or eating area; or
 - (b) in a fully enclosed room that is separate from any food preparation or eating area and has—
   - (i) internal walls that limit the spread of fire; and
   - (ii) the means of direct egress to outside the hut
+
+**boundary** means any boundary that is shown on a survey plan that is approved by the Surveyor-General and deposited with the Registrar-General of Land, whether or not a new title has been issued
 
 **building** has the meaning ascribed to it by section 3 of the Act as follows: meaning of *building*—
 
@@ -427,7 +432,7 @@ In this building code unless the context otherwise requires, words shall have th
 
 **building element** any structural or non-structural component and assembly incorporated into or associated with a *building*. Included are *fixtures*, services, *drains*, permanent mechanical installations for access, glazing, partitions, ceilings and temporary supports
 
-**building height** the vertical distance between the floor level of the lowest *final exit* from the *building*; and the highest floor level containing or supporting any *purpose group* other than IE, IA or ID, or penthouses used to enclose stairways, liftshafts or machinery rooms located on or within the roof
+**building height** means the vertical distance between the floor level of the lowest occupied space above the ground and the top of the highest occupied floor, but not including spaces located within or on the roof that enclose stairways, lift shafts, or machinery rooms
 
 **building performance index (BPI)**, in relation to a *building*, means the *heating energy* of the *building* divided by the product of the *heating degrees total* and the sum of the *floor area* and the *total wall area*, and so is calculated in accordance with the following formula:
 
@@ -438,13 +443,15 @@ In this building code unless the context otherwise requires, words shall have th
 
 **building work** work for or in connection with the *construction*, *alteration*, demolition, or removal of a *building*; and includes *sitework*
 
+**burnout** means exposure to *fire* for a time that includes fire growth, full development, and decay in the absence of intervention or automatic suppression, beyond which the *fire* is no longer a threat to *building elements* intended to perform loadbearing or *fire separation* functions, or both
+
+**clearly visible**, for the purposes of [clause F8.3.1](#DLM164951), means visible, under the worst likely conditions and at the maximum distance from which the sign in question needs to be viewed, by a person who either does not have a visual impairment or uses corrective lenses
+
 **code compliance certificate** means a certificate to that effect issued by a *territorial authority* or a *building certifier* pursuant to section 43 of the Act
 
-**combustion appliance** a slow combustion stove, a free standing metal cone fireplace, a cast iron pot belly stove, an oil burning space heater, or a vented gas burning heater
+**combustible building materials** means building materials that are deemed combustible according to AS 1530.1
 
 **compliance schedule** means a *compliance schedule* issued under section 44 of the Act
-
-**concealed space** any part of the space within a *building* that cannot be seen from an *occupied space*
 
 **construct** in relation to a *building*, includes to build, erect, prefabricate, and relocate; and **construction** has a corresponding meaning
 
@@ -468,7 +475,7 @@ In this building code unless the context otherwise requires, words shall have th
 
 **estimated value** the value of building work shall be the aggregate of the values, determined in accordance with [section 10](../../../act/public/1985/141-goods-and-services-tax-act-1985.md#DLM82442) of the Goods and Services Tax Act 1985, of all goods and services to be supplied for that building work
 
-**evacuation time** the time taken by the occupants of the *building* to evacuate the *building* to a *final exit*
+**evacuation time** means the time between the ignition of a *fire* affecting a *building* and the time when all the occupants of the *building* have reached a *place of safety*
 
 **exitway** all parts of an *escape route* protected by *fire* or *smoke separations*, or by distance when exposed to open air, and terminating at a *final exit*
 
@@ -480,19 +487,21 @@ In this building code unless the context otherwise requires, words shall have th
 
 **firecell** any space including a group of contiguous spaces on the same or different levels within a *building*, which is enclosed by any combination of *fire separations*, *external walls*, roofs, and floors
 
-**fire hazard** means the danger in terms of potential harm and degree of exposure arising from the start and spread of *fire* and the smoke and gases that are thereby generated
-
-**fire intensity** the rate release of calorific energy in watts, determined either theoretically or empirically, as applicable
-
-**fire load** the sum of the net calorific values of the combustible contents which can reasonably be expected to burn within a *firecell*, including furnishings, built-in and removable materials, and *building elements*. The calorific values shall be determined at the ambient moisture content or humidity. (The unit of measurement is MJ)
-
-**fire resisting closure** a *fire* rated device or assembly for closing an opening through a *fire separation*. It shall have a *FRR* of no less than that required for the *fire separation*
+**fire load** the sum of the net calorific values of the combustible contents which can reasonably be expected to burn within a *firecell*, including furnishings, built-in and removable materials, and *building elements*. The calorific values shall be determined at the ambient moisture content or humidity. (The unit of measurement is MJ or TJ)
 
 **fire resistance rating (FRR)** the term used to classify *fire* resistance of primary and secondary elements as determined in the standard test for fire resistance, or in accordance with a specific calculation method verified by experimental data from standard *fire* resistance tests. It comprises three numbers giving the time in minutes for which each of the criteria *stability*, *integrity* and *insulation* are satisfied, and is presented always in that order
 
-**fire safety system** the combination of all methods used in a *building* to warn people of an emergency, provide for safe evacuation, and restrict the spread of fire, and includes both active and passive protection
+**fire safety system** means the combination of all active and passive protection methods used in a *building* to—
+
+- (a) warn people of an emergency; and
+- (b) provide for safe evacuation; and
+- (c) provide for access by, and the safety of, firefighters; and
+- (d) restrict the spread of *fire*; and
+- (e) limit the impact of *fire* on structural stability
 
 **fire separation** any *building element* which separates *firecells* or *firecells* and *safe paths*, and provides a specific *fire resistance rating*
+
+**fire source** means the combination of the ignition source and the item first ignited within a room, space, or *firecell*, which combination is considered to be the origin of the *fire* for the purposes of design
 
 **fixture** an article intended to remain permanently attached to and form part of a *building*
 
@@ -502,9 +511,13 @@ In this building code unless the context otherwise requires, words shall have th
 
 **foul water drainage system** *drains* joints and fittings normally laid underground and used specifically for the conveyance of water from the *plumbing system* to an *outfall*
 
+**fractional effective dose** means the fraction of the dose that would render a person of average susceptibility incapable of escape
+
 **habitable space** a space used for activities normally associated with domestic living, but excludes any bathroom, laundry, water-closet, pantry, walk-in wardrobe, corridor, hallway, lobby, clothes-drying room, or other space of a specialised nature occupied neither frequently nor for extended periods
 
 **handrail** a rail to provide both support to, or assist with the movement of a person
+
+**hard-standing** means a hard-surfaced area that is sufficiently stable to carry a fire truck, and includes a road
 
 **hazardous** creating an unreasonable risk to people of bodily injury or deterioration of health
 
@@ -558,7 +571,7 @@ In this building code unless the context otherwise requires, words shall have th
 
 **occupied space** any space within a *building* in which a person will be present from time to time during the *intended use* of the *building*
 
-**open path** that part of an *escape route* (including dead ends) not protected by *fire* or *smoke separations*, and which terminates at a *final exit* or *exitway*
+**open space** means land on which there are, and will be, no *buildings* and which has no roof over any part of it other than overhanging eaves
 
 **other property** means any land or *buildings* or part thereof which are—
 
@@ -573,13 +586,18 @@ and includes any road
 
 **people with disabilities** people whose ability to use *buildings* is affected by mental, physical, hearing or sight impairment
 
+**place of safety** means either—
+
+- (a) a *safe place*; or
+- (b) a place that is inside a *building* and meets the following requirements:
+  - (i) the place is constructed with *fire separations* that have fire resistance sufficient to withstand *burnout* at the point of the *fire source*; and
+  - (ii) the place is in a *building* that is protected by an automatic fire sprinkler system that complies with NZS 4541 or NZS 4515 as appropriate to the *building's* use; and
+  - (iii) the place is designed to accommodate the intended number of persons; and
+  - (iv) the place is provided with sufficient means of escape to enable the intended number of persons to escape to a *safe place* that is outside a *building*
+
 **plumbing system** pipes, joints and fittings laid above ground and used for the conveyance of *foul water* to the *foul water drain*, and includes *vent pipes*
 
-**protected path** that portion of an *exitway* within a *firecell* which is protected from the effects of smoke by *smoke separations*
-
 **principal user** a member of the primary group for which a *building* was constructed, and therefore explicitly excludes persons or groups of persons providing care or control of that *principal user* group
-
-**purpose group** the classification of spaces within a *building* according to the activity for which the spaces are used
 
 **radiocommunications** has the same meaning as in [section 2(1)](../../../act/public/1989/148-radiocommunications-act-1989.md#DLM195581) of the Radiocommunications Act 1989
 
@@ -587,6 +605,12 @@ and includes any road
 
 - (a) is 10 metres from it, or the greatest distance from it that it is possible to go in the open space surrounding it, whichever is the lesser; and
 - (b) has sight that is not defective, or is corrected (for example, by an optical appliance)
+
+**relevant boundary** means the *boundary* of an *allotment* that is *other property* in relation to the *building* in question and from which is measured the separation between the *building* and that *other property*; and for the external wall of any *building*, the *relevant boundary* is the nearest of—
+
+- (a) a *boundary* of a freehold *allotment*, except that if the *other property* is a road, railway line, or public *open space*, the *relevant boundary* is the *boundary* on the far side of that *other property*; or
+- (b) a *boundary* of a cross-lease or a company lease or a licence, except that if the *other property* is *open space* to which the lessee or licensee of the *building* in question has an exclusive right of access and occupation or to which 2 or more occupiers of the *building* in question have rights of access and occupation, the *relevant boundary* is the *boundary* on the far side of that *other property*; or
+- (c) a *boundary* shown on a unit plan (but excluding a *boundary* between a principal unit and its accessory unit), except that if the *other property* is *open space* and is common property, the *relevant boundary* is the *boundary* on the far side of that *other property*
 
 **risk group A**, for the purposes of performance [F6.3.4](#DLM164941) and performance [F6.3.5](#DLM164941), means *buildings*—
 
@@ -600,8 +624,6 @@ and includes any road
 
 **risk group C**, for the purposes of performance [F6.3.4](#DLM164941), means *buildings* not in *risk group A* or *risk group B*
 
-**safe path** that part of an *exitway* which is protected from the effects of *fire* by *fire separations*, *external walls* or by distance when exposed to open air
-
 **safe place** a place of safety in the vicinity of a *building*, from which people may safely disperse after escaping the effects of a *fire*. It may be a place such as a street, open space, public space or an *adjacent building*
 
 **sanitary appliance** an appliance which is intended to be used for *sanitation*, but which is not a *sanitary fixture*. Included are machines for washing dishes and clothes
@@ -613,8 +635,6 @@ and includes any road
 **sewer** a *drain* that is under the control of, or maintained by, a *network utility operator*
 
 **sitework** means work on a *building* site, including earthworks, preparatory to or associated with the *construction*, *alteration*, demolition, or removal of a *building*
-
-**smoke separation** any vertical, horizontal or inclined *building element* with known smoke-stopping or smoke-leakage characteristics
 
 **sound transmission class (STC)** a single number rating derived from measured values of transmission loss in accordance with classification ASTM E413, Determination of Sound Transmission Class. It provides an estimate of the performance of a partition in certain common sound insulation situations
 
@@ -646,11 +666,6 @@ and includes any road
 
 **travel distance** the length of the *escape route* as a whole or the individual lengths of its parts, namely: (a) *open paths*; (b) *protected paths*; and (c) *safe paths*
 
-**unprotected area** in relation to an *external wall* of a *building* means:
-
-- (a) any part of the *external wall* which has less than the required *FRR*. For example, a non *fire* rated window, door or other opening, or sheet metal:
-- (b) any part of the *external wall* which has combustible material more than 1 mm thick attached or applied to its external face, whether for cladding or any other purpose
-
 **wall area**, in relation to a *building*, means the area (expressed in square metres) of internally exposed external walls, including any door openings, of the *building*
 
 **water main** a water supply pipe that is under the control of, or maintained by a *network utility operator*
@@ -662,6 +677,7 @@ and includes any road
 - Schedule 1 clause A2 **approved temperature data**: inserted, on 31 October 2007, by [regulation 4(2)](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445330) of the Building Amendment Regulations (No 2) 2007 (SR 2007/226).
 - Schedule 1 clause A2 **backcountry hut**: inserted, on 31 October 2008, by [regulation 5](../2008/358-building-building-code-backcountry-huts-amendment-regulations-2008.md#DLM1644736) of the Building (Building Code: Backcountry Huts) Amendment Regulations 2008 (SR 2008/358).
 - Schedule 1 clause A2 **backcountry hut sleeping area**: inserted, on 31 October 2008, by [regulation 5](../2008/358-building-building-code-backcountry-huts-amendment-regulations-2008.md#DLM1644736) of the Building (Building Code: Backcountry Huts) Amendment Regulations 2008 (SR 2008/358).
+- Schedule 1 clause A2 **boundary**: inserted, on 10 April 2012, by [regulation 4(2)](../2012/33-building-building-code-fire-safety-and-signs-amendment-regulations-2012.md#DLM4326007) of the Building (Building Code: Fire Safety and Signs) Amendment Regulations 2012 (SR 2012/33).
 - Schedule 1 clause A2 **building** (1)(b): substituted, on 22 December 1994, by regulation 3(1)(a) of the Building Regulations 1992, Amendment No 1 (SR 1994/263).
 - Schedule 1 clause A2 **building** (1)(d): substituted, on 22 December 1994, by regulation 3(1)(b) of the Building Regulations 1992, Amendment No 1 (SR 1994/263).
 - Schedule 1 clause A2 **building** (1)(ea): inserted, on 22 December 1994, by regulation 3(1)(c) of the Building Regulations 1992, Amendment No 1 (SR 1994/263).
@@ -669,17 +685,32 @@ and includes any road
 - Schedule 1 clause A2 **building** (2): amended, on 22 December 1994, by regulation 3(1)(d) of the Building Regulations 1992, Amendment No 1 (SR 1994/263).
 - Schedule 1 clause A2 **building** (3): amended, on 22 December 1994, by regulation 3(1)(e) of the Building Regulations 1992, Amendment No 1 (SR 1994/263).
 - Schedule 1 clause A2 **building** (4): amended, on 22 December 1994, by regulation 3(1)(f) of the Building Regulations 1992, Amendment No 1 (SR 1994/263).
+- Schedule 1 clause A2 **building height**: replaced, on 10 April 2012, by [regulation 4(2)](../2012/33-building-building-code-fire-safety-and-signs-amendment-regulations-2012.md#DLM4326007) of the Building (Building Code: Fire Safety and Signs) Amendment Regulations 2012 (SR 2012/33).
 - Schedule 1 clause A2 **building performance index**: revoked, on 31 October 2007, by [regulation 4(1)](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445330) of the Building Amendment Regulations (No 2) 2007 (SR 2007/226).
 - Schedule 1 clause A2 **building performance index (BPI)**: inserted, on 31 October 2007, by [regulation 4(1)](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445330) of the Building Amendment Regulations (No 2) 2007 (SR 2007/226).
+- Schedule 1 clause A2 **burnout**: inserted, on 10 April 2012, by [regulation 4(2)](../2012/33-building-building-code-fire-safety-and-signs-amendment-regulations-2012.md#DLM4326007) of the Building (Building Code: Fire Safety and Signs) Amendment Regulations 2012 (SR 2012/33).
+- Schedule 1 clause A2 **clearly visible**: inserted, on 10 April 2012, by [regulation 4(2)](../2012/33-building-building-code-fire-safety-and-signs-amendment-regulations-2012.md#DLM4326007) of the Building (Building Code: Fire Safety and Signs) Amendment Regulations 2012 (SR 2012/33).
 - Schedule 1 clause A2 **climate zone 1**: revoked, on 30 September 2008, by [regulation 7(2)](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445363) of the Building Amendment Regulations (No 2) 2007 (SR 2007/226).
 - Schedule 1 clause A2 **climate zone 2**: revoked, on 30 September 2008, by [regulation 7(2)](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445363) of the Building Amendment Regulations (No 2) 2007 (SR 2007/226).
 - Schedule 1 clause A2 **climate zone 3**: revoked, on 30 September 2008, by [regulation 7(2)](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445363) of the Building Amendment Regulations (No 2) 2007 (SR 2007/226).
+- Schedule 1 clause A2 **combustible building materials**: inserted, on 10 April 2012, by [regulation 4(2)](../2012/33-building-building-code-fire-safety-and-signs-amendment-regulations-2012.md#DLM4326007) of the Building (Building Code: Fire Safety and Signs) Amendment Regulations 2012 (SR 2012/33).
+- Schedule 1 clause A2 **combustion appliance**: revoked, on 10 April 2012, by [regulation 4(1)](../2012/33-building-building-code-fire-safety-and-signs-amendment-regulations-2012.md#DLM4326007) of the Building (Building Code: Fire Safety and Signs) Amendment Regulations 2012 (SR 2012/33).
+- Schedule 1 clause A2 **concealed space**: revoked, on 10 April 2012, by [regulation 4(1)](../2012/33-building-building-code-fire-safety-and-signs-amendment-regulations-2012.md#DLM4326007) of the Building (Building Code: Fire Safety and Signs) Amendment Regulations 2012 (SR 2012/33).
 - Schedule 1 clause A2 **cool location**: revoked, on 30 September 2008, by [regulation 7(2)](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445363) of the Building Amendment Regulations (No 2) 2007 (SR 2007/226).
 - Schedule 1 clause A2 **degree-day**: revoked, on 30 September 2008, by [regulation 7(2)](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445363) of the Building Amendment Regulations (No 2) 2007 (SR 2007/226).
 - Schedule 1 clause A2 **degree-day total**: revoked, on 30 September 2008, by [regulation 7(2)](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445363) of the Building Amendment Regulations (No 2) 2007 (SR 2007/226).
 - Schedule 1 clause A2 **Department of Conservation**: inserted, on 31 October 2008, by [regulation 5](../2008/358-building-building-code-backcountry-huts-amendment-regulations-2008.md#DLM1644736) of the Building (Building Code: Backcountry Huts) Amendment Regulations 2008 (SR 2008/358).
 - Schedule 1 clause A2 **Director-General**: inserted, on 31 October 2008, by [regulation 5](../2008/358-building-building-code-backcountry-huts-amendment-regulations-2008.md#DLM1644736) of the Building (Building Code: Backcountry Huts) Amendment Regulations 2008 (SR 2008/358).
+- Schedule 1 clause A2 **evacuation time**: replaced, on 10 April 2012, by [regulation 4(2)](../2012/33-building-building-code-fire-safety-and-signs-amendment-regulations-2012.md#DLM4326007) of the Building (Building Code: Fire Safety and Signs) Amendment Regulations 2012 (SR 2012/33).
+- Schedule 1 clause A2 **fire hazard**: revoked, on 10 April 2012, by [regulation 4(1)](../2012/33-building-building-code-fire-safety-and-signs-amendment-regulations-2012.md#DLM4326007) of the Building (Building Code: Fire Safety and Signs) Amendment Regulations 2012 (SR 2012/33).
+- Schedule 1 clause A2 **fire intensity**: revoked, on 10 April 2012, by [regulation 4(1)](../2012/33-building-building-code-fire-safety-and-signs-amendment-regulations-2012.md#DLM4326007) of the Building (Building Code: Fire Safety and Signs) Amendment Regulations 2012 (SR 2012/33).
+- Schedule 1 clause A2 **fire load**: amended, on 10 April 2012, by [regulation 4(3)](../2012/33-building-building-code-fire-safety-and-signs-amendment-regulations-2012.md#DLM4326007) of the Building (Building Code: Fire Safety and Signs) Amendment Regulations 2012 (SR 2012/33).
+- Schedule 1 clause A2 **fire resisting closure**: revoked, on 10 April 2012, by [regulation 4(1)](../2012/33-building-building-code-fire-safety-and-signs-amendment-regulations-2012.md#DLM4326007) of the Building (Building Code: Fire Safety and Signs) Amendment Regulations 2012 (SR 2012/33).
+- Schedule 1 clause A2 **fire safety system**: replaced, on 10 April 2012, by [regulation 4(2)](../2012/33-building-building-code-fire-safety-and-signs-amendment-regulations-2012.md#DLM4326007) of the Building (Building Code: Fire Safety and Signs) Amendment Regulations 2012 (SR 2012/33).
+- Schedule 1 clause A2 **fire source**: inserted, on 10 April 2012, by [regulation 4(2)](../2012/33-building-building-code-fire-safety-and-signs-amendment-regulations-2012.md#DLM4326007) of the Building (Building Code: Fire Safety and Signs) Amendment Regulations 2012 (SR 2012/33).
 - Schedule 1 clause A2 **floor area**: inserted, on 31 October 2007, by [regulation 4(2)](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445330) of the Building Amendment Regulations (No 2) 2007 (SR 2007/226).
+- Schedule 1 clause A2 **fractional effective dose**: inserted, on 10 April 2012, by [regulation 4(2)](../2012/33-building-building-code-fire-safety-and-signs-amendment-regulations-2012.md#DLM4326007) of the Building (Building Code: Fire Safety and Signs) Amendment Regulations 2012 (SR 2012/33).
+- Schedule 1 clause A2 **hard-standing**: inserted, on 10 April 2012, by [regulation 4(2)](../2012/33-building-building-code-fire-safety-and-signs-amendment-regulations-2012.md#DLM4326007) of the Building (Building Code: Fire Safety and Signs) Amendment Regulations 2012 (SR 2012/33).
 - Schedule 1 clause A2 **heating degrees**: inserted, on 31 October 2007, by [regulation 4(2)](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445330) of the Building Amendment Regulations (No 2) 2007 (SR 2007/226).
 - Schedule 1 clause A2 **heating degrees total**: inserted, on 31 October 2007, by [regulation 4(2)](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445330) of the Building Amendment Regulations (No 2) 2007 (SR 2007/226).
 - Schedule 1 clause A2 **heating energy**: inserted, on 31 October 2007, by [regulation 4(2)](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445330) of the Building Amendment Regulations (No 2) 2007 (SR 2007/226).
@@ -687,18 +718,66 @@ and includes any road
 - Schedule 1 clause A2 **HVAC system**: inserted, on 1 February 2009, by [regulation 4](../2008/97-building-building-code-energy-efficiency-of-temperature-humidity-and.md#DLM1248207) of the Building (Building Code: Energy Efficiency of Temperature, Humidity, and Ventilation Systems) Amendment Regulations 2008 (SR 2008/97).
 - Schedule 1 clause A2 **network utility operator** paragraph (b): substituted, on 29 December 2000, by regulation 3(3) of the Building Amendment Regulations 2000 (SR 2000/119).
 - Schedule 1 clause A2 **old measure building performance index**: revoked, on 30 September 2008, by [regulation 7(2)](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445363) of the Building Amendment Regulations (No 2) 2007 (SR 2007/226).
+- Schedule 1 clause A2 **open path**: revoked, on 10 April 2012, by [regulation 4(1)](../2012/33-building-building-code-fire-safety-and-signs-amendment-regulations-2012.md#DLM4326007) of the Building (Building Code: Fire Safety and Signs) Amendment Regulations 2012 (SR 2012/33).
+- Schedule 1 clause A2 **open space**: inserted, on 10 April 2012, by [regulation 4(2)](../2012/33-building-building-code-fire-safety-and-signs-amendment-regulations-2012.md#DLM4326007) of the Building (Building Code: Fire Safety and Signs) Amendment Regulations 2012 (SR 2012/33).
+- Schedule 1 clause A2 **place of safety**: inserted, on 10 April 2012, by [regulation 4(2)](../2012/33-building-building-code-fire-safety-and-signs-amendment-regulations-2012.md#DLM4326007) of the Building (Building Code: Fire Safety and Signs) Amendment Regulations 2012 (SR 2012/33).
+- Schedule 1 clause A2 **protected path**: revoked, on 10 April 2012, by [regulation 4(1)](../2012/33-building-building-code-fire-safety-and-signs-amendment-regulations-2012.md#DLM4326007) of the Building (Building Code: Fire Safety and Signs) Amendment Regulations 2012 (SR 2012/33).
+- Schedule 1 clause A2 **purpose group**: revoked, on 10 April 2012, by [regulation 4(1)](../2012/33-building-building-code-fire-safety-and-signs-amendment-regulations-2012.md#DLM4326007) of the Building (Building Code: Fire Safety and Signs) Amendment Regulations 2012 (SR 2012/33).
 - Schedule 1 clause A2 **radiocommunications**: inserted, on 31 October 2008, by [regulation 5](../2008/358-building-building-code-backcountry-huts-amendment-regulations-2008.md#DLM1644736) of the Building (Building Code: Backcountry Huts) Amendment Regulations 2008 (SR 2008/358).
 - Schedule 1 clause A2 **reasonably visible**: inserted, on 21 June 2007, by [regulation 6(2)](../2007/124-building-amendment-regulations-2007.md#DLM436835) of the Building Amendment Regulations 2007 (SR 2007/124).
+- Schedule 1 clause A2 **relevant boundary**: inserted, on 10 April 2012, by [regulation 4(2)](../2012/33-building-building-code-fire-safety-and-signs-amendment-regulations-2012.md#DLM4326007) of the Building (Building Code: Fire Safety and Signs) Amendment Regulations 2012 (SR 2012/33).
 - Schedule 1 clause A2 **risk group A**: inserted, on 21 June 2007, by [regulation 6(2)](../2007/124-building-amendment-regulations-2007.md#DLM436835) of the Building Amendment Regulations 2007 (SR 2007/124).
 - Schedule 1 clause A2 **risk group B**: inserted, on 21 June 2007, by [regulation 6(2)](../2007/124-building-amendment-regulations-2007.md#DLM436835) of the Building Amendment Regulations 2007 (SR 2007/124).
 - Schedule 1 clause A2 **risk group C**: inserted, on 21 June 2007, by [regulation 6(2)](../2007/124-building-amendment-regulations-2007.md#DLM436835) of the Building Amendment Regulations 2007 (SR 2007/124).
+- Schedule 1 clause A2 **safe path**: revoked, on 10 April 2012, by [regulation 4(1)](../2012/33-building-building-code-fire-safety-and-signs-amendment-regulations-2012.md#DLM4326007) of the Building (Building Code: Fire Safety and Signs) Amendment Regulations 2012 (SR 2012/33).
+- Schedule 1 clause A2 **smoke separation**: revoked, on 10 April 2012, by [regulation 4(1)](../2012/33-building-building-code-fire-safety-and-signs-amendment-regulations-2012.md#DLM4326007) of the Building (Building Code: Fire Safety and Signs) Amendment Regulations 2012 (SR 2012/33).
 - Schedule 1 clause A2 **specified features**: inserted, on 21 June 2007, by [regulation 6(2)](../2007/124-building-amendment-regulations-2007.md#DLM436835) of the Building Amendment Regulations 2007 (SR 2007/124).
 - Schedule 1 clause A2 **thermal resistance**: amended, on 29 December 2000, by regulation 3(4) of the Building Amendment Regulations 2000 (SR 2000/119).
 - Schedule 1 clause A2 **total wall area**: inserted, on 31 October 2007, by [regulation 4(2)](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445330) of the Building Amendment Regulations (No 2) 2007 (SR 2007/226).
+- Schedule 1 clause A2 **unprotected area**: revoked, on 10 April 2012, by [regulation 4(1)](../2012/33-building-building-code-fire-safety-and-signs-amendment-regulations-2012.md#DLM4326007) of the Building (Building Code: Fire Safety and Signs) Amendment Regulations 2012 (SR 2012/33).
 - Schedule 1 clause A2 **wall area**: inserted, on 31 October 2007, by [regulation 4(2)](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445330) of the Building Amendment Regulations (No 2) 2007 (SR 2007/226).
 - Schedule 1 clause A2 **warm location**: revoked, on 30 September 2008, by [regulation 7(2)](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445363) of the Building Amendment Regulations (No 2) 2007 (SR 2007/226).
 - Schedule 1 clause A2 **water supply system**: amended, on 22 December 1994, by regulation 3(2)(e) of the Building Regulations 1992, Amendment No 1 (SR 1994/263).
 - Schedule 1 clause A2 **water supply system**: amended, on 22 December 1994, by regulation 3(2)(f) of the Building Regulations 1992, Amendment No 1 (SR 1994/263).
+
+</details>
+
+<a id="DLM4417717"></a>
+
+#### Clause A3—Building importance levels
+
+For the purposes of [clause C](#DLM164793), a *building* has one of the importance levels set out below:
+
+| **Importance level** | **Description of building type** |  | **Specific structure** |  |
+| --- | --- | --- | --- | --- |
+| Importance level 1 | *Buildings* posing low risk to human life or the environment, or a low economic cost, should the *building* fail. These are typically small non-habitable *buildings*, such as sheds, barns, and the like, that are not normally occupied, though they may have occupants from time to time. |  | • | Ancillary *buildings* not for human habitation |
+|  |  | • | Minor storage facilities |  |
+|  |  | • | Backcountry huts |  |
+| Importance level 2 | *Buildings* posing normal risk to human life or the environment, or a normal economic cost, should the *building* fail. These are typical residential, commercial, and industrial *buildings*. |  | • | All *buildings* and facilities except those listed in importance levels 1, 3, 4, and 5 |
+| Importance level 3 | *Buildings* of a higher level of societal benefit or importance, or with higher levels of risk-significant factors to *building* occupants. These *buildings* have increased performance requirements because they may house large numbers of people, vulnerable populations, or occupants with other risk factors, or fulfil a role of increased importance to the local community or to society in general. |  | • | *Buildings* where more than 300 people congregate in 1 area |
+|  | • | *Buildings* with primary school, secondary school, or daycare facilities with a capacity greater than 250 |  |  |
+|  |  | • | *Buildings* with tertiary or adult education facilities with a capacity greater than 500 |  |
+|  |  | • | Health care facilities with a capacity of 50 or more residents but not having surgery or emergency treatment facilities |  |
+|  |  | • | Jails and detention facilities |  |
+|  |  |  | • | Any other *building* with a capacity of 5 000 or more people |
+|  |  |  | • | *Buildings* for power generating facilities, water treatment for potable water, wastewater treatment facilities, and other public utilities facilities not included in importance level 4 |
+|  |  |  | • | *Buildings* not included in importance level 4 or 5 containing sufficient quantities of highly toxic gas or explosive materials capable of causing acutely hazardous conditions that do not extend beyond property boundaries |
+| Importance level 4 | *Buildings* that are essential to post-disaster recovery or associated with hazardous facilities. |  | • | Hospitals and other health care facilities having surgery or emergency treatment facilities |
+|  | • | *Fire*, rescue, and police stations and emergency vehicle garages |  |  |
+|  |  | • | *Buildings* intended to be used as emergency shelters |  |
+|  |  |  | • | *Buildings* intended by the owner to contribute to emergency preparedness, or to be used for communication, and operation centres in an emergency, and other facilities required for emergency response |
+|  |  |  | • | Power generating stations and other utilities required as emergency backup facilities for importance level 3 structures |
+|  |  |  | • | *Buildings* housing highly toxic gas or explosive materials capable of causing acutely hazardous conditions that extend beyond property boundaries |
+|  |  |  | • | Aviation control towers, air traffic control centres, and emergency aircraft hangars |
+|  |  |  | • | *Buildings* having critical national defence functions |
+|  |  |  | • | Water treatment facilities required to maintain water pressure for *fire* suppression |
+|  |  |  | • | Ancillary *buildings* (including, but not limited to, communication towers, fuel storage tanks or other structures housing or supporting water or other *fire* suppression material or equipment) required for operation of importance level 4 structures during an emergency |
+| Importance level 5 | *Buildings* whose failure poses catastrophic risk to a large area (eg, 100 km<sup>2</sup>) or a large number of people (eg, 100 000). |  | • | Major dams |
+|  | • | Extremely hazardous facilities |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause A3: inserted, on 10 April 2012, by [regulation 5](../2012/33-building-building-code-fire-safety-and-signs-amendment-regulations-2012.md#DLM4326048) of the Building (Building Code: Fire Safety and Signs) Amendment Regulations 2012 (SR 2012/33).
 
 </details>
 
@@ -746,91 +825,193 @@ and includes any road
 
 <a id="DLM164793"></a>
 
-#### Clause C1—Outbreak of fire
+#### Clause C1—Objectives of clauses C2 to C6 (protection from fire)
 
-| **Provisions** | **Limits on application** |
-| --- | --- |
-| **Objective** |  |
-| - (C1.1) The objective of this provision is to safeguard people from injury or illness caused by *fire*. |  |
-| **Functional requirement** |  |
-| - (C1.2) In *buildings* fixed appliances using the controlled combustion of solid, liquid or gaseous fuel, shall be installed in a way which reduces the likelihood of *fire*. |  |
-| **Performance** |  |
-| - (C1.3.1) Fixed appliances and services shall be installed so as to avoid the accumulation of gases within the installation and in *building* spaces, where heat or ignition could cause uncontrolled combustion or explosion. |  |
-| - (C1.3.2) Fixed appliances shall be installed in a manner that does not raise the temperature of any *building element* by heat transfer or concentration to a level that would adversely affect its physical or mechanical properties or function. |  |
-
-<a id="DLM164795"></a>
-
-#### Clause C2—Means of escape
-
-| **Provisions** | **Limits on application** |
-| --- | --- |
-| **Objective** |  |
-| - (C2.1) The objective of this provision is to:<br>- (a) safeguard people from injury or illness from a *fire* while escaping to a *safe place*, and<br>- (b) facilitate *fire* rescue operations. |  |
-| **Functional requirement** |  |
-| - (C2.2) *Buildings* shall be provided with *means of escape from fire* which:<br>- (a) give people *adequate* time to reach a *safe place* without being overcome by the effects of *fire*, and<br>- (b) give fire service personnel *adequate* time to undertake rescue operations. |  |
-| **Performance** |  |
-| - (C2.3.1) The number of *open paths* available to each person escaping to an *exitway* or *final exit* shall be appropriate to:<br>- (a) the *travel distance*.<br>- (b) the number of occupants,<br>- (c) the *fire hazard*, and<br>- (d) the *fire safety systems* installed in the *firecell*. |  |
-| - (C2.3.2) The number of *exitways* or *final exits* available to each person shall be appropriate to:<br>- (a) the *open path travel distance*,<br>- (b) the *building height*,<br>- (c) the number of occupants,<br>- (d) the *fire hazard*, and<br>- (e) the *fire safety systems* installed in the *building*. |  |
-| - (C2.3.3) *Escape routes* shall be:<br>- (a) of *adequate* size for the number of occupants,<br>- (b) free of obstruction in the direction of escape,<br>- (c) of length appropriate to the mobility of the people using them,<br>- (d) resistant to the spread of *fire* as required by [Clause C3](#DLM164900) **Spread of fire**,<br>- (e) easy to find as required by [Clause F8](#DLM164951) **Signs**,<br>- (f) provided with systems for visibility during failure of the main lighting, as required by [Clause F6](#DLM164941) **Visibility in escape routes**, and<br>- (g) easy and safe to use as required by [Clause D1.3.3](#DLM164908) **Access routes**. | Performance C2.3.3(b) must not prevent a door that forms part of an *escape route* from being locked if the person who locks it is satisfied that no one is in that part of the *building* served by the *escape route* and that no one is likely to enter that part of the *building*, except in an emergency, without unlocking that door. |
+| **Provision** |  | **Limit on application** |
+| --- | --- | --- |
+| The objectives of clauses C2 to C6 are to: |  |  |
+| (a) | safeguard people from an unacceptable risk of injury or illness caused by *fire*, |  |
+| (b) | protect *other property* from damage caused by *fire*, and |  |
+| (c) | facilitate firefighting and rescue operations. |  |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause C2.2: amended, on 3 January 2002, by regulation 3(1) of the Building Amendment Regulations 2001 (SR 2001/374).
-- Schedule 1 clause C2.3.3(b) limit on application: amended, on 3 January 2002, by regulation 3(2) of the Building Amendment Regulations 2001 (SR 2001/374).
-- Schedule 1 clause C2.3.3(f): substituted, on 21 June 2007, by [regulation 6(3)](../2007/124-building-amendment-regulations-2007.md#DLM436835) of the Building Amendment Regulations 2007 (SR 2007/124).
+- Schedule 1 clause C1: replaced, on 10 April 2012, by [regulation 6](../2012/33-building-building-code-fire-safety-and-signs-amendment-regulations-2012.md#DLM4326049) of the Building (Building Code: Fire Safety and Signs) Amendment Regulations 2012 (SR 2012/33).
+
+</details>
+
+<a id="DLM164795"></a>
+
+#### Clause C2—Prevention of fire occurring
+
+| **Provision** |  | **Limit on application** |
+| --- | --- | --- |
+| **Functional requirement** |  |  |
+| **C2.1** | Fixed appliances using controlled combustion and other fixed equipment must be designed, constructed, and installed in *buildings* in a way that reduces the likelihood of illness or injury due to *fire* occurring. |  |
+| **Performance** |  |  |
+| **C2.2** | The maximum surface temperature of *combustible building materials* close to fixed appliances using controlled combustion and other fixed equipment when operating at their design level must not exceed 90°C. |  |
+| **C2.3** | Fixed appliances using controlled combustion and other fixed equipment must be designed, constructed and installed so that there is a low probability of explosive or hazardous conditions occurring within any spaces in or around the *building* that contains the appliances. |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause C2: replaced, on 10 April 2012, by [regulation 6](../2012/33-building-building-code-fire-safety-and-signs-amendment-regulations-2012.md#DLM4326049) of the Building (Building Code: Fire Safety and Signs) Amendment Regulations 2012 (SR 2012/33).
 
 </details>
 
 <a id="DLM164900"></a>
 
-#### Clause C3—Spread of fire
+#### Clause C3—Fire affecting areas beyond the fire source
 
-| **Provisions** | **Limits on application** |
-| --- | --- |
-| **Objective** |  |
-| - (C3.1) The objective of this provision is to:<br>- (a) safeguard people from injury or illness when evacuating a *building* during *fire*.<br>- (b) provide protection to fire service personnel during firefighting operations.<br>- (c) protect adjacent *household units*, other residential units, and *other property* from the effects of *fire*.<br>- (d) safeguard the environment from adverse effects of *fire*. |  |
-| **Functional requirement** |  |
-| - (C3.2) *Buildings* shall be provided with safeguards against *fire* spread so that:<br>- (a) occupants have time to escape to a *safe place* without being overcome by the effects of *fire*,<br>- (b) firefighters may undertake rescue operations and protect property,<br>- (c) adjacent *household units*, other residential units, and *other property* are protected from damage, and<br>- (d) significant quantities of *hazardous substances* are not released to the environment during *fire*. | Requirement C3.2(d) applies only to *buildings* where significant quantities of *hazardous substances* are stored or processed. |
-| **Performance** |  |
-| - (C3.3.1) Interior surface finishes on walls, floors, ceilings and suspended *building elements*, shall resist the spread of *fire* and limit the generation of toxic gases, smoke and heat, to a degree appropriate to:<br>- (a) the *travel distance*,<br>- (b) the number of occupants,<br>- (c) the *fire hazard*, and<br>- (d) the active *fire safety systems* installed in the *building*. |  |
-| - (C3.3.2) *Fire separations* shall be provided within *buildings* to avoid the spread of *fire* and smoke to:<br>- (a) other *firecells*,<br>- (b) spaces intended for sleeping, and<br>- (c) *household units* within the same *building* or *adjacent buildings*.<br>- (d) *other property*. | Performance C3.3.2(b) does not apply to *detached dwellings* or within *household units* of *multi-unit dwellings*. |
-|  |  |
-|  |  |
-| - (C3.3.3) *Fire separations* shall:<br>- (a) where openings occur, be provided with *fire resisting closures* to maintain the *integrity* of the *fire separations* for an *adequate* time, and<br>- (b) where penetrations occur, maintain the *fire resistance rating* of the *fire separation*. |  |
-| - (C3.3.4) *Concealed spaces* and cavities within *buildings* shall be sealed and subdivided where necessary to inhibit the unseen spread of *fire* and smoke. | Performance C3.3.4 shall not apply to *detached dwellings*. |
-| - (C3.3.5) *External walls* and roofs shall have resistance to the spread of *fire*, appropriate to the *fire load* within the *building* and to the proximity of other *household units*, other residential units, and *other property*. |  |
-| - (C3.3.6) Automatic fire suppression systems shall be installed where people would otherwise be:<br>- (a) unlikely to reach a safe place in *adequate* time because of the number of storeys in the *building*,<br>- (b) required to remain within the *building* without proceeding directly to a *final exit*, or where the *evacuation time* is excessive,<br>- (c) unlikely to reach a *safe place* due to confinement under institutional care because of mental or physical disability, illness or legal detention, and the *evacuation time* is excessive, or<br>- (d) at high risk due to the *fire load* and *fire hazard* within the *building*. |  |
-| - (C3.3.7) Air conditioning and mechanical ventilation systems shall be constructed to avoid circulation of smoke and *fire* between *firecells*. |  |
-| - (C3.3.8) Where an automatic smoke control system is installed, it shall be constructed to:<br>- (a) avoid the spread of *fire* and smoke between *firecells*, and<br>- (b) protect *escape routes* from smoke until the occupants have reached a *safe place*. |  |
-| - (C3.3.9) The *fire safety systems* installed shall facilitate the specific needs of fire service personnel to:<br>- (a) carry out rescue operations, and<br>- (b) control the spread of *fire*. | Performance C3.3.9 does not apply to *backcountry huts*. |
-| - (C3.3.10) Environmental protection systems shall ensure a low probability of *hazardous substances* being released to:<br>- (a) soils, vegetation or natural waters,<br>- (b) the atmosphere, and<br>- (c) *sewers* or public *drains*. | Performance C3.3.10 applies only to *buildings* where significant quantities of *hazardous substances* are stored or processed. |
+| **Provision** |  |  | **Limit on application** |
+| --- | --- | --- | --- |
+| **Functional requirement** |  |  |  |
+| **C3.1** | *Buildings* must be designed and constructed so that there is a low probability of injury or illness to persons not in close proximity to a *fire source*. |  |  |
+| **C3.2** | *Buildings* with a *building height* greater than 10 m where upper floors contain sleeping uses or *other property* must be designed and constructed so that there is a low probability of external vertical fire spread to upper floors in the *building*. |  | Clause C3.2 does not apply to importance level 1 *buildings*. |
+| **C3.3** | *Buildings* must be designed and constructed so that there is a low probability of *fire* spread to *other property* vertically or horizontally across a *relevant boundary*. |  |  |
+| **Performance** |  |  |  |
+| **C3.4** | (a) | materials used as internal surface linings in the following areas of *buildings* must meet the performance criteria specified below: | Clause C3.4 does not apply to *detached dwellings*, within *household units* in *multi-unit dwellings*, or *outbuildings* and *ancillary buildings*. |
+|  | |  |  |  |
+| --- | --- | --- |
+| **Area of building** | **Performance determined under conditions described in ISO 9705: 1993** |  |
+|  | **Buildings not protected with an automatic fire sprinkler system** | **Buildings protected with an automatic fire sprinkler system** |
+| Wall/ceiling materials in sleeping areas where care or detention is provided | Material Group Number 1-S | Material Group Number 1 or 2 |
+| Wall/ceiling materials in exitways | Material Group Number 1-S | Material Group Number 1 or 2 |
+| Wall/ceiling materials in all *occupied spaces* in importance level 4 *buildings* | Material Group Number 1-S | Material Group Number 1 or 2 |
+| Internal surfaces of ducts for *HVAC systems* | Material Group Number 1-S | Material Group Number 1 or 2 |
+| Ceiling materials in crowd and sleeping uses except *household units* and where care or detention is provided | Material Group Number 1-S or 2-S | Material Group Number 1 or 2 |
+| Wall materials in crowd and sleeping uses except *household units* and where care or detention is provided | Material Group Number 1-S or 2-S | Material Group Number 1, 2, or 3 |
+| Wall/ceiling materials in occupied spaces in all other locations in *buildings*, including *household units* | Material Group Number 1, 2, or 3 | Material Group Number 1, 2, or 3 |
+| External surfaces of ducts for HVAC systems | Material Group Number 1, 2, or 3 | Material Group Number 1, 2, or 3 |
+| Acoustic treatment and pipe insulation within airhandling plenums in sleeping uses | Material Group Number 1, 2, or 3 | Material Group Number 1, 2, or 3 | |  |  |
+|  | (b) | floor surface materials in the following areas of *buildings* must meet the performance criteria specified below: |  |
+|  | |  |  |  |
+| --- | --- | --- |
+| **Area of building** | **Minimum critical radiant flux when tested to ISO 9239-1: 2010** |  |
+|  | **Buildings not protected with an automatic fire sprinkler system** | **Buildings protected with an automatic fire sprinkler system** |
+| Sleeping areas and exitways in *buildings* where care or detention is provided | 4.5 kW/m<sup>2</sup> | 2.2 kW/m<sup>2</sup> |
+| Exitways in all other *buildings* | 2.2 kW/m<sup>2</sup> | 2.2 kW/m<sup>2</sup> |
+| *Firecells* accommodating more than 50 persons | 2.2 kW/m<sup>2</sup> | 1.2 kW/m<sup>2</sup> |
+| All other occupied spaces except *household units* | 1.2 kW/m<sup>2</sup> | 1.2 kW/m<sup>2</sup> | |  |  |
+|  | (c) | suspended flexible fabrics and membrane structures used in the construction of *buildings* must have properties resulting in a low probability of injury or illness to persons not in close proximity to a *fire source*. |  |
+| **C3.5** | *Buildings* must be designed and constructed so that *fire* does not spread more than 3.5 m vertically from the *fire source* over the external cladding of multi-level *buildings*. |  |  |
+| **C3.6** | *Buildings* must be designed and constructed so that in the event of *fire* in the *building* the received radiation at the *relevant boundary* of the property does not exceed 30 kW/m<sup>2</sup> and at a distance of 1 m beyond the *relevant boundary* of the property does not exceed 16 kW/m<sup>2</sup>. |  |  |
+| **C3.7** | External walls of *buildings* that are located closer than 1 m to the *relevant boundary* of the property on which the *building* stands must either: |  |  |
+|  | (a) | be constructed from materials which are not *combustible building materials*, or |  |
+|  | (b) | for *buildings* in importance levels 3 and 4, be constructed from materials that, when subjected to a radiant flux of 30 kW/m<sup>2</sup>, do not ignite for 30 minutes, or |  |
+|  | (c) | for *buildings* in Importance Levels 1 and 2, be constructed from materials that, when subjected to a radiant flux of 30 kW/m<sup>2</sup>, do not ignite for 15 minutes. |  |
+| **C3.8** | *Firecells* located within 15 m of a *relevant boundary* that are not protected by an automatic *fire* sprinkler system, and that contain a *fire load* greater than 20 TJ or that have a floor area greater than 5,000 m<sup>2</sup> must be designed and constructed so that at the time that firefighters first apply water to the *fire*, the maximum radiation flux at 1.5 m above the floor is no greater than 4.5 kW/m<sup>2</sup> and the smoke layer is not less than 2 m above the floor. |  |  |
+| **C3.9** | *Buildings* must be designed and constructed with regard to the likelihood and consequence of failure of any *fire safety system* intended to control *fire* spread. |  |  |
+
+|  |  |  |
+| --- | --- | --- |
+| **Area of building** | **Performance determined under conditions described in ISO 9705: 1993** |  |
+|  | **Buildings not protected with an automatic fire sprinkler system** | **Buildings protected with an automatic fire sprinkler system** |
+| Wall/ceiling materials in sleeping areas where care or detention is provided | Material Group Number 1-S | Material Group Number 1 or 2 |
+| Wall/ceiling materials in exitways | Material Group Number 1-S | Material Group Number 1 or 2 |
+| Wall/ceiling materials in all *occupied spaces* in importance level 4 *buildings* | Material Group Number 1-S | Material Group Number 1 or 2 |
+| Internal surfaces of ducts for *HVAC systems* | Material Group Number 1-S | Material Group Number 1 or 2 |
+| Ceiling materials in crowd and sleeping uses except *household units* and where care or detention is provided | Material Group Number 1-S or 2-S | Material Group Number 1 or 2 |
+| Wall materials in crowd and sleeping uses except *household units* and where care or detention is provided | Material Group Number 1-S or 2-S | Material Group Number 1, 2, or 3 |
+| Wall/ceiling materials in occupied spaces in all other locations in *buildings*, including *household units* | Material Group Number 1, 2, or 3 | Material Group Number 1, 2, or 3 |
+| External surfaces of ducts for HVAC systems | Material Group Number 1, 2, or 3 | Material Group Number 1, 2, or 3 |
+| Acoustic treatment and pipe insulation within airhandling plenums in sleeping uses | Material Group Number 1, 2, or 3 | Material Group Number 1, 2, or 3 |
+
+|  |  |  |
+| --- | --- | --- |
+| **Area of building** | **Minimum critical radiant flux when tested to ISO 9239-1: 2010** |  |
+|  | **Buildings not protected with an automatic fire sprinkler system** | **Buildings protected with an automatic fire sprinkler system** |
+| Sleeping areas and exitways in *buildings* where care or detention is provided | 4.5 kW/m<sup>2</sup> | 2.2 kW/m<sup>2</sup> |
+| Exitways in all other *buildings* | 2.2 kW/m<sup>2</sup> | 2.2 kW/m<sup>2</sup> |
+| *Firecells* accommodating more than 50 persons | 2.2 kW/m<sup>2</sup> | 1.2 kW/m<sup>2</sup> |
+| All other occupied spaces except *household units* | 1.2 kW/m<sup>2</sup> | 1.2 kW/m<sup>2</sup> |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause C3.1(c): amended, on 3 January 2002, by regulation 3(3) of the Building Amendment Regulations 2001 (SR 2001/374).
-- Schedule 1 clause C3.2(c): amended, on 3 January 2002, by regulation 3(4) of the Building Amendment Regulations 2001 (SR 2001/374).
-- Schedule 1 clause C3.3.2 limit on application: revoked, on 3 January 2002, by regulation 3(5)(b) of the Building Amendment Regulations 2001 (SR 2001/374).
-- Schedule 1 clause C3.3.2(b) limit on application: inserted, on 3 January 2002, by regulation 3(5)(c) of the Building Amendment Regulations 2001 (SR 2001/374).
-- Schedule 1 clause C3.3.2(d): added, on 3 January 2002, by regulation 3(5)(a) of the Building Amendment Regulations 2001 (SR 2001/374).
-- Schedule 1 clause C3.3.5: amended, on 3 January 2002, by regulation 3(6) of the Building Amendment Regulations 2001 (SR 2001/374).
-- Schedule 1 clause C3.3.9 limit on application: inserted, on 31 October 2008, by [regulation 6](../2008/358-building-building-code-backcountry-huts-amendment-regulations-2008.md#DLM1644747) of the Building (Building Code: Backcountry Huts) Amendment Regulations 2008 (SR 2008/358).
+- Schedule 1 clause C3: replaced, on 10 April 2012, by [regulation 6](../2012/33-building-building-code-fire-safety-and-signs-amendment-regulations-2012.md#DLM4326049) of the Building (Building Code: Fire Safety and Signs) Amendment Regulations 2012 (SR 2012/33).
 
 </details>
 
 <a id="DLM164906"></a>
 
-#### Clause C4—Structural stability during fire
+#### Clause C4—Movement to place of safety
 
-| **Provisions** | **Limits on application** |
-| --- | --- |
-| **Objective** |  |
-| - (C4.1) The objective of this provision is to:<br>- (a) safeguard people from injury due to loss of structural stability during *fire*, and<br>- (b) protect *household units* and *other property* from damage due to structural instability caused by *fire*. |  |
-| **Functional requirement** |  |
-| - (C4.2) *Buildings* shall be constructed to maintain structural stability during *fire* to:<br>- (a) allow people *adequate* time to evacuate safely,<br>- (b) allow fire service personnel *adequate* time to undertake rescue and firefighting operations, and<br>- (c) avoid collapse and consequential damage to adjacent *household units* or *other property*. |  |
-| **Performance** |  |
-| - (C4.3.1) Structural elements of *buildings* shall have *fire* resistance appropriate to the function of the elements, the *fire load*, the *fire intensity*, the *fire hazard*, the height of the *buildings* and the *fire* control facilities external to and within them. |  |
-| - (C4.3.2) Structural elements shall have a *fire* resistance of no less than that of any element to which they provide support within the same *firecell*. |  |
-| - (C4.3.3) Collapse of elements having lesser *fire* resistance shall not cause the consequential collapse of elements required to have a higher *fire* resistance. |  |
+| **Provision** |  |  | **Limit on application** |
+| --- | --- | --- | --- |
+| **Functional requirement** |  |  |  |
+| **C4.1** | *Buildings* must be provided with: |  |  |
+| (a) | effective means of giving warning of *fire*, and |  |  |
+| (b) | visibility in *escape routes* complying with clause F6. |  |  |
+| **C4.2** | *Buildings* must be provided with means of escape to ensure that there is a low probability of occupants of those *buildings* being unreasonably delayed or impeded from moving to a *place of safety* and that those occupants will not suffer injury or illness as a result. |  |  |
+| **Performance** |  |  |  |
+| **C4.3** | The *evacuation time* must allow occupants of a *building* to move to a *place of safety* in the event of a *fire* so that occupants are not exposed to any of the following: |  |  |
+|  | (a) | *fractional effective dose* of carbon monoxide greater than 0.3: |  |
+|  | (b) | a *fractional effective dose* of thermal effects greater than 0.3: |  |
+|  | (c) | conditions where, due to smoke obscuration, visibility is less than 10 m except in rooms of less than 100 m<sup>2</sup> where visibility may fall to 5 m. |  |
+| **C4.4** | Clause C4.3(b) and (c) do not apply where it is not possible to expose more than 1 000 occupants in a *firecell* protected with an automatic *fire* sprinkler system. |  |  |
+| **C4.5** | Means of escape to a *place of safety* in *buildings* must be designed and constructed with regard to the likelihood and consequence of failure of any *fire safety systems*. |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause C4: replaced, on 10 April 2012, by [regulation 6](../2012/33-building-building-code-fire-safety-and-signs-amendment-regulations-2012.md#DLM4326049) of the Building (Building Code: Fire Safety and Signs) Amendment Regulations 2012 (SR 2012/33).
+
+</details>
+
+<a id="DLM4417718"></a>
+
+#### Clause C5—Access and safety for firefighting operations
+
+| **Provision** |  |  | **Limit on application** |
+| --- | --- | --- | --- |
+| **Functional requirement** |  |  |  |
+| **C5.1** | *Buildings* must be designed and constructed so that there is a low probability of firefighters or other emergency services personnel being delayed in or impeded from assisting in rescue operations and performing firefighting operations. |  |  |
+| **C5.2** | *Buildings* must be designed and constructed so that there is a low probability of illness or injury to firefighters or other emergency services personnel during rescue and firefighting operations. |  |  |
+| **Performance** |  |  |  |
+| **C5.3** | *Buildings* must be provided with access for fire service vehicles to a *hard-standing* from which there is an unobstructed path to the *building* within 20 m of: |  | Performance requirements in clauses C5.3 to C5.8 do not apply to *backcountry huts*, *detached dwellings*, within *household units* in *multi-unit dwellings*, or to *outbuildings*, and *ancillary buildings*. |
+| (a) | the firefighter access into the *building*, and |  |  |
+| (b) | the inlets to automatic fire sprinkler systems or fire hydrant systems, where these are installed. |  |  |
+| **C5.4** | Access for fire service vehicles in accordance with clause C5.3 must be provided to more than 1 side of *firecells* greater than 5,000 m<sup>2</sup> in floor area that are not protected by an automatic fire sprinkler system. |  |  |
+| **C5.5** | *Buildings* must be provided with the means to deliver water for firefighting to all parts of the *building*. |  |  |
+| **C5.6** | *Buildings* must be designed and constructed in a manner that will allow firefighters, taking into account the firefighters' personal protective equipment and standard training, to: |  |  |
+| (a) | reach the floor of fire origin, |  |  |
+| (b) | search the general area of fire origin, and |  |  |
+| (c) | protect their means of egress. |  |  |
+| **C5.7** | *Buildings* must be provided with means of giving clear information to enable firefighters to: |  |  |
+|  | (a) | establish the general location of the *fire*, |  |
+|  | (b) | identify the *fire safety systems* available in the *building*, and |  |
+|  | (c) | establish the presence of *hazardous substances* or process in the *building*. |  |
+| **C5.8** | Means to provide access for and safety of firefighters in *buildings* must be designed and constructed with regard to the likelihood and consequence of failure of any *fire safety systems*. |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause C5: inserted, on 10 April 2012, by [regulation 6](../2012/33-building-building-code-fire-safety-and-signs-amendment-regulations-2012.md#DLM4326049) of the Building (Building Code: Fire Safety and Signs) Amendment Regulations 2012 (SR 2012/33).
+
+</details>
+
+<a id="DLM4417719"></a>
+
+#### Clause C6—Structural stability
+
+| **Provision** |  |  | **Limit on application** |
+| --- | --- | --- | --- |
+| **Functional requirement** |  |  |  |
+| **C6.1** | Structural systems in *buildings* must be constructed to maintain structural stability during *fire* so that there is: |  |  |
+|  | (a) | a low probability of injury or illness to occupants, |  |
+|  | (b) | a low probability of injury or illness to *fire* service personnel during rescue and firefighting operations, and |  |
+|  | (c) | a low probability of direct or consequential damage to adjacent *household units* or *other property*. |  |
+| **Performance** |  |  |  |
+| **C6.2** | Structural systems in *buildings* that are necessary for structural stability in *fire* must be designed and constructed so that they remain stable during *fire* and after *fire* when required to protect *other property* taking into account: |  |  |
+|  | (a) | the *fire* severity, |  |
+|  | (b) | any automatic fire sprinkler systems within the *buildings*, |  |
+|  | (c) | any other active *fire safety systems* that affect the *fire* severity and its impact on structural stability, and |  |
+|  | (d) | the likelihood and consequence of failure of any *fire safety systems* that affect the *fire* severity and its impact on structural stability. |  |
+| **C6.3** | Structural systems in *buildings* that are necessary to provide firefighters with safe access to floors for the purpose of conducting firefighting and rescue operations must be designed and constructed so that they remain stable during and after *fire*. |  |  |
+| **C6.4** | Collapse of building elements that have lesser *fire* resistance must not cause the consequential collapse of elements that are required to have a higher *fire* resistance. |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause C6: inserted, on 10 April 2012, by [regulation 6](../2012/33-building-building-code-fire-safety-and-signs-amendment-regulations-2012.md#DLM4326049) of the Building (Building Code: Fire Safety and Signs) Amendment Regulations 2012 (SR 2012/33).
+
+</details>
 
 <a id="DLM164908"></a>
 
@@ -984,7 +1165,7 @@ and includes any road
 
 <a id="DLM164929"></a>
 
-#### Clause F3— Hazardous substances and processes
+#### Clause F3—Hazardous substances and processes
 
 | **Provisions** | **Limits on application** |
 | --- | --- |
@@ -1103,22 +1284,31 @@ and includes any road
 
 #### Clause F8—Signs
 
-| **Provisions** | **Limits on application** |
-| --- | --- |
-| **Objective** |  |
-| - (F8.1) The objective of this provision is to:<br>- (a) safeguard people from injury or illness resulting from inadequate identification of *escape routes*, or of hazards within or about the *building*,<br>- (b) safeguard people from loss of *amenity* due to inadequate direction, and<br>- (c) ensure that *people with disabilities* are able to carry out normal activities and processes within *buildings*. | Objective F8.1(c) shall apply only to those *buildings* to which section 47A of the Act applies. |
-| **Functional requirement** |  |
-| - (F8.2) Signs shall be provided in and about *buildings* to identify:<br>- (a) *escape routes*,<br>- (b) emergency related safety features,<br>- (c) potential hazards, and<br>- (d) *accessible routes* and facilities for *people with disabilities*. | Requirement F8.2 shall not apply to *detached dwellings*, or within *household units* of *multi-unit dwellings*. |
-| **Performance** |  |
-| - (F8.3.1) Signs shall be clearly visible and readily understandable under all conditions of foreseeable use. |  |
-| - (F8.3.2) Signs indicating potential hazards shall be provided in sufficient locations to notify people before they encounter the hazard. |  |
-| - (F8.3.3) Signs to facilitate escape shall:<br>- (a) be provided in sufficient locations to identify *escape routes* and guide people to a *safe place*, and<br>- (b) remain visible during failure of the main lighting for the period required by performance [F6.3.4](#DLM164941) and performance [F6.3.5](#DLM164941). |  |
-| - (F8.3.4) Signs shall be provided in sufficient locations to identify *accessible routes* and facilities provided for *people with disabilities*. |  |
+| **Provision** |  |  | **Limit on application** |
+| --- | --- | --- | --- |
+| **Objective** |  |  | Objective F8.1(c) applies only to those *buildings* to which [section 118](../../../act/public/2004/72-building-act-2004.md#DLM306890) of the Building Act 2004 applies. |
+| **F8.1** | The objective of this provision is to: |  |  |
+|  | (a) | safeguard people from injury or illness resulting from inadequate identification of *escape routes*, or of hazards within or about the *building*, |  |
+|  | (b) | safeguard people from loss of *amenity* due to inadequate direction, and |  |
+|  | (c) | ensure that *people with disabilities* are able to carry out normal activities and processes within *buildings*. |  |
+| **Functional requirement** |  |  |  |
+| **F8.2** | Signs must be provided in and about *buildings* to identify: |  | Requirement F8.2 does not apply to *detached dwellings*, or within *household units* in *multi-unit dwellings*. |
+|  | (a) | *escape routes*, |  |
+|  | (b) | emergency-related safety features, |  |
+|  | (c) | potential hazards, and |  |
+|  | (d) | *accessible routes* and facilities for *people with disabilities*. |  |
+| **Performance** |  |  |  |
+| **F8.3.1** | Signs must be *clearly visible* and readily understandable under all conditions of foreseeable use, including emergency conditions. |  |  |
+| **F8.3.2** | Signs identifying potential hazards must be provided and located so that people encounter the signs before encountering the potential hazard. |  |  |
+| **F8.3.3** | Signs to facilitate escape to a *place of safety* must be provided and |  |  |
+|  | (a) | be located to identify the *escape routes*, and |  |
+|  | (b) | continue to meet the performance requirements in clause F8.3.1 during failure of the main lighting for the period required by performance F6.3.4 and performance F6.3.5. |  |
+| **F8.3.4** | Signs must be provided and located to identify *accessible routes* and facilities provided for *people with disabilities*. |  |  |
+| **F8.3.5** | *Accessible route*s must be identified with the International Symbol of Access. |  |  |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause F8.1(c) limit on application: amended, on 29 December 2000, by regulation 4(1) of the Building Amendment Regulations 2000 (SR 2000/119).
-- Schedule 1 clause F8.3.3(b): substituted, on 21 June 2007, by [regulation 6(4)](../2007/124-building-amendment-regulations-2007.md#DLM436835) of the Building Amendment Regulations 2007 (SR 2007/124).
+- Schedule 1 clause F8: replaced, on 10 April 2012, by [regulation 7](../2012/33-building-building-code-fire-safety-and-signs-amendment-regulations-2012.md#DLM4326050) of the Building (Building Code: Fire Safety and Signs) Amendment Regulations 2012 (SR 2012/33).
 
 </details>
 
@@ -1522,32 +1712,26 @@ Pursuant to [section 402](../../../act/public/2004/72-building-act-2004.md#DLM30
 
 **Regulations**
 
-<a id="DLM1926504"></a>
-
 #### 1 Title
 
 These regulations are the Building (Forms) Regulations 2004.
 
-<a id="DLM1926505"></a>
-
 #### 2 Commencement
 
-(1) These regulations (except [regulations 5](../2004/385-building-forms-regulations-2004.md#DLM296484) and [8](../2004/385-building-forms-regulations-2004.md#DLM296492) and [Part 2](../2004/385-building-forms-regulations-2004.md#DLM1903235) of the Schedule) come into force on 30 November 2004.
+(1) These regulations (except regulations 5 and 8 and Part 2 of the Schedule) come into force on 30 November 2004.
 
-(2) [Regulations 5](../2004/385-building-forms-regulations-2004.md#DLM296484) and [8](../2004/385-building-forms-regulations-2004.md#DLM296492) and [Part 2](../2004/385-building-forms-regulations-2004.md#DLM1903235) of the Schedule come into force on 31 March 2005.
+(2) Regulations 5 and 8 and Part 2 of the Schedule come into force on 31 March 2005.
 
 ### Revocation
-
-<a id="DLM1926519"></a>
 
 #### 8 Revocation
 
 (1) The [Building Regulations 1992](#DLM162569) (SR 1992/150) are revoked.
 
-(2) However, despite the revocation of the [Building Regulations 1992](#DLM162569),—
+(2) However, despite the revocation of the Building Regulations 1992,—
 
-- (a) [regulation 3](#DLM162574) and [Schedule 1](#DLM162576) of those regulations continue in force: and
-- (b) so much of regulation 4 and Schedule 2 of those regulations as relate to forms 16 (application for approval as an individual building certifier) and 17 (application for approval as a corporate building certifier) continue in force and apply for the purposes of [section 441](../../../act/public/2004/72-building-act-2004.md#DLM309327) of the Act until 31 May 2006.
+- (a) regulation 3 and Schedule 1 of those regulations continue in force: and
+- (b) so much of regulation 4 and Schedule 2 of those regulations as relate to forms 16 (application for approval as an individual building certifier) and 17 (application for approval as a corporate building certifier) continue in force and apply for the purposes of section 441 of the Act until 31 May 2006.
 
 Diane Morcom,<br>Clerk of the Executive Council.
 
@@ -1577,15 +1761,15 @@ These regulations are the [Building Amendment Regulations (No 2) 2007](../2007/2
 
 #### 2 Commencement
 
-(1) These regulations (other than [regulations 6](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445361) and [7](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445363)) come into force on 31 October 2007.
+(1) These regulations (other than regulations 6 and 7) come into force on 31 October 2007.
 
-(2) [Regulation 6](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445361) comes into force on 30 June 2008.
+(2) Regulation 6 comes into force on 30 June 2008.
 
-(3) [Regulation 7](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445363) comes into force on 30 September 2008.
+(3) Regulation 7 comes into force on 30 September 2008.
 
 #### 8 Saving: building work not affected by amendments
 
-(1) The building code set out in [Schedule 1](#DLM162576) of the principal regulations applies to the following building work as if these regulations had not been made:
+(1) The building code set out in Schedule 1 of the principal regulations applies to the following building work as if these regulations had not been made:
 
 - (a) building work that is in climate zone 1, climate zone 2, or climate zone 3, is building work for which a building consent is required, and is covered by an application—
   - (i) for a building consent or a certificate of acceptance; and
@@ -1623,8 +1807,6 @@ Pursuant to [section 400](../../../act/public/2004/72-building-act-2004.md#DLM30
 
 **Regulations**
 
-<a id="DLM2008404"></a>
-
 #### 1 Title
 
 These regulations are the [Building (Building Code: Energy Efficiency of Temperature, Humidity, and Ventilation Systems) Amendment Regulations 2008](../2008/97-building-building-code-energy-efficiency-of-temperature-humidity-and.md#DLM1248200).
@@ -1633,11 +1815,9 @@ These regulations are the [Building (Building Code: Energy Efficiency of Tempera
 
 These regulations come into force on 1 February 2009.
 
-<a id="DLM2008405"></a>
-
 #### 7 Saving: building work not affected by amendments
 
-The building code set out in [Schedule 1](#DLM162576) of the principal regulations applies as if these regulations had not been made to building work covered by an application—
+The building code set out in Schedule 1 of the principal regulations applies as if these regulations had not been made to building work covered by an application—
 
 - (a) for a building consent or a certificate of acceptance; and
 - (b) made before the close of 31 January 2009.
@@ -1664,23 +1844,17 @@ Pursuant to [section 400](../../../act/public/2004/72-building-act-2004.md#DLM30
 
 **Regulations**
 
-<a id="DLM2008410"></a>
-
 #### 1 Title
 
 These regulations are the [Building (Building Code: Energy Efficiency of Domestic Hot Water Systems) Amendment Regulations 2008](../2008/256-building-building-code-energy-efficiency-of-domestic-hot-water-systems.md#DLM1494400).
-
-<a id="DLM2008411"></a>
 
 #### 2 Commencement
 
 These regulations come into force on 1 February 2009.
 
-<a id="DLM2008412"></a>
-
 #### 6 Saving: building work not affected by amendments
 
-The building code set out in [Schedule 1](#DLM162576) of the principal regulations applies as if these regulations had not been made, to building work covered by an application that is—
+The building code set out in Schedule 1 of the principal regulations applies as if these regulations had not been made, to building work covered by an application that is—
 
 - (a) for a building consent or certificate of acceptance; and
 - (b) made before the close of 31 January 2009.
@@ -1689,13 +1863,54 @@ Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
 Date of notification in *Gazette*: 14 August 2008.
 
+**Building (Building Code: Fire Safety and Signs) Amendment Regulations 2012**
+
+Jerry Mateparae, Governor-General
+
+**Order in Council**
+
+At Wellington this 5th day of March 2012
+
+Present:<br> His Excellency the Governor-General in Council
+
+Pursuant to section 400 of the Building Act 2004, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister for Building and Construction, makes the following regulations.
+
+**Regulations**
+
+#### 1 Title
+
+These regulations are the [Building (Building Code: Fire Safety and Signs) Amendment Regulations 2012](../2012/33-building-building-code-fire-safety-and-signs-amendment-regulations-2012.md#DLM4326000).
+
+#### 2 Commencement
+
+These regulations come into force on 10 April 2012.
+
+#### 3 Principal regulations
+
+These regulations amend the Building Regulations 1992 (the **principal regulations**), regulation 3 and Schedule 1 of which continue in force in accordance with—
+
+- (a) section 415(2)(a) of the Building Act 2004; and
+- (b) regulation 8(2)(a) of the Building (Forms) Regulations 2004.
+
+#### 8 Transitional provision
+
+(1) For the period of 12 months following the commencement of these regulations, compliance with clauses C1 to C4 of Schedule 1 in force immediately before amendment by these regulations is deemed to be compliance with clauses C1 to C6 of Schedule 1 as amended by these regulations.
+
+(2) For the period of 3 months following the commencement of these regulations, compliance with clause F8 of Schedule 1 in force immediately before amendment by these regulations is deemed to be compliance with clause F8 of Schedule 1 as amended by these regulations.
+
+(3) For the purposes only of deemed compliance under subclause (1) or (2), any definition that is revoked by regulation 4(1) continues to apply.
+
+Rebecca Kitteridge, <br>Clerk of the Executive Council.
+
+Date of notification in *Gazette*: 8 March 2012.
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Building Regulations 1992. The reprint incorporates all the amendments to the regulations as at 1 February 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Building Regulations 1992. The reprint incorporates all the amendments to the regulations as at 10 April 2012, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -1705,7 +1920,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -1733,6 +1948,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Building (Building Code: Fire Safety and Signs) Amendment Regulations 2012](../2012/33-building-building-code-fire-safety-and-signs-amendment-regulations-2012.md#DLM4326000) (SR 2012/33)
 
 [Building (Building Code: Backcountry Huts) Amendment Regulations 2008](../2008/358-building-building-code-backcountry-huts-amendment-regulations-2008.md#DLM1644728) (SR 2008/358)
 
