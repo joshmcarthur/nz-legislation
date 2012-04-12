@@ -9,9 +9,9 @@ assent: "2011-08-29"
 
 # Student Loan Scheme Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/62-student-loan-scheme-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/62/en/2012-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/62-student-loan-scheme-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/62/en/2012-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2012
+**Version as at:** 12 April 2012
 
 **Assent:** 29 August 2011
 
@@ -72,6 +72,8 @@ The purposes of this Act are to—
 
 (1) In this Act, unless the context otherwise requires,—
 
+**adjusted net income** has the meaning given to it in [section 88A](#DLM4425718)
+
 **annual gross income** has the same meaning as in [section BC 2](../2007/97-income-tax-act-2007.md#DLM1512333) of the Income Tax Act 2007, except that for a borrower who is a non-resident it includes non-residents' foreign-sourced income as if the borrower were a New Zealand resident
 
 **annual repayment threshold** means—
@@ -108,7 +110,8 @@ where—
 **consolidated loan balance** means the total amount incurred by a borrower and outstanding under the student loan scheme and this Act, consisting of—
 
 - (a) the loan balance; and
-- (b) any unpaid amount
+- (b) any unpaid amount; and
+- (c) any interest calculated and accrued under [section 135(1)](#DLM3818804)
 
 **declaration of pre-taxed income** means a declaration in accordance with [section 74](#DLM3180169)
 
@@ -152,7 +155,7 @@ where—
   - (ii) loan interest that has been added to a borrower's loan balance under [section 135(2)](#DLM3818804); and
   - (iii) late filing penalties; and
   - (iv) student loan shortfall penalties; and
-  - (v) annual administration fees charged under section 63L of the Student Loan Scheme Act 1992 or [section 189](#DLM3180381) of this Act; and
+  - (v) annual administration fees charged under [section 63L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the Student Loan Scheme Act 1992 or [section 189](#DLM3180381) of this Act; and
   - (vi) an amount that is added to the loan balance in accordance with [clause 6](#DLM3180485) of Schedule 6; but
 - (b) does not include an unpaid amount
 
@@ -162,19 +165,7 @@ where—
 
 **loan manager** means any person who is appointed by the lender to make, charge, and administer loan advances under the student loan scheme
 
-**net income** means a borrower's net income calculated in accordance with the formula—
-
-a = b − c
-
-where—
-
-*a* is the borrower's net income
-
-*b* is the borrower's annual gross income
-
-*c* is the borrower's annual total deductions
-
-however, if the sum of b − c is less than zero, then a must be treated as if it were zero
+**net pre-taxed income** has the meaning given to it in [section 73](#DLM3180163)
 
 **New Zealand-based** has the meaning given to it in [section 22](#DLM3180084)
 
@@ -188,10 +179,10 @@ however, if the sum of b − c is less than zero, then a must be treated as if i
 
 **other income**, in relation to a tax year, means,—
 
-- (a) if a borrower is required to file a return of income for that tax year, the borrower's net income for that tax year other than from salary or wages or pre-taxed income:
-- (b) if a borrower is required to provide details of his or her annual gross income and annual total deductions under [section 114](#DLM3180260) for that tax year, the borrower's net income for that tax year other than from salary or wages or pre-taxed income
+- (a) if a borrower is required to file a return of income for that tax year, the borrower's adjusted net income for that tax year other than from pre-taxed income:
+- (b) if a borrower is required to provide details of his or her annual gross income and annual total deductions under [section 114](#DLM3180260) for that tax year, the borrower's adjusted net income for that tax year other than from pre-taxed income
 
-**other income repayment obligation** means the repayment obligation of a New Zealand-based borrower for the other income the borrower derives for a tax year, calculated in accordance with [section 91](#DLM3180206)
+**other income repayment obligation** means the repayment obligation of a New Zealand-based borrower for the adjusted net income the borrower derives for a tax year, calculated in accordance with [section 90](#DLM3180205) or [91](#DLM3180206)
 
 **overseas-based** has the meaning given to it in [section 23](#DLM3180085)
 
@@ -263,7 +254,7 @@ however, if the sum of b − c is less than zero, then a must be treated as if i
   - (i) salary or wages from employment as a casual agricultural employee, as defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007:
   - (ii) salary or wages from employment as an election day worker, as defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
-**significant over-deduction** means a standard deduction, from a borrower who does not derive other income in the tax year in which the deduction is made, that—
+**significant over-deduction** means a standard deduction that—
 
 - (a) is more than the amount that is required to be deducted in accordance with [section 37](#DLM3180105); and
 - (b) exceeds the threshold determined by the Commissioner in accordance with [section 63(1)](#DLM3180150)
@@ -278,7 +269,7 @@ however, if the sum of b − c is less than zero, then a must be treated as if i
 **special deduction rate** means a special deduction rate specified in a special deduction rate certificate that is issued in relation to a borrower under—
 
 - (a) [section 45](#DLM3180126) (special deduction rate certificate for unused repayment threshold); or
-- (b) [section 102](#DLM3180234) (special deduction rate certificate for lower repayment obligation); or
+- (b) *\[Repealed\]*
 - (c) [section 148](#DLM3180320) (special deduction rate certificate for hardship relief)
 
 **standard deduction** means a deduction from a borrower's salary or wages in accordance with [section 36(2)](#DLM3180104)
@@ -302,6 +293,21 @@ however, if the sum of b − c is less than zero, then a must be treated as if i
 
 1992 No 141 [ss 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), [38AE(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 4(1) **adjusted net income**: inserted (with effect on 1 April 2012), on 12 April 2012, by [section 5(7)](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989016) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 4(1) **consolidated loan balance** paragraph (b): amended (with effect on 1 April 2012), on 12 April 2012, by [section 5(1)](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989016) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 4(1) **consolidated loan balance** paragraph (c): inserted (with effect on 1 April 2012), on 12 April 2012, by [section 5(1)](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989016) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 4(1) **net income**: repealed (with effect on 1 April 2012), on 12 April 2012, by [section 5(2)](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989016) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 4(1) **net pre-taxed income**: inserted (with effect on 1 April 2012), on 12 April 2012, by [section 5(7)](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989016) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 4(1) **other income** paragraph (a): amended (with effect on 1 April 2012), on 12 April 2012, by [section 5(3)](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989016) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 4(1) **other income** paragraph (b): amended (with effect on 1 April 2012), on 12 April 2012, by [section 5(3)](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989016) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 4(1) **other income repayment obligation**: amended (with effect on 1 April 2012), on 12 April 2012, by [section 5(4)](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989016) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 4(1) **significant over-deduction**: amended (with effect on 1 April 2012), on 12 April 2012, by [section 5(5)](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989016) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 4(1) **special deduction rate** paragraph (b): repealed (with effect on 1 April 2012), on 12 April 2012, by [section 5(6)](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989016) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+
+</details>
+
 <a id="DLM3885511"></a>
 
 #### 5 Meaning of unpaid amount
@@ -312,7 +318,7 @@ however, if the sum of b − c is less than zero, then a must be treated as if i
 - (b) an interim payment default:
 - (c) an overseas-based instalment default:
 - (d) a consolidated loan balance that is payable as a result of a demand made under a loan contract:
-- (e) any part of a loan advance or a loan balance that the Commissioner has recalled or demanded repayment of under [section 204](#DLM3526700) of this Act or section 63N of the Student Loan Scheme Act 1992.
+- (e) any part of a loan advance or a loan balance that the Commissioner has recalled or demanded repayment of under [section 204](#DLM3526700) of this Act or [section 63N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the Student Loan Scheme Act 1992.
 
 (2) In this section,—
 
@@ -452,9 +458,16 @@ Every loan contract entered into after 31 March 2012 must specify the following 
 - (d) the amount of the student loan establishment fee charged under section 14:
 - (e) the amount of the annual administration fee charged under [section 189](#DLM3180381):
 - (f) the borrower's right, under [section 15](#DLM3885521), to cancel the loan contract:
-- (g) the borrower's right, under [sections 167 to 171](#DLM3180355), to object to the details of a loan advance set out in a notification given to the borrower in accordance with [section 18](#DLM3885523):
-- (h) the date on or before which an objection by a borrower under [section 167](#DLM3180355) must be received by the loan manager (*see* [section 18(2)(e)](#DLM3885523)):
+- (g) the borrower’s right to object to the details of loan advances set out in a notification given to the borrower in accordance with [section 18](#DLM3885523):
+- (h) the timeframe within which an objection by a borrower under [section 167](#DLM3180355) must be received by the loan manager (*see* [section 18(2)(e)](#DLM3885523)):
 - (i) any further information specified in regulations.
+
+<details><summary>Amendment history</summary>
+
+- Section 13(g): replaced (with effect on 1 April 2012), on 12 April 2012, by [section 6](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989026) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 13(h): replaced (with effect on 1 April 2012), on 12 April 2012, by [section 6](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989026) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+
+</details>
 
 <a id="DLM3553401"></a>
 
@@ -677,9 +690,15 @@ For the purposes of [sections 22](#DLM3180084) and [23](#DLM3180085), if a borro
 - (i) the borrower is undertaking study that meets the requirements of [clause 9 of Schedule 1](#DLM3180463); or
 - (j) the borrower is in 1 or more of Niue, the Cook Islands, Tokelau, or the Ross Dependency.
 
-(2) Subsection (1)(b) to (j) are subject to the conditions set out in, as applicable, [clauses 2 to 10 of Schedule 1](#DLM3180453).
+(2) Subsection (1)(b) to (j) are subject to the conditions set out in, as applicable, [clauses 2 to 11 of Schedule 1](#DLM3180453).
 
 1992 No 141 [ss 38AE(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), (3A)–(7A), (9), [38AJ(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), [38AJA(1)–(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), (7)
+
+<details><summary>Amendment history</summary>
+
+- Section 25(2): amended (with effect on 1 April 2012), on 12 April 2012, by [section 8](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM4337301) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+
+</details>
 
 <a id="DLM3180089"></a>
 
@@ -818,14 +837,24 @@ This subpart applies to New Zealand-based borrowers who derive salary or wages.
 - (a) “SL”; or
 - (b) “STC”.
 
-(2) The repayment code “STC” applies to a borrower only if—
+(2) The repayment code “STC” applies to a borrower if—
 
-- (a) a special deduction rate applies to the borrower; and
-- (b) the borrower's employer is notified in writing that the special deduction rate applies to the borrower.
+- (a) the employer is issued with a special tax code certificate under [section 24F](../1994/166-tax-administration-act-1994.md#DLM1253917) of the Tax Administration Act 1994; or
+- (b) the Commissioner requires or permits its use in any other case.
 
-(3) If another Act requires an employer to withhold an amount of tax for a PAYE income payment to a borrower and pay the amount to the Commissioner, the repayment code “STC” may be combined with another code applying under that Act.
+(3) If another Act requires an employer to withhold an amount of tax for a PAYE income payment to a borrower and pay the amount to the Commissioner,—
+
+- (a) the repayment code “SL” may be combined with another code under that Act; and
+- (b) the repayment code “STC” may be combined into another code under that Act.
 
 1992 No 141 [s 17B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md); 1994 No 166 [s 24B(4)](../1994/166-tax-administration-act-1994.md#DLM1252632)
+
+<details><summary>Amendment history</summary>
+
+- Section 34(2): replaced (with effect on 1 April 2012), on 12 April 2012, by [section 9](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM4337302) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 34(3): replaced (with effect on 1 April 2012), on 12 April 2012, by [section 9](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM4337302) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+
+</details>
 
 <a id="DLM3180102"></a>
 
@@ -838,10 +867,17 @@ This subpart applies to New Zealand-based borrowers who derive salary or wages.
 - (a) after the later of—
   - (i) the time at which the borrower becomes an employee of the employer; and
   - (ii) the time at which the borrower becomes a borrower; and
-- (b) if a special deduction rate ceases to apply to the borrower; and
-- (c) if the borrower wants a special deduction rate to cease to apply to him or her.
+- (b) if an “STC” repayment code ceases to apply to the borrower.
+- (c) *\[Repealed\]*
 
 1992 No 141 [s 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 35(2)(b): replaced (with effect on 1 April 2012), on 12 April 2012, by [section 10](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM4337303) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 35(2)(c): repealed (with effect on 1 April 2012), on 12 April 2012, by [section 10](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM4337303) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+
+</details>
 
 ### Salary or wage deductions
 
@@ -853,22 +889,28 @@ This subpart applies to New Zealand-based borrowers who derive salary or wages.
 
 - (a) a borrower has notified his or her employer under [section 35](#DLM3180102); or
 - (b) the Commissioner has notified a borrower's employer or PAYE intermediary that the repayment code that should be applied to the borrower's salary or wages is “SL”; or
-- (c) a borrower's employer has been notified in writing that a special deduction rate applies to the borrower.
+- (c) a borrower's employer has been notified in writing that an “STC” repayment code applies to the borrower.
 
 (2) Each time the employer or PAYE intermediary pays an amount to the borrower that is salary or wages for a pay period, the employer or PAYE intermediary must make a deduction from that amount in accordance with [section 37(1)](#DLM3180105) or (2).
 
 1992 No 141 [s 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 36(1)(c): amended (with effect on 1 April 2012), on 12 April 2012, by [section 11](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM4337304) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+
+</details>
+
 <a id="DLM3180105"></a>
 
 #### 37 Deduction rates that apply to standard deductions from salary or wages
 
-(1) If a borrower's repayment code is “SL”, deductions must be made at the rate of 10 cents in each complete dollar from—
+(1) If the employer of a borrower has not been notified that a special deduction rate applies to the borrower, deductions must be made at the rate of 10 cents in each complete dollar from—
 
 - (a) so much of the primary employment earnings paid to the borrower as exceeds the pay period repayment threshold; and
 - (b) any secondary employment earnings paid to the borrower.
 
-(2) If a borrower's repayment code is “STC”, deductions must be made at the special deduction rate specified in the applicable special deduction rate certificate from—
+(2) If the employer has been notified that a special deduction rate applies to the borrower, deductions must be made at the special deduction rate specified in the applicable special deduction rate certificate from—
 
 - (a) the primary employment earnings paid to the borrower; and
 - (b) any secondary employment earnings paid to the borrower.
@@ -886,6 +928,13 @@ This subpart applies to New Zealand-based borrowers who derive salary or wages.
 
 1992 No 141 [ss 19(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), [20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 37(1): amended (with effect on 1 April 2012), on 12 April 2012, by [section 12(1)](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM4337305) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 37(2): amended (with effect on 1 April 2012), on 12 April 2012, by [section 12(2)](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM4337305) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+
+</details>
+
 <a id="DLM3834507"></a>
 
 #### 38 Employer or PAYE intermediary must make Commissioner deductions from salary or wages
@@ -897,7 +946,7 @@ This subpart applies to New Zealand-based borrowers who derive salary or wages.
 (3) Deductions made in accordance with this section must—
 
 - (a) be made in addition to standard deductions and, if applicable, borrower deductions; and
-- (b) have the tax code “SLCIR” applied to them; and
+- (b) have the repayment code “SLCIR” applied to them; and
 - (c) continue to be made until the earlier of the date on which—
   - (i) the Commissioner notifies the employer or PAYE intermediary otherwise; or
   - (ii) the deductions equal the amount specified in the additional deduction rate notice in accordance with [section 49(2)(b)](#DLM2494100).
@@ -905,6 +954,12 @@ This subpart applies to New Zealand-based borrowers who derive salary or wages.
 (4) Nothing in this section limits [section 36](#DLM3180104), [37](#DLM3180105), or [39](#DLM3834508).
 
 1992 No 141 [ss 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), (2), [20A(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 38(3)(b): amended (with effect on 1 April 2012), on 12 April 2012, by [section 13](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM4337306) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+
+</details>
 
 <a id="DLM3834508"></a>
 
@@ -917,12 +972,18 @@ This subpart applies to New Zealand-based borrowers who derive salary or wages.
 (3) Deductions made in accordance with this section must—
 
 - (a) be made in addition to standard deductions and, if applicable, Commissioner deductions; and
-- (b) have the tax code “SLBOR” applied to them; and
+- (b) have the repayment code “SLBOR” applied to them; and
 - (c) continue to be made until the borrower notifies his or her employer or PAYE intermediary otherwise.
 
 (4) Nothing in this section limits [section 36](#DLM3180104), [37](#DLM3180105), or [38](#DLM3834507).
 
 1992 No 141 [s 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), (2)
+
+<details><summary>Amendment history</summary>
+
+- Section 39(3)(b): amended (with effect on 1 April 2012), on 12 April 2012, by [section 14](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM4337307) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+
+</details>
 
 <a id="DLM3180108"></a>
 
@@ -938,6 +999,8 @@ This subpart applies to New Zealand-based borrowers who derive salary or wages.
 - (a) must not make a salary or wage deduction from the income-tested benefit; and
 - (b) must make a deduction from the income-tested benefit of an amount determined by the Commissioner in consultation with the chief executive.
 
+(2A) If the amount of the deduction determined under subsection (2)(b) is zero, then [sections 34](#DLM3180101) and [35](#DLM3180102) do not apply.
+
 (3) This section overrides [sections 36(2)](#DLM3180104), [38](#DLM3834507), and [39](#DLM3834508).
 
 (4) In this section,—
@@ -950,6 +1013,12 @@ This subpart applies to New Zealand-based borrowers who derive salary or wages.
 **income-tested benefit** means an income-tested benefit as defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007.
 
 1992 No 141 [s 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 40(2A): inserted (with effect on 1 April 2012), on 12 April 2012, by [section 15](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM4337308) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+
+</details>
 
 ### Unused repayment threshold may be allocated to secondary employment earnings
 
@@ -972,8 +1041,8 @@ In [sections 42](#DLM2652601) to 48,—
 (1) Subsection (2) applies to a New Zealand-based borrower who, for a quarter,—
 
 - (a) has 1 or more sources of secondary employment earnings; and
-- (b) has an unused repayment threshold for a pay period that is greater than zero; and
-- (c) does not derive other income.
+- (b) has an unused repayment threshold for a pay period that is greater than zero.
+- (c) *\[Repealed\]*
 
 (2) The borrower may apply to the Commissioner for the borrower's unused repayment threshold for a pay period to be allocated to the borrower's secondary employment earnings.
 
@@ -981,6 +1050,13 @@ In [sections 42](#DLM2652601) to 48,—
 
 - (a) the borrower's estimated salary or wages; and
 - (b) any other information requested by the Commissioner.
+
+<details><summary>Amendment history</summary>
+
+- Section 42(1)(b): amended (with effect on 1 April 2012), on 12 April 2012, by [section 16](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989029) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 42(1)(c): repealed (with effect on 1 April 2012), on 12 April 2012, by [section 16](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989029) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+
+</details>
 
 <a id="DLM3180121"></a>
 
@@ -1025,11 +1101,17 @@ where—
 
 Upon receiving an application in accordance with [section 42](#DLM2652601), the Commissioner may issue a special deduction rate certificate that, in relation to the borrower's secondary employment earnings,—
 
-- (a) specifies a special deduction rate that reflects the borrower's unused repayment threshold for a pay period; and
+- (a) specifies a special deduction rate and the repayment code to be used that reflects the borrower's unused repayment threshold for a pay period; and
 - (b) specifies the period for which the special deduction rate is to apply to the borrower; and
 - (c) requires the borrower's employer or PAYE intermediary to make deductions from the borrower's salary or wages at the special deduction rate.
 
 1992 No 141 [s 20A(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 45(a): amended (with effect on 1 April 2012), on 12 April 2012, by [section 17](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM4337309) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+
+</details>
 
 <a id="DLM3180127"></a>
 
@@ -1039,10 +1121,16 @@ Upon receiving an application in accordance with [section 42](#DLM2652601), the 
 
 (2) The special deduction rate certificate—
 
-- (a) revokes all other special deduction rate certificates previously issued in relation to the borrower under [section 45](#DLM3180126) or [102](#DLM3180234); and
+- (a) revokes all other special deduction rate certificates previously issued in relation to the borrower under [section 45](#DLM3180126); and
 - (b) does not limit the application of [sections 147 to 153](#DLM2543900) (concerning hardship relief).
 
 1992 No 141 [s 20A(5)–(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 46(2)(a): amended (with effect on 1 April 2012), on 12 April 2012, by [section 18](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989030) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+
+</details>
 
 <a id="DLM3180128"></a>
 
@@ -1082,7 +1170,7 @@ The special deduction rate applies until the earlier of—
 (1) The Commissioner may obtain Commissioner deductions from a borrower's salary or wages if—
 
 - (a) there is a significant under-deduction in relation to the borrower in the current tax year or in any prior tax year that the Commissioner reasonably believes has occurred because of—
-  - (i) an error by the borrower's employer; or
+  - (i) an error or omission by the borrower's employer or PAYE intermediary; or
   - (ii) an error or omission by the borrower; or
 - (b) the borrower has an unpaid amount.
 
@@ -1096,6 +1184,12 @@ The special deduction rate applies until the earlier of—
 
 1992 No 141 [s 20A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), (2)
 
+<details><summary>Amendment history</summary>
+
+- Section 49(1)(a)(i): replaced (with effect on 1 April 2012), on 12 April 2012, by [section 19](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM4337310) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+
+</details>
+
 <a id="DLM3180131"></a>
 
 #### 50 Procedures for issue of additional deduction rate notice
@@ -1108,11 +1202,17 @@ The special deduction rate applies until the earlier of—
   - (ii) that Commissioner deductions will be made from the borrower's salary or wages; and
   - (iii) of all of the information in that notice.
 
-(2) An additional deduction rate notice issued in relation to a borrower revokes an additional deduction rate notice previously issued in relation to the borrower.
+(2) An additional deduction rate notice issued to an employer or a PAYE intermediary in relation to a borrower revokes an additional deduction rate notice previously issued to that employer or PAYE intermediary in relation to the borrower.
 
 (3) Nothing in [section 49](#DLM2494100) or this section limits the application of [sections 147 to 153](#DLM2543900) (concerning hardship relief).
 
 1992 No 141 [s 20A(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), (5)–(7)
+
+<details><summary>Amendment history</summary>
+
+- Section 50(2): replaced (with effect on 1 April 2012), on 12 April 2012, by [section 20](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM4337311) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+
+</details>
 
 ### Further means of recovering amounts that remain unpaid
 
@@ -1123,12 +1223,12 @@ The special deduction rate applies until the earlier of—
 (1) This section applies if, in relation to a borrower,—
 
 - (a) there is a significant under-deduction in the current tax year or in any prior tax year that the Commissioner reasonably believes has occurred because—
-  - (i) of a deliberate action or omission by the borrower; or
+  - (i) of a deliberate action or omission by the borrower or by the borrower's employer or PAYE intermediary; or
   - (ii) the borrower has prevented a standard deduction from being made; or
 - (b) the Commissioner has been unable to obtain Commissioner deductions for the purposes set out in [section 49(1)(a)](#DLM2494100); or
 - (c) the Commissioner is satisfied that he or she will be unable to obtain Commissioner deductions within a reasonable period of time from the borrower's future salary or wages for the purposes set out in [section 49(1)(a)](#DLM2494100).
 
-(2) However, this section does not apply if the borrower derives other income within the tax year in question.
+(2) *\[Repealed\]*
 
 (3) The Commissioner may make an assessment in relation to the borrower to determine the standard deductions that ought to have been made for any period.
 
@@ -1139,6 +1239,13 @@ The special deduction rate applies until the earlier of—
 (6) Section 203 applies if there is an inconsistency between this subpart and the loan contract.
 
 1992 No 141 [ss 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), [20A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 51(1)(a)(i): amended (with effect on 1 April 2012), on 12 April 2012, by [section 21(1)](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989031) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 51(2): repealed (with effect on 1 April 2012), on 12 April 2012, by [section 21(2)](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989031) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+
+</details>
 
 <a id="DLM3180135"></a>
 
@@ -1191,10 +1298,20 @@ In [sections 54 to 60](#DLM3885532),—
 (1) This section applies to a New Zealand-based borrower who—
 
 - (a) is a full-time student in a tax year (**year A**); and
-- (b) reasonably expects that his or her gross income from salary or wages and pre-taxed income for year A will not exceed the annual repayment threshold for year A; and
-- (c) does not derive other income.
+- (b) reasonably expects that the annual repayment threshold for year A will not be exceeded by his or her—
+  - (i) gross income from salary or wages; and
+  - (ii) in the case of a borrower to whom subpart 2 applies, net pre-taxed income; and
+  - (iii) in the case of a borrower to whom subpart 3 applies, adjusted net income.
+- (c) *\[Repealed\]*
 
 (2) The borrower may obtain an exemption from future standard deductions for an exemption period by making a declaration in accordance with [section 55](#DLM3180140).
+
+<details><summary>Amendment history</summary>
+
+- Section 54(1)(b): replaced (with effect on 1 April 2012), on 12 April 2012, by [section 22](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989032) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 54(1)(c): repealed (with effect on 1 April 2012), on 12 April 2012, by [section 22](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989032) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+
+</details>
 
 <a id="DLM3180140"></a>
 
@@ -1359,9 +1476,15 @@ A borrower may withdraw a declaration under [section 55](#DLM3180140) by—
 - (a) may request the Commissioner to determine whether a significant over-deduction was made; and
 - (b) must provide any evidence or information that the Commissioner may reasonably require in order to establish whether a significant over-deduction was made.
 
-(2) The borrower must make a request under subsection (1)(a) within 6 months after the date on which the borrower believes the significant over-deduction was made.
+(2) The borrower must make a request under subsection (1)(a) within 6 months after the date on which the significant over-deduction is believed to have occurred.
 
 (3) A request under subsection (1)(a) must be made by notifying the Commissioner (*see* [section 211](#DLM3180429)).
+
+<details><summary>Amendment history</summary>
+
+- Section 65(2): amended (with effect on 1 April 2012), on 12 April 2012, by [section 23](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM4337312) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+
+</details>
 
 <a id="DLM3180154"></a>
 
@@ -1386,12 +1509,21 @@ If the Commissioner receives a request in accordance with [section 65](#DLM31801
 - (a) that a significant over-deduction has been made in relation to the borrower; and
 - (b) of the amount of the over-deduction; and
 - (c) that the over-deduction has been offset against the borrower's consolidated loan balance; and
-- (d) that the borrower may choose to receive a refund of the over-deduction (*see* [sections 199](#DLM3180408) and [200](#DLM3180409)); and
+- (d) that the borrower may, subject to subsections (2A) and (3), choose to receive a refund of the over-deduction (*see* [sections 199](#DLM3180408) and [200](#DLM3180409)); and
 - (e) of the time frame within which the borrower must notify the Commissioner if the borrower chooses to receive a refund of the over-deduction.
+
+(2A) In any case where there is also, in relation to the borrower and any tax year, a significant under-deduction or an unpaid amount that the Commissioner has at any time identified, the significant under-deduction or unpaid amount may be offset against the significant over-deduction before any refund is made.
 
 (3) To receive a refund of the over-deduction, the borrower must notify the Commissioner in a manner acceptable to the Commissioner within 6 months after the date on which the borrower was notified in accordance with subsection (2).
 
 (4) A choice made by the borrower to receive a refund of the over-deduction is irrevocable.
+
+<details><summary>Amendment history</summary>
+
+- Section 67(2)(d): amended (with effect on 1 April 2012), on 12 April 2012, by [section 24(1)](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989033) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 67(2A): inserted (with effect on 1 April 2012), on 12 April 2012, by [section 24(2)](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989033) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+
+</details>
 
 <a id="DLM3180156"></a>
 
@@ -1442,26 +1574,42 @@ This subpart applies to New Zealand-based borrowers—
 
 <a id="DLM3180163"></a>
 
-#### 73 Definitions relating to net pre-taxed income
+#### 73 Meaning of net pre-taxed income
 
-In this subpart,—
+(1) In this [Act](#DLM3179903), **net pre-taxed income**, in relation to a borrower for a tax year, means the amount calculated in accordance with the formula—
+
+a = b – c
+
+where—
+
+*a* is the borrower’s net pre-taxed income for the tax year
+
+*b* is the borrower’s pre-taxed income (as defined in [section 4(1)](#DLM3179936)) for the tax year
+
+*c* is the borrower’s allowable expenses for the tax year.
+
+(2) However, the pre-taxed income and allowable expenses for any investment activity for a tax year are ignored when calculating a borrower's net pre-taxed income for that tax year if, treating the borrower as having only the pre-taxed income and allowable expenses of that activity, the borrower would have a net loss for that year.
+
+(3) For the purposes of applying subsection (2), 2 or more investment activities may be treated as a single activity if the Commissioner considers that those investment activities are of a kind that are normally carried on in association with each other.
+
+(4) For the purposes of applying subsection (2), as modified by subsection (3), allowable expenses that relate to an asset used in carrying on 2 or more investment activities must be appropriately apportioned between those activities on the basis of the use of that asset in those activities.
+
+(5) In this section,—
 
 **allowable expenses** means—
 
 - (a) expenditure or interest for which a person is allowed a deduction under [section DB 3](../2007/97-income-tax-act-2007.md#DLM1513576), [DB 5](../2007/97-income-tax-act-2007.md#DLM1513582), or [DB 6](../2007/97-income-tax-act-2007.md#DLM1513584) of the Income Tax Act 2007:
 - (b) a premium under a policy of income protection insurance for which a person is allowed a deduction under [section DA 1](../2007/97-income-tax-act-2007.md#DLM1513555) of the Income Tax Act 2007
 
-**net pre-taxed income**, in relation to a borrower for a tax year, means the amount calculated in accordance with the formula—
+**investment activity** has the same meaning as in [section MB 3(5)](../2007/97-income-tax-act-2007.md#DLM1518463) of the Income Tax Act 2007.
 
-a = b − c
+2007 No 97 [s MB 3](../2007/97-income-tax-act-2007.md#DLM1518463)
 
-where—
+<details><summary>Amendment history</summary>
 
-*a* is the borrower's net pre-taxed income for the tax year
+- Section 73: replaced (with effect on 1 April 2012), on 12 April 2012, by [section 25](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989034) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
 
-*b* is the borrower's pre-taxed income (as defined in [section 4(1)](#DLM3179936)) for the tax year
-
-*c* is the borrower's allowable expenses for the tax year.
+</details>
 
 ### Declaration of pre-taxed income and assessment of pre-taxed repayment obligation
 
@@ -1791,6 +1939,42 @@ A borrower may be liable to pay late payment interest if the borrower does not m
 
 This subpart applies to New Zealand-based borrowers who derive other income.
 
+<a id="DLM4425718"></a>
+
+#### 88A Meaning of adjusted net income
+
+(1) In this [Act](#DLM3179903), **adjusted net income** means a borrower's income calculated in accordance with the formula—
+
+a = b – c
+
+where—
+
+*a* is the borrower's adjusted net income
+
+*b* is the borrower's annual gross income other than from salary or wages
+
+*c* is the borrower's annual total deductions.
+
+(2) However, the income and deductions for any investment activity, or for any business, for a tax year are ignored when calculating a borrower's adjusted net income for that tax year if, treating the borrower as having only the income and deductions of that investment activity or of that business, the borrower would have a net loss for that year.
+
+(3) For the purposes of applying subsection (2), 2 or more business or investment activities may be treated as a single activity if the Commissioner considers that those business or investment activities are of a kind that are normally carried on in association with each other.
+
+(4) For the purposes of applying subsection (2), as modified by subsection (3), deductions that relate to an asset used in carrying on 2 or more business or investment activities must be appropriately apportioned between those activities on the basis of the use of that asset in those activities.
+
+(5) In this section,—
+
+**business** has the same meaning as in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
+
+**investment activity** has the same meaning as in [section MB 3(5)](../2007/97-income-tax-act-2007.md#DLM1518463) of the Income Tax Act 2007.
+
+2007 No 97 [s MB 3(2)](../2007/97-income-tax-act-2007.md#DLM1518463)
+
+<details><summary>Amendment history</summary>
+
+- Section 88A: inserted (with effect on 1 April 2012), on 12 April 2012, by [section 26](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989042) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+
+</details>
+
 ### Assessment of other income repayment obligation
 
 <a id="DLM3180203"></a>
@@ -1824,38 +2008,61 @@ This subpart applies to New Zealand-based borrowers who derive other income.
 
 <a id="DLM3180205"></a>
 
-#### 90 Certain borrowers have no other income repayment obligations
-
-If a borrower's net income for the tax year is equal to or less than the annual repayment threshold, then the borrower has no other income repayment obligation for the tax year.
-
-<a id="DLM3180206"></a>
-
-#### 91 Calculating borrower's other income repayment obligation
+#### 90 Calculation of borrower's other income repayment obligation where salary or wages below threshold
 
 (1) Subsection (2) applies if, in relation to a tax year,—
 
 - (a) this subpart applies to a borrower; and
-- (b) the borrower's net income is more than the annual repayment threshold.
+- (b) the gross income that the borrower derived from salary or wages is less than the annual repayment threshold.
 
-(2) The borrower's other income repayment obligation for a tax year must be calculated in accordance with the formula—
+(2) The borrower’s other income repayment obligation for the tax year must be calculated in accordance with the formula—
 
-a = (b × (c − d)) − e
+a = b × (c – d)
 
 where—
 
-*a* is the amount of the borrower's other income repayment obligation for the tax year
+*a* is the borrower’s other income repayment obligation for the tax year
 
 *b* is the repayment percentage
 
-*c* is the amount of the borrower's net income for the tax year
+*c* is the income that the borrower derives from adjusted net income and from salary or wages for the tax year
 
-*d* is the annual repayment threshold
+*d* is the annual repayment threshold.
 
-*e* is the total amount of standard deductions made for the tax year.
+(3) If the borrower’s other income repayment obligation for the tax year is zero or less, the borrower has no other income repayment obligation for the tax year.
 
-(3) If the amount of the borrower's other income repayment obligation for the tax year is zero or less, the borrower has no other income repayment obligation for the tax year.
+<details><summary>Amendment history</summary>
 
-1992 No 141 [ss 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), [26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
+- Section 90: replaced (with effect on 1 April 2012), on 12 April 2012, by [section 27](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989049) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+
+</details>
+
+<a id="DLM3180206"></a>
+
+#### 91 Calculation of borrower's other income repayment obligation where salary or wages equal to or above threshold
+
+(1) Subsection (2) applies if, in relation to a tax year,—
+
+- (a) this subpart applies to a borrower; and
+- (b) the gross income that the borrower derived from salary or wages is equal to or more than the annual repayment threshold.
+
+(2) The borrower’s other income repayment obligation for the tax year must be calculated in accordance with the formula—
+
+a = b × c
+
+where—
+
+*a* is the borrower’s other income repayment obligation for the tax year
+
+*b* is the repayment percentage
+
+*c* is the income that the borrower derives from adjusted net income for the tax year.
+
+<details><summary>Amendment history</summary>
+
+- Section 91: replaced (with effect on 1 April 2012), on 12 April 2012, by [section 27](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989049) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+
+</details>
 
 ### Payment of other income repayment obligations
 
@@ -1949,7 +2156,7 @@ where—
 (2) The borrower must pay 1 remaining repayment on or before the date in column B, D, or F of the table in Part A of [Schedule 3](../2007/97-income-tax-act-2007.md#DLM1523249) of the Income Tax Act 2007 that—
 
 - (a) corresponds to the month of the borrower's balance date; and
-- (b) immediately follows the date on which the borrower is required to file his or her return of income for the tax year.
+- (b) immediately follows the date on which the borrower is required to file his or her return of income, or his or her notification of gross income and deductions under [section 114](#DLM3180260) or [114A](#DLM4425766), for the tax year.
 
 (3) Subsection (4) applies if—
 
@@ -1959,7 +2166,7 @@ where—
 (4) The borrower—
 
 - (a) must make the same number of remaining repayments for a tax year (**tax year A**) as the number of interim payment dates the borrower has for tax year A; but
-- (b) must pay a remaining repayment on or before each of the interim payment dates that immediately follow the date on which the borrower is required to file his or her return of income for tax year A, even though this may require those payments to be made in tax year A and in the tax year following tax year A.
+- (b) must pay a remaining repayment on or before each of the interim payment dates that immediately follow the date on which the borrower is required to file his or her return of income, or his or her notification of gross income and deductions under [section 114](#DLM3180260) or [114A](#DLM4425766), for tax year A, even though this may require those payments to be made in tax year A and in the tax year following tax year A.
 
 (5) If subsections (2) and (4) do not apply, a borrower must pay a remaining repayment for a tax year on or before—
 
@@ -1969,6 +2176,13 @@ where—
 (6) In this section, **interim payment dates** means the dates determined in accordance with [section 97](#DLM3180226) or [98](#DLM3180229) on which a borrower must pay his or her interim payments.
 
 1992 No 141 [s 30(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 94(2)(b): amended (with effect on 1 April 2012), on 12 April 2012, by [section 28(1)](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM4337313) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 94(4)(b): amended (with effect on 1 April 2012), on 12 April 2012, by [section 28(2)](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM4337313) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+
+</details>
 
 <a id="DLM3885541"></a>
 
@@ -2098,63 +2312,59 @@ A borrower may be liable to pay late payment interest if the borrower does not m
 
 ### Reduction of deduction rate for borrower with lower repayment obligation
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed (with effect on 1 April 2012), on 12 April 2012, by [section 29](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989054) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+
+</details>
+
 <a id="DLM2652600"></a>
 
 #### 101 Borrower may apply for reduction of deduction rate to reflect lower repayment obligation
 
-(1) [Section 102](#DLM3180234) applies if a borrower—
+<details><summary>Amendment history</summary>
 
-- (a) either—
-  - (i) derives other income in a tax year; or
-  - (ii) incurs a loss from other income for the tax year; and
-- (b) derives salary or wages in the tax year; and
-- (c) considers on reasonable grounds that his or her balance of repayment obligations for the tax year is, or will be, less than his or her standard deductions for the tax year; and
-- (d) applies to the Commissioner for a reduction in the deduction rate that applies to the borrower under [section 37(1)](#DLM3180105) or (2) in order to reflect the difference in paragraph (c).
+- Section 101: repealed (with effect on 1 April 2012), on 12 April 2012, by [section 29](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989054) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
 
-(2) An application under subsection (1)(d) must be made by notifying the Commissioner in a manner acceptable to the Commissioner.
+</details>
 
-(3) The borrower must, as soon as practicable, notify the Commissioner if the circumstances in subsection (1)(c) change.
-
-(4) In this section, **balance of repayment obligations** means the sum that is derived when the amount calculated in accordance with the formula in [section 91(2)](#DLM3180206) for the borrower for the tax year is offset against the total amount of the borrower's standard deductions for the tax year.
+*\[Repealed\]*
 
 <a id="DLM3180234"></a>
 
 #### 102 Special deduction rate certificate for lower repayment obligation
 
-(1) If this section applies, the Commissioner may, in relation to the borrower, issue a special deduction rate certificate that—
+<details><summary>Amendment history</summary>
 
-- (a) specifies a special deduction rate that reflects the difference in [section 101(1)(c)](#DLM2652600); and
-- (b) specifies the period for which the special deduction rate is to apply to the borrower; and
-- (c) requires the borrower's employer or PAYE intermediary to make deductions from the borrower's salary or wages at the special deduction rate.
+- Section 102: repealed (with effect on 1 April 2012), on 12 April 2012, by [section 29](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989054) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
 
-(2) In determining the specified deduction rate that is to apply to the borrower, the Commissioner must have regard to the amount of any excess repayment the borrower may have for the tax year if the special deduction rate certificate is not issued to the borrower.
+</details>
 
-1992 No 141 [s 20A(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
+*\[Repealed\]*
 
 <a id="DLM3180235"></a>
 
 #### 103 Issue and application of special deduction rate certificate
 
-(1) If the Commissioner issues a special deduction rate certificate under [section 102](#DLM3180234), the Commissioner must give a copy of the certificate to the borrower.
+<details><summary>Amendment history</summary>
 
-(2) The special deduction rate certificate—
+- Section 103: repealed (with effect on 1 April 2012), on 12 April 2012, by [section 29](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989054) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
 
-- (a) revokes all other special deduction rate certificates previously issued in relation to the borrower under [section 45](#DLM3180126) or [102](#DLM3180234); and
-- (b) does not limit the application of [sections 147 to 153](#DLM2543900) (concerning hardship relief).
+</details>
 
-1992 No 141 [s 20A(5)–(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
+*\[Repealed\]*
 
 <a id="DLM3180236"></a>
 
 #### 104 Time when special deduction rate ceases to apply
 
-The special deduction rate applies until the earlier of—
+<details><summary>Amendment history</summary>
 
-- (a) the end of the period specified in the special deduction rate certificate; or
-- (b) the date on which the Commissioner notifies the employer in writing otherwise; or
-- (c) the date on which the borrower notifies the employer otherwise.
+- Section 104: repealed (with effect on 1 April 2012), on 12 April 2012, by [section 29](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989054) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
 
-1992 No 141 [s 20A(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM3180237"></a>
 
@@ -2168,55 +2378,123 @@ This subpart applies to overseas-based borrowers.
 
 <a id="DLM3180239"></a>
 
-#### 106 Definitions used in this subpart
+#### 106 Meaning of repayment holiday
 
-In this subpart,—
+In this subpart, **repayment holiday** means a period during which a borrower’s overseas-based repayment obligation is reduced to zero.
 
-**opt-out period** means a period for which an overseas-based borrower chooses, under [section 108(1)](#DLM3180246), not to have a repayment holiday
+<details><summary>Amendment history</summary>
 
-**repayment holiday** means a period during which a borrower's overseas-based repayment obligation is reduced to zero for the purposes of [section 107](#DLM3180245).
+- Section 106: replaced (with effect on 1 April 2012), on 12 April 2012, by [section 30](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989055) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
 
-1992 No 141 [s 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
+</details>
 
 ### Repayment holiday from overseas-based repayment obligations
 
+<details><summary>Amendment history</summary>
+
+- Heading: replaced (with effect on 1 April 2012), on 12 April 2012, by [section 30](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989055) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+
+</details>
+
 <a id="DLM3180245"></a>
 
-#### 107 Overseas-based borrowers are entitled to 3-year repayment holiday
+#### 107 Borrowers who intend to be overseas-based may apply for repayment holidays
 
-(1) A borrower who is overseas-based is entitled to a repayment holiday for a maximum period of 3 years.
+(1) A borrower may, by notifying the Commissioner, apply to the Commissioner for a repayment holiday if he or she intends to be overseas-based.
 
-(2) A borrower is entitled to a repayment holiday only for periods when the borrower is overseas-based.
+(2) The application may be made from New Zealand or from overseas, but no application may be made by an overseas-based borrower.
 
-(3) A repayment holiday may consist of 1 or more periods of time when a borrower is overseas-based, but in total those periods must be 3 years or less.
+<details><summary>Amendment history</summary>
 
-(4) If a borrower is, at any time, overseas-based after that borrower's 3-year repayment holiday has ended, that borrower's repayment obligation must be calculated in accordance with [sections 110](#DLM3180250) and [111](#DLM3180255).
+- Section 107: replaced (with effect on 1 April 2012), on 12 April 2012, by [section 30](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989055) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
 
-(5) Any 1 borrower is entitled to receive only one 3-year repayment holiday.
+</details>
 
-1992 No 141 [s 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
+<a id="DLM4427510"></a>
+
+#### 107A Contact person to be nominated
+
+(1) At the time of making an application under [section 107](#DLM3180245), the borrower must nominate, as the borrower's contact person, an individual who resides in New Zealand.
+
+(2) The borrower nominates a contact person by notifying the Commissioner of an individual who is willing to act as the borrower's contact person and by specifying the following details in that notification:
+
+- (a) the name of the individual:
+- (b) a New Zealand postal address for the individual:
+- (c) an electronic address for the individual (if the individual has one):
+- (d) a New Zealand telephone number for the individual (if the individual has one):
+- (e) any further information specified in regulations.
+
+<details><summary>Amendment history</summary>
+
+- Section 107A: inserted (with effect on 1 April 2012), on 12 April 2012, by [section 30](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989055) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+
+</details>
+
+<a id="DLM4425737"></a>
+
+#### 107B Grant of repayment holiday
+
+(1) The Commissioner may grant a repayment holiday to a borrower who applies under [section 107](#DLM3180245) if satisfied that the borrower—
+
+- (a) has not reached the borrower's limit; and
+- (b) has complied with [section 107A](#DLM3180245).
+
+(2) A borrower who is granted a repayment holiday becomes entitled to that repayment holiday on the day on which the borrower becomes overseas-based.
+
+(3) For the purposes of this subpart, a borrower reaches the borrower's limit if—
+
+- (a) the borrower has had 1 or more repayment holidays, granted under this Act, for a period of 365 days or for periods that total 365 days; or
+- (b) the borrower has had 1 or more repayment holidays under [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the Student Loan Scheme Act 1992 for a period of 3 years or for periods that total 3 years; or
+- (c) the borrower has had—
+  - (i) 1 or more repayment holidays under [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the Student Loan Scheme Act 1992 for a period of less than 3 years or for periods that total less than 3 years; and
+  - (ii) 1 or more repayment holidays, granted under this Act, for a period that equals, or for periods that in total equal, the lesser of—
+    - (A) 365 days; and
+    - (B) the remainder of the period of the repayment holiday to which the borrower would have been entitled under [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the Student Loan Scheme Act 1992 if that Act had not been repealed; or
+- (d) the borrower has had his or her repayment holiday under [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the Student Loan Scheme Act 1992 continued under [section 108A(2)](#DLM4425752) for the maximum period prescribed for that continuation.
+
+<details><summary>Amendment history</summary>
+
+- Section 107B: inserted (with effect on 1 April 2012), on 12 April 2012, by [section 30](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989055) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+
+</details>
 
 <a id="DLM3180246"></a>
 
-#### 108 Borrowers may choose to opt out of repayment holiday
+#### 108 Duration of repayment holiday
 
-(1) A borrower may, by notifying the Commissioner, choose to have 1 or more opt-out periods for any period during which that borrower is overseas-based.
+(1) Despite [section 107B(2)](#DLM4425737), for the purpose of determining the duration of a repayment holiday, the repayment holiday of a borrower who has become entitled to it under that subsection is deemed to have commenced on the first day of the period of the borrower's physical absence from New Zealand, being the period that resulted in the borrower becoming overseas-based.
 
-(2) An opt-out period may begin from a date before the date on which a borrower notifies the Commissioner under subsection (1).
+(2) The repayment holiday of a borrower who has become entitled to it under [section 107B(2)](#DLM4425737) ends on the earlier of—
 
-(3) An opt-out period ends if a borrower—
+- (a) the day that the borrower reaches the borrower's limit; and
+- (b) the day on which the borrower ceases to be overseas-based.
 
-- (a) becomes New Zealand-based; or
-- (b) notifies the Commissioner to end the opt-out period.
+(3) A borrower's repayment obligation must be calculated in accordance with [sections 110](#DLM3180250) and [111](#DLM3180255) if the borrower is, at any time, overseas-based after his or her repayment holiday has ended.
 
-(4) A repayment holiday—
+<details><summary>Amendment history</summary>
 
-- (a) ends if an opt-out period begins; and
-- (b) begins when an opt-out period ends (but only if the borrower, at that time, is overseas-based and has had a repayment holiday for a total of less than 3 years).
+- Section 108: replaced (with effect on 1 April 2012), on 12 April 2012, by [section 30](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989055) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
 
-(5) If a borrower chooses to have an opt-out period, the borrower's repayment obligation must be calculated in accordance with [sections 110](#DLM3180250) and [111](#DLM3180255).
+</details>
 
-1992 No 141 [s 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
+<a id="DLM4425752"></a>
+
+#### 108A Borrowers who have had, or are having, repayment holidays under Student Loan Scheme Act 1992
+
+(1) A New Zealand-based borrower who has had 1 or more repayment holidays under [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the Student Loan Scheme Act 1992, but who has not reached the borrower's limit (within the meaning of [section 107B(3)](#DLM4425737)), must apply under [section 107](#DLM3180245) if he or she wishes to have a repayment holiday under this Act.
+
+(2) An overseas-based borrower who, as at 31 March 2012, has a repayment holiday under [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the Student Loan Scheme Act 1992 that, but for the repeal of that Act, would have continued under that Act continues to have a repayment holiday under this [Act](#DLM3179903), but for no longer than the lesser of—
+
+- (a) 365 days; and
+- (b) the remainder of the period of the repayment holiday to which the borrower would have been entitled under [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the Student Loan Scheme Act 1992 if that Act had not been repealed.
+
+(3) The repayment obligation of a borrower to whom subsection (2) applies must be calculated in accordance with [sections 110](#DLM3180250) and [111](#DLM3180255) if the borrower is, at any time, overseas-based after his or her repayment holiday has ended in accordance with that subsection.
+
+<details><summary>Amendment history</summary>
+
+- Section 108A: inserted (with effect on 1 April 2012), on 12 April 2012, by [section 30](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989055) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+
+</details>
 
 ### Assessment of overseas-based repayment obligation
 
@@ -2250,10 +2528,7 @@ In this subpart,—
 
 #### 110 Repayment obligations of overseas-based borrowers
 
-(1) This section applies to an overseas-based borrower—
-
-- (a) whose 3-year repayment holiday has ended; or
-- (b) who has chosen to have an opt-out period.
+(1) This section applies to an overseas-based borrower who is not, or is no longer, entitled to a repayment holiday under [section 107B](#DLM4425737) or [108A(2)](#DLM4425752).
 
 (2) If the borrower's consolidated loan balance is less than $1,000, the borrower's repayment obligation for a tax year (or, if applicable, part of a tax year) during which this section applies to the borrower is the amount of the borrower's consolidated loan balance.
 
@@ -2284,9 +2559,16 @@ where—
 - (b) for each subsequent tax year (**year A**) during that period, the sum determined by—
   - (i) including the amount of the borrower's consolidated loan balance on 31 March in the year prior to year A (the **previous year**); and
   - (ii) including the amount of any annual administration fee charged under [section 189](#DLM3180381) for the previous year; and
-  - (iii) excluding any 10% bonus the borrower is entitled to under [Part 3](#DLM3180268) for an excess repayment for the previous year.
+  - (iii) subtracting any 10% bonus the borrower is entitled to under [Part 3](#DLM3180268) for an excess repayment for the previous year.
 
 1992 No 141 [s 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 110(1): replaced (with effect on 1 April 2012), on 12 April 2012, by [section 31(1)](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989063) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 110(6)(b)(iii): amended (with effect on 1 April 2012), on 12 April 2012, by [section 31(2)](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989063) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+
+</details>
 
 <a id="DLM3180255"></a>
 
@@ -2309,9 +2591,15 @@ where—
 - (b) for each subsequent tax year (**year A**) during that period, the sum determined by—
   - (i) including the amount of the borrower's loan balance on 31 March in the year prior to year A (the **previous year**); and
   - (ii) including the amount of any annual administration fee charged under [section 189](#DLM3180381) for the previous year; and
-  - (iii) excluding any 10% bonus the borrower is entitled to under [Part 3](#DLM3180268) for an excess repayment for the previous year.
+  - (iii) subtracting any 10% bonus the borrower is entitled to under [Part 3](#DLM3180268) for an excess repayment for the previous year.
 
 1992 No 141 [ss 14(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), [35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 111(5)(b)(iii): amended (with effect on 1 April 2012), on 12 April 2012, by [section 32](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM4337314) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+
+</details>
 
 <a id="DLM3180257"></a>
 
@@ -2324,12 +2612,15 @@ where—
 
 (2) If the total amount payable is not divisible into equal amounts, then the final payment carries the difference.
 
-(3) However, a borrower's overseas-based repayment obligation for a tax year must be paid by the borrower in instalments as determined by the Commissioner if—
-
-- (a) the borrower's 3-year repayment holiday ends part-way through the tax year; or
-- (b) the borrower chooses part-way through the tax year to have an opt-out period.
+(3) However, a borrower’s overseas-based repayment obligation for a tax year must be paid by the borrower in instalments as determined by the Commissioner if any repayment holiday granted to the borrower under [section 107B](#DLM4425737) or continued under [section 108A(2)](#DLM4425752) ends part-way through the tax year.
 
 1992 No 141 [s 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 112(3): replaced (with effect on 1 April 2012), on 12 April 2012, by [section 33](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989064) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+
+</details>
 
 <a id="DLM3180258"></a>
 
@@ -2358,6 +2649,24 @@ A borrower may be liable to pay late payment interest if the borrower does not m
 
 1992 No 141 [s 14A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
 
+<a id="DLM4425766"></a>
+
+#### 114A Extension of time for making notification of worldwide income
+
+(1) This section applies if [section 114(2)](#DLM3180260) applies.
+
+(2) A borrower may apply to the Commissioner for an extension of time for the making of a notification of the borrower's annual gross income and annual total deductions in accordance with [section 37(3) to (5)](../1994/166-tax-administration-act-1994.md#DLM351161) of the Tax Administration Act 1994, and those subsections apply, as far as applicable and with all necessary modifications, as if—
+
+- (a) the reference to “the due date required under this section” were a reference to “the due date required under [section 114(3)](#DLM3180260) of the Student Loan Scheme Act 2011”; and
+- (b) every reference to a taxpayer were a reference to a borrower; and
+- (c) every reference to a return or a return of income were a reference to a notification of the borrower's annual gross income and annual total deductions.
+
+<details><summary>Amendment history</summary>
+
+- Section 114A: inserted (with effect on 1 April 2012), on 12 April 2012, by [section 34](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM4337315) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+
+</details>
+
 <a id="DLM3180261"></a>
 
 #### 115 Repayment obligations of borrowers who are overseas-based for part of tax year
@@ -2366,14 +2675,18 @@ A borrower may be liable to pay late payment interest if the borrower does not m
 
 - (a) [subparts 1 to 3](#DLM3180098) apply to the borrower for the period in the tax year during which he or she is New Zealand-based (the **New Zealand-based period**), except that, for the purposes of [subparts 2](#DLM3180161) and [3](#DLM3180200), the amount of the annual repayment threshold for the tax year must be proportionately decreased to the same proportion as the number of days in the New Zealand-based period bears to the number of days in a year; and
 - (b) only the income that the borrower derived during the period that the borrower was New Zealand-based during the year must be taken into account when calculating the borrower’s repayment obligation under [subparts 1 to 3](#DLM3180098); and
-- (c) [section 110(4)](#DLM3180250) or [111](#DLM3180255) (as applicable) applies to any portion of the tax year during which the borrower is overseas-based and—
-  - (i) is not entitled to a repayment holiday (as defined in [section 106](#DLM3180239)); or
-  - (ii) has chosen to have an opt-out period (as defined in [section 106](#DLM3180239)); and
+- (c) [section 110(4)](#DLM3180250) or [111](#DLM3180255) (as applicable) applies to any portion of the tax year during which the borrower is overseas-based and is not entitled to a repayment holiday (as defined in [section 106](#DLM3180239)); and
 - (d) the borrower's overseas-based repayment obligation is payable in instalments as determined by the Commissioner.
 
 (2) Subsection (1) applies despite anything to the contrary in this Act.
 
 1992 No 141 [ss 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), [36A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 115(1)(c): replaced (with effect on 1 April 2012), on 12 April 2012, by [section 35](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989065) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+
+</details>
 
 <a id="DLM3180262"></a>
 
@@ -2398,7 +2711,13 @@ A borrower may be liable to pay late payment interest if the borrower does not m
 - (a) a standard deduction:
 - (b) so much of a Commissioner deduction for the purposes set out in [section 49(1)(a)](#DLM2494100) as the Commissioner considers relates to a significant under-deduction that occurred while the borrower was overseas-based.
 
-(3) This section overrides [section 194](#DLM3885570).
+(3) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 117(3): repealed (with effect on 1 April 2012), on 12 April 2012, by [section 36](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM4337317) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+
+</details>
 
 <a id="DLM3180268"></a>
 
@@ -2410,11 +2729,17 @@ A borrower may be liable to pay late payment interest if the borrower does not m
 
 In this Part, unless the context otherwise requires,—
 
-**10% bonus** means the bonus specified in, as appropriate, [section 123(2)](#DLM3180279), [124(2)](#DLM3180280), or [125(2)](#DLM3180281)
+**10% bonus** means the bonus specified in, as appropriate, [section 123(2)](#DLM3180279), or [124(2)](#DLM3180280)
 
 **final excess repayment** means an excess repayment that, when combined with the resulting 10% bonus, results in the borrower's consolidated loan balance being fully repaid.
 
 1992 No 141 [s 45A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 118 **10% bonus**: amended (with effect on 1 April 2012), on 12 April 2012, by [section 37](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989066) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+
+</details>
 
 <a id="DLM3885557"></a>
 
@@ -2424,24 +2749,28 @@ In this Part, unless the context otherwise requires,—
 
 (2) In determining whether an excess repayment has been made, the Commissioner must—
 
-- (a) disregard a standard deduction that is more than the amount that is required to be deducted unless—
-  - (i) it is a significant over-deduction; or
-  - (ii) it is made from a New Zealand-based borrower who derives other income; or
-  - (iii) it is made (in accordance with [section 116](#DLM3180262)) from the salary or wages an overseas-based borrower derives from New Zealand; and
-- (b) disregard a salary or wage deduction or a payment made to the Commissioner that is subsequently refunded; and
-- (c) treat a borrower's repayment obligation as if any relief granted under [section 147](#DLM2543900) had not been granted; and
-- (d) disregard any fee refunded by an education provider to the loan manager or the Commissioner.
+- (a) disregard a salary or wage deduction or a payment made to the Commissioner that is subsequently refunded; and
+- (b) treat a borrower's repayment obligation as if any relief granted under [section 147](#DLM2543900) had not been granted; and
+- (c) disregard any fee refunded by an education provider to the loan manager or the Commissioner.
 
 (3) In this section,—
 
 **total obligations** means—
 
 - (a) all unpaid amounts; and
-- (b) all repayment obligations for the tax year
+- (b) any standard deductions that were deducted in the tax year except—
+  - (i) a significant over-deduction; or
+  - (ii) a standard deduction or Commissioner deduction for the purposes set out in [section 49(1)(a)](#DLM2494100) made (in accordance with [section 116](#DLM3180262)) from the salary or wages an overseas-based borrower derives from New Zealand; and
+- (c) any Commissioner deductions for the purposes set out in [section 49(1)(a)](#DLM2494100) that were deducted in the tax year; and
+- (d) any other income repayment obligations for the tax year; and
+- (e) any pre-taxed repayment obligation for the tax year; and
+- (f) any overseas-based repayment obligation for the tax year; and
+- (g) any amount that must be paid by a borrower in accordance with a written notification under [section 52](#DLM3180135) for the tax year; and
+- (h) penalties imposed under [subpart 3](#DLM3180329) of Part 4
 
 **total payments** means—
 
-- (a) all salary or wage deductions required to be made during the tax year; and
+- (a) all salary or wage deductions that were deducted in the tax year (including salary and wage deductions made in accordance with [section 116](#DLM3180262) from the salary or wages an overseas-based borrower derives from New Zealand); and
 - (b) all payments received by the Commissioner during the tax year for a borrower who—
   - (i) does not have to pay interim payments for the tax year; or
   - (ii) must pay the final instalment of an overseas-based repayment obligation in the tax year; and
@@ -2454,6 +2783,14 @@ In this Part, unless the context otherwise requires,—
 - (e) any excess repayment from a prior tax year that is used to satisfy a repayment obligation for the tax year in accordance with [section 132(1)(b)](#DLM3885563).
 
 1992 No 141 [s 45B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 119(2): replaced (with effect on 1 April 2012), on 12 April 2012, by [section 38(1)](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989067) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 119(3) **total obligations**: replaced (with effect on 1 April 2012), on 12 April 2012, by [section 38(2)](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989067) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 119(3) **total payments** paragraph (a): replaced (with effect on 1 April 2012), on 12 April 2012, by [section 38(3)](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989067) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+
+</details>
 
 <a id="DLM3180274"></a>
 
@@ -2547,21 +2884,13 @@ In this Part, unless the context otherwise requires,—
 
 #### 125 Borrower may be entitled to 10% bonus if under-deduction is due to PAYE system
 
-(1) Subsection (2) applies to a borrower if—
+<details><summary>Amendment history</summary>
 
-- (a) the borrower derives other income; and
-- (b) the borrower's excess repayment for a tax year is less than $500; and
-- (c) the difference between the borrower's excess repayment for the tax year and $500 (the **shortfall**) is because of an under-deduction through the PAYE system; and
-- (d) the shortfall meets 1 or more of the following criteria:
-  - (i) it is less than $20:
-  - (ii) it is due to the borrower starting or ending employment:
-  - (iii) it is due to an action or an omission of the borrower's employer; and
-- (e) the Commissioner considers that the borrower's excess repayment for the tax year would have been $500 or more if the under-deduction referred to in paragraph (c) had not occurred; and
-- (f) at the beginning of the tax year, the borrower's loan balance was $550 or more.
+- Section 125: repealed (with effect on 1 April 2012), on 12 April 2012, by [section 39](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989068) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
 
-(2) The Commissioner must reduce the borrower's loan balance by an amount equal to 10% of the borrower's excess repayment for the tax year that the Commissioner considers would have been made if the under-deduction referred to in subsection (1)(c) had not occurred.
+</details>
 
-1992 No 141 [s 45E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
+*\[Repealed\]*
 
 <a id="DLM3180282"></a>
 
@@ -2619,9 +2948,15 @@ If a 10% bonus is credited to a borrower's loan balance part-way through a tax y
 
 (1) If the whole or part of a borrower's excess repayment for a tax year is refunded or used to satisfy a future repayment obligation of the borrower in accordance with [subpart 2](#DLM3180286), any 10% bonus that was credited to that borrower must be reduced to an amount equal to 10% of the remaining excess repayment (if any) for the tax year that is $500 or more.
 
-(2) If the 10% bonus was credited under [section 125(2)](#DLM3180281), then the remaining excess repayment (if any) for the tax year that is $500 or more must be determined by reference to the borrower's excess repayment for the tax year that the Commissioner considered (under [section 125](#DLM3180281)) would have been made if the under-deduction referred to in section 125(1)(c) had not occurred.
+(2) *\[Repealed\]*
 
 1992 No 141 [s 45G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 129(2): repealed (with effect on 1 April 2012), on 12 April 2012, by [section 40](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989069) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+
+</details>
 
 <a id="DLM3180285"></a>
 
@@ -2704,9 +3039,16 @@ where—
 
 #### 135 Loan interest calculated daily and charged and compounded annually
 
-(1) Loan interest is calculated each day that a borrower has a loan balance.
+(1) Loan interest is calculated and accrues each day that a borrower has a loan balance.
 
-(2) Loan interest is charged and added to a borrower's loan balance on the last day of each year.
+(2) Loan interest is charged and added to a borrower's loan balance on the last day of each year or an earlier date determined by the Commissioner, at his or her discretion, that is within the relevant tax year.
+
+<details><summary>Amendment history</summary>
+
+- Section 135(1): amended (with effect on 1 April 2012), on 12 April 2012, by [section 41(1)](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM4337320) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 135(2): amended (with effect on 1 April 2012), on 12 April 2012, by [section 41(2)](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM4337320) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+
+</details>
 
 <a id="DLM3818806"></a>
 
@@ -2879,9 +3221,22 @@ No interest is payable on—
 
 (2) The Commissioner may, having regard to the circumstances of the case and if the Commissioner considers it equitable to do so, grant relief to the borrower by cancelling as much of the late payment interest as the Commissioner considers equitable.
 
-(3) The Commissioner must refund any late payment interest that has been paid and is cancelled (*see* [sections 199](#DLM3180408) and [200](#DLM3180409)).
+(3) So much of any cancelled late payment interest that has already been paid must be offset as follows:
+
+- (a) first, against any unpaid amount the borrower has; and
+- (b) secondly, any remainder must be offset against the borrower’s current year obligations; and
+- (c) thirdly, any remainder must be offset against the borrower’s loan balance.
+
+(4) Where any amount is, under subsection (3)(c), applied to the loan balance, the borrower may choose to have that amount refunded in whole or in part, and [section 132(2) and (3)](#DLM3885563) apply to that choice with all necessary modifications.
 
 1992 No 141 [s 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 146(3): replaced (with effect on 1 April 2012), on 12 April 2012, by [section 42](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989070) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 146(4): inserted (with effect on 1 April 2012), on 12 April 2012, by [section 42](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989070) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+
+</details>
 
 ### Hardship relief
 
@@ -2909,7 +3264,7 @@ No interest is payable on—
 
 (2) The Commissioner may issue a special deduction rate certificate that—
 
-- (a) specifies a special deduction rate that reflects the Commissioner's decision under [section 147](#DLM2543900); and
+- (a) specifies a special deduction rate and the repayment code to be used that reflects the Commissioner's decision under [section 147](#DLM2543900); and
 - (b) specifies the period for which the special deduction rate is to apply to the borrower; and
 - (c) requires the borrower's employer or PAYE intermediary to make deductions from the borrower's salary or wages at the special deduction rate.
 
@@ -2917,15 +3272,27 @@ No interest is payable on—
 
 1992 No 141 [ss 20A(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), [55B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 148(2)(a): amended (with effect on 1 April 2012), on 12 April 2012, by [section 43](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM4337321) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+
+</details>
+
 <a id="DLM3180321"></a>
 
 #### 149 Issue and application of special deduction rate certificate
 
 (1) If the Commissioner issues a special deduction rate certificate under [section 148](#DLM3180320), the Commissioner must give a copy of the certificate to the borrower.
 
-(2) The special deduction rate certificate revokes all other special deduction rate certificates previously issued in relation to the borrower under [section 45](#DLM3180126), [102](#DLM3180234), or [148](#DLM3180320).
+(2) The special deduction rate certificate revokes all other special deduction rate certificates previously issued in relation to the borrower under [section 45](#DLM3180126) or [148](#DLM3180320).
 
 1992 No 141 [s 20A(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), (6)
+
+<details><summary>Amendment history</summary>
+
+- Section 149(2): amended (with effect on 1 April 2012), on 12 April 2012, by [section 44](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989071) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+
+</details>
 
 <a id="DLM3180322"></a>
 
@@ -3011,7 +3378,7 @@ A borrower who applies for hardship relief under [section 145(1)(b)](#DLM3180316
 - (a) the Commissioner notified the borrower or gave public notice in accordance with subsection (1); and
 - (b) the declaration is not completed and filed within 30 days of the date of the notification or notice.
 
-(3) The late filing penalty for a borrower with net income—
+(3) The late filing penalty for a borrower with adjusted net income or net pre-taxed income—
 
 - (a) below $100,000 is $50:
 - (b) between $100,000 and $1,000,000 (both figures inclusive) is $250:
@@ -3019,12 +3386,19 @@ A borrower who applies for hardship relief under [section 145(1)(b)](#DLM3180316
 
 (4) A borrower is not liable to pay a late filing penalty under both this section and under [section 139A](../1994/166-tax-administration-act-1994.md#DLM356114) of the Tax Administration Act 1994 for the same declaration.
 
-(5) In this section, **declaration** means—
+(5) In this section and [section 156](#DLM3180333), **declaration** means—
 
 - (a) a declaration of pre-taxed income:
 - (b) a notification of a borrower's annual gross income and annual total deductions under [section 114](#DLM3180260).
 
 1994 No 166 [s 139A](../1994/166-tax-administration-act-1994.md#DLM356114)
+
+<details><summary>Amendment history</summary>
+
+- Section 155(3): amended (with effect on 1 April 2012), on 12 April 2012, by [section 45(1)](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989072) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 155(5): amended (with effect on 1 April 2012), on 12 April 2012, by [section 45(2)](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989072) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+
+</details>
 
 <a id="DLM3180333"></a>
 
@@ -3033,10 +3407,17 @@ A borrower who applies for hardship relief under [section 145(1)(b)](#DLM3180316
 A borrower who is liable to pay a late filing penalty must pay that penalty on or before the later of the following dates:
 
 - (a) the date that is 60 days after the date of the notification or notice given to the borrower under [section 155(1)](#DLM3180331):
-- (b) if the borrower does not have an extension of time to file a return of income under [section 37](../1994/166-tax-administration-act-1994.md#DLM351161) of the Tax Administration Act 1994, the date in column B of the table in Part A of [Schedule 3](../2007/97-income-tax-act-2007.md#DLM1523249) of the Income Tax Act 2007 that corresponds to the month of the borrower's balance date:
-- (c) if the borrower does have an extension of time to file a return of income under [section 37](../1994/166-tax-administration-act-1994.md#DLM351161) of the Tax Administration Act 1994, the date in column F of the table in Part A of [Schedule 3](../2007/97-income-tax-act-2007.md#DLM1523249) of the Income Tax Act 2007 that corresponds to the month of the borrower's balance date.
+- (b) if the borrower does not have an extension of time to make a declaration under [section 75](#DLM3180170) or [114A](#DLM4425766), the date in column B of the table in Part A of [Schedule 3](../2007/97-income-tax-act-2007.md#DLM1523249) of the Income Tax Act 2007 that corresponds to the month of the borrower's balance date:
+- (c) if the borrower does have an extension of time to make a declaration under [section 75](#DLM3180170) or [114A](#DLM4425766), the date in column F of the table in Part A of [Schedule 3](../2007/97-income-tax-act-2007.md#DLM1523249) of the Income Tax Act 2007 that corresponds to the month of the borrower's balance date.
 
 1994 No 166 [s 142](../1994/166-tax-administration-act-1994.md#DLM356638)
+
+<details><summary>Amendment history</summary>
+
+- Section 156(b): amended (with effect on 1 April 2012), on 12 April 2012, by [section 46](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM4337322) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 156(c): amended (with effect on 1 April 2012), on 12 April 2012, by [section 46](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM4337322) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+
+</details>
 
 ### Student loan shortfall penalties
 
@@ -3444,12 +3825,18 @@ A challenge under this subpart may be made only by or on behalf of the person to
 
 #### 189 Annual administration fee
 
-(1) If a borrower has a loan balance of $20 or more on the close of 31 March in a tax year,—
+(1) If a borrower has a consolidated loan balance of $20 or more on the close of 31 March in a tax year,—
 
 - (a) an annual administration fee of $40 (or any other amount prescribed by regulations) must be charged by the Commissioner to that borrower for that tax year; and
 - (b) that borrower's loan balance is increased by the amount of that fee on 1 April in the next tax year.
 
 (2) However, no annual administration fee may be charged to a borrower for a tax year if that borrower is charged with a student loan establishment fee under section 14 in that tax year.
+
+<details><summary>Amendment history</summary>
+
+- Section 189(1): amended (with effect on 1 April 2012), on 12 April 2012, by [section 47](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989073) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+
+</details>
 
 <a id="DLM3180382"></a>
 
@@ -3514,6 +3901,55 @@ If this Act does not specify a date by which an amount payable under this Act is
 
 1992 No 141 [s 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
 
+<a id="DLM4428926"></a>
+
+#### 193A Contact person may be requested to assist
+
+(1) The Commissioner may at any time advise a person that the person has been nominated as the contact person of a borrower.
+
+(2) If, in any case where a borrower has an unpaid amount, the Commissioner does not have the current address details for the borrower or is uncertain as to the accuracy of the address details for the borrower, the Commissioner may request the borrower's contact person—
+
+- (a) to notify the Commissioner of the borrower's current address details; or
+- (b) to ask the borrower to notify the Commissioner of the borrower's current address details.
+
+(3) In subsection (2), **address details**, in relation to a borrower, means—
+
+- (a) all postal addresses for the borrower; and
+- (b) all electronic addresses for the borrower (if the borrower has any); and
+- (c) all telephone numbers for the borrower (if the borrower has any).
+
+(4) The Commissioner may not make a request under subsection (2) unless the contact person confirms that he or she is willing to act as the borrower's contact person.
+
+(5) The Commissioner—
+
+- (a) may not disclose any matters about the borrower other than those required to be disclosed for the purposes of this section; and
+- (b) may use any information obtained from a request under this section only for the purposes of this Act.
+
+(6) In this section and [section 193B](#DLM4428928), **contact person**, in relation to a borrower, means—
+
+- (a) an individual whose name has been notified under section 16A in relation to the borrower; or
+- (b) an individual nominated by the borrower under [section 107A](#DLM4427510) or [193B](#DLM4428928).
+
+<details><summary>Amendment history</summary>
+
+- Section 193A: inserted (with effect on 1 April 2012), on 12 April 2012, by [section 48](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989074) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+
+</details>
+
+<a id="DLM4428928"></a>
+
+#### 193B Changes relating to identity and details of contact person
+
+(1) Whenever the contact person of a borrower dies or becomes incapacitated or is for any other reason ineligible, unable, or unwilling to act as the borrower's contact person, the borrower must nominate another contact person who resides in New Zealand in the manner provided by [section 107A(2)](#DLM4427510).
+
+(2) If there is a change in any of the details of a borrower's contact person, the borrower must promptly notify the Commissioner of the changed details.
+
+<details><summary>Amendment history</summary>
+
+- Section 193B: inserted (with effect on 1 April 2012), on 12 April 2012, by [section 48](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989074) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+
+</details>
+
 <a id="DLM3885570"></a>
 
 #### 194 Order in which salary or wage deductions and payments offset against borrower's consolidated loan balance
@@ -3533,10 +3969,15 @@ A salary or wage deduction or payment received by the Commissioner in respect of
 
 (2) A payment is made to the Commissioner on the date it is received by the Commissioner.
 
-(3) For the purposes of calculating loan interest and late payment interest, determining whether an annual administration fee is payable, and determining whether a borrower's consolidated loan balance is less than $20 for the purposes of [section 197](#DLM3180405),—
+(3) For the purposes of calculating late payment interest, determining whether an annual administration fee is payable, and determining whether a borrower's consolidated loan balance is less than $20 for the purposes of [section 197](#DLM3180405),—
 
 - (a) a salary or wage deduction is credited on the 15th day of the month in which the deduction is made; and
 - (b) all other payments are credited on the date on which they are received by the Commissioner.
+
+(3A) For the purpose of calculating loan interest,—
+
+- (a) a salary or wage deduction is credited on the 16th day of the month in which the deduction is made; and
+- (b) all other payments are credited on the day after the date on which they are received by the Commissioner.
 
 (4) Other than for the purposes set out in subsection (3),—
 
@@ -3545,6 +3986,13 @@ A salary or wage deduction or payment received by the Commissioner in respect of
 - (c) a payment made by an overseas-based borrower (excluding a salary or wage deduction) is credited on the date it is received by the Commissioner.
 
 1992 No 141 [ss 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), [49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 195(3): amended (with effect on 1 April 2012), on 12 April 2012, by [section 49(1)](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM4337325) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 195(3A): inserted (with effect on 1 April 2012), on 12 April 2012, by [section 49(2)](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM4337325) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+
+</details>
 
 <a id="DLM3180403"></a>
 
@@ -3555,7 +4003,7 @@ A salary or wage deduction or payment received by the Commissioner in respect of
 - (a) the Commissioner informs or notifies a borrower of the borrower's consolidated loan balance (the **notification**) on or before 31 March 2013; and
 - (b) the borrower pays the consolidated loan balance stated in the notification in full within 30 days after the date of the notification.
 
-(2) The Commissioner must cancel any interest that is charged between the date of the notification and the date on which the payment is received.
+(2) The Commissioner must cancel any loan interest that is calculated and accrued between the date of the notification and the date on which the payment is received.
 
 (3) A notification provided on or after 2 March 2012 under [section 60A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the Student Loan Scheme Act 1992 is treated as being a notification under subsection (1).
 
@@ -3568,6 +4016,12 @@ A salary or wage deduction or payment received by the Commissioner in respect of
 [Student Loan Scheme Act 2011](#DLM3179903)
 
 see 196(4) above
+
+<details><summary>Amendment history</summary>
+
+- Section 196(2): replaced (with effect on 1 April 2012), on 12 April 2012, by [section 50](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM4337326) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+
+</details>
 
 <a id="DLM3180405"></a>
 
@@ -3923,14 +4377,14 @@ see 218(2) above
 
 (1) A borrower may—
 
-- (a) make an application under [section 42](#DLM2652601), [101](#DLM2652600), or [145(1)(b)](#DLM3180316); and
-- (b) if applicable, notify his or her employer in writing (in accordance with [section 34(2)(b)](#DLM3180101)) that a special deduction rate applies to the borrower; and
+- (a) make an application under [section 42](#DLM2652601) or [145(1)(b)](#DLM3180316); and
+- (b) if applicable, notify his or her employer in writing that a special deduction rate applies to the borrower; and
 - (c) request his or her employer or PAYE intermediary (in accordance with [section 39](#DLM3834508)) to make borrower deductions; and
 - (d) make a declaration in accordance with [sections 54(2)](#DLM3885532) and [55](#DLM3180140).
 
 (2) The Commissioner may—
 
-- (a) issue a special deduction rate certificate under [section 45](#DLM3180126), [102](#DLM3180234), or [148](#DLM3180320); and
+- (a) issue a special deduction rate certificate under [section 45](#DLM3180126) or [148](#DLM3180320); and
 - (b) issue an additional deduction rate notice under [section 49(2)](#DLM2494100); and
 - (c) if applicable, follow the procedures in [section 50(1)](#DLM3180131); and
 - (d) issue a notice under [section 56(b)](#DLM3180141).
@@ -3941,6 +4395,14 @@ see 218(2) above
 
 - (a) 1 April 2012; and
 - (b) any later date specified in the special deduction rate certificate, the additional deduction rate notice, the notice issued under [section 56(b)](#DLM3180141), or the request under subsection (1)(c).
+
+<details><summary>Amendment history</summary>
+
+- Section 219(1)(a): amended (with effect on 1 April 2012), on 12 April 2012, by [section 51(1)](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989080) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 219(1)(b): amended (with effect on 1 April 2012), on 12 April 2012, by [section 51(2)](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989080) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 219(2)(a): amended (with effect on 1 April 2012), on 12 April 2012, by [section 51(3)](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989080) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+
+</details>
 
 <a id="DLM3180443"></a>
 
@@ -3954,13 +4416,19 @@ This Act is subject to the savings and transitional provisions set out in [Sched
 
 #### 221 Amendments to this Act
 
-This Act is amended in the manner set out in [Schedule 7](#DLM3885577).
+This Act is amended in the manner, and is subject to the transitional provisions, set out in [Schedule 7](#DLM3885577).
 
 2013-04-01
 
 [Student Loan Scheme Act 2011](#DLM3179903)
 
 Commencement date for Schedule 7 (unless brought into force earlier by OIC).
+
+<details><summary>Amendment history</summary>
+
+- Section 221: amended (with effect on 1 April 2012), on 12 April 2012, by [section 52](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM4337327) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+
+</details>
 
 <a id="DLM3180445"></a>
 
@@ -4180,6 +4648,20 @@ A borrower who makes an application under [section 25(1)(j)](#DLM3180088) must�
 
 1992 No 141 [s 38AIA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
 
+<a id="DLM4428937"></a>
+
+#### 11 Certain exempt borrowers must notify Commissioner of their worldwide income
+
+(1) This clause applies to a borrower who is treated as being physically in New Zealand under any of paragraphs (b), (g), (h), (i), and (j) of [section 25(1)](#DLM3180088).
+
+(2) The borrower must notify the Commissioner of the borrower's annual gross income and annual total deductions in accordance with [section 114(2)](#DLM3180260), and sections 114(3) and (4) and [114A](#DLM4425766) apply accordingly.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 11: inserted (with effect on 1 April 2012), on 12 April 2012, by [section 53](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM4337328) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+
+</details>
+
 <a id="DLM3180465"></a>
 
 ## Schedule 2 Application of PAYE rules for purposes of section 70
@@ -4194,8 +4676,15 @@ A borrower who makes an application under [section 25(1)(j)](#DLM3180088) must�
   - (a) every reference to income tax or tax were a reference to a salary or wage deduction; and
   - (b) every reference to an amount of tax for a PAYE income payment that is withheld and paid to the Commissioner were a reference to a salary or wage deduction; and
   - (c) every reference to a taxpayer or a person were a reference to a borrower; and
-  - (d) every reference to a tax code were a reference to, as applicable, the repayment code “SL” or “STC”, or the tax code “SLCIR” or “SLBOR”; and
+  - (d) every reference to a tax code were a reference to, as applicable, the repayment codes “SL”, “STC”, “SLCIR”, or “SLBOR”; and
   - (e) every reference to basic tax rates were a reference to the repayment percentage.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 1 paragraph (d): replaced (with effect on 1 April 2012), on 12 April 2012, by [section 54](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM4337330) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+
+</details>
+
 - 2 However,—
   - (a) the following do not apply to salary or wage deductions:
     - (i) [sections BC 1](../2007/97-income-tax-act-2007.md#DLM1512331), [LA 6](../2007/97-income-tax-act-2007.md#DLM1517903), [RC 2(1)](../2007/97-income-tax-act-2007.md#DLM1519802), [RC 6](../2007/97-income-tax-act-2007.md#DLM1519812), [RC 7](../2007/97-income-tax-act-2007.md#DLM1519814), [RC 16](../2007/97-income-tax-act-2007.md#DLM1519846), [RC 17](../2007/97-income-tax-act-2007.md#DLM1519848), [RD 8 to RD 10](../2007/97-income-tax-act-2007.md#DLM1519955), [RD 13B](../2007/97-income-tax-act-2007.md#DLM2781804), [RD 17(2)](../2007/97-income-tax-act-2007.md#DLM1519976) and (3), and [RD 18 to RD 20](../2007/97-income-tax-act-2007.md#DLM1519978) of the Income Tax Act 2007:
@@ -4276,6 +4765,7 @@ A borrower who makes an application under [section 25(1)(j)](#DLM3180088) must�
 <details><summary>Amendment history</summary>
 
 - Schedule 5: repealed, on 1 April 2012, by [section 218(2)](#DLM3180441).
+- Schedule 5 clause 2: repealed (with effect on 1 January 2012), on 12 April 2012, by [section 55](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM4337331) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
 
 </details>
 
@@ -4356,9 +4846,16 @@ The provisions of this schedule apply despite—
 (1) The following are added to a borrower's loan balance under this Act:
 
 - (a) any amount that the Commissioner has refrained from collecting from a borrower in accordance with [section 51(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the Student Loan Scheme Act 1992 and that remains unpaid on the close of 31 March 2012; and
-- (b) a default amount that is not subject to a penalty under [section 52](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the Student Loan Scheme Act 1992 and that remains unpaid on the close of 31 March 2012.
+- (b) a default amount that is not subject to a penalty under [section 52](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the Student Loan Scheme Act 1992 or late payment interest under [section 139(1)](#DLM3885565) of this Act and that remains unpaid on the close of 31 March 2013.
 
 (2) This clause overrides [clause 5](#DLM3180482).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 6(1)(b): amended (with effect on 1 April 2012), on 12 April 2012, by [section 56(1)](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989081) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Schedule 6 clause 6(1)(b): amended (with effect on 1 April 2012), on 12 April 2012, by [section 56(2)](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989081) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+
+</details>
 
 <a id="DLM3180486"></a>
 
@@ -4392,7 +4889,13 @@ The provisions of this schedule apply despite—
 
 #### 9 Overseas-based borrowers' repayment holidays
 
-Every day on which a borrower has had a repayment holiday under [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the Student Loan Scheme Act 1992 is treated as a day on which the borrower has had a repayment holiday for the purposes of [section 107](#DLM3180245) of this Act.
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 9: repealed (with effect on 1 April 2012), on 12 April 2012, by [section 56(3)](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989081) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM3180488"></a>
 
@@ -4416,8 +4919,14 @@ Every day on which a borrower has had a repayment holiday under [Part 3](https:/
   - (i) a request by the borrower to make borrower deductions in accordance with [section 39](#DLM3834508) of this Act; or
   - (ii) a special deduction rate certificate issued in relation to the borrower under—
     - (A) [section 45](#DLM3180126) of this Act (special deduction rate certificate for unused repayment threshold); or
-    - (B) [section 102](#DLM3180234) of this Act (special deduction rate certificate for lower repayment obligation); or
+    - (B) *\[Repealed\]*
     - (C) [section 148](#DLM3180320) of this Act (special deduction rate certificate for hardship relief).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 10(4)(b)(ii)(B): repealed (with effect on 1 April 2012), on 12 April 2012, by [section 56(3)](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989081) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+
+</details>
 
 <a id="DLM3180489"></a>
 
@@ -5220,6 +5729,7 @@ Paragraph (d)(ix) of the definition of **tax** in [section 3(1)](../1994/166-tax
 
 > - (g) communicating to an authorised person under section 207 of the Student Loan Scheme Act 2011 any information specified in subsection (1) or (2) of that section in accordance with subsection (1) of that section:
 > - (gb) communicating to the chief executive of the New Zealand Customs Service under section 208 of the Student Loan Scheme Act 2011 any information specified in subsection (2) of that section for the purpose set out in subsection (1) of that section:
+> - (gba) communicating to a contact person (within the meaning of section 193A of the Student Loan Scheme Act 2011), for the purposes of a request under that section, any information required to be communicated by that section:
 
 .
 
@@ -5258,6 +5768,12 @@ Paragraph (d)(ix) of the definition of **tax** in [section 3(1)](../1994/166-tax
 > - (f) a repayment obligation, as defined in section 4(1) of the Student Loan Scheme Act 2011, if the borrower has chosen to receive a refund under section 132 of that Act.
 
 Item relating to the Student Loan Scheme Act 1992 in the [Schedule](../1994/166-tax-administration-act-1994.md#DLM359333): omit and substitute: “Student Loan Scheme Act 2011”.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 9: amended (with effect on 1 April 2012), on 12 April 2012, by [section 58](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989083) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+
+</details>
 
 <a id="DLM3180531"></a>
 
@@ -5301,11 +5817,62 @@ Paragraph (c)(vii) of the definition of **personal income** in [regulation 2(1)]
 
 Paragraph (c)(v) of the definition of **spousal or partner's income** in [regulation 2(1)](../../../secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md#DLM259355): omit “within the meaning of section 2 of the Student Loan Scheme Act 1992” and substitute “as defined in section 4(1) of the Student Loan Scheme Act 2011”.
 
+**Student Loan Scheme Amendment Act 2012**
+
+2012-04-11
+
+see section 2
+
+#### 1 Title
+
+This Act is the [Student Loan Scheme Amendment Act 2012](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989003).
+
+#### 2 Commencement
+
+(1) Sections 7 and 59(2) come into force on 1 January 2013.
+
+(2) Section 55 is deemed to have come into force on 1 January 2012.
+
+(3) Section 57 comes into force on 1 April 2013 except that if a clause in Schedule 7 is, under section 2(5) of the principal Act, brought into force on a later date, any provision in section 57 that relates to that clause comes into force on that later date.
+
+(4) The rest of the Act is deemed to have come into force on 1 April 2012.
+
+## Part 1 Amendments to principal Act
+
+#### 3 Principal Act amended
+
+This Act amends the Student Loan Scheme Act 2011.
+
+#### 4 Purposes of Act
+
+The purposes of this Act are—
+
+- (a) to assess the repayment obligations of borrowers by—
+  - (i) disregarding any business or investment losses; and
+  - (ii) treating salaries and wages separately from investment and business income:
+- (b) to provide for repayment holidays to be granted by the Commissioner and to limit their term to 365 days:
+- (c) to require borrowers who apply for repayment holidays to have contact persons who may be requested to assist the Commissioner in locating borrowers:
+- (d) to make miscellaneous amendments to the principal Act.
+
+## Part 2 Transitional provision
+
+#### 59 Transitional provision
+
+(1) Until the close of 31 December 2012, the definition of **contact person** in section 193A(6) of the principal Act must be read without reference to paragraph (a) of that definition.
+
+(2) This section is repealed on 1 January 2013.
+
+2013-01-01
+
+[Student Loan Scheme Amendment Act 2012](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989003)
+
+Section 59(2) (This section is repealed).
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Student Loan Scheme Act 2011. The reprint incorporates all the amendments to the Act as at 1 April 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Student Loan Scheme Act 2011. The reprint incorporates all the amendments to the Act as at 12 April 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -5317,7 +5884,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -5345,5 +5912,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Student Loan Scheme Amendment Act 2012](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989003) (2012 No 32)
 
 Student Loan Scheme Act 2011 (2011 No 62): [section 218(2)](#DLM3180441)
