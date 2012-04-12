@@ -9,11 +9,23 @@ assent: "1915-10-11"
 
 # Military Manoeuvres Act 1915
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1915/42-military-manoeuvres-act-1915.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1915/42-military-manoeuvres-act-1915.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1915/42-military-manoeuvres-act-1915.md) · [Official version](https://www.legislation.govt.nz/act/public/1915/42/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1915/42-military-manoeuvres-act-1915.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1915/42-military-manoeuvres-act-1915.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1915/42-military-manoeuvres-act-1915.md) · [Official version](https://www.legislation.govt.nz/act/public/1915/42/en/2012-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 12 April 2012
 
 **Assent:** 11 October 1915
 
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
 This Act is administered in the Ministry of Defence
+
+<details><summary>Amendment history</summary>
+
+- Military Manoeuvres Act 1915: repealed, on 12 April 2012, by [section 3](../2012/33-military-manoeuvres-act-repeal-act-2012.md#DLM3045709) of the Military Manoeuvres Act Repeal Act 2012 (2012 No 33).
+
+</details>
 
 An Act to facilitate military manoeuvres
 
@@ -133,3 +145,19 @@ The Governor-General may from time to time, by Order in Council gazetted, make r
 - In paragraph (d) the reference to District Court Judges was substituted for a reference to Magistrates by section [18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979. *See* the Military Manoeuvres Regulations 1917 in the Gazette 1917, Vol 1, p. 466.
 
 </details>
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Military Manoeuvres Act 1915. The eprint incorporates all the amendments to the Act as at 12 April 2012. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Military Manoeuvres Act Repeal Act 2012 (2012 No 33): [section 3](../2012/33-military-manoeuvres-act-repeal-act-2012.md#DLM3045709)
