@@ -10,9 +10,9 @@ gazetted: "2007-06-07"
 
 # Coroners (Salaries and Superannuation) Determination 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/148-coroners-salaries-and-superannuation-determination-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/148-coroners-salaries-and-superannuation-determination-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/148-coroners-salaries-and-superannuation-determination-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/148/en/2007-12-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/148-coroners-salaries-and-superannuation-determination-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/148-coroners-salaries-and-superannuation-determination-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/148-coroners-salaries-and-superannuation-determination-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/148/en/2012-04-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 December 2007
+**Version as at:** 13 April 2012
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -20,7 +20,7 @@ A general outline of these changes is set out in the notes at the end of this ep
 
 <details><summary>Amendment history</summary>
 
-- Coroners (Salaries and Superannuation) Determination 2007: expired, on 31 December 2007, by [clause 3](#DLM438934).
+- Coroners (Salaries and Superannuation) Determination 2007: revoked (with effect on 1 January 2012), on 13 April 2012 (after expiring on 31 December 2007), by [clause 9(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/67-coroners-salaries-and-superannuation-determination-2012.md) of the Coroners (Salaries and Superannuation) Determination 2012 (SR 2012/67).
 
 </details>
 
@@ -131,10 +131,12 @@ Date of notification in *Gazette*: 7 June 2007.
 
 ### 1 General
 
-This is an eprint of the Coroners (Salaries and Superannuation) Determination 2007. It incorporates all the amendments to the Coroners (Salaries and Superannuation) Determination 2007 as at 31 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 4 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Coroners (Salaries and Superannuation) Determination 2007. It incorporates all the amendments to the determination as at 13 April 2012. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Coroners (Salaries and Superannuation) Determination 2012 (SR 2012/67): [clause 9(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/67-coroners-salaries-and-superannuation-determination-2012.md)
