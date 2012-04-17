@@ -10,9 +10,9 @@ gazetted: "2010-08-12"
 
 # Immigration (Visa, Entry Permission, and Related Matters) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/241/en/2011-07-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/241/en/2012-04-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 July 2011
+**Version as at:** 17 April 2012
 
 Anand Satyanand, Governor-General
 
@@ -1208,7 +1208,7 @@ The following people are exempt from the requirement to present themselves to an
 
 ## Schedule 2 People to whom waiver to travel to New Zealand applies
 
-[rr 16(d)(viii),](#DLM3148138) [18(1)](#DLM3148141)
+[rr 16(d)(viii)](#DLM3148138), [18(1)](#DLM3148141)
 
 <a id="DLM3148163"></a>
 
@@ -1429,8 +1429,7 @@ Citizens of the following countries, but only if the person concerned is seeking
 | [26AA(d)](#DLM3463812) | Request under immigration instructions by employer for approval to recruit overseas workers |  |  | 210 |  |  |  |
 | [26AA(e)](#DLM3463812) | Request under immigration instructions for supplementary seasonal employment approval in principle |  |  | 210 |  |  |  |
 | [26AA(f)](#DLM3463812) | Call-out fee where office is opened outside normal working hours in order to process immigration matter |  |  | 240 |  | 240 | 240 |
-| [26AA(g)](#DLM3463812) | Registration under Refugee Family Support Category—tier 1 (queue registration) or tier 2 (ballot, first year’s registration) |  |  | 75 |  |  |  |
-|  | Registration under Refugee Family Support Category—tier 2 (ballot, subsequent registration) |  |  | 55 |  |  |  |
+| [26AA(g)](#DLM3463812) | Registration under Refugee Family Support Category |  |  | 75 |  |  |  |
 | [26AA(h)](#DLM3463812) | Employer accreditation (under talent work immigration instructions)—first year of accreditation |  |  | 1,430 |  |  |  |
 |  | Employer accreditation (under talent work immigration instructions)—subsequent year accreditation |  |  | 410 |  |  |  |
 | [26AA(i)](#DLM3463812) | Reconsideration of application from employer for accreditation |  |  | 160 |  |  |  |
@@ -1444,6 +1443,7 @@ Citizens of the following countries, but only if the person concerned is seeking
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4: amended, on 17 April 2012, by [regulation 5(1)](../2012/36-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2012.md#DLM4331108) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2012 (SR 2012/36).
 - Schedule 4: amended, at 2 am on 29 November 2010, by [regulation 4](429-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM3369619) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 2) 2010 (SR 2010/429).
 
 </details>
@@ -1518,7 +1518,7 @@ Date of notification in *Gazette*: 12 August 2010.
 
 ### 1 General
 
-This is a reprint of the Immigration (Visa, Entry Permission, and Related Matters) Regulations 2010. The reprint incorporates all the amendments to the regulations as at 25 July 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Immigration (Visa, Entry Permission, and Related Matters) Regulations 2010. The reprint incorporates all the amendments to the regulations as at 17 April 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1558,6 +1558,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2012](../2012/36-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2012.md#DLM4331100) (SR 2012/36)
 
 [Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2011](../2011/214-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2011.md#DLM3812811) (SR 2011/214)
 
