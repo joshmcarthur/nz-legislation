@@ -9,9 +9,9 @@ assent: "1989-07-26"
 
 # Public Finance Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2012-02-29B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2012-04-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 February 2012
+**Version as at:** 18 April 2012
 
 **Assent:** 26 July 1989
 
@@ -4520,9 +4520,9 @@ Notwithstanding [section 14](../1957/87-summary-proceedings-act-1957.md#DLM31119
 Notwithstanding the repeal by [section 87](#DLM163176) of—
 
 - (a) *\[Repealed\]*
-- (b) Part 6A of the Reserve Bank of New Zealand Act 1964:
-- (c) section 4 of the Reserve Bank of New Zealand Amendment Act 1977 and so much of Schedule 3 as relates to section 109(2A) of the Local Authorities Loans Act 1951:
-- (d) section 4(5) of the Public Finance Amendment Act 1980,—
+- (b) *Amendment(s) incorporated in the Act(s)*:
+- (c) *Amendment(s) incorporated in the Act(s)*:
+- (d) *Amendment(s) incorporated in the Act(s)*,—
 
 those provisions shall continue to apply to—
 
@@ -5433,11 +5433,13 @@ provided that nothing in this subsection shall deem the money of Housing New Zea
 | Reserves Boards as defined in section 2 of the Reserves Act 1977 |  |  | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  |
 | Road Safety Trust |  |  |  |  |  |  |  |  |
 | Sentencing Council |  | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |
+| Southern Response Earthquake Services Limited | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  |
 | Te Ariki trust |  |  |  |  |  |  |  |  |
 | Transferee companies under the New Zealand Railways Corporation Restructuring Act 1990 in which the Crown holds 50% or more of the issued ordinary shares | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  |  |  |  |  |  |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4: amended, on 18 April 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/70-public-finance-southern-response-earthquake-services-limited-order-2012.md#DLM4414006) of the Public Finance (Southern Response Earthquake Services Limited) Order 2012 (SR 2012/70).
 - Schedule 4: amended, on 29 February 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/15-public-finance-crown-asset-management-limited-order-2012.md#DLM4294104) of the Public Finance (Crown Asset Management Limited) Order 2012 (SR 2012/15).
 - Schedule 4: amended, on 1 July 2011, by [clause 3](../../../secondary-legislation/pco-drafted/2011/230-public-finance-dispute-resolution-services-limited-order-2011.md#DLM3823404) of the Public Finance (Dispute Resolution Services Limited) Order 2011 (SR 2011/230).
 - Schedule 4: amended, on 1 November 2010, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/13-local-government-tamaki-makaurau-reorganisation-act-2009.md) of the Local Government (Tamaki Makaurau Reorganisation) Act 2009 (2009 No 13).
@@ -5578,7 +5580,7 @@ Every reference to section 25 of the principal Act that is in a trust deed at th
 
 ### 1 General
 
-This is a reprint of the Public Finance Act 1989. The reprint incorporates all the amendments to the Act as at 29 February 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Public Finance Act 1989. The reprint incorporates all the amendments to the Act as at 18 April 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -5619,7 +5621,9 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-Public Finance (Crown Asset Management Limited) Order 2012 (SR 2012/15) [clause 3](../../../secondary-legislation/pco-drafted/2012/15-public-finance-crown-asset-management-limited-order-2012.md#DLM4294104)
+[Public Finance (Southern Response Earthquake Services Limited) Order 2012](../../../secondary-legislation/pco-drafted/2012/70-public-finance-southern-response-earthquake-services-limited-order-2012.md#DLM4414000) (SR 2012/70)
+
+[Public Finance (Crown Asset Management Limited) Order 2012](../../../secondary-legislation/pco-drafted/2012/15-public-finance-crown-asset-management-limited-order-2012.md#DLM4294111) (SR 2012/15)
 
 [Public Finance Amendment Act 2012](../2012/17-public-finance-amendment-act-2012.md#DLM4014902) (2012 No 17)
 
