@@ -9,9 +9,9 @@ assent: "1996-08-13"
 
 # Fisheries Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2011-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2012-04-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2011
+**Version as at:** 18 April 2012
 
 **Assent:** 13 August 1996
 
@@ -9034,28 +9034,57 @@ To avoid doubt, the powers of a fishery officer conferred by or under this Part 
 
 <a id="DLM398609"></a>
 
-#### 199 Powers of entry and search
+#### 199 Powers of entry and examination for regulatory purposes
 
 (1) In the course of the enforcement and administration of this Act, a fishery officer may, at any reasonable time,—
 
-- (a) stop, enter, or pass across any land in order to enter and examine any vessel or vehicle, or enter and examine any premises or place, or examine any record, document, article, and any gear, apparatus, device, or contents of any kind therein:
-- (b) stop any person and examine any record, document, article, container, gear, apparatus, device, fish, aquatic life, or seaweed in the possession of that person.
+- (a) examine any vessel, vehicle, premises, or other place (by stopping or opening the thing or place, as the case requires, where necessary) and—
+  - (i) examine any fish, aquatic life, or seaweed in that thing or at that place; or
+  - (ii) examine any accounts, records, returns, or other documents in that thing or at that place that may be relevant to monitoring compliance with this Act or any regulations made under this Act; or
+  - (iii) examine any record, authority, approval, permission, licence, or authority in that thing or at that place that may be relevant to monitoring compliance with this Act or any regulations made under this Act; or
+  - (iv) examine any article, gear, container, apparatus, device, or thing relating to the taking, sale, purchase, farming, or possession of any fish, aquatic life, or seaweed that is in that thing or at that place:
+- (b) enter, pass across, or remain upon any land for the purpose of observing any public place, including by the use of a visual surveillance device:
+- (c) stop any person and examine any thing referred to in paragraph (a)(i) to (iv) that is in the possession of that person:
+- (d) for the purposes of any examination under paragraph (a) or (c),—
+  - (i) open, or direct any person to open, any thing that may be examined; and
+  - (ii) take any sample of a thing that may be examined, for forensic or other scientific testing:
+- (e) for the purposes of exercising any power conferred by paragraph (a), enter or pass across any land.
 
-(2) If a fishery officer believes, on reasonable grounds,—
+(2) A fishery officer may detain any vessel, vehicle, conveyance of any kind, parcel, package, record, document, article, gear, apparatus, device, container, fish, aquatic life, seaweed, or thing for any period that is reasonably necessary to enable the fishery officer to carry out an examination under this section.
 
-- (a) that an offence is being or has been committed against this Act; and
-- (b) that—
+(3) In this section and in [section 199A](#DLM4428301), **visual surveillance device** means any electronic, mechanical, electromagnetic, optical, or electro-optical instrument, apparatus, equipment, or other device that is used or is capable of being used to observe, or to observe and record, any object or activity.
+
+<details><summary>Amendment history</summary>
+
+- Section 199: replaced, on 18 April 2012, by [section 248](../2012/24-search-and-surveillance-act-2012.md#DLM4356307) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
+
+<a id="DLM4428301"></a>
+
+#### 199A Powers of entry and search for law enforcement purposes
+
+(1) Subsection (2) applies to a fishery officer if he or she believes, on reasonable grounds, that—
+
+- (a) an offence is being or has been committed against this Act; and
+- (b) there may be concealed or located or held in any vessel, vehicle, conveyance of any kind, premises, place, parcel, package, record, or thing—
   - (i) any fish, aquatic life, or seaweed taken or thing used or intended to be used in contravention of this Act; or
-  - (ii) any record or information required by or under this Act to be kept, completed, or provided; or
-  - (iii) any article, record, document, or thing which there is reasonable ground to believe will be evidence as to the commission of an offence against this Act,—
+  - (ii) any article, record, document, or thing that will be evidence as to the commission of an offence against this Act.
 
-  may be concealed or located or held in any vessel, vehicle, conveyance of any kind, premises, place, parcel, package, record, or thing—
+(2) If this subsection applies to a fishery officer, then, for the purpose of enforcing this Act, that officer may—
 
-then, for the purpose of the enforcement of this Act, that officer may at any reasonable time enter or pass across any land in order to enter, examine, and search any such premises or place, or any such vessel, vehicle, or conveyance of any kind (by stopping or opening where necessary), and may examine and search (by stopping or opening where necessary) any such parcel, package, record, or thing.
+- (a) enter, examine, and search any such premises or place, or any such vessel, vehicle, or conveyance of any kind (by stopping or opening the thing or place, as the case requires, where necessary); and
+- (b) enter, pass across, or remain upon any land for the purpose of observing any public place, including by the use of a visual surveillance device; and
+- (c) examine and search (by opening the thing where necessary) any such parcel, package, record, or thing; and
+- (d) for the purposes of exercising any power conferred by paragraph (a), enter or pass across any land.
 
-(3) A fishery officer may detain any vessel, vehicle, conveyance of any kind, parcel, package, record, document, article, gear, apparatus, device, container, fish, aquatic life, seaweed, or thing for such period as is reasonably necessary to enable the fishery officer to carry out an examination or search under this section.
+(3) A fishery officer may detain any vessel, vehicle, conveyance of any kind, parcel, package, record, document, article, gear, apparatus, device, container, fish, aquatic life, seaweed, or thing for such period as is reasonably necessary to enable the fishery officer to carry out an examination or a search under this section.
 
-1983 No 14 [s 79(1)(a), (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md)
+<details><summary>Amendment history</summary>
+
+- Section 199A: inserted, on 18 April 2012, by [section 248](../2012/24-search-and-surveillance-act-2012.md#DLM4356307) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
 
 <a id="DLM398610"></a>
 
@@ -9292,11 +9321,17 @@ If, in the opinion of the chief executive, any fish, aquatic life, seaweed, or o
 
 #### 213 Protection of the Crown
 
-(1) The Crown shall not be liable to any person for any spoilage or deterioration in the quality of any fish, aquatic life, seaweed, or other thing detained under [section 199](#DLM398609), or seized under [section 207](#DLM398625), or for any loss caused by its disposal under [section 212](#DLM398632).
+(1) The Crown shall not be liable to any person for any spoilage or deterioration in the quality of any fish, aquatic life, seaweed, or other thing detained under [section 199](#DLM398609) or [199A](#DLM4428301), or seized under [section 207](#DLM398625), or for any loss caused by its disposal under [section 212](#DLM398632).
 
 (2) Notwithstanding any other provisions in this Part, a fishery officer who at the time of seizure returns to the water any fish, aquatic life, or seaweed seized under [section 207](#DLM398625) that he or she believes to be alive, shall not be under any civil or criminal liability to the person from whom the fish, aquatic life, or seaweed was seized, or to any other person, in the event of a decision being made not to lay an information or charge in respect of the fish, aquatic life, or seaweed or of the person being acquitted of the charge.
 
 1983 No 14 [s 80(8), (10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 213(1): amended, on 18 April 2012, by [section 251(3)](../2012/24-search-and-surveillance-act-2012.md#DLM2136987) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
 
 ### Crown caveats
 
@@ -14833,13 +14868,29 @@ States or, as appropriate, subregional or regional fisheries management organiza
 
 ##### Notes
 
-(1) The mean high-water coastline used in this schedule is based on the 1:50 000 topographic map series maintained by Land Information New Zealand.
+<a id="DLM401193"></a>
 
-(2) The boundary of the exclusive economic zone is based on that described in the [Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442578) and maintained by Land Information New Zealand.
+#### 1
 
-(3) For the purposes of this Act, all waters inland from the defined coastline will be considered as part of the quota management area or fishery management area with which they are contiguous and into which they flow directly.
+The mean high-water coastline used in this schedule is based on the 1:50 000 topographic map series maintained by Land Information New Zealand.
 
-(4) All positions and directions described in this schedule are based on a geographic latitude/longitude co-ordinate system, using a Mercator projection and the World Geodetic Standard 1984 spheroid.
+<a id="DLM401194"></a>
+
+#### 2
+
+The boundary of the exclusive economic zone is based on that described in the [Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442578) and maintained by Land Information New Zealand.
+
+<a id="DLM401195"></a>
+
+#### 3
+
+For the purposes of this Act, all waters inland from the defined coastline will be considered as part of the quota management area or fishery management area with which they are contiguous and into which they flow directly.
+
+<a id="DLM401196"></a>
+
+#### 4
+
+All positions and directions described in this schedule are based on a geographic latitude/longitude co-ordinate system, using a Mercator projection and the World Geodetic Standard 1984 spheroid.
 
 <details><summary>Amendment history</summary>
 
@@ -15231,7 +15282,7 @@ All New Zealand fisheries waters enclosed by a line—
 - (32) proceeding south-east by right line to a point at 46°00.0′S and 176°00.0′E; then
 - (33) proceeding north-west by right line to the point of commencement.
 
-<a id="DLM401424"></a>
+<a id="DLM4112100"></a>
 
 ##### Quota management area ANG15—Otago/Southland
 
@@ -15267,7 +15318,7 @@ All New Zealand fisheries waters enclosed by a line—
 - (28) proceeding in a generally northerly direction following the western boundary of the exclusive economic zone of New Zealand to 44°15.6′S and 162°12.9′E; then
 - (29) proceeding by right line to the point of commencement at St Anne Point.
 
-<a id="DLM401425"></a>
+<a id="DLM4112101"></a>
 
 ##### Quota management area ANG16—West Coast
 
@@ -15306,13 +15357,13 @@ All New Zealand fisheries waters enclosed by a line—
 - (31) proceeding in a generally north-easterly direction following the western boundary of the exclusive economic zone of New Zealand to a point at 38°09.0′S and 169°32.0′E; then
 - (32) proceeding south-east by right line to the point of commencement at Kahurangi Point.
 
-<a id="DLM401427"></a>
+<a id="DLM4112102"></a>
 
-##### Spiny rock lobster (CRA) management areas
+#### Spiny rock lobster (CRA) management areas
 
-<a id="DLM3209659"></a>
+<a id="DLM4112103"></a>
 
-###### Quota management area CRA1—Northland
+##### Quota management area CRA1—Northland
 
 All that area of New Zealand fisheries waters enclosed by a line—
 
@@ -15322,9 +15373,9 @@ All that area of New Zealand fisheries waters enclosed by a line—
 - (d) proceeding in generally north-westerly then south-easterly directions along the exclusive economic zone boundary to latitude 33°20.0′S off the north-east coast of the North Island (longitude approximately 177°51.0′E); then
 - (e) proceeding in a generally south-westerly direction directly to the point of commencement.
 
-<a id="DLM3209660"></a>
+<a id="DLM4112104"></a>
 
-###### Quota management area CRA2—Bay of Plenty
+##### Quota management area CRA2—Bay of Plenty
 
 All that area of New Zealand fisheries waters enclosed by a line—
 
@@ -15336,9 +15387,9 @@ All that area of New Zealand fisheries waters enclosed by a line—
 - (f) proceeding in a generally westerly direction along the exclusive economic zone boundary to latitude 33°20.0′S (longitude approximately 177°51.0′E); then
 - (g) proceeding in a generally south-westerly direction directly to the point of commencement.
 
-<a id="DLM3209661"></a>
+<a id="DLM4112105"></a>
 
-###### Quota management area CRA3—Gisborne
+##### Quota management area CRA3—Gisborne
 
 All that area of New Zealand fisheries waters enclosed by a line—
 
@@ -15349,9 +15400,9 @@ All that area of New Zealand fisheries waters enclosed by a line—
 - (e) proceeding along the exclusive economic zone boundary in a generally northerly direction to latitude 35°00.0′S (longitude approximately 178°58.2′W); then
 - (f) proceeding in a generally south-westerly direction directly to the point of commencement.
 
-<a id="DLM3209662"></a>
+<a id="DLM4112106"></a>
 
-###### Quota management area CRA4—Wellington/Hawkes Bay
+##### Quota management area CRA4—Wellington/Hawkes Bay
 
 All that area of New Zealand fisheries waters enclosed by a line—
 
@@ -15362,9 +15413,9 @@ All that area of New Zealand fisheries waters enclosed by a line—
 - (e) proceeding in a generally south-easterly direction directly to a point 44°00.0′S and 178°30.0′E; then
 - (f) proceeding in a generally northerly direction directly to the point of commencement.
 
-<a id="DLM3209663"></a>
+<a id="DLM4112107"></a>
 
-###### Quota management area CRA5—Canterbury/Marlborough
+##### Quota management area CRA5—Canterbury/Marlborough
 
 All that area of New Zealand fisheries waters enclosed by a line—
 
@@ -15376,9 +15427,9 @@ All that area of New Zealand fisheries waters enclosed by a line—
 - (f) proceeding north along the 174°30.0′E line of longitude to the latitude of the westernmost point of the southern bank of the Manawatu River mouth on the mean high-water mark of the North Island (approximately 40°28.5′S); then
 - (g) proceeding in a generally westerly direction directly to the point of commencement.
 
-<a id="DLM3209664"></a>
+<a id="DLM4112108"></a>
 
-###### Quota management area CRA6—Chatham Islands
+##### Quota management area CRA6—Chatham Islands
 
 All that area of New Zealand fisheries waters enclosed by a line—
 
@@ -15389,9 +15440,9 @@ All that area of New Zealand fisheries waters enclosed by a line—
 - (e) proceeding in a generally north-easterly direction directly to a point 44°00.0′S and 178°30.0′E; then
 - (f) proceeding in a generally north-easterly direction directly to the point of commencement.
 
-<a id="DLM3209665"></a>
+<a id="DLM4112109"></a>
 
-###### Quota management area CRA7—Otago
+##### Quota management area CRA7—Otago
 
 All that area of New Zealand fisheries waters enclosed by a line—
 
@@ -15401,9 +15452,9 @@ All that area of New Zealand fisheries waters enclosed by a line—
 - (d) proceeding in a generally north-easterly direction directly to a point 47°30.0′S and 175°00.0′E; then
 - (e) proceeding in a generally north-westerly direction directly to the point of commencement.
 
-<a id="DLM3209666"></a>
+<a id="DLM4112110"></a>
 
-###### Quota management area CRA8—Southern
+##### Quota management area CRA8—Southern
 
 All that area of New Zealand fisheries waters enclosed by a line—
 
@@ -15414,9 +15465,9 @@ All that area of New Zealand fisheries waters enclosed by a line—
 - (e) proceeding in a generally north-westerly direction directly to a point 49°00.0′S and 173°00.0′E; then
 - (f) proceeding in a north-westerly direction directly to the point of commencement.
 
-<a id="DLM3209667"></a>
+<a id="DLM4112111"></a>
 
-###### Quota management area CRA9—Westland/Taranaki
+##### Quota management area CRA9—Westland/Taranaki
 
 All that area of New Zealand fisheries waters enclosed by a line—
 
@@ -15429,28 +15480,28 @@ All that area of New Zealand fisheries waters enclosed by a line—
 - (g) proceeding in a generally southerly direction along the exclusive economic zone boundary to latitude 40°30.0′S (longitude approximately 167°23.1′E); then
 - (h) proceeding in a generally south-easterly direction directly to the point of commencement.
 
-<a id="DLM3209668"></a>
+<a id="DLM4112112"></a>
 
-###### Quota management area CRA10—Kermadec
+##### Quota management area CRA10—Kermadec
 
 All that area of New Zealand fisheries waters lying within fishery management area 10.
 
-<a id="DLM401442"></a>
+<a id="DLM4112113"></a>
 
-##### Dredge oyster (OYS) management areas
+#### Dredge oyster (OYS) management areas
 
-<a id="DLM3209669"></a>
+<a id="DLM4112114"></a>
 
-###### Quota management area OYU5—Foveaux Strait
+##### Quota management area OYU5—Foveaux Strait
 
 All that area of New Zealand fisheries waters that is bounded—
 
 - (a) to the west, by a straight line drawn from Oraki Point in Block 2, Longwood Survey District (approximately 46°23.6′S and 167°52.52′E) to the easternmost point of Centre Island (approximately 46°27.7′S and 167°51.3′E); then by mean high-water mark to Centre Island Lighthouse (approximately 46°27.8′S and 167°50.6′E); then by a straight line to the northernmost point of Codfish Island (approximately 46°45.2′S and 167°36.6′E); then by a straight line to North Red Head on the northwest coast of Stewart Island (approximately 46°44.8′S and 167°42.4′E); and
 - (b) to the east, by a straight line drawn from Slope Point in Block 9, Waikawa Survey District (approximately 46°40.5′S and 169°0′E) to the East Cape on Stewart Island (approximately 47°0.9′S and 168°13.8′E).
 
-<a id="DLM3209670"></a>
+<a id="DLM4112115"></a>
 
-###### Quota management area OYS7—Nelson/Marlborough
+##### Quota management area OYS7—Nelson/Marlborough
 
 All that area of New Zealand fisheries waters enclosed by a line—
 
@@ -15460,13 +15511,13 @@ All that area of New Zealand fisheries waters enclosed by a line—
 - (d) proceeding in a westerly direction to the mean high-water mark of the South Island at the easternmost point of West Head (approximately 41°13.0′S and approximately 174°19.4′E); then
 - (e) proceeding in a generally north-westerly direction along the mean high-water mark of the South Island to the point of commencement.
 
-<a id="DLM3209671"></a>
+<a id="DLM4112116"></a>
 
-##### Paua (PAU) management areas
+#### Paua (PAU) management areas
 
-<a id="DLM3209672"></a>
+<a id="DLM4112117"></a>
 
-###### Quota management area PAU1—Auckland
+##### Quota management area PAU1—Auckland
 
 All that area of New Zealand fisheries waters enclosed by a line—
 
@@ -15476,9 +15527,9 @@ All that area of New Zealand fisheries waters enclosed by a line—
 - (d) proceeding in a generally easterly direction directly to the mean high-water mark of the North Island at the westernmost point of Tirua Point (approximately 38°23.3′S and approximately 174°38.0′E); then
 - (e) proceeding in generally northerly, easterly, and south-westerly directions along the mean high-water mark of the North Island to the point of commencement.
 
-<a id="DLM3209673"></a>
+<a id="DLM4112118"></a>
 
-###### Quota management area PAU2—Central
+##### Quota management area PAU2—Central
 
 All that area of New Zealand fisheries waters enclosed by a line—
 
@@ -15493,9 +15544,9 @@ All that area of New Zealand fisheries waters enclosed by a line—
 - (i) proceeding in a generally easterly direction directly to the mean high-water mark of the North Island at the westernmost point of Tirua Point (approximately 38°23.3′S and 174°38.0′E); then
 - (j) proceeding in generally southerly, easterly, then northerly directions along the mean high-water mark of the North Island to the point of commencement.
 
-<a id="DLM3209674"></a>
+<a id="DLM4112119"></a>
 
-###### Quota management area PAU3—South-East (Kaikoura Coast)
+##### Quota management area PAU3—South-East (Kaikoura Coast)
 
 All that area of New Zealand fisheries waters enclosed by a line—
 
@@ -15506,15 +15557,15 @@ All that area of New Zealand fisheries waters enclosed by a line—
 - (e) proceeding in a generally north-westerly direction directly to the mean high-water mark of the east coast of the South Island at the latitude of the Waitaki River South Head Aero Beacon (approximately 44°57.3′S and approximately 171°07.8′E); then
 - (f) proceeding in a generally north-easterly direction along the mean high-water mark of the South Island until reaching the point of commencement.
 
-<a id="DLM3209675"></a>
+<a id="DLM4112120"></a>
 
-###### Quota management area PAU4—South-East (Chatham Rise)
+##### Quota management area PAU4—South-East (Chatham Rise)
 
 All that area of New Zealand fisheries waters lying within fishery management area 4.
 
-<a id="DLM3209676"></a>
+<a id="DLM4112121"></a>
 
-###### Quota management area PAU5A—Fiordland
+##### Quota management area PAU5A—Fiordland
 
 All that area of New Zealand fisheries waters enclosed by a line—
 
@@ -15526,9 +15577,9 @@ All that area of New Zealand fisheries waters enclosed by a line—
 - (f) proceeding in a generally north-easterly direction directly to the mean high-water mark of the South Island at the southernmost point of the western bank of the Waiau River mouth (approximately 46°11.6′S and approximately 167°36.9′E); then
 - (g) proceeding in generally westerly and north-easterly directions along the mean high-water mark of the South Island to the point of commencement.
 
-<a id="DLM3209677"></a>
+<a id="DLM4112122"></a>
 
-###### Quota management area PAU5B—Stewart Island
+##### Quota management area PAU5B—Stewart Island
 
 All that area of New Zealand fisheries waters enclosed by a line—
 
@@ -15538,9 +15589,9 @@ All that area of New Zealand fisheries waters enclosed by a line—
 - (d) proceeding west along the 49°00.0′S line of latitude to longitude 166°05.0′E; then
 - (e) proceeding in a generally north-easterly direction directly to the point of commencement.
 
-<a id="DLM3209678"></a>
+<a id="DLM4112123"></a>
 
-###### Quota management area PAU5D—Southland and Otago
+##### Quota management area PAU5D—Southland and Otago
 
 All that area of New Zealand fisheries waters enclosed by a line—
 
@@ -15551,9 +15602,9 @@ All that area of New Zealand fisheries waters enclosed by a line—
 - (e) proceeding in a generally northerly direction directly to the mean high-water mark of the South Island at the southernmost point of the western bank of the Waiau River mouth (approximately 46°11.6′S and approximately 167°36.9′E); then
 - (f) proceeding in a generally easterly then north-easterly direction along the mean high-water mark of the South Island to the point of commencement.
 
-<a id="DLM3209679"></a>
+<a id="DLM4112124"></a>
 
-###### Quota management area PAU6—Challenger (Westland)
+##### Quota management area PAU6—Challenger (Westland)
 
 All that area of New Zealand fisheries waters enclosed by a line—
 
@@ -15563,9 +15614,9 @@ All that area of New Zealand fisheries waters enclosed by a line—
 - (d) proceeding east along the line of this latitude to the mean high-water mark of the west coast of the South Island at the westernmost point of Awarua Point (approximately 44°15.6′S and 168°03.1′E); then
 - (e) proceeding in a generally north-easterly direction along the mean high-water mark of the South Island until reaching the point of commencement.
 
-<a id="DLM3209680"></a>
+<a id="DLM4112125"></a>
 
-###### Quota management area PAU6A—Southern
+##### Quota management area PAU6A—Southern
 
 All that area of New Zealand fisheries waters enclosed by a line—
 
@@ -15578,9 +15629,9 @@ All that area of New Zealand fisheries waters enclosed by a line—
 - (g) proceeding in a generally north-easterly direction directly to a point 46°55.1′S and 173°57.0′E; then
 - (h) proceeding in a generally north-easterly direction directly to the point of commencement.
 
-<a id="DLM3209681"></a>
+<a id="DLM4112126"></a>
 
-###### Quota management area PAU7—Challenger (Nelson/Marlborough)
+##### Quota management area PAU7—Challenger (Nelson/Marlborough)
 
 All that area of New Zealand fisheries waters enclosed by a line—
 
@@ -15592,63 +15643,63 @@ All that area of New Zealand fisheries waters enclosed by a line—
 - (f) proceeding west along latitude 42°10.0′S to the mean high-water mark of the east coast of the South Island near Clarence Point (longitude approximately 173°56.5′E); then
 - (g) proceeding in generally northerly, westerly, then south-westerly directions along the mean high-water mark of the South Island to the point of commencement.
 
-<a id="DLM3209682"></a>
+<a id="DLM4112127"></a>
 
-###### Quota management area PAU10—Kermadec
+##### Quota management area PAU10—Kermadec
 
 All that area of New Zealand fisheries waters lying within fishery management area 10.
 
-<a id="DLM3209683"></a>
+<a id="DLM4112128"></a>
 
-##### Packhorse rock lobster (PHC) management area
+#### Packhorse rock lobster (PHC) management area
 
-<a id="DLM3209684"></a>
+<a id="DLM4112129"></a>
 
-###### Quota management area PHC1—New Zealand
+##### Quota management area PHC1—New Zealand
 
 All New Zealand fisheries waters.
 
-<a id="DLM3209685"></a>
+<a id="DLM4112130"></a>
 
-##### Southern blue whiting (SBW) management areas
+#### Southern blue whiting (SBW) management areas
 
-<a id="DLM3209686"></a>
+<a id="DLM4112131"></a>
 
-###### Quota management area SBW1—New Zealand (excluding Sub-Antarctic)
+##### Quota management area SBW1—New Zealand (excluding Sub-Antarctic)
 
 All that area of New Zealand waters lying within fishery management areas 1, 2, 3, 4, 5, 7, 8, 9, and 10.
 
-<a id="DLM3209687"></a>
+<a id="DLM4112132"></a>
 
-###### Quota management area SBW6A—Auckland Islands
+##### Quota management area SBW6A—Auckland Islands
 
 All that area of New Zealand fisheries waters within fishery management area 6 west of 168°30.0′E.
 
-<a id="DLM3209688"></a>
+<a id="DLM4112133"></a>
 
-###### Quota management area SBW6B—Bounty Platform
+##### Quota management area SBW6B—Bounty Platform
 
 All that area of New Zealand fisheries waters within fishery management area 6 east of 176°E.
 
-<a id="DLM3209689"></a>
+<a id="DLM4112134"></a>
 
-###### Quota management area SBW6I—Campbell Island Rise
+##### Quota management area SBW6I—Campbell Island Rise
 
 All that area of New Zealand fisheries waters within fishery management area 6 south of a line at 50°30.0′S, such a line extending in the west to 168°30.0′E, and in the east to 176°E. This area is bounded in the west by a line extending due south from a point at 168°30.0′E, and in the east by a line extending due south from a point at 176°E.
 
-<a id="DLM3209690"></a>
+<a id="DLM4112135"></a>
 
-###### Quota management area SBW6R—Pukaki Rise
+##### Quota management area SBW6R—Pukaki Rise
 
 All that area of New Zealand fisheries waters within fishery management area 6 north of a line at 50°30.0′S, such a line extending in the west to 168°30.0′E, and in the east to 176°E. This area is bounded in the west by a line extending due north from a point at 168°30.0′E, and in the east by a line extending due north from a point at 176°E.
 
-<a id="DLM3209691"></a>
+<a id="DLM4112136"></a>
 
-##### Scallops (SCA) management areas
+#### Scallops (SCA) management areas
 
-<a id="DLM3209692"></a>
+<a id="DLM4112137"></a>
 
-###### Quota management area SCA1—Northland scallop fishery
+##### Quota management area SCA1—Northland scallop fishery
 
 All that area of New Zealand fisheries waters enclosed by a line—
 
@@ -15659,9 +15710,9 @@ All that area of New Zealand fisheries waters enclosed by a line—
 - (e) proceeding east along the line of this latitude to the mean high-water mark of the North Island at the northernmost point of Tauroa Point (approximately 35°09.8′S and approximately 173°04.3′E); then
 - (f) proceeding in generally northerly, easterly, then southerly directions along the mean high-water mark of the North Island to the point of commencement.
 
-<a id="DLM3209693"></a>
+<a id="DLM4112138"></a>
 
-###### Quota management area SCA7—Southern scallop fishery
+##### Quota management area SCA7—Southern scallop fishery
 
 All that area of New Zealand fisheries waters enclosed by a line—
 
@@ -15671,22 +15722,22 @@ All that area of New Zealand fisheries waters enclosed by a line—
 - (d) proceeding in a westerly direction to the mean high-water mark of the South Island at the easternmost point of West Head (approximately 41°13.0′S and approximately 174°19.4′E); then
 - (e) proceeding in a generally north-westerly direction along the mean high-water mark of the South Island to the point of commencement.
 
-<a id="DLM3209694"></a>
+<a id="DLM4112139"></a>
 
-##### Squid (SQU) management areas
+#### Squid (SQU) management areas
 
-<a id="DLM3209695"></a>
+<a id="DLM4112140"></a>
 
-###### Quota management area SQU1—Auckland
+##### Quota management area SQU1—Auckland
 
 All New Zealand fisheries waters other than those—
 
 - (a) lying within SQU6 (Southern Islands); or
 - (b) lying within SQU10 (Kermadec).
 
-<a id="DLM3209696"></a>
+<a id="DLM4112141"></a>
 
-###### Quota management area SQU6—Southern Islands
+##### Quota management area SQU6—Southern Islands
 
 All that area of New Zealand fisheries waters enclosed either—
 
@@ -15701,19 +15752,19 @@ All that area of New Zealand fisheries waters enclosed either—
   - (iii) proceeding west along the 53°30.0′S line of latitude to longitude 168°00.0′E; then
   - (iv) proceeding north along the 168°00.0′E line of longitude to the point of commencement.
 
-<a id="DLM3209697"></a>
+<a id="DLM4112142"></a>
 
-###### Quota management area SQU10—Kermadec
+##### Quota management area SQU10—Kermadec
 
 All that area of New Zealand fisheries waters lying within fishery management area 10.
 
-<a id="DLM3209698"></a>
+<a id="DLM4112143"></a>
 
-##### White warehou (WWA) management area
+#### White warehou (WWA) management area
 
-<a id="DLM3209699"></a>
+<a id="DLM4112144"></a>
 
-###### Quota management area WWA5B—Southland/Sub-Antarctic
+##### Quota management area WWA5B—Southland/Sub-Antarctic
 
 All that area of New Zealand fisheries waters lying within fishery management areas 5 and 6.
 
@@ -15943,14 +15994,21 @@ All that area of New Zealand fisheries waters lying within fishery management ar
 
 </details>
 
-- Javelinfish (*Lepidorhynchus denticulatus*)
-- Octopus (*Pinnoctopus cordiformis*, *Octopus maorum*)
-- Orange perch (*Lepidoperca aurantia*)
-- Prawn killer (*Ibacus alticrenatus*)
-- Rattails—Family Macrouridae
-- Redbait (*Emmelichthys nitidus*)
-- Seal shark (*Dalatias licha*)
-- Silver dory (*Cyttus novaezealandiae*)
+Javelinfish (*Lepidorhynchus denticulatus*)
+
+Octopus (*Pinnoctopus cordiformis*, *Octopus maorum*)
+
+Orange perch (*Lepidoperca aurantia*)
+
+Prawn killer (*Ibacus alticrenatus*)
+
+Rattails—Family Macrouridae
+
+Redbait (*Emmelichthys nitidus*)
+
+Seal shark (*Dalatias licha*)
+
+Silver dory (*Cyttus novaezealandiae*)
 
 <a id="DLM401721"></a>
 
@@ -16068,37 +16126,67 @@ White warehou (*Seriolella caerulea*)
 
 </details>
 
-- ANG11
-- ANG12
-- ANG13
-- ANG14
-- ANG15
-- ANG16
-- COC1A
-- COC7A
-- COC7B
-- CRA1
-- CRA2
-- CRA3
-- CRA4
-- CRA5
-- CRA6
-- CRA7
-- CRA8
-- CRA9
-- CRA10
-- LFE17
-- OYS7
-- OYU5
-- PHC1
-- PPI1A
-- QSC3
-- SCA1
-- SCA4
-- SCA7
-- SCACS
-- SFE17
-- STN1
+ANG11
+
+ANG12
+
+ANG13
+
+ANG14
+
+ANG15
+
+ANG16
+
+COC1A
+
+COC7A
+
+COC7B
+
+CRA1
+
+CRA2
+
+CRA3
+
+CRA4
+
+CRA5
+
+CRA6
+
+CRA7
+
+CRA8
+
+CRA9
+
+CRA10
+
+LFE17
+
+OYS7
+
+OYU5
+
+PHC1
+
+PPI1A
+
+QSC3
+
+SCA1
+
+SCA4
+
+SCA7
+
+SCACS
+
+SFE17
+
+STN1
 
 <details><summary>Amendment history</summary>
 
@@ -18402,7 +18490,7 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 ### 1 General
 
-This is a reprint of the Fisheries Act 1996. The reprint incorporates all the amendments to the Act as at 1 October 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Fisheries Act 1996. The reprint incorporates all the amendments to the Act as at 18 April 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -18442,6 +18530,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Search and Surveillance Act 2012 (2012 No 24): [sections 248](../2012/24-search-and-surveillance-act-2012.md#DLM4356307), [251(3)](../2012/24-search-and-surveillance-act-2012.md#DLM2136987)
 
 [Fisheries Amendment Act 2011](../2011/68-fisheries-amendment-act-2011.md#DLM3960721) (2011 No 68)
 
