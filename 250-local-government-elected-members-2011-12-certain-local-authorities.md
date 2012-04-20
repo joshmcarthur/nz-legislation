@@ -10,9 +10,9 @@ gazetted: "2011-07-14"
 
 # Local Government Elected Members (2011/12) (Certain Local Authorities) Determination 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/250-local-government-elected-members-2011-12-certain-local-authorities.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/250-local-government-elected-members-2011-12-certain-local-authorities.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/250-local-government-elected-members-2011-12-certain-local-authorities.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/250/en/2012-02-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/250-local-government-elected-members-2011-12-certain-local-authorities.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/250-local-government-elected-members-2011-12-certain-local-authorities.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/250-local-government-elected-members-2011-12-certain-local-authorities.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/250/en/2012-04-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 February 2012
+**Version as at:** 20 April 2012
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
@@ -298,7 +298,7 @@ In this determination, unless the context requires another meaning,—
 |  |  |
 | --- | --- |
 | **Meeting fees** | **Conditions** |
-| $200 per day | Total maximum amount payable for all councillors for period beginning 1 July 2011 and ending 30 June 2012 must not exceed $14,405. |
+| $200 per day | Total maximum amount payable for all councillors for period beginning 1 July 2011 and ending 30 June 2012 must not exceed $16,700. |
 
 |  |
 | --- |
@@ -423,13 +423,13 @@ In this determination, unless the context requires another meaning,—
 | --- | --- |
 | Chair | 137,216 |
 | Deputy Chair | 67,161 |
-| Committee Chair (7) | 55,968 |
+| Committee Chair (6) | 55,968 |
 | Councillor | 44,774 |
 
 |  |  |
 | --- | --- |
 | **Meeting fees** | **Conditions** |
-| $125 per day (general council business) | Total maximum amount payable for all councillors for period beginning 1 July 2011 and ending 30 June 2012 must not exceed $94,424. |
+| $125 per day (general council business) | Total maximum amount payable for all councillors for period beginning 1 July 2011 and ending 30 June 2012 must not exceed $98,155. |
 | $150 per day (RMA hearings) |  |
 
 |  |
@@ -481,6 +481,9 @@ In this determination, unless the context requires another meaning,—
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 **Bay of Plenty Regional Council**: amended (with effect on 1 July 2011), on 20 April 2012, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/72-local-government-elected-members-2011-12-certain-local-authorities.md) of the Local Government Elected Members (2011/12) (Certain Local Authorities) Determination 2011 Amendment Determination (No 2) 2012 (SR 2012/72).
+- Schedule 1 **Waikato Regional Council**: amended (with effect on 23 February 2012), on 20 April 2012, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/72-local-government-elected-members-2011-12-certain-local-authorities.md) of the Local Government Elected Members (2011/12) (Certain Local Authorities) Determination 2011 Amendment Determination (No 2) 2012 (SR 2012/72).
+- Schedule 1 **Waikato Regional Council**: amended (with effect on 23 February 2012), on 20 April 2012, by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/72-local-government-elected-members-2011-12-certain-local-authorities.md) of the Local Government Elected Members (2011/12) (Certain Local Authorities) Determination 2011 Amendment Determination (No 2) 2012 (SR 2012/72).
 - Schedule 1 **Waikato Regional Council**: amended (with effect on 1 July 2011), on 7 October 2011, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/357-local-government-elected-members-2011-12-certain-local-authorities.md) of the Local Government Elected Members (2011/12) (Certain Local Authorities) Determination 2011 Amendment Determination 2011 (SR 2011/357).
 
 </details>
@@ -718,7 +721,7 @@ In this determination, unless the context requires another meaning,—
 
 | **Office** | **Annual salary ($)** |
 | --- | --- |
-| Mayor | 136,825 |
+| Mayor | 133,740 |
 | Deputy Mayor | 60,030 |
 | Committee Chair (5) | 49,245 |
 | Councillor | 44,245 |
@@ -2173,6 +2176,7 @@ In this determination, unless the context requires another meaning,—
 <details><summary>Amendment history</summary>
 
 - Schedule 2  **Christchurch City Council**: amended (with effect on 15 September 2011), on 10 February 2012, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/1-local-government-elected-members-2011-12-certain-local-authorities.md) of the Local Government Elected Members (2011/12) (Certain Local Authorities) Determination 2011 Amendment Determination 2012 (SR 2012/1).
+- Schedule 2  **Dunedin City Council**: amended (with effect on 6 January 2012), on 20 April 2012, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/72-local-government-elected-members-2011-12-certain-local-authorities.md) of the Local Government Elected Members (2011/12) (Certain Local Authorities) Determination 2011 Amendment Determination (No 2) 2012 (SR 2012/72).
 - Schedule 2 **Hastings District Council**: amended (with effect on 14 July 2011), on 7 October 2011, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/357-local-government-elected-members-2011-12-certain-local-authorities.md) of the Local Government Elected Members (2011/12) (Certain Local Authorities) Determination 2011 Amendment Determination 2011 (SR 2011/357).
 - Schedule 2 **Matamata–Piako District Council**: amended (with effect on 1 July 2011), on 7 October 2011, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/357-local-government-elected-members-2011-12-certain-local-authorities.md) of the Local Government Elected Members (2011/12) (Certain Local Authorities) Determination 2011 Amendment Determination 2011 (SR 2011/357).
 - Schedule 2 **Rotorua District Council**: amended (with effect on 21 July 2011), on 7 October 2011, by [clause 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/357-local-government-elected-members-2011-12-certain-local-authorities.md) of the Local Government Elected Members (2011/12) (Certain Local Authorities) Determination 2011 Amendment Determination 2011 (SR 2011/357).
@@ -2197,8 +2201,9 @@ D Morcom,<br>Member.
 
 **Note: the following explanatory memorandum should be read in conjunction with the explanatory memorandum(s) appended to:**
 
-- **[Local Government Elected Members (2011/12) (Certain Local Authorities) Determination 2011 Amendment Determination 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/1-local-government-elected-members-2011-12-certain-local-authorities.md)**
-- **[Local Government Elected Members (2011/12) (Certain Local Authorities) Determination 2011 Amendment Determination 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/357-local-government-elected-members-2011-12-certain-local-authorities.md)**
+- [Local Government Elected Members (2011/12) (Certain Local Authorities) Determination 2011 Amendment Determination (No 2) 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/72-local-government-elected-members-2011-12-certain-local-authorities.md)
+- [Local Government Elected Members (2011/12) (Certain Local Authorities) Determination 2011 Amendment Determination 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/1-local-government-elected-members-2011-12-certain-local-authorities.md)
+- [Local Government Elected Members (2011/12) (Certain Local Authorities) Determination 2011 Amendment Determination 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/357-local-government-elected-members-2011-12-certain-local-authorities.md)
 
 *This memorandum is not part of the determination, but is intended to indicate its general effect.*
 
@@ -2216,8 +2221,9 @@ Finally, the determination provides an increase to the maximum hourly rates paya
 
 **Note: The preceding explanatory memorandum should be read in conjunction with the explanatory memorandum(s) appended to the:**
 
-- [**Local Government Elected Members (2011/12) (Certain Local Authorities) Determination 2011 Amendment Determination 2012**](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/1-local-government-elected-members-2011-12-certain-local-authorities.md)
-- **[Local Government Elected Members (2011/12) (Certain Local Authorities) Determination 2011 Amendment Determination 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/357-local-government-elected-members-2011-12-certain-local-authorities.md)**
+- [Local Government Elected Members (2011/12) (Certain Local Authorities) Determination 2011 Amendment Determination (No 2) 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/72-local-government-elected-members-2011-12-certain-local-authorities.md)
+- [Local Government Elected Members (2011/12) (Certain Local Authorities) Determination 2011 Amendment Determination 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/1-local-government-elected-members-2011-12-certain-local-authorities.md)
+- [Local Government Elected Members (2011/12) (Certain Local Authorities) Determination 2011 Amendment Determination 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/357-local-government-elected-members-2011-12-certain-local-authorities.md)
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
@@ -2227,7 +2233,7 @@ Date of notification in *Gazette*: 14 July 2011.
 
 ### 1 General
 
-This is a reprint of the Local Government Elected Members (2011/12) (Certain Local Authorities) Determination 2011. The reprint incorporates all the amendments to the determination as at 10 February 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Local Government Elected Members (2011/12) (Certain Local Authorities) Determination 2011. The reprint incorporates all the amendments to the determination as at 20 April 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2267,6 +2273,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Local Government Elected Members (2011/12) (Certain Local Authorities) Determination 2011 Amendment Determination (No 2) 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/72-local-government-elected-members-2011-12-certain-local-authorities.md) (SR 2012/72)
 
 [Local Government Elected Members (2011/12) (Certain Local Authorities) Determination 2011 Amendment Determination 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/1-local-government-elected-members-2011-12-certain-local-authorities.md) (SR 2012/1)
 
