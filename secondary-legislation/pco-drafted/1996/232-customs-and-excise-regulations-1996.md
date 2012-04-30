@@ -10,9 +10,9 @@ gazetted: "1996-08-22"
 
 # Customs and Excise Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2012-04-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2012-04-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 April 2012
+**Version as at:** 30 April 2012
 
 Michael Hardie Boys, Governor General
 
@@ -939,7 +939,7 @@ In [regulations 32 to 39G](#DLM220524), unless the context otherwise requires,�
 
 **generally accepted accounting principles** means principles with respect to the recording of revenues, expenses, costs, assets, and liabilities, the disclosure of information, and the preparation of financial statements, being principles that reflect the recognised consensus, or that have substantial authoritative support, in Australia and that may encompass broad guidelines of general application as well as detailed standards, practices, and procedures
 
-**goods wholly obtained**, in relation to the territory of either or both parties, means goods that are—
+**goods wholly obtained or produced**, in relation to the territory of either or both parties, means goods that are—
 
 - (a) mineral goods extracted in the territory of a party:
 - (b) plants grown in the territory of a party, or products obtained from such plants:
@@ -967,13 +967,7 @@ In [regulations 32 to 39G](#DLM220524), unless the context otherwise requires,�
   - (vii) catalysts and solvents:
   - (viii) any other goods that are not incorporated into the goods but whose use in the production of the goods can reasonably be demonstrated to be a part of that production
 
-**manufacture**—
-
-- (a) means the creation of an article essentially different from the matters or substances that go into the article; but
-- (b) does not include any of the following activities, whether performed alone or in combination with each other:
-  - (i) restoration or renovation processes, such as repairing, reconditioning, overhauling, or refurbishing:
-  - (ii) minimal operations of pressing, labelling, ticketing, packaging, or preparation for sale, conducted alone or in combination with each other:
-  - (iii) quality control inspections
+**manufacture** means the creation of an article essentially different from the matters or substances that go into the article
 
 **materials** means goods that are used or consumed in the production of other goods
 
@@ -989,9 +983,9 @@ In [regulations 32 to 39G](#DLM220524), unless the context otherwise requires,�
 
 **principal manufacturer** means the person in the territory of a party who performs, or has had performed on its behalf, the last process of the manufacture of goods
 
-**producer** means a person who grows, farms, raises, breeds, mines, harvests, fishes for, traps, hunts, captures, gathers, collects, extracts, manufactures, processes, assembles, or disassembles goods
+**producer** means a person who grows, farms, raises, breeds, mines, harvests, fishes for, traps, hunts, captures, gathers, collects, extracts, manufactures, processes, assembles, restores, or renovates goods
 
-**production** means growing, farming, breeding, capturing, gathering, collecting, extracting, raising, mining, harvesting, fishing for, trapping, hunting, manufacturing, processing, assembling, or disassembling goods
+**production** means growing, farming, breeding, capturing, gathering, collecting, extracting, raising, mining, harvesting, fishing for, trapping, hunting, manufacturing, processing, assembling, restoring, or renovating goods
 
 **qualifying expenditure** means—
 
@@ -1034,6 +1028,10 @@ In [regulations 32 to 39G](#DLM220524), unless the context otherwise requires,�
 - Regulation 32 **Annex G**: amended, on 1 January 2012, by [regulation 4](../2011/353-customs-and-excise-rules-of-originharmonised-system-amendment-regulations-2011.md#DLM4051737) of the Customs and Excise (Rules of Origin—Harmonised System) Amendment Regulations 2011 (SR 2011/353).
 - Regulation 32 **ANZCERTA**: inserted, on 13 December 2007, by [regulation 4(4)](../2007/346-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM1034937) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2007 (SR 2007/346).
 - Regulation 32 **Customs Valuation Agreement**: revoked, on 13 December 2007, by [regulation 4(3)](../2007/346-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM1034937) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2007 (SR 2007/346).
+- Regulation 32 **goods wholly obtained or produced**: amended, on 30 April 2012, by [regulation 4(1)](../2012/77-customs-and-excise-rules-of-origin-for-australian-goodsanzcerta-article-3.md#DLM3921716) of the Customs and Excise (Rules of Origin for Australian Goods—ANZCERTA Article 3) Amendment Regulations 2012 (SR 2012/77).
+- Regulation 32 **manufacture**: replaced, on 30 April 2012, by [regulation 4(2)](../2012/77-customs-and-excise-rules-of-origin-for-australian-goodsanzcerta-article-3.md#DLM3921716) of the Customs and Excise (Rules of Origin for Australian Goods—ANZCERTA Article 3) Amendment Regulations 2012 (SR 2012/77).
+- Regulation 32 **producer**: amended, on 30 April 2012, by [regulation 4(3)](../2012/77-customs-and-excise-rules-of-origin-for-australian-goodsanzcerta-article-3.md#DLM3921716) of the Customs and Excise (Rules of Origin for Australian Goods—ANZCERTA Article 3) Amendment Regulations 2012 (SR 2012/77).
+- Regulation 32 **production**: amended, on 30 April 2012, by [regulation 4(4)](../2012/77-customs-and-excise-rules-of-origin-for-australian-goodsanzcerta-article-3.md#DLM3921716) of the Customs and Excise (Rules of Origin for Australian Goods—ANZCERTA Article 3) Amendment Regulations 2012 (SR 2012/77).
 
 </details>
 
@@ -1066,7 +1064,7 @@ In [regulations 32 to 39G](#DLM220524), unless the context otherwise requires,�
 
 (2) The classes of goods are—
 
-- (a) goods that are wholly obtained in the territory of either or both parties:
+- (a) goods wholly obtained or produced in the territory of either or both parties:
 - (b) goods that are entirely produced in the territory of either or both parties exclusively from originating materials:
 - (c) goods that are entirely produced in the territory of either or both parties and meet the requirements specified in Annex G (which imposes change in tariff classifications and, in some cases, regional value content requirements for goods produced from non-originating materials):
 - (d) goods that are wholly manufactured in the territory of either or both parties from 1 or more of the following:
@@ -1084,7 +1082,29 @@ In [regulations 32 to 39G](#DLM220524), unless the context otherwise requires,�
 
 - Regulation 33: substituted, on 1 January 2007, by [regulation 4](../2006/397-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM423979) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2006 (SR 2006/397).
 - Regulation 33(2): substituted, on 13 December 2007, by [regulation 5](../2007/346-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM1034942) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2007 (SR 2007/346).
+- Regulation 33(2)(a): amended, on 30 April 2012, by [regulation 5](../2012/77-customs-and-excise-rules-of-origin-for-australian-goodsanzcerta-article-3.md#DLM3921718) of the Customs and Excise (Rules of Origin for Australian Goods—ANZCERTA Article 3) Amendment Regulations 2012 (SR 2012/77).
 - Regulation 33(2)(c): amended, on 1 September 2011, by [regulation 6](../2011/276-customs-and-excise-rules-of-originproduct-specific-rules-for-australian-goods.md#DLM3922331) of the Customs and Excise (Rules of Origin—Product-specific Rules for Australian Goods) Amendment Regulations 2011 (SR 2011/276).
+
+</details>
+
+<a id="DLM4447435"></a>
+
+#### 33A Minimal operations
+
+(1) Goods are not originating goods merely because of the following operations:
+
+- (a) the preservation of the goods in good condition for the purpose of transport or storage:
+- (b) the disassembly of the goods:
+- (c) the affixing of marks, labels, or other like distinguishing signs on the goods or the packaging of the goods:
+- (d) the packaging, changes to packaging, the breaking up or assembly of packages, or the presentation of the goods for transport or sale:
+- (e) quality control inspections of the goods:
+- (f) any combination of operations referred to in paragraphs (a) to (e).
+
+(2) This regulation overrides [regulations 33](#DLM220579) and [34 to 39G](#DLM220585).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 33A: inserted, on 30 April 2012, by [regulation 6](../2012/77-customs-and-excise-rules-of-origin-for-australian-goodsanzcerta-article-3.md#DLM3921713) of the Customs and Excise (Rules of Origin for Australian Goods—ANZCERTA Article 3) Amendment Regulations 2012 (SR 2012/77).
 
 </details>
 
@@ -12518,11 +12538,53 @@ Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
 Date of notification in *Gazette*: 18 August 2011.
 
+**Customs and Excise (Rules of Origin for Australian Goods—ANZCERTA Article 3) Amendment Regulations 2012**
+
+Jerry Mateparae, Governor-General
+
+**Order in Council**
+
+At Wellington this 23rd day of April 2012
+
+Present:<br>His Excellency the Governor-General in Council
+
+Pursuant to the Customs and Excise Act 1996, His Excellency the Governor-General makes the following regulations, acting—
+
+- (a) on the advice and with the consent of the Executive Council; and
+- (b) to the extent that these regulations, in accordance with section 65(a)(ii) of the Customs and Excise Act 1996, prescribe goods that are deemed to be the produce or manufacture of a country for the purposes of the Tariff Act 1988, on the recommendation of the Minister of Customs made after consultation with the Minister of Commerce.
+
+**Regulations**
+
+<a id="DLM4447421"></a>
+
+#### 1 Title
+
+These regulations are the [Customs and Excise (Rules of Origin for Australian Goods—ANZCERTA Article 3) Amendment Regulations 2012](../2012/77-customs-and-excise-rules-of-origin-for-australian-goodsanzcerta-article-3.md#DLM3921721).
+
+<a id="DLM4447422"></a>
+
+#### 2 Commencement
+
+These regulations come into force on 30 April 2012.
+
+<a id="DLM4447424"></a>
+
+#### 7 Transitional provision
+
+A claim for tariff preference must be determined as if these regulations (other than this regulation) had not been made if the claim is made—
+
+- (a) before the commencement of these regulations; and
+- (b) on the basis that the goods concerned are originating goods within the meaning of regulation 32 of the principal regulations.
+
+Rebecca Kitteridge,<br>Clerk of the Executive Council.
+
+Date of notification in *Gazette*: 26 April 2012.
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Customs and Excise Regulations 1996. The reprint incorporates all the amendments to the regulations as at 6 April 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Customs and Excise Regulations 1996. The reprint incorporates all the amendments to the regulations as at 30 April 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -12562,6 +12624,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Customs and Excise (Rules of Origin for Australian Goods—ANZCERTA Article 3) Amendment Regulations 2012](../2012/77-customs-and-excise-rules-of-origin-for-australian-goodsanzcerta-article-3.md#DLM3921721) (SR 2012/77)
 
 Customs and Excise Amendment Act 2012 (2012 No 25): [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md)
 
