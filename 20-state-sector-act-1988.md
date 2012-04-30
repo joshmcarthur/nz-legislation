@@ -9,9 +9,9 @@ assent: "1988-03-30"
 
 # State Sector Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/20-state-sector-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/20-state-sector-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/20/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/20-state-sector-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/20-state-sector-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/20/en/2012-04-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2011
+**Version as at:** 30 April 2012
 
 **Assent:** 30 March 1988
 
@@ -3102,9 +3102,9 @@ Land Information New Zealand
 
 Ministry for Culture and Heritage
 
-Ministry for the Environment
+Ministry for Primary Industries
 
-Ministry of Agriculture and Forestry
+Ministry for the Environment
 
 Ministry of Defence
 
@@ -3165,9 +3165,10 @@ The Treasury
 - Schedule 1 Iwi Transition Agency: repealed, on 1 January 1992, by [section 9(1)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786) of the Ministry of Maori Development Act 1991 (1991 No 145).
 - Schedule 1 Land Information New Zealand: inserted, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
 - Schedule 1 Ministry for Culture and Heritage: inserted, on 1 October 2000, by [section 12](../2000/32-archives-culture-and-heritage-reform-act-2000.md#DLM67196) of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
+- Schedule 1 Ministry for Primary Industries: inserted, on 30 April 2012, by [clause 3(2)](../../../secondary-legislation/pco-drafted/2012/54-state-sector-ministry-for-primary-industries-order-2012.md#DLM4362115) of the State Sector (Ministry for Primary Industries) Order 2012 (SR 2012/54).
 - Schedule 1 Ministry of Agriculture: repealed, on 1 March 1998, by [section 4](../1997/100-ministries-of-agriculture-and-forestry-restructuring-act-1997.md#DLM418617) of the Ministry of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).
 - Schedule 1 Ministry of Agriculture and Fisheries: repealed, on 1 July 1995, by [section 5](../1995/31-ministry-of-agriculture-and-fisheries-restructuring-act-1995.md#DLM366836) of the Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31).
-- Schedule 1 Ministry of Agriculture and Forestry: inserted, on 1 March 1998, by [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/164-state-sector-order-1997.md) of the State Sector Order 1997 (SR 1997/164).
+- Schedule 1 Ministry of Agriculture and Forestry: repealed, on 30 April 2012, by [clause 3(1)](../../../secondary-legislation/pco-drafted/2012/54-state-sector-ministry-for-primary-industries-order-2012.md#DLM4362115) of the State Sector (Ministry for Primary Industries) Order 2012 (SR 2012/54).
 - Schedule 1 Ministry of Commerce: repealed, on 7 September 2000, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/28-ministry-of-economic-development-act-2000.md) of the Ministry of Economic Development Act 2000 (2000 No 28).
 - Schedule 1 Ministry of Cultural Affairs: repealed, on 1 October 2000, by [section 12](../2000/32-archives-culture-and-heritage-reform-act-2000.md#DLM67196) of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
 - Schedule 1 Ministry of Defence: amended, on 1 April 1990, by [section 103](../1990/28-defence-act-1990.md#DLM206944) of the Defence Act 1990 (1990 No 28).
@@ -3690,11 +3691,45 @@ This Act comes into force on 25 January 2005.
 - (a) the repeal of sections 84 to 84D of the principal Act by this section; or
 - (b) the amendments to Acts that are contained in Schedule 6 of the Crown Entities Act 2004.
 
+**State Sector (Ministry for Primary Industries) Order 2012**
+
+Jerry Mateparae, Governor-General
+
+**Order in Council**
+
+At Wellington this 26th day of March 2012
+
+Present:<br>His Excellency the Governor-General in Council
+
+**Order**
+
+<a id="DLM4440402"></a>
+
+#### 1 Title
+
+This order is the [State Sector (Ministry for Primary Industries) Order 2012](../../../secondary-legislation/pco-drafted/2012/54-state-sector-ministry-for-primary-industries-order-2012.md#DLM4362109).
+
+<a id="DLM4440403"></a>
+
+#### 2 Commencement
+
+This order comes into force on 30 April 2012.
+
+<a id="DLM4440404"></a>
+
+#### 4 Application of consequential changes to references provisions
+
+Sections 30H and 30I of the State Sector Act 1988 apply to things coming into force, entered into, or created during the transitional period beginning on 30 April 2012 and ending on 30 June 2013, after the name of the Ministry of Agriculture and Forestry is changed to Ministry for Primary Industries.
+
+Rebecca Kitteridge,<br>Clerk of the Executive Council.
+
+Date of notification in *Gazette*: 29 March 2012.
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the State Sector Act 1988. The reprint incorporates all the amendments to the Act as at 1 July 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the State Sector Act 1988. The reprint incorporates all the amendments to the Act as at 30 April 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3734,6 +3769,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[State Sector (Ministry for Primary Industries) Order 2012](../../../secondary-legislation/pco-drafted/2012/54-state-sector-ministry-for-primary-industries-order-2012.md#DLM4362109) (SR 2012/54)
 
 [State Sector (Application of Certain Provisions to Transfer of Functions from Ministry of Fisheries to Ministry of Agriculture and Forestry) Order 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/136-state-sector-application-of-certain-provisions-to-transfer-of-functions-from.md) (SR 2011/136)
 
