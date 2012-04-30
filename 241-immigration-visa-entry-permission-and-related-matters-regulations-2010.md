@@ -10,9 +10,9 @@ gazetted: "2010-08-12"
 
 # Immigration (Visa, Entry Permission, and Related Matters) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/241/en/2012-04-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/241/en/2012-04-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 April 2012
+**Version as at:** 30 April 2012
 
 Anand Satyanand, Governor-General
 
@@ -840,6 +840,7 @@ A prescribed fee is imposed for the following matters:
 - (g) registration under the Refugee Family Support Category immigration instructions:
 - (h) an employer accreditation in respect of talent work immigration instructions:
 - (i) a reconsideration of an application from an employer for accreditation under Talent (Employer Accreditation) immigration instructions:
+- (ia) an entertainment industry accreditation in respect of specific purpose or events immigration instructions:
 - (j) a request for recognised seasonal employer status under Recognised Seasonal Employer work immigration instructions:
 - (k) an agreement to recruit under Recognised Seasonal Employer work immigration instructions:
 - (l) consideration of the first or any subsequent, or a change of, business plan in relation to a person within an investor category of immigration instructions.
@@ -847,6 +848,7 @@ A prescribed fee is imposed for the following matters:
 <details><summary>Amendment history</summary>
 
 - Regulation 26AA: inserted, at 2 am on 29 November 2010, by [regulation 24](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317335) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+- Regulation 26AA(ia): inserted, on 30 April 2012, by [regulation 4](../2012/36-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2012.md#DLM4331107) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2012 (SR 2012/36).
 
 </details>
 
@@ -1433,6 +1435,8 @@ Citizens of the following countries, but only if the person concerned is seeking
 | [26AA(h)](#DLM3463812) | Employer accreditation (under talent work immigration instructions)—first year of accreditation |  |  | 1,430 |  |  |  |
 |  | Employer accreditation (under talent work immigration instructions)—subsequent year accreditation |  |  | 410 |  |  |  |
 | [26AA(i)](#DLM3463812) | Reconsideration of application from employer for accreditation |  |  | 160 |  |  |  |
+| [26AA(ia)](#DLM3463812) | Entertainment industry accreditation (under specific purpose or events immigration instructions)—first year of accreditation |  |  | 1,430 |  |  |  |
+|  | Entertainment industry accreditation (under specific purpose or events immigration instructions)—subsequent year accreditation |  |  | 410 |  |  |  |
 | [26AA(j)](#DLM3463812) | Recognised Seasonal Employer status |  |  | 715 |  |  |  |
 | [26AA(k)](#DLM3463812) | Agreement to recruit under Recognised Seasonal Employer work immigration instructions |  |  | 190 |  |  |  |
 | [26AA(l)](#DLM3463812) | First or subsequent, or change of, business plan—investor category |  |  | 770 |  | 750 | 750 |
@@ -1443,6 +1447,7 @@ Citizens of the following countries, but only if the person concerned is seeking
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4: amended, on 30 April 2012, by [regulation 5(2)](../2012/36-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2012.md#DLM4331108) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2012 (SR 2012/36).
 - Schedule 4: amended, on 17 April 2012, by [regulation 5(1)](../2012/36-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2012.md#DLM4331108) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2012 (SR 2012/36).
 - Schedule 4: amended, at 2 am on 29 November 2010, by [regulation 4](429-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM3369619) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 2) 2010 (SR 2010/429).
 
@@ -1518,7 +1523,7 @@ Date of notification in *Gazette*: 12 August 2010.
 
 ### 1 General
 
-This is a reprint of the Immigration (Visa, Entry Permission, and Related Matters) Regulations 2010. The reprint incorporates all the amendments to the regulations as at 17 April 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Immigration (Visa, Entry Permission, and Related Matters) Regulations 2010. The reprint incorporates all the amendments to the regulations as at 30 April 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
