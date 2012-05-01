@@ -10,9 +10,9 @@ gazetted: "1986-09-04"
 
 # Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/220/en/2011-05-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/220/en/2012-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 May 2011
+**Version as at:** 1 May 2012
 
 Paul Reeves, Governor-General
 
@@ -1353,9 +1353,9 @@ No commercial fisher shall take any black coral or any red coral from the waters
 - (5) Those waters of Breaksea Sound lying to the east of a line drawn from 45°35.85′S and 166°43.74′E to 45°34.91′S and 166°42.73′E.
 - (6) Those waters of Dagg Sound lying to the east of a line drawn from 45°23.81′S and 166°48.44′E to 45°23.44′S and 166°48.52′E.
 - (7) Those waters of Doubtful Sound lying—
-  - (a) to the east of a line drawn from 45°17.15′S and 166°53.01′E to 45°17.56′S and 166°52.68′E; and
-  - (b) to the east of a line drawn from 45°16.81′S and 166°54.61′E to 45°16.59′S and 166°55.21′E.
-- (8) Those waters of Thompson and Bradshaw Sounds lying to the east and to the south of a line drawn from 45°11.33′S and 166°58.32′E to 45°10.60′S and 166°57.90′E.
+  - (a) to the east of a line drawn from 45º17.56′S and 166º52.68′E to 45º17.15′S and 166º53.01′E; and
+  - (b) to the east of a line drawn from 45º16.81′S and 166º54.61′E to 45º16.59′S and 166º55.21′E.
+- (8) Those waters of Thompson and Bradshaw Sounds lying to the east and to the south of a line drawn from 45º10.60′S and 166º57.90′E to 45º11.36′S and 166º58.31′E.
 - (9) Those waters of Nancy Sound lying to the east of a line drawn from 45°07.98′S and 167°04.43′E to 45°06.77′S and 167°02.38′E.
 - (10) Those waters of Charles Sound lying to the east of a line drawn from 45°04.68′S and 167°06.21′E to 45°04.41′S and 167°06.66′E.
 - (11) Those waters of Caswell Sound lying to the east of a line drawn from 45°01.23′S and 167°10.23′E to 45°00.58′S and 167°08.95′E.
@@ -1363,6 +1363,13 @@ No commercial fisher shall take any black coral or any red coral from the waters
 - (13) Those waters of Bligh Sound lying to the east and to the south of a line drawn from 44°48.05′S and 167°32.29′E to 44°47.88′S and 167°32.43′E.
 - (14) Those waters of Sutherland Sound lying to the east of a line drawn from 44°44.31′S and 167°35.61′E to 44°44.36′S and 167°35.64′E.
 - (15) Those waters of Milford Sound lying to the east of a line drawn from 44°35.99′S and 167°49.12′E to 44°36.33′E and 167°48.71′E.
+
+<details><summary>Amendment history</summary>
+
+- Schedule item 7: replaced, on 1 May 2012, by [regulation 4](../2012/52-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM4362162) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2012 (SR 2012/52).
+- Schedule item 8: replaced, on 1 May 2012, by [regulation 4](../2012/52-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM4362162) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2012 (SR 2012/52).
+
+</details>
 
 P G Millen,<br>Clerk of the Executive Council.
 
@@ -1374,7 +1381,7 @@ Date of notification in *Gazette*: 4 September 1986.
 
 ### 1 General
 
-This is a reprint of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986. The reprint incorporates all the amendments to the regulations as at 12 May 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986. The reprint incorporates all the amendments to the regulations as at 1 May 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1415,7 +1422,9 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-Fisheries Regulations Revocation Order 2011 (SR 2011/96): [clause 3](../2011/96-fisheries-regulations-revocation-order-2011.md#DLM3643203)
+[Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2012](../2012/52-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM4362166) (SR 2012/52)
+
+[Fisheries Regulations Revocation Order 2011](../2011/96-fisheries-regulations-revocation-order-2011.md#DLM3643612) (SR 2011/96)
 
 [Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2009](../2009/105-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1944800) (SR 2009/105)
 
