@@ -10,9 +10,9 @@ gazetted: "1986-09-04"
 
 # Fisheries (South-East Area Commercial Fishing) Regulations 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/219/en/2011-05-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/219/en/2012-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 May 2011
+**Version as at:** 1 May 2012
 
 Paul Reeves, Governor-General
 
@@ -20,7 +20,7 @@ Paul Reeves, Governor-General
 
 At Wellington this 2nd day of September 1986
 
-Present: <br>The Right Hon G W R Palmer presiding in Council
+Present:<br>The Right Hon G W R Palmer presiding in Council
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
@@ -553,28 +553,33 @@ Notwithstanding [regulation 31(1)](../2001/253-fisheries-commercial-fishing-regu
 
 #### 3E Set net soak times
 
-(1) Subject to [regulation 3(3)](#DLM110319) and to subclauses (4) and (5), no commercial fisher shall leave a set net in the South-East fishery management area for more than 24 hours without underrunning the net and removing any fish that have been caught.
+(1) Subject to [regulation 3(3)](#DLM110319), no commercial fisher shall leave a set net in the South-East fishery management area for more than 24 hours without underrunning the net and removing any fish that have been caught.
 
 (2) Notwithstanding subclause (1), a commercial fisher may, during the period commencing on 1 October in any year and ending with 31 December in that year (both days inclusive), place a set net in the waters described in subclause (3) for 48 hours.
 
-(3) The waters referred to in subclause (2) (known as Banks) are those waters contained within an area commencing at the mouth of the Waiau River (at 42°46.90′S and 173°22.30′E), then proceeding on a true bearing of 117° to a point at 42°54.40′S and 173°42.50′E, then proceeding on a true bearing of 170° to a point at 43°58.20′S and 173°57.90′E, then proceeding on the true bearing of 235° to a point at 44°37.20′S and 172°41.0′E, then proceeding on a true bearing of 335° to the shore at the mouth of the Rakaia River (at 43°53.80′S and 172°13.0′E), then proceeding generally in a northerly direction along the mean high-water mark to the point of commencement.
+(3) The waters referred to in subclause (2) (known as Banks) are those waters enclosed by a line—
 
-(4) This regulation applies only to the waters described in subclause (3) that are not contained within the area defined in [regulation 5AAC](#DLM1659917).
+- (a) commencing at a point 4 nautical miles from the mean high-water mark of the South Island at 42°48.78′S and 173°27.36′E; then
+- (b) proceeding in a generally east-south-easterly direction to a point at 42°54.40′S and 173°42.50′E; then
+- (c) proceeding in a generally south-south-easterly direction to a point at 43°58.20′S and 173°57.90′E; then
+- (d) proceeding in a generally west-south-westerly direction to a point at 44°37.20′S and 172°41.00′E; then
+- (e) proceeding in a generally north-north-westerly direction to a point 4 nautical miles from the mean high-water mark of the South Island at 43°57.54′S and 172°15.41′E; then
+- (f) proceeding generally in a north-easterly direction at a distance of 4 nautical miles from the mean high-water mark to the commencement point.
 
-(5) However, this regulation also applies to the waters contained within the area defined in [regulation 5AAD](#DLM1659917), but only—
+(4) *\[Revoked\]*
 
-- (a) during the period commencing on 1 April in each year and ending on 30 September in that year; and
-- (b) if a flatfish set net is used.
+(5) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
 - Regulation 3E: inserted, on 30 September 1993, by regulation 4 of the Fisheries (South-East Area Commercial Fishing) Regulations 1986, Amendment No 14 (SR 1993/282).
+- Regulation 3E(1): amended, on 1 May 2012, by [regulation 4(1)](../2012/50-fisheries-south-east-area-commercial-fishing-amendment-regulations-2012.md#DLM4362201) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2012 (SR 2012/50).
 - Regulation 3E(1): amended, on 1 October 2008, by [regulation 7(1)](../2008/277-fisheries-south-east-area-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1563914) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/277).
 - Regulation 3E(1): amended, on 1 October 2001, by [regulation 4](../2001/273-fisheries-south-east-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM84032) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/273).
 - Regulation 3E(2): amended, on 1 October 2001, by [regulation 4](../2001/273-fisheries-south-east-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM84032) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/273).
-- Regulation 3E(4): added, on 1 October 2008, by [regulation 7(2)](../2008/277-fisheries-south-east-area-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1563914) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/277).
-- Regulation 3E(5): added, on 1 October 2008, by [regulation 7(2)](../2008/277-fisheries-south-east-area-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1563914) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/277).
-- Regulation 3E(5): amended, on 1 June 2009, by [regulation 4](../2009/103-fisheries-south-east-area-commercial-fishing-amendment-regulations-2009.md#DLM1947207) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2009 (SR 2009/103).
+- Regulation 3E(3): replaced, on 1 May 2012, by [regulation 4(2)](../2012/50-fisheries-south-east-area-commercial-fishing-amendment-regulations-2012.md#DLM4362201) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2012 (SR 2012/50).
+- Regulation 3E(4): revoked, on 1 May 2012, by [regulation 4(3)](../2012/50-fisheries-south-east-area-commercial-fishing-amendment-regulations-2012.md#DLM4362201) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2012 (SR 2012/50).
+- Regulation 3E(5): revoked, on 1 May 2012, by [regulation 4(3)](../2012/50-fisheries-south-east-area-commercial-fishing-amendment-regulations-2012.md#DLM4362201) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2012 (SR 2012/50).
 
 </details>
 
@@ -1788,7 +1793,7 @@ Date of notification in *Gazette*: 4 September 1986.
 
 ### 1 General
 
-This is a reprint of the Fisheries (South-East Area Commercial Fishing) Regulations 1986. The reprint incorporates all the amendments to the regulations as at 12 May 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Fisheries (South-East Area Commercial Fishing) Regulations 1986. The reprint incorporates all the amendments to the regulations as at 1 May 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1800,7 +1805,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -1828,6 +1833,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2012](../2012/50-fisheries-south-east-area-commercial-fishing-amendment-regulations-2012.md#DLM4362193) (SR 2012/50)
 
 Fisheries Regulations Revocation Order 2011 (SR 2011/96): [clause 3](../2011/96-fisheries-regulations-revocation-order-2011.md#DLM3643203)
 
