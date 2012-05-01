@@ -10,9 +10,9 @@ gazetted: "1991-04-11"
 
 # Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1991/57/en/2009-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1991/57/en/2012-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2009
+**Version as at:** 1 May 2012
 
 Catherine A Tizard, Governor-General
 
@@ -257,13 +257,14 @@ In these regulations, unless the context otherwise requires,—
 
 - (a) those waters of Milford Sound lying to the east of a line drawn from Dale Point at 44°35.99′S and 167°49.12′E to 44°36.33′S and 167°48.71′E; and
 - (b) those waters of Doubtful Sound lying—
-  - (i) to the east of a line drawn from 45°17.15′S and 166°53.01′E to Jamieson Head on Bauza Island (at 45°17.56′S and 166°52.68′E); and
+  - (i) to the east of a line drawn from 45°17.56′S and 166°52.68′E to Jamieson Head on Bauza Island (at 45°17.15′S and 166°53.01′E); and
   - (ii) to the east of a line drawn from Bauza Island (at 45°16.81′S and 166°54.61′E) to Secretary Island (at 45°16.59′S and 166°55.21′E); and
   - (iii) to the south of a line (being the boundary between Doubtful Sound and Thompson and Bradshaw Sounds) drawn from Common Head on Secretary Island (at 45°17.87′S and 167°00.18′E) to Pack Point (at 45°18.21′S and 167°01.02′E).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 3A: substituted, on 30 June 2009, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/177-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations (No 2) 2009 (SR 2009/177).
+- Regulation 3A(2)(b)(i): replaced, on 1 May 2012, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/51-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2012 (SR 2012/51).
 
 </details>
 
@@ -271,14 +272,14 @@ In these regulations, unless the context otherwise requires,—
 
 #### 4 Maximum daily number of fish
 
-(1) The following table sets out the maximum daily number of particular species of fish that may be taken or possessed in accordance with subclauses (2) and (3):
+(1) The following table sets out the maximum daily number of particular species of fish that may be taken or possessed in accordance with subclauses (2), (3), and (6):
 
 | **Species** | **Maximum daily number** |
 | --- | --- |
 | Barracouta | — |
-| Blue cod | — |
+| Blue cod | 20 |
 | Blue moki | 15 |
-| Bluenose | — |
+| Bluenose | 5 |
 | Blue shark | 1 |
 | Bronze shark | 1 |
 | Butterfish | 15 |
@@ -350,6 +351,9 @@ In these regulations, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Regulation 4: substituted, on 15 July 1999, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/183-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 1999 (SR 1999/183).
+- Regulation 4(1): amended, on 1 May 2012, by [regulation 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/51-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2012 (SR 2012/51).
+- Regulation 4(1) table: amended, on 1 May 2012, by [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/51-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2012 (SR 2012/51).
+- Regulation 4(1) table: amended, on 1 May 2012, by [regulation 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/51-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2012 (SR 2012/51).
 - Regulation 4(1) table: amended, on 1 April 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/31-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2008 (SR 2008/31).
 - Regulation 4(1) table: amended, on 1 April 2007, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/47-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2007 (SR 2007/47).
 - Regulation 4(3A): inserted, on 30 June 2005, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/141-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2005 (SR 2005/141).
@@ -674,9 +678,9 @@ No person shall take any red coral from the Southland and Sub-Antarctic Fishery 
 - (5) Those waters of Breaksea Sound lying to the east of a line drawn from 45°35.85′S and 166°43.74′E to 45°34.91′S and 166°42.73′E.
 - (6) Those waters of Dagg Sound lying to the east of a line drawn from 45°23.81′S and 166°48.44′E to 45°23.44′S and 166°48.52′E.
 - (7) Those waters of Doubtful Sound lying—
-  - (a) to the east of a line drawn from 45°17.15′S and 166°53.01′E to 45°17.56′S and 166°52.68′E; and
+  - (a) to the east of a line drawn from 45°17.56′S and 166°52.68′E to 45°17.15′S and 166°53.01′E; and
   - (b) to the east of a line drawn from 45°16.81′S and 166°54.61′E to 45°16.59′S and 166°55.21′E.
-- (8) Those waters of Thompson and Bradshaw Sounds lying to the east and to the south of a line drawn from 45°11.33′S and 166°58.32′E to 45°10.60′S and 166°57.90′E.
+- (8) Those waters of Thompson and Bradshaw Sounds lying to the east and to the south of a line drawn from 45°10.60′S and 166°57.90′E to 45°11.36′S and 166°58.31′E.
 - (9) Those waters of Nancy Sound lying to the east of a line drawn from 45°07.98′S and 167°04.43′E to 45°06.77′S and 167°02.38′E.
 - (10) Those waters of Charles Sound lying to the east of a line drawn from 45°04.68′S and 167°06.21′E to 45°04.41′S and 167°06.66′E.
 - (11) Those waters of Caswell Sound lying to the east of a line drawn from 45°01.23′S and 167°10.23′E to 45°00.58′S and 167°08.95′E.
@@ -684,6 +688,13 @@ No person shall take any red coral from the Southland and Sub-Antarctic Fishery 
 - (13) Those waters of Bligh Sound lying to the east and to the south of a line drawn from 44°48.05′S and 167°32.29′E to 44°47.88′S and 167°32.43′E.
 - (14) Those waters of Sutherland Sound lying to the east of a line drawn from 44°44.31′S and 167°35.61′E to 44°44.36′S and 167°35.64′E.
 - (15) Those waters of Milford Sound lying to the east of a line drawn from 44°35.99′S and 167°49.12′E to 44°36.33′E and 167°48.71′E.
+
+<details><summary>Amendment history</summary>
+
+- Schedule item 7: replaced, on 1 May 2012, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/51-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2012 (SR 2012/51).
+- Schedule item 8: replaced, on 1 May 2012, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/51-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2012 (SR 2012/51).
+
+</details>
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
@@ -695,7 +706,7 @@ Date of notification in *Gazette*: 11 April 1991.
 
 ### 1 General
 
-This is a reprint of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991. The reprint incorporates all the amendments to the regulations as at 1 October 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991. The reprint incorporates all the amendments to the regulations as at 1 May 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -735,6 +746,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/51-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) (SR 2012/51)
 
 [Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations (No 3) 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/251-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) (SR 2009/251)
 
