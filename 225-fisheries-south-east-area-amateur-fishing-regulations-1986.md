@@ -10,9 +10,9 @@ gazetted: "1986-09-04"
 
 # Fisheries (South-East Area Amateur Fishing) Regulations 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/225/en/2010-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/225/en/2012-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2010
+**Version as at:** 1 May 2012
 
 Paul Reeves, Governor-General
 
@@ -237,7 +237,7 @@ In these regulations, unless the context otherwise requires,—
 
 #### 3A Maximum daily number of fish
 
-(1) The following table sets out the maximum daily number of particular species of fish that may be taken or possessed in accordance with subclauses (2) and (3):
+(1) The following table sets out the maximum daily number of particular species of fish that may be taken or possessed in accordance with subclauses (2), (3), and (3A):
 
 | **Species** | **Maximum daily number** |
 | --- | --- |
@@ -245,7 +245,7 @@ In these regulations, unless the context otherwise requires,—
 | Blue cod | — |
 | Blue moki | 15 |
 | Blue shark | 1 |
-| Bluenose | — |
+| Bluenose | 5 |
 | Bronze shark | 1 |
 | Butterfish | 15 |
 | Elephant fish | 5 |
@@ -314,6 +314,8 @@ In these regulations, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Regulation 3A: substituted, on 15 July 1999, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/182-fisheries-south-east-area-amateur-fishing-amendment-regulations-1999.md) of the Fisheries (South-East Area Amateur Fishing) Amendment Regulations 1999 (SR 1999/182).
+- Regulation 3A(1): amended, on 1 May 2012, by regulation 4(1) of the Fisheries (South-East Area Amateur Fishing) Amendment Regulations 2012 (SR 2012/49).
+- Regulation 3A(1) table: amended, on 1 May 2012, by regulation 4(2) of the Fisheries (South-East Area Amateur Fishing) Amendment Regulations 2012 (SR 2012/49).
 - Regulation 3A(1) table: amended, on 1 April 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/29-fisheries-south-east-area-amateur-fishing-amendment-regulations-2008.md) of the Fisheries (South-East Area Amateur Fishing) Amendment Regulations 2008 (SR 2008/29).
 - Regulation 3A(1) table: amended, on 1 April 2007, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/49-fisheries-south-east-area-amateur-fishing-amendment-regulations-2007.md) of the Fisheries (South-East Area Amateur Fishing) Amendment Regulations 2007 (SR 2007/49).
 - Regulation 3A(3A): inserted, on 14 December 2000, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/241-fisheries-south-east-area-amateur-fishing-amendment-regulations-2000.md) of the Fisheries (South-East Area Amateur Fishing) Amendment Regulations 2000 (SR 2000/241).
@@ -924,7 +926,7 @@ Date of notification in *Gazette*: 4 September 1986.
 
 ### 1 General
 
-This is a reprint of the Fisheries (South-East Area Amateur Fishing) Regulations 1986. The reprint incorporates all the amendments to the regulations as at 1 October 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Fisheries (South-East Area Amateur Fishing) Regulations 1986. The reprint incorporates all the amendments to the regulations as at 1 May 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -964,6 +966,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Fisheries (South-East Area Amateur Fishing) Amendment Regulations 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/49-fisheries-south-east-area-amateur-fishing-amendment-regulations-2012.md) (SR 2012/49)
 
 [Fisheries (South-East Area Amateur Fishing) Amendment Regulations 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/299-fisheries-south-east-area-amateur-fishing-amendment-regulations-2010.md) (SR 2010/299)
 
