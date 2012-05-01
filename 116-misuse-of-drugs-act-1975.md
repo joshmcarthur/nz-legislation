@@ -9,9 +9,9 @@ assent: "1975-10-10"
 
 # Misuse of Drugs Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/116-misuse-of-drugs-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/116/en/2011-09-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/116-misuse-of-drugs-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/116/en/2012-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 September 2011
+**Version as at:** 1 May 2012
 
 **Assent:** 10 October 1975
 
@@ -2364,6 +2364,8 @@ Substances containing any proportion of a substance mentioned in [clause 1](#DLM
 
 **Sufentanil** (N-\[4-(methoxymethyl)-1-\[2-(2-thienyl)ethyl\]-4-piperidyl\] propionanilide)
 
+**Tapentadol** (3-\[(1R,2R)-3-(dimethylamino)-1-ethyl-2-methylpropyl\]phenol hydrochloride)
+
 **Thebacon** (acetyldihydrocodeinone)
 
 **Thebaine**
@@ -2393,6 +2395,7 @@ Substances containing any proportion of a substance mentioned in [clause 1](#DLM
 - Schedule 2 Part 3 clause 1 **1-phenethyl-4-phenyl-4-piperidinol**: inserted, on 2 September 1996, by section 7(4) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
 - Schedule 2 Part 3 clause 1 **Remifentanil**: inserted, on 2 September 1996, by section 7(4) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
 - Schedule 2 Part 3 clause 1 **Sufentanil**: inserted, on 21 May 1981, by clause 3(2) of the Misuse of Drugs Order 1981 (SR 1981/114).
+- Schedule 2 Part 3 clause 1 **Tapentadol**: inserted, on 1 May 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2011/247-misuse-of-drugs-classification-of-tapentadol-order-2011.md#DLM3832914) of the Misuse of Drugs (Classification of Tapentadol) Order 2011 (SR 2011/247).
 - Schedule 2 Part 3 clause 1 **Thiofentanyl**: inserted, on 2 September 1996, by section 7(4) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
 - Schedule 2 Part 3 clause 1 **Tilidine**: inserted, on 21 May 1981, by clause 3(2) of the Misuse of Drugs Order 1981 (SR 1981/114).
 
@@ -5601,7 +5604,7 @@ This Act comes into force on 1 April 2008.
 
 ### 1 General
 
-This is a reprint of the Misuse of Drugs Act 1975. The reprint incorporates all the amendments to the Act as at 8 September 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Misuse of Drugs Act 1975. The reprint incorporates all the amendments to the Act as at 1 May 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -5641,6 +5644,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Misuse of Drugs (Classification of Tapentadol) Order 2011 (SR 2011/247): [clause 3](../../../secondary-legislation/pco-drafted/2011/247-misuse-of-drugs-classification-of-tapentadol-order-2011.md#DLM3832914)
 
 [Misuse of Drugs Amendment Act (No 2) 2011](../2011/54-misuse-of-drugs-amendment-act-no-2-2011.md#DLM2827700) (2011 No 54)
 
