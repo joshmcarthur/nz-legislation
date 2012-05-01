@@ -9,9 +9,9 @@ assent: "1996-08-13"
 
 # Fisheries Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2012-04-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2012-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 April 2012
+**Version as at:** 1 May 2012
 
 **Assent:** 13 August 1996
 
@@ -16231,6 +16231,7 @@ STN1
 | Porbeagle shark (*Lamna nasus*) | All New Zealand fisheries waters | A commercial fisher may return any porbeagle shark to the waters from which it was taken if—<br>- (a) that porbeagle shark is likely to survive on return; and<br>- (b) the return takes place as soon as practicable after the porbeagle shark is taken. |
 | Prawn killer (*Ibacus alticrenatus*) | All New Zealand fisheries waters | A commercial fisher may return any prawn killer to the waters from which it was taken if—<br>- (a) that prawn killer is likely to survive on return; and<br>- (b) the return takes place as soon as practicable after the prawn killer is taken. |
 | Queen scallop (*Zygochlamys delicatula*) | All New Zealand fisheries waters | A commercial fisher may return any queen scallop to the waters from which it is taken if—<br>- (a) the queen scallop is likely to survive the return; and<br>- (b) the return takes place as soon as practicable after the queen scallop is taken. |
+| Rig (*Mustelus lenticulatus*) | All New Zealand fisheries waters | A commercial fisher may return any rig to the waters from which it was taken if—<br>- (a) the rig is likely to survive on return; and<br>- (b) the return takes place as soon as practicable after the rig is taken. |
 | Rock lobster (*Jasus verreauxi*, *Jasus edwardsii*) | All New Zealand fisheries waters | - (1) A commercial fisher may return any rock lobster of legal size to the waters from which it is taken if—<br>- (a) that rock lobster is likely to survive on return; and<br>- (b) the return takes place as soon as practicable after the rock lobster is taken. |
 |  |  | - (2) *\[Repealed\]* |
 |  |  | - (3) A commercial fisher shall immediately return any rock lobster to the waters from which it was taken if—<br>- (a) the lobster is carrying external eggs; or<br>- (b) the lobster is in the soft-shell stage, being the stage following moulting when the exoskeleton of the lobster has not reached full hardness; or<br>- (c) the calcified bar or any part of the exoskeleton (the outer shell of the tail) of the first abdominal segment of the tail is in such a state that its tail cannot properly be measured in the manner required under regulations made under [section 297](#DLM399599); or<br>- (d) in the case of spiny rock lobster, the calcified bar or any part of the exoskeleton (the outer shell of the tail) of the second abdominal segment of the tail is fractured; or any part of any pleural spine of the second abdominal segment is broken. |
@@ -16246,6 +16247,7 @@ STN1
 
 <details><summary>Amendment history</summary>
 
+- Schedule 6: amended, on 1 May 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/53-fisheries-schedule-6-order-2012.md#DLM4362137) of the Fisheries (Schedule 6) Order 2012 (SR 2012/53).
 - Schedule 6: amended, on 16 December 2010, by [clause 3](../../../secondary-legislation/pco-drafted/2010/408-fisheries-schedule-6-order-2010.md#DLM3346806) of the Fisheries (Schedule 6) Order 2010 (SR 2010/408).
 - Schedule 6: amended, on 1 October 2010, by [clause 5](../../../secondary-legislation/pco-drafted/2010/297-fisheries-schedules-5-5a-and-6-order-2010.md#DLM3188906) of the Fisheries (Schedules 5, 5A, and 6) Order 2010 (SR 2010/297).
 - Schedule 6: amended, on 1 October 2008, by [clause 3](../../../secondary-legislation/pco-drafted/2008/275-fisheries-schedule-6-order-no-2-2008.md#DLM1503403) of the Fisheries (Schedule 6) Order (No 2) 2008 (SR 2008/275).
@@ -18490,7 +18492,7 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 ### 1 General
 
-This is a reprint of the Fisheries Act 1996. The reprint incorporates all the amendments to the Act as at 18 April 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Fisheries Act 1996. The reprint incorporates all the amendments to the Act as at 1 May 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -18530,6 +18532,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Fisheries (Schedule 6) Order 2012](../../../secondary-legislation/pco-drafted/2012/53-fisheries-schedule-6-order-2012.md#DLM4362141) (SR 2012/53)
 
 Search and Surveillance Act 2012 (2012 No 24): [sections 248](../2012/24-search-and-surveillance-act-2012.md#DLM4356307), [251(3)](../2012/24-search-and-surveillance-act-2012.md#DLM2136987)
 
