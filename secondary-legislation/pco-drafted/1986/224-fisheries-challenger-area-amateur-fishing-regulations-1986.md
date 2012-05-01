@@ -10,9 +10,9 @@ gazetted: "1986-09-04"
 
 # Fisheries (Challenger Area Amateur Fishing) Regulations 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/224/en/2011-05-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/224/en/2012-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 May 2011
+**Version as at:** 1 May 2012
 
 Paul Reeves, Governor-General
 
@@ -195,6 +195,12 @@ In these regulations, unless the context otherwise requires,—
 - (b) possess more than 3 blue cod in that area; or
 - (c) possess more than 3 blue cod taken from within that area.
 
+(3B) No person may, on any day,—
+
+- (a) take from within the Challenger fishery management area more than 5 bluenose; or
+- (b) possess more than 5 bluenose in that area; or
+- (c) possess more than 5 bluenose taken from within that area.
+
 (4) No person may, on any day,—
 
 - (a) take from within the Challenger fishery management area more than 10 snapper; or
@@ -230,6 +236,7 @@ In these regulations, unless the context otherwise requires,—
 - Regulation 2B: substituted, on 15 July 1999, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/181-fisheries-challenger-area-amateur-fishing-amendment-regulations-1999.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 1999 (SR 1999/181).
 - Regulation 2B(3): substituted, on 1 April 2011, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/23-fisheries-challenger-area-amateur-fishing-amendment-regulations-2011.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2011 (SR 2011/23).
 - Regulation 2B(3A): substituted, on 1 April 2011, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/23-fisheries-challenger-area-amateur-fishing-amendment-regulations-2011.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2011 (SR 2011/23).
+- Regulation 2B(3B): inserted, on 1 May 2012, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/48-fisheries-challenger-area-amateur-fishing-amendment-regulations-2012.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2012 (SR 2012/48).
 - Regulation 2B(8): added, on 1 October 2001, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/267-fisheries-challenger-area-amateur-fishing-amendment-regulations-2001.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2001 (SR 2001/267).
 - Regulation 2B(9): added, on 1 October 2001, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/267-fisheries-challenger-area-amateur-fishing-amendment-regulations-2001.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2001 (SR 2001/267).
 - Regulation 2B(10): added, on 1 April 2011, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/23-fisheries-challenger-area-amateur-fishing-amendment-regulations-2011.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2011 (SR 2011/23).
@@ -664,7 +671,7 @@ Date of notification in *Gazette*: 4 September 1986.
 
 ### 1 General
 
-This is a reprint of the Fisheries (Challenger Area Amateur Fishing) Regulations 1986. The reprint incorporates all the amendments to the regulations as at 12 May 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Fisheries (Challenger Area Amateur Fishing) Regulations 1986. The reprint incorporates all the amendments to the regulations as at 1 May 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -704,6 +711,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/48-fisheries-challenger-area-amateur-fishing-amendment-regulations-2012.md) (SR 2012/48)
 
 Fisheries Regulations Revocation Order 2011 (SR 2011/96): [clause 3](../2011/96-fisheries-regulations-revocation-order-2011.md#DLM3643203)
 
