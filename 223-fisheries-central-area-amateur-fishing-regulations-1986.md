@@ -10,9 +10,9 @@ gazetted: "1986-09-04"
 
 # Fisheries (Central Area Amateur Fishing) Regulations 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/223-fisheries-central-area-amateur-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/223-fisheries-central-area-amateur-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/223-fisheries-central-area-amateur-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/223/en/2009-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/223-fisheries-central-area-amateur-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/223-fisheries-central-area-amateur-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/223-fisheries-central-area-amateur-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/223/en/2012-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2009
+**Version as at:** 1 May 2012
 
 Paul Reeves, Governor-General
 
@@ -66,7 +66,7 @@ In these regulations, unless the context otherwise requires,—
 
 **butterfish** means a fish of the species *Odax pullus* or *Odax cyanoallix*
 
-**Central Fishery Management Area** means the fishery management area described as Fishery Management Area 2—Central (East) in [Schedule 1](../../../act/public/1996/88-fisheries-act-1996.md#DLM401190) of the Fisheries Act 1996
+**Central Fishery Management Area** means the areas described as Fishery management area 2—Central (East) and Fishery management area 8—Central (Egmont), as described in [Schedule 1](../../../act/public/1996/88-fisheries-act-1996.md#DLM401190) of the Fisheries Act 1996
 
 **elephant fish** means a fish of the species *Callorhynchus milii*
 
@@ -124,6 +124,7 @@ In these regulations, unless the context otherwise requires,—
 - Regulation 2A: inserted, on 30 September 1993, by regulation 2 of the Fisheries (Central Area Amateur Fishing) Regulations 1986, Amendment No 2 (SR 1993/286).
 - Regulation 2A **Act**: inserted, on 15 July 1999, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/180-fisheries-central-area-amateur-fishing-amendment-regulations-1999.md) of the Fisheries (Central Area Amateur Fishing) Amendment Regulations 1999 (SR 1999/180).
 - Regulation 2A **Central Fishery Management Area**: substituted, on 1 October 2009, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/240-fisheries-central-area-amateur-fishing-amendment-regulations-2009.md) of the Fisheries (Central Area Amateur Fishing) Amendment Regulations 2009 (SR 2009/240).
+- Regulation 2A **Central Fishery Management Area**: amended, on 1 May 2012, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/47-fisheries-central-area-amateur-fishing-amendment-regulations-2012.md) of the Fisheries (Central Area Amateur Fishing) Amendment Regulations 2012 (SR 2012/47).
 - Regulation 2A **parore**: inserted, on 1 October 2004, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/283-fisheries-central-area-amateur-fishing-amendment-regulations-2004.md) of the Fisheries (Central Area Amateur Fishing) Amendment Regulations 2004 (SR 2004/283).
 - Regulation 2A **paua**: inserted, on 1 October 2009, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/240-fisheries-central-area-amateur-fishing-amendment-regulations-2009.md) of the Fisheries (Central Area Amateur Fishing) Amendment Regulations 2009 (SR 2009/240).
 - Regulation 2A **porae**: inserted, on 1 October 2004, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/283-fisheries-central-area-amateur-fishing-amendment-regulations-2004.md) of the Fisheries (Central Area Amateur Fishing) Amendment Regulations 2004 (SR 2004/283).
@@ -162,6 +163,18 @@ No person shall take any eel from Lake Horowhenua or the Hokio Stream (as define
 - (b) possess more than 20 such fish in that area; or
 - (c) possess more than 20 such fish taken from within that area.
 
+(2A) No person may, on any day,—
+
+- (a) take from within the Fishery management area 8—Central (Egmont), as defined in [Schedule 1](../../../act/public/1996/88-fisheries-act-1996.md#DLM401190) of the Fisheries Act 1996, more than 10 blue cod; or
+- (b) possess more than 10 blue cod in that area; or
+- (c) possess more than 10 blue cod taken from within that area.
+
+(2B) No person may, on any day,—
+
+- (a) take from within the Central Fishery Management Area more than 5 bluenose; or
+- (b) possess more than 5 bluenose in that area; or
+- (c) possess more than 5 bluenose taken from within that area.
+
 (3) No person may, on any day,—
 
 - (a) take from within the Central Fishery Management Area more than 10 snapper; or
@@ -188,6 +201,8 @@ No person shall take any eel from Lake Horowhenua or the Hokio Stream (as define
 
 - Regulation 3A: substituted, on 15 July 1999, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/180-fisheries-central-area-amateur-fishing-amendment-regulations-1999.md) of the Fisheries (Central Area Amateur Fishing) Amendment Regulations 1999 (SR 1999/180).
 - Regulation 3A(1) table: amended, on 1 October 2004, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/283-fisheries-central-area-amateur-fishing-amendment-regulations-2004.md) of the Fisheries (Central Area Amateur Fishing) Amendment Regulations 2004 (SR 2004/283).
+- Regulation 3A(2A): inserted, on 1 May 2012, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/47-fisheries-central-area-amateur-fishing-amendment-regulations-2012.md) of the Fisheries (Central Area Amateur Fishing) Amendment Regulations 2012 (SR 2012/47).
+- Regulation 3A(2B): inserted, on 1 May 2012, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/47-fisheries-central-area-amateur-fishing-amendment-regulations-2012.md) of the Fisheries (Central Area Amateur Fishing) Amendment Regulations 2012 (SR 2012/47).
 - Regulation 3A(6): added, on 1 October 2001, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/262-fisheries-central-area-amateur-fishing-amendment-regulations-2001.md) of the Fisheries (Central Area Amateur Fishing) Amendment Regulations 2001 (SR 2001/262).
 - Regulation 3A(7): added, on 1 October 2001, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/262-fisheries-central-area-amateur-fishing-amendment-regulations-2001.md) of the Fisheries (Central Area Amateur Fishing) Amendment Regulations 2001 (SR 2001/262).
 
@@ -447,7 +462,7 @@ Date of notification in *Gazette*: 4 September 1986.
 
 ### 1 General
 
-This is a reprint of the Fisheries (Central Area Amateur Fishing) Regulations 1986. The reprint incorporates all the amendments to the regulations as at 1 October 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Fisheries (Central Area Amateur Fishing) Regulations 1986. The reprint incorporates all the amendments to the regulations as at 1 May 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -487,6 +502,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Fisheries (Central Area Amateur Fishing) Amendment Regulations 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/47-fisheries-central-area-amateur-fishing-amendment-regulations-2012.md) (SR 2012/47)
 
 [Fisheries (Central Area Amateur Fishing) Amendment Regulations 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/240-fisheries-central-area-amateur-fishing-amendment-regulations-2009.md) (SR 2009/240)
 
