@@ -10,9 +10,9 @@ gazetted: "2011-08-25"
 
 # Parliamentary Annuities Determination 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/297-parliamentary-annuities-determination-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/297-parliamentary-annuities-determination-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/297-parliamentary-annuities-determination-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/297/en/2011-12-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/297-parliamentary-annuities-determination-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/297-parliamentary-annuities-determination-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/297-parliamentary-annuities-determination-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/297/en/2012-05-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 December 2011
+**Version as at:** 4 May 2012
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
@@ -20,7 +20,7 @@ A general outline of these changes is set out in the notes at the end of this re
 
 <details><summary>Amendment history</summary>
 
-- Parliamentary Annuities Determination 2011: expired, on 31 December 2011, by [clause 3](#DLM3946511).
+- Parliamentary Annuities Determination 2011: revoked (after expiring on 31 December 2011), with effect on 1 January 2012, on 4 May 2012, by [clause 6(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/79-parliamentary-annuities-determination-2012.md) of the Parliamentary Annuities Determination 2012 (SR 2012/79).
 
 </details>
 
@@ -100,7 +100,7 @@ Date of notification in *Gazette*: 25 August 2011.
 
 ### 1 General
 
-This is a reprint of the Parliamentary Annuities Determination 2011. The reprint incorporates all the amendments to the determination as at 31 December 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Parliamentary Annuities Determination 2011. The reprint incorporates all the amendments to the determination as at 4 May 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -140,5 +140,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Parliamentary Annuities Determination 2012 (SR 2012/79): [clause 6(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/79-parliamentary-annuities-determination-2012.md)
 
 Parliamentary Annuities Determination 2011 (SR 2011/297): [clause 3](#DLM3946511)
