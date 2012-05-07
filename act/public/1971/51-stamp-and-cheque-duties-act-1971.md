@@ -9,21 +9,21 @@ assent: "1971-11-19"
 
 # Stamp and Cheque Duties Act 1971
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/51-stamp-and-cheque-duties-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/51-stamp-and-cheque-duties-act-1971.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1971/51-stamp-and-cheque-duties-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/51/en/2010-12-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/51-stamp-and-cheque-duties-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/51-stamp-and-cheque-duties-act-1971.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1971/51-stamp-and-cheque-duties-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/51/en/2012-05-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 December 2010
+**Version as at:** 7 May 2012
 
 **Assent:** 19 November 1971
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+**Commencement:** see section 1(2)
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
-This Act is administered in the Inland Revenue Department.
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Inland Revenue Department.
 
 An Act to consolidate and amend the law relating to stamp duties
-
-Be it enacted by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:
 
 <a id="DLM399733"></a>
 
@@ -37,8 +37,7 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <details><summary>Amendment history</summary>
 
-- In subsection (3) the former reference to the “Inland Revenue Department Act 1974” was substituted, as from 1 January 1973, for the repealed “Inland Revenue Department Act 1952”, and words have been omitted as impliedly repealed by section 49(1) Inland Revenue Department Act 1974 (1974 No 133).
-- Subsection (3) was further amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “Tax Administration Act 1994” for the words “Inland Revenue Department Act 1974”.
+- Section 1(3): amended, on 1 April 1995 (applying with respect to the tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
 
 </details>
 
@@ -52,229 +51,49 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 In this Act, unless the context otherwise requires,—
 
-**adhesive stamp**
-
-<details><summary>Amendment history</summary>
-
-- Adhesive stamp: this definition was repealed, as from 1 April 1998, by [section 62(1)](../1998/2-postal-services-act-1998.md#DLM423785) Postal Services Act 1998 (1998 No 2). *See* [clause 2](../../../secondary-legislation/pco-drafted/1998/49-postal-services-act-commencement-order-1998.md#DLM245759) Postal Services Act Commencement Order 1998 (SR 1998/49).
-
-</details>
-
-**assessment**
-
-<details><summary>Amendment history</summary>
-
-- Assessment: this definition was repealed, as from 20 May 1999, by [section 4](../1999/61-stamp-duty-abolition-act-1999.md#DLM29374) Stamp Duties Abolition Act 1999 (1999 No 61).
-
-</details>
-
 **bill of exchange** means a bill of exchange within the meaning of the [Bills of Exchange Act 1908](../1908/15-bills-of-exchange-act-1908.md#DLM137810); and includes a promissory note within the meaning of that Act, other than a banknote
-
-**Board of Review**
-
-<details><summary>Amendment history</summary>
-
-- Board of Review: this definition was repealed and replaced by a new definition of Taxation Review Authority.
-
-</details>
 
 **Commissioner** means the Commissioner of Inland Revenue as defined in the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342)
 
-<details><summary>Amendment history</summary>
-
-- Commissioner: the former reference to the “Inland Revenue Department Act 1974”, was substituted for the repealed “Inland Revenue Department Act 1952” by section 49(1) Inland Revenue Department Act 1974 (1974 No 133).
-- Commissioner: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “Tax Administration Act 1994” for the words “Inland Revenue Department Act 1974”.
-
-</details>
-
-**consideration**
-
-<details><summary>Amendment history</summary>
-
-- Consideration: this definition was repealed, as from 20 May 1999, by [section 4](../1999/61-stamp-duty-abolition-act-1999.md#DLM29374) Stamp Duties Abolition Act 1999 (1999 No 61).
-
-</details>
-
-**contract note**
-
-<details><summary>Amendment history</summary>
-
-- Contract note: this definition was repealed, as from 17 March 1988, by [section 7](../1988/16-stamp-and-cheque-duties-amendment-act-no-2-1988.md#DLM128778) Stamp and Cheque Duties Amendment Act (No 2) 1988 (1988 No 16).
-
-</details>
-
-**conveyance**
-
-<details><summary>Amendment history</summary>
-
-- Conveyance: this definition was repealed, as from 20 May 1999, by [section 4](../1999/61-stamp-duty-abolition-act-1999.md#DLM29374) Stamp Duties Abolition Act 1999 (1999 No 61).
-
-</details>
-
 **the Crown** means Her Majesty in respect of the Government of New Zealand and its dependencies; and includes any officer of the Government acting in his official capacity; and, in relation to any deed or bill of exchange, also includes any public authority
 
-**impressed stamp**
-
-<details><summary>Amendment history</summary>
-
-- Impressed stamp: this definition was repealed, as from 20 May 1999, by [section 4](../1999/61-stamp-duty-abolition-act-1999.md#DLM29374) Stamp Duties Abolition Act 1999 (1999 No 61).
-
-</details>
-
-**instrument of agreement to convey**
-
-<details><summary>Amendment history</summary>
-
-- Instrument of agreement to convey: this definition was repealed, as from 20 May 1999, by [section 4](../1999/61-stamp-duty-abolition-act-1999.md#DLM29374) Stamp Duties Abolition Act 1999 (1999 No 61).
-
-</details>
-
-**instrument of assignment for the benefit of creditors**
-
-<details><summary>Amendment history</summary>
-
-- Instrument of assignment for the benefit of creditors: this definition was repealed, as from 20 May 1999, by [section 4](../1999/61-stamp-duty-abolition-act-1999.md#DLM29374) Stamp Duties Abolition Act 1999 (1999 No 61).
-
-</details>
-
-**instrument of declaration of trust**
-
-<details><summary>Amendment history</summary>
-
-- Instrument of declaration of trust: this definition was repealed, as from 20 May 1999, by [section 4](../1999/61-stamp-duty-abolition-act-1999.md#DLM29374) Stamp Duties Abolition Act 1999 (1999 No 61).
-
-</details>
-
-**instrument of nomination of shares**
-
-<details><summary>Amendment history</summary>
-
-- Instrument of nomination of shares: this definition was repealed, as from 20 May 1999, by [section 4](../1999/61-stamp-duty-abolition-act-1999.md#DLM29374) Stamp Duties Abolition Act 1999 (1999 No 61).
-
-</details>
-
-**insurance**
-
-<details><summary>Amendment history</summary>
-
-- Insurance: this definition was repealed, as from 17 March 1988, by [section 7](../1988/16-stamp-and-cheque-duties-amendment-act-no-2-1988.md#DLM128778) Stamp and Cheque Duties Amendment Act (No 2) 1988 (1988 No 16).
-
-</details>
-
-**land**
-
-<details><summary>Amendment history</summary>
-
-- Land: this definition was repealed, as from 20 May 1999, by [section 4](../1999/61-stamp-duty-abolition-act-1999.md#DLM29374) Stamp Duties Abolition Act 1999 (1999 No 61).
-
-</details>
-
-**local authority**
-
-<details><summary>Amendment history</summary>
-
-- Local authority: this definition was repealed, as from 20 May 1999, by [section 4](../1999/61-stamp-duty-abolition-act-1999.md#DLM29374) Stamp Duties Abolition Act 1999 (1999 No 61).
-
-</details>
-
-**mining right**
-
-<details><summary>Amendment history</summary>
-
-- Mining right: this definition was repealed, as from 20 May 1999, by [section 4](../1999/61-stamp-duty-abolition-act-1999.md#DLM29374) Stamp Duties Abolition Act 1999 (1999 No 61).
-
-</details>
-
-**mortgage**
-
-<details><summary>Amendment history</summary>
-
-- Mortgage: this definition was repealed, as from 20 May 1999, by [section 4](../1999/61-stamp-duty-abolition-act-1999.md#DLM29374) Stamp Duties Abolition Act 1999 (1999 No 61).
-
-</details>
-
-**partnership**
-
-<details><summary>Amendment history</summary>
-
-- Partnership: this definition was repealed, as from 20 May 1999, by [section 4](../1999/61-stamp-duty-abolition-act-1999.md#DLM29374) Stamp Duties Abolition Act 1999 (1999 No 61).
-
-</details>
-
-**penalty**
-
-<details><summary>Amendment history</summary>
-
-- Penalty: this definition was repealed, as from 20 May 1999, by [section 4](../1999/61-stamp-duty-abolition-act-1999.md#DLM29374) Stamp Duties Abolition Act 1999 (1999 No 61).
-
-</details>
-
-**property**
-
-<details><summary>Amendment history</summary>
-
-- Property: this definition was repealed, as from 20 May 1999, by [section 4](../1999/61-stamp-duty-abolition-act-1999.md#DLM29374) Stamp Duties Abolition Act 1999 (1999 No 61).
-
-</details>
-
-**public authority**
-
-<details><summary>Amendment history</summary>
-
-- Public authority: this definition was repealed, as from 20 May 1999, by [section 4](../1999/61-stamp-duty-abolition-act-1999.md#DLM29374) Stamp Duties Abolition Act 1999 (1999 No 61).
-
-</details>
-
-**rent**
-
-<details><summary>Amendment history</summary>
-
-- Rent: this definition was repealed, as from 20 May 1999, by [section 4](../1999/61-stamp-duty-abolition-act-1999.md#DLM29374) Stamp Duties Abolition Act 1999 (1999 No 61).
-
-</details>
-
-**shares**
-
-<details><summary>Amendment history</summary>
-
-- Shares: this definition was repealed, as from 20 May 1999, by [section 4](../1999/61-stamp-duty-abolition-act-1999.md#DLM29374) Stamp Duties Abolition Act 1999 (1999 No 61).
-
-</details>
-
-**shares in a flat or office owning company**
-
-<details><summary>Amendment history</summary>
-
-- Shares in a flat or office owning company: this definition was repealed, as from 20 May 1999, by [section 4](../1999/61-stamp-duty-abolition-act-1999.md#DLM29374) Stamp Duties Abolition Act 1999 (1999 No 61).
-
-</details>
-
-**stamp duty**
-
-<details><summary>Amendment history</summary>
-
-- Stamp duty: this definition was repealed, as from 20 May 1999, by [section 4](../1999/61-stamp-duty-abolition-act-1999.md#DLM29374) Stamp Duties Abolition Act 1999 (1999 No 61).
-
-</details>
-
-**Taxation Review Authority**, or **Authority**, means a Taxation Review Authority constituted under the [Taxation Review Authorities Act 1994](../1994/165-taxation-review-authorities-act-1994.md#DLM347443)
-
-<details><summary>Amendment history</summary>
-
-- Taxation Review Authority: this definition was substituted for the definition of the term Board of Review. In this definition references to a “Taxation Review Authority” were substituted for references to a “Board of Review” pursuant to section 50(2) Inland Revenue Department Act 1974. That Act, being the corresponding enactment in force, has been substituted for the repealed “Inland Revenue Department Amendment Act 1960”. This definition was amended, as from 28 September 1993, by section 2 Stamp and Cheque Duties Amendment Act 1993 (1993 No 133) by inserting the words “, or Authority”,
-- Taxation Review Authority: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “Taxation Review Authorities Act 1994” for the words “Inland Revenue Department Act 1974”.
-
-</details>
-
-**transferable certificate of deposit**
-
-<details><summary>Amendment history</summary>
-
-- Transferable certificate of deposit: this definition was inserted, as from 21 September 1972, by section 2(2) Stamp and Cheque Duty Amendment Act 1972 (1972 No 6), and amended by notice dated 9 March 1978, *Gazette* 1978, p 661, and by section 2(1) Stamp and Cheque Duties Amendment Act 1978 (1978 No 125). It was repealed, as from 17 March 1988, by [section 7(1)](../1988/16-stamp-and-cheque-duties-amendment-act-no-2-1988.md#DLM128778) Stamp and Cheque Duties Amendment Act (No 2) 1988 (1988 No 16).
-
-</details>
+**Taxation Review Authority**, or **Authority**, means a Taxation Review Authority constituted under the [Taxation Review Authorities Act 1994](../1994/165-taxation-review-authorities-act-1994.md#DLM347443).
 
 1952 No 51 [ss 129(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md), [129A(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md); 1954 No 52 ss 2, 33A(1), 63, 78(2), (4), 87, 90(2), 94(1), (2), 99(1), 100(4), 105, 113(2), 120, 150(2), 152A; 1956 No 61 [s 63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md); 1959 No 30 ss 67, 75(1); 1960 No 11 s 2(1); 1961 No 55 s 10; 1968 No 6 s 3
+
+<details><summary>Amendment history</summary>
+
+- Section 2 **adhesive stamp**: repealed, on 1 April 1998, by [section 62(1)](../1998/2-postal-services-act-1998.md#DLM423785) of the Postal Services Act 1998 (1998 No 2).
+- Section 2 **assessment**: repealed, on 20 May 1999, by [section 4](../1999/61-stamp-duty-abolition-act-1999.md#DLM29374) of the Stamp Duty Abolition Act 1999 (1999 No 61).
+- Section 2 **Board of Review**: repealed, on 1 January 1975, pursuant to section 50(2) of the Inland Revenue Department Act 1974 (1974 No 133).
+- Section 2 **Commissioner**: amended, on 1 April 1995 (applying with respect to the tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 2 **consideration**: repealed, on 20 May 1999, by [section 4](../1999/61-stamp-duty-abolition-act-1999.md#DLM29374) of the Stamp Duty Abolition Act 1999 (1999 No 61).
+- Section 2 **contract note**: repealed, on 17 March 1988, by [section 7(1)](../1988/16-stamp-and-cheque-duties-amendment-act-no-2-1988.md#DLM128778) of the Stamp and Cheque Duties Amendment Act (No 2) 1988 (1988 No 16).
+- Section 2 **conveyance**: repealed, on 20 May 1999, by [section 4](../1999/61-stamp-duty-abolition-act-1999.md#DLM29374) of the Stamp Duty Abolition Act 1999 (1999 No 61).
+- Section 2 **impressed stamp**: repealed, on 20 May 1999, by [section 4](../1999/61-stamp-duty-abolition-act-1999.md#DLM29374) of the Stamp Duty Abolition Act 1999 (1999 No 61).
+- Section 2  **instrument of agreement to convey**: repealed, on 20 May 1999, by [section 4](../1999/61-stamp-duty-abolition-act-1999.md#DLM29374) of the Stamp Duty Abolition Act 1999 (1999 No 61).
+- Section 2 **instrument of assignment for the benefit of creditors**: repealed, on 20 May 1999, by [section 4](../1999/61-stamp-duty-abolition-act-1999.md#DLM29374) of the Stamp Duty Abolition Act 1999 (1999 No 61).
+- Section 2 **instrument of declaration of trust**: repealed, on 20 May 1999, by [section 4](../1999/61-stamp-duty-abolition-act-1999.md#DLM29374) of the Stamp Duty Abolition Act 1999 (1999 No 61).
+- Section 2 **instrument of nomination of shares**: repealed, on 20 May 1999, by [section 4](../1999/61-stamp-duty-abolition-act-1999.md#DLM29374) of the Stamp Duty Abolition Act 1999 (1999 No 61).
+- Section 2 **insurance**: repealed, on 17 March 1988, by [section 7(1)](../1988/16-stamp-and-cheque-duties-amendment-act-no-2-1988.md#DLM128778) of the Stamp and Cheque Duties Amendment Act (No 2) 1988 (1988 No 16).
+- Section 2 **land**: repealed, on 20 May 1999, by [section 4](../1999/61-stamp-duty-abolition-act-1999.md#DLM29374) of the Stamp Duty Abolition Act 1999 (1999 No 61).
+- Section 2 **local authority**: repealed, on 20 May 1999, by [section 4](../1999/61-stamp-duty-abolition-act-1999.md#DLM29374) of the Stamp Duty Abolition Act 1999 (1999 No 61).
+- Section 2 **mining right**: repealed, on 20 May 1999, by [section 4](../1999/61-stamp-duty-abolition-act-1999.md#DLM29374) of the Stamp Duty Abolition Act 1999 (1999 No 61).
+- Section 2 **mortgage**: repealed, on 20 May 1999, by [section 4](../1999/61-stamp-duty-abolition-act-1999.md#DLM29374) of the Stamp Duty Abolition Act 1999 (1999 No 61).
+- Section 2 **partnership**: repealed, on 20 May 1999, by [section 4](../1999/61-stamp-duty-abolition-act-1999.md#DLM29374) of the Stamp Duty Abolition Act 1999 (1999 No 61).
+- Section 2 **penalty**: repealed, on 20 May 1999, by [section 4](../1999/61-stamp-duty-abolition-act-1999.md#DLM29374) of the Stamp Duty Abolition Act 1999 (1999 No 61).
+- Section 2 **property**: repealed, on 20 May 1999, by [section 4](../1999/61-stamp-duty-abolition-act-1999.md#DLM29374) of the Stamp Duty Abolition Act 1999 (1999 No 61).
+- Section 2  **public authority**: repealed, on 20 May 1999, by [section 4](../1999/61-stamp-duty-abolition-act-1999.md#DLM29374) of the Stamp Duty Abolition Act 1999 (1999 No 61).
+- Section 2 **rent**: repealed, on 20 May 1999, by [section 4](../1999/61-stamp-duty-abolition-act-1999.md#DLM29374) of the Stamp Duty Abolition Act 1999 (1999 No 61).
+- Section 2 **shares**: repealed, on 20 May 1999, by [section 4](../1999/61-stamp-duty-abolition-act-1999.md#DLM29374) of the Stamp Duty Abolition Act 1999 (1999 No 61).
+- Section 2 **shares in a flat or office owning company**: repealed, on 20 May 1999, by [section 4](../1999/61-stamp-duty-abolition-act-1999.md#DLM29374) of the Stamp Duty Abolition Act 1999 (1999 No 61).
+- Section 2 **stamp duty**: repealed, on 20 May 1999, by [section 4](../1999/61-stamp-duty-abolition-act-1999.md#DLM29374) of the Stamp Duty Abolition Act 1999 (1999 No 61).
+- Section 2 **Taxation Review Authority**: inserted, on 1 January 1975, pursuant to section 50(2) of the Inland Revenue Department Act 1974 (1974 No 133).
+- Section 2 **Taxation Review Authority**: amended, on 1 April 1995 (applying with respect to the tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 2 **Taxation Review Authority**: amended, on 28 September 1993, by section 2 of the Stamp and Cheque Duties Amendment Act 1993 (1993 No 133).
+- Section 2 **transferable certificate of deposit**: repealed, on 17 March 1988, by [section 7(1)](../1988/16-stamp-and-cheque-duties-amendment-act-no-2-1988.md#DLM128778) of the Stamp and Cheque Duties Amendment Act (No 2) 1988 (1988 No 16).
+
+</details>
 
 <a id="DLM400039"></a>
 
@@ -282,7 +101,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Sections 3 to 9, 98 and 99 were repealed, as from 20 May 1999, by [section 5](../1999/61-stamp-duty-abolition-act-1999.md#DLM29375) Stamp Duty Abolition Act 1999 (1999 No 61).
+- Section 3: repealed, on 20 May 1999, by [section 5](../1999/61-stamp-duty-abolition-act-1999.md#DLM29375) of the Stamp Duty Abolition Act 1999 (1999 No 61).
 
 </details>
 
@@ -294,7 +113,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Sections 3 to 9, 98 and 99 were repealed, as from 20 May 1999, by [section 5](../1999/61-stamp-duty-abolition-act-1999.md#DLM29375) Stamp Duty Abolition Act 1999 (1999 No 61).
+- Section 4: repealed, on 20 May 1999, by [section 5](../1999/61-stamp-duty-abolition-act-1999.md#DLM29375) of the Stamp Duty Abolition Act 1999 (1999 No 61).
 
 </details>
 
@@ -306,7 +125,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Sections 3 to 9, 98 and 99 were repealed, as from 20 May 1999, by [section 5](../1999/61-stamp-duty-abolition-act-1999.md#DLM29375) Stamp Duty Abolition Act 1999 (1999 No 61).
+- Section 5: repealed, on 20 May 1999, by [section 5](../1999/61-stamp-duty-abolition-act-1999.md#DLM29375) of the Stamp Duty Abolition Act 1999 (1999 No 61).
 
 </details>
 
@@ -318,7 +137,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 6 was repealed, as from 17 March 1988, by [section 7(1)](../1988/16-stamp-and-cheque-duties-amendment-act-no-2-1988.md#DLM128778) Stamp and Cheque Duties Amendment Act (No 2) 1988 (1988 No 16).
+- Section 6: repealed, on 17 March 1988, by [section 7(1)](../1988/16-stamp-and-cheque-duties-amendment-act-no-2-1988.md#DLM128778) of the Stamp and Cheque Duties Amendment Act (No 2) 1988 (1988 No 16).
 
 </details>
 
@@ -330,7 +149,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Sections 3 to 9, 98 and 99 were repealed, as from 20 May 1999, by [section 5](../1999/61-stamp-duty-abolition-act-1999.md#DLM29375) Stamp Duty Abolition Act 1999 (1999 No 61).
+- Section 7: repealed, on 20 May 1999, by [section 5](../1999/61-stamp-duty-abolition-act-1999.md#DLM29375) of the Stamp Duty Abolition Act 1999 (1999 No 61).
 
 </details>
 
@@ -342,7 +161,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Sections 3 to 9, 98 and 99 were repealed, as from 20 May 1999, by [section 5](../1999/61-stamp-duty-abolition-act-1999.md#DLM29375) Stamp Duty Abolition Act 1999 (1999 No 61).
+- Section 8: repealed, on 20 May 1999, by [section 5](../1999/61-stamp-duty-abolition-act-1999.md#DLM29375) of the Stamp Duty Abolition Act 1999 (1999 No 61).
 
 </details>
 
@@ -354,7 +173,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Sections 3 to 9, 98 and 99 were repealed, as from 20 May 1999, by [section 5](../1999/61-stamp-duty-abolition-act-1999.md#DLM29375) Stamp Duty Abolition Act 1999 (1999 No 61).
+- Section 9: repealed, on 20 May 1999, by [section 5](../1999/61-stamp-duty-abolition-act-1999.md#DLM29375) of the Stamp Duty Abolition Act 1999 (1999 No 61).
 
 </details>
 
@@ -366,7 +185,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Parts 2, 3, 4, and 7 were repealed, as from 20 May 1999, by [section 5](../1999/61-stamp-duty-abolition-act-1999.md#DLM29375) Stamp Duty Abolition Act 1999 (1999 No 61). *See* [section 2](../1999/61-stamp-duty-abolition-act-1999.md#DLM29372) of that Act as to the application of this amendment.
+- Part 2: repealed, on 20 May 1999, by [section 6](../1999/61-stamp-duty-abolition-act-1999.md#DLM29376) of the Stamp Duty Abolition Act 1999 (1999 No 61).
 
 </details>
 
@@ -376,7 +195,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Parts 2, 3, 4, and 7 were repealed, as from 20 May 1999, by [section 5](../1999/61-stamp-duty-abolition-act-1999.md#DLM29375) Stamp Duty Abolition Act 1999 (1999 No 61). *See* [section 2](../1999/61-stamp-duty-abolition-act-1999.md#DLM29372) of that Act as to the application of this amendment.
+- Section 10: repealed, on 20 May 1999, by [section 6](../1999/61-stamp-duty-abolition-act-1999.md#DLM29376) of the Stamp Duty Abolition Act 1999 (1999 No 61).
 
 </details>
 
@@ -388,7 +207,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Parts 2, 3, 4, and 7 were repealed, as from 20 May 1999, by [section 5](../1999/61-stamp-duty-abolition-act-1999.md#DLM29375) Stamp Duty Abolition Act 1999 (1999 No 61). *See* [section 2](../1999/61-stamp-duty-abolition-act-1999.md#DLM29372) of that Act as to the application of this amendment.
+- Section 11: repealed, on 20 May 1999, by [section 6](../1999/61-stamp-duty-abolition-act-1999.md#DLM29376) of the Stamp Duty Abolition Act 1999 (1999 No 61).
 
 </details>
 
@@ -400,7 +219,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Parts 2, 3, 4, and 7 were repealed, as from 20 May 1999, by [section 5](../1999/61-stamp-duty-abolition-act-1999.md#DLM29375) Stamp Duty Abolition Act 1999 (1999 No 61). *See* [section 2](../1999/61-stamp-duty-abolition-act-1999.md#DLM29372) of that Act as to the application of this amendment.
+- Section 12: repealed, on 20 May 1999, by [section 6](../1999/61-stamp-duty-abolition-act-1999.md#DLM29376) of the Stamp Duty Abolition Act 1999 (1999 No 61).
 
 </details>
 
@@ -412,7 +231,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Parts 2, 3, 4, and 7 were repealed, as from 20 May 1999, by [section 5](../1999/61-stamp-duty-abolition-act-1999.md#DLM29375) Stamp Duty Abolition Act 1999 (1999 No 61). *See* [section 2](../1999/61-stamp-duty-abolition-act-1999.md#DLM29372) of that Act as to the application of this amendment.
+- Section 13: repealed, on 20 May 1999, by [section 6](../1999/61-stamp-duty-abolition-act-1999.md#DLM29376) of the Stamp Duty Abolition Act 1999 (1999 No 61).
 
 </details>
 
@@ -424,7 +243,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Parts 2, 3, 4, and 7 were repealed, as from 20 May 1999, by [section 5](../1999/61-stamp-duty-abolition-act-1999.md#DLM29375) Stamp Duty Abolition Act 1999 (1999 No 61). *See* [section 2](../1999/61-stamp-duty-abolition-act-1999.md#DLM29372) of that Act as to the application of this amendment.
+- Section 14: repealed, on 20 May 1999, by [section 6](../1999/61-stamp-duty-abolition-act-1999.md#DLM29376) of the Stamp Duty Abolition Act 1999 (1999 No 61).
 
 </details>
 
@@ -432,13 +251,19 @@ In this Act, unless the context otherwise requires,—
 
 ### Conveyance duty
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 20 May 1999, by [section 6](../1999/61-stamp-duty-abolition-act-1999.md#DLM29376) of the Stamp Duty Abolition Act 1999 (1999 No 61).
+
+</details>
+
 <a id="DLM400256"></a>
 
 #### 15 Conveyance duty
 
 <details><summary>Amendment history</summary>
 
-- Parts 2, 3, 4, and 7 were repealed, as from 20 May 1999, by [section 5](../1999/61-stamp-duty-abolition-act-1999.md#DLM29375) Stamp Duty Abolition Act 1999 (1999 No 61). *See* [section 2](../1999/61-stamp-duty-abolition-act-1999.md#DLM29372) of that Act as to the application of this amendment.
+- Section 15: repealed, on 20 May 1999, by [section 6](../1999/61-stamp-duty-abolition-act-1999.md#DLM29376) of the Stamp Duty Abolition Act 1999 (1999 No 61).
 
 </details>
 
@@ -450,7 +275,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Parts 2, 3, 4, and 7 were repealed, as from 20 May 1999, by [section 5](../1999/61-stamp-duty-abolition-act-1999.md#DLM29375) Stamp Duty Abolition Act 1999 (1999 No 61). *See* [section 2](../1999/61-stamp-duty-abolition-act-1999.md#DLM29372) of that Act as to the application of this amendment.
+- Section 16: repealed, on 20 May 1999, by [section 6](../1999/61-stamp-duty-abolition-act-1999.md#DLM29376) of the Stamp Duty Abolition Act 1999 (1999 No 61).
 
 </details>
 
@@ -462,7 +287,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Parts 2, 3, 4, and 7 were repealed, as from 20 May 1999, by [section 5](../1999/61-stamp-duty-abolition-act-1999.md#DLM29375) Stamp Duty Abolition Act 1999 (1999 No 61). *See* [section 2](../1999/61-stamp-duty-abolition-act-1999.md#DLM29372) of that Act as to the application of this amendment.
+- Section 17: repealed, on 20 May 1999, by [section 6](../1999/61-stamp-duty-abolition-act-1999.md#DLM29376) of the Stamp Duty Abolition Act 1999 (1999 No 61).
 
 </details>
 
@@ -474,7 +299,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Parts 2, 3, 4, and 7 were repealed, as from 20 May 1999, by [section 5](../1999/61-stamp-duty-abolition-act-1999.md#DLM29375) Stamp Duty Abolition Act 1999 (1999 No 61). *See* [section 2](../1999/61-stamp-duty-abolition-act-1999.md#DLM29372) of that Act as to the application of this amendment.
+- Section 18: repealed, on 20 May 1999, by [section 6](../1999/61-stamp-duty-abolition-act-1999.md#DLM29376) of the Stamp Duty Abolition Act 1999 (1999 No 61).
 
 </details>
 
@@ -486,7 +311,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Parts 2, 3, 4, and 7 were repealed, as from 20 May 1999, by [section 5](../1999/61-stamp-duty-abolition-act-1999.md#DLM29375) Stamp Duty Abolition Act 1999 (1999 No 61). *See* [section 2](../1999/61-stamp-duty-abolition-act-1999.md#DLM29372) of that Act as to the application of this amendment.
+- Section 19: repealed, on 20 May 1999, by [section 6](../1999/61-stamp-duty-abolition-act-1999.md#DLM29376) of the Stamp Duty Abolition Act 1999 (1999 No 61).
 
 </details>
 
@@ -498,7 +323,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Parts 2, 3, 4, and 7 were repealed, as from 20 May 1999, by [section 5](../1999/61-stamp-duty-abolition-act-1999.md#DLM29375) Stamp Duty Abolition Act 1999 (1999 No 61). *See* [section 2](../1999/61-stamp-duty-abolition-act-1999.md#DLM29372) of that Act as to the application of this amendment.
+- Section 20: repealed, on 20 May 1999, by [section 6](../1999/61-stamp-duty-abolition-act-1999.md#DLM29376) of the Stamp Duty Abolition Act 1999 (1999 No 61).
 
 </details>
 
@@ -510,7 +335,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Parts 2, 3, 4, and 7 were repealed, as from 20 May 1999, by [section 5](../1999/61-stamp-duty-abolition-act-1999.md#DLM29375) Stamp Duty Abolition Act 1999 (1999 No 61). *See* [section 2](../1999/61-stamp-duty-abolition-act-1999.md#DLM29372) of that Act as to the application of this amendment.
+- Section 21: repealed, on 20 May 1999, by [section 6](../1999/61-stamp-duty-abolition-act-1999.md#DLM29376) of the Stamp Duty Abolition Act 1999 (1999 No 61).
 
 </details>
 
@@ -522,7 +347,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Parts 2, 3, 4, and 7 were repealed, as from 20 May 1999, by [section 5](../1999/61-stamp-duty-abolition-act-1999.md#DLM29375) Stamp Duty Abolition Act 1999 (1999 No 61). *See* [section 2](../1999/61-stamp-duty-abolition-act-1999.md#DLM29372) of that Act as to the application of this amendment.
+- Section 22: repealed, on 20 May 1999, by [section 6](../1999/61-stamp-duty-abolition-act-1999.md#DLM29376) of the Stamp Duty Abolition Act 1999 (1999 No 61).
 
 </details>
 
@@ -534,7 +359,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 22A was inserted, as from 16 December 1977, by [section 2](../1977/97-stamp-and-cheque-duties-amendment-act-1977.md#DLM445269) Stamp and Cheque Duties Amendment Act 1977 (1977 No 97), and repealed, as from 10 July 1981, by [section 4(1)](../1981/7-stamp-and-cheque-duties-amendment-act-1981.md#DLM43591) Stamp and Cheque Duties Amendment Act 1981 (1981 No 7). *See* also [section 1(3)](../1981/7-stamp-and-cheque-duties-amendment-act-1981.md#DLM43586) of that Act.
+- Section 22A: repealed, on 10 July 1981, by [section 4(1)](../1981/7-stamp-and-cheque-duties-amendment-act-1981.md#DLM43591) of the Stamp and Cheque Duties Amendment Act 1981 (1981 No 7).
 
 </details>
 
@@ -546,7 +371,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Parts 2, 3, 4, and 7 were repealed, as from 20 May 1999, by [section 5](../1999/61-stamp-duty-abolition-act-1999.md#DLM29375) Stamp Duty Abolition Act 1999 (1999 No 61). *See* [section 2](../1999/61-stamp-duty-abolition-act-1999.md#DLM29372) of that Act as to the application of this amendment.
+- Section 22B: repealed, on 20 May 1999, by [section 6](../1999/61-stamp-duty-abolition-act-1999.md#DLM29376) of the Stamp Duty Abolition Act 1999 (1999 No 61).
 
 </details>
 
@@ -558,7 +383,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 22C was inserted, as from 16 December 1977, by [section 2](../1977/97-stamp-and-cheque-duties-amendment-act-1977.md#DLM445269) Stamp and Cheque Duties Amendment Act 1977 (1977 No 97), and repealed, as from 10 July 1981, by [section 4(1)](../1981/7-stamp-and-cheque-duties-amendment-act-1981.md#DLM43591) Stamp and Cheque Duties Amendment Act 1981 (1981 No 7). *See* also [section 1(3)](../1981/7-stamp-and-cheque-duties-amendment-act-1981.md#DLM43586) of that Act.
+- Section 22C: repealed, on 10 July 1981, by [section 4(1)](../1981/7-stamp-and-cheque-duties-amendment-act-1981.md#DLM43591) of the Stamp and Cheque Duties Amendment Act 1981 (1981 No 7).
 
 </details>
 
@@ -570,7 +395,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Parts 2, 3, 4, and 7 were repealed, as from 20 May 1999, by [section 5](../1999/61-stamp-duty-abolition-act-1999.md#DLM29375) Stamp Duty Abolition Act 1999 (1999 No 61). *See* [section 2](../1999/61-stamp-duty-abolition-act-1999.md#DLM29372) of that Act as to the application of this amendment.
+- Section 23: repealed, on 20 May 1999, by [section 6](../1999/61-stamp-duty-abolition-act-1999.md#DLM29376) of the Stamp Duty Abolition Act 1999 (1999 No 61).
 
 </details>
 
@@ -582,7 +407,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Parts 2, 3, 4, and 7 were repealed, as from 20 May 1999, by [section 5](../1999/61-stamp-duty-abolition-act-1999.md#DLM29375) Stamp Duty Abolition Act 1999 (1999 No 61). *See* [section 2](../1999/61-stamp-duty-abolition-act-1999.md#DLM29372) of that Act as to the application of this amendment.
+- Section 24: repealed, on 20 May 1999, by [section 6](../1999/61-stamp-duty-abolition-act-1999.md#DLM29376) of the Stamp Duty Abolition Act 1999 (1999 No 61).
 
 </details>
 
@@ -594,7 +419,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 24A was inserted, as from 10 July 1981, by [section 3(1)](../1981/7-stamp-and-cheque-duties-amendment-act-1981.md#DLM43589) Stamp and Cheque Duties Amendment Act 1981 (1981 No 7), and repealed, as from 17 March 1988, by [section 7(1)](../1988/16-stamp-and-cheque-duties-amendment-act-no-2-1988.md#DLM128778) Stamp and Cheque Duties Amendment Act (No 2) 1988 (1988 No 16).
+- Section 24A: repealed, on 17 March 1988, by [section 7(1)](../1988/16-stamp-and-cheque-duties-amendment-act-no-2-1988.md#DLM128778) of the Stamp and Cheque Duties Amendment Act (No 2) 1988 (1988 No 16).
 
 </details>
 
@@ -606,7 +431,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Parts 2, 3, 4, and 7 were repealed, as from 20 May 1999, by [section 5](../1999/61-stamp-duty-abolition-act-1999.md#DLM29375) Stamp Duty Abolition Act 1999 (1999 No 61). *See* [section 2](../1999/61-stamp-duty-abolition-act-1999.md#DLM29372) of that Act as to the application of this amendment.
+- Section 25: repealed, on 20 May 1999, by [section 6](../1999/61-stamp-duty-abolition-act-1999.md#DLM29376) of the Stamp Duty Abolition Act 1999 (1999 No 61).
 
 </details>
 
@@ -614,13 +439,19 @@ In this Act, unless the context otherwise requires,—
 
 ### Lease duty
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 20 May 1999, by [section 6](../1999/61-stamp-duty-abolition-act-1999.md#DLM29376) of the Stamp Duty Abolition Act 1999 (1999 No 61).
+
+</details>
+
 <a id="DLM400307"></a>
 
 #### 26 Lease duty
 
 <details><summary>Amendment history</summary>
 
-- Parts 2, 3, 4, and 7 were repealed, as from 20 May 1999, by [section 5](../1999/61-stamp-duty-abolition-act-1999.md#DLM29375) Stamp Duty Abolition Act 1999 (1999 No 61). *See* [section 2](../1999/61-stamp-duty-abolition-act-1999.md#DLM29372) of that Act as to the application of this amendment.
+- Section 26: repealed, on 20 May 1999, by [section 6](../1999/61-stamp-duty-abolition-act-1999.md#DLM29376) of the Stamp Duty Abolition Act 1999 (1999 No 61).
 
 </details>
 
@@ -632,7 +463,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Parts 2, 3, 4, and 7 were repealed, as from 20 May 1999, by [section 5](../1999/61-stamp-duty-abolition-act-1999.md#DLM29375) Stamp Duty Abolition Act 1999 (1999 No 61). *See* [section 2](../1999/61-stamp-duty-abolition-act-1999.md#DLM29372) of that Act as to the application of this amendment.
+- Section 27: repealed, on 20 May 1999, by [section 6](../1999/61-stamp-duty-abolition-act-1999.md#DLM29376) of the Stamp Duty Abolition Act 1999 (1999 No 61).
 
 </details>
 
@@ -644,7 +475,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 28 was repealed, as from 17 March 1988, by [section 7(1)](../1988/16-stamp-and-cheque-duties-amendment-act-no-2-1988.md#DLM128778) Stamp and Cheque Duties Amendment Act (No 2) 1988 (1988 No 16).
+- Section 28: repealed, on 17 March 1988, by [section 7(1)](../1988/16-stamp-and-cheque-duties-amendment-act-no-2-1988.md#DLM128778) of the Stamp and Cheque Duties Amendment Act (No 2) 1988 (1988 No 16).
 
 </details>
 
@@ -656,7 +487,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Parts 2, 3, 4, and 7 were repealed, as from 20 May 1999, by [section 5](../1999/61-stamp-duty-abolition-act-1999.md#DLM29375) Stamp Duty Abolition Act 1999 (1999 No 61). *See* [section 2](../1999/61-stamp-duty-abolition-act-1999.md#DLM29372) of that Act as to the application of this amendment.
+- Section 29: repealed, on 20 May 1999, by [section 6](../1999/61-stamp-duty-abolition-act-1999.md#DLM29376) of the Stamp Duty Abolition Act 1999 (1999 No 61).
 
 </details>
 
@@ -668,7 +499,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Parts 2, 3, 4, and 7 were repealed, as from 20 May 1999, by [section 5](../1999/61-stamp-duty-abolition-act-1999.md#DLM29375) Stamp Duty Abolition Act 1999 (1999 No 61). *See* [section 2](../1999/61-stamp-duty-abolition-act-1999.md#DLM29372) of that Act as to the application of this amendment.
+- Section 30: repealed, on 20 May 1999, by [section 6](../1999/61-stamp-duty-abolition-act-1999.md#DLM29376) of the Stamp Duty Abolition Act 1999 (1999 No 61).
 
 </details>
 
@@ -680,7 +511,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Parts 2, 3, 4, and 7 were repealed, as from 20 May 1999, by [section 5](../1999/61-stamp-duty-abolition-act-1999.md#DLM29375) Stamp Duty Abolition Act 1999 (1999 No 61). *See* [section 2](../1999/61-stamp-duty-abolition-act-1999.md#DLM29372) of that Act as to the application of this amendment.
+- Section 31: repealed, on 20 May 1999, by [section 6](../1999/61-stamp-duty-abolition-act-1999.md#DLM29376) of the Stamp Duty Abolition Act 1999 (1999 No 61).
 
 </details>
 
@@ -692,7 +523,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Parts 2, 3, 4, and 7 were repealed, as from 20 May 1999, by [section 5](../1999/61-stamp-duty-abolition-act-1999.md#DLM29375) Stamp Duty Abolition Act 1999 (1999 No 61). *See* [section 2](../1999/61-stamp-duty-abolition-act-1999.md#DLM29372) of that Act as to the application of this amendment.
+- Section 32: repealed, on 20 May 1999, by [section 6](../1999/61-stamp-duty-abolition-act-1999.md#DLM29376) of the Stamp Duty Abolition Act 1999 (1999 No 61).
 
 </details>
 
@@ -704,7 +535,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Parts 2, 3, 4, and 7 were repealed, as from 20 May 1999, by [section 5](../1999/61-stamp-duty-abolition-act-1999.md#DLM29375) Stamp Duty Abolition Act 1999 (1999 No 61). *See* [section 2](../1999/61-stamp-duty-abolition-act-1999.md#DLM29372) of that Act as to the application of this amendment.
+- Section 33: repealed, on 20 May 1999, by [section 6](../1999/61-stamp-duty-abolition-act-1999.md#DLM29376) of the Stamp Duty Abolition Act 1999 (1999 No 61).
 
 </details>
 
@@ -716,7 +547,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Parts 2, 3, 4, and 7 were repealed, as from 20 May 1999, by [section 5](../1999/61-stamp-duty-abolition-act-1999.md#DLM29375) Stamp Duty Abolition Act 1999 (1999 No 61). *See* [section 2](../1999/61-stamp-duty-abolition-act-1999.md#DLM29372) of that Act as to the application of this amendment.
+- Section 34: repealed, on 20 May 1999, by [section 6](../1999/61-stamp-duty-abolition-act-1999.md#DLM29376) of the Stamp Duty Abolition Act 1999 (1999 No 61).
 
 </details>
 
@@ -728,7 +559,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Parts 2, 3, 4, and 7 were repealed, as from 20 May 1999, by [section 5](../1999/61-stamp-duty-abolition-act-1999.md#DLM29375) Stamp Duty Abolition Act 1999 (1999 No 61). *See* [section 2](../1999/61-stamp-duty-abolition-act-1999.md#DLM29372) of that Act as to the application of this amendment.
+- Section 35: repealed, on 20 May 1999, by [section 6](../1999/61-stamp-duty-abolition-act-1999.md#DLM29376) of the Stamp Duty Abolition Act 1999 (1999 No 61).
 
 </details>
 
@@ -736,13 +567,19 @@ In this Act, unless the context otherwise requires,—
 
 ### Deed duty
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 17 March 1988, pursuant to [section 6(1)](../1988/16-stamp-and-cheque-duties-amendment-act-no-2-1988.md#DLM128777) of the Stamp and Cheque Duties Amendment Act (No 2) 1988 (1988 No 16).
+
+</details>
+
 <a id="DLM400332"></a>
 
 #### 36 Deed duty
 
 <details><summary>Amendment history</summary>
 
-- Sections 36 and 37 were repealed, as from 17 March 1988, by [section 6(1)](../1988/16-stamp-and-cheque-duties-amendment-act-no-2-1988.md#DLM128777) Stamp and Cheque Duties Amendment Act (No 2) 1988 (1988 No 16).
+- Section 36: repealed, on 17 March 1988, by [section 6(1)](../1988/16-stamp-and-cheque-duties-amendment-act-no-2-1988.md#DLM128777) of the Stamp and Cheque Duties Amendment Act (No 2) 1988 (1988 No 16).
 
 </details>
 
@@ -754,7 +591,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Sections 36 and 37 were repealed, as from 17 March 1988, by [section 6(1)](../1988/16-stamp-and-cheque-duties-amendment-act-no-2-1988.md#DLM128777) Stamp and Cheque Duties Amendment Act (No 2) 1988 (1988 No 16).
+- Section 37: repealed, on 17 March 1988, by [section 6(1)](../1988/16-stamp-and-cheque-duties-amendment-act-no-2-1988.md#DLM128777) of the Stamp and Cheque Duties Amendment Act (No 2) 1988 (1988 No 16).
 
 </details>
 
@@ -762,13 +599,19 @@ In this Act, unless the context otherwise requires,—
 
 ### Denoting duty
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 17 March 1988, pursuant to [section 6(2)](../1988/16-stamp-and-cheque-duties-amendment-act-no-2-1988.md#DLM128777) of the Stamp and Cheque Duties Amendment Act (No 2) 1988 (1988 No 16).
+
+</details>
+
 <a id="DLM400337"></a>
 
 #### 38 Denoting duty
 
 <details><summary>Amendment history</summary>
 
-- Sections 38 & 39 were repealed, as from 17 March 1988, by [section 6(2)](../1988/16-stamp-and-cheque-duties-amendment-act-no-2-1988.md#DLM128777) Stamp and Cheque Duties Amendment Act (No 2) 1988 (1988 No 16).
+- Section 38: repealed, on 17 March 1988, by [section 6(2)](../1988/16-stamp-and-cheque-duties-amendment-act-no-2-1988.md#DLM128777) of the Stamp and Cheque Duties Amendment Act (No 2) 1988 (1988 No 16).
 
 </details>
 
@@ -780,7 +623,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Sections 38 & 39 were repealed, as from 17 March 1988, by [section 6(2)](../1988/16-stamp-and-cheque-duties-amendment-act-no-2-1988.md#DLM128777) Stamp and Cheque Duties Amendment Act (No 2) 1988 (1988 No 16).
+- Section 39: repealed, on 17 March 1988, by [section 6(2)](../1988/16-stamp-and-cheque-duties-amendment-act-no-2-1988.md#DLM128777) of the Stamp and Cheque Duties Amendment Act (No 2) 1988 (1988 No 16).
 
 </details>
 
@@ -790,13 +633,19 @@ In this Act, unless the context otherwise requires,—
 
 ## Part 3 Valuation
 
+<details><summary>Amendment history</summary>
+
+- Part 3: repealed, on 20 May 1999, by [section 6](../1999/61-stamp-duty-abolition-act-1999.md#DLM29376) of the Stamp Duty Abolition Act 1999 (1999 No 61).
+
+</details>
+
 <a id="DLM400342"></a>
 
 #### 40 Value of property as at date instrument executed
 
 <details><summary>Amendment history</summary>
 
-- Parts 2, 3, 4, and 7 were repealed, as from 20 May 1999, by [section 5](../1999/61-stamp-duty-abolition-act-1999.md#DLM29375) Stamp Duty Abolition Act 1999 (1999 No 61). *See* [section 2](../1999/61-stamp-duty-abolition-act-1999.md#DLM29372) of that Act as to the application of this amendment.
+- Section 40: repealed, on 20 May 1999, by [section 6](../1999/61-stamp-duty-abolition-act-1999.md#DLM29376) of the Stamp Duty Abolition Act 1999 (1999 No 61).
 
 </details>
 
@@ -808,7 +657,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Parts 2, 3, 4, and 7 were repealed, as from 20 May 1999, by [section 5](../1999/61-stamp-duty-abolition-act-1999.md#DLM29375) Stamp Duty Abolition Act 1999 (1999 No 61). *See* [section 2](../1999/61-stamp-duty-abolition-act-1999.md#DLM29372) of that Act as to the application of this amendment.
+- Section 41: repealed, on 20 May 1999, by [section 6](../1999/61-stamp-duty-abolition-act-1999.md#DLM29376) of the Stamp Duty Abolition Act 1999 (1999 No 61).
 
 </details>
 
@@ -820,7 +669,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Parts 2, 3, 4, and 7 were repealed, as from 20 May 1999, by [section 5](../1999/61-stamp-duty-abolition-act-1999.md#DLM29375) Stamp Duty Abolition Act 1999 (1999 No 61). *See* [section 2](../1999/61-stamp-duty-abolition-act-1999.md#DLM29372) of that Act as to the application of this amendment.
+- Section 42: repealed, on 20 May 1999, by [section 6](../1999/61-stamp-duty-abolition-act-1999.md#DLM29376) of the Stamp Duty Abolition Act 1999 (1999 No 61).
 
 </details>
 
@@ -832,7 +681,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Parts 2, 3, 4, and 7 were repealed, as from 20 May 1999, by [section 5](../1999/61-stamp-duty-abolition-act-1999.md#DLM29375) Stamp Duty Abolition Act 1999 (1999 No 61). *See* [section 2](../1999/61-stamp-duty-abolition-act-1999.md#DLM29372) of that Act as to the application of this amendment.
+- Section 43: repealed, on 20 May 1999, by [section 6](../1999/61-stamp-duty-abolition-act-1999.md#DLM29376) of the Stamp Duty Abolition Act 1999 (1999 No 61).
 
 </details>
 
@@ -844,7 +693,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Parts 2, 3, 4, and 7 were repealed, as from 20 May 1999, by [section 5](../1999/61-stamp-duty-abolition-act-1999.md#DLM29375) Stamp Duty Abolition Act 1999 (1999 No 61). *See* [section 2](../1999/61-stamp-duty-abolition-act-1999.md#DLM29372) of that Act as to the application of this amendment.
+- Section 44: repealed, on 20 May 1999, by [section 6](../1999/61-stamp-duty-abolition-act-1999.md#DLM29376) of the Stamp Duty Abolition Act 1999 (1999 No 61).
 
 </details>
 
@@ -856,7 +705,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Parts 2, 3, 4, and 7 were repealed, as from 20 May 1999, by [section 5](../1999/61-stamp-duty-abolition-act-1999.md#DLM29375) Stamp Duty Abolition Act 1999 (1999 No 61). *See* [section 2](../1999/61-stamp-duty-abolition-act-1999.md#DLM29372) of that Act as to the application of this amendment.
+- Section 45: repealed, on 20 May 1999, by [section 6](../1999/61-stamp-duty-abolition-act-1999.md#DLM29376) of the Stamp Duty Abolition Act 1999 (1999 No 61).
 
 </details>
 
@@ -868,7 +717,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Parts 2, 3, 4, and 7 were repealed, as from 20 May 1999, by [section 5](../1999/61-stamp-duty-abolition-act-1999.md#DLM29375) Stamp Duty Abolition Act 1999 (1999 No 61). *See* [section 2](../1999/61-stamp-duty-abolition-act-1999.md#DLM29372) of that Act as to the application of this amendment.
+- Section 46: repealed, on 20 May 1999, by [section 6](../1999/61-stamp-duty-abolition-act-1999.md#DLM29376) of the Stamp Duty Abolition Act 1999 (1999 No 61).
 
 </details>
 
@@ -880,7 +729,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Parts 2, 3, 4, and 7 were repealed, as from 20 May 1999, by [section 5](../1999/61-stamp-duty-abolition-act-1999.md#DLM29375) Stamp Duty Abolition Act 1999 (1999 No 61). *See* [section 2](../1999/61-stamp-duty-abolition-act-1999.md#DLM29372) of that Act as to the application of this amendment.
+- Section 47: repealed, on 20 May 1999, by [section 6](../1999/61-stamp-duty-abolition-act-1999.md#DLM29376) of the Stamp Duty Abolition Act 1999 (1999 No 61).
 
 </details>
 
@@ -892,7 +741,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Parts 2, 3, 4, and 7 were repealed, as from 20 May 1999, by [section 5](../1999/61-stamp-duty-abolition-act-1999.md#DLM29375) Stamp Duty Abolition Act 1999 (1999 No 61). *See* [section 2](../1999/61-stamp-duty-abolition-act-1999.md#DLM29372) of that Act as to the application of this amendment.
+- Section 48: repealed, on 20 May 1999, by [section 6](../1999/61-stamp-duty-abolition-act-1999.md#DLM29376) of the Stamp Duty Abolition Act 1999 (1999 No 61).
 
 </details>
 
@@ -902,13 +751,19 @@ In this Act, unless the context otherwise requires,—
 
 ## Part 4 Assessment and collection of stamp duty
 
+<details><summary>Amendment history</summary>
+
+- Part 4: repealed, on 20 May 1999, by [section 6](../1999/61-stamp-duty-abolition-act-1999.md#DLM29376) of the Stamp Duty Abolition Act 1999 (1999 No 61).
+
+</details>
+
 <a id="DLM400375"></a>
 
 #### 49 Presentation for stamping
 
 <details><summary>Amendment history</summary>
 
-- Parts 2, 3, 4, and 7 were repealed, as from 20 May 1999, by [section 5](../1999/61-stamp-duty-abolition-act-1999.md#DLM29375) Stamp Duty Abolition Act 1999 (1999 No 61). *See* [section 2](../1999/61-stamp-duty-abolition-act-1999.md#DLM29372) of that Act as to the application of this amendment.
+- Section 49: repealed, on 20 May 1999, by [section 6](../1999/61-stamp-duty-abolition-act-1999.md#DLM29376) of the Stamp Duty Abolition Act 1999 (1999 No 61).
 
 </details>
 
@@ -920,7 +775,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Parts 2, 3, 4, and 7 were repealed, as from 20 May 1999, by [section 5](../1999/61-stamp-duty-abolition-act-1999.md#DLM29375) Stamp Duty Abolition Act 1999 (1999 No 61). *See* [section 2](../1999/61-stamp-duty-abolition-act-1999.md#DLM29372) of that Act as to the application of this amendment.
+- Section 50: repealed, on 20 May 1999, by [section 6](../1999/61-stamp-duty-abolition-act-1999.md#DLM29376) of the Stamp Duty Abolition Act 1999 (1999 No 61).
 
 </details>
 
@@ -932,7 +787,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 51 was repealed, as from 17 March 1988, by [section 7(1)](../1988/16-stamp-and-cheque-duties-amendment-act-no-2-1988.md#DLM128778) Stamp and Cheque Duties Amendment Act (No 2) 1988 (1988 No 16).
+- Section 51: repealed, on 17 March 1988, by [section 7(1)](../1988/16-stamp-and-cheque-duties-amendment-act-no-2-1988.md#DLM128778) of the Stamp and Cheque Duties Amendment Act (No 2) 1988 (1988 No 16).
 
 </details>
 
@@ -944,7 +799,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 51A was inserted, as from 16 December 1977, by [section 4(1)](../1977/97-stamp-and-cheque-duties-amendment-act-1977.md#DLM445271) Stamp and Cheque Duties Amendment Act 1977 (1977 No 97), and repealed, as from 17 March 1988, by [section 7(1)](../1988/16-stamp-and-cheque-duties-amendment-act-no-2-1988.md#DLM128778) Stamp and Cheque Duties Amendment Act (No 2) 1988 (1988 No 16).
+- Section 51A: repealed, on 17 March 1988, by [section 7(1)](../1988/16-stamp-and-cheque-duties-amendment-act-no-2-1988.md#DLM128778) of the Stamp and Cheque Duties Amendment Act (No 2) 1988 (1988 No 16).
 
 </details>
 
@@ -956,7 +811,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Parts 2, 3, 4, and 7 were repealed, as from 20 May 1999, by [section 5](../1999/61-stamp-duty-abolition-act-1999.md#DLM29375) Stamp Duty Abolition Act 1999 (1999 No 61). *See* [section 2](../1999/61-stamp-duty-abolition-act-1999.md#DLM29372) of that Act as to the application of this amendment.
+- Section 52: repealed, on 20 May 1999, by [section 6](../1999/61-stamp-duty-abolition-act-1999.md#DLM29376) of the Stamp Duty Abolition Act 1999 (1999 No 61).
 
 </details>
 
@@ -968,7 +823,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Parts 2, 3, 4, and 7 were repealed, as from 20 May 1999, by [section 5](../1999/61-stamp-duty-abolition-act-1999.md#DLM29375) Stamp Duty Abolition Act 1999 (1999 No 61). *See* [section 2](../1999/61-stamp-duty-abolition-act-1999.md#DLM29372) of that Act as to the application of this amendment.
+- Section 53: repealed, on 20 May 1999, by [section 6](../1999/61-stamp-duty-abolition-act-1999.md#DLM29376) of the Stamp Duty Abolition Act 1999 (1999 No 61).
 
 </details>
 
@@ -980,7 +835,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Parts 2, 3, 4, and 7 were repealed, as from 20 May 1999, by [section 5](../1999/61-stamp-duty-abolition-act-1999.md#DLM29375) Stamp Duty Abolition Act 1999 (1999 No 61). *See* [section 2](../1999/61-stamp-duty-abolition-act-1999.md#DLM29372) of that Act as to the application of this amendment.
+- Section 54: repealed, on 20 May 1999, by [section 6](../1999/61-stamp-duty-abolition-act-1999.md#DLM29376) of the Stamp Duty Abolition Act 1999 (1999 No 61).
 
 </details>
 
@@ -992,7 +847,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Parts 2, 3, 4, and 7 were repealed, as from 20 May 1999, by [section 5](../1999/61-stamp-duty-abolition-act-1999.md#DLM29375) Stamp Duty Abolition Act 1999 (1999 No 61). *See* [section 2](../1999/61-stamp-duty-abolition-act-1999.md#DLM29372) of that Act as to the application of this amendment.
+- Section 55: repealed, on 20 May 1999, by [section 6](../1999/61-stamp-duty-abolition-act-1999.md#DLM29376) of the Stamp Duty Abolition Act 1999 (1999 No 61).
 
 </details>
 
@@ -1004,7 +859,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Parts 2, 3, 4, and 7 were repealed, as from 20 May 1999, by [section 5](../1999/61-stamp-duty-abolition-act-1999.md#DLM29375) Stamp Duty Abolition Act 1999 (1999 No 61). *See* [section 2](../1999/61-stamp-duty-abolition-act-1999.md#DLM29372) of that Act as to the application of this amendment.
+- Section 56: repealed, on 20 May 1999, by [section 6](../1999/61-stamp-duty-abolition-act-1999.md#DLM29376) of the Stamp Duty Abolition Act 1999 (1999 No 61).
 
 </details>
 
@@ -1016,7 +871,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 57 was repealed by [section 7](../1996/60-stamp-and-cheque-duties-amendment-act-1996.md#DLM393261) Stamp and Cheque Duties Amendment Act 1996 (1996 No 60) with application, as from 1 April 1997, to tax obligations, liabilities, and rights that are to be performed under or arise in respect of: (a) Every instrument of conveyance executed; and (b) Every bill of exchange made, drawn, or prepaid under section 81 or section 82 or section 83 of the principal Act; and (c) Every liable transaction entered into. *See* [section 1(3)](../1996/60-stamp-and-cheque-duties-amendment-act-1996.md#DLM393251) of that Act as to the application of this amendment in relation to other provisions of this Act.
+- Section 57: repealed, on 26 July 1996, by [section 7](../1996/60-stamp-and-cheque-duties-amendment-act-1996.md#DLM393261) of the Stamp and Cheque Duties Amendment Act 1996 (1996 No 60).
 
 </details>
 
@@ -1028,7 +883,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Parts 2, 3, 4, and 7 were repealed, as from 20 May 1999, by [section 5](../1999/61-stamp-duty-abolition-act-1999.md#DLM29375) Stamp Duty Abolition Act 1999 (1999 No 61). *See* [section 2](../1999/61-stamp-duty-abolition-act-1999.md#DLM29372) of that Act as to the application of this amendment.
+- Section 58: repealed, on 20 May 1999, by [section 6](../1999/61-stamp-duty-abolition-act-1999.md#DLM29376) of the Stamp Duty Abolition Act 1999 (1999 No 61).
 
 </details>
 
@@ -1040,7 +895,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 59 was repealed by [section 9](../1996/60-stamp-and-cheque-duties-amendment-act-1996.md#DLM393264) Stamp and Cheque Duties Amendment Act 1996 (1996 No 60) with application, as from 1 April 1997, to tax obligations, liabilities, and rights that are to be performed under or arise in respect of: (a) Every instrument of conveyance executed; and (b) Every bill of exchange made, drawn, or prepaid under section 81 or section 82 or section 83 of the principal Act; and (c) Every liable transaction entered into. *See* [section 1(4)](../1996/60-stamp-and-cheque-duties-amendment-act-1996.md#DLM393251) of that Act as to the application of this amendment in relation to other provisions of this Act.
+- Section 59: repealed, on 26 July 1996, by [section 9](../1996/60-stamp-and-cheque-duties-amendment-act-1996.md#DLM393264) of the Stamp and Cheque Duties Amendment Act 1996 (1996 No 60).
 
 </details>
 
@@ -1052,7 +907,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 60 was repealed by [section 10](../1996/60-stamp-and-cheque-duties-amendment-act-1996.md#DLM393265) Stamp and Cheque Duties Amendment Act 1996 (1996 No 60) with application, as from 1 April 1997, to tax obligations, liabilities, and rights that are to be performed under or arise in respect of: (a) Every instrument of conveyance executed; and (b) Every bill of exchange made, drawn, or prepaid under section 81 or section 82 or section 83 of the principal Act; and (c) Every liable transaction entered into. *See* [section 1(4)](../1996/60-stamp-and-cheque-duties-amendment-act-1996.md#DLM393251) of that Act as to the application of this amendment in relation to other provisions of this Act.
+- Section 60: repealed on 26 July 1996, by [section 10](../1996/60-stamp-and-cheque-duties-amendment-act-1996.md#DLM393265) of the Stamp and Cheque Duties Amendment Act 1996 (1996 No 60).
 
 </details>
 
@@ -1064,7 +919,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Parts 2, 3, 4, and 7 were repealed, as from 20 May 1999, by [section 5](../1999/61-stamp-duty-abolition-act-1999.md#DLM29375) Stamp Duty Abolition Act 1999 (1999 No 61). *See* [section 2](../1999/61-stamp-duty-abolition-act-1999.md#DLM29372) of that Act as to the application of this amendment.
+- Section 61: repealed, on 20 May 1999, by [section 6](../1999/61-stamp-duty-abolition-act-1999.md#DLM29376) of the Stamp Duty Abolition Act 1999 (1999 No 61).
 
 </details>
 
@@ -1076,7 +931,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Parts 2, 3, 4, and 7 were repealed, as from 20 May 1999, by [section 5](../1999/61-stamp-duty-abolition-act-1999.md#DLM29375) Stamp Duty Abolition Act 1999 (1999 No 61). *See* [section 2](../1999/61-stamp-duty-abolition-act-1999.md#DLM29372) of that Act as to the application of this amendment.
+- Section 62: repealed, on 20 May 1999, by [section 6](../1999/61-stamp-duty-abolition-act-1999.md#DLM29376) of the Stamp Duty Abolition Act 1999 (1999 No 61).
 
 </details>
 
@@ -1088,7 +943,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Parts 2, 3, 4, and 7 were repealed, as from 20 May 1999, by [section 5](../1999/61-stamp-duty-abolition-act-1999.md#DLM29375) Stamp Duty Abolition Act 1999 (1999 No 61). *See* [section 2](../1999/61-stamp-duty-abolition-act-1999.md#DLM29372) of that Act as to the application of this amendment.
+- Section 63: repealed, on 20 May 1999, by [section 6](../1999/61-stamp-duty-abolition-act-1999.md#DLM29376) of the Stamp Duty Abolition Act 1999 (1999 No 61).
 
 </details>
 
@@ -1100,7 +955,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Parts 2, 3, 4, and 7 were repealed, as from 20 May 1999, by [section 5](../1999/61-stamp-duty-abolition-act-1999.md#DLM29375) Stamp Duty Abolition Act 1999 (1999 No 61). *See* [section 2](../1999/61-stamp-duty-abolition-act-1999.md#DLM29372) of that Act as to the application of this amendment.
+- Section 64: repealed, on 20 May 1999, by [section 6](../1999/61-stamp-duty-abolition-act-1999.md#DLM29376) of the Stamp Duty Abolition Act 1999 (1999 No 61).
 
 </details>
 
@@ -1112,7 +967,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Parts 2, 3, 4, and 7 were repealed, as from 20 May 1999, by [section 5](../1999/61-stamp-duty-abolition-act-1999.md#DLM29375) Stamp Duty Abolition Act 1999 (1999 No 61). *See* [section 2](../1999/61-stamp-duty-abolition-act-1999.md#DLM29372) of that Act as to the application of this amendment.
+- Section 65: repealed, on 20 May 1999, by [section 6](../1999/61-stamp-duty-abolition-act-1999.md#DLM29376) of the Stamp Duty Abolition Act 1999 (1999 No 61).
 
 </details>
 
@@ -1124,7 +979,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Parts 2, 3, 4, and 7 were repealed, as from 20 May 1999, by [section 5](../1999/61-stamp-duty-abolition-act-1999.md#DLM29375) Stamp Duty Abolition Act 1999 (1999 No 61). *See* [section 2](../1999/61-stamp-duty-abolition-act-1999.md#DLM29372) of that Act as to the application of this amendment.
+- Section 66: repealed, on 20 May 1999, by [section 6](../1999/61-stamp-duty-abolition-act-1999.md#DLM29376) of the Stamp Duty Abolition Act 1999 (1999 No 61).
 
 </details>
 
@@ -1136,7 +991,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Parts 2, 3, 4, and 7 were repealed, as from 20 May 1999, by [section 5](../1999/61-stamp-duty-abolition-act-1999.md#DLM29375) Stamp Duty Abolition Act 1999 (1999 No 61). *See* [section 2](../1999/61-stamp-duty-abolition-act-1999.md#DLM29372) of that Act as to the application of this amendment.
+- Section 67: repealed, on 20 May 1999, by [section 6](../1999/61-stamp-duty-abolition-act-1999.md#DLM29376) of the Stamp Duty Abolition Act 1999 (1999 No 61).
 
 </details>
 
@@ -1148,7 +1003,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Parts 2, 3, 4, and 7 were repealed, as from 20 May 1999, by [section 5](../1999/61-stamp-duty-abolition-act-1999.md#DLM29375) Stamp Duty Abolition Act 1999 (1999 No 61). *See* [section 2](../1999/61-stamp-duty-abolition-act-1999.md#DLM29372) of that Act as to the application of this amendment.
+- Section 68: repealed, on 20 May 1999, by [section 6](../1999/61-stamp-duty-abolition-act-1999.md#DLM29376) of the Stamp Duty Abolition Act 1999 (1999 No 61).
 
 </details>
 
@@ -1160,7 +1015,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Parts 2, 3, 4, and 7 were repealed, as from 20 May 1999, by [section 5](../1999/61-stamp-duty-abolition-act-1999.md#DLM29375) Stamp Duty Abolition Act 1999 (1999 No 61). *See* [section 2](../1999/61-stamp-duty-abolition-act-1999.md#DLM29372) of that Act as to the application of this amendment.
+- Section 69: repealed, on 20 May 1999, by [section 6](../1999/61-stamp-duty-abolition-act-1999.md#DLM29376) of the Stamp Duty Abolition Act 1999 (1999 No 61).
 
 </details>
 
@@ -1172,7 +1027,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Parts 2, 3, 4, and 7 were repealed, as from 20 May 1999, by [section 5](../1999/61-stamp-duty-abolition-act-1999.md#DLM29375) Stamp Duty Abolition Act 1999 (1999 No 61). *See* [section 2](../1999/61-stamp-duty-abolition-act-1999.md#DLM29372) of that Act as to the application of this amendment.
+- Section 70: repealed, on 20 May 1999, by [section 6](../1999/61-stamp-duty-abolition-act-1999.md#DLM29376) of the Stamp Duty Abolition Act 1999 (1999 No 61).
 
 </details>
 
@@ -1180,11 +1035,11 @@ In this Act, unless the context otherwise requires,—
 
 <a id="DLM400638"></a>
 
-#### 71 Refunds payable out of Consolidated Account
+#### 71 Refunds payable out of Crown Bank Account
 
 <details><summary>Amendment history</summary>
 
-- Parts 2, 3, 4, and 7 were repealed, as from 20 May 1999, by [section 5](../1999/61-stamp-duty-abolition-act-1999.md#DLM29375) Stamp Duty Abolition Act 1999 (1999 No 61). *See* [section 2](../1999/61-stamp-duty-abolition-act-1999.md#DLM29372) of that Act as to the application of this amendment.
+- Section 71: repealed, on 20 May 1999, by [section 6](../1999/61-stamp-duty-abolition-act-1999.md#DLM29376) of the Stamp Duty Abolition Act 1999 (1999 No 61).
 
 </details>
 
@@ -1196,7 +1051,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Parts 2, 3, 4, and 7 were repealed, as from 20 May 1999, by [section 5](../1999/61-stamp-duty-abolition-act-1999.md#DLM29375) Stamp Duty Abolition Act 1999 (1999 No 61). *See* [section 2](../1999/61-stamp-duty-abolition-act-1999.md#DLM29372) of that Act as to the application of this amendment.
+- Section 71A: repealed, on 20 May 1999, by [section 6](../1999/61-stamp-duty-abolition-act-1999.md#DLM29376) of the Stamp Duty Abolition Act 1999 (1999 No 61).
 
 </details>
 
@@ -1208,7 +1063,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Part 5 (comprising sections 72 to 75) was repealed, as from 1 October 1996, by [section 14(1)](../1996/60-stamp-and-cheque-duties-amendment-act-1996.md#DLM393270) Stamp and Cheque Duties Amendment Act 1996 (1996 No 60). *See* [section 14(2) and (3)](../1996/60-stamp-and-cheque-duties-amendment-act-1996.md#DLM393270) of that Act as to the transitional provisions. See [section 1(4)](../1996/60-stamp-and-cheque-duties-amendment-act-1996.md#DLM393251) of that Act as to the application of this amendment in relation to other provisions of this Act.
+- Part 5: repealed, on 1 October 1996, by [section 14(1)](../1996/60-stamp-and-cheque-duties-amendment-act-1996.md#DLM393270) of the Stamp and Cheque Duties Amendment Act 1996 (1996 No 60).
 
 </details>
 
@@ -1218,7 +1073,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Part 5 (comprising sections 72 to 75) was repealed, as from 1 October 1996, by [section 14(1)](../1996/60-stamp-and-cheque-duties-amendment-act-1996.md#DLM393270) Stamp and Cheque Duties Amendment Act 1996 (1996 No 60). *See* [section 14(2) and (3)](../1996/60-stamp-and-cheque-duties-amendment-act-1996.md#DLM393270) of that Act as to the transitional provisions. See [section 1(4)](../1996/60-stamp-and-cheque-duties-amendment-act-1996.md#DLM393251) of that Act as to the application of this amendment in relation to other provisions of this Act.
+- Section 72: repealed, on 1 October 1996, by [section 14(1)](../1996/60-stamp-and-cheque-duties-amendment-act-1996.md#DLM393270) of the Stamp and Cheque Duties Amendment Act 1996 (1996 No 60).
 
 </details>
 
@@ -1226,11 +1081,11 @@ In this Act, unless the context otherwise requires,—
 
 <a id="DLM400652"></a>
 
-#### 73 Objections against exercise of Commissioner's discretion
+#### 73 Commissioner may alter assessment, or objection may be submitted to Taxation Review Authority
 
 <details><summary>Amendment history</summary>
 
-- Part 5 (comprising sections 72 to 75) was repealed, as from 1 October 1996, by [section 14(1)](../1996/60-stamp-and-cheque-duties-amendment-act-1996.md#DLM393270) Stamp and Cheque Duties Amendment Act 1996 (1996 No 60). *See* [section 14(2) and (3)](../1996/60-stamp-and-cheque-duties-amendment-act-1996.md#DLM393270) of that Act as to the transitional provisions. See [section 1(4)](../1996/60-stamp-and-cheque-duties-amendment-act-1996.md#DLM393251) of that Act as to the application of this amendment in relation to other provisions of this Act.
+- Section 73: repealed, on 1 October 1996, by [section 14(1)](../1996/60-stamp-and-cheque-duties-amendment-act-1996.md#DLM393270) of the Stamp and Cheque Duties Amendment Act 1996 (1996 No 60).
 
 </details>
 
@@ -1238,11 +1093,11 @@ In this Act, unless the context otherwise requires,—
 
 <a id="DLM400658"></a>
 
-#### 74 Stating case for High Court
+#### 74 When objection may be referred in first instance to High Court
 
 <details><summary>Amendment history</summary>
 
-- Part 5 (comprising sections 72 to 75) was repealed, as from 1 October 1996, by [section 14(1)](../1996/60-stamp-and-cheque-duties-amendment-act-1996.md#DLM393270) Stamp and Cheque Duties Amendment Act 1996 (1996 No 60). *See* [section 14(2) and (3)](../1996/60-stamp-and-cheque-duties-amendment-act-1996.md#DLM393270) of that Act as to the transitional provisions. See [section 1(4)](../1996/60-stamp-and-cheque-duties-amendment-act-1996.md#DLM393251) of that Act as to the application of this amendment in relation to other provisions of this Act.
+- Section 74: repealed, on 1 October 1996, by [section 14(1)](../1996/60-stamp-and-cheque-duties-amendment-act-1996.md#DLM393270) of the Stamp and Cheque Duties Amendment Act 1996 (1996 No 60).
 
 </details>
 
@@ -1254,7 +1109,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Part 5 (comprising sections 72 to 75) was repealed, as from 1 October 1996, by [section 14(1)](../1996/60-stamp-and-cheque-duties-amendment-act-1996.md#DLM393270) Stamp and Cheque Duties Amendment Act 1996 (1996 No 60). *See* [section 14(2) and (3)](../1996/60-stamp-and-cheque-duties-amendment-act-1996.md#DLM393270) of that Act as to the transitional provisions. See [section 1(4)](../1996/60-stamp-and-cheque-duties-amendment-act-1996.md#DLM393251) of that Act as to the application of this amendment in relation to other provisions of this Act.
+- Section 74A: repealed, on 1 October 1996, by [section 14(1)](../1996/60-stamp-and-cheque-duties-amendment-act-1996.md#DLM393270) of the Stamp and Cheque Duties Amendment Act 1996 (1996 No 60).
 
 </details>
 
@@ -1266,7 +1121,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Part 5 (comprising sections 72 to 75) was repealed, as from 1 October 1996, by [section 14(1)](../1996/60-stamp-and-cheque-duties-amendment-act-1996.md#DLM393270) Stamp and Cheque Duties Amendment Act 1996 (1996 No 60). *See* [section 14(2) and (3)](../1996/60-stamp-and-cheque-duties-amendment-act-1996.md#DLM393270) of that Act as to the transitional provisions. See [section 1(4)](../1996/60-stamp-and-cheque-duties-amendment-act-1996.md#DLM393251) of that Act as to the application of this amendment in relation to other provisions of this Act.
+- Section 75: repealed, on 1 October 1996, by [section 14(1)](../1996/60-stamp-and-cheque-duties-amendment-act-1996.md#DLM393270) of the Stamp and Cheque Duties Amendment Act 1996 (1996 No 60).
 
 </details>
 
@@ -1310,7 +1165,7 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 78 was substituted, as from 4 July 1980, by [section 2](../1980/3-stamp-and-cheque-duties-amendment-act-1980.md#DLM35686) Stamp and Cheque Duties Amendment Act 1980 (1980 No 3).
+- Section 78: replaced, on 4 July 1980, by [section 2](../1980/3-stamp-and-cheque-duties-amendment-act-1980.md#DLM35686) of the Stamp and Cheque Duties Amendment Act 1980 (1980 No 3).
 
 </details>
 
@@ -1340,14 +1195,13 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(b) was repealed, as from 19 December 1989, by section 5 Stamp and Cheque Duties Amendment Act 1989 (1989 No 154).
-- Subsection (1)(ba) was inserted, as from 9 December 1976, by section 3 Stamp and Cheque Duties Amendment Act 1976 (1976 No 120).
-- Subsection (1)(e) was repealed, as from 1 July 2003, by [section 266](../2002/84-local-government-act-2002.md#DLM174092) Local Government Act 2002 (2002 No 84). *See* [sections 273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
-- Subsection (1)(f) was amended, as from 1 October 1987, by section 5 Stamp and Cheque Duties Amendment Act 1988 (1988 No 8) by substituting the words “the Patriotic and Canteen Funds Board” for the words “the New Zealand Patriotic Fund Board, the Canteen Fund Board”.
-- Subsection (1)(f) was amended, as from 17 May 2005, by [section 23](../2005/65-patriotic-and-canteen-funds-amendment-act-2005.md#DLM348935) Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65) by omitting the words “the Patriotic and Canteen Funds Board,”.
-- Subsection (1)(g) was substituted, as from 1 April 1983, by section 6(1) Stamp and Cheque Duties Amendment Act 1983 (1983 No 39).
-- Subsection 1(i) was repealed, as from 1 April 1987, by section 11(1) State-Owned Enterprises Amendment Act 1987 (1987 No 117).
-- Subsection (2) was substituted, as from 21 September 1972, by section 7 Stamp and Cheque Duties Amendment Act 1972 (1972 No 6).
+- Section 79(1)(b): repealed, on 19 December 1989, by section 5 of the Stamp and Cheque Duties Amendment Act 1989 (1989 No 154).
+- Section 79(1)(ba): inserted, on 9 December 1976, by section 3 of the Stamp and Cheque Duties Amendment Act 1976 (1976 No 120).
+- Section 79(1)(e): repealed, on 1 July 2003, by [section 266](../2002/84-local-government-act-2002.md#DLM174092) of the Local Government Act 2002 (2002 No 84).
+- Section 79(1)(f): amended, on 17 May 2005, by [section 23](../2005/65-patriotic-and-canteen-funds-amendment-act-2005.md#DLM348935) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
+- Section 79(1)(g): replaced, on 1 April 1983, by section 6(1) of the Stamp and Cheque Duties Amendment Act 1983 (1983 No 39).
+- Section 79(1)(i): repealed, on 1 April 1987, by section 11(1) of the State-Owned Enterprises Amendment Act 1987 (1987 No 117).
+- Section 79(2): replaced, on 21 September 1972, by section 7 of the Stamp and Cheque Duties Amendment Act 1972 (1972 No 6).
 
 </details>
 
@@ -1361,7 +1215,7 @@ In this Part, unless the context otherwise requires,—
 - (b) Tower Corporation:
 - (c) State Insurance Limited:
 - (d) Housing New Zealand Corporation:
-- (e) the Accident Compensation Corporation:
+- (e) the Accident Compensation Corporation.
 - (f) *\[Repealed\]*
 - (g) *\[Repealed\]*
 
@@ -1377,15 +1231,13 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(a) was amended, as from 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act (2001 No 100) by substituting the words “Public Trust” for the words “The Public Trustee”. *See* [clause 2](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109325) Public Trust Act Commencement Order 2002 (SR 2002/11).
-- In subsection (1)(b) the reference to the “Tower Corporation” was substituted for a reference to the “Government Life Insurance Corporation” pursuant to section 31(5) Tower Corporation Act 1990 (1990 No 2 (P)). The reference to “The Government Life Insurance Corporation” had earlier been substituted for a reference to “The Government Insurance Commissioner” by section 34(3) Government Life Insurance Corporation Act 1987 (1987 No 70).
-- In subsection (1)(c) the reference to the “State Insurance Limited” was substituted for a reference to the “State Insurance General Manager” pursuant to [section 7(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/36-state-insurance-act-1990.md) State Insurance Act 1990 (1990 No 36).
-- Subsection (1)(d) was substituted, as from 14 October 1974, by [section 50(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) Housing Corporation Act 1974 (1974 No 19).
-- Subsection (1)(d) was amended, as from 1 July 2001, by [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37) by substituting the words “Housing New Zealand Corporation” for the words “The Housing Corporation of New Zealand”.
-- Subsection (1)(e) was inserted by section 42(3) Accident Compensation Act 1972. The reference to the “Accident Rehabilitation and Compensation Insurance Corporation” was substituted for a reference to the “Accident Compensation Corporation” (as substituted for a reference to the “Accident Compensation Commission” by section 122(8) Accident Compensation Act 1982 (1982 No 181)) pursuant to section 161 Accident Rehabilitation and Compensation Insurance Act 1992 (1992 No 13).
-- Subsection (1)(e) was substituted, as from 1 July 1999, by section 415(1) Accident Insurance Act 1998 (1998 No 114).
-- Subsection (1)(f) was inserted, as from 1 April 1974, by section 50 Rural Banking and Finance Corporation Act 1974 (1974 No 3), and repealed, as from 31 October 1989, by [section 21(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/81-rural-banking-and-finance-corporation-of-new-zealand-act-1989.md) Rural Banking and Finance Corporation Act 1989 (1989 No 81).
-- Subsection (1)(g) was inserted by section 31(2) New Zealand Superannuation Act 1974 (1974 No 41), and repealed, as from 6 August 1976, by section 11(3) Superannuation Schemes Act 1976 (1976 No 3).
+- Section 80(1)(a): amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
+- Section 80(1)(b): amended, on 20 August 1990, pursuant to section 31(5) of the Tower Corporation Act 1990 (1990 No 2 (P)).
+- Section 80(1)(c): amended, on 22 June 1990, pursuant to [section 7(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/36-state-insurance-act-1990.md) of the State Insurance Act 1990 (1990 No 36).
+- Section 80(1)(d): amended, on 1 July 2001, by [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 80(1)(e): replaced, on 1 July 1999, by section 415(1) of the Accident Insurance Act 1998 (1998 No 114).
+- Section 80(1)(f): repealed, on 31 October 1989, by [section 21(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/81-rural-banking-and-finance-corporation-of-new-zealand-act-1989.md) of the Rural Banking and Finance Corporation of New Zealand Act 1989 (1989 No 81).
+- Section 80(1)(g): repealed, on 6 August 1976, by section 11(3) of the Superannuation Schemes Act 1976 (1976 No 3).
 
 </details>
 
@@ -1401,13 +1253,13 @@ In this Part, unless the context otherwise requires,—
 
 (4) Every statement sent to the Commissioner under subsection (3) shall be verified by the signature of the General Manager, the Accountant, or any other senior administrative officer of the head office of the bank in New Zealand, and shall be accompanied by the amount of cheque duty payable for the quarter to which the statement relates, less the amount of duty that has been paid for prepaid forms that have been destroyed by the bank during the quarter and particulars of which are contained in the statement.
 
-(5) The Commissioner may, by giving 3 months' notice in writing forwarded by registered post to the General Manager for New Zealand of any bank licensed under this section, cancel the licence granted to that bank, and on the expiry of the 3 months which shall commence from the date on which the notice was posted, the licence held by that bank shall be cancelled and cease to have any force or effect.
+(5) The Commissioner may, by giving 3 months notice in writing forwarded by registered post to the General Manager for New Zealand of any bank licensed under this section, cancel the licence granted to that bank, and on the expiry of the 3 months which shall commence from the date on which the notice was posted, the licence held by that bank shall be cancelled and cease to have any force or effect.
 
 (6) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
-- Subsection (6) was repealed by [section 15](../1996/60-stamp-and-cheque-duties-amendment-act-1996.md#DLM393271) Stamp and Cheque Duties Amendment Act 1996 (1996 No 60) with application, as from 1 April 1997, to tax obligations, liabilities, and rights that are to be performed under or arise in respect of: (a) Every instrument of conveyance executed; and (b) Every bill of exchange made, drawn, or prepaid under section 81 or section 82 or section 83 of the principal Act; and (c) Every liable transaction entered into. *See* [section 1(4)](../1996/60-stamp-and-cheque-duties-amendment-act-1996.md#DLM393251) of that Act as to the application of this amendment in relation to other provisions of this Act.
+- Section 81(6): repealed, on 26 July 1996, by [section 15](../1996/60-stamp-and-cheque-duties-amendment-act-1996.md#DLM393271) of the Stamp and Cheque Duties Amendment Act 1996 (1996 No 60).
 
 </details>
 
@@ -1429,7 +1281,7 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Subsection (6) was repealed by [section 16](../1996/60-stamp-and-cheque-duties-amendment-act-1996.md#DLM393272) Stamp and Cheque Duties Amendment Act 1996 (1996 No 60) with application, as from 1 April 1997, to tax obligations, liabilities, and rights that are to be performed under or arise in respect of: (a) Every instrument of conveyance executed; and (b) Every bill of exchange made, drawn, or prepaid under section 81 or section 82 or section 83 of the principal Act; and (c) Every liable transaction entered into. *See* [section 1(4)](../1996/60-stamp-and-cheque-duties-amendment-act-1996.md#DLM393251) of that Act as to the application of this amendment in relation to other provisions of this Act.
+- Section 82(6): repealed, on 26 July 1996, by [section 16](../1996/60-stamp-and-cheque-duties-amendment-act-1996.md#DLM393272) of the Stamp and Cheque Duties Amendment Act 1996 (1996 No 60).
 
 </details>
 
@@ -1447,7 +1299,7 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Subsection (4) was repealed by [section 17](../1996/60-stamp-and-cheque-duties-amendment-act-1996.md#DLM393273) Stamp and Cheque Duties Amendment Act 1996 (1996 No 60) with application, as from 1 April 1997, to tax obligations, liabilities, and rights that are to be performed under or arise in respect of: (a) Every instrument of conveyance executed; and (b) Every bill of exchange made, drawn, or prepaid under section 81 or section 82 or section 83 of the principal Act; and (c) Every liable transaction entered into. *See* [section 1(4)](../1996/60-stamp-and-cheque-duties-amendment-act-1996.md#DLM393251) of that Act as to the application of this amendment in relation to other provisions of this Act.
+- Section 83(4): repealed, on 26 July 1996, by [section 17](../1996/60-stamp-and-cheque-duties-amendment-act-1996.md#DLM393273) of the Stamp and Cheque Duties Amendment Act 1996 (1996 No 60).
 
 </details>
 
@@ -1473,7 +1325,7 @@ In this Part, unless the context otherwise requires,—
 
 (5) A bill of exchange which comes into the hands of any person before it has been duly stamped shall be duly stamped by that person before he presents it for payment, or endorses, or transfers, or otherwise negotiates it, or accepts it, or pays it; but no person shall thereby be relieved from liability for any offence committed by him against any provision of this Act in respect of that bill:
 
-Provided that a bill of exchange which is drawn or made in New Zealand and bears on its face a printed inscription indicating that the bill is exempt from cheque duty or that cheque duty has been paid shall be deemed to be duly stamped for the purposes of this subsection unless the person into whose hands the bill comes has reason to believe that the bill is not exempt from cheque duty, or that the cheque duty purporting to have been paid has not been paid.
+provided that a bill of exchange which is drawn or made in New Zealand and bears on its face a printed inscription indicating that the bill is exempt from cheque duty or that cheque duty has been paid shall be deemed to be duly stamped for the purposes of this subsection unless the person into whose hands the bill comes has reason to believe that the bill is not exempt from cheque duty, or that the cheque duty purporting to have been paid has not been paid.
 
 (6) If a bill of exchange, to which the appropriate postage stamp is affixed, is held in good faith by a holder without notice of the stamp having been affixed otherwise than in accordance with this section, the bill of exchange shall, so far as it relates to the holder, be deemed to be duly stamped.
 
@@ -1487,10 +1339,9 @@ Provided that a bill of exchange which is drawn or made in New Zealand and bears
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was substituted, as from 1 April 1998, by [section 62(1)](../1998/2-postal-services-act-1998.md#DLM423785) Postal Services Act 1998 (1998 No 2). *See* [clause 2](../../../secondary-legislation/pco-drafted/1998/49-postal-services-act-commencement-order-1998.md#DLM245759) Postal Services Act Commencement Order 1998 (SR 1998/49).
-- Subsection (6) was amended, as from 1 April 1998, by [section 62(1)](../1998/2-postal-services-act-1998.md#DLM423785) Postal Services Act 1998 (1998 No 2) by substituting the word “postage” for the word “adhesive”. *See* [clause 2](../../../secondary-legislation/pco-drafted/1998/49-postal-services-act-commencement-order-1998.md#DLM245759) Postal Services Act Commencement Order 1998 (SR 1998/49).
-- Subsection (9) was amended, as from 1 January 1978, by [section 5](../1977/97-stamp-and-cheque-duties-amendment-act-1977.md#DLM445273) Stamp and Cheque Duties Amendment Act 1977 (1977 No 97) by substituting the expression “$500” for the expression “$200”.
-- Subsection (9) was repealed by [section 18](../1996/60-stamp-and-cheque-duties-amendment-act-1996.md#DLM393274) Stamp and Cheque Duties Amendment Act 1996 (1996 No 60) with application, as from 1 April 1997, to tax obligations, liabilities, and rights that are to be performed under or arise in respect of: (a) Every instrument of conveyance executed; and (b) Every bill of exchange made, drawn, or prepaid under section 81 or section 82 or section 83 of the principal Act; and (c) Every liable transaction entered into. *See* [section 1(4)](../1996/60-stamp-and-cheque-duties-amendment-act-1996.md#DLM393251) of that Act as to the application of this amendment in relation to other provisions of this Act.
+- Section 84(2): replaced, on 1 April 1998, by [section 62(1)](../1998/2-postal-services-act-1998.md#DLM423785) of the Postal Services Act 1998 (1998 No 2).
+- Section 84(6): amended, on 1 April 1998, by [section 62(1)](../1998/2-postal-services-act-1998.md#DLM423785) of the Postal Services Act 1998 (1998 No 2).
+- Section 84(9): repealed, on 26 July 1996, by [section 18](../1996/60-stamp-and-cheque-duties-amendment-act-1996.md#DLM393274) of the Stamp and Cheque Duties Amendment Act 1996 (1996 No 60).
 
 </details>
 
@@ -1512,19 +1363,20 @@ he may, on application made in writing within 8 years after the date of payment 
 
 <details><summary>Amendment history</summary>
 
-- Section 85 was amended, by [section 82](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM433077) Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101), by renumbering the existing provision as subsection (1) and inserting subsection (2), with application to refunds of cheque duty arising on and after 1 April 2000.
+- Section 85(2): inserted, on 7 October 1998 (applying to refunds of cheque duty arising on and after 1 April 2000), by [section 82(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM433077) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 
 </details>
 
 <a id="DLM400815"></a>
 
-#### 86 Refunds payable out of Consolidated Account
+#### 86 Refunds payable out of Crown Bank Account
 
-All money payable by way of refunding any cheque duty shall be paid out of the Crown Bank Account without further appropriation than this section.
+All money payable by way of refunding any cheque duty shall be paid out of a Crown Bank Account without further appropriation than this section.
 
 <details><summary>Amendment history</summary>
 
-- In section 86 the reference to the “Consolidated Account” was substituted for a reference to the “Consolidated Revenue Account” pursuant to section 114(6) Public Finance Act 1977 (1977 No 65). The reference to the “Crown Bank Account” was substituted for a reference to the “Consolidated Account” pursuant to [section 83(7)](../1989/44-public-finance-act-1989.md#DLM163167) Public Finance Act 1989 (1989 No 44).
+- Section 86 heading: amended, on 25 January 2005, pursuant to [section 83(7)](../1989/44-public-finance-act-1989.md#DLM163167) of the Public Finance Act 1989 (1989 No 44).
+- Section 86: amended, on 25 January 2005, pursuant to [section 83(7)](../1989/44-public-finance-act-1989.md#DLM163167) of the Public Finance Act 1989 (1989 No 44).
 
 </details>
 
@@ -1534,7 +1386,7 @@ All money payable by way of refunding any cheque duty shall be paid out of the C
 
 <details><summary>Amendment history</summary>
 
-- Part 6A (comprising sections 86A–86E) was repealed, as from 1 April 1998, by [section 56(1)](../1998/7-taxation-remedial-provisions-act-1998.md#DLM424960) Taxation (Remedial Provisions) Act 1998 (1998 No 7). *See* also [section 56(2)](../1998/7-taxation-remedial-provisions-act-1998.md#DLM424960) of that Act as to this Part continuing to apply to transactions occurring before 1 April 1998.
+- Part 6A: repealed, on 1 April 1998, by [section 56(1)](../1998/7-taxation-remedial-provisions-act-1998.md#DLM424960) of the Taxation (Remedial Provisions) Act 1998 (1998 No 7).
 
 </details>
 
@@ -1544,7 +1396,7 @@ All money payable by way of refunding any cheque duty shall be paid out of the C
 
 <details><summary>Amendment history</summary>
 
-- Part 6A (comprising sections 86A–86E) was repealed, as from 1 April 1998, by [section 56(1)](../1998/7-taxation-remedial-provisions-act-1998.md#DLM424960) Taxation (Remedial Provisions) Act 1998 (1998 No 7). *See* also [section 56(2)](../1998/7-taxation-remedial-provisions-act-1998.md#DLM424960) of that Act as to this Part continuing to apply to transactions occurring before 1 April 1998.
+- Section 86A: repealed, on 1 April 1998, by [section 56(1)](../1998/7-taxation-remedial-provisions-act-1998.md#DLM424960) of the Taxation (Remedial Provisions) Act 1998 (1998 No 7).
 
 </details>
 
@@ -1556,7 +1408,7 @@ All money payable by way of refunding any cheque duty shall be paid out of the C
 
 <details><summary>Amendment history</summary>
 
-- Part 6A (comprising sections 86A–86E) was repealed, as from 1 April 1998, by [section 56(1)](../1998/7-taxation-remedial-provisions-act-1998.md#DLM424960) Taxation (Remedial Provisions) Act 1998 (1998 No 7). *See* also [section 56(2)](../1998/7-taxation-remedial-provisions-act-1998.md#DLM424960) of that Act as to this Part continuing to apply to transactions occurring before 1 April 1998.
+- Section 86B: repealed, on 1 April 1998, by [section 56(1)](../1998/7-taxation-remedial-provisions-act-1998.md#DLM424960) of the Taxation (Remedial Provisions) Act 1998 (1998 No 7).
 
 </details>
 
@@ -1568,7 +1420,7 @@ All money payable by way of refunding any cheque duty shall be paid out of the C
 
 <details><summary>Amendment history</summary>
 
-- Part 6A (comprising sections 86A–86E) was repealed, as from 1 April 1998, by [section 56(1)](../1998/7-taxation-remedial-provisions-act-1998.md#DLM424960) Taxation (Remedial Provisions) Act 1998 (1998 No 7). *See* also [section 56(2)](../1998/7-taxation-remedial-provisions-act-1998.md#DLM424960) of that Act as to this Part continuing to apply to transactions occurring before 1 April 1998.
+- Section 86C: repealed, on 1 April 1998, by [section 56(1)](../1998/7-taxation-remedial-provisions-act-1998.md#DLM424960) of the Taxation (Remedial Provisions) Act 1998 (1998 No 7).
 
 </details>
 
@@ -1580,7 +1432,7 @@ All money payable by way of refunding any cheque duty shall be paid out of the C
 
 <details><summary>Amendment history</summary>
 
-- Part 6A (comprising sections 86A–86E) was repealed, as from 1 April 1998, by [section 56(1)](../1998/7-taxation-remedial-provisions-act-1998.md#DLM424960) Taxation (Remedial Provisions) Act 1998 (1998 No 7). *See* also [section 56(2)](../1998/7-taxation-remedial-provisions-act-1998.md#DLM424960) of that Act as to this Part continuing to apply to transactions occurring before 1 April 1998.
+- Section 86D: repealed, on 1 April 1998, by [section 56(1)](../1998/7-taxation-remedial-provisions-act-1998.md#DLM424960) of the Taxation (Remedial Provisions) Act 1998 (1998 No 7).
 
 </details>
 
@@ -1592,8 +1444,7 @@ All money payable by way of refunding any cheque duty shall be paid out of the C
 
 <details><summary>Amendment history</summary>
 
-- Section 86E was repealed by [section 20](../1996/60-stamp-and-cheque-duties-amendment-act-1996.md#DLM393276) Stamp and Cheque Duties Amendment Act 1996 (1996 No 60) with application, as from 1 April 1997, to tax obligations, liabilities, and rights that are to be performed under or arise in respect of: (a) Every instrument of conveyance executed; and (b) Every bill of exchange made, drawn, or prepaid under section 81 or section 82 or section 83 of the principal Act; and (c) Every liable transaction entered into. *See* [section 1(4)](../1996/60-stamp-and-cheque-duties-amendment-act-1996.md#DLM393251) of that Act as to the application of this amendment in relation to other provisions of this Act.
-- Part 6A (comprising sections 86A–86E) was repealed, as from 1 April 1998, by [section 56(1)](../1998/7-taxation-remedial-provisions-act-1998.md#DLM424960) Taxation (Remedial Provisions) Act 1998 (1998 No 7). *See* also [section 56(2)](../1998/7-taxation-remedial-provisions-act-1998.md#DLM424960) of that Act as to this Part continuing to apply to transactions occurring before 1 April 1998.
+- Section 86E: repealed, on 26 July 1996, by [section 20](../1996/60-stamp-and-cheque-duties-amendment-act-1996.md#DLM393276) of the Stamp and Cheque Duties Amendment Act 1996 (1996 No 60).
 
 </details>
 
@@ -1605,7 +1456,7 @@ All money payable by way of refunding any cheque duty shall be paid out of the C
 
 <details><summary>Amendment history</summary>
 
-- Part 6B (comprising sections 86F to 86N) was inserted, as from 1 August 1991, by section 2 Stamp and Cheque Duties Amendment Act (No 2) 1991 (1991 No 76).
+- Part 6B: inserted, on 1 August 1991, by section 2 of the Stamp and Cheque Duties Amendment Act (No 2) 1991 (1991 No 76).
 
 </details>
 
@@ -1619,13 +1470,13 @@ In this Part, unless the context otherwise requires,—
 
 **approved issuer levy** means the levy referred to in [section 86J](#DLM400878)
 
-**interest** has the meaning assigned to that term by paragraphs (a) and (b) of the definition of **interest** in section YA 1 of the Income Tax Act 2007 for the purposes of the NRWT rules of that Act
+**interest** has the meaning assigned to that term by paragraphs (a) and (b) of the definition of interest in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007 for the purposes of the NRWT rules of that Act
 
 **leviable value** means, in respect of any registered security at the time of any payment of interest in respect of that registered security, the amount of that payment of interest
 
 **money lent** has the meaning assigned to that term by section YA 1 of the Income Tax Act 2007; and **money lending** has a corresponding meaning
 
-**paid** and **payment** each has the meaning corresponding to paragraph (a) of the definition of **pay** in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
+**paid** and **payment** each has the meaning corresponding to paragraph (a) of the definition of pay in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
 **registered security** means at any time any transaction involving money lent to an approved issuer that is—
 
@@ -1634,21 +1485,13 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Part 6B (comprising sections 86F to 86N) was inserted, as from 1 August 1991, by section 2 Stamp and Cheque Duties Amendment Act (No 2) 1991 (1991 No 76).
-- Section 86F **approved issuer**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Approved issuer: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “section OB 1 of the Income Tax Act 1994” for the words “section 309(1) of the Income Tax Act 1976”.
-- Approved issuer: this definition was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
-- Section 86F **interest**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Interest: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “paragraphs (a) and (d) of the definition of **interest** in section OB 1 of the Income Tax Act 1994 for the purposes of the NRWT rules of that Act” for the words “sections 2 and 309(1) of the Income Tax Act 1976 of the purposes of Part 9 of that Act”.
-- Interest: this definition was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “and (c) of the definition of interest in section OB 1 of the Income Tax Act 2004” for the words “and (d) of the definition of interest in section OB 1 of the Income Tax Act 1994”.
-- Section 86F **money lent**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Money lent: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “section OB 1 of the Income Tax Act 1994” for the words “section 2 of the Income Tax Act 1976”.
-- Money lent: this definition was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
-- Section 86F **paid** and **payment**: amended (with effect on 1 April 2008), on 6 October 2009, by [section 858(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2179055) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 86F **paid** and **payment**: amended (with effect on 1 April 2005), on 6 October 2009, by [section 858(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2179055) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 86F **paid** and **payment**: amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Paid: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “paragraph (e) of the definition of **paid** in section OB 1 of the Income Tax Act 1994” for the words “section 309(1) of the Income Tax Act 1976”.
-- Paid: this definition was substituted, as from 1 April 2005, by [Ysection A 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35).
+- Section 86F: inserted, on 1 August 1991, by section 2 of the Stamp and Cheque Duties Amendment Act (No 2) 1991 (1991 No 76).
+- Section 86F **approved issuer**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 86F **interest**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 86F **money lent**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 86F **paid** and **payment**: further amended (with effect on 1 April 2008), on 6 October 2009 (applying for the 2008–09 and later income years), by [section 858(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2179055) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 86F **paid** and **payment**: amended (with effect on 1 April 2005), on 6 October 2009 (applying for the 2005–06 and later income years), by [section 858(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2179055) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 86F **paid** and **payment**: amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 
 </details>
 
@@ -1665,7 +1508,7 @@ as a registered security or registered securities for the purposes of this Part.
 
 <details><summary>Amendment history</summary>
 
-- Part 6B (comprising sections 86F to 86N) was inserted, as from 1 August 1991, by section 2 Stamp and Cheque Duties Amendment Act (No 2) 1991 (1991 No 76).
+- Section 86G: inserted, on 1 August 1991, by section 2 of the Stamp and Cheque Duties Amendment Act (No 2) 1991 (1991 No 76).
 
 </details>
 
@@ -1687,7 +1530,7 @@ the Commissioner shall, within 20 working days after receipt of the application 
 
 <details><summary>Amendment history</summary>
 
-- Part 6B (comprising sections 86F to 86N) was inserted, as from 1 August 1991, by section 2 Stamp and Cheque Duties Amendment Act (No 2) 1991 (1991 No 76).
+- Section 86H: inserted, on 1 August 1991, by section 2 of the Stamp and Cheque Duties Amendment Act (No 2) 1991 (1991 No 76).
 
 </details>
 
@@ -1695,22 +1538,50 @@ the Commissioner shall, within 20 working days after receipt of the application 
 
 #### 86I Application of approved issuer levy and zero-rating
 
-(1) This section applies for the purposes of—
+For the purposes of the NRWT rules of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) and [section 86J](#DLM400878) of this Act, and notwithstanding any provision of the NRWT rules of the Income Tax Act 2007, a payment of interest shall be treated as being paid by an approved issuer in respect of a registered security only where,—
 
-- (a) the NRWT rules of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300):
-- (b) an exemption under a double tax agreement:
-- (c) [section 86J](#DLM400878).
-
-(2) Despite the NRWT rules, a payment of interest under a registered security is treated as paid by an approved issuer only to the extent to which—
-
-- (a) approved issuer levy in relation to the security is paid by or on behalf of the approved issuer; and
-- (b) the amount of the levy, based on the leviable value of the registered security at the time of the payment of the interest, is paid—
-  - (i) at the rate set out in [section 86J](#DLM400878); and
-  - (ii) by the date set out in [section 86K](#DLM400880) or [86KA](#DLM400883) or, subject to the payment of interest or penalties imposed under [Part 7](../1994/166-tax-administration-act-1994.md#DLM354985) or [9](../1994/166-tax-administration-act-1994.md#DLM356110) of the Tax Administration Act 1994, by a later date.
+- (a) and to the extent that, payment is made by or on behalf of the approved issuer of approved issuer levy on the leviable value of the registered security at the time of the payment of interest—
+  - (i) at the rate specified in [section 86J](#DLM400878); and
+  - (ii) by the date specified in either [section 86K](#DLM400880) or [86KA](#DLM400883), or by a later date upon the payment of any interest or penalties imposed under [Part 7](../1994/166-tax-administration-act-1994.md#DLM354985) or [9](../1994/166-tax-administration-act-1994.md#DLM356110) of the Tax Administration Act 1994 respectively; or
+- (b) the registered security meets the requirements of [section 86IB](#DLM4460402) and the approved issuer provides a statement to the Commissioner—
+  - (i) showing the details prescribed by the Commissioner under [section 86K(2)](#DLM400880) for a statement relating to payments of interest under such a registered security and provided to the Commissioner within the time given by subparagraph (ii); and
+  - (ii) by the time that would be required by [section 86K(1)(b)](#DLM400880) for a payment of the levy in relation to the payment of interest, or by a later date for the statement if that date is set by the Commissioner in a notice given to the approved issuer.
 
 <details><summary>Amendment history</summary>
 
-- Section 86I: substituted (with effect on 1 August 2010), on 21 December 2010, by [section 182](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123598) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 86I: replaced, on 7 May 2012, by [section 149](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324226) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+
+</details>
+
+<a id="DLM4460402"></a>
+
+#### 86IB Zero rate of approved issuer levy—requirements for securities
+
+(1) A registered security meets the requirements of this section if—
+
+- (a) the security is denominated in New Zealand dollars; and
+- (b) the issue of the security—
+  - (i) was an offer to the public for the purposes of the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md); and
+  - (ii) was not a private placement; and
+- (c) the security is not an asset-backed security; and
+- (d) the activities of the registrar and the paying agent for the security are carried on through a fixed establishment in New Zealand; and
+- (e) the security—
+  - (i) is listed on an exchange registered under the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md):
+  - (ii) is one of a number of securities meeting the requirements of subsection (2) that are traded in a market bringing together buyers and sellers of such securities.
+
+(2) A security meets the requirements of this subsection if, at or before the time of the payment of interest referred to in [section 86I](#DLM400872) in respect of the registered security,—
+
+- (a) the security is one of a number of identical debt securities (the **class of securities**) that are registered securities; and
+- (b) the group of persons who each hold a security included in the class of securities consists of 100 or more persons; and
+- (c) the issuer of the class of securities has reasonable grounds for expecting that each of 100 or more persons in the group—
+  - (i) is not associated with the issuer except by being a beneficiary of a trust established for the main purpose of protecting and enforcing beneficiaries' rights under the class of securities; and
+  - (ii) is not associated with another member of the group; and
+  - (iii) is not part of an arrangement intended to temporarily increase the number of persons in the group; and
+- (d) no person or group of associated persons holds more than 10% by value of the class of securities.
+
+<details><summary>Amendment history</summary>
+
+- Section 86IB: inserted, on 7 May 2012, by [section 149](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324226) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 
 </details>
 
@@ -1722,7 +1593,7 @@ Approved issuer levy shall be computed in respect of any registered security at 
 
 <details><summary>Amendment history</summary>
 
-- Part 6B (comprising sections 86F to 86N) was inserted, as from 1 August 1991, by section 2 Stamp and Cheque Duties Amendment Act (No 2) 1991 (1991 No 76).
+- Section 86J: inserted, on 1 August 1991, by section 2 of the Stamp and Cheque Duties Amendment Act (No 2) 1991 (1991 No 76).
 
 </details>
 
@@ -1744,8 +1615,8 @@ Approved issuer levy shall be computed in respect of any registered security at 
 
 <details><summary>Amendment history</summary>
 
-- Part 6B (comprising sections 86F to 86N) was inserted, as from 1 August 1991, by section 2 Stamp and Cheque Duties Amendment Act (No 2) 1991 (1991 No 76).
-- Subsection (1) was amended by [section 73(1)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86479) Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4) by substituting the words “Any approved issuer or person on behalf of an approved issuer” for the words “Any approved issuer”, with application as from 1 August 1991.
+- Section 86K: inserted, on 1 August 1991, by section 2 of the Stamp and Cheque Duties Amendment Act (No 2) 1991 (1991 No 76).
+- Section 86K(1): amended, on 27 March 2001 (applying on and after 1 August 1991), by [section 73(1)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86479) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
 
 </details>
 
@@ -1780,9 +1651,9 @@ Approved issuer levy shall be computed in respect of any registered security at 
 
 <details><summary>Amendment history</summary>
 
-- Section 86KA was inserted by [section 74(1)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86480) Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4) with application as from 27 March 2001.
-- Subsection (1) was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “a tax year” for the words “an income year”.
-- Subsection (4) was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “a tax year” for the words “an income year”.
+- Section 86KA: inserted, on 27 March 2001, by [section 74(1)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86480) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
+- Section 86KA(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 86KA(4): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 
 </details>
 
@@ -1800,9 +1671,9 @@ Approved issuer levy shall be computed in respect of any registered security at 
 
 <details><summary>Amendment history</summary>
 
-- Part 6B (comprising sections 86F to 86N) was inserted, as from 1 August 1991, by section 2 Stamp and Cheque Duties Amendment Act (No 2) 1991 (1991 No 76).
-- Subsection (1A) was inserted by [section 83](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM433078) Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101) with application top levies paid in error or in excess on and after 1 April 2000.
-- Section 86L(2): substituted (with effect on 1 August 2010), on 21 December 2010, by [section 183](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123600) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 86L: inserted, on 1 August 1991, by section 2 of the Stamp and Cheque Duties Amendment Act (No 2) 1991 (1991 No 76).
+- Section 86L(1A): inserted, on 7 October 1998 (applying to levies paid in error or in excess on and after 1 April 2000), by [section 83(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM433078) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 86L(2): replaced (with effect on 1 August 2010), on 21 December 2010, by [section 183](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123600) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
 </details>
 
@@ -1812,7 +1683,7 @@ Approved issuer levy shall be computed in respect of any registered security at 
 
 <details><summary>Amendment history</summary>
 
-- Section 86M was repealed by [section 75(1)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86482) Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4) with application as from 27 March 2001.
+- Section 86M: repealed, on 27 March 2001, by [section 75(1)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86482) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
 
 </details>
 
@@ -1824,7 +1695,7 @@ Approved issuer levy shall be computed in respect of any registered security at 
 
 <details><summary>Amendment history</summary>
 
-- Section 86N was repealed by [section 21](../1996/60-stamp-and-cheque-duties-amendment-act-1996.md#DLM393277) Stamp and Cheque Duties Amendment Act 1996 (1996 No 60) with application, as from 1 April 1997, to tax obligations, liabilities, and rights that are to be performed under or arise in respect of: (a) Every instrument of conveyance executed; and (b) Every bill of exchange made, drawn, or prepaid under section 81 or section 82 or section 83 of the principal Act; and (c) Every liable transaction entered into. *See* [section 1(4)](../1996/60-stamp-and-cheque-duties-amendment-act-1996.md#DLM393251) of that Act as to the application of this amendment in relation to other provisions of this Act.
+- Section 86N: repealed, on 26 July 1996, by [section 21](../1996/60-stamp-and-cheque-duties-amendment-act-1996.md#DLM393277) of the Stamp and Cheque Duties Amendment Act 1996 (1996 No 60).
 
 </details>
 
@@ -1834,13 +1705,19 @@ Approved issuer levy shall be computed in respect of any registered security at 
 
 ## Part 7 Miscellaneous offences
 
+<details><summary>Amendment history</summary>
+
+- Part 7: repealed, on 20 May 1999, by section 6 of the Stamp Duty Abolition Act 1999 (1999 No 61).
+
+</details>
+
 <a id="DLM400899"></a>
 
 #### 87 Time for laying informations
 
 <details><summary>Amendment history</summary>
 
-- Sections 87 to 89, 90(2), 91(3) and 92A to 94 were repealed by [section 22(1)](../1996/60-stamp-and-cheque-duties-amendment-act-1996.md#DLM393278) Stamp and Cheque Duties Amendment Act 1996 (1996 No 60) with application, as from 1 April 1997, to tax obligations, liabilities, and rights that are to be performed under or arise in respect of: (a) Every instrument of conveyance executed; and (b) Every bill of exchange made, drawn, or prepaid under section 81 or section 82 or section 83 of the principal Act; and (c) Every liable transaction entered into. *See* [section 1(4)](../1996/60-stamp-and-cheque-duties-amendment-act-1996.md#DLM393251) of that Act as to the application of this amendment in relation to other provisions of this Act.
+- Section 87: repealed, on 26 July 1996, by [section 22(1)](../1996/60-stamp-and-cheque-duties-amendment-act-1996.md#DLM393278) of the Stamp and Cheque Duties Amendment Act 1996 (1996 No 60).
 
 </details>
 
@@ -1852,7 +1729,7 @@ Approved issuer levy shall be computed in respect of any registered security at 
 
 <details><summary>Amendment history</summary>
 
-- Sections 87 to 89, 90(2), 91(3) and 92A to 94 were repealed by [section 22(1)](../1996/60-stamp-and-cheque-duties-amendment-act-1996.md#DLM393278) Stamp and Cheque Duties Amendment Act 1996 (1996 No 60) with application, as from 1 April 1997, to tax obligations, liabilities, and rights that are to be performed under or arise in respect of: (a) Every instrument of conveyance executed; and (b) Every bill of exchange made, drawn, or prepaid under section 81 or section 82 or section 83 of the principal Act; and (c) Every liable transaction entered into. *See* [section 1(4)](../1996/60-stamp-and-cheque-duties-amendment-act-1996.md#DLM393251) of that Act as to the application of this amendment in relation to other provisions of this Act.
+- Section 88: repealed, on 26 July 1996, by [section 22(1)](../1996/60-stamp-and-cheque-duties-amendment-act-1996.md#DLM393278) of the Stamp and Cheque Duties Amendment Act 1996 (1996 No 60).
 
 </details>
 
@@ -1864,7 +1741,7 @@ Approved issuer levy shall be computed in respect of any registered security at 
 
 <details><summary>Amendment history</summary>
 
-- Sections 87 to 89, 90(2), 91(3) and 92A to 94 were repealed by [section 22(1)](../1996/60-stamp-and-cheque-duties-amendment-act-1996.md#DLM393278) Stamp and Cheque Duties Amendment Act 1996 (1996 No 60) with application, as from 1 April 1997, to tax obligations, liabilities, and rights that are to be performed under or arise in respect of: (a) Every instrument of conveyance executed; and (b) Every bill of exchange made, drawn, or prepaid under section 81 or section 82 or section 83 of the principal Act; and (c) Every liable transaction entered into. *See* [section 1(4)](../1996/60-stamp-and-cheque-duties-amendment-act-1996.md#DLM393251) of that Act as to the application of this amendment in relation to other provisions of this Act.
+- Section 89: repealed, on 26 July 1996, by [section 22(1)](../1996/60-stamp-and-cheque-duties-amendment-act-1996.md#DLM393278) of the Stamp and Cheque Duties Amendment Act 1996 (1996 No 60).
 
 </details>
 
@@ -1876,8 +1753,7 @@ Approved issuer levy shall be computed in respect of any registered security at 
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was repealed by [section 22(1)](../1996/60-stamp-and-cheque-duties-amendment-act-1996.md#DLM393278) Stamp and Cheque Duties Amendment Act 1996 (1996 No 60) with application, as from 1 April 1997, to tax obligations, liabilities, and rights that are to be performed under or arise in respect of: (a) Every instrument of conveyance executed; and (b) Every bill of exchange made, drawn, or prepaid under section 81 or section 82 or section 83 of the principal Act; and (c) Every liable transaction entered into. *See* [section 1(4)](../1996/60-stamp-and-cheque-duties-amendment-act-1996.md#DLM393251) of that Act as to the application of this amendment in relation to other provisions of this Act.
-- Parts 2, 3, 4, and 7 were repealed, as from 20 May 1999, by [section 5](../1999/61-stamp-duty-abolition-act-1999.md#DLM29375) Stamp Duty Abolition Act 1999 (1999 No 61). *See* [section 2](../1999/61-stamp-duty-abolition-act-1999.md#DLM29372) of that Act as to the application of this amendment.
+- Section 90: repealed, on 20 May 1999, by section 6 of the Stamp Duty Abolition Act 1999 (1999 No 61).
 
 </details>
 
@@ -1889,8 +1765,7 @@ Approved issuer levy shall be computed in respect of any registered security at 
 
 <details><summary>Amendment history</summary>
 
-- Subsection (3) was repealed by [section 22(1)](../1996/60-stamp-and-cheque-duties-amendment-act-1996.md#DLM393278) Stamp and Cheque Duties Amendment Act 1996 (1996 No 60) with application, as from 1 April 1997, to tax obligations, liabilities, and rights that are to be performed under or arise in respect of: (a) Every instrument of conveyance executed; and (b) Every bill of exchange made, drawn, or prepaid under section 81 or section 82 or section 83 of the principal Act; and (c) Every liable transaction entered into. *See* [section 1(4)](../1996/60-stamp-and-cheque-duties-amendment-act-1996.md#DLM393251) of that Act as to the application of this amendment in relation to other provisions of this Act.
-- Parts 2, 3, 4, and 7 were repealed, as from 20 May 1999, by [section 5](../1999/61-stamp-duty-abolition-act-1999.md#DLM29375) Stamp Duty Abolition Act 1999 (1999 No 61). *See* [section 2](../1999/61-stamp-duty-abolition-act-1999.md#DLM29372) of that Act as to the application of this amendment.
+- Section 91: repealed, on 20 May 1999, by section 6 of the Stamp Duty Abolition Act 1999 (1999 No 61).
 
 </details>
 
@@ -1902,7 +1777,7 @@ Approved issuer levy shall be computed in respect of any registered security at 
 
 <details><summary>Amendment history</summary>
 
-- Section 92 was repealed, as from 17 March 1988, by [section 7(1)](../1988/16-stamp-and-cheque-duties-amendment-act-no-2-1988.md#DLM128778) Stamp and Cheque Duties Amendment Act (No 2) 1988 (1988 No 16).
+- Section 92: repealed, on 17 March 1988, by [section 7(1)](../1988/16-stamp-and-cheque-duties-amendment-act-no-2-1988.md#DLM128778) of the Stamp and Cheque Duties Amendment Act (No 2) 1988 (1988 No 16).
 
 </details>
 
@@ -1914,7 +1789,7 @@ Approved issuer levy shall be computed in respect of any registered security at 
 
 <details><summary>Amendment history</summary>
 
-- Sections 87 to 89, 90(2), 91(3) and 92A to 94 were repealed by [section 22(1)](../1996/60-stamp-and-cheque-duties-amendment-act-1996.md#DLM393278) Stamp and Cheque Duties Amendment Act 1996 (1996 No 60) with application, as from 1 April 1997, to tax obligations, liabilities, and rights that are to be performed under or arise in respect of: (a) Every instrument of conveyance executed; and (b) Every bill of exchange made, drawn, or prepaid under section 81 or section 82 or section 83 of the principal Act; and (c) Every liable transaction entered into. *See* [section 1(4)](../1996/60-stamp-and-cheque-duties-amendment-act-1996.md#DLM393251) of that Act as to the application of this amendment in relation to other provisions of this Act.
+- Section 92A: repealed, on 26 July 1996, by [section 22(1)](../1996/60-stamp-and-cheque-duties-amendment-act-1996.md#DLM393278) of the Stamp and Cheque Duties Amendment Act 1996 (1996 No 60).
 
 </details>
 
@@ -1926,7 +1801,7 @@ Approved issuer levy shall be computed in respect of any registered security at 
 
 <details><summary>Amendment history</summary>
 
-- Sections 87 to 89, 90(2), 91(3) and 92A to 94 were repealed by [section 22(1)](../1996/60-stamp-and-cheque-duties-amendment-act-1996.md#DLM393278) Stamp and Cheque Duties Amendment Act 1996 (1996 No 60) with application, as from 1 April 1997, to tax obligations, liabilities, and rights that are to be performed under or arise in respect of: (a) Every instrument of conveyance executed; and (b) Every bill of exchange made, drawn, or prepaid under section 81 or section 82 or section 83 of the principal Act; and (c) Every liable transaction entered into. *See* [section 1(4)](../1996/60-stamp-and-cheque-duties-amendment-act-1996.md#DLM393251) of that Act as to the application of this amendment in relation to other provisions of this Act.
+- Section 93: repealed, on 26 July 1996, by [section 22(1)](../1996/60-stamp-and-cheque-duties-amendment-act-1996.md#DLM393278) of the Stamp and Cheque Duties Amendment Act 1996 (1996 No 60).
 
 </details>
 
@@ -1938,7 +1813,7 @@ Approved issuer levy shall be computed in respect of any registered security at 
 
 <details><summary>Amendment history</summary>
 
-- Sections 87 to 89, 90(2), 91(3) and 92A to 94 were repealed by [section 22(1)](../1996/60-stamp-and-cheque-duties-amendment-act-1996.md#DLM393278) Stamp and Cheque Duties Amendment Act 1996 (1996 No 60) with application, as from 1 April 1997, to tax obligations, liabilities, and rights that are to be performed under or arise in respect of: (a) Every instrument of conveyance executed; and (b) Every bill of exchange made, drawn, or prepaid under section 81 or section 82 or section 83 of the principal Act; and (c) Every liable transaction entered into. *See* [section 1(4)](../1996/60-stamp-and-cheque-duties-amendment-act-1996.md#DLM393251) of that Act as to the application of this amendment in relation to other provisions of this Act.
+- Section 94: repealed, on 26 July 1996, by [section 22(1)](../1996/60-stamp-and-cheque-duties-amendment-act-1996.md#DLM393278) of the Stamp and Cheque Duties Amendment Act 1996 (1996 No 60).
 
 </details>
 
@@ -1954,7 +1829,7 @@ Approved issuer levy shall be computed in respect of any registered security at 
 
 <details><summary>Amendment history</summary>
 
-- Section 95 was repealed by [section 23](../1996/60-stamp-and-cheque-duties-amendment-act-1996.md#DLM393279) Stamp and Cheque Duties Amendment Act 1996 (1996 No 60) with application, as from 1 April 1997, to tax obligations, liabilities, and rights that are to be performed under or arise in respect of: (a) Every instrument of conveyance executed; and (b) Every bill of exchange made, drawn, or prepaid under section 81 or section 82 or section 83 of the principal Act; and (c) Every liable transaction entered into. *See* [section 1(4)](../1996/60-stamp-and-cheque-duties-amendment-act-1996.md#DLM393251) of that Act as to the application of this amendment in relation to other provisions of this Act.
+- Section 95: repealed, on 26 July 1996, by [section 23](../1996/60-stamp-and-cheque-duties-amendment-act-1996.md#DLM393279) of the Stamp and Cheque Duties Amendment Act 1996 (1996 No 60).
 
 </details>
 
@@ -1966,7 +1841,7 @@ Approved issuer levy shall be computed in respect of any registered security at 
 
 <details><summary>Amendment history</summary>
 
-- Section 96 was repealed, as from 17 March 1988, by [section 7(1)](../1988/16-stamp-and-cheque-duties-amendment-act-no-2-1988.md#DLM128778) Stamp and Cheque Duties Amendment Act (No 2) 1988 (1988 No 16).
+- Section 96: repealed, on 17 March 1988, by [section 7(1)](../1988/16-stamp-and-cheque-duties-amendment-act-no-2-1988.md#DLM128778) of the Stamp and Cheque Duties Amendment Act (No 2) 1988 (1988 No 16).
 
 </details>
 
@@ -1978,7 +1853,7 @@ Approved issuer levy shall be computed in respect of any registered security at 
 
 <details><summary>Amendment history</summary>
 
-- Section 97 was repealed, as from 1 April 1981, by section 8(2) Inland Revenue Department Amendment Act 1980 (1980 No 32).
+- Section 97: repealed, on 1 April 1981, by section 8(2) of the Inland Revenue Department Amendment Act 1980 (1980 No 32).
 
 </details>
 
@@ -1990,7 +1865,7 @@ Approved issuer levy shall be computed in respect of any registered security at 
 
 <details><summary>Amendment history</summary>
 
-- Sections 3 to 9, 98 and 99 were repealed, as from 20 May 1999, by [section 5](../1999/61-stamp-duty-abolition-act-1999.md#DLM29375) Stamp Duty Abolition Act 1999 (1999 No 61).
+- Section 98: repealed, on 20 May 1999, by [section 5](../1999/61-stamp-duty-abolition-act-1999.md#DLM29375) of the Stamp Duty Abolition Act 1999 (1999 No 61).
 
 </details>
 
@@ -2002,7 +1877,7 @@ Approved issuer levy shall be computed in respect of any registered security at 
 
 <details><summary>Amendment history</summary>
 
-- Sections 3 to 9, 98 and 99 were repealed, as from 20 May 1999, by [section 5](../1999/61-stamp-duty-abolition-act-1999.md#DLM29375) Stamp Duty Abolition Act 1999 (1999 No 61).
+- Section 99: repealed, on 20 May 1999, by [section 5](../1999/61-stamp-duty-abolition-act-1999.md#DLM29375) of the Stamp Duty Abolition Act 1999 (1999 No 61).
 
 </details>
 
@@ -2016,7 +1891,7 @@ Approved issuer levy shall be computed in respect of any registered security at 
 
 <details><summary>Amendment history</summary>
 
-- Section 99A was inserted by [section 24](../1996/60-stamp-and-cheque-duties-amendment-act-1996.md#DLM393280) Stamp and Cheque Duties Amendment Act 1996 (1996 No 60) with application, as from 1 April 1997, to tax obligations, liabilities, and rights that are to be performed under or arise in respect of: (a) Every instrument of conveyance executed; and (b) Every bill of exchange made, drawn, or prepaid under section 81 or section 82 or section 83 of the principal Act; and (c) Every liable transaction entered into. *See* [section 1(4)](../1996/60-stamp-and-cheque-duties-amendment-act-1996.md#DLM393251) of that Act as to the application of this amendment in relation to other provisions of this Act.
+- Section 99A: inserted, on 26 July 1996, by [section 24](../1996/60-stamp-and-cheque-duties-amendment-act-1996.md#DLM393280) of the Stamp and Cheque Duties Amendment Act 1996 (1996 No 60).
 
 </details>
 
@@ -2024,7 +1899,7 @@ Approved issuer levy shall be computed in respect of any registered security at 
 
 #### 100 Consequential amendments
 
-The enactments specified in [Schedule 2](#DLM401047) are hereby consequentially amended in the manner indicated in that Schedule.
+The enactments specified in [Schedule 2](#DLM401047) are hereby consequentially amended in the manner indicated in that schedule.
 
 <a id="DLM401040"></a>
 
@@ -2032,7 +1907,7 @@ The enactments specified in [Schedule 2](#DLM401047) are hereby consequentially 
 
 (1) The enactments specified in [Schedule 3](#DLM401057) are hereby repealed.
 
-(2) The following regulations are hereby revoked:
+(2) The following regulations are hereby revoked—
 
 - (a) the National Expenditure Adjustment (Stamp Duty) Regulations 1932:
 - (b) *\[Repealed\]*
@@ -2042,7 +1917,8 @@ The enactments specified in [Schedule 2](#DLM401047) are hereby consequentially 
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2)(b) and (c) were repealed, as from 1 August 1991, by [section 2(1)](../1991/80-rehabilitation-act-repeal-act-1991.md#DLM248234) Rehabilitation Act Repeal Act 1991 (1991 No 80).
+- Section 101(2)(b): repealed, on 1 August 1991, by [section 2(1)](../1991/80-rehabilitation-act-repeal-act-1991.md#DLM248234) of the Rehabilitation Act Repeal Act 1991 (1991 No 80).
+- Section 101(2)(c): repealed, on 1 August 1991, by [section 2(1)](../1991/80-rehabilitation-act-repeal-act-1991.md#DLM248234) of the Rehabilitation Act Repeal Act 1991 (1991 No 80).
 
 </details>
 
@@ -2056,73 +1932,78 @@ The enactments specified in [Schedule 2](#DLM401047) are hereby consequentially 
 
 #### Civil List Act 1950 (1950 No 99) (1957 Reprint, Vol 2, p 119)
 
-*Amendment(s) incorporated in the Act(s).*
+Section 4A.
 
 <a id="DLM3126201"></a>
 
 #### Consular Privileges and Immunities Act 1971 (1971 No 11)
 
-*Amendment(s) incorporated in the [Act(s)](11-consular-privileges-and-immunities-act-1971.md#DLM397288).*
+Sections 4 and 7.
 
 <a id="DLM3126202"></a>
 
 #### Diplomatic Privileges and Immunities Act 1968 (1968 No 36)
 
-*Amendment(s) incorporated in the [Act(s)](../1968/36-diplomatic-privileges-and-immunities-act-1968.md#DLM388096).*
+Section 20.
 
 <a id="DLM3126203"></a>
 
 #### Family Protection Act 1955 (1955 No 88) (Reprinted 1968, Vol 2, p 1569)
 
-*Amendment(s) incorporated in the [Act(s)](../1955/88-family-protection-act-1955.md#DLM292025).*
+Subsection (3) of section 16.
 
 <a id="DLM3126204"></a>
 
 #### International Finance Agreements Act 1961 (1961 No 3)
 
-*Amendment(s) incorporated in the [Act(s)](../1961/3-international-finance-agreements-act-1961.md#DLM326538).*
+Subsection (2) of section 8.
 
 <a id="DLM3126205"></a>
 
 #### Joint Family Homes Act 1964 (1964 No 45)
 
-*Amendment(s) incorporated in the [Act(s)](../1964/45-joint-family-homes-act-1964.md#DLM353400).*
+Section 23.
 
 <a id="DLM3126206"></a>
 
 #### Land Transfer (Hawke's Bay) Act 1931 (1931 No 27) (1931 Reprint, Vol 7, p 1267)
 
-*Amendment(s) incorporated in the [Act(s)](../1931/27-land-transfer-hawkes-bay-act-1931.md#DLM209859).*
+Section 23.
 
 <a id="DLM3126207"></a>
 
 #### Maori Affairs Act 1953 (1953 No 94) (Reprinted 1968, Vol 3, p 2199)
 
-*Amendment(s) incorporated in the Act(s).*
+Sections 62, 148, and 154; subsections (2) and (5) of section 214; and subsection (7) of section 339.
 
 <a id="DLM3126208"></a>
 
 #### Maori Housing Amendment Act 1938 (1938 No 17) (1957 Reprint, Vol 9, p 5)
 
-*Amendment(s) incorporated in the [Act(s)](../1938/17-native-housing-amendment-act-1938.md#DLM224982).*
+Section 29.
+
+<a id="DLM4625949"></a>
+
+#### Maori Trustee Act 1953 (1953 No 95) (Reprinted 1969, Vol 3, p 2349)
+
+Section 41F.
 
 <a id="DLM3126209"></a>
 
 #### New Zealand Council of Law Reporting Act 1938 (1938 No 2) (1957 Reprint, Vol 11, p 141)
 
-*Amendment(s) incorporated in the [Act(s)](../1938/2-new-zealand-council-of-law-reporting-act-1938.md#DLM223664).*
+Subsection (4) of section 5.
 
 <a id="DLM3126210"></a>
 
 #### Tarawera Forest Act 1967 (1967 No 45)
 
-*Amendment(s) incorporated in the [Act(s)](../1967/45-tarawera-forest-act-1967.md#DLM382324).*
+Section 13.
 
 <details><summary>Amendment history</summary>
 
-- Maori Trustee Act 1953, section 41F: impliedly repealed, as from 14 December 1976, by [section 24(4)(a)](../1976/148-maori-purposes-act-1976.md#DLM440503) Maori Purposes Act 1976 (1976 No 148).
-- Securities Transfer Act 1977: inserted, as from 28 August 1977, by section 6(2) Securities Transfer Act 1977 (1977 No 20), and omitted, as from 9 December 1991, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/119-securities-transfer-act-1991.md) Securities Transfer Act 1991 (1991 No 119)
-- Superannuation Schemes Act 1976: inserted, as from 6 August 1976, by section 11(3) Superannuation Schemes Act 1976 (1976 No 3), and omitted, as from 22 March 1989, by [section 32(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) Superannuation Schemes Act 1989 (1989 No 10).
+- Schedule 1: amended, on 9 December 1991, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/119-securities-transfer-act-1991.md) of the Securities Transfer Act 1991 (1991 No 119).
+- Schedule 1: amended, on 1 April 1990, by [section 32(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Superannuation Schemes Act 1989 (1989 No 10).
 
 </details>
 
@@ -2131,6 +2012,30 @@ The enactments specified in [Schedule 2](#DLM401047) are hereby consequentially 
 ## Schedule 2 Enactments amended
 
 [s 100](#DLM401039)
+
+<a id="DLM4650600"></a>
+
+#### Child Welfare Act 1925 (1925 No 22) (1957 Reprint, Vol 2, p 1)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM4625950"></a>
+
+#### Companies Act 1955 (1955 No 63) (Reprinted 1968, Vol 3, p 1759)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM4650601"></a>
+
+#### Estate and Gift Duties Act 1968 (1968 No 35)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM4650602"></a>
+
+#### Finance Act 1949 (1949 No 39) (1957 Reprint, Vol 5, p 155; Vol 7, pp 35, 159)
+
+*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM3126213"></a>
 
@@ -2144,24 +2049,53 @@ The enactments specified in [Schedule 2](#DLM401047) are hereby consequentially 
 
 *Amendment(s) incorporated in the Act(s).*
 
+<a id="DLM4650603"></a>
+
+#### Maori Affairs Act 1953 (1953 No 94) (Reprinted 1968, Vol 3, p 2199)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM4650604"></a>
+
+#### Mortgagors and Lessees Rehabilitation Act 1936 (1936 No 33)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM4650605"></a>
+
+#### Post Office Act 1959 (1959 No 30)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM4650606"></a>
+
+#### Public Works Act 1928 (1928 No 21) (1957 Reprint, Vol 12, p 475)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM4650607"></a>
+
+#### Rehabilitation Act 1941 (1941 No 25) (1957 Reprint, Vol 13, p 233)
+
+*Amendment(s) incorporated in the Act(s).*
+
 <a id="DLM3126215"></a>
 
 #### Rural Intermediate Credit Act 1927 (1927 No 45) (1957 Reprint, Vol 13, p 595)
 
 *Amendment(s) incorporated in the [Act(s)](../1927/45-rural-intermediate-credit-act-1927.md#DLM203214).*
 
-<details><summary>Amendment history</summary>
+<a id="DLM4650608"></a>
 
-- Child Welfare Act 1925 (1925 No 22): repealed, as from 1 April 1975, by section 109 Children and Young Persons Act 1974 (No 72).
-- Companies Act 1955 (1955 No 63): repealed, as from 6 December 1983, by section 26(C) Companies Amendment Act 1983 (1983 No 52), and section 4(1) Companies Amendment Act 1980 (1980 No 43) (impliedly).
-- Estate and Gift Duties Act 1968 (1968 No 35): repealed, as from 13 March 1992, by section 2(2)(a) Estate and Gift Duties Amendment Act 1992 (1992 No 3).
-- Finance Act 1949 (1949 No 39): repealed, as from 1 April 1978, by section 163(1) Public Finance Act 1977 (1977 No 65).
-- Maori Affairs Act 1953 (1953 No 94): repealed, as from 1 July 1993, by [section 362(2)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293026) Te Ture Whenua Maori Act 1993 (1993 No 4).
-- Mortgagors and Lessees Rehabilitation Act 1936 (1936 No 33), Wages Protection and Contractors' Liens Act 1939 (1939 No 27), the Rural Housing Act 1939 (1939 No 32), and the Post Office Act 1959 (1959 No 30): repealed, as from 17 March 1988, by [section 7(1)](../1988/16-stamp-and-cheque-duties-amendment-act-no-2-1988.md#DLM128778) Stamp and Cheque Duties Amendment Act (No 2) 1988 (1988 No 16).
-- Public Works Act 1978: repealed, as from 1 January 1973, by section 8(1) Counties Amendment Act 1972 (1972 No 132).
-- Rehabilitation Act 1941 (1941 No 25): repealed, as from 1 August 1991, by [section 2(1)](../1991/80-rehabilitation-act-repeal-act-1991.md#DLM248234) Rehabilitation Act Repeal Act 1991 (1991 No 80).
+#### Rural Housing Act 1939 (1939 No 32) (1957 Reprint, Vol 13, p 585)
 
-</details>
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM4650609"></a>
+
+#### Wages Protection and Contractors Liens Act 1939 (1939 No 27) (1957 Reprint, Vol 16, p 449)
+
+*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM401057"></a>
 
@@ -2217,7 +2151,7 @@ The enactments specified in [Schedule 2](#DLM401047) are hereby consequentially 
 
 *Amendment(s) incorporated in the Act(s).*
 
-<a id="DLM3126224"></a>
+<a id="DLM4650610"></a>
 
 #### Earthquake and War Damage Act 1944 (1944 No 15) (1957 Reprint, Vol 4, p 297)
 
@@ -2283,12 +2217,6 @@ The enactments specified in [Schedule 2](#DLM401047) are hereby consequentially 
 
 *Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md).*
 
-<a id="DLM3126235"></a>
-
-#### Inland Revenue Department Amendment Act 1966 (1966 No 29)
-
-*Amendment(s) incorporated in the Act(s).*
-
 <a id="DLM3126236"></a>
 
 #### Industrial and Provident Societies Act 1908 (1908 No 81) (1957 Reprint, Vol 6, p 401)
@@ -2298,6 +2226,12 @@ The enactments specified in [Schedule 2](#DLM401047) are hereby consequentially 
 <a id="DLM3126237"></a>
 
 #### Industrial Conciliation and Arbitration Act 1954 (1954 No 72) (1957 Reprint, Vol 6, p 559)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM3126235"></a>
+
+#### Inland Revenue Department Amendment Act 1966 (1966 No 29)
 
 *Amendment(s) incorporated in the Act(s).*
 
@@ -2349,6 +2283,12 @@ The enactments specified in [Schedule 2](#DLM401047) are hereby consequentially 
 
 *Amendment(s) incorporated in the Act(s).*
 
+<a id="DLM4625951"></a>
+
+#### Mining Act 1971 (1971 No 25)
+
+*Amendment(s) incorporated in the Act(s).*
+
 <a id="DLM3126246"></a>
 
 #### National Expenditure Adjustment Act 1932 (1932 No 8) (1957 Reprint, Vol 10, p 723)
@@ -2372,12 +2312,6 @@ The enactments specified in [Schedule 2](#DLM401047) are hereby consequentially 
 #### New Zealand Loans Act 1953 (1953 No 74) (1957 Reprint, Vol 11, pp 208, 209)
 
 *Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM3126250"></a>
-
-#### Rural Intermediate Credit Act 1927 (1927 No 45) (1957 Reprint, Vol 13, p 608)
-
-*Amendment(s) incorporated in the [Act(s)](../1927/45-rural-intermediate-credit-act-1927.md#DLM203488).*
 
 <a id="DLM3126251"></a>
 
@@ -2414,6 +2348,12 @@ The enactments specified in [Schedule 2](#DLM401047) are hereby consequentially 
 #### Rating Act 1967 (1967 No 123)
 
 *Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM3126250"></a>
+
+#### Rural Intermediate Credit Act 1927 (1927 No 45) (1957 Reprint, Vol 13, p 608)
+
+*Amendment(s) incorporated in the [Act(s)](../1927/45-rural-intermediate-credit-act-1927.md#DLM203488).*
 
 <a id="DLM3126257"></a>
 
@@ -2517,129 +2457,127 @@ The enactments specified in [Schedule 2](#DLM401047) are hereby consequentially 
 
 *Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md).*
 
-<details><summary>Amendment history</summary>
+<a id="DLM4650611"></a>
 
-- Vocational Training Council Act 1968: omitted, as from 16 November 1982, by section 50 Vocational Training Council Act 1982 (1982 No 54).
-- Mining Act 1971: omitted by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) Resource Management Act 1991 (1991 No 69).
-- The Earthquake and War Damage Act 1944 was repealed, as from 1 January 1994, by [section 39(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/84-earthquake-commission-act-1993.md) Earthquake Commission Act 1993 (1993 No 84).
+#### Vocational Training Council Act 1968 (1968 No 12)
 
-</details>
-
-**Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009**
-
-6 October 2009
-
-see section 2
-
-<a id="DLM2459407"></a>
-
-#### 1 Title
-
-This Act is the [Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400100).
-
-<a id="DLM2459422"></a>
-
-#### 2 Commencement
-
-(1) This Act comes into force on the day on which it receives the Royal assent, except as provided in this section.
-
-(2) Sections 74, 108, 319, 320, 322, 323, 502, 510, 546, 549, 557(26), (45), (53), (132), (145), and (147), 605(1), and (3), 606, 610, 682, 862, and 863 are treated as coming into force 3 months after this Act receives the Royal assent.
-
-(3) Section 704(5) is treated as coming into force—
-
-- (a) in relation to the Parliamentary Service, on 1 October 1986:
-- (b) in relation to the Office of the Clerk of the House of Representatives, on 1 August 1988.
-
-(4) Section 855 is treated as coming into force on 1 April 1993.
-
-(5) Section 850 is treated as coming into force on 1 April 1995.
-
-(6) Sections 851 and 860 are treated as coming into force on 1 April 1997.
-
-(7) Sections 847, 848, 849, 852, 853, 854, and 856 are treated as coming into force on 1 October 2001.
-
-(8) Sections 628(1), 646(1) and (4), 647(1), (3), and (6), 712, 735, 736, 738, 741, 742, 743, 746, 747, 748, 749, 750, 751, 754, 759, 760, 761, 764(2), 767, 769, 770, 771, 772, 773, 789(2) and (4), 832, 844(2), (9), (15), (23), (25), (31), and (33), 845, 858(1) and (3), and 864 are treated as coming into force on 1 April 2005.
-
-(9) Section 647(2) is treated as coming into force on 1 October 2005.
-
-(10) Sections 744, 768, and 844(3), (13), (14), (22), and (32) are treated as coming into force on 1 April 2006.
-
-(11) Sections 646(2) and 647(4) are treated as coming into force on 3 April 2006.
-
-(12) Sections 706, 739, 779, 780, 781, 782, 783, 784, 785, 786, 787, 788, 789(1) and (3), 793, 794, 795, 796, 797, 798, 799, 800, 801, 802, 819(2), 841, and 844(8), (11), (18), (21), and (35) are treated as coming into force on 1 April 2007.
-
-(13) Section 684 is treated as coming into force on 17 May 2007.
-
-(14) Sections 720, 731, 733(2) and (4), and 844(6) and (17) are treated as coming into force on 1 July 2007.
-
-(15) Sections 612, 625, 675, 677, 756, 808, 809, 811, 812, 813, 814, 815, 816, 817, 818, 819(1), 820, 821, 822, 823, 824, 825, 826, 827, 828, 829, 833, 834, 835, 836, 837, 838, 839, 840, 842, 843, and 844(26) are treated as coming into force on 1 October 2007.
-
-(16) Section 764(1) and (3) is treated as coming into force on 1 December 2007.
-
-(17) Sections 638(2), 757, 830, and 831 are treated as coming into force on 19 December 2007.
-
-(18) Section 758 is treated as coming into force on 1 January 2008.
-
-(19) Section 737, 740, 755, 762, 790, 791, 792, 803, 804, 805, 806, 807, 810, and 844(4), (5), (7), (10), (12), (16), and (27) to (30) are treated as coming into force on 25 February 2008.
-
-(20) Section 763 is treated as coming into force on 4 March 2008.
-
-(21) Sections 5(1), (2), (4), (5), and (7), 11, 12, 15(1)(b), 16, 18, 19(1), (2), (3) and (5), 20(3), 24, 25, 26, 32, 34, 35, 36, 37, 38, 41(1) and (2), 42, 43, 44, 45, 47, 48, 52, 53, 54, 56(1) and (4), 60, 62, 68, 72, 73(3), 76, 81, 82, 83, 84, 85, 93, 96(1) and (3), 97, 98(1), (3), and (4), 99, 100, 101, 102(1), (3), (5), and (7), 103(1), (3), and (5), 104(1) and (3), 105(1), (3), and (5), 106(1), (3), and (5), 107, 109, 111, 117, 118, 119, 120, 121, 127, 128, 129, 130, 131, 133, 134, 135, 136(1) and (3), 137(1), (2), (3), and (5), 138, 140, 141, 142, 143, 144, 145, 146, 147, 150, 151, 152(1), 161(7) and (15), 166, 167, 168, 169, 170, 171, 172, 173(1) to (3), (5) to (7), and (11), 174, 176(1), 177(1), (2) to (4), and (6) to (10), 178(1) to (5), and (7) to (11), 179, 180(1), 181(1), (2), and (5), 182, 183, 188, 196, 197, 198, 201, 202(1) and (3), 203, 204, 205(1), (4), and (5), 209(2), (3), and (5), 211(3) and (6), 215(1) and (3), 218(1), (4), (5), (7), and (9), 227, 230(4), 232, 233, 234, 235, 236, 238(1) and (4), 239(1), 241, 242(1), 251, 253, 254, 255, 256, 257, 258, 261, 262(1), 263, 264(2) and (4), 265, 266, 268, 269, 270, 271, 272, 273, 274, 275, 277, 280, 281, 282(1), (3), (4), and (5), 283, 284(1), (2), (4), and (6), 285, 286, 287, 288, 289, 290, 291, 293, 294, 296(2), (3), and (8), 297(2) and (5), 298(1) and (4), 299, 300, 302(2) and (4), 304, 306, 308(1), 309, 311, 312, 314, 317, 318, 321, 324(1), (2), (4), and (6), 329, 330, 331, 332, 333, 334, 335, 336(1), (3), (5), and (6), 337, 338, 339, 340(1), (3), (4), and (7), 341, 344, 345, 349, 350, 352, 353, 354, 355, 356, 357, 358, 359, 360(1) and (3), 361, 362, 363, 364, 365, 366, 367, 368, 369, 370, 371, 376, 378(1), (2), (4), (5), and (7), 379, 381(2) and (4), 383, 387, 388(2) and (5), 389(2) and (3), 390, 391, 393, 394, 397, 398, 399(1), (4), and (8), 400(2) and (6), 409, 420(1) and (3), 421(1) and (3), 422, 427, 431(1) and (3), 440, 441, 442, 443, 444, 446, 447(2) and (5), 452(3) and (6), 453, 455, 457, 460(2), (4), and (7), 466, 470, 486, 489, 490(2), (3) and (5), 491(1), (3), and (5), 492(1) and (5), 493, 494, 495, 496, 497, 500, 503(2), (3), and (4), 504, 505, 506, 507, 509, 511, 512, 513, 514(1) to (4), (7), and (9) to (11), 515, 516, 517(1) and (3) to (5), 518(1) and (3) to (5), 519(1) to (6) and (8) to (13), 520, 521, 522, 523, 524, 525, 526, 529, 530, 531(1), (2), and (4) to (7), 532, 533, 534, 536, 537, 538, 539, 541, 542, 543, 544, 545, 547, 548, 554, 555, 556, 557(5), (7), (10), (25), (28), (29), (36), (37), (39), (42), (49), (50), (51), (52), (54), (55), (57), (58), (59), (62), (63), (64), (68), (69), (76), (84), (85), (88), (93), (95), (98), (99), (109), (114), (118), (119), (130), (134), (137), (138), (139), (140), (141), (142), (143), (144), (146), (149), (156), (157), (164), (170), (171), (175), (176), (184), (187), (191), (193), (195), (197), (198), (199), (200), (202), (204), (210), (214), (217), (219), (222), (224), (225), and (228), 559, 560, 561, 562, 564, 567, 568, 569, 570, 571(1) and (3), 572, 573, 574, 575, 576, 579(3) to (8), 580, 581, 582, 583, 585, 590, 591, 592, 593, 596(3), (4), (7), and (8), 597(4), 598(1) and (3), 599(1), 609, 614, 615, 616(2), 619(2), (3), (6), and (7), 620, 624, 627, 628(2) to (4), 630(1), 631, 632, 633, 636, 637, 640, 642, 643, 644, 646(3) and (5), 647(5) and (7), 648, 649, 650, 651(1) and (3), 654, 659, 660, 661, 664, 665, 669, 671, 672, 673, 680, 683, 690, 691, 693, 701, 702, 715(1) to (3), 717, 719, 724, 725, 726, 727, 729, 730, 733(3) and (5), 765, 766, 774, 775, 776, 777, 778, 844(19), (20), (24), and (34), 858(2) and (4), 859, and 865 are treated as coming into force on 1 April 2008.
-
-(22) Sections 88, 315, 316, 360(2), 503(1), 557(148), 732, 867, and 868 are treated as coming into force on 1 July 2008.
-
-(23) Sections 40, 58, 61, 243, 244, 745, 752, and 753 are treated as coming into force on 26 September 2008.
-
-(24) Section 137(4) and (6) are treated as coming into force on 1 October 2008.
-
-(25) Sections 10, 80, 112(2) and (3), 115, 116, 132(2) and (4), 173(8), (13), and (15), 557(32), (48), (60), (82), (105), (127), (131), (159), (160), (181), (186), and (206), and 704(2) and (4) are treated as coming into force on 1 January 2009.
-
-(26) Sections 9, 27, 50, 64, 92, 114, 136(2), (4), (5), and (6), 139, 173(9), 176(2) and (3), 181(4) and (8), 184, 276, 278, 279, 282(2), 284(3), (5), (7), and (8), 301, 347(1), 399(2) and (6), 445(1) and (4), 462, 463, 464, 465, 492(2), 508, 514(5), (6), and (8), 517(2), 518(2), 519(7), 550, 557(92), (158), (165), (166), (188), and (209), 571(2), (4), and (5), 587, 607, 608, 619(1), (4), and (5), 623, 715(4), and 721 are treated as coming into force on 1 April 2009.
-
-(27) Sections 5(3), (6), and (8), 6, 14, 17(2), (3) and (5), 20(1), (2), and (4), 22, 23, 29, 30, 39, 41(3) and (6), 69, 70, 71, 79, 90, 91, 110, 152(2) and (3), 153, 154, 155, 156, 160, 161(1) to (6), (9) to (14), (16), and (17), 162, 163, 164, 165, 175, 180(2) to (4), 195, 202(2) and (4), 206, 207, 208, 209(1) and (4), 210, 211(1), (2), (4), (5), and (7), 212, 213, 214, 215(2), (4), and (5), 216, 217, 218(3) and (10), 219, 220, 221, 222, 223, 224, 225, 226, 228, 229, 230(1) to (3), and (5) to (7), 231, 237, 238(2), (3), and (5), 240, 246, 247, 248, 249, 250, 252, 259, 260, 302(1) and (3), 303, 305, 340(2), (5), and (6), 342, 343, 346, 377, 385, 395, 399(3) and (7), 400(3) and (7), 401(2) and (5), 403, 404, 405, 406, 407, 408, 412, 413, 414, 415, 416, 417, 419, 421(2) and (4), 423, 424, 425, 426, 428, 429, 430, 431(2) and (4), 432, 433, 434, 435, 436, 437, 448, 456, 459(1) and (3), 460(3) and (8), 461(1) and (3), 468, 469(1) and (3), 471, 472, 473, 474, 475, 476, 477, 478, 479, 480, 481, 482, 485, 488, 490(1) and (4), 491(2), (4) and (6), 492(3), (4), and (6), 527, 528, 540, 557(8), (9), (11), (14), (16), (22), (23), (30), (34), (38), (40), (41), (43), (61), (70), (71), (74), (75), (77), (78), (79), (80), (89), (94), (96), (104), (117), (123), (128), (129), (182), (183), (185), (203), (208), (211), (212), (213), (215), (216), and (229), 558, 577(2), 584, 586, 596(5) and (9), 597(1) to (3), (5) and (6), 605(2) and (4), 617, 634, 635, 651(2) and (5), 652, 655, 656, 657, 658, 666, 668, 674, 676, 678, 686, 687, 688, 695, 697, and 700 are treated as coming into force on 30 June 2009.
-
-(28) Sections 46, 56(2), (3), and (5), 59, 86, 87, and 89 come into force on 1 October 2009.
-
-(29) Sections 95, 123, 124, 125, 126, 557(108), and (110) come into force on 1 January 2010.
-
-(30) Sections 4, 7, 8, 13, 15(1)(a) and (2), 17(1) and (4), 19(4), (6), and (7), 21, 28, 41(4), (5), and (7), 51, 63, 65, 66, 67, 73(1), (2), and (4), 75, 77, 78, 96(2), (4), and (5), 98(2), (5), and (6), 102(2), (4), (6), and (8), 103(2), (4), and (6), 104(2) and (4), 105(2), (4), and (6), 106(2), (4), and (6), 112(1), 113, 122, 149, 157, 158, 159, 161(8) and (18), 173(4), (10), (12), and (14), 177(5), (11), and (12), 178(6), (12), and (13), 181(3), (6), and (7), 191, 192, 218(2), (6), (8), and (11), 239(2) and (3), 242(2) to (4), 245, 262(2) and (3), 264(1) and (3), 267, 292, 295, 296(4), (6), and (9), 298(2), (3), and (5), 308(2) and (3), 313, 324(3), (5), and (7), 328, 336(2), (4), and (7), 347(2), 348, 351, 378(3), (6), and (8), 384, 401(1), (3), and (4), 438, 498, 531(3) and (8), 535, 557(2), (3), (4), (13), (15), (17), (18), (19), (21), (24), (31), (44), (66), (73), (81), (83), (91), (97), (100), (101), (102), (103), (106), (107), (111), (115), (116), (121), (126), (133), (136), (150), (154), (155), (167), (177), (179), (180), (192), (196), (220), (221), (223), and (227), 563, 565, 566, 579(1) and (2), 588, 594, 599(2), 611, 613, 618, 621, 622, 626, 628(5) and (6), 645, 651(4) and (6), 679, 681, 710(3), 713, and 861 come into force on 1 April 2010.
-
-(31) Sections 200 and 487 come into force on 30 June 2010.
-
-(32) Sections 33, 49, 55, 94, 132(1), (3), (5), and (6), 185, 186, 187, 189, 190, 193, 194, 199, 296(1), (5), and (7), 297(1), (3), and (4), 307, 310, 325, 326, 327, 372, 373, 374, 375, 380, 381(1), (3), and (5), 382, 386, 388(1), (3), and (4), 392, 396, 399(5) and (9), 400(1), (4), and (5), 402, 410, 411, 418, 420(2) and (4), 439, 445(2), (3), and (5), 447(1), (3), and (4), 449, 450, 451, 452(1), (2), (4), and (5), 454, 458, 459(2) and (4), 460(1), (5), and (6), 461(2) and (4), 467, 469(2) and (4), 483, 484, 557(6), (12), (20), (27), (33), (35), (46), (56), (65), (67), (72), (87), (90), (112), (113), (120), (122), (124), (151), (152), (153), (161), (162), (163), (168), (169), (172), (178), (189), (190), (194), (201), (205), (207), (218), and (226), 577(1) and (3), 629, and 663 come into force on 1 July 2010.
-
-## Part 6 Amendments to other Acts and regulations
-
-### Stamp and Cheque Duties Act 1971
-
-<a id="DLM2459409"></a>
-
-#### 858 Interpretation
-
-(1) *Amendment(s) incorporated in the Act(s).*
-
-(2) *Amendment(s) incorporated in the Act(s).*
-
-(3) Subsection (1) applies for the 2005–06 and later income years.
-
-(4) Subsection (2) applies for the 2008–09 and later income years.
+*Amendment(s) incorporated in the Act(s).*
 
 **Notes**
 
 ### 1 General
 
-This is an eprint of the Stamp and Cheque Duties Act 1971. The eprint incorporates all the amendments to the Act as at 21 December 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is a reprint of the Stamp and Cheque Duties Act 1971. The reprint incorporates all the amendments to the Act as at 7 May 2012, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
-### 2 About this eprint
+### 2 Status of reprints
 
-This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
 
-Taxation (GST and Remedial Matters) Act 2010 (2010 No 130): [sections 182](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123598), [183](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123600)
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34): [section 149](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324226)
+
+Taxation (GST and Remedial Matters) Act 2010 (2010 No 130): [section 183](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123600)
 
 Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34): [section 858](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2179055)
 
 Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176)
+
+Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65): [section 23](../2005/65-patriotic-and-canteen-funds-amendment-act-2005.md#DLM348935)
+
+Income Tax Act 2004 (2004 No 35): [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+Local Government Act 2002 (2002 No 84): [section 266](../2002/84-local-government-act-2002.md#DLM174092)
+
+Public Trust Act 2001 (2001 No 100): [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529)
+
+Housing Corporation Amendment Act 2001 (2001 No 37): [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md)
+
+Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4): [sections 73–75](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86479)
+
+Stamp Duty Abolition Act 1999 (1999 No 61): [sections 4–6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/61-district-courts-amendment-act-1991.md)
+
+Accident Insurance Act 1998 (1998 No 114): section 415(1)
+
+Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101): [sections 82(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM433077), [83(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM433078)
+
+Taxation (Remedial Provisions) Act 1998 (1998 No 7): [section 56(1)](../1998/7-taxation-remedial-provisions-act-1998.md#DLM424960)
+
+Postal Services Act 1998 (1998 No 2): section 62(1)
+
+Stamp and Cheque Duties Amendment Act 1996 (1996 No 60)
+
+Income Tax Act 1994 (1994 No 164): section YB 1
+
+Stamp and Cheque Duties Amendment Act 1993 (1993 No 133)
+
+Securities Transfer Act 1991 (1991 No 119): [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/119-securities-transfer-act-1991.md)
+
+Rehabilitation Act Repeal Act 1991 (1991 No 80): [section 2(1)](../1991/80-rehabilitation-act-repeal-act-1991.md#DLM248234)
+
+Stamp and Cheque Duties Amendment Act (No 2) 1991 (1991 No 76)
+
+State Insurance Act 1990 (1990 No 36): [section 7(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/36-state-insurance-act-1990.md)
+
+Tower Corporation Act 1990 (1990 No 2 (P)): [section 31(5)](../../private/1990/2-tower-corporation-act-1990.md#DLM114551)
+
+Stamp and Cheque Duties Amendment Act 1989 (1989 No 154)
+
+Rural Banking and Finance Corporation of New Zealand Act 1989 (1989 No 81): section 21(1)
+
+Public Finance Act 1989 (1989 No 44): [section 83(7)](../1989/44-public-finance-act-1989.md#DLM163167)
+
+Superannuation Schemes Act 1989 (1989 No 10): section 32(3)
+
+Stamp and Cheque Duties Amendment Act (No 2) 1988 (1988 No 16)
+
+State-Owned Enterprises Amendment Act 1987 (1987 No 117): section 11(1)
+
+Stamp and Cheque Duties Amendment Act 1983 (1983 No 39)
+
+Stamp and Cheque Duties Amendment Act 1981 (1981 No 7)
+
+Inland Revenue Department Amendment Act 1980 (1980 No 32): section 8(2)
+
+Stamp and Cheque Duties Amendment Act 1980 (1980 No 3)
+
+Stamp and Cheque Duties Amendment Act 1976 (1976 No 120)
+
+Superannuation Schemes Act 1976 (1976 No 3): section 11(3)
+
+Inland Revenue Department Act 1974 (1974 No 133): section 50(2)
+
+Stamp and Cheque Duties Amendment Act 1972 (1972 No 6)
