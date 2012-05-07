@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2012-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2012-05-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 April 2012
+**Version as at:** 7 May 2012
 
 **Assent:** 20 December 1994
 
@@ -2802,7 +2802,7 @@ shall keep in New Zealand sufficient records in the English language to enable t
 - (h) the deductions of that person in the carrying on of that business, or the carrying on of that other activity, or the making or holding or disposing of that investment; and
 - (i) every fringe benefit, and the taxable value of every fringe benefit, provided by the person to any person in relation to whom the person is an employer, and every fringe benefit provided by the person to any person who in relation to another person is an employee, those records to include (without limiting the generality of the preceding provisions of this paragraph) details of the recipient of the fringe benefit, the occasion of the providing of it, and the amount (if any) paid or payable by the employee for the receipt or enjoyment of it; and
 - (j) *\[Repealed\]*
-- (k) every credit and debit to the person’s memorandum accounts (other than a CTR account and an ASC account), and the amount of a credit attached to a dividend or distribution paid by the person:
+- (k) every credit and debit to the person’s memorandum accounts (other than  an ASC account), and the amount of a credit attached to a dividend or distribution paid by the person:
 - (kb) *\[Repealed\]*
 - (kc) the amount of the person's tax credit under [section LH 2](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172669) of the Income Tax Act 2007; and
 - (kd) the person's compliance with [section LH 15(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172720) of that Act, if the person is a listed research provider under section LH 15 of that Act, to show—
@@ -2891,6 +2891,7 @@ provided that the Commissioner may, on application in writing being made to the 
 - Section 22(2)(h): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 22(2)(j): repealed (with effect on 30 June 2009), on 6 October 2009 (applying for all income years beginning on or after 1 July 2009), by [section 605(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401602) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 22(2)(k): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 22(2)(k): amended (with effect on 1 July 2011 and applying for records relating to income years beginning on or after that date), on 7 May 2012, by [section 140(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324215) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section 22(2)(kb): repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 22(2)(kc): inserted, on 19 December 2007 (applying for 2008–09 and later income years), by [section 189(4)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172146) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 22(2)(kd): inserted, on 19 December 2007 (applying for 2008–09 and later income years), by [section 189(4)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172146) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -3707,7 +3708,7 @@ A person who gives a notice that the retirement scheme prescribed rate for the p
 
 #### 29 Shareholder dividend statement to be provided by company
 
-(1) A company that pays to a shareholder a dividend (not being a dividend treated as interest) from which RWT has been withheld, or a dividend with an imputation credit, an FDP credit, or a CTR credit attached or a conduit tax relief credit attached must give to the shareholder a shareholder dividend statement in a form approved by the Commissioner, showing—
+(1) A company that pays to a shareholder a dividend (not being a dividend treated as interest) from which RWT has been withheld, or a dividend with an imputation credit, or an FDP credit attached or a conduit tax relief credit attached must give to the shareholder a shareholder dividend statement in a form approved by the Commissioner, showing—
 
 - (a) the name of the company:
 - (b) the date of payment of the dividend:
@@ -3718,7 +3719,7 @@ A person who gives a notice that the retirement scheme prescribed rate for the p
 - (g) the amount of any imputation credit attached to that dividend:
 - (h) the aggregate of the amount of the dividend and the amount of any imputation credit attached to that dividend:
 - (i) where an FDP credit is attached to the dividend, the information required to be included in the shareholder dividend statement in accordance with [section 30](#DLM350780):
-- (ia) when a CTR credit is attached to the dividend, the information required to be included in the shareholder dividend statement in accordance with [section 30A](#DLM350782):
+- (ia) *\[Repealed\]*
 - (ib) the amount, if any, of the dividend paid to a retirement savings scheme as a retirement scheme contribution for the shareholder:
 - (ic) the name of the retirement savings scheme to which any retirement scheme contribution was paid:
 - (id) the amount, if any, of imputation credit used to satisfy a liability of the company for RSCT:
@@ -3743,13 +3744,13 @@ A person who gives a notice that the retirement scheme prescribed rate for the p
 
 <details><summary>Amendment history</summary>
 
+- Section 29(1): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 141(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324216) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section 29(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 29(1): amended, on 3 April 2006 (applying for income years corresponding to 2005–06 and subsequent tax years), by [section 213(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370279) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 29(1)(d): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 29(1)(e): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 29(1)(i): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 29(1)(ia): inserted, on 8 September 1999 (applying to dividends paid on or after 1 April 1998), by [section 59(2)](../1999/98-taxation-remedial-matters-act-1999.md#DLM39076) of the Taxation (Remedial Matters) Act 1999 (1999 No 98).
-- Section 29(1)(ia): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 29(1)(ia): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 141(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324216)of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section 29(1)(ib): inserted (with effect on 1 April 2007), on 19 December 2007, by [section 193(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172152) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 29(1)(ic): inserted (with effect on 1 April 2007), on 19 December 2007, by [section 193(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172152) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 29(1)(id): inserted (with effect on 1 April 2007), on 19 December 2007, by [section 193(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172152) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -3791,24 +3792,13 @@ Where an FDPA company attaches an FDP credit to a dividend under [section OC 27]
 
 #### 30A Statement to shareholder when CTR credit attached to dividend
 
-Where a CTR company attaches a CTR credit to a dividend under [section OD 20](../2007/97-income-tax-act-2007.md#DLM1519148) of the Income Tax Act 2007, the company must include the following information in the shareholder dividend statement required by [section 29](#DLM350771):
-
-- (a) *\[Repealed\]*
-- (b) the amount of the CTR additional dividend paid under [section LQ 5](../2007/97-income-tax-act-2007.md#DLM1518346) of the Income Tax Act 2007:
-- (c) the aggregate of—
-  - (i) the dividend paid to the shareholder; and
-  - (ii) the CTR additional dividend paid to the shareholder.
-
 <details><summary>Amendment history</summary>
 
-- Section 30A: inserted, on 27 March 1998 (applying to dividends paid on or after 1 April 1998), by [section 41(1)](../1998/7-taxation-remedial-provisions-act-1998.md#DLM424934) of the Taxation (Remedial Provisions) Act 1998 (1998 No 7).
-- Section 30A heading: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 30A: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 30A(a): repealed, on 8 September 1999 (applying on 1 April 1998), by [section 60(1)](../1999/98-taxation-remedial-matters-act-1999.md#DLM39077) of the Taxation (Remedial Matters) Act 1999 (1999 No 98).
-- Section 30A(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 30A(c)(ii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 30A: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 142(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324217) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM350786"></a>
 
@@ -6460,6 +6450,23 @@ Every controlled petroleum mining entity shall furnish to the Commissioner, with
 
 </details>
 
+<a id="DLM4459808"></a>
+
+#### 65B Information to be furnished with return by entity apportioning interest expenditure under section FE 6B
+
+A company or person apportioning its interest expenditure under [section FE 6B](../2007/97-income-tax-act-2007.md#DLM4469875) of the Income Tax Act 2007 for an income year must furnish to the Commissioner, no later than when the company or person is required to furnish a return of its income for the corresponding tax year, the following information in the form and by the means prescribed by the Commissioner:
+
+- (a) notice to the Commissioner that the section has been applied; and
+- (b) a reconciliation of adjusted net profit under [section FE 5(1BC)](../2007/97-income-tax-act-2007.md#DLM1516413) of that Act to GAAP net profit; and
+- (c) a reconciliation of goodwill to items presented in the GAAP balance sheet; and
+- (d) further information that is required by the Commissioner.
+
+<details><summary>Amendment history</summary>
+
+- Section 65B: inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by [section 143(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324218) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+
+</details>
+
 <a id="DLM351828"></a>
 
 #### 66 Annual and other returns for PCA persons
@@ -6530,17 +6537,13 @@ Where an FDPA company attaches an FDP credit to a dividend, the company shall in
 
 #### 68A Statement when CTR credit attached to dividend
 
-If a CTR company attaches a CTR credit to a dividend, the company must include the following information in the company dividend statement required by [section 67](#DLM351841):
-
-- (a) the CTR additional dividend paid under [section LQ 5](../2007/97-income-tax-act-2007.md#DLM1518346) of the Income Tax Act 2007:
-- (b) the FDP ratio, calculated as if the credit were an FDP credit:
-- (c) the combined imputation and FDP ratio, calculated as if the credit were an FDP credit, if an imputation credit has been attached to the dividend.
-
 <details><summary>Amendment history</summary>
 
-- Section 68A: substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 68A: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 144(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324220) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM351852"></a>
 
@@ -6676,9 +6679,7 @@ If a CTR company attaches a CTR credit to a dividend, the company must include t
 - (e) when the company is a branch equivalent tax account (BETA) company,—
   - (i) the opening balance and closing balance of the company’s branch equivalent tax account for the tax year:
   - (ii) the amount and source of all credits and debits to the company’s branch equivalent tax account for the tax year that have arisen as described in [sections OA 5(5)(a)](../2007/97-income-tax-act-2007.md#DLM1518642) and [OA 6(5)(a)](../2007/97-income-tax-act-2007.md#DLM1518651) of that Act:
-- (f) when the company is a conduit tax relief (CTR) company for the tax year,—
-  - (i) the opening and closing balances of the company’s CTR account for the tax year:
-  - (ii) the amount and source of all credits and debits that have arisen in the company’s CTR account as described in [sections OA 5(4)](../2007/97-income-tax-act-2007.md#DLM1518642) and [OA 6(4)](../2007/97-income-tax-act-2007.md#DLM1518651) of that Act:
+- (f) *\[Repealed\]*
 - (g) when the company is a policyholder credit account (PCA) company,—
   - (i) the opening balance and closing balance of the company’s policyholder credit account for the tax year:
   - (ii) the amount and source of all credits and debits to the company’s policyholder credit account for the tax year that have arisen as described in [sections OA 5(7)(a)](../2007/97-income-tax-act-2007.md#DLM1518642) and [OA 6(7)(a)](../2007/97-income-tax-act-2007.md#DLM1518651) of that Act:
@@ -6695,6 +6696,7 @@ If a CTR company attaches a CTR credit to a dividend, the company must include t
 <details><summary>Amendment history</summary>
 
 - Section 69: substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 69(1)(f): repealed (with effect on 1 July 2011 and applying for returns relating to income years beginning on or after that date), on 7 May 2012, by [section 145(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324221) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 
 </details>
 
@@ -8189,7 +8191,7 @@ tax credit + ((final instalment − parental tax credit) × 13 ÷ 14).
   - (i) that the person is authorised by the Commissioner of Police to receive; and
   - (ii) that is communicated to that person for the purposes of [section 85K](#DLM352885):
 - (t) communicating to any person who is an employee of the Treasury (as defined in [section 2](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989), any information communicated to that person for the purposes of [section LH 15](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172720) of the Income Tax Act 2007:
-- (u) communicating to a person's fund provider under section 220B of the KiwiSaver Act 2006 any information specified in that section for the purposes set out in the section.
+- (u) communicating to a person's fund provider under [section 220B](../2006/40-kiwisaver-act-2006.md#DLM3478017) of the KiwiSaver Act 2006 any information specified in that section for the purposes set out in the section.
 
 (5) For the purposes of this section, unless the context otherwise requires, every reference to the New Zealand Superannuation Act 1974 shall be deemed to include a reference to Part 1 of the Superannuation Schemes Act 1976, and every reference to the New Zealand Superannuation Corporation shall be deemed to include a reference to the National Provident Fund Board in relation to its functions under Part 1 of the Superannuation Schemes Act 1976.
 
@@ -10928,7 +10930,7 @@ Within 30 days of issuing or revoking a determination under [section 91AAF](#DLM
 (4) In deciding whether or not to grant an application, the Commissioner must consider whether the business of the CFC or group of CFCs—
 
 - (a) is carried on with the main purpose of producing a commercial return on the capital of the CFC or group; and
-- (b) produces all or nearly all of the income of the CFC or group from—
+- (b) produces income of the CFC or group, other than income from claims under reinsurance contracts, that is all or nearly all from—
   - (i) premiums from insurance contracts, other than reinsurance contracts, covering risks arising in the country or territory in which the business of the CFC or group is located:
   - (ii) proceeds from investment assets having a total value commensurate with the value of those insurance contracts.
 
@@ -10939,6 +10941,11 @@ Within 30 days of issuing or revoking a determination under [section 91AAF](#DLM
 - (c) the nature and value of the assets used by the CFC or group in the business compared with the nature and extent of the risks assumed by the CFC or group in the business:
 - (d) the nature and amount of deductions that the company controlling the CFC or group has for expenditure or loss incurred in giving support in relation to the business compared with the nature and amount of the assessable income that the company has from the CFC or group in relation to the business.
 
+(5B) In a determination, the Commissioner may stipulate conditions that must be satisfied,—
+
+- (a) in addition to the requirements of subsection (2), for a CFC to be a non-attributing active CFC:
+- (b) in addition to the requirements of subsection (3), for the members of a group of CFCs to be non-attributing active CFCs.
+
 (6) A determination may be made for income years specified in the determination.
 
 (7) A determination may provide for the extension, limitation, variation, cancellation, or revocation of an earlier determination.
@@ -10948,6 +10955,8 @@ Within 30 days of issuing or revoking a determination under [section 91AAF](#DLM
 <details><summary>Amendment history</summary>
 
 - Section 91AAQ: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 652](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401655) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 91AAQ(4)(b): replaced (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by [section 147(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324223) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section 91AAQ(5B): inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by [section 147(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324223) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section 91AAQ(8): amended, on 7 September 2010, by [section 150](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955220) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 </details>
@@ -19165,6 +19174,9 @@ An amount that is interest under [section 120D](#DLM355139), or a late payment p
 <details><summary>Amendment history</summary>
 
 - Section 183AA: inserted, on 1 October 2010, by [section 56](../2010/27-taxation-budget-measures-act-2010.md#DLM2981099) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section 183AA(4)(b): further amended (with effect on 1 October 2010), on 7 May 2012, by [section 148(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324224) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section 183AA(4)(b): amended (with effect on 7 September 2010), on 7 May 2012, by [section 148(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324224) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section 183AA(4)(c): replaced (with effect on 1 October 2010), on 7 May 2012, by [section 148(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324224) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 
 </details>
 
@@ -21331,6 +21343,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34): [sections 140–148](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324215)
 
 Student Loan Scheme Amendment Act 2012 (2012 No 32): [section 58](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989083)
 
