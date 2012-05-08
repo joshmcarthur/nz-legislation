@@ -10,9 +10,9 @@ gazetted: "1998-05-28"
 
 # Taxation (Use of Money Interest Rates) Regulations 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/105-taxation-use-of-money-interest-rates-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/105-taxation-use-of-money-interest-rates-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/105-taxation-use-of-money-interest-rates-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/105/en/2011-01-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/105-taxation-use-of-money-interest-rates-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/105-taxation-use-of-money-interest-rates-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/105-taxation-use-of-money-interest-rates-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/105/en/2012-05-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 January 2011
+**Version as at:** 8 May 2012
 
 Thomas Eichelbaum, Administrator of the Government
 
@@ -64,11 +64,11 @@ Pursuant to [section 120H(b)](../../../act/public/1994/166-tax-administration-ac
 
 #### 2 Taxpayer's paying rate
 
-For the purposes of [section 120E(1)(a)](../../../act/public/1994/166-tax-administration-act-1994.md#DLM355143) of the Tax Administration Act 1994, the taxpayer's paying rate is 8.89% per annum.
+For the purposes of [section 120E(1)(a)](../../../act/public/1994/166-tax-administration-act-1994.md#DLM355143) of the Tax Administration Act 1994, the taxpayer's paying rate is 8.40% per annum.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 2: amended, on 16 January 2011, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/433-taxation-use-of-money-interest-rates-amendment-regulations-2010.md) of the Taxation (Use of Money Interest Rates) Amendment Regulations 2010 (SR 2010/433).
+- Regulation 2: amended, on 8 May 2012, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/59-taxation-use-of-money-interest-rates-amendment-regulations-2012.md) of the Taxation (Use of Money Interest Rates) Amendment Regulations 2012 (SR 2012/59).
 
 </details>
 
@@ -76,11 +76,11 @@ For the purposes of [section 120E(1)(a)](../../../act/public/1994/166-tax-admini
 
 #### 3 Commissioner's paying rate
 
-For the purposes of [section 120E(1)(b)](../../../act/public/1994/166-tax-administration-act-1994.md#DLM355143) of the Tax Administration Act 1994, the Commissioner's paying rate is 2.18% per annum.
+For the purposes of [section 120E(1)(b)](../../../act/public/1994/166-tax-administration-act-1994.md#DLM355143) of the Tax Administration Act 1994, the Commissioner's paying rate is 1.75% per annum.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 3: amended, on 16 January 2011, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/433-taxation-use-of-money-interest-rates-amendment-regulations-2010.md) of the Taxation (Use of Money Interest Rates) Amendment Regulations 2010 (SR 2010/433).
+- Regulation 3: amended, on 8 May 2012, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/59-taxation-use-of-money-interest-rates-amendment-regulations-2012.md) of the Taxation (Use of Money Interest Rates) Amendment Regulations 2012 (SR 2012/59).
 
 </details>
 
@@ -94,7 +94,7 @@ Date of notification in *Gazette*: 28 May 1998.
 
 ### 1 General
 
-This is a reprint of the Taxation (Use of Money Interest Rates) Regulations 1998. The reprint incorporates all the amendments to the regulations as at 16 January 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Taxation (Use of Money Interest Rates) Regulations 1998. The reprint incorporates all the amendments to the regulations as at 8 May 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -135,7 +135,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-[Taxation (Use of Money Interest Rates) Amendment Regulations 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/433-taxation-use-of-money-interest-rates-amendment-regulations-2010.md) (SR 2010/433)
+[Taxation (Use of Money Interest Rates) Amendment Regulations 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/59-taxation-use-of-money-interest-rates-amendment-regulations-2012.md) (SR 2012/59)
 
 Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../../../act/public/2007/97-income-tax-act-2007.md#DLM1523176)
 
