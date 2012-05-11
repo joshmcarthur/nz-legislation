@@ -10,9 +10,9 @@ gazetted: "2010-03-11"
 
 # Deposit Takers (Funding Conduits) Exemption Notice 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/53-deposit-takers-funding-conduits-exemption-notice-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/53-deposit-takers-funding-conduits-exemption-notice-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/53-deposit-takers-funding-conduits-exemption-notice-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/53/en/2012-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/53-deposit-takers-funding-conduits-exemption-notice-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/53-deposit-takers-funding-conduits-exemption-notice-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/53-deposit-takers-funding-conduits-exemption-notice-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/53/en/2012-05-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2012
+**Version as at:** 11 May 2012
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
@@ -264,13 +264,37 @@ see cl 10A(2) previously
 
 *\[Revoked\]*
 
+<a id="DLM4464600"></a>
+
+#### 12 Certain conditions of exemptions in clauses 5 to 6C do not apply to GPG Finance plc
+
+The conditions in [clauses 7(d)](#DLM2797301) and [8](#DLM2797302) do not apply to GPG Finance plc.
+
+<details><summary>Amendment history</summary>
+
+- Clause 12: inserted, on 11 May 2012, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/82-deposit-takers-funding-conduits-exemption-amendment-notice-2012.md) of the Deposit Takers (Funding Conduits) Exemption Amendment Notice 2012 (SR 2012/82).
+
+</details>
+
+<a id="DLM4464601"></a>
+
+#### 13 Further condition of exemptions in clauses 5 to 6C for GPG Finance plc
+
+The exemptions in [clauses 5 to 6C](#DLM2795899) for GPG Finance plc are subject to the further condition that GPG Finance plc must not allot any debt security after the date that the [Deposit Takers (Funding Conduits) Exemption Amendment Notice 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/82-deposit-takers-funding-conduits-exemption-amendment-notice-2012.md) comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Clause 13: inserted, on 11 May 2012, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/82-deposit-takers-funding-conduits-exemption-amendment-notice-2012.md) of the Deposit Takers (Funding Conduits) Exemption Amendment Notice 2012 (SR 2012/82).
+
+</details>
+
 <a id="DLM2797305"></a>
 
 ## Schedule Specified funding conduits and specified parents
 
 [cl 4(1)](#DLM2795882)
 
-| **Specified funding conduit** | **Specified parent** |
+| **Specified funding conduit**<br>GPG Finance plc, a company incorporated in England and Wales | **Specified parent**<br>Guinness Peat Group plc, a company incorporated in England and Wales |
 | --- | --- |
 | TCNZ Finance Limited | Telecom Corporation of New Zealand Limited |
 | Transpower Finance Limited | Transpower New Zealand Limited |
@@ -278,6 +302,7 @@ see cl 10A(2) previously
 
 <details><summary>Amendment history</summary>
 
+- Schedule: amended, on 11 May 2012, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/82-deposit-takers-funding-conduits-exemption-amendment-notice-2012.md) of the Deposit Takers (Funding Conduits) Exemption Amendment Notice 2012 (SR 2012/82).
 - Schedule: amended, on 1 April 2012, by [clause 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/432-deposit-takers-funding-conduits-exemption-amendment-notice-no-3-2011.md) of the Deposit Takers (Funding Conduits) Exemption Amendment Notice (No 3) 2011 (SR 2011/432).
 - Schedule: amended, on 1 December 2010, by [clause 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/435-deposit-takers-funding-conduits-exemption-amendment-notice-no-3-2010.md) of the Deposit Takers (Funding Conduits) Exemption Amendment Notice (No 3) 2010 (SR 2010/435).
 - Schedule: amended, on 23 July 2010, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/200-deposit-takers-funding-conduits-exemption-amendment-notice-2010.md) of the Deposit Takers (Funding Conduits) Exemption Amendment Notice 2010 (SR 2010/200).
@@ -294,6 +319,7 @@ Grant Spencer,<br>Deputy Governor.
 
 **Note: The following statement of reasons should be read in conjunction with the statement of reasons appended to the:**
 
+- **[Deposit Takers (Funding Conduits) Exemption Amendment Notice 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/82-deposit-takers-funding-conduits-exemption-amendment-notice-2012.md)**
 - **[Deposit Takers (Funding Conduits) Exemption Amendment Notice (No 3) 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/432-deposit-takers-funding-conduits-exemption-amendment-notice-no-3-2011.md)**
 - **[Deposit Takers (Funding Conduits) Exemption Amendment Notice 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/83-deposit-takers-funding-conduits-exemption-amendment-notice-2011.md)**
 - **Deposit Takers (Funding Conduits) Exemption Amendment Notice (No 3) 2010**
@@ -313,6 +339,7 @@ The Reserve Bank of New Zealand, after taking into account the principles set ou
 
 **Note: The preceding statement of reasons should be read in conjunction with the statement of reasons appended to the:**
 
+- **[Deposit Takers (Funding Conduits) Exemption Amendment Notice 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/82-deposit-takers-funding-conduits-exemption-amendment-notice-2012.md)**
 - **[Deposit Takers (Funding Conduits) Exemption Amendment Notice (No 3) 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/432-deposit-takers-funding-conduits-exemption-amendment-notice-no-3-2011.md)**
 - **[Deposit Takers (Funding Conduits) Exemption Amendment Notice 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/83-deposit-takers-funding-conduits-exemption-amendment-notice-2011.md)**
 - **Deposit Takers (Funding Conduits) Exemption Amendment Notice (No 3) 2010**
@@ -326,7 +353,7 @@ Date of notification in *Gazette*: 11 March 2010.
 
 ### 1 General
 
-This is a reprint of the Deposit Takers (Funding Conduits) Exemption Notice 2010. The reprint incorporates all the amendments to the notice as at 1 April 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Deposit Takers (Funding Conduits) Exemption Notice 2010. The reprint incorporates all the amendments to the notice as at 11 May 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -366,6 +393,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Deposit Takers (Funding Conduits) Exemption Amendment Notice 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/82-deposit-takers-funding-conduits-exemption-amendment-notice-2012.md) (SR 2012/82)
 
 [Deposit Takers (Funding Conduits) Exemption Amendment Notice (No 3) 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/432-deposit-takers-funding-conduits-exemption-amendment-notice-no-3-2011.md) (SR 2011/432)
 
