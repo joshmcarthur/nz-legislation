@@ -9,9 +9,9 @@ assent: "2000-08-19"
 
 # Employment Relations Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2012-05-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2011
+**Version as at:** 15 May 2012
 
 **Assent:** 19 August 2000
 
@@ -488,9 +488,16 @@ The object of this Part is—
   - (ii) democratic; and
   - (iii) not unfairly discriminatory or unfairly prejudicial; and
   - (iv) not contrary to law; and
+- (ca) the society's rules contain a provision relating to the process for holding a secret ballot for the purposes of this Act; and
 - (d) the society is independent of, and is constituted and operates at arm's length from, any employer.
 
 (2) In deciding whether a society is entitled to be registered as a union, the Registrar of Unions may rely on the statutory declaration made under [section 13(2)(c)](#DLM58634).
+
+<details><summary>Amendment history</summary>
+
+- Section 14(1)(ca): inserted, on 15 May 2012, by [section 5](../2012/37-employment-relations-secret-ballot-for-strikes-amendment-act-2012.md#DLM4054000) of the Employment Relations (Secret Ballot for Strikes) Amendment Act 2012 (2012 No 37).
+
+</details>
 
 <a id="DLM58636"></a>
 
@@ -9370,8 +9377,6 @@ Where any party to any proceedings applies to the court to accord urgency to the
 
 see section 2
 
-<a id="DLM2098514"></a>
-
 #### 1 Title
 
 (1) This Act is the [Employment Relations (Validation of Union Registration and Other Matters) Amendment Act 2001](../2001/91-employment-relations-validation-of-union-registration-and-other-matters.md#DLM119926).
@@ -9382,13 +9387,9 @@ see section 2
 
 ## Part 1 Preliminary provisions
 
-<a id="DLM2098517"></a>
-
 #### 2 Commencement
 
 This Act comes into force on the day after the date on which it receives the Royal assent.
-
-<a id="DLM3054602"></a>
 
 #### 3 Purpose
 
@@ -9401,15 +9402,11 @@ The purpose of this Act is—
 
 ### Validation of union registration and related matters
 
-<a id="DLM2098520"></a>
-
 #### 4 Registration of unions validated
 
 (1) A society that the Registrar of Unions purported to register as a union before the commencement of the principal Act is deemed to be, and to have always been, registered as a union by the Registrar of Unions on 2 October 2000.
 
 (2) The registration of a society as a union on or after the commencement of the principal Act is not to be treated as unlawful or of no effect because the society's application for registration as a union was made, or made and processed, before the commencement of the principal Act.
-
-<a id="DLM2098521"></a>
 
 #### 5 Certificates of registration
 
@@ -9428,16 +9425,12 @@ The purpose of this Act is—
 - (b) issue a certificate of registration to replace a cancelled certificate of registration referred to in subsection (2) that has been destroyed:
 - (c) cancel a second certificate of registration referred to in subsection (3).
 
-<a id="DLM2098522"></a>
-
 #### 6 Acts not invalid because of pre-commencement application, processing, or registration
 
 Nothing done by any person (including the Crown, the Registrar of Unions, a society, or an employer) is to be treated as unlawful or of no effect because the Registrar of Unions purported, before the commencement of the principal Act,—
 
 - (a) to receive, or receive and process, an application by a society to be registered as a union; or
 - (b) to register a society as a union.
-
-<a id="DLM2098523"></a>
 
 #### 7 No liability
 
@@ -9446,13 +9439,9 @@ No person (including the Crown, the Registrar of Unions, a society, or an employ
 - (a) to receive, or receive and process, an application by a society to be registered as a union; or
 - (b) to register a society as a union.
 
-<a id="DLM2098524"></a>
-
 #### 8 Penalties
 
 Nothing in this Act makes anything done or omitted to be done by a person before the commencement of this Act a breach of an employment agreement or the principal Act.
-
-<a id="DLM2098525"></a>
 
 #### 9 Costs
 
@@ -9464,21 +9453,15 @@ Nothing in this Act affects the power of the Court of Appeal to make an order fo
 
 see section 2
 
-<a id="DLM2098538"></a>
-
 #### 1 Title
 
 (1) This Act is the [Employment Relations Amendment Act (No 2) 2004](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM315908).
 
 (2) In this Act, the Employment Relations Act 2000 is called “the principal Act”.
 
-<a id="DLM2098540"></a>
-
 #### 2 Commencement
 
 This Act comes into force on 1 December 2004.
-
-<a id="DLM3054603"></a>
 
 #### 3 Purpose
 
@@ -9491,8 +9474,6 @@ This Act comes into force on 1 December 2004.
 - (b) provides, in the principal Act, protection to employees in situations where business undertakings are sold, transferred, or contracted out.
 
 (2) The purpose of the amendments referred to in subsection (1) is to promote and encourage behaviour that meets the object of the principal Act of building productive employment relationships.
-
-<a id="DLM2098541"></a>
 
 #### 73 Transitional provisions
 
@@ -9548,13 +9529,9 @@ This Act comes into force on 1 December 2004.
 
 see section 2
 
-<a id="DLM2101928"></a>
-
 #### 1 Title
 
 This Act is the [Employment Relations Amendment Act 2006](../2006/41-employment-relations-amendment-act-2006.md#DLM379772).
-
-<a id="DLM2101929"></a>
 
 #### 2 Commencement
 
@@ -9565,13 +9542,9 @@ This Act is the [Employment Relations Amendment Act 2006](../2006/41-employment-
 
 (2) The rest of this Act comes into force on the day after the date on which it receives the Royal assent.
 
-<a id="DLM3054605"></a>
-
 #### 4 Purpose
 
 The purpose of this Act is to substitute a new Part 6A of the principal Act to extend and clarify its application, especially to specified categories of employees in relation to subsequent contracting (sometimes referred to as succession contracts) and subcontracting.
-
-<a id="DLM2101933"></a>
 
 #### 11 Transitional provision
 
@@ -9592,13 +9565,9 @@ The purpose of this Act is to substitute a new Part 6A of the principal Act to e
 
 see section 2
 
-<a id="DLM1602766"></a>
-
 #### 1 Title
 
 This Act is the [Employment Relations (Breaks, Infant Feeding, and Other Matters) Amendment Act 2008](../2008/58-employment-relations-breaks-infant-feeding-and-other-matters-amendment-act-2008.md#DLM1229700).
-
-<a id="DLM1602767"></a>
 
 #### 2 Commencement
 
@@ -9606,11 +9575,7 @@ This Act is the [Employment Relations (Breaks, Infant Feeding, and Other Matters
 
 (2) However, sections 6 and 9 come into force on 1 April 2009.
 
-<a id="DLM1602770"></a>
-
 ## Part 1 Preliminary provisions
-
-<a id="DLM3054606"></a>
 
 #### 4 Purpose
 
@@ -9620,8 +9585,6 @@ The purpose of this Act is—
   - (i) require facilities and breaks to be provided, so far as is reasonable and practicable in the circumstances, for employees who wish to breastfeed in the workplace or during work periods; and
   - (ii) require employees to be provided with rest breaks and meal breaks; and
 - (b) to make it a ground for a personal grievance for an employee's employment to be adversely affected because he or she is a member of a KiwiSaver scheme or a complying superannuation fund.
-
-<a id="DLM1602773"></a>
 
 #### 5 Application
 
@@ -9642,13 +9605,9 @@ The purpose of this Act is—
 
 see section 2
 
-<a id="DLM3054607"></a>
-
 #### 1 Title
 
 This Act is the [Employment Relations Amendment Act 2008](../2008/106-employment-relations-amendment-act-2008.md#DLM1765600).
-
-<a id="DLM3054608"></a>
 
 #### 2 Commencement
 
@@ -9656,16 +9615,12 @@ This Act is the [Employment Relations Amendment Act 2008](../2008/106-employment
 
 (2) Sections 6 and 7 come into force on 1 March 2009.
 
-<a id="DLM3054613"></a>
-
 #### 4 Purpose
 
 The purpose of this Act is—
 
 - (a) to provide when an employment agreement may specify a trial period of 90 days or less, during which an employee can be dismissed and cannot bring a personal grievance or other legal proceedings in respect of the dismissal, subject to certain exceptions; and
 - (b) to repeal the amendments made by the Employment Relations (Breaks, Infant Feeding, and Other Matters) Amendment Act 2008 relating to employees' membership of a KiwiSaver scheme or complying superannuation fund.
-
-<a id="DLM3054614"></a>
 
 #### 5 Application
 
@@ -9677,19 +9632,13 @@ The amendments made by sections 6 and 7 apply to employment agreements entered i
 
 see section 2
 
-<a id="DLM3337801"></a>
-
 #### 1 Title
 
 This Act is the [Employment Relations (Film Production Work) Amendment Act 2010](../2010/120-employment-relations-film-production-work-amendment-act-2010.md#DLM3329600).
 
-<a id="DLM3337802"></a>
-
 #### 2 Commencement
 
 This Act comes into force on the day after the date on which it receives the Royal assent.
-
-<a id="DLM3337804"></a>
 
 #### 4 Meaning of employee
 
@@ -9697,11 +9646,46 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 (4) To avoid doubt, the amendments made by this section do not affect an employment agreement entered into before the commencement of this section.
 
+**Employment Relations (Secret Ballot for Strikes) Amendment Act 2012**
+
+2012-05-14
+
+see section 2
+
+#### 1 Title
+
+This Act is the [Employment Relations (Secret Ballot for Strikes) Amendment Act 2012](../2012/37-employment-relations-secret-ballot-for-strikes-amendment-act-2012.md#DLM2768300).
+
+#### 2 Commencement
+
+(1) Sections 5 and 9 come into force on the day after the date on which this Act receives the Royal assent.
+
+(2) The rest of this Act comes into force 1 year after the date on which it receives the Royal assent.
+
+#### 3 Principal Act amended
+
+This Act amends the Employment Relations Act 2000.
+
+#### 4 Purpose
+
+The purpose of this Act is to require unions to hold a secret ballot vote of their members to approve a strike before undertaking any strike action.
+
+#### 9 Transitional provision
+
+(1) This section applies to a society whose rules do not comply with section 14(1)(ca) of the principal Act (as inserted by section 5 of this Act).
+
+(2) The society must amend its rules so that the rules comply with section 14(1)(ca) of the principal Act.
+
+(3) The society must amend its rules for the purposes of subsection (2)—
+
+- (a) as soon as is reasonably practicable after the commencement of section 5 of this Act; but
+- (b) no later than 2 years after the commencement of section 5 of this Act.
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Employment Relations Act 2000. The reprint incorporates all the amendments to the Act as at 1 July 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Employment Relations Act 2000. The reprint incorporates all the amendments to the Act as at 15 May 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -9713,7 +9697,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -9741,6 +9725,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Employment Relations (Secret Ballot for Strikes) Amendment Act 2012](../2012/37-employment-relations-secret-ballot-for-strikes-amendment-act-2012.md#DLM2768300) (2012 No 37)
 
 Holidays Amendment Act 2010 (2010 No 126): [section 18](../2010/126-holidays-amendment-act-2010.md#DLM3172356)
 
