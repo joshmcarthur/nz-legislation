@@ -10,9 +10,9 @@ gazetted: "1998-12-22"
 
 # Community Magistrates (Remuneration and Allowances) Order 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/465-community-magistrates-remuneration-and-allowances-order-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/465-community-magistrates-remuneration-and-allowances-order-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/465-community-magistrates-remuneration-and-allowances-order-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/465/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/465-community-magistrates-remuneration-and-allowances-order-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/465-community-magistrates-remuneration-and-allowances-order-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/465-community-magistrates-remuneration-and-allowances-order-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/465/en/2012-05-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2008
+**Version as at:** 18 May 2012
 
 Michael Hardie Boys, Governor-General
 
@@ -44,11 +44,11 @@ Pursuant to [section 11G](https://github.com/joshmcarthur/nz-legislation/blob/gu
 
 #### 2 Remuneration of Community Magistrates (other than Chief Community Magistrate)
 
-A Community Magistrate (other than the Chief Community Magistrate) is to be paid, for every day on which he or she attends the court in his or her capacity as a Community Magistrate, remuneration by way of a fee of $12.50 for each quarter hour or part of a quarter hour, but no more than $400 per day.
+A Community Magistrate (other than the Chief Community Magistrate) is to be paid, for every day on which he or she attends the court in his or her capacity as a Community Magistrate, remuneration by way of a fee of $13.60 for each quarter hour or part of a quarter hour, but no more than $435 per day.
 
 <details><summary>Amendment history</summary>
 
-- Clause 2: substituted (with effect on 17 March 2008), on 1 August 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/225-community-magistrates-remuneration-and-allowances-amendment-order-2008.md) of the Community Magistrates (Remuneration and Allowances) Amendment Order 2008 (SR 2008/225).
+- Clause 2: replaced (with effect on 10 October 2011), on 18 May 2012, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/83-community-magistrates-remuneration-and-allowances-amendment-order-2012.md) of the Community Magistrates (Remuneration and Allowances) Amendment Order 2012 (SR 2012/83).
 
 </details>
 
@@ -84,7 +84,7 @@ Date of notification in *Gazette*: 22 December 1998.
 
 ### 1 General
 
-This is a reprint of the Community Magistrates (Remuneration and Allowances) Order 1998. The reprint incorporates all the amendments to the order as at 1 August 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Community Magistrates (Remuneration and Allowances) Order 1998. The reprint incorporates all the amendments to the order as at 18 May 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -125,4 +125,4 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-[Community Magistrates (Remuneration and Allowances) Amendment Order 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/225-community-magistrates-remuneration-and-allowances-amendment-order-2008.md) (SR 2008/225)
+[Community Magistrates (Remuneration and Allowances) Amendment Order 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/83-community-magistrates-remuneration-and-allowances-amendment-order-2012.md) (SR 2012/83)
