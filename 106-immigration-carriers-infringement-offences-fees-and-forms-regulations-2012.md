@@ -1,0 +1,391 @@
+---
+title: "Immigration (Carriers' Infringement Offences, Fees, and Forms) Regulations 2012"
+work: "secondary-legislation/pco-drafted/2012/106"
+number: "SR 2012/106"
+made: "2012-05-28"
+gazetted: "2012-05-31"
+---
+
+<a id="DLM4479100"></a>
+
+# Immigration (Carriers' Infringement Offences, Fees, and Forms) Regulations 2012
+
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/106-immigration-carriers-infringement-offences-fees-and-forms-regulations-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/106-immigration-carriers-infringement-offences-fees-and-forms-regulations-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/106-immigration-carriers-infringement-offences-fees-and-forms-regulations-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/106/en/2012-05-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+Jerry Mateparae, Governor-General
+
+**Order in Council**
+
+At Wellington this 28th day of May 2012
+
+Present:<br>His Excellency the Governor-General in Council
+
+Pursuant to [section 400](../../../act/public/2009/51-immigration-act-2009.md#DLM1441233) of the Immigration Act 2009, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+
+**Regulations**
+
+<a id="DLM4479104"></a>
+
+#### 1 Title
+
+These regulations are the Immigration (Carriers' Infringement Offences, Fees, and Forms) Regulations 2012.
+
+<a id="DLM4479105"></a>
+
+#### 2 Commencement
+
+These regulations come into force on 1 July 2012.
+
+<a id="DLM4479106"></a>
+
+#### 3 Interpretation
+
+In these regulations, **Act** means the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300) and **section** means a section of the Act.
+
+<a id="DLM4479109"></a>
+
+#### 4 Infringement offences
+
+The offences described in the first 2 columns of [Schedule 1](#DLM4479113) are infringement offences.
+
+<a id="DLM4479110"></a>
+
+#### 5 Infringement fees
+
+The fee set for an infringement offence in whichever of the third or fourth column of [Schedule 1](#DLM4479113) is applicable is the infringement fee for the offence.
+
+<a id="DLM4479111"></a>
+
+#### 6 Infringement notices
+
+An infringement notice issued under [section 362](../../../act/public/2009/51-immigration-act-2009.md#DLM1441172) must be in the form set out in [Schedule 2](#DLM4479114).
+
+<a id="DLM4479112"></a>
+
+#### 7 Infringement offence reminder notice
+
+An infringement offence reminder notice authorised by [section 363](../../../act/public/2009/51-immigration-act-2009.md#DLM1441173) must be in the form set out in [Schedule 3](#DLM4479115).
+
+<a id="DLM4479113"></a>
+
+## Schedule 1 Infringement offences and fees
+
+[rr 4](#DLM4479109), [5](#DLM4479110)
+
+| **Provision of Act** | **Description of offence** | **Fee for owner, charterer, or agent ($)** | **Fee for person in charge of craft ($)** |
+| --- | --- | --- | --- |
+| [349(1)(a)](../../../act/public/2009/51-immigration-act-2009.md#DLM1441156) | Failing without reasonable excuse to comply with any of the carrier's or the person's responsibilities under [section 96(2)](../../../act/public/2009/51-immigration-act-2009.md#DLM1440730) | 1,000 | 500 |
+| [349(1)(b)](../../../act/public/2009/51-immigration-act-2009.md#DLM1441156) | Allowing a person to travel to New Zealand before a decision has been made by the chief executive under [section 97(1)](../../../act/public/2009/51-immigration-act-2009.md#DLM1440731) | 1,000 | 500 |
+| [349(1)(c)](../../../act/public/2009/51-immigration-act-2009.md#DLM1441156) | Having been notified under [section 97(2)](../../../act/public/2009/51-immigration-act-2009.md#DLM1440731) of a decision made by the chief executive under section 97(1)(b), failing without reasonable excuse to ensure that the person to whom the decision relates complies with it | 5,000 | 2,500 |
+| [349(1)(c)](../../../act/public/2009/51-immigration-act-2009.md#DLM1441156) | Having been notified under [section 97(2)](../../../act/public/2009/51-immigration-act-2009.md#DLM1440731) of a decision made by the chief executive under section 97(1)(c) (except when the condition is to show evidence of an outward ticket), failing without reasonable excuse to ensure that the person to whom the decision relates complies with it | 1,000 | 500 |
+| [349(1)(d)](../../../act/public/2009/51-immigration-act-2009.md#DLM1441156) | Failing without reasonable excuse to provide the chief executive with information under [section 102(2)(a)](../../../act/public/2009/51-immigration-act-2009.md#DLM1440735) | 1,000 | 500 |
+| [349(1)(e)](../../../act/public/2009/51-immigration-act-2009.md#DLM1441156) | Failing without reasonable excuse to ensure the chief executive has access to information under [section 102(2)(b)](../../../act/public/2009/51-immigration-act-2009.md#DLM1440735) | 1,000 | 500 |
+| [349(2)(a)](../../../act/public/2009/51-immigration-act-2009.md#DLM1441156) | Failing without reasonable excuse to comply with any of the requirements of [section 101(1)(a)](../../../act/public/2009/51-immigration-act-2009.md#DLM1440734) | 5,000 | 2,500 |
+
+<a id="DLM4479114"></a>
+
+## Schedule 2 Form of infringement notice for carriers' infringement offences
+
+[r 6](#DLM4479111)
+
+<a id="DLM4430103"></a>
+
+### Form Infringement notice
+
+[Section 362](../../../act/public/2009/51-immigration-act-2009.md#DLM1441172), Immigration Act 2009
+
+Infringement notice number:
+
+Date of infringement notice:
+
+Infringement notice served on—
+
+Full name (or company name):
+
+Full postal address (residential or business):
+
+###### Alleged infringement offence details
+
+Offence (time, place, and nature):
+
+Infringement fee payable: $ \[*amount*\]
+
+###### Passenger's or crew member's details (if applicable)
+
+Name:
+
+Date of birth:
+
+Nationality:
+
+Travel document number:
+
+Flight number or craft identifier:
+
+Arrival date:
+
+Arrival port:
+
+###### Issuing details
+
+Issuing officer:
+
+Method infringement notice served by:
+
+Address of service:
+
+Date infringement notice served:
+
+###### Procedures for payment of infringement fee
+
+You are liable to pay the infringement fee. If it is not paid within 28 days, a reminder notice will be served.
+
+Infringement fees may be paid to the Department of Labour by any of the following methods: \[*specify payment options*\]
+
+Please quote the infringement notice number shown above.
+
+Cheques must be payable to the Department of Labour, crossed and marked “Not transferable”, and sent to—
+
+Department of Labour
+
+PO Box 3705
+
+Wellington
+
+New Zealand
+
+Attention: Finance
+
+###### Information about infringement offences
+
+**Note:** You should consult a lawyer immediately if there is anything in this notice that you do not understand.
+
+###### Payment of infringement fee
+
+- (1) If you pay the infringement fee within 28 days after service of this notice, no further action on the infringement offence will be taken. Payment must be made to the Department of Labour in accordance with the instructions in this notice.
+
+###### Further action
+
+- (2) If you want to raise any matter relating to the circumstances of the offence, you must do so by writing to the Department of Labour at the address shown at the end of this notice within 28 days after service of this notice.
+
+###### Defence
+
+- (3) You have a defence against any proceedings for the offence if you can prove that the infringement fee was paid to the Department of Labour by one of the payment methods specified in this notice within 28 days after service of a reminder notice.
+
+###### Right to request hearing
+
+- (4) You have the right to request a hearing. A request for a hearing must be made in writing, be signed by you, and be delivered to the Department of Labour at the address shown at the end of this notice within 28 days after service of a reminder notice.
+
+  If you request a hearing, you may deny liability for the offence or admit liability and make submissions as to penalty or any other matter.
+
+  If you deny liability for the offence and request a hearing, the Department of Labour will serve you with a notice of hearing setting out the place and time at which the matter will be heard by the court (unless the Department of Labour decides not to commence court proceedings).
+
+  **Note:** If the court finds you guilty of the offence, it may impose costs in addition to any fine.
+
+  If you admit liability for the offence but want the court to consider your submissions, you must, in your request for a hearing,—
+
+  - (a) admit the offence; and
+  - (b) set out the written submissions that you want the court to consider.
+
+  The Department of Labour will then file your letter and request for a hearing with the court (unless the Department of Labour decides not to commence court proceedings). There will be no oral hearing before the court if you follow this course of action.
+
+  **Note:** The court may impose costs in addition to any fine.
+
+###### Consequences of taking no action
+
+- (5) If, within 28 days after service of this notice, you have not paid the infringement fee and the Department of Labour has not received a request for a hearing, you will be served with a reminder notice (unless the Department of Labour decides not to pursue the matter).
+
+  If, within 28 days after service of a reminder notice, you have not paid the infringement fee and the Department of Labour has not received a request for a hearing, you will become liable to pay costs in addition to the infringement fee specified in this notice (unless the Department of Labour decides not to commence court proceedings).
+
+###### Questions and other correspondence
+
+- (6) In any correspondence, please include—
+  - (a) the date of this notice; and
+  - (b) the infringement notice number; and
+  - (c) the course of action you are taking on the offence; and
+  - (d) your full address for replies.
+
+###### Rights and obligations
+
+- (7) Further details of your rights and obligations are set out in section 21 of the Summary Proceedings Act 1957.
+
+###### Department of Labour's postal address for correspondence (*for postal address for payment, see above*)
+
+Department of Labour
+
+PO Box 7300
+
+Auckland
+
+New Zealand
+
+Attention: Carrier Infringement Unit
+
+<a id="DLM4479115"></a>
+
+## Schedule 3 Form of infringement offence reminder notice for carriers' infringement offences
+
+[r 7](#DLM4479112)
+
+<a id="DLM4430104"></a>
+
+### Form Reminder notice
+
+[Section 363](../../../act/public/2009/51-immigration-act-2009.md#DLM1441173), Immigration Act 2009
+
+Reminder notice number:
+
+Date of reminder notice:
+
+Reminder notice served on—
+
+Full name (or company name):
+
+Full postal address (residential or business):
+
+###### Alleged infringement offence details
+
+Offence (time, place, and nature):
+
+Infringement fee payable: $ \[*amount*\]
+
+###### Passenger's or crew member's details (if applicable)
+
+Name:
+
+Date of birth:
+
+Nationality:
+
+Travel document number:
+
+Flight number or craft identifier:
+
+Arrival date:
+
+Arrival port:
+
+###### Service details
+
+\[*To be provided for filing in court*\]
+
+###### Issuing details of infringement notice
+
+Issuing officer:
+
+Method infringement notice served by:
+
+Address of service:
+
+Date infringement notice served:
+
+###### Issuing details of reminder notice
+
+Issuing officer:
+
+Method reminder notice served by:
+
+Address of service:
+
+Date reminder notice served:
+
+The last day for payment is \[*specify date*\], which is 28 days from the date of service recorded in this notice.
+
+###### Procedures for payment of infringement fee
+
+Infringement fees may be paid to the Department of Labour by any of the following methods: \[*specify payment options*\]
+
+Please quote the reminder notice number shown above.
+
+Cheques must be payable to the Department of Labour, crossed and marked “Not transferable”, and sent to—
+
+Department of Labour
+
+PO Box 3705
+
+Wellington
+
+New Zealand
+
+Attention: Finance
+
+###### Information about infringement offences
+
+**Note:** You should consult a lawyer immediately if there is anything in this notice that you do not understand.
+
+###### Payment of infringement fee
+
+- (1) If you pay the infringement fee within 28 days after service of this notice, no further action on the infringement offence will be taken. Payment must be made to the Department of Labour in accordance with the instructions in this notice.
+
+###### Further action
+
+- (2) If you want to raise any matter relating to the circumstances of the offence, you must do so by writing to the Department of Labour at the address shown at the end of this notice within 28 days after service of this notice.
+
+###### Defence
+
+- (3) You have a defence against any proceedings for the offence if you can prove that the infringement fee was paid to the Department of Labour by one of the payment methods specified in this notice within 28 days after service of this notice.
+
+###### Right to request hearing
+
+- (4) You have the right to request a hearing. A request for a hearing must be made in writing, be signed by you, and be delivered to the Department of Labour at the address shown at the end of this notice within 28 days after service of this notice.
+
+  If you request a hearing, you may deny liability for the offence or admit liability and make submissions as to penalty or any other matter.
+
+  If you deny liability for the offence and request a hearing, the Department of Labour will serve you with a notice of hearing setting out the place and time at which the matter will be heard by the court (unless the Department of Labour decides not to commence court proceedings).
+
+  **Note:** If the court finds you guilty of the offence, it may impose costs in addition to any fine.
+
+  If you admit liability for the offence but want the court to consider your submissions, you must, in your request for a hearing,—
+
+  - (a) admit the offence; and
+  - (b) set out the written submissions that you want the court to consider.
+
+  The Department of Labour will then file your letter and request for a hearing with the court (unless the Department of Labour decides not to commence court proceedings). There will be no oral hearing before the court if you follow this course of action.
+
+  **Note:** The court may impose costs in addition to any fine.
+
+###### Consequences of taking no action
+
+- (5) If, within 28 days after service of this notice, you have not paid the infringement fee and the Department of Labour has not received a request for a hearing, you will become liable to pay costs in addition to the infringement fee specified in this notice (unless the Department of Labour decides not to commence court proceedings).
+
+###### Questions and other correspondence
+
+- (6) In any correspondence, please include—
+  - (a) the date of the infringement notice; and
+  - (b) the infringement notice number; and
+  - (c) the date of this notice; and
+  - (d) the reminder notice number; and
+  - (e) the course of action you are taking on the offence; and
+  - (f) your full address for replies.
+
+###### Rights and obligations
+
+- (7) Further details of your rights and obligations are set out in section 21 of the Summary Proceedings Act 1957.
+
+###### Department of Labour's postal address for correspondence (*for postal address for payment, see above*)
+
+Department of Labour
+
+PO Box 7300
+
+Auckland
+
+New Zealand
+
+Attention: Carrier Infringement Unit
+
+Rebecca Kitteridge,<br>Clerk of the Executive Council.
+
+<a id="DLM4479117"></a>
+
+## Explanatory note
+
+*This note is not part of the regulations, but is intended to indicate their general effect.*
+
+These regulations prescribe infringement offences, fees, and forms for offences in the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300). They come into force on 1 July 2012.
+
+Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+
+Date of notification in *Gazette*: 31 May 2012.
+
+These regulations are administered by the Department of Labour.
