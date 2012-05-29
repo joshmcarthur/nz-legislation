@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2012-05-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2012-05-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 May 2012
+**Version as at:** 29 May 2012
 
 **Assent:** 1 November 2007
 
@@ -8790,6 +8790,44 @@ exempt income , income
 <details><summary>Amendment history</summary>
 
 - Section CW 55BA: inserted, on 1 July 2008, by [section 23](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328054) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+
+</details>
+
+<a id="DLM4514504"></a>
+
+#### CW 55BB Minors' income, to limited extent
+
+**When this section applies**
+
+(1) This section applies for a tax year to a person, other than an absentee, when the person is—
+
+- (a) younger than 15:
+- (b) younger than 18, and attends—
+  - (i) a private primary school, state primary school, private secondary school, or state secondary school, in each case as defined in the [Education Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md):
+  - (ii) an integrated school as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/129-private-schools-conditional-integration-act-1975.md) of the Private Schools Conditional Integration Act 1975:
+  - (iii) a school providing special education as defined in the [Education Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) and the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md):
+- (c) younger than 19, and—
+  - (i) was a person to whom paragraph (b) applied during the previous tax year; and
+  - (ii) turned 18 on or after 1 January in that previous tax year; and
+  - (iii) continues to attend a school of a kind referred to in paragraph (b).
+
+**Exempt income—if less than limit**
+
+(2) An amount of income derived by the person in the tax year is exempt income if—
+
+- (a) the income is none of—
+  - (i) a PAYE income payment:
+  - (ii) resident passive income:
+  - (iii) non-resident passive income:
+  - (iv) excluded income:
+  - (v) exempt income under another provision; and
+- (b) the person derives in the tax year a total amount of income meeting the requirements of paragraph (a) that is less than $2,340.
+
+absentee , excluded income , exempt income , income , non-resident passive income , PAYE income payment , resident passive income , tax year
+
+<details><summary>Amendment history</summary>
+
+- Section CW 55BB: inserted, on 29 May 2012 (applying for the 2012–13 and later tax years), by [section 4(1)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482513) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 
 </details>
 
@@ -20630,7 +20668,7 @@ Commissioner , cost price , herd scheme , income year , national standard cost s
 
 <a id="DLM1514359"></a>
 
-#### EC 8 Restrictions on use of herd scheme
+#### EC 8 Restrictions arising from use of herd scheme
 
 **Herd scheme: first restriction on use of other method**
 
@@ -20640,9 +20678,24 @@ Commissioner , cost price , herd scheme , income year , national standard cost s
 
 (2) A person who values livestock of a particular type under the herd scheme must value all male breeding stock of that type under the herd scheme in an income year if, in the income year, they also value any livestock of that type under the national standard cost scheme or under the cost price method.
 
+**No election after 18 August 2011 to change from use of herd scheme**
+
+(3) A valuation method other than the herd scheme is not available to a person, in an income year after the 2011–12 income year, for a type of specified livestock if the person—
+
+- (a) gives a notice of election, with application beginning for or before the income year, to use the herd scheme for the type of specified livestock; and
+- (b) does not give before 18 August 2011 a later notice of election, with application beginning for or before the income year, to use another valuation method for the type of specified livestock.
+
 class , cost price , herd scheme , income year , national standard cost scheme , type
 
 2004 No 35 s [EC 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section EC 8 heading: amended (with effect on 18 August 2011), on 29 May 2012, by [section 5(1)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482516) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
+- Section EC 8(3) heading: inserted (with effect on 18 August 2011), on 29 May 2012, by [section 5(2)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482516) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
+- Section EC 8(3): inserted (with effect on 18 August 2011), on 29 May 2012, by [section 5(2)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482516) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
+
+</details>
 
 <a id="DLM1514361"></a>
 
@@ -60962,456 +61015,163 @@ amount , amount of tax , income year , pay , personal service rehabilitation pay
 
 ### Tax credits for children
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 29 May 2012 (applying for the 2012–13 and later tax years), by [section 6(1)(a)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482517) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
+
+</details>
+
 <a id="DLM1517948"></a>
 
 #### LC 3 Child’s income
 
-**When this section applies**
-
-(1) This section applies for a tax year when a person other than an absentee derives income and is younger than—
-
-- (a) 15; or
-- (b) 18, and is attending—
-  - (i) a private primary school or a state primary school or a private secondary school or a state secondary school (in each case as defined in the [Education Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md)); or
-  - (ii) an integrated school (as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/129-private-schools-conditional-integration-act-1975.md) of the Private Schools Conditional Integration Act 1975); or
-  - (iii) a school providing special education (as defined in the [Education Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) and the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)); or
-- (c) 19, and—
-  - (i) during the previous tax year was a person to whom paragraph (b) applied; and
-  - (ii) turned 18 on or after 1 January in that previous tax year; and
-  - (iii) continues to attend a school of any of the kinds referred to in paragraph (b).
-
-**Exclusion**
-
-(2) Despite subsection (1), if the person has a tax credit under [section LC 4](#DLM1517955), they are not allowed a credit under this section.
-
-**Amount of credit**
-
-(3) The person has a tax credit equal to an amount that is the lesser of—
-
-- (a) $245.70; and
-- (b) an amount calculated using the formula in subsection (4).
-
-**Formula**
-
-(4) The formula referred to in subsection (3)(b) is—
-
-|  |  |  |
-| --- | --- | --- |
-| (net income resident passive − income) × |  | 10.5 |
-|  | 100. |  |
-
-**Definition of items in formula**
-
-(5) In the formula,—
-
-- (a) **net income** is the person’s net income for the tax year:
-- (b) **resident passive income** is the resident passive income derived by the person in the tax year.
-
-absentee , amount , income , net income , resident passive income , tax credit , tax year
-
-2004 No 35 s [KC 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
 <details><summary>Amendment history</summary>
 
-- Section LC 3(1): amended (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 86(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546339) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section LC 3(3)(a): amended, on 1 April 2011 (applying for the 2011–12 income year and later income years), by [section 59(2)(a)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981106) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section LC 3(3)(a): amended (with effect on 1 April 2010), on 28 May 2010 (applying for the 2010–11 income year and later income years), by [section 59(1)(a)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981106) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section LC 3(3)(a): amended, on 1 April 2009, by [section 26(2)(a)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328059) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
-- Section LC 3(3)(a): amended (with effect from 1 April 2008), on 29 May 2008, by [section 26(1)(a)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328059) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
-- Section LC 3(4) formula: amended, on 1 April 2011 (applying for the 2011–12 income year and later income years), by [section 59(2)(b)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981106) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section LC 3(4) formula: amended (with effect on 1 April 2010), on 28 May 2010 (applying for the 2010–11 income year and later income years), by [section 59(1)(b)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981106) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section LC 3(4) formula: amended, on 1 April 2009, by [section 26(2)(b)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328059) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
-- Section LC 3(4) formula: amended (with effect from 1 April 2008), on 29 May 2008, by [section 26(1)(b)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328059) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
-- Section LC 3 list of defined terms **absentee**: inserted (with effect on 1 April 2008), on 7 September 2010, by [section 86(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546339) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section LC 3: repealed, on 29 May 2012 (applying for the 2012–13 and later tax years), by [section 6(1)(b)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482517) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 
 </details>
 
+*\[Repealed\]*
+
 ### Tax credits for transitional circumstances
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 29 May 2012 (applying for the 2012–13 and later tax years), by [section 6(1)(c)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482517) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
+
+</details>
 
 <a id="DLM1517955"></a>
 
 #### LC 4 Tax credits for transitional circumstances
 
-**When this section applies**
-
-(1) This section applies in a tax year to a person who is engaged in full-time work other than a person who—
-
-- (a) is a child younger than 18, other than a child older than 15 who has stopped going to a school of any of the kinds referred to in [section LC 3(1)(b)](#DLM1517948):
-- (b) is treated under [section YD 1](#DLM1523134) (Residence of natural persons) as not resident in New Zealand throughout the tax year:
-- (c) has a tax credit for the tax year under [subpart MD](#DLM1518502), [ME](#DLM1518563), or [MZ](#DLM1518621) (which relate to tax credits under the family scheme):
-- (d) is throughout the tax year, the spouse, civil union partner, or de facto partner of a person who has a tax credit for the tax year under [subpart MD](#DLM1518502), [ME](#DLM1518563), or [MZ](#DLM1518621).
-
-**Amount of credit**
-
-(2) The person has a tax credit equal to an amount calculated using the formula—
-
-|  |  |  |
-| --- | --- | --- |
-| person's net income × |  | weekly periods |
-|  | 52. |  |
-
-**Definition of items in formula**
-
-(3) In the formula in subsection (2),—
-
-- (a) **person’s net income** is—
-  - (i) $611.52, if the net income of the person for the tax year is less than $6,241; or
-  - (ii) an amount calculated using the formula in subsection (4), if the net income of the person for the tax year is $6,241 or more:
-- (b) **weekly periods** is the number of periods of 1 week for which the person is engaged in full-time work.
-
-**Formula**
-
-(4) The formula referred to in subsection (3)(a)(ii) is—
-
-$611.52 − ((person’s net income − $6,240) × 0.168).
-
-**Definition of item in formula**
-
-(5) In the formula in subsection (4), **person’s net income** means the person’s net income for the tax year in complete dollars.
-
-amount , civil union partner , de facto partner , engaged in full-time work , net income , resident in New Zealand , spouse , tax credit , tax year
-
-2004 No 35 s [KC 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
 <details><summary>Amendment history</summary>
 
-- Section LC 4(1)(c): amended (with effect on 1 April 2008), on 21 December 2010 (applying for the 2008–09 and later income years), by [section 106(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123527) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
-- Section LC 4(1)(d): amended (with effect on 1 April 2008), on 21 December 2010 (applying for the 2008–09 and later income years), by [section 106(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123527) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
-- Section LC 4(3)(a)(i): amended, on 1 April 2011 (applying for the 2011–12 income year and later income years), by [section 60(2)(a)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981107) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section LC 4(3)(a)(i): amended (with effect on 1 April 2010), on 28 May 2010 (applying for the 2010–11 income year and later income years), by [section 60(1)(a)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981107) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section LC 4(4) formula: amended, on 1 April 2011 (applying for the 2011–12 income year and later income years), by [section 60(2)(b)(i)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981107) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section LC 4(4) formula: amended, on 1 April 2011 (applying for the 2011–12 income year and later income years), by [section 60(2)(b)(ii)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981107) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section LC 4(4) formula: amended (with effect on 1 April 2010), on 28 May 2010 (applying for the 2010–11 income year and later income years), by [section 60(1)(b)(i)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981107) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section LC 4(4) formula: amended (with effect on 1 April 2010), on 28 May 2010 (applying for the 2010–11 income year and later income years), by [section 60(1)(b)(ii)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981107) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section LC 4(4) formula: amended (with effect on 1 April 2008), on 6 October 2009, by [section 317(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178624) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LC 4: repealed, on 29 May 2012 (for the purposes of schedule 2, and of sections 24B and 24H(7) of the Tax Administration Act 1994, applying for PAYE income payments made on or after 1 April 2013) by [section 6(1)(d)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482517) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1517963"></a>
 
 #### LC 5 Meaning of engaged in full-time work
 
-**Meaning**
-
-(1) For the purposes of [section LC 4](#DLM1517955), a person who is **engaged in full-time work** for a week, means a person who, in the week, is engaged in paid work for at least 20 hours.
-
-**Inclusions**
-
-(2) A person **engaged in full-time work** includes a person who is not engaged in paid work for the following reasons:
-
-- (a) if they suffer incapacity due to personal injury by accident for which compensation is or will be paid when otherwise they would have been engaged in paid work:
-- (b) if they are on parental leave during a week for which a parental leave payment is payable under [Part 7A](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121500) of the Parental Leave and Employment Protection Act 1987:
-- (c) if they are temporarily, or for an indefinite period, incapacitated for work through sickness or accident in relation to which a sickness benefit is or will be paid under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) when otherwise they would have been engaged in paid work.
-
-**Uniform daily rate**
-
-(3) For the purposes of the definition of **engaged in full-time work**, if a person performs paid work in a pay period that consists of a period longer than 1 week, the person is treated as having been engaged in paid work at a uniform daily rate throughout that pay period.
-
-**Meaning of personal injury by accident, and compensation**
-
-(4) For the purposes of subsection (2)(a),—
-
-- (a) **personal injury by accident** means—
-  - (i) personal injury by accident within the meaning of section 2 of the Accident Compensation Act 1982:
-  - (ii) personal injury within the meaning of section 4 of the Accident Rehabilitation and Compensation Insurance Act 1992:
-  - (iii) personal injury within the meaning of section 13 of the Accident Insurance Act 1998:
-  - (iv) personal injury within the meaning of [section 6](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100103) of the Accident Compensation Act 2001:
-- (b) **compensation** means—
-  - (i) earnings related compensation under section 2 of the Accident Compensation Act 1982:
-  - (ii) compensation for loss of earnings payable under sections 38, 39, and 43 of the Accident Rehabilitation and Compensation Insurance Act 1992:
-  - (iii) a vocational rehabilitation allowance payable under section 25 of the Accident Rehabilitation and Compensation Insurance Act 1992:
-  - (iv) compensation for loss of potential earning capacity payable under section 45 or 46 of the Accident Rehabilitation and Compensation Insurance Act 1992:
-  - (v) weekly compensation payable under section 58, 59, or 60 of the Accident Rehabilitation and Compensation Insurance Act 1992:
-  - (vi) continued compensation payable under section 138 of the Accident Rehabilitation and Compensation Insurance Act 1992:
-  - (vii) weekly compensation payable under section 428(2) or 429(2) or schedule 1, part 2 of the Accident Insurance Act 1998:
-  - (viii) compensation payable under section 445, 446, or 447 or schedule 1, clauses 67, 70, and 71 of the Accident Insurance Act 1998 that is or will be paid when the person would have been engaged in full-time work, if not for the death of another person:
-  - (ix) weekly compensation within the meaning of sections 6 and 365 and schedule 1, part 2 of the Accident Compensation Act 2001:
-  - (x) compensation payable under sections 383, 384, and 385 and schedule 1, clauses 66, 70, and 71 of the Accident Compensation Act 2001.
-
-**Meaning of paid work**
-
-(5) **Paid work**, for a person, means work from, by, or through the performance of which the person derives assessable income.
-
-assessable income , compensation , engaged in full-time work , paid work , pay period , personal injury by accident
-
-2004 No 35 s [KC 3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) “full-time earner”, “remunerative work”
-
 <details><summary>Amendment history</summary>
 
-- Section LC 5(4)(a)(iv): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
-- Section LC 5(4)(b)(ix): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
-- Section LC 5(4)(b)(x): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section LC 5: repealed, on 29 May 2012 (for the purposes of schedule 2, and of sections 24B and 24H(7) of the Tax Administration Act 1994, applying for PAYE income payments made on or after 1 April 2013) by [section 6(1)(d)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482517) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 
 </details>
 
+*\[Repealed\]*
+
 ### Tax credits for housekeeping
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 29 May 2012 (applying for the 2012–13 and later tax years), by [section 6(1)(e)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482517) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
+
+</details>
 
 <a id="DLM1517972"></a>
 
 #### LC 6 Tax credits for housekeeping
 
-**Amount of credit**
-
-(1) A person, other than an absentee, who makes housekeeping payments in a tax year for the services of a housekeeper and who meets the requirements of [section 41A](../1994/166-tax-administration-act-1994.md#DLM351302) of the Tax Administration Act 1994, has a tax credit equal to the lesser of—
-
-- (a) $310; and
-- (b) an amount calculated using the formula in subsection (2).
-
-**Formula**
-
-(2) The formula referred to in subsection (1)(b) is—
-
-housekeeping payments × 0.33.
-
-**Definition of item in formula**
-
-(3) In the formula, **housekeeping payments** is the amount of housekeeping payments that the person makes during the tax year in complete dollars.
-
-**Refundable credits**
-
-(4) A credit under this section is a refundable tax credit under [section LA 7](#DLM1517905) (Remaining refundable credits: tax credits under social policy schemes) and excluded from the application of [sections LA 2 to LA 6](#DLM1517895) (which relate to a person’s income tax liability).
-
-absentee , amount , housekeeper , housekeeping payments , refundable tax credit , tax credit , tax year
-
-2004 No 35 s [KC 4(1), (1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
 <details><summary>Amendment history</summary>
 
-- Section LC 6(1): amended (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 87(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546340) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section LC 6(4): amended (with effect on 1 April 2008), on 6 October 2009, by [section 318](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400843) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section LC 6(4): amended, on 1 April 2008, by [section 439](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172654) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section LC 6 list of defined terms **absentee**: inserted (with effect on 1 April 2008), on 7 September 2010, by [section 87(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546340) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section LC 6: repealed, on 29 May 2012 (applying for the 2012–13 and later tax years), by [section 6(1)(f)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482517) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1517976"></a>
 
 #### LC 7 Meaning of housekeeper
 
-**Definition**
+<details><summary>Amendment history</summary>
 
-(1) For the purposes of [section LC 6](#DLM1517972), **housekeeper**, for a person (**person A**) and a tax year, means,—
+- Section LC 7: repealed, on 29 May 2012 (applying for the 2012–13 and later tax years), by [section 6(1)(f)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482517) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 
-- (a) if person A is a widow, a widower, a surviving civil union partner, a surviving de facto partner, a divorced person, a person whose civil union has been dissolved, a person who is not in a marriage, civil union, or de facto relationship, or a separated person,—
-  - (i) a person or an institution that has the care and control of a household member, either in person A’s home or elsewhere; or
-  - (ii) a person who tends person A’s home if the person’s services are necessary because of a mental or physical infirmity or disability of person A; or
-- (b) if person A is living with their spouse, civil union partner, or de facto partner,—
-  - (i) a person or an institution that has the care and control of a household member, either in person A’s home or elsewhere, if the services of the person or the institution are necessary because of a mental or physical infirmity or disability of person A or their spouse, civil union partner, or de facto partner; or
-  - (ii) a person who tends person A’s home, if the services of the person or the institution are necessary because of a mental or physical infirmity or disability of person A or their spouse, civil union partner, or de facto partner; or
-- (c) if person A is living with their spouse, civil union partner, or de facto partner, a person or an institution that has the care and control of a household member, either in person A’s home or elsewhere, if the services of the person or the institution are necessary because of the employment or business activities of both person A and their spouse, civil union partner, or de facto partner.
+</details>
 
-**When both partners have credits**
-
-(2) Despite subsection (1)(c), if person A and their spouse, civil union partner, or de facto partner have a credit under [section LC 6](#DLM1517972), the Commissioner may apportion the amount of the credit as is fair and equitable. The maximum amount that may be apportioned in this way is $310.
-
-amount , business , Commissioner , employment , home , household member , institution , separated person , tax year
-
-2004 No 35 s [KC 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) “housekeeper”
+*\[Repealed\]*
 
 <a id="DLM1517980"></a>
 
 #### LC 8 Some definitions
 
-For the purposes of [sections LC 6](#DLM1517972) and [LC 7](#DLM1517976),—
+<details><summary>Amendment history</summary>
 
-**home**, for a person and a tax year,—
+- Section LC 8: repealed, on 29 May 2012 (applying for the 2012–13 and later tax years), by [section 6(1)(f)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482517) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 
-- (a) means the dwelling in which the person resides during the tax year:
-- (b) does not include a motel, hotel, boardinghouse, guest house, convalescent home, nursing home, rest home, hospital, hospice, or other similar establishment, other than a part of an establishment that is occupied by any person regularly engaged in carrying on the activity of operating the establishment or by the person’s spouse, civil union partner, or de facto partner
+</details>
 
-**household member** means a person who is—
-
-- (a) younger than 18; or
-- (b) suffering from a mental or physical infirmity or disability affecting their ability to earn a living
-
-**housekeeping payments**, in relation to a person and a tax year, means payments—
-
-- (a) that are made by the person during the tax year for the services of a housekeeper; and
-- (b) for which no credit under any other provision of this Act is allowed to the person or to any other person
-
-**institution**—
-
-- (a) means a creche, day nursery, play centre, kindergarten, or similar body:
-- (b) does not, in relation to the care and control of a household member who is 5 or older, include an institution that is, in any way, concerned with the education of the household member.
-
-home , household member , housekeeper , institution , pay , tax year
-
-2004 No 35 s [KC 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) “child”, “communal home”, “home”, “institution”, “qualifying payments”, “separated person”
+*\[Repealed\]*
 
 ### Tax credits for absentees
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 29 May 2012 (applying for the 2012–13 and later tax years), by [section 6(1)(g)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482517) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
+
+</details>
 
 <a id="DLM1517991"></a>
 
 #### LC 9 Tax credits for absentees
 
-**When this section applies**
-
-(1) This section applies when—
-
-- (a) an absentee has derived assessable income from their personal services while they are personally present in New Zealand in a tax year; and
-- (b) the absentee would have a tax credit under any of [sections LC 3](#DLM1517948) to LC 6 if they were not an absentee.
-
-**Amount of tax credit under applicable section**
-
-(2) The absentee has a tax credit under the applicable section equal to an amount calculated using the formula—
-
-|  |  |  |
-| --- | --- | --- |
-| credit amount × |  | days |
-|  | 365. |  |
-
-**Definition of items in formula**
-
-(3) In the formula,—
-
-- (a) **credit amount** is the tax credit that the person would have under the applicable section if they were not an absentee:
-- (b) **days** is the total number of days in the period for which the person is paid for the personal services.
-
-absentee , amount , assessable income , New Zealand , pay period , tax credit , tax year
-
-2004 No 35 s [KF 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
 <details><summary>Amendment history</summary>
 
-- Section LC 9(1)(b): amended (with effect from 1 April 2008), on 29 May 2008, by [section 27(1)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328060) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section LC 9: repealed, on 29 May 2012 (applying for the 2012–13 and later tax years), by [section 6(1)(h)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482517) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 
 </details>
 
+*\[Repealed\]*
+
 ### Adjustments to certain tax credits
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 29 May 2012 (applying for the 2012–13 and later tax years), by [section 6(1)(i)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482517) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
+
+</details>
 
 <a id="DLM1517998"></a>
 
 #### LC 10 Adjustment for change in return date
 
-**When this section applies**
-
-(1) This section applies when—
-
-- (a) [section 39](../1994/166-tax-administration-act-1994.md#DLM351177) of the Tax Administration Act 1994 applies to a person; and
-- (b) for the purposes of that section, the person provides a return of income for a period that is—
-  - (i) less than a year; or
-  - (ii) more than a year.
-
-**Adjustment**
-
-(2) The amount of the total tax credits that the person has under this subpart is adjusted using the formula—
-
-|  |  |  |
-| --- | --- | --- |
-| person's total credit × |  | days |
-|  | 365. |  |
-
-**Definition of items in formula**
-
-(3) In the formula,—
-
-- (a) **person’s total credits** is the total of the person’s tax credits under [sections LC 3](#DLM1517948) to LC 6:
-- (b) **days** is the number of days in the period in relation to which the person provides the return.
-
-amount , return of income , tax credit , total tax credit , year
-
-2004 No 35 s [KB 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
 <details><summary>Amendment history</summary>
 
-- Section LC 10(3)(a): amended (with effect from 1 April 2008), on 29 May 2008, by [section 28(1)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328061) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section LC 10: repealed, on 29 May 2012 (applying for the 2012–13 and later tax years), by [section 6(1)(j)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482517) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1518004"></a>
 
 #### LC 11 Adjustment when person is non-resident for part of tax year
 
-**When this section applies**
-
-(1) This section applies—
-
-- (a) for the purposes of section [LC 4](#DLM1517955); and
-- (b) when a person is a non-resident for part of a tax year.
-
-**Amount of tax credit under applicable section**
-
-(2) The person’s tax credit under the applicable section is calculated—
-
-- (a) first, by determining an annualised amount for the person’s net income calculated using the formula in subsection (3); and
-- (b) second, by using the annualised amount calculated under paragraph (a) in the calculation of the credit in the applicable section; and
-- (c) third, by calculating the amount of the credit by using the formula in subsection (4).
-
-**Formula: increasing net income**
-
-(3) The formula referred to in subsection (2)(a) is—
-
-|  |  |  |
-| --- | --- | --- |
-| person's net income × |  | 365 |
-|  | days. |  |
-
-**Formula: reducing amount of credit**
-
-(4) The formula referred to in subsection (2)(c) is—
-
-|  |  |  |
-| --- | --- | --- |
-| person's total credit × |  | days |
-|  | 365. |  |
-
-**Definition of items in formulas**
-
-(5) In the formulas in subsections (3) and (4),—
-
-- (a) **person’s net income** is the amount of the person’s net income for the period that the person is a New Zealand resident:
-- (b) **days** is the total number of days for which the person is a New Zealand resident:
-- (c) **person’s total credit** is the total of the person’s tax credits under the applicable section.
-
-**Relationship with section LC 12**
-
-(6) This section is overridden by [section LC 12](#DLM1518013).
-
-amount , net income , New Zealand resident , non-resident , tax credit , tax year
-
-2004 No 35 ss [KC 1(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [KC 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
 <details><summary>Amendment history</summary>
 
-- Section LC 11(1)(a): amended (with effect from 1 April 2008), on 29 May 2008, by [section 29(1)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328062) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section LC 11: repealed, on 29 May 2012 (applying for the 2012–13 and later tax years), by [section 6(1)(j)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482517) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1518013"></a>
 
 #### LC 12 Assessment when person is non-resident
 
-**When this section applies**
-
-(1) This section applies—
-
-- (a) for the purposes of section [LC 4](#DLM1517955); and
-- (b) when a person derives for a tax year assessable income having a source in New Zealand during the part of the tax year when the person is a non-resident.
-
-**Determination of net income**
-
-(2) The Commissioner may determine the amount of the net income of the person for the tax year.
-
-**Fairness of determination**
-
-(3) A determination under subsection (2) must be fair, having regard to—
-
-- (a) the kind of assessable income derived by the person; and
-- (b) the circumstances in which the assessable income is derived; and
-- (c) any other matters the Commissioner considers relevant to the intended meaning of section [LC 4](#DLM1517955), as applicable.
-
-amount , assessable income , assessment , Commissioner , net income , non-resident , tax year
-
-2004 No 35 ss [KC 1(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [KC 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
 <details><summary>Amendment history</summary>
 
-- Section LC 12(1)(a): amended (with effect from 1 April 2008), on 29 May 2008, by [section 30(1)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328063) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
-- Section LC 12(1)(b): amended, on 21 December 2010, by [section 107(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123528) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
-- Section LC 12(3)(c): amended (with effect from 1 April 2008), on 29 May 2008, by [section 30(2)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328063) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
-- Section LC 12 list of defined terms **derived from New Zealand**: repealed, on 21 December 2010, by [section 107(2)(a)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123528) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section LC 12: repealed, on 29 May 2012 (applying for the 2012–13 and later tax years), by [section 6(1)(j)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482517) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 
 </details>
+
+*\[Repealed\]*
 
 ### Tax credits for independent earners
 
@@ -87690,7 +87450,7 @@ In this Act, unless the context requires otherwise,—
 
 **child tax credit** is defined in [section MA 8](#DLM1518423) (Some definitions for family scheme) for the purposes of [subparts MA to MF](#DLM1518406) and [MZ](#DLM1518621) (which relate to tax credits for families)
 
-**civil union partner**, in [subparts MA to MF](#DLM1518406) and [MZ](#DLM1518621) (which relate to tax credits for families) and in [sections LC 4](#DLM1517955) and [LC 13](#DLM1949201) (which relate to tax credits for natural persons) and in the definitions of **entitlement period**, **full-time earner**, and **separated person**, does not include a separated person
+**civil union partner**, in [subparts MA to MF](#DLM1518406) and [MZ](#DLM1518621) (which relate to tax credits for families) and in [section LC 13](#DLM1949201) (Tax credits for independent earners) and in the definitions of **entitlement period**, **full-time earner**, and **separated person**, does not include a separated person
 
 **claim**, in the life insurance rules, is defined in [section EY 7](#DLM1515780) (Meaning of claim)
 
@@ -87822,7 +87582,7 @@ In this Act, unless the context requires otherwise,—
 
 **comparative value method** means the method of calculating FIF income or FIF loss in [section EX 51](#DLM1515581) (Comparative value method)
 
-**compensation** is defined in [section LC 5(4)](#DLM1517963) (Meaning of engaged in full-time work) for the purposes of that section
+**compensation**
 
 **completed**, for a film, means the completion of the film to—
 
@@ -88418,7 +88178,7 @@ In this Act, unless the context requires otherwise,—
 
 **end date** is defined in [section RA 15(3)](#DLM1519761) (Payment dates for interim and other tax payments) for the purposes of that section
 
-**engaged in full-time work** is defined in [section LC 5](#DLM1517963) (Meaning of engaged in full-time work) for the purposes of [section LC 4](#DLM1517955) (Tax credits for transitional circumstances)
+**engaged in full-time work**
 
 **entering owner**––
 
@@ -89168,7 +88928,7 @@ In this Act, unless the context requires otherwise,—
 - (a) for a forestry company, means a company associated with the forestry company:
 - (b) for a mining company, is defined in [section CU 29](#DLM1513056) (Other definitions)
 
-**home** is defined in [section LC 8](#DLM1517980) (Some definitions) for the purposes of [section LC 7](#DLM1517976) (Meaning of housekeeper)
+**home**
 
 **home ownership requirements** means home ownership requirements as defined in the [Home Ownership Savings Act 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/51-home-ownership-savings-act-1974.md)
 
@@ -89176,11 +88936,11 @@ In this Act, unless the context requires otherwise,—
 
 **honorarium** is defined in [section CW 62B](#DLM2539630) (Voluntary activities) for the purposes of that section
 
-**household member** is defined in [section LC 8](#DLM1517980) (Some definitions) for the purposes of [section LC 7](#DLM1517976) (Meaning of housekeeper)
+**household member**
 
-**housekeeper** is defined in [section LC 7](#DLM1517976) (Meaning of housekeeper) for the purposes of [section LC 6](#DLM1517972) (Tax credits for housekeeping)
+**housekeeper**
 
-**housekeeping payments** is defined in [section LC 8](#DLM1517980) (Some definitions) for the purposes of [section LC 6](#DLM1517972) (Tax credits for housekeeping)
+**housekeeping payments**
 
 **ICA** means imputation credit account
 
@@ -89317,7 +89077,7 @@ In this Act, unless the context requires otherwise,—
 
 **instalment period** is defined in [section FZ 3(4)](#DLM1516848) (Income of lessor under specified lease) for the purposes of that section
 
-**institution** is defined in [section LC 8](#DLM1517980) (Some definitions) for the purposes of [section LC 7](#DLM1517976) (Meaning of housekeeper)
+**institution**
 
 **insurance**,—
 
@@ -90150,7 +89910,7 @@ In this Act, unless the context requires otherwise,—
 
 **non-refundable tax credit** means—
 
-- (a) a tax credit under [subpart LC](#DLM1517928) (Tax credits for natural persons), excluding [section LC 6](#DLM1517972) (Tax credits for housekeeping):
+- (a) a tax credit under [subpart LC](#DLM1517928) (Tax credits for natural persons):
 - (ab) a tax credit under [section LD 4](#DLM2781407) (Tax credits for payroll donations):
 - (b) a tax credit under [subpart LJ](#DLM1518099) (Tax credits for foreign income tax):
 - (c) a tax credit under [subpart LK](#DLM1518133) (Tax credits relating to attributed controlled foreign company income):
@@ -90333,7 +90093,7 @@ In this Act, unless the context requires otherwise,—
 
 **owner's interests** means the relevant interests in rights and obligations and other property, status, and things that a person who has an effective look-through interest for a look-through company has as a result of applying [section HB 1](#DLM3676672) (Look-through companies are transparent) or otherwise
 
-**paid work** is defined in [section LC 5(5)](#DLM1517963) (Meaning of engaged in full-time work) for the purposes of that section
+**paid work**
 
 **parental entitlement period** means the period of time described in [section MD 11(1)(b)(i)](#DLM1518543) (Entitlement to parental tax credit)
 
@@ -90441,7 +90201,7 @@ In this Act, unless the context requires otherwise,—
 - (b) is defined in [section EH 37(2)](#DLM1514918) (Persons to whom adverse event income equalisation scheme applies) for the purposes of the adverse event income equalisation scheme:
 - (c) is defined in [section EH 63(2)](#DLM1514998) (Persons to whom thinning operations income equalisation scheme applies) for the purposes of the thinning operations income equalisation scheme
 
-**personal injury by accident** is defined in [section LC 5(4)](#DLM1517963) (Meaning of engaged in full-time work) for the purposes of that section
+**personal injury by accident**
 
 **personal property**, in [sections CB 4](#DLM1512409) (Personal property acquired for purpose of disposal) and [CB 5](#DLM1512411) (Business of dealing in personal property) does not include land
 
@@ -91169,7 +90929,7 @@ In this Act, unless the context requires otherwise,—
 - (b) materially affects the business; and
 - (c) is described, together with the effect on the business, by the person in a statutory declaration given to the Commissioner
 
-**separated person**, in [section LC 7](#DLM1517976) (Meaning of housekeeper), [subparts MA to MF](#DLM1518406) and [MZ](#DLM1518621) (which relate to tax credits for families), and in the definitions of **spouse** and **civil union partner**, means a person who is separated and living apart from their spouse or civil union partner, whether under an agreement for separation, or under a court order, or otherwise
+**separated person**, in [subparts MA to MF](#DLM1518406) and [MZ](#DLM1518621) (which relate to tax credits for families), and in the definitions of **spouse** and **civil union partner**, means a person who is separated and living apart from their spouse or civil union partner, whether under an agreement for separation, or under a court order, or otherwise
 
 **services**,—
 
@@ -91431,7 +91191,7 @@ In this Act, unless the context requires otherwise,—
 - (b) is defined in [section EH 62](#DLM1514984) (Other definitions) for the purposes of the adverse event income equalisation scheme:
 - (c) is defined in [section EH 79](#DLM1515040) (Other definitions) for the purposes of the thinning operations income equalisation scheme
 
-**spouse**, in [section LC 4](#DLM1517955) (Tax credits for transitional circumstances) and [subparts MA to MF](#DLM1518406) and [MZ](#DLM1518621) (which relate to tax credits for families), and in the definitions of **entitlement period**, **full-time earner**, and **separated person**, does not include a separated person
+**spouse**, in [subparts MA to MF](#DLM1518406) and [MZ](#DLM1518621) (which relate to tax credits for families), and in the definitions of **entitlement period**, **full-time earner**, and **separated person**, does not include a separated person
 
 **spreading method** means a method listed in [section EW 14(2)](#DLM1515263) (What spreading methods do)
 
@@ -92038,6 +91798,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **charitable purpose** paragraph (b)(i): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 140(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819752) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 **child**: amended (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 117(5)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **child** paragraph (c): amended, on 1 April 2008, by [section 550(8)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 **civil union partner**: amended, on 29 May 2012 (for the purposes of sections LC 4 and LC 5 and schedule 2, and of sections 24B and 24H(7) of the Tax Administration Act 1994, applying for PAYE income payments made on or after 1 April 2013), by [section 7(2)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482518) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 - Section YA 1 **civil union partner**: amended, on 1 April 2009, by [section 36(2)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764982) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section YA 1 **class of policies**: inserted, on 1 July 2010, by [section 557(27)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **combined imputation and CTR ratio**: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(10)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
@@ -92048,6 +91809,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **company** paragraph (abb): inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 132(7)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **company** paragraph (ac): inserted, on 1 April 2008, by [section 23(3)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 **company** paragraph (ad): inserted, on 1 April 2008, by [section 23(3)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section YA 1 **compensation**: repealed, on 29 May 2012 (for the purposes of sections LC 4 and LC 5 and schedule 2, and of sections 24B and 24H(7) of the Tax Administration Act 1994, applying for PAYE income payments made on or after 1 April 2013), by [section 7(3)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482518) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 - Section YA 1 **complying fund calculation period**: repealed, on 1 April 2009, by [section 56(2)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1765011) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section YA 1 **complying fund rules**: replaced, on 1 April 2012, by [section 13(2)](../2011/23-taxation-annual-rates-and-budget-measures-act-2011.md#DLM3741021) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
 - Section YA 1 **complying superannuation fund**: amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
@@ -92124,6 +91886,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **employer's superannuation contribution**: substituted (with effect on 1 April 2008), on 6 October 2009, by [section 557(57)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **employment**: amended, on 23 November 2010, by [section 25](../2010/122-governor-general-act-2010.md#DLM2999148) of the Governor-General Act 2010 (2010 No 122).
 - Section YA 1 **employment** paragraph (b): amended, on 1 April 2008, by [section 550(13)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 **engaged in full-time work**: repealed, on 29 May 2012 (for the purposes of sections LC 4 and LC 5 and schedule 2, and of sections 24B and 24H(7) of the Tax Administration Act 1994, applying for PAYE income payments made on or after 1 April 2013), by [section 7(4)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482518) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 - Section YA 1 **entering owner**: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 132(16)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **entering partner**: inserted, on 1 April 2008, by [section 23(5)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 **equity instrument**: inserted, on 1 April 2008, by [section 550(14)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -92197,8 +91960,12 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **group life master policy**: inserted, on 1 July 2010, by [section 557(90)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **group of companies**: amended, on 1 April 2008, by [section 550(22)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **holding company** paragraph (a): substituted, on 1 April 2010, by [section 557(91)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **home**: repealed, on 29 May 2012 (applying for the 2012–13 and later tax years), by [section 7(5)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482518) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 - Section YA 1 **honorarium**: inserted (with effect on 1 April 2009), on 6 October 2009, by [section 557(92)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **honorarium**: amended (with effect on 1 April 2009), on 7 September 2010, by [section 117(12)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section YA 1 **household member**: repealed, on 29 May 2012 (applying for the 2012–13 and later tax years), by [section 7(6)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482518) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
+- Section YA 1 **housekeeper**: repealed, on 29 May 2012 (applying for the 2012–13 and later tax years), by [section 7(7)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482518) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
+- Section YA 1 **housekeeping payments**: repealed, on 29 May 2012 (applying for the 2012–13 and later tax years), by [section 7(8)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482518) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 - Section YA 1 **IFRS**: inserted, on 1 April 2008, by [section 550(23)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **IFRS**: amended, on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
 - Section YA 1 **IFRS 4**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(93)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -92212,6 +91979,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **independent living**: inserted, on 1 April 2011 (applying for the 2011–12 and later income years), by [section 132(21)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **industry research co-operative**: repealed, on 1 October 2009, by [section 20(3)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764950) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section YA 1 **initial provisional tax liability** paragraph (b)(ii): amended, on 1 April 2009, by [section 22(2)](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1826023) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section YA 1 **institution**: repealed, on 29 May 2012 (applying for the 2012–13 and later tax years), by [section 7(9)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482518) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 - Section YA 1 **internal software development**: inserted, on 1 April 2008, by [section 550(25)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **internal software development controller**: inserted, on 1 April 2008, by [section 550(25)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **internal software development group**: inserted, on 1 April 2008, by [section 550(25)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -92224,6 +91992,11 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **investor** paragraph (c): repealed, on 1 April 2008, by [section 550(26)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **investor class**: inserted, on 1 April 2010, by [section 557(103)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **investor interest**: inserted, on 1 April 2010, by [section 557(103)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **non-refundable tax credit**: amended, on 29 May 2012 (applying for the 2012–13 and later tax years), by [section 7(10)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482518) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
+- Section YA 1 **paid work**: repealed, on 29 May 2012 (for the purposes of sections LC 4 and LC 5 and schedule 2, and of sections 24B and 24H(7) of the Tax Administration Act 1994, applying for PAYE income payments made on or after 1 April 2013), by [section 7(11)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482518) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
+- Section YA 1 **personal injury by accident**: repealed, on 29 May 2012 (for the purposes of sections LC 4 and LC 5 and schedule 2, and of sections 24B and 24H(7) of the Tax Administration Act 1994, applying for PAYE income payments made on or after 1 April 2013), by [section 7(12)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482518) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
+- Section YA 1 **separated person**: amended, on 29 May 2012 (applying for the 2012–13 and later tax years), by [section 7(13)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482518) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
+- Section YA 1 **spouse**: amended, on 29 May 2012 (for the purposes of sections LC 4 and LC 5 and schedule 2, and of sections 24B and 24H(7) of the Tax Administration Act 1994, applying for PAYE income payments made on or after 1 April 2013), by [section 7(14)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482518) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 - Section YA 1 **in-work payment**: repealed, on 1 April 2008, by [section 550(27)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **in-work tax credit**: inserted, on 1 April 2008, by [section 550(27)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **jurisdictional attributed income**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 557(104)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -115990,7 +115763,7 @@ This Act is the [Taxation (Tax Administration and Remedial Matters) Act 2011](..
 
 ### 1 General
 
-This is an eprint of the Income Tax Act 2007. The eprint incorporates all the amendments to the Act as at 7 May 2012. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Income Tax Act 2007. The eprint incorporates all the amendments to the Act as at 29 May 2012. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -115999,6 +115772,8 @@ Relevant provisions of any amending enactments that contain transitional, saving
 This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Taxation (Budget Measures) Act 2012 (2012 No 38): [sections 4](../2012/38-taxation-budget-measures-act-2012.md#DLM4482513), [5](../2012/38-taxation-budget-measures-act-2012.md#DLM4482516) [6](../2012/38-taxation-budget-measures-act-2012.md#DLM4482513), [7](../2012/38-taxation-budget-measures-act-2012.md#DLM4482518)
 
 Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34): [sections 4–16](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324011), [18](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324025), [19(1)–(11)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324028), [20–29](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3708504), [31–37](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324036), [39(1)–(6)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324044), [40–46](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324045), [48](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324055), [49(1)–(5)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324056), [50](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324057), [51(1)–(7)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324058), [52](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324059), [53(1)–(8)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324060), [54](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324063), [55(1)–(5)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324067), [56–69](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3708511), [71–74](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324086), [76](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324090), [77(1)–(10)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324092), [78–80](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324095), [81(1), (3)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324098), [82(1), (3), (5)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324099), [83(1), (3), (5)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324101), [84(1), (3), (5)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324103), [85(1), (3), (4)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324104), [87(1), (3), (5), (6), (8)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324106), [89(2), (4), (7)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324108), [90](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324109), [93–99](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324112), [102](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324121), [104](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324125), [106](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324127), [108](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324129), [111–115](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324132), [117](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324138), [119](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324140), [121](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324142), [126–131](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324147), [132(2)–(37)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152), [135–138](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324210)
 
