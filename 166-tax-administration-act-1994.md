@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2012-05-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2012-05-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 May 2012
+**Version as at:** 29 May 2012
 
 **Assent:** 20 December 1994
 
@@ -5146,19 +5146,19 @@ An employer that is not required to furnish an employer monthly schedule electro
 
 <a id="DLM351302"></a>
 
-#### 41A Returns by persons with tax credits for housekeeping payments and charitable or other public benefit gifts
+#### 41A Returns by persons with tax credits for charitable or other public benefit gifts
 
-(1) A person who has a tax credit under [section LC 6](../2007/97-income-tax-act-2007.md#DLM1517972) or [sections LD 1 to LD 3](../2007/97-income-tax-act-2007.md#DLM1518016) of the Income Tax Act 2007 may apply to the Commissioner for 1 or more refunds.
+(1) A person who has a tax credit under [sections LD 1 to LD 3](../2007/97-income-tax-act-2007.md#DLM1518016) of the Income Tax Act 2007 may apply to the Commissioner for 1 or more refunds.
 
 (2) The total amount refunded, including a refund made on an application under subsection (7), must be no more than the annual amount of the tax credits.
 
-(3) The sum of the housekeeping payments under [section LC 6](../2007/97-income-tax-act-2007.md#DLM1517972) of that Act and charitable or other public benefit gifts under [sections LD 1 to LD 3](../2007/97-income-tax-act-2007.md#DLM1518016) of that Act made by a person must be no more than their taxable income in the tax year in which the payment or gift, or both, is made.
+(3) The sum of the  charitable or other public benefit gifts under [sections LD 1 to LD 3](../2007/97-income-tax-act-2007.md#DLM1518016) of that Act made by a person must be no more than their taxable income in the tax year in which the gift is made.
 
-(4) If subsection (3) applies, the Commissioner must reduce, in equal portions, the total amount of housekeeping payments and charitable or other public benefit gifts so that the total is no more than the person’s taxable income in the tax year in which the payment or gift, or both, is made.
+(4) If subsection (3) applies, the Commissioner must reduce the total amount of  charitable or other public benefit gifts so that the total is no more than the person’s taxable income in the tax year in which the gift is made.
 
 (5) An application under subsection (1) must be made in the manner required by the Commissioner, be signed by the person, and be accompanied by any information the Commissioner requires, including—
 
-- (a) the amount of a housekeeping payment under [section LC 6](../2007/97-income-tax-act-2007.md#DLM1517972) of that Act; and
+- (a) *\[Repealed\]*
 - (b) the amount of a charitable or other public benefit gift to which [sections LD 1 to LD 3](../2007/97-income-tax-act-2007.md#DLM1518016) of that Act apply.
 
 (6) A taxpayer with a standard balance date or an early balance date may apply for a refund for a tax year after 1 April that follows the end of the taxpayer’s income year. A taxpayer with a late balance date may apply for a refund for a tax year on or after the first day of the taxpayer’s next accounting year.
@@ -5172,7 +5172,7 @@ An employer that is not required to furnish an employer monthly schedule electro
 
 (9) Despite subsection (1), the Commissioner must not refund the amount of a tax credit unless the requirements of subsections (2) and (3) are met.
 
-(10) When the Commissioner has considered an application, the Commissioner must notify the person of the amount of the tax credit under [section LC 6](../2007/97-income-tax-act-2007.md#DLM1517972) or [sections LD 1 to LD 3](../2007/97-income-tax-act-2007.md#DLM1518016) of that Act and of the amount of refund allowed.
+(10) When the Commissioner has considered an application, the Commissioner must notify the person of the amount of the tax credit under  [sections LD 1 to LD 3](../2007/97-income-tax-act-2007.md#DLM1518016) of that Act and of the amount of refund allowed.
 
 (11) A tax credit may not be refunded to an absentee, a company, a public authority, a Maori authority, an unincorporated body, or a trustee liable for income tax under [sections HC 16](../2007/97-income-tax-act-2007.md#DLM1517294), [HC 32](../2007/97-income-tax-act-2007.md#DLM1517354), or [HZ 2](../2007/97-income-tax-act-2007.md#DLM1517681) of that Act.
 
@@ -5186,12 +5186,20 @@ An employer that is not required to furnish an employer monthly schedule electro
 
 <details><summary>Amendment history</summary>
 
+- Section 41A heading: amended, on 29 May 2012 (applying for the 2012–13 and later tax years), by [section 12(1)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482537) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 - Section 41A: substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 41A(1): substituted (with effect on 1 April 2009), on 6 October 2009, by [section 623(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401624) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 41A(1): amended, on 29 May 2012 (applying for the 2012–13 and later tax years), by [section 12(2)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482537) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 - Section 41A(3): substituted (with effect on 1 April 2009), on 6 October 2009, by [section 623(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401624) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 41A(5)(a): amended (with effect on 1 April 2008), on 7 September 2010 (applying for 2008–09 and later income years), by [section 136(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546391) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 41A(3): amended, on 29 May 2012 (applying for the 2012–13 and later tax years), by [section 12(3)(a)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482537) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
+- Section 41A(3): amended, on 29 May 2012 (applying for the 2012–13 and later tax years), by [section 12(3)(b)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482537) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
+- Section 41A(4): amended, on 29 May 2012 (applying for the 2012–13 and later tax years), by [section 12(4)(a)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482537) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
+- Section 41A(4): amended, on 29 May 2012 (applying for the 2012–13 and later tax years), by [section 12(4)(b)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482537) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
+- Section 41A(4): amended, on 29 May 2012 (applying for the 2012–13 and later tax years), by [section 12(4)(c)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482537) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
+- Section 41A(5)(a): repealed, on 29 May 2012 (applying for the 2012–13 and later tax years), by [section 12(5)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482537) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 - Section 41A(5)(b): substituted (with effect on 1 April 2009), on 6 October 2009, by [section 623(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401624) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 41A(10): substituted (with effect on 1 April 2009), on 6 October 2009, by [section 623(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401624) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 41A(10): amended, on 29 May 2012 (applying for the 2012–13 and later tax years), by [section 12(6)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482537) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 
 </details>
 
@@ -8191,7 +8199,7 @@ tax credit + ((final instalment − parental tax credit) × 13 ÷ 14).
   - (i) that the person is authorised by the Commissioner of Police to receive; and
   - (ii) that is communicated to that person for the purposes of [section 85K](#DLM352885):
 - (t) communicating to any person who is an employee of the Treasury (as defined in [section 2](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989), any information communicated to that person for the purposes of [section LH 15](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172720) of the Income Tax Act 2007:
-- (u) communicating to a person's fund provider under [section 220B](../2006/40-kiwisaver-act-2006.md#DLM3478017) of the KiwiSaver Act 2006 any information specified in that section for the purposes set out in the section.
+- (u) communicating to a person's fund provider under section 220B of the KiwiSaver Act 2006 any information specified in that section for the purposes set out in the section.
 
 (5) For the purposes of this section, unless the context otherwise requires, every reference to the New Zealand Superannuation Act 1974 shall be deemed to include a reference to Part 1 of the Superannuation Schemes Act 1976, and every reference to the New Zealand Superannuation Corporation shall be deemed to include a reference to the National Provident Fund Board in relation to its functions under Part 1 of the Superannuation Schemes Act 1976.
 
@@ -21343,6 +21351,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Taxation (Budget Measures) Act 2012 (2012 No 38): [Part 2](../2012/38-taxation-budget-measures-act-2012.md#DLM4482533)
 
 Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34): [sections 140–148](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324215)
 
