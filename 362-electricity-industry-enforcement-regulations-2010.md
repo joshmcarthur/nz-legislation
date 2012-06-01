@@ -10,7 +10,9 @@ gazetted: "2010-10-14"
 
 # Electricity Industry (Enforcement) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/362-electricity-industry-enforcement-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/362-electricity-industry-enforcement-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/362-electricity-industry-enforcement-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/362/en/2010-10-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/362-electricity-industry-enforcement-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/362-electricity-industry-enforcement-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/362-electricity-industry-enforcement-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/362/en/2012-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 June 2012
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -19,6 +21,12 @@ Rt Hon Dame Sian Elias, Administrator of the Government
 At Wellington this 11th day of October 2010
 
 Present:<br>Her Excellency the Administrator of the Government in Council
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+These regulations are administered by the Ministry of Economic Development.
 
 Pursuant to [section 112](../../../act/public/2010/116-electricity-industry-act-2010.md#DLM2634527) of the Electricity Industry Act 2010, Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister of Energy and Resources, makes the following regulations.
 
@@ -42,13 +50,17 @@ These regulations come into force on 1 November 2010.
 
 (1) In these regulations, unless the context otherwise requires,—
 
-**Act** means the Electricity Industry Act 2010
+**Act** means the [Electricity Industry Act 2010](../../../act/public/2010/116-electricity-industry-act-2010.md#DLM2634200)
 
 **Authority** means the Electricity Authority established under the Act
 
 **Code** means the Electricity Industry Participation Code made under the Act
 
-**industry participant** means a person identified in section 7 of the Act as an industry participant
+**industry participant** means a person identified in [section 7](../../../act/public/2010/116-electricity-industry-act-2010.md#DLM2634330) of the Act as an industry participant
+
+**financial transmission right** means a right created and allocated by the FTR manager under Part 13 of the Code
+
+**FTR manager** means a person appointed by the Authority under the Code to perform the role of FTR manager, which is a role, defined in the Code, that relates to financial transmission rights
 
 **investigator** means a person appointed under [regulation 13](#DLM3285342) to investigate, on behalf of the Authority, allegations of breaches of the Code
 
@@ -66,6 +78,13 @@ These regulations come into force on 1 November 2010.
 (2) Any term that is defined in the Code and used, but not defined, in these regulations has the same meaning as in the Code.
 
 (3) Any term that is defined in the Act and used in these regulations, but is not defined in these regulations or the Code, has the same meaning as in the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3(1) **financial transmission right**: inserted, on 1 June 2012, by [regulation 4](../2012/73-electricity-industry-enforcement-amendment-regulations-2012.md#DLM4421772) of the Electricity Industry (Enforcement) Amendment Regulations 2012 (SR 2012/73).
+- Regulation 3(1) **FTR manager**: inserted, on 1 June 2012, by [regulation 4](../2012/73-electricity-industry-enforcement-amendment-regulations-2012.md#DLM4421772) of the Electricity Industry (Enforcement) Amendment Regulations 2012 (SR 2012/73).
+
+</details>
 
 <a id="DLM3285326"></a>
 
@@ -743,7 +762,7 @@ SR 2003/374 [r 141](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 #### 49 Offence not to comply with direction or arrangement
 
-Every industry participant that fails to comply with a direction or arrangement made by the Rulings Panel under regulation 48 commits an offence and is liable on summary conviction to a fine not exceeding $20,000.
+Every industry participant that fails to comply with a direction or arrangement made by the Rulings Panel under [regulation 48](#DLM3285389) commits an offence and is liable on summary conviction to a fine not exceeding $20,000.
 
 SR 2003/374 [r 142](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/374-electricity-governance-regulations-2003.md)
 
@@ -900,7 +919,7 @@ SR 2003/374 [r 116](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 #### 60 Liability of reconciliation manager
 
-The reconciliation manager is not liable to any other party under or in relation to the Code except as expressly set out in regulations 61 to 63.
+The reconciliation manager is not liable to any other party under or in relation to the Code except as expressly set out in [regulations 61 to 63](#DLM3285412).
 
 SR 2003/374 [r 117](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/374-electricity-governance-regulations-2003.md)
 
@@ -945,11 +964,17 @@ SR 2003/374 [r 121](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 #### 65 Clearing manager liable for financial loss
 
-(1) The clearing manager is liable, in respect of any financial loss that occurs as a result of any failure by the clearing manager to comply with its obligations under the Code, only to a generator, purchaser, system operator, or ancillary service agent who suffers the loss.
+(1) The clearing manager is liable, in respect of any financial loss that occurs as a result of any failure by the clearing manager to comply with its obligations under the Code, only to a generator, purchaser, system operator, or ancillary service agent who suffers the loss, or to the holder of a financial transmission right who suffers the loss.
 
 (2) The clearing manager is liable in respect of fraud or dishonesty only to the extent that the clearing manager is insured, and to which the clearing manager is liable, under [regulation 67](#DLM3285419).
 
 SR 2003/374 [r 122](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/374-electricity-governance-regulations-2003.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 65(1): amended, on 1 June 2012, by [regulation 5](../2012/73-electricity-industry-enforcement-amendment-regulations-2012.md#DLM4421777) of the Electricity Industry (Enforcement) Amendment Regulations 2012 (SR 2012/73).
+
+</details>
 
 <a id="DLM3285418"></a>
 
@@ -1017,6 +1042,29 @@ The pricing manager is not liable for a sum in excess of—
 
 SR 2003/374 [r 127](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/374-electricity-governance-regulations-2003.md)
 
+### Liability of FTR manager
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 June 2012, by [regulation 6](../2012/73-electricity-industry-enforcement-amendment-regulations-2012.md#DLM4421778) of the Electricity Industry (Enforcement) Amendment Regulations 2012 (SR 2012/73).
+
+</details>
+
+<a id="DLM4510702"></a>
+
+#### 70A Limit of liability of FTR manager
+
+The FTR manager is not liable for a sum in excess of—
+
+- (a) $500,000 in respect of any one event or series of closely related events arising from the same cause or circumstance; or
+- (b) $2 million in respect of all events occurring in any financial year.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 70A: inserted, on 1 June 2012, by [regulation 6](../2012/73-electricity-industry-enforcement-amendment-regulations-2012.md#DLM4421778) of the Electricity Industry (Enforcement) Amendment Regulations 2012 (SR 2012/73).
+
+</details>
+
 ### General rules relating to liability limits and insurance
 
 <a id="DLM3285427"></a>
@@ -1054,9 +1102,11 @@ SR 2003/374 [r 130](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 #### 74 Obligation to maintain professional indemnity insurance
 
-The reconciliation manager, the clearing manager, the registry manager, the market administrator, and the pricing manager must at all times maintain any professional indemnity insurance cover that is required by the Authority, on terms and in respect of risks approved by the Authority, with an insurer approved by the Authority.
+<details><summary>Amendment history</summary>
 
-SR 2003/374 [r 131](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/374-electricity-governance-regulations-2003.md)
+- Regulation 74: revoked, on 1 June 2012, by [regulation 7](../2012/73-electricity-industry-enforcement-amendment-regulations-2012.md#DLM4421781) of the Electricity Industry (Enforcement) Amendment Regulations 2012 (SR 2012/73).
+
+</details>
 
 <a id="DLM3285431"></a>
 
@@ -1641,22 +1691,53 @@ SR 2003/374 [r 96(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-<a id="DLM3285493"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations come into force on 1 November 2010, which is the same date that the Electricity Industry Act 2010, under which they are made, comes fully into force. The regulations replace [Parts 4 to 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/374-electricity-governance-regulations-2003.md) of the Electricity Governance Regulations 2003 (which were made under the Electricity Act 1992) and differ from them in substance only so far as is necessary to reflect the changes made by the [Electricity Industry Act 2010](../../../act/public/2010/116-electricity-industry-act-2010.md#DLM2634200).
-
-The regulations set out the following:
-
-- procedures for the Electricity Authority and the Rulings Panel to deal with complaints about breaches by industry participants of the Electricity Industry Participation Code (the **Code**), including limits on the liability of industry participants; and
-- procedures for the Rulings Panel to deal with particular kinds of disputes between industry participants that relate to the Code; and
-- provisions relating to the membership and operation of the Rulings Panel.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 14 October 2010.
 
-These regulations are administered by the Ministry of Economic Development.
+**Notes**
+
+### 1 General
+
+This is a reprint of the Electricity Industry (Enforcement) Regulations 2010. The reprint incorporates all the amendments to the regulations as at 1 June 2012, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Electricity Industry (Enforcement) Amendment Regulations 2012](../2012/73-electricity-industry-enforcement-amendment-regulations-2012.md#DLM4421764) (SR 2012/73)
