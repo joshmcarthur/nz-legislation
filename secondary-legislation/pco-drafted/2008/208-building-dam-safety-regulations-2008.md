@@ -10,9 +10,9 @@ gazetted: "2008-07-10"
 
 # Building (Dam Safety) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/208-building-dam-safety-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/208-building-dam-safety-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/208-building-dam-safety-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/208/en/2010-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/208-building-dam-safety-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/208-building-dam-safety-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/208-building-dam-safety-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/208/en/2012-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 June 2010
+**Version as at:** 1 June 2012
 
 Anand Satyanand, Governor-General
 
@@ -42,11 +42,11 @@ These regulations are the Building (Dam Safety) Regulations 2008.
 
 #### 2 Commencement
 
-These regulations come into force on 1 July 2012.
+These regulations come into force on 1 July 2014.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 2: amended, on 30 June 2010, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/175-building-dam-safety-amendment-regulations-2010.md) of the Building (Dam Safety) Amendment Regulations 2010 (SR 2010/175).
+- Regulation 2: amended, on 1 June 2012, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/71-building-dam-safety-amendment-regulations-2012.md) of the Building (Dam Safety) Amendment Regulations 2012 (SR 2012/71).
 
 </details>
 
@@ -459,7 +459,7 @@ Date of notification in *Gazette*: 10 July 2008.
 
 ### 1 General
 
-This is a reprint of the Building (Dam Safety) Regulations 2008. The reprint incorporates all the amendments to the regulations as at 30 June 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Building (Dam Safety) Regulations 2008. The reprint incorporates all the amendments to the regulations as at 1 June 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -500,4 +500,4 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-[Building (Dam Safety) Amendment Regulations 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/175-building-dam-safety-amendment-regulations-2010.md) (SR 2010/175)
+[Building (Dam Safety) Amendment Regulations 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/71-building-dam-safety-amendment-regulations-2012.md) (SR 2012/71)
