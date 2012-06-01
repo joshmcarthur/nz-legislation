@@ -10,15 +10,21 @@ gazetted: "2002-05-09"
 
 # Securities Act (New Zealand Post Limited Stamp Collectors) Exemption Notice 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/114-securities-act-new-zealand-post-limited-stamp-collectors-exemption-notice-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/114-securities-act-new-zealand-post-limited-stamp-collectors-exemption-notice-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/114-securities-act-new-zealand-post-limited-stamp-collectors-exemption-notice-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/114/en/2007-05-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/114-securities-act-new-zealand-post-limited-stamp-collectors-exemption-notice-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/114-securities-act-new-zealand-post-limited-stamp-collectors-exemption-notice-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/114-securities-act-new-zealand-post-limited-stamp-collectors-exemption-notice-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/114/en/2012-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 May 2007
+**Version as at:** 1 June 2012
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 This notice is administered by the Securities Commission.
+
+<details><summary>Amendment history</summary>
+
+- Securities Act (New Zealand Post Limited Stamp Collectors) Exemption Notice 2002: expired, on 1 June 2012, by [clause 3](#DLM124292).
+
+</details>
 
 Pursuant to the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), the Securities Commission gives the following notice.
 
@@ -141,9 +147,9 @@ Date of notification in *Gazette*: 9 May 2002.
 
 ### 1 General
 
-This is a reprint of the Securities Act (New Zealand Post Limited Stamp Collectors) Exemption Notice 2002. The reprint incorporates all the amendments to the notice as at 18 May 2007, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Securities Act (New Zealand Post Limited Stamp Collectors) Exemption Notice 2002. The reprint incorporates all the amendments to the notice as at 1 June 2012, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -183,3 +189,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 [Securities Act (New Zealand Post Limited Stamp Collectors) Exemption Amendment Notice 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/103-securities-act-new-zealand-post-limited-stamp-collectors-exemption-amendment.md) (SR 2007/103)
+
+Securities Act (New Zealand Post Limited Stamp Collectors) Exemption Notice 2002 (SR 2002/114): [clause 3](#DLM124292)
