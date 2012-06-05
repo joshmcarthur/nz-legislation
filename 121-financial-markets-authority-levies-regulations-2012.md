@@ -1,0 +1,351 @@
+---
+title: "Financial Markets Authority (Levies) Regulations 2012"
+work: "secondary-legislation/pco-drafted/2012/121"
+number: "SR 2012/121"
+made: "2012-06-05"
+gazetted: "2012-06-07"
+---
+
+<a id="DLM4491300"></a>
+
+# Financial Markets Authority (Levies) Regulations 2012
+
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/121-financial-markets-authority-levies-regulations-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/121-financial-markets-authority-levies-regulations-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/121-financial-markets-authority-levies-regulations-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/121/en/2012-06-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+Rt Hon Dame Sian Elias, Administrator of the Government
+
+**Order in Council**
+
+At Wellington this 5th day of June 2012
+
+Present:<br>Her Excellency the Administrator of the Government in Council
+
+Pursuant to [section 68](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231763) of the Financial Markets Authority Act 2011, Her Excellency the Administrator of the Government, acting on the recommendation of the Minister of Commerce and on the advice and with the consent of the Executive Council, makes the following regulations.
+
+**Regulations**
+
+<a id="DLM4491304"></a>
+
+#### 1 Title
+
+These regulations are the Financial Markets Authority (Levies) Regulations 2012.
+
+<a id="DLM4491305"></a>
+
+#### 2 Commencement
+
+These regulations come into force on 1 August 2012.
+
+### Interpretation
+
+<a id="DLM4491307"></a>
+
+#### 3 Interpretation
+
+In these regulations, unless the context otherwise requires,—
+
+**annual gross premium revenue** has the meaning given in [regulation 5](#DLM4491347)
+
+**authorised futures dealer** means a person carrying on the business of dealing in futures contracts within the scope of an authorisation under [section 38(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), or an approval under section 38(1)(b), of the Securities Markets Act 1988
+
+**class** means a class of specified persons described in column 2, and identified by a number given in column 1, of the levies table
+
+**FSP Act** means the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400)
+
+**GAAP** has the same meaning as the meaning of generally accepted accounting practice in [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993
+
+**leviable event**, in relation to a person included in a class, means—
+
+- (a) the event specified for the class in column 3 of the levies table; or
+- (b) if [regulation 9](#DLM4491357) applies to the person, the event specified in regulation 9(4)
+
+**levies table** means the table in the [Schedule](#DLM4491364)
+
+**manager** has the meaning given in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978
+
+**overseas company** has the meaning given in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993
+
+**registered FSP** means a person registered under [Part 2](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109503) of the FSP Act
+
+**scheme** means a scheme (as defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978) in which securities have been allotted pursuant to an offer of securities to the public within the meaning of [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978 (other than an offer coming within [section 5(2CB)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) or (2CBA) of that Act)
+
+**security** has the meaning given in [section 2D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978
+
+**specified licence** means a licence—
+
+- (a) issued to an auditor by an accredited body (under [section 11](../../../act/public/2011/21-auditor-regulation-act-2011.md#DLM3231440) of the Auditor Regulation Act 2011) or to an overseas auditor by the FMA (under [section 12](../../../act/public/2011/21-auditor-regulation-act-2011.md#DLM3231442) of that Act); and
+- (b) in respect of which information supplied to the Registrar of Companies is, or will be, confirmed by the accredited body or the FMA (as the case may be) in an annual confirmation made under [section 43](../../../act/public/2011/21-auditor-regulation-act-2011.md#DLM3231478) of the Auditor Regulation Act 2011
+
+**STSS Act** means the [Securities Trustees and Statutory Supervisors Act 2011](../../../act/public/2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651100)
+
+**superannuation trustee** has the meaning given in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978
+
+**total assets** has the meaning given in [regulation 4](#DLM4491344)
+
+**total managed assets** has the meaning given in [regulation 7](#DLM4491353)
+
+**total supervised interests** has the meaning given in [regulation 6](#DLM4491350).
+
+<a id="DLM4491344"></a>
+
+#### 4 Meaning of total assets (class 2)
+
+(1) In these regulations, **total assets**,—
+
+- (a) in relation to a registered bank in class 2, means the total assets of the banking group of the bank as reported in the bank's most recent disclosure statement published for the purpose of [section 81](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM200387) of the Reserve Bank of New Zealand Act 1989; and
+- (b) in relation to a deposit taker in class 2, means the total assets of the deposit taker and its guaranteeing subsidiaries (if any) as reported in the most recent audited financial statements (which may be interim financial statements), prepared in accordance with GAAP, for the deposit taker and its guaranteeing subsidiaries (if any).
+
+(2) If the deposit taker is an overseas company, the financial statements referred to in subclause (1)(b) must be financial statements for the deposit taker's New Zealand business prepared, in accordance with GAAP, as if the deposit taker and its guaranteeing subsidiaries (if any) were companies formed and registered in New Zealand.
+
+(3) In this regulation, **guaranteeing subsidiary** has the meaning given in [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) of the Securities Regulations 2009.
+
+<a id="DLM4491347"></a>
+
+#### 5 Meaning of annual gross premium revenue (class 3)
+
+(1) In these regulations, **annual gross premium revenue**, in relation to a person in class 3, means the premium revenue for a financial year, before the deduction of any reinsurance premiums, of the person and its subsidiaries (if any)—
+
+- (a) as reported in the most recent audited financial statements, prepared in accordance with GAAP, for the person and its subsidiaries (if any); or
+- (b) if there are no such financial statements, as calculated—
+  - (i) for the person's most recently completed accounting period; and
+  - (ii) as if for the purpose of preparing financial statements for the person and its subsidiaries (if any) in accordance with GAAP.
+
+(2) If the person is an overseas company, the financial statements referred to in subclause (1) must be financial statements for the person's New Zealand business prepared, in accordance with GAAP, as if the person and its subsidiaries (if any) were companies formed and registered in New Zealand.
+
+(3) In this regulation, **subsidiary** has the meaning given in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993.
+
+<a id="DLM4491350"></a>
+
+#### 6 Meaning of total supervised interests (class 4)
+
+(1) In these regulations, **total supervised interests**, in relation to a person in class 4, means the total value of all supervised interests of the person that are securities (as defined in [section 4(1)](../../../act/public/2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651125) of the STSS Act) on issue,—
+
+- (a) as reported by the person to the FMA under [section 25](../../../act/public/2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651208) of the STSS Act most recently before the leviable event or, in the case of a person deemed to be included in class 4 under [regulation 9](#DLM4491357), at the time of the leviable event; or
+- (b) if the person has not reported to the FMA, as calculated—
+  - (i) for a date as near as possible to the leviable event; and
+  - (ii) as if for the purpose of preparing a report to the FMA under [section 25](../../../act/public/2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651208) of the STSS Act.
+
+(2) In this regulation, **supervised interest** has the meaning given in [section 4(1)](../../../act/public/2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651125) of the STSS Act.
+
+<a id="DLM4491353"></a>
+
+#### 7 Meaning of total managed assets (class 5)
+
+(1) In these regulations, **total managed assets**, in relation to a person in class 5, means the total value of the assets of all schemes for which the person is the manager or superannuation trustee other than—
+
+- (a) a KiwiSaver scheme for which the person is the KiwiSaver trustee (as defined in [section 4(1)](../../../act/public/2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651125) of the STSS Act); or
+- (b) a scheme, for which the person is the manager, in relation to participatory securities that are shares in a building society or in an industrial or provident society registered under the [Industrial and Provident Societies Act 1908](../../../act/public/1908/81-industrial-and-provident-societies-act-1908.md#DLM144405).
+
+(2) The assets of a scheme are its total assets—
+
+- (a) as reported in the most recent audited financial statements, prepared in accordance with GAAP, for the scheme; or
+- (b) if there are no such statements, as calculated—
+  - (i) for a date as near as possible to the leviable event; and
+  - (ii) as if for the purpose of preparing financial statements for the scheme in accordance with GAAP.
+
+### Levies
+
+<a id="DLM4491356"></a>
+
+#### 8 Persons included in prescribed classes of specified persons must pay levy
+
+(1) Every person that is included in a class at the time of the leviable event for the class must pay the levy specified in column 5 of the levies table.
+
+(2) The levy must be paid—
+
+- (a) at the time of the leviable event (unless subclause (3) applies); and
+- (b) to the collector specified for the class in column 4 of the levies table.
+
+(3) Despite subclause (2)(a), if the leviable event involves the issue of an invoice, the levy must be paid within the time frame specified in that invoice.
+
+(4) This regulation is subject to [regulations 9](#DLM4491357) to 12.
+
+<a id="DLM4491357"></a>
+
+#### 9 Persons deemed to be included in classes 4 and 5
+
+(1) This regulation applies to a person that is—
+
+- (a) licensed under the [STSS Act](../../../act/public/2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651100) in respect of a security; and
+- (b) not registered under [Part 2](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109503) of the FSP Act.
+
+(2) The person is deemed to be included in class 4.
+
+(3) However, if the person is also a manager or superannuation trustee in respect of securities offered to the public, then the person is deemed to be included in both class 4 and class 5.
+
+(4) The leviable event is the person's delivery, for the first time in any year commencing on 1 July, of a report to the FMA under [section 25](../../../act/public/2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651208) of the STSS Act.
+
+(5) Despite [regulation 8(2)(b)](#DLM4491356), the person must pay the levies for class 4 and (if applicable) class 5 to the FMA.
+
+<a id="DLM4491358"></a>
+
+#### 10 Certain persons in class 2 exempted from paying levy
+
+A person in class 2 is not required to pay the levy for that class if, at the time of the leviable event, the person is exempted from compliance with 1 or more provisions of [Part 5D](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607314) of the Reserve Bank of New Zealand Act 1989 under any of the following:
+
+- (a) [Deposit Takers (Charitable and Religious Organisations) Exemption Notice 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/112-deposit-takers-charitable-and-religious-organisations-exemption-notice-2010.md):
+- (b) Deposit Takers (Funding Conduits) Exemption Notice 2010:
+- (c) [Deposit Takers (In Receivership or Liquidation) Exemption Notice 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/53-deposit-takers-funding-conduits-exemption-notice-2010.md):
+- (d) [Deposit Takers (Moratorium) Exemption Notice 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/384-deposit-takers-moratorium-exemption-notice-2009.md):
+- (e) [Deposit Takers (Payment Facility Providers) Exemption Notice 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/307-deposit-takers-payment-facility-providers-exemption-notice-2009.md):
+- (f) [Deposit Takers (Public Trust) Exemption Notice (No 2) 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/443-deposit-takers-public-trust-exemption-notice-no-2-2010.md).
+
+<a id="DLM4491359"></a>
+
+#### 11 Levies payable by persons in 2 or more classes of specified persons
+
+A person that is included in 2 or more classes must, under [section 68(7](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231763)) of the Financial Markets Authority Act 2011, pay the levy prescribed for each of those classes.
+
+<a id="DLM4491360"></a>
+
+#### 12 Payment of levies by persons in group
+
+(1) This regulation applies to—
+
+- (a) a person in class 2 that is in a group that includes 1 or more other persons that are also in class 2:
+- (b) a person in class 3 that is in a group that includes 1 or more other persons that are also in class 3.
+
+(2) Despite [regulation 8](#DLM4491356),—
+
+- (a) the persons in the group are jointly and severally liable to pay only 1 levy in the class; and
+- (b) the amount of the levy is,—
+  - (i) for class 2, the amount that would be payable by a person in class 2 if the person's total assets equalled the consolidated total assets of all the persons in the group that are included in class 2; and
+  - (ii) for class 3, the amount that would be payable by a person in class 3 if the person's annual gross premium revenue equalled the consolidated annual gross premium revenue of all the persons in the group that are included in class 3; and
+- (c) the levy must be paid at the time of the leviable event for whichever person in the class is to pay the levy on behalf of the group (as notified to the Registrar of Financial Service Providers under the [Financial Service Providers (Registration) Regulations 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/235-financial-service-providers-registration-regulations-2010.md)).
+
+(3) In this regulation, **group** has the meaning given in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993.
+
+<a id="DLM4491362"></a>
+
+#### 13 Requirements relating to FMA invoicing for levies
+
+(1) This regulation applies to a levy payable by a person in class 8, 10, 11, or 13 on an invoice issued by or on behalf of the FMA.
+
+(2) A person in class 8 must be invoiced for the levy as soon as practicable after the end of a financial year of the registered exchange with which the person has a listing agreement (within the meaning of [section 2(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988).
+
+(3) A person in class 10 or 11 must be invoiced for the levy no earlier than the date that is 3 months after the end of the person's financial year.
+
+(4) A person in class 13 may be invoiced for the levy before or after the FMA makes the annual confirmation required by [section 43](../../../act/public/2011/21-auditor-regulation-act-2011.md#DLM3231478) of the Auditor Regulation Act 2011.
+
+<a id="DLM4491363"></a>
+
+#### 14 FMA may waive levy in whole or in part
+
+(1) This regulation applies to a levy payable by a person in any of classes 1 to 13.
+
+(2) The FMA may waive the levy, in whole or in part, if the FMA is satisfied that the exceptional circumstances or characteristics of the person, when compared with the circumstances or characteristics of other persons in the class of specified persons for which the levy is payable, would make it inequitable for the person to pay the levy.
+
+(3) The FMA must not waive a greater proportion of the levy than is reasonably necessary considering the exceptional circumstances or characteristics of the person.
+
+(4) If the FMA decides to waive the levy, in whole or in part, the FMA must—
+
+- (a) notify the decision in the *Gazette*; and
+- (b) publish the decision, and the FMA's reasons for the decision (including why the waiver is appropriate), on an Internet site maintained by or on behalf of the FMA.
+
+(5) A notification in the *Gazette* for the purposes of subclause (4)(a) need not include the reasons for the decision.
+
+<a id="DLM4491364"></a>
+
+## Schedule Levies
+
+[r 8](#DLM4491356)
+
+| **Column 1**<br>**Class** | **Column 2**<br>**Description** | **Column 3**<br>**Leviable event** | **Column 4**<br>**Collector** |  | **Column 5**<br>**Amount of levy** |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Persons that, on or after 1 August 2012, apply under [section 15](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109513) of the FSP Act to be a registered FSP | Making the application | Registrar of Financial Service Providers |  | $350 |
+|  |  |  |  |  |  |
+| 2 | Registered FSPs that are registered banks or deposit takers (as defined in the [Reserve Bank of New Zealand Act 1989](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363)) (but *see* [regulation 10](#DLM4491358)) | Supplying an annual confirmation to the Registrar of Financial Service Providers under [section 28](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109531) of the FSP Act | Registrar of Financial Service Providers |  | If the person's total assets—<br>- (a) exceed $50 billion, $350,000; or |
+|  |  | - (b) exceed $10 billion but do not exceed $50 billion, $80,000; or |  |  |  |
+|  |  |  |  | - (c) exceed $2 billion but do not exceed $10 billion, $25,000; or |  |
+|  |  |  |  |  | - (d) exceed $1 billion but do not exceed $2 billion, $15,000; or |
+|  |  |  |  |  | - (e) exceed $20 million but do not exceed $1 billion, $7,500; or |
+|  |  |  |  |  | - (f) do not exceed $20 million, $2,000 |
+|  |  |  |  |  |  |
+| 3 | Registered FSPs that are licensed insurers (as defined in the [Insurance (Prudential Supervision) Act 2010](../../../act/public/2010/111-insurance-prudential-supervision-act-2010.md#DLM2478100)) | Supplying an annual confirmation to the Registrar of Financial Service Providers under [section 28](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109531) of the FSP Act | Registrar of Financial Service Providers |  | If the person's annual gross premium revenue—<br>- (a) exceeds $250 million, $150,000; or |
+|  |  | - (b) exceeds $50 million but does not exceed $250 million, $35,000; or |  |  |  |
+|  |  |  |  |  | - (c) exceeds $10 million but does not exceed $50 million, $10,000; or |
+|  |  |  |  |  | - (d) does not exceed $10 million, $2,000 |
+|  |  |  |  |  |  |
+| 4 | Registered FSPs that are licensed under the STSS Act in respect of a security (but *see* [regulation 9](#DLM4491357)) | Supplying an annual confirmation to the Registrar of Financial Service Providers under [section 28](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109531) of the FSP Act | Registrar of Financial Service Providers |  | If the person's total supervised interests—<br>- (a) exceed $5 billion, $100,000; or |
+|  |  | - (b) exceed $1 billion but do not exceed $5 billion, $60,000; or |  |  |  |
+|  |  |  | - (c) exceed $100 million but do not exceed $1 billion, $20,000; or |  |  |
+|  |  |  |  | - (d) do not exceed $100 million, $5,000 |  |
+|  |  |  |  |  |  |
+|  |  |  |  |  |  |
+|  |  |  |  |  |  |
+|  |  |  |  |  |  |
+|  |  |  |  |  |  |
+|  |  |  |  |  |  |
+| 5 | Registered FSPs that are managers or superannuation trustees in respect of securities offered to the public (but *see* [regulation 9](#DLM4491357)) | Supplying an annual confirmation to the Registrar of Financial Service Providers under [section 28](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109531) of the FSP Act | Registrar of Financial Service Providers |  | If the person's total managed assets—<br>- (a) exceed $2 billion, $100,000; or |
+|  |  | - (b) exceed $1 billion but do not exceed $2 billion, $80,000; or |  |  |  |
+|  |  |  |  |  | - (c) exceed $500 million but do not exceed $1 billion, $60,000; or |
+|  |  |  |  |  | - (d) exceed $100 million but do not exceed $500 million, $40,000; or |
+|  |  |  |  |  | - (e) exceed $50 million but do not exceed $100 million, $20,000; or |
+|  |  |  |  |  | - (f) exceed $20 million but do not exceed $50 million, $10,000; or |
+|  |  |  |  |  | - (g) do not exceed $20 million, $2,000 |
+|  |  |  |  |  |  |
+| 6 | Registered FSPs that are—<br>- (a) exchange participants (as defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988, but excluding public issuers and natural persons); or<br>- (b) contributory mortgage brokers (as defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978); or<br>- (c) persons registered for the financial service described in [section 5(k)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109499) of the FSP Act; or<br>- (d) authorised futures dealers (as defined in [regulation 3](#DLM4491307)); or<br>- (e) brokers (as defined in [section 77A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008); or<br>- (f) authorised financial advisers (as defined in [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008) | Supplying an annual confirmation to the Registrar of Financial Service Providers under [section 28](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109531) of the FSP Act | Registrar of Financial Service Providers |  | One of the following amounts (being whichever applicable amount is the greatest):<br>- (a) if the person is an exchange participant, $7,500: |
+|  |  |  | - (b) if the person is a contributory mortgage broker, $2,000: |  |  |
+|  |  |  | - (c) if the person is registered for the financial service described in section 5(k) of the FSP Act, $2,000: |  |  |
+|  |  |  | - (d) if the person is an authorised futures dealer, $2,000: |  |  |
+|  |  |  | - (e) if the person is a broker, $1,000: |  |  |
+|  |  |  | - (f) if the person is an authorised financial adviser, $400 |  |  |
+| 7 | Registered FSPs that are not included in any of classes 2 to 6 | Supplying an annual confirmation to the Registrar of Financial Service Providers under [section 28](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109531) of the FSP Act | Registrar of Financial Service Providers |  | $350 |
+|  |  |  |  |  |  |
+| 8 | Public issuers (as defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988) | Being issued with an annual invoice by or on behalf of the FMA in accordance with [regulation 13](#DLM4491362) | FMA |  | $2,000 |
+|  |  |  |  |  |  |
+| 9 | Specified persons that deliver a prospectus, or on whose behalf a prospectus is delivered, to the Registrar of Financial Service Providers for registration under [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978 | Delivering the prospectus | Registrar of Financial Service Providers |  | $2,000 |
+|  |  |  |  |  |  |
+| 10 | Registered exchanges (as defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988) | Whichever of the following applies:<br>- (a) giving an annual report to the FMA under [section 36YA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988; or<br>- (b) if no annual report is given to the FMA, being issued with an invoice by or on behalf of the FMA in accordance with [regulation 13](#DLM4491362) | FMA |  | $20,000 |
+|  |  |  |  |  |  |
+| 11 | Authorised futures exchanges (as defined in [section 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988) that are not included in class 10 | Whichever of the following applies:<br>- (a) giving an annual report to the FMA under the person's terms of authorisation; or<br>- (b) if no annual report is given to the FMA, being issued with an invoice by or on behalf of the FMA in accordance with [regulation 13](#DLM4491362) | FMA |  | $20,000 |
+|  |  |  |  |  |  |
+| 12 | Accredited bodies (as defined in [section 6(1)](../../../act/public/2011/21-auditor-regulation-act-2011.md#DLM3230581) of the Auditor Regulation Act 2011) | Making an annual confirmation under [section 43](../../../act/public/2011/21-auditor-regulation-act-2011.md#DLM3231478) of the Auditor Regulation Act 2011 | Registrar of Companies |  | $2,000 for each specified licence (as defined in [regulation 3](#DLM4491307)) |
+|  |  |  |  |  |  |
+| 13 | Overseas auditors holding a specified licence (as defined in [regulation 3](#DLM4491307)) | Being issued with an annual invoice by or on behalf of the FMA in accordance with [regulation 13](#DLM4491362) | FMA |  | $2,000 |
+|  |  |  |  |  |  |
+| 14 | Persons that make an application for registration or incorporation under—<br>- (a) the [Building Societies Act 1965](../../../act/public/1965/22-building-societies-act-1965.md#DLM367767); or<br>- (b) the [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md#DLM319569); or<br>- (c) the [Friendly Societies and Credit Unions Act 1982](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59731); or<br>- (d) the [Limited Partnerships Act 2008](../../../act/public/2008/1-limited-partnerships-act-2008.md#DLM1139100) | Making the application | The person to whom the application is made |  | $10 |
+|  |  |  |  |  |  |
+| 15 | Persons that are registered or incorporated, and required to make an annual return, under—<br>- (a) the [Building Societies Act 1965](../../../act/public/1965/22-building-societies-act-1965.md#DLM367767); or<br>- (b) the [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md#DLM319569); or<br>- (c) the [Friendly Societies and Credit Unions Act 1982](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59731); or<br>- (d) the [Limited Partnerships Act 2008](../../../act/public/2008/1-limited-partnerships-act-2008.md#DLM1139100) | Making the annual return | The person to whom the annual return is made |  | $10 |
+
+Rebecca Kitteridge, <br>Clerk of the Executive Council.
+
+<a id="DLM4491367"></a>
+
+## Explanatory note
+
+*This note is not part of the regulations, but is intended to indicate their general effect.*
+
+These regulations, which come into force on 1 August 2012,—
+
+- prescribe the classes of specified persons that are required to pay a levy under [section 68](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231763) of the Financial Markets Authority Act 2011:
+- provide different levies for different classes of specified person:
+- provide for the payment and collection of the levies.
+
+The regulations create 15 classes of specified persons as follows:
+
+- class 1 comprises persons that, on or after 1 August 2012, apply to be registered financial service providers (**FSPs**):
+- classes 2 to 5 comprise registered FSPs that are registered banks and deposit takers (class 2), licensed insurers (class 3), trustees and statutory supervisors (class 4), and certain managers and superannuation trustees (class 5). Trustees and statutory supervisors that are not registered FSPs are deemed to be included in class 4 and certain managers and superannuation trustees that are not registered FSPs are deemed to be included in class 5. The amount of the levy payable by persons in classes 2 to 5 is determined by the scale of the person levied: the greater the value of the person's total assets, or of schemes supervised or managed by the person, the greater the levy payable. If a person in class 2 or 3 is in a group that includes other persons in the same class, only 1 person in the group will pay a levy, which will be set with regard to the scale of the group as a whole. Deposit takers in class 2 are not required to pay a levy if they are exempted from the prudential requirements of the [Reserve Bank of New Zealand Act 1989](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363) under certain exemption notices:
+- class 6 comprises registered FSPs that are exchange participants, contributory mortgage brokers, other brokers, providers of the financial service described in [section 5(k)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109499) of the Financial Service Providers (Registration and Dispute Resolution) Act 2008, authorised futures dealers, or authorised financial advisers. The amount of the levy is determined by the financial service the person provides:
+- class 7 comprises registered FSPs not covered by any of classes 2 to 6:
+- class 8 comprises public issuers, which will be invoiced for the levy each year following the end of the financial year of the registered exchange with which they have a listing agreement:
+- class 9 comprises persons required to deliver a prospectus to the Registrar of Companies for registration under [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978. These persons are required to pay a levy for each prospectus delivered:
+- classes 10 and 11 comprise, respectively, registered exchanges and authorised futures exchanges. Class 11 excludes authorised futures exchanges that are also registered exchanges, so that a person that is both an authorised futures exchange and a registered futures exchange is not required to pay a levy in both classes:
+- class 12 comprises accredited bodies (under the [Auditor Regulation Act 2011](../../../act/public/2011/21-auditor-regulation-act-2011.md#DLM3230554)), which are required to pay a levy for each auditor licence, issued by an accredited body, that is confirmed in the accredited body's annual confirmation to the Registrar of Companies:
+- class 13 comprises overseas auditors, which are required to pay a levy each time their licence is confirmed in the FMA's annual confirmation to the Registrar of Companies under [section 43](../../../act/public/2011/21-auditor-regulation-act-2011.md#DLM3231478) of the Auditor Regulation Act 2011:
+- classes 14 and 15 apply to registered and incorporated bodies under the [Building Societies Act 1965](../../../act/public/1965/22-building-societies-act-1965.md#DLM367767), the [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md#DLM319569), the [Friendly Societies and Credit Unions Act 1982](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59731), and the [Limited Partnerships Act 2008](../../../act/public/2008/1-limited-partnerships-act-2008.md#DLM1139100), which must each pay a levy when applying for registration or incorporation and then with every annual return that they make.
+
+A person that is included in 2 or more classes must, under [section 68(7)](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231763) of the Financial Markets Authority Act 2011, pay the levy prescribed for each of those classes.
+
+The FMA may waive all or part of a levy if it is satisfied that the exceptional circumstances or characteristics of the person liable to pay the levy, when compared with the circumstances or characteristics of other persons in the class of specified persons for which the levy is payable, would make it inequitable for the person to pay the levy.
+
+The purpose of the levy is to fund—
+
+- a portion of the costs of the FMA in performing or exercising its functions, duties, and powers under the [Financial Markets Authority Act 2011](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231004) and any other enactment; and
+- the costs of collecting the levy money.
+
+Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+
+Date of notification in *Gazette*: 7 June 2012.
+
+These regulations are administered by the Ministry of Economic Development.
