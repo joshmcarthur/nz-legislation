@@ -9,9 +9,9 @@ assent: "2002-12-11"
 
 # Royal New Zealand Foundation of the Blind Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/2002/3-royal-new-zealand-foundation-of-the-blind-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/2002/3-royal-new-zealand-foundation-of-the-blind-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/2002/3-royal-new-zealand-foundation-of-the-blind-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/private/2002/3/en/2003-04-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/2002/3-royal-new-zealand-foundation-of-the-blind-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/2002/3-royal-new-zealand-foundation-of-the-blind-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/2002/3-royal-new-zealand-foundation-of-the-blind-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/private/2002/3/en/2012-06-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 April 2003
+**Version as at:** 7 June 2012
 
 **Assent:** 11 December 2002
 
@@ -54,6 +54,7 @@ This Act is the Royal New Zealand Foundation of the Blind Act 2002.
 <details><summary>Amendment history</summary>
 
 - Section 2(2): Parts 3 to 5 (except section 27(2)) and Schedules 1 and 2 brought into force, on 30 April 2003, by the [Royal New Zealand Foundation of the Blind Act Commencement Order 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/56-royal-new-zealand-foundation-of-the-blind-act-commencement-order-2003.md) (SR 2003/56).
+- Section 2(2): section 27(2) brought into force, on 7 June 2012, by the [Royal New Zealand Foundation of the Blind Act Commencement Order 2012](../../../secondary-legislation/pco-drafted/2012/81-royal-new-zealand-foundation-of-the-blind-act-commencement-order-2012.md#DLM4383509) (SR 2012/81).
 
 </details>
 
@@ -110,161 +111,153 @@ In this Act, unless the context otherwise requires,—
 
 ## Part 2 Rules of Foundation
 
+<details><summary>Amendment history</summary>
+
+- Part 2: repealed, on 7 June 2012, by [section 27(2)](#DLM121633).
+
+</details>
+
 <a id="DLM121607"></a>
 
 #### 4 Rules of Foundation
 
-(1) As soon as practicable after the commencement of this section, the Board must prepare rules for the operation of the Foundation.
+<details><summary>Amendment history</summary>
 
-(2) The rules must comply with [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) of the Incorporated Societies Act 1908.
+- Section 4: repealed, on 7 June 2012, by [section 27(2)](#DLM121633).
 
-(3) The rules must provide for the appointment of auditors of the Foundation's financial statements at annual general meetings of the Foundation.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM121608"></a>
 
 #### 5 Adoption of rules
 
-(1) If the rules are adopted, they must be adopted by a special resolution.
+<details><summary>Amendment history</summary>
 
-(2) The following people are entitled to vote on the special resolution:
+- Section 5: repealed, on 7 June 2012, by [section 27(2)](#DLM121633).
 
-- (a) every blind person who, immediately before the commencement of this Part, is registered with the Foundation to receive services from the Foundation and who is of or over the age of 16 years:
-- (b) in the case of each blind person who, immediately before the commencement of this Part, is registered with the Foundation to receive services from the Foundation and who is under the age of 16 years, 1 parent or guardian of that blind person.
+</details>
 
-(3) For the purposes of subsection (2)(b), the Board may, in its discretion, determine any question that arises concerning which parent or guardian is entitled to vote on the special resolution.
-
-(4) The Board must take reasonable steps to ensure that every person who is entitled to vote may do so.
-
-(5) The Board may conduct a postal vote on the special resolution.
-
-(6) The special resolution is passed if more than 50% of the valid votes cast are in favour of it.
-
-(7) The rules come into force when [Part 3](#DLM121611) comes into force.
+*\[Repealed\]*
 
 <a id="DLM121609"></a>
 
 #### 6 Lodging of rules with Registrar
 
-(1) If the rules are adopted under [section 5](#DLM121608), the Board must deliver to the Registrar a copy of the special resolution and a copy of the rules.
+<details><summary>Amendment history</summary>
 
-(2) If the Registrar is satisfied that the rules comply with [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) of the Incorporated Societies Act 1908, the Registrar must, on payment of the fee prescribed for the incorporation of a society, retain and register the rules.
+- Section 6: repealed, on 7 June 2012, by [section 27(2)](#DLM121633).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM121610"></a>
 
 #### 7 Election of officers
 
-(1) As soon as practicable after the Registrar registers the rules under [section 6(2)](#DLM121609), the Board must conduct an election in accordance with the rules, as if those rules were in force, to appoint the officers of the Foundation provided for in the rules.
+<details><summary>Amendment history</summary>
 
-(2) The persons who are entitled to vote on the special resolution under [section 5(2)(a) and (b)](#DLM121608) are entitled to nominate candidates and vote in the election for persons to fill the positions referred to in the rules of the Foundation as “the General Seats”.
+- Section 7: repealed, on 7 June 2012, by [section 27(2)](#DLM121633).
 
-(3) Every person who, immediately before the election is conducted, is a member of an Advisory Committee but is not entitled to nominate candidates and vote under subsection (2) is entitled to nominate candidates and vote in the election for the person to fill the position referred to in the rules of the Foundation as “the Associates' Seat”.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM121611"></a>
 
 ## Part 3 Royal New Zealand Foundation of the Blind
 
+<details><summary>Amendment history</summary>
+
+- Part 3: repealed, on 7 June 2012, by [section 27(2)](#DLM121633).
+
+</details>
+
 <a id="DLM121612"></a>
 
 #### 8 Constitution of Foundation
 
-(1) There is a Foundation called the Royal New Zealand Foundation of the Blind.
+<details><summary>Amendment history</summary>
 
-(2) The Foundation is a body corporate with perpetual succession.
+- Section 8: repealed, on 7 June 2012, by [section 27(2)](#DLM121633).
 
-(3) The Foundation is the same body as the body known as the Royal New Zealand Foundation for the Blind existing immediately before the commencement of this Part under the Royal New Zealand Foundation for the Blind Act 1963.
+</details>
 
-(4) Without limiting subsection (3),—
-
-- (a) the rights, obligations, and liabilities (including fiduciary rights, obligations, and liabilities) of the Foundation are not affected by the commencement of this Part; and
-- (b) all property, and all trust property, belonging to or vested in the Royal New Zealand Foundation for the Blind immediately before the commencement of this Part continues to belong to or be vested in the Royal New Zealand Foundation of the Blind on and after the commencement of this Part; and
-- (c) all actions, arbitrations, and other proceedings that are pending immediately before the commencement of this Part by or against the Royal New Zealand Foundation for the Blind may be continued in the same manner by the Royal New Zealand Foundation of the Blind on and after the commencement of this Part; and
-- (d) every reference in any enactment, will, trust deed, instrument, register, record, notice, security, document, communication, or other place to the Royal New Zealand Foundation for the Blind, whether before, on, or after the commencement of this Part, must be read as a reference to the Royal New Zealand Foundation of the Blind.
+*\[Repealed\]*
 
 <a id="DLM121613"></a>
 
 #### 9 Objects of Foundation are charitable
 
-The objects of the Foundation are charitable.
+<details><summary>Amendment history</summary>
+
+- Section 9: repealed, on 7 June 2012, by [section 27(2)](#DLM121633).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM121614"></a>
 
 #### 10 Objects
 
-The objects of the Foundation are—
+<details><summary>Amendment history</summary>
 
-- (a) to promote and provide for the independence, integration, enablement, and well-being of blind and vision impaired people in New Zealand society:
-- (b) to provide, co-ordinate, and facilitate the provision of services, programmes, and activities in the fields of, and in relation to, the education, training, rehabilitation, recreation, equalisation of opportunities, enablement, support, assistance, and well-being of blind and vision impaired people:
-- (c) to promote and encourage, by education, publicity, and otherwise, respect for, and observance of, the full human and civic rights of blind and vision impaired people:
-- (d) to promote and encourage the creation of a New Zealand society accessible to, and inclusive of, blind and vision impaired people so that they are able to live, work, and participate in all aspects of community life as valued and equal citizens:
-- (e) to promote and encourage a positive attitude towards blindness and vision impairment, not only amongst the public but also amongst blind and vision impaired people:
-- (f) to encourage and assist blind and vision impaired people to achieve personal independence and to realise their full potential in, and for the benefit of, society:
-- (g) to encourage and assist blind and vision impaired people with additional disabilities to live useful and dignified lives according to their personal choice:
-- (h) to promote equal opportunities for blind and vision impaired people and their ability to enjoy and exercise the same fundamental rights, privileges, and responsibilities as all other New Zealanders:
-- (i) to promote and encourage the elimination of barriers to the dignified participation and use by blind and vision impaired people in, and of, mainstream activities, structures and facilities, and to social and physical environments which preserve and enable personal integrity and choice and which recognise the value and contribution of all citizens:
-- (j) to promote and encourage open and convenient access and use by blind and vision impaired people to, and of, all programmes, services, buildings, and facilities designed or intended for public use including transportation, information and telecommunications, education, work, training opportunities, and creative leisure:
-- (k) to promote and encourage the creation of opportunities for blind and vision impaired people to contribute to the economic, social, political, and cultural life of the community:
-- (l) to assist State and civic agencies to fulfil their obligations to blind and vision impaired people as full citizens:
-- (m) to consult and co-operate with other persons and organisations concerned with the well-being of blind and vision impaired people and the prevention, treatment, amelioration, or cure of blindness or vision impairment:
-- (n) to promote and encourage programmes that help in raising the awareness, and minimise the incidence, of preventable blindness:
-- (o) to give particular recognition to the principles of the [Treaty of Waitangi](../../public/1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and their application to the governance and services of the Foundation:
-- (p) to do all such other things as are incidental or conducive to the attainment of any of the objects set out in paragraphs (a) to (o).
+- Section 10: repealed, on 7 June 2012, by [section 27(2)](#DLM121633).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM121615"></a>
 
 #### 11 Application of Incorporated Societies Act 1908
 
-(1) Subject to this Act, the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) applies—
+<details><summary>Amendment history</summary>
 
-- (a) to the Foundation as if the Foundation were an incorporated society; and
-- (b) to the members and officers of the Foundation as if they were members and officers, respectively, of an incorporated society.
+- Section 11: repealed, on 7 June 2012, by [section 27(2)](#DLM121633).
 
-(2) For the purposes of the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md),—
+</details>
 
-- (a) the rules lodged with the Registrar under [section 6](#DLM121609) are the rules of the Foundation; and
-- (b) the Officers of the Foundation are appointed from time to time under the rules.
-
-(3) The Foundation may alter or add to the rules in accordance with the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md).
+*\[Repealed\]*
 
 <a id="DLM121616"></a>
 
 #### 12 Members of Foundation
 
-(1) On the commencement of this Part, each of the following persons becomes a member of the Foundation of the class referred to in the rules of the Foundation as a “Full Member”:
+<details><summary>Amendment history</summary>
 
-- (a) every blind person who, immediately before the commencement of this Part, is registered with the Foundation to receive services from the Foundation and who is of or over the age of 16 years:
-- (b) in the case of each blind person who, immediately before the commencement of this Part, is registered with the Foundation to receive services from the Foundation and who is under the age of 16 years, 1 parent or guardian of that blind person.
+- Section 12: repealed, on 7 June 2012, by [section 27(2)](#DLM121633).
 
-(2) For the purposes of subsection (1)(b), the Foundation may, in its discretion, determine any question that arises concerning which parent or guardian becomes a member of the Foundation.
+</details>
 
-(3) On the commencement of this Part, every person who is a member of an Advisory Committee, but who does not qualify to be a Full Member under subsection (1), becomes a member of the Foundation of the class referred to in the rules of the Foundation as an “Associate Member”.
-
-(4) After the commencement of this Part, a person becomes a member, or ceases to be a member, in accordance with the rules.
+*\[Repealed\]*
 
 <a id="DLM121617"></a>
 
 #### 13 Transitional provisions
 
-On the commencement of this Part,—
+<details><summary>Amendment history</summary>
 
-- (a) every Trustee of the Foundation vacates his or her office, except for the purpose of performing his or her obligations under [section 14](#DLM121618); and
-- (b) the following are disestablished and abolished:
-  - (i) every Electing Committee appointed under section 7 of the Royal New Zealand Foundation for the Blind Act 1963:
-  - (ii) every Advisory Committee:
-  - (iii) every Executive Committee and every Special Committee established under section 28 of that Act:
-  - (iv) every Appeal Board appointed under section 22 of that Act; and
-- (c) all bylaws in effect under section 27 of the Royal New Zealand Foundation for the Blind Act 1963 are revoked.
+- Section 13: repealed, on 7 June 2012, by [section 27(2)](#DLM121633).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM121618"></a>
 
 #### 14 Financial statements of Royal New Zealand Foundation for the Blind
 
-(1) The Trustees must, as soon as practicable, cause to be prepared financial statements of the Royal New Zealand Foundation for the Blind for the period beginning from the balance date of the most recent audited financial statements of the Foundation and ending immediately before this Part comes into force.
+<details><summary>Amendment history</summary>
 
-(2) The financial statements must be audited by the Auditor-General.
+- Section 14: repealed, on 7 June 2012, by [section 27(2)](#DLM121633).
 
-(3) The Trustees must, as soon as practicable after the financial statements have been audited, send a copy of the statements, together with a copy of the report of the Auditor-General on those statements, to the Minister of Education.
+</details>
 
-(4) The Minister of Education must present a copy of the financial statements, together with a copy of the report of the Auditor-General on those statements, to the House of Representatives as soon as practicable after their receipt by the Minister.
+*\[Repealed\]*
 
 <a id="DLM121619"></a>
 
@@ -451,7 +444,7 @@ Brings into force section 27(2)
 
 #### Rating Powers Act 1988 (1988 No 97)
 
-*Amendment(s) incorporated in the [Act(s)](../../public/1968/147-local-authorities-members-interests-act-1968.md#DLM390522).*
+*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM121646"></a>
 
@@ -481,9 +474,9 @@ Brings into force section 27(2)
 
 ### 1 General
 
-This is a reprint of the Royal New Zealand Foundation of the Blind Act 2002. The reprint incorporates all the amendments to the Act as at 30 April 2003, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Royal New Zealand Foundation of the Blind Act 2002. The reprint incorporates all the amendments to the Act as at 7 June 2012, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -522,4 +515,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
+[Royal New Zealand Foundation of the Blind Act Commencement Order 2012](../../../secondary-legislation/pco-drafted/2012/81-royal-new-zealand-foundation-of-the-blind-act-commencement-order-2012.md#DLM4383509) (SR 2012/81)
+
 [Royal New Zealand Foundation of the Blind Act Commencement Order 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/56-royal-new-zealand-foundation-of-the-blind-act-commencement-order-2003.md) (SR 2003/56)
+
+Royal New Zealand Foundation of the Blind Act 2002 (2002 No 3): [section 27(2)](#DLM121633)
