@@ -9,9 +9,9 @@ assent: "2007-08-28"
 
 # Major Events Management Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/35-major-events-management-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/35-major-events-management-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/35-major-events-management-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/35/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/35-major-events-management-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/35-major-events-management-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/35-major-events-management-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/35/en/2012-06-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2008
+**Version as at:** 7 June 2012
 
 **Assent:** 28 August 2007
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-The Major Events Management Act 2007 is administered by the Ministry of Economic Development.
+This Act is administered by the Ministry of Economic Development.
 
 <a id="DLM411990"></a>
 
@@ -1568,6 +1568,16 @@ The [Flags, Emblems, and Names Protection Act 1981](../1981/47-flags-emblems-and
 
 ![Commonwealth Games Federation emblem](35-major-events-management-act-2007/majorschpart1g9.jpg)
 
+![Image](35-major-events-management-act-2007/majorschpt1g1v1.jpg)
+
+![Image](35-major-events-management-act-2007/majorschpt1g2v1.jpg)
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 1: amended, on 7 June 2012, by [clause 3(2)](../../../secondary-legislation/pco-drafted/2012/80-major-events-management-olympic-games-and-commonwealth-games-emblems-and-words.md#DLM4416506) of the Major Events Management (Olympic Games and Commonwealth Games Emblems and Words) Order 2012 (2012/80).
+
+</details>
+
 <a id="DLM1190438"></a>
 
 ## Part 2 Words that are names
@@ -1596,6 +1606,10 @@ New Zealand Olympic Team
 
 New Zealand Youth Olympic Festival Team
 
+New Zealand Youth Olympic Team
+
+New Zealand Youth Olympic Winter Team
+
 Olympic Games
 
 Olympic Gold
@@ -1608,51 +1622,60 @@ Olympic Gold
 
 #### 3 Names that have the same meaning as, or a similar meaning to, the names in [clause 1](#DLM1190431).
 
+<details><summary>Amendment history</summary>
+
+- Schedule Part 2 item 1: amended, on 7 June 2012, by [clause 3(3)](../../../secondary-legislation/pco-drafted/2012/80-major-events-management-olympic-games-and-commonwealth-games-emblems-and-words.md#DLM4416506) of the Major Events Management (Olympic Games and Commonwealth Games Emblems and Words) Order 2012 (2012/80).
+
+</details>
+
 <a id="DLM1190440"></a>
 
 ## Part 3 Words relating to Olympic and Commonwealth Games
 
-<a id="DLM1190412"></a>
+<details><summary>Amendment history</summary>
 
-#### 1 The expressions “Turin 2006”, “Torino 2006”, “Melbourne 2006”, “Beijing 2008”, and any words in column A when used in connection with any words in column B.
+- Schedule Part 3: replaced, on 7 June 2012, by [clause 3(4)](../../../secondary-legislation/pco-drafted/2012/80-major-events-management-olympic-games-and-commonwealth-games-emblems-and-words.md#DLM4416506) of the Major Events Management (Olympic Games and Commonwealth Games Emblems and Words) Order 2012 (2012/80).
 
-| **Column A** | **Column B** |
-| --- | --- |
-| Commonwealth | Turin |
-| Games | Torino |
-| Olympiad | Melbourne |
-| Olympian | Beijing |
-| Olympic | 2006 |
-|  | 2008 |
-|  | 20th |
-|  | Twentieth |
-|  | XXth |
-|  | 26th |
-|  | Twenty-sixth |
-|  | XXVIth |
-|  | 29th |
-|  | Twenty-ninth |
-|  | XXIXth |
+</details>
 
-<a id="DLM1190414"></a>
+- (1) The expressions “Innsbruck 2012”, “London 2012”, “Sochi 2014”, “Glasgow 2014”, “Rio de Janeiro 2016”, “Rio 2016”, and any words in column A when used in connection with any words in column B.
 
-#### 2 The expressions “Games City”, “Gold Games”, “One Team One Spirit”, and “One Team Our Team”.
+  |  |  |
+  | --- | --- |
+  | **Column A** | **Column B** |
+  | Commonwealth | Innsbruck |
+  | Games | London |
+  | Olympiad | Sochi |
+  | Olympian | Glasgow |
+  | Olympic | Rio de Janeiro |
+  | Olympics | Rio |
+  | Winter Olympics | 2012 |
+  |  | 2014 |
+  |  | 2016 |
+  |  | First |
+  |  | 1st |
+  |  | I |
+  |  | Twentieth |
+  |  | 20th |
+  |  | XXth |
+  |  | 26th |
+  |  | Twenty-sixth |
+  |  | XXVIth |
+  |  | 29th |
+  |  | Twenty-ninth |
+  |  | XXIXth |
 
-<a id="DLM1190474"></a>
-
-#### 3 Any abbreviation, extension, or derivation of a word or words in [clause 1](#DLM1190412) or [2](#DLM1190414).
-
-<a id="DLM1190475"></a>
-
-#### 4 Words that have the same meaning as, or a similar meaning to, a word or words in [clause 1](#DLM1190412) or [2](#DLM1190414).
+- (2) The expressions “Games City” and “Gold Games”.
+- (3) Any abbreviation, extension, or derivation of a word or words in clause 1 or 2.
+- (4) Words that have the same meaning as, or a similar meaning to, a word or words in clause 1 or 2.
 
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Major Events Management Act 2007. The reprint incorporates all the amendments to the Major Events Management Act 2007 as at 1 August 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Major Events Management Act 2007. The reprint incorporates all the amendments to the Major Events Management Act 2007 as at 7 June 2012, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -1662,7 +1685,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -1690,5 +1713,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Major Events Management (Olympic Games and Commonwealth Games Emblems and Words) Order 2012](../../../secondary-legislation/pco-drafted/2012/80-major-events-management-olympic-games-and-commonwealth-games-emblems-and-words.md#DLM4416500) (SR 2012/80)
 
 Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
