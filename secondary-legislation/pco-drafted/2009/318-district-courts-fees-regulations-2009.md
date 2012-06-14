@@ -10,9 +10,9 @@ gazetted: "2009-10-22"
 
 # District Courts Fees Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/318-district-courts-fees-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/318-district-courts-fees-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/318-district-courts-fees-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/318/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/318-district-courts-fees-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/318-district-courts-fees-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/318-district-courts-fees-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/318/en/2012-06-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2011
+**Version as at:** 14 June 2012
 
 Anand Satyanand, Governor-General
 
@@ -200,6 +200,7 @@ The fees fixed by these regulations are inclusive of goods and services tax.
 |  | - (a) a statement of defence; or |  |
 |  | - (b) an amended statement of defence; or |  |
 |  | - (c) an amended statement of claim; or |  |
+|  | - (ca) an amended notice of claim; or |  |
 |  | - (d) an appearance |  |
 | 4 | Filing a counterclaim, or statement of defence and counterclaim if both are included in 1 document | 169.20 |
 | 5 | Filing the first affidavit filed by a party in answer to an affidavit filed in support of an interlocutory application for summary judgment | 84.60 |
@@ -209,10 +210,7 @@ The fees fixed by these regulations are inclusive of goods and services tax.
 |  | This fee includes the claim allocation process, and the Short Trial or the Judicial Settlement Conference. |  |
 | 7 | Determination of setting down date for a proceeding (other than for an interlocutory proceeding or an appeal or cross-appeal or a hearing for an undefended demand for an unliquidated amount) | 906.30 |
 | 8 | Setting down appeal or cross-appeal for hearing | 906.30 |
-| 9 | Hearing fee for each half-day or part of a half-day, after the first half-day | 906.30 |
-|  | This item applies, unless otherwise provided, in respect of the hearing of every proceeding, including— |  |
-|  | - (a) the hearing of every appeal and every cross-appeal; and |  |
-|  | - (b) the hearing of every interlocutory application. |  |
+| 9 | Hearing fee,—<br>- (a) in the case of a trial that is allocated on dismissal of an application for summary judgment, for each half-day or part of a half-day; and<br>- (b) in every other case, for each half-day or part of a half-day after the first half-day<br>This item applies, unless otherwise provided, in respect of the hearing of every proceeding, including the hearing of every appeal and every cross-appeal, and the hearing of every interlocutory application. | 906.30 |
 | 10 | Sealing the original copy of any document (this includes filing application for judgment in [form 6A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), and application for judgment (for counterclaim) in [form 6CCA](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)) | 48.30 |
 |  | However, no sealing fee is payable in respect of any order made in an interlocutory proceeding, other than an order made on a summary judgment application. |  |
 | 11 | Attendance before Registrar in inquiry or reference or examination of witnesses by Registrar under an order of the court | 404.80 |
@@ -237,6 +235,13 @@ The fees fixed by these regulations are inclusive of goods and services tax.
 | 26 | For storage, cartage, and removal of goods, or advertising of goods for sale: actual and reasonable disbursements |  |
 | 27 | For each person left in possession of any premises: fees, allowances, and expenses as allowed to a witness in accordance with the [Witnesses and Interpreters Fees Regulations 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/124-witnesses-and-interpreters-fees-regulations-1974.md) |  |
 
+<details><summary>Amendment history</summary>
+
+- Schedule item 3(ca): inserted, on 14 June 2012, by [regulation 4(1)](../2012/84-district-courts-fees-amendment-regulations-2012.md#DLM4448308) of the District Courts Fees Amendment Regulations 2012 (SR 2012/84).
+- Schedule item 9: replaced, on 14 June 2012, by [regulation 4(2)](../2012/84-district-courts-fees-amendment-regulations-2012.md#DLM4448308) of the District Courts Fees Amendment Regulations 2012 (SR 2012/84).
+
+</details>
+
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
@@ -247,7 +252,7 @@ Date of notification in *Gazette*: 22 October 2009.
 
 ### 1 General
 
-This is a reprint of the District Courts Fees Regulations 2009. The reprint incorporates all the amendments to the regulations as at 1 July 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the District Courts Fees Regulations 2009. The reprint incorporates all the amendments to the regulations as at 14 June 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -287,5 +292,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[District Courts Fees Amendment Regulations 2012](../2012/84-district-courts-fees-amendment-regulations-2012.md#DLM4448300) (SR 2012/84)
 
 [District Courts Fees Amendment Regulations 2011](../2011/160-district-courts-fees-amendment-regulations-2011.md#DLM3745109) (SR 2011/160)
