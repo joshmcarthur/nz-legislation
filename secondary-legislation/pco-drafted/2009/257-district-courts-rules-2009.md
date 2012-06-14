@@ -10,9 +10,9 @@ gazetted: "2009-09-03"
 
 # District Courts Rules 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/257/en/2012-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/257/en/2012-06-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2012
+**Version as at:** 14 June 2012
 
 Anand Satyanand, Governor-General
 
@@ -264,7 +264,15 @@ SR 1992/109 [r 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 **working day** has the same meaning as in [rule 1.8](#DLM2300113).
 
+(1.9.4) In these rules, a reference to the time fixed, ordered, or allowed for taking any action is subject to any order made under [rule 1.18](#DLM2300211).
+
 SR 1992/109 [r 3(2)–(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 1.9.4: inserted, on 14 June 2012, by [rule 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/85-district-courts-general-amendment-rules-2012.md) of the District Courts (General) Amendment Rules 2012 (SR 2012/85).
+
+</details>
 
 <a id="DLM2300202"></a>
 
@@ -392,9 +400,17 @@ SR 1992/109 [r 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (1.18.2) The court may order an extension of time although the application for the extension is not made until after the expiration of the time allowed or fixed.
 
+(1.18.2A) To avoid doubt, a proceeding does not come to an end just because the time allowed by [rule 2.10](#DLM2300254), [2.14](#DLM2300260), [2.17](#DLM2300266), [2.39A](#DLM4527853), [2.47](#DLM2300316), or [3.40](#DLM2300408) or any other rule for taking any action in that proceeding expires, if that time is later extended under rule 1.18.2.
+
 (1.18.3) The court or a Registrar may order an extension of time on application made by written notice instead of by interlocutory application, if the parties consent.
 
 SR 1992/109 [r 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); HCR [1.19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 1.18.2A: inserted, on 14 June 2012, by [rule 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/85-district-courts-general-amendment-rules-2012.md) of the District Courts (General) Amendment Rules 2012 (SR 2012/85).
+
+</details>
 
 ### Offices, holidays, and office hours
 
@@ -501,7 +517,15 @@ SR 1992/109 [r 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (a) comply with the applicable provisions in [rules 1.25 to 1.38](#DLM2300221), and with the [High Court Rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) applied by [rule 3.37](#DLM2300402) of these rules; and
 - (b) conform as closely as possible to the general style of forms in [Schedule 1](#DLM2300896).
 
+(1.24.8) A document required by these rules for which a form is specified (either in these rules or in a High Court Rule applied for the purpose of these rules) must, in addition, have a cover sheet that complies with [rules 1.29 to 1.32](#DLM2300225).
+
 SR 1992/109 [r 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 1.24.8: inserted, on 14 June 2012, by [rule 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/85-district-courts-general-amendment-rules-2012.md) of the District Courts (General) Amendment Rules 2012 (SR 2012/85).
+
+</details>
 
 <a id="DLM2300221"></a>
 
@@ -715,7 +739,13 @@ The [High Court Rules](https://github.com/joshmcarthur/nz-legislation/blob/guide
 
 The following diagram is a guide to the notice of claim procedure:
 
-![Image](257-district-courts-rules-2009/districtclause2.2diagram1v3.jpg)
+![Image](257-district-courts-rules-2009/clause2.2diagramav5newdesign.jpg)
+
+<details><summary>Amendment history</summary>
+
+- Rule 2.2 diagram: replaced, on 14 June 2012, by [rule 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/85-district-courts-general-amendment-rules-2012.md) of the District Courts (General) Amendment Rules 2012 (SR 2012/85).
+
+</details>
 
 ### General provisions about notice of claim procedure and alternative procedure
 
@@ -731,7 +761,7 @@ The following diagram is a guide to the notice of claim procedure:
 
 (2.3.2) A plaintiff starts any other proceeding under this Part by filing a notice of claim under [rule 2.10](#DLM2300254).
 
-(2.3.3) The notice of claim procedure in [rules 2.10 to 2.17](#DLM2300254) (which includes serving a response, exchanging information capsules, and completing the filing requirements in order to pursue the claim) applies to all proceedings started under [rule 2.10](#DLM2300254) unless the court otherwise orders under [rule 2.7](#DLM2300249).
+(2.3.3) The notice of claim procedure in [rules 2.10 to 2.17](#DLM2300254) (which includes serving a response, exchanging information capsules, and completing the filing requirements in order to pursue the claim) applies to all proceedings started under [rule 2.10](#DLM2300254) unless the court otherwise orders under [rule 2.7](#DLM2300249) or these rules otherwise provide.
 
 (2.3.4) When starting a proceeding under [rule 2.10](#DLM2300254), a plaintiff may apply under [rule 2.7](#DLM2300249) for leave to file a statement of claim or originating application, and then to proceed under that rule instead of under the notice of claim procedure in [rules 2.10 to 2.17](#DLM2300254). A defendant may apply under [rule 2.12.2](#DLM2300257) for an order requiring the plaintiff to file a statement of claim or originating application.
 
@@ -742,6 +772,12 @@ The following diagram is a guide to the notice of claim procedure:
 (2.3.7) [Rule 2.50](#DLM2300321) enables the court to strike out pleadings or to stay or dismiss proceedings, and to grant indemnity costs in certain circumstances when a plaintiff fails to pursue a claim.
 
 (2.3.8) [Part 3](#DLM2300331) sets out or lists rules about particular aspects of proceedings (such as the transfer of proceedings, translations, search of court records, authority to file and sign documents, parties, incapacitated persons, and interlocutory proceedings), which rules apply generally unless the context otherwise requires.
+
+<details><summary>Amendment history</summary>
+
+- Rule 2.3.3: amended, on 14 June 2012, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/85-district-courts-general-amendment-rules-2012.md) of the District Courts (General) Amendment Rules 2012 (SR 2012/85).
+
+</details>
 
 <a id="DLM2300245"></a>
 
@@ -887,9 +923,9 @@ A notice of claim must—
 
 <a id="DLM2300257"></a>
 
-#### 2.12 Defendant to serve response on plaintiff within 30 working days, and opportunity to apply for rule 2.7 order
+#### 2.12 Defendant to serve response on plaintiff within 20 working days, and opportunity to apply for rule 2.7 order
 
-(2.12.1) A defendant who wishes to respond to a notice of claim must complete and serve a response on the plaintiff within 30 working days after the date on which the plaintiff’s notice of claim is served on the defendant.
+(2.12.1) A defendant who wishes to respond to a notice of claim must complete and serve a response on the plaintiff within 20 working days after the date on which the plaintiff’s notice of claim is served on the defendant.
 
 (2.12.2) A defendant may, by an interlocutory application, apply to the court for an order requiring the plaintiff—
 
@@ -908,6 +944,13 @@ A notice of claim must—
 (2.12.6) A defendant who wishes to object to the claim on the ground that a District Court does not have jurisdiction to hear and determine the claim may, within the time allowed for serving a response in form 3 and instead of serving a response in that form, file and serve an appearance in [form HCF G 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) stating the defendant's objection and grounds for it in accordance with [HCR 5.49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) (as applied by [rule 3.38.1](#DLM2300404)).
 
 (2.12.7) [Rules 2.27](#DLM2300279) and [2.28](#DLM2300280) provide for the making of counterclaims.
+
+<details><summary>Amendment history</summary>
+
+- Rule 2.12 heading: amended, on 14 June 2012, by [rule 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/85-district-courts-general-amendment-rules-2012.md) of the District Courts (General) Amendment Rules 2012 (SR 2012/85).
+- Rule 2.12.1: amended, on 14 June 2012, by [rule 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/85-district-courts-general-amendment-rules-2012.md) of the District Courts (General) Amendment Rules 2012 (SR 2012/85).
+
+</details>
 
 <a id="DLM2300258"></a>
 
@@ -935,9 +978,9 @@ A notice of claim must—
 
 <a id="DLM2300260"></a>
 
-#### 2.14 Plaintiff to serve information capsule on defendant within 30 working days
+#### 2.14 Plaintiff to serve information capsule on defendant within 20 working days
 
-(2.14.1) A plaintiff who wishes to pursue a claim after being served with the defendant’s response must complete an information capsule and serve it on the defendant within 30 working days after the date on which the defendant’s response is served on the plaintiff.
+(2.14.1) A plaintiff who wishes to pursue a claim after being served with the defendant’s response must complete an information capsule and serve it on the defendant within 20 working days after the date on which the defendant’s response is served on the plaintiff.
 
 (2.14.2) The purpose of a plaintiff’s information capsule is to—
 
@@ -953,19 +996,33 @@ A notice of claim must—
 - (e) list or describe sufficiently the essential documents supporting the plaintiff’s claim; and
 - (f) to the best of the plaintiff’s knowledge and belief, verify the contents on oath or by affirmation.
 
-(2.14.4) The plaintiff’s proceeding comes to an end if the plaintiff does not serve the plaintiff’s information capsule on the defendant within the 30-day period specified in rule 2.14.1.
+(2.14.3A) The plaintiff must, as soon as practicable and at the plaintiff's cost, give the defendant a copy of each essential document listed or described in the plaintiff's information capsule that is requested by the defendant.
+
+(2.14.3B) A defendant may apply for, and the court may make, an interlocutory order requiring a plaintiff to comply with rule 2.14.3A.
+
+(2.14.4) The plaintiff’s proceeding comes to an end if the plaintiff does not serve the plaintiff’s information capsule on the defendant within the 20-day period specified in rule 2.14.1.
 
 (2.14.5) The plaintiff may start the claim again, subject to any relevant limitation period, only by starting afresh under [rule 2.10](#DLM2300254).
 
 (2.14.6) A proceeding that comes to an end under this rule is treated as having been discontinued by the plaintiff.
 
+<details><summary>Amendment history</summary>
+
+- Rule 2.14 heading: amended, on 14 June 2012, by [rule 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/85-district-courts-general-amendment-rules-2012.md) of the District Courts (General) Amendment Rules 2012 (SR 2012/85).
+- Rule 2.14.1: amended, on 14 June 2012, by [rule 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/85-district-courts-general-amendment-rules-2012.md) of the District Courts (General) Amendment Rules 2012 (SR 2012/85).
+- Rule 2.14.3A: inserted, on 14 June 2012, by [rule 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/85-district-courts-general-amendment-rules-2012.md) of the District Courts (General) Amendment Rules 2012 (SR 2012/85).
+- Rule 2.14.3B: inserted, on 14 June 2012, by [rule 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/85-district-courts-general-amendment-rules-2012.md) of the District Courts (General) Amendment Rules 2012 (SR 2012/85).
+- Rule 2.14.4: amended, on 14 June 2012, by [rule 10(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/85-district-courts-general-amendment-rules-2012.md) of the District Courts (General) Amendment Rules 2012 (SR 2012/85).
+
+</details>
+
 ### Defendant to serve information capsule
 
 <a id="DLM2300262"></a>
 
-#### 2.15 Defendant to serve information capsule on plaintiff within 30 working days
+#### 2.15 Defendant to serve information capsule on plaintiff within 20 working days
 
-(2.15.1) A defendant who, after being served with the plaintiff’s information capsule, still wishes to contest the plaintiff’s claim must complete an information capsule and serve it on the plaintiff within 30 working days after the date on which the plaintiff’s information capsule is served on the defendant.
+(2.15.1) A defendant who, after being served with the plaintiff’s information capsule, still wishes to contest the plaintiff’s claim must complete an information capsule and serve it on the plaintiff within 20 working days after the date on which the plaintiff’s information capsule is served on the defendant.
 
 (2.15.2) The purpose of a defendant’s information capsule is to—
 
@@ -982,7 +1039,20 @@ A notice of claim must—
 - (f) list or describe sufficiently the essential documents supporting the defendant’s case; and
 - (g) to the best of the defendant’s knowledge and belief, verify the contents on oath or by affirmation.
 
+(2.15.3A) The defendant must, as soon as practicable and at the defendant's cost, give the plaintiff a copy of each essential document listed or described in the defendant's information capsule that is requested by the plaintiff.
+
+(2.15.3B) A plaintiff may apply for, and the court may make, an interlocutory order requiring a defendant to comply with rule 2.15.3A.
+
 (2.15.4) The plaintiff may proceed to judgment under [rule 2.39](#DLM2300302) if the defendant fails to comply with rule 2.15.1.
+
+<details><summary>Amendment history</summary>
+
+- Rule 2.15 heading: amended, on 14 June 2012, by [rule 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/85-district-courts-general-amendment-rules-2012.md) of the District Courts (General) Amendment Rules 2012 (SR 2012/85).
+- Rule 2.15.1: amended, on 14 June 2012, by [rule 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/85-district-courts-general-amendment-rules-2012.md) of the District Courts (General) Amendment Rules 2012 (SR 2012/85).
+- Rule 2.15.3A: inserted, on 14 June 2012, by [rule 11(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/85-district-courts-general-amendment-rules-2012.md) of the District Courts (General) Amendment Rules 2012 (SR 2012/85).
+- Rule 2.15.3B: inserted, on 14 June 2012, by [rule 11(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/85-district-courts-general-amendment-rules-2012.md) of the District Courts (General) Amendment Rules 2012 (SR 2012/85).
+
+</details>
 
 ### Completion of filing and subsequent procedure
 
@@ -992,7 +1062,13 @@ A notice of claim must—
 
 The following diagram is a guide to the procedure that applies under the rest of this Part:
 
-![Image](257-district-courts-rules-2009/districtclause2.16diagram1v6.jpg)
+![Image](257-district-courts-rules-2009/districtclause2.16diagram1v8.jpg)
+
+<details><summary>Amendment history</summary>
+
+- Rule 2.16 diagram: replaced, on 14 June 2012, by [rule 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/85-district-courts-general-amendment-rules-2012.md) of the District Courts (General) Amendment Rules 2012 (SR 2012/85).
+
+</details>
 
 <a id="DLM2300266"></a>
 
@@ -1083,13 +1159,23 @@ SR 1992/109 [r 180](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 <a id="DLM2300273"></a>
 
-#### 2.22 Third party responses to be served within 30 working days
+#### 2.22 Third party responses to be served within 20 working days
 
-(2.22.1) A third party must file, and serve on each plaintiff and defendant, a response to the third party notice within 30 working days after the date on which the defendant’s third party notice is served on the third party.
+(2.22.1) A third party must file, and serve on each plaintiff and defendant, a response to the third party notice within 20 working days after the date on which the defendant’s third party notice is served on the third party.
+
+(2.22.1A) A third party must file and serve with the third party's response an information capsule in [form 5](#DLM2300906) that complies with [rule 2.15.3](#DLM2300262).
 
 (2.22.2) [Rules 2.5](#DLM2300246), [2.6](#DLM2300247), and [2.13](#DLM2300258) apply with the necessary modifications to a third party response.
 
 SR 1992/109 [r 181](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 2.22 heading: amended, on 14 June 2012, by [rule 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/85-district-courts-general-amendment-rules-2012.md) of the District Courts (General) Amendment Rules 2012 (SR 2012/85).
+- Rule 2.22.1: amended, on 14 June 2012, by [rule 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/85-district-courts-general-amendment-rules-2012.md) of the District Courts (General) Amendment Rules 2012 (SR 2012/85).
+- Rule 2.22.1A: inserted, on 14 June 2012, by [rule 13(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/85-district-courts-general-amendment-rules-2012.md) of the District Courts (General) Amendment Rules 2012 (SR 2012/85).
+
+</details>
 
 <a id="DLM2300274"></a>
 
@@ -1147,14 +1233,14 @@ SR 1992/109 [r 185](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (2.27.2) A defendant who counterclaims under the notice of claim procedure in [rules 2.10 to 2.17](#DLM2300254) (as modified by rule 2.27.3) must—
 
-- (a) file a notice of counterclaim in [form 2CC](#DLM2300901) within 30 working days after the date on which the plaintiff's notice of claim is served on the defendant; and
+- (a) file a notice of counterclaim in [form 2CC](#DLM2300901) within 20 working days after the date on which the plaintiff's notice of claim is served on the defendant; and
 - (b) serve [form 2CC](#DLM2300901) at the same time as the defendant's response to the notice of claim is served by attaching form 2CC to the response.
 
 (2.27.3) [Rules 2.12 to 2.17](#DLM2300257) apply with the necessary modifications to counterclaims under rule 2.27.2, including the following modifications:
 
-- (a) a plaintiff who is served with [form 2CC](#DLM2300901) must serve a response in [form 3CC](#DLM2300903) within 30 working days after the date on which form 2CC is served (*see* [rules 2.12](#DLM2300257) and [2.13](#DLM2300258)):
-- (b) the defendant must serve an information capsule in [form 4CC](#DLM2300905) within 30 working days after the date on which [form 3CC](#DLM2300903) is served (*see* [rule 2.14](#DLM2300260)):
-- (c) the plaintiff must serve an information capsule in [form 5CC](#DLM2300907) within 30 working days after the date on which [form 4CC](#DLM2300905) is served (*see* [rule 2.15](#DLM2300262)):
+- (a) a plaintiff who is served with [form 2CC](#DLM2300901) must serve a response in [form 3CC](#DLM2300903) within 20 working days after the date on which form 2CC is served (*see* [rules 2.12](#DLM2300257) and [2.13](#DLM2300258)):
+- (b) the defendant must serve an information capsule in [form 4CC](#DLM2300905) within 20 working days after the date on which [form 3CC](#DLM2300903) is served (*see* [rule 2.14](#DLM2300260)):
+- (c) the plaintiff must serve an information capsule in [form 5CC](#DLM2300907) within 20 working days after the date on which [form 4CC](#DLM2300905) is served (*see* [rule 2.15](#DLM2300262)):
 - (d) the defendant pursues the counterclaim by serving [form 6CC](#DLM2300909) (without completing the affidavit section) and, within 90 working days after the date on which [form 5CC](#DLM2300907) is served, filing the completed form 6CC together with copies of forms [3CC](#DLM2300903), [4CC](#DLM2300905), and 5CC (*see* [rule 2.17](#DLM2300266)).
 
 (2.27.4) If the High Court Rules referred to in [rule 2.8.1(d)](#DLM2300250) apply, a defendant counterclaims against the plaintiff only by filing and serving a statement of counterclaim in accordance with those rules.
@@ -1162,6 +1248,15 @@ SR 1992/109 [r 185](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 (2.27.5) The plaintiff rebuts the defendant’s counterclaims under rule 2.27.4 by filing and serving a statement of defence in accordance with the [High Court Rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) referred to in [rule 2.8.1(d)](#DLM2300250), and those High Court Rules apply instead of the modified [rules 2.12 to 2.17](#DLM2300257).
 
 SR 1992/109 [rr 168](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [170–172](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 2.27.2(a): amended, on 14 June 2012, by [rule 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/85-district-courts-general-amendment-rules-2012.md) of the District Courts (General) Amendment Rules 2012 (SR 2012/85).
+- Rule 2.27.3(a): amended, on 14 June 2012, by [rule 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/85-district-courts-general-amendment-rules-2012.md) of the District Courts (General) Amendment Rules 2012 (SR 2012/85).
+- Rule 2.27.3(b): amended, on 14 June 2012, by [rule 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/85-district-courts-general-amendment-rules-2012.md) of the District Courts (General) Amendment Rules 2012 (SR 2012/85).
+- Rule 2.27.3(c): amended, on 14 June 2012, by [rule 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/85-district-courts-general-amendment-rules-2012.md) of the District Courts (General) Amendment Rules 2012 (SR 2012/85).
+
+</details>
 
 <a id="DLM2300280"></a>
 
@@ -1302,6 +1397,65 @@ SR 1992/109 [r 194](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 SR 1992/109 [rr 214–249](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
 
+### Amendment of pleadings
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 14 June 2012, by [rule 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/85-district-courts-general-amendment-rules-2012.md) of the District Courts (General) Amendment Rules 2012 (SR 2012/85).
+
+</details>
+
+<a id="DLM4527816"></a>
+
+#### 2.38A Filing of amended notice of claim or counterclaim before response served
+
+(2.38A.1) A pleading that is proceeding under [rules 2.10 to 2.17](#DLM2300254) may be amended only in accordance with this rule.
+
+(2.38A.2) A plaintiff who has filed and served a notice of claim, but has not been served with a response within the time allowed, may within 10 working days after the last day on which the response was allowed to be served, or later with the leave of the court, file an amended notice of claim and serve a copy of it on every other party.
+
+(2.38A.3) A defendant who has filed and served a notice of counterclaim, but has not been served with a response within the time allowed, may within 10 working days after the last day on which the response was allowed to be served, or later with the leave of the court, file an amended notice of counterclaim and serve a copy of it on every other party.
+
+(2.38A.4) If a response has been served, a party may, at any time before a trial date is allocated, file an amended pleading and serve a copy of it on every other party.
+
+(2.38A.5) A party who files an amended pleading after the response has been served must, contemporaneously with filing, serve an appropriately updated information capsule on every other party.
+
+(2.38A.6) In any case, once a trial date has been allocated, any party may at any time before trial file an amended pleading only—
+
+- (a) with the leave of the court; or
+- (b) with the consent of all other parties to the proceeding.
+
+(2.38A.7) If a claim or counterclaim is amended,—
+
+- (a) the defendant or plaintiff, as the case may be, may serve a response and that response must be served within 10 working days after the date on which the amendment is filed; and
+- (b) [rules 2.12 to 2.17](#DLM2300257), [2.27](#DLM2300279), and [2.28](#DLM2300280) apply with the necessary modifications.
+
+(2.38A.8) An amended pleading may introduce, as an alternative or otherwise,—
+
+- (a) a fresh cause of action, which is not statute-barred; or
+- (b) a fresh ground of defence.
+
+(2.38A.9) An amended pleading may introduce a fresh cause of action whether or not that cause of action has arisen since the filing of the notice of claim.
+
+<details><summary>Amendment history</summary>
+
+- Rule 2.38A: inserted, on 14 June 2012, by [rule 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/85-district-courts-general-amendment-rules-2012.md) of the District Courts (General) Amendment Rules 2012 (SR 2012/85).
+
+</details>
+
+<a id="DLM4527817"></a>
+
+#### 2.38B Filing of amended pleading in other cases
+
+(2.38B.1) In any case not provided for in [rule 2.38A](#DLM4527816), a party in a proceeding may at any time before trial file an amended pleading and serve a copy of it on every other party.
+
+(2.38B.2) [HCR 7.77(2) to (8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) (filing of amended pleading) apply to the amended pleading.
+
+<details><summary>Amendment history</summary>
+
+- Rule 2.38B: inserted, on 14 June 2012, by [rule 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/85-district-courts-general-amendment-rules-2012.md) of the District Courts (General) Amendment Rules 2012 (SR 2012/85).
+
+</details>
+
 <a id="DLM2300300"></a>
 
 ### Subpart 3 How proceedings dealt with
@@ -1310,37 +1464,99 @@ SR 1992/109 [rr 214–249](https://github.com/joshmcarthur/nz-legislation/blob/g
 
 <a id="DLM2300302"></a>
 
-#### 2.39 Plaintiff may proceed to judgment if no response from defendant
+#### 2.39 Application for judgment in case of default, discontinuance, admission of facts, or lack of defence
 
-(2.39.1) A plaintiff who is pursuing a claim under [rules 2.10 to 2.17](#DLM2300254) may proceed to judgment if the defendant does not, within the time allowed,—
+(2.39.1) A plaintiff who is pursuing a claim under [rules 2.10 to 2.17](#DLM2300254) may apply immediately for judgment if—
 
-- (a) serve on the plaintiff the defendant's response to the plaintiff’s notice of claim; or
-- (b) serve on the plaintiff the defendant’s information capsule.
+- (a) the defendant does not, within the time allowed,—
+  - (i) serve on the plaintiff the defendant's [form 3](#DLM2300902) (response by defendant); or
+  - (ii) serve on the plaintiff the defendant's [form 5](#DLM2300906) (defendant's information capsule); or
+- (b) the defendant's [form 3](#DLM2300902) contains an admission of the facts stated in the plaintiff's [form 2](#DLM2300900) (notice of claim); or
+- (c) the defendant's [form 3](#DLM2300902) does not disclose any defence to the plaintiff's claim in [form 2](#DLM2300900).
 
-(2.39.2) For the purpose of rule 2.39.1, the plaintiff must file [form 6A](#DLM2300910) (application for judgment) and a copy of [forms 3](#DLM2300902) and [4](#DLM2300904) (if the plaintiff has sent or received them) within whichever of the following periods is applicable:
+(2.39.2) A defendant who is pursuing a counterclaim under [rule 2.27](#DLM2300279) or [2.28](#DLM2300280) may apply immediately for judgment if—
 
-- (a) if the application is made because the defendant has not served [form 3](#DLM2300902) within the time allowed, the period starting on the 31st working day and ending with the close of the 90th working day after the date on which [form 2](#DLM2300900) is served on the defendant:
-- (b) if the application is made because the defendant has not served [form 5](#DLM2300906) within the time allowed, the period starting on the 31st working day and ending with the close of the 90th working day after the date on which [form 4](#DLM2300904) is served on the defendant.
+- (a) the plaintiff does not, within the time allowed,—
+  - (i) serve on the defendant the plaintiff's [form 3CC](#DLM2300903) (response by plaintiff (for counterclaim)); or
+  - (ii) serve on the defendant the plaintiff's [form 5CC](#DLM2300907) (plaintiff's information capsule (for counterclaim)); or
+- (b) the plaintiff's [form 3CC](#DLM2300903) contains an admission of the facts stated in the defendant's [form 2CC](#DLM2300901) (notice of counterclaim); or
+- (c) the plaintiff's [form 3CC](#DLM2300903) does not disclose any defence to the defendant's counterclaim in [form 2CC](#DLM2300901).
 
-(2.39.3) When rule 2.39.1 applies, the plaintiff's proceeding comes to an end if the plaintiff does not file [form 6A](#DLM2300910) within the time allowed and then [rules 2.17.5](#DLM2300266) (starting claim again) and 2.17.6 (treated as discontinuance) apply as if the proceeding had come to an end under rule 2.17.
+(2.39.3) A plaintiff who files a statement of claim in accordance with these rules may apply immediately for judgment if the defendant does not, within the time allowed, file a statement of defence to the plaintiff's statement of claim.
 
-(2.39.4) A plaintiff who files a statement of claim in accordance with these rules may proceed to judgment if the defendant does not, within the time allowed, file a statement of defence to the plaintiff’s statement of claim.
+(2.39.4) When rule 2.39.1 applies,—
 
-(2.39.5) A defendant who is pursuing a counterclaim under [rule 2.27](#DLM2300279) or [2.28](#DLM2300280) may proceed to judgment if the plaintiff (or counterclaim defendant) does not, within the time allowed,—
+- (a) the plaintiff's proceeding comes to an end if the plaintiff does not file the plaintiff's [form 6A](#DLM2300910) (application for judgment) within the time allowed; and
+- (b) rules 2.17.5 (starting claim again) and 2.17.6 (treated as discontinuance) apply as if the proceeding had come to an end under [rule 2.17](#DLM2300266).
 
-- (a) serve [form 3CC](#DLM2300903) (response by plaintiff (for counterclaim)) or file a statement of defence (as the case may be); or
-- (b) serve [form 5CC](#DLM2300907) (plaintiff's information capsule (for counterclaim)).
+(2.39.5) When rule 2.39.2 applies,—
 
-(2.39.6) For the purpose of rule 2.39.5, the defendant must file [form 6CCA](#DLM2300911) (application for judgment (for counterclaim)) and a copy of [forms 3CC](#DLM2300903) and [4CC](#DLM2300905) (if the defendant has sent or received them) within whichever of the following periods is applicable:
+- (a) a defendant's counterclaim comes to an end if the defendant does not file the defendant's [form 6CCA](#DLM2300911) (application for judgment (for counterclaim)) within the time allowed; and
+- (b) rules 2.17.5 (starting claim again) and 2.17.6 (treated as discontinuance) apply as if the proceeding had come to an end under [rule 2.17](#DLM2300266).
 
-- (a) if the application is made because the plaintiff (or counterclaim defendant) has not served [form 3CC](#DLM2300903) within the time allowed, the period starting on the 31st working day and ending with the close of the 90th working day after the date on which [form 2CC](#DLM2300901) is served on the plaintiff (or counterclaim defendant):
-- (b) if the application is made because the plaintiff (or counterclaim defendant) has not served [form 5CC](#DLM2300907) within the time allowed, the period starting on the 31st working day and ending with the close of the 90th working day after the date on which [form 4CC](#DLM2300905) is served on the plaintiff (or counterclaim defendant).
+(2.39.6) A defendant may apply immediately for judgment for costs if the plaintiff's claim is, or is treated as having been, discontinued.
 
-(2.39.7) When rule 2.39.5 applies, a defendant's counterclaim comes to an end if the defendant does not file [form 6CCA](#DLM2300911) within the time allowed and then [rules 2.17.5](#DLM2300266) (starting claim again) and 2.17.6 (treated as discontinuance) apply as if the proceeding had come to an end under rule 2.17.
+(2.39.7) A plaintiff in a counterclaim may apply immediately for judgment for costs if the defendant's counterclaim is, or is treated as having been, discontinued.
 
 (2.39.8) [Part 12](#DLM2300657) contains the procedure for obtaining judgment under this rule.
 
-SR 1992/109 [rr 462–467](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+<details><summary>Amendment history</summary>
+
+- Rule 2.39: replaced, on 14 June 2012, by [rule 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/85-district-courts-general-amendment-rules-2012.md) of the District Courts (General) Amendment Rules 2012 (SR 2012/85).
+
+</details>
+
+<a id="DLM4527853"></a>
+
+#### 2.39A Applications using forms 6A and 6CCA
+
+A person applies for judgment under [rule 2.39](#DLM2300302) by filing an application together with any other required documents within the time allowed, as specified in the relevant one of the following paragraphs:
+
+**Rule 2.39.1(a)(i): defendant has not served form 3**
+
+- (a) [form 6A](#DLM2300910) must be filed within the period starting on the 21st working day and ending with the close of the 90th working day after the date on which the plaintiff's f[orm 2](#DLM2300900) was served on the defendant:
+
+**Rule 2.39.1(a)(ii): defendant has not served form 5**
+
+- (b) [form 6A](#DLM2300910) must be filed within the period starting on the 21st working day and ending with the close of the 90th working day after the date on which the plaintiff's [form 4](#DLM2300904) was served on the defendant:
+
+**Rule 2.39.1(b): defendant admits facts stated in plaintiff's form 2**
+
+- (c) [form 6A](#DLM2300910) and a copy of the defendant's form 3 must be filed within the period starting on the first working day after the date on which the defendant's [form 3](#DLM2300902) was served on the plaintiff and ending with the close of the 90th working day after the date on which the plaintiff's [form 2](#DLM2300900) was served on the defendant:
+
+**Rule 2.39.1(c): defendant's form 3 does not disclose any defence to plaintiff's form 2**
+
+- (d) [form 6A](#DLM2300910) and a copy of the defendant's [form 3](#DLM2300902) must be filed within the period starting on the first working day after the date on which the defendant's form 3 was served on the plaintiff and ending with the close of the 90th working day after the date on which the plaintiff's [form 2](#DLM2300900) was served on the defendant:
+
+**Rule 2.39.2(a)(i): plaintiff has not served form 3CC**
+
+- (e) [form 6CCA](#DLM2300911) must be filed within the period starting on the 21st working day and ending with the close of the 90th working day after the date on which the defendant's [form 2CC](#DLM2300901) was served on the plaintiff:
+
+**Rule 2.39.2(a)(ii): plaintiff has not served form 5CC**
+
+- (f) [form 6CCA](#DLM2300911), a copy of the plaintiff's [form 3CC](#DLM2300903), and a copy of the defendant's [form 4CC](#DLM2300905) must be filed within the period starting on the 21st working day and ending with the close of the 90th working day after the date on which the defendant's form 4CC was served on the plaintiff:
+
+**Rule 2.39.2(b): plaintiff admits facts stated in defendant's form 2CC**
+
+- (g) [form 6CCA](#DLM2300911) and a copy of the plaintiff's [form 3CC](#DLM2300903) must be filed within the period starting on the first working day after the date on which the plaintiff's form 3CC was served on the defendant and ending with the close of the 90th working day after the date on which the defendant's [form 2CC](#DLM2300901) was served on the plaintiff:
+
+**Rule 2.39.2(c): plaintiff's form 3CC does not disclose any defence to defendant's form 2CC**
+
+- (h) [form 6CCA](#DLM2300911) and a copy of the plaintiff's [form 3CC](#DLM2300903) must be filed within the period starting on the first working day after the date on which the plaintiff's form 3CC was served on the defendant and ending with the close of the 90th working day after the date on which the defendant's [form 2CC](#DLM2300901) was served on the plaintiff:
+
+**Rule 2.39.6: plaintiff's claim discontinued**
+
+- (i) [form 6A](#DLM2300910) and a copy of the defendant's [forms 3](#DLM2300902) and [5](#DLM2300906) (if served) must be filed within the period starting on the 21st working day and ending with the close of the 90th working day after the date on which the defendant's form 3 or 5 (as the case may be) was served on the plaintiff:
+
+**Rule 2.39.7: defendant's counterclaim discontinued**
+
+- (j) [form 6CCA](#DLM2300911) and a copy of the plaintiff's [form 3CC](#DLM2300903) and [5CC](#DLM2300907) (if served) must be filed within the period starting on the 21st working day and ending with the close of the 90th working day after the date on which the plaintiff's form 3CC or 5CC (as the case may be) was served on the plaintiff.
+
+<details><summary>Amendment history</summary>
+
+- Rule 2.39A: inserted, on 14 June 2012, by [rule 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/85-district-courts-general-amendment-rules-2012.md) of the District Courts (General) Amendment Rules 2012 (SR 2012/85).
+
+</details>
 
 ### Start of trial allocation procedure
 
@@ -1393,27 +1609,109 @@ In deciding the appropriate mode of trial, the court or a Registrar may have reg
 
 #### 2.42 Summary judgment procedure generally
 
-(2.42.1) The summary judgment procedure—
+(2.42.1) An application for summary judgment must be made by an interlocutory application.
 
-- (a) is available in a proceeding for which a simplified trial or full trial is allocated:
-- (b) is not available in a proceeding for which a short trial is allocated:
-- (c) is not available in a proceeding under [Part 14](#DLM2300709) (appeals to District Courts).
+(2.42.2) The summary judgment procedure under these rules is available—
 
-(2.42.2) An application for summary judgment must be made by an interlocutory application and is subject to [rule 2.49](#DLM2300318).
+- (a) to enforce an agreed settlement arranged under [rule 1.7](#DLM2300112) (mediation or other alternative dispute resolution) or [2.47](#DLM2300316) (judicial settlement conference) that is not completed as agreed:
+- (b) to recover a debt under [section 23](../../../act/public/2002/46-construction-contracts-act-2002.md#DLM163402) or [24](../../../act/public/2002/46-construction-contracts-act-2002.md#DLM163403) of the Construction Contracts Act 2002:
+- (c) in any other proceedings commenced under these rules other than a proceeding under [Part 14](#DLM2300709) (appeals).
 
-(2.42.3) The [High Court Rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) listed in [rule 12.17](#DLM2300681) apply to other aspects of applications for summary judgment under these rules.
+(2.42.3) In a case proceeding under [rule 2.8](#DLM2300250), summary judgment is available in accordance with the relevant High Court Rules (with any modifications indicated in these rules).
 
-SR 1992/109 [rr 151](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [154](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+(2.42.4) The High Court Rules listed in [rule 2.43A](#DLM4527887) apply to other aspects of applications for summary judgment under these rules.
+
+(2.42.5) The summary judgment procedure is not available in proceedings under [Part 14](#DLM2300709) (appeals).
+
+(2.42.6) The following diagram is a guide to the summary judgment procedure:
+
+![Image](257-district-courts-rules-2009/newrule242g1v5.jpg)
+
+<details><summary>Amendment history</summary>
+
+- Rule 2.42: replaced, on 14 June 2012, by [rule 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/85-district-courts-general-amendment-rules-2012.md) of the District Courts (General) Amendment Rules 2012 (SR 2012/85).
+
+</details>
 
 <a id="DLM2300308"></a>
 
-#### 2.43 Summary judgment to enforce claim if settlement fails
+#### 2.43 Procedural requirements relating to summary judgment applications
 
-(2.43.1) This rule applies if an agreed settlement arranged under [rule 1.7](#DLM2300112) (mediation or other alternative dispute resolution) or [2.47](#DLM2300316) (judicial settlement conference) is not completed as agreed.
+(2.43.1) A party may file an application for summary judgment,—
 
-(2.43.2) Despite [rule 2.42](#DLM2300307), a party claiming to have settled under [rule 1.7](#DLM2300112) or [2.47](#DLM2300316) may apply for summary judgment to enforce that settlement.
+- (a) in a proceeding described in [rule 2.42.2(a)](#DLM2300307) (to enforce an agreed settlement), within 20 working days after the date on which the notice of claim or notice of counterclaim is filed, or later with the leave of the court:
+- (b) in a proceeding described in [rule 2.42.2(b)](#DLM2300307) (to recover a debt under [section 23](../../../act/public/2002/46-construction-contracts-act-2002.md#DLM163402) or [24](../../../act/public/2002/46-construction-contracts-act-2002.md#DLM163403) of the Construction Contracts Act 2002), within 20 working days after the date on which the notice of claim or notice of counterclaim is filed, or later with the leave of the court:
+- (c) in any other proceeding started under these rules in which a response is required to be served, within 20 working days after the date by which the response is required to be served on the plaintiff or counterclaimant (as the case may be), or later with the leave of the court.
 
-(2.43.3) [Rules 2.42.2](#DLM2300307) and 2.42.3 apply to an application under rule 2.43.2.
+(2.43.2) The following provisions apply on and from the time of filing the application for summary judgment until the application is determined by the court:
+
+- (a) the application of [rules 2.14 to 2.17](#DLM2300260) is suspended:
+- (b) time stops running under those rules.
+
+(2.43.3) The supporting affidavit must, in addition to meeting the requirements of HCR 12.4 (as applied by [rule 2.43A](#DLM4527887) of these rules), include all the information that the party would otherwise be required to provide in an information capsule if the operation of [rules 2.14 to 2.17](#DLM2300260) had not been suspended.
+
+(2.43.4) The notice of opposition required by [HCR 12.9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) (as so applied) must be filed and served within 15 working days after the date of service of the application for summary judgment.
+
+(2.43.5) The affidavit in answer required by [HCR 12.9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) (as so applied) must, in addition to meeting the requirements of HCR 12.9, include all the information that the party would otherwise be required to provide in an information capsule if the operation of [rules 2.14 to 2.17](#DLM2300260) had not been suspended.
+
+(2.43.6) The affidavit in reply required by [HCR 12.11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) (as so applied) must be filed and served within 10 working days after the date of service of the notice of opposition.
+
+(2.43.7) If the court dismisses an application for summary judgment to which rule 2.43.1 applies, the court must, when giving reasons for that dismissal, allocate—
+
+- (a) a short trial; or
+- (b) a simplified trial; or
+- (c) a full trial.
+
+(2.43.8) If the court allocates a simplified trial or full trial,—
+
+- (a) the court must convene a judicial directions conference as soon as practicable and rules [2.48.3 to 2.48.7](#DLM2300317) apply:
+- (b) the court may also convene a judicial settlement conference, and in that case [rule 2.47](#DLM2300316) applies.
+
+<details><summary>Amendment history</summary>
+
+- Rule 2.43: replaced, on 14 June 2012, by [rule 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/85-district-courts-general-amendment-rules-2012.md) of the District Courts (General) Amendment Rules 2012 (SR 2012/85).
+
+</details>
+
+<a id="DLM4527887"></a>
+
+#### 2.43A Particular rules about summary judgment
+
+(2.43A.1) [HCR 12.2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—judgment where there is no defence or where no cause of action can succeed.
+
+(2.43A.2) [HCR 12.3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—summary judgment on liability.
+
+(2.43A.3) [HCR 12.4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—interlocutory application for summary judgment. However, in a case following the procedure under [rules 2.12 to 2.17](#DLM2300257) of these rules, [rule 2.43.1](#DLM2300308) provides when an application may be made.
+
+(2.43A.4) [HCR 12.5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—service out of New Zealand.
+
+(2.43A.5) [HCR 12.6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—requirements as to notice of proceeding.
+
+(2.43A.6) [HCR 12.7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—time for service.
+
+(2.43A.7) [HCR 12.8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—postponement of hearing.
+
+(2.43A.8) [HCR 12.9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—notice of opposition and affidavit in answer. The notice must be served within the period allowed by [rule 2.43.4](#DLM2300308) of these rules.
+
+(2.43A.9) A defendant who has filed both a notice of opposition and an affidavit in answer must, at the same time, file a response in [form 3](#DLM2300902) in the registry of the court in which the notice of opposition and the affidavit were filed.
+
+(2.43A.10) [HCR 12.11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—affidavits in reply. The affidavit in reply must be served within the period allowed by [rule 2.43.6](#DLM2300308) of these rules.
+
+(2.43A.11) [HCR 12.12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—disposal of application.
+
+(2.43A.12) [HCR 12.13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—time for filing statement of defence on dismissal of plaintiff's application.
+
+(2.43A.13) [HCR 12.14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—setting aside judgment.
+
+(2.43A.14) [HCR 12.15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—discontinuance.
+
+(2.43A.15) [HCR 12.16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—application to counterclaims and claims against third parties. However, [HCR 12.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) does not apply.
+
+<details><summary>Amendment history</summary>
+
+- Rule 2.43A: inserted, on 14 June 2012, by [rule 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/85-district-courts-general-amendment-rules-2012.md) of the District Courts (General) Amendment Rules 2012 (SR 2012/85).
+
+</details>
 
 ### Short trial
 
@@ -1470,6 +1768,8 @@ SR 1992/109 [rr 151](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 (2.46.1) A party may apply for a review of a decision to allocate a short trial.
 
+(2.46.1A) However, a party has no right to apply for a review of a decision under [rule 2.43.7(a)](#DLM2300308) to allocate a short trial (where an application for summary judgment has been dismissed).
+
 (2.46.2) An application for review must be in [form 10](#DLM2300915) and be filed within 15 working days after the date of allocation.
 
 (2.46.3) The court may decide the application on the papers or decide it after hearing submissions.
@@ -1478,6 +1778,12 @@ SR 1992/109 [rr 151](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 - (a) confirm the decision under review; or
 - (b) revoke the decision and order that a judicial settlement conference be convened under [rule 2.47](#DLM2300316).
+
+<details><summary>Amendment history</summary>
+
+- Rule 2.46.1A: inserted, on 14 June 2012, by [rule 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/85-district-courts-general-amendment-rules-2012.md) of the District Courts (General) Amendment Rules 2012 (SR 2012/85).
+
+</details>
 
 ### Conferences for simplified trial and full trial, and interlocutory matters
 
@@ -1510,7 +1816,7 @@ SR 1992/109 [rr 437](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 - (a) the Judge must, as soon as practicable, indicate that he or she has formed that view; and
 - (b) when that indication has been given, the conference becomes a judicial directions conference.
 
-(2.48.2) At a judicial directions conference of the parties, the Judge must allocate a simplified trial or full trial for the proceeding.
+(2.48.2) At a judicial directions conference of the parties, the Judge must allocate a short trial, simplified trial, or full trial for the proceeding.
 
 (2.48.3) The other matters to be dealt with by the Judge at a judicial directions conference include—
 
@@ -1537,13 +1843,19 @@ SR 1992/109 [rr 437](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 HCR [7.2–7.4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
 
+<details><summary>Amendment history</summary>
+
+- Rule 2.48.2: amended, on 14 June 2012, by [rule 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/85-district-courts-general-amendment-rules-2012.md) of the District Courts (General) Amendment Rules 2012 (SR 2012/85).
+
+</details>
+
 <a id="DLM2300318"></a>
 
 #### 2.49 Interlocutory applications
 
 (2.49.1) This rule applies to all interlocutory applications under the Act.
 
-(2.49.2) An intending plaintiff may apply for discovery of particular documents under [rule 3.61.2](#DLM2300441) by making an interlocutory application before starting a proceeding.
+(2.49.2) An intending plaintiff may apply for discovery of particular documents under [rule 3.59.2](#DLM2300438) by making an interlocutory application before starting a proceeding.
 
 (2.49.3) A party may apply for any of the following in a proceeding by making an interlocutory application after the proceeding starts:
 
@@ -1551,7 +1863,7 @@ HCR [7.2–7.4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/pu
 | --- | --- | --- |
 | 1 | Mediation or alternative dispute resolution | [1.7](#DLM2300112) |
 | 2 | Objection to jurisdiction | [2.12.6](#DLM2300257) and [3.38.1](#DLM2300404) |
-| 3 | Application for summary judgment to enforce an agreed settlement | [2.43](#DLM2300308) |
+| 3 |  |  |
 | 4 | Leave extending time under rule 2.49.5 for making interlocutory application | [2.49](#DLM2300318) |
 | 5 | Striking out pleading, staying or dismissing proceeding, or applying for indemnity costs | [2.50](#DLM2300321) |
 | 6 | Directions as to service | [3.34.12](#DLM2300389) and [3.44](#DLM2300412) |
@@ -1559,11 +1871,13 @@ HCR [7.2–7.4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/pu
 | 8 | Injunction or interlocutory injunction | [3.52.1](#DLM2300428) and [3.53.1](#DLM2300430) |
 | 9 | Any other interlocutory order, or relief, not covered by rule 2.49.4 | [2.49](#DLM2300318) |
 
+(2.49.3A) In a proceeding following the procedure under [rules 2.10 to 2.17](#DLM2300254), a party may make an application for summary judgment at any time allowed by [rule 2.43](#DLM2300308).
+
 (2.49.4) A party may apply for any of the following in a proceeding by making an interlocutory application at or after the start of the judicial directions conference for that proceeding:
 
 | **Nature of application** |  | **Rule(s)** |
 | --- | --- | --- |
-| 1 | Application for summary judgment, except an application to which [rule 2.43](#DLM2300308) applies | [2.42](#DLM2300307) |
+| 1 |  |  |
 | 2 | Pre-trial disclosure for a simplified trial | [2.51.3](#DLM2300323) |
 | 3 | Interrogatories | [3.63](#DLM2300443) |
 | 4 | Discovery, except for discovery of particular documents before proceeding starts | [3.58 to 3.62](#DLM2300437) and [3.65](#DLM2300446) |
@@ -1583,6 +1897,10 @@ HCR [7.2–7.4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/pu
 
 <details><summary>Amendment history</summary>
 
+- Rule 2.49.2: amended, on 14 June 2012, by [rule 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/85-district-courts-general-amendment-rules-2012.md) of the District Courts (General) Amendment Rules 2012 (SR 2012/85).
+- Rule 2.49.3 table item 3: revoked, on 14 June 2012, by [rule 20(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/85-district-courts-general-amendment-rules-2012.md) of the District Courts (General) Amendment Rules 2012 (SR 2012/85).
+- Rule 2.49.3A: inserted, on 14 June 2012, by [rule 20(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/85-district-courts-general-amendment-rules-2012.md) of the District Courts (General) Amendment Rules 2012 (SR 2012/85).
+- Rule 2.49.4 table item 1: revoked, on 14 June 2012, by [rule 20(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/85-district-courts-general-amendment-rules-2012.md) of the District Courts (General) Amendment Rules 2012 (SR 2012/85).
 - Rule 2.49.4 table item 3: amended, on 1 February 2012, by [rule 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/347-district-courts-discovery-inspection-and-interrogatories-amendment-rules-2011.md) of the District Courts (Discovery, Inspection, and Interrogatories) Amendment Rules 2011 (SR 2011/347).
 - Rule 2.49.4 table item 4: amended, on 1 February 2012, by [rule 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/347-district-courts-discovery-inspection-and-interrogatories-amendment-rules-2011.md) of the District Courts (Discovery, Inspection, and Interrogatories) Amendment Rules 2011 (SR 2011/347).
 
@@ -1819,7 +2137,7 @@ SR 1992/109 [rr 65–67](https://github.com/joshmcarthur/nz-legislation/blob/gui
 
 #### 3.7 Failure to give notice
 
-A failure to comply with [rule 3.5](#DLM2300424) does not prevent a person speaking Māori at a conference or hearing, but—
+A failure to comply with [rule 3.5](#DLM2300341) does not prevent a person speaking Māori at a conference or hearing, but—
 
 - (a) the court may adjourn the conference or hearing to enable the Registrar to arrange for a person who holds a certificate of competency under [section 15(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/176-maori-language-act-1987.md) or (c) of the Maori Language Act 1987, or some other person competent to interpret Māori, to be available at the adjourned conference or hearing:
 - (b) the court may treat the failure to comply as a relevant consideration in an award of costs.
@@ -2764,7 +3082,21 @@ SR 1992/109 [rr 255–257](https://github.com/joshmcarthur/nz-legislation/blob/g
 
 (3.53.2) [HCR 7.54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—undertaking as to damages.
 
+(3.53.3) An interlocutory injunction to which [section 42(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act applies (restraining a party to a proceeding from removing from New Zealand, or otherwise dealing with, assets in New Zealand) must be in [form 19A](#DLM4531500) (freezing order).
+
+(3.53.4) For the purposes of rule 3.53.3,—
+
+- (a) an application for a freezing order must be made by interlocutory application under [rule 3.52](#DLM2300428):
+- (b) [HCR 32.2(3) and (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), [32.6(3)–(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), [32.7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), [32.8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), [32.9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), and [32.10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) apply with the necessary modifications.
+
 SR 1992/109 [r 258](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 3.53.3: inserted, on 14 June 2012, by [rule 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/85-district-courts-general-amendment-rules-2012.md) of the District Courts (General) Amendment Rules 2012 (SR 2012/85).
+- Rule 3.53.4: inserted, on 14 June 2012, by [rule 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/85-district-courts-general-amendment-rules-2012.md) of the District Courts (General) Amendment Rules 2012 (SR 2012/85).
+
+</details>
 
 <a id="DLM2300431"></a>
 
@@ -3791,7 +4123,8 @@ SR 1992/109 [rr 440](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 - (v) [Secondhand Dealers and Pawnbrokers Act 2004](../../../act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305111):
 - (w) [Sharebrokers Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/176-sharebrokers-act-1908.md):
 - (x) [section 199](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM314018) of the Summary Proceedings Act 1957:
-- (y) [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1948/36-tuberculosis-act-1948.md) of the Tuberculosis Act 1948.
+- (y) [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1948/36-tuberculosis-act-1948.md) of the Tuberculosis Act 1948:
+- (z) [sections 140](../../../act/public/2010/22-unit-titles-act-2010.md#DLM1160736), [210](../../../act/public/2010/22-unit-titles-act-2010.md#DLM1160847), [211](../../../act/public/2010/22-unit-titles-act-2010.md#DLM2319292), and [214](../../../act/public/2010/22-unit-titles-act-2010.md#DLM2319293) of the Unit Titles Act 2010.
 
 (6.1.2) An application to the court under an enactment that expressly provides for the application to be made by originating application must be filed as an originating application under this Part.
 
@@ -3806,6 +4139,7 @@ SR 1992/109 [r 452](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 <details><summary>Amendment history</summary>
 
 - Rule 6.1.1(t): substituted, on 1 December 2009, by [rule 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/312-district-courts-criminal-proceeds-recovery-act-2009-amendment-rules-2009.md) of the District Courts (Criminal Proceeds (Recovery) Act 2009) Amendment Rules 2009 (SR 2009/312).
+- Rule 6.1.1(z): inserted, on 14 June 2012, by [rule 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/85-district-courts-general-amendment-rules-2012.md) of the District Courts (General) Amendment Rules 2012 (SR 2012/85).
 
 </details>
 
@@ -5452,41 +5786,21 @@ SR 1992/109 [r 494](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 ### Summary judgment procedure
 
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 14 June 2012, by [rule 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/85-district-courts-general-amendment-rules-2012.md) of the District Courts (General) Amendment Rules 2012 (SR 2012/85).
+
+</details>
+
 <a id="DLM2300681"></a>
 
 #### 12.17 Summary judgment
 
-(12.17.1) HCR 12.2—judgment where there is no defence or where no cause of action can succeed.
+<details><summary>Amendment history</summary>
 
-(12.17.2) HCR 12.3—summary judgment on liability.
+- Rule 12.17: revoked, on 14 June 2012, by [rule 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/85-district-courts-general-amendment-rules-2012.md) of the District Courts (General) Amendment Rules 2012 (SR 2012/85).
 
-(12.17.3) HCR 12.4(4) and (5)—interlocutory application for summary judgment.
-
-(12.17.4) HCR 12.5—service out of New Zealand.
-
-(12.17.5) HCR 12.6—requirements as to notice of proceeding.
-
-(12.17.6) HCR 12.7—time for service.
-
-(12.17.7) HCR 12.8—postponement of hearing.
-
-(12.17.8) HCR 12.9—notice of opposition and affidavit in answer.
-
-(12.17.9) HCR 12.10—statement of defence.
-
-(12.17.10) HCR 12.11—affidavits in reply.
-
-(12.17.11) HCR 12.12—disposal of application.
-
-(12.17.12) HCR 12.13—time for filing statement of defence on dismissal of plaintiff’s application.
-
-(12.17.13) HCR 12.14—setting aside judgment.
-
-(12.17.14) HCR 12.15—discontinuance.
-
-(12.17.15) HCR 12.16—application to counterclaims. However, HCR 12.1 does not apply.
-
-SR 1992/109 [rr 151–167](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+</details>
 
 ### Dismissal
 
@@ -7859,7 +8173,7 @@ SR 1992/109 [r 674](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (16.7.2) An order of a Judge under section 114 of the Act for the enforcement of a fine under the [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM310742) must be in [form 107](#DLM2301012).
 
-SR 1992/109 r 675
+SR 1992/109 [r 675](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
 
 <a id="DLM2300893"></a>
 
@@ -8035,15 +8349,15 @@ Keep a copy of this form, and any other forms you receive, for your own records.
 
 For more information about the claim process, *see* the notes at the end of this form.
 
-Note that you do not need to fill in form 1 at this stage.
+Note that you do not need to fill in [form 1](#DLM2300899) at this stage.
 
-Form 3—Response by defendant, filled in by the defendant
+[Form 3](#DLM2300902)—Response by defendant, filled in by the defendant
 
-Form 4—Plaintiff’s information capsule, filled in by the plaintiff
+[Form 4](#DLM2300904)—Plaintiff’s information capsule, filled in by the plaintiff
 
-Form 5—Defendant’s information capsule, filled in by the defendant
+[Form 5](#DLM2300906)—Defendant’s information capsule, filled in by the defendant
 
-Form 6—Notice of pursuit of claim, filled in by the plaintiff
+[Form 6](#DLM2300908)—Notice of pursuit of claim, filled in by the plaintiff
 
 ###### Further information for plaintiff
 
@@ -8085,11 +8399,13 @@ You can get someone else to serve the form for you (for example, your lawyer, a 
 
 *Serve the form within 12 months.* You must serve this notice of claim on the defendant no more than 12 months after you file it at the District Court. If you do not serve your notice of claim within 12 months, your claim will end.
 
-*Serving a form on a defendant who lives overseas.* If the defendant lives overseas, you must serve personally this form and form G 6 (notice to defendant served overseas). For more information about serving forms on overseas defendants, and to get a copy of form G 6, go to www.justice.govt.nz/civil, your local District Court, or your lawyer.
+*Serving a form on a defendant who lives overseas.* If the defendant lives overseas, you must serve personally this form and [form G 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) (notice to defendant served overseas). For more information about serving forms on overseas defendants, and to get a copy of [form G 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), go to www.justice.govt.nz/civil, your local District Court, or your lawyer.
 
-###### What if the defendant sends you their response late?
+###### What if the defendant sends you their response late, admits facts, or does not disclose defence?
 
-When you serve this form, the defendant has 30 working days to respond by sending you [form 3](#DLM2300902) (response by defendant) (the next form in the process). If the defendant is late sending you their response, you can apply for the court to judge the claim in your favour by filling in [form 6A](#DLM2300910) (application for judgment).
+When you serve this form, the defendant has 20 working days to respond by sending you [form 3](#DLM2300902) (response by defendant) (the next form in the process). If the defendant is late sending you their response, you can apply for the court to judge the claim in your favour by filling in [form 6A](#DLM2300910) (application for judgment).
+
+You can also apply for judgment in this way if the defendant's [form 3](#DLM2300902) contains an admission of the facts stated in your claim or the defendant's form 3 does not disclose a defence to your claim.
 
 You can get a copy of [form 6A](#DLM2300910) from www.justice.govt.nz/civil, your local court, or your lawyer.
 
@@ -8129,11 +8445,13 @@ You are the defendant.
 
 ###### What to do next if you are the defendant
 
-You must respond to this notice of claim within 30 working days. To respond to the plaintiff, fill in [form 3](#DLM2300902) (response by defendant). You can get a copy of [form 3](#DLM2300902) from www.justice.govt.nz/civil, your local District Court, or your lawyer.
+You must respond to this notice of claim within 20 working days. To respond to the plaintiff, fill in form 3 (response by defendant). You can get a copy of [form 3](#DLM2300902) from www.justice.govt.nz/civil, your local District Court, or your lawyer.
 
-###### What happens if you do not respond to the plaintiff
+###### What happens if you do not respond to the plaintiff, admit facts, or do not disclose defence?
 
-If you do not respond to this notice of claim within 30 working days, the court may decide you have to pay or give the plaintiff what they are claiming in this form (this is called judgment).
+If you do not respond to this notice of claim within 20 working days, the court may decide you have to pay or give the plaintiff what they are claiming in this form (this is called judgment).
+
+The court may also give judgment if you admit the facts stated in the plaintiff's [form 2](#DLM2300900) or your [form 3](#DLM2300902) does not disclose a defence to the plaintiff's claim.
 
 Keep a copy of this form, and any other forms you receive, for your own records.
 
@@ -8157,11 +8475,11 @@ Note that you do not need to fill in [form 1](#DLM2300899) at this stage.
 
 You may want to employ a lawyer to advise you. If you decide to employ a lawyer, you should do so as soon as possible.
 
-If you cannot afford a lawyer, you may be eligible for legal aid. To find out about legal aid, contact the staff at your local Legal Services Agency, Citizens Advice Bureau, or Community Law Centre, or approach a lawyer or legal firm for help.
+If you cannot afford a lawyer, you may be eligible for legal aid. To find out about legal aid, contact the staff at your local Legal Services Office, Citizens Advice Bureau, or Community Law Centre, or approach a lawyer or legal firm for help.
 
 ###### What happens if you are an overseas resident
 
-If you live outside of New Zealand, you should have received form G 6 (notice to defendant served overseas) as well as this form. Form G 6 sets out your options as an overseas resident.
+If you live outside of New Zealand, you should have received [form G 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) (notice to defendant served overseas) as well as this form. [Form G 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) sets out your options as an overseas resident.
 
 *See* www.justice.govt.nz/civil for more information.
 
@@ -8174,7 +8492,7 @@ You may think the District Court is not the proper court or place to decide on t
 - a tribunal (such as the Tenancy Tribunal):
 - an arbitrator.
 
-If you want to protest the District Court’s jurisdiction for this claim, you must file and serve form G 7 (appearance under protest to jurisdiction), instead of serving [form 3](#DLM2300902). You can get a copy of form G 7 from www.justice.govt.nz/civil, your local District Court, or your lawyer.
+If you want to protest the District Court’s jurisdiction for this claim, you must file and serve [form G 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) (appearance under protest to jurisdiction), instead of serving [form 3](#DLM2300902). You can get a copy of form G 7 from www.justice.govt.nz/civil, your local District Court, or your lawyer.
 
 |  |
 | --- |
@@ -8215,9 +8533,13 @@ I am listing \[*write the number of plaintiffs*\] plaintiffs.
 
 ###### 1C Plaintiff’s address for service
 
-- Write down an address of a place in New Zealand where you can receive all documents about this claim.
+- If a lawyer is not making this claim on your behalf, write down an address of a place in New Zealand where you can receive all documents about this claim\*.
 
   Street address:
+
+  |  |
+  | --- |
+  | \*If a lawyer is making this claim on your behalf, do not write down an address for service here as documents will be served at the address written in 1F below. |
 
 ###### 1D Plaintiff’s postal address
 
@@ -8289,17 +8611,16 @@ I am listing \[*write the number of defendants*\] defendants.
 
   Trading name:
 
-###### 2C Defendant’s address for service
+###### 2C Defendant’s address
 
 - Write down the address of a place in New Zealand where you intend to serve this notice of claim on the defendant.
-
-  Note that even if the defendants are at the same address, they each need to be served a copy.
+- Note that even if the defendants are at the same address, they each need to be served a copy.
 
   Street address:
 
 ###### 2D Defendant’s postal address
 
-- If the defendant’s postal address is different from their address for service in 2C above, write their postal address here.
+- If the defendant’s postal address is different from their address in 2C above, write their postal address here.
 
   Postal address:
 
@@ -8351,7 +8672,7 @@ Underneath each fact, write down any legal references you are relying on to supp
 
 - What is the connection between you and the defendant? (For example, the defendant may have agreed to do something for you, or you and the defendant may have had a traffic accident.)
 
-  Legal references, if any (for example, Fair Trading Act 1986, Land Transport Act 1998):
+  Legal references, if any (for example, [Fair Trading Act 1986](../../../act/public/1986/121-fair-trading-act-1986.md#DLM96438), [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612)):
 
   Continue on a separate sheet of paper if you need to. Write the file reference number on any extra sheets you use. Staple the extra sheets to the back of this page.
 
@@ -8408,12 +8729,12 @@ Underneath each fact, write down any legal references you are relying on to supp
 ###### 4A What are you asking the defendant to give you or to do?
 
 - Clearly state what you are asking for from the defendant. For example, this could be—
-  - (•) money, compensation, or damages:
+  - money, compensation, or damages:
 
   **or**
 
-  - (•) things you want the defendant to do, or things you want the defendant to stop doing.
-- If your are asking for money, write the amount.
+  - things you want the defendant to do, or things you want the defendant to stop doing.
+- If you are asking for money, write the amount.
 
   I want the defendant to \[*specify*\].
 
@@ -8423,7 +8744,7 @@ Underneath each fact, write down any legal references you are relying on to supp
 
 - If you are asking for money from the defendant in 4A above, state here whether you are also claiming interest on that money.
 
-  Write down the amount of total interest you are claiming.
+  Write down the total amount of interest you are claiming.
 
   As well as the money I am asking for in my claim, I am asking the defendant for $\[*amount*\] interest.
 
@@ -8445,7 +8766,7 @@ Underneath each fact, write down any legal references you are relying on to supp
 
   I claim $\[*amount*\] for the filing fee on this claim.
 
-  I claim $\[*amount*\] for serving this form.
+  I claim $\[*amount*\] for serving this form (estimated).
 
   I claim $\[*amount*\] for preparing this form (if prepared by a lawyer).
 
@@ -8469,7 +8790,7 @@ Date:
 | --- |
 | \*This only applies if you are signing on behalf of a registered company, a trust, a society, an incorporation, or an estate. |
 
-**Note**: keep a copy of this form, and any other forms you receive, for your own records.
+**Note**: Keep a copy of this form, and any other forms you receive, for your own records.
 
 ###### Notes
 
@@ -8488,6 +8809,12 @@ By going through the claim process, you might be able to settle the claim withou
 If you go through the claim process and do not settle the claim, the court will then have an accurate record of all the facts of the claim from both the plaintiff and the defendant.
 
 It is important that you keep your own copies of all the forms you send or receive.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 2: replaced, on 14 June 2012, by [rule 24(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/85-district-courts-general-amendment-rules-2012.md) of the District Courts (General) Amendment Rules 2012 (SR 2012/85).
+
+</details>
 
 <a id="DLM2300901"></a>
 
@@ -8576,13 +8903,13 @@ Or, you can authorise your lawyer to sign this form on your behalf.
 
 When you have completed this form, you must file the form at court and serve a copy on the plaintiff.
 
-You must file this notice of counterclaim no more than 30 working days after you receive [form 2](#DLM2300900) (notice of claim) from the plaintiff. You must also serve this form and [form 3](#DLM2300902) (response by defendant) on the plaintiff within 30 working days.
+You must file this notice of counterclaim no more than 20 working days after you receive [form 2](#DLM2300900) (notice of claim) from the plaintiff. You must also serve this form and [form 3](#DLM2300902) (response by defendant) on the plaintiff within 20 working days.
 
-If you do not file [form 2CC](#DLM2300901) and serve both form 2CC and [form 3](#DLM2300902) within 30 working days, your counterclaim will end. You can start a new claim by filling in [form 2](#DLM2300900) (notice of claim) and paying another filing fee.
+If you do not file [form 2CC](#DLM2300901) and serve both form 2CC and [form 3](#DLM2300902) within 20 working days, your counterclaim will end. You can start a new claim by filling in [form 2](#DLM2300900) (notice of claim) and paying another filing fee.
 
 ###### How to file this form at court
 
-You must file this notice of counterclaim form at the same District Court where the plaintiff filed [form 2](#DLM2300900) (notice of claim), and pay a fee.
+You must file this notice of counterclaim form at the same District Court where the plaintiff filed form 2 (notice of claim), and pay a fee.
 
 Give the court the original copy plus a photocopy (for the plaintiff). The court will return the plaintiff’s copy of the form to you.
 
@@ -8592,9 +8919,11 @@ For up-to-date information about the fee for filing a notice of counterclaim, go
 
 You must serve this form on the plaintiff at the same time as you serve [form 3](#DLM2300902) (response by defendant). You serve the form on the plaintiff by taking or sending a copy to them at their address for service.
 
-###### What if the plaintiff sends you their response late?
+###### What if the plaintiff sends you their response late, admits facts, or does not disclose defence?
 
-When you serve this form, the plaintiff has 30 working days to respond by sending you [form 3CC](#DLM2300903) (response by plaintiff (for counterclaim)) (the next form in the process). If the plaintiff is late sending you their response, you can apply for the court to judge the counterclaim in your favour by filling in [form 6CCA](#DLM2300911) (application for judgment (for counterclaim)).
+When you serve this form, the plaintiff has 20 working days to respond by sending you [form 3CC](#DLM2300903) (response by plaintiff (for counterclaim)) (the next form in the process). If the plaintiff is late sending you their response, you can apply for the court to judge the counterclaim in your favour by filling in [form 6CCA](#DLM2300911) (application for judgment (for counterclaim)).
+
+You can also apply for judgment in this way if the plaintiff's [form 3CC](#DLM2300903) contains an admission of the facts stated in your counterclaim or the plaintiff's form 3CC does not disclose a defence to your counterclaim.
 
 You can get a copy of [form 6CCA](#DLM2300911) from www.justice.govt.nz/civil, your local court, or your lawyer.
 
@@ -8634,11 +8963,13 @@ You are the plaintiff.
 
 ###### What to do next if you are the plaintiff
 
-You must respond to this notice of counterclaim within 30 working days. To respond to the defendant, fill in [form 3CC](#DLM2300903) (response by plaintiff (for counterclaim)). You can get a copy of form 3CC from www.justice.govt.nz/civil, your local District Court, or your lawyer.
+You must respond to this notice of counterclaim within 20 working days. To respond to the defendant, fill in [form 3CC](#DLM2300903) (response by plaintiff (for counterclaim)). You can get a copy of [form 3CC](#DLM2300903) from www.justice.govt.nz/civil, your local District Court, or your lawyer.
 
-###### What happens if you do not respond to the defendant
+###### What happens if you do not respond to the defendant, admit facts, or do not disclose defence?
 
-If you do not respond to this notice of counterclaim within 30 working days, the court may decide you have to pay or give the defendant what they are claiming in this form (this is called judgment).
+If you do not respond to this notice of counterclaim within 20 working days, the court may decide you have to pay or give the defendant what they are claiming in this form (this is called judgment).
+
+The court may also give judgment if you admit the facts stated in the defendant's [form 2CC](#DLM2300901) or your [form 3CC](#DLM2300903) does not disclose a defence to the defendant's counterclaim.
 
 Keep a copy of this form, and any other forms you receive, for your own records.
 
@@ -8667,16 +8998,16 @@ You may think the District Court is not the proper court or place to decide on t
 - a tribunal (such as the Tenancy Tribunal):
 - an arbitrator.
 
-If you want to protest the District Court’s jurisdiction for this counterclaim, you must file and serve form G 7 (appearance under protest to jurisdiction), instead of serving [form 3CC](#DLM2300903). You can get a copy of form G 7 from www.justice.govt.nz/civil, your local District Court, or your lawyer.
+If you want to protest the District Court’s jurisdiction for this counterclaim, you must file and serve [form G 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) (appearance under protest to jurisdiction), instead of serving [form 3CC](#DLM2300903). You can get a copy of [form G 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) from www.justice.govt.nz/civil, your local District Court, or your lawyer.
 
 |  |
 | --- |
 | \_\_\_\_ |
 |  |
 
-Filed at: \[*copy this information from form 2 (you must file this form at the same District Court where the plaintiff filed form 2)*\]
+Filed at: \[*copy this information from [form 2](#DLM2300900) (you must file this form at the same District Court where the plaintiff filed form 2)*\]
 
-File reference number (CIV): \[*copy this information from form 2*\]
+File reference number (CIV): \[*copy this information from [form 2](#DLM2300900)*\]
 
 Date filed:
 
@@ -8704,9 +9035,13 @@ Date filed:
 
 ###### 1C Defendant's address for service
 
-- Write down an address of a place in New Zealand where you can receive all documents about this counterclaim.
+- If a lawyer is not making this counterclaim on your behalf, write down an address of a place in New Zealand where you can receive all documents about this claim.\*
 
   Street address:
+
+  |  |
+  | --- |
+  | \*If a lawyer is making this counterclaim on your behalf, do not write down an address for service here as documents will be served at the address written in 1F below. |
 
 ###### 1D Defendant's postal address
 
@@ -8838,7 +9173,7 @@ Underneath each fact, write down any legal references you are relying on to supp
 
   (For example, the plaintiff may have agreed to do something for you, or you and the plaintiff may have had a traffic accident.)
 
-  Legal references, if any (for example, Fair Trading Act 1986, Land Transport Act 1998):
+  Legal references, if any (for example, [Fair Trading Act 1986](../../../act/public/1986/121-fair-trading-act-1986.md#DLM96438), [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612)):
 
   Continue on a separate sheet of paper if you need to. Write the file reference number on any extra sheets you use. Staple the extra sheets to the back of this page.
 
@@ -8912,7 +9247,7 @@ Underneath each fact, write down any legal references you are relying on to supp
 
 - If you are asking for money from the plaintiff in 4A above, state here whether you are also claiming interest on that money.
 
-  Write down the amount of total interest you are claiming.
+  Write down the total amount of interest you are claiming.
 
   As well as the money I am asking for in my counterclaim, I am asking the plaintiff for $\[*amount*\] interest.
 
@@ -8934,7 +9269,7 @@ Underneath each fact, write down any legal references you are relying on to supp
 
   I claim $\[*amount*\] for the filing fee on this counterclaim.
 
-  I claim $\[*amount*\] for serving this form.
+  I claim $\[*amount*\] for serving this form (estimated).
 
   I claim $\[*amount*\] for preparing this form (if prepared by a lawyer).
 
@@ -8958,7 +9293,7 @@ Date:
 | --- |
 | \*This only applies if you are signing on behalf of a registered company, a trust, a society, an incorporation, or an estate. |
 
-**Note**: keep a copy of this form, and any other forms your receive, for your own records.
+**Note**: Keep a copy of this form, and any other forms your receive, for your own records.
 
 ###### Notes
 
@@ -8977,6 +9312,12 @@ By going through the counterclaim process, you might be able to settle the count
 If you go through the counterclaim process and do not settle the counterclaim, the court will then have an accurate record of all the facts of the counterclaim from both the plaintiff and the defendant.
 
 It is important that you keep your own copies of all the forms you send or receive.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 2CC: replaced, on 14 June 2012, by [rule 24(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/85-district-courts-general-amendment-rules-2012.md) of the District Courts (General) Amendment Rules 2012 (SR 2012/85).
+
+</details>
 
 <a id="DLM2300902"></a>
 
@@ -9045,7 +9386,7 @@ Keep a copy of this form, and any other forms you receive, for your own records.
 
 For more information about the claim process, *see* the notes at the end of this form.
 
-Note that you do not need to fill in form 1 at this stage.
+Note that you do not need to fill in [form 1](#DLM2300899) at this stage.
 
 [Form 2](#DLM2300900)—Notice of claim, filled in by the plaintiff
 
@@ -9075,11 +9416,15 @@ You must serve this form on the plaintiff by taking or sending the completed for
 
 Do not file this form at a court. Make sure you keep copies of all forms in the process.
 
-*Serve the form within 30 working days*. You must serve your response no more than 30 working days after you receive [form 2](#DLM2300900) (notice of claim) from the plaintiff. If you do not serve this response within 30 working days, the court may decide you have to pay or give the plaintiff what they claimed in form 2 (this is called judgment).
+*Serve the form within 20 working days*. You must serve your response no more than 20 working days after you receive [form 2](#DLM2300900) (notice of claim) from the plaintiff. If you do not serve this response within 20 working days, the court may decide you have to pay or give the plaintiff what they claimed in form 2 (this is called judgment).
 
 ###### What if the plaintiff sends you their response late?
 
-When you serve this form, the plaintiff has 30 working days to respond by sending you [form 4](#DLM2300904) (plaintiff’s information capsule) (the next form in the process). If the plaintiff is late sending you their response, their claim will end.
+When you serve this form, the plaintiff has 20 working days to respond by sending you [form 4](#DLM2300904) (plaintiff’s information capsule) (the next form in the process). If the plaintiff is late sending you their response, their claim will end.
+
+###### What if you admit the facts stated in the plaintiff's form 2 or disclose no defence?
+
+If you admit the facts stated in the plaintiff's [form 2](#DLM2300900) (notice of claim) under option 1 or option 2 in section 3 of this form or do not disclose a defence to the plaintiff's claim, the plaintiff may apply for judgment under [rule 2.39.1](#DLM2300244) of the District Courts Rules 2009.
 
 ###### Notes for plaintiff
 
@@ -9119,15 +9464,15 @@ You are the plaintiff.
 
 ###### What to do next if you are the plaintiff
 
-You must serve an information capsule on the defendant within 30 working days. An information capsule tells the defendant the most important information about your case. It is a summary of the information you intend to rely on for your case.
+You must serve an information capsule on the defendant within 20 working days. An information capsule tells the defendant the most important information about your case. It is a summary of the information you intend to rely on for your case.
 
-To respond to the defendant, fill in form 4 (plaintiff’s information capsule).
+To respond to the defendant, fill in [form 4](#DLM2300904) (plaintiff’s information capsule).
 
-You can get a copy of form 4 from www.justice.govt.nz/civil, your local court, or your lawyer.
+You can get a copy of [form 4](#DLM2300904) from www.justice.govt.nz/civil, your local court, or your lawyer.
 
 ###### What happens if you do not respond to the defendant
 
-If you do not respond to this response by defendant within 30 working days, your claim will end. If this happens, you can start your claim again by filing form 2 and paying another filing fee.
+If you do not respond to this response by defendant within 20 working days, your claim will end. If this happens, you can start your claim again by filing [form 2](#DLM2300900) and paying another filing fee.
 
 Keep a copy of this form, and any other forms you receive, for your own records.
 
@@ -9137,7 +9482,7 @@ You must also keep a copy to file at court later in the claim process.
 
 For more information about the claim process, *see* the notes at the end of this form.
 
-Note that you do not need to fill in form 1 at this stage.
+Note that you do not need to fill in [form 1](#DLM2300899) at this stage.
 
 [Form 2](#DLM2300900)—Notice of claim, filled in by the plaintiff
 
@@ -9152,7 +9497,7 @@ Note that you do not need to fill in form 1 at this stage.
 | \_\_\_\_ |
 |  |
 
-Filed at: \[*copy this information from form 2*\]
+Filed at: \[*copy this information from [form 2](#DLM2300900)*\]
 
 File reference number (CIV): \[*copy this information from form 2*\]
 
@@ -9180,9 +9525,13 @@ File reference number (CIV): \[*copy this information from form 2*\]
 
 ###### 1C Defendant’s address for service
 
-- Write down an address of a place in New Zealand where you can receive all documents about this claim.
+- If a lawyer is not making this response on your behalf, write down an address of a place in New Zealand where you can receive all documents about this claim.\*
 
   Street address:
+
+  |  |
+  | --- |
+  | \*If a lawyer is making this response on your behalf, do not write down an address for service here as documents will be served at the address written in 1F below. |
 
 ###### 1D Defendant’s postal address
 
@@ -9260,21 +9609,21 @@ Copy the information from [form 2](#DLM2300900) (notice of claim, section 1), wh
 
 **Option 1**
 
-- **You agree with the plaintiff’s claim in full and will give them the payment or compensation they have asked for.**
+- **You admit the facts stated in the plaintiff’s form 2, and agree with the claim in full and will give them the payment or compensation they have asked for.**
 
-  If you choose option 1, write down the details of the payment or compensation you will give the plaintiff. Then go to section 6: Your signature.
+  If you choose option 1, write down the details of the payment or compensation you will give the plaintiff. Then go to section 6: your signature.
 
-  I agree with the plaintiff’s claim in full and will give them the payment or compensation they have asked for.
+  I admit the facts stated in the plaintiff's [form 2](#DLM2300900), and agree with the plaintiff’s claim in full and will give them the payment or compensation they have asked for.
 
   I will give the plaintiff \[*specify*\].
 
 **Option 2**
 
-- **You agree with the plaintiff’s claim in full, but want to give them a different payment or compensation.**
+- **You admit the facts stated in the plaintiff's form 2, and agree with the plaintiff’s claim in full, but want to give them a different payment or compensation.**
 
   If you choose option 2, write down the details of the payment or compensation you want to give the plaintiff. Explain why you are offering a different payment or compensation. Then go to section 6: Your signature.
 
-  I agree with the plaintiff’s claim in full, but I want to give them the following payment or compensation.
+  I admit the facts stated in the plaintiff's [form 2](#DLM2300900), and agree with the plaintiff’s claim in full, but I want to give them the following payment or compensation.
 
   I will give the plaintiff \[*specify*\] because \[*specify reasons*\].
 
@@ -9298,11 +9647,11 @@ Copy the information from [form 2](#DLM2300900) (notice of claim, section 1), wh
 
   List each reason separately as Reason 1, Reason 2, and so on and provide legal references (if any).
 
-  Reason 1
+  *Reason 1*
 
   Legal references
 
-  Reason 2
+  *Reason 2*
 
   Legal references
 
@@ -9319,7 +9668,7 @@ If you chose option 1 or 2, you do not need to fill in this section.
 ###### 4A What are the facts of the claim from your point of view?
 
 - State concisely the facts of the claim from your point of view.
-- Make sure you write down any facts that were not listed in the plaintiff’s notice of claim if you think you will rely on these facts if the claim goes to court. Refer to form 2 (notice of claim, section 3).
+- Make sure you write down any facts that were not listed in the plaintiff’s notice of claim if you think you will rely on these facts if the claim goes to court. Refer to [form 2](#DLM2300900) (notice of claim, section 3).
 
   The next section explains how to make counterclaims (your own, independent claims against the plaintiff). Do not list counterclaims here.
 
@@ -9363,13 +9712,13 @@ Fill in this section if you chose option 3 or 4 in section 3, but **only** if yo
 - Counterclaims are your own, independent claims against the plaintiff. To make a counterclaim, you must—
   - file [form 2CC](#DLM2300901) (notice of counterclaim) against the plaintiff at court:
   - attach a copy of [form 2CC](#DLM2300901) to this response by defendant form (form 3) before you serve it on the plaintiff.
-- You must file [form 2CC](#DLM2300901) and serve both form 2CC and [form 3](#DLM2300902) (this form) no more than 30 working days after you receive form 2 (notice of claim) from the plaintiff.
+- You must file [form 2CC](#DLM2300901) and serve both form 2CC and form 3 (this form) no more than 20 working days after you receive [form 2](#DLM2300900) (notice of claim) from the plaintiff.
 - You can get a copy of [form 2CC](#DLM2300901) from
 
   www.justice.govt.nz/civil, your local court, or your lawyer.
 
 - If you are making a counterclaim against the plaintiff, please select the following paragraphs:
-  - I have filed form 2CC against the plaintiff at court.
+  - I have filed [form 2CC](#DLM2300901) against the plaintiff at court.
   - I have attached a copy of [form 2CC](#DLM2300901) to this form.
 
 ###### Section 6: Your signature
@@ -9390,7 +9739,7 @@ Date:
 | --- |
 | \*This only applies if you are signing on behalf of a registered company, a trust, a society, an incorporation, or an estate. |
 
-**Note**: keep a copy of this form, and any other forms you receive, for your own records.
+**Note**: Keep a copy of this form, and any other forms you receive, for your own records.
 
 ###### Notes
 
@@ -9409,6 +9758,12 @@ By going through the claim process, you might be able to settle the claim withou
 If you go through the claim process and do not settle the claim, the court will then have an accurate record of all the facts of the claim from both the plaintiff and the defendant.
 
 It is important that you keep your own copies of all the forms you send or receive.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 3: replaced, on 14 June 2012, by [rule 24(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/85-district-courts-general-amendment-rules-2012.md) of the District Courts (General) Amendment Rules 2012 (SR 2012/85).
+
+</details>
 
 <a id="DLM2300903"></a>
 
@@ -9446,7 +9801,7 @@ If you need help filling in this form, please talk to your lawyer, local Citizen
 
 ###### What this form is for
 
-Use this response by plaintiff (for counterclaim) form to respond to a counterclaim made against you in the District Court. You will have received form 2CC (notice of counterclaim) from the defendant, outlining their version of the facts about the counterclaim.
+Use this response by plaintiff (for counterclaim) form to respond to a counterclaim made against you in the District Court. You will have received [form 2CC](#DLM2300901) (notice of counterclaim) from the defendant, outlining their version of the facts about the counterclaim.
 
 This form tells the defendant and the court your version of the facts.
 
@@ -9477,7 +9832,7 @@ Keep a copy of this form, and any other forms you receive, for your own records.
 
 For more information about the counterclaim process, *see* the notes at the end of this form.
 
-Note that you do not need to fill in form 1 at this stage.
+Note that you do not need to fill in [form 1](#DLM2300899) at this stage.
 
 [Form 2CC](#DLM2300901)—Notice of counterclaim, filled in by the defendant
 
@@ -9507,11 +9862,15 @@ You must serve this form on the defendant by taking or sending the completed for
 
 Do not file this form at a court. Make sure you keep copies of all forms in the process.
 
-*Serve the form within 30 working days*. You must serve your response no more than 30 working days after you receive [form 2CC](#DLM2300901) (notice of counterclaim) from the defendant. If you do not serve this response within 30 working days, the court may decide you have to pay or give the defendant what they claimed in form 2CC (this is called judgment).
+*Serve the form within 20 working days*. You must serve your response no more than 20 working days after you receive [form 2CC](#DLM2300901) (notice of counterclaim) from the defendant. If you do not serve this response within 20 working days, the court may decide you have to pay or give the defendant what they claimed in form 2CC (this is called judgment).
 
-###### What if the defendant sends you their response late
+###### What if the defendant sends you their response late?
 
-When you serve this form, the defendant has 30 working days to respond by sending you [form 4CC](#DLM2300905) (defendant’s information capsule (for counterclaim)) (the next form in the process). If the defendant is late sending you their response, their counterclaim will end.
+When you serve this form, the defendant has 20 working days to respond by sending you [form 4CC](#DLM2300905) (defendant’s information capsule (for counterclaim)) (the next form in the process). If the defendant is late sending you their response, their counterclaim will end.
+
+###### What if you admit the facts stated in the defendant's form 2CC or disclose no defence?
+
+If you admit the facts stated in the defendant's [form 2CC](#DLM2300901) (notice of counterclaim) under option 1 or option 2 in section 3 of this form or do not disclose a defence to the defendant's counterclaim, the defendant may apply for judgment under [rule 2.39.2](#DLM2300302) of the District Courts Rules 2009.
 
 ###### Notes for defendant
 
@@ -9551,13 +9910,13 @@ You are the defendant.
 
 ###### What to do next if you are the defendant
 
-You must serve an information capsule on the plaintiff within 30 working days. An information capsule tells the plaintiff the most important information about your case. It is a summary of the information you intend to rely on for your case.
+You must serve an information capsule on the plaintiff within 20 working days. An information capsule tells the plaintiff the most important information about your case. It is a summary of the information you intend to rely on for your case.
 
 To respond to the plaintiff, fill in [form 4CC](#DLM2300905) (defendant’s information capsule (for counterclaim)). You can get a copy of form 4CC from www.justice.govt.nz/civil, your local court, or your lawyer.
 
 ###### What happens if you do not respond to the plaintiff
 
-If you do not respond to this response by plaintiff (for counterclaim) within 30 working days, your counterclaim will end. You can start a new claim by filling in [form 2](#DLM2300900) (notice of claim) and paying another filing fee.
+If you do not respond to this response by plaintiff (for counterclaim) within 20 working days, your counterclaim will end. You can start a new claim by filling in [form 2](#DLM2300900) (notice of claim) and paying another filing fee.
 
 Keep a copy of this form, and any other forms you receive, for your own records.
 
@@ -9567,7 +9926,7 @@ You must also keep a copy to file at court later in the claim process.
 
 For more information about the counterclaim process, *see* the notes at the end of this form.
 
-Note that you do not need to fill in form 1 at this stage.
+Note that you do not need to fill in [form 1](#DLM2300899) at this stage.
 
 [Form 2CC](#DLM2300901)—Notice of counterclaim, filled in by the defendant
 
@@ -9582,7 +9941,7 @@ Note that you do not need to fill in form 1 at this stage.
 | \_\_\_\_ |
 |  |
 
-Filed at: \[*copy this information from form 2*\]
+Filed at: \[*copy this information from [form 2](#DLM2300900)*\]
 
 File reference number (CIV): \[*copy this information from form 2*\]
 
@@ -9610,9 +9969,13 @@ File reference number (CIV): \[*copy this information from form 2*\]
 
 ###### 1C Plaintiff’s address for service
 
-- Write down an address of a place in New Zealand where you can receive all documents about this counterclaim.
+- If a lawyer is not making this response on your behalf, write down an address of a place in New Zealand where you can receive all documents about this counterclaim.\*
 
   Street address:
+
+  |  |
+  | --- |
+  | \*If a lawyer is making this response on your behalf, do not write down an address for service here as documents will be served at the address written in 1F below. |
 
 ###### 1D Plaintiff’s postal address
 
@@ -9690,21 +10053,21 @@ Copy the information from [form 2CC](#DLM2300901) (notice of counterclaim, secti
 
 **Option 1**
 
-- **You agree with the defendant's counterclaim in full and will give them the payment or compensation they have asked for.**
+- **You admit the facts stated in the defendant’s form 2CC, and agree with the counterclaim in full and will give them the payment or compensation they have asked for.**
 
-  If you choose option 1, write down the details of the payment or compensation you will give the defendant. Then go to Section 5: Your signature.
+  If you choose option 1, write down the details of the payment or compensation you will give the defendant. Then go to section 5: Your signature.
 
-  I agree with the defendant's counterclaim in full and will give them the payment or compensation they have asked for.
+  I admit the facts stated in the defendant's [form 2CC](#DLM2300901), and agree with the defendant’s counterclaim in full and will give them the payment or compensation they have asked for.
 
   I will give the defendant \[*specify*\].
 
 **Option 2**
 
-- **You agree with the defendant's counterclaim in full, but want to give them a different payment or compensation.**
+- **You admit the facts stated in the defendant's form 2CC, and agree with the defendant's counterclaim in full, but want to give them a different payment or compensation.**
 
-  If you choose option 2, write down the details of the payment or compensation you want to give the defendant. Explain why you are offering a different payment or compensation. Then go to section 5: Your signature.
+  If you choose option 2, write down the details of the payment or compensation you want to give the defendant. Explain why you are offering a different payment or compensation. Then go to section 5: your signature.
 
-  I agree with the defendant's counterclaim in full, but I want to give them the following payment or compensation.
+  I admit the facts stated in the defendant's [form 2CC](#DLM2300901), and agree with the defendant's counterclaim in full, but I want to give them the following payment or compensation.
 
   I will give the defendant \[*specify*\] because \[*specify reasons*\].
 
@@ -9794,7 +10157,7 @@ Date:
 | --- |
 | \*This only applies if you are signing on behalf of a registered company, a trust, a society, an incorporation, or an estate. |
 
-**Note**: keep a copy of this form, and any other forms you receive, for your own records.
+**Note**: Keep a copy of this form, and any other forms you receive, for your own records.
 
 ###### Notes
 
@@ -9813,6 +10176,12 @@ By going through the counterclaim process, you might be able to settle the count
 If you go through the counterclaim process and don’t settle the counterclaim, the court will then have an accurate record of all the facts of the counterclaim from both the plaintiff and the defendant.
 
 It is important that you keep your own copies of all the forms you send or receive.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 3CC: replaced, on 14 June 2012, by [rule 24(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/85-district-courts-general-amendment-rules-2012.md) of the District Courts (General) Amendment Rules 2012 (SR 2012/85).
+
+</details>
 
 <a id="DLM2300904"></a>
 
@@ -9883,7 +10252,7 @@ You must also keep a copy to file at court later in the claim process.
 
 For more information about the claim process, *see* the notes at the end of this form.
 
-Note that you do not need to fill in form 1 at this stage.
+Note that you do not need to fill in [form 1](#DLM2300899) at this stage.
 
 [Form 2](#DLM2300900)—Notice of claim, filled in by the plaintiff
 
@@ -9925,7 +10294,7 @@ For information about where you can find someone authorised to administer oaths,
 
 When you have completed your information capsule (this form), you must serve it on the defendant. To do this, take or send the completed form to the defendant’s address for service.
 
-You must serve your information capsule no more than 30 working days after you receive form 3 (response by defendant). If you do not do this within 30 working days, your claim will end. If this happens, you can start your claim again by filing form 2 and paying another filing fee.
+You must serve your information capsule no more than 20 working days after you receive [form 3](#DLM2300902) (response by defendant). If you do not do this within 20 working days, your claim will end. If this happens, you can start your claim again by filing [form 2](#DLM2300900) and paying another filing fee.
 
 Make sure you have removed the notes pages. These pages are for your information before you serve the form on the defendant.
 
@@ -9933,9 +10302,15 @@ Do not file this form at a court now—that happens later in the claim process. 
 
 ###### What if the defendant sends you their response late?
 
-When you serve this form, the defendant has 30 working days to respond by sending you form 5 (defendant’s information capsule) (the next form in the process). If the defendant is late sending you their response, you can apply for the court to judge the claim in your favour by filling in [form 6A](#DLM2300910) (application for judgment).
+When you serve this form, the defendant has 20 working days to respond by sending you [form 5](#DLM2300906) (defendant’s information capsule) (the next form in the process). If the defendant is late sending you their response, you can apply for the court to judge the claim in your favour by filling in [form 6A](#DLM2300910) (application for judgment).
 
 You can get a copy of form 6A from www.justice.govt.nz/civil, your local court, or your lawyer.
+
+<a id="DLM4448505"></a>
+
+###### What if the defendant requests essential documents?
+
+The defendant can request a copy of any of the essential documents listed in this information capsule. You are required to give the defendant a copy of any essential document requested as soon as practicable at your own expense. If you fail to give the defendant a copy of any requested document, the defendant can apply to the court for an order enforcing the request.
 
 ###### Notes for defendant
 
@@ -9977,23 +10352,29 @@ You are the defendant.
 
 If you disagree with the plaintiff’s claim after you receive this information capsule, you must complete your own information capsule, putting your side of the case in writing.
 
-You must respond within 30 working days. To respond to the plaintiff, fill in [form 5](#DLM2300906) (defendant’s information capsule). You can get a copy of form 5 from www.justice.govt.nz/civil, your local court, or your lawyer.
+You must respond within 20 working days. To respond to the plaintiff, fill in [form 5](#DLM2300906) (defendant’s information capsule). You can get a copy of form 5 from www.justice.govt.nz/civil, your local court, or your lawyer.
 
 ###### What happens if you do not respond to the plaintiff
 
-If you do not respond to this plaintiff’s information capsule within 30 working days, the court may decide you have to pay or give the plaintiff what they are claiming (this is called judgment).
+If you do not respond to this plaintiff’s information capsule within 20 working days, the court may decide you have to pay or give the plaintiff what they are claiming (this is called judgment).
 
 ###### What if the plaintiff has sent you this form late?
 
-If the plaintiff has served this information capsule on you more than 30 working days after you served [form 3](#DLM2300902) (response by defendant), the plaintiff’s claim will end. You do not need to fill in [form 5](#DLM2300906).
+If the plaintiff has served this information capsule on you more than 20 working days after you served [form 3](#DLM2300902) (response by defendant), the plaintiff’s claim will end. You do not need to fill in [form 5](#DLM2300906).
 
 Keep a copy of this form, and any other forms you receive, for your own records.
+
+<a id="DLM4448506"></a>
+
+###### What if the plaintiff does not give you essential documents you have requested?
+
+You can request a copy of any of the essential documents listed in this information capsule. The plaintiff is required to give you a copy of any essential document requested as soon as practicable at the plaintiff's own expense. If the plaintiff fails to give you any requested documents, you can apply to the court for an order enforcing the request.
 
 ###### Other forms in claim process
 
 For more information about the claim process, *see* the notes at the end of this form.
 
-Note that you do not need to fill in form 1 at this stage.
+Note that you do not need to fill in [form 1](#DLM2300899) at this stage.
 
 [Form 2](#DLM2300900)—Notice of claim, filled in by the plaintiff
 
@@ -10179,7 +10560,7 @@ You are providing this plaintiff’s information capsule in response to [form 3]
   | --- |
   | \*Select the paragraph that applies. |
 
-###### Section 5: Your signature
+###### Section 5: Verifying declaration and signature
 
 ###### 5A Sign the form below and get someone who is authorised to administer oaths to sign the form at the same time as you.
 
@@ -10224,6 +10605,12 @@ By going through the claim process, you might be able to settle the claim withou
 If you go through the claim process and do not settle the claim, the court will then have an accurate record of all the facts of the claim from both the plaintiff and the defendant.
 
 It is important that you keep your own copies of all the forms you send or receive.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 4: amended, on 14 June 2012, by [rule 24(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/85-district-courts-general-amendment-rules-2012.md) of the District Courts (General) Amendment Rules 2012 (SR 2012/85).
+
+</details>
 
 <a id="DLM2300905"></a>
 
@@ -10334,7 +10721,7 @@ For information about where you can find someone authorised to administer oaths,
 
 When you have completed your information capsule (this form), you must serve it on the plaintiff. To do this, take or send the completed form to the plaintiff’s address for service.
 
-You must serve your information capsule no more than 30 working days after you receive [form 3CC](#DLM2300903) (response by plaintiff (for counterclaim)). If you do not do this within 30 working days, your counterclaim will end. You can start a new claim by filling in [form 2](#DLM2300900) (notice of claim) and paying another filing fee.
+You must serve your information capsule no more than 20 working days after you receive [form 3CC](#DLM2300903) (response by plaintiff (for counterclaim)). If you do not do this within 20 working days, your counterclaim will end. You can start a new claim by filling in [form 2](#DLM2300900) (notice of claim) and paying another filing fee.
 
 Make sure you have removed the notes pages. These pages are for your information.
 
@@ -10342,9 +10729,15 @@ Do not file this form at a court now—that happens later in the counterclaim pr
 
 ###### What if the plaintiff sends you their response late?
 
-When you serve this form, the plaintiff has 30 working days to respond by sending you [form 5CC](#DLM2300907) (plaintiff’s information capsule (for counterclaim)) (the next form in the process). If the plaintiff is late sending you their response, you can apply for the court to judge the counterclaim in your favour by filling in [form 6CCA](#DLM2300911) (application for judgment (for counterclaim)).
+When you serve this form, the plaintiff has 20 working days to respond by sending you [form 5CC](#DLM2300907) (plaintiff’s information capsule (for counterclaim)) (the next form in the process). If the plaintiff is late sending you their response, you can apply for the court to judge the counterclaim in your favour by filling in [form 6CCA](#DLM2300911) (application for judgment (for counterclaim)).
 
 You can get a copy of [form 6CCA](#DLM2300911) from www.justice.govt.nz/civil, your local court, or your lawyer.
+
+<a id="DLM4448507"></a>
+
+###### What if the plaintiff requests essential documents?
+
+The plaintiff can request a copy of any of the essential documents listed in this information capsule. You are required to give the plaintiff a copy of any essential document requested as soon as practicable at your own expense. If you fail to give the plaintiff a copy of any requested document, the plaintiff can apply to the court for an order enforcing the request.
 
 ###### Notes for plaintiff
 
@@ -10388,17 +10781,23 @@ You are the plaintiff.
 
 If you disagree with the defendant’s counterclaim after you receive this information capsule, you must complete your own information capsule, putting your side of the case in writing.
 
-You must respond within 30 working days. To respond to the defendant, fill in [form 5CC](#DLM2300907) (plaintiff’s information capsule (for counterclaim)). You can get a copy of form 5CC from www.justice.govt.nz/civil, your local court, or your lawyer.
+You must respond within 20 working days. To respond to the defendant, fill in [form 5CC](#DLM2300907) (plaintiff’s information capsule (for counterclaim)). You can get a copy of form 5CC from www.justice.govt.nz/civil, your local court, or your lawyer.
 
 ###### What happens if you do not respond to the defendant
 
-If you do not respond to the defendant’s information capsule (for counterclaim) within 30 working days, the court may decide you have to pay or give the defendant what they are claiming (this is called judgment).
+If you do not respond to the defendant’s information capsule (for counterclaim) within 20 working days, the court may decide you have to pay or give the defendant what they are claiming (this is called judgment).
 
 ###### What if the defendant has sent you this form late?
 
-If the defendant has served this information capsule on you more than 30 working days after you served form 3CC (response by plaintiff (for counterclaim)) on them, the defendant’s counterclaim will end. You do not need to fill in form 5CC.
+If the defendant has served this information capsule on you more than 20 working days after you served form 3CC (response by plaintiff (for counterclaim)) on them, the defendant’s counterclaim will end. You do not need to fill in form 5CC.
 
 Keep a copy of this form, and any other forms you receive, for your own records.
+
+<a id="DLM4448508"></a>
+
+###### What if the defendant does not give you essential documents you have requested?
+
+You can request a copy of any of the essential documents listed in this information capsule. The defendant is required to give you a copy of any essential document requested as soon as practicable at the defendant's own expense. If the defendant fails to give you any requested documents, you can apply to the court for an order enforcing the request.
 
 ###### Other forms in counterclaim process
 
@@ -10638,6 +11037,12 @@ If you go through the counterclaim process and don’t settle the counterclaim, 
 
 It is important that you keep your own copies of all the forms you send or receive.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 4CC: amended, on 14 June 2012, by [rule 24(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/85-district-courts-general-amendment-rules-2012.md) of the District Courts (General) Amendment Rules 2012 (SR 2012/85).
+
+</details>
+
 <a id="DLM2300906"></a>
 
 ### 5 Defendant’s information capsule
@@ -10745,9 +11150,9 @@ For information about where you can find someone authorised to administer oaths 
 
 ###### What to do when you have completed this form
 
-When you have completed your information capsule (this form), you must serve it on the plaintiff. To do this, take or send the completed form to the plaintiff’s address for service. You must serve your the form no more than 30 working days after you receive [form 4](#DLM2300904) (plaintiff's information capsule) from the plaintiff.
+When you have completed your information capsule (this form), you must serve it on the plaintiff. To do this, take or send the completed form to the plaintiff’s address for service. You must serve your the form no more than 20 working days after you receive [form 4](#DLM2300904) (plaintiff's information capsule) from the plaintiff.
 
-If you do not serve this form within 30 working days, the court may decide you have to pay or give the plaintiff what they claimed in [form 2](#DLM2300900) (notice of claim) (this is called judgment).
+If you do not serve this form within 20 working days, the court may decide you have to pay or give the plaintiff what they claimed in [form 2](#DLM2300900) (notice of claim) (this is called judgment).
 
 Make sure you have removed the notes pages. These pages are for your information before you serve the form on the plaintiff.
 
@@ -10756,6 +11161,12 @@ Do not file this form at a court. Make sure you keep copies of all forms in the 
 ###### What if the plaintiff sends you their response late?
 
 When you serve this form, the plaintiff has 90 working days to respond by sending you [form 6](#DLM2300908) (notice of pursuit of claim) (the next form in the process). If the plaintiff is late sending you their response, their claim will end.
+
+<a id="DLM4448509"></a>
+
+###### What if the plaintiff requests essential documents?
+
+The plaintiff can request a copy of any of the essential documents listed in this information capsule. You are required to give the plaintiff a copy of any essential document requested as soon as practicable at your own expense. If you fail to give the plaintiff a copy of any requested document, the plaintiff can apply to the court for an order enforcing the request.
 
 ###### Notes for plaintiff
 
@@ -10814,6 +11225,12 @@ If you do not respond to this defendant’s information capsule by either filing
 Keep a copy of this form, and any other forms you receive, for your own records.
 
 You must also keep a copy to file at court later in the claim process.
+
+<a id="DLM4448510"></a>
+
+###### What if the defendant does not give you essential documents you have requested?
+
+You can request a copy of any of the essential documents listed in this information capsule. The defendant is required to give you a copy of any essential document requested as soon as practicable at the defendant's own expense. If the defendant fails to give you any requested documents, you can apply to the court for an order enforcing the request.
 
 ###### Other forms in claim process
 
@@ -11029,7 +11446,7 @@ You are providing this defendant’s information capsule in response to [form 4]
 
   I have included \[*write the number of extra sheets*\] extra sheets of paper for section 5A.
 
-###### Section 6: Your signature
+###### Section 6: Verifying declaration and signature
 
 ###### 6A Sign the form below and get someone who is authorised to administer oaths to sign the form at the same time as you.
 
@@ -11075,11 +11492,17 @@ If you go through the claim process and don’t settle the claim, the court will
 
 It is important that you keep your own copies of all the forms you send or receive.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 5: amended, on 14 June 2012, by [rule 24(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/85-district-courts-general-amendment-rules-2012.md) of the District Courts (General) Amendment Rules 2012 (SR 2012/85).
+
+</details>
+
 <a id="DLM2300907"></a>
 
 ### 5CC Plaintiff's information capsule (for counterclaim)
 
-rr [2.15](#DLM2300262), [2.27](#DLM2300279), [2.28](#DLM2300280)
+[rr 2.15](#DLM2300262), [2.27](#DLM2300279), [2.28](#DLM2300280)
 
 ###### Notes for plaintiff
 
@@ -11182,9 +11605,9 @@ For information about where you can find someone authorised to administer oaths,
 
 ###### What to do when you have completed this form
 
-When you have completed your information capsule (this form), you must serve it on the defendant. To do this, take or send the completed form to the defendant’s address for service. You must serve the form no more than 30 working days after you receive [form 4CC](#DLM2300905) (defendant’s information capsule (for counterclaim)) from the defendant.
+When you have completed your information capsule (this form), you must serve it on the defendant. To do this, take or send the completed form to the defendant’s address for service. You must serve the form no more than 20 working days after you receive [form 4CC](#DLM2300905) (defendant’s information capsule (for counterclaim)) from the defendant.
 
-If you do not serve this form within 30 working days, the court may decide you have to pay or give the defendant what they claimed in [form 2CC](#DLM2300901) (notice of counterclaim) (this is called judgment).
+If you do not serve this form within 20 working days, the court may decide you have to pay or give the defendant what they claimed in [form 2CC](#DLM2300901) (notice of counterclaim) (this is called judgment).
 
 Make sure you have removed the notes pages. These pages are for your information before you serve the form on the defendant.
 
@@ -11193,6 +11616,12 @@ Do not file this form at a court. Make sure you keep copies of all forms in the 
 ###### What if the defendant sends you their response late
 
 When you serve this form, the defendant has 90 working days to respond by sending you [form 6CC](#DLM2300909) (notice of pursuit of counterclaim) (the next form in the process). If the defendant is late sending you their response, their counterclaim will end.
+
+<a id="DLM4448511"></a>
+
+###### What if the defendant requests essential documents?
+
+The defendant can request a copy of any of the essential documents listed in this information capsule. You are required to give the defendant a copy of any essential document requested as soon as practicable at your own expense. If you fail to give the defendant a copy of any requested document, the defendant can apply to the court for an order enforcing the request.
 
 ###### Notes for defendant
 
@@ -11253,6 +11682,12 @@ If you do not respond to this plaintiff’s information capsule (for counterclai
 Keep a copy of this form, and any other forms you receive, for your own records.
 
 You must also keep a copy to file at court later in the counterclaim process.
+
+<a id="DLM4448512"></a>
+
+###### What if the plaintiff does not give you essential documents you have requested?
+
+You can request a copy of any of the essential documents listed in this information capsule. The plaintiff is required to give you a copy of any essential document requested as soon as practicable at the plaintiff's own expense. If the plaintiff fails to give you any requested documents, you can apply to the court for an order enforcing the request.
 
 ###### Other forms in counterclaim process
 
@@ -11514,6 +11949,12 @@ If you go through the counterclaim process and don’t settle the counterclaim, 
 
 It is important that you keep your own copies of all the forms you send or receive.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 5CC: amended, on 14 June 2012, by [rule 24(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/85-district-courts-general-amendment-rules-2012.md) of the District Courts (General) Amendment Rules 2012 (SR 2012/85).
+
+</details>
+
 <a id="DLM2300908"></a>
 
 ### 6 Notice of pursuit of claim
@@ -11564,7 +12005,7 @@ For more information about who can sign this form, *see* under Further informati
 - (4) Serve the form at each defendant’s address for service.
 - (5) Complete and swear the affidavit in section 3 of your copy of the form.
 - (6) File the form (including the completed affidavit) at the same District Court where you filed [form 2](#DLM2300900), and pay the fee.
-- (7) File copies of [forms 3](#DLM2300902), [4](#DLM2300904), and [5](#DLM2300906) at the same time as you file [form 6](#DLM2300908).
+- (7) File copies of [forms 3](#DLM2300902), [4](#DLM2300904), and [5](#DLM2300906) at the same time as you file form 6.
 
 *See* under Further information for plaintiff for how to serve forms, swear an affidavit, and file forms.
 
@@ -11622,7 +12063,7 @@ For information about where you can find one of these people, go to:
 
 www.justice.govt.nz/civil.
 
-You can swear an affidavit on the Bible, or another religious book such as the Koran, or you can affirm an affidavit by solemn declaration.
+You can swear an affidavit on the Bible, or you can affirm an affidavit by solemn declaration.
 
 It is a criminal offence to knowingly swear or affirm a false affidavit.
 
@@ -11738,9 +12179,13 @@ I am listing \[*write the number of plaintiffs*\] plaintiffs.
 
 ###### 1C Plaintiff’s address for service
 
-- Write down an address of a place in New Zealand where you can receive all documents about this claim.
+- If a lawyer is not pursuing this claim on your behalf, write down an address of a place in New Zealand where you can receive all documents about this claim.\*
 
   Street address:
+
+  |  |
+  | --- |
+  | \*If a lawyer is pursuing this claim on your behalf, do not write down an address for service here as documents will be served at the address written or referred to in 1F below. |
 
 ###### 1D Plaintiff’s postal address
 
@@ -11881,7 +12326,7 @@ Date:
   - (•) [form 2](#DLM2300900) (notice of claim) was filed at \[*name of District Court*\] District Court on \[*date you filed form 2*\]:
   - (•) [form 2](#DLM2300900) (notice of claim) was served on the defendant on \[*date you served form 2*\]:
   - (•) [form 5](#DLM2300906) (defendant’s information capsule) was served on the plaintiff on \[*date the defendant served form 5*\]:
-  - (•) [form 6](#DLM2300908) (notice of pursuit of claim) (this form) was served on the defendant on \[*date you served this form*\].
+  - (•) form 6 (notice of pursuit of claim) (this form) was served on the defendant on \[*date you served this form*\].
 
   |  |
   | --- |
@@ -11922,6 +12367,12 @@ If you go through the claim process and don’t settle the claim, the court will
 It is important that you keep your own copies of all the forms you send or receive.
 
 If you are the defendant, you do not need to file any forms at court.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 6: amended, on 14 June 2012, by [rule 24(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/85-district-courts-general-amendment-rules-2012.md) of the District Courts (General) Amendment Rules 2012 (SR 2012/85).
+
+</details>
 
 <a id="DLM2300909"></a>
 
@@ -12033,7 +12484,7 @@ For information about where you can find one of these people, go to:
 
 www.justice.govt.nz/civil.
 
-You can swear an affidavit on the Bible, or another religious book such as the Koran, or you can affirm an affidavit by solemn declaration.
+You can swear an affidavit on the Bible, or you can affirm an affidavit by solemn declaration.
 
 It is a criminal offence to knowingly swear or affirm a false affidavit.
 
@@ -12147,9 +12598,13 @@ Date filed:
 
 ###### 1C Defendant’s address for service
 
-- Write down an address of a place in New Zealand where you can receive all documents about this counterclaim.
+- If a lawyer is not pursuing this counterclaim on your behalf, write down an address of a place in New Zealand where you can receive all documents about this claim.\*
 
   Street address:
+
+  |  |
+  | --- |
+  | \*If a lawyer is pursuing this counterclaim on your behalf, do not write down an address for service here as documents will be served at the address written or referred to in 1F below. |
 
 ###### 1D Defendant’s postal address
 
@@ -12326,13 +12781,19 @@ It is important that you keep your own copies of all the forms you send or recei
 
 If you are the plaintiff, you do not need to file any forms at court.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 6CC: amended, on 14 June 2012, by [rule 24(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/85-district-courts-general-amendment-rules-2012.md) of the District Courts (General) Amendment Rules 2012 (SR 2012/85).
+
+</details>
+
 <a id="DLM2300910"></a>
 
 ### 6A Application for judgment
 
-[r 2.39.2](#DLM2300302)
+[rr 2.39](#DLM2300302), [2.39A](#DLM4527853)
 
-###### Notes for plaintiff
+###### Notes for plaintiff (and defendant applying for costs where claim discontinued)
 
 ###### Definitions of words used in this form
 
@@ -12340,17 +12801,17 @@ If you are the plaintiff, you do not need to file any forms at court.
 
 **defendant**: the person who a claim is against
 
-**disbursements** an expense paid by the plaintiff, including filing fees, fees for serving forms, and photocopying fees
+**disbursements**: an expense paid by the plaintiff, including filing fees, fees for serving forms, and photocopying fees
 
 **file**: to take or send documents about a claim to the court Registrar
 
-**judgment** when the court makes a judgment in favour of the plaintiff because the defendant does not return their documents or information in time
+**judgment**: when the court makes a judgment in favour of the plaintiff because the defendant does not return their documents or information in time
 
 **plaintiff**: the person making a claim against someone else
 
 **serve**: to take or send documents about a claim to the plaintiff’s or defendant’s address for service (an address of a place in New Zealand where all documents about a claim can be taken or sent to the plaintiff or defendant)
 
-**uncontested claim** a claim started by the plaintiff that the defendant does not respond to in time
+**uncontested claim**: a claim started by the plaintiff that the defendant does not respond to in time
 
 **working day**: any normal weekday from Monday to Friday, unless it is one of the following public holidays: Good Friday, Easter Monday, Anzac Day, Labour Day, Queen’s birthday, or Waitangi Day. As well as these public holidays, the days from Christmas Day (25 December) to 15 January do not count as working days.
 
@@ -12360,31 +12821,37 @@ If you need help filling in this form, please talk to your lawyer, local Citizen
 
 ###### What this form is for
 
-Use this form if you want the court to judge your claim in your favour because the defendant has not returned their documents or information in time (this is called applying for judgment).
+Use this form to apply for judgment if—
+
+- you want the court to judge your claim in your favour because the defendant has not served [form 3](#DLM2300902) in time:
+
+**or**
+
+- you want the court to judge your claim in your favour because the defendant has not served [form 5](#DLM2300906) in time:
+
+**or**
+
+- you want the court to judge your claim in your favour because the defendant's [form 3](#DLM2300902) contains an admission of the facts stated in your [form 2](#DLM2300900):
+
+**or**
+
+- you want the court to judge your claim in your favour because the defendant's [form 3](#DLM2300902) does not disclose any defence to your claim in your [form 2](#DLM2300900):
+
+**or**
+
+- you are a defendant applying for judgment for costs because the claim against you was, or is treated as having been, discontinued.
 
 For more information about applying for judgment, *see* under Further information for plaintiff.
 
 ###### Who needs to fill in this form
 
-You (or your lawyer) need to fill in this form if you are the plaintiff.
+You (or your lawyer) need to fill in this form if you are the plaintiff (or you are the defendant and are applying for costs).
 
-The person you are making the claim against is the defendant.
-
-Fill in this form if—
-
-- it has been more than 30 working days since you served [form 2](#DLM2300900) (notice of claim on the defendant) and you have not received [form 3](#DLM2300902) (response by defendant) from them:
-
-**or**
-
-- it has been more than 30 working days since you served [form 4](#DLM2300904) (plaintiff’s information capsule) on the defendant and you have not received [form 5](#DLM2300906) (defendant’s information capsule) from them.
-
-**Note**: You must swear or affirm one of the affidavits in section 3.
-
-For more information about who can sign this form, *see* under Further information for plaintiff.
+The person you are making the claim against is the defendant (or plaintiff whose claim has been discontinued).
 
 ###### How to fill in this form
 
-- (1) Remove any notes pages for you, the plaintiff.
+- (1) Remove any notes pages for you, the plaintiff (or the defendant, as the case may be).
 - (2) Fill in **all** 4 sections of the form.
 
 **Note**: You must swear or affirm one of the affidavits in section 3.
@@ -12401,7 +12868,7 @@ Keep a copy of this form, and any other forms you receive, for your own records.
 
 For more information about the claim process, *see* the notes at the end of this form.
 
-Note that you do not need to fill in form 1 at this stage.
+Note that you do not need to fill in [form 1](#DLM2300899) at this stage.
 
 [Form 2](#DLM2300900)—Notice of claim, filled in by the plaintiff
 
@@ -12417,15 +12884,7 @@ Note that you do not need to fill in form 1 at this stage.
 
 ###### Information about applying for judgment
 
-Judgment is a process that deals only with uncontested claims (that is, when a plaintiff starts a claim, but the defendant does not respond in time).
-
-###### If you have not received form 3 from the defendant
-
-To get judgment, you can file this form from the 31st working day after you served [form 2](#DLM2300900) (notice of claim) on the defendant. You must file this application for judgment no more than 90 working days after you served form 2 on the defendant.
-
-###### If you have not received form 5 from the defendant
-
-To get judgment, you can file this form from the 31st working day after you served [form 4](#DLM2300904) (plaintiff’s information capsule) on the defendant. You must file this application for judgment no more than 90 working days after you served form 4 on the defendant.
+Judgment is a process that deals only with uncontested claims (for example, when a plaintiff starts a claim, but the defendant does not respond in time).
 
 ###### Who can sign this form
 
@@ -12435,7 +12894,7 @@ You can sign this form if—
 
 **or**
 
-- you are authorised to sign on behalf of the plaintiff—for example, if a registered company, a Māori incorporation, a partnership, a trust, an estate, an incorporated society, or an unincorporated body is making the claim.
+- you are authorised to sign on behalf of the plaintiff (or the defendant, as the case may)—for example, if a registered company, a Māori incorporation, a partnership, a trust, an estate, an incorporated society, or an unincorporated body is making the claim.
 
 Or, you can authorise your lawyer to sign this form on your behalf.
 
@@ -12447,7 +12906,7 @@ For information about where you can find one of these people, go to:
 
 www.justice.govt.nz/civil.
 
-You can swear an affidavit on the Bible, or another religious book such as the Koran, or you can affirm an affidavit by solemn declaration.
+You can swear an affidavit on the Bible, or you can affirm an affidavit by solemn declaration.
 
 It is a criminal offence to knowingly swear or affirm a false affidavit.
 
@@ -12455,20 +12914,40 @@ If you do not swear or affirm your affidavit and complete and file this form, th
 
 ###### What to do when you have completed the form
 
-- (1) File the form at the same District Court where you filed [form 2](#DLM2300900) and pay the required fee.
-- (2) File copies of forms 3 and [4](#DLM2300904) (if you have sent/received them) at the same time as you file this form.
+- (1) File the form at the same District Court where [form 2](#DLM2300900) was filed and pay the required fee.
+- (2) File copies of [forms 3](#DLM2300902), [4](#DLM2300904), and [5](#DLM2300906) (if you have sent/received them) at the same time as you file this form.
 
 ###### How to file a form at court
 
-To file this form, send or take the original form (including the sworn affidavit) to the Registrar at the same District Court where you filed [form 2](#DLM2300900) (notice of claim) and pay the required fee.
+To file this form, send or take the original form (including the sworn affidavit) to the Registrar at the same District Court where [form 2](#DLM2300900) (notice of claim) was filed and pay the required fee.
 
-You must also file a copy of [forms 3](#DLM2300902) and [4](#DLM2300904) (if you have sent/received them) with this form.
+You must file a copy of [forms 3](#DLM2300902), [4](#DLM2300904), and [5](#DLM2300906) (if you have sent/received them) with this form.
 
 For up-to-date information about the fee for filing an application for judgment, go to: www.justice.govt.nz/civil.
 
-###### What happens if you do not file this form within 90 working days
+###### What happens if you do not file this form within applicable period
 
-You must file this application no more than 90 working days after you served [form 2](#DLM2300900) (notice of claim) or [form 4](#DLM2300904) (plaintiff’s information capsule) on the defendant. If you do not file this form within 90 working days, your claim will end. If this happens, you can start your claim again by filing form 2 and paying another filing fee.
+You must file this application within the applicable period under [rule 2.39A](#DLM4527853). The applicable period is—
+
+- the period starting on the 21st working day and ending with the close of the 90th working day after [form 2](#DLM2300900) (notice of claim) was served on the defendant (if you are applying for judgment because the defendant has not served [form 3](#DLM2300902) on you):
+
+**or**
+
+- the period starting on the 21st working day and ending with the close of the 90th working day after [form 4](#DLM2300904) (plaintiff's information capsule) was served on the defendant (if you are applying for judgment because the defendant has not served [form 5](#DLM2300906) on you):
+
+**or**
+
+- the period starting on the first working day after the defendant served [form 3](#DLM2300902) (defendant's response) on you and ending with the close of the 90th working day after you served your [form 2](#DLM2300900) on the defendant (if you are applying for judgment because the defendant's response contains an admission of the facts stated in your form 2):
+
+**or**
+
+- the period starting on the first working day after the defendant served [form 3](#DLM2300902) (defendant's response) on you and ending with the close of the 90th working day after you served your [form 2](#DLM2300900) on the defendant (if you are applying for judgment because the defendant's response does not disclose any defence to your claim in your form 2):
+
+**or**
+
+- the period starting on the 21st working day and ending with the close of the 90th working day after you served [form 3](#DLM2300902) (defendant's response) or (as the case may be) [form 5](#DLM2300906) (defendant's information capsule) on the plaintiff (if you are applying for judgment for costs because the plaintiff's claim against you has been, or is treated as having been, discontinued).
+
+If you do not file this form within the applicable period, your claim will end. If this happens, you can start your claim again by filing [form 2](#DLM2300900) and paying another filing fee.
 
 |  |
 | --- |
@@ -12477,19 +12956,19 @@ You must file this application no more than 90 working days after you served [fo
 
 Filed at: \[*copy this information from form 2*\]
 
-File reference number (CIV): \[*copy this information from form 2*\]
+File reference number (CIV): \[*copy this information from [form 2](#DLM2300900)*\]
 
 Date filed:
 
-###### Section 1: Plaintiff’s costs and disbursements
+###### Section 1: Plaintiff’s (or defendant's) costs and disbursements
 
 ###### 1A Memorandum of costs and disbursements
 
 - List the lawyer’s fees and other expenses (disbursements) you have paid during the claim process in the spaces below. Then add them together and fill in the total amount.
 
-  Attach invoices for the amounts you are listing (for example, attach invoices from your lawyer, your interpreter, the court, or a printing shop).
+  Attach invoices for the amounts you are claiming (for example, attach invoices from your interpreter, a printing shop, or your document server).
 
-  I (the plaintiff) am now applying for judgment. I am claiming the following costs and disbursements.
+  I (the plaintiff/defendant\*) am now applying for judgment. I am claiming the following costs and disbursements.
 
   Costs (lawyer’s fees only): $\[*amount (to be completed by your lawyer)*\]
 
@@ -12497,23 +12976,25 @@ Date filed:
 
   Total costs and disbursements: $\[*add the 2 amounts given above*\]
 
+  |  |
+  | --- |
+  | \*Select one. |
+
 ###### 1B Reasons for fees and expenses
 
 - Where appropriate, give reasons for the fees and expenses you have listed in 1A above. For example, you may have a contract that says you are entitled to full lawyer and client costs, or you may have paid an interpreter to help you with the forms.
 
   \[*specify reasons*\]
 
-**To be completed by the court**
+###### To be completed by the court
 
-\*Costs and disbursements approved as in the memorandum.
+- \*Costs and disbursements approved as in the memorandum.
+- *or*
+- \*Costs and disbursements as fixed.
 
-**or**
-
-\*Costs and disbursements as fixed.
-
-|  |
-| --- |
-| \*Select the paragraph that applies. |
+  |  |
+  | --- |
+  | \*Select the paragraph that applies. |
 
 Date:
 
@@ -12529,29 +13010,25 @@ Signature:
 
 ###### 2A Sign the form below. Then print or type your name and address underneath your signature, or use an address stamp.
 
-Signature of plaintiff:
+Signature of plaintiff/defendant\*:
 
 Full name and address:
 
-\*Position or office held:
-
-Date:
-
 |  |
 | --- |
-| \*This only applies if you are signing on behalf of a registered company, a trust, a society, an incorporation, or an estate. |
+| \*Select one. |
 
 ###### Section 3: Affidavit
 
 ###### 3A Swear the appropriate affidavit
 
-- You must select and complete one of the affidavits below (option 1 or option 2), then get a Registrar or Deputy Registrar, Justice of the Peace, lawyer, or Judge to swear or affirm that your affidavit is true and sign below.
+- You must select and complete one of the affidavits below, then get a Registrar or Deputy Registrar, Justice of the Peace, lawyer, or Judge to swear or affirm that your affidavit is true and sign below.
 
-  \[*Select the affidavit that applies*\].
+  \[*Select the affidavit that applies*.\]
 
 **Option 1—You have not received form 3 from the defendant**
 
-- Use this affidavit if it has been more than 30 working days since you served form 2 (notice of claim) on the defendant and you have not received form 3 (response by defendant) from them.
+- Use this affidavit if it has been more than 20 working days since you served [form 2](#DLM2300900) (notice of claim) on the defendant and you have not received [form 3](#DLM2300902) (response by defendant) from them.
 
   I, \[*full name, occupation*\]
 
@@ -12567,19 +13044,19 @@ Date:
   | --- |
   | \*Select one. |
 
+Signature of plaintiff:
+
 Sworn/Affirmed\* at: \[*place*\]
 
 Date:
 
 By: \[*plaintiff's name*\]
 
-Before me: \[*Name of person administering oath or affirmation*\]
+Before me: \[*name of person administering oath or affirmation*\]
 
 Designation of person administering oath or affirmation: \[*for example, Deputy Registrar of the District Court at Christchurch*\]
 
-|  |
-| --- |
-| Signature of person administering oath or affirmation: |
+Signature of person administering oath or affirmation:
 
 |  |
 | --- |
@@ -12587,7 +13064,7 @@ Designation of person administering oath or affirmation: \[*for example, Deputy 
 
 **Option 2—You have not received form 5 from the defendant**
 
-- Use this affidavit if it has been more than 30 working days since you served [form 4](#DLM2300904) (plaintiff’s information capsule) on the defendant and you have not received [form 5](#DLM2300906) (defendant’s information capsule) from them.
+- Use this affidavit if it has been more than 20 working days since you served [form 4](#DLM2300904) (plaintiff’s information capsule) on the defendant and you have not received [form 5](#DLM2300906) (defendant’s information capsule) from them.
 
   I, \[*full name, occupation*\]
 
@@ -12602,6 +13079,8 @@ Designation of person administering oath or affirmation: \[*for example, Deputy 
   |  |
   | --- |
   | \*Select one. |
+
+Signature of plaintiff:
 
 Sworn/Affirmed\* at: \[*place*\]
 
@@ -12621,13 +13100,122 @@ Designation of person administering oath or affirmation: \[*for example, Deputy 
 | --- |
 | \*Select one. |
 
+**Option 3—The defendant has admitted the facts stated in your notice of claim**
+
+- Use this affidavit if you have received [form 3](#DLM2300902) (defendant's response) and it contains an admission of the facts stated in your [form 2](#DLM2300900) (notice of claim).
+
+  I, \[*full name, occupation*\]
+
+  of \[*address*\]
+
+  swear an oath/solemnly and sincerely affirm\* that, after inquiry, to the best of my knowledge and belief—
+
+  - (•) [form 3](#DLM2300902) (response by defendant) was served on me (the plaintiff) on \[*date form 3 was served*\]:
+  - (•) the defendant, in [form 3](#DLM2300902), has admitted the facts stated in my [form 2](#DLM2300900) (notice of claim) and agreed to my claim in full.
+
+Signature of plaintiff:
+
+Sworn/Affirmed\* at: \[*place*\]
+
+Date:
+
+By: \[*plaintiff's name*\]
+
+Before me: \[*name of person administering oath or affirmation*\]
+
+Designation of person administering oath or affirmation: \[*for example, Deputy Registrar of the District Court at Christchurch*\]
+
+|  |
+| --- |
+| Signature of person administering oath or affirmation: |
+
+|  |
+| --- |
+| \*Select one. |
+
+**Option 4—The defendant's response does not disclose any defence**
+
+- Use this affidavit if you have received [form 3](#DLM2300902) (defendant's response) and it does not disclose any defence to your claim.
+
+  I, \[*full name, occupation*\]
+
+  of \[*address*\]
+
+  swear an oath/solemnly and sincerely affirm\* that, after inquiry, to the best of my knowledge and belief—
+
+  - (•) [form 3](#DLM2300902) (response by defendant) was served on me (the plaintiff) on \[*date form 3 was served*\]:
+  - (•) the defendant's [form 3](#DLM2300902) discloses no defence to the claim in my [form 2](#DLM2300900).
+
+Signature of plaintiff:
+
+Sworn/Affirmed\* at: \[*place*\]
+
+Date:
+
+By: \[*plaintiff's name*\]
+
+Before me: \[*name of person administering oath or affirmation*\]
+
+Designation of person administering oath or affirmation: \[*for example, Deputy Registrar of the District Court at Christchurch*\]
+
+|  |
+| --- |
+| Signature of person administering oath or affirmation: |
+
+|  |
+| --- |
+| \*Select one. |
+
+**Option 5—The plaintiff's claim has been, or is treated as having been, discontinued and you are applying for judgment for costs**
+
+- Use this affidavit if the plaintiff's claim against you has been, or is treated as having been, discontinued.
+
+  I, \[*full name, occupation*\]
+
+  of \[*address*\]
+
+  swear an oath/solemnly and sincerely affirm\* that, after inquiry, to the best of my knowledge and belief—
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+  - (•) [form 3](#DLM2300902) (response by defendant) was served on the plaintiff on \[*date form 3 was served*\]:
+  - (•) [form 4](#DLM2300904) (plaintiff's information capsule) was **not** served on me (the defendant) by \[*date*\]\*:
+  - (•) [form 5](#DLM2300906) (defendant's information capsule) was served on the plaintiff on \[*date form 5 was served*\]\*:
+  - (•) [form 6](#DLM2300908) (notice of pursuit of claim) was **not** filed by \[*date*\]\*.
+
+  |  |
+  | --- |
+  | \*Select only if applicable. |
+
+Signature of defendant:
+
+Sworn/Affirmed\* at: \[*place*\]
+
+Date:
+
+By: \[*defendant's name*\]
+
+Before me: \[*name of person administering oath or affirmation*\]
+
+Designation of person administering oath or affirmation: \[*for example, Deputy Registrar of the District Court at Christchurch*\]
+
+|  |
+| --- |
+| Signature of person administering oath or affirmation: |
+
+|  |
+| --- |
+| \*Select one. |
+
 ###### Section 4: Judgment
 
 Fill in the information in the judgment below. If the court agrees with the amounts you are claiming, the court Registrar or Deputy Registrar will sign and date the judgment and seal it.
 
 Filed at: \[*copy this information from form 2*\]
 
-File reference number (CIV): \[*copy this information from form 2*\]
+File reference number (CIV): \[*copy this information from [form 2](#DLM2300900)*\]
 
 Plaintiff's name:
 
@@ -12641,17 +13229,29 @@ Defendant's address:
 
 Defendant's occupation:
 
-Because the defendant has not served [form 3](#DLM2300902) (response by defendant)/[form 5](#DLM2300906) (defendant’s information capsule)\* on the plaintiff, the court makes the following judgment.
+Because the defendant has not served [form 3](#DLM2300902) (response by defendant) on the plaintiff/the defendant has not served [form 5](#DLM2300906) (defendant’s information capsule) on the plaintiff/the defendant has admitted the facts stated in the plaintiff's notice of claim and agreed to the plaintiff's claim in full/the defendant's response does not disclose any defence to plaintiff's claim/the plaintiff's claim has been, or is treated as having been, discontinued\*, the court makes the following judgment.
+
+|  |
+| --- |
+| \*Select appropriate ground. |
+
+The defendant/plaintiff\* must pay the plaintiff/defendant\*:
+
+$\[*write the amount you are claiming from [form 2](#DLM2300900) (section 4A)*\]
+
+$\[*subtract any amounts paid since claim filed*\]
+
+$\[*write the amount of interest and calculations claimed from [form 2](#DLM2300900) (section 4B)*\]
+
+$\[*copy the total costs and disbursements from section 1A of this form*\].
+
+**Total amount the defendant/plaintiff\* must pay the plaintiff/defendant\***:
+
+$\[*write the amount*\]
 
 |  |
 | --- |
 | \*Select one. |
-
-The defendant must pay the plaintiff: $\[*copy the amount you are claiming from form 2 (sections 4A and 4B) (add the amount of money from 4A to the amount of interest from 4B)*\]
-
-and: $ \[*copy the total costs and disbursements from section 1A of this form*\] for costs.
-
-**Total amount the defendant must pay the plaintiff**: $\[*add the 2 amounts given above*\]
 
 ###### To be completed by the court
 
@@ -12665,13 +13265,19 @@ Signature: (Registrar/Deputy Registrar\*)
 
 Sealed: \[*date*\]
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 6A: replaced, on 14 June 2012, by [rule 24(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/85-district-courts-general-amendment-rules-2012.md) of the District Courts (General) Amendment Rules 2012 (SR 2012/85).
+
+</details>
+
 <a id="DLM2300911"></a>
 
 ### 6CCA Application for judgment (for counterclaim)
 
-[rr 2.27](#DLM2300279), [2.28](#DLM2300280), [2.39.6](#DLM2300302)
+[rr 2.27](#DLM2300279), [2.28](#DLM2300280), [2.39](#DLM2300302), [2.39A](#DLM4527853)
 
-###### Notes for defendant
+###### Notes for defendant (and plaintiff applying for costs where counterclaim discontinued)
 
 ###### Definitions of words used in this form
 
@@ -12701,25 +13307,33 @@ If you need help filling in this form, please talk to your lawyer, local Citizen
 
 ###### What this form is for
 
-Use this form if you want the court to judge your counterclaim in your favour because the plaintiff has not returned their documents or information in time (this is called applying for judgment).
+Use this form to apply for judgment if—
 
-For more information about applying for judgment, *see* under Further information for defendant.
-
-###### Who needs to fill in this form
-
-You (or your lawyer) need to fill in this form if you are the defendant.
-
-The person you are making the counterclaim against is the plaintiff.
-
-###### Fill in this form if—
-
-- it has been more than 30 working days since you served [form 2CC](#DLM2300901) (notice of counterclaim) on the plaintiff and you have not received [form 3CC](#DLM2300903) (response by plaintiff (for counterclaim)) from them:
+- you want the court to judge your counterclaim in your favour because the plaintiff has not served [form 3CC](#DLM2300903) in time:
 
 **or**
 
-- it has been more than 30 working days since you served [form 4CC](#DLM2300905) (defendant’s information capsule (for counterclaim)) on the plaintiff and you have not received [form 5CC](#DLM2300907) (plaintiff’s information capsule (for counterclaim)) from them.
+- you want the court to judge your counterclaim in your favour because the plaintiff has not served [form 5CC](#DLM2300907) in time:
+
+**or**
+
+- you want the court to judge your counterclaim in your favour because the plaintiff's f[orm 3CC](#DLM2300903) contains an admission of the facts stated in your [form 2CC](#DLM2300901):
+
+**or**
+
+- you want the court to judge your counterclaim in your favour because the plaintiff's [form 3CC](#DLM2300903) does not disclose any defence to your counterclaim in your [form 2CC](#DLM2300901):
+
+**or**
+
+- you are a plaintiff applying for judgment for costs because the counterclaim against you was, or is treated as having been, discontinued.
 
 For more information about who can sign this form, *see* under Further information for defendant.
+
+###### Who needs to fill in this form
+
+You (or your lawyer) need to fill in this form if you are the defendant (or you are the plaintiff and are applying for costs).
+
+The person you are making the counterclaim against is the plaintiff (or defendant whose counterclaim has been discontinued).
 
 ###### How to fill in this form
 
@@ -12738,7 +13352,7 @@ Keep a copy of this form, and any other forms you receive, for your own records.
 
 ###### Other forms in counterclaim process
 
-Note that you do not need to fill in form 1 at this stage.
+Note that you do not need to fill in [form 1](#DLM2300899) at this stage.
 
 [Form 2CC](#DLM2300901)—Notice of counterclaim, filled in by the defendant
 
@@ -12756,14 +13370,6 @@ Note that you do not need to fill in form 1 at this stage.
 
 Judgment (for counterclaim) is a process that deals with uncontested counterclaims (that is, when a defendant starts a counterclaim, but the plaintiff does not respond in time).
 
-###### If you have not received form 3CC from the plaintiff
-
-To get judgment, you can file this form from the 31st working day after you served [form 2CC](#DLM2300901) (notice of counterclaim) on the plaintiff. You must file this application for judgment (for counterclaim) no more than 90 working days after you served form 2CC on the plaintiff.
-
-###### If you have not received form 5CC from the plaintiff
-
-To get judgment, you can file [form 6CCA](#DLM2300911) from the 31st working day after you served form 4CC (defendant’s information capsule (for counterclaim)) on the plaintiff. You must file this application for judgment (for counterclaim) no more than 90 working days after you served [form 4CC](#DLM2300905) on the plaintiff.
-
 ###### Who can sign this form
 
 You can sign this form if—
@@ -12772,7 +13378,7 @@ You can sign this form if—
 
 **or**
 
-- you are authorised to sign on behalf of the defendant—for example, if a registered company, a Māori incorporation, a partnership, a trust, an estate, an incorporated society, or an unincorporated body is making the counterclaim.
+- you are authorised to sign on behalf of the defendant (or the plaintiff, as the case may be)—for example, if a registered company, a Māori incorporation, a partnership, a trust, an estate, an incorporated society, or an unincorporated body is making the counterclaim.
 
 Or, you can authorise your lawyer to sign this form on your behalf.
 
@@ -12782,7 +13388,7 @@ You must swear one of the affidavits in section 3 of this form. An affidavit is 
 
 For information about where you can find one of these people, go to: www.justice.govt.nz/civil.
 
-You can swear an affidavit on the Bible, or another religious book such as the Koran, or you can affirm an affidavit by solemn declaration.
+You can swear an affidavit on the Bible, or you can affirm an affidavit by solemn declaration.
 
 It is a criminal offence to knowingly swear or affirm a false affidavit.
 
@@ -12790,41 +13396,61 @@ If you do not swear or affirm your affidavit and complete and file this form, th
 
 ###### What to do when you have completed the form
 
-- (1) File the form at the same District Court where the plaintiff filed [form 2](#DLM2300900), and pay the required fee.
-- (2) File copies of [forms 3CC](#DLM2300903) and [4CC](#DLM2300905) (if you have sent or received them) at the same time as you file this form.
+- (1) File the form at the same District Court where [form 2](#DLM2300900) was filed and pay the required fee.
+- (2) File copies of [forms 3CC](#DLM2300903), [4CC](#DLM2300905), and [5CC](#DLM2300907) (if you have sent or received them) at the same time as you file this form.
 
 ###### How to file a form at court
 
-To file this form, send or take the original form (including the sworn affidavit) to the Registrar at the same District Court where the plaintiff filed [form 2](#DLM2300900) (notice of claim) and pay the required fee.
+To file this form, send or take the original form (including the sworn affidavit) to the Registrar at the same District Court where [form 2](#DLM2300900) was filed and pay the required fee.
 
-You must also file copies of [forms 3CC](#DLM2300903) and [4CC](#DLM2300905) (if you have sent or received them) with this form.
+You must also file copies of [forms 3CC](#DLM2300903), [4CC](#DLM2300905), and [5CC](#DLM2300907) (if you have sent/received them) with this form.
 
 For up-to-date information about the fee for filing an application for judgment, go to: www.justice.govt.nz/civil.
 
-###### What happens if you do not file this form within 90 working days?
+###### What happens if you do not file this form within applicable period
 
-You must file this application no more than 90 working days after you served [form 2CC](#DLM2300901) (notice of counterclaim) or [form 4CC](#DLM2300905) (defendant’s information capsule (for counterclaim)) on the plaintiff. If you do not file this form within 90 working days, your counterclaim will end. You can start a new claim by filling in form 2 (notice of claim) and paying another filing fee.
+You must file this application within the applicable period under [rule 2.39A](#DLM4527853). The applicable period is—
+
+- the period starting on the 21st working day and ending with the close of the 90th working day after [form 2CC](#DLM2300901) (notice of counterclaim) was served on the plaintiff (if you are applying for judgment because the plaintiff has not served [form 3CC](#DLM2300903) on you):
+
+**or**
+
+- the period starting on the 21st working day and ending with the close of the 90th working day after [form 4CC](#DLM2300905) (defendant's information capsule) was served on the plaintiff (if you are applying for judgment because the plaintiff has not served [form 5CC](#DLM2300907) on you):
+
+**or**
+
+- the period starting on the first working day after [form 3CC](#DLM2300903) (plaintiff's response) was served on you and ending with the close of the 90th working day after your [form 2CC](#DLM2300901) was served on the plaintiff (if you are applying for judgment because the plaintiff's response contains an admission of the facts stated in your form 2CC):
+
+**or**
+
+- the period starting on the first working day after [form 3CC](#DLM2300903) (plaintiff's response) was served on you and ending with the close of the 90th working day after your [form 2CC](#DLM2300901) was served on the plaintiff (if you are applying for judgment because the plaintiff's response does not disclose any defence to your counterclaim in your form 2CC):
+
+**or**
+
+- the period starting on the 21st working day and ending with the close of the 90th working day after you served [form 3CC](#DLM2300903) (plaintiff's response) or (as the case may be) [form 5CC](#DLM2300907) (plaintiff's information capsule) on the defendant (if you are applying for judgment for costs because the defendant's counterclaim against you has been, or is treated as having been, discontinued).
+
+If you do not file this form within the applicable period, your counterclaim will end. If this happens, you can start your counterclaim again by filing [form 2CC](#DLM2300901) and paying another filing fee.
 
 |  |
 | --- |
 | \_\_\_\_ |
 |  |
 
-Filed at: \[*copy this information from form 2*\]
+Filed at: \[*copy this information from [form 2](#DLM2300900)*\]
 
-File reference number (CIV): \[*copy this information from form 2*\]
+File reference number (CIV): \[*copy this information from [form 2](#DLM2300900)*\]
 
 Date filed:
 
-###### Section 1: Defendant’s costs and disbursements
+###### Section 1: Defendant’s (or plaintiff's) costs and disbursements
 
 ###### 1A Memorandum of costs and disbursements
 
 - List the lawyer’s fees and other expenses (disbursements) you have paid during the claim process in the spaces below. Then add them together and fill in the total amount.
 
-  Attach invoices for the amounts you are listing (for example, attach invoices from your lawyer, your interpreter, the court, or a printing shop).
+  Attach invoices for the amounts you are claiming (for example, attach invoices from your interpreter, a printing shop, or your document server).
 
-  I (the defendant) am now applying for judgment. I am claiming the following costs and disbursements:
+  I (the defendant *or* plaintiff) am now applying for judgment. I am claiming the following costs and disbursements:
 
   Costs (lawyer’s fees only): $\[*amount (to be completed by your lawyer*)\]
 
@@ -12836,17 +13462,17 @@ Date filed:
 
 - Where appropriate, give reasons for the fees and expenses you have listed in 1A above. For example, you may have a contract that says you are entitled to full lawyer and client costs, or you may have paid an interpreter to help you with the forms.
 
-  **To be completed by the court**
+###### To be completed by the court
 
-  \*Costs and disbursements approved as in the memorandum.
+\*Costs and disbursements approved as in the memorandum.
 
-  **or**
+**or**
 
-  \*Costs and disbursements as fixed.
+\*Costs and disbursements as fixed.
 
-  |  |
-  | --- |
-  | \*Select the paragraph that applies. |
+|  |
+| --- |
+| \*Select the paragraph that applies. |
 
 Date:
 
@@ -12862,29 +13488,25 @@ Signature:
 
 ###### 2A Sign the form below. Then print or type your name and address underneath your signature, or use an address stamp.
 
-Signature of defendant:
+Signature of defendant/plaintiff\*:
 
 Full name and address:
 
-\*Position or office held:
-
-Date:
-
 |  |
 | --- |
-| \*This only applies if you are signing on behalf of a registered company, trust, society, incorporation, or estate. |
+| \*Select one. |
 
 ###### Section 3: Affidavit
 
 ###### 3A Swear the appropriate affidavit
 
-- You must fill in one of the affidavits below (option 1 or option 2), then get a Registrar or Deputy Registrar, Justice of the Peace, lawyer, or Judge to swear or affirm that your affidavit is true and sign below.
+- You must fill in one of the affidavits below, then get a Registrar or Deputy Registrar, Justice of the Peace, lawyer, or Judge to swear or affirm that your affidavit is true and sign below.
 
-  \[*Select the affidavit that applies*\].
+  \[*Select the affidavit that applies*.\]
 
-**Option 1—You have not received form 3CC from the plaintiff**
+**Option 1—You have not received [form 3CC](#DLM2300903) from the plaintiff**
 
-- Use this affidavit if it has been more than 30 working days since you served [form 2CC](#DLM2300901) (notice of counterclaim) on the plaintiff and you have not received [form 3CC](#DLM2300903) (response by plaintiff (for counterclaim)) from them.
+- Use this affidavit if it has been more than 20 working days since you served [form 2CC](#DLM2300901) (notice of counterclaim) on the plaintiff and you have not received [form 3CC](#DLM2300903) (response by plaintiff (for counterclaim)) from them.
 
   I, \[*full name, occupation*\]
 
@@ -12899,6 +13521,8 @@ Date:
   |  |
   | --- |
   | \*Select one. |
+
+Signature of defendant:
 
 Sworn/Affirmed\* at: \[*place*\]
 
@@ -12918,9 +13542,9 @@ Designation of person administering oath or affirmation: \[*for example, Deputy 
 | --- |
 | \*Select one. |
 
-**Option 2—You have not received form 5CC from the plaintiff**
+**Option 2—You have not received [form 5CC](#DLM2300907) from the plaintiff**
 
-- Use this affidavit if it has been more than 30 working days since you served [form 4CC](#DLM2300905) (defendant’s information capsule (for counterclaim)) on the plaintiff and you have not received [form 5CC](#DLM2300907) (plaintiff’s information capsule (for counterclaim)) from them.
+- Use this affidavit if it has been more than 20 working days since you served [form 4CC](#DLM2300905) (defendant’s information capsule (for counterclaim)) on the plaintiff and you have not received [form 5CC](#DLM2300907) (plaintiff’s information capsule (for counterclaim)) from them.
 
   I, \[*full name, occupation*\]
 
@@ -12928,19 +13552,138 @@ Designation of person administering oath or affirmation: \[*for example, Deputy 
 
   swear an oath/solemnly and sincerely affirm\* that, after inquiry, to the best of my knowledge and belief—
 
-  - (•) [form 3CC](#DLM2300903) (response by plaintiff (for counterclaim)) was served on me (the defendant) on \[*date form 3 was served*\]:
-  - (•) [form 4CC](#DLM2300905) (defendant’s information capsule (for counterclaim)) was served on the plaintiff on \[*date form 4 was served*\]:
+  - (•) [form 3CC](#DLM2300903) (response by plaintiff (for counterclaim)) was served on me (the defendant) on \[*date form 3CC was served*\]:
+  - (•) [form 4CC](#DLM2300905) (defendant’s information capsule (for counterclaim)) was served on the plaintiff on \[*date form 4CC was served*\]:
   - (•) [form 5CC](#DLM2300907) (plaintiff’s information capsule (for counterclaim)) was **not** served on me (the defendant) by \[*date*\].
 
   |  |
   | --- |
   | \*Select one. |
 
+Signature of defendant:
+
 Sworn/Affirmed\* at: \[*place*\]
 
 Date:
 
 By: \[*defendant's name*\]
+
+Before me: \[*name of person administering oath or affirmation*\]
+
+Designation of person administering oath or affirmation: \[*for example, Deputy Registrar of the District Court at Christchurch*\]
+
+|  |
+| --- |
+| Signature of person administering oath or affirmation: |
+
+|  |
+| --- |
+| \*Select one. |
+
+**Option 3—The plaintiff has admitted the facts stated in your notice of counterclaim**
+
+- Use this affidavit if you have received [form 3CC](#DLM2300903) (plaintiff's response) and it contains an admission of the facts stated in your [form 2CC](#DLM2300901) (notice of counterclaim).
+
+  I, \[*full name, occupation*\]
+
+  of \[*address*\]
+
+  swear an oath/solemnly and sincerely affirm\* that, after inquiry, to the best of my knowledge and belief—
+
+  - (•) [form 3CC](#DLM2300903)(response by plaintiff) was served on me (the defendant) on \[*date form 3CC was served*\]:
+  - (•) the plaintiff, in [form 3CC](#DLM2300903), has admitted the facts stated in my [form 2CC](#DLM2300901) (notice of counterclaim) and agreed to my counterclaim in full.
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+Signature of defendant:
+
+Sworn/Affirmed\* at: \[*place*\]
+
+Date:
+
+By: \[*defendant's name*\]
+
+Before me: \[*name of person administering oath or affirmation*\]
+
+Designation of person administering oath or affirmation: \[*for example, Deputy Registrar of the District Court at Christchurch*\]
+
+|  |
+| --- |
+| Signature of person administering oath or affirmation: |
+
+|  |
+| --- |
+| \*Select one. |
+
+**Option 4—The plaintiff's response does not disclose any defence**
+
+- Use this affidavit if you have received [form 3CC](#DLM2300903) (plaintiff's response) and it does not disclose any defence to your counterclaim in your [form 2CC](#DLM2300901).
+
+  I, \[*full name, occupation*\]
+
+  of \[*address*\]
+
+  swear an oath/solemnly and sincerely affirm\* that, after inquiry, to the best of my knowledge and belief—
+
+  - (•) [form 3CC](#DLM2300903) (response by plaintiff) was served on me (the defendant) on \[*date form 3CC was served*\]:
+  - (•) the plaintiff's [form 3CC](#DLM2300903) discloses no defence to the counterclaim in my [form 2CC](#DLM2300901).
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+Signature of defendant:
+
+Sworn/Affirmed\* at: \[*place*\]
+
+Date:
+
+By: \[*defendant's name*\]
+
+Before me: \[*name of person administering oath or affirmation*\]
+
+Designation of person administering oath or affirmation: \[*for example, Deputy Registrar of the District Court at Christchurch*\]
+
+|  |
+| --- |
+| Signature of person administering oath or affirmation: |
+
+|  |
+| --- |
+| \*Select one. |
+
+**Option 5—The defendant's counterclaim has been, or is treated as having been, discontinued and you are applying for judgment for costs**
+
+- Use this affidavit if the defendant's counterclaim against you has been, or is treated as having been, discontinued.
+
+  I, \[*full name, occupation*\]
+
+  of \[*address*\]
+
+  swear an oath/solemnly and sincerely affirm\* that, after inquiry, to the best of my knowledge and belief—
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+  - (•) [form 3CC](#DLM2300903) (response by plaintiff) was served on the defendant on \[*date form 3CC was served*\]:
+  - (•) [form 4CC](#DLM2300905) (defendant's information capsule) was **not** served on me (the plaintiff) by \[*date*\]\*:
+  - (•) [form 5CC](#DLM2300907) (plaintiff's information capsule) was served on the defendant on \[*date form 5CC was served*\]\*.
+  - (•) form 6CCA (application for judgment (for counterclaim)) was **not** filed by \[*date*\]\*.
+
+  |  |
+  | --- |
+  | \*Select only if applicable. |
+
+Signature of plaintiff:
+
+Sworn/Affirmed\* at: \[*place*\]
+
+Date:
+
+By: \[*name of plaintiff*\]
 
 Before me: \[*name of person administering oath or affirmation*\]
 
@@ -12958,9 +13701,9 @@ Designation of person administering oath or affirmation: \[*for example, Deputy 
 
 Fill in the information in the judgment below. If the court agrees with the amounts you are claiming, the court Registrar or Deputy Registrar will sign and date the judgment and seal it.
 
-Filed at: \[*copy this information from form 2*\]
+Filed at: \[*copy this information from [form 2](#DLM2300900)*\]
 
-File reference number (CIV): \[*copy this information from form 2*\]
+File reference number (CIV): \[*copy this information from [form 2](#DLM2300900)*\]
 
 Defendant's name:
 
@@ -12974,17 +13717,25 @@ Plaintiff's address:
 
 Plaintiff's occupation:
 
-Because the plaintiff has not served [form 3CC](#DLM2300903) (response by plaintiff (for counterclaim))/[form 5CC](#DLM2300907) (plaintiff’s information capsule (for counterclaim))\* on the defendant, the court makes the following judgment.
+Because the plaintiff has not served [form 3CC](#DLM2300903) (response by plaintiff (for counterclaim) on the defendant/the plaintiff has not served [form 5CC](#DLM2300907) (plaintiff’s information capsule (for counterclaim)) on the defendant/the plaintiff has admitted the facts stated in the defendant's notice of counterclaim and agreed to the counterclaim in full/the plaintiff's response does not disclose any defence to the defendant's notice of counterclaim/the defendant's counterclaim has been, or is treated as having been, discontinued\*, the court makes the following judgment.
 
 |  |
 | --- |
-| \*Select one. |
+| \*Select appropriate ground. |
 
-The plaintiff must pay the defendant: $\[*copy the amount you are claiming from form 2CC (sections 4A and 4B) (add the amount of money from 4A to the amount of interest from 4B)*\]
+The plaintiff/defendant\* must pay the defendant/plaintiff\*:
 
-and: $\[*copy the total costs and disbursements from section 1A of this form*\] for costs.
+$\[*write the amount you are claiming from [form 2CC](#DLM2300901) (section 4A)*\]
 
-**Total amount the plaintiff must pay the defendant**: $\[*add the 2 amounts given above*\]
+$\[*subtract any amounts paid since counterclaim filed*\]
+
+$\[*write the amount of interest and calculations claimed from [form 2CC](#DLM2300901) (section 4B)*\]
+
+$\[*copy the total costs and disbursements from section 1A of this form*\].
+
+**Total amount the plaintiff/defendant\* must pay the defendant/plaintiff\***:
+
+$\[*write the amount*\]
 
 ###### To be completed by the court
 
@@ -12997,6 +13748,12 @@ Sealed: \[*date*\]
 |  |
 | --- |
 | \*Select one. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 6CCA: replaced, on 14 June 2012, by [rule 24(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/85-district-courts-general-amendment-rules-2012.md) of the District Courts (General) Amendment Rules 2012 (SR 2012/85).
+
+</details>
 
 <a id="DLM2300912"></a>
 
@@ -13025,7 +13782,7 @@ Sealed: \[*date*\]
 
 ###### Can I dispute the claims made against the defendant and me?
 
-- (3) Yes. If you want to dispute the plaintiff’s claim against the defendant or the defendant’s claim against you, you must, within 30 working days after the date on which you are served with this notice,—
+- (3) Yes. If you want to dispute the plaintiff’s claim against the defendant or the defendant’s claim against you, you must, within 20 working days after the date on which you are served with this notice,—
   - (a) file in the District Court at \[*place*\] your response to the plaintiff’s claim or the defendant’s claim, or both, as the case may be; and
   - (b) serve a copy of that response on the plaintiff and the defendant and on the other parties to the proceeding.
 
@@ -13055,6 +13812,12 @@ Signature:
 |  |
 | --- |
 | \*Select one. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 7: amended, on 14 June 2012, by [rule 24(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/85-district-courts-general-amendment-rules-2012.md) of the District Courts (General) Amendment Rules 2012 (SR 2012/85).
+
+</details>
 
 <a id="DLM2300913"></a>
 
@@ -13397,6 +14160,50 @@ Date:
 Signature:
 
 (examiner)
+
+<a id="DLM4531500"></a>
+
+### 19A Freezing order
+
+[r 3.53](#DLM2300430)
+
+**To** the respondent \[*name*\]
+
+- (1) The court has considered the applicant’s application for a freezing order, and has heard \[*name of applicant or applicant’s counsel*\] in support.
+- (2) The court is satisfied, having regard to all the circumstances disclosed by affidavit evidence filed in support of the application, that there is a danger that judgment in favour of the applicant will be wholly or partly unsatisfied, because the assets listed in paragraph 3 will be removed from New Zealand or otherwise dealt with.
+- (3) This freezing order is made in respect of the following assets: \[*set out a comprehensive list, with description adequate to identify each asset*\].
+- (4) Subject to paragraph 5, this order restrains you from removing any of the assets listed in paragraph 3 from New Zealand, or from disposing of, dealing with, or diminishing the value of, those assets.
+- (5) This freezing order does not prohibit you from dealing with the assets covered by the order for the purpose of—
+  - (a) paying ordinary living expenses; or
+  - (b) paying legal expenses related to the freezing order; or
+  - (c) disposing of assets, or making payments, in the ordinary course of your business, including business expenses incurred in good faith.
+- (6) *Include this paragraph only if the freezing order was made without notice to the respondent*
+- As the freezing order has been made without notice to you, it will have no effect after \[*state the particular date inserted by the court*\], unless on that date it is continued or renewed. On that date you or your counsel are entitled to be heard by the court in opposition to the continuation or renewal of the order.
+- (7) You may apply to the court by interlocutory application to discharge or vary the order. If you apply, you must give the applicant notice of not less than \[*specify period fixed by the court*\].
+- (8) *Omit this paragraph if no undertaking has been required by the court.*
+- An undertaking as to damages given by the applicant is attached.
+- (9) \[*State any other special terms that the court has ordered*.\]
+- (10) This order does not affect anyone outside New Zealand until it is declared enforceable by a court in the relevant country, (in which case it affects a person only to the extent that it has been declared enforceable) unless the person is—
+  - (a) a person to whom this order is addressed, or an officer of that person, or an agent appointed by power of attorney of that person; or
+  - (b) a person who—
+    - (i) has been given written notice of this order at that person’s residence or place of business within New Zealand; and
+    - (ii) is able to prevent acts or omissions outside the jurisdiction of this court that constitute, or assist, a breach of this order.
+
+Date:
+
+Signature:
+
+(Registrar/Deputy Registrar\*)
+
+|  |
+| --- |
+| \*Select one. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 19A: inserted, on 14 June 2012, by [rule 24(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/85-district-courts-general-amendment-rules-2012.md) of the District Courts (General) Amendment Rules 2012 (SR 2012/85).
+
+</details>
 
 <a id="DLM2300925"></a>
 
@@ -17839,7 +18646,7 @@ Signature:
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2: substituted, on 24 May 2010, by [rule 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/89-district-courts-amendment-rules-2010.md) of the District Courts Amendment Rules 2010 (SR 2010/89).
+- Schedule 2: replaced, on 14 June 2012, by [rule 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/85-district-courts-general-amendment-rules-2012.md) of the District Courts (General) Amendment Rules 2012 (SR 2012/85).
 
 </details>
 
@@ -17847,9 +18654,9 @@ Signature:
 
 | **Category of proceedings referred to in rule 4.3** | **Appropriate daily recovery rate** |
 | --- | --- |
-| Category 1 proceedings | $1,000 per day |
-| Category 2 proceedings | $1,500 per day |
-| Category 3 proceedings | $2,220 per day |
+| Category 1 proceedings | $1,030 per day |
+| Category 2 proceedings | $1,550 per day |
+| Category 3 proceedings | $2,300 per day |
 
 <a id="DLM2301015"></a>
 
@@ -18020,7 +18827,7 @@ Date of notification in *Gazette*: 22 April 2010.
 
 ### 1 General
 
-This is a reprint of the District Courts Rules 2009. The reprint incorporates all the amendments to the rules as at 1 April 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the District Courts Rules 2009. The reprint incorporates all the amendments to the rules as at 14 June 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -18061,6 +18868,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
+[District Courts (General) Amendment Rules 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/85-district-courts-general-amendment-rules-2012.md) (SR 2012/85)
+
 [District Courts (Discovery, Inspection, and Interrogatories) Amendment Rules 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/347-district-courts-discovery-inspection-and-interrogatories-amendment-rules-2011.md) (SR 2011/347)
 
 Student Loan Scheme Act 2011 (2011 No 62): [section 224](../../../act/public/2011/62-student-loan-scheme-act-2011.md#DLM3180447)
@@ -18068,8 +18877,6 @@ Student Loan Scheme Act 2011 (2011 No 62): [section 224](../../../act/public/201
 [District Courts (Financial Markets Authority Form of Search Warrant) Amendment Rules 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/286-district-courts-financial-markets-authority-form-of-search-warrant-amendment.md) (SR 2011/286)
 
 [District Courts (Limitation Act 2010) Amendment Rules 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/395-district-courts-limitation-act-2010-amendment-rules-2010.md) (SR 2010/395)
-
-[District Courts Amendment Rules 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/89-district-courts-amendment-rules-2010.md) (SR 2010/89)
 
 [District Courts Amendment Rules 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/359-district-courts-amendment-rules-2009.md) (SR 2009/359)
 
