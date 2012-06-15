@@ -9,11 +9,19 @@ assent: "2012-02-20"
 
 # Road User Charges Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/1-road-user-charges-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/1-road-user-charges-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/1-road-user-charges-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/1/en/2012-02-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/1-road-user-charges-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/1-road-user-charges-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/1-road-user-charges-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/1/en/2012-06-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 15 June 2012
 
 **Assent:** 20 February 2012
 
 **Commencement:** see section 2
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Ministry of Transport.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -33,17 +41,11 @@ This Act is the Road User Charges Act 2012.
 
 (3) To the extent that it is not brought into force under subsection (1) or (2), the rest of this Act comes into force on 1 August 2012.
 
-OIC SR 2012/137 2012-06-15
+<details><summary>Amendment history</summary>
 
-[Road User Charges Act 2012](#DLM3394800)
+- Section 2(2): section 87 brought into force, on 15 June 2012, by the Road User Charges Act Commencement Order 2012 (SR 2012/137).
 
-Section 87 — See Clause 2(1) from SR 2012/137
-
-OIC 2012/137 2012-08-01
-
-[Road User Charges Act 2012](#DLM3394800)
-
-The rest of the Act— See Clause 2(2) from SR 2012/137
+</details>
 
 <a id="DLM3394835"></a>
 
@@ -1892,11 +1894,9 @@ The Governor-General may, by Order in Council, make regulations for 1 or more of
 
 The enactments listed in [Schedule 3](#DLM3395094) are consequentially amended in the manner indicated in that schedule.
 
-2012–08–01
+OIC 2012/137 2012-08-01
 
 [Canterbury Earthquake Recovery Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) [Fire Service Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034) [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612) [Land Transport Amendment Act 2011](../2011/31-land-transport-amendment-act-2011.md#DLM3556200) [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229) [Land Transport (Road Safety Enforcement) Amendment Act 2001](../2001/104-land-transport-road-safety-enforcement-amendment-act-2001.md#DLM128645) [New Zealand Railways Corporation Act 1981](../1981/119-new-zealand-railways-corporation-act-1981.md#DLM57005) [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) [Sentencing Amendment Act 2011](../2011/47-sentencing-amendment-act-2011.md#DLM3558554) [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) [Summary Proceedings Amendment Act 2011](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3557941) [Consumer Information Standards (Used Motor Vehicles) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/112-consumer-information-standards-used-motor-vehicles-regulations-2008.md#DLM1271200) [Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Regulations 2004](../../../secondary-legislation/pco-drafted/2004/238-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md#DLM276771)
-
-This Act comes into force on a date to be appointed by the Governor-General by Order in Council. One or more Orders in Council may be made appointing different dates for the commencement of different provisions and for different purposes. To the extent that it is not brought into force under subsection (1) or (2), the rest of this Act comes into force on 1 August 2012.
 
 <a id="DLM3395081"></a>
 
@@ -1906,11 +1906,9 @@ This Act comes into force on a date to be appointed by the Governor-General by O
 
 (2) The [Road User Charges Regulations 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1978/30-road-user-charges-regulations-1978.md) (SR 1978/30) are revoked.
 
-2012–08–01
+OIC 2012/137 2012-08-01
 
 [Road User Charges Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md) [Road User Charges Regulations 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1978/30-road-user-charges-regulations-1978.md)
-
-This Act comes into force on a date to be appointed by the Governor-General by Order in Council. One or more Orders in Council may be made appointing different dates for the commencement of different provisions and for different purposes. To the extent that it is not brought into force under subsection (1) or (2), the rest of this Act comes into force on 1 August 2012.
 
 ### Transitional and savings provisions
 
@@ -2221,22 +2219,49 @@ Definition of **road user charges** in Part 2: omit “Road User Charges Act 197
 
 Item relating to distance record in Part 4—Using the logbook form: omit “Hubodometer” and substitute “electronic distance recorder or hubodometer”.
 
-**Legislative history**
+**Notes**
 
-2010-11-25 Introduction (Bill 261–1)
+### 1 General
 
-2011-02-15 First reading and referral to Transport and Industrial Relations Committee
+This is a reprint of the Road User Charges Act 2012. The reprint incorporates all the amendments to the Act as at 15 June 2012, as specified in the list of amendments at the end of these notes.
 
-2011-05-24 Reported from Transport and Industrial Relations Committee (Bill 261–2)
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
-2011-09-14 Second reading
+### 2 Status of reprints
 
-2011-10-04 4, 5 October 2011 Committee of the whole House
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
 
-2012-02-07 Reported from committee of the whole House (Bill 261–3)
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
 
-2012-02-14 Third reading
+### 3 How reprints are prepared
 
-2012-02-20 Royal assent
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
-This Act is administered by the Ministry of Transport.
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Road User Charges Act Commencement Order 2012](../../../secondary-legislation/pco-drafted/2012/137-road-user-charges-act-commencement-order-2012.md#DLM4503806) (SR 2012/137)
