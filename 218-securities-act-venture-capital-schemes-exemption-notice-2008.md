@@ -10,9 +10,9 @@ gazetted: "2008-07-31"
 
 # Securities Act (Venture Capital Schemes) Exemption Notice 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/218-securities-act-venture-capital-schemes-exemption-notice-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/218-securities-act-venture-capital-schemes-exemption-notice-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/218-securities-act-venture-capital-schemes-exemption-notice-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/218/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/218-securities-act-venture-capital-schemes-exemption-notice-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/218-securities-act-venture-capital-schemes-exemption-notice-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/218-securities-act-venture-capital-schemes-exemption-notice-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/218/en/2012-06-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 July 2010
+**Version as at:** 15 June 2012
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
@@ -311,6 +311,8 @@ Manukau Enterprise and Employment Trust
 
 Marlborough Regional Development Holdings Limited
 
+Powerhouse Ventures Limited
+
 Priority One - Western Bay of Plenty Incorporated
 
 Venture Southland (constituted on 9 June 2001 by Heads of Agreement between Invercargill City Council, Southland District Council, and Gore District Council)
@@ -318,6 +320,12 @@ Venture Southland (constituted on 9 June 2001 by Heads of Agreement between Inve
 Waitakere Enterprise Trust Board
 
 Wanganui Incorporated
+
+<details><summary>Amendment history</summary>
+
+- Schedule: amended, on 15 June 2012, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/146-securities-act-venture-capital-schemes-exemption-amendment-notice-2012.md) of the Securities Act (Venture Capital Schemes) Exemption Amendment Notice 2012 (SR 2012/146).
+
+</details>
 
 Dated at Wellington this 29th day of July 2008.
 
@@ -330,6 +338,10 @@ C A N Beyer,<br>Member.
 <a id="DLM1458721"></a>
 
 ## Statement of reasons
+
+**Note: The following statement of reasons should be read in conjunction with the statement(s) of reasons appended to the:**
+
+- [Securities Act (Venture Capital Schemes) Exemption Amendment Notice 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/146-securities-act-venture-capital-schemes-exemption-amendment-notice-2012.md)
 
 This notice comes into force on its notification in the *Gazette* and expires on 30 September 2012. It replaces the [Securities Act (Local Authority and Other Venture Capital Schemes) Exemption Notice 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/67-securities-act-local-authority-and-other-venture-capital-schemes-exemption.md) (the **former notice**).
 
@@ -352,6 +364,10 @@ The Securities Commission considers that it is appropriate to grant the exemptio
   - update the schedule of scheme administrators designated by the Commission:
 - the criteria the Commission will use to consider future applications for designation as scheme administrators, together with the code of practice, will be published on the Commission’s Internet site.
 
+**Note: The preceding statement of reasons should be read in conjunction with the statement(s) of reasons appended to the:**
+
+[Securities Act (Venture Capital Schemes) Exemption Amendment Notice 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/146-securities-act-venture-capital-schemes-exemption-amendment-notice-2012.md)
+
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 31 July 2008.
@@ -360,7 +376,7 @@ Date of notification in *Gazette*: 31 July 2008.
 
 ### 1 General
 
-This is a reprint of the Securities Act (Venture Capital Schemes) Exemption Notice 2008. The reprint incorporates all the amendments to the notice as at 7 July 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Securities Act (Venture Capital Schemes) Exemption Notice 2008. The reprint incorporates all the amendments to the notice as at 15 June 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -400,5 +416,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Securities Act (Venture Capital Schemes) Exemption Amendment Notice 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/146-securities-act-venture-capital-schemes-exemption-amendment-notice-2012.md) (SR 2012/146)
 
 New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74): [section 11](../../../act/public/2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043114)
