@@ -1,0 +1,70 @@
+---
+title: "Securities Act (Overseas Employee Share Purchase Schemes) Exemption Amendment Notice 2012"
+work: "secondary-legislation/pco-drafted/2012/149"
+number: "SR 2012/149"
+made: "2012-06-18"
+gazetted: "2012-06-21"
+---
+
+<a id="DLM4536900"></a>
+
+# Securities Act (Overseas Employee Share Purchase Schemes) Exemption Amendment Notice 2012
+
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/149-securities-act-overseas-employee-share-purchase-schemes-exemption-amendment.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/149-securities-act-overseas-employee-share-purchase-schemes-exemption-amendment.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/149-securities-act-overseas-employee-share-purchase-schemes-exemption-amendment.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/149/en/2012-06-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+Pursuant to [sections 70B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) and [70D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978, the Financial Markets Authority gives the following notice (to which is appended a statement of reasons of the Financial Markets Authority).
+
+**Notice**
+
+<a id="DLM4536904"></a>
+
+#### 1 Title
+
+This notice is the Securities Act (Overseas Employee Share Purchase Schemes) Exemption Amendment Notice 2012.
+
+<a id="DLM4536905"></a>
+
+#### 2 Commencement
+
+This notice comes into force on 22 June 2012.
+
+<a id="DLM4536906"></a>
+
+#### 3 Principal notice
+
+This notice amends the [Securities Act (Overseas Employee Share Purchase Schemes) Exemption Notice 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/329-securities-act-overseas-employee-share-purchase-schemes-exemption-notice-2002.md) (the **principal notice**).
+
+2012-06-22
+
+[Securities Act (Overseas Employee Share Purchase Schemes) Exemption Notice 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/329-securities-act-overseas-employee-share-purchase-schemes-exemption-notice-2002.md)
+
+<a id="DLM4536908"></a>
+
+#### 4 Schedule 1 amended
+
+In [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/329-securities-act-overseas-employee-share-purchase-schemes-exemption-notice-2002.md), insert in its appropriate alphabetical order “PA Consulting Group Limited (a company incorporated under the laws of the United Kingdom)”.
+
+Dated at Wellington this 18th day of June 2012.
+
+Sue Brown,<br>Head of Primary Regulatory Operations.
+
+<a id="DLM4536910"></a>
+
+## Statement of reasons
+
+This notice, which comes into force on 22 June 2012, amends the [Securities Act (Overseas Employee Share Purchase Schemes) Exemption Notice 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/329-securities-act-overseas-employee-share-purchase-schemes-exemption-notice-2002.md) (the **principal notice**) to name PA Consulting Group Limited (**PA Consulting**) as a specified overseas issuer for the purposes of that notice.
+
+The Financial Markets Authority (**FMA**), after satisfying itself of the matters set out in [section 70B(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978, considers that it is appropriate to amend the principal notice to include PA Consulting in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/329-securities-act-overseas-employee-share-purchase-schemes-exemption-notice-2002.md) because—
+
+- FMA considers that appropriate criteria for considering applications for the naming of an overseas company as a specified overseas issuer are that the company should—
+  - be incorporated in a jurisdiction specified in [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/329-securities-act-overseas-employee-share-purchase-schemes-exemption-notice-2002.md) of the principal notice:
+  - have in place arrangements for eligible persons to sell securities acquired by them under the employee share purchase scheme, either through an alternative or internal market or through a repurchase facility, where FMA considers the arrangements provide adequate liquidity for security holders and adequate information to assist their decision making:
+- PA Consulting is incorporated in the United Kingdom, a jurisdiction named in [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/329-securities-act-overseas-employee-share-purchase-schemes-exemption-notice-2002.md) of the principal notice:
+- FMA considers that the arrangements for an internal market for the sale of the shares in PA Consulting provide sufficient liquidity and sufficient information for employee shareholders:
+- in the circumstances that the exemptions only apply to securities allotted under PA Consulting’s employee share purchase scheme and because PA Consulting meets the criteria above (so is subject to an appropriate regulatory regime and has in place arrangements for an internal market for the sale of shares so providing liquidity for those shares), FMA considers the exemptions will not cause significant detriment to subscribers and that the exemptions are not broader than reasonably necessary to address the matters that gave rise to them.
+
+Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+
+Date of notification in *Gazette*: 21 June 2012.
+
+This notice is administered by the Financial Markets Authority.
