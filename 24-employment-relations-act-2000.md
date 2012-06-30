@@ -9,9 +9,9 @@ assent: "2000-08-19"
 
 # Employment Relations Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2012-05-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2012-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 May 2012
+**Version as at:** 30 June 2012
 
 **Assent:** 19 August 2000
 
@@ -7685,11 +7685,29 @@ The production, processing, or supply of manufactured gas or natural gas (includ
 
 The production, processing, distribution, or sale of petroleum, whether refined or not.
 
+<a id="DLM4577507"></a>
+
+#### 2A
+
+The production or supply of electricity.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part A clause 2A: inserted, on 30 June 2012, by [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
+
+</details>
+
 <a id="DLM61706"></a>
 
 #### 3
 
-The production or supply of electricity or the operational management of a State enterprise (within the meaning of [section 2](../1986/124-state-owned-enterprises-act-1986.md#DLM97382) of the State-Owned Enterprises Act 1986) that has electricity generation within the definition of the nature and scope of its business in its statement of corporate intent.
+The operational management of a State enterprise (within the meaning of [section 2](../1986/124-state-owned-enterprises-act-1986.md#DLM97382) of the State-Owned Enterprises Act 1986) or a mixed ownership model company (within the meaning of [section 45P](../1989/44-public-finance-act-1989.md#DLM4576341) of the Public Finance Act 1989) that is a generator of electricity.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part A clause 3: replaced, on 30 June 2012, by [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
+
+</details>
 
 <a id="DLM61707"></a>
 
@@ -9685,7 +9703,7 @@ The purpose of this Act is to require unions to hold a secret ballot vote of the
 
 ### 1 General
 
-This is a reprint of the Employment Relations Act 2000. The reprint incorporates all the amendments to the Act as at 15 May 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Employment Relations Act 2000. The reprint incorporates all the amendments to the Act as at 30 June 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -9725,6 +9743,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45): [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252)
 
 [Employment Relations (Secret Ballot for Strikes) Amendment Act 2012](../2012/37-employment-relations-secret-ballot-for-strikes-amendment-act-2012.md#DLM2768300) (2012 No 37)
 
