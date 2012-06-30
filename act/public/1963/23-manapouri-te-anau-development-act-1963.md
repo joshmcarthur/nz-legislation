@@ -2,16 +2,16 @@
 title: "Manapouri - Te Anau Development Act 1963"
 work: "act/public/1963/23"
 number: "1963 No 23"
-assent: "1963-10-16"
+assent: "1963-10-15"
 ---
 
 <a id="DLM348211"></a>
 
 # Manapouri - Te Anau Development Act 1963
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1963/23-manapouri-te-anau-development-act-1963.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1963/23-manapouri-te-anau-development-act-1963.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1963/23-manapouri-te-anau-development-act-1963.md) · [Official version](https://www.legislation.govt.nz/act/public/1963/23/en/2005-01-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1963/23-manapouri-te-anau-development-act-1963.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1963/23-manapouri-te-anau-development-act-1963.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1963/23-manapouri-te-anau-development-act-1963.md) · [Official version](https://www.legislation.govt.nz/act/public/1963/23/en/2012-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 January 2005
+**Version as at:** 30 June 2012
 
 **Assent:** 16 October 1963
 
@@ -49,7 +49,7 @@ In this Act, unless the context otherwise requires,—
 
 **the Company** means Consolidated Zinc Proprietary Limited, a company duly incorporated in Victoria, Australia, and includes its permitted assigns
 
-**corporation** means a State enterprise within the meaning of [section 2](../1986/124-state-owned-enterprises-act-1986.md#DLM97382) of the State-Owned Enterprises Act 1986 that is for the time being the owner of the assets known as Manapouri Power Station
+**corporation** means a State enterprise within the meaning of [section 2](../1986/124-state-owned-enterprises-act-1986.md#DLM97382) of the State-Owned Enterprises Act 1986, or a mixed ownership model company (within the meaning of [section 45P](../1989/44-public-finance-act-1989.md#DLM4576341) of the Public Finance Act 1989), that is for the time being the owner of the assets known as Manapouri Power Station
 
 **Minister** means, subject to any enactment, the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
@@ -60,6 +60,7 @@ In this Act, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 2 **corporation**: inserted, on 14 May 1999, by [section 100](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/88-electricity-industry-reform-act-1998.md) of the Electricity Industry Reform Act 1998 (1998 No 88).
+- Section 2 **corporation**: amended, on 30 June 2012, by [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
 - Section 2 **Minister**: replaced, on 2 January 1990, by [section 5](../1989/140-ministry-of-energy-abolition-act-1989.md#DLM194767) of the Energy (Fuels, Levies, and References) Act 1989 (1989 No 140).
 
 </details>
@@ -99,7 +100,7 @@ In this Act, unless the context otherwise requires,—
 
 (2) *\[Repealed\]*
 
-(3) Except as otherwise provided in this Act or in the agreement all the provisions of the Public Works Act 1928 shall operate as if the powers conferred on the corporation by this section were conferred on him by an Order in Council made under section 311 of that Act.
+(3) Except as otherwise provided in this Act or in the agreement all the provisions of the Public Works Act 1928 shall operate as if the powers conferred on the corporation by this section were conferred on it by an Order in Council made under section 311 of that Act.
 
 <details><summary>Amendment history</summary>
 
@@ -115,7 +116,7 @@ In this Act, unless the context otherwise requires,—
 
 #### 4A Operating guidelines for levels of Lakes Manapouri and Te Anau
 
-(1) The Minister shall from time to time promulgate, by notice in the *Gazette*, operating guidelines, based on recommendations submitted to him by the Guardians of Lakes Manapouri and Te Anau and the corporation, for the levels of those lakes aimed to protect the existing patterns, ecological stability, and recreational values of their vulnerable shorelines and to optimise the energy output of the Manapouri power station.
+(1) The Minister shall from time to time promulgate, by notice in the *Gazette*, operating guidelines, based on recommendations submitted to him or her by the Guardians of Lakes Manapouri and Te Anau and the corporation, for the levels of those lakes aimed to protect the existing patterns, ecological stability, and recreational values of their vulnerable shorelines and to optimise the energy output of the Manapouri power station.
 
 (2) Notwithstanding anything in [section 4](#DLM348236), anything operated, used, constructed, or provided pursuant to that section shall, except in exceptional natural circumstances or where life or structures are endangered, comply with the operating guidelines promulgated by the Minister under subsection (1).
 
@@ -135,7 +136,7 @@ In this Act, unless the context otherwise requires,—
 
 #### 5 Preservation of natural scenery and fishery
 
-Before exercising any power conferred on him by [section 4](#DLM348236) within the Fiordland National Park, the corporation shall consult—
+Before exercising any power conferred on it by [section 4](#DLM348236) within the Fiordland National Park, the corporation shall consult—
 
 - (a) the Minister of Conservation on the measures to be taken with a view to preserving natural scenery that may be affected by the exercise of the power:
 - (b) the Minister of Conservation on measures to be taken to minimise any adverse effects on the trout fishery in Lakes Manapouri and Te Anau that may result from the exercise of the power.
@@ -371,7 +372,7 @@ Notwithstanding the provisions as to the minimum periods of notice and earliest 
 |  |  |
 | --- | --- |
 | 8. | Each 100 megawatt block shall be subject to a tolerance of 5 per centum below and (subject to the availability of generating capacity) 5 per centum above 100 megawatts. The Company will not later than six months after commencing to take supply of each 100 megawatt block determine the actual electrical power as generated at the power station at Lake Manapouri required by it from that block within the said tolerance and will notify the Minister accordingly and the wattage so determined shall for the purposes of clause 5 hereof be the wattage of that block as from the time of such determination, and shall at all times be the wattage of that block for the purposes of payment under paragraph (b) of clause 9 hereof. Where the said determination is based on electrical power measured at the point of supply referred to in subparagraph (ii) of paragraph (a) of clause 10 hereof then in order notionally to convert the electrical power at the said point of supply into electrical power as generated at the power station at Lake Manapouri the electrical power at the said point of supply shall be multiplied by |
-|  | ![Image](23-manapouri-te-anau-development-act-1963/manapourischcl8.jpg) |
+|  | ![Formula](23-manapouri-te-anau-development-act-1963/manapourischcl8.jpg) |
 |  | For the purpose of this clause “transmission loss” shall mean the agreed percentage loss of electrical power on direct transmission from the power station at Lake Manapouri to the said point of supply which agreed percentage initially shall be one and one half but may from time to time thereafter be adjusted by agreement between the Minister and the Company after full consideration of the method of direct transmission of electrical power from the power station at Lake Manapouri to the said point of supply, the amount of electrical power being taken by the Company, the proportion of that amount to the whole of the electrical power being transmitted directly from the power station at Lake Manapouri to or through a point adjacent to the said point of supply, the Company's load factor, the Company's power factor (as defined in paragraph (b) of clause 10 hereof) and all other relevant factors. The provisions of this clause shall apply *mutatis mutandis* to any block of less than 100 megawatts which the Company may require the Crown to supply under the provisions of clause 5 hereof. |
 
 <a id="DLM4249710"></a>
@@ -762,28 +763,28 @@ Subject to the provisions of clause 9 hereof, the Crown shall debit Capital Acco
 | --- | --- | --- |
 | 12. | (a) | In this clause— |
 |  |  | A is the sum of |
-|  |  | ![Image](23-manapouri-te-anau-development-act-1963/manapourischschcl12g1.jpg) |
+|  |  | ![Formula](23-manapouri-te-anau-development-act-1963/manapourischschcl12g1.jpg) |
 |  |  | and |
-|  |  | ![Image](23-manapouri-te-anau-development-act-1963/manapourischschcl12g2.jpg) |
+|  |  | ![Formula](23-manapouri-te-anau-development-act-1963/manapourischschcl12g2.jpg) |
 |  |  | B equals |
-|  |  | ![Image](23-manapouri-te-anau-development-act-1963/manapourischschcl12g3.jpg) |
+|  |  | ![Formula](23-manapouri-te-anau-development-act-1963/manapourischschcl12g3.jpg) |
 |  |  | C equals (subject to the provisions of clause 13 hereof) |
-|  |  | ![Image](23-manapouri-te-anau-development-act-1963/manapourischschcl12g4.jpg) |
+|  |  | ![Formula](23-manapouri-te-anau-development-act-1963/manapourischschcl12g4.jpg) |
 |  |  | D is the licence fee |
 |  |  | E is a fixed contingency fee of two shillings and six pence |
 |  |  | F is the sum of |
-|  |  | ![Image](23-manapouri-te-anau-development-act-1963/manapourischschcl12g5.jpg) |
+|  |  | ![Formula](23-manapouri-te-anau-development-act-1963/manapourischschcl12g5.jpg) |
 |  |  | and |
-|  |  | ![Image](23-manapouri-te-anau-development-act-1963/manapourischschcl12g6.jpg) |
+|  |  | ![Formula](23-manapouri-te-anau-development-act-1963/manapourischschcl12g6.jpg) |
 |  |  | G equals |
-|  |  | ![Image](23-manapouri-te-anau-development-act-1963/manapourischschcl12g7.jpg) |
+|  |  | ![Formula](23-manapouri-te-anau-development-act-1963/manapourischschcl12g7.jpg) |
 |  |  | H is the sum of |
-|  |  | ![Image](23-manapouri-te-anau-development-act-1963/manapourischschcl12g8.jpg) |
+|  |  | ![Formula](23-manapouri-te-anau-development-act-1963/manapourischschcl12g8.jpg) |
 |  |  | and |
-|  |  | ![Image](23-manapouri-te-anau-development-act-1963/manapourischschcl12g9.jpg) |
+|  |  | ![Formula](23-manapouri-te-anau-development-act-1963/manapourischschcl12g9.jpg) |
 |  |  | and |
 |  |  | I equals |
-|  |  | ![Image](23-manapouri-te-anau-development-act-1963/manapourischschcl12g10.jpg) |
+|  |  | ![Formula](23-manapouri-te-anau-development-act-1963/manapourischschcl12g10.jpg) |
 |  | (b) | The yearly kilowatt price at the commencement of each quarter during Stage I when the total of the net debit balances in Capital Account No. 1 and Capital Account No. 2 does not exceed the sum of £56,550,000, and the tail race excess shall be the sum of A + B + C + D + E plus 10 *per centum* of that sum. |
 |  | (c) | The yearly kilowatt price at the commencement of each quarter during Stage I when the total of the net debit balances in Capital Account No. 1 and Capital Account No. 2 exceeds the sum of £56,550,000, and the tail race excess shall be the sum of C + D + E + F + G plus 10 *per centum* of that sum. |
 |  | (d) | The yearly kilowatt price at the commencement of each quarter during Stage II shall be the sum of C + D + E + H + I plus 10 *per centum* of that sum. |
@@ -1138,13 +1139,13 @@ IN WITNESS WHEREOF this agreement has been executed the day and year first herei
 
 |  |  |  |
 | --- | --- | --- |
-| SIGNED for and on behalf of Her Majesty the Queen in respect of the Government of New Zealand by William Stanley Goosman the Minister of Electricity in the presence of:— | ![Image](23-manapouri-te-anau-development-act-1963/manapourischg1a.jpg) | W.S. Goosman |
+| SIGNED for and on behalf of Her Majesty the Queen in respect of the Government of New Zealand by William Stanley Goosman the Minister of Electricity in the presence of:— | ![Brace](23-manapouri-te-anau-development-act-1963/manapourischg1a.jpg) | W.S. Goosman |
 | E B Mackenzie |  |  |
 | General Manager |  |  |
 | New Zealand Electricity Department |  |  |
 | Wellington |  |  |
 |  |  |  |
-| THE COMMON SEAL OF CONSOLIDATED ZINC PROPRIETARY LIMITED was hereto affixed in the presence of:— | ![Image](23-manapouri-te-anau-development-act-1963/manapourischg2.jpg) | \[Seal\] |
+| THE COMMON SEAL OF CONSOLIDATED ZINC PROPRIETARY LIMITED was hereto affixed in the presence of:— | ![Brace](23-manapouri-te-anau-development-act-1963/manapourischg2.jpg) | \[Seal\] |
 | M Mawby |  |  |
 | Director of Conzinc Riotinto of Australia Limited |  |  |
 | D J Hibberd |  |  |
@@ -1156,7 +1157,7 @@ IN WITNESS WHEREOF this agreement has been executed the day and year first herei
 
 ### 1 General
 
-This is a reprint of the Manapouri - Te Anau Development Act 1963. The reprint incorporates all the amendments to the Act as at 25 January 2005, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Manapouri - Te Anau Development Act 1963. The reprint incorporates all the amendments to the Act as at 30 June 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1196,6 +1197,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45): [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252)
 
 Public Finance Amendment Act 2004 (2004 No 113): [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867)
 
