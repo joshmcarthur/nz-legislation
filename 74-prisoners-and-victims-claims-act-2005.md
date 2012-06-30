@@ -9,9 +9,9 @@ assent: "2005-06-03"
 
 # Prisoners' and Victims' Claims Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/74/en/2012-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/74/en/2012-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2012
+**Version as at:** 30 June 2012
 
 **Assent:** 3 June 2005
 
@@ -407,15 +407,15 @@ Nothing in this subpart prevents a person under control or supervision from comp
 
 #### 16 Expiry of subpart
 
-This subpart expires with the close of 30 June 2012.
+This subpart expires with the close of 30 June 2013.
 
-2012-07-01
+2013-07-01
 
 [Subpart 1 of Part 2](#DLM351424)
 
 <details><summary>Amendment history</summary>
 
-- Section 16: amended, on 1 July 2010, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/44-prisoners-and-victims-claims-expiry-and-application-dates-amendment-act-2010.md) of the Prisoners' and Victims' Claims (Expiry and Application Dates) Amendment Act 2010 (2010 No 44).
+- Section 16: amended, on 30 June 2012, by [section 5](../2012/49-prisoners-and-victims-claims-2012-expiry-and-application-dates-amendment-act.md#DLM4383014) of the Prisoners' and Victims' Claims (2012 Expiry and Application Dates) Amendment Act 2012 (2012 No 49).
 
 </details>
 
@@ -432,11 +432,11 @@ This subpart expires with the close of 30 June 2012.
 (1) A person must pay to the Secretary, immediately, all money that, after the commencement of this Act, the person becomes liable to pay as compensation and—
 
 - (a) in satisfaction of a court's or tribunal's final judgment—
-  - (i) on a specified claim made before 1 July 2012; and
-  - (ii) given after the commencement, on 4 June 2005, of this Act, and either before, on, or after 1 July 2012; or
+  - (i) on a specified claim made before 1 July 2013; and
+  - (ii) given after the commencement, on 4 June 2005, of this Act, and either before, on, or after 1 July 2013; or
 - (b) as, or as part of, an out-of-court final settlement—
-  - (i) of a specified claim made before 1 July 2012; and
-  - (ii) concluded after the commencement, on 4 June 2005, of this Act, and either before, on, or after 1 July 2012.
+  - (i) of a specified claim made before 1 July 2013; and
+  - (ii) concluded after the commencement, on 4 June 2005, of this Act, and either before, on, or after 1 July 2013.
 
 (2) For the purposes of subsection (1)(a), a judgment of a court or tribunal (whether at first instance or on appeal) is final—
 
@@ -461,7 +461,11 @@ This subpart expires with the close of 30 June 2012.
 <details><summary>Amendment history</summary>
 
 - Section 17(1)(a): substituted, on 1 July 2010, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/44-prisoners-and-victims-claims-expiry-and-application-dates-amendment-act-2010.md) of the Prisoners' and Victims' Claims (Expiry and Application Dates) Amendment Act 2010 (2010 No 44).
+- Section 17(1)(a)(i): amended, on 30 June 2012, by [section 8](../2012/49-prisoners-and-victims-claims-2012-expiry-and-application-dates-amendment-act.md#DLM4383018) of the Prisoners' and Victims' Claims (2012 Expiry and Application Dates) Amendment Act 2012 (2012 No 49).
+- Section 17(1)(a)(ii): amended, on 30 June 2012, by [section 8](../2012/49-prisoners-and-victims-claims-2012-expiry-and-application-dates-amendment-act.md#DLM4383018) of the Prisoners' and Victims' Claims (2012 Expiry and Application Dates) Amendment Act 2012 (2012 No 49).
 - Section 17(1)(b): substituted, on 1 July 2010, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/44-prisoners-and-victims-claims-expiry-and-application-dates-amendment-act-2010.md) of the Prisoners' and Victims' Claims (Expiry and Application Dates) Amendment Act 2010 (2010 No 44).
+- Section 17(1)(b)(i): amended, on 30 June 2012, by [section 8](../2012/49-prisoners-and-victims-claims-2012-expiry-and-application-dates-amendment-act.md#DLM4383018) of the Prisoners' and Victims' Claims (2012 Expiry and Application Dates) Amendment Act 2012 (2012 No 49).
+- Section 17(1)(b)(ii): amended, on 30 June 2012, by [section 8](../2012/49-prisoners-and-victims-claims-2012-expiry-and-application-dates-amendment-act.md#DLM4383018) of the Prisoners' and Victims' Claims (2012 Expiry and Application Dates) Amendment Act 2012 (2012 No 49).
 - Section 17(5): amended, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 
 </details>
@@ -1416,7 +1420,7 @@ Despite [section 16](#DLM351432) of the principal Act (as in force immediately b
 
 ### 1 General
 
-This is a reprint of the Prisoners’ and Victims’ Claims Act 2005. The reprint incorporates all the amendments to the Act as at 1 April 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Prisoners’ and Victims’ Claims Act 2005. The reprint incorporates all the amendments to the Act as at 30 June 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1456,6 +1460,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Prisoners' and Victims' Claims (2012 Expiry and Application Dates) Amendment Act 2012](../2012/49-prisoners-and-victims-claims-2012-expiry-and-application-dates-amendment-act.md#DLM4383001) (2012 No 49)
 
 Student Loan Scheme Act 2011 (2011 No 62): [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446)
 
