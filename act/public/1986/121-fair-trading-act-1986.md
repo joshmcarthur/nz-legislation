@@ -9,9 +9,9 @@ assent: "1986-12-17"
 
 # Fair Trading Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/121-fair-trading-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/121-fair-trading-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/121-fair-trading-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/121/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/121-fair-trading-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/121-fair-trading-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/121-fair-trading-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/121/en/2012-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2011
+**Version as at:** 30 June 2012
 
 **Assent:** 17 December 1986
 
@@ -627,6 +627,64 @@ and it must be presumed for the purposes of this section, unless the contrary is
 <details><summary>Amendment history</summary>
 
 - Section 28: substituted, on 28 July 1997, by [section 3](../1997/43-fair-trading-amendment-act-1997.md#DLM410342) of the Fair Trading Amendment Act 1997 (1997 No 43).
+
+</details>
+
+<a id="DLM4580500"></a>
+
+#### 28A Regulations relating to disclosure by fund-raisers making requests for charitable purposes
+
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister in accordance with subsection (2), make regulations, in relation to fund-raisers making requests for charitable purposes, for all or any of the following purposes:
+
+- (a) prescribing requirements for the disclosure of information about—
+  - (i) the fund-raiser, the charitable organisation, and the relationship between those parties:
+  - (ii) the financial benefits that the fund-raiser or any person other than the charitable organisation has received, or will or may receive, (whether directly or indirectly) as a result of making requests:
+  - (iii) the amount of any donation included in the price of goods or services:
+- (b) prescribing the manner of disclosure, including—
+  - (i) by whom, and to whom, disclosure must be made:
+  - (ii) when and how disclosure must be made, including any particular words required:
+- (c) prescribing how the financial benefit must be calculated and expressed:
+- (d) specifying any financial benefit that the fund-raiser is not required to disclose.
+
+(2) The Minister must not make a recommendation under this section unless—
+
+- (a) the Minister has consulted with such persons or representatives of such persons as the Minister considers will be substantially affected by any Order in Council made in accordance with the recommendation and those persons have had the opportunity to comment to the Minister; and
+- (b) the Minister has considered any such comments.
+
+(3) A failure to comply with subsection (2) does not affect the validity of any Order in Council made under this section.
+
+(4) If regulations made under this section require a fund-raiser to disclose information, that fund-raiser must comply with the regulations.
+
+(5) In this section,—
+
+**charitable entity** has the meaning given to it in [section 4(1)](../2005/39-charities-act-2005.md#DLM344376) of the Charities Act 2005
+
+**charitable organisation**—
+
+- (a) means—
+  - (i) a charitable entity; or
+  - (ii) any other person or organisation whose purpose, or predominant purpose, is a charitable purpose; and
+- (b) includes a person or organisation that holds itself out as being a charitable organisation, whether or not that person or organisation would otherwise be a charitable organisation within the meaning given in paragraph (a)
+
+**charitable purpose** includes every charitable purpose, whether it relates to the relief of poverty, the advancement of education or religion, or any other matter beneficial to the community
+
+**fund-raiser**—
+
+- (a) means a person who, in business, makes requests for donations for charitable purposes; and
+- (b) includes that person's employer or principal; but
+- (c) does not include—
+  - (i) the charitable organisation concerned or an employee of that organisation; or
+  - (ii) a volunteer (being a person who does not expect to, and does not, receive any financial benefit for his or her fund-raising activities)
+
+**requests** includes—
+
+- (a) soliciting for donations for a charitable purpose; and
+- (b) canvassing for subscriptions for a charitable purpose; and
+- (c) requests, by suppliers of goods or services, for donations that are included as part of the price of goods or services.
+
+<details><summary>Amendment history</summary>
+
+- Section 28A: inserted, on 30 June 2012, by [section 4](../2012/48-fair-trading-soliciting-on-behalf-of-charities-amendment-act-2012.md#DLM3606902) of the Fair Trading (Soliciting on Behalf of Charities) Amendment Act 2012 (2012 No 48).
 
 </details>
 
@@ -1593,7 +1651,7 @@ This Act may be cited as the [Fair Trading Amendment Act 1997](../1997/43-fair-t
 
 ### 1 General
 
-This is a reprint of the Fair Trading Act 1986. The reprint incorporates all the amendments to the Act as at 1 May 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Fair Trading Act 1986. The reprint incorporates all the amendments to the Act as at 30 June 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1633,6 +1691,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Fair Trading (Soliciting on Behalf of Charities) Amendment Act 2012](../2012/48-fair-trading-soliciting-on-behalf-of-charities-amendment-act-2012.md#DLM2571100) (2012 No 48)
 
 Financial Markets Authority Act 2011 (2011 No 5): [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793)
 
