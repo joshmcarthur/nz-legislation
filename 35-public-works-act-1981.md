@@ -9,9 +9,9 @@ assent: "1981-10-03"
 
 # Public Works Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/35-public-works-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/35-public-works-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/35-public-works-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/35/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/35-public-works-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/35-public-works-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/35-public-works-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/35/en/2012-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2011
+**Version as at:** 30 June 2012
 
 **Assent:** 3 October 1981
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This Act is administered by the Ministry of Transport (Part 14), the Ministry of Agriculture and Forestry (Part 19), and Land Information New Zealand.
+This Act is administered by the Ministry of Transport (Part 14), the Ministry for Primary Industries (Part 19), and Land Information New Zealand.
 
 An Act to consolidate and amend the law relating to public works
 
@@ -1164,7 +1164,7 @@ any person (being the person from whom that land was acquired or the successor o
 
 #### 42B Notice of right to apply for solatium payment
 
-(1) Where the chief executive of the department within the meaning of section 2 of the Survey Act 1986 is advised by a State enterprise within the meaning of the [State-Owned Enterprises Act 1986](../1986/124-state-owned-enterprises-act-1986.md#DLM97376) that any land held by that State enterprise for a public work is no longer required for a public work, that chief executive shall ascertain—
+(1) Where the chief executive of the department within the meaning of section 2 of the Survey Act 1986 is advised by a State enterprise within the meaning of the [State-Owned Enterprises Act 1986](../1986/124-state-owned-enterprises-act-1986.md#DLM97376) or a mixed ownership model company (within the meaning of [section 45P](../1989/44-public-finance-act-1989.md#DLM4576341) of the Public Finance Act 1989) that any land held by that State enterprise or mixed ownership model company for a public work is no longer required for a public work, that chief executive shall ascertain—
 
 - (a) whether an offer under [section 40](#DLM46055) or [section 41](#DLM46068) is required to be made to any person in respect of that land; and
 - (b) whether, in his or her opinion, any person is entitled to apply to the Land Valuation Tribunal under [section 42A](#DLM46085) for a solatium payment for the loss of the opportunity to purchase that land.
@@ -1174,6 +1174,7 @@ any person (being the person from whom that land was acquired or the successor o
 <details><summary>Amendment history</summary>
 
 - Section 42B: inserted, on 3 November 1995, by [section 38](../1995/58-waikato-raupatu-claims-settlement-act-1995.md#DLM370622) of the Waikato Raupatu Claims Settlement Act 1995 (1995 No 58).
+- Section 42B(1): amended, on 30 June 2012, by [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
 - Section 42B(1): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
 - Section 42B(2): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
 
@@ -6039,7 +6040,7 @@ Principal Administrative Officer:
 
 ### 1 General
 
-This is a reprint of the Public Works Act 1981. The reprint incorporates all the amendments to the Act as at 1 May 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Public Works Act 1981. The reprint incorporates all the amendments to the Act as at 30 June 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -6079,6 +6080,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45): [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252)
 
 Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3): [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476)
 
