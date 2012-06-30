@@ -9,9 +9,9 @@ assent: "1992-12-17"
 
 # Electricity Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/122-electricity-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/122-electricity-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/122-electricity-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/122/en/2011-06-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/122-electricity-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/122-electricity-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/122-electricity-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/122/en/2012-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 June 2011
+**Version as at:** 30 June 2012
 
 **Assent:** 17 December 1992
 
@@ -101,7 +101,7 @@ The purposes of this Act are—
 - (a) means any person who is supplied, or who applies to be supplied, with electricity; but
 - (b) does not include any electricity generator or any electricity distributor or electricity retailer, except where the electricity generator or, as the case may be, the electricity distributor or electricity retailer is supplied, or applies to be supplied, with electricity for its own consumption and not for the purposes of resupply to any other person
 
-**corporation** means a State enterprise within the meaning of section 2 of the State-Owned Enterprises Act 1986 that is a generator of electricity and includes any subsidiary of any such State enterprise
+**corporation** means a State enterprise (within the meaning of [section 2](../1986/124-state-owned-enterprises-act-1986.md#DLM97382) of the State-Owned Enterprises Act 1986) or a mixed ownership model company (within the meaning of [section 45P](../1989/44-public-finance-act-1989.md#DLM4576341) of the Public Finance Act 1989) that is a generator of electricity, and includes any of its subsidiaries
 
 **document** has the same meaning as in [section 2(1)](../1982/156-official-information-act-1982.md#DLM64790) of the Official Information Act 1982
 
@@ -327,7 +327,7 @@ and, in this definition,—
 - Section 2(1) **condition**: inserted, on 1 April 2010, by [section 6(5)](../2006/70-electricity-amendment-act-2006.md#DLM394651) of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 2(1) **consumer** paragraph (b): amended, on 14 October 2008, by [section 29(2)(a)](../2008/70-commerce-amendment-act-2008.md#DLM1194779) of the Commerce Amendment Act 2008 (2008 No 70).
 - Section 2(1) **consumer** paragraph (b): amended, on 14 October 2008, by [section 29(2)(b)](../2008/70-commerce-amendment-act-2008.md#DLM1194779) of the Commerce Amendment Act 2008 (2008 No 70).
-- Section 2(1) **corporation**: substituted, on 14 May 1999, by [section 100](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/88-electricity-industry-reform-act-1998.md) of the Electricity Industry Reform Act 1998 (1998 No 88).
+- Section 2(1) **corporation**: replaced, on 30 June 2012, by [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
 - Section 2(1) **Council**: repealed, on 1 November 2010, by [section 164(1)](../2010/116-electricity-industry-act-2010.md#DLM2634611) of the Electricity Industry Act 2010 (2010 No 116).
 - Section 2(1) **customer trust**: repealed, on 1 November 2010, by [section 164(1)](../2010/116-electricity-industry-act-2010.md#DLM2634611) of the Electricity Industry Act 2010 (2010 No 116).
 - Section 2(1) **domestic consumer**: repealed, on 1 November 2010, by [section 164(1)](../2010/116-electricity-industry-act-2010.md#DLM2634611) of the Electricity Industry Act 2010 (2010 No 116).
@@ -7814,7 +7814,7 @@ To avoid doubt, the amendments made by this Act are intended to apply prospectiv
 
 ### 1 General
 
-This is a reprint of the Electricity Act 1992. The reprint incorporates all the amendments to the Act as at 20 June 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Electricity Act 1992. The reprint incorporates all the amendments to the Act as at 30 June 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -7854,6 +7854,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45): [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252)
 
 Electricity Industry Act 2010 (2010 No 116): [sections 161–164](../2010/116-electricity-industry-act-2010.md#DLM3019759)
 
