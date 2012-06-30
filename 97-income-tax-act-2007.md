@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2012-05-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2012-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 May 2012
+**Version as at:** 30 June 2012
 
 **Assent:** 1 November 2007
 
@@ -8324,13 +8324,25 @@ exempt income
 - (b) State enterprises:
 - (c) Crown Research Institutes.
 
+**Exclusion: mixed-ownership enterprises**
+
+(5B) Subsection (2) does not apply to an amount of income derived by a mixed-ownership enterprise.
+
 **Meaning of public authority**
 
 (6) In this section, **public authority** includes the Reserve Bank of New Zealand.
 
-amount , Crown Research Institute , exempt income , income , public authority , State enterprise , superannuation scheme , trustee
+amount , Crown Research Institute , exempt income , income , mixed-ownership enterprise , public authority , State enterprise , superannuation scheme , trustee
 
 2004 No 35 s [CW 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section CW 38(5B) heading: inserted, on 30 June 2012, by [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
+- Section CW 38(5B): inserted, on 30 June 2012, by [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
+- Section CW 38 list of defined terms **mixed-ownership enterprise**: inserted, on 30 June 2012, by [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
+
+</details>
 
 <a id="DLM1513263"></a>
 
@@ -43352,7 +43364,7 @@ equity value − adjustments 1 to 11.
 
 (15) For the purposes of this section, if a component of an item described in adjustments 1 to 10 is a component of 1 or more other adjustment items, the value of the component is counted once only at its highest value.
 
-amount , associated person , business , company , comparative value method , cost method , CTR credit , deduction , deemed rate of return method , depreciable property , direct voting interest , dividend , fair dividend rate method , FIF , FIF income , FIF loss , film , film right , financial arrangement , financial value , fixed establishment , fixed-rate share , grey list company , group funding debt , income year , interest , loan , loss balance , measurement period , New Zealand , New Zealand banking group , New Zealand net equity , non-resident , non-resident company , notional offshore investment amount , pay , proportional-stapling company , recognised exchange , reporting bank , resident in New Zealand , revenue account property , share , shareholder , stapled , stapled debt security , tax , tax loss
+amount , associated person , business , company , comparative value method , cost method CTR credit, deduction , deemed rate of return method , depreciable property , direct voting interest , dividend , fair dividend rate method , FIF , FIF income , FIF loss , film , film right , financial arrangement , financial value , fixed establishment , fixed-rate share , grey list company , group funding debt , income year , interest , loan , loss balance , measurement period , New Zealand , New Zealand banking group , New Zealand net equity , non-resident , non-resident company , notional offshore investment amount , pay , proportional-stapling company , recognised exchange , reporting bank , resident in New Zealand , revenue account property , share , shareholder , stapled , stapled debt security , tax , tax loss
 
 2004 No 35 s [FG 8G(1)–(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -53081,7 +53093,7 @@ airport operator , deduction , income , net income , partner , partnership , tax
 - (d) imputation credits, to the extent to which [section LE 6](#DLM1518046) (Partners in partnerships) applies:
 - (e) FDP credits, to the extent to which [section LF 4](#DLM1518078) (Partners in partnerships) applies.
 
-arrangement , CTR additional dividend , FDP credit , imputation credit , income , partner , partnership , partnership share rebate, supplementary dividend , tax credit
+arrangement CTR additional dividend, FDP credit , imputation credit , income , partner , partnership , partnership share rebate, supplementary dividend , tax credit
 
 <details><summary>Amendment history</summary>
 
@@ -58121,7 +58133,7 @@ amount , annual gross income , attributed CFC net loss , Australian ICA company 
 
 - (a) make the amount available to another company under [section IC 5](#DLM1517730) (Company B using company A’s tax loss) to subtract from the other company’s net income for the tax year; or
 - (b) use the amount under [section RG 6](#DLM1520399) (Using loss balances) to satisfy a liability for a foreign dividend payment (FDP) payable in the corresponding income year; or
-- (c) use the amount under sections [FM 26 to FM 28](#DLM1516695), or [RM 21](#DLM1520458), (which relate to FDP) to obtain a refund of an overpayment of FDP made in the corresponding income year.
+- (c) use the amount under [sections FM 26 to FM 28](#DLM1516695), or [RM 21](#DLM1520458), (which relate to FDP) to obtain a refund of an overpayment of FDP made in the corresponding income year.
 
 **Taxable distributions**
 
@@ -58472,6 +58484,10 @@ commonality period , company , tax loss , tax year
 
 (2) A company is treated as part of a group of companies at a particular time or for a particular period if the minimum common interests referred to in subsection (1) exist at the relevant time or are kept for the whole of the relevant period. But it is not necessary that the group of persons holding the interests stays the same for the whole of the relevant period.
 
+**Restriction for mixed-ownership enterprises**
+
+(2A) A mixed-ownership enterprise may be included in a group of companies only if, at the particular time or for the particular period, no other company in the group is a mixed-ownership enterprise.
+
 **When multi-rate PIEs included in group**
 
 (2B) In relation to 2 or more companies of which 1 is a multi-rate PIE, the companies are treated as a group of companies at a particular time or for a particular period if—
@@ -58506,13 +58522,15 @@ commonality period , company , tax loss , tax year
 - (a) for percentages that are the same in relation to each company, the person's percentage interest at the time:
 - (b) for percentages that differ as between the companies, the lowest percentage interest in each company at the time.
 
-common market value interest , common voting interest , company , foreign investment PIE , foreign PIE equivalent , group of companies , group of persons , listed PIE , land investment company , market value circumstance , market value interest , multi-rate PIE , voting interest
+common market value interest , common voting interest , company , foreign investment PIE , foreign PIE equivalent , group of companies , group of persons , listed PIE , land investment company , market value circumstance , market value interest , mixed-ownership enterprise , multi-rate PIE , voting interest
 
 2004 No 35 s [IG 1(2), (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
 - Section IC 3(1): amended, on 29 August 2011, by [section 90(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388839) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section IC 3(2A) heading: inserted, on 30 June 2012, by [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
+- Section IC 3(2A): inserted, on 30 June 2012, by [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
 - Section IC 3(2B) heading: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 298(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400818) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IC 3(2B): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 298(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400818) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IC 3(2B)(b): substituted, on 29 August 2011, by [section 90(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388839) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -58530,6 +58548,7 @@ common market value interest , common voting interest , company , foreign invest
 - Section IC 3 list of defined terms **foreign PIE equivalent**: inserted, on 29 August 2011, by [section 90(5)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388839) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section IC 3 list of defined terms **land investment company**: inserted, on 1 April 2010, by [section 298(3)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400818) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IC 3 list of defined terms **listed PIE**: inserted, on 29 August 2011, by [section 90(5)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388839) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section IC 3 list of defined terms **mixed-ownership enterprise**: inserted, on 30 June 2012, by [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
 - Section IC 3 list of defined terms **multi-rate PIE**: inserted, on 1 April 2010, by [section 298(3)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400818) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IC 3 list of defined terms **portfolio land company**: repealed, on 1 April 2010, by [section 298(3)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400818) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IC 3 list of defined terms **portfolio land company**: inserted, on 1 April 2008, by [section 432(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172630) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -58715,7 +58734,7 @@ amount , Commissioner , company , extended return date , notify , pay , return o
 (2) If company B’s income year ends after the last day of company A’s income year, for [section IC 5](#DLM1517730) to apply to a tax loss in a corresponding tax year,—
 
 - (a) continuity of ownership in company A under [section IC 2(1)](#DLM1517721) must extend to the end of company B’s income year; and
-- (b) common ownership of company A and company B under [section IC 3](#DLM1517723) or IC 4 must extend to the end of company B’s income year.
+- (b) common ownership of company A and company B under [section IC 3](#DLM1517723) or [IC 4](#DLM1517726) must extend to the end of company B’s income year.
 
 **Part-year tax losses**
 
@@ -58984,7 +59003,7 @@ amount , Commissioner , company , consolidated group , loss balance , net income
 
 (4) For the purposes of this section, the company must meet the threshold level set out in [section IC 2(1)](#DLM1517721) (Threshold levels for grouping tax losses in tax year) for the relevant part of the tax year.
 
-**Relationship with [section ID 2](#DLM1517751)**
+**Relationship with section ID 2**
 
 (5) This section overrides [section ID 2](#DLM1517751).
 
@@ -59089,7 +59108,7 @@ amalgamated company , amalgamation , amount , company , group of companies , net
 
 The provisions of this Act apply as if the amalgamated company did not exist separately before amalgamation, and was instead the amalgamating companies with the same holders of shares and options over shares, each with the same number and class of shares and options over shares, as they held in the amalgamating company, to determine whether a tax loss or loss balance,—
 
-- (a) may be used or is carried forward under sections [IA 3](#DLM1517691) and [IA 4](#DLM1517693) (which relate to the general use of tax losses):
+- (a) may be used or is carried forward under [sections IA 3](#DLM1517691) and [IA 4](#DLM1517693) (which relate to the general use of tax losses):
 - (b) may be subtracted from the net income of another company under [section IC 5](#DLM1517730), [IQ 4](#DLM1517807), or [IQ 5](#DLM1517811) (which relate to a company’s use of another company’s loss, including foreign losses):
 - (c) in the case of a group company, may be subtracted from the net income of the amalgamated company under [section IC 5](#DLM1517730), [IQ 4](#DLM1517807), or [IQ 5](#DLM1517811).
 
@@ -59255,7 +59274,7 @@ amount , Commissioner , common span , company , corresponding income year , inco
 
 **Determining amounts**
 
-(3) For the purposes of determining the amount of the loss balance that company A and company B may use, [Isections C 5](#DLM1517730) and [IC 8](#DLM1517737) (which relate to the treatment of tax losses by companies) apply as if the common span were a tax year.
+(3) For the purposes of determining the amount of the loss balance that company A and company B may use, [sections IC 5](#DLM1517730) and [IC 8](#DLM1517737) (which relate to the treatment of tax losses by companies) apply as if the common span were a tax year.
 
 amount , Commissioner , common span , company , loss balance , notify , tax loss , tax loss component , tax year
 
@@ -59307,7 +59326,7 @@ amount , Commissioner , common span , company , continuity period , group of com
 
 **Notifying Commissioner**
 
-(1) In sections [IP 4(2)(d)](#DLM1517790) and [IP 5(2)(d)](#DLM1517792), company A must notify the Commissioner by its extended return date that it intends to treat a tax loss or loss balance in the way described in the relevant section.
+(1) In [sections IP 4(2)(d)](#DLM1517790) and [IP 5(2)(d)](#DLM1517792), company A must notify the Commissioner by its extended return date that it intends to treat a tax loss or loss balance in the way described in the relevant section.
 
 **Meaning of extended return date**
 
@@ -59657,9 +59676,9 @@ amount , assessable income , attributed CFC income , branch equivalent method , 
 (2) For determining whether company A may make available an amount of attributed CFC net loss or FIF net loss to another company (**company B**) in the group of companies, the general rules relating to the grouping of net losses are modified as follows:
 
 - (a) the group of companies must be a wholly-owned group of companies; and
-- (b) subpart IC (Grouping tax losses) and [section GB 4](#DLM1516880) (Arrangements for grouping tax losses: companies) apply as if an amount of attributed CFC net loss or FIF net loss were a tax loss component; and
+- (b) [subpart IC](#DLM1517715) (Grouping tax losses) and [section GB 4](#DLM1516880) (Arrangements for grouping tax losses: companies) apply as if an amount of attributed CFC net loss or FIF net loss were a tax loss component; and
 - (c) subsection (3) overrides [sections IC 5(1)(d)](#DLM1517730) and [IC 8](#DLM1517737) (which impose limits on the amount of transferred tax loss):
-- (d) [section IA 3(2)](#DLM1517691) (Using tax losses in tax year) and subpart IP (Meeting requirements for part-years) do not apply.
+- (d) [section IA 3(2)](#DLM1517691) (Using tax losses in tax year) and [subpart IP](#DLM1517775) (Meeting requirements for part-years) do not apply.
 
 **Ring-fencing cap rule modified**
 
@@ -60104,7 +60123,7 @@ available tax loss , income year , life insurer , net income , policyholder base
 
 |  |  |  |
 | --- | --- | --- |
-| net income − |  | credits + supplementary divider |
+| net income | − | credits + supplementary divider |
 |  | tax rate. |  |
 
 **Definition of items in formula**
@@ -60354,7 +60373,7 @@ amount , company , deduction , group of companies , notice , petroleum developme
 (4) For the purposes of this section,—
 
 - (a) a reference in this section to expenditure in exploring or searching for petroleum in an area that is or is subsequently comprised in an existing privilege that was a mining licence is taken as including a reference to expenditure in exploring or searching for petroleum in an area that is outside but continuous or geologically contiguous with the area, being exploring or searching that was included, whether originally or additionally, in the programme of exploring or searching as a consequence of which application was made for the existing privilege:
-- (b) **permit area** means an area, and may include more than 1 area, of an existing privilege referred to paragraph (d) of the definition of **existing privilege** in [section 106](../1991/70-crown-minerals-act-1991.md#DLM247306) of the [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535).
+- (b) **permit area** means an area, and may include more than 1 area, of an existing privilege referred to paragraph (d) of the definition of **existing privilege** in [section 106](../1991/70-crown-minerals-act-1991.md#DLM247306) of the Crown Minerals Act 1991.
 
 **Relationship with section IZ 2**
 
@@ -60414,7 +60433,7 @@ company , group of persons , loss balance , market value circumstance , minimum 
 
 **Application of subsection (7B)**
 
-(4) In subsection (1), the reference to subsection (7B) applies to the extent to which regard was required to be had to that part of the period starting with 8.00pm New Zealand Standard Time on 30 July 1991 which falls within the tax year in which the tax loss component arises, and without prejudice to the application of that subsection to the extent to which it required regard to be had to later periods.
+(4) In subsection (1), the reference to subsection (7B) applies to the extent to which regard was required to be had to that part of the period starting with 8.00 pm New Zealand Standard Time on 30 July 1991 which falls within the tax year in which the tax loss component arises, and without prejudice to the application of that subsection to the extent to which it required regard to be had to later periods.
 
 amount , Commissioner , company , tax loss , tax loss component , tax year
 
@@ -60952,7 +60971,7 @@ amount , amount of tax , income year , pay , personal service rehabilitation pay
 
 |  |  |  |
 | --- | --- | --- |
-| total tax withheld − |  | amount paid × tax rate |
+| total tax withheld | − | amount paid × tax rate |
 |  | 1 − tax rate. |  |
 
 **Definition of items in formula**
@@ -61657,7 +61676,7 @@ amount , company , corresponding income year , income tax , life insurer , Maori
 (3) In the formula,––
 
 - (a) **policyholder remaining credit** is the amount of the tax credit remaining for the surplus credit year under [section LA 5(4)](#DLM1517901), but only to the extent to which the amount is for the life insurer's policyholder base:
-- (b) **policyholder rate** is the basic rate of income tax set out in schedule 1, part A, [clause 8](#DLM1523207) (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits).
+- (b) **policyholder rate** is the basic rate of income tax set out in [schedule 1, part A, clause 8](#DLM1523207) (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits).
 
 amount , deduction , income tax , income year , life insurer , policyholder base , policyholder base allowable deduction , tax credit , tax year
 
@@ -62618,10 +62637,10 @@ amount , assessable income
 
 (2) If the person has a notional income tax liability of more than zero, the amount of New Zealand tax for the income year relating to the allocated segment is calculated using the following formula, the result of which can not be less than zero:
 
-|  |  |
-| --- | --- |
-| (segment − person's deductions) | × notional liability. |
-| person's net income |  |
+|  |  |  |
+| --- | --- | --- |
+| (segment − person's deductions) | × | notional liability. |
+| person's net income |  |  |
 
 **Definition of items in formula**
 
@@ -62663,7 +62682,7 @@ amount , assessable income
 - (b) **losses**—
   - (i) is the amount of the loss balance carried forward to the tax year that the person must subtract from their net income under [section IA 4(1)(a)](#DLM1517693) (Using loss balances carried forward to tax year):
   - (ii) must be no more than the amount of the person's net income:
-- (c) **tax rate** is the basic rate of income tax set out in schedule 1,[part A](#DLM1523193) (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits).
+- (c) **tax rate** is the basic rate of income tax set out in [schedule 1, part A](#DLM1523193) (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits).
 
 amount , deduction , income tax , income tax liability , loss balance , net income , New Zealand , New Zealand tax , segment of foreign-sourced income , tax loss component , tax year
 
@@ -62705,10 +62724,10 @@ amount , deduction , income tax , income tax liability , loss balance , net inco
 
 (3) The person’s tax credit is equal to an amount calculated using the formula—
 
-|  |  |
-| --- | --- |
-| person's taxable distribution | × foreign tax paid. |
-| total distribution |  |
+|  |  |  |
+| --- | --- | --- |
+| person's taxable distribution | × | foreign tax paid. |
+| total distribution |  |  |
 
 **Definition of items in formula**
 
@@ -62927,7 +62946,7 @@ accounting period , amount , amount of tax , assessable income , assessment , as
 
 (1) For the purposes of [section LK 1(1)](#DLM1518135), the amount of a tax credit for a tax year for a person is equal to an amount calculated using the formula—
 
-section EX 18 income interest<br>× (tax paid − excluded foreign tax).
+section EX 18 income interest <br>× (tax paid − excluded foreign tax).
 
 **Definition of items in formula**
 
@@ -63124,10 +63143,10 @@ accounting period , amount , assessable income , attributed CFC income , CFC , c
 
 (3) The amount of tax that gives rise to the credit must not be more than an amount calculated using the formula—
 
-|  |  |
-| --- | --- |
-| person's taxable distribution | × foreign tax paid. |
-| total distribution |  |
+|  |  |  |
+| --- | --- | --- |
+| person's taxable distribution | × | foreign tax paid. |
+| total distribution |  |  |
 
 **Definition of items in formula**
 
@@ -63626,7 +63645,7 @@ amount , company , dividend , imputation credit , non-resident , pay , supplemen
 
 |  |  |  |
 | --- | --- | --- |
-| attached imputation credit × |  | 54 |
+| attached imputation credit | × | 54 |
 |  | 119. |  |
 
 **Definition of item in formula**
@@ -63649,7 +63668,7 @@ amount , company , dividend , imputation credit , non-resident , pay , supplemen
 
 amount , associated person , company , consolidated group , corresponding income year , direct voting interest , dividend , imputation credit , non-resident , pay , post-treaty tax rate , resident in New Zealand , supplementary dividend , tax credit , tax year
 
-2004 No 35 ss [LE 2(1), (2), (2A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), LE 3(5)
+2004 No 35 ss [LE 2(1), (2), (2A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [LE 3(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
@@ -63755,7 +63774,7 @@ amount , company , continuity period , corresponding income year , group of pers
 
 **Applying benchmark dividend rules**
 
-(1) The benchmark dividend rules in [sections OB 61](#DLM1518861) and [OC 28](#DLM1519031) (which relate to the allocation of imputation and FDP credits) and sections [GB 35](#DLM1516997) and [GB 36](#DLM1517000) (which relate to imputation arrangements to obtain a tax advantage) apply as if the company had never paid the supplementary dividend.
+(1) The benchmark dividend rules in [sections OB 61](#DLM1518861) and [OC 28](#DLM1519031) (which relate to the allocation of imputation and FDP credits) and [sections GB 35](#DLM1516997) and [GB 36](#DLM1517000) (which relate to imputation arrangements to obtain a tax advantage) apply as if the company had never paid the supplementary dividend.
 
 **Increase in imputation credit**
 
@@ -63837,7 +63856,7 @@ company , consolidated group , dividend , income year , notify , pay , supplemen
 
 - (a) **attached credit** is the imputation credit attached to the dividend:
 - (b) **dividend** is the supplementary dividend related to the dividend:
-- (c) **tax rate** is the basic rate of income tax set out in schedule 1, [part A](#DLM1523193) (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits).
+- (c) **tax rate** is the basic rate of income tax set out in [schedule 1, part A](#DLM1523193) (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits).
 
 **Treatment of imputation credit**
 
@@ -63883,7 +63902,7 @@ amount , dividend , imputation credit , income year , RWT rules , supplementary 
 
 |  |  |  |
 | --- | --- | --- |
-| company's income − |  | total credit's + supplementary dividends |
+| company's income | − | total credit's + supplementary dividends |
 |  | tax rate. |  |
 
 **Definition of items in formula**
@@ -63893,7 +63912,7 @@ amount , dividend , imputation credit , income year , RWT rules , supplementary 
 - (a) **company’s income** is the supplementary dividend holding company’s income for the income year that corresponds to the tax year:
 - (b) **total credits** is the supplementary dividend holding company’s total amount of tax credits that are non-refundable tax credits, tax credits for imputation credits, and tax credits for foreign dividend payment (FDP) credits for the income year that corresponds to the tax year:
 - (c) **supplementary dividends** is the total amount of supplementary dividends derived by the supplementary dividend holding company for the income year that corresponds to the tax year:
-- (d) **tax rate** is the basic rate of income tax set out in schedule 1, [part A](#DLM1523193) (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits).
+- (d) **tax rate** is the basic rate of income tax set out in [schedule 1, part A](#DLM1523193) (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits).
 
 **Tax loss components**
 
@@ -64332,10 +64351,10 @@ absentee , amount , company , distribution , home vendor mortgage , income tax ,
 
 (2) When 2 or more persons have provided the loan secured by a home vendor mortgage, for each person who has provided the loan, the maximum amount of tax credit under [section LZ 6](#DLM1518379) in a tax year is calculated using the formula—
 
-|  |  |
-| --- | --- |
-| loan provided | × 500. |
-| loan secured |  |
+|  |  |  |
+| --- | --- | --- |
+| loan provided | × | 500. |
+| loan secured |  |  |
 
 **Definition of items in formula**
 
@@ -64650,7 +64669,7 @@ I've gone for family support credit repealed by 455(1)(f), and family tax credit
 
 **Tax loss of qualifying company**
 
-(4) For the purposes of subsection (1), an amount of a tax loss of a qualifying company that is attributed to the person as a shareholder of the qualifying company under sections [HA 20](#DLM1517180) and HA 24 (which relate to the treatment of tax losses of LAQCs) is not included in family scheme income.
+(4) For the purposes of subsection (1), an amount of a tax loss of a qualifying company that is attributed to the person as a shareholder of the qualifying company under [sections HA 20](#DLM1517180) and [HA 24](#DLM1517190) (which relate to the treatment of tax losses of LAQCs) is not included in family scheme income.
 
 **Income from portfolio investment entities**
 
@@ -64722,7 +64741,7 @@ amount , assessable income , business , Commissioner , deduction , depreciation 
 
 |  |  |  |
 | --- | --- | --- |
-| person's family scheme income × |  | 365 |
+| person's family scheme income | × | 365 |
 |  | days. |  |
 
 **Definition of items in formula**
@@ -64780,10 +64799,10 @@ business , deduction , family scheme income , income , income year , investment 
 
 (2) The person’s family scheme income includes an amount calculated using the formula—
 
-|  |  |
-| --- | --- |
-| person's shares | × company's income. |
-| company's shares |  |
+|  |  |  |
+| --- | --- | --- |
+| person's shares | × | company's income. |
+| company's shares |  |  |
 
 **Definition of items in formula**
 
@@ -65465,7 +65484,7 @@ family tax credit + (in-work tax credit or child tax credit) <br>+ parental tax 
 
 **Extra instalment**
 
-(4) This section is overridden by section 80KW of the Tax Administration Act 1994.
+(4) This section is overridden by [section 80KW](../1994/166-tax-administration-act-1994.md#DLM1264739) of the Tax Administration Act 1994.
 
 abating WFF tax credit , amount , child tax credit , entitlement period , family credit abatement , family tax credit , in-work tax credit , parental tax credit , tax credit
 
@@ -65555,8 +65574,8 @@ amount , child tax credit , Commissioner , family credit abatement , family tax 
 
 |  |  |  |
 | --- | --- | --- |
-| prescribed amount × |  | days |
-|  | 365. |  |
+| prescribed amount | × | days |
+|  | 356. |  |
 
 **Definition of items in formula**
 
@@ -65628,7 +65647,7 @@ amount , child , dependent child , entitlement period , family tax credit , prin
 
 **Requirements**
 
-(1) A person is entitled to an in-work tax credit for a child if, for an entitlement period, the person meets the 5 requirements of sections [MD 5](#DLM1518524) to MD 9.
+(1) A person is entitled to an in-work tax credit for a child if, for an entitlement period, the person meets the 5 requirements of [sections MD 5 to MD 9](#DLM1518524).
 
 **When another person entitled to in-work tax credit or child tax credit**
 
@@ -65830,10 +65849,10 @@ amount , business , child , child tax credit , civil union partner , contract ac
 
 (2) The formula is—
 
-|  |  |  |
-| --- | --- | --- |
-| (amount A + (amount B × (children − 3))) × |  | weekly periods |
-|  | 52. |  |
+|  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| (amount A | + | (amount B | × | (children − 3))) | × | weekly periods |
+|  |  | 52. |  |  |  |  |
 
 **Definition of items in formula**
 
@@ -65931,7 +65950,7 @@ assessment , civil union partner , de facto partner , dependent child , income-t
 
 |  |  |  |
 | --- | --- | --- |
-| prescribed amount × |  | days |
+| prescribed amount | × | days |
 |  | 56. |  |
 
 **Definition of items in formula**
@@ -65971,7 +65990,7 @@ amount , civil union partner , de facto partner , dependent child , income-teste
 
 |  |  |  |
 | --- | --- | --- |
-| full-year abatement × |  | days |
+| full-year abatement | × | days |
 |  | 365. |  |
 
 **Definition of items in formula**
@@ -66040,7 +66059,7 @@ amount , civil union partner , de facto partner , entitlement period , family sc
 
 <a id="DLM1518561"></a>
 
-#### MD 15 Family scheme income for purposes of [section MD 14](#DLM1518559)
+#### MD 15 Family scheme income for purposes of section MD 14
 
 For the purposes of [section MD 14](#DLM1518559), in the calculation of family scheme income,—
 
@@ -66068,10 +66087,10 @@ assessable income , business , deduction , family scheme income , income , incom
 
 (2) Despite [section MD 2](#DLM1518512), the amount of the person's parental tax credit abatement for the parental entitlement period is calculated using the formula—
 
-|  |  |  |  |
-| --- | --- | --- | --- |
-| full-year abatement × |  | 56 | − amount used. |
-|  | 365 |  |  |
+|  |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| full-year abatement | × | 56 | − | amount used. |
+|  | 365 |  |  |  |
 
 **Definition of items in formula**
 
@@ -66117,7 +66136,7 @@ s KD 2B does not exist in ITA 04 (SH)
 |  |  |  |
 | --- | --- | --- |
 | (prescribed amount − <br>net family scheme income) | × | weekly periods |
-| 52. |  |  |
+|  | 52. |  |
 
 **Definition of items in formula**
 
@@ -66334,7 +66353,7 @@ abating WFF tax credit , chief executive , Commissioner , income-tested benefit 
 
 |  |  |  |
 | --- | --- | --- |
-| attributed net income × |  | 365 |
+| attributed net income | × | 365 |
 |  | days. |  |
 
 **Definition of items in formula**
@@ -66363,7 +66382,7 @@ amount , Commissioner , family scheme income , tax credit , tax year , WFF tax c
 
 **How to calculate instalment**
 
-(1) The Commissioner must calculate the amount of an instalment by way of tax credit under [section MD 1](#DLM1518504) (Abating WFF tax credit) or, as applicable, sections [MD 1](#DLM1518504) and ME 1 (Minimum family tax credit)—
+(1) The Commissioner must calculate the amount of an instalment by way of tax credit under [section MD 1](#DLM1518504) (Abating WFF tax credit) or, as applicable, [sections MD 1](#DLM1518504) and [ME 1](#DLM1518564) (Minimum family tax credit)—
 
 - (a) as if the calculation period referred to in [section MF 3](#DLM1518582) were a relationship period; and
 - (b) using—
@@ -66423,7 +66442,7 @@ amount , child tax credit , Commissioner , family credit abatement , family sche
 
 |  |  |  |
 | --- | --- | --- |
-| prescribed amount × |  | days |
+| prescribed amount | × | days |
 |  | 365. |  |
 
 **Definition of items in formula in subsection (2)**
@@ -66459,7 +66478,7 @@ amount , child tax credit , Commissioner , family credit abatement , family sche
 
 |  |  |  |
 | --- | --- | --- |
-| full-year abatement × |  | days |
+| full-year abatement | × | days |
 |  | 365. |  |
 
 **Definition of items in formula in subsection (7)**
@@ -66486,10 +66505,10 @@ amount , child tax credit , Commissioner , family credit abatement , family sche
 
 (11) The instalments for the relevant tax credit are calculated using, for the calculation of the **minimum family tax credit**, the following formula:
 
-|  |  |  |
-| --- | --- | --- |
-| prescribed amount − net family scheme income × |  | weekly periods |
-|  | 52. |  |
+|  |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| prescribed amount | − | net family scheme income | × | weekly periods |
+|  |  | 52. |  |  |
 
 **Definition of items in formula in subsection (11)**
 
@@ -66528,7 +66547,7 @@ amount , child , civil union partner , de facto partner , dependent child , enti
 
 |  |  |  |
 | --- | --- | --- |
-| prescribed amount × |  | days |
+| prescribed amount | × | days |
 |  | 365. |  |
 
 **Definition of items in formula in subsection (2)**
@@ -66564,7 +66583,7 @@ amount , child , civil union partner , de facto partner , dependent child , enti
 
 |  |  |  |
 | --- | --- | --- |
-| full-year abatement × |  | days |
+| full-year abatement | × | days |
 |  | 365. |  |
 
 **Definition of items in formula in subsection (7)**
@@ -66591,10 +66610,10 @@ amount , child , civil union partner , de facto partner , dependent child , enti
 
 (11) The instalments for the relevant tax credit are calculated using, for the calculation of the **minimum family tax credit**, the following formula:
 
-|  |  |  |
-| --- | --- | --- |
-| prescribed amount − net family scheme income × |  | weekly periods |
-|  | 52. |  |
+|  |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| prescribed amount | − | net family scheme income | × | weekly periods |
+|  |  | 52. |  |  |
 
 **Definition of items in formula in subsection (11)**
 
@@ -66625,7 +66644,7 @@ amount , child , civil union partner , de facto partner , dependent child , enti
 
 **When this section applies**
 
-(1) This section applies when the Commissioner considers that the amount of a tax credit under [section MD 1](#DLM1518504) (Abating WFF tax credit) or ME 1 (Minimum family tax credit) set off or refunded to a person for a tax year is more than the proper amount.
+(1) This section applies when the Commissioner considers that the amount of a tax credit under [section MD 1](#DLM1518504) (Abating WFF tax credit) or [ME 1](#DLM1518564) (Minimum family tax credit) set off or refunded to a person for a tax year is more than the proper amount.
 
 **Recovery of overpayment**
 
@@ -66635,7 +66654,7 @@ amount , child , civil union partner , de facto partner , dependent child , enti
 
 (3) The person is not liable for a shortfall penalty under [Part 9](../1994/166-tax-administration-act-1994.md#DLM356110) of the Tax Administration Act 1994 in relation to an amount that the Commissioner may recover under this section if the amount set off or refunded is more than the proper amount because the person—
 
-- (a) applied for a tax credit under section 41 of that Act before 1 April 2007; and
+- (a) applied for a tax credit under [section 41](../1994/166-tax-administration-act-1994.md#DLM351186) of that Act before 1 April 2007; and
 - (b) was eligible to be a transitional resident at the time of the application; and
 - (c) notified the Commissioner before 1 June 2007 that they did not wish the application to be treated under [section HR 8(5)](#DLM1517674) (Transitional residents) as an election under [section HR 8(4)](#DLM1517674).
 
@@ -66833,10 +66852,10 @@ amount , complying superannuation fund , employee , employer , employer contribu
 
 - (a) they must be 18 years or older; and
 - (b) they must have a creditable membership of a complying superannuation fund or a KiwiSaver scheme; and
-- (c) they must not be entitled under schedule 1, [clause 4(3)](../2006/40-kiwisaver-act-2006.md#DLM379491) of the KiwiSaver Act 2006 or an equivalent provision to withdraw an amount from the scheme or fund; and
+- (c) they must not be entitled under [schedule 1, clause 4(3)](../2006/40-kiwisaver-act-2006.md#DLM379491) of the KiwiSaver Act 2006 or an equivalent provision to withdraw an amount from the scheme or fund; and
 - (d) they must reside mainly in New Zealand, or otherwise they must—
   - (i) be an employee of the State services under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) serving outside New Zealand; or
-  - (ii) work overseas as a volunteer or for token payment for a charitable organisation named in regulations made under the [Student Loan Scheme Act 2011](../2011/62-student-loan-scheme-act-2011.md#DLM3179903) and the work meets 1 or more of the requirements in clause 2(1) of [Schedule 1](../2011/62-student-loan-scheme-act-2011.md#DLM3180450) of that Act.
+  - (ii) work overseas as a volunteer or for token payment for a charitable organisation named in regulations made under the [Student Loan Scheme Act 2011](../2011/62-student-loan-scheme-act-2011.md#DLM3179903) and the work meets 1 or more of the requirements in [clause 2(1) of Schedule 1](../2011/62-student-loan-scheme-act-2011.md#DLM3180450) of that Act.
 
 **Evidence**
 
@@ -66881,7 +66900,7 @@ amount , complying superannuation fund , creditable membership , employee , Kiwi
 
 (5) Despite subsections (2) and (3), the Commissioner may pay the amount of the tax credit as follows:
 
-- (a) to the person, if it would be impossible or impractical to pay it to the person's fund provider because either the person has no fund provider, or because the person has died or has suffered a serious illness as defined in schedule 1, [clause 12(3)](../2006/40-kiwisaver-act-2006.md#DLM379705) of the KiwiSaver Act 2006; or
+- (a) to the person, if it would be impossible or impractical to pay it to the person's fund provider because either the person has no fund provider, or because the person has died or has suffered a serious illness as defined in [schedule 1, clause 12(3)](../2006/40-kiwisaver-act-2006.md#DLM379705) of the KiwiSaver Act 2006; or
 - (b) to a fund provider (**provider B**) other than the fund provider referred to in subsections (2) and (3), if the person is transferring or has transferred to provider B.
 
 amount , Commissioner , complying superannuation fund , employer contribution , employer’s superannuation contribution , fund provider , KiwiSaver scheme , member credit contribution , pay , tax credit , trustee
@@ -66930,7 +66949,7 @@ amount , Commissioner , complying superannuation fund , employer contribution , 
 
 |  |  |  |
 | --- | --- | --- |
-| $521.43 × |  | days |
+| $521.43 | × | days |
 |  | 365. |  |
 
 **Definition of item in formula**
@@ -66998,7 +67017,7 @@ amount , Commissioner , fund provider , pay , tax credit
 
 **When this section applies**
 
-(1) This section applies in the case of a permanent emigration from New Zealand when a person for whom a tax credit has been paid asks their fund provider after their emigration to withdraw or transfer from their KiwiSaver scheme or complying superannuation fund under schedule 1, clause 14 of the KiwiSaver Act 2006 or an equivalent provision.
+(1) This section applies in the case of a permanent emigration from New Zealand when a person for whom a tax credit has been paid asks their fund provider after their emigration to withdraw or transfer from their KiwiSaver scheme or complying superannuation fund under [schedule 1, clause 14](../2006/40-kiwisaver-act-2006.md#DLM379709) of the KiwiSaver Act 2006 or an equivalent provision.
 
 **Payment to Commissioner**
 
@@ -67277,7 +67296,7 @@ amount , child , child tax credit , entitlement period , in-work tax credit
 
 |  |  |  |
 | --- | --- | --- |
-| $780 × dependent children × |  | days in entitlement period |
+| $780 × dependent children | × | days in entitlement period |
 |  | 365. |  |
 
 **Definition of items in formula**
@@ -67375,7 +67394,7 @@ memorandum account
 
 (5) The Commissioner may issue a determination under [section 104B](../1994/166-tax-administration-act-1994.md#DLM1261623) of the Tax Administration Act 1994 adjusting the amount of a credit or debit, or a credit date or debit date recorded in a memorandum account if the Commissioner considers the amount or date is not correct. The determination may be reviewed in challenge proceedings under [Part 8A](../1994/166-tax-administration-act-1994.md#DLM355922) of that Act.
 
-ASC account , branch equivalent tax account , Commissioner , CTR account , FDP account , imputation credit account , Maori authority credit account , memorandum account , policyholder credit account , tax year
+ASC account , branch equivalent tax account , Commissioner CTR account, FDP account , imputation credit account , Maori authority credit account , memorandum account , policyholder credit account , tax year
 
 2004 No 35 ss [ME 1(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [ME 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [ME 10(1), (1A)–(1C)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [ME 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [ME 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [ME 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [ME 21(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [ME 22(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [ME 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [ME 26(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [ME 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MF 1(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MF 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MF 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MF 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MF 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MF 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MG 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MG 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MG 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MG 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MG 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MG 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MI 2(1), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MI 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MI 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MI 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MI 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MJ 1(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MJ 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MJ 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MK 1(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MK 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MK 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -68002,7 +68021,7 @@ amalgamated company , amalgamating company , consolidated group , imputation cre
 
 (4) [Sections OZ 8](#DLM1632271) and [OZ 9](#DLM1632273) (which relate to the calculation of maximum permitted ratios in certain income years) may apply to modify this section.
 
-amount , basic rate , combined imputation and CTR ratio , combined imputation and FDP ratio , dividend , FDP credit , imputation credit , income tax , income year , Maori authority credit ratio , maximum permitted ratio , pay , tax year
+amount , basic rate combined imputation and CTR ratio, combined imputation and FDP ratio , dividend , FDP credit , imputation credit , income tax , income year , Maori authority credit ratio , maximum permitted ratio , pay , tax year
 
 2004 No 35 ss [ME 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MG 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MG 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MI 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MK 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -68198,7 +68217,7 @@ imputation credit , imputation debit , life insurer , policyholder base
 - (a) a transfer from a tax pooling account to a tax account with the Commissioner; or
 - (b) income tax paid on income derived when the company is not an ICA company; or
 - (c) income tax paid by a life insurer to satisfy its schedular income tax liability for schedular policyholder base income; or
-- (d) income tax paid under sections [LA 2](#DLM1517895) and LE 1 (which relate to tax credits for imputation credits and their use) by crediting an imputation credit; or
+- (d) income tax paid under [sections LA 2](#DLM1517895) and [LE 1](#DLM1518026) (which relate to tax credits for imputation credits and their use) by crediting an imputation credit; or
 - (e) income tax paid under [subpart LA](#DLM1517892) and [section LF 1](#DLM1518066) (which relate to tax credits for FDP credits and their use) by crediting a foreign dividend payment (FDP) credit; or
 - (eb) income tax paid by a tax credit under [subpart LA](#DLM1517892) and [section LH 2](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172669) (which relate to tax credits for research development and their use); or
 - (f) income tax paid by a tax credit under [subpart LP](#DLM1518277) (Tax credits for supplementary dividends); or
@@ -68973,10 +68992,10 @@ amount , Commissioner , company , ICA company , imputation debit , notify , prov
 
 (4) The amount of the debit that arises if the company is an ICA company for only part of a tax year is an amount calculated using the formula—
 
-|  |  |
-| --- | --- |
-| ICA days | × refund. |
-| 365 |  |
+|  |  |  |
+| --- | --- | --- |
+| ICA days | × | refund. |
+| 365 |  |  |
 
 **Definition of items in formula**
 
@@ -69346,7 +69365,7 @@ amount , ICA company , imputation credit , imputation credit account , imputatio
 
 |  |  |  |
 | --- | --- | --- |
-| ASC per share excess × |  | tax rate |
+| ASC per share excess | × | tax rate |
 |  | 1 − tax rate. |  |
 
 **Definitions of items in formula**
@@ -69479,10 +69498,10 @@ credits attached – imputation debits.
 
 (6) The second amount is calculated using the formula—
 
-|  |  |
-| --- | --- |
-| total dividends | × (tax liability − debits). |
-| taxable income |  |
+|  |  |  |
+| --- | --- | --- |
+| total dividends | × | (tax liability − debits). |
+| taxable income |  |  |
 
 **Definition of items in formula**
 
@@ -70528,7 +70547,7 @@ Commissioner , common voting interest , company , dividend , ICA company , imput
 
 |  |  |  |
 | --- | --- | --- |
-| total net dividend × |  | tax rate |
+| total net dividend | × | tax rate |
 |  | 1 − tax rate. |  |
 
 **Definition of items in formula**
@@ -70542,10 +70561,10 @@ Commissioner , common voting interest , company , dividend , ICA company , imput
 
 (6) The amount of a member’s share of an imputation credit attached under subsection (4) is calculated using the formula—
 
-|  |  |
-| --- | --- |
-| member's distribution | × total imputation credit attached. |
-| total distribution |  |
+|  |  |  |
+| --- | --- | --- |
+| member's distribution | × | total imputation credit attached. |
+| total distribution |  |  |
 
 **Definition of items in formula**
 
@@ -70600,10 +70619,10 @@ amount , association rebate , basic rate , Commissioner , deduction , dividend ,
 
 (4) The amount of an imputation credit attached to a member’s distribution that is based on produce transactions is calculated using the formula—
 
-|  |  |
-| --- | --- |
-| member's payment | × credit attached. |
-| total payments |  |
+|  |  |  |
+| --- | --- | --- |
+| member's payment | × | credit attached. |
+| total payments |  |  |
 
 **Definition of items in formula**
 
@@ -70617,10 +70636,10 @@ amount , association rebate , basic rate , Commissioner , deduction , dividend ,
 
 (6) An imputation credit attached to a member’s distribution that is based on members’ levies is calculated using the formula—
 
-|  |  |
-| --- | --- |
-| member's levies | × credit attached. |
-| total levies |  |
+|  |  |  |
+| --- | --- | --- |
+| member's levies | × | credit attached. |
+| total levies |  |  |
 
 **Definition of items in formula**
 
@@ -70654,10 +70673,10 @@ amount , Commissioner , dividend , ICA company , imputation credit , income year
 
 (2) The amount of the dividend is calculated using the formula—
 
-|  |  |
-| --- | --- |
-| credit attached | − credit attached. |
-| tax rate |  |
+|  |  |  |
+| --- | --- | --- |
+| credit attached | − | credit attached. |
+| tax rate |  |  |
 
 **Definitions of items in formula**
 
@@ -70675,7 +70694,7 @@ amount , Commissioner , dividend , ICA company , imputation credit , income year
 (5) For the purposes of this section, the producer board must—
 
 - (a) include the details of the dividend with the return of income filed for the tax year corresponding to the income year in relation to which the distribution was made; and
-- (b) retain relevant information to enable the Commissioner to determine whether a later distribution is not a dividend under [section CD 26(3)](#DLM1512630) or CD 33(1) (which relate to capital distributions on liquidation or emigration and payments that correspond to notional distributions).
+- (b) retain relevant information to enable the Commissioner to determine whether a later distribution is not a dividend under [section CD 26(3)](#DLM1512630) or [CD 33(1)](#DLM1512648) (which relate to capital distributions on liquidation or emigration and payments that correspond to notional distributions).
 
 **Relationship with section OZ 15**
 
@@ -70746,7 +70765,7 @@ Commissioner , dividend , income year , return of income , statutory producer bo
 
 - (a) the distribution is made to all persons who were shareholders of the company at a time during the income year; and
 - (b) the distribution is based on the proportion for the income year in which the payments to or by a shareholder for their produce transactions are of total payments to or by all shareholders for all produce transactions; and
-- (c) the company would, in the absence of this section, have a deduction for some or all of the distribution, whether as an association rebate under subpart [HE](#DLM1517458) (Mutual associations) or some other provision of this Act; and
+- (c) the company would, in the absence of this section, have a deduction for some or all of the distribution, whether as an association rebate under [subpart HE](#DLM1517458) (Mutual associations) or some other provision of this Act; and
 - (d) no other election for a cash distribution is made for the income year.
 
 **Total credit attached**
@@ -70755,7 +70774,7 @@ Commissioner , dividend , income year , return of income , statutory producer bo
 
 |  |  |  |
 | --- | --- | --- |
-| total net dividend × |  | tax rate |
+| total net dividend | × | tax rate |
 |  | 1 − tax rate. |  |
 
 **Definition of items in formula**
@@ -70769,10 +70788,10 @@ Commissioner , dividend , income year , return of income , statutory producer bo
 
 (5) The amount of a shareholder’s share of the imputation credit attached as described in subsection (3) is calculated using the formula—
 
-|  |  |
-| --- | --- |
-| shareholder's distribution | × total imputation credit attached. |
-| total distribution |  |
+|  |  |  |
+| --- | --- | --- |
+| shareholder's distribution | × | total imputation credit attached. |
+| total distribution |  |  |
 
 **Definition of items in formula**
 
@@ -70822,10 +70841,10 @@ amount , association rebate , basic rate , Commissioner , co-operative company ,
 
 (3) The amount of a shareholder’s share of an imputation credit attached to a notional distribution is calculated using the formula—
 
-|  |  |
-| --- | --- |
-| produce payments | × credit attached. |
-| total payments |  |
+|  |  |  |
+| --- | --- | --- |
+| produce payments | × | credit attached. |
+| total payments |  |  |
 
 **Definition of items in formula**
 
@@ -70851,10 +70870,10 @@ amount , co-operative company , dividend , ICA company , imputation credit , inc
 
 (2) The amount of a shareholder’s dividend is calculated using the formula—
 
-|  |  |
-| --- | --- |
-| credit attached | − credit attached. |
-| tax rate |  |
+|  |  |  |
+| --- | --- | --- |
+| credit attached | − | credit attached. |
+| tax rate |  |  |
 
 **Definition of items in formula**
 
@@ -70984,7 +71003,7 @@ Commissioner , co-operative company , income year , notify , return of income , 
 
 </details>
 
-### Table 02: imputation debits
+### Table O2: imputation debits
 
 | **Row** | **Imputation debit** | **Debit date** | **Further defined** |
 | --- | --- | --- | --- |
@@ -72733,7 +72752,7 @@ amount , attributed CFC income , attributed CFC loss , attributed CFC net loss ,
 
 **Income tax paid**
 
-(8) For the purposes of this section, the income tax liability —
+(8) For the purposes of this section, the income tax liability—
 
 - (a) is calculated by applying the formula in [section OE 6(1)](#DLM1519192) on the basis that the item **debit balances** is zero:
 - (b) is satisfied to the extent to which the liability is no more than the income tax payable in relation to the amount of the attributed CFC income.
@@ -73073,10 +73092,10 @@ annual branch equivalent tax account return , BETA person , branch equivalent ta
 
 (1) A BETA person has a branch equivalent tax credit for an income year for an amount calculated using the formula—
 
-|  |  |  |  |
-| --- | --- | --- | --- |
-| tax liability × |  | (CFC or taxable income) | − foreign tax credits. |
-|  | (taxable income) |  |  |
+|  |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| tax liability | × | (CFC or taxable income) | − | foreign tax credits. |
+|  | (taxable income) |  |  |  |
 
 **Definition of items in formula**
 
@@ -74067,10 +74086,10 @@ amount , Commissioner , company , Maori authority , Maori authority debit , noti
 
 (4) If a Maori authority maintains a Maori authority credit account for only part of a tax year, the amount of the debit is calculated using the formula—
 
-|  |  |
-| --- | --- |
-| account days | × refund. |
-| 365 |  |
+|  |  |  |
+| --- | --- | --- |
+| account days | × | refund. |
+| 365 |  |  |
 
 **Definition of items in formula**
 
@@ -75824,10 +75843,10 @@ credits attached – imputation debits.
 
 (6) The second amount is calculated using the formula—
 
-|  |  |
-| --- | --- |
-| total dividends | × (tax liability − continuity debits). |
-| taxable income |  |
+|  |  |  |
+| --- | --- | --- |
+| total dividends | × | (tax liability − continuity debits). |
+| taxable income |  |  |
 
 **Definition of items in formula**
 
@@ -79377,10 +79396,10 @@ amount , corresponding income year , final instalment , GST , GST ratio , initia
 
 (2) The amount of an instalment of provisional tax is calculated using the formula—
 
-|  |  |
-| --- | --- |
-| residual income tax<br>× instalment number | − provisional tax. |
-| total instalments |  |
+|  |  |  |
+| --- | --- | --- |
+| residual income tax <br>× instalment number | − | provisional tax. |
+| total instalments |  |  |
 
 **Definition of items in formula**
 
@@ -79834,10 +79853,10 @@ balance date , final instalment , first business day , GST , initial provisional
 
 (2) For an instalment date other than the date of the final instalment, the person must pay an amount calculated using the formula—
 
-|  |  |
-| --- | --- |
-| person's provisional tax<br>× instalments payable | − tax previously payable. |
-| total instalments |  |
+|  |  |  |
+| --- | --- | --- |
+| person's provisional tax <br>× instalments payable | − | tax previously payable. |
+| total instalments |  |  |
 
 **Definition of items in formula**
 
@@ -79854,10 +79873,10 @@ balance date , final instalment , first business day , GST , initial provisional
 
 (4) For the final instalment, the person must pay an amount calculated using the formula—
 
-|  |  |
-| --- | --- |
-| person's provisional tax<br>× transitional year days | − tax previously payable. |
-| preceding year days |  |
+|  |  |  |
+| --- | --- | --- |
+| person's provisional tax <br>× transitional year days | − | tax previously payable. |
+| preceding year days |  |  |
 
 **Definition of items in formula**
 
@@ -79884,10 +79903,10 @@ amount , instalment date , final instalment , pay , provisional tax , tax year ,
 
 (2) For an instalment date other than the date of the final instalment, the person must pay an amount calculated using the formula—
 
-|  |  |
-| --- | --- |
-| tax estimate<br>× instalments payable | − tax previously payable. |
-| transitional months |  |
+|  |  |  |
+| --- | --- | --- |
+| tax estimate <br>× instalments payable | − | tax previously payable. |
+| transitional months |  |  |
 
 **Definition of items in formula**
 
@@ -81585,7 +81604,7 @@ business , Commissioner , day , employer , income year , motor vehicle , notify 
 
 **Number used in calculations**
 
-(2) The number of days on which a vehicle is available for an employee’s private use that is ascertained in the test period is the number used in the calculation in [section RD 29(2)](#DLM1520008). For the calculation in [section RD 29(4)](#DLM1520008), the relevant number is the number of days ascertained in the test period multiplied by 4.
+(2) The number of days on which a vehicle is available for an employee’s private use that is ascertained in the test period is the number used in the calculation in [section RD 29(2)](#DLM1520008). For the calculation in section RD 29(4), the relevant number is the number of days ascertained in the test period multiplied by 4.
 
 **Quarter or 3 months for test period**
 
@@ -82271,7 +82290,7 @@ amount , associated person , dividend , employee , employer , extra pay , FBT , 
 
 **When this section applies**
 
-(1) This section applies in relation to the following persons when an employer does not have sufficient information to complete a calculation under [section RD 50](#DLM1520086) or RD 51:
+(1) This section applies in relation to the following persons when an employer does not have sufficient information to complete a calculation under [section RD 50](#DLM1520086) or [RD 51](#DLM1520091):
 
 - (a) a shareholder-employee who derives salary or wages, or income to which [section RD 3(2) to (4)](#DLM1519941) applies; or
 - (b) an employee receiving attributed income under [section GB 29](#DLM1516979) (Attribution rule: calculation) from a company or trust that is their employer.
@@ -82398,11 +82417,11 @@ associated person , employee , fringe benefit , motor vehicle , private use
 
 **When this section applies**
 
-(1) This section applies when the employer has not valued the motor vehicle using schedule 5, [clause 9](#DLM1523330) (Fringe benefit values for motor vehicles).
+(1) This section applies when the employer has not valued the motor vehicle using [schedule 5, clause 9](#DLM1523330) (Fringe benefit values for motor vehicles).
 
 **Reduction**
 
-(2) In the calculation of the taxable value of the fringe benefit, the value of the benefit determined under [sections RD 28 to RD 30](#DLM1520006) is reduced by an amount that is the applicable percentage of the cost (determined including GST under schedule 5, [clause 8(a)](#DLM1523329)) of the motor vehicle to the employee or the associated person as follows:
+(2) In the calculation of the taxable value of the fringe benefit, the value of the benefit determined under [sections RD 28 to RD 30](#DLM1520006) is reduced by an amount that is the applicable percentage of the cost (determined including GST under [schedule 5, clause 8(a)](#DLM1523329)) of the motor vehicle to the employee or the associated person as follows:
 
 - (a) if FBT is paid quarterly, 2.5%:
 - (b) if FBT is paid on an annual basis, 2.5% for each quarter in which the vehicle was part-owned by the employee or the associated person:
@@ -82410,7 +82429,7 @@ associated person , employee , fringe benefit , motor vehicle , private use
 
 **When period longer or shorter than income year**
 
-(3) In subsection (2)(c) and [section RD 57(2)(c) and (3)](#DLM1520118), if the period for which the employer accounts for FBT differs from a normal income year for the reasons described in subsection (4), the amount by which the taxable value of the fringe benefit is reduced is a percentage of the cost (determined including GST under schedule 5, [clause 8(a)](#DLM1523329)) of the motor vehicle to the employer or the associated person equal to the amount calculated using the formula—
+(3) In subsection (2)(c) and [section RD 57(2)(c) and (3)](#DLM1520118), if the period for which the employer accounts for FBT differs from a normal income year for the reasons described in subsection (4), the amount by which the taxable value of the fringe benefit is reduced is a percentage of the cost (determined including GST under [schedule 5, clause 8(a)](#DLM1523329)) of the motor vehicle to the employer or the associated person equal to the amount calculated using the formula—
 
 |  |
 | --- |
@@ -82446,7 +82465,7 @@ amount , associated person , business , Commissioner , employee , employer , FBT
 
 **When this section applies**
 
-(1) This section applies when an employer has valued the motor vehicle using schedule 5, [clause 9](#DLM1523330) (Fringe benefit values for motor vehicles).
+(1) This section applies when an employer has valued the motor vehicle using [schedule 5, clause 9](#DLM1523330) (Fringe benefit values for motor vehicles).
 
 **Reduction**
 
@@ -82922,10 +82941,10 @@ employee , employer , employer's superannuation cash contribution , PAYE rules ,
 
 (2) The amount of tax is calculated using the formula—
 
-|  |  |
-| --- | --- |
-| tax rate | × contribution to fund − tax already paid. |
-| 1 − tax rate |  |
+|  |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| tax rate | × | contribution to fund | − | tax already paid. |
+| 1 − tax rate |  |  |  |  |
 
 **Definition of items in formula**
 
@@ -83560,10 +83579,10 @@ amount , amount of tax , Commissioner , company , dividend , FDP credit , foreig
 
 (2) The amount of tax for the payment that the person must pay under subsection (4) to the Commissioner is calculated using the formula—
 
-|  |  |
-| --- | --- |
-| (tax rate × dividend paid) | − tax paid or credit attached. |
-| 1 − tax rate |  |
+|  |  |  |
+| --- | --- | --- |
+| (tax rate × dividend paid) | − | tax paid or credit attached. |
+| 1 − tax rate |  |  |
 
 **Definition of items in formula**
 
@@ -83643,10 +83662,10 @@ amount , amount of tax , bonus issue in lieu , company , dividend , FDP credit ,
 
 (3) Despite subsection (2), if the resident passive income is not paid in cash, the amount of tax for the payment that the Maori authority must pay to the Commissioner is calculated using the formula—
 
-|  |  |
-| --- | --- |
-| (tax rate × distribution amount) | − credit attached. |
-| 1 − tax rate |  |
+|  |  |  |
+| --- | --- | --- |
+| (tax rate × distribution amount) | − | credit attached. |
+| 1 − tax rate |  |  |
 
 **Definition of items in formulas**
 
@@ -83678,10 +83697,10 @@ amount , amount of tax , Commissioner , Maori authority , Maori authority credit
 
 (2) The amount of tax for the payment is calculated using the formula—
 
-|  |  |
-| --- | --- |
-| tax rate × payment | − credit attached − credit transferred − <br>FDP credit transferred. |
-| 1 − tax rate |  |
+|  |  |  |
+| --- | --- | --- |
+| tax rate × payment | − | credit attached − credit transferred <br>− FDP credit transferred. |
+| 1 − tax rate |  |  |
 
 **Definition of items in formula**
 
@@ -84309,7 +84328,7 @@ amount of tax , non-resident passive income , NRWT , pay
 (1) This section applies when a person makes a payment of non-resident passive income that consists of a dividend, except to the extent to which the payment is—
 
 - (a) an investment society dividend; or
-- (b) a supplementary dividend under subpart [LP](#DLM1518277) (Tax credits for supplementary dividends); or
+- (b) a supplementary dividend under [subpart LP](#DLM1518277) (Tax credits for supplementary dividends); or
 - (c) *\[Repealed\]*
 - (d) a fully imputed dividend; or
 - (e) an amount of a dividend that is fully credited for FDP; or
@@ -84350,7 +84369,7 @@ amount of tax , dividend , FDP , fully imputed , investment society dividend , n
 |  |  |  |
 | --- | --- | --- |
 | (imputation credit amount <br>+ supplementary dividend amount) | × | 1 − tax rate |
-| tax rate. |  |  |
+|  | tax rate. |  |
 
 **Definition of items in formula**
 
@@ -84414,10 +84433,10 @@ amount , dividend , FDP , FDP credit , imputation credit , income tax , pay , su
 
 (2) The amount of tax, when the payment is not a taxable bonus issue, is calculated using the formula—
 
-|  |  |
-| --- | --- |
-| (rate A | × dividend payment) + (rate B × amount paid). |
-| (1 − rate A |  |
+|  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| (rate A | × | dividend payment) | + | (rate B | × | amount paid). |
+| (1 − rate A |  |  |  |  |  |  |
 
 **Definition of items in formula**
 
@@ -85012,10 +85031,10 @@ amount of tax , retirement scheme contribution
 
 (2) The amount is calculated using the formula—
 
-|  |  |
-| --- | --- |
-| tax rate | × contribution to scheme – tax already paid. |
-| 1 − tax rate |  |
+|  |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| tax rate | × | contribution to scheme | – | tax already paid. |
+| 1 − tax rate |  |  |  |  |
 
 **Definition of items in formula**
 
@@ -85742,7 +85761,7 @@ amount , amount of tax , pay
 
 **When this section applies**
 
-(1) This section applies when a PCA person is entitled to a refund of income tax under sections [RM 2](#DLM1520416) and [RM 4 to RM 6](#DLM1520420).
+(1) This section applies when a PCA person is entitled to a refund of income tax under [sections RM 2](#DLM1520416) and [RM 4 to RM 6](#DLM1520420).
 
 **Amount of refund limited**
 
@@ -86955,7 +86974,7 @@ In this Act, unless the context requires otherwise,—
 
 **acceptable property** is defined in [section GB 45(3)](#DLM1517034) (Arrangements involving money not at risk) for the purposes of that section
 
-**accident compensation earnings-related payment** means a payment included in salary or wages of the following kinds and under the following Acts
+**accident compensation earnings-related payment** means a payment included in salary or wages of the following kinds and under the following Acts:
 
 - (a) under the Accident Compensation Act 1982, a payment of earnings related compensation, as defined in section 2, and of compensation under section 80(4), that are not payments of account made under section 88 in circumstances in which, at the time the payments are made, the nature of the compensation has not been determined:
 - (b) under the Accident Rehabilitation and Compensation Insurance Act 1992,—
@@ -86986,8 +87005,6 @@ In this Act, unless the context requires otherwise,—
 
 - (a) its accounting year; or
 - (b) the relevant period of other than 12 months, if a person’s attributed CFC income or loss or FIF income or loss from the foreign company is allowed or required to be calculated on the basis of a period other than 12 months because of a change of residence of the foreign company
-
-**accounting profits method**
 
 **accounting year**,—
 
@@ -87269,7 +87286,7 @@ In this Act, unless the context requires otherwise,—
 
 **benchmark distribution** means the first taxable Maori authority distribution by a Maori authority in a tax year
 
-**benchmark dividend**, means the first dividend paid by a company in a tax year that is not 1 of the following kinds
+**benchmark dividend**, means the first dividend paid by a company in a tax year that is not 1 of the following kinds:
 
 - (a) a dividend to which the company is not allowed by [section OB 63](#DLM1518865) (Australian dividends) to attach an imputation credit:
 - (b) a distribution of a co-operative company for which the company has made an election under [section OB 82](#DLM1518958) (When and how co-operative company makes election)
@@ -87322,8 +87339,6 @@ In this Act, unless the context requires otherwise,—
 - (b) the entity has 1 or more other investor classes that include 20 or more persons; and
 - (c) no investor in the class described in paragraph (a), other than the manager or trustee of the entity, can control investment decisions relating to the class; and
 - (d) the investor interests of investors in all investor classes described in paragraph (a) of the entity add up to less than 10% of the total value of interests in the entity
-
-**branch equivalent company**
 
 **branch equivalent income**, for a foreign company and for an accounting period, means the amount of income for the accounting period calculated under [section EX 21](#DLM1515470) (Branch equivalent income or loss: calculation rules) as that provision read immediately before being amended by [section 161](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400359) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009
 
@@ -87411,9 +87426,9 @@ In this Act, unless the context requires otherwise,—
 
 **casual agricultural worker** means a person engaged on a day to day basis for a period of no more than 3 months as a casual seasonal worker for the exclusive purpose of doing seasonal agricultural, horticultural, market gardening, nursery, orchard, or tobacco farming work, or other seasonal work that, in the opinion of the Commissioner, is work of a like nature to those classes of work
 
-**category A income** is defined in [section HR 3(1)](#DLM1517644) (Definitions for [section HR 2](#DLM1517642): group investment funds) for the purposes of [section HR 2](#DLM1517642) (Group investment funds)
+**category A income** is defined in [section HR 3(1)](#DLM1517644) (Definitions for [section HR 2](#DLM1517642): group investment funds) for the purposes of section HR 2 (Group investment funds)
 
-**category B income** is defined in [section HR 3(3)](#DLM1517644) (Definitions for [section HR 2](#DLM1517642): group investment funds) for the purposes of [section HR 2](#DLM1517642) (Group investment funds)
+**category B income** is defined in [section HR 3(3)](#DLM1517644) (Definitions for [section HR 2](#DLM1517642): group investment funds) for the purposes of section HR 2 (Group investment funds)
 
 **CFC** has the same meaning as **controlled foreign company**
 
@@ -87446,7 +87461,7 @@ In this Act, unless the context requires otherwise,—
 
 - (a) is aged 15 years or less; or
 - (b) is aged 16 or 17 years and is not financially independent; or
-- (c) is aged 18 years and is a person for whom a tax credit is allowed under [section MD 1](#DLM1518504) (Abating WFF tax credit) or both sections [MD 1](#DLM1518504) and [ME 1](#DLM1518564) (Minimum family tax credit)
+- (c) is aged 18 years and is a person for whom a tax credit is allowed under [section MD 1](#DLM1518504) (Abating WFF tax credit) or both [sections MD 1](#DLM1518504) and [ME 1](#DLM1518564) (Minimum family tax credit)
 
 **child tax credit** is defined in [section MA 8](#DLM1518423) (Some definitions for family scheme) for the purposes of [subparts MA to MF](#DLM1518406) and [MZ](#DLM1518621) (which relate to tax credits for families)
 
@@ -87491,8 +87506,6 @@ In this Act, unless the context requires otherwise,—
   - (ii) there are 5 or fewer persons the total of whose direct market value interests in the company is more than 50%, treating all persons associated at the time as 1 person
 
 **closing stock**, for a person and for an income year, means trading stock of the person at the end of the income year
-
-**combined imputation and CTR ratio**
 
 **combined imputation and FDP ratio** means the ratio set out in [section OC 29](#DLM1519033) (FDP credits and imputation credits attached to dividends)
 
@@ -87581,8 +87594,6 @@ In this Act, unless the context requires otherwise,—
 **company dividend statement** means a statement required by [section 67](../1994/166-tax-administration-act-1994.md#DLM351841) of the Tax Administration Act 1994 to be completed and retained by a company for a dividend
 
 **comparative value method** means the method of calculating FIF income or FIF loss in [section EX 51](#DLM1515581) (Comparative value method)
-
-**compensation**
 
 **completed**, for a film, means the completion of the film to—
 
@@ -87816,26 +87827,6 @@ In this Act, unless the context requires otherwise,—
 
 **Crown Research Institute** is defined in [section 2](../1992/47-crown-research-institutes-act-1992.md#DLM264297) of the Crown Research Institutes Act 1992
 
-**CTR**
-
-**CTR account**
-
-**CTR additional dividend**
-
-**CTR company**
-
-**CTR credit**
-
-**CTR debit**
-
-**CTR group member**
-
-**CTR holding company**
-
-**CTR ratio**
-
-**CTRA**
-
 **current value** is defined in [section HR 3(4)](#DLM1517644) (Definitions for [section HR 2](#DLM1517642): group investment funds) for the purposes of [section HR 2](#DLM1517642) (Group investment funds)
 
 **date of transfer**, in [subpart FB](#DLM1516327) (Transfers of relationship property), and in the definitions of **year of transfer**, for property transferred under a relationship agreement, means the date on which the property was transferred
@@ -87921,11 +87912,11 @@ In this Act, unless the context requires otherwise,—
 
 **derivative instrument** means a derivative as defined in NZIAS 39
 
-**designated group investment fund** is defined in [section HR 3(6)](#DLM1517644) (Definitions for [section HR 2](#DLM1517642): group investment funds) for the purposes of [section HR 2](#DLM1517642) (Group investment funds)
+**designated group investment fund** is defined in [section HR 3(6)](#DLM1517644) (Definitions for [section HR 2](#DLM1517642): group investment funds) for the purposes of section HR 2 (Group investment funds)
 
-**designated source investments** is defined in [section HR 3(7)](#DLM1517644) (Definitions for [section HR 2](#DLM1517642): group investment funds) for the purposes of [section HR 2](#DLM1517642) (Group investment funds)
+**designated source investments** is defined in [section HR 3(7)](#DLM1517644) (Definitions for [section HR 2](#DLM1517642): group investment funds) for the purposes of section HR 2 (Group investment funds)
 
-**designated sources** is defined in [section HR 3(5)](#DLM1517644) (Definitions for [section HR 2](#DLM1517642): group investment funds) for the purposes of [section HR 2](#DLM1517642) (Group investment funds)
+**designated sources** is defined in [section HR 3(5)](#DLM1517644) (Definitions for [section HR 2](#DLM1517642): group investment funds) for the purposes of section HR 2 (Group investment funds)
 
 **development** is defined in [section DB 35](#DLM1513662) (Some definitions) for the purposes of that section and [section DB 34](#DLM1513660) (Research or development)
 
@@ -88123,7 +88114,7 @@ In this Act, unless the context requires otherwise,—
   - (iii) for the estate of a deceased person, a trust, a company in liquidation, an assigned estate, or for any other property vested or controlled in a fiduciary capacity, each person in whom the property has become vested or to whom control of the property has passed:
   - (iv) the Crown:
 - (c) in the FBT rules, does not include a person if the only PAYE income payment that they pay or are liable to pay is—
-  - (i) a payment referred to in [section RD 5(1)(b)(iii)](#DLM1519947), (3), (6)(b) and (c), and (7) (Salary or wages):
+  - (i) a payment referred to in [section RD 5(1)(b)(iii), (3), (6)(b) and (c), and (7)](#DLM1519947) (Salary or wages):
   - (ii) a schedular payment referred to in [schedule 4](#DLM1523257), parts A and I (Rates of tax for schedular payments):
 - (d) is defined in [section RD 45(6)](#DLM1520066) (Unclassified benefits) for the purposes of that section:
 - (e) for an employee, means the employer of the employee
@@ -88142,7 +88133,7 @@ In this Act, unless the context requires otherwise,—
   - (iii) the total amount of tax credits under [section LD 4](#DLM2781407) (Tax credits for payroll donations):
   - (iv) the amount of earnings not liable to the earner premium; and
 - (f) if applicable, particulars of child support deductions made, and salary or wage deductions made under the [Student Loan Scheme Act 2011](../2011/62-student-loan-scheme-act-2011.md#DLM3179903); and
-- (g) for each employee in the month to which the schedule relates, if applicable, the amount of total KiwiSaver contribution deductions made under Part 3, subpart 1 of the KiwiSaver Act 2006; and
+- (g) for each employee in the month to which the schedule relates, if applicable, the amount of total KiwiSaver contribution deductions made under [Part 3, subpart 1](../2006/40-kiwisaver-act-2006.md#DLM379030) of the KiwiSaver Act 2006; and
 - (h) for each employee in the month to which the schedule relates, if applicable, the amount of employer's superannuation cash contributions, less any ESCT payable under the ESCT rules; and
 - (i) in the month in which an employee starts, the date on which they started to be an employee of the employer; and
 - (j) in the month in which an employee ceases, the date on which they ceased to be an employee of the employer; and
@@ -88153,7 +88144,7 @@ In this Act, unless the context requires otherwise,—
 
 - (a) employer's superannuation cash contributions under [section RA 5(1)(c)](#DLM1519735) (Tax obligations for employment-related taxes) made on or after 1 April 2000 other than—
   - (i) those that are treated as salary and wages under [section RD 68](#DLM1520170) (Choosing to have amount treated as salary or wages); or
-  - (ii) those on which ESCT has been paid at the rate set out in schedule 1, part A, clause 10(a) of the Income Tax Act 2004 before that clause was replaced by a new clause 10(a) on 1 April 2007; and
+  - (ii) those on which ESCT has been paid at the rate set out in [schedule 1, part A, clause 10(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 before that clause was replaced by a new clause 10(a) on 1 April 2007; and
 - (b) any return on those employer’s superannuation contributions; and
 - (c) reserves, that is, employer's superannuation cash contributions under [section RA 5(1)(c)](#DLM1519735) made on or after 1 April 2000 that do not vest in a member of the superannuation fund and any return on those employer's superannuation cash contributions, as follows:
   - (i) for a superannuation fund with 10 or more unassociated members, reserves that have been allocated to a member of the superannuation fund, other than those allocated to an account of the member’s contributions for smoothing investment returns; or
@@ -88177,8 +88168,6 @@ In this Act, unless the context requires otherwise,—
 **employment-related loan** means a loan that is a fringe benefit
 
 **end date** is defined in [section RA 15(3)](#DLM1519761) (Payment dates for interim and other tax payments) for the purposes of that section
-
-**engaged in full-time work**
 
 **entering owner**––
 
@@ -88619,8 +88608,6 @@ In this Act, unless the context requires otherwise,—
 - (a) attributed CFC income:
 - (b) FIF income calculated under the attributed FIF income method
 
-**foreign attributed loss offsets**
-
 **foreign company** means a company that—
 
 - (a) is not resident in New Zealand; or
@@ -88727,8 +88714,6 @@ In this Act, unless the context requires otherwise,—
 **full-time earner** is defined in [section MA 7](#DLM1518419) (Meaning of full-time earner for family scheme) for the purposes of subparts MA to MF and MZ (which relate to tax credits for families)
 
 **fully credited** is defined in [section CD 43(26)](#DLM1512674) (Available subscribed capital (ASC) amount) for the purposes of that section
-
-**fully credited for conduit tax relief**
 
 **fully imputed**,—
 
@@ -88928,19 +88913,11 @@ In this Act, unless the context requires otherwise,—
 - (a) for a forestry company, means a company associated with the forestry company:
 - (b) for a mining company, is defined in [section CU 29](#DLM1513056) (Other definitions)
 
-**home**
-
 **home ownership requirements** means home ownership requirements as defined in the [Home Ownership Savings Act 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/51-home-ownership-savings-act-1974.md)
 
 **home vendor mortgage** is defined in [section LZ 8](#DLM1518389) (Meaning of home vendor mortgage) for the purposes of [sections LZ 6](#DLM1518379) and [LZ 7](#DLM1518383) (which relate to credits for interest on home vendor mortgages)
 
 **honorarium** is defined in [section CW 62B](#DLM2539630) (Voluntary activities) for the purposes of that section
-
-**household member**
-
-**housekeeper**
-
-**housekeeping payments**
 
 **ICA** means imputation credit account
 
@@ -89077,12 +89054,10 @@ In this Act, unless the context requires otherwise,—
 
 **instalment period** is defined in [section FZ 3(4)](#DLM1516848) (Income of lessor under specified lease) for the purposes of that section
 
-**institution**
-
 **insurance**,—
 
 - (a) in [section CR 3](#DLM1512898) (Income of non-resident general insurer) means insurance of a kind described in [section CR 3(3)](#DLM1512898):
-- (b) in [section YD 8](#DLM1523152) (Apportionment of premiums derived by non-resident general insurers) means insurance of a kind described in [section YD 8(4)(a)](#DLM1523152)
+- (b) in [section YD 8](#DLM1523152) (Apportionment of premiums derived by non-resident general insurers) means insurance of a kind described in section YD 8(4)(a)
 
 **insurance contract** includes a cover note and a renewal of an insurance contract
 
@@ -89576,7 +89551,7 @@ In this Act, unless the context requires otherwise,—
 - (g) also means an occasion or situation in which, at the time,—
   - (i) under any of paragraphs (a) to (e), a direct market value circumstance exists for another company (the **shareholder company**); and
   - (ii) the shareholder company is associated with the company; and
-  - (iii) under [section YC 4](#DLM1523065) (Look-through rule for corporate shareholders), any fraction of any market value interest held, or treated under [section YC 4](#DLM1523065) as held, by the shareholder company in the company is treated as held by any other person
+  - (iii) under [section YC 4](#DLM1523065) (Look-through rule for corporate shareholders), any fraction of any market value interest held, or treated under section YC 4 as held, by the shareholder company in the company is treated as held by any other person
 
 **market value interest**—
 
@@ -89656,7 +89631,7 @@ In this Act, unless the context requires otherwise,—
   - (ii) permanently affixed to the motor vehicle; and
   - (iii) neither collapsible nor capable of being folded down
 
-**minimum family tax credit** is defined in [section MA 8](#DLM1518423) (Some definitions for family scheme) for the purposes of [subparts MA to MF](#DLM1518406) and [MZ](#DLM1518621) (which relate to tax credits for families)
+**minimum family tax credit** is defined in [section MA8](#DLM1518423) (Some definitions for family scheme) for the purposes of [subparts MA to MF](#DLM1518406) and [MZ](#DLM1518621) (which relate to tax credits for families)
 
 **minimum market value interest**—
 
@@ -89700,6 +89675,8 @@ In this Act, unless the context requires otherwise,—
 **Minister** means the Minister of Finance
 
 **minor** is defined in [section HC 35(3)](#DLM1517360) (Beneficiary income of minors) for the purposes of that section and [sections HC 36](#DLM1517363), [HC 37](#DLM1517375), [LE 4](#DLM1518036), and [LF 2](#DLM1518068) (which relate to beneficiary minors)
+
+**mixed-ownership enterprise** means an entity specified in schedule 36, [part B](#DLM4581500) (Government enterprises)
 
 **money**,—
 
@@ -90024,7 +90001,7 @@ In this Act, unless the context requires otherwise,—
   - (ii) has a fixed establishment in New Zealand; or
   - (iii) has an agent in New Zealand
 
-**offered or was offered or entered into**, in [sections EY 12](#DLM1515800) (Meaning of life reinsurance) and EY 48 (Non-resident life insurers with life insurance policies in New Zealand), has the same meaning as **offered or entered into in New Zealand**
+**offered or was offered or entered into**, in [sections EY 12](#DLM1515800) (Meaning of life reinsurance) and [EY 48](#DLM1515968) (Non-resident life insurers with life insurance policies in New Zealand), has the same meaning as **offered or entered into in New Zealand**
 
 **off-market cancellation** means a share cancellation that is not an on-market cancellation
 
@@ -90048,7 +90025,7 @@ In this Act, unless the context requires otherwise,—
 
 - (a) the company acquires the share in a transaction occurring on a recognised exchange, through a broker or some other similar agent independent of the company; and
 - (b) before the transaction, no arrangement existed between the shareholder and the company for the company to acquire the share; and
-- (c) the acquisition is not a treasury stock acquisition to which [section CD 25](#DLM1512628) (Treasury stock acquisitions) applies, but this paragraph does not limit the application of [section CD 25(2) to (6)](#DLM1512628); and
+- (c) the acquisition is not a treasury stock acquisition to which [section CD 25](#DLM1512628) (Treasury stock acquisitions) applies, but this paragraph does not limit the application of section CD 25(2) to (6); and
 - (d) it includes an acquisition of the company’s shares on the recognised exchange that is undertaken by an associated person under an arrangement for the associate to acquire the shares in lieu of the company
 
 **operating lease** means, except in [section EW 15I(1)(b)(iib)](#DLM1629867) (Mandatory use of yield to maturity method for some arrangements), a lease that—
@@ -90093,8 +90070,6 @@ In this Act, unless the context requires otherwise,—
 
 **owner's interests** means the relevant interests in rights and obligations and other property, status, and things that a person who has an effective look-through interest for a look-through company has as a result of applying [section HB 1](#DLM3676672) (Look-through companies are transparent) or otherwise
 
-**paid work**
-
 **parental entitlement period** means the period of time described in [section MD 11(1)(b)(i)](#DLM1518543) (Entitlement to parental tax credit)
 
 **parental tax credit** is defined in [section MA 8](#DLM1518423) (Some definitions for family scheme) for the purposes of [subparts MA to MF](#DLM1518406) and [MZ](#DLM1518621) (which relate to tax credits for families)
@@ -90111,7 +90086,7 @@ In this Act, unless the context requires otherwise,—
 - (b) includes—
   - (i) a limited partner of a limited partnership:
   - (ii) a general partner of a limited partnership:
-  - (iii) a joint venturer or a co-owner, if they make the relevant choice to be treated as partnership:
+  - (iii) a joint venturer or a co-owner, if they make the relevant choice to be treated as partnership
 
 **partner’s associate** is defined in [section HG 11(12)](#DLM1185092) (Limitation on deductions by partners in limited partnerships) for the purposes of that section
 
@@ -90201,8 +90176,6 @@ In this Act, unless the context requires otherwise,—
 - (b) is defined in [section EH 37(2)](#DLM1514918) (Persons to whom adverse event income equalisation scheme applies) for the purposes of the adverse event income equalisation scheme:
 - (c) is defined in [section EH 63(2)](#DLM1514998) (Persons to whom thinning operations income equalisation scheme applies) for the purposes of the thinning operations income equalisation scheme
 
-**personal injury by accident**
-
 **personal property**, in [sections CB 4](#DLM1512409) (Personal property acquired for purpose of disposal) and [CB 5](#DLM1512411) (Business of dealing in personal property) does not include land
 
 **personal property lease asset**—
@@ -90218,7 +90191,7 @@ In this Act, unless the context requires otherwise,—
 - (b) by the Accident Compensation Corporation or an employer that is an accredited employer as defined in [section 181](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102427) of that Act; and
 - (c) in providing to a person—
   - (i) a key aspect of rehabilitation referred to in [section 81(1)(b), (c), (e), or (g)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101426) (relating to attendant care, child care, home help, and training for independence) of that Act:
-  - (ii) a key aspect of rehabilitation referred to in [section 81(1)(h)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101426) (relating to transport for independence) of that Act to the extent provided by paragraph (a)(i) of the definition of **transport for independence** in schedule 1, [clause 12](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104562) of that Act:
+  - (ii) a key aspect of rehabilitation referred to in [section 81(1)(h)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101426) (relating to transport for independence) of that Act to the extent provided by paragraph (a)(i) of the definition of **transport for independence** in [schedule 1, clause 12](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104562) of that Act:
   - (iii) similar rehabilitation referred to in an earlier Act corresponding to that [Act](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493)
 
 **petroleum** is defined in [section 2](../1991/70-crown-minerals-act-1991.md#DLM242543) of the Crown Minerals Act 1991
@@ -90360,7 +90333,7 @@ In this Act, unless the context requires otherwise,—
 
 **post-treaty tax rate** means the rate of tax, after taking into account the overriding effect of a relevant double tax agreement, if there is one, as provided by [section BH 1](#DLM1512385) (Double tax agreements)
 
-**pre-1983 investments** is defined in [section HR 3(8)](#DLM1517644) (Definitions for [section HR 2](#DLM1517642): group investment funds) for the purposes of [section HR 2](#DLM1517642) (Group investment funds)
+**pre-1983 investments** is defined in [section HR 3(8)](#DLM1517644) (Definitions for [section HR 2](#DLM1517642): group investment funds) for the purposes of section HR 2 (Group investment funds)
 
 **pre-1990 forest land** means pre-1990 forest land as defined in [section 4(1)](../2002/40-climate-change-response-act-2002.md#DLM158592) of the Climate Change Response Act 2002
 
@@ -90457,7 +90430,7 @@ In this Act, unless the context requires otherwise,—
 - (a) in [section CD 33](#DLM1512648) (Payments corresponding to notional distributions of producer boards and co-operative companies), [subpart HE](#DLM1517458) (Mutual associations), and [sections OB 73](#DLM1518899) and [OB 74](#DLM1518910) (which relate to imputation credit accounts of statutory producer boards), and in the definition of **member** (paragraph (a)), means transactions that—
   - (i) are between a statutory producer board and its members; and
   - (ii) involve the acceptance by the board from its members, in terms of the board’s primary statutory functions, of produce that is trading stock or goods that are trading stock:
-- (b) in [sections CD 33](#DLM1512648), OB 78, and OB 79 (which relate to imputation credit accounts of co-operative companies), and in the definition of **shareholder** (paragraph (c)), means transactions that—
+- (b) in [sections CD 33](#DLM1512648), [OB 78](#DLM1518932), and [OB 79](#DLM1518943) (which relate to imputation credit accounts of co-operative companies), and in the definition of **shareholder** (paragraph (c)), means transactions that—
   - (i) are between a co-operative company and its shareholders; and
   - (ii) involve the acceptance of produce that is trading stock or goods that are trading stock; and
   - (iii) are purchases or other acquisitions of the produce or goods by the company from its shareholders, if a principal activity of the company involves the acceptance of such produce or goods from its shareholders:
@@ -90533,7 +90506,8 @@ In this Act, unless the context requires otherwise,—
 - (a) means every department or instrument of the Executive Government of New Zealand; and
 - (b) includes the Public Trust and the Maori Trustee; and
 - (c) includes the Christmas Island Phosphate Commission, incorporated in Australia by the Christmas Island Agreement Act 1949 of the Parliament of Australia and continued under the Christmas Island Agreement Act 1958; and
-- (d) is further defined in [section CW 38(6)](#DLM1513260) (Public authorities) for the purposes of that section
+- (d) is further defined in [section CW 38(6)](#DLM1513260) (Public authorities) for the purposes of that section; and
+- (e) does not include a mixed-ownership enterprise
 
 **public entertainer** is defined in [section CW 19(3)](#DLM1513188) (Amounts derived during short-term visits) for the purposes of that section
 
@@ -90965,7 +90939,7 @@ In this Act, unless the context requires otherwise,—
   - (ii) the interest does not result from an investment from a designated source; and
   - (iii) the investor’s interest does not result from an investment made in the fund on or before 22 June 1983, including an amount treated as invested at that date as **pre-1983 investments** under [section HR 3(8)](#DLM1517644) (Definitions for [section HR 2](#DLM1517642): group investment funds):
 - (e) does not include a withdrawable share in a building society, except in the definitions of **investment society dividend** and **withdrawable share**:
-- (f) is further defined in [section CE 6](#DLM1512795) (Meaning of share: when share acquired) for the purposes of [sections CE 2 to CE 4](#DLM1512781)and CE 7 (which relate to share purchase agreements):
+- (f) is further defined in [section CE 6](#DLM1512795) (Meaning of share: when share acquired) for the purposes of [sections CE 2 to CE 4](#DLM1512781)and [CE 7](#DLM1512798) (which relate to share purchase agreements):
 - (g) is further defined in [section DC 15](#DLM1513795) (Some definitions) for the purposes of [sections DC 12 to DC 15](#DLM1513788) (which relate to share purchase schemes)
 
 **share-lending arrangement** means an arrangement, entered into on or after 1 July 2006, that is a returning share transfer, and—
@@ -91220,7 +91194,7 @@ In this Act, unless the context requires otherwise,—
 
 **stapled debt security** means a debt security that is stapled to a share, if the share is not a fixed-rate share
 
-**state enterprise** means a person specified in [schedule 36](#DLM1523394) (State enterprises)
+**state enterprise** means a person specified in schedule 36, [part A](#DLM4581506) (Government enterprises)
 
 **statutory producer board** means—
 
@@ -91250,7 +91224,7 @@ In this Act, unless the context requires otherwise,—
 - (e) the number of PAYE income payments made by the listed PAYE intermediary to each employee in the period to which the form relates; and
 - (f) the amount of subsidy that the listed PAYE intermediary claims for the period to which the form relates
 
-**substantial business assets** is defined in [section GB 28(6)](#DLM1516976) (Interpretation of terms used in [section GB 27](#DLM1516971)) for the purposes of [section GB 27](#DLM1516971) (Attribution rule for income from personal services)
+**substantial business assets** is defined in [section GB 28(6)](#DLM1516976) (Interpretation of terms used in [section GB 27](#DLM1516971)) for the purposes of section GB 27 (Attribution rule for income from personal services)
 
 **substituting debenture** is defined in [section FA 2(5)](#DLM1516258) (Recharacterisation of certain debentures)
 
@@ -91442,8 +91416,6 @@ In this Act, unless the context requires otherwise,—
   - (iii) because of the parent company's domicile, residence, place of incorporation, or centre of management, is liable in the host country to tax on the FIF's income in the same period that the FIF would be liable on its income if it were a company liable for tax
 
 **taxi** is defined in [section 2(1)](../1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998
-
-**taxicab**
 
 **taxpayer** means a person who is, or may be, liable to perform or comply with an obligation imposed by this Act
 
@@ -92057,6 +92029,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **member credit contribution** paragraph (a)(iib): inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(119)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **member credit contribution** paragraph (b): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 557(119)(c)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **minimum family tax credit**: inserted, on 1 April 2008, by [section 550(29)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 **mixed-ownership enterprise**: inserted, on 30 June 2012, by [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
 - Section YA 1 **monthly instalment plan**: amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 140(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819752) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 **mortality profit**: repealed, on 1 July 2010, by [section 557(120)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **mortality profit formula**: repealed, on 1 July 2010, by [section 557(120)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -92226,6 +92199,8 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **protected family tax credit**: inserted, on 1 April 2008, by [section 550(50)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **PSR period**: inserted, on 1 July 2010, by [section 557(172)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **public authority** paragraph (b): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 140(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819752) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section YA 1 **public authority** paragraph (d): amended, on 30 June 2012, by [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
+- Section YA 1 **public authority** paragraph (e): inserted, on 30 June 2012, by [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
 - Section YA 1 **qualifying event**: repealed, on 6 October 2009, by [section 557(173)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **QCP transitional process**: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 132(37)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **QCST transitional process**: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 132(38)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
@@ -92304,6 +92279,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **stapled**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(202)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **stapled debt security**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(202)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **starting date**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 557(203)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **state enterprise**: amended, on 30 June 2012, by [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
 - Section YA 1 **subsidy claim form** paragraph (b): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 140(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819752) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 **subsidy claim form** paragraph (f): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 140(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819752) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 **substituting debenture**: amended (with effect on 1 April 2008), on 6 October 2009, by [section 557(204)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -92374,7 +92350,7 @@ In this Act, unless the context requires otherwise,—
 
 - (a) [section BB 3(2)](#DLM1512324) (Overriding effect of certain matters):
 - (b) [section BH 1](#DLM1512385) (Double tax agreements):
-- (c) [sections 107A to 108](../1994/166-tax-administration-act-1994.md#DLM354688)B of the Tax Administration Act 1994.
+- (c) [sections 107A to 108B](../1994/166-tax-administration-act-1994.md#DLM354688) of the Tax Administration Act 1994.
 
 **DTA provisions: tax recovery agreements**
 
@@ -92554,6 +92530,7 @@ associated person , company loss-attributing qualifying company, low-turnover tr
 (6) Subsection (3) does not apply to 2 companies if either or both are—
 
 - (a) a state enterprise:
+- (ab) a mixed-ownership enterprise:
 - (b) a Crown Research Institute:
 - (c) a Crown health enterprise:
 - (d) a company that is part of the same group of companies as an entity referred to in any of paragraphs (a) to (c).
@@ -92566,11 +92543,13 @@ associated person , company loss-attributing qualifying company, low-turnover tr
 
 (8) For the purposes of the land provisions, 2 companies are not associated persons if 1 is a portfolio investment entity or an entity that qualifies for PIE status.
 
-associated person , company , Crown Research Institute , group of companies , group of persons , international tax rules , land provisions , market value circumstance , market value interest , non-resident , PIE , portfolio investment entity , state enterprise , voting interest
+associated person , company , Crown Research Institute , group of companies , group of persons , international tax rules , land provisions , market value circumstance , market value interest , mixed-ownership enterprise , non-resident , PIE , portfolio investment entity , state enterprise , voting interest
 
 <details><summary>Amendment history</summary>
 
 - Section YB 2: substituted, on 1 April 2010, by [section 563(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401499) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YB 2(6)(ab): inserted, on 30 June 2012, by [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
+- Section YB 2 list of defined terms **mixed-ownership enterprise**: inserted, on 30 June 2012, by [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
 
 </details>
 
@@ -93161,6 +93140,27 @@ company , direct market value circumstance , direct market value interest , dire
 company , director , public authority , share , special corporate entity , state enterprise
 
 2004 No 35 ss [OD 3(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [OD 4(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<a id="DLM4575397"></a>
+
+#### YC 5B Treatment of mixed-ownership enterprises
+
+(1) [Section YC 5](#DLM1523074) applies to the Crown’s interest in a mixed-ownership enterprise in the same way as it does to the Crown’s interest in a special corporate entity to determine—
+
+- (a) who is treated as holding those shares and related rights that represent the Crown’s interest in the enterprise:
+- (b) how those shares and related rights are treated as being held.
+
+**Transitional provision for changes in status**
+
+(2) If a special corporate entity changes its status to become a mixed-ownership enterprise, no breach of shareholding arises in relation to the Crown’s interest.
+
+mixed-ownership enterprise , share, special corporate entity
+
+<details><summary>Amendment history</summary>
+
+- Section YC 5B: inserted, on 30 June 2012, by [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
+
+</details>
 
 <a id="DLM1523076"></a>
 
@@ -95104,7 +95104,7 @@ If an employee has notified their employer that the employee’s tax code is “
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
-|  | ( | total payment | ) | × weekly PAYE table amount. |
+| ( | total payment | ) | × | weekly PAYE table amount. |
 | weekly portion of payment |  |  |  |  |
 
 - (a) **total payment** means the payment of salary or wages to which this clause applies:
@@ -97028,9 +97028,25 @@ Zonta International District 16 (New Zealand) Charitable Trust
 
 <a id="DLM1523394"></a>
 
-## Schedule 36 State enterprises
+## Schedule 36 Government enterprises
 
 [s YA 1](#DLM1520575)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 36 heading: replaced, on 30 June 2012, by [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
+
+</details>
+
+<a id="DLM4581506"></a>
+
+### Part A State enterprises
+
+<details><summary>Amendment history</summary>
+
+- Schedule 36 Part A heading: replaced, on 30 June 2012, by [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
+
+</details>
 
 Agriquality New Zealand Limited
 
@@ -97077,6 +97093,18 @@ Timberlands West Coast Limited
 Transpower New Zealand Limited
 
 Works and Development Services Corporation (NZ)
+
+<a id="DLM4581500"></a>
+
+### Part B Mixed-ownership enterprises
+
+<details><summary>Amendment history</summary>
+
+- Schedule 36 Part B: inserted, on 30 June 2012, by [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
+
+</details>
+
+Air New Zealand Limited
 
 <a id="DLM1523395"></a>
 
@@ -100238,7 +100266,7 @@ Section 61(1)(b) and proviso: “Income Tax Act 2004” is replaced by “Income
 
 Section 64: “a determination in respect of a notional distribution under section ME 35(1)(b) of the Income Tax Act 2004” is replaced by “an election in relation to a notional distribution under section OB 79 of the Income Tax Act 2007”.
 
-Section 64(b): “section CD 24(2) of the Income Tax Act 2004”is replaced by “section CD 33(2) of the Income Tax Act 2007”.
+Section 64(b): “section CD 24(2) of the Income Tax Act 2004” is replaced by “section CD 33(2) of the Income Tax Act 2007”.
 
 <a id="DLM4335809"></a>
 
@@ -100948,10 +100976,10 @@ After section 80I: insert the following:
 >
 > (3) The person is entitled to a tax credit for the tax year of an amount calculated using the formula—
 >
-> |  |  |  |  |  |  |  |
-> | --- | --- | --- | --- | --- | --- | --- |
-> | tax credit + | ( | (final instalment − parental tax credit) | × | 13 | ) | . |
-> | 14 |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |
+> | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+> | tax credit | + | ( | (final instalment | − | parental tax credit) | × | 13 | ) | . |
+> |  | 14 |  |  |  |  |  |  |  |  |
 >
 > (4) In the formula in subsection (3),—
 >
@@ -100970,7 +100998,7 @@ After section 80I: insert the following:
 >
 > |  |  |  |
 > | --- | --- | --- |
-> | tax credit + |  | total amount of instalments |
+> | tax credit | + | total amount of instalments |
 > |  | 53. |  |
 >
 > (7) In the formula in subsection (6),—
@@ -115763,7 +115791,7 @@ This Act is the [Taxation (Tax Administration and Remedial Matters) Act 2011](..
 
 ### 1 General
 
-This is an eprint of the Income Tax Act 2007. The eprint incorporates all the amendments to the Act as at 29 May 2012. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Income Tax Act 2007. The eprint incorporates all the amendments to the Act as at 30 June 2012. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -115772,6 +115800,8 @@ Relevant provisions of any amending enactments that contain transitional, saving
 This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45): [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252)
 
 Taxation (Budget Measures) Act 2012 (2012 No 38): [sections 4](../2012/38-taxation-budget-measures-act-2012.md#DLM4482513), [5](../2012/38-taxation-budget-measures-act-2012.md#DLM4482516) [6](../2012/38-taxation-budget-measures-act-2012.md#DLM4482513), [7](../2012/38-taxation-budget-measures-act-2012.md#DLM4482518)
 
