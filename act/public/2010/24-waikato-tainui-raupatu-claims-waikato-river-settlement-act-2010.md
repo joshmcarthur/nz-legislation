@@ -9,9 +9,9 @@ assent: "2010-05-07"
 
 # Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/24/en/2010-11-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/24/en/2012-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 November 2010
+**Version as at:** 30 June 2012
 
 **Assent:** 7 May 2010
 
@@ -110,10 +110,6 @@ This Act comes into force as follows:
 
 - (a) the whole Act may be brought into force on a date appointed by the Governor-General by an Order in Council made on the advice of the Minister for Treaty of Waitangi Negotiations; or
 - (b) different provisions may be brought into force on different dates appointed by the Governor-General by Orders in Council made on the advice of the Minister for Treaty of Waitangi Negotiations.
-
-OIC SR 2010/379 2010-11-25
-
-sections 22 to 34, 88 to 91, and 96 and Schedules 4 to 6 and 8
 
 <details><summary>Amendment history</summary>
 
@@ -253,6 +249,8 @@ The purpose of this Act is to—
 
 **memorialised lands** means the land described in [Schedule 2](../1995/58-waikato-raupatu-claims-settlement-act-1995.md#DLM369892) of the 1995 Act
 
+**mixed ownership model company** has the meaning given to it by [section 45P](../1989/44-public-finance-act-1989.md#DLM4576341) of the Public Finance Act 1989
+
 **principles described in the Kiingitanga Accord** means the principles set out in [Schedule 1](#DLM1630173)
 
 **public notice** means a notice published—
@@ -338,6 +336,12 @@ The purpose of this Act is to—
 
 - (a) means the objectives set out in the 2009 deed; and
 - (b) if the objectives have been amended, means the objectives in their most recently amended form.
+
+<details><summary>Amendment history</summary>
+
+- Section 6(3) **mixed ownership model company**: inserted, on 30 June 2012, by [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
+
+</details>
 
 <a id="DLM1630103"></a>
 
@@ -1407,23 +1411,32 @@ The provisions of this Act relating to joint management agreements do not preclu
   - (i) achieve the overarching purpose of the settlement:
   - (ii) recognise the special relationship of Waikato-Tainui with the Waikato River.
 
-(2) This section applies if the Crown, a Crown entity, or a state enterprise proposes doing any of the following actions in relation to a property right or interest in the Waikato River:
+(2) This section applies if the Crown, a Crown entity, a state enterprise, or a mixed ownership model company proposes doing any of the following actions in relation to a property right or interest in the Waikato River:
 
 - (a) creating it:
 - (b) disposing of it:
 - (c) starting a statutory or other process to create it:
 - (d) starting a statutory or other process to dispose of it.
 
-(3) The Crown, Crown entity, or state enterprise must engage with Waikato-Tainui in accordance with the principles described in the Kiingitanga Accord before doing the action.
+(3) The Crown, Crown entity, state enterprise, or mixed ownership model company must engage with Waikato-Tainui in accordance with the principles described in the Kiingitanga Accord before doing the action.
 
 (4) In subsection (2), **dispose of or create a property right or interest**,—
 
 - (a) in relation to a Crown entity or state enterprise, includes only activities—
   - (i) that relate to an asset held by that entity or enterprise; and
   - (ii) the nature of which is such that the entity or enterprise would either in the ordinary course, or as a result of a statutory requirement or under a statement of intent or otherwise, consult with the responsible Minister or the shareholding Ministers, as the case may be; and
+- (aa) in relation to a mixed ownership model company, includes only activities that relate to an asset held by that company; and
 - (b) does not include—
   - (i) any decision in relation to which consideration is required to be given to the vision and strategy under [section 17](#DLM1630110); or
   - (ii) any decision relating to a permit under the [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535).
+
+<details><summary>Amendment history</summary>
+
+- Section 64(2): amended, on 30 June 2012, by [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
+- Section 64(3): amended, on 30 June 2012, by [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
+- Section 64(4)(aa): inserted, on 30 June 2012, by [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
+
+</details>
 
 ### Crown-owned river-related land
 
@@ -3314,7 +3327,7 @@ The following process applies to the preparation of a draft of the integrated ri
 
 ### 1 General
 
-This is a reprint of the Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010. The reprint incorporates all the amendments to the Act as at 25 November 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010. The reprint incorporates all the amendments to the Act as at 30 June 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3354,6 +3367,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45): [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252)
 
 Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act and Ngati Tuwharetoa, Raukawa, and Te Arawa River Iwi Waikato River Act Commencement Order 2010 (SR 2010/379): [clause 2(a)](../../../secondary-legislation/pco-drafted/2010/379-waikato-tainui-raupatu-claims-waikato-river-settlement-act-and-ngati-tuwharetoa.md#DLM3298405)
 
