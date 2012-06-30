@@ -9,9 +9,9 @@ assent: "1989-07-26"
 
 # Public Finance Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2012-04-18B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2012-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 April 2012
+**Version as at:** 30 June 2012
 
 **Assent:** 26 July 1989
 
@@ -70,6 +70,7 @@ Title
 - (c) specifies the principles for responsible fiscal management in the conduct of fiscal policy and requires regular reporting on the extent to which the Government's fiscal policy is consistent with those principles; and
 - (d) specifies the minimum financial and non-financial reporting obligations of Ministers, departments, Offices of Parliament, and organisations named or described in [Schedule 4](#DLM163544); and
 - (e) provides for the application of financial management incentives and for the accountability of organisations named or described in [Schedule 4](#DLM163544); and
+- (ea) places limits on the ownership of the companies named in [Schedule 5](#DLM161261); and
 - (f) safeguards public assets by providing statutory authority and control for the—
   - (i) borrowing of money; and
   - (ii) issuing of securities; and
@@ -81,6 +82,7 @@ Title
 <details><summary>Amendment history</summary>
 
 - Section 1A: inserted, on 25 January 2005, by [section 4](../2004/113-public-finance-amendment-act-2004.md#DLM327276) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 1A(2)(ea): inserted, on 30 June 2012, by [section 4](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538213) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
 
 </details>
 
@@ -205,6 +207,8 @@ Title
 **local authority** means a local authority within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)
 
 **Minister** means the Treasurer, or other Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act or particular provisions of this Act
+
+**mixed ownership model company** has the meaning set out in [section 45P](#DLM4576341)
 
 **multi-class output expense appropriation** has the meaning given to it by [section 7(3)(b)](#DLM161267)
 
@@ -336,6 +340,7 @@ Title
 - Section 2(1) **liability**: substituted, on 25 January 2005, by [section 5(15)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **local authority**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) **Minister**: substituted, on 25 June 1997, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/20-treasurer-statutory-references-act-1997.md) of the Treasurer (Statutory References) Act 1997 (1997 No 20).
+- Section 2(1) **mixed ownership model company**: inserted, on 30 June 2012, by [section 5](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538214) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
 - Section 2(1) **Mode B**: repealed, on 25 January 2005, by [section 5(16)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **Mode C**: repealed, on 25 January 2005, by [section 5(16)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **multi-class output expense appropriation**: inserted, on 25 January 2005, by [section 5(17)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
@@ -414,6 +419,37 @@ This Act shall bind the Crown.
 
 </details>
 
+<a id="DLM4576345"></a>
+
+#### 3B Power to amend Schedule 5 to reflect name changes
+
+The Governor-General may, by Order in Council, amend [Schedule 5](#DLM163652) to replace the name of any company in recognition of a change in its name.
+
+<details><summary>Amendment history</summary>
+
+- Section 3B: inserted, on 30 June 2012, by [section 6](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538217) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
+
+</details>
+
+<a id="DLM4576347"></a>
+
+#### 3C Power to amend Schedule 5 to restore company to State-Owned Enterprises Act 1986
+
+(1) The Governor-General may, by Order in Council, repeal the name of a company from [Schedule 5](#DLM163652) and insert the name of that company in [Schedules 1](../1986/124-state-owned-enterprises-act-1986.md#DLM98444) and [2](../1986/124-state-owned-enterprises-act-1986.md#DLM98602) of the State-Owned Enterprises Act 1986.
+
+(2) Every Order in Council made under subsection (1) must (unless the amendment is redundant), and is empowered to, also—
+
+- (a) insert the name of that company in [Part 2](../1975/9-ombudsmen-act-1975.md#DLM431296) of Schedule 1 of the Ombudsmen Act 1975; and
+- (b) repeal the name of that company from Part B of [Schedule 36](../2007/97-income-tax-act-2007.md#DLM1523394) of the Income Tax Act 2007 and insert the name of that company in Part A of that schedule.
+
+(3) An Order in Council may be made under this section only if the Governor-General in Council is satisfied, at the time of the making of the Order in Council, that 100% of the issued ordinary shares in the company are held by Ministers of the Crown on behalf of the Crown.
+
+<details><summary>Amendment history</summary>
+
+- Section 3C: inserted, on 30 June 2012, by [section 6](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538217) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
+
+</details>
+
 <a id="DLM161253"></a>
 
 ## Part 1 Appropriations
@@ -444,6 +480,7 @@ This Act shall bind the Crown.
 - (b) an operating loss incurred by—
   - (i) a Crown entity named or described in the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630); or
   - (ii) an organisation named or described in [Schedule 4](#DLM163544); or
+  - (iia) a mixed ownership model company listed in [Schedule 5](#DLM163652); or
   - (iii) a State enterprise named in [Schedule 1](../1986/124-state-owned-enterprises-act-1986.md#DLM98444) of the State-Owned Enterprises Act 1986; or
   - (iv) the Reserve Bank of New Zealand; or
   - (v) any other entity whose financial statements must be consolidated into the financial statements of the Government to comply with generally accepted accounting practice.
@@ -451,6 +488,7 @@ This Act shall bind the Crown.
 <details><summary>Amendment history</summary>
 
 - Section 4: substituted, on 25 January 2005, by [section 7](../2004/113-public-finance-amendment-act-2004.md#DLM328140) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 4(2)(b)(iia): inserted, on 30 June 2012, by [section 7](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538220) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
 
 </details>
 
@@ -1651,6 +1689,7 @@ The Minister may arrange for the following to be published in advance of their b
 
 - (a) all Crown entities named or described in the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630):
 - (b) all organisations named or described in [Schedule 4](#DLM163544):
+- (ba) all mixed ownership model companies listed in [Schedule 5](#DLM163652):
 - (c) all State enterprises named in [Schedule 1](../1986/124-state-owned-enterprises-act-1986.md#DLM98444) of the State-Owned Enterprises Act 1986:
 - (d) all Offices of Parliament:
 - (e) the Reserve Bank of New Zealand:
@@ -1661,6 +1700,7 @@ The Minister may arrange for the following to be published in advance of their b
 <details><summary>Amendment history</summary>
 
 - Section 27: substituted, on 25 January 2005, by [section 9](../2004/113-public-finance-amendment-act-2004.md#DLM328407) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 27(3)(ba): inserted, on 30 June 2012, by [section 8](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538221) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
 
 </details>
 
@@ -2704,6 +2744,248 @@ A department's statement of service performance must—
 <details><summary>Amendment history</summary>
 
 - Section 45O: inserted, on 25 January 2005, by [section 16](../2004/113-public-finance-amendment-act-2004.md#DLM328421) of the Public Finance Amendment Act 2004 (2004 No 113).
+
+</details>
+
+<a id="DLM4576351"></a>
+
+## Part 5A Mixed ownership model companies
+
+<details><summary>Amendment history</summary>
+
+- Part 5A: inserted, on 30 June 2012, by [section 9](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538222) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
+
+</details>
+
+### Preliminary provisions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 June 2012, by [section 9](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538222) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
+
+</details>
+
+<a id="DLM4576341"></a>
+
+#### 45P Definitions of mixed ownership model company and other terms
+
+(1) In this Act, **mixed ownership model company** means a company listed in [Schedule 5](#DLM163652).
+
+(2) In this Part,—
+
+**10% limit** has the meaning set out in [section 45S](#DLM4576386)
+
+**Crown** means Her Majesty the Queen in right of New Zealand
+
+**excess securities** means those shares or voting securities in which a person has a relevant interest in excess of the 10% limit
+
+**FMA** means the Financial Markets Authority established under [section 6](../2011/5-financial-markets-authority-act-2011.md#DLM3231064) of the Financial Markets Authority Act 2011
+
+**relevant interest** has the meaning given to it by [sections 5 to 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988
+
+**security** has the meaning set out in paragraph (a) of the definition of that term in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988
+
+**voting right** means a currently exercisable right to cast a vote at meetings of shareholders of a company (and, for this purpose, a right is treated as currently exercisable even if [section 45T(1)(c)](#DLM4577906) applies to prevent its exercise), other than a right to vote that is exercisable only in 1 or more of the following circumstances:
+
+- (a) during a period in which a payment or distribution (or part of a payment or distribution) in respect of the security that confers the voting right is in arrears or some other default exists:
+- (b) on a proposal that affects rights attached to the security that confers the voting right:
+- (c) on a proposal to put the company into liquidation:
+- (d) during the liquidation of the company:
+- (e) in respect of a special, immaterial, or remote matter that is inconsequential to control of the company
+
+**voting security** means a security that confers a voting right.
+
+<details><summary>Amendment history</summary>
+
+- Section 45P: inserted, on 30 June 2012, by [section 9](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538222) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
+
+</details>
+
+<a id="DLM4577910"></a>
+
+#### 45Q Treaty of Waitangi (Te Tiriti o Waitangi)
+
+(1) Nothing in this Part shall permit the Crown to act in a manner that is inconsistent with the principles of the Treaty of Waitangi (Te Tiriti o Waitangi).
+
+(2) For the avoidance of doubt, subsection (1) does not apply to persons other than the Crown.
+
+1986 No 124 [s 9](../1986/124-state-owned-enterprises-act-1986.md#DLM98028)
+
+<details><summary>Amendment history</summary>
+
+- Section 45Q: inserted, on 30 June 2012, by [section 9](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538222) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
+
+</details>
+
+### 51% Crown control
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 June 2012, by [section 9](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538222) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
+
+</details>
+
+<a id="DLM4577914"></a>
+
+#### 45R Restriction on reduction of the Crown's holding below 51% control
+
+(1) No Minister who is a shareholder in a mixed ownership model company may take any of the following actions if it would result in the Crown having less than 51% control of the company:
+
+- (a) sell or otherwise dispose of any shares in, or voting securities of, the company held in the Minister's name:
+- (b) permit shares in, or voting securities of, the company to be allotted or issued to any person.
+
+(2) A mixed ownership model company must not issue, acquire, or redeem shares in, or voting securities of, the company if the issue, acquisition, or redemption would result in the Crown having less than 51% control of the company.
+
+(3) An issue, acquisition, or redemption of shares or voting securities is invalid and of no effect to the extent that it breaches subsection (2) (and, if more than 1 person has participated in an issue of shares or voting securities affected by this provision, the invalidity applies to the issue of shares or voting securities to those persons on a pro-rata basis).
+
+(4) The Crown has less than 51% control of a mixed ownership model company, for the purposes of this section, if the Crown holds less than—
+
+- (a) 51% of any class of issued shares in the company; or
+- (b) 51% of any class of voting securities of the company.
+
+<details><summary>Amendment history</summary>
+
+- Section 45R: inserted, on 30 June 2012, by [section 9](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538222) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
+
+</details>
+
+### 10% limit
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 June 2012, by [section 9](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538222) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
+
+</details>
+
+<a id="DLM4576386"></a>
+
+#### 45S 10% limit on holdings by persons other than the Crown
+
+(1) No person (other than the Crown) may have a relevant interest in shares in, or voting securities of, a mixed ownership model company that comprise more than—
+
+- (a) 10% of a class of issued shares in the company; or
+- (b) 10% of a class of voting securities of the company.
+
+(2) In this Part, **10% limit** means the maximum relevant interest permitted under subsection (1).
+
+(3) Subsection (1) is subject to [section 45U](#DLM4576397).
+
+<details><summary>Amendment history</summary>
+
+- Section 45S: inserted, on 30 June 2012, by [section 9](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538222) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
+
+</details>
+
+<a id="DLM4577906"></a>
+
+#### 45T Effect of exceeding 10% limit
+
+(1) Every person who contravenes [section 45S](#DLM4576386) must—
+
+- (a) comply with any written notice that the person receives from the mixed ownership model company requiring that the person sell or otherwise dispose of interests in excess securities of the company, or take any other steps that are specified, for the purpose of ensuring that the 10% limit is not exceeded; and
+- (b) without limiting paragraph (a), take the steps that are necessary to ensure that the person is no longer in contravention of that section at the end of 60 days after the date on which the person becomes aware, or ought to have become aware, of the contravention; and
+- (c) while the person contravenes that section, not exercise or control the exercise of the voting rights attaching to the excess securities.
+
+(2) A person has no right to be paid a dividend or other distribution in respect of the excess securities (despite the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569)).
+
+(3) An exercise of a voting right in contravention of subsection (1)(c) is of no effect and must be disregarded in counting the votes concerned.
+
+(4) However, subsections (1)(c) and (3) do not invalidate a resolution if the votes concerned were counted by the company in good faith and without knowledge that the voting rights were exercised in contravention of subsection (1)(c).
+
+(5) Nothing in [section 45S](#DLM4576386) or this section limits or prevents the constitution of a mixed ownership model company from providing for the 10% limit and the consequences of a person exceeding the 10% limit (including to implement, or to add to, the consequences set out in this section), and the company may, in accordance with the constitution, determine which shares or voting securities are the excess securities for the purposes of its application of this section.
+
+1988 No 234 [s 36U](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 45T: inserted, on 30 June 2012, by [section 9](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538222) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
+
+</details>
+
+<a id="DLM4576397"></a>
+
+#### 45U Exemption from 10% limit for trustee corporations and nominee companies, etc
+
+(1) A person (**A**) may exceed the 10% limit without contravening [section 45S](#DLM4576386) if—
+
+- (a) A complies with both of the following subparagraphs:
+  - (i) A exceeds the 10% limit merely because A holds securities on behalf of another person in the ordinary course of business as a trustee corporation or nominee company; and
+  - (ii) [section 31(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988 currently applies to A (and so exempts A as a trustee corporation or a nominee company under that Act); or
+- (b) A exceeds the 10% limit merely because A is attributed with (under [section 5B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988) the relevant interests of another person who is exempt from the 10% limit under paragraph (a) or this paragraph.
+
+(2) A person to whom subsection (1)(a) applies must—
+
+- (a) keep under continuing review the transactions of all persons for whom A holds securities of the mixed ownership model company in A's name; and
+- (b) inform the mixed ownership model company if any of those persons exceeds the 10% limit.
+
+(3) The exemption under this section does not apply to a person who is currently designated under [section 45V](#DLM4577903) as no longer exempt.
+
+1988 No 234 [ss 31–32A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 45U: inserted, on 30 June 2012, by [section 9](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538222) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
+
+</details>
+
+<a id="DLM4577903"></a>
+
+#### 45V Power of FMA to remove exemption from 10% limit for trustee corporations, nominee companies, etc
+
+(1) The FMA may, by notice in the *Gazette*, designate a person as no longer exempt under [section 45U](#DLM4576397) if it is satisfied that—
+
+- (a) the person has not complied with the condition in [section 45U(2)](#DLM4576397); or
+- (b) the exemption is being used for the purpose or purposes of circumventing, evading, or defeating the operation of the 10% limit taking into account the nature, substance, and economic effect of the interest or relationship or other facts (and not the mere form).
+
+(2) The FMA may, by notice in the *Gazette*, revoke a designation under this section.
+
+(3) A notice under this section takes effect from the date stated in the notice (which must not be earlier than the date of the *Gazette* notice).
+
+(4) Before designating a person as no longer exempt, the FMA must—
+
+- (a) do everything reasonably possible on its part to advise the person of the proposed designation; and
+- (b) give the person a reasonable opportunity to make submissions to the FMA on the proposal.
+
+(5) Subsection (4) does not apply to a designation if the FMA considers that it is desirable in the public interest for the exemption to be removed urgently.
+
+(6) Failure to comply with subsection (4) does not invalidate the designation.
+
+1988 No 234 [ss 48C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), [48D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 45V: inserted, on 30 June 2012, by [section 9](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538222) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
+
+</details>
+
+### Continuing application of certain provisions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 June 2012, by [section 9](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538222) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
+
+</details>
+
+<a id="DLM4577924"></a>
+
+#### 45W Certain provisions of State-Owned Enterprises Act 1986 and other enactments continue to apply
+
+(1) [Sections 22 to 30(1)](../1986/124-state-owned-enterprises-act-1986.md#DLM98066) of the State-Owned Enterprises Act 1986, the provisions listed in subsection (2), and any Order in Council made at any time under any of those provisions continue to apply to a mixed ownership model company, despite it ceasing to be a State enterprise, as if—
+
+- (a) the company were a State enterprise and a company named in [Schedule 2](../1986/124-state-owned-enterprises-act-1986.md#DLM98602) of the State-Owned Enterprises Act 1986; and
+- (b) the Minister of Finance and the Minister responsible for that company were the shareholding Ministers for the company.
+
+(2) The provisions are—
+
+- (a) the definition of State forest land in [section 2(1)](../1987/65-conservation-act-1987.md#DLM103616) and [sections 24(1)](../1987/65-conservation-act-1987.md#DLM104699) and (6), [24B(4) to (6)](../1987/65-conservation-act-1987.md#DLM104917), and [61(2)](../1987/65-conservation-act-1987.md#DLM106966) of the Conservation Act 1987:
+- (b) [section 11](../1998/65-crown-pastoral-land-act-1998.md#DLM426996) of the Crown Pastoral Land Act 1998:
+- (c) [sections 8A to 8H](../1975/114-treaty-of-waitangi-act-1975.md#DLM435544) of the Treaty of Waitangi Act 1975.
+
+1998 No 99 [s 3(2), (4)](../1998/99-state-owned-enterprises-contact-energy-limited-amendment-act-1998.md#DLM431912)
+
+<details><summary>Amendment history</summary>
+
+- Section 45W: inserted, on 30 June 2012, by [section 9](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538222) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
 
 </details>
 
@@ -4520,9 +4802,9 @@ Notwithstanding [section 14](../1957/87-summary-proceedings-act-1957.md#DLM31119
 Notwithstanding the repeal by [section 87](#DLM163176) of—
 
 - (a) *\[Repealed\]*
-- (b) Part 6A of the Reserve Bank of New Zealand Act 1964:
-- (c) section 4 of the Reserve Bank of New Zealand Amendment Act 1977 and so much of Schedule 3 as relates to section 109(2A) of the Local Authorities Loans Act 1951:
-- (d) section 4(5) of the Public Finance Amendment Act 1980,—
+- (b) *Amendment(s) incorporated in the Act(s)*:
+- (c) *Amendment(s) incorporated in the Act(s)*:
+- (d) *Amendment(s) incorporated in the Act(s)*,—
 
 those provisions shall continue to apply to—
 
@@ -5457,13 +5739,13 @@ provided that nothing in this subsection shall deem the money of Housing New Zea
 
 <a id="DLM163652"></a>
 
-## Schedule 5 Crown entities required to include statements of service performance in their annual financial statements
+## Schedule 5 Mixed ownership model companies
 
-[ss 3A](#DLM161247), [41(2)(e), (f)](#DLM162420)
+[s 45P](#DLM4576341)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 5: repealed, on 25 January 2005, by [section 31](../2004/113-public-finance-amendment-act-2004.md#DLM328859) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Schedule 5: replaced, on 30 June 2012, by [section 10](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538250) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
 
 </details>
 
@@ -5580,7 +5862,7 @@ Every reference to section 25 of the principal Act that is in a trust deed at th
 
 ### 1 General
 
-This is a reprint of the Public Finance Act 1989. The reprint incorporates all the amendments to the Act as at 18 April 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Public Finance Act 1989. The reprint incorporates all the amendments to the Act as at 30 June 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -5620,6 +5902,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Public Finance (Mixed Ownership Model) Amendment Act 2012](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538207) (2012 No 45)
 
 [Public Finance (Southern Response Earthquake Services Limited) Order 2012](../../../secondary-legislation/pco-drafted/2012/70-public-finance-southern-response-earthquake-services-limited-order-2012.md#DLM4414000) (SR 2012/70)
 
