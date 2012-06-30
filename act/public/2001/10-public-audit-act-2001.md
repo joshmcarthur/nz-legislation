@@ -9,9 +9,9 @@ assent: "2001-04-06"
 
 # Public Audit Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/10-public-audit-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/10-public-audit-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/10-public-audit-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/10/en/2011-09-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/10-public-audit-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/10-public-audit-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/10-public-audit-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/10/en/2012-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 September 2011
+**Version as at:** 30 June 2012
 
 **Assent:** 6 April 2001
 
@@ -894,6 +894,8 @@ Local authorities means local authorities as defined in [section 5(1)](../2002/8
 
 Marketing authorities as defined in [section 2](../1953/10-primary-products-marketing-act-1953.md#DLM276326) of the Primary Products Marketing Act 1953.
 
+Mixed ownership model companies as listed in [Schedule 5](../1989/44-public-finance-act-1989.md#DLM163652) of the Public Finance Act 1989
+
 Organisations named or described in [Schedule 4](../1989/44-public-finance-act-1989.md#DLM163544) of the Public Finance Act 1989.
 
 Port companies as defined in [section 2](../1988/91-port-companies-act-1988.md#DLM131688) of the Port Companies Act 1988.
@@ -918,6 +920,7 @@ Trustees as defined in [section 2](../1964/75-burial-and-cremation-act-1964.md#D
 - Schedule 1 Local authorities: amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Schedule 1 Local authority trading enterprises: repealed, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Schedule 1 Maori Trust Boards: repealed, on 16 September 2011, by [section 8(2)](../2011/75-maori-trust-boards-amendment-act-2011.md#DLM4009727) of the Maori Trust Boards Amendment Act 2011 (2011 No 75).
+- Schedule 1 Mixed ownership model companies: inserted, on 30 June 2012, by [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
 - Schedule 1 Organisations: inserted, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Schedule 1 Recognised bodies: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Schedule 1 Security and intelligence departments: repealed, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
@@ -1818,7 +1821,7 @@ The Auditor-General must not do any of the following without the written approva
 
 ### 1 General
 
-This is a reprint of the Public Audit Act 2001. The reprint incorporates all the amendments to the Act as at 16 September 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Public Audit Act 2001. The reprint incorporates all the amendments to the Act as at 30 June 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1858,6 +1861,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45): [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252)
 
 Maori Trust Boards Amendment Act 2011 (2011 No 75): [section 8(2)](../2011/75-maori-trust-boards-amendment-act-2011.md#DLM4009727)
 
