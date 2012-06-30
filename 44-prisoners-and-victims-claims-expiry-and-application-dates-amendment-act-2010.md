@@ -9,11 +9,25 @@ assent: "2010-06-30"
 
 # Prisoners' and Victims' Claims (Expiry and Application Dates) Amendment Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/44-prisoners-and-victims-claims-expiry-and-application-dates-amendment-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/44-prisoners-and-victims-claims-expiry-and-application-dates-amendment-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/44-prisoners-and-victims-claims-expiry-and-application-dates-amendment-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/44/en/2010-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/44-prisoners-and-victims-claims-expiry-and-application-dates-amendment-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/44-prisoners-and-victims-claims-expiry-and-application-dates-amendment-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/44-prisoners-and-victims-claims-expiry-and-application-dates-amendment-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/44/en/2012-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 30 June 2012
 
 **Assent:** 30 June 2010
 
 **Commencement:** see section 2
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Ministry of Justice.
+
+<details><summary>Amendment history</summary>
+
+- Prisoners' and Victims' Claims (Expiry and Application Dates) Amendment Act 2010: repealed, on 30 June 2012, by [sections 6(1)](../2012/49-prisoners-and-victims-claims-2012-expiry-and-application-dates-amendment-act.md#DLM4383015) and [9(1)](../2012/49-prisoners-and-victims-claims-2012-expiry-and-application-dates-amendment-act.md#DLM4383019) of the Prisoners' and Victims' Claims (2012 Expiry and Application Dates) Amendment Act 2012 (2012 No 49).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -21,73 +35,153 @@ The Parliament of New Zealand enacts as follows:
 
 #### 1 Title
 
-This Act is the Prisoners' and Victims' Claims (Expiry and Application Dates) Amendment Act 2010.
+<details><summary>Amendment history</summary>
+
+- Section 1: repealed, on 30 June 2012, by [section 9(1)](../2012/49-prisoners-and-victims-claims-2012-expiry-and-application-dates-amendment-act.md#DLM4383019) of the Prisoners' and Victims' Claims (2012 Expiry and Application Dates) Amendment Act 2012 (2012 No 49).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM2913408"></a>
 
 #### 2 Commencement
 
-This Act comes into force on the day after the date on which it receives the Royal assent.
+<details><summary>Amendment history</summary>
+
+- Section 2: repealed, on 30 June 2012, by [section 9(1)](../2012/49-prisoners-and-victims-claims-2012-expiry-and-application-dates-amendment-act.md#DLM4383019) of the Prisoners' and Victims' Claims (2012 Expiry and Application Dates) Amendment Act 2012 (2012 No 49).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM2913409"></a>
 
 #### 3 Principal Act amended
 
-This Act amends the [Prisoners' and Victims' Claims Act 2005](../2005/74-prisoners-and-victims-claims-act-2005.md#DLM350820).
-
 2010-07-01
 
 [Prisoners' and Victims' Claims Act 2005](../2005/74-prisoners-and-victims-claims-act-2005.md#DLM350820)
+
+<details><summary>Amendment history</summary>
+
+- Section 3: repealed, on 30 June 2012, by [section 9(1)](../2012/49-prisoners-and-victims-claims-2012-expiry-and-application-dates-amendment-act.md#DLM4383019) of the Prisoners' and Victims' Claims (2012 Expiry and Application Dates) Amendment Act 2012 (2012 No 49).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM2913410"></a>
 
 ## Part 1 Amendment deferring expiry of restrictions on awarding of compensation
 
+<details><summary>Amendment history</summary>
+
+- Part 1: repealed, on 30 June 2012, by [section 6(1)](../2012/49-prisoners-and-victims-claims-2012-expiry-and-application-dates-amendment-act.md#DLM4383015) of the Prisoners' and Victims' Claims (2012 Expiry and Application Dates) Amendment Act 2012 (2012 No 49).
+
+</details>
+
 <a id="DLM2913411"></a>
 
 #### 4 Purpose of this Part
 
-The purpose of this Part is to amend subpart 1 of [Part 2](../2005/74-prisoners-and-victims-claims-act-2005.md#DLM351423) of the principal Act to defer its expiry by 2 years, until the close of 30 June 2012.
+<details><summary>Amendment history</summary>
+
+- Section 4: repealed, on 30 June 2012, by [section 6(1)](../2012/49-prisoners-and-victims-claims-2012-expiry-and-application-dates-amendment-act.md#DLM4383015) of the Prisoners' and Victims' Claims (2012 Expiry and Application Dates) Amendment Act 2012 (2012 No 49).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM2913412"></a>
 
 #### 5 Expiry of subpart
 
-[Section 16](../2005/74-prisoners-and-victims-claims-act-2005.md#DLM351432) is amended by omitting “30 June 2010” and substituting “30 June 2012”.
+<details><summary>Amendment history</summary>
+
+- Section 5: repealed, on 30 June 2012, by [section 6(1)](../2012/49-prisoners-and-victims-claims-2012-expiry-and-application-dates-amendment-act.md#DLM4383015) of the Prisoners' and Victims' Claims (2012 Expiry and Application Dates) Amendment Act 2012 (2012 No 49).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM2913413"></a>
 
 ## Part 2 Amendment extending application of victims' claims process
 
+<details><summary>Amendment history</summary>
+
+- Part 2: repealed, on 30 June 2012, by [section 9(1)](../2012/49-prisoners-and-victims-claims-2012-expiry-and-application-dates-amendment-act.md#DLM4383019) of the Prisoners' and Victims' Claims (2012 Expiry and Application Dates) Amendment Act 2012 (2012 No 49).
+
+</details>
+
 <a id="DLM2913414"></a>
 
 #### 6 Purpose of this Part
 
-The purpose of this Part is to amend subpart 2 of [Part 2](../2005/74-prisoners-and-victims-claims-act-2005.md#DLM351423) of the principal Act to extend the victims' claims process in that subpart to compensation to be paid in respect of specified claims made on or after 1 July 2010 but before 1 July 2012.
+<details><summary>Amendment history</summary>
+
+- Section 6: repealed, on 30 June 2012, by [section 9(1)](../2012/49-prisoners-and-victims-claims-2012-expiry-and-application-dates-amendment-act.md#DLM4383019) of the Prisoners' and Victims' Claims (2012 Expiry and Application Dates) Amendment Act 2012 (2012 No 49).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM2913415"></a>
 
 #### 7 Compensation of prisoners, etc, must be paid to Secretary
 
-[Section 17(1)](../2005/74-prisoners-and-victims-claims-act-2005.md#DLM351436) is amended by repealing paragraphs (a) and (b) and substituting the following paragraphs:
+<details><summary>Amendment history</summary>
 
-> - (a) in satisfaction of a court's or tribunal's final judgment—
->   - (i) on a specified claim made before 1 July 2012; and
->   - (ii) given after the commencement, on 4 June 2005, of this Act, and either before, on, or after 1 July 2012; or
-> - (b) as, or as part of, an out-of-court final settlement—
->   - (i) of a specified claim made before 1 July 2012; and
->   - (ii) concluded after the commencement, on 4 June 2005, of this Act, and either before, on, or after 1 July 2012.
+- Section 7: repealed, on 30 June 2012, by [section 9(1)](../2012/49-prisoners-and-victims-claims-2012-expiry-and-application-dates-amendment-act.md#DLM4383019) of the Prisoners' and Victims' Claims (2012 Expiry and Application Dates) Amendment Act 2012 (2012 No 49).
 
-**Legislative history**
+</details>
 
-2010-04-22 Introduction (Bill 136–1)
+*\[Repealed\]*
 
-2010-04-27 First reading and referral to Justice and Electoral Committee
+**Notes**
 
-2010-05-27 Reported from Justice and Electoral Committee
+### 1 General
 
-2010-06-22 Second reading, committee of the whole House, third reading
+This is a reprint of the Prisoners' and Victims' Claims (Expiry and Application Dates) Amendment Act 2010. The reprint incorporates all the amendments to the Act as at 30 June 2012, as specified in the list of amendments at the end of these notes.
 
-2010-06-30 Royal assent
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
-This Act is administered by the Ministry of Justice.
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Prisoners' and Victims' Claims (2012 Expiry and Application Dates) Amendment Act 2012 (2012 No 49): [sections 6(1)](../2012/49-prisoners-and-victims-claims-2012-expiry-and-application-dates-amendment-act.md#DLM4383015), [9(1)](../2012/49-prisoners-and-victims-claims-2012-expiry-and-application-dates-amendment-act.md#DLM4383019)
