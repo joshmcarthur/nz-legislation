@@ -9,9 +9,9 @@ assent: "2011-04-18"
 
 # Financial Markets Authority Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/5-financial-markets-authority-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/5-financial-markets-authority-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/5-financial-markets-authority-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/5/en/2011-10-01B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/5-financial-markets-authority-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/5-financial-markets-authority-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/5-financial-markets-authority-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/5/en/2012-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2011
+**Version as at:** 30 June 2012
 
 **Assent:** 18 April 2011
 
@@ -1530,6 +1530,8 @@ The enactments specified in [Schedule 3](#DLM3232289) are amended in the manner 
 
 [Parts 4](../2006/40-kiwisaver-act-2006.md#DLM379122) and [5](../2006/40-kiwisaver-act-2006.md#DLM379444) and [Schedules 1](../2006/40-kiwisaver-act-2006.md#DLM379487) and [2](../2006/40-kiwisaver-act-2006.md#DLM379715) of the KiwiSaver Act 2006
 
+Sections 45U and 45V of the Public Finance Act 1989
+
 [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)
 
 [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)
@@ -1544,6 +1546,7 @@ The enactments specified in [Schedule 3](#DLM3232289) are amended in the manner 
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Part 1: amended, on 30 June 2012, by [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
 - Schedule 1 Part 1: amended, on 1 October 2011, by [section 60(2)](10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM3639907) of the Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10).
 
 </details>
@@ -4396,7 +4399,7 @@ Clause 1 of Part 2 of the [Schedule](https://github.com/joshmcarthur/nz-legislat
 
 ### 1 General
 
-This is a reprint of the Financial Markets Authority Act 2011. The reprint incorporates all the amendments to the Act as at 1 October 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Financial Markets Authority Act 2011. The reprint incorporates all the amendments to the Act as at 30 June 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -4436,5 +4439,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45): [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252)
 
 Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10): [section 60(2)](10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM3639907)
