@@ -9,9 +9,9 @@ assent: "1998-10-01"
 
 # Ngāi Tahu Claims Settlement Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/97-ngai-tahu-claims-settlement-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/97-ngai-tahu-claims-settlement-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/97-ngai-tahu-claims-settlement-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/97/en/2011-05-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/97-ngai-tahu-claims-settlement-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/97-ngai-tahu-claims-settlement-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/97-ngai-tahu-claims-settlement-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/97/en/2012-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 May 2011
+**Version as at:** 30 June 2012
 
 **Assent:** 1 October 1998
 
@@ -389,7 +389,7 @@ In this Act, unless the context otherwise requires,—
 - (a) except for the purposes of [Part 9](#DLM429720), means Her Majesty the Queen in right of New Zealand:
 - (b) for the purposes of [Part 9](#DLM429720), has the same meaning as in [section 2(1)](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989
 
-**Crown body** means the Crown (whether acting through a Minister of the Crown or otherwise) or a Crown entity or a State enterprise or any company which is wholly-owned by a Crown entity or a State enterprise, and, for the purposes of [Part 9](#DLM429720), includes trustees to which [section 50(j)](#DLM429752) applies and any person to whom section 50(m) applies
+**Crown body** means the Crown (whether acting through a Minister of the Crown or otherwise) or a Crown entity, a State enterprise, or a mixed ownership model company, or a company that is wholly-owned by a Crown entity, a State enterprise, or a mixed ownership model company, and, for the purposes of [Part 9](#DLM429720), includes trustees to which [section 50(j)](#DLM429752) applies and any person to whom section 50(m) applies
 
 **Crown entity** has the same meaning as in [section 2(1)](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989 and, for the purposes of [Part 9](#DLM429720), includes the New Zealand Railways Corporation
 
@@ -511,6 +511,8 @@ In this Act, unless the context otherwise requires,—
 
 - (a) for the purposes of [Part 13](#DLM430245), means the Minister of Conservation; and
 - (b) for the purposes of [Part 15](#DLM430623), means the Minister in Charge of Treaty of Waitangi Negotiations
+
+**mixed ownership model company** has the same meaning as in [section 45P](../1989/44-public-finance-act-1989.md#DLM4576341) of the Public Finance Act 1989
 
 **Mount Cook National Park** means the Mount Cook National Park established under the [National Parks Act 1980](../1980/66-national-parks-act-1980.md#DLM36962)
 
@@ -692,7 +694,9 @@ to which any redress is provided, or any property is transferred, pursuant to th
 
 <details><summary>Amendment history</summary>
 
+- Section 8 **Crown body**: amended, on 30 June 2012, by [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
 - Section 8 **District Land Registrar**: repealed, on 1 February 1999, pursuant to section 31(2) of the Land Transfer (Automation) Amendment Act 1998 (1998 No 123).
+- Section 8 **mixed ownership model company**: inserted, on 30 June 2012, by [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
 - Section 8 **Registrar**: inserted, on 1 February 1999, pursuant to section 31(2) of the Land Transfer (Automation) Amendment Act 1998 (1998 No 123).
 
 </details>
@@ -1210,7 +1214,7 @@ The purpose of this Part is to provide for the legislative matters contemplated 
 
 **Crown body**—
 
-- (a) means the Crown (whether acting through a Minister of the Crown or otherwise), a Crown entity, a State enterprise, or any company that is wholly-owned by a Crown entity or a State enterprise; and
+- (a) means the Crown (whether acting through a Minister of the Crown or otherwise), a Crown entity, a State enterprise, a mixed ownership model company, or a company that is wholly-owned by a Crown entity, a State enterprise, or a mixed ownership model company; and
 - (b) includes—
   - (i) trustees to which [section 50(j)](#DLM429752) applies; and
   - (ii) any person to whom [section 50(m)](#DLM429752) applies
@@ -1233,6 +1237,8 @@ The purpose of this Part is to provide for the legislative matters contemplated 
     - (B) the reserve would revest in the Crown if its status as a reserve were subsequently revoked
 
 **lease** includes a concession in the form of a lease, and any right that grants exclusive possession
+
+**mixed ownership model company** has the same meaning as in [section 45P](../1989/44-public-finance-act-1989.md#DLM4576341) of the Public Finance Act 1989
 
 **public valuer** has the same meaning as in [section 2](../1948/63-valuers-act-1948.md#DLM249947) of the Valuers Act 1948
 
@@ -1271,6 +1277,8 @@ The purpose of this Part is to provide for the legislative matters contemplated 
 <details><summary>Amendment history</summary>
 
 - Section 48(1) **dispose of relevant land** paragraph (a)(iv): amended, on 12 April 2001, by [clause 4](../../../secondary-legislation/pco-drafted/2001/23-state-owned-enterprises-landcorp-farming-limited-order-2001.md#DLM21620) of the State-Owned Enterprises (Landcorp Farming Limited) Order 2001 (SR 2001/23).
+- Section 48(1) **Crown body** paragraph (a): amended, on 30 June 2012, by [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
+- Section 48(1) **mixed ownership model company**: inserted, on 30 June 2012, by [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
 - Section 48(1) **relevant land** paragraph (c)(iv): amended, on 12 April 2001, by [clause 4](../../../secondary-legislation/pco-drafted/2001/23-state-owned-enterprises-landcorp-farming-limited-order-2001.md#DLM21620) of the State-Owned Enterprises (Landcorp Farming Limited) Order 2001 (SR 2001/23).
 - Section 48(1) **relevant land** paragraph (c)(vi): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
@@ -13420,7 +13428,7 @@ The vesting of the Taiaroa Head Site (No 1) and the Taiaroa Head Site (No 2) and
 
 ### 1 General
 
-This is a reprint of the Ngāi Tahu Claims Settlement Act 1998. The reprint incorporates all the amendments to the Act as at 10 May 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Ngāi Tahu Claims Settlement Act 1998. The reprint incorporates all the amendments to the Act as at 30 June 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -13460,6 +13468,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45): [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252)
 
 Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293)
 
