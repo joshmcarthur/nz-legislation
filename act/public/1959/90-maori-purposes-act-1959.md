@@ -9,9 +9,9 @@ assent: "1959-10-22"
 
 # Maori Purposes Act 1959
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1959/90-maori-purposes-act-1959.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1959/90-maori-purposes-act-1959.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1959/90-maori-purposes-act-1959.md) · [Official version](https://www.legislation.govt.nz/act/public/1959/90/en/2002-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1959/90-maori-purposes-act-1959.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1959/90-maori-purposes-act-1959.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1959/90-maori-purposes-act-1959.md) · [Official version](https://www.legislation.govt.nz/act/public/1959/90/en/2012-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 June 2002
+**Version as at:** 30 June 2012
 
 **Assent:** 22 October 1959
 
@@ -112,7 +112,7 @@ provided that the foregoing provisions of this subsection, in their application 
 - (i) any person engaged, either directly or indirectly, in the planning, preparation, construction, maintenance, or operation of any public work within the meaning of the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426), or in carrying out any investigation for the purposes of any proposed such work:
 - (j) any officer of Te Puni Kōkiri entering in the course of his duties as such:
 - (k) any Judge of the Maori Land Court entering in the exercise of his office as such:
-- (l) any officer, employee, or agent of a State enterprise within the meaning of [section 2](../1986/124-state-owned-enterprises-act-1986.md#DLM97382) of the State-Owned Enterprises Act 1986 that is a generator of electricity.
+- (l) any officer, employee, or agent of a State enterprise within the meaning of [section 2](../1986/124-state-owned-enterprises-act-1986.md#DLM97382) of the State-Owned Enterprises Act 1986 that is a generator of electricity or of a mixed ownership model company (within the meaning of [section 45P](../1989/44-public-finance-act-1989.md#DLM4576341) of the Public Finance Act 1989) that is a generator of electricity.
 
 <details><summary>Amendment history</summary>
 
@@ -129,6 +129,7 @@ provided that the foregoing provisions of this subsection, in their application 
 - Section 4(7)(i): amended, on 1 February 1982, pursuant to [section 248(1)](../1981/35-public-works-act-1981.md#DLM48604) of the Public Works Act 1981 (1981 No 35).
 - Section 4(7)(j): amended, on 1 January 1992, pursuant to [section 9(3)(a)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786) of the Ministry of Maori Development Act 1991 (1991 No 145).
 - Section 4(7)(l): substituted, on 14 May 1999, by [section 100](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/88-electricity-industry-reform-act-1998.md) of the Electricity Industry Reform Act 1998 (1998 No 88).
+- Section 4(7)(l): amended, on 30 June 2012, by [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
 
 </details>
 
@@ -522,7 +523,7 @@ The following enactments are hereby repealed:
 
 ### 1 General
 
-This is a reprint of the Maori Purposes Act 1959. The reprint incorporates all the amendments to the Act as at 1 June 2002, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Maori Purposes Act 1959. The reprint incorporates all the amendments to the Act as at 30 June 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -562,6 +563,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45): [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252)
 
 Cadastral Survey Act 2002 (2002 No 12): [section 68(2)](../2002/12-cadastral-survey-act-2002.md#DLM142638)
 
