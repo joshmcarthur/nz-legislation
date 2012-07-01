@@ -10,9 +10,9 @@ gazetted: "2009-08-27"
 
 # Securities Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/230/en/2011-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/230/en/2012-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2011
+**Version as at:** 1 July 2012
 
 Anand Satyanand, Governor-General
 
@@ -5111,9 +5111,15 @@ The following are held in trust by the trustee for the benefit of the holders of
 
 #### 6 Duty to audit or review half-yearly financial statements
 
-(1) The issuer must have the half-yearly financial statements of the borrowing group audited, unless the trustee expressly waives this requirement.
+(1) The issuer must have the half-yearly financial statements of the borrowing group audited by a qualified auditor, unless the trustee expressly waives this requirement.
 
-(2) If the trustee waives the requirement for half-yearly audits, the issuer must instead have the half-yearly financial statements of the borrowing group reviewed by its auditor.
+(2) If the trustee waives the requirement for half-yearly audits, the issuer must instead have the half-yearly financial statements of the borrowing group reviewed by a qualified auditor.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 15 clause 6: replaced, on 1 July 2012, by [section 83(2)](../../../act/public/2011/21-auditor-regulation-act-2011.md#DLM3616768) of the Auditor Regulation Act 2011 (2011 No 21).
+
+</details>
 
 <a id="DLM2291753"></a>
 
@@ -5494,7 +5500,7 @@ Date of notification in *Gazette*: 25 August 2011.
 
 ### 1 General
 
-This is a reprint of the Securities Regulations 2009. The reprint incorporates all the amendments to the regulations as at 1 October 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Securities Regulations 2009. The reprint incorporates all the amendments to the regulations as at 1 July 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -5540,6 +5546,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 [Securities Amendment Regulations 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/226-securities-amendment-regulations-2011.md) (SR 2011/226)
 
 Financial Reporting Amendment Act 2011 (2011 No 22): [section 12](../../../act/public/2011/22-financial-reporting-amendment-act-2011.md#DLM3701759)
+
+Auditor Regulation Act 2011 (2011 No 21): [section 83(2)](../../../act/public/2011/21-auditor-regulation-act-2011.md#DLM3616768)
 
 Financial Markets Authority Act 2011 (2011 No 5): [sections 82](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231793), [84(4)](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231794), [85(2)](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231795)
 
